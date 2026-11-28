@@ -73,6 +73,9 @@ import { StartOverNote } from "./StartOverNote";
 import { StartingPlace, type StartingChapter } from "./StartingPlace";
 import { useWelcomeBack } from "./welcomeBack";
 import { useCompactReaderShell } from "./mobileShell";
+import { sceneCFI } from "./characterScene";
+import type { LocatedScene, SceneLookup } from "./LastScene";
+import { ScenePage } from "./ScenePage";
 import { NameCard } from "./NameCard";
 import { forgetLastPassage, minutesLeftLabel, saveLastPassage } from "./lastPassage";
 import { buildNameMatcher, markNames, nameAtPoint, rectInTopWindow, type NameIndex, type NameMatcher, type TapRect } from "./nameTaps";
@@ -154,7 +157,7 @@ type FoliateView = HTMLElement & {
     setStyles?: (styles: string) => void;
     scrollToAnchor?: (range: Range, smooth?: boolean) => void;
   } & HTMLElement;
-  book: { sections: { id: string }[]; toc?: EpubTocItem[] | null };
+  book: { sections: { id: string; createDocument(): Promise<Document> }[]; toc?: EpubTocItem[] | null };
 };
 
 /** Said when the book is not on the reader's shelf: removed (here, in another tab, or on another
@@ -352,7 +355,9 @@ export function ReaderPage({
   // Tap a name in the text: the cast known up to the reader's frontier, and where it appears on
   // each loaded page. Kept outside the EPUB DOM so positions and highlights are untouched.
   const [cast, setCast] = useState<GraphNode[]>([]);
-  const [nameCard, setNameCard] = useState<{ person: GraphNode; anchor: TapRect; calledAs: string } | null>(null);
+  const sourceFile = useRef<File | null>(null);
+  const [scenePage, setScenePage] = useState<{ result: LocatedScene; scope: string } | null>(null);
+  const [nameCard, setNameCard] = useState<{ person: GraphNode; anchor: TapRect; calledAs: string; before: ReturnType<typeof pageAnchor> } | null>(null);
   const castRef = useRef<GraphNode[]>([]);
   const nameMatcherRef = useRef<NameMatcher>(buildNameMatcher([]));
   const nameDocsRef = useRef(new Map<Document, NameIndex>());
@@ -988,6 +993,7 @@ export function ReaderPage({
         setCurrentAtom(saved.bookmark);
 
         openingStageRef.current = "unpacking";
+        sourceFile.current = file;
         const book = await makeBook(file);
         ownedBook = book as { destroy?: () => void };
         if (dead) return;
@@ -1086,7 +1092,10 @@ export function ReaderPage({
             const person = hit && castRef.current.find((item) => item.entity_id === hit.entityId);
             if (!hit || !person) return;
             event.preventDefault();
-            setNameCard({ person, anchor: rectInTopWindow(hit.range), calledAs: hit.range.toString().replace(/\s+/g, " ").trim() });
+            const atom = atomAtRange(m.atoms, bookSections[index]?.id ?? "", hit.range, "start") ?? sectionAtom[index];
+            const before = atom == null || atom < 0 ? null
+              : pageAnchor(hit.range, atom, view.getCFI(index, hit.range), positionEpochRef.current);
+            setNameCard({ person, before, anchor: rectInTopWindow(hit.range), calledAs: hit.range.toString().replace(/\s+/g, " ").trim() });
           });
         });
 
@@ -1322,14 +1331,14 @@ export function ReaderPage({
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (pendingJump || startOverOpen) return; // the confirm dialog owns the keyboard while open
+      if (scenePage || pendingJump || startOverOpen) return; // the confirm dialog owns the keyboard while open
       // don't hijack arrows when focus is in a control/region where arrows have their own meaning
       if (arrowPagingBlocked(e.target)) return;
       shortcutRef.current(e);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [pendingJump, startOverOpen]);
+  }, [pendingJump, startOverOpen, scenePage]);
 
   const startNewPass = useCallback(async (fresh = false) => {
     if (startOverBusy) return;
@@ -1870,6 +1879,28 @@ export function ReaderPage({
     }
   }, [cast, nameTapsOn]);
 
+  const sceneScope = JSON.stringify([bookId, readingPass, currentAnchor?.cfi]);
+  useEffect(() => { setScenePage(null); }, [sceneScope]);
+  useEffect(() => {
+    if (!scenePage) return;
+    const pages = pagesReadRef.current;
+    pages?.pause();
+    return () => pages?.resume();
+  }, [scenePage]);
+  const sceneLookup: SceneLookup | undefined = currentAnchor && manifest && !mothliEnded ? {
+    scope: JSON.stringify([sceneScope, readVersion]),
+    find: async (person, signal, at) => {
+      const before = at ?? readAnchorRef.current?.("start");
+      const view = viewRef.current;
+      if (!before || !view) throw new Error("Reading place unavailable");
+      const { scene } = await api.lastScene(bookId, person, before, signal);
+      if (!scene || signal.aborted) return null;
+      const cfi = await sceneCFI(view, manifest.atoms, scene, signal);
+      return { scene, label: chapterName(scene.atom) ?? "Earlier scene", cfi };
+    },
+    open: (result) => setScenePage({ result, scope: sceneScope }),
+  } : undefined;
+
   if (gone)
     return (
       <div className="reader-grid mr" data-reader-theme={preferences.theme}>
@@ -2233,6 +2264,7 @@ export function ReaderPage({
           bookId={bookId}
           hosted={hosted}
           bookmark={readerBookmark}
+          sceneLookup={sceneLookup}
           prepareReadContext={prepareReadContext}
           onChaptersRead={() => void refreshReadShare()}
           memoryRefresh={memoryRefresh}
@@ -2273,6 +2305,10 @@ export function ReaderPage({
         <NameCard
           bookId={bookId}
           bookmark={readerBookmark}
+          sceneLookup={sceneLookup && { ...sceneLookup,
+            scope: JSON.stringify([sceneLookup.scope, nameCard.before?.cfi]),
+            find: (person, signal) => sceneLookup.find(person, signal, nameCard.before ?? undefined),
+          }}
           person={nameCard.person}
           calledAs={nameCard.calledAs}
           anchor={nameCard.anchor}
@@ -2286,6 +2322,15 @@ export function ReaderPage({
           }}
           onClose={closeNameCard}
         />
+      )}
+      {scenePage && scenePage.scope === sceneScope && sceneLookup && sourceFile.current && (
+        <ScenePage result={scenePage.result} file={sourceFile.current} preferences={preferences}
+          onBack={() => {
+            setScenePage(null);
+            setNameCard(null);
+            if (compactShell && askOpen) closeWorkspace();
+            requestAnimationFrame(() => gridRef.current?.querySelector<HTMLElement>("#main")?.focus());
+          }} />
       )}
       {selectionAssist && (
         <SelectionAssistant

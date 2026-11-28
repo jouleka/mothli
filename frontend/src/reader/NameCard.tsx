@@ -1,3 +1,4 @@
+import { LastScene, type SceneLookup } from "./LastScene";
 /** The small card that answers "wait, who was that?" when a name in the text is tapped.
  * Everything on it comes from bookmark-clamped routes, so it can only say what the reader has
  * already been told. No AI call is made until the reader asks Mothli for more. */
@@ -14,6 +15,7 @@ export function NameCard({
   bookmark,
   person,
   calledAs,
+  sceneLookup,
   anchor,
   onAsk,
   onMore,
@@ -24,6 +26,7 @@ export function NameCard({
   person: GraphNode;
   /** The name as it was written where the reader tapped ("Alyosha", not "Alexey"). */
   calledAs?: string;
+  sceneLookup?: SceneLookup;
   anchor: TapRect;
   onAsk: (name: string) => void;
   onMore: (entityId: EntityId) => void;
@@ -47,12 +50,19 @@ export function NameCard({
 
   // Below the name when there is room, above it otherwise; never off the edge of the screen.
   useLayoutEffect(() => {
-    const height = ref.current?.offsetHeight ?? 200;
-    const width = Math.min(CARD_WIDTH, window.innerWidth - 24);
-    const left = Math.max(12, Math.min(window.innerWidth - width - 12, (anchor.left + anchor.right) / 2 - width / 2));
-    const below = anchor.bottom + GAP;
-    const top = below + height <= window.innerHeight - 12 ? below : Math.max(12, anchor.top - GAP - height);
-    setPlace({ left, top });
+    const position = () => {
+      const height = ref.current?.offsetHeight ?? 200;
+      const width = Math.min(CARD_WIDTH, window.innerWidth - 24);
+      const left = Math.max(12, Math.min(window.innerWidth - width - 12, (anchor.left + anchor.right) / 2 - width / 2));
+      const below = anchor.bottom + GAP;
+      const top = below + height <= window.innerHeight - 12 ? below : Math.max(12, anchor.top - GAP - height);
+      setPlace({ left, top });
+    };
+    position();
+    const observer = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(position);
+    if (ref.current) observer?.observe(ref.current);
+    window.addEventListener("resize", position);
+    return () => { observer?.disconnect(); window.removeEventListener("resize", position); };
   }, [anchor, detail]);
 
   useEffect(() => {
@@ -101,6 +111,7 @@ export function NameCard({
           ))}
         </ul>
       )}
+      {sceneLookup && <LastScene key={sceneLookup.scope + person.entity_id} person={person.entity_id} lookup={sceneLookup} />}
       <div className="name-card-actions">
         <button type="button" className="name-card-ask" onClick={() => onAsk(name)}>
           {/\s/.test(short) ? "Ask Mothli" : `Ask Mothli about ${short}`}

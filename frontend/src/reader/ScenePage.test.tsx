@@ -1,0 +1,60 @@
+import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { expect, test, vi } from "vitest";
+import { useState } from "react";
+import { ScenePage } from "./ScenePage";
+import { DEFAULT_READER_PREFERENCES } from "./readerPreferences";
+
+const { destroy } = vi.hoisted(() => ({ destroy: vi.fn() }));
+vi.mock("../vendor/foliate-js/view.js", () => ({ makeBook: async () => ({ destroy }) }));
+
+test("the preview uses its own document, exposes only the read stretch, and releases it on return", async () => {
+  const previewDoc = document.implementation.createHTMLDocument();
+  previewDoc.body.innerHTML = "<p>Mara walked. Unread ending.</p>";
+  const selectName = () => {
+    const range = previewDoc.createRange();
+    range.setStart(previewDoc.body.firstChild!.firstChild!, 0);
+    range.setEnd(previewDoc.body.firstChild!.firstChild!, 4);
+    return range;
+  };
+  const closePreview = vi.fn();
+  class Preview extends HTMLElement {
+    renderer = Object.assign(document.createElement("div"), {
+      goTo: async (target: { anchor(doc: Document): Range }) => {
+        expect(target.anchor(previewDoc).toString()).toBe("Mara");
+      },
+    });
+    open = async () => {};
+    resolveNavigation = () => ({ index: 0, anchor: selectName });
+    close = closePreview;
+  }
+  customElements.define("foliate-view", Preview);
+  const proto = HTMLDialogElement.prototype;
+  const originalModal = Object.getOwnPropertyDescriptor(proto, "showModal");
+  const originalClose = Object.getOwnPropertyDescriptor(proto, "close");
+  Object.defineProperty(proto, "showModal", { configurable: true, value() { this.open = true; } });
+  Object.defineProperty(proto, "close", { configurable: true, value() { this.open = false; } });
+  const book = new File(["epub"], "book.epub");
+  const result = { label: "Chapter 2", cfi: "earlier", scene: { name: "Mara", quote: "Mara walked.",
+    atom: 2, before: "", after: " walked.", prefix: "", href: "ch2", files: ["ch2"], full_page: false } };
+  function Reader() {
+    const [open, setOpen] = useState(true);
+    return <><p data-place="exact">The reader’s original line.</p>{open && <ScenePage file={book} result={result}
+      preferences={DEFAULT_READER_PREFERENCES} onBack={() => setOpen(false)} />}</>;
+  }
+  try {
+    render(<Reader />);
+    const original = screen.getByText("The reader’s original line.");
+    await waitFor(() => expect(document.querySelector<HTMLElement>(".scene-book")?.style.visibility).toBe("visible"));
+    expect(previewDoc.body.textContent).toBe("Mara walked.");
+    fireEvent.click(screen.getByRole("button", { name: "Back to my place" }));
+    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(screen.getByText("The reader’s original line.")).toBe(original);
+    expect(closePreview).toHaveBeenCalledOnce();
+    expect(destroy).toHaveBeenCalledOnce();
+  } finally {
+    if (originalModal) Object.defineProperty(proto, "showModal", originalModal);
+    else Reflect.deleteProperty(proto, "showModal");
+    if (originalClose) Object.defineProperty(proto, "close", originalClose);
+    else Reflect.deleteProperty(proto, "close");
+  }
+});

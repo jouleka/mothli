@@ -4,7 +4,7 @@
  * pages before the bookmark hold. */
 
 export type StopId = "one" | "three" | "sixteen" | "thirtysix";
-export type AskId = "darcy" | "wickham" | "ending";
+export type AskId = "person" | "conversation" | "ending";
 
 export type Stop = {
   id: StopId;
@@ -47,32 +47,27 @@ export const STOPS: Stop[] = [
   },
 ];
 
-export const ASKS: { id: AskId; text: string }[] = [
-  { id: "darcy", text: "Who’s Mr. Darcy?" },
-  { id: "wickham", text: "Can I trust Wickham?" },
-  { id: "ending", text: "How does it end?" },
-];
-
-export const ANSWERS: Record<StopId, Record<AskId, string>> = {
+type DemoQuestion = { text: string; answer: string };
+export const QUESTIONS: Record<StopId, Record<AskId, DemoQuestion>> = {
   one: {
-    darcy: "Nobody yet! So far it’s Mrs. Bennet buzzing about a rich young man called Bingley taking Netherfield. If a Darcy turns up, we’ll meet him together.",
-    wickham: "Who? There’s no Wickham on any page you’ve read, so I haven’t met him either. Ask me again when he walks in.",
-    ending: "Nice try! You’re on chapter one. I only know the book as far as you’ve read it, and right now that’s Mrs. Bennet with some very big news about a neighbour.",
+    person: { text: "Who’s Mr. Bingley?", answer: "Mrs. Bennet says he’s the wealthy young man taking Netherfield. She’s already thinking about her daughters." },
+    conversation: { text: "Why does Mrs. Bennet want a visit?", answer: "She hopes one of her daughters might marry the new neighbour. First she needs Mr. Bennet to call on him." },
+    ending: { text: "How does it end?", answer: "We’re at the first chapter. All we have so far is Mrs. Bennet’s news about a neighbour." },
   },
   three: {
-    darcy: "Bingley’s friend from the ball. Ten thousand a year, and he just called Lizzy “tolerable” where she could hear him. The nerve! The whole room has decided he’s proud. Have you?",
-    wickham: "Still no Wickham on any page you’ve read. I’m as in the dark as you are, which is exactly how I like it.",
-    ending: "Ha! Three chapters in and already peeking at the last page? I couldn’t tell you if I wanted to. I’m exactly where you are.",
+    person: { text: "Who’s Mr. Darcy?", answer: "Bingley’s friend from the ball. Ten thousand a year, and he just called Lizzy “tolerable” where she could hear him. The nerve! The whole room has decided he’s proud. Have you?" },
+    conversation: { text: "What did Lizzy overhear?", answer: "Bingley wanted Darcy to dance. Darcy looked at Lizzy and said she was only “tolerable.” She told the story to her friends." },
+    ending: { text: "How does it end?", answer: "Ha! Three chapters in and already peeking at the last page? I couldn’t tell you if I wanted to. I’m exactly where you are." },
   },
   sixteen: {
-    darcy: "The proud one from the ball. And now Wickham says Darcy cheated him out of the living his father promised him. Lizzy believes every word. Do you?",
-    wickham: "Charming, isn’t he? If his story about Darcy is true, it’s awful. I only know what you’ve read, so you’re the judge. Though my, he tells a near stranger a lot, doesn’t he?",
-    ending: "Not a chance. I genuinely don’t know yet. Turn the page and we’ll find out together.",
+    person: { text: "Who’s Mr. Darcy?", answer: "The proud one from the ball. Wickham now says Darcy denied him the living his father had promised. That’s Wickham’s account." },
+    conversation: { text: "What did Wickham tell Lizzy?", answer: "He says Darcy’s father meant him to have a living in the church, and that Darcy gave it to someone else. Lizzy is indignant on his behalf." },
+    ending: { text: "How does it end?", answer: "We’re here with Lizzy. The ending is still ahead of us." },
   },
   thirtysix: {
-    darcy: "Well. He proposed, she turned him down (magnificently), and then his letter told Wickham’s story very differently. Lizzy is rereading everything she thought she knew. Me too.",
-    wickham: "Darcy’s letter says Wickham tried to run off with Georgiana, Darcy’s fifteen-year-old sister, for her fortune. Lizzy’s face, honestly. “Till this moment, I never knew myself.” Oof.",
-    ending: "Still no! I’m right here on chapter thirty-six with you, and I’m every bit as curious. Keep going.",
+    person: { text: "Who’s Mr. Darcy?", answer: "He proposed, Lizzy turned him down, and his letter gave her a different account of what happened with Wickham." },
+    conversation: { text: "Why is Lizzy rereading the letter?", answer: "She is weighing Darcy’s account against what she remembers hearing from Wickham. Her view of both men is changing as she reads." },
+    ending: { text: "How does it end?", answer: "Still no! I’m right here on chapter thirty-six with you." },
   },
 };
 

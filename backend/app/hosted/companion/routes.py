@@ -53,6 +53,7 @@ from app.memory_views import (
     ingest_payload,
     notes_payload,
 )
+from app.last_scene import lookup_scene
 from app.read_frontier import ReadAnchor
 from app.read_map import (
     chapter_fractions,
@@ -421,6 +422,23 @@ def story_character(book_id: uuid.UUID, entity_id: str, request: Request,
     if not card:
         raise HTTPException(404, "unknown character")
     return card
+
+
+@router.post("/character/{entity_id}/last-scene")
+def story_character_last_scene(book_id: uuid.UUID, entity_id: str, body: ReadAnchor, request: Request,
+                               owner_id: OwnerId = Depends(_csrf_mothli)):
+    book = str(book_id)
+    _state, memory, place, durable, _job = _remembered(request, owner_id, book)
+    people = graph_payload(memory, clamp(body.atom, place, durable))["characters"]
+    catalog, source, settings = _bound(request, owner_id)
+    try:
+        return lookup_scene(book, body, people, entity_id, catalog, settings, source)
+    except CompanionDatabaseBusy as exc:
+        raise _busy(exc) from exc
+    except LookupError as exc:
+        raise HTTPException(404, "unknown character") from exc
+    except ValueError as exc:
+        raise HTTPException(409, "reading position could not be verified") from exc
 
 
 @router.get("/notes")

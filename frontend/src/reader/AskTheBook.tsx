@@ -1,3 +1,4 @@
+import type { SceneLookup } from "./LastScene";
 import {
   type FormEvent,
   type MutableRefObject,
@@ -307,6 +308,7 @@ export function AskTheBook({
   bookId,
   bookmark,
   onNavigate,
+  sceneLookup,
   onClose,
   sessionRef,
   embedded = false,
@@ -338,6 +340,7 @@ export function AskTheBook({
    * (ADR 0043), so a reply that cannot stream is a failed reply, not a second request. */
   hosted?: boolean;
   bookmark: number;
+  sceneLookup?: SceneLookup;
   onNavigate: (citation: AskCitation) => void;
   onClose: () => void;
   workspaceNavigation?: ReactNode;
@@ -1194,6 +1197,7 @@ export function AskTheBook({
       ) : tab === "people" ? (
         <div className="lp-companion-body">
           <PeoplePanel
+            sceneLookup={sceneLookup}
             bookId={bookId}
             bookmark={bookmark}
             place={finishedChapters}

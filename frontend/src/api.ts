@@ -141,6 +141,10 @@ export type CatchMeUp = {
   cast_size: number; open_threads: number; cast: CastMember[]; cached: boolean;
 };
 export type ConversationMessage = { role: "user" | "assistant"; content: string; as_of_chapter: number };
+export type CharacterScene = {
+  atom: number; quote: string; prefix: string; name: string; href: string; files: string[];
+  full_page: boolean; before: string; after: string;
+};
 /** How much of each chapter the reader has read, 0 to 1. */
 export type ReadMap = { chapters: { atom: number; read: number }[] };
 /** What another reading app recorded about a book, for the reader to accept or not. */
@@ -906,6 +910,11 @@ export const api = {
       body: JSON.stringify({ chapter }),
     })).then((r) => j<ChapterCloseout>(r)),
   // a character's bookmark-clamped card (identity + ties); server 404s a future/unknown entity (LIT-30)
+  lastScene: (id: string, entityId: EntityId, before: ReadAnchor, signal?: AbortSignal) =>
+    fetch(`/api/books/${id}/character/${encodeURIComponent(String(entityId))}/last-scene`, {
+      method: "POST", headers: { "content-type": "application/json", ...csrfHeaders() },
+      body: JSON.stringify(before), signal,
+    }).then((r) => j<{ scene: CharacterScene | null }>(r)),
   character: (id: string, entityId: EntityId, bookmark?: number) =>
     unlessMissing("character", () => fetch(
       `/api/books/${id}/character/${encodeURIComponent(entityId)}${bookmark != null ? `?bookmark=${bookmark}` : ""}`,

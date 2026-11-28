@@ -21,7 +21,8 @@ import logging
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from pydantic import BaseModel, ConfigDict, Field, StrictInt, field_validator
-from app.read_frontier import ReadBoundary
+from app.last_scene import lookup_scene
+from app.read_frontier import ReadAnchor, ReadBoundary
 
 from app.reader_reactions import reaction_clarification, reaction_copy
 
@@ -283,6 +284,20 @@ def character_card(book_id: str, entity_id: int, bookmark: int | None = _BM,
     if card is None:
         raise HTTPException(404, "unknown character")
     return card
+
+
+@router.post("/character/{entity_id}/last-scene")
+def character_last_scene(book_id: str, entity_id: int, body: ReadAnchor, catalog=Depends(get_catalog),
+                         store=Depends(get_store), settings=Depends(get_settings), worker=Depends(get_worker)):
+    eff, _, _ = _effective(book_id, body.atom, catalog, store, settings, worker)
+    with store.book(book_id) as mem:
+        people = graph_payload(mem, eff)["characters"]
+    try:
+        return lookup_scene(book_id, body, people, entity_id, catalog, settings, worker)
+    except LookupError as exc:
+        raise HTTPException(404, "unknown character") from exc
+    except ValueError as exc:
+        raise HTTPException(409, "reading position could not be verified") from exc
 
 
 @router.get("/timeline")
