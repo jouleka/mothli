@@ -1,6 +1,7 @@
-import { render, screen, waitFor } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeEach, describe, expect, test, vi } from "vitest";
+import { reportReaderPagePress } from "./readerPagePress";
 import { NameCard } from "./NameCard";
 
 const mocks = vi.hoisted(() => ({ character: vi.fn() }));
@@ -47,6 +48,22 @@ describe("the card for a tapped name", () => {
     render(<NameCard bookId="kar" bookmark={36} person={dmitri} anchor={anchor} onAsk={() => {}} onMore={() => {}} onClose={() => {}} />);
     await waitFor(() => expect(mocks.character).toHaveBeenCalled());
     expect(screen.getByRole("dialog").textContent).not.toContain("spoiler");
+  });
+
+  test("keeps inside presses and dismisses for page presses, shell presses and the close button", async () => {
+    mocks.character.mockRejectedValue(new Error("offline"));
+    const close = vi.fn();
+    render(<><div data-testid="book" /><NameCard bookId="kar" bookmark={36} person={dmitri}
+      anchor={anchor} onAsk={() => {}} onMore={() => {}} onClose={close} /></>);
+    const card = screen.getByRole("dialog");
+    fireEvent.pointerDown(card);
+    expect(close).not.toHaveBeenCalled();
+    reportReaderPagePress(screen.getByTestId("book"));
+    expect(close).toHaveBeenCalledTimes(1);
+    fireEvent.pointerDown(document.body);
+    expect(close).toHaveBeenCalledTimes(2);
+    fireEvent.click(screen.getByRole("button", { name: "Close character card" }));
+    expect(close).toHaveBeenCalledTimes(3);
   });
 
   test("hands off to Mothli or the cast page, and closes on Escape", async () => {

@@ -862,6 +862,39 @@ describe("help with a picked passage", () => {
     (TestFoliateView.prototype as unknown as { getCFI: () => string }).getCFI = () => "epubcfi(/6/2!/4/2/1:0)";
   });
 
+  test("a press in an EPUB document dismisses toolbar panels and clears a collapsed selection", async () => {
+    render(<ReaderPage bookId="b" onBack={() => {}} />);
+    await waitFor(() => expect(mocks.init).toHaveBeenCalled());
+    const frame = document.createElement("iframe");
+    const view = document.querySelector("foliate-view")!;
+    view.append(frame);
+    const doc = frame.contentDocument!;
+    const passage = doc.createElement("p");
+    passage.textContent = "Alice went on.";
+    doc.body.append(passage);
+    act(() => view.dispatchEvent(new CustomEvent("load", { detail: { doc, index: 0 } })));
+
+    fireEvent.click(screen.getByRole("button", { name: "Notebook" }));
+    const notebook = screen.getByRole("button", { name: "Notebook" });
+    expect(notebook.getAttribute("aria-expanded")).toBe("true");
+    fireEvent.pointerDown(passage);
+    expect(notebook.getAttribute("aria-expanded")).toBe("false");
+    const summary = screen.getByLabelText("Reading settings");
+    fireEvent.click(summary);
+    expect(summary.closest("details")?.open).toBe(true);
+    fireEvent.pointerDown(passage);
+    expect(summary.closest("details")?.open).toBe(false);
+
+    doc.getSelection()!.selectAllChildren(passage);
+    fireEvent.pointerUp(passage);
+    const tools = await screen.findByRole("group", { name: "Work with selected text" });
+    fireEvent.click(within(tools).getByRole("button", { name: "Highlight" }));
+    expect(screen.getByRole("group", { name: "Work with selected text" })).toBe(tools);
+    doc.getSelection()!.collapse(passage.firstChild, 0);
+    fireEvent.pointerUp(passage);
+    expect(screen.queryByRole("group", { name: "Work with selected text" })).toBeNull();
+  });
+
   // Catches: Explain, Define and "Talk to Mothli" offered for a picked passage in hosted mode,
   // which has no route for them (ADR 0043), each ending in "I can't help with a picked passage";
   // or the server asked about one at all.

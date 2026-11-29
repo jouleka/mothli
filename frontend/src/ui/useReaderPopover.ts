@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 
+import { listenForReaderPress } from "../reader/readerPagePress";
+
 const OPEN_EVENT = "litlet:reader-popover-open";
 export const POPOVER_EXIT_MS = 140;
 
@@ -75,7 +77,7 @@ export function useReaderPopover() {
     const onOpen = (event: Event) => {
       if ((event as CustomEvent<string>).detail !== id) close(false, true);
     };
-    const onPointerDown = (event: PointerEvent) => {
+    const onPointerDown = (event: Event) => {
       const target = event.target;
       if (!(target instanceof Node)) return;
       if (
@@ -103,11 +105,11 @@ export function useReaderPopover() {
       close();
     };
     document.addEventListener(OPEN_EVENT, onOpen);
-    document.addEventListener("pointerdown", onPointerDown);
+    const stopListening = listenForReaderPress(onPointerDown);
     document.addEventListener("keydown", onKeyDown);
     return () => {
       document.removeEventListener(OPEN_EVENT, onOpen);
-      document.removeEventListener("pointerdown", onPointerDown);
+      stopListening();
       document.removeEventListener("keydown", onKeyDown);
     };
   }, [open, closing, id, close]);
