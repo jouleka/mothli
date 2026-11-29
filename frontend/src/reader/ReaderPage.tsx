@@ -1124,10 +1124,10 @@ export function ReaderPage({
           });
         });
 
+        let displayedCfi: string | undefined;
         view.addEventListener("relocate", (e) => {
           if (dead) return;
           pagesRead.leave(); // the page that was on screen is gone, however the reader left it
-          setNameCard(null);
           setFinishCandidate(null);
           const d = (e as CustomEvent).detail as {
             cfi?: string;
@@ -1135,6 +1135,10 @@ export function ReaderPage({
             section?: { current: number };
             time?: { section?: number };
           };
+          // On touchend the paginator snaps to its current page and can announce the very
+          // same position again after the character card has opened.
+          if (d.cfi !== displayedCfi) setNameCard(null);
+          displayedCfi = d.cfi;
           const idx = d.section?.current;
           if (d.cfi == null || idx == null) return;
           let atom = d.range ? atomAtRange(m.atoms, bookSections[idx]?.id ?? "", d.range, "start")

@@ -16,6 +16,8 @@ const mocks = vi.hoisted(() => ({
   askBook: vi.fn(),
   readerPreferences: vi.fn(),
   readerMarks: vi.fn(),
+  graph: vi.fn(async () => ({ as_of_chapter: 1, characters: [] as Array<{ entity_id: number; canonical_name: string; aliases: string[]; revealed_at: number }> })),
+  character: vi.fn(async () => null),
   putPosition: vi.fn(),
   putReaderPreferences: vi.fn(),
   epubUrl: vi.fn(() => "/api/books/b/epub"),
@@ -860,6 +862,32 @@ describe("help with a picked passage", () => {
 
   beforeEach(() => {
     (TestFoliateView.prototype as unknown as { getCFI: () => string }).getCFI = () => "epubcfi(/6/2!/4/2/1:0)";
+  });
+
+  test("a tapped name survives touch snapping to the same page and closes on a real page turn", async () => {
+    mocks.graph.mockResolvedValueOnce({ as_of_chapter: 1, characters: [{ entity_id: 1, canonical_name: "Alice", aliases: [], revealed_at: 1 }] });
+    render(<ReaderPage bookId="b" onBack={() => {}} />);
+    await waitFor(() => expect(mocks.graph).toHaveBeenCalled());
+    const view = document.querySelector("foliate-view")!;
+    const frame = document.createElement("iframe");
+    view.append(frame);
+    const doc = frame.contentDocument!;
+    const name = doc.createTextNode("Alice went on.");
+    doc.body.append(name);
+    Object.assign(doc, { caretPositionFromPoint: () => ({ offsetNode: name, offset: 1 }) });
+    const box = { left: 0, right: 40, top: 0, bottom: 20 };
+    Object.assign(Object.getPrototypeOf(doc.createRange()), { getClientRects: () => [box], getBoundingClientRect: () => box });
+    act(() => view.dispatchEvent(new CustomEvent("load", { detail: { doc, index: 0 } })));
+    const relocate = (cfi: string) => act(() => { view.dispatchEvent(new CustomEvent("relocate", {
+      detail: { cfi, section: { current: 0 } },
+    })); });
+    relocate("0:first");
+    fireEvent.click(doc.body, { clientX: 10, clientY: 10 });
+    const card = await screen.findByRole("dialog", { name: "Alice" });
+    relocate("0:first");
+    expect(screen.getByRole("dialog", { name: "Alice" })).toBe(card);
+    relocate("0:next");
+    expect(screen.queryByRole("dialog", { name: "Alice" })).toBeNull();
   });
 
   test("a press in an EPUB document dismisses toolbar panels and clears a collapsed selection", async () => {
