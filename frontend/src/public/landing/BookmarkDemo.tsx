@@ -3,14 +3,14 @@
  * without JavaScript: chapter three, the first thing asked, the answer already written. */
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
 import { Moth } from "../../ui/Moth";
-import { ANSWERS, ASKS, CAST, STOPS, castLine, type AskId, type StopId } from "./pride";
+import { QUESTIONS, CAST, STOPS, castLine, type AskId, type StopId } from "./pride";
 import { Written } from "./Written";
 
 const THINKING_MS = 650;
 
 export function BookmarkDemo() {
   const [at, setAt] = useState<StopId>("three");
-  const [ask, setAsk] = useState<AskId>("darcy");
+  const [ask, setAsk] = useState<AskId>("person");
   // How many times something has been asked here: 0 is the first draw, nothing being written.
   const [take, setTake] = useState(0);
   const [thinking, setThinking] = useState(false);
@@ -64,7 +64,8 @@ export function BookmarkDemo() {
   };
 
   const stop = STOPS.find((each) => each.id === at)!;
-  const asked = ASKS.find((each) => each.id === ask)!;
+  const questions = QUESTIONS[at];
+  const asked = questions[ask];
   const met = CAST.flatMap((entry) => {
     const line = castLine(entry, at);
     return line ? [{ name: entry.name, line }] : [];
@@ -132,20 +133,20 @@ export function BookmarkDemo() {
               {thinking ? (
                 <p className="lp-chat-thinking">Mothli is thinking…</p>
               ) : (
-                <Written text={ANSWERS[at][ask]} writing={take > 0} className="lp-chat-said" />
+                <Written text={asked.answer} writing={take > 0} className="lp-chat-said" />
               )}
             </div>
           </div>
           <div className="lp-asks" role="group" aria-label="Ask Mothli">
-            {ASKS.map((each) => (
+            {(Object.keys(questions) as AskId[]).map((id) => (
               <button
-                key={each.id}
+                key={id}
                 type="button"
                 className="lp-ask"
-                aria-pressed={each.id === ask}
-                onClick={() => answer(at, each.id)}
+                aria-pressed={id === ask}
+                onClick={() => answer(at, id)}
               >
-                {each.text}
+                {questions[id].text}
               </button>
             ))}
           </div>

@@ -1,3 +1,4 @@
+import { LastScene, type SceneLookup } from "./LastScene";
 /** Mothli's memory, made visible: the people you've met and the story so far. Everything here is
  * served by bookmark-clamped routes (graph, character, notes, catch-me-up), so nothing past the
  * reader's frontier can appear. Read-only; asking about something hands off to the conversation. */
@@ -95,6 +96,7 @@ export function PeoplePanel({
   refresh = 0,
   focusId,
   onAsk,
+  sceneLookup,
   chapterName = plainChapter,
 }: {
   chapterName?: ChapterName;
@@ -106,6 +108,7 @@ export function PeoplePanel({
   refresh?: number;
   focusId?: EntityId | null;
   onAsk: (name: string) => void;
+  sceneLookup?: SceneLookup;
 }) {
   const [people, setPeople] = useState<GraphNode[] | null>(null);
   const [asOf, setAsOf] = useState<number | null>(null);
@@ -191,6 +194,7 @@ export function PeoplePanel({
               <Moth mood="curious" size={22} glow={false} />
               Ask Mothli about {shortName(name)}
             </button>
+            {sceneLookup && <LastScene key={sceneLookup.scope + selected} person={selected} lookup={sceneLookup} />}
             {groups.size === 0 ? (
               <p className="memory-empty-line">No connections yet. They may matter more later.</p>
             ) : (

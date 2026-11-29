@@ -33,12 +33,23 @@ type Page = {
 };
 
 export class PagesRead {
+  private pausedAt: number | null = null;
+  private pausedTime = 0;
   private page: Page | null = null;
   private left: Page | null = null; // left too quickly to be read; skimmed if the next page follows it
   constructor(
     private send: (start: ReadAnchor, end: ReadAnchor, skimmed: boolean) => Promise<unknown>,
     private now: () => number = () => Date.now(),
   ) {}
+
+  /** Time spent in a scene preview does not count toward reading the page behind it. */
+  pause() { this.pausedAt ??= this.now(); }
+  resume() {
+    if (this.pausedAt === null) return;
+    this.pausedTime += this.now() - this.pausedAt;
+    this.pausedAt = null;
+  }
+  private readingTime() { return (this.pausedAt ?? this.now()) - this.pausedTime; }
 
   /** A new page is on screen. The one before it counts if the reader stayed on it, and was
    * skimmed if they left it quickly for this one. */
@@ -47,7 +58,7 @@ export class PagesRead {
     const left = this.left;
     this.left = null;
     if (left?.at && at && nextPage(left.at, at)) this.report(left, true);
-    this.page = start && end ? { start, end, words, shownAt: this.now(), at } : null;
+    this.page = start && end ? { start, end, words, shownAt: this.readingTime(), at } : null;
   }
 
   /** The page on screen is going away: a page turn, a jump, or the book closing. */
@@ -57,7 +68,7 @@ export class PagesRead {
     this.page = null;
     this.left = null;
     if (page.counted) return;
-    if (longEnough(page.words, this.now() - page.shownAt)) this.report(page, false);
+    if (longEnough(page.words, this.readingTime() - page.shownAt)) this.report(page, false);
     else this.left = page;
   }
 

@@ -50,6 +50,28 @@ def test_graph_is_bookmark_bounded_and_clamped(env):
     assert not any("Corvus" in ch["canonical_name"] for ch in g99["characters"])
 
 
+def test_last_scene_in_the_local_reader_uses_its_own_verified_source(env):
+    client, book, app, _ = env
+    people = client.get(f"/api/books/{book}/graph").json()["characters"]
+    aldric = next(person["entity_id"] for person in people if person["canonical_name"] == "Aldric")
+    anchor = {"atom": 3, "quote": "Chapter III", "prefix": "", "cfi": "place", "position_epoch": 0}
+    path = f"/api/books/{book}/character/{aldric}/last-scene"
+    # Position-only editions authorize the completed chapters.
+    app.state.settings.reader_read_map = False
+    scene = client.post(path, json=anchor).json()["scene"]
+    assert scene["atom"] == 2
+    assert scene["name"] == "Aldric" and "at the forge" in scene["quote"]
+    assert "Corvus" not in scene["after"]
+    # The page map can exclude an earlier chapter the reader marked unread.
+    app.state.settings.reader_page_context = True
+    app.state.settings.reader_read_map = True
+    assert client.put(f"/api/books/{book}/read-chapters", json={"atoms": [1], "read": True}).status_code == 200
+    assert client.put(f"/api/books/{book}/read-chapters", json={"atoms": [2], "read": False}).status_code == 200
+    found = client.post(path, json=anchor)
+    assert found.status_code == 200, found.text
+    assert found.json()["scene"]["atom"] == 1
+
+
 def test_graph_coalesces_legacy_honorific_duplicates_without_losing_relationships(env):
     c, bid, app, _ = env
     with app.state.store.book(bid) as mem:

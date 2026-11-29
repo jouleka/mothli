@@ -70,3 +70,22 @@
 @media (prefers-reduced-motion: reduce) {
   .name-card { animation: none; }
 }
+
+.last-scene { margin-block: .65rem; }
+.last-scene blockquote { margin: .4rem 0; font: 1rem/1.5 var(--m-book); }
+.last-scene button, .scene-page button {
+  color: var(--m-accent); background: transparent; border: 0; cursor: pointer;
+  min-height: 44px; text-decoration: underline; font: inherit;
+}
+.last-scene strong, .last-scene [role="status"] > span { display: block; }
+.name-card:has(.last-scene) { max-height: min(80dvh, 540px); overflow-y: auto; }
+.scene-page {
+  width: min(52rem, 94vw); height: min(42rem, 84dvh); box-sizing: border-box;
+  background: var(--m-paper); color: var(--m-ink); border: 1px solid var(--m-line); border-radius: 12px;
+}
+.scene-page[open] { display: flex; flex-direction: column; }
+.scene-page::backdrop { background: rgb(0 0 0 / .45); }
+.scene-page header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.scene-page h2 { margin: 0; font: 1.4rem var(--m-book); }
+.scene-book { flex: 1; min-height: 0; }
+.scene-book foliate-view { display: block; width: 100%; height: 100%; }

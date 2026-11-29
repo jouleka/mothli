@@ -440,3 +440,33 @@ def test_the_story_memory_screens_refuse_a_memory_built_from_another_split_of_th
             answer = shelf.get("a", book, route, str(uuid.uuid4()))
             assert (answer.status_code, answer.json()) == (
                 409, {"detail": "atom-set mismatch (re-import the book)"}), route
+
+
+def test_last_scene_requires_paid_access_and_rejects_another_readers_book(tenant_dsn, database, tmp_path):
+    from tests.hosted.test_plans_postgres import gift
+
+    readers = {"a": uuid.uuid4(), "b": uuid.uuid4()}
+    with psycopg.connect(database) as conn:
+        for label, reader in readers.items():
+            conn.execute("INSERT INTO users (id,display_name) VALUES (%s,%s)", (reader, label))
+    give_the_plan(database, *readers.values())
+    with Shelf(tenant_dsn, readers, tmp_path, superuser=False) as shelf:
+        book_a, book_b, ids = _readers_shelf(shelf, database, readers)
+        anchor = {"atom": 4, "quote": "Corvus moved lamp 1 in part 2.", "prefix": "",
+                  "position_epoch": 0, "cfi": "test-place"}
+
+        def scene(owner, book, person):
+            csrf = shelf.as_reader(owner)
+            return shelf.client.post(f"/api/books/{book}/character/{person}/last-scene",
+                                     json=anchor, headers={CSRF_HEADER: csrf})
+
+        answer = scene("a", book_a, ids["mara"])
+        assert answer.status_code == 200, answer.text
+        assert answer.json()["scene"]["atom"] == 3
+        assert "lamp 60" in answer.json()["scene"]["quote"]
+        assert scene("b", book_a, ids["mara"]).status_code == 404
+        assert scene("b", book_b, ids["corvus"]).status_code == 404
+        anchor["position_epoch"] = 77
+        assert scene("a", book_a, ids["mara"]).status_code == 409
+        gift(database, readers["b"], None)
+        assert scene("b", book_b, ids["mara"]).status_code == 402

@@ -187,6 +187,8 @@ def requests_for(someone: Reader, book: str, point: dict | None = None
         ("GET", f"/api/books/{book}/conversation", None),
         ("GET", f"/api/books/{book}/graph", None),
         ("GET", f"/api/books/{book}/character/{uuid.uuid4()}", None),
+        ("POST", f"/api/books/{book}/character/{uuid.uuid4()}/last-scene",
+         {"atom": 1, "quote": "Book", "prefix": "", "cfi": "place", "position_epoch": 0}),
         ("GET", f"/api/books/{book}/notes?bookmark=1", None),
         ("GET", f"/api/books/{book}/ingest", None),
         ("GET", "/api/reader/conversation", None),
@@ -197,7 +199,7 @@ def requests_for(someone: Reader, book: str, point: dict | None = None
 
 # What each gated route answers a reader past the gate (the stand-in story memory is empty, so a
 # person's card is unknown).
-PAST_THE_GATE = [200, 200, 404, 200, 200, 200, 200, 200]
+PAST_THE_GATE = [200, 200, 404, 404, 200, 200, 200, 200, 200]
 
 
 def traces(dsn: str, owner: uuid.UUID) -> dict:
@@ -251,7 +253,7 @@ def test_each_state_gets_its_answer_on_every_gated_route(
                 402, gate_of(NOT_PAYING[standing])), path
             continue
         assert response.status_code == past, (path, response.text)
-        if method == "POST":
+        if path.endswith("/stream"):
             events = events_of(response)
             assert events and events[-1]["type"] == "done", (path, events[-1])
     if standing in NOT_PAYING:

@@ -1,0 +1,40 @@
+import { expect, test } from "vitest";
+import type { Atom, CharacterScene } from "../api";
+import { sceneCFI } from "./characterScene";
+
+const atom = (href: string, ordinal: number): Atom => ({ href, ordinal, title: "", part_label: "", char_len: 100 });
+const base = { atom: 1, href: "one.xhtml", files: ["one.xhtml"], name: "Mara", quote: "🌙 Mara waits.",
+  prefix: "🌙 ", before: "🌙 ", after: " waits.", full_page: false };
+function resolve(html: string, scene: CharacterScene = base, atoms = [atom(scene.href, 1)], signal = new AbortController().signal) {
+  const doc = document.implementation.createHTMLDocument();
+  doc.body.innerHTML = html;
+  const view = {
+    book: { sections: [{ id: "one.xhtml", createDocument: async () => doc }] },
+    getCFI: (_: number, range: Range) => range.startContainer.parentElement?.id + "/" + range.toString(),
+  };
+  return sceneCFI(view, atoms, scene, signal);
+}
+
+test("finds an exact name across styled text, whitespace and a non-BMP prefix", async () => {
+  expect(await resolve('<p>🌙   <em id="hit">Mara</em> waits.</p>')).toBe("hit/Mara");
+});
+test("checks chapter anchors when even the first chapter in a shared file has no fragment", async () => {
+  const html = '<p id="first">🌙 Mara waits.</p><h2 id="two">Two</h2><p id="second">🌙 Mara waits.</p>';
+  const atoms = [atom("one.xhtml", 1), atom("one.xhtml#two", 2)];
+  expect(await resolve(html, base, atoms)).toBe("first/Mara");
+  expect(await resolve(html, { ...base, atom: 2, href: "one.xhtml#two" }, atoms)).toBe("second/Mara");
+});
+test("returns no jump for missing text, ambiguous text, or a cancelled lookup", async () => {
+  expect(await resolve("<p>🌙 Mara waits. 🌙 Mara waits.</p>")).toBeNull();
+  expect(await resolve("<p>Mara left.</p>")).toBeNull();
+  expect(await resolve("<p>🌙 Mara waits.</p>", base, undefined, AbortSignal.abort())).toBeNull();
+});
+
+test("finds a chapter ending before the next file's first chapter heading", async () => {
+  const doc = document.implementation.createHTMLDocument();
+  doc.body.innerHTML = '<p>🌙 Mara waits.</p><h2 id="two">Two</h2><p>🌙 Mara waits.</p>';
+  const view = { book: { sections: [{ id: "two.xhtml", createDocument: async () => doc }] },
+    getCFI: (_: number, range: Range) => range.toString() };
+  const atoms = [atom("one.xhtml", 1), atom("two.xhtml#two", 2)];
+  expect(await sceneCFI(view, atoms, base, new AbortController().signal)).toBe("Mara");
+});

@@ -105,3 +105,21 @@ describe("skimmed pages", () => {
     expect(nextPage(page(1, 8, 10), page(3, 1))).toBe(false);
   });
 });
+
+test("time in a scene preview cannot mark a hidden page as read", () => {
+  let now = 0;
+  const send = vi.fn().mockResolvedValue(null);
+  const pages = new PagesRead(send, () => now);
+  pages.show(at("one"), at("one end"), 30);
+  now += 500;
+  pages.pause();
+  now += 60_000;
+  pages.resume();
+  now += 400;
+  pages.leave();
+  expect(send).not.toHaveBeenCalled();
+  pages.show(at("two"), at("two end"), 30);
+  now += 1600;
+  pages.leave();
+  expect(send).toHaveBeenCalledWith(at("two"), at("two end"), false);
+});

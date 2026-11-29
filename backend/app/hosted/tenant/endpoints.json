@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "required_surface_classes": [
     "list",
     "get",
@@ -300,6 +300,14 @@
       "access": "read",
       "repository_method": "HostedBookStore.book",
       "cross_tenant_test": "test_second_reader_gets_first_readers_story_memory_as_missing_on_every_route"
+    },
+    {
+      "method": "POST",
+      "path": "/api/books/{book_id}/character/{entity_id}/last-scene",
+      "surface": "memory",
+      "access": "read",
+      "repository_method": "HostedCompanionCatalog.get_read_map",
+      "cross_tenant_test": "test_last_scene_requires_paid_access_and_rejects_another_readers_book"
     },
     {
       "method": "GET",
