@@ -5,6 +5,8 @@ import { LastScene, type SceneLookup } from "./LastScene";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { api, type Character, type EntityId, type GraphNode } from "../api";
 import type { TapRect } from "./nameTaps";
+import { listenForReaderPress } from "./readerPagePress";
+import { Icon } from "../ui/Icon";
 import "./name-card.css";
 
 const CARD_WIDTH = 340;
@@ -70,14 +72,14 @@ export function NameCard({
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") onClose();
     };
-    const onPointer = (event: PointerEvent) => {
+    const onPointer = (event: Event) => {
       if (event.target instanceof Node && !ref.current?.contains(event.target)) onClose();
     };
     document.addEventListener("keydown", onKey);
-    document.addEventListener("pointerdown", onPointer);
+    const stopListening = listenForReaderPress(onPointer);
     return () => {
       document.removeEventListener("keydown", onKey);
-      document.removeEventListener("pointerdown", onPointer);
+      stopListening();
     };
   }, [onClose]);
 
@@ -96,7 +98,12 @@ export function NameCard({
       tabIndex={-1}
       style={{ left: place?.left ?? 0, top: place?.top ?? 0, visibility: place ? "visible" : "hidden" }}
     >
-      <h2 className="name-card-name">{name}</h2>
+      <div className="name-card-heading">
+        <h2 className="name-card-name">{name}</h2>
+        <button type="button" className="plain icon-button" aria-label="Close character card" onClick={onClose}>
+          <Icon name="close" size={18} />
+        </button>
+      </div>
       <p className="name-card-met">
         {aliases.length > 0 && <>Also called {aliases.join(", ")}. </>}
         You met them in chapter {met}.

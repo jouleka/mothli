@@ -17,6 +17,8 @@
   from { opacity: 0; transform: translateY(4px); }
   to { opacity: 1; transform: none; }
 }
+.name-card-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: .5rem; }
+.name-card-heading button { flex-shrink: 0; }
 .name-card-name {
   margin: 0;
   font: 600 30px/1.05 var(--m-display);

@@ -75,6 +75,7 @@ import { useWelcomeBack } from "./welcomeBack";
 import { useCompactReaderShell } from "./mobileShell";
 import { sceneCFI } from "./characterScene";
 import type { LocatedScene, SceneLookup } from "./LastScene";
+import { listenForReaderPress, reportReaderPagePress } from "./readerPagePress";
 import { ScenePage } from "./ScenePage";
 import { NameCard } from "./NameCard";
 import { forgetLastPassage, minutesLeftLabel, saveLastPassage } from "./lastPassage";
@@ -361,6 +362,22 @@ export function ReaderPage({
   const castRef = useRef<GraphNode[]>([]);
   const nameMatcherRef = useRef<NameMatcher>(buildNameMatcher([]));
   const nameDocsRef = useRef(new Map<Document, NameIndex>());
+  const settingsMenu = useRef<HTMLDetailsElement>(null);
+  useEffect(() => {
+    const stopListening = listenForReaderPress((event) => {
+      const menu = settingsMenu.current;
+      if (menu?.open && event.target instanceof Node && !menu.contains(event.target)) menu.open = false;
+    });
+    const onKey = (event: KeyboardEvent) => {
+      const menu = settingsMenu.current;
+      if (event.key !== "Escape" || event.defaultPrevented || !menu?.open
+          || !(event.target instanceof Node) || !menu.contains(event.target)) return;
+      menu.open = false;
+      menu.querySelector("summary")?.focus();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => { stopListening(); window.removeEventListener("keydown", onKey); };
+  }, []);
   const closeNameCard = useCallback(() => setNameCard(null), []);
   // The reader engine's own estimate of reading time left in this chapter, in minutes.
   const [minutesLeft, setMinutesLeft] = useState<number | null>(null);
@@ -1049,11 +1066,16 @@ export function ReaderPage({
           const { doc, index } = (
             event as CustomEvent<{ doc: Document; index: number }>
           ).detail;
+          doc.addEventListener("pointerdown", () => {
+            if (!dead) reportReaderPagePress(view);
+          }, true);
           const captureSelection = () => {
             if (dead) return;
             const selected = doc.getSelection();
-            if (!selected || selected.rangeCount !== 1 || selected.isCollapsed)
+            if (!selected || selected.rangeCount !== 1 || selected.isCollapsed) {
+              setReaderSelection(null);
               return;
+            }
             const atom = sectionAtom[index] ?? -1;
             if (atom < 0) return;
             const text = selected
@@ -1077,7 +1099,9 @@ export function ReaderPage({
             if (event.key === "Shift" || event.shiftKey) captureSelection();
           });
           doc.addEventListener("keydown", (event) => {
-            if (!dead) shortcutRef.current(event);
+            if (dead) return;
+            if (event.key === "Escape") reportReaderPagePress(view);
+            shortcutRef.current(event);
           });
           for (const known of [...nameDocsRef.current.keys()])
             if (!known.defaultView) nameDocsRef.current.delete(known);
@@ -1095,14 +1119,15 @@ export function ReaderPage({
             const atom = atomAtRange(m.atoms, bookSections[index]?.id ?? "", hit.range, "start") ?? sectionAtom[index];
             const before = atom == null || atom < 0 ? null
               : pageAnchor(hit.range, atom, view.getCFI(index, hit.range), positionEpochRef.current);
+            setReaderSelection(null);
             setNameCard({ person, before, anchor: rectInTopWindow(hit.range), calledAs: hit.range.toString().replace(/\s+/g, " ").trim() });
           });
         });
 
+        let displayedCfi: string | undefined;
         view.addEventListener("relocate", (e) => {
           if (dead) return;
           pagesRead.leave(); // the page that was on screen is gone, however the reader left it
-          setNameCard(null);
           setFinishCandidate(null);
           const d = (e as CustomEvent).detail as {
             cfi?: string;
@@ -1110,6 +1135,10 @@ export function ReaderPage({
             section?: { current: number };
             time?: { section?: number };
           };
+          // On touchend the paginator snaps to its current page and can announce the very
+          // same position again after the character card has opened.
+          if (d.cfi !== displayedCfi) setNameCard(null);
+          displayedCfi = d.cfi;
           const idx = d.section?.current;
           if (d.cfi == null || idx == null) return;
           let atom = d.range ? atomAtRange(m.atoms, bookSections[idx]?.id ?? "", d.range, "start")
@@ -2032,7 +2061,7 @@ export function ReaderPage({
               }}
               onClearSelection={clearReaderSelection}
             />
-            <details className="reader-settings-menu">
+            <details ref={settingsMenu} className="reader-settings-menu">
               <summary className="plain reader-tool mr-aa" aria-label="Reading settings" title="Text size, font and theme">
                 <span aria-hidden="true">Aa</span>
                 <span className="sr-only">Settings</span>
