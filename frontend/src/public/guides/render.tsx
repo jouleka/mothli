@@ -360,6 +360,10 @@ Free-library book pages: each public-domain book free to read in Mothli, with a 
 
 ${BOOKS.slice(0, LLMS_BOOKS).map((book) => `- [${book.short}, ${firstAuthor(book)}](${absolute(bookPath(book))})`).join("\n")}
 
+Plays, with who's who by act and scene, and dialogues, by their own list of persons:
+
+${BOOKS.filter((book) => book.kind).map((book) => `- [${book.short}, ${firstAuthor(book)}](${absolute(bookPath(book))})`).join("\n")}
+
 ## Free classics by author
 
 Authors with more than one book here, each with a page listing their books: all of them A to Z at [${AUTHORS_TITLE}](${absolute(AUTHORS_PATH)}).

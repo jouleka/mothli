@@ -1,0 +1,155 @@
+{
+ "slug": "lysistrata",
+ "rank": 190,
+ "built": "2026-11-30",
+ "pg": 7700,
+ "title": "Lysistrata",
+ "author": "Aristophanes",
+ "blurb": "\"Lysistrata\" by Aristophanes is an ancient Greek comedy first staged in 411 BCE. When the Peloponnesian War drags on endlessly, an Athenian woman named Lysistrata devises a bold plan: convince women from all warring Greek city-states to withhold sex from their husbands until peace is negotiated.",
+ "genres": [
+  "Classics",
+  "Humour",
+  "Plays",
+  "History"
+ ],
+ "minutes": 71,
+ "kind": "play",
+ "units": "play",
+ "short": "Lysistrata",
+ "chapters": 3,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "the play",
+   "people": [
+    {
+     "name": "Lampito",
+     "also": [],
+     "role": "",
+     "line": "Just as / Menelaus, they say, Seeing the bosom of his naked Helen Flang / down the sword",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Calonice",
+     "also": [],
+     "role": "",
+     "line": "But / we'll be tearful fools If our husbands take us at our word and leave / us",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Lysistrata",
+     "also": [],
+     "role": "",
+     "line": "There's only left then, in Pherecrates' phrase, To flay a skinned / dog --flay more our flayed desires",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Myrrhine",
+     "also": [],
+     "role": "",
+     "line": "We do, we do",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Women",
+     "also": [],
+     "role": "",
+     "line": "You villainous old men, what's this you do?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Men",
+     "also": [],
+     "role": "",
+     "line": "Ah ha, here's something most original, I have no doubt: A swarm of / women sentinels to man the walls without",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Magistrate",
+     "also": [],
+     "role": "",
+     "line": "Have the luxurious rites of the women glittered Their libertine show, their drumming tapped out crowds, The Sabazian Mysteries summoned their mob, Adonis been wept to death on the terraces, As I could hear the last day in the Assembly?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Woman",
+     "also": [],
+     "role": "",
+     "line": "And I can't sleep a wink.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Man",
+     "also": [],
+     "role": "",
+     "line": "Grann'am, do you much mind men?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Cinesias",
+     "also": [],
+     "role": "",
+     "line": "I",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Herald",
+     "also": [],
+     "role": "",
+     "line": "What here gabs the Senate an' the Prytanes?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Chorus",
+     "also": [],
+     "role": "",
+     "line": "Athenians, it's not our intention To sow political dissension By / giving any scandal mention; But on the contrary to promote good / feeling in the state By word and deed.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Spartans",
+     "also": [],
+     "role": "",
+     "line": "No need for a clutter o' words.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Athenians",
+     "also": [],
+     "role": "",
+     "line": "Can anyone tell us where Lysistrata is?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,650 @@
+{
+ "slug": "oliver-twist",
+ "rank": 89,
+ "built": "2026-11-30",
+ "pg": 730,
+ "title": "Oliver Twist",
+ "author": "Charles Dickens",
+ "blurb": "\"Oliver Twist\" by Charles Dickens is a novel originally published as a serial from 1837 to 1839. The story follows orphan Oliver Twist, who escapes a workhouse and finds himself in London among a gang of juvenile pickpockets led by the criminal Fagin.",
+ "genres": [
+  "Classics"
+ ],
+ "minutes": 637,
+ "short": "Oliver Twist",
+ "chapters": 53,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Oliver Twist",
+     "also": [
+      "Oliver"
+     ],
+     "line": "Now, if, during this brief period, Oliver had been surrounded by careful grandmothers, anxious aunts, experienced nurses, and doctors of profound wisdom, he would most inevitably and indubitably have been killed in no time.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Thingummy",
+     "also": [],
+     "line": "“It’s all over, Mrs. Thingummy!” said the surgeon at last.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Bumble",
+     "also": [],
+     "line": "…sound thrashing, had been locked up for atrociously presuming to be hungry, when Mrs. Mann, the good lady of the house, was unexpectedly startled by the apparition of Mr. Bumble, the beadle, striving to undo the wicket of the garden-gate.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Mann",
+     "also": [],
+     "line": "…sound thrashing, had been locked up for atrociously presuming to be hungry, when Mrs. Mann, the good lady of the house, was unexpectedly startled by the apparition of Mr. Bumble, the beadle, striving to undo the wicket of the garden-gate.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Limbkins",
+     "also": [],
+     "line": "“Mr. Limbkins, I beg your pardon, sir!",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mr. Gamfield",
+     "also": [
+      "Gamfield"
+     ],
+     "line": "…while Oliver’s affairs were in this auspicious and comfortable state, that Mr. Gamfield, chimney-sweep, went his way down the High Street, deeply cogitating in his mind his ways and means of paying certain arrears of rent, for which…",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mrs. Sowerberry",
+     "also": [],
+     "line": "Mrs. Sowerberry emerged from a little room behind the shop, and presented the form of a short, thin, squeezed-up woman, with a vixenish countenance.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Sowerberry",
+     "also": [],
+     "line": "Mr. Sowerberry was a tall gaunt, large-jointed man, attired in a suit of threadbare black, with darned cotton stockings of the same colour, and shoes to answer.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Noah Claypole",
+     "also": [
+      "Mr. Claypole",
+      "Mister Noah Claypole",
+      "Mister Noah",
+      "Noah"
+     ],
+     "line": "With this, Mr. Claypole administered a kick to Oliver, and entered the shop with a dignified air, which did him great credit.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Charlotte",
+     "also": [],
+     "line": "“Here, Charlotte,” said Mr. Sowerberry, who had followed Oliver down, “give this boy some of the cold bits that were put by for Trip.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Jew",
+     "also": [],
+     "line": "…to the mantelshelf by a string, some sausages were cooking; and standing over them, with a toasting-fork in his hand, was a very old shrivelled Jew, whose villainous-looking and repulsive face was obscured by a quantity of matted red hair.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Dawkins",
+     "also": [],
+     "line": "Mr. Dawkins’s appearance did not say a vast deal in favour of the comforts which his patron’s interest obtained for those whom he took under his protection; but, as he had a rather flightly and dissolute mode of conversing, and furthermore…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Jack Dawkins",
+     "also": [],
+     "line": "This led to a more friendly and confidential dialogue; from which Oliver discovered that his friend’s name was Jack Dawkins, and that he was a peculiar pet and protégé of the elderly gentleman before mentioned.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Fagin",
+     "also": [],
+     "line": "“This is him, Fagin,” said Jack Dawkins; “my friend Oliver Twist.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Dodger",
+     "also": [],
+     "line": "…he secretly resolved to cultivate the good opinion of the old gentleman as quickly as possible; and, if he found the Dodger incorrigible, as he more than half suspected he should, to decline the honour of his farther acquaintance.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Charley Bates",
+     "also": [
+      "Charley"
+     ],
+     "line": "…out of the window, agreeably to the Jew’s directions, when the Dodger returned: accompanied by a very sprightly young friend, whom Oliver had seen smoking on the previous night, and who was now formally introduced to him as Charley Bates.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Master Bates",
+     "also": [],
+     "line": "Master Bates saw something so exquisitely ludicrous in this reply, that he burst into another laugh; which laugh, meeting the coffee he was drinking, and carrying it down some wrong channel, very nearly terminated in his premature…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Charles Bates",
+     "also": [],
+     "line": "At which Mr. Charles Bates laughed uproariously; very much to the amazement of Oliver, who saw nothing to laugh at, in anything that had passed.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Brownlow",
+     "also": [],
+     "line": "Saying this, Mr. Brownlow looked around the office as if in search of some person who would afford him the required information.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Fang",
+     "also": [
+      "Fang"
+     ],
+     "line": "Mr. Fang was a lean, long-backed, stiff-necked, middle-sized man, with no great quantity of hair, and what he had, growing on the back and sides of his head.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Mrs. Bedwin",
+     "also": [],
+     "line": "In three days’ time he was able to sit in an easy-chair, well propped up with pillows; and, as he was still too weak to walk, Mrs. Bedwin had him carried downstairs into the little housekeeper’s room, which belonged to her.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Miss Nancy",
+     "also": [
+      "Nancy"
+     ],
+     "line": "“Nancy, my dear,” said the Jew in a soothing manner, “what do you say?”",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Sikes",
+     "also": [],
+     "line": "Mr. Sikes contented himself with tying an imaginary knot under his left ear, and jerking his head over on the right shoulder; a piece of dumb show which the Jew appeared to understand perfectly.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Bill Sikes",
+     "also": [
+      "Mr. Bill Sikes",
+      "Bill"
+     ],
+     "line": "“Well, well, then—Bill Sikes,” said the Jew, with abject humility.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. William Sikes",
+     "also": [],
+     "line": "This was, that the Dodger, and Charley Bates, and Fagin, and Mr. William Sikes, happened, one and all, to entertain a violent and deeply-rooted antipathy to going near a police-office on any ground or pretext whatever.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mr. Grimwig",
+     "also": [
+      "Grimwig"
+     ],
+     "line": "Mr. Brownlow smiled; and, turning to Oliver, said that Mr. Grimwig was an old friend of his, and he must not mind his being a little rough in his manners; for he was a worthy creature at bottom, as he had reason to know.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Barney",
+     "also": [],
+     "line": "“Is anybody here, Barney?” inquired Fagin; speaking, now that Sikes was looking on, without raising his eyes from the ground.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Dick",
+     "also": [],
+     "line": "They beat and ill-use me, Dick; and I am going to seek my fortune, some long way off.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Miss Betsy",
+     "also": [],
+     "line": "The noise of Charley’s laughter, and the voice of Miss Betsy, who opportunely arrived to throw water over her friend, and perform other feminine offices for the promotion of her recovery, might have kept many people awake under more happy…",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. John Dawkins",
+     "also": [],
+     "line": "The receding footsteps of the speaker were heard; and, in another minute, the form of Mr. John Dawkins, otherwise the Artful Dodger, appeared.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Tom Chitling",
+     "also": [
+      "Mr. Chitling"
+     ],
+     "line": "Mr. Chitling added, with strong marks of irritation, that the new way of fumigating clothes up yonder was infernal unconstitutional, for it burnt holes in them, and there was no remedy against the county.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Toby Crackit",
+     "also": [
+      "Toby"
+     ],
+     "line": "I tell you that Toby Crackit has been hanging about the place for a fortnight, and he can’t get one of the servants in line.”",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Mrs. Corney",
+     "also": [],
+     "line": "Such was the aspect of out-of-doors affairs, when Mrs. Corney, the matron of the workhouse to which our readers have been already introduced as the birthplace of Oliver Twist, sat herself down before a cheerful fire in her own little room…",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Mr. Corney",
+     "also": [],
+     "line": "The small teapot, and the single cup, had awakened in her mind sad recollections of Mr. Corney (who had not been dead more than five-and-twenty years); and she was overpowered.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Mr. Grannett",
+     "also": [],
+     "line": "So like Mr. Grannett, wasn’t it?” interposed the matron.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Mr. Monks",
+     "also": [
+      "Monks"
+     ],
+     "line": "“Monks, do you mean?” inquired the landlord, hesitating.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Mr. Lively",
+     "also": [],
+     "line": "…waved his hand to intimate that he preferred being alone; and, moreover, as the little man could not very easily disengage himself from the chair; the sign of the Cripples was, for a time, bereft of the advantage of Mr. Lively’s presence.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Mr. Slout",
+     "also": [],
+     "line": "“You know that Mr. Slout is worse tonight, my fascinator?”",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Mr. Giles",
+     "also": [
+      "Giles"
+     ],
+     "line": "“I am agreeable to anything which is agreeable to Mr. Giles,” said a shorter man; who was by no means of a slim figure, and who was very pale in the face, and very polite: as frightened men frequently are.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Brittles",
+     "also": [],
+     "line": "“You are afraid, Brittles,” said Mr. Giles.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Miss Rose",
+     "also": [
+      "Rose"
+     ],
+     "line": "“Oh! very much so, indeed,” said Rose, interrupting him; “but there is a poor creature upstairs, whom aunt wishes you to see.”",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Mrs. Maylie",
+     "also": [],
+     "line": "“My dear Mrs. Maylie—bless my soul—in the silence of the night, too—I never heard of such a thing!”",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Mr. Losberne",
+     "also": [],
+     "line": "…upstairs; and while he is going upstairs, the reader may be informed, that Mr. Losberne, a surgeon in the neighbourhood, known through a circuit of ten miles round as “the doctor,” had grown fat, more from good-humour than from good…",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Doctor Losberne",
+     "also": [],
+     "line": "“I beg your pardon, ma’am,” interposed Mr. Giles; “but I was going to tell you about him when Doctor Losberne came in.”",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Mr. Blathers",
+     "also": [
+      "Blathers"
+     ],
+     "line": "“Now, with regard to this here robbery, master,” said Blathers.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Mr. Duff",
+     "also": [
+      "Duff"
+     ],
+     "line": "Messrs. Blathers and Duff looked very knowing meanwhile, and occasionally exchanged a nod.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Mr. Chickweed",
+     "also": [
+      "Chickweed",
+      "Mr. Conkey Chickweed"
+     ],
+     "line": "‘I see him, Spyers,’ said Chickweed, ‘pass my house yesterday morning,’ ‘Why didn’t you up, and collar him!’ says Spyers.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Spyers",
+     "also": [],
+     "line": "‘I see him, Spyers,’ said Chickweed, ‘pass my house yesterday morning,’ ‘Why didn’t you up, and collar him!’ says Spyers.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Mr. What-d",
+     "also": [],
+     "line": "…lad, who, being accidently wounded by a spring-gun in some boyish trespass on Mr. What-d’ ye-call-him’s grounds, at the back here, comes to the house for assistance this morning, and is immediately laid hold of and maltreated, by that…",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Miss Maylie",
+     "also": [],
+     "line": "There was fresh groundsel, too, for Miss Maylie’s birds, with which Oliver, who had been studying the subject under the able tuition of the village clerk, would decorate the cages, in the most approved taste.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Harry Maylie",
+     "also": [
+      "Mr. Harry",
+      "Harry"
+     ],
+     "line": "Oliver glanced at it, and saw that it was directed to Harry Maylie, Esquire, at some great lord’s house in the country; where, he could not make out.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Mr. Maylie",
+     "also": [],
+     "line": "This done, the postboy drove off; Giles, Mr. Maylie, and Oliver, followed at their leisure.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Master O-li-ver",
+     "also": [],
+     "line": "Master O-li-ver!”",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Mrs. Bumble",
+     "also": [],
+     "line": "“Mrs. Bumble, ma’am!” said Mr. Bumble, with a sentimental sternness.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Mr. Browlow",
+     "also": [],
+     "line": "Mr. Browlow was no less surprised, although his astonishment was not expressed in the same eccentric manner.",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [
+    {
+     "name": "Mr. Bolter",
+     "also": [
+      "Mr. Morris Bolter",
+      "Mrs. Bolter"
+     ],
+     "line": "“Mr. Bolter,” replied Noah, who had prepared himself for such emergency.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [
+    {
+     "name": "Artful",
+     "also": [],
+     "line": "I trust to you, my dear,—to you and the Artful for everything!",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [
+    {
+     "name": "Mr. Kags",
+     "also": [
+      "Kags"
+     ],
+     "line": "“Especially, when the exclusive young man has got a friend stopping with him, that’s arrived sooner than was expected from foreign parts, and is too modest to want to be presented to the Judges on his return,” added Mr. Kags.",
+     "from": 50,
+     "from_label": "Chapter L"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter LI",
+   "people": [
+    {
+     "name": "Agnes Fleming",
+     "also": [],
+     "line": "“This child,” said Mr. Brownlow, drawing Oliver to him, and laying his hand upon his head, “is your half-brother; the illegitimate son of your father, my dear friend Edwin Leeford, by poor young Agnes Fleming, who died in giving him birth.”",
+     "from": 51,
+     "from_label": "Chapter LI"
+    }
+   ]
+  }
+ ]
+}

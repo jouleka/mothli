@@ -1,0 +1,546 @@
+{
+ "slug": "mrs-dalloway",
+ "rank": 148,
+ "built": "2026-11-30",
+ "pg": 71865,
+ "title": "Mrs. Dalloway",
+ "author": "Virginia Woolf",
+ "blurb": "\"Mrs. Dalloway\" by Virginia Woolf is a novel published in 1925. It follows a single day in the life of Clarissa Dalloway, an upper-class woman in post-World War I London, as she prepares to host an evening party.",
+ "genres": [
+  "Classics"
+ ],
+ "minutes": 260,
+ "short": "Mrs. Dalloway",
+ "chapters": 9,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 4,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Clarissa Dalloway",
+     "also": [
+      "Clarissa"
+     ],
+     "line": "And then, thought Clarissa Dalloway, what a morning—fresh as if issued to children on a beach.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Peter Walsh",
+     "also": [
+      "Peter"
+     ],
+     "line": "He must have said it at breakfast one morning when she had gone out on to the terrace—Peter Walsh.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Richard Dalloway",
+     "also": [
+      "Richard"
+     ],
+     "line": "For in marriage a little licence, a little independence there must be between people living together day in day out in the same house; which Richard gave her, and she him.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Septimus Warren Smith",
+     "also": [
+      "Septimus"
+     ],
+     "line": "Septimus Warren Smith, who found himself unable to pass, heard him.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Hugh Whitbread",
+     "also": [
+      "Hugh"
+     ],
+     "line": "…pouched birds waddling; and who should be coming along with his back against the Government buildings, most appropriately, carrying a despatch box stamped with the Royal Arms, who but Hugh Whitbread; her old friend Hugh—the admirable Hugh!",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Kilman",
+     "also": [],
+     "line": "Still, better poor Grizzle than Miss Kilman; better distemper and tar and all the rest of it than sitting mewed in a stuffy bedroom with a prayer book!",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lady Bruton",
+     "also": [],
+     "line": "Fear no more the heat o’ the sun; for the shock of Lady Bruton asking Richard to lunch without her made the moment in which she had stood shiver, as a plant on the river-bed feels the shock of a passing oar and shivers: so she rocked: so…",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Holmes",
+     "also": [],
+     "line": "For Dr. Holmes had told her to make her husband (who had nothing whatever seriously the matter with him but was a little out of sorts) take an interest in things outside himself.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Rezia",
+     "also": [],
+     "line": "It was toffee; they were advertising toffee, a nursemaid told Rezia.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Dalloway",
+     "also": [],
+     "line": "…being no more marrying, no more having of children now, but only this astonishing and rather solemn progress with the rest of them, up Bond Street, this being Mrs. Dalloway; not even Clarissa any more; this being Mrs. Richard Dalloway.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Dalloway",
+     "also": [],
+     "line": "Clarissa read on the telephone pad, “Lady Bruton wishes to know if Mr. Dalloway will lunch with her to-day.”",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Aunt Helena",
+     "also": [],
+     "line": "Perhaps that summer she came to stay at Bourton, walking in quite unexpectedly without a penny in her pocket, one night after dinner, and upsetting poor Aunt Helena to such an extent that she never forgave her.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Dempster",
+     "also": [],
+     "line": "Well, better to have a son, thought Mrs. Dempster.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Walker",
+     "also": [],
+     "line": "…of it—of the gay sounds, of the green lights, of the cook even whistling, for Mrs. Walker was Irish and whistled all day long—one must pay back from this secret deposit of exquisite moments, she thought, lifting the pad, while Lucy stood…",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lady Bexborough",
+     "also": [],
+     "line": "…heart out because that nice boy was killed and now the old Manor House must go to a cousin; or Lady Bexborough who opened a bazaar, they said, with the telegram in her hand, John, her favourite, killed; but it was over; thank Heaven—over.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Pym",
+     "also": [],
+     "line": "She advanced, light, tall, very upright, to be greeted at once by button-faced Miss Pym, whose hands were always bright red, as if they had been stood in cold water with the flowers.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Sally",
+     "also": [],
+     "line": "She sat on the floor—that was her first impression of Sally—she sat on the floor with her arms round her knees, smoking a cigarette.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Elizabeth",
+     "also": [],
+     "line": "Gloves and shoes; she had a passion for gloves; but her own daughter, her Elizabeth, cared not a straw for either of them.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Filmer",
+     "also": [],
+     "line": "Mrs. Filmer thought it odd.",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Evans",
+     "also": [],
+     "line": "She must go back and tell him, go back to him sitting there on the green chair under the tree, talking to himself, or to that dead man Evans, whom she had only seen once for a moment in the shop.",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Gordon",
+     "also": [],
+     "line": "…pausing at the edge of the pavement; and all the exalted statues, Nelson, Gordon, Havelock, the black, the spectacular images of great soldiers stood looking ahead of them, as if they too had made the same renunciation (Peter Walsh…",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Isabel Pole",
+     "also": [],
+     "line": "Perfect nonsense it was; about death; about Miss Isabel Pole.",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Parry",
+     "also": [],
+     "line": "He had gone in to dinner rather late, from some idiotic idea of making himself felt, and had sat down by old Miss Parry—Aunt Helena—Mr. Parry’s sister, who was supposed to preside.",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. Turner",
+     "also": [],
+     "line": "…sitting-room; never finish my book; never knock out my pipe; never ring for Mrs. Turner to clear away; rather let me walk straight on to this great figure, who will, with a toss of her head, mount me on her streamers and let me blow to…",
+     "from": 5,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Lady Bradshaw",
+     "also": [],
+     "line": "…goddess, was acquired by Sir William walking hospitals, catching salmon, begetting one son in Harley Street by Lady Bradshaw, who caught salmon herself and took photographs scarcely to be distinguished from the work of professionals.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Milly Brush",
+     "also": [
+      "Miss Brush"
+     ],
+     "line": "Miss Brush resented this familiarity intensely.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Daisy",
+     "also": [],
+     "line": "…by second it seemed to him that the wife of the Major in the Indian Army (his Daisy) and her two small children became more and more lovely as Clarissa looked at them; as if he had set light to a grey pellet on a plate and there had…",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Brewer",
+     "also": [],
+     "line": "There in the trenches the change which Mr. Brewer desired when he advised football was produced instantly; he developed manliness; he was promoted; he drew the attention, indeed the affection of his officer, Evans by name.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Gods",
+     "also": [],
+     "line": "Those ruffians, the Gods, shan’t have it all their own way,—her notion being that the Gods, who never lost a chance of hurting, thwarting and spoiling human lives were seriously put out if, all the same, you behaved like a lady.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lucrezia",
+     "also": [],
+     "line": "…in the house of an innkeeper with a courtyard, flowers in tubs, little tables in the open, daughters making hats, and to Lucrezia, the younger daughter, he became engaged one evening when the panic was on him—that he could not feel.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Warren Smith",
+     "also": [],
+     "line": "If Mrs. Warren Smith was quite sure she had no more questions to ask—he never hurried his patients—they would return to her husband.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Smith",
+     "also": [],
+     "line": "Really he had to give that charming little lady, Mrs. Smith, a friendly push before he could get past her into her husband’s bedroom.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Smith",
+     "also": [],
+     "line": "Mr. Smith was talking aloud to himself, Agnes the servant girl cried to Mrs. Filmer in the kitchen.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Warren Smith",
+     "also": [],
+     "line": "He was quite certain that when Mr. Warren Smith was well he was the last man in the world to frighten his wife.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "General Talbot Moore",
+     "also": [
+      "Sir Talbot"
+     ],
+     "line": "Sir Roderick, Sir Miles, Sir Talbot—that was it.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lady Violet",
+     "also": [],
+     "line": "If it had been some Honourable Edith or Lady Violet, perhaps; but not that ragamuffin Sally without a penny to her name, and a father or a mother gambling at Monte Carlo.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Major Orde",
+     "also": [],
+     "line": "She had been meeting Major Orde, Daisy said in her last letter; said it on purpose he knew; said it to make him jealous; he could see her wrinkling her forehead as she wrote, wondering what she could say to hurt him; and yet it made no…",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir Somebody Something",
+     "also": [],
+     "line": "Only the other day, visiting a patient, Sir Somebody Something in Bedford Square—",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir Roderick",
+     "also": [],
+     "line": "Sir Roderick, Sir Miles, Sir Talbot—that was it.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir Miles",
+     "also": [],
+     "line": "Sir Roderick, Sir Miles, Sir Talbot—that was it.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Evelyn",
+     "also": [],
+     "line": "Evelyn was a good deal out of sorts, said Hugh, intimating by a kind of pout or swell of his very well-covered, manly, extremely handsome, perfectly upholstered body (he was almost too well dressed always, but presumably had to be, with…",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Marsham",
+     "also": [],
+     "line": "Now Mrs. Marsham wrote “she had told Ellie Henderson she would ask Clarissa—Ellie so much wanted to come.”",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Hilbery",
+     "also": [],
+     "line": "Was it that some Mongol had been wrecked on the coast of Norfolk (as Mrs. Hilbery said), had mixed with the Dalloway ladies, perhaps, a hundred years ago?",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Perkins",
+     "also": [],
+     "line": "…where things lodged and were picked out accurately, instantly, by grey-haired Perkins, who had been with Lady Bruton these thirty years and now wrote down the address; handed it to Mr. Whitbread, who took out his pocket-book, raised his…",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Dubonnet",
+     "also": [],
+     "line": "For Dubonnet, it seemed, was out, and Hugh would not buy anything until Mr. Dubonnet chose to be in; at which the youth flushed and bowed his correct little bow.",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Queen Victoria",
+     "also": [],
+     "line": "And so, gathering courage, he looked at the sideboard; the plate of bananas; the engraving of Queen Victoria and the Prince Consort; at the mantelpiece, with the jar of roses.",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Dolby",
+     "also": [],
+     "line": "And then, just as she might have had a chance at Miss Dolby’s school, the war came; and she had never been able to tell lies.",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Fletcher",
+     "also": [],
+     "line": "Mr. Fletcher, retired, of the Treasury, Mrs. Gorham, widow of the famous K.C., approached Him simply, and having done their praying, leant back, enjoyed the music (the organ pealed sweetly), and saw Miss Kilman at the end of the row…",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Gorham",
+     "also": [],
+     "line": "Mr. Fletcher, retired, of the Treasury, Mrs. Gorham, widow of the famous K.C., approached Him simply, and having done their praying, leant back, enjoyed the music (the organ pealed sweetly), and saw Miss Kilman at the end of the row…",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Prince Consort",
+     "also": [],
+     "line": "And so, gathering courage, he looked at the sideboard; the plate of bananas; the engraving of Queen Victoria and the Prince Consort; at the mantelpiece, with the jar of roses.",
+     "from": 7,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Ellie Henderson",
+     "also": [],
+     "line": "It was perfectly true that she had not asked Ellie Henderson to her party; but she had done it on purpose.",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lucy",
+     "also": [],
+     "line": "…Dalloway raised her hand to her eyes, and, as the maid shut the door to, and she heard the swish of Lucy’s skirts, she felt like a nun who has left the world and feels fold round her the familiar veils and the response to old devotions.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Barnet",
+     "also": [],
+     "line": "And Miss Alice didn’t need rouge, said Mrs. Barnet, looking at her fondly.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lady Lovejoy",
+     "also": [],
+     "line": "…were girls, and though very unassuming did shake hands; said “milady” very respectfully, yet had a humorous way with her, looking at the young ladies, and ever so tactfully helping Lady Lovejoy, who had some trouble with her underbodice.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Sir Harry",
+     "also": [],
+     "line": "There was her old friend Sir Harry.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lady Rosseter",
+     "also": [],
+     "line": "Lady Rosseter?",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Jim Hutton",
+     "also": [
+      "Hutton"
+     ],
+     "line": "For there was Professor Brierly, who lectured on Milton, talking to little Jim Hutton (who was unable even for a party like this to compass both tie and waistcoat or make his hair lie flat), and even at this distance they were quarrelling…",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Agnes",
+     "also": [],
+     "line": "Mr. Smith was talking aloud to himself, Agnes the servant girl cried to Mrs. Filmer in the kitchen.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Burgess",
+     "also": [],
+     "line": "Mrs. Burgess, a good sort and no chatterbox, in whom he had confided, thought this absence of his in England, ostensibly to see lawyers might serve to make Daisy reconsider, think what it meant.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lord Lexham",
+     "also": [],
+     "line": "Oh dear, it was going to be a failure; a complete failure, Clarissa felt it in her bones as dear old Lord Lexham stood there apologising for his wife who had caught cold at the Buckingham Palace garden party.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Professor Brierly",
+     "also": [],
+     "line": "For there was Professor Brierly, who lectured on Milton, talking to little Jim Hutton (who was unable even for a party like this to compass both tie and waistcoat or make his hair lie flat), and even at this distance they were quarrelling…",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lord Gayton",
+     "also": [],
+     "line": "But she must speak to that couple, said Clarissa, Lord Gayton and Nancy Blow.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Morris",
+     "also": [],
+     "line": "Why he should have spoken so moderately yet firmly, with the air of a disciplinarian well within his rights which are founded upon justice, neither young Charles Morris, nor old Charles, neither Miss Elaine nor Mrs. Morris knew.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Morris",
+     "also": [],
+     "line": "It was not very profound—only to the effect that London was crowded; had changed in thirty years; that Mr. Morris preferred Liverpool; that Mrs. Morris had been to the Westminster flower-show, and that they had all seen the Prince of Wales.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Alice",
+     "also": [],
+     "line": "And Miss Alice didn’t need rouge, said Mrs. Barnet, looking at her fondly.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Lovejoy",
+     "also": [],
+     "line": "“Lady and Miss Lovejoy,” she said to Mr. Wilkins (hired for parties).",
+     "from": 8,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Ellen Atkins",
+     "also": [],
+     "line": "That grim old housemaid, Ellen Atkins, went about grumbling—“Suppose any of the gentlemen had seen?",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Sampson",
+     "also": [],
+     "line": "…like to have Peter Walsh’s opinion, he being fresh from the centre, and she would get Sir Sampson to meet him, for really it prevented her from sleeping at night, the folly of it, the wickedness she might say, being a soldier’s daughter.",
+     "from": 9,
+     "from_label": "Chapter 6"
+    }
+   ]
+  }
+ ]
+}

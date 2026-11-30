@@ -1,0 +1,234 @@
+{
+ "slug": "the-tragical-history-of-doctor-faustus",
+ "rank": 153,
+ "built": "2026-11-30",
+ "pg": 779,
+ "title": "The Tragical History of Doctor Faustus: From the Quarto of 1604",
+ "author": "Christopher Marlowe",
+ "blurb": "\"The Tragical History of Doctor Faustus\" by Christopher Marlowe is an Elizabethan tragedy written in the late 16th century and first performed around 1594. A scholar sells his soul to the devil in exchange for magical powers, facilitated by the demon Mephistopheles.",
+ "genres": [
+  "Classics",
+  "Plays"
+ ],
+ "minutes": 98,
+ "kind": "play",
+ "units": "play",
+ "short": "The Tragical History of Doctor Faustus",
+ "chapters": 5,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "the play",
+   "people": [
+    {
+     "name": "Chorus",
+     "also": [],
+     "role": "",
+     "line": "Not marching now in fields of Thrasymene, / Where Mars did mate 1 the Carthaginians; / Nor sporting in the dalliance of love, / In courts of kings where state is overturn’d; / Nor in the pomp of proud audacious deeds, / Intends our Muse to…",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Faustus",
+     "also": [],
+     "role": "",
+     "line": "Settle thy studies, Faustus, and begin / To sound the depth of that thou wilt profess: / Having commenc’d, be a divine in shew, / Yet level at the end of every art, / And live and die in Aristotle’s works. / Sweet Analytics, ’tis thou 8…",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Wagner",
+     "also": [],
+     "role": "",
+     "line": "I will, sir",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Good Angel",
+     "also": [],
+     "role": "",
+     "line": "O, Faustus, lay that damned book aside, / And gaze not on it, lest it tempt thy soul, / And heap God’s heavy wrath upon thy head! / Read, read the Scriptures:—that is blasphemy",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Evil Angel",
+     "also": [],
+     "role": "",
+     "line": "Go forward, Faustus, in that famous art / Wherein all Nature’s treasure 23 is contain’d: / Be thou on earth as Jove 24 is in the sky, / Lord and commander of these elements. 25",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Valdes",
+     "also": [],
+     "role": "",
+     "line": "Faustus, these books, thy wit, and our experience, / Shall make all nations to canonize us. / As Indian Moors obey their Spanish lords, / So shall the spirits 36 of every element / Be always serviceable to us three; / Like lions shall they…",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "First Scholar",
+     "also": [],
+     "role": "",
+     "line": "I wonder what’s become of Faustus, that was wont / to make our schools ring with sic probo",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Second Scholar",
+     "also": [],
+     "role": "",
+     "line": "That shall we know, for see, here comes his boy. / Enter WAGNER",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Mephist",
+     "also": [],
+     "role": "",
+     "line": "Now, Faustus, what wouldst thou have me do?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Clown",
+     "also": [],
+     "role": "",
+     "line": "How, boy! swowns, boy!",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Lucifer",
+     "also": [],
+     "role": "",
+     "line": "Christ cannot save thy soul, for he is just: / There’s none but I have interest in the same",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Pope",
+     "also": [],
+     "role": "",
+     "line": "My Lord of Lorrain, will’t please you draw near?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Robin",
+     "also": [],
+     "role": "",
+     "line": "O, this is admirable! here I ha’ stolen one of Doctor / Faustus’ conjuring-books, and, i’faith, I mean to search some / circles for my own use.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Ralph",
+     "also": [],
+     "role": "",
+     "line": "Robin, prithee, come away; there’s a gentleman tarries / to have his horse, and he would have his things rubbed and made / clean: he keeps such a chafing with my mistress about it; and / she has sent me to look thee out; prithee, come away",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Vintner",
+     "also": [],
+     "role": "",
+     "line": "Soft, sir; a word with you.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Emperor",
+     "also": [],
+     "role": "",
+     "line": "Master Doctor Faustus, 132 I have heard strange report of thy knowledge in the black art, how that none in my empire nor in the whole world can compare with thee for the rare effects of magic: they say thou hast a familiar spirit, by whom…",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Knight",
+     "also": [],
+     "role": "",
+     "line": "I’faith, he looks much like a conjurer",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Horse-courser",
+     "also": [],
+     "role": "",
+     "line": "I have been all this day seeking one Master Fustian: / mass, see where he is!—God save you, Master Doctor!",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Duke",
+     "also": [],
+     "role": "",
+     "line": "Believe me, Master Doctor, this merriment hath much pleased / me",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Duchess",
+     "also": [],
+     "role": "",
+     "line": "Thanks, good Master Doctor: and, for I see your courteous / intent to pleasure me, I will not hide from you the thing my heart / desires; and, were it now summer, as it is January and the dead / time of the winter, I would desire no better…",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Third Scholar",
+     "also": [],
+     "role": "",
+     "line": "No marvel though the angry Greeks pursu’d / With ten years’ war the rape of such a queen, / Whose heavenly beauty passeth all compare",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Old Man",
+     "also": [],
+     "role": "",
+     "line": "Ah, Doctor Faustus, that I might prevail / To guide thy steps unto the way of life, / By which sweet path thou mayst attain the goal / That shall conduct thee to celestial rest! / Break heart, drop blood, and mingle it with tears, / Tears…",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Of Dr",
+     "also": [],
+     "role": "",
+     "line": "FAUSTUS narrates “How Doctor Faustus would have married, / and how the Devill had almost killed him for it,” and concludes / as follows.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    }
+   ]
+  }
+ ]
+}

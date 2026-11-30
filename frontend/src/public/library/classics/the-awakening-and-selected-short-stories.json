@@ -1,0 +1,655 @@
+{
+ "slug": "the-awakening-and-selected-short-stories",
+ "rank": 123,
+ "built": "2026-11-30",
+ "pg": 160,
+ "title": "The Awakening, and Selected Short Stories",
+ "author": "Kate Chopin",
+ "blurb": "\"The Awakening\" by Kate Chopin is a novel that likely dates from the late 19th century. It revolves around Edna Pontellier, a young married woman who experiences a profound transformation during a summer at Grand Isle, leading her to question the constraints of her society and her roles as a wife…",
+ "genres": [
+  "Classics"
+ ],
+ "minutes": 262,
+ "short": "The Awakening, and Selected Short Stories",
+ "chapters": 50,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mrs. Pontellier",
+     "also": [
+      "Mr. Pontellier",
+      "Pontellier"
+     ],
+     "line": "Mr. Pontellier, unable to read his newspaper with any degree of comfort, arose with an expression and an exclamation of disgust.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Madame Lebrun",
+     "also": [],
+     "line": "Madame Lebrun was bustling in and out, giving orders in a high key to a yard-boy whenever she got inside the house, and directions in an equally high voice to a dining-room servant whenever she got outside.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Sister Janet",
+     "also": [],
+     "line": "“It will buy a handsome wedding present for Sister Janet!” she exclaimed, smoothing out the bills as she counted them one by one.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Madame Ratignolle",
+     "also": [],
+     "line": "Madame Ratignolle was very fond of Mrs. Pontellier, and often she took her sewing and went over to sit with her in the afternoons.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Monsieur Farival",
+     "also": [],
+     "line": "Never would Edna Pontellier forget the shock with which she heard Madame Ratignolle relating to old Monsieur Farival the harrowing story of one of her accouchements , withholding no intimate detail.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Robert Lebrun",
+     "also": [
+      "Robert"
+     ],
+     "line": "Beneath its pink-lined shelter were his wife, Mrs. Pontellier, and young Robert Lebrun.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mademoiselle Duvigne",
+     "also": [],
+     "line": "For two consecutive seasons he lived in the sunlight of Mademoiselle Duvigne’s presence.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Adèle",
+     "also": [],
+     "line": "Edna had prevailed upon Madame Ratignolle to leave the children behind, though she could not induce her to relinquish a diminutive roll of needlework, which Adèle begged to be allowed to slip into the depths of her pocket.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Margaret",
+     "also": [],
+     "line": "Her older sister, Margaret, was matronly and dignified, probably from having assumed matronly and housewifely responsibilities too early in life, their mother having died when they were quite young.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Monsieur Lebrun",
+     "also": [],
+     "line": "Montel was a middle-aged gentleman whose vain ambition and desire for the past twenty years had been to fill the void which Monsieur Lebrun’s taking off had left in the Lebrun household.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Mademoiselle Reisz",
+     "also": [],
+     "line": "Of course Edna would like to hear Mademoiselle Reisz play; but she feared it would be useless to entreat her.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Monsieur Ratignolle",
+     "also": [],
+     "line": "…Pontellier had danced twice with her husband, once with Robert, and once with Monsieur Ratignolle, who was thin and tall and swayed like a reed in the wind when he danced, she went out on the gallery and seated herself on the low…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Edna",
+     "also": [],
+     "line": "Edna had prevailed upon Madame Ratignolle to leave the children behind, though she could not induce her to relinquish a diminutive roll of needlework, which Adèle begged to be allowed to slip into the depths of her pocket.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Madame Antoine",
+     "also": [],
+     "line": "Come over to Madame Antoine’s; you can rest there.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Victor Lebrun",
+     "also": [
+      "Victor"
+     ],
+     "line": "“Where is Victor going with the rockaway?”",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Beaudelet",
+     "also": [],
+     "line": "A good many persons of the pension had gone over to the Chênière Caminada in Beaudelet’s lugger to hear mass.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mexican",
+     "also": [],
+     "line": "She had known personally but one Mexican, who made and sold excellent tamales, and whom she would have trusted implicitly, so soft-spoken was he.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Father Fochel",
+     "also": [],
+     "line": "Father Fochel of the Cathedral had attempted to explain it; but he had not done so to her satisfaction.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Mrs. Highcamp",
+     "also": [
+      "Mrs. James Highcamp"
+     ],
+     "line": "Hugh! the less you have to do with Mrs. Highcamp, the better.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mrs. Belthrop",
+     "also": [],
+     "line": "I tell you what it is, Edna; you can’t afford to snub Mrs. Belthrop.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Madame Laforcé",
+     "also": [],
+     "line": "‘Madame Laforcé.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Miss Wiggs",
+     "also": [],
+     "line": "‘Miss Wiggs,’ ‘Mrs. Eleanor Boltons.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mrs. Eleanor Boltons",
+     "also": [],
+     "line": "‘Miss Wiggs,’ ‘Mrs. Eleanor Boltons.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Mr. Ratignolle",
+     "also": [],
+     "line": "Mr. Ratignolle was one of those men who are called the salt of the earth.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Montel",
+     "also": [],
+     "line": "Montel was a middle-aged gentleman whose vain ambition and desire for the past twenty years had been to fill the void which Monsieur Lebrun’s taking off had left in the Lebrun household.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Madame Pouponne",
+     "also": [],
+     "line": "She did not linger to discuss class distinctions with Madame Pouponne, but hastened to a neighboring grocery store, feeling sure that Mademoiselle would have left her address with the proprietor.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Impromptu",
+     "also": [],
+     "line": "‘If Mrs. Pontellier should call upon you, play for her that Impromptu of Chopin’s, my favorite.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Doctor Mandelet",
+     "also": [],
+     "line": "XXII One morning on his way into town Mr. Pontellier stopped at the house of his old friend and family physician, Doctor Mandelet.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Mrs. Mortimer Merriman",
+     "also": [],
+     "line": "Mrs. Mortimer Merriman and Mrs. James Highcamp, who were there with Alcée Arobin, had joined them and had enlivened the hours in a fashion that warmed him to think of.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Mr. Arobin",
+     "also": [
+      "Arobin"
+     ],
+     "line": "“It isn’t pleasant to have a woman tell you—” he went on, unheedingly, but breaking off suddenly: “Now if I were like Arobin—you remember Alcée Arobin and that story of the consul’s wife at Biloxi?",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Highcamp",
+     "also": [],
+     "line": "Mr. Highcamp was a plain, bald-headed man, who only talked under compulsion.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Mr. Gouvernail",
+     "also": [
+      "Gouvernail"
+     ],
+     "line": "She had come with a gentleman by the name of Gouvernail, connected with one of the daily papers, of whom nothing special could be said, except that he was observant and seemed quiet and inoffensive.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Miss Mayblunt",
+     "also": [],
+     "line": "There was a Miss Mayblunt, no longer in her teens, who looked at the world through lorgnettes and with the keenest interest.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Mr. Merriman",
+     "also": [],
+     "line": "Mr. Merriman said that Mr. Arobin’s remark about inquisitive people reminded him of a man from Waco the other day at the St. Charles Hotel—but as Mr. Merriman’s stories were always lame and lacking point, his wife seldom permitted him to…",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Celestine",
+     "also": [],
+     "line": "Old Celestine, who works occasionally for me, says she will come stay with me and do my work.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Uncle Jasper",
+     "also": [],
+     "line": "About riding to the mill behind Gluglu; fishing back in the lake with their Uncle Jasper; picking pecans with Lidie’s little black brood, and hauling chips in their express wagon.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Dr. Mandelet",
+     "also": [],
+     "line": "And Dr. Mandelet had been coming and going all the afternoon.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Mariequita",
+     "also": [],
+     "line": "Beaudelet grumbled because Mariequita was there, taking up so much room.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Philomel",
+     "also": [],
+     "line": "Mariequita thought that perhaps Philomel’s mother might come for a few days, and money enough.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Chéri",
+     "also": [],
+     "line": "She called him Chéri, and so did every one else because she did.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Jacqueline",
+     "also": [],
+     "line": "Evening was near when P’tit Maître, black with powder and crimson with blood, had staggered into the cabin of Jacqueline’s mother, his pursuers close at his heels.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Doctor Bonfils",
+     "also": [],
+     "line": "P’tit Maître had been there, and with him Doctor Bonfils, who said that La Folle might die.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Dr. Bonfils",
+     "also": [],
+     "line": "Dr. Bonfils says it will be nothing serious.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Mam’selle Pauline",
+     "also": [
+      "Pauline"
+     ],
+     "line": "“Ma’ame Pélagie,” they called her, though she was unmarried, as was her sister Pauline, a child in Ma’ame Pélagie’s eyes; a child of thirty-five.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Ma’ame Pélagie",
+     "also": [
+      "Pélagie"
+     ],
+     "line": "No one was in danger of forgetting that fact, so long as his daughter Pélagie survived.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Monsieur Lucien Santien",
+     "also": [],
+     "line": "There is old Monsieur Lucien Santien, leaning against one of the pillars, and laughing at something which Monsieur Lafirme is telling him, till his fat shoulders shake.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    },
+    {
+     "name": "Monsieur Lafirme",
+     "also": [],
+     "line": "There is old Monsieur Lucien Santien, leaning against one of the pillars, and laughing at something which Monsieur Lafirme is telling him, till his fat shoulders shake.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Désirée",
+     "also": [],
+     "line": "DÉSIRÉE’S BABY As the day was pleasant, Madame Valmondé drove over to L’Abri to see Désirée and the baby.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Madame Valmondé",
+     "also": [],
+     "line": "In time Madame Valmondé abandoned every speculation but the one that Désirée had been sent to her by a beneficent Providence to be the child of her affection, seeing that she was without child of the flesh.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Armand",
+     "also": [],
+     "line": "Armand looked into her eyes and did not care.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Monsieur Valmondé",
+     "also": [],
+     "line": "Monsieur Valmondé grew practical and wanted things well considered: that is, the girl’s obscure origin.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Monsieur Aubigny",
+     "also": [],
+     "line": "It was a sad looking place, which for many years had not known the gentle presence of a mistress, old Monsieur Aubigny having married and buried his wife in France, and she having loved her own land too well ever to leave it.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Mrs. Baroda",
+     "also": [],
+     "line": "A RESPECTABLE WOMAN Mrs. Baroda was a little provoked to learn that her husband expected his friend, Gouvernail, up to spend a week or two on the plantation.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Aunt Octavie",
+     "also": [],
+     "line": "Let me know when Mr. Gouvernail is gone; I shall be at my Aunt Octavie’s.”",
+     "from": 46,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Mr. Brantain",
+     "also": [],
+     "line": "“Will you let me speak to you a moment or two, Mr. Brantain?” she asked with an engaging but perturbed smile.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Miss Nathalie",
+     "also": [],
+     "line": "“Then you do really care what I think, Miss Nathalie?",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Mr. Harvy",
+     "also": [],
+     "line": "…things”—hope was plainly gaining the ascendancy over misery in Brantain’s round, guileless face—“Of course, I know it is nothing to you, but for my own sake I do want you to understand that Mr. Harvy is an intimate friend of long standing.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Mrs. Sommers",
+     "also": [],
+     "line": "A PAIR OF SILK STOCKINGS Little Mrs. Sommers one day found herself the unexpected possessor of fifteen dollars.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Edmond",
+     "also": [],
+     "line": "Ned—or Edmond—mechanically fastened another button of his shirt and did not reply.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [
+    {
+     "name": "Aunt Tavie",
+     "also": [],
+     "line": "Already she gave herself a little demure air like her Aunt Tavie.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Judge Pillier",
+     "also": [],
+     "line": "Within the vehicle were seated the fair Octavie and her old friend and neighbor, Judge Pillier, who had come to take her for a morning drive.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Mademoiselle Tavie",
+     "also": [],
+     "line": "She walked with a slow glide in unconscious imitation of Mademoiselle Tavie whom some youthful affliction had robbed of earthly compensation while leaving her in possession of youth’s illusions.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ]
+  }
+ ]
+}

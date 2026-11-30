@@ -1,0 +1,95 @@
+{
+ "slug": "hedda-gabler",
+ "rank": 250,
+ "built": "2026-11-30",
+ "pg": 4093,
+ "title": "Hedda Gabler",
+ "author": "Henrik Ibsen",
+ "blurb": "\"Hedda Gabler\" by Henrik Ibsen is a play written in 1890 and premiered in 1891. It dramatizes the story of Hedda, a general's daughter trapped in a loveless marriage and desperate for control over her own life.",
+ "genres": [
+  "Plays"
+ ],
+ "minutes": 136,
+ "kind": "play",
+ "units": "act",
+ "short": "Hedda Gabler",
+ "chapters": 4,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Act I",
+   "people": [
+    {
+     "name": "Miss Tesman",
+     "also": [],
+     "role": "",
+     "line": "Upon my word, I don't / believe they are stirring yet!",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Berta",
+     "also": [],
+     "role": "",
+     "line": "I told you so, Miss.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Tesman",
+     "also": [],
+     "role": "",
+     "line": "Aunt Julia! Dear Aunt Julia!",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Hedda",
+     "also": [],
+     "role": "",
+     "line": "Good morning, dear Miss Tesman!",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Mrs. Elvsted",
+     "also": [],
+     "role": "",
+     "line": "Yes, it's a very long time since / we met",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Brack",
+     "also": [],
+     "role": "",
+     "line": "Ah—delighted—",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Act II",
+   "people": [
+    {
+     "name": "Lovborg",
+     "also": [],
+     "role": "",
+     "line": "Judge Brack, I think",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act II"
+    }
+   ]
+  }
+ ]
+}

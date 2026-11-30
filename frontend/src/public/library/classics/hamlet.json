@@ -1,0 +1,307 @@
+{
+ "slug": "hamlet",
+ "rank": 164,
+ "built": "2026-11-30",
+ "pg": 1524,
+ "title": "Hamlet",
+ "author": "William Shakespeare",
+ "blurb": "\"Hamlet\" by William Shakespeare is a tragedy written between 1599 and 1601. Set in Denmark, the play follows Prince Hamlet as he grapples with his father's sudden death and his mother's hasty marriage to his uncle Claudius.",
+ "genres": [
+  "Classics",
+  "Plays"
+ ],
+ "minutes": 138,
+ "kind": "play",
+ "units": "scene",
+ "short": "Hamlet",
+ "chapters": 21,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Act I, Scene I",
+   "people": [
+    {
+     "name": "Barnardo",
+     "also": [],
+     "role": "Officer",
+     "line": "Who’s there?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Francisco",
+     "also": [],
+     "role": "A Soldier",
+     "line": "Nay, answer me.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Horatio",
+     "also": [],
+     "role": "Friend to Hamlet",
+     "line": "Friends to this ground",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Marcellus",
+     "also": [],
+     "role": "Officer",
+     "line": "And liegemen to the Dane",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Act I, Scene II",
+   "people": [
+    {
+     "name": "Claudius",
+     "also": [
+      "King"
+     ],
+     "role": "King of Denmark, Hamlet’s uncle",
+     "line": "Though yet of Hamlet our dear brother’s death / The memory be green, and that it us befitted / To bear our hearts in grief, and our whole kingdom / To be contracted in one brow of woe; / Yet so far hath discretion fought with nature / That…",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Laertes",
+     "also": [],
+     "role": "Son to Polonius",
+     "line": "Dread my lord, / Your leave and favour to return to France, / From whence though willingly I came to Denmark / To show my duty in your coronation; / Yet now I must confess, that duty done, / My thoughts and wishes bend again toward France…",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Polonius",
+     "also": [],
+     "role": "Lord Chamberlain",
+     "line": "He hath, my lord, wrung from me my slow leave / By laboursome petition; and at last / Upon his will I seal’d my hard consent. / I do beseech you give him leave to go",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Hamlet",
+     "also": [],
+     "role": "Prince of Denmark",
+     "line": "A little more than kin, and less than kind",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Gertrude",
+     "also": [
+      "Queen"
+     ],
+     "role": "The Queen, Hamlet’s mother, now wife of Claudius",
+     "line": "Good Hamlet, cast thy nighted colour off, / And let thine eye look like a friend on Denmark. / Do not for ever with thy vailed lids / Seek for thy noble father in the dust. / Thou know’st ’tis common, all that lives must die, / Passing…",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Act I, Scene III",
+   "people": [
+    {
+     "name": "Ophelia",
+     "also": [],
+     "role": "Daughter to Polonius",
+     "line": "Do you doubt that?",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act I, Scene III"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Act I, Scene V",
+   "people": [
+    {
+     "name": "Ghost",
+     "also": [],
+     "role": "",
+     "line": "Mark me",
+     "spoken": true,
+     "from": 5,
+     "from_label": "Act I, Scene V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Act II, Scene I",
+   "people": [
+    {
+     "name": "Reynaldo",
+     "also": [],
+     "role": "Servant to Polonius",
+     "line": "I will, my lord",
+     "spoken": true,
+     "from": 6,
+     "from_label": "Act II, Scene I"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Act II, Scene II",
+   "people": [
+    {
+     "name": "Rosencrantz",
+     "also": [],
+     "role": "Courtier",
+     "line": "Both your majesties / Might, by the sovereign power you have of us, / Put your dread pleasures more into command / Than to entreaty",
+     "spoken": true,
+     "from": 7,
+     "from_label": "Act II, Scene II"
+    },
+    {
+     "name": "Guildenstern",
+     "also": [],
+     "role": "Courtier",
+     "line": "We both obey, / And here give up ourselves, in the full bent, / To lay our service freely at your feet / To be commanded",
+     "spoken": true,
+     "from": 7,
+     "from_label": "Act II, Scene II"
+    },
+    {
+     "name": "Voltemand",
+     "also": [],
+     "role": "Courtier",
+     "line": "Most fair return of greetings and desires. / Upon our first, he sent out to suppress / His nephew’s levies, which to him appear’d / To be a preparation ’gainst the Polack; / But better look’d into, he truly found / It was against your…",
+     "spoken": true,
+     "from": 7,
+     "from_label": "Act II, Scene II"
+    },
+    {
+     "name": "First Player",
+     "also": [],
+     "role": "",
+     "line": "What speech, my lord?",
+     "spoken": true,
+     "from": 7,
+     "from_label": "Act II, Scene II"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Act III, Scene II",
+   "people": [
+    {
+     "name": "Player King",
+     "also": [],
+     "role": "",
+     "line": "Full thirty times hath Phoebus’ cart gone round / Neptune’s salt wash and Tellus’ orbed ground, / And thirty dozen moons with borrow’d sheen / About the world have times twelve thirties been, / Since love our hearts, and Hymen did our…",
+     "spoken": true,
+     "from": 9,
+     "from_label": "Act III, Scene II"
+    },
+    {
+     "name": "Player Queen",
+     "also": [],
+     "role": "",
+     "line": "So many journeys may the sun and moon / Make us again count o’er ere love be done. / But, woe is me, you are so sick of late, / So far from cheer and from your former state, / That I distrust you.",
+     "spoken": true,
+     "from": 9,
+     "from_label": "Act III, Scene II"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Act IV, Scene IV",
+   "people": [
+    {
+     "name": "Fortinbras",
+     "also": [],
+     "role": "Prince of Norway",
+     "line": "Go, Captain, from me greet the Danish king. / Tell him that by his license, Fortinbras / Craves the conveyance of a promis’d march / Over his kingdom.",
+     "spoken": true,
+     "from": 15,
+     "from_label": "Act IV, Scene IV"
+    },
+    {
+     "name": "Captain",
+     "also": [],
+     "role": "",
+     "line": "I will do’t, my lord",
+     "spoken": true,
+     "from": 15,
+     "from_label": "Act IV, Scene IV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Act IV, Scene V",
+   "people": [
+    {
+     "name": "Gentleman",
+     "also": [],
+     "role": "",
+     "line": "She is importunate, indeed distract. / Her mood will needs be pitied",
+     "spoken": true,
+     "from": 16,
+     "from_label": "Act IV, Scene V"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Act V, Scene I",
+   "people": [
+    {
+     "name": "First Clown",
+     "also": [],
+     "role": "",
+     "line": "Is she to be buried in Christian burial, when she wilfully seeks her own / salvation?",
+     "spoken": true,
+     "from": 19,
+     "from_label": "Act V, Scene I"
+    },
+    {
+     "name": "Second Clown",
+     "also": [],
+     "role": "",
+     "line": "I tell thee she is, and therefore make her grave straight.",
+     "spoken": true,
+     "from": 19,
+     "from_label": "Act V, Scene I"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Act V, Scene II",
+   "people": [
+    {
+     "name": "Osric",
+     "also": [],
+     "role": "Courtier",
+     "line": "Your lordship is right welcome back to Denmark",
+     "spoken": true,
+     "from": 20,
+     "from_label": "Act V, Scene II"
+    }
+   ]
+  }
+ ]
+}

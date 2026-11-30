@@ -1,0 +1,90 @@
+{
+ "slug": "a-dolls-house",
+ "rank": 38,
+ "built": "2026-11-30",
+ "pg": 2542,
+ "title": "A Doll's House : a Play",
+ "author": "Henrik Ibsen",
+ "blurb": "\"A Doll's House : a play by Henrik Ibsen\" is a three-act play written in 1879. Set in a Norwegian town, it follows Nora Helmer, a married woman navigating life in a male-dominated society where opportunities for self-fulfillment are scarce.",
+ "genres": [
+  "Classics",
+  "Plays"
+ ],
+ "minutes": 113,
+ "kind": "play",
+ "units": "act",
+ "short": "A Doll's House",
+ "chapters": 4,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Act I",
+   "people": [
+    {
+     "name": "Nora",
+     "also": [],
+     "role": "",
+     "line": "There is a shilling.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Helmer",
+     "also": [],
+     "role": "",
+     "line": "Is it my little squirrel bustling about?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Maid",
+     "also": [],
+     "role": "",
+     "line": "A lady to see you, ma’am,—a stranger",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Mrs Linde",
+     "also": [],
+     "role": "",
+     "line": "You don’t recognise me, I suppose",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Krogstad",
+     "also": [],
+     "role": "",
+     "line": "It is I, Mrs Helmer.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Rank",
+     "also": [],
+     "role": "",
+     "line": "I have often heard Mrs Linde’s name mentioned here.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Nurse",
+     "also": [],
+     "role": "",
+     "line": "Very well, ma’am.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    }
+   ]
+  }
+ ]
+}

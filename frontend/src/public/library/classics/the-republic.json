@@ -1,0 +1,83 @@
+{
+ "slug": "the-republic",
+ "rank": 50,
+ "built": "2026-11-30",
+ "pg": 1497,
+ "title": "The Republic",
+ "author": "Plato",
+ "blurb": "\"The Republic\" by Plato is a Socratic dialogue written around 375 BC. Through conversations between Socrates and various Athenians, the work explores the meaning of justice and whether the just person is happier than the unjust.",
+ "genres": [
+  "Classics",
+  "Philosophy"
+ ],
+ "minutes": 829,
+ "kind": "dialogue",
+ "units": "book",
+ "short": "The Republic",
+ "chapters": 18,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 9,
+   "label": "Book I",
+   "people": [
+    {
+     "name": "Socrates",
+     "also": [],
+     "role": "Who is the narrator",
+     "line": "Polemarchus said to me: I perceive, Socrates, that you and your companion are already on your way to the city.",
+     "from": 9,
+     "from_label": "Book I"
+    },
+    {
+     "name": "Glaucon",
+     "also": [],
+     "role": "",
+     "line": "I went down yesterday to the Piraeus with Glaucon the son of Ariston, that I might offer up my prayers to the goddess (Bendis, the Thracian Artemis.); and also because I wanted to see in what manner they would celebrate the festival, which…",
+     "from": 9,
+     "from_label": "Book I"
+    },
+    {
+     "name": "Adeimantus",
+     "also": [],
+     "role": "",
+     "line": "Certainly we will, said Glaucon; and in a few minutes Polemarchus appeared, and with him Adeimantus, Glaucon’s brother, Niceratus the son of Nicias, and several others who had been at the procession.",
+     "from": 9,
+     "from_label": "Book I"
+    },
+    {
+     "name": "Polemarchus",
+     "also": [],
+     "role": "",
+     "line": "…the spectacle, we turned in the direction of the city; and at that instant Polemarchus the son of Cephalus chanced to catch sight of us from a distance as we were starting on our way home, and told his servant to run and bid us wait…",
+     "from": 9,
+     "from_label": "Book I"
+    },
+    {
+     "name": "Cephalus",
+     "also": [],
+     "role": "",
+     "line": "…spectacle, we turned in the direction of the city; and at that instant Polemarchus the son of Cephalus chanced to catch sight of us from a distance as we were starting on our way home, and told his servant to run and bid us wait for him.",
+     "from": 9,
+     "from_label": "Book I"
+    },
+    {
+     "name": "Thrasymachus",
+     "also": [],
+     "role": "",
+     "line": "Accordingly we went with Polemarchus to his house; and there we found his brothers Lysias and Euthydemus, and with them Thrasymachus the Chalcedonian, Charmantides the Paeanian, and Cleitophon the son of Aristonymus.",
+     "from": 9,
+     "from_label": "Book I"
+    },
+    {
+     "name": "Cleitophon",
+     "also": [],
+     "role": "",
+     "line": "Accordingly we went with Polemarchus to his house; and there we found his brothers Lysias and Euthydemus, and with them Thrasymachus the Chalcedonian, Charmantides the Paeanian, and Cleitophon the son of Aristonymus.",
+     "from": 9,
+     "from_label": "Book I"
+    }
+   ]
+  }
+ ]
+}

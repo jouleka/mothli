@@ -1,0 +1,880 @@
+{
+ "slug": "mosses-from-an-old-manse",
+ "rank": 249,
+ "built": "2026-11-30",
+ "pg": 512,
+ "title": "Mosses from an Old Manse",
+ "author": "Nathaniel Hawthorne",
+ "blurb": "\"Mosses from an Old Manse\" by Nathaniel Hawthorne is a short story collection published in 1846. Named after the house where Hawthorne spent the first years of his marriage, this collection features allegorical tales that explore the darker aspects of human nature.",
+ "genres": [
+  "Horror & gothic",
+  "Essays & letters"
+ ],
+ "minutes": 631,
+ "short": "Mosses from an Old Manse",
+ "chapters": 25,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Emerson",
+     "also": [],
+     "line": "…should solve me the riddle of the universe; but now, being happy, I felt as if there were no question to be put, and therefore admired Emerson as a poet, of deep beauty and austere tenderness, but sought nothing from him as a philosopher.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Job",
+     "also": [],
+     "line": "A dissertation on the Book of Job—which only Job himself could have had patience to read—filled at least a score of small, thick-set quartos, at the rate of two or three volumes to a chapter.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Aylmer",
+     "also": [],
+     "line": "One day, very soon after their marriage, Aylmer sat gazing at his wife with a trouble in his countenance that grew stronger until he spoke.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Georgiana",
+     "also": [],
+     "line": "“Shocks you, my husband!” cried Georgiana, deeply hurt; at first reddening with momentary anger, but then bursting into tears.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Aminadab",
+     "also": [],
+     "line": "He had fancied himself with his servant Aminadab, attempting an operation for the removal of the birthmark; but the deeper went the knife, the deeper sank the hand, until at length its tiny grasp appeared to have caught hold of Georgiana’s…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Man",
+     "also": [],
+     "line": "The Man of Fancy now discerned another guest, who stood so quietly in the shadow of one of the pillars that he might easily have been overlooked.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Fancy",
+     "also": [],
+     "line": "The Man of Fancy now discerned another guest, who stood so quietly in the shadow of one of the pillars that he might easily have been overlooked.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Oldest Inhabitant",
+     "also": [],
+     "line": "Coming at last to the Oldest Inhabitant, who was slumbering comfortably in the easy-chair, he applied his mouth to that venerable ear.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Monsieur On-Dit",
+     "also": [],
+     "line": "Several other guests now made their appearance; and among them, chattering with immense volubility, a brisk little gentleman of universal vogue in private society, and not unknown in the public journals under the title of Monsieur On-Dit.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Master Genius",
+     "also": [],
+     "line": "And the Oldest Inhabitant, when it was proposed to introduce him to the Master Genius, begged to be excused, observing that a man who had been honored with the acquaintance of Dwight, and Freneau, and Joel Barlow, might be allowed a little…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Weather",
+     "also": [],
+     "line": "Now came in the Clerk of the Weather, who had been invited out of deference to his official station, although the host was well aware that his conversation was likely to contribute but little to the general enjoyment.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Arthur",
+     "also": [],
+     "line": "…familiar instances, here were the untold tales of Chaucer’s Canterbury Pilgrims; the unwritten cantos of the Fairy Queen; the conclusion of Coleridge’s Christabel; and the whole of Dryden’s projected epic on the subject of King Arthur.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Duke Humphrey",
+     "also": [],
+     "line": "“Ah, well said!” ejaculated a cadaverous figure, who had been invited for no other reason than that he was pretty constantly in the habit of dining with Duke Humphrey.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Goodman Brown",
+     "also": [],
+     "line": "Young Goodman Brown came forth at sunset into the street at Salem village; but put his head back, after crossing the threshold, to exchange a parting kiss with his young wife.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Faith",
+     "also": [],
+     "line": "And Faith, as the wife was aptly named, thrust her own pretty head into the street, letting the wind play with the pink ribbons of her cap while she called to Goodman Brown.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "King William",
+     "also": [],
+     "line": "…and as simple in manner too, he had an indescribable air of one who knew the world, and who would not have felt abashed at the governor’s dinner table or in King William’s court, were it possible that his affairs should call him thither.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "King Philip",
+     "also": [],
+     "line": "…grandfather, the constable, when he lashed the Quaker woman so smartly through the streets of Salem; and it was I that brought your father a pitch-pine knot, kindled at my own hearth, to set fire to an Indian village, in King Philip’s war.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Giovanni",
+     "also": [],
+     "line": "Giovanni, who had but a scanty supply of gold ducats in his pocket, took lodgings in a high and gloomy chamber of an old edifice which looked not unworthy to have been the palace of a Paduan noble, and which, in fact, exhibited over its…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Beatrice",
+     "also": [],
+     "line": "“Yes, Beatrice,” answered the gardener, “and I need your help.”",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Dr. Rappaccini",
+     "also": [
+      "Signor Giacomo Rappaccini",
+      "Dr. Giacomo Rappaccini",
+      "Signor Rappaccini",
+      "Rappaccini"
+     ],
+     "line": "“No; that garden is cultivated by the own hands of Signor Giacomo Rappaccini, the famous doctor, who, I warrant him, has been heard of as far as Naples.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Professor Pietro Baglioni",
+     "also": [
+      "Signor Pietro Baglioni",
+      "Professor Baglioni",
+      "Baglioni"
+     ],
+     "line": "In the course of the day he paid his respects to Signor Pietro Baglioni, professor of medicine in the university, a physician of eminent repute to whom Giovanni had brought a letter of introduction.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Signor Giovanni",
+     "also": [
+      "Signor Giovanni Guasconti",
+      "Signor Guasconti",
+      "Guasconti"
+     ],
+     "line": "…it but scantily to my conscience were I to permit a worthy youth like yourself, Signor Giovanni, the son of an ancient friend, to imbibe erroneous ideas respecting a man who might hereafter chance to hold your life and death in his hands.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Dame Lisabetta",
+     "also": [
+      "Lisabetta"
+     ],
+     "line": "As he crossed the threshold he was met by old Lisabetta, who smirked and smiled, and was evidently desirous to attract his attention; vainly, however, as the ebullition of his feelings had momentarily subsided into a cold and dull vacuity.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Mrs. Bullfrog",
+     "also": [],
+     "line": "Yet, as there was no mistake about the fundamental principle aforesaid, I soon learned, as will be seen, to estimate Mrs. Bullfrog’s deficiencies and superfluities at exactly their proper value.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. Bullfrog",
+     "also": [],
+     "line": "“A bottle of Kalydor, Mr. Bullfrog,” said my wife, coolly taking the basket from my hands and replacing it on the front seat.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Nature",
+     "also": [],
+     "line": "It was here that Emerson wrote Nature; for he was then an inhabitant of the Manse, and used to watch the Assyrian dawn and Paphian sunset and moonrise from the summit of our eastern hill.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "du Miroir",
+     "also": [],
+     "line": "Not that there is matter for a criminal accusation against Monsieur du Miroir, nor am I the man to bring it forward if there were.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Father Miller",
+     "also": [],
+     "line": "Then methought I heard the expostulating cry of a multitude against the consummation prophesied by Father Miller.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Professor Espy",
+     "also": [],
+     "line": "Professor Espy was here, with a tremendous storm in a gum-elastic bag.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Mr. Smooth-it-away",
+     "also": [],
+     "line": "It was my good fortune to enjoy the company of a gentleman—one Mr. Smooth-it-away—who, though he had never actually visited the Celestial City, yet seemed as well acquainted with its laws, customs, policy, and statistics, as with those of…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Bunyan",
+     "also": [
+      "Bunyan"
+     ],
+     "line": "Bunyan mentions that above twenty thousand cartloads of wholesome instructions had been thrown in here without effect.”",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Prince Beelzebub",
+     "also": [],
+     "line": "It may be remembered that there was an ancient feud between Prince Beelzebub and the keeper of the wicket gate, and that the adherents of the former distinguished personage were accustomed to shoot deadly arrows at honest pilgrims while…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Greatheart",
+     "also": [
+      "Greatheart"
+     ],
+     "line": "“He was offered the situation of brakeman; but, to tell you the truth, our friend Greatheart has grown preposterously stiff and narrow in his old age.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Evangelist",
+     "also": [],
+     "line": "The reader of John Bunyan will be glad to know that Christian’s old friend Evangelist, who was accustomed to supply each pilgrim with a mystic roll, now presides at the ticket office.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Take-it-easy",
+     "also": [],
+     "line": "“That’s a fact,” said Mr. Take-it-easy, carelessly puffing some smoke into my eyes.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Flimsy-faith",
+     "also": [],
+     "line": "“This was formerly the castle of the redoubted giant Despair,” observed Mr. Smooth-it-away; “but since his death Mr. Flimsy-faith has repaired it, and keeps an excellent house of entertainment here.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Livefor-the-world",
+     "also": [],
+     "line": "This served as a theme for Mr. Smooth-it-away, Mr. Livefor-the-world, Mr. Hide-sin-in-the-heart, Mr. Scaly-conscience, and a knot of gentlemen from the town of Shun-repentance, to descant upon the inestimable advantages resulting from the…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Hide-sin-in-the-heart",
+     "also": [],
+     "line": "This served as a theme for Mr. Smooth-it-away, Mr. Livefor-the-world, Mr. Hide-sin-in-the-heart, Mr. Scaly-conscience, and a knot of gentlemen from the town of Shun-repentance, to descant upon the inestimable advantages resulting from the…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Scaly-conscience",
+     "also": [],
+     "line": "…for Mr. Smooth-it-away, Mr. Livefor-the-world, Mr. Hide-sin-in-the-heart, Mr. Scaly-conscience, and a knot of gentlemen from the town of Shun-repentance, to descant upon the inestimable advantages resulting from the safety of our…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Miss Prudence",
+     "also": [],
+     "line": "“Yet I should have been glad of an opportunity to visit the Palace Beautiful and be introduced to the charming young ladies—Miss Prudence, Miss Piety, Miss Charity, and the rest—who have the kindness to entertain pilgrims there.”",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Miss Piety",
+     "also": [],
+     "line": "“Yet I should have been glad of an opportunity to visit the Palace Beautiful and be introduced to the charming young ladies—Miss Prudence, Miss Piety, Miss Charity, and the rest—who have the kindness to entertain pilgrims there.”",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Miss Charity",
+     "also": [],
+     "line": "“Yet I should have been glad of an opportunity to visit the Palace Beautiful and be introduced to the charming young ladies—Miss Prudence, Miss Piety, Miss Charity, and the rest—who have the kindness to entertain pilgrims there.”",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Stick-to-the-truth",
+     "also": [],
+     "line": "“Alas, friend,” rejoined Mr. Stick-to-the-truth, “I do assure you, and beseech you to receive the truth of my words, that that whole concern is a bubble.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Foot-it-to-heaven",
+     "also": [],
+     "line": "“The Lord of the Celestial City,” began the other pilgrim, whose name was Mr. Foot-it-to-heaven, “has refused, and will ever refuse, to grant an act of incorporation for this railroad; and unless that be obtained, no passenger can ever…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Smooth-itaway",
+     "also": [],
+     "line": "“That was a joke on the part of the shepherds,” said Mr. Smooth-itaway, with a smile.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Pagan",
+     "also": [],
+     "line": "At the end of the valley, as John Bunyan mentions, is a cavern, where, in his days, dwelt two cruel giants, Pope and Pagan, who had strown the ground about their residence with the bones of slaughtered pilgrims.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mother Rigby",
+     "also": [],
+     "line": "Forthwith, however, as soon as the order was given, there was an intense red glow out of the bowl of the pipe, and a whiff of smoke came from Mother Rigby’s lips.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Lord Feathertop",
+     "also": [
+      "Feathertop"
+     ],
+     "line": "Get thee gone, my pretty pet, my darling, my precious one, my treasure; and if any ask thy name, it is Feathertop.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Polly Gookin",
+     "also": [
+      "Master Gookin"
+     ],
+     "line": "“The worshipful Master Gookin,” whispered she, “hath a comely maiden to his daughter.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Eve",
+     "also": [],
+     "line": "In such spells of weather,—and it is to be supposed such weather came,—Eve’s bower in paradise must have been but a cheerless and aguish kind of shelter, nowise comparable to the old parsonage, which had resources of its own to beguile the…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Adam",
+     "also": [],
+     "line": "And this man, with such a perception of harm in what his own hands caused to grow,—was he the Adam?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Roderick Elliston",
+     "also": [
+      "Elliston",
+      "Roderick"
+     ],
+     "line": "This outcry, saluting Herkimer’s ears as he was about to enter the iron gate of the Elliston mansion, made him pause.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "George Herkimer",
+     "also": [
+      "Herkimer"
+     ],
+     "line": "This outcry, saluting Herkimer’s ears as he was about to enter the iron gate of the Elliston mansion, made him pause.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Rosina",
+     "also": [],
+     "line": "…shocked and startled, it was still the keenest pang when Herkimer remembered that the fate of his cousin Rosina, the ideal of gentle womanhood, was indissolubly interwoven with that of a being whom Providence seemed to have unhumanized.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Scipio",
+     "also": [],
+     "line": "“Nothing else, dear master,” replied Scipio, “only that the doctor gave you a powder, and that the snake leaped out upon the floor.”",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Gervayse Hastings",
+     "also": [],
+     "line": "But, throughout the feast, it was remarked that the young stranger, Gervayse Hastings, was unsuccessful in his attempts to catch its pervading spirit.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Smith",
+     "also": [],
+     "line": "…was expressed at the presence of a bluff, red-faced gentleman, a certain Mr. Smith, who had evidently the fat of many a rich feast within him, and the habitual twinkle of whose eye betrayed a disposition to break forth into…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Drowne",
+     "also": [],
+     "line": "One sunshiny morning, in the good old times of the town of Boston, a young carver in wood, well known by the name of Drowne, stood contemplating a large oaken log, which it was his purpose to convert into the figure-head of a vessel.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Copley",
+     "also": [
+      "Copley"
+     ],
+     "line": "Copley, the celebrated painter, then a young man and a resident of Boston, came one day to visit Drowne; for he had recognized so much of moderate ability in the carver as to induce him, in the dearth of professional sympathy, to cultivate…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Captain Hunnewell",
+     "also": [],
+     "line": "Captain Hunnewell then took Drowne by the button, and communicated his wishes in so low a tone that it would be unmannerly to repeat what was evidently intended for the carver’s private ear.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Miss Peggy Hobart",
+     "also": [],
+     "line": "…the benign countenance of the king resembled those of his subjects, and that Miss Peggy Hobart, the merchant’s daughter, bore a remarkable similitude to Britannia, Victory, and other ladies of the allegoric sisterhood; and, finally…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "General Wolfe",
+     "also": [],
+     "line": "I have seldom met with a man in your line of business that could do so much; for one other touch might make this figure of General Wolfe, for instance, a breathing and intelligent human creature.”",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Intelligencer",
+     "also": [],
+     "line": "“A place! and of what nature?” asked the Intelligencer.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Dr. Faustus",
+     "also": [],
+     "line": "The former servant of Dr. Faustus, with some misgivings as to his sufficiency of venom, was allowed to try his hand in this capacity.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Reuben",
+     "also": [],
+     "line": "“Reuben, my boy,” said he, “this rock beneath which we sit will serve for an old hunter’s gravestone.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Roger Malvin",
+     "also": [
+      "Malvin"
+     ],
+     "line": "Malvin spoke the last few words in a faltering voice, and their effect upon his companion was strongly visible.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Dorcas",
+     "also": [],
+     "line": "No merely selfish motive, nor even the desolate condition of Dorcas, could have induced him to desert his companion at such a moment—but his wishes seized on the thought that Malvin’s life might be preserved, and his sanguine nature…",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Lord Byron",
+     "also": [],
+     "line": "One of the first of which I availed myself was the letter to Lord Byron.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Memory",
+     "also": [],
+     "line": "…when present scenes and events make but feeble impressions in comparison with those of yore; so that I must reconcile myself to be more and more the prisoner of Memory, who merely lets me hop about a little with her chain around my leg.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Sir Walter Scott",
+     "also": [],
+     "line": "I took occasion to inquire of some of the countrymen of Burns in regard to the health of Sir Walter Scott.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Queen Victoria",
+     "also": [],
+     "line": "…in my hired apartment, writing beside the hearth, over which hangs a print of Queen Victoria, listening to the muffled roar of the world’s metropolis, and with a window at but five paces distant, through which, whenever I please, I can…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Queen Anne",
+     "also": [],
+     "line": "…service, enabling me to make the acquaintance of several distinguished characters who, until now, have seemed as remote from the sphere of my personal intercourse as the wits of Queen Anne’s time or Ben Jenson’s compotators at the Mermaid.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Lady Byron",
+     "also": [],
+     "line": "The noble poet’s reconciliation with Lady Byron is now, as you are aware, of ten years’ standing; nor does it exhibit, I am assured, any symptom of breach or fracture.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Mr. Dickens",
+     "also": [],
+     "line": "Not impossibly the world has lost more than it dreams of by the untimely death of this Mr. Dickens.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Lord Chancellor",
+     "also": [],
+     "line": "Latterly, as you may not have heard, he has taken orders, and been inducted to a small country living in the gift of the Lord Chancellor.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Queen Mali",
+     "also": [],
+     "line": "…embarrassment as to the manner of combining what I had to say to the author of Queen Mali , the Revolt of Islam , and Prometheus Unbound with such acknowledgments as might be acceptable to a Christian minister and zealous upholder of the…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Dr. Reginald Heber",
+     "also": [],
+     "line": "Before quitting the subject, I may mention that Dr. Reginald Heber, heretofore Bishop of Calcutta, but recently translated to a see in England, called on Shelley while I was with him.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Mrs. Siddons",
+     "also": [],
+     "line": "By the tragic gesture with which she took a pinch of snuff, I was sure it must be Mrs. Siddons.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Dr. Channing",
+     "also": [],
+     "line": "Nothing of the kind has come under any inspection, except a volume of poems published above a year ago by Dr. Channing.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Mr. Brockden Brown",
+     "also": [],
+     "line": "S.—Pray present my most respectful regards to our venerable and revered friend Mr. Brockden Brown.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Father Mathew",
+     "also": [],
+     "line": "“Now, my children,” cried Father Mathew, when they reached the verge of the fire, “one shove more, and the work is done.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Parson Thumpcushion",
+     "also": [],
+     "line": "In his own vicinity, among the lighter part of his hearers, he was called Parson Thumpcushion, from the very forcible gestures with which he illustrated his doctrines.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mr. Higginbotham",
+     "also": [],
+     "line": "He would make his first appearance that evening, and recite his famous tale of Mr. Higginbotham’s Catastrophe, which had been received with rapturous applause by audiences in all the principal cities.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Eliakim",
+     "also": [],
+     "line": "Passing a small and solitary school-house, where a light was burning dimly and a few people were entering the door, I went in with them, and saw my friend Eliakim at the desk.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Squire Moody",
+     "also": [],
+     "line": "…the parson’s dwelling was a dingy white house, and half of it was a cloud; but Squire Moody’s mansion, the grandest in the village, was wholly visible, even the lattice-work of the balcony under the front window; while in another place…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mr. Nightingale",
+     "also": [],
+     "line": "…block of buildings had vanished, ominously, as it proved; the dry-goods store of Mr. Nightingale seemed a doubtful concern; and Dominicus Pike’s tobacco manufactory an affair of smoke, except the splendid image of an Indian chief in front.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Sir Piercy Shafton",
+     "also": [],
+     "line": "I provided two or more commencements and catastrophes to many of the tales,—a happy expedient, suggested by the double sets of sleeves and trimmings which diversified the suits in Sir Piercy Shafton’s wardrobe.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "Thoreau, who has a strange faculty of finding what the Indians have left behind them, first set me on the search; and I afterwards enriched myself with some very perfect specimens, so rudely wrought that it seemed almost as if chance had…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "Perceiving that the Englishman was taking notes in a memorandum-book, with occasional glances round the cabin, I presumed that we were all to figure in a future volume of travels, and amused my ill-humor by falling into the probable vein…",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Quakers",
+     "also": [],
+     "line": "Here are Quakers with the instinct of battle in them; and men of war who should have worn the broad brim.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Ethan Crawford",
+     "also": [],
+     "line": "The mineralogist and the physician talked about the invigorating qualities of the mountain air, and its excellent effect on Ethan Crawford’s father, an old man of seventy-five, with the unbroken frame of middle life.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Owen Warland",
+     "also": [
+      "Owen"
+     ],
+     "line": "“What can Owen Warland be about?” muttered old Peter Hovenden, himself a retired watchmaker, and the former master of this same young man whose occupation he was now wondering at.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Annie Hovenden",
+     "also": [
+      "Annie",
+      "Miss Annie"
+     ],
+     "line": "So Peter Hovenden and his daughter Annie plodded on without further conversation, until in a by-street of the town they found themselves passing the open door of a blacksmith’s shop.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Peter Hovenden",
+     "also": [],
+     "line": "So Peter Hovenden and his daughter Annie plodded on without further conversation, until in a by-street of the town they found themselves passing the open door of a blacksmith’s shop.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Robert Danforth",
+     "also": [],
+     "line": "…to Owen Warland’s shop, and spend more meditation upon his history and character than either Peter Hovenden, or probably his daughter Annie, or Owen’s old school-fellow, Robert Danforth, would have thought due to so slight a subject.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Artist",
+     "also": [],
+     "line": "And there he sat, in strange despair, until his lamp flickered in the socket and left the Artist of the Beautiful in darkness.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Father Time",
+     "also": [],
+     "line": "…was served out, and he had taken the little shop which Peter Hovenden’s failing eyesight compelled him to relinquish, then did people recognize how unfit a person was Owen Warland to lead old blind Father Time along his daily course.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Queen Mab",
+     "also": [],
+     "line": "“Come; explain to me quickly what is the meaning of this little whirligig, so delicately wrought that it might be a plaything for Queen Mab.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  }
+ ]
+}

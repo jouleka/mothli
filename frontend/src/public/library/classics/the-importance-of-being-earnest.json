@@ -1,0 +1,113 @@
+{
+ "slug": "the-importance-of-being-earnest",
+ "rank": 39,
+ "built": "2026-11-30",
+ "pg": 844,
+ "title": "The Importance of Being Earnest: A Trivial Comedy for Serious People",
+ "author": "Oscar Wilde",
+ "blurb": "\"The Importance of Being Earnest: A Trivial Comedy for Serious People\" by Oscar Wilde is a play first performed in 1895. Two young gentlemen lead double lives, each pretending to be named Ernest to escape social duties and win the hearts of their beloveds.",
+ "genres": [
+  "Plays"
+ ],
+ "minutes": 95,
+ "kind": "play",
+ "units": "act",
+ "short": "The Importance of Being Earnest",
+ "chapters": 3,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Act I",
+   "people": [
+    {
+     "name": "Algernon",
+     "also": [],
+     "role": "",
+     "line": "Did you hear what I was playing, Lane?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Lane",
+     "also": [],
+     "role": "",
+     "line": "I didn’t think it polite to listen, sir",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Jack",
+     "also": [],
+     "role": "",
+     "line": "Oh, pleasure, pleasure!",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Lady Bracknell",
+     "also": [],
+     "role": "",
+     "line": "Good afternoon, dear Algernon, I hope you are behaving very well",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Gwendolen",
+     "also": [],
+     "role": "",
+     "line": "I am always smart!",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Act II",
+   "people": [
+    {
+     "name": "Miss Prism",
+     "also": [],
+     "role": "",
+     "line": "Cecily, Cecily!",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act II"
+    },
+    {
+     "name": "Cecily",
+     "also": [],
+     "role": "",
+     "line": "But I don’t like German.",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act II"
+    },
+    {
+     "name": "Chasuble",
+     "also": [],
+     "role": "",
+     "line": "And how are we this morning?",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act II"
+    },
+    {
+     "name": "Merriman",
+     "also": [],
+     "role": "",
+     "line": "Mr. Ernest Worthing has just driven over from the station.",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act II"
+    }
+   ]
+  }
+ ]
+}

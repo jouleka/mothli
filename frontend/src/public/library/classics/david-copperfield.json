@@ -1,0 +1,1392 @@
+{
+ "slug": "david-copperfield",
+ "rank": 120,
+ "built": "2026-11-30",
+ "pg": 766,
+ "title": "David Copperfield",
+ "author": "Charles Dickens",
+ "blurb": "\"David Copperfield\" by Charles Dickens is a novel published in 1849-1850. Narrated by David himself, this bildungsroman follows his journey from infancy to maturity through Victorian England.",
+ "genres": [
+  "Classics"
+ ],
+ "minutes": 1356,
+ "short": "David Copperfield",
+ "chapters": 64,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "David Copperfield",
+     "also": [
+      "Mrs. David Copperfield",
+      "Mr. Copperfield",
+      "David"
+     ],
+     "line": "‘Mrs. David Copperfield, I think,’ said Miss Betsey; the emphasis referring, perhaps, to my mother’s mourning weeds, and her condition.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Betsey Trotwood",
+     "also": [
+      "Miss Betsey",
+      "Miss Trotwood"
+     ],
+     "line": "My father and Miss Betsey never met again.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Chillip",
+     "also": [],
+     "line": "Mr. Chillip was so alarmed by her abruptness—as he told my mother afterwards—that it was a mercy he didn’t lose his presence of mind.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Ham Peggotty",
+     "also": [
+      "Peggotty",
+      "Ham"
+     ],
+     "line": "‘Do you mean to say, child, that any human being has gone into a Christian church, and got herself named Peggotty?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Murdstone",
+     "also": [],
+     "line": "One autumn morning I was with my mother in the front garden, when Mr. Murdstone—I knew him by that name now—came by, on horseback.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Master Davy",
+     "also": [
+      "Davy"
+     ],
+     "line": "‘My opinion is,’ said Peggotty, taking her eyes from me, after a little indecision and going on with her work, ‘that I never was married myself, Master Davy, and that I don’t expect to be.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Quinion",
+     "also": [],
+     "line": "There was more laughter at this, and Mr. Quinion said he would ring the bell for some sherry in which to drink to Brooks.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. Grayper",
+     "also": [],
+     "line": "I waited, in the utmost impatience, until my mother came home from Mrs. Grayper’s (for it was that identical neighbour), to ascertain if we could get leave to carry out this great idea.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Bodgers",
+     "also": [],
+     "line": "I look up at the monumental tablets on the wall, and try to think of Mr. Bodgers late of this parish, and what the feelings of Mrs. Bodgers must have been, when affliction sore, long time Mr. Bodgers bore, and physicians were in vain.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Brooks",
+     "also": [],
+     "line": "There seemed to be something very comical in the reputation of Mr. Brooks of Sheffield, for both the gentlemen laughed heartily when he was mentioned, and Mr. Murdstone was a good deal amused also.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. Bodgers",
+     "also": [],
+     "line": "I look up at the monumental tablets on the wall, and try to think of Mr. Bodgers late of this parish, and what the feelings of Mrs. Bodgers must have been, when affliction sore, long time Mr. Bodgers bore, and physicians were in vain.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Skylark",
+     "also": [],
+     "line": "I thought it was his name; and that as he lived on board ship and hadn’t a street door to put his name on, he put it there instead; but when I called him Mr. Skylark, he said it meant the vessel.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Passnidge",
+     "also": [],
+     "line": "…sideways, as if to make sure of his not being displeased; and that once when Mr. Passnidge (the other gentleman) was in high spirits, he trod upon his foot, and gave him a secret caution with his eyes, to observe Mr. Murdstone, who was…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Em’ly",
+     "also": [],
+     "line": "‘Well, sir, if you can make out here, fur a fortnut, ‘long wi’ her,’ nodding at his sister, ‘and Ham, and little Em’ly, we shall be proud of your company.’",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Gummidge",
+     "also": [],
+     "line": "…me that Ham and Em’ly were an orphan nephew and niece, whom my host had at different times adopted in their childhood, when they were left destitute: and that Mrs. Gummidge was the widow of his partner in a boat, who had died very poor.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Uncle Dan",
+     "also": [],
+     "line": "‘Uncle Dan—yonder,’ answered Em’ly, nodding at the boat-house.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Gummidge",
+     "also": [],
+     "line": "…to have fixed her mind upon, until Peggotty, on seeing me to bed, explained that it was the late Mr. Gummidge; and that her brother always took that for a received truth on such occasions, and that it always had a moving effect upon him.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Captain Somebody",
+     "also": [],
+     "line": "…region of our house, armed with the centre-piece out of an old set of boot-trees—the perfect realization of Captain Somebody, of the Royal British Navy, in danger of being beset by savages, and resolved to sell his life at a great price.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Pickle",
+     "also": [],
+     "line": "…up the church-steeple; I have watched Strap, with the knapsack on his back, stopping to rest himself upon the wicket-gate; and I know that Commodore Trunnion held that club with Mr. Pickle, in the parlour of our little village alehouse.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Mr. Barkis",
+     "also": [],
+     "line": "‘Did SHE make ‘em, now?’ said Mr. Barkis, always leaning forward, in his slouching way, on the footboard of the cart with an arm on each knee.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Creakle",
+     "also": [],
+     "line": "That Mr. Creakle, the proprietor, was down by the sea-side with Mrs. and Miss Creakle; and that I was sent in holiday-time as a punishment for my misdoing, all of which he explained to me as we went along.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Mell",
+     "also": [],
+     "line": "With these words he threw the boots towards Mr. Mell, who went back a few paces to pick them up, and looked at them (very disconsolately, I was afraid), as we went on together.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Creakle",
+     "also": [],
+     "line": "That Mr. Creakle, the proprietor, was down by the sea-side with Mrs. and Miss Creakle; and that I was sent in holiday-time as a punishment for my misdoing, all of which he explained to me as we went along.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Robinson Crusoe",
+     "also": [],
+     "line": "More solitary than Robinson Crusoe, who had nobody to look at him and see that he was solitary, I went into the booking-office, and, by invitation of the clerk on duty, passed behind the counter, and sat down on the scale at which they…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Fibbitson",
+     "also": [],
+     "line": "‘How’s Mrs. Fibbitson today?’ said the Master, looking at another old woman in a large chair by the fire, who was such a bundle of clothes that I feel grateful to this hour for not having sat upon her by mistake.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Topsawyer",
+     "also": [],
+     "line": "When he did throw his head back, and take it off quick, I had a horrible fear, I confess, of seeing him meet the fate of the lamented Mr. Topsawyer, and fall lifeless on the carpet.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Mr. Sharp",
+     "also": [],
+     "line": "Mr. Sharp was the first master, and superior to Mr. Mell.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Tungay",
+     "also": [],
+     "line": "I heard that Mr. Creakle had a son, who had not been Tungay’s friend, and who, assisting in the school, had once held some remonstrance with his father on an occasion when its discipline was very cruelly exercised, and was supposed…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mrs. Creakle",
+     "also": [],
+     "line": "My flesh and blood’—he looked at Mrs. Creakle as he said this—‘when it rises against me, is not my flesh and blood.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Tommy Traddles",
+     "also": [],
+     "line": "There was another boy, one Tommy Traddles, who I dreaded would make game of it, and pretend to be dreadfully frightened of me.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Mell",
+     "also": [],
+     "line": "I heard that Mr. Mell was not a bad sort of fellow, but hadn’t a sixpence to bless himself with; and that there was no doubt that old Mrs. Mell, his mother, was as poor as job.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Mr. Steerforth",
+     "also": [],
+     "line": "‘You must let them know at home, if you please, Mr. Peggotty,’ I said, ‘when that letter is sent, that Mr. Steerforth is very kind to me, and that I don’t know what I should ever do here without him.’",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. What’s-your-name",
+     "also": [],
+     "line": "But give me leave to ask you, Mr. What’s-your-name’; and here Mr. Creakle folded his arms, cane and all, upon his chest, and made such a knot of his brows that his little eyes were hardly visible below them; ‘whether, when you talk about…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lord High Admiral",
+     "also": [],
+     "line": "…been an incapable brute, who had no more right to be possessed of the great trust he held, than to be Lord High Admiral, or Commander-in-Chief—in either of which capacities it is probable that he would have done infinitely less mischief.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Clara",
+     "also": [],
+     "line": "Clara, my love, have you forgotten?—Firmness, my dear!’",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Edward",
+     "also": [],
+     "line": "‘Oh, it’s very well to say you wonder, Edward!’ cried my mother, ‘and it’s very well for you to talk about firmness, but you wouldn’t like it yourself.’",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Mr. Omer",
+     "also": [],
+     "line": "Mr. Omer took off his broad-brimmed hat, and sat down and panted.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Minnie",
+     "also": [],
+     "line": "‘You are such a comfortable man, you see,’ said Minnie.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Grayper",
+     "also": [],
+     "line": "There are Mr. Murdstone, our neighbour Mr. Grayper, Mr. Chillip, and I.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Mrs. Barkis",
+     "also": [],
+     "line": "Well, we came to the old boat again in good time at night; and there Mr. and Mrs. Barkis bade us good-bye, and drove away snugly to their own home.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Mr. Micawber",
+     "also": [
+      "Master Micawber",
+      "Miss Micawber",
+      "Mrs. Micawber"
+     ],
+     "line": "‘Mr. Micawber,’ said Mr. Quinion, ‘is known to Mr. Murdstone.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Captain Hopkins",
+     "also": [],
+     "line": "Then I was sent up to ‘Captain Hopkins’ in the room overhead, with Mr. Micawber’s compliments, and I was his young friend, and would Captain Hopkins lend me a knife and fork.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "He informed me that his father was a bargeman, and walked, in a black velvet head-dress, in the Lord Mayor’s Show.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mealy",
+     "also": [],
+     "line": "Mealy’s father was a waterman, who had the additional distinction of being a fireman, and was engaged as such at one of the large theatres; where some young relation of Mealy’s—I think his little sister—did Imps in the Pantomimes.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Tipp",
+     "also": [],
+     "line": "A certain man named Gregory, who was foreman of the packers, and another named Tipp, who was the carman, and wore a red jacket, used to address me sometimes as ‘David’: but I think it was mostly when we were very confidential, and when I…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Orfling",
+     "also": [],
+     "line": "With these possessions we encamped, as it were, in the two parlours of the emptied house in Windsor Terrace; Mrs. Micawber, the children, the Orfling, and myself; and lived in those rooms night and day.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mr. Dick",
+     "also": [
+      "Dick"
+     ],
+     "line": "‘Mr. Dick,’ said my aunt, ‘don’t be a fool, because nobody can be more discreet than you can, when you choose.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Baby",
+     "also": [],
+     "line": "‘Bless the Baby!’ exclaimed Miss Betsey, unconsciously quoting the second sentiment of the pincushion in the drawer upstairs, but applying it to my mother instead of me, ‘I don’t mean that.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Dolloby",
+     "also": [],
+     "line": "‘I can’t be buyer and seller too,’ said Mr. Dolloby.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "King Charles",
+     "also": [],
+     "line": "Did he say anything to you about King Charles the First, child?’",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Lord Chancellor",
+     "also": [],
+     "line": "‘He is memorializing the Lord Chancellor, or the Lord Somebody or other—one of those people, at all events, who are paid to be memorialized—about his affairs.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Richard Babley",
+     "also": [],
+     "line": "‘Babley—Mr. Richard Babley—that’s the gentleman’s true name.’",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Lord Somebody",
+     "also": [],
+     "line": "‘He is memorializing the Lord Chancellor, or the Lord Somebody or other—one of those people, at all events, who are paid to be memorialized—about his affairs.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Agnes",
+     "also": [],
+     "line": "This was his little housekeeper, his daughter Agnes, Mr. Wickfield said.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Uriah Heep",
+     "also": [
+      "Uriah"
+     ],
+     "line": "‘Is Mr. Wickfield at home, Uriah Heep?’ said my aunt.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mr. Wickfield",
+     "also": [],
+     "line": "‘Is Mr. Wickfield at home, Uriah Heep?’ said my aunt.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Doctor Strong",
+     "also": [
+      "Mrs. Doctor Strong",
+      "Mrs. Strong"
+     ],
+     "line": "…with a learned air about it that seemed very well suited to the stray rooks and jackdaws who came down from the Cathedral towers to walk with a clerkly bearing on the grass-plot—and was introduced to my new master, Doctor Strong.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Jack Maldon",
+     "also": [
+      "Jack",
+      "Mr. Jack Maldon",
+      "Mr. Maldon",
+      "Mr. Jack"
+     ],
+     "line": "It was nothing at all unusual for Mr. Micawber to sob violently at the beginning of one of these Saturday night conversations, and sing about Jack’s delight being his lovely Nan, towards the end of it.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Annie",
+     "also": [],
+     "line": "‘My motive,’ returned Doctor Strong, ‘is to make some suitable provision for a cousin, and an old playfellow, of Annie’s.’",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mrs. Markleham",
+     "also": [],
+     "line": "Her name was Mrs. Markleham; but our boys used to call her the Old Soldier, on account of her generalship, and the skill with which she marshalled great forces of relations against the Doctor.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Soldier",
+     "also": [],
+     "line": "Her name was Mrs. Markleham; but our boys used to call her the Old Soldier, on account of her generalship, and the skill with which she marshalled great forces of relations against the Doctor.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Tidd",
+     "also": [],
+     "line": "Oh, what a writer Mr. Tidd is, Master Copperfield!’",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Doctor Watts",
+     "also": [],
+     "line": "What does Doctor Watts say,’ he added, looking at me, and moving his head to the time of his quotation, ‘“Satan finds some mischief still, for idle hands to do.”’",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Miss Larkins",
+     "also": [],
+     "line": "The eldest Miss Larkins is not a chicken; for the youngest Miss Larkins is not that, and the eldest must be three or four years older.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Miss Shepherd",
+     "also": [],
+     "line": "Miss Shepherd is a boarder at the Misses Nettingalls’ establishment.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mr. Larkins",
+     "also": [],
+     "line": "If I can bow to her once in the day (I know her to bow to, knowing Mr. Larkins), I am happier.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Captain Bailey",
+     "also": [],
+     "line": "I take her sternly from the side of Captain Bailey.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mr. Chestle",
+     "also": [],
+     "line": "Mr. Chestle wants to know you, Mr. Copperfield.’",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Adams",
+     "also": [],
+     "line": "One Adams, who was the head-boy, then stepped out of his place and welcomed me.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Master Jones",
+     "also": [],
+     "line": "Whispers reach me of Miss Shepherd having said she wished I wouldn’t stare so, and having avowed a preference for Master Jones—for Jones! a boy of no merit whatever!",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "William",
+     "also": [],
+     "line": "‘Yes, William,’ I said, condescendingly (I knew him); ‘I am going to London.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Papa",
+     "also": [],
+     "line": "‘Papa couldn’t spare me to go anywhere else,’ she answered, smiling and shaking her head.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Miss Dartle",
+     "also": [
+      "Miss Rosa Dartle",
+      "Rosa"
+     ],
+     "line": "She was introduced as Miss Dartle, and both Steerforth and his mother called her Rosa.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Mrs. Steerforth",
+     "also": [],
+     "line": "I found that she lived there, and had been for a long time Mrs. Steerforth’s companion.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Daisy",
+     "also": [],
+     "line": "‘My dear young Davy,’ he said, clapping me on the shoulder again, ‘you are a very Daisy.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Mrs. Joram",
+     "also": [],
+     "line": "‘Don’t you remember your coming to the coach to meet me, and my having breakfast here, and our riding out to Blunderstone together: you, and I, and Mrs. Joram, and Mr. Joram too—who wasn’t her husband then?’",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mr. Joram",
+     "also": [],
+     "line": "‘Don’t you remember your coming to the coach to meet me, and my having breakfast here, and our riding out to Blunderstone together: you, and I, and Mrs. Joram, and Mr. Joram too—who wasn’t her husband then?’",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Miss Mowcher",
+     "also": [
+      "Mowcher"
+     ],
+     "line": "I was obliged to confess—I felt ashamed, even of being at this disadvantage before Littimer—that Miss Mowcher and I were wholly unacquainted.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Martha",
+     "also": [],
+     "line": "‘Martha wants,’ she said to Ham, ‘to go to London.’",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Charley",
+     "also": [],
+     "line": "…seeing the master enter, the old woman stopped with the bellows on her knee, and said something that I thought sounded like ‘My Charley!’ but on seeing me come in too, she got up, and rubbing her hands made a confused sort of half curtsey.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Griffin",
+     "also": [],
+     "line": "There was a woman in the shop—elderly female—quite a Griffin—who had never even heard of it by name.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Lady Mithers",
+     "also": [],
+     "line": "But I give you my word and honour I was at Lady Mithers’s last week—THERE’S a woman!",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Prince Alphabet",
+     "also": [],
+     "line": "Prince Alphabet turned topsy-turvy, I call him, for his name’s got all the letters in it, higgledy-piggledy.’",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mrs. Bond",
+     "also": [],
+     "line": "Now, ducky, ducky, ducky, come to Mrs. Bond and be killed.’",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Mr. Spenlow",
+     "also": [],
+     "line": "One of these, a little dry man, sitting by himself, who wore a stiff brown wig that looked as if it were made of gingerbread, rose to receive my aunt, and show us into Mr. Spenlow’s room.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mrs. Crupp",
+     "also": [],
+     "line": "The advertisement directed us to apply to Mrs. Crupp on the premises, and we rung the area bell, which we supposed to communicate with Mrs. Crupp.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Trot",
+     "also": [],
+     "line": "…to me, that, in the course of a few weeks, she shortened my adopted name of Trotwood into Trot; and even encouraged me to hope, that if I went on as I had begun, I might take equal rank in her affections with my sister Betsey Trotwood.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mr. Jorkins",
+     "also": [],
+     "line": "‘As I have mentioned to Miss Trotwood, I am actuated by no mercenary considerations; few men are less so, I believe; but Mr. Jorkins has his opinions on these subjects, and I am bound to respect Mr. Jorkins’s opinions.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Doctors",
+     "also": [],
+     "line": "…was only broken by the chirping of this fire and by the voice of one of the Doctors, who was wandering slowly through a perfect library of evidence, and stopping to put up, from time to time, at little roadside inns of argument on the…",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Markham",
+     "also": [],
+     "line": "One of Steerforth’s friends was named Grainger, and the other Markham.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Mr. Traddles",
+     "also": [],
+     "line": "But there was one who attracted my attention before he came in, on account of my hearing him announced as Mr. Traddles!",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Waterbrook",
+     "also": [],
+     "line": "I am staying at the house of papa’s agent, Mr. Waterbrook, in Ely Place, Holborn.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Spiker",
+     "also": [
+      "Mr. Henry Spiker"
+     ],
+     "line": "Immense deference was shown to the Henry Spikers, male and female; which Agnes told me was on account of Mr. Henry Spiker being solicitor to something or to somebody, I forget what or which, remotely connected with the Treasury.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Gulpidge",
+     "also": [],
+     "line": "…Mr. and Mrs. Gulpidge were of the party, who had something to do at second-hand (at least, Mr. Gulpidge had) with the law business of the Bank; and what with the Bank, and what with the Treasury, we were as exclusive as the Court Circular.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Hamlet",
+     "also": [],
+     "line": "…and when I had paid my homage to Mrs. Waterbrook, presented me, with much ceremony, to a very awful lady in a black velvet dress, and a great black velvet hat, whom I remember as looking like a near relation of Hamlet’s—say his aunt.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mrs. Waterbrook",
+     "also": [],
+     "line": "Agnes had no time to say more, for the room door opened, and Mrs. Waterbrook, who was a large lady—or who wore a large dress: I don’t exactly know which, for I don’t know which was dress and which was lady—came sailing in.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mrs. Henry Spiker",
+     "also": [],
+     "line": "Mrs. Henry Spiker was this lady’s name; and her husband was there too: so cold a man, that his head, instead of being grey, seemed to be sprinkled with hoar-frost.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mrs. Gulpidge",
+     "also": [],
+     "line": "A Mr. and Mrs. Gulpidge were of the party, who had something to do at second-hand (at least, Mr. Gulpidge had) with the law business of the Bank; and what with the Bank, and what with the Treasury, we were as exclusive as the Court…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Miss Dora",
+     "also": [
+      "Dora"
+     ],
+     "line": "‘Where is Miss Dora?’ said Mr. Spenlow to the servant.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Jip",
+     "also": [],
+     "line": "‘Papa calls her my confidential friend, but I am sure she is no such thing—is she, Jip?",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Mr. Copperfull",
+     "also": [],
+     "line": "‘Mr. Copperfull,’ said Mrs. Crupp, with a great deal of feeling, ‘I’m a mother myself.’",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Mr. Tiffey",
+     "also": [],
+     "line": "The old clerk with the wig, whose name was Mr. Tiffey, had been down on business several times in the course of his career, and had on each occasion penetrated to the breakfast-parlour.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Emily",
+     "also": [],
+     "line": "I took her to the sign of the exquisite, and treated her with an elopement, her name’s Emily, and she lives in the east?",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mr. Thomas Traddles",
+     "also": [],
+     "line": "…not only the chattels and effects of every description belonging to the undersigned, as yearly tenant of this habitation, but also those appertaining to Mr. Thomas Traddles, lodger, a member of the Honourable Society of the Inner Temple.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "James",
+     "also": [],
+     "line": "An elderly lady, though not very far advanced in years, with a proud carriage and a handsome face, was in the doorway as we alighted; and greeting Steerforth as ‘My dearest James,’ folded him in her arms.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Mr. Blackboy",
+     "also": [],
+     "line": "That it might the better escape notice, he had invented a fiction that it belonged to ‘Mr. Blackboy’, and was ‘to be left with Barkis till called for’; a fable he had elaborately written on the lid, in characters now scarcely legible.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Littimer",
+     "also": [],
+     "line": "Nothing could be objected against his surname, Littimer, by which he was known.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Miss Mills",
+     "also": [],
+     "line": "I wonder I didn’t say, ‘Kill me, if you have a heart, Miss Mills.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Julia",
+     "also": [],
+     "line": "‘You can’t believe how ill-tempered and shocking she is, Julia.’",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Mr. Mills",
+     "also": [],
+     "line": "Mr. Mills was not at home.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Miss Linwood",
+     "also": [],
+     "line": "…in Fleet Street (melted, I should hope, these twenty years); and by visiting Miss Linwood’s Exhibition, which I remember as a Mausoleum of needlework, favourable to self-examination and repentance; and by inspecting the Tower of London…",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Miss Kitt",
+     "also": [],
+     "line": "‘You didn’t care for that happiness in the least,’ said Dora, slightly raising her eyebrows, and shaking her head, ‘when you were sitting by Miss Kitt.’",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Beauty",
+     "also": [],
+     "line": "‘A most engaging little Beauty!’ said Steerforth, taking my arm.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Emma",
+     "also": [],
+     "line": "‘Emma, my angel!’ cried Mr. Micawber, running into the room; ‘what is the matter?’",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Patent",
+     "also": [],
+     "line": "‘Mrs. Markleham,’ said the Doctor, ‘was quite vexed about him, poor thing; so we have got him at home again; and we have bought him a little Patent place, which agrees with him much better.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Mr. Mortimer",
+     "also": [],
+     "line": "…referred to the evening then wearing away, I expressed my readiness to do honour to it; and we went off together to the lodging which Mr. Micawber occupied as Mr. Mortimer, and which was situated near the top of the Gray’s Inn Road.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Cookery",
+     "also": [],
+     "line": "‘Cookery would have been more to the purpose, if you had had any practical ideas of life, either of you.’",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Monster",
+     "also": [],
+     "line": "After tea we had the guitar; and Dora sang those same dear old French songs about the impossibility of ever on any account leaving off dancing, La ra la, La ra la, until I felt a much greater Monster than before.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    },
+    {
+     "name": "Lady Abbess",
+     "also": [],
+     "line": "Mental suffering and trial supply, in some natures, the place of years, and I will be as plain with you as if I were a Lady Abbess.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Mr. Pitt",
+     "also": [],
+     "line": "…to keep the place, and his right arm flourishing above his head, Traddles, as Mr. Pitt, Mr. Fox, Mr. Sheridan, Mr. Burke, Lord Castlereagh, Viscount Sidmouth, or Mr. Canning, would work himself into the most violent heats, and deliver…",
+     "from": 38,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Mr. Fox",
+     "also": [],
+     "line": "…place, and his right arm flourishing above his head, Traddles, as Mr. Pitt, Mr. Fox, Mr. Sheridan, Mr. Burke, Lord Castlereagh, Viscount Sidmouth, or Mr. Canning, would work himself into the most violent heats, and deliver the most…",
+     "from": 38,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Mr. Sheridan",
+     "also": [],
+     "line": "…and his right arm flourishing above his head, Traddles, as Mr. Pitt, Mr. Fox, Mr. Sheridan, Mr. Burke, Lord Castlereagh, Viscount Sidmouth, or Mr. Canning, would work himself into the most violent heats, and deliver the most withering…",
+     "from": 38,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Mr. Burke",
+     "also": [],
+     "line": "…arm flourishing above his head, Traddles, as Mr. Pitt, Mr. Fox, Mr. Sheridan, Mr. Burke, Lord Castlereagh, Viscount Sidmouth, or Mr. Canning, would work himself into the most violent heats, and deliver the most withering denunciations of…",
+     "from": 38,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Lord Castlereagh",
+     "also": [],
+     "line": "…above his head, Traddles, as Mr. Pitt, Mr. Fox, Mr. Sheridan, Mr. Burke, Lord Castlereagh, Viscount Sidmouth, or Mr. Canning, would work himself into the most violent heats, and deliver the most withering denunciations of the…",
+     "from": 38,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Mr. Canning",
+     "also": [],
+     "line": "…Mr. Fox, Mr. Sheridan, Mr. Burke, Lord Castlereagh, Viscount Sidmouth, or Mr. Canning, would work himself into the most violent heats, and deliver the most withering denunciations of the profligacy and corruption of my aunt and Mr.…",
+     "from": 38,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Commons",
+     "also": [],
+     "line": "I recall him bending his aching head, supported on his bony hand, over the book on his desk, and wretchedly endeavouring to get on with his tiresome work, amidst an uproar that might have made the Speaker of the House of Commons giddy.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Miss Wickfield",
+     "also": [],
+     "line": "‘I am charmed, Copperfield,’ said Mr. Micawber, ‘let me assure you, with Miss Wickfield.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Darling",
+     "also": [],
+     "line": "‘They would often put their children—particular their little girls,’ said Mr. Peggotty, ‘upon my knee; and many a time you might have seen me sitting at their doors, when night was coming in, a’most as if they’d been my Darling’s children.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Miss Lavinia",
+     "also": [],
+     "line": "I discovered afterwards that Miss Lavinia was an authority in affairs of the heart, by reason of there having anciently existed a certain Mr. Pidger, who played short whist, and was supposed to have been enamoured of her.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Miss Clarissa",
+     "also": [],
+     "line": "‘We had not,’ said Miss Clarissa, ‘been in the habit of frequent association with our brother Francis; but there was no decided division or disunion between us.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Reverend Horace",
+     "also": [
+      "Reverend Horace Crewler",
+      "Mrs. Crewler"
+     ],
+     "line": "‘The mama,’ said Traddles—‘Reverend Horace Crewler—when I mentioned it with every possible precaution to Mrs. Crewler, the effect upon her was such that she gave a scream and became insensible.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Francis",
+     "also": [],
+     "line": "Our poor brother Francis’s death has cancelled that.’",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Sister Lavinia",
+     "also": [],
+     "line": "‘Sister Lavinia,’ said Miss Clarissa, ‘it belongs to the subject.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Sister Clarissa",
+     "also": [],
+     "line": "‘Sister Clarissa,’ said Miss Lavinia, ‘the rest is with you.’",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Mr. Pidger",
+     "also": [],
+     "line": "I discovered afterwards that Miss Lavinia was an authority in affairs of the heart, by reason of there having anciently existed a certain Mr. Pidger, who played short whist, and was supposed to have been enamoured of her.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Mary Anne",
+     "also": [],
+     "line": "I have still a latent belief that she must have been Mrs. Crupp’s daughter in disguise, we had such an awful time of it with Mary Anne.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Beadle",
+     "also": [],
+     "line": "He suffered for this on several occasions; and particularly once, when Steerforth laughed in church, and the Beadle thought it was Traddles, and took him out.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Kidgerbury",
+     "also": [],
+     "line": "…by this unfortunate, rendering her dismissal necessary, she was succeeded (with intervals of Mrs. Kidgerbury) by a long line of Incapables; terminating in a young person of genteel appearance, who went to Greenwich Fair in Dora’s bonnet.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Doctor Johnson",
+     "also": [],
+     "line": "Without Doctor Johnson, or somebody of that sort, we might have been at this present moment calling an Italian-iron, a bedstead.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "Dan’l",
+     "also": [],
+     "line": "Dan’l, I’d better go into the house, and die and be a riddance!’",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Blossom",
+     "also": [],
+     "line": "‘But Little Blossom is a very tender little blossom, and the wind must be gentle with her.’",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "Mr. Dixon",
+     "also": [],
+     "line": "Mr. Dixon was so well pleased with his new name, and appeared to think it so obliging in Mr. Micawber to confer it upon him, that he shook hands with him again, and laughed rather childishly.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [
+    {
+     "name": "Sophy",
+     "also": [],
+     "line": "‘Not, of course, but that my Sophy—pretty name, Copperfield, I always think?’",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Mrs. Chillip",
+     "also": [],
+     "line": "‘Mrs. Chillip, coming into a little property in that neighbourhood, under her father’s will, I bought a practice down there, in which you will be glad to hear I am doing well.",
+     "from": 59,
+     "from_label": "Chapter 59"
+    },
+    {
+     "name": "Miss Sarah",
+     "also": [],
+     "line": "Mr. Copperfield, Miss Crewler—Miss Sarah—Miss Louisa—Margaret and Lucy!’",
+     "from": 59,
+     "from_label": "Chapter 59"
+    },
+    {
+     "name": "Miss Louisa",
+     "also": [],
+     "line": "Mr. Copperfield, Miss Crewler—Miss Sarah—Miss Louisa—Margaret and Lucy!’",
+     "from": 59,
+     "from_label": "Chapter 59"
+    },
+    {
+     "name": "Miss Caroline",
+     "also": [],
+     "line": "They were all pretty, and Miss Caroline was very handsome; but there was a loving, cheerful, fireside quality in Sophy’s bright looks, which was better than that, and which assured me that my friend had chosen well.",
+     "from": 59,
+     "from_label": "Chapter 59"
+    },
+    {
+     "name": "Queen Bee",
+     "also": [],
+     "line": "If she had been born a Queen Bee, and they labouring Bees, they could not have been more satisfied of that.",
+     "from": 59,
+     "from_label": "Chapter 59"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "Tom",
+     "also": [],
+     "line": "‘Tom’ had taken her down into Kent for a wedding trip, and there she had seen my aunt, too; and both my aunt and Agnes were well, and they had all talked of nothing but me.",
+     "from": 59,
+     "from_label": "Chapter 59"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "Doctor Mell",
+     "also": [],
+     "line": "Among the votaries of TERPSICHORE, who disported themselves until Sol gave warning for departure, Wilkins Micawber, Esquire, Junior, and the lovely and accomplished Miss Helena, fourth daughter of Doctor Mell, were particularly remarkable.’",
+     "from": 63,
+     "from_label": "Chapter 63"
+    },
+    {
+     "name": "Miss Helena",
+     "also": [],
+     "line": "Among the votaries of TERPSICHORE, who disported themselves until Sol gave warning for departure, Wilkins Micawber, Esquire, Junior, and the lovely and accomplished Miss Helena, fourth daughter of Doctor Mell, were particularly remarkable.’",
+     "from": 63,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Croesus",
+     "also": [],
+     "line": "But Julia keeps no diary in these days; never sings Affection’s Dirge; eternally quarrels with the old Scotch Croesus, who is a sort of yellow bear with a tanned hide.",
+     "from": 64,
+     "from_label": "Chapter 64"
+    }
+   ]
+  }
+ ]
+}

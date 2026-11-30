@@ -21,6 +21,10 @@ export type Person = {
   /** The chapter the line is from, by its place in the edition's text (1 is the first part). */
   from: number;
   from_label: string;
+  /** In a play or dialogue: the cast list's own short description ("Prince of Denmark"), if any. */
+  role?: string;
+  /** In a play: the line is the first words they speak, in the scene they are listed under. */
+  spoken?: boolean;
 };
 
 export type CastSection = {
@@ -58,7 +62,27 @@ export type Book = {
   subjects?: string[];
   loc_class?: string[];
   shelves?: string[];
+  /** "play" or "dialogue"; a novel or stories when absent. */
+  kind?: "play" | "dialogue";
+  /** What the who's who is grouped by when not chapters: a play's scenes or acts, a dialogue's books
+   * or parts, or "play" for a play with no acts or scenes of its own (one list, in order of speaking). */
+  units?: Units;
 };
+
+export type Units = "chapter" | "scene" | "act" | "play" | "book" | "part";
+
+/** How each grouping is said: in headings and descriptions ("act by act and scene by scene"), in
+ * search titles ("by Act and Scene"), and for one of its sections ("scene"). */
+export const UNITS: Record<Units, { by: string; title: string; one: string | null }> = {
+  chapter: { by: "chapter by chapter", title: " by Chapter", one: "chapter" },
+  scene: { by: "act by act and scene by scene", title: " by Act and Scene", one: "scene" },
+  act: { by: "act by act", title: " by Act", one: "act" },
+  book: { by: "book by book", title: " by Book", one: "book" },
+  part: { by: "part by part", title: "", one: "part" },
+  play: { by: "in the order they first speak", title: "", one: null },
+};
+
+export const unitsOf = (book: Book): Units => book.units ?? "chapter";
 
 export const LIBRARY_PATH = "/library";
 export const LIBRARY_TITLE = "Characters of the classics, chapter by chapter";
@@ -83,20 +107,23 @@ export const firstAuthor = (book: Book) => book.author.split(",")[0].trim() || "
 /** The search result's description, kept under 160 characters: the characters first (what people
  * search for), then reading it free. */
 export function bookDescription(book: Book): string {
+  const by = UNITS[unitsOf(book)].by;
+  const noun = book.kind ?? "book";
   for (const text of [
-    `${book.short} characters, chapter by chapter, with no spoilers: who’s who in ${firstAuthor(book)}’s book as far as you’ve read. Read it free in Mothli.`,
-    `${book.short} characters, chapter by chapter, with no spoilers: who’s who as far as you’ve read. Read it free in Mothli.`,
-    `${book.short} characters, chapter by chapter, with no spoilers. Read it free in Mothli.`,
+    `${book.short} characters, ${by}, with no spoilers: who’s who in ${firstAuthor(book)}’s ${noun} as far as you’ve read. Read it free in Mothli.`,
+    `${book.short} characters, ${by}, with no spoilers: who’s who as far as you’ve read. Read it free in Mothli.`,
+    `${book.short} characters, ${by}, with no spoilers. Read it free in Mothli.`,
   ]) if (text.length <= 160) return text;
-  return `${book.short.slice(0, 80).replace(/\s+\S*$/, "")}…: characters chapter by chapter, no spoilers. Read it free in Mothli.`;
+  return `${book.short.slice(0, 80).replace(/\s+\S*$/, "")}…: characters ${by}, no spoilers. Read it free in Mothli.`;
 }
 
 /** The title in search results (before " · Mothli"), within about 60 characters. */
 export function bookSearchTitle(book: Book): string {
+  const by = UNITS[unitsOf(book)].title;
   for (const title of [
-    `${book.short} Characters: Who’s Who by Chapter (No Spoilers)`,
-    `${book.short} Characters: Who’s Who by Chapter`,
-    `${book.short} Characters by Chapter`,
+    `${book.short} Characters: Who’s Who${by} (No Spoilers)`,
+    `${book.short} Characters: Who’s Who${by}`,
+    `${book.short} Characters${by}`,
     `${book.short} Characters`,
   ]) if (title.length <= 60) return title;
   return book.short.length <= 60 ? book.short : `${book.short.slice(0, 57).replace(/\s+\S*$/, "")}…`;
@@ -121,9 +148,13 @@ export function checkBooks(books: Book[] = BOOKS): void {
         if (person.from > section.chapter) {
           throw new Error(`${book.slug}: ${person.name}'s line is from after ${section.label}`);
         }
-        if (!person.line.includes(person.name) && !person.also.some((name) => person.line.includes(name))) {
+        if (person.spoken) {
+          // A play's first words are from the scene the person is listed under, never a later one.
+          if (person.from !== section.chapter) throw new Error(`${book.slug}: ${person.name}'s first words aren't from ${section.label}`);
+        } else if (!person.line.includes(person.name) && !person.also.some((name) => person.line.includes(name))) {
           throw new Error(`${book.slug}: ${person.name}'s line doesn't name them`);
         }
+        if (person.role && person.role.length > 110) throw new Error(`${book.slug}: ${person.name}'s description is too long`);
       }
     }
   }

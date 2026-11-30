@@ -1,0 +1,357 @@
+{
+ "slug": "the-great-gatsby",
+ "rank": 17,
+ "built": "2026-11-30",
+ "pg": 64317,
+ "title": "The Great Gatsby",
+ "author": "F. Scott Fitzgerald",
+ "blurb": "\"The Great Gatsby\" by F. Scott Fitzgerald is a novel published in 1925. Set in the Jazz Age on Long Island, it follows narrator Nick Carraway as he becomes drawn into the world of his mysterious neighbor, Jay Gatsby, a wealthy millionaire who throws extravagant parties.",
+ "genres": [
+  "Classics"
+ ],
+ "minutes": 204,
+ "short": "The Great Gatsby",
+ "chapters": 9,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Gatsby",
+     "also": [
+      "Gatsby"
+     ],
+     "line": "Only Gatsby, the man who gives his name to this book, was exempt from my reaction—Gatsby, who represented everything for which I have an unaffected scorn.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Tom Buchanan",
+     "also": [
+      "Tom"
+     ],
+     "line": "Daisy was my second cousin once removed, and I’d known Tom in college.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Daisy",
+     "also": [],
+     "line": "Daisy was my second cousin once removed, and I’d known Tom in college.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Baker",
+     "also": [
+      "Jordan"
+     ],
+     "line": "At any rate, Miss Baker’s lips fluttered, she nodded at me almost imperceptibly, and then quickly tipped her head back again—the object she was balancing had obviously tottered a little and given her something of a fright.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Carraway",
+     "also": [],
+     "line": "Good night, Mr. Carraway.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "New Haven",
+     "also": [],
+     "line": "I graduated from New Haven in 1915, just a quarter of a century after my father, and a little later I participated in that delayed Teutonic migration known as the Great War.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Myrtle Wilson",
+     "also": [
+      "Wilson",
+      "Mrs. Wilson",
+      "Myrtle"
+     ],
+     "line": "Wilson.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Catherine",
+     "also": [],
+     "line": "The sister, Catherine, was a slender, worldly girl of about thirty, with a solid, sticky bob of red hair, and a complexion powdered milky white.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. McKee",
+     "also": [],
+     "line": "Mr. McKee was a pale, feminine man from the flat below.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. McKee",
+     "also": [],
+     "line": "“What was the name of the woman?” asked Mrs. McKee.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Doctor Eckleburg",
+     "also": [],
+     "line": "I followed him over a low whitewashed railroad fence, and we walked back a hundred yards along the road under Doctor Eckleburg’s persistent stare.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Eberhardt",
+     "also": [],
+     "line": "“Mrs. Eberhardt.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Lucille",
+     "also": [],
+     "line": "She turned to her companion: “Wasn’t it for you, Lucille?”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Vladmir Tostoff",
+     "also": [
+      "Mr. Tostoff"
+     ],
+     "line": "The nature of Mr. Tostoff’s composition eluded me, because just as it began my eyes fell on Gatsby, standing alone on the marble steps and looking from one group to another with approving eyes.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Mumble",
+     "also": [],
+     "line": "A tray of cocktails floated at us through the twilight, and we sat down at a table with the two girls in yellow and three men, each one introduced to us as Mr. Mumble.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Claud Roosevelt",
+     "also": [],
+     "line": "“Mrs. Claud Roosevelt.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Sigourney Howard",
+     "also": [],
+     "line": "Under the name of Mrs. Sigourney Howard…",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Wolfshiem",
+     "also": [],
+     "line": "“Mr. Carraway, this is my friend Mr. Wolfshiem.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Montenegro",
+     "also": [],
+     "line": "The smile comprehended Montenegro’s troubled history and sympathized with the brave struggles of the Montenegrin people.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Rosy",
+     "also": [],
+     "line": "It was six of us at the table, and Rosy had eat and drunk a lot all evening.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Buchanan",
+     "also": [],
+     "line": "“This is Mr. Gatsby, Mr. Buchanan.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Katspaugh",
+     "also": [],
+     "line": "“I handed the money to Katspaugh and I said: ‘All right, Katspaugh, don’t pay him a penny till he shuts his mouth.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Doctor Webster Civet",
+     "also": [],
+     "line": "From East Egg, then, came the Chester Beckers and the Leeches, and a man named Bunsen, whom I knew at Yale, and Doctor Webster Civet, who was drowned last summer up in Maine.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Chrystie",
+     "also": [],
+     "line": "And the Ismays and the Chrysties (or rather Hubert Auerbach and Mr. Chrystie’s wife), and Edgar Beaver, whose hair, they say, turned cotton-white one winter afternoon for no good reason at all.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Ulysses Swett",
+     "also": [],
+     "line": "Snell was there three days before he went to the penitentiary, so drunk out on the gravel drive that Mrs. Ulysses Swett’s automobile ran over his right hand.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Albrucksburger",
+     "also": [],
+     "line": "…to all these I can remember that Faustina O’Brien came there at least once and the Baedeker girls and young Brewer, who had his nose shot off in the war, and Mr. Albrucksburger and Miss Haag, his fiancée, and Ardita Fitz-Peters and Mr. P.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Haag",
+     "also": [],
+     "line": "…to all these I can remember that Faustina O’Brien came there at least once and the Baedeker girls and young Brewer, who had his nose shot off in the war, and Mr. Albrucksburger and Miss Haag, his fiancée, and Ardita Fitz-Peters and Mr. P.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Claudia Hip",
+     "also": [],
+     "line": "Jewett, once head of the American Legion, and Miss Claudia Hip, with a man reputed to be her chauffeur, and a prince of something, whom we called Duke, and whose name, if I ever knew it, I have forgotten.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mr. Klipspringer",
+     "also": [],
+     "line": "It was Mr. Klipspringer, the “boarder.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Dan Cody",
+     "also": [],
+     "line": "That’s Mr. Dan Cody, old sport.”",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Sloane",
+     "also": [],
+     "line": "Mr. Sloane didn’t enter into the conversation, but lounged back haughtily in his chair; the woman said nothing either—until unexpectedly, after two highballs, she became cordial.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Baedeker",
+     "also": [],
+     "line": "A massive and lethargic woman, who had been urging Daisy to play golf with her at the local club tomorrow, spoke in Miss Baedeker’s defence:",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "James Gatz",
+     "also": [],
+     "line": "Just why these inventions were a source of satisfaction to James Gatz of North Dakota, isn’t easy to say.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Michaelis",
+     "also": [],
+     "line": "The young Greek, Michaelis, who ran the coffee joint beside the ash-heaps was the principal witness at the inquest.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Thomas Buchanan",
+     "also": [],
+     "line": "“And Mr. Thomas Buchanan, the athlete?",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Nobody",
+     "also": [],
+     "line": "“I suppose the latest thing is to sit back and let Mr. Nobody from Nowhere make love to your wife.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Camp Taylor",
+     "also": [],
+     "line": "She dressed in white, and had a little white roadster, and all day long the telephone rang in her house and excited young officers from Camp Taylor demanded the privilege of monopolizing her that night.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "General Resolves",
+     "also": [],
+     "line": "Baseball and sports 4:30⁠–⁠5:00 “ Practise elocution, poise and how to attain it 5:00⁠–⁠6:00 “ Study needed inventions 7:00⁠–⁠9:00 “ General Resolves",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Miss This-or-That",
+     "also": [],
+     "line": "I remember the fur coats of the girls returning from Miss This-or-That’s and the chatter of frozen breath and the hands waving overhead as we caught sight of old acquaintances, and the matchings of invitations: “Are you going to the…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  }
+ ]
+}
