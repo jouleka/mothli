@@ -217,6 +217,10 @@ describe("what crawlers and assistants read", () => {
   });
 });
 
+// axe over a whole page with hundreds of links takes several seconds in jsdom, past vitest's
+// default 5 s on a slow CI runner.
+const AXE_TIMEOUT = 30_000;
+
 describe("as people read them", () => {
   test("a book page and the index meet WCAG 2.1 AA", async () => {
     const page = render(<BookPage book={books[0]} books={books} />);
@@ -224,5 +228,5 @@ describe("as people read them", () => {
     page.unmount();
     const index = render(<LibraryPage books={books} />);
     expect(await axeAA(index.container)).toHaveNoViolations();
-  });
+  }, AXE_TIMEOUT);
 });
