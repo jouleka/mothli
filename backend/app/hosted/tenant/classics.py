@@ -43,7 +43,7 @@ from app.classics import (
 from app.hosted.limits import LimitExceededError
 from app.hosted.runtime import CacheNamespace, ResourceKind, TenantCacheKey, TenantResourceKey
 from app.ingest.cover import image_type
-from app.hosted.tenant.api import _csrf_owner, _limit_failure, _owner, _private, store_epub
+from app.hosted.tenant.api import _limit_failure, _owner, _private, _writer_owner, store_epub
 from app.hosted.tenant.models import AlreadyOnShelfError, OwnerId
 
 router = APIRouter(prefix="/api/classics", tags=["hosted-library"])
@@ -189,7 +189,7 @@ async def classic_detail(classic_id: str, request: Request, response: Response,
 
 @router.post("/{classic_id}", status_code=201)
 async def add_classic(classic_id: str, request: Request, response: Response,
-                      owner_id: OwnerId = Depends(_csrf_owner)):
+                      owner_id: OwnerId = Depends(_writer_owner)):
     """Fetch one catalogue entry's EPUB and import it onto this reader's shelf as an upload is.
 
     Refused before any fetch: an unknown entry (404), a fetch of this reader's already in flight

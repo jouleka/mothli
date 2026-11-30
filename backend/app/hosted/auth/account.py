@@ -25,11 +25,11 @@ from app.hosted.auth.api import (
     _clear_cookie,
     _now,
     authenticated_session,
-    csrf_valid,
+    write_allowed,
 )
 from app.hosted.companion import CompanionDatabaseBusy
 from app.hosted.limits import LimitExceededError
-from app.hosted.tenant.api import _csrf_owner, _limit_failure, _owner_input_guard
+from app.hosted.tenant.api import _limit_failure, _owner_input_guard, _recent_bearer_writer_owner
 from app.hosted.tenant.export import ExportGate, ExportRefused, make_copy, stream
 from app.hosted.tenant.models import OwnerId
 
@@ -100,9 +100,11 @@ def _billing(request: Request) -> str | None:
 
 
 @router.post("/delete")
-async def delete_account(request: Request, owner_id: OwnerId = Depends(_csrf_owner)):
-    """Signed in, with the CSRF token, and only from an ordinary account (``_csrf_owner``
-    refuses one already waiting to be erased).
+async def delete_account(request: Request,
+                         owner_id: OwnerId = Depends(_recent_bearer_writer_owner)):
+    """Signed in, with the CSRF token (the browser) or a bearer token that authenticated within
+    the last few minutes (the apps, ADR 0047: else ``reauth_required``), and only from an ordinary
+    account (the dependency refuses one already waiting to be erased).
 
     A paying reader is never charged again (ADR 0045 step 7): before the account is marked, the
     cancel of their plan at the end of the period paid for is recorded as owed to them, and once
@@ -146,7 +148,7 @@ async def keep_account(request: Request, _guard: None = Depends(_owner_input_gua
     authenticated = await authenticated_session(request)
     if authenticated is None:
         raise HTTPException(401, "Authentication required")
-    if not csrf_valid(request, authenticated):
+    if not write_allowed(request, authenticated):
         raise HTTPException(403, "CSRF validation failed")
     if authenticated.principal.erase_after is not None:
         restored = await request.app.state.auth_repository.restore_account(

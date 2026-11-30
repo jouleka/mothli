@@ -84,7 +84,7 @@ NOT_GATED = {
     ("GET", "/api/auth/login"), ("GET", "/api/auth/callback"), ("GET", "/api/auth/session"),
     ("POST", "/api/auth/logout"),
 }
-_THE_GATE = (routes._mothli, routes._csrf_mothli)
+_THE_GATE = (routes._mothli, routes._writer_mothli)
 
 ENDED = {"state": "ended", "why": "plan"}
 NEW = {"state": "new", "why": None}

@@ -37,13 +37,15 @@ step 2, never into an email, a chat or a document.
    - SSL/TLS > Edge Certificates: **Always Use HTTPS** on.
    - Caching > Cache Rules: one rule with the expression
      `(starts_with(http.request.uri.path, "/api/"))`, action **Bypass cache**.
-   - Security > Security rules > Rate limiting rules: one rule for the two sign-in addresses
+   - Security > Security rules > Rate limiting rules: one rule for the sign-in addresses
      only, with the expression
-     `(http.request.uri.path eq "/api/auth/login") or (http.request.uri.path eq "/api/auth/callback")`,
+     `(http.request.uri.path eq "/api/auth/login") or (http.request.uri.path eq "/api/auth/callback") or (starts_with(http.request.uri.path, "/api/auth/native/"))`,
      5 requests per 10 seconds per IP address, action **Block** for 10 seconds. (The free plan
      offers only a 10 second window and one rule.) Not all of `/api/auth/`: the app asks
      `/api/auth/session` on every page load, so a limit there could block a household or an
-     office whose readers share one address.
+     office whose readers share one address. The last part covers the phone apps' sign-in
+     (step 4e); it does no harm before the apps are switched on. A server made before it: edit
+     the rule and add that part.
 6. **The sign-in service** (any OpenID Connect provider). Create a "web application" there with:
    - redirect (callback) address `https://YOURDOMAIN/api/auth/callback`
    - scopes `openid profile email`
@@ -711,6 +713,79 @@ the chat is not open here.
 The proxy serves the app's page at those four addresses (`deploy/Caddyfile`, `@pages`); nothing
 else changes in it, and the browser's security policy is the same as before.
 
+## 4e. The iOS and Android apps (ADR 0047)
+
+Off until you switch it on: with no `OIDC_NATIVE_CLIENT_ID` in `deploy/app.env`, the server has no
+`/api/auth/native/`, and reads no request as an app's. The browser
+works exactly as before either way. Switch it on on a staging server first, then here.
+
+**Once, at the sign-in service (Auth0):**
+
+1. Applications > Create Application > **Native**, in the same tenant as the web application.
+   Name it `Mothli app`.
+2. Settings: Token Endpoint Authentication Method **None**; under Advanced > Grant Types only
+   **Authorization Code**. Allowed Callback URLs and Allowed Logout URLs, both:
+   `https://<AUTH0 DOMAIN>/ios/com.mothli.app/callback,https://<AUTH0 DOMAIN>/android/com.mothli.app/callback`.
+   **No custom scheme** (`com.mothli.app://...`) in this application: any app could claim one.
+   `<AUTH0 DOMAIN>` is the **same host as `OIDC_ISSUER`** (the custom domain if the issuer is the
+   custom domain, the tenant domain if it is the tenant domain): never mixed, or every app sign-in
+   fails with "native sign-in refused: id token" (the token's issuer differs by one character).
+3. Advanced > Device Settings: the Apple Team ID and bundle id `com.mothli.app`; the Android package
+   `com.mothli.app` and the Play App Signing SHA-256 fingerprint.
+4. Connections: `google-oauth2` and `apple` only. Add no account-linking Action, Rule or extension.
+5. Copy its **Client ID**. It is not secret, and it is not `OIDC_CLIENT_ID`.
+
+**On the server:**
+
+```
+deploy/setup.sh set OIDC_NATIVE_CLIENT_ID
+openssl rand -base64 32     # copy the line it prints, then:
+deploy/setup.sh set NATIVE_ATTEMPT_KEY
+docker compose -f deploy/compose.yaml up -d --wait
+```
+
+(or uncomment both lines with `nano deploy/app.env`). The web process refuses to start, naming
+the setting, if the client id equals `OIDC_CLIENT_ID`, if the key is missing or not 32 bytes, or
+if the sign-in role lacks the grants migration 0045 brought (the `migrate` step gives them; a
+database restored from before 0045 gets them on its first `migrate`). Check the rate-limit rule
+of step 1.5 has its third part.
+
+**The staging test that gates the rest:** sign in on staging with one Google account in the
+browser and in a TestFlight or internal build, then compare:
+
+```
+docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
+  "SELECT client_kind, owner_id FROM sessions WHERE revoked_at IS NULL ORDER BY created_at DESC LIMIT 4"
+```
+
+The web and the app rows must name the same `owner_id`. If they do not, stop: the apps must not
+go live (the design's Plan B, an Auth0 Action claim, is the fix).
+
+**Switching it off again.** Comment out `OIDC_NATIVE_CLIENT_ID` and restart: the apps can no
+longer sign in or use their sessions. To end every app session at once as well:
+
+```
+docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
+  "UPDATE sessions SET revoked_at = now() WHERE client_kind <> 'web' AND revoked_at IS NULL"
+```
+
+**Going back to code from before migration 0045.** The readiness check compares the database's
+whole migration history with the code's, so older code is not ready on a database with 0045. Stop
+the web and the worker, undo the migration, then deploy the older code (its `migrate` step resets
+every role's grants and the schema marker):
+
+```
+docker compose -f deploy/compose.yaml stop web worker
+docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli \
+  -v ON_ERROR_STOP=1 --single-transaction -f - < backend/scripts/rollback_0045_native_sessions.sql
+git checkout <the older commit>
+docker compose -f deploy/compose.yaml up -d --build --wait
+```
+
+It ends every app session first (older code cannot tell them from browser sessions), then drops
+the new tables and columns; no row of a browser session changes. Run the script from the newer
+checkout (the older one does not have it). Make a backup (step 4) before.
+
 ## 5. Restoring
 
 ### 5.1 Test a backup (once a month, on the live server)
@@ -1041,6 +1116,9 @@ To compare, run it for the same number of days before the change and again after
   secret key, the API key and its expiry date, in the sandbox first and then live (`PADDLE_*` in
   `deploy/app.env`), the regular check in the crontab, and the billing role's password
   (`MOTHLI_DB_BILLING_PASSWORD` in `deploy/.env`).
+- The phone apps (step 4e): the Auth0 Native application and its client id
+  (`OIDC_NATIVE_CLIENT_ID`), the attempt key (`NATIVE_ATTEMPT_KEY`), Apple's and Google's app ids
+  in its Device Settings, and the staging test.
 - Who runs Mothli, for the public pages (step 4d): `OPERATOR_LEGAL_NAME`, `OPERATOR_COUNTRY` and
   `OPERATOR_CONTACT_EMAIL` in `deploy/app.env`, and a lawyer's reading of the terms and the
   privacy notice before going live.

@@ -59,7 +59,12 @@ from app.hosted.auth.tokens import new_token
 from app.hosted.billing import Malformed, apply_message, checkout_digest, read_subscription
 from app.hosted.limits import LimitExceededError
 from app.hosted.paddle_api import PaddleApi, PaddleRefused, PaddleUnavailable
-from app.hosted.tenant.api import _csrf_owner, _limit_failure, _owner, _owner_input_guard
+from app.hosted.tenant.api import (
+    _cookie_csrf_owner,
+    _limit_failure,
+    _owner,
+    _owner_input_guard,
+)
 from app.hosted.tenant.models import OwnerId
 
 _LOG = logging.getLogger(__name__)
@@ -287,7 +292,7 @@ async def payment_link(request: Request) -> JSONResponse:
 
 @router.post("/checkout")
 async def checkout(body: CheckoutIn, request: Request,
-                   owner: OwnerId = Depends(_csrf_owner)) -> JSONResponse:
+                   owner: OwnerId = Depends(_cookie_csrf_owner)) -> JSONResponse:
     settings = request.app.state.settings
     prices = _items(settings.paddle_price_monthly if body.plan == "monthly"
                     else settings.paddle_price_yearly)
@@ -444,12 +449,12 @@ async def _change(request: Request, owner: OwnerId, *, cancel: bool) -> JSONResp
 
 
 @router.post("/cancel")
-async def cancel(request: Request, owner: OwnerId = Depends(_csrf_owner)) -> JSONResponse:
+async def cancel(request: Request, owner: OwnerId = Depends(_cookie_csrf_owner)) -> JSONResponse:
     return await _change(request, owner, cancel=True)
 
 
 @router.post("/keep")
-async def keep(request: Request, owner: OwnerId = Depends(_csrf_owner)) -> JSONResponse:
+async def keep(request: Request, owner: OwnerId = Depends(_cookie_csrf_owner)) -> JSONResponse:
     return await _change(request, owner, cancel=False)
 
 
@@ -474,7 +479,7 @@ async def ending(request: Request, _guard: None = Depends(_owner_input_guard)) -
 
 
 @router.post("/portal")
-async def portal(request: Request, owner: OwnerId = Depends(_csrf_owner)) -> JSONResponse:
+async def portal(request: Request, owner: OwnerId = Depends(_cookie_csrf_owner)) -> JSONResponse:
     stored = await run_in_threadpool(stored_plan, _billing_dsn(request), owner.value)
     if stored.customer_id is None or stored.subscription_id is None:
         return _refused(409, "no_plan", "There’s no plan here to manage.")

@@ -6,6 +6,8 @@ client with ``allow_stub=settings.allow_stub``; if no real LLM provider resolves
 not set, the client RAISES and the app refuses to start (default-deny — a silent stub deploy would
 produce garbage extractions). The key never leaves the process; settings are never logged wholesale.
 """
+import base64
+import binascii
 import re
 from pathlib import Path
 from typing import Literal
@@ -152,6 +154,24 @@ class Settings(BaseSettings):
         default=30 * 24 * 60 * 60, ge=300, le=30 * 24 * 60 * 60
     )
     session_idle_ttl_seconds: int = Field(default=14 * 24 * 60 * 60, ge=60, le=30 * 24 * 60 * 60)
+    # Native clients, the iOS and Android apps (ADR 0047). Off until OIDC_NATIVE_CLIENT_ID is set:
+    # without it /api/auth/native/* does not exist and no bearer token is read. It is the client
+    # id of a second, public application at the same provider and issuer as the web one; its ID
+    # tokens are verified against it, never against OIDC_CLIENT_ID.
+    oidc_native_client_id: str | None = None
+    # 32 random bytes, base64 (`openssl rand -base64 32`): signs the stateless native sign-in
+    # attempts. Required with OIDC_NATIVE_CLIENT_ID.
+    native_attempt_key: SecretStr | None = None
+    # A native session's lifetimes, as the web's: 30 days at most, 14 untouched.
+    native_session_absolute_ttl_seconds: int = Field(
+        default=30 * 24 * 60 * 60, ge=300, le=30 * 24 * 60 * 60
+    )
+    native_session_idle_ttl_seconds: int = Field(
+        default=14 * 24 * 60 * 60, ge=60, le=30 * 24 * 60 * 60
+    )
+    # How long after authenticating at the provider a native session counts as recent, for the
+    # steps that need it (deleting the account from the app).
+    recent_auth_seconds: int = Field(default=600, ge=60, le=3600)
     hosted_runtime_cache_max_entries: int = Field(default=256, ge=1, le=100_000)
     hosted_runtime_lock_max_entries: int = Field(default=256, ge=1, le=100_000)
     hosted_runtime_shutdown_timeout_seconds: float = Field(default=5.0, gt=0, le=30)
@@ -499,6 +519,7 @@ class Settings(BaseSettings):
             raise ValueError("OIDC_SIGNING_ALGORITHMS must pin at least one signed algorithm")
         if self.session_idle_ttl_seconds > self.session_absolute_ttl_seconds:
             raise ValueError("SESSION_IDLE_TTL_SECONDS may not exceed absolute session lifetime")
+        self._check_native_clients()
         if self.hosted_storage_backend == "filesystem":
             if not self.hosted_storage_filesystem_root or self.hosted_storage_filesystem_key is None:
                 raise ValueError(
@@ -531,6 +552,45 @@ class Settings(BaseSettings):
                 ):
                     raise ValueError("HOSTED_S3_ENDPOINT_URL must be an allowed origin URL")
         return self
+
+    def _check_native_clients(self) -> None:
+        """ADR 0047: native sign-in is off unless OIDC_NATIVE_CLIENT_ID is set, and then needs a
+        well-formed signing key and its own client id (a web ID token must never pass as a
+        native one, nor the reverse). Errors name the setting, never its value."""
+        if self.oidc_native_client_id is not None and not self.oidc_native_client_id.strip():
+            self.oidc_native_client_id = None
+        if self.native_attempt_key is not None and not self.native_attempt_key.get_secret_value():
+            self.native_attempt_key = None
+        if self.native_session_idle_ttl_seconds > self.native_session_absolute_ttl_seconds:
+            raise ValueError("NATIVE_SESSION_IDLE_TTL_SECONDS may not exceed "
+                             "NATIVE_SESSION_ABSOLUTE_TTL_SECONDS")
+        if self.oidc_native_client_id is None:
+            return
+        if (len(self.oidc_native_client_id) > 255
+                or any(ch.isspace() or ord(ch) < 33 for ch in self.oidc_native_client_id)):
+            raise ValueError("OIDC_NATIVE_CLIENT_ID must be the native application's client id")
+        if self.oidc_native_client_id == self.oidc_client_id:
+            raise ValueError("OIDC_NATIVE_CLIENT_ID must differ from OIDC_CLIENT_ID")
+        if self.native_attempt_key is None:
+            raise ValueError("OIDC_NATIVE_CLIENT_ID requires NATIVE_ATTEMPT_KEY")
+        if self.native_attempt_key_bytes() is None:
+            raise ValueError("NATIVE_ATTEMPT_KEY must be 32 random bytes, base64 "
+                             "(openssl rand -base64 32)")
+
+    def native_attempt_key_bytes(self) -> bytes | None:
+        """NATIVE_ATTEMPT_KEY decoded, or None when it is not exactly 32 bytes of base64."""
+        if self.native_attempt_key is None:
+            return None
+        try:
+            key = base64.b64decode(self.native_attempt_key.get_secret_value().strip(),
+                                   validate=True)
+        except (binascii.Error, ValueError):
+            return None
+        return key if len(key) == 32 else None
+
+    def native_sign_in(self) -> bool:
+        """Whether the native apps may sign in here (ADR 0047)."""
+        return self.deployment_mode == "hosted" and self.oidc_native_client_id is not None
 
     def companion_chat(self) -> bool:
         """Whether readers can talk with Mothli on this server: the streamed, checked chat inside a

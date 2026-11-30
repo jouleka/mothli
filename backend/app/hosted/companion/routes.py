@@ -5,7 +5,8 @@ across the reader's books (``reader_router``: the home chat, the profile, what M
 Each route runs the unchanged local modules (``app.read_map``, ``app.stream_conversation``,
 ``app.home_conversation``, ``app.recollections``) against a ``HostedCompanionCatalog``, a
 ``HostedBookSource`` and, for the chats, a ``HostedBookStore`` bound to the signed-in reader. The owner comes from the session only
-(``_owner`` / ``_csrf_owner``, which also apply CSRF and the per-owner request limit). A book that
+(``_owner`` / ``_writer_owner``, which also apply CSRF to a cookie session and the per-owner
+request limit; ADR 0047: a native bearer session needs no CSRF token). A book that
 is not this reader's is unknown: the same 404 as a book that does not exist.
 
 These are plain ``def`` routes: FastAPI runs them in its thread pool, and every adapter call is one
@@ -18,7 +19,7 @@ and 7); none of them waits for it.
 
 The gate (ADR 0045 step 5, ``app.hosted.companion.gate``): every route that serves what Mothli
 wrote or knows (the two chats, the two stored conversations, the cast, a person's card, "Story so
-far" and its progress) takes its reader through ``_mothli`` or ``_csrf_mothli``, which answer a
+far" and its progress) takes its reader through ``_mothli`` or ``_writer_mothli``, which answer a
 reader who is not paying (``new`` or ``ended``, ADR 0046) ``402 mothli_plan`` before the route's
 body runs. Reading is never gated: the read map, page reports (taken in every state, so the place is right when Mothli is used again), "I've
 read this", clearing a conversation, the profile and what Mothli remembers (the reader's own data,
@@ -43,7 +44,7 @@ from app.hosted.companion.jobs import ChapterNotesQueue, RecollectQueue, StoryMe
 from app.hosted.companion.memory import ContentSnapshot, HostedBookStore, StoryMemoryUnavailable
 from app.hosted.companion.source import HostedBookSource
 from app.hosted.companion.store import HostedCompanionCatalog, ReplyCatalog
-from app.hosted.tenant.api import _csrf_owner, _owner
+from app.hosted.tenant.api import _owner, _writer_owner
 from app.hosted.tenant.models import OwnerId
 from app.ingest.manifest import AtomSetMismatch
 from app.memory_views import (
@@ -124,8 +125,8 @@ def _mothli(request: Request, owner_id: OwnerId = Depends(_owner)) -> OwnerId:
     return _gate(request, owner_id)
 
 
-def _csrf_mothli(request: Request, owner_id: OwnerId = Depends(_csrf_owner)) -> OwnerId:
-    """As ``_mothli``, for a route that writes (the CSRF token checked first)."""
+def _writer_mothli(request: Request, owner_id: OwnerId = Depends(_writer_owner)) -> OwnerId:
+    """As ``_mothli``, for a route that writes (a cookie session's CSRF token checked first)."""
     return _gate(request, owner_id)
 
 
@@ -177,7 +178,7 @@ def get_read_map(book_id: uuid.UUID, request: Request, owner_id: OwnerId = Depen
 
 @router.put("/read-page")
 def put_read_page(book_id: uuid.UUID, body: ReadPage, request: Request,
-                  owner_id: OwnerId = Depends(_csrf_owner)):
+                  owner_id: OwnerId = Depends(_writer_owner)):
     """The reader has read one page: both ends are checked against the source before it counts.
 
     A skimmed page is checked the same way and only remembered. A page in no chapter (a cover,
@@ -219,7 +220,7 @@ def put_read_page(book_id: uuid.UUID, body: ReadPage, request: Request,
 
 @router.put("/read-chapters")
 def put_read_chapters(book_id: uuid.UUID, body: ReadChapters, request: Request,
-                      owner_id: OwnerId = Depends(_csrf_owner)):
+                      owner_id: OwnerId = Depends(_writer_owner)):
     """The reader's own word: "I've read this" or "I haven't read this" for whole chapters."""
     catalog, source, settings = _bound(request, owner_id)
     book = str(book_id)
@@ -255,7 +256,7 @@ def get_read_frontier(book_id: uuid.UUID, request: Request,
 
 @router.put("/read-frontier")
 def put_read_frontier(book_id: uuid.UUID, body: ReadAnchor, request: Request,
-                      owner_id: OwnerId = Depends(_csrf_owner)):
+                      owner_id: OwnerId = Depends(_writer_owner)):
     """With the read map a page counts when it is read, not when it is reached: the anchor moves
     nothing, and the answer is the map's point, as locally."""
     catalog, source, settings = _bound(request, owner_id)
@@ -273,7 +274,7 @@ def put_read_frontier(book_id: uuid.UUID, body: ReadAnchor, request: Request,
 
 @router.post("/ask/stream")
 def ask_the_book_stream(book_id: uuid.UUID, body: AskRequest, request: Request,
-                        owner_id: OwnerId = Depends(_csrf_mothli)):
+                        owner_id: OwnerId = Depends(_writer_mothli)):
     """Server-sent events: one ``sentence`` per checked sentence, then ``done`` or ``error``.
 
     The local route's body over the hosted adapters: the unchanged ``stream_read_prefix`` with this
@@ -339,7 +340,7 @@ def stored_conversation(book_id: uuid.UUID, request: Request,
 
 @router.delete("/conversation", status_code=204)
 def clear_conversation(book_id: uuid.UUID, request: Request,
-                       owner_id: OwnerId = Depends(_csrf_owner)):
+                       owner_id: OwnerId = Depends(_writer_owner)):
     """Forget this book's conversation and how far it was looked at for recollections. Locally,
     with recollections on, what the reader said and nobody has looked at yet is distilled first;
     hosted clearing just deletes (ADR 0041 section 5): keeping it for a job would mean storing
@@ -426,7 +427,7 @@ def story_character(book_id: uuid.UUID, entity_id: str, request: Request,
 
 @router.post("/character/{entity_id}/last-scene")
 def story_character_last_scene(book_id: uuid.UUID, entity_id: str, body: ReadAnchor, request: Request,
-                               owner_id: OwnerId = Depends(_csrf_mothli)):
+                               owner_id: OwnerId = Depends(_writer_mothli)):
     book = str(book_id)
     _state, memory, place, durable, _job = _remembered(request, owner_id, book)
     people = graph_payload(memory, clamp(body.atom, place, durable))["characters"]
@@ -501,7 +502,7 @@ def _remembering(request: Request, owner_id: OwnerId) -> HostedCompanionCatalog:
 
 
 @reader_router.post("/ask/stream")
-def ask_home(body: HomeAsk, request: Request, owner_id: OwnerId = Depends(_csrf_mothli)):
+def ask_home(body: HomeAsk, request: Request, owner_id: OwnerId = Depends(_writer_mothli)):
     """Server-sent events, as for a book: one ``sentence`` per checked sentence, then ``done`` or
     ``error``. The local route's body over the hosted adapters: the unchanged ``stream_home`` with
     this reader's shelf, story memory and sources, and the platform's clients. A reply that names
@@ -535,7 +536,7 @@ def home_conversation(request: Request, owner_id: OwnerId = Depends(_mothli)):
 
 
 @reader_router.delete("/conversation", status_code=204)
-def clear_home_conversation(request: Request, owner_id: OwnerId = Depends(_csrf_owner)):
+def clear_home_conversation(request: Request, owner_id: OwnerId = Depends(_writer_owner)):
     """Forget the home conversation, as for a book's: it is deleted, nothing of it is distilled
     afterwards, and notes already kept stay."""
     catalog, _source, _settings = _home(request, owner_id)
@@ -569,7 +570,7 @@ def recollections(request: Request, owner_id: OwnerId = Depends(_owner)):
 
 @reader_router.delete("/recollections/{public_id}", status_code=204)
 def forget_recollection(public_id: str, request: Request,
-                        owner_id: OwnerId = Depends(_csrf_owner)):
+                        owner_id: OwnerId = Depends(_writer_owner)):
     """Forget one note. Another reader's note, a missing one and a malformed id are the same 404."""
     catalog = _remembering(request, owner_id)
     try:
@@ -581,7 +582,7 @@ def forget_recollection(public_id: str, request: Request,
 
 
 @reader_router.delete("/recollections", status_code=204)
-def forget_recollections(request: Request, owner_id: OwnerId = Depends(_csrf_owner)):
+def forget_recollections(request: Request, owner_id: OwnerId = Depends(_writer_owner)):
     """Forget every note, shown or held back, and everything said so far that might become one."""
     catalog = _remembering(request, owner_id)
     try:
