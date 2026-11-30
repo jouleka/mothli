@@ -1,0 +1,119 @@
+{
+ "slug": "the-vampyre",
+ "rank": 144,
+ "built": "2026-11-30",
+ "pg": 6087,
+ "title": "The Vampyre; a Tale",
+ "author": "John William Polidori",
+ "blurb": "\"The Vampyre; a Tale\" by John William Polidori is a short work of prose fiction written in 1819. Born from the same legendary ghost story contest that produced Frankenstein, this tale follows young Aubrey as he travels Europe with the mysterious Lord Ruthven, a charming nobleman who delights in…",
+ "genres": [
+  "Science fiction & fantasy",
+  "Horror & gothic"
+ ],
+ "minutes": 63,
+ "short": "The Vampyre",
+ "chapters": 3,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Miss Aubrey",
+     "also": [
+      "Aubrey"
+     ],
+     "line": "About the same time, there came to London a young gentleman of the name of Aubrey: he was an orphan left with an only sister in the possession of great wealth, by parents who died while he was yet in childhood.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lord Ruthven",
+     "also": [],
+     "line": "He gradually learnt that Lord Ruthven's affairs were embarrassed, and soon found, from the notes of preparation in —— Street, that he was about to travel.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lord Byron",
+     "also": [],
+     "line": "You must have heard, or the Third Canto of Childe Harold will have informed you, that Lord Byron resided many months in this neighbourhood.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Pictet",
+     "also": [],
+     "line": "He only went into society there once, when M. Pictet took him to the house of a lady to spend the evening.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Percy Bysshe Shelly",
+     "also": [
+      "Mr. Shelly"
+     ],
+     "line": "The report originated from the following circumstance: Mr. Percy Bysshe Shelly, a gentleman well known for extravagance of doctrine, and for his daring, in their profession, even to sign himself with the title of ATHeos in the Album at…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Earl",
+     "also": [],
+     "line": "Thinking this was a young Earl whom he had met with in society, Aubrey seemed pleased, and astonished them still more by his expressing his intention to be present at the nuptials, and desiring to see his sister.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Schlegel",
+     "also": [],
+     "line": "Though even here, as in the case of Heloise, our sex have not been backward in alledging the existence of an Abeilard in the person of M. Schlegel as the inspirer of her works.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Clermont",
+     "also": [],
+     "line": "Godwin and Miss Clermont, (the daughters of the celebrated Mr. Godwin) they were frequently visitors at Diodati, and were often seen upon the lake with his Lordship, which gave rise to the report, the truth of which is here positively…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Godwin",
+     "also": [],
+     "line": "Godwin and Miss Clermont, (the daughters of the celebrated Mr. Godwin) they were frequently visitors at Diodati, and were often seen upon the lake with his Lordship, which gave rise to the report, the truth of which is here positively…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Southey",
+     "also": [],
+     "line": "Mr. Southey has also introduced in his wild but beautiful poem of \"Thalaba,\" the vampyre corse of the Arabian maid Oneiza, who is represented as having returned from the grave for the purpose of tormenting him she best loved whilst in…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lady Mercer",
+     "also": [],
+     "line": "…attentions, and gain, at least, some marks of what they might term affection: Lady Mercer, who had been the mockery of every monster shewn in drawing-rooms since her marriage, threw herself in his way, and did all but put on the dress of…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Armenian",
+     "also": [],
+     "line": "\"The Armenian,\" said our conductor, \"could tell, but I am sure he will not,\"—\"And cannot you tell, old friend?\" said I—\"If I can,\" said he, \"I dare not.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  }
+ ]
+}

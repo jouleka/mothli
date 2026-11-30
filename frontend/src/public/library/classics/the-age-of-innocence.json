@@ -1,0 +1,840 @@
+{
+ "slug": "the-age-of-innocence",
+ "rank": 200,
+ "built": "2026-11-30",
+ "pg": 541,
+ "title": "The Age of Innocence",
+ "author": "Edith Wharton",
+ "blurb": "\"The Age of Innocence\" by Edith Wharton is a novel published in 1920. Set in 1870s upper-class New York society, it follows Newland Archer, a gentleman lawyer preparing to marry the beautiful but sheltered May Welland.",
+ "genres": [
+  "Romance"
+ ],
+ "minutes": 407,
+ "short": "The Age of Innocence",
+ "chapters": 37,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 4,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Newland Archer",
+     "also": [
+      "Mrs. Archer",
+      "Mrs. Newland Archer"
+     ],
+     "line": "…at seven, alone with his mother and sister, and had lingered afterward over a cigar in the Gothic library with glazed black-walnut bookcases and finial-topped chairs which was the only room in the house where Mrs. Archer allowed smoking.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Welland",
+     "also": [],
+     "line": "…the front of the box was filled by her daughter-in-law, Mrs. Lovell Mingott, and her daughter, Mrs. Welland; and slightly withdrawn behind these brocaded matrons sat a young girl in white with eyes ecstatically fixed on the stage-lovers.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sillerton Jackson",
+     "also": [
+      "Mr. Jackson",
+      "Mr. Sillerton Jackson"
+     ],
+     "line": "The whole of the club turned instinctively, waiting to hear what the old man had to say; for old Mr. Jackson was as great an authority on \"family\" as Lawrence Lefferts was on \"form.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Mingott",
+     "also": [],
+     "line": "Newland Archer, following Lefferts's glance, saw with surprise that his exclamation had been occasioned by the entry of a new figure into old Mrs. Mingott's box.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Manson Mingott",
+     "also": [],
+     "line": "Directly facing him was the box of old Mrs. Manson Mingott, whose monstrous obesity had long since made it impossible for her to attend the Opera, but who was always represented on fashionable nights by some of the younger members of the…",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lawrence Lefferts",
+     "also": [],
+     "line": "Mr. Sillerton Jackson had returned the opera-glass to Lawrence Lefferts.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Lovell Mingott",
+     "also": [],
+     "line": "…the propriety of taking the latter's place in the front right-hand corner; then she yielded with a slight smile, and seated herself in line with Mrs. Welland's sister-in-law, Mrs. Lovell Mingott, who was installed in the opposite corner.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Madame Nilsson",
+     "also": [],
+     "line": "It was Madame Nilsson's first appearance that winter, and what the daily press had already learned to describe as \"an exceptionally brilliant audience\" had gathered to hear her, transported through the slippery, snowy streets in private…",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Luther Burbank",
+     "also": [],
+     "line": "…made by female parishioners for fashionable clergymen, sprang from the moss beneath the rose-trees; and here and there a daisy grafted on a rose-branch flowered with a luxuriance prophetic of Mr. Luther Burbank's far-off prodigies.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Capoul",
+     "also": [],
+     "line": "…disposed on each side of her muslin chemisette, listened with downcast eyes to M. Capoul's impassioned wooing, and affected a guileless incomprehension of his designs whenever, by word or glance, he persuasively indicated the ground floor…",
+     "from": 4,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Ellen Olenska",
+     "also": [
+      "Countess Olenska",
+      "Madame Olenska"
+     ],
+     "line": "But they had; they undoubtedly had; for the low-toned comments behind him left no doubt in Archer's mind that the young woman was May Welland's cousin, the cousin always referred to in the family as \"poor Ellen Olenska.",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Thorley",
+     "also": [],
+     "line": "\"He's an awful brute, isn't he?\" continued the young enquirer, a candid Thorley, who was evidently preparing to enter the lists as the lady's champion.",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Manson Mingott",
+     "also": [],
+     "line": "Mr. Manson Mingott had died when she was only twenty-eight, and had \"tied up\" the money with an additional caution born of the general distrust of the Spicers; but his bold young widow went her way fearlessly, mingled freely in foreign…",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mme. Taglioni",
+     "also": [],
+     "line": "…with Papists, entertained Opera singers, and was the intimate friend of Mme. Taglioni; and all the while (as Sillerton Jackson was the first to proclaim) there had never been a breath on her reputation; the only respect, he always…",
+     "from": 5,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Medora Manson",
+     "also": [
+      "Medora"
+     ],
+     "line": "…families; she had been the lovely Regina Dallas (of the South Carolina branch), a penniless beauty introduced to New York society by her cousin, the imprudent Medora Manson, who was always doing the wrong thing from the right motive.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Beaufort",
+     "also": [],
+     "line": "But folly is as often justified of her children as wisdom, and two years after young Mrs. Beaufort's marriage it was admitted that she had the most distinguished house in New York.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Beaufort",
+     "also": [],
+     "line": "Mr. Beaufort's secret, people were agreed, was the way he carried things off.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Granny Mingott",
+     "also": [],
+     "line": "He was definitely afraid that the Mingotts might be going too far; that, in fact, they might have Granny Mingott's orders to bring the Countess Olenska to the ball.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Julius Beaufort",
+     "also": [],
+     "line": "Mrs. Julius Beaufort, on the night of her annual ball, never failed to appear at the Opera; indeed, she always gave her ball on an Opera night in order to emphasise her complete superiority to household cares, and her possession of a staff…",
+     "from": 6,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mrs. Lemuel Struthers",
+     "also": [],
+     "line": "…curious to know what had decided the Beauforts to invite (for the first time) Mrs. Lemuel Struthers, the widow of Struthers's Shoe-polish, who had returned the previous year from a long initiatory sojourn in Europe to lay siege to the…",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Mingott",
+     "also": [],
+     "line": "…in snowy muslins that were held in place by a miniature portrait of the late Mr. Mingott; and around and below, wave after wave of black silk surged away over the edges of a capacious armchair, with two tiny white hands poised like…",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Countess Ellen",
+     "also": [],
+     "line": "\"I'm generally so tied down; but I met the Countess Ellen in Madison Square, and she was good enough to let me walk home with her.\"",
+     "from": 7,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Janey",
+     "also": [],
+     "line": "…Archer wanted to know about, she asked Mr. Jackson to dine; and as she honoured few people with her invitations, and as she and her daughter Janey were an excellent audience, Mr. Jackson usually came himself instead of sending his sister.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Count Olenski",
+     "also": [],
+     "line": "\"Well,\" he said after a pause, \"apparently Count Olenski takes your view; for I never heard of his having lifted a finger to get his wife back.\"",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Sophy Jackson",
+     "also": [],
+     "line": "…the patience of a collector and the science of a naturalist; and his sister, Miss Sophy Jackson, who lived with him, and was entertained by all the people who could not secure her much-sought-after brother, brought home bits of minor…",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Rushworth",
+     "also": [],
+     "line": "…been altogether glad of her son's engagement. (\"Especially after that silly business with Mrs. Rushworth,\" as she had remarked to Janey, alluding to what had once seemed to Newland a tragedy of which his soul would always bear the scar.)",
+     "from": 8,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Mrs. Henry",
+     "also": [],
+     "line": "Mrs. Henry van der Luyden had been Louisa Dagonet, and her mother had been the granddaughter of Colonel du Lac, of an old Channel Island family, who had fought under Cornwallis and had settled in Maryland, after the war, with his bride…",
+     "from": 9,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mrs. Lefferts Rushworth",
+     "also": [],
+     "line": "…yet most irreproachable of the dominant \"young married\" set; the Lawrence Leffertses, Mrs. Lefferts Rushworth (the lovely widow), the Harry Thorleys, the Reggie Chiverses and young Morris Dagonet and his wife (who was a van der Luyden).",
+     "from": 9,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "General Burgoyne",
+     "also": [],
+     "line": "One of your great-grandfathers signed the Declaration, and another was a general on Washington's staff, and received General Burgoyne's sword after the battle of Saratoga.",
+     "from": 9,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Lady Angelica Trevenna",
+     "also": [],
+     "line": "…had been the granddaughter of Colonel du Lac, of an old Channel Island family, who had fought under Cornwallis and had settled in Maryland, after the war, with his bride, Lady Angelica Trevenna, fifth daughter of the Earl of St. Austrey.",
+     "from": 9,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Luyden",
+     "also": [],
+     "line": "…clan, allied to the best names in Baltimore and Philadelphia; but the van der Luydens, who stood above all of them, had faded into a kind of super-terrestrial twilight, from which only two figures impressively emerged; those of Mr. and…",
+     "from": 9,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Adeline",
+     "also": [],
+     "line": "Therefore when a friendly summons came from Mrs. Archer, Mr. Jackson, who was a true eclectic, would usually say to his sister: \"I've been a little gouty since my last dinner at the Lovell Mingotts'—it will do me good to diet at Adeline's.\"",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Henry",
+     "also": [],
+     "line": "The double doors had solemnly reopened and between them appeared Mr. Henry van der Luyden, tall, spare and frock-coated, with faded fair hair, a straight nose like his wife's and the same look of frozen gentleness in eyes that were merely…",
+     "from": 10,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Egmont",
+     "also": [],
+     "line": "\"Ah, there's a great deal to be said for that plan—indeed I think my uncle Egmont used to say he found it less agitating not to read the morning papers till after dinner,\" said Mrs. Archer responsively.",
+     "from": 10,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lady Angelica du Lac",
+     "also": [],
+     "line": "…Madison Avenue drawing-room, with the pale brocaded armchairs so obviously uncovered for the occasion, and the gauze still veiling the ormolu mantel ornaments and the beautiful old carved frame of Gainsborough's \"Lady Angelica du Lac.\"",
+     "from": 10,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Austrey",
+     "also": [],
+     "line": "…had been the granddaughter of Colonel du Lac, of an old Channel Island family, who had fought under Cornwallis and had settled in Maryland, after the war, with his bride, Lady Angelica Trevenna, fifth daughter of the Earl of St. Austrey.",
+     "from": 9,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Gertrude Lefferts",
+     "also": [
+      "Gertrude"
+     ],
+     "line": "Archer tried to console himself with the thought that he was not quite such an ass as Larry Lefferts, nor May such a simpleton as poor Gertrude; but the difference was after all one of intelligence and not of standards.",
+     "from": 9,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Ellen Mingott",
+     "also": [],
+     "line": "Every one was disposed to be kind to little Ellen Mingott, though her dusky red cheeks and tight curls gave her an air of gaiety that seemed unsuitable in a child who should still have been in black for her parents.",
+     "from": 11,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Urban Dagonet",
+     "also": [
+      "Mr. Dagonet"
+     ],
+     "line": "…Chivers, and the Countess have conversed with that amiable hypochondriac, Mr. Urban Dagonet of Washington Square, who, in order to have the pleasure of meeting her, had broken through his fixed rule of not dining out between January…",
+     "from": 11,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mrs. Thorley Chivers",
+     "also": [],
+     "line": "Under the direction of her aunt (whose real name was Mrs. Thorley Chivers, but who, having received a Papal title, had resumed her first husband's patronymic, and called herself the Marchioness Manson, because in Italy she could turn it…",
+     "from": 11,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Lanning",
+     "also": [],
+     "line": "…but it was characteristic of the house and the occasion that these were mostly in rather heavy old-fashioned settings; and old Miss Lanning, who had been persuaded to come, actually wore her mother's cameos and a Spanish blonde shawl.",
+     "from": 11,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mrs. Headly Chivers",
+     "also": [],
+     "line": "…that the Duke should first have paid his respects to Mrs. Lovell Mingott and Mrs. Headly Chivers, and the Countess have conversed with that amiable hypochondriac, Mr. Urban Dagonet of Washington Square, who, in order to have the…",
+     "from": 11,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Mr. Welland",
+     "also": [],
+     "line": "He knew that Mr. Welland, who was behaving \"very handsomely,\" already had his eye on a newly built house in East Thirty-ninth Street.",
+     "from": 12,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Louisa",
+     "also": [],
+     "line": "\"Louisa is fond of you; and of course it's on account of dear May that I'm taking this step—and also because, if we don't all stand together, there'll be no such thing as Society left.\"",
+     "from": 9,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Miss Fanny Ring",
+     "also": [],
+     "line": "Such \"women\" (as they were called) were few in New York, those driving their own carriages still fewer, and the appearance of Miss Fanny Ring in Fifth Avenue at the fashionable hour had profoundly agitated society.",
+     "from": 13,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Mr. Letterblair",
+     "also": [
+      "Letterblair"
+     ],
+     "line": "Old Mr. Letterblair, the accredited legal adviser of three generations of New York gentility, throned behind his mahogany desk in evident perplexity.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Skipworth",
+     "also": [],
+     "line": "\"My dear sir—\" he always addressed Archer as \"sir\"—\"I have sent for you to go into a little matter; a matter which, for the moment, I prefer not to mention either to Mr. Skipworth or Mr. Redwood.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mrs. Thorley Rushworth",
+     "also": [],
+     "line": "He passed for a young man who had not been afraid of risks, and he knew that his secret love-affair with poor silly Mrs. Thorley Rushworth had not been too secret to invest him with a becoming air of adventure.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Redwood",
+     "also": [],
+     "line": "\"My dear sir—\" he always addressed Archer as \"sir\"—\"I have sent for you to go into a little matter; a matter which, for the moment, I prefer not to mention either to Mr. Skipworth or Mr. Redwood.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "New York",
+     "also": [],
+     "line": "But, in the first place, New York was a metropolis, and perfectly aware that in metropolises it was \"not the thing\" to arrive early at the opera; and what was or was not \"the thing\" played a part as important in Newland Archer's New York…",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Dyas",
+     "also": [],
+     "line": "…not pretend to anything approaching the young English actor's romantic good looks, and Miss Dyas was a tall red-haired woman of monumental build whose pale and pleasantly ugly face was utterly unlike Ellen Olenska's vivid countenance.",
+     "from": 16,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Ned Winsett",
+     "also": [
+      "Winsett",
+      "Mrs. Winsett"
+     ],
+     "line": "…and further down the dishevelled street Archer recognised a dilapidated wooden house, at the end of a paved path, in which a writer and journalist called Winsett, whom he used to come across now and then, had mentioned that he lived.",
+     "from": 12,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "M. Perrichon",
+     "also": [],
+     "line": "But Archer had seen, on his last visit to Paris, the delicious play of Labiche, \"Le Voyage de M. Perrichon,\" and he remembered M. Perrichon's dogged and undiscouraged attachment to the young man whom he had pulled out of the glacier.",
+     "from": 17,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mrs. Reggie",
+     "also": [],
+     "line": "He knew that Mrs. Reggie didn't object to her visitors' suddenly changing their minds, and that there was always a room to spare in her elastic house.",
+     "from": 17,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Miss Louisa Dagonet",
+     "also": [],
+     "line": "The house had been built by Mr. van der Luyden in his youth, on his return from the \"grand tour,\" and in anticipation of his approaching marriage with Miss Louisa Dagonet.",
+     "from": 18,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Lovell",
+     "also": [],
+     "line": "Her grandmother and her uncle Lovell could do nothing with her; both of them have written that her changing her mind was entirely due to your influence—in fact she said so to her grandmother.",
+     "from": 19,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Dr. Carver",
+     "also": [
+      "Dr. Agathon Carver"
+     ],
+     "line": "But I was called away by our dear great friend here, Dr. Carver.",
+     "from": 20,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Marchioness",
+     "also": [],
+     "line": "\"I shall see you later, dear friend?\" he suggested to the Marchioness, who replied with a smile: \"As soon as Ellen's carriage comes I will join you; I do hope the lecture won't have begun.\"",
+     "from": 20,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Nastasia",
+     "also": [],
+     "line": "Nastasia brought the tea, with handleless Japanese cups and little covered dishes, placing the tray on a low table.",
+     "from": 12,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mrs. Manson",
+     "also": [],
+     "line": "Dr. Carver bowed himself out, and Mrs. Manson, with a sigh that might have been either of regret or relief, again waved Archer to a seat.",
+     "from": 20,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mrs. Blenker",
+     "also": [],
+     "line": "But he lives only in the life of the spirit; and tonight he is mentally preparing the lecture he is to deliver presently at Mrs. Blenker's.",
+     "from": 20,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Rector",
+     "also": [],
+     "line": "The message inside the envelope was also from May Welland, and ran as follows: \"Parents consent wedding Tuesday after Easter at twelve Grace Church eight bridesmaids please see Rector so happy love May.\"",
+     "from": 21,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mrs. Selfridge Merry",
+     "also": [],
+     "line": "…in the same boxes (no, pews), and wondering if, when the Last Trump sounded, Mrs. Selfridge Merry would be there with the same towering ostrich feathers in her bonnet, and Mrs. Beaufort with the same diamond earrings and the same…",
+     "from": 22,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mr. Brown",
+     "also": [],
+     "line": "The cautious opening of the door of the church meant only that Mr. Brown the livery-stable keeper (gowned in black in his intermittent character of sexton) was taking a preliminary survey of the scene before marshalling his forces.",
+     "from": 22,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "M. Rivière",
+     "also": [],
+     "line": "Being a bookish youth, he had been entrusted to M. Rivière, who had brought him back to England, and was to remain with him till he went up to Oxford the following spring; and M. Rivière added with simplicity that he should then have to…",
+     "from": 23,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Mrs. Carfry",
+     "also": [],
+     "line": "Mrs. Carfry was very ill, and as she and her sister Miss Harle were travelling alone they were profoundly grateful to the Archer ladies, who supplied them with ingenious comforts and whose efficient maid helped to nurse the invalid back to…",
+     "from": 23,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Miss Harle",
+     "also": [],
+     "line": "Mrs. Carfry was very ill, and as she and her sister Miss Harle were travelling alone they were profoundly grateful to the Archer ladies, who supplied them with ingenious comforts and whose efficient maid helped to nurse the invalid back to…",
+     "from": 23,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Vicar",
+     "also": [],
+     "line": "…found, in the long chilly drawing-room, only another shawled lady, a genial Vicar who was her husband, a silent lad whom Mrs. Carfry named as her nephew, and a small dark gentleman with lively eyes whom she introduced as his tutor…",
+     "from": 23,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Baroness Bunsen",
+     "also": [],
+     "line": "…found themselves awaited by two affectionate friends who, like themselves, cultivated ferns in Wardian cases, made macramé lace, read the memoirs of the Baroness Bunsen and had views about the occupants of the leading London pulpits.",
+     "from": 23,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Reggie Chivers",
+     "also": [
+      "Mrs. Reggie Chivers"
+     ],
+     "line": "Her rivals—Mrs. Reggie Chivers, the Merry girls, and divers rosy Thorleys, Dagonets and Mingotts, stood behind her in a lovely anxious group, brown heads and golden bent above the scores, and pale muslins and flower-wreathed hats mingled…",
+     "from": 24,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Miss Ellen",
+     "also": [],
+     "line": "A mulatto maid-servant in a bright turban, replying to the summons, informed her mistress that she had seen \"Miss Ellen\" going down the path to the shore; and Mrs. Mingott turned to Archer.",
+     "from": 24,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Miss Blenker",
+     "also": [],
+     "line": "Miss Blenker, shaking off the fumes of sleep, looked at him with increasing interest.",
+     "from": 25,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Cupid",
+     "also": [],
+     "line": "No one was in sight, and not a sound came from the open windows of the house: a grizzled Newfoundland dozing before the door seemed as ineffectual a guardian as the arrowless Cupid.",
+     "from": 25,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mrs. Emerson Sillerton",
+     "also": [
+      "Professor Emerson Sillerton"
+     ],
+     "line": "Professor Emerson Sillerton was a thorn in the side of Newport society; and a thorn that could not be plucked out, for it grew on a venerable and venerated family tree.",
+     "from": 25,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mrs. Sillerton",
+     "also": [],
+     "line": "\"Didn't you know that Professor and Mrs. Sillerton are giving a garden-party for mother and all of us this afternoon?",
+     "from": 25,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mrs. Scott-Siddons",
+     "also": [],
+     "line": "Doesn't she remind you of Mrs. Scott-Siddons when she reads 'Lady Geraldine's Courtship'?",
+     "from": 25,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Lady Geraldine",
+     "also": [],
+     "line": "Doesn't she remind you of Mrs. Scott-Siddons when she reads 'Lady Geraldine's Courtship'?",
+     "from": 25,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "Archer, at ease in the midsummer leisure of the office, fixed an hour and scribbled his address, which the Frenchman pocketed with reiterated thanks and a wide flourish of his hat.",
+     "from": 28,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Lovell Mingott",
+     "also": [],
+     "line": "\"Before seeing her, I saw—at Count Olenski's request—Mr. Lovell Mingott, with whom I had several talks before going to Boston.",
+     "from": 28,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Catherine",
+     "also": [],
+     "line": "…were facing their semicircle of critics with the Mingottian aplomb which old Catherine had inculcated in all her tribe, and that only May Welland betrayed, by a heightened colour (perhaps due to the knowledge that he was watching her) a…",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Regina",
+     "also": [],
+     "line": "Beaufort was kind enough to send his famous trotters for me this morning, so that I might have at least a glimpse of one of Regina's garden-parties; but this evening I go back to rural life.",
+     "from": 24,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Miss Jackson",
+     "also": [],
+     "line": "\"It was odd, though, to preach about it on Thanksgiving,\" Miss Jackson opined; and her hostess drily rejoined: \"Oh, he means us to give thanks for what's left.\"",
+     "from": 29,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Dr. Ashmore",
+     "also": [],
+     "line": "Dr. Ashmore, the new Rector of St. Matthew's, had been chosen because he was very \"advanced\": his sermons were considered bold in thought and novel in language.",
+     "from": 29,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Mrs. Baxter Pennilow",
+     "also": [],
+     "line": "Old Mrs. Baxter Pennilow, who did everything handsomely, used to import twelve a year, two velvet, two satin, two silk, and the other six of poplin and the finest cashmere.",
+     "from": 29,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Mamma",
+     "also": [],
+     "line": "Her eyes said: \"You see why Mamma brought me,\" and his answered: \"I would not for the world have had you stay away.\"",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Dr. Bencomb",
+     "also": [],
+     "line": "May looked pale but smiling: Dr. Bencomb, who had just come for the second time, took a more hopeful view, and Mrs. Mingott's dauntless determination to live and get well was already having an effect on her family.",
+     "from": 30,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Papa",
+     "also": [],
+     "line": "\"Of course I'll drive with Papa—I'm sure Newland will find something to do,\" May said, in a tone that gently reminded her husband of his lack of response.",
+     "from": 25,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Grandmamma Spicer",
+     "also": [],
+     "line": "\"There was the case of poor Grandmamma Spicer; your great-grandmother, May.",
+     "from": 30,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Mr. Selfridge Merry",
+     "also": [
+      "Mr. Merry"
+     ],
+     "line": "At the same moment he saw that May, serenely enthroned between Mr. van der Luyden and Mr. Selfridge Merry, had cast a quick glance down the table.",
+     "from": 36,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Dallas",
+     "also": [],
+     "line": "It would be the same with the Beauforts, in spite of his power and her popularity; not all the leagued strength of the Dallas connection would save poor Regina if there were any truth in the reports of her husband's unlawful speculations.",
+     "from": 29,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Bill",
+     "also": [],
+     "line": "…the future of the children: the studies of Dallas and his young brother Bill, Mary's incurable indifference to \"accomplishments,\" and passion for sport and philanthropy, and the vague leanings toward \"art\" which had finally landed…",
+     "from": 37,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "…the future of the children: the studies of Dallas and his young brother Bill, Mary's incurable indifference to \"accomplishments,\" and passion for sport and philanthropy, and the vague leanings toward \"art\" which had finally landed the…",
+     "from": 37,
+     "from_label": "Chapter 34"
+    }
+   ]
+  }
+ ]
+}

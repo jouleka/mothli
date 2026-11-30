@@ -1,0 +1,720 @@
+{
+ "slug": "the-memoirs-of-sherlock-holmes",
+ "rank": 69,
+ "built": "2026-11-30",
+ "pg": 834,
+ "title": "The Memoirs of Sherlock Holmes",
+ "author": "Arthur Conan Doyle",
+ "blurb": "\"The Memoirs of Sherlock Holmes\" by Arthur Conan Doyle is a collection of short stories first published in 1893. This second collection features twelve cases of the consulting detective, originally appearing in The Strand Magazine.",
+ "genres": [
+  "Mystery & crime",
+  "Short stories"
+ ],
+ "minutes": 409,
+ "short": "The Memoirs of Sherlock Holmes",
+ "chapters": 12,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Holmes",
+     "also": [],
+     "line": "“I am delighted that you have come down, Mr. Holmes,” said the Colonel.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "John Straker",
+     "also": [
+      "Mr. John Straker",
+      "Mrs. Straker",
+      "Straker"
+     ],
+     "line": "From hour to hour yesterday I expected to hear that he had been found, and that his abductor was the murderer of John Straker.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sherlock Holmes",
+     "also": [],
+     "line": "As Sherlock Holmes replaced the half-crown which he had drawn from his pocket, a fierce-looking elderly man strode out from the gate with a hunting-crop swinging in his hand.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Colonel Ross",
+     "also": [],
+     "line": "He is now in his fifth year, and has brought in turn each of the prizes of the turf to Colonel Ross, his fortunate owner.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Inspector Gregory",
+     "also": [
+      "Gregory"
+     ],
+     "line": "The latter was Colonel Ross, the well-known sportsman; the other, Inspector Gregory, a man who was rapidly making his name in the English detective service.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dr. Watson",
+     "also": [],
+     "line": "“My friend Dr. Watson made that suggestion to me as we came down.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Madam Derbyshire",
+     "also": [
+      "Derbyshire"
+     ],
+     "line": "Mrs. Straker tells us that Derbyshire was a friend of her husband’s and that occasionally his letters were addressed here.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Silas Brown",
+     "also": [
+      "Master Silas Brown",
+      "Mr. Brown"
+     ],
+     "line": "“Should I be too early to see your master, Mr. Silas Brown, if I were to call at five o’clock to-morrow morning?”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Backwater",
+     "also": [],
+     "line": "Tavistock itself lies two miles to the west, while across the moor, also about two miles distant, is the larger training establishment of Mapleton, which belongs to Lord Backwater, and is managed by Silas Brown.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Madame Lesurier",
+     "also": [],
+     "line": "This other is a milliner’s account for thirty-seven pounds fifteen made out by Madame Lesurier, of Bond Street, to William Derbyshire.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Heath Newton",
+     "also": [],
+     "line": "Mr. Heath Newton’s The Negro (red cap, cinnamon jacket). 2.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Colonel Wardlaw",
+     "also": [],
+     "line": "Colonel Wardlaw’s Pugilist (pink cap, blue and black jacket). 3.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Singleford",
+     "also": [],
+     "line": "Lord Singleford’s Rasper (purple cap, black sleeves).",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Miss Cushing",
+     "also": [],
+     "line": "…is no indication as to the sender, and the matter is the more mysterious as Miss Cushing, who is a maiden lady of fifty, has led a most retired life, and has so few acquaintances or correspondents that it is a rare event for her to…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Lestrade",
+     "also": [
+      "Lestrade"
+     ],
+     "line": "“Now for our friend Lestrade.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sarah",
+     "also": [],
+     "line": "Those are my sisters, Sarah and Mary.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "Those are my sisters, Sarah and Mary.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Sarah",
+     "also": [
+      "Miss Sarah Cushing"
+     ],
+     "line": "Then we heard of this steward, married to the third sister, and learned that he had at one time been so intimate with Miss Sarah that she had actually gone up to Liverpool to be near the Browners, but a quarrel had afterwards divided them.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Browner",
+     "also": [],
+     "line": "An unsuccessful lover might have killed Mr. and Mrs. Browner, and the male ear might have belonged to the husband.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Algar",
+     "also": [],
+     "line": "I therefore sent off a telegram to my friend Algar, of the Liverpool force, and asked him to find out if Mrs. Browner were at home, and if Browner had departed in the May Day .",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "General Gordon",
+     "also": [],
+     "line": "Then your eyes fixed themselves upon your newly framed picture of General Gordon, and I saw by the alteration in your face that a train of thought had been started.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Susan Cushing",
+     "also": [],
+     "line": "“Miss Susan Cushing, living at Cross Street, Croydon, has been made the victim of what must be regarded as a peculiarly revolting practical joke unless some more sinister meaning should prove to be attached to the incident.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Browner",
+     "also": [],
+     "line": "But she was married to Mr. Browner a few days afterwards.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Inspector Montgomery",
+     "also": [],
+     "line": "This is his statement as made before Inspector Montgomery at the Shadwell Police Station, and it has the advantage of being verbatim.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Grant Munro",
+     "also": [
+      "Mr. Grant Munro",
+      "Mr. Munro"
+     ],
+     "line": "“I am afraid that this is a bad business, Watson,” said my companion, as he returned after accompanying Mr. Grant Munro to the door.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Hebron",
+     "also": [],
+     "line": "Her name then was Mrs. Hebron.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Hall Pycroft",
+     "also": [
+      "Mr. Hall Pycroft",
+      "Mr. Pycroft",
+      "Pycroft"
+     ],
+     "line": "“I want you, Mr. Hall Pycroft, to tell my friend your very interesting experience exactly as you have told it to me, or with more detail if possible.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Pinner",
+     "also": [],
+     "line": "‘Well,’ said I, ‘other people don’t think quite so much of me as you seem to do, Mr. Pinner.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Watson",
+     "also": [],
+     "line": "I trust that Mrs. Watson has entirely recovered from all the little excitements connected with our adventure of the Sign of Four.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Harris",
+     "also": [],
+     "line": "“One is Mr. Harris, of Bermondsey, and the other is Mr. Price, of this town,” said our clerk, glibly.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Price",
+     "also": [],
+     "line": "“One is Mr. Harris, of Bermondsey, and the other is Mr. Price, of this town,” said our clerk, glibly.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Sergeant Tuson",
+     "also": [],
+     "line": "Sergeant Tuson, of the City Police, was somewhat surprised, therefore to see a gentleman with a carpet bag come down the steps at twenty minutes past one.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Farquhar",
+     "also": [],
+     "line": "Old Mr. Farquhar, from whom I purchased it, had at one time an excellent general practice; but his age, and an affliction of the nature of St. Vitus’s dance from which he suffered, had very much thinned it.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Harry Pinner",
+     "also": [],
+     "line": "Then I brought it round to Mr. Harry Pinner.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Arthur Harry Pinner",
+     "also": [],
+     "line": "I think that you will agree with me that an interview with Mr. Arthur Harry Pinner in the temporary offices of the Franco-Midland Hardware Company, Limited, would be a rather interesting experience for both of us.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mr. Trevor",
+     "also": [
+      "Trevor"
+     ],
+     "line": "Trevor was the only man I knew, and that only through the accident of his bull terrier freezing on to my ankle one morning as I went down to chapel.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Hudson",
+     "also": [],
+     "line": "The governor has never held up his head from that evening, and now the life has been crushed out of him and his heart broken, all through this accursed Hudson.’",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Beddoes",
+     "also": [],
+     "line": "I thought I’d get it either with Mr. Beddoes or with you.’",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Evans",
+     "also": [],
+     "line": "His name was Evans, but he afterwards changed it, like myself, and he is now a rich and prosperous man in the south of England.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir Edward Holly",
+     "also": [],
+     "line": "‘You know, Victor,’ turning to his son, ‘when we broke up that poaching gang, they swore to knife us, and Sir Edward Holly has actually been attacked.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Dr. Fordham",
+     "also": [],
+     "line": "Dr. Fordham came over at once.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lieutenant Martin",
+     "also": [],
+     "line": "The captain, the two mates, two warders, Lieutenant Martin, his eighteen soldiers, and the doctor were all that we had against us.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Musgrave",
+     "also": [
+      "Musgrave",
+      "Sir Ralph Musgrave"
+     ],
+     "line": "It is a sort of ceremony peculiar to our family, which each Musgrave for centuries past has gone through on his coming of age—a thing of private interest, and perhaps of some little importance to the archaeologist, like our own blazonings…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Ritual",
+     "also": [],
+     "line": "One condition mentioned in the Ritual would then be fulfilled.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Alec Cunningham",
+     "also": [
+      "Cunningham",
+      "Mr. Alec Cunningham",
+      "Mr. Cunningham",
+      "Master Alec"
+     ],
+     "line": "“It’s a baddish business,” he added when the butler had gone; “he’s our leading man about here, is old Cunningham, and a very decent fellow too.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Acton",
+     "also": [
+      "Acton"
+     ],
+     "line": "Old Acton, who is one of our county magnates, had his house broken into last Monday.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "William Kirwan",
+     "also": [],
+     "line": "But he was off like a deer after the shot that killed poor William Kirwan was fired.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Baron Maupertuis",
+     "also": [],
+     "line": "…question of the Netherland-Sumatra Company and of the colossal schemes of Baron Maupertuis are too recent in the minds of the public, and are too intimately concerned with politics and finance to be fitting subjects for this series…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Colonel Hayter",
+     "also": [],
+     "line": "My old friend, Colonel Hayter, who had come under my professional care in Afghanistan, had now taken a house near Reigate in Surrey, and had frequently asked me to come down to him upon a visit.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Inspector Forrester",
+     "also": [],
+     "line": "“Inspector Forrester, sir,” said the butler, throwing open the door.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Queen Anne",
+     "also": [],
+     "line": "We passed the pretty cottage where the murdered man had lived, and walked up an oak-lined avenue to the fine old Queen Anne house, which bears the date of Malplaquet upon the lintel of the door.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mrs. Barclay",
+     "also": [
+      "Sergeant James Barclay",
+      "Colonel James Barclay",
+      "Sergeant Barclay",
+      "Colonel Barclay"
+     ],
+     "line": "They appear, however, to have quickly adapted themselves, and Mrs. Barclay has always, I understand, been as popular with the ladies of the regiment as her husband was with his brother officers.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Morrison",
+     "also": [],
+     "line": "“From the police I learned that Miss Morrison, who you remember went out that evening with Mrs. Barclay, denied having any knowledge of what it was which had caused the ill-humour in which her companion had returned.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Major Murphy",
+     "also": [],
+     "line": "Major Murphy, to whom I owe most of my facts, assures me that he has never heard of any misunderstanding between the pair.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Teddy",
+     "also": [],
+     "line": "In my haste I thrust the key into my pocket, and dropped my stick while I was chasing Teddy, who had run up the curtain.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "General Neill",
+     "also": [],
+     "line": "It was our only chance, for we could not hope to fight our way out with all the women and children, so I volunteered to go out and to warn General Neill of our danger.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Nancy Devoy",
+     "also": [],
+     "line": "“Colonel Barclay had married at the time when he was a sergeant, and his wife, whose maiden name was Miss Nancy Devoy, was the daughter of a former colour-sergeant in the same corps.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Mr. Blessington",
+     "also": [
+      "Blessington"
+     ],
+     "line": "“This was a visit from a gentleman of the name of Blessington, who was a complete stranger to me.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Dr. Trevelyan",
+     "also": [
+      "Doctor Percy Trevelyan",
+      "Dr. Percy Trevelyan"
+     ],
+     "line": "“My name is Doctor Percy Trevelyan,” said our visitor, “and I live at 403, Brook Street.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Sutton",
+     "also": [],
+     "line": "This Blessington or Sutton, who was the worst of the gang, turned informer.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Lady Day",
+     "also": [],
+     "line": "It ended in my moving into the house next Lady Day, and starting in practice on very much the same conditions as he had suggested.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Lanner",
+     "also": [],
+     "line": "This is no suicide, Mr. Lanner.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mycroft Holmes",
+     "also": [
+      "Mycroft",
+      "Mr. Mycroft Holmes"
+     ],
+     "line": "“Because my brother Mycroft possesses it in a larger degree than I do.”",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Melas",
+     "also": [],
+     "line": "Mr. Melas is a Greek by extraction, as I understand, and he is a remarkable linguist.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Harold Latimer",
+     "also": [
+      "Mr. Latimer"
+     ],
+     "line": "I was not surprised, therefore, on Monday night when a Mr. Latimer, a very fashionably dressed young man, came up to my rooms and asked me to accompany him in a cab which was waiting at the door.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Athens",
+     "also": [],
+     "line": "“‘Anybody supplying any information to the whereabouts of a Greek gentleman named Paul Kratides, from Athens, who is unable to speak English, will be rewarded.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Inspector Gregson",
+     "also": [],
+     "line": "I think we should call at Scotland Yard for Inspector Gregson, and go straight out to Beckenham.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Englishmen",
+     "also": [],
+     "line": "…had been taken swiftly to Beckenham, and had acted as interpreter in a second interview, even more dramatic than the first, in which the two Englishmen had menaced their prisoner with instant death if he did not comply with their demands.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Percy Phelps",
+     "also": [
+      "Mr. Percy Phelps",
+      "Mr. Phelps",
+      "Phelps"
+     ],
+     "line": "During my school-days I had been intimately associated with a lad named Percy Phelps, who was of much the same age as myself, though he was two classes ahead of me.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Lord Holdhurst",
+     "also": [],
+     "line": "He was, I remember, extremely well connected, and even when we were all little boys together we knew that his mother’s brother was Lord Holdhurst, the great conservative politician.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Miss Harrison",
+     "also": [],
+     "line": "If it had not been for Miss Harrison here and for the doctor’s care I should not be speaking to you now.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Forbes",
+     "also": [
+      "Forbes"
+     ],
+     "line": "“The alarm had reached Scotland Yard by this time, and Mr. Forbes, the detective, came round at once and took up the case with a great deal of energy.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Joseph Harrison",
+     "also": [
+      "Mr. Harrison",
+      "Master Joseph"
+     ],
+     "line": "I was anxious to hurry my work, for I knew that Joseph—the Mr. Harrison whom you saw just now—was in town, and that he would travel down to Woking by the eleven o’clock train, and I wanted if possible to catch it.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Tangey",
+     "also": [],
+     "line": "The only tangible fact was that the commissionnaire’s wife—Mrs. Tangey was the name—had hurried out of the place.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Annie",
+     "also": [],
+     "line": "Joseph Harrison is my name, and as Percy is to marry my sister Annie I shall at least be a relation by marriage.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Dr. Ferrier",
+     "also": [],
+     "line": "I believe that he would have come all the way had it not been that Dr. Ferrier, who lives near me, was going down by that very train.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Gorot",
+     "also": [],
+     "line": "The suspicions of the police then rested upon young Gorot, who, as you may remember, stayed over time in the office that night.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Monsieur Dubuque",
+     "also": [],
+     "line": "…report of the interview in which he demonstrated the true facts of the case to Monsieur Dubuque of the Paris police, and Fritz von Waldbaum, the well-known specialist of Dantzig, both of whom had wasted their energies upon what proved to…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Professor Moriarty",
+     "also": [
+      "Colonel James Moriarty",
+      "Mr. Moriarty",
+      "Moriarty"
+     ],
+     "line": "My hand has been forced, however, by the recent letters in which Colonel James Moriarty defends the memory of his brother, and I have no choice but to lay the facts before the public exactly as they occurred.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "A few minutes later we were joined by a short, stout man whose olive face and coal-black hair proclaimed his Southern origin, though his speech was that of an educated Englishman.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Inspector Patterson",
+     "also": [],
+     "line": "Tell Inspector Patterson that the papers which he needs to convict the gang are in pigeonhole M., done up in a blue envelope and inscribed ‘Moriarty.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  }
+ ]
+}

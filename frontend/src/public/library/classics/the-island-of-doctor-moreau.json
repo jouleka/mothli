@@ -1,0 +1,166 @@
+{
+ "slug": "the-island-of-doctor-moreau",
+ "rank": 181,
+ "built": "2026-11-30",
+ "pg": 159,
+ "title": "The Island of Doctor Moreau",
+ "author": "H. G. Wells",
+ "blurb": "\"The Island of Doctor Moreau\" by H. G. Wells is a science fiction novel published in 1896. Shipwrecked scientist Edward Prendick finds himself stranded on a remote island inhabited by Doctor Moreau, a disgraced physiologist conducting horrific experiments.",
+ "genres": [
+  "Classics",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 180,
+ "short": "The Island of Doctor Moreau",
+ "chapters": 22,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Helmar",
+     "also": [],
+     "line": "The two other men who had escaped so far with me were a man named Helmar, a passenger like myself, and a seaman whose name I don’t know,—a short sturdy man, with a stammer.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lady Vain",
+     "also": [],
+     "line": "I do not propose to add anything to what has already been written concerning the loss of the Lady Vain .",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Doctor Moreau",
+     "also": [],
+     "line": "The Island of Doctor Moreau",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Montgomery",
+     "also": [],
+     "line": "Montgomery—that was the name of the flaxen-haired man—came in again as I stood there, and I asked him for some clothes.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mister Shut-up",
+     "also": [
+      "Mister Blasted Shut-up"
+     ],
+     "line": "“That way, Mister Blasted Shut-up! that way!” roared the captain.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Prendick",
+     "also": [],
+     "line": "“Montgomery says you are an educated man, Mr. Prendick; says you know something of science.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Beast People",
+     "also": [],
+     "line": "I did not grasp his meaning then; afterwards I was to find that a great proportion of these Beast People had malformed hands, lacking sometimes even three digits.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Ape-man",
+     "also": [],
+     "line": "The little pink sloth-creature was still blinking at me when my Ape-man reappeared at the aperture of the nearest of these dens, and beckoned me in.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Kanaka",
+     "also": [],
+     "line": "All the Kanaka boys are dead now; one fell overboard of the launch, and one died of a wounded heel that he poisoned in some way with plant-juice.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Beast Folk",
+     "also": [],
+     "line": "I talked with Montgomery to clear my ideas of the way in which the Beast Folk lived.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Leopard-man",
+     "also": [],
+     "line": "To that I owed my stalking by the Leopard-man, on the night of my arrival.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Satyr",
+     "also": [],
+     "line": "The Satyr was a gleam of classical memory on the part of Moreau,—his face ovine in expression, like the coarser Hebrew type; his voice a harsh bleat, his nether extremities Satanic.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Dog-man",
+     "also": [],
+     "line": "I felt in the darkness, and patted the Dog-man’s head.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  }
+ ]
+}

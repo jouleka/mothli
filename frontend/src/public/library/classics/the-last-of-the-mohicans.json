@@ -1,0 +1,413 @@
+{
+ "slug": "the-last-of-the-mohicans",
+ "rank": 143,
+ "built": "2026-11-30",
+ "pg": 940,
+ "title": "The Last of the Mohicans; A Narrative of 1757",
+ "author": "James Fenimore Cooper",
+ "blurb": "\"The Last of the Mohicans; A narrative of 1757\" by James Fenimore Cooper is a historical romance novel published in 1826. Set during the French and Indian War, it follows the perilous journey of two sisters traveling to Fort William Henry through dangerous frontier territory.",
+ "genres": [
+  "Adventure",
+  "Historical fiction"
+ ],
+ "minutes": 595,
+ "short": "The Last of the Mohicans",
+ "chapters": 33,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "General Webb",
+     "also": [
+      "Webb"
+     ],
+     "line": "At the latter, however, lay General Webb, who commanded the armies of the king in the northern provinces, with a body of more than five thousand men.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "European",
+     "also": [],
+     "line": "[2] Washington, who, after uselessly admonishing the European general of the danger into which he was heedlessly running, saved the remnants of the British army, on this occasion, by his decision and courage.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Washington",
+     "also": [],
+     "line": "[2] Washington, who, after uselessly admonishing the European general of the danger into which he was heedlessly running, saved the remnants of the British army, on this occasion, by his decision and courage.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Major Heyward",
+     "also": [
+      "Heyward"
+     ],
+     "line": "“Are such specters frequent in the woods, Heyward, or is this sight an especial entertainment ordered on our behalf?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Cora",
+     "also": [],
+     "line": "If the latter, gratitude must close our mouths; but if the former, both Cora and I shall have need to draw largely on that stock of hereditary courage which we boast, even before we are made to encounter the redoubtable Montcalm.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Israel",
+     "also": [],
+     "line": "It would seem that the stock of the horse of Israel had descended to our own time; would it not, friend?”",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "…several detachments of his command, this officer might have arrayed nearly double that number of combatants against the enterprising Frenchman, who had ventured so far from his reinforcements, with an army but little superior in numbers.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mohawks",
+     "also": [],
+     "line": "He is said to be a Canadian too; and yet he served with our friends the Mohawks, who, as you know, are one of the six allied nations.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Le Subtil",
+     "also": [],
+     "line": "“Night is the same as day to Le Subtil, when Munro waits for him.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Major Effingham",
+     "also": [],
+     "line": "“If there is a man in the country who knows Major Effingham, he stands before you.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Iroquois",
+     "also": [],
+     "line": "“I must leave the buck to your arrow, Uncas, or we may kill a deer for them thieves, the Iroquois, to eat.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Hawkeye",
+     "also": [],
+     "line": "“Is there no difference, Hawkeye, between the stone-headed arrow of the warrior, and the leaden bullet with which you kill?”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "David Gamut",
+     "also": [
+      "David",
+      "Gamut"
+     ],
+     "line": "“Gamut—David Gamut,” returned the singing master, preparing to wash down his sorrows in a powerful draught of the woodsman’s high-flavored and well-laced compound.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Alice",
+     "also": [],
+     "line": "Alice hesitated no longer; but giving her Narrangansett [1] a smart cut of the whip, she was the first to dash aside the slight branches of the bushes, and to follow the runner along the dark and tangled pathway.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Chingachgook",
+     "also": [],
+     "line": "But every story has its two sides; so I ask you, Chingachgook, what passed, according to the traditions of the red men, when our fathers first met?”",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Duncan",
+     "also": [],
+     "line": "“You know him, Duncan, or you would not trust yourself so freely to his keeping?”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Montcalm",
+     "also": [],
+     "line": "The veteran Scotchman just named held the first, with a regiment of regulars and a few provincials; a force really by far too small to make head against the formidable power that Montcalm was leading to the foot of his earthen mounds.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Uncas",
+     "also": [],
+     "line": "I am on the hilltop and must go down into the valley; and when Uncas follows in my footsteps there will no longer be any of the blood of the Sagamores, for my boy is the last of the Mohicans.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Magua",
+     "also": [],
+     "line": "“You may see, Magua,” he said, endeavoring to assume an air of freedom and confidence, “that the night is closing around us, and yet we are no nearer to William Henry than when we left the encampment of Webb with the rising sun.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Huron",
+     "also": [],
+     "line": "At length, emboldened by the long and patient watchfulness of his enemies, the Huron attempted a better and more fatal aim.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Sir William Johnson",
+     "also": [],
+     "line": "To be delivered into the hands of Sir William Johnson was far preferable to being led into the wilds of Canada; but in order to effect even the former, it would be necessary to traverse the forest for many weary leagues, each step of which…",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Mohican",
+     "also": [],
+     "line": "Let us then hope that this Mohican may not disappoint our wishes, but prove what his looks assert him to be, a brave and constant friend.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Baron Dieskau",
+     "also": [
+      "Dieskau"
+     ],
+     "line": "[1] Baron Dieskau, a German, in the service of France.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Elsie",
+     "also": [],
+     "line": "“And did he not speak of me, Heyward?” demanded Alice, with jealous affection; “surely, he forgot not altogether his little Elsie?”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Scotsman",
+     "also": [],
+     "line": "Will he dare to tell the hot-blooded Scotsman that his children are left without a guide, though Magua promised to be one?”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Munro",
+     "also": [],
+     "line": "“You are not well, dearest Miss Munro!” he exclaimed; “we have trifled while you are in suffering!”",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Colonel Munro",
+     "also": [],
+     "line": "“You are not now to learn my opinion of your daughters, Colonel Munro.”",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Monsieur Vauban",
+     "also": [],
+     "line": "The beauty and manliness of warfare has been much deformed, Major Heyward, by the arts of your Monsieur Vauban.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Oneidas",
+     "also": [],
+     "line": "For that matter, though the Oneidas do serve his sacred majesty, who is my sovereign lord and master, I should not have deliberated long about letting off ‘killdeer’ at the imp myself, had luck thrown him in my way.”",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Sagamore",
+     "also": [],
+     "line": "Foot by foot, they were driven back from the shores, until I, that am a chief and a Sagamore, have never seen the sun shine but through the trees, and have never visited the graves of my fathers.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "[1] As each nation of the Indians had its language or its dialect, they usually gave different names to the same places, though nearly all of their appellations were descriptive of the object.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Canadas",
+     "also": [],
+     "line": "…advance of that range which stretches for miles along the western shores of the lake, until meeting its sisters miles beyond the water, it ran off toward the Canadas, in confused and broken masses of rock, thinly sprinkled with evergreens.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Delaware",
+     "also": [],
+     "line": "They spoke together earnestly in the Delaware language, though in an undertone; and by the gestures of the white man, which were frequently directed towards the top of the sapling, it was evident he pointed out the situation of their…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Le Coeur-dur",
+     "also": [],
+     "line": "“Let my father look in my face,” said Le Coeur-dur; “he will see no change.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Mingo",
+     "also": [],
+     "line": "“A Mingo is a Mingo, and God having made him so, neither the Mohawks nor any other tribe can alter him,” he said, when he had regained his former position.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Tamenund",
+     "also": [],
+     "line": "There are many traditions which speak of the character and power of Tamenund.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Le Renard",
+     "also": [],
+     "line": "“And what account will Le Renard give the chief of William Henry concerning his daughters?",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  }
+ ]
+}

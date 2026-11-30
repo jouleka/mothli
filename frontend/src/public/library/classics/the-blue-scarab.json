@@ -1,0 +1,461 @@
+{
+ "slug": "the-blue-scarab",
+ "rank": 247,
+ "built": "2026-11-30",
+ "pg": 76116,
+ "title": "The Blue Scarab",
+ "author": "R. Austin Freeman",
+ "blurb": "The blue scarab by R. Austin Freeman is a collection of detective stories written in the early 20th century. The cases follow the medico-legal sleuth Dr. John Thorndyke and his colleague-narrator Dr.",
+ "genres": [
+  "Mystery & crime",
+  "Short stories"
+ ],
+ "minutes": 279,
+ "short": "The Blue Scarab",
+ "chapters": 7,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Dr. Thorndyke",
+     "also": [
+      "Thorndyke"
+     ],
+     "line": "…as illustrating two of those remarkable gifts which made my friend, Thorndyke, unique as an investigator: his uncanny power of picking out the one essential fact at a glance, and his capacity to produce, when required…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Uncle Reuben",
+     "also": [
+      "Reuben"
+     ],
+     "line": "It seems that he commanded a privateer, of which he and his brother Reuben were the joint owners, and that in the course of their last cruise, they acquired a very remarkable and valuable collection of jewels.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Blowgrave",
+     "also": [
+      "Mr. James Blowgrave"
+     ],
+     "line": "It was late in the afternoon when Mr. James Blowgrave arrived, by appointment, at our chambers, accompanied by his daughter, a rather strikingly pretty girl of about twenty-two; and when we had mutually introduced ourselves, the…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Polton",
+     "also": [],
+     "line": "But here I found our laboratory assistant, Polton, in possession, with the sealed envelope fixed to the copying easel.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Harold Bowker",
+     "also": [
+      "Mr. Harold Bowker",
+      "Mr. Bowker",
+      "Bowker"
+     ],
+     "line": "That is Harold Bowker,” he added, steadying the telescope against a tree, “my cousin Arthur’s nephew, whom I told you about as having inherited the farm-house.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Silas",
+     "also": [],
+     "line": "Silas, who had the jewels in his custody, was seen to go to the manor house and return to Reuben’s house carrying a small, iron-bound chest.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Blowgrave",
+     "also": [],
+     "line": "Miss Blowgrave looked at the seal—rather vaguely—and replied, “I am in the same position.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dr. Jervis",
+     "also": [],
+     "line": "enlargement of the seal—ten by eight, mounted—and three unmounted prints of Dr. Jervis’s.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Nellie",
+     "also": [],
+     "line": "We both gave our votes for lemonade, and Miss Nellie tripped away towards the house, while Thorndyke, taking up his telescope, once more inspected the farm-house.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Rudolpho",
+     "also": [],
+     "line": "“Then,” said Thorndyke, taking another look at the seal through his lens, “it would seem that Rudolpho, or Rudolpho’s uncle, has got a bad bargain.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Arthur",
+     "also": [],
+     "line": "Reuben’s grandson, my cousin Arthur, has died recently, and as he had no children, he has dispersed his property.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "M. Fouquet",
+     "also": [],
+     "line": "I showed it to M. Fouquet, the Egyptologist, when he was over here from Brussels a few months ago, and his opinion was that it was a worthless imitation.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "William",
+     "also": [],
+     "line": "“As to his son William, my grandfather, he was not disposed to meddle in the matter.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Uncle Arthur",
+     "also": [],
+     "line": "It was the broadest of hints, but no one—excepting Harold Bowker, who must have heard about the scarab from his Uncle Arthur—seems to have paid any attention to it.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Flite",
+     "also": [],
+     "line": "But here comes Polton ‘with the documents,’ as poor Miss Flite would say.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Glasse",
+     "also": [],
+     "line": "“You are making elaborate preparations to identify the scarab, but you are rather disregarding the classical advice of the prudent Mrs. Glasse.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Dr. Foxton",
+     "also": [
+      "Foxton"
+     ],
+     "line": "THE CASE OF THE WHITE FOOT-PRINTS “ Well ,” said my friend Foxton, pursuing a familiar and apparently inexhaustible topic, “I’d sooner have your job than my own.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Superintendent Miller",
+     "also": [
+      "Miller"
+     ],
+     "line": "As the proceedings terminated, Thorndyke rose and turned round, and then to my surprise I perceived Superintendent Miller, of the Criminal Investigation Department, who had come in unperceived by me and was sitting immediately behind us.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Wardale",
+     "also": [
+      "Wardale"
+     ],
+     "line": "But I managed to get him taken in next door but one; you see, Mr. Wardale had been a Commissioner at Sierra Leone—it was through him that Mr. Toussaint got his appointment—so I suppose he was rather on his dignity with coloured people.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Beddingfield",
+     "also": [],
+     "line": "And yet the posture of the corpse was not uneasy, being, in fact, rather curiously symmetrical, with both arms outside the bed-clothes and both hands closed, the right grasping, as Mrs. Beddingfield had said, an empty bottle.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Superintendent Platt",
+     "also": [
+      "Platt"
+     ],
+     "line": "Superintendent Platt, who is in charge of the case, wasn’t very pleased at my having taken you to the house.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Macauley",
+     "also": [],
+     "line": "And then he was most insulting to them, especially to Mr. Macauley, who is a coloured gentleman; called him a ‘buck nigger’ and all sorts of offensive names.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Toussaint",
+     "also": [],
+     "line": "The maid noticed that Mrs. Toussaint—that is the poor creature’s name—had not taken in her hot water, so she knocked at the door.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Bergson",
+     "also": [],
+     "line": "However, Mr. Bergson left here and went to live at Ramsgate to superintend the unloading of the ice ships (he came from Sweden in one), and I thought the trouble was at an end.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Toussaint",
+     "also": [],
+     "line": "You see, Mr. Toussaint is a French Canadian, and it seems that he has always been somewhat of a rolling stone.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Dr. Prescott",
+     "also": [],
+     "line": "The next witness was a Dr. Prescott, an expert pathologist and toxicologist.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mr. Byramji",
+     "also": [
+      "Mr. Dinanath Byramji",
+      "Mr. Dinanath",
+      "Byramji"
+     ],
+     "line": "He turned to Mr. Byramji, who stood wringing his hands and gazing incredulously at the dead man, and asked:",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Inspector Badger",
+     "also": [],
+     "line": "I shall wire to Newcastle to have the ship detained and take Inspector Badger down to make the arrest.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Sherwood",
+     "also": [],
+     "line": "Thorndyke produced the canvas bag, which Mr. Sherwood took from him and emptied out on a bench, picking up the lumps of quartz one by one and examining them closely.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Highley",
+     "also": [],
+     "line": "“How do you do, Mr. Highley?” said he, holding out his hand, which the metallurgist shook coolly.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Larkin",
+     "also": [],
+     "line": "Mr. Larkin reflected.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Carrington",
+     "also": [],
+     "line": "They wouldn’t have been vacant until Michaelmas, but Mr. Carrington, the tenant, has had to go abroad suddenly.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Dinanath",
+     "also": [],
+     "line": "But thou, dear Dinanath, my brother, my friend, thou art gone, too!”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Khambata",
+     "also": [],
+     "line": "May I introduce my kinsman, Mr. Khambata, a student of the Inner Temple?”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Grayson",
+     "also": [],
+     "line": "“Mr. Grayson has put out some specimens for you, sir,” said he.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Harewood",
+     "also": [
+      "Mr. James Harewood",
+      "Harewood"
+     ],
+     "line": "Mr. Harewood folded up the will and put it in a leather wallet which he slipped into his pocket, stating his intention of taking the will forthwith to deposit with his lawyer at Welsbury.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Crowhurst",
+     "also": [
+      "Mr. William Crowhurst",
+      "Crowhurst"
+     ],
+     "line": "It was just four o’clock when the solicitor arrived at our chambers, and as I admitted him he ushered in a gentlemanly-looking man of about thirty-five, whom he introduced as Mr. William Crowhurst.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Marchmont",
+     "also": [
+      "Marchmont"
+     ],
+     "line": "Such a problem was that of the disappearance of James Harewood’s will, a problem that was propounded to us by our old friend, Mr. Marchmont, when he called on us, by appointment, with the client of whom he had spoken in his note.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Chief Constable",
+     "also": [],
+     "line": "…street of the little town, and when we dismounted at the police station we found the Chief Constable himself waiting to receive us, courteously eager to assist us, but possessed by a devouring curiosity which was somewhat inconvenient.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mr. Montague",
+     "also": [
+      "Mr. Lionel Montague"
+     ],
+     "line": "The circumstances are these: Some time ago, Mr. Lionel Montague, of the firm, Lyons, Montague & Salaman, art dealers, bought from a Russian nobleman a very valuable diamond necklace and pendant.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Salaman",
+     "also": [],
+     "line": "That was about 5 p.m.; and he seems to have gone direct to the flat of his partner, Mr. Salaman, with whom he had been staying for a fortnight, at Queen’s Gate.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Washita",
+     "also": [],
+     "line": "It contains two Swedish razors, a little Washita hone, a diminutive strop, a folding shaving-brush, which is slightly damp to the fingers and has a scent similar to that of the stick of shaving soap.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Dr. Kingston",
+     "also": [],
+     "line": "Dr. Kingston, who is in charge of the case, is somewhat puzzled by this prolonged stupor.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Binks",
+     "also": [],
+     "line": "…Montague came out into the shop to get a better light for his inspection; and Mr. Binks states that as his customer stood facing the door, examining the new settings, he, Binks, noticed a man standing by the doorway furtively watching…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Jacob Lowenstein",
+     "also": [],
+     "line": "“Mr. Montague’s destination was Isleworth, in which rather unlikely neighbourhood Mr. Jacob Lowenstein, late of Chicago, and now Berkeley Square, has a sort of river-side villa with a motor boat-house attached.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Halethorpe",
+     "also": [
+      "Halethorpe"
+     ],
+     "line": "The remark was made apropos of a case, the facts of which had just been stated to us by Mr. Halethorpe, of the Sphinx Assurance Company.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Byrne",
+     "also": [],
+     "line": "As Jeffson introduced us, and then discreetly retired, Mr. Byrne confronted us with a mahogany face and a truculent blue eye.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Criminal Investigation Department",
+     "also": [],
+     "line": "As the proceedings terminated, Thorndyke rose and turned round, and then to my surprise I perceived Superintendent Miller, of the Criminal Investigation Department, who had come in unperceived by me and was sitting immediately behind us.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Jeffson",
+     "also": [],
+     "line": "We followed Mr. Jeffson into an adjoining office where he produced the report and handed it to Thorndyke.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Doctor Jervis",
+     "also": [],
+     "line": "“Doctor Jervis would like to come with you,” Thorndyke replied.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mr. Stalker",
+     "also": [
+      "Stalker"
+     ],
+     "line": "I have heard so much about you from my friend Stalker, of the Griffin Life Assurance Company, for whom you have acted on several occasions.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Reginald Reed",
+     "also": [],
+     "line": "Well, it turns out that he was a certain Mr. Reginald Reed, an outside broker, as I understand; but what is of more interest to us is that he was a client of ours.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  }
+ ]
+}

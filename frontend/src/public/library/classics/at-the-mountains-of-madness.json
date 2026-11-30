@@ -1,0 +1,96 @@
+{
+ "slug": "at-the-mountains-of-madness",
+ "rank": 67,
+ "built": "2026-11-30",
+ "pg": 70652,
+ "title": "At the Mountains of Madness",
+ "author": "H. P. Lovecraft",
+ "blurb": "\"At the mountains of madness\" by H. P. Lovecraft is a science-fiction and cosmic horror novella written in 1931 and published in 1936. The story follows Dr. William Dyer as he recounts a catastrophic Antarctic expedition in 1930, hoping to prevent future explorers from returning.",
+ "genres": [
+  "Mystery & crime",
+  "Science fiction & fantasy",
+  "Horror & gothic"
+ ],
+ "minutes": 180,
+ "short": "At the Mountains of Madness",
+ "chapters": 3,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Danforth",
+     "also": [],
+     "line": "Thenceforward the ten of us—but the student Danforth and myself above all others—were to face a hideously amplified world of lurking horrors which nothing can erase from our emotions, and which we would refrain from sharing with mankind in…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lake",
+     "also": [],
+     "line": "McTighe, who had hastily translated a few high spots as they came from the droning receiving set, wrote out the entire message from his shorthand version, as soon as Lake's operator signed off.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Pabodie",
+     "also": [],
+     "line": "Dyer and Pabodie have read Necronomicon and seen Clark Ashton Smith's nightmare paintings based on text, and will understand when I speak of Elder Things supposed to have created all earth life as jest or mistake.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "McTighe",
+     "also": [],
+     "line": "McTighe, who had hastily translated a few high spots as they came from the droning receiving set, wrote out the entire message from his shorthand version, as soon as Lake's operator signed off.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Captain Douglas",
+     "also": [],
+     "line": "…congratulations as soon as the Arkham's operator had repeated back the descriptive parts as requested; and my example was followed by Sherman from his station at the McMurdo Sound supply cache, as well as by Captain Douglas of the Arkham .",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Ones",
+     "also": [],
+     "line": "They were the great \"Old Ones\" that had filtered down from the stars when earth was young—the beings whose substance an alien evolution had shaped, and whose powers were such as this planet had never bred.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Gedney",
+     "also": [],
+     "line": "There were eleven known dead, young Gedney was missing.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Queen Mary Land",
+     "also": [
+      "Queen Mary"
+     ],
+     "line": "Their northern end must likewise be visible from the long antarctic circle coast line at Queen Mary Land.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  }
+ ]
+}

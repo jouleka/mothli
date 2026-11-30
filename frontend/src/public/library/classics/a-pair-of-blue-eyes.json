@@ -1,0 +1,598 @@
+{
+ "slug": "a-pair-of-blue-eyes",
+ "rank": 109,
+ "built": "2026-11-30",
+ "pg": 224,
+ "title": "A Pair of Blue Eyes",
+ "author": "Thomas Hardy",
+ "blurb": "\"A Pair of Blue Eyes\" by Thomas Hardy is a novel written during the late 19th century. This work explores themes of love and social class through the experiences of Elfride Swancourt, a young woman navigating her emotions and relationships in a rural English setting.",
+ "genres": [
+  "Romance"
+ ],
+ "minutes": 526,
+ "short": "A Pair of Blue Eyes",
+ "chapters": 43,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 3,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Widow",
+     "also": [],
+     "line": "CHARLOTTE TROYTON a rich Widow",
+     "from": 3,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mr. Hewby",
+     "also": [],
+     "line": "“Is he Mr. Hewby’s partner?”",
+     "from": 4,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Elfride",
+     "also": [],
+     "line": "After finishing her household supervisions Elfride became restless, and several times left the room, ascended the staircase, and knocked at her father’s chamber-door.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Stephen Smith",
+     "also": [
+      "Mr. Stephen Smith",
+      "Stephen"
+     ],
+     "line": "Stephen Smith, who has hitherto been hidden from us by the darkness, was at this time of his life but a youth in appearance, and barely a man in years.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Swancourt",
+     "also": [],
+     "line": "Elfride hastened to say she was sorry to tell him that Mr. Swancourt was not able to receive him that evening, and gave the reason why.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Hedger Luxellian",
+     "also": [
+      "Lord Luxellian"
+     ],
+     "line": "“That’s Endelstow House, Lord Luxellian’s,” said the driver.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Swancourt",
+     "also": [],
+     "line": "“I am Miss Swancourt,” said Elfride.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Smith",
+     "also": [],
+     "line": "Mr. Smith replied, in a voice boyish by nature and manly by art, that he was very sorry to hear this news; but that as far as his reception was concerned, it did not matter in the least.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Charles",
+     "also": [],
+     "line": "But once in ancient times one of ’em, when he was at work, changed clothes with King Charles the Second, and saved the king’s life.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Master Charley",
+     "also": [],
+     "line": "Now, that was very nice of Master Charley?”",
+     "from": 5,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Miss Elfride",
+     "also": [],
+     "line": "Miss Elfride’s image chose the form in which she was beheld during these minutes of singing, for her permanent attitude of visitation to Stephen’s eyes during his sleeping and waking hours in after days.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "William Worm",
+     "also": [],
+     "line": "Her start of amazement at the sight of the visitor coming forth from under the stairs proved that she had not been expecting this surprising flank movement, which had been originated entirely by the ingenuity of William Worm.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Master Smith",
+     "also": [],
+     "line": "After breakfast, but not before, I shall be good for a ten miles’ walk, Master Smith.”",
+     "from": 7,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Dr. Brown",
+     "also": [],
+     "line": "…and shelves, more or less laden with books, the prominent titles of which were Dr. Brown’s “Notes on the Romans,” Dr. Smith’s “Notes on the Corinthians,” and Dr. Robinson’s “Notes on the Galatians, Ephesians, and Philippians,” just saved…",
+     "from": 7,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Dr. Smith",
+     "also": [],
+     "line": "…books, the prominent titles of which were Dr. Brown’s “Notes on the Romans,” Dr. Smith’s “Notes on the Corinthians,” and Dr. Robinson’s “Notes on the Galatians, Ephesians, and Philippians,” just saved the character of the place, in…",
+     "from": 7,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Dr. Robinson",
+     "also": [],
+     "line": "…Dr. Brown’s “Notes on the Romans,” Dr. Smith’s “Notes on the Corinthians,” and Dr. Robinson’s “Notes on the Galatians, Ephesians, and Philippians,” just saved the character of the place, in spite of a girl’s doll’s-house standing above…",
+     "from": 7,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Capricious",
+     "also": [],
+     "line": "“Any further explanation?” said Miss Capricious, pouting.",
+     "from": 7,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Queen Anne",
+     "also": [],
+     "line": "A woman with a double chin and thick neck, like Queen Anne by Dahl, threw open the lodge gate, a little boy standing behind her.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Miss Somebody",
+     "also": [],
+     "line": "“You wrote a letter to a Miss Somebody; I saw it in the letter-rack.”",
+     "from": 9,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Henry Knight",
+     "also": [
+      "Mr. Knight",
+      "Knight"
+     ],
+     "line": "“I learnt from a book lent me by my friend Mr. Knight, the noblest man in the world.”",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Elfie",
+     "also": [
+      "Elfie"
+     ],
+     "line": "“And shall nothing else affect us—shall nothing beyond my nature be a part of my quality in your eyes, Elfie?”",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Unity",
+     "also": [],
+     "line": "They have had such hairbreadth escapes, haven’t they, Unity?” she continued to the parlour-maid who was standing at the door.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Clever",
+     "also": [],
+     "line": "“Save me, then, and let that Mr. Clever of yours drown.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Dr. Somebody",
+     "also": [],
+     "line": "“Dr. Somebody’s academy,” she said simply.",
+     "from": 11,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "John Smith",
+     "also": [
+      "John"
+     ],
+     "line": "My father is John Smith, Lord Luxellian’s master-mason, who lives under the park wall by the river.”",
+     "from": 11,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mrs. Jethway",
+     "also": [],
+     "line": "“Come in,” he said; “it is only Martin Cannister, come for a copy of the register for poor Mrs. Jethway.”",
+     "from": 12,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Martin Cannister",
+     "also": [
+      "Mr. Cannister"
+     ],
+     "line": "Martin Cannister, the sexton, was rather a favourite with Elfride.",
+     "from": 12,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Mrs. Smith",
+     "also": [],
+     "line": "Mrs. Smith was a matron whose countenance addressed itself to the mind rather than to the eye, though not exclusively.",
+     "from": 13,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Mrs. Troyton",
+     "also": [],
+     "line": "“That, sir, is Mrs. Troyton, a widder wi’ a mint o’ money.",
+     "from": 14,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mrs. Buckle",
+     "also": [],
+     "line": "Mrs. Buckle, the landlady, came to the door to meet her.",
+     "from": 14,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mrs. Swancourt",
+     "also": [],
+     "line": "Mrs. Swancourt moved forward, took her step-daughter’s hand, then kissed her.",
+     "from": 15,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Miss Bicknell",
+     "also": [],
+     "line": "They knew I went to Plymouth, and I have stayed there a night now and then with Miss Bicknell.",
+     "from": 15,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Dr. Wray",
+     "also": [],
+     "line": "Hewby has mentioned it to me, and I have been to Dr. Wray, who says I shall acclimatise without much illness.",
+     "from": 16,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Mr. Puff",
+     "also": [],
+     "line": "“Really, Charlotte,” said the vicar, “you see as much in faces as Mr. Puff saw in Lord Burleigh’s nod.”",
+     "from": 17,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Lord Burleigh",
+     "also": [],
+     "line": "“Really, Charlotte,” said the vicar, “you see as much in faces as Mr. Puff saw in Lord Burleigh’s nod.”",
+     "from": 17,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Sir Walter Scott",
+     "also": [],
+     "line": "It proves that you were clever enough to make him think of Sir Walter Scott, which is a great deal.”",
+     "from": 18,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Lady Teazle",
+     "also": [],
+     "line": "Elfride looked as guilty and crestfallen as Lady Teazle at the dropping of the screen.",
+     "from": 20,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Dr. Granson",
+     "also": [],
+     "line": "A man was straightway despatched on horseback to Castle Boterel, and the gentleman known as Dr. Granson came in the course of the afternoon.",
+     "from": 21,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Nature",
+     "also": [],
+     "line": "Stephen was hardly philosopher enough to avail himself of Nature’s offer.",
+     "from": 13,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Mrs. Worm",
+     "also": [],
+     "line": "Mrs. Worm, who had been all this time engaged in closing her umbrella, corroborated this statement, and now, coming indoors, showed herself to be a wide-faced, comfortable-looking woman, with a wart upon her cheek, bearing a small tuft of…",
+     "from": 26,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Master Lickpan",
+     "also": [
+      "Lickpan"
+     ],
+     "line": "“Yes,” said Lickpan, “that there old familiar joke have been in our family for generations, I may say.",
+     "from": 26,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Uncle Levi",
+     "also": [
+      "Levi"
+     ],
+     "line": "Yes, grandfer was a clever chap, as ye say; but I knowed a cleverer. ’Twas my uncle Levi.",
+     "from": 26,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mrs. Barbara Worm",
+     "also": [],
+     "line": "Mrs. Barbara Worm, not wishing to take any mean advantage of persons in a muddle by observing them, removed her bonnet and mantle with eyes fixed upon the flowers in the plot outside the door.",
+     "from": 26,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mr. Glim",
+     "also": [],
+     "line": "Mr. Glim, the curate, calls occasionally, but the Swancourts don’t come into the village now any more than to drive through it.",
+     "from": 26,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Lord George",
+     "also": [],
+     "line": "Better move Lord George first, I suppose, Simeon?”",
+     "from": 29,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Simeon",
+     "also": [],
+     "line": "Better move Lord George first, I suppose, Simeon?”",
+     "from": 29,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Master Stephy",
+     "also": [],
+     "line": "“Yes, ’tis Master Stephy, sure enough.",
+     "from": 29,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Lady Jane",
+     "also": [],
+     "line": "“And that I be eating my onion close to dainty Lady Jane’s nose, and she can’t smell me.”",
+     "from": 29,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Miss Handsome-does",
+     "also": [],
+     "line": "“Poor Miss Handsome-does cuts but a sorry figure beside Miss Handsome-is in every man’s eyes, your own not excepted, Mr. Knight, though it pleases you to throw off so,” said Elfride saucily.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Miss Handsome-is",
+     "also": [],
+     "line": "“Poor Miss Handsome-does cuts but a sorry figure beside Miss Handsome-is in every man’s eyes, your own not excepted, Mr. Knight, though it pleases you to throw off so,” said Elfride saucily.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Mrs. Snewson",
+     "also": [],
+     "line": "…in person, and the second brought up the luggage, under the supervision of Mrs. Snewson, Mrs. Swancourt’s maid—and for the last fortnight Elfride’s also; for although the younger lady had never been accustomed to any such attendant at…",
+     "from": 32,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Love",
+     "also": [],
+     "line": "“O Love, who bewailest The frailty of all things here, Why choose you the frailest For your cradle, your home, and your bier!”",
+     "from": 6,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Doctor Granson",
+     "also": [],
+     "line": "“I think that as I know where Doctor Granson lives,” said Lord Luxellian, “I had better run for him whilst you stay here.”",
+     "from": 36,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Mr. Coole",
+     "also": [],
+     "line": "The door opened to admit the surgeon, Lord Luxellian, and a Mr. Coole, coroner for the division (who had been attending at Castle Boterel that very day, and was having an after-dinner chat with the doctor when Lord Luxellian arrived); next…",
+     "from": 36,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Mr. Granson",
+     "also": [],
+     "line": "Mr. Granson, after a cursory examination, pronounced the woman dead from suffocation, induced by intense pressure on the respiratory organs; and arrangements were made that the inquiry should take place on the following morning, before the…",
+     "from": 36,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Mrs. Trewen",
+     "also": [],
+     "line": "Yes, and we could stay in no longer; and I took Mrs. Trewen upon my arm directly we’d had a cup of tea, and out we came.",
+     "from": 39,
+     "from_label": "Chapter 37"
+    },
+    {
+     "name": "Mrs. Joakes",
+     "also": [],
+     "line": "I’d no sooner got to market than Mrs. Joakes rushed up to me in the eyes of the town and said, ‘My dear Mrs. Smith, now you must be tired with your walk!",
+     "from": 39,
+     "from_label": "Chapter 37"
+    },
+    {
+     "name": "Mr. Trewen",
+     "also": [],
+     "line": "“Actually Mr. Trewen, the bank-manager, and his wife.”",
+     "from": 39,
+     "from_label": "Chapter 37"
+    }
+   ]
+  }
+ ]
+}

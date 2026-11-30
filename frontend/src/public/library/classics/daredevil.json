@@ -1,0 +1,519 @@
+{
+ "slug": "daredevil",
+ "rank": 255,
+ "built": "2026-11-30",
+ "pg": 75998,
+ "title": "Daredevil",
+ "author": "Leslie Charteris",
+ "blurb": "\"Daredevil\" by Leslie Charteris is a novel written in the late 1920s. It centers on crime, suspense, and adventure, featuring a cast of tenacious detectives, bold villains, and ordinary people caught in extraordinary circumstances.",
+ "genres": [
+  "Adventure",
+  "Mystery & crime"
+ ],
+ "minutes": 394,
+ "short": "Daredevil",
+ "chapters": 30,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Storm",
+     "also": [],
+     "line": "Storm, who was Storm—so perfectly did the name fit him that it was impossible to think of him as anything else—Storm, the reckless, daredevil trouble-hunter with the heart of a crusader....",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Teal",
+     "also": [],
+     "line": "Mr. Teal conveyed a wafer of chewing gum to his mouth and champed meditatively.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Inspector Teal",
+     "also": [],
+     "line": "Storm went to his own room, and shortly after Inspector Teal arrived to make his report.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Joe Blaythwayt",
+     "also": [
+      "Mr. Blaythwayt",
+      "Blaythwayt"
+     ],
+     "line": "Look here, Mr. Blaythwayt, will you wrap that letter up exactly as it came, envelope and all, and send it round at once by special messenger? ...",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Hannassay",
+     "also": [
+      "Hannassay"
+     ],
+     "line": "Wherefore she went to Lord Hannassay, because he seemed to be the only friend of her father's who was in England.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Arden",
+     "also": [],
+     "line": "Mr. Arden, when a lot of old lags all start reforming at once my nose itches!\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Smiler Hawthorne",
+     "also": [],
+     "line": "Probably Susan Hawthorne got a lot of her courage and independence from her father, old Smiler Hawthorne, who in his time had been nearly everything and nearly everywhere—a tall, grizzled man who was generally broke but always unbeatable.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mattock",
+     "also": [],
+     "line": "Mattock's manner did not encourage further conversation, but it took a lot to put off Mr. Teal.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Snooper",
+     "also": [],
+     "line": "Mr. Teal considered himself lucky to find him in residence, for Snooper was a man of erratic habits and rarely attended to his business in person.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Joan Sands",
+     "also": [
+      "Mister Sands",
+      "Joan"
+     ],
+     "line": "Mattock fell in with Joan Sands, Birdie's sister.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Birdie",
+     "also": [],
+     "line": "He's a born crook—his mother was a crook and all his fathers were crooks, and Birdie was brought up as a crook, Borstal trained.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Brome",
+     "also": [],
+     "line": "If Mr. Brome did not squawk derisively, his elevated archidiaconal eyebrows rendered such a lamentable exhibition unnecessary.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir John Marker",
+     "also": [],
+     "line": "\"That was received this morning by the Home Secretary, Sir John Marker,\" said Storm.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Eddie",
+     "also": [
+      "Eddie"
+     ],
+     "line": "\"Don't know 'em,\" said Eddie.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Oscar Raegenssen",
+     "also": [
+      "Raegenssen"
+     ],
+     "line": "\"Raegenssen's.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Captain Arden",
+     "also": [],
+     "line": "\"I'm Captain Arden, attached to the Special Branch at Scotland Yard.\"",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Gat Morini",
+     "also": [
+      "Morini",
+      "Gat"
+     ],
+     "line": "I looked up Lew Mecklen and Gat Morini this morning, and they greeted me like a long-lost brother—which isn't like Lew and the gentle Gat.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Susan Hawthorne",
+     "also": [
+      "Susan"
+     ],
+     "line": "And Susan Hawthorne faced a blank future with a smile that was reminiscent of old Smiler's cheeriest effort, which you only saw when things were very black and the proposition to be tackled was exceeding tough.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mecklen",
+     "also": [],
+     "line": "Find out where they took Mecklen, and ring me here.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Hawthorne",
+     "also": [],
+     "line": "\"She's a nice kid, that Miss Hawthorne,\" observed the somniloquent Mr. Teal, as Storm put down the instrument.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Triangle",
+     "also": [],
+     "line": "And as for the Triangle—I don't suppose I shall ever go to heaven, but I certainly don't intend to go to Aylesbury!",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Kit Arden",
+     "also": [
+      "Kit"
+     ],
+     "line": "He said nothing—that wouldn't have been Kit Arden, known as Storm wherever soldiers of fortune were gathered together.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Mannering",
+     "also": [],
+     "line": "\"I shall probably lunch with Mr. Mannering,\" she mocked him back.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Bulsaid",
+     "also": [],
+     "line": "We are equally astounded that a man of such scientific prestige as Mr. Bulsaid should have wasted his time in preparing it.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Bill Kennedy",
+     "also": [
+      "Bill",
+      "Mr. Kennedy",
+      "Kennedy"
+     ],
+     "line": "\"You can take it from me, Bill,\" he informed that gentleman, \"that Hannassay's new typist's all right.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Christopher Arden",
+     "also": [],
+     "line": "FURTHER BE IT KNOWN that the lives of those who set themselves to track down the Alpha Triangle are forfeit, and this sentence will be first carried out upon the persons of Captain Christopher Arden and Inspector Claud Eustace Teal.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Inspector Claud Eustace Teal",
+     "also": [],
+     "line": "FURTHER BE IT KNOWN that the lives of those who set themselves to track down the Alpha Triangle are forfeit, and this sentence will be first carried out upon the persons of Captain Christopher Arden and Inspector Claud Eustace Teal.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Home Secretary",
+     "also": [],
+     "line": "\"That was received this morning by the Home Secretary, Sir John Marker,\" said Storm.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Cork",
+     "also": [],
+     "line": "Cork, Storm's valet, was a man with aggrieved eyebrows and a disapproving mouth.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Sir Brodie Smethurst",
+     "also": [],
+     "line": "The Chief, Sir Brodie Smethurst, was the last to arrive, and with him came a man whom no one present with the exception of Storm had expected to see.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Ezra Surcon",
+     "also": [
+      "Mr. Surcon",
+      "Surcon"
+     ],
+     "line": "There was a man named Ezra Surcon who owned much land in London.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Chief",
+     "also": [],
+     "line": "Here's the report of the Chief of the Sûreté: 'Sans doute, quelqu'un a causé.... ' Sorry, you don't talk the lingo, do you?",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Torino",
+     "also": [],
+     "line": "Accompanied by Torino, he retraced his steps laboriously, for the tunnel had a distinct upward gradient from the point where the engine was working.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Carl Schewesen",
+     "also": [],
+     "line": "A drama of real life is locked up in the news of the death of the Austrian scientist, Carl Schewesen, who was deported from England some years ago.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mr. Charman",
+     "also": [],
+     "line": "An' I may say, Mr. Charman, that a softer crib 'as yet to be builded.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Apex",
+     "also": [],
+     "line": "And the Apex is paying for it and offering you an allowance of two thousand a year for overhead expenses.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Prester John",
+     "also": [
+      "John"
+     ],
+     "line": "And Prester John hasn't cracked a crib for two months—and I know he was hard up two months ago.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. John",
+     "also": [],
+     "line": "The facetious parent who, while replete with beer, had bestowed upon Mr. John the prænomen of Prester must have been gifted with second sight.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Mr. Wrigley",
+     "also": [],
+     "line": "…herd, but it was obvious that puzzlement was seething within his placid bulk—the symptom was the exaggerated precision with which his jaws chewed from side to side the plastic sweetmeat of Mr. Wrigley—and Storm was privately amused.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Voice",
+     "also": [],
+     "line": "At last the rehearsal seemed to satisfy the Voice, and he was dismissed.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Colonel Dayne",
+     "also": [],
+     "line": "\"Colonel Dayne?\"",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Uncle Claud Eustace",
+     "also": [],
+     "line": "\"Come right in and open your sweet heart to old Uncle Claud Eustace.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Terry",
+     "also": [],
+     "line": "I'll give Terry a ring, and he'll come round and fix everything for you.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Hyde",
+     "also": [],
+     "line": "…the same way, her subconscious mind had so scoffed at the idea of Oscar Raegenssen being no more than the Mr. Hyde of somebody else's Dr. Jekyll, that the censor on guard between conscious and subconscious had barred out the suggestion.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Dr. Jekyll",
+     "also": [],
+     "line": "…the same way, her subconscious mind had so scoffed at the idea of Oscar Raegenssen being no more than the Mr. Hyde of somebody else's Dr. Jekyll, that the censor on guard between conscious and subconscious had barred out the suggestion.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Mr. Fawkes",
+     "also": [],
+     "line": "When I started this pestilential job it was June, and now they're already lettin' off fireworks and burning the image of Mr. Fawkes.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Dr. Malleson",
+     "also": [],
+     "line": "I want each of you to take two hairs from Raegenssen's beard, and lay them on the sheet of paper Dr. Malleson has laid out for them.\"",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Mr. Schwesen",
+     "also": [],
+     "line": "Before Mr. Schwesen could utter a suitable reply, Teal had yanked him halfway across the place and smothered him in a stifling bear-hug.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Mr. Nitrogen Trichloride",
+     "also": [],
+     "line": "And how's Mr. Nitrogen Trichloride this merry morning?\"",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Jimmy",
+     "also": [],
+     "line": "\"Couldn't you and Jimmy have done better than this on six thousand?\"",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Assistant Commissioner William",
+     "also": [],
+     "line": "Mr. Assistant Commissioner William Kennedy glared at Mr. Central Detective-Inspector Teal, and Mr. Teal stared sombrely back at Mr. Kennedy with sleepy eyes.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mr. Central Detective-Inspector Teal",
+     "also": [],
+     "line": "Mr. Assistant Commissioner William Kennedy glared at Mr. Central Detective-Inspector Teal, and Mr. Teal stared sombrely back at Mr. Kennedy with sleepy eyes.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  }
+ ]
+}

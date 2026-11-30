@@ -1,0 +1,854 @@
+{
+ "slug": "the-blue-fairy-book",
+ "rank": 232,
+ "built": "2026-11-30",
+ "pg": 503,
+ "title": "The Blue Fairy Book",
+ "author": "Andrew Lang",
+ "blurb": "\"The Blue Fairy Book\" by Andrew Lang is a collection of fairy tales published in 1889. This groundbreaking volume launched a revolutionary series that transformed children's literature.",
+ "genres": [
+  "Adventure",
+  "Children’s",
+  "Myths & folklore"
+ ],
+ "minutes": 517,
+ "short": "The Blue Fairy Book",
+ "chapters": 41,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 4,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Fairy",
+     "also": [],
+     "line": "The King said to himself that this would not be very difficult, and he left the Fairy, determined to grind the cat’s tail to powder rather than not tread on it at all.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Prince Hyacinth",
+     "also": [
+      "Hyacinth"
+     ],
+     "line": "But after all, they had not been married very long when the King died, and the Queen had nothing left to care for but her little son, who was called Hyacinth.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Prince Desir",
+     "also": [],
+     "line": "(1) Le Prince Desir et la Princesse Mignonne.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Madame Leprince de Beaumont",
+     "also": [],
+     "line": "Par Madame Leprince de Beaumont.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Wind",
+     "also": [],
+     "line": "…to ride for a great many days, and for a long and wearisome time, before she got there; but at last she did arrive, and then she asked the East Wind if he could tell her the way to the Prince who dwelt east of the sun and west of the moon.",
+     "from": 5,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "White Bear",
+     "also": [],
+     "line": "“Will you give me your youngest daughter?” said the White Bear; “if you will, you shall be as rich as you are now poor.”",
+     "from": 5,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Yellow Dwarf",
+     "also": [
+      "Mr. Dwarf",
+      "Dwarf"
+     ],
+     "line": "“Oh! you have a daughter,” cried the Yellow Dwarf (who was so called because he was a dwarf and had such a yellow face, and lived in the orange tree).",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Desert",
+     "also": [],
+     "line": "So she made up her mind that she would go and consult the Fairy of the Desert about it, especially as she had often heard how wise she was, and she thought that at the same time she might ask her advice as to whether it would be as well to…",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Bellissima",
+     "also": [],
+     "line": "All the prose and the poetry that was written just then was about Bellissima—for that was the Princess’s name—and all the bonfires that they had were made of these verses, which crackled and sparkled better than any other sort of wood.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Gold Mines",
+     "also": [],
+     "line": "The King of the Gold Mines sent such immense sums of money that the whole sea was covered with the ships that brought it.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mermaid",
+     "also": [],
+     "line": "As he hesitated the Mermaid, who guessed his thoughts, said to him:",
+     "from": 6,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Red Riding-Hood",
+     "also": [],
+     "line": "Little Red Riding-Hood set out immediately to go to her grandmother, who lived in another village.",
+     "from": 7,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Wolf",
+     "also": [],
+     "line": "The Wolf began to run as fast as he could, taking the nearest way, and the little girl went by that farthest about, diverting herself in gathering nuts, running after butterflies, and making nosegays of such little flowers as she met with.",
+     "from": 7,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Day",
+     "also": [],
+     "line": "He went to find out little Day, and saw him with a little foil in his hand, with which he was fencing with a great monkey, the child being then only three years of age.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Morning",
+     "also": [],
+     "line": "The poor man, knowing very well that he must not play tricks with Ogresses, took his great knife and went up into little Morning’s chamber.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Ogress",
+     "also": [],
+     "line": "He took him up in his arms and carried him to his wife, that she might conceal him in her chamber along with his sister, and in the room of little Day cooked up a young kid, very tender, which the Ogress found to be wonderfully good.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Cinderella",
+     "also": [],
+     "line": "However, Cinderella, notwithstanding her mean apparel, was a hundred times handsomer than her sisters, though they were always dressed very richly.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Charlotte",
+     "also": [],
+     "line": "Ah! dear Miss Charlotte, do lend me your yellow suit of clothes which you wear every day.”",
+     "from": 9,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Sultan",
+     "also": [],
+     "line": "One day Aladdin heard an order from the Sultan proclaimed that everyone was to stay at home and close his shutters while the Princess, his daughter, went to and from the bath.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Prince Aladdin",
+     "also": [
+      "Aladdin"
+     ],
+     "line": "There once lived a poor tailor, who had a son called Aladdin, a careless, idle boy who would do nothing but play ball all day long in the streets with little idle boys like himself.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Vizier",
+     "also": [],
+     "line": "She hesitated, so the Sultan sent away all but the Vizier, and bade her speak frankly, promising to forgive her beforehand for anything she might say.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Fatima",
+     "also": [],
+     "line": "The false Fatima, who wished for nothing better, consented, but kept his veil down for fear of discovery.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Miss Miller-maid",
+     "also": [],
+     "line": "Suddenly the door opened, and in stepped a tiny little man and said: “Good-evening, Miss Miller-maid; why are you crying so bitterly?",
+     "from": 12,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Beauty",
+     "also": [],
+     "line": "So they all loaded their father with commissions for jewels and dresses which it would have taken a fortune to buy; only Beauty, feeling sure that it was of no use, did not ask for anything.",
+     "from": 13,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Beast",
+     "also": [],
+     "line": "Turning round, he saw a frightful Beast, which seemed to be very angry and said, in a terrible voice:",
+     "from": 13,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Master-maid",
+     "also": [],
+     "line": "“You have certainly been talking to my Master-maid, for you never got that out of your own head,” said the giant.",
+     "from": 14,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Lord Marquis",
+     "also": [
+      "Marquis"
+     ],
+     "line": "“I have brought you, sir, a rabbit of the warren, which my noble lord the Marquis of Carabas” (for that was the title which puss was pleased to give his master) “has commanded me to present to your majesty from him.”",
+     "from": 16,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Master Cat",
+     "also": [
+      "Cat"
+     ],
+     "line": "The Cat, who heard all this, but made as if he did not, said to him with a grave and serious air:",
+     "from": 16,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Monsieur Puss",
+     "also": [],
+     "line": "Monsieur Puss came at last to a stately castle, the master of which was an ogre, the richest had ever been known; for all the lands which the King had then gone over belonged to this castle.",
+     "from": 16,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Felicia",
+     "also": [],
+     "line": "Felicia, who was very gentle, said nothing, but stood up crying quietly; while Bruno, for that was her brother’s name, sat comfortably by the fire.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Bruno",
+     "also": [],
+     "line": "Felicia, who was very gentle, said nothing, but stood up crying quietly; while Bruno, for that was her brother’s name, sat comfortably by the fire.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Prince Pink",
+     "also": [],
+     "line": "I could only bring Prince Pink to the place where you were being brought up, hoping that when you grew up he might love you, and by your care be restored to his natural form.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Love",
+     "also": [],
+     "line": "I see no more My Love, who yet my sadness cheers.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Gray Sisters",
+     "also": [],
+     "line": "Now first you must go to the Three Gray Sisters, who live far off in the north, and are so very cold that they have only one eye and one tooth among the three.",
+     "from": 20,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Frisk",
+     "also": [],
+     "line": "When he got back to his lodging he went to bed without eating any supper, and his little dog, who was called Frisk, couldn’t eat any either, but came and lay down close to him.",
+     "from": 21,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Galifron",
+     "also": [],
+     "line": "There is a prince not far from here whose name is Galifron, who once wanted to marry me, but when I refused he uttered the most terrible threats against me, and vowed that he would lay waste my country.",
+     "from": 21,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Dame Carp",
+     "also": [],
+     "line": "As soon as Dame Carp felt the refreshing coolness of the water she sank down joyfully to the bottom of the river, then, swimming up to the bank quite boldly, she said:",
+     "from": 21,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Sir Charming",
+     "also": [],
+     "line": "“Sir Charming,” answered she, “all the reasons you have given me are very good ones, and I assure you that I should have more pleasure in obliging you than anyone else, but you must know that a month ago as I was walking by the river with…",
+     "from": 21,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Princess Goldilock",
+     "also": [],
+     "line": "Take this, it is Princess Goldilock’s ring.",
+     "from": 21,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Prince Charming",
+     "also": [],
+     "line": "Everybody was delighted that he should be king, and the wedding, which took place at once, was the prettiest that can be imagined, and Prince Charming and Princess Goldilocks lived happily ever after.(1)",
+     "from": 21,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Mr. Whittington",
+     "also": [
+      "Whittington"
+     ],
+     "line": "This pleased little Whittington very much, as he wanted to see London sadly, for he had heard that the streets were paved with gold, and he was willing to get a bushel of it; but how great was his disappointment, poor boy! when he saw the…",
+     "from": 22,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mr. Fitzwarren",
+     "also": [],
+     "line": "In this situation, and fainting for want of food, he laid himself down at the door of one Mr. Fitzwarren, a merchant, where the cook saw him, and, being an ill-natured hussy, ordered him to go about his business or she would scald him.",
+     "from": 22,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "Well, I’ll go back again, and bear all the pummelling and ill-usage of Cicely rather than miss the opportunity of being Lord Mayor!",
+     "from": 22,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Miss Alice",
+     "also": [],
+     "line": "At last Miss Alice, his master’s daughter, was informed of it, and then she took compassion on the poor boy, and made the servants treat him kindly.",
+     "from": 22,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Miss Puss",
+     "also": [],
+     "line": "He immediately put down Miss Puss, who killed a great number of them.",
+     "from": 22,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mrs. Cicely",
+     "also": [],
+     "line": "So home he went, and happily got into the house and about his business before Mrs. Cicely made her appearance.",
+     "from": 22,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Sir Richard",
+     "also": [],
+     "line": "Sir Richard many years before his death constantly fed a great number of poor citizens, built a church and a college to it, with a yearly allowance for poor scholars, and near it erected a hospital.",
+     "from": 22,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Princes",
+     "also": [],
+     "line": "The three Princes were greatly surprised by their father’s sudden fancy for a little dog, but as it gave the two younger ones a chance they would not otherwise have had of being king, and as the eldest was too polite to make any objection…",
+     "from": 18,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Sir Sheep",
+     "also": [
+      "Sheep"
+     ],
+     "line": "“Come with me, madam,” said the Sheep; “I offer you a hiding-place which you only will know of, and where you will be mistress of everything you see.”",
+     "from": 23,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Patypata",
+     "also": [],
+     "line": "The Princess and the Captain of the Guard were talking so earnestly that they did not think of Patypata, but she had overheard all they said, and now came and threw herself at Miranda’s feet.",
+     "from": 23,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Grabugeon",
+     "also": [],
+     "line": "The monkey was called Grabugeon, and the little dog Tintin.",
+     "from": 23,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Madam Ragotte",
+     "also": [
+      "Ragotte"
+     ],
+     "line": "“‘Why, Ragotte,’ I said, for that was the fairy’s name, ‘what is the meaning of all this?",
+     "from": 23,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Tintin",
+     "also": [],
+     "line": "“Such a good little dog as I am,” cried Tintin, “could not think of letting either of you die for his mistress.",
+     "from": 23,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Princess Miranda",
+     "also": [],
+     "line": "…for news—and they always brought the very best kinds), it was announced that the sister of the Princess Miranda was going to be married to a great Prince, and that nothing could be more splendid than all the preparations for the wedding.",
+     "from": 23,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Queen Miranda",
+     "also": [],
+     "line": "“Long live Queen Miranda!”",
+     "from": 23,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Ogre",
+     "also": [],
+     "line": "As they began to be a little warm they heard three or four great raps at the door; this was the Ogre, who had come home.",
+     "from": 24,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Thumb",
+     "also": [],
+     "line": "Little Thumb heard every word that had been spoken; for observing, as he lay in his bed, that they were talking very busily, he got up softly, and hid himself under his father’s stool, that he might hear what they said without being seen.",
+     "from": 24,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Peter",
+     "also": [],
+     "line": "Now, you must know that Peter was her eldest son, whom she loved above all the rest, because he was somewhat carroty, as she herself was.",
+     "from": 24,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Ali Baba",
+     "also": [],
+     "line": "In a town in Persia there dwelt two brothers, one named Cassim, the other Ali Baba.",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Morgiana",
+     "also": [],
+     "line": "The door was opened by the slave Morgiana, whom he knew to be both brave and cunning.",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Cassim",
+     "also": [],
+     "line": "In a town in Persia there dwelt two brothers, one named Cassim, the other Ali Baba.",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Abdallah",
+     "also": [],
+     "line": "She then told Abdallah, her fellow-slave, to set on the pot to make some broth for her master, who had gone to bed.",
+     "from": 25,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Hansel",
+     "also": [],
+     "line": "Once upon a time there dwelt on the outskirts of a large forest a poor woodcutter with his wife and two children; the boy was called Hansel and the girl Grettel.",
+     "from": 26,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Grettel",
+     "also": [],
+     "line": "Once upon a time there dwelt on the outskirts of a large forest a poor woodcutter with his wife and two children; the boy was called Hansel and the girl Grettel.",
+     "from": 26,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Rose-red",
+     "also": [],
+     "line": "Rose-red loved to run about the fields and meadows, and to pick flowers and catch butterflies; but Snow-white sat at home with her mother and helped her in the household, or read aloud to her when there was no work to do.",
+     "from": 27,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Snow-white",
+     "also": [],
+     "line": "Rose-red loved to run about the fields and meadows, and to pick flowers and catch butterflies; but Snow-white sat at home with her mother and helped her in the household, or read aloud to her when there was no work to do.",
+     "from": 27,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Curdken",
+     "also": [],
+     "line": "The youth’s name was Curdken, and the real bride was made to assist him in herding geese.",
+     "from": 28,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Falada",
+     "also": [],
+     "line": "When she wished to get on her horse Falada again, the waiting-maid called out: “I mean to ride Falada: you must mount my beast”; and this too she had to submit to.",
+     "from": 28,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Prince Darling",
+     "also": [],
+     "line": "Prince Darling was very sorry, for he loved his father with all his heart, and he would willingly have given all his kingdoms and all his treasures of gold and silver if they could have kept the good King with him.",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Celia",
+     "also": [],
+     "line": "Her name was Celia, and she was as good as she was beautiful.",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Suliman",
+     "also": [],
+     "line": "…tried to seize the kingdom and divide it between them, but the people, who knew it was their bad counsels which had so changed the Prince, had cut off their heads, and had offered the crown to Suliman, whom the Prince had left in prison.",
+     "from": 30,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Blue Beard",
+     "also": [],
+     "line": "Blue Beard, to engage their affection, took them, with the lady their mother and three or four ladies of their acquaintance, with other young people of the neighborhood, to one of his country seats, where they stayed a whole week.",
+     "from": 31,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Sister Anne",
+     "also": [
+      "Anne"
+     ],
+     "line": "Her sister Anne went up upon the top of the tower, and the poor afflicted wife cried out from time to time:",
+     "from": 31,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Trusty John",
+     "also": [],
+     "line": "Now Trusty John was his favorite servant, and was so called because all his life he had served him so faithfully.",
+     "from": 32,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Mr. Bates",
+     "also": [],
+     "line": "He sent me to Cambridge at fourteen years old, and after studying there three years I was bound apprentice to Mr. Bates, a famous surgeon in London.",
+     "from": 35,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Miss Mary Burton",
+     "also": [],
+     "line": "When I came back I settled in London, and, having taken part of a small house, I married Miss Mary Burton, daughter of Mr. Edmund Burton, hosier.",
+     "from": 35,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Mr. Edmund Burton",
+     "also": [],
+     "line": "When I came back I settled in London, and, having taken part of a small house, I married Miss Mary Burton, daughter of Mr. Edmund Burton, hosier.",
+     "from": 35,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Emperor",
+     "also": [],
+     "line": "I slept about eight hours, as I was told afterward; and it was no wonder, for the physicians, by the Emperor’s orders, had mingled a sleeping draught in the hogsheads of wine.",
+     "from": 35,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Man-Mountain",
+     "also": [],
+     "line": "“This is a list of what we found about the body of the Man-Mountain, who treated us with great civility.”",
+     "from": 36,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Ministers",
+     "also": [],
+     "line": "…protested that I would never be the means of bringing a free and brave people into slavery; and though the wisest of the Ministers were of my opinion, my open refusal was so opposed to his Majesty’s ambition that he could never forgive me.",
+     "from": 38,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Blefuscu",
+     "also": [],
+     "line": "He shall be our ally against our enemies in the island of Blefuscu, and do his utmost to destroy their fleet, which is now preparing to invade us.",
+     "from": 37,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Empress",
+     "also": [],
+     "line": "The Emperor of Blefuscu, with the Empress and the royal family, came out of the palace; and I lay down on my face to kiss their hands, which they graciously gave me.",
+     "from": 39,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Cinderlad",
+     "also": [],
+     "line": "…his crop, and said to his sons—he had three of them, and the third was called Cinderlad—that one of them must go and sleep in the barn on St. John’s night, for it was absurd to let the grass be eaten up again, blade and stalk, as it had…",
+     "from": 40,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Prince Ahmed",
+     "also": [
+      "Ahmed"
+     ],
+     "line": "The eldest of the Princes was called Houssain, the second Ali, the youngest Ahmed, and the Princess, his niece, Nouronnihar.",
+     "from": 41,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Indies",
+     "also": [],
+     "line": "At this discourse of the crier the Prince of the Indies, considering that the principal motive of his travel was to carry the Sultan, his father, home some singular rarity, thought that he could not meet with any which could give him more…",
+     "from": 41,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Prince Houssain",
+     "also": [
+      "Houssain"
+     ],
+     "line": "The eldest of the Princes was called Houssain, the second Ali, the youngest Ahmed, and the Princess, his niece, Nouronnihar.",
+     "from": 41,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Princess Nouronnihar",
+     "also": [
+      "Nouronnihar"
+     ],
+     "line": "The Princess Nouronnihar was the daughter of the younger brother of the Sultan, who died, and left the Princess very young.",
+     "from": 41,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Schaibar",
+     "also": [],
+     "line": "“What! my Queen,” replied Prince Ahmed, “do you say Schaibar is your brother?",
+     "from": 41,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Schiraz",
+     "also": [],
+     "line": "…second brother, who designed to travel into Persia, took the road, having three days after he parted with his brothers joined a caravan, and after four days’ travel arrived at Schiraz, which was the capital of the kingdom of Persia.",
+     "from": 41,
+     "from_label": "Chapter 40"
+    }
+   ]
+  }
+ ]
+}

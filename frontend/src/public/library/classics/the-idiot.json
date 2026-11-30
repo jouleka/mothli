@@ -1,0 +1,853 @@
+{
+ "slug": "the-idiot",
+ "rank": 113,
+ "built": "2026-11-30",
+ "pg": 2638,
+ "title": "The Idiot",
+ "author": "Fyodor Dostoyevsky",
+ "blurb": "\"The Idiot\" by Fyodor Dostoevsky is a novel published serially in 1868–1869. It follows Prince Myshkin, a young nobleman whose Christian goodness and innocence lead worldly society to mistake him for simple-minded.",
+ "genres": [
+  "Classics",
+  "Historical fiction"
+ ],
+ "minutes": 952,
+ "short": "The Idiot",
+ "chapters": 50,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Lebedeff",
+     "also": [],
+     "line": "…after his father died, your excellency, and while he was knocking about—he’s in the debtor’s prison now—I was with him, and he couldn’t do a thing without Lebedeff; and I got to know Nastasia Philipovna and several people at that time.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Nastasia Philipovna",
+     "also": [],
+     "line": "Nastasia Philipovna’s family name is Barashkoff—I know, you see—and she is a very well known lady, indeed, and comes of a good family, too.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Epanchin",
+     "also": [],
+     "line": "I don’t know how Mrs. Epanchin comes into the Muishkin family, but she is descended from the Princess Muishkin, and she, too, is the last of her line.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Totski",
+     "also": [],
+     "line": "…she is, and her name is Nastasia Philipovna Barashkoff, and she lives with Totski, who wishes to get rid of her because he’s growing rather old—fifty-five or so—and wants to marry a certain beauty, the loveliest woman in all…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "General Epanchin",
+     "also": [],
+     "line": "She is connected with one Totski, Afanasy Ivanovitch, a man of considerable property, a director of companies, and so on, and a great friend of General Epanchin, who is interested in the same matters as he is.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Prince Muishkin",
+     "also": [],
+     "line": "Karamsin must mention the family name, of course, in his history—but as an individual—one never hears of any Prince Muishkin nowadays.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lef Nicolaievitch",
+     "also": [
+      "Prince Lef Nicolaievitch"
+     ],
+     "line": "Lef Nicolaievitch?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Zaleshoff",
+     "also": [],
+     "line": "Then I met Zaleshoff—looking like a hair-dresser’s assistant, got up as fine as I don’t know who, while I looked like a tinker.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Pavlicheff",
+     "also": [],
+     "line": "As for Mr. Pavlicheff, who supported you in Switzerland, I know him too—at least, if it was Nicolai Andreevitch of that name?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. General Epanchin",
+     "also": [],
+     "line": "I wrote to Mrs. General Epanchin at the time (she is a distant relative of mine), but she did not answer my letter.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Prince Lef Nicolaievitch Muishkin",
+     "also": [],
+     "line": "“Prince Lef Nicolaievitch Muishkin,” replied the latter, with perfect readiness.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Senka",
+     "also": [],
+     "line": "Of course my mother couldn’t do anything—she’s too old—and whatever brother Senka says is law for her!",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Princess Muishkin",
+     "also": [],
+     "line": "I don’t know how Mrs. Epanchin comes into the Muishkin family, but she is descended from the Princess Muishkin, and she, too, is the last of her line.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Rogojin",
+     "also": [],
+     "line": "“‘Thank your friend Mr. Rogojin for his kind attention,’ says she, and bowed and went off.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Gania",
+     "also": [],
+     "line": "A couple of minutes later the door opened again and the affable voice of Gania cried:",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Madame Epanchin",
+     "also": [],
+     "line": "But they are sure to receive me, I should think; Madame Epanchin will naturally be curious to see the only remaining representative of her family.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Nina Alexandrovna",
+     "also": [],
+     "line": "You would not let her come near your daughters, says Nina Alexandrovna.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Swiss",
+     "also": [],
+     "line": "“Oh, but you’re quite wrong in my particular instance,” said the Swiss patient, quietly.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "General Ivan Fedorovitch Epanchin",
+     "also": [],
+     "line": "General Ivan Fedorovitch Epanchin was standing in the middle of the room, and gazed with great curiosity at the prince as he entered.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Professor Schneider",
+     "also": [],
+     "line": "Pavlicheff had met Professor Schneider in Berlin, and the latter had persuaded him to send the boy to Switzerland, to Schneider’s establishment there, for the cure of his epilepsy, and, five years before this time, the prince was sent off.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "General Ardalion Alexandrovitch",
+     "also": [],
+     "line": "Nina Alexandrovna is the wife of General Ardalion Alexandrovitch, my old brother in arms, with whom, I regret to say, on account of certain circumstances, I am no longer acquainted.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Aglaya",
+     "also": [],
+     "line": "During these last few years all three of the general’s daughters—Alexandra, Adelaida, and Aglaya—had grown up and matured.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Alexandra",
+     "also": [],
+     "line": "All three of the girls were decidedly pretty, even the eldest, Alexandra, who was just twenty-five years old.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Ptitsin",
+     "also": [],
+     "line": "…and ambitious; she had heard much that was interesting of his mother and sister, she had heard of them from Mr. Ptitsin, and would much like to make their acquaintance, but—another question!—would they like to receive her into their house?",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Nastia",
+     "also": [],
+     "line": "The governess took her departure, and another lady came down to fetch Nastia, by Totski’s instructions.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Adelaida",
+     "also": [],
+     "line": "During these last few years all three of the general’s daughters—Alexandra, Adelaida, and Aglaya—had grown up and matured.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Princess Bielokonski",
+     "also": [],
+     "line": "I wish to make sure of you first and then tell my old friend, Princess Bielokonski, about you.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Colia",
+     "also": [],
+     "line": "…took no notice of his sister, and immediately marched Ptitsin out of the room), Nina Alexandrovna addressed a few kind words to the prince and forthwith requested Colia, who had just appeared at the door, to show him to the “middle room.”",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Varia",
+     "also": [],
+     "line": "Varia looks after things, generally, and loses her temper over it.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "General Ivolgin",
+     "also": [],
+     "line": "…one at the end of the passage, close to the kitchen, which was allotted to General Ivolgin, the nominal master of the house, who slept on a wide sofa, and was obliged to pass into and out of his room through the kitchen, and up or…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Kolpakoff",
+     "also": [],
+     "line": "This soldier, Kolpakoff, stole some leather from one of his comrades, intending to sell it, and spent the money on drink.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Prince Nicolai Lvovitch",
+     "also": [],
+     "line": "“A son of my old friend, dear,” he cried; “surely you must remember Prince Nicolai Lvovitch?",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Captain Larionoff",
+     "also": [],
+     "line": "Captain Larionoff, commander of the company, had died; his command was handed over to the prince for the moment.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Ferdishenko",
+     "also": [],
+     "line": "Gania made her acquaintance also, and others were Ferdishenko, an ill-bred, and would-be witty, young clerk, and Ptitsin, a money-lender of modest and polished manners, who had risen from poverty.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Smith",
+     "also": [],
+     "line": "“I remembered there was some quarrel between father and Miss Smith, the Bielokonski’s governess,” said Colia.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Prince Nicolai Ivanovitch Muishkin",
+     "also": [],
+     "line": "“Oh yes, I knew General Epanchin well,” General Ivolgin was saying at this moment; “he and Prince Nicolai Ivanovitch Muishkin—whose son I have this day embraced after an absence of twenty years—and I, were three inseparables.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Parfen",
+     "also": [],
+     "line": "‘There,’ she says, ‘take your earrings, you wretched old miser; although they are ten times dearer than their value to me now that I know what it must have cost Parfen to get them!",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Varvara Ardalionovna",
+     "also": [],
+     "line": "…a few months since, much to the disgust of Gania, at the urgent request of his mother and his sister, Varvara Ardalionovna, who longed to do something to increase the family income a little, and fixed their hopes upon letting lodgings.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "General Sokolovitch",
+     "also": [],
+     "line": "At the same time he fervently hoped that General Sokolovitch and his family would fade away like a mirage in the desert, so that the visitors could escape, by merely returning downstairs.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Madame Terentieff",
+     "also": [],
+     "line": "I wish... to visit Madame Terentieff, the widow of Captain Terentieff, my old subordinate and friend.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Captain Terentieff",
+     "also": [],
+     "line": "I wish... to visit Madame Terentieff, the widow of Captain Terentieff, my old subordinate and friend.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Ivan Fedorovitch",
+     "also": [],
+     "line": "I suppose you haven’t forgotten about tonight, have you, Ivan Fedorovitch?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Ivan Petrovitch Ptitsin",
+     "also": [],
+     "line": "Nina Alexandrovna and her daughter were both seated in the drawing-room, engaged in knitting, and talking to a visitor, Ivan Petrovitch Ptitsin.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Peter",
+     "also": [],
+     "line": "Now if Peter had only been able to step in at this moment with a red bouquet, his little hopes might have made gigantic strides.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Platon",
+     "also": [],
+     "line": "The wretched Platon, who had almost died since yesterday of the reproaches showered upon him, wept on my shoulder.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Nikifor",
+     "also": [],
+     "line": "Well, I had a servant Nikifor who used to do everything for me in my quarters, economized and managed for me, and even laid hands on anything he could find (belonging to other people), in order to augment our household goods; but a…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Countess Sotski",
+     "also": [],
+     "line": "Countess Sotski and Sophia Bespalova, as everyone knew, were coming with white camellia bouquets.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Afanasy Ivanovitch",
+     "also": [],
+     "line": "She is connected with one Totski, Afanasy Ivanovitch, a man of considerable property, a director of companies, and so on, and a great friend of General Epanchin, who is interested in the same matters as he is.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Salaskin",
+     "also": [],
+     "line": "…I’m sorry to say I haven’t had an opportunity of finding out all day; but I received a letter from Moscow, while I was in Switzerland, from a Mr. Salaskin, and he acquaints me with the fact that I am entitled to a very large inheritance.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Daria Alexeyevna",
+     "also": [],
+     "line": "“H’m! very well, Daria Alexeyevna; you have not stolen anything—agreed.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Paparchin",
+     "also": [],
+     "line": "He had never known her, but she was his mother’s own sister, the daughter of a Moscow merchant, one Paparchin, who had died a bankrupt.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Hippolyte",
+     "also": [],
+     "line": "Hippolyte is an extremely clever boy, but so prejudiced.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Lizabetha Prokofievna",
+     "also": [],
+     "line": "When the prince ceased speaking all were gazing merrily at him—even Aglaya; but Lizabetha Prokofievna looked the jolliest of all.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Anisia",
+     "also": [],
+     "line": "He does not know—how should he, mocker that he is?—that when he came into the world it was I who washed him, and dressed him in his swathing-bands, for my sister Anisia had lost her husband, and was in great poverty.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Katia",
+     "also": [],
+     "line": "Katia, the maid-servant, made her appearance, terribly frightened.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Gorohovaya",
+     "also": [],
+     "line": "He was in two minds about it, but knowing that the house was in the Gorohovaya, not far from the Sadovaya, he determined to go in that direction, and to try to make up his mind on the way.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Madame Filisoff",
+     "also": [],
+     "line": "Madame Filisoff was a little woman of forty, with a cunning face, and crafty, piercing eyes.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Gavrila Ardalionovitch",
+     "also": [],
+     "line": "Gavrila Ardalionovitch goes in without announcing.”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Luboff",
+     "also": [],
+     "line": "“This little creature is my daughter Luboff,” addressing the prince.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Evgenie Pavlovitch",
+     "also": [
+      "Evgenie"
+     ],
+     "line": "It so happened that Prince S—— introduced a distant relation of his own into the Epanchin family—one Evgenie Pavlovitch, a young officer of about twenty-eight years of age, whose conquests among the ladies in Moscow had been proverbial.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Mr. Burdovsky",
+     "also": [
+      "Burdovsky"
+     ],
+     "line": "“I mean to say that if I had been in Burdovsky’s place...I...”",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mr. Keller",
+     "also": [
+      "Keller"
+     ],
+     "line": "Her affair with Keller was simply to make a laughing-stock of me.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Tchebaroff",
+     "also": [],
+     "line": "I saw at once that Tchebaroff was the moving spirit in the matter, and, to speak frankly, I thought he might have induced you, Mr. Burdovsky, to make this claim, by taking advantage of your simplicity.”",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Fortune",
+     "also": [],
+     "line": "Not at all; Fortune, who lets whole populations die of hunger, showered all her gifts at once upon the little aristocrat, like Kryloff’s Cloud which passes over an arid plain and empties itself into the sea.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mr. Doktorenko",
+     "also": [],
+     "line": "“In my opinion, Mr. Doktorenko,” said the prince, in rather a low voice, “you are quite right in at least half of what you say.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mr. Muishkin",
+     "also": [],
+     "line": "“Look here, Mr. Muishkin,” shouted Hippolyte, “please understand that we are not fools, nor idiots, as your guests seem to imagine; these ladies who look upon us with such scorn, and especially this fine gentleman” (pointing to Evgenie…",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Mr. Terentieff",
+     "also": [],
+     "line": "Mr. Terentieff,” interrupted Gania.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Madame Zoubkoff",
+     "also": [],
+     "line": "Quite accidentally, with the help of my sister, Varvara Ardalionovna Ptitsin, I obtained from one of her intimate friends, Madame Zoubkoff, a letter written to her twenty-five years ago, by Nicolai Andreevitch Pavlicheff, then abroad.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Ivolgin",
+     "also": [],
+     "line": "“Allow me, Mr. Ivolgin,” he said irritably.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Lawyer",
+     "also": [],
+     "line": "“Don’t interrupt, we are not such fools as you think, Mr. Lawyer,” cried Lebedeff’s nephew angrily.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Mrs. Grundy",
+     "also": [],
+     "line": "Tell them that a dead man may say anything—and Mrs. Grundy will not be angry—ha-ha!",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Mrs. Rogojin",
+     "also": [],
+     "line": "I thought she was Mrs. Rogojin, long ago.”",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Lieutenant Moloftsoff",
+     "also": [],
+     "line": "That was young Lieutenant Moloftsoff.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Bachmatoff",
+     "also": [],
+     "line": "I have a friend, Bachmatoff, whose uncle is a councillor of state and has to do with these matters, one Peter Matveyevitch Bachmatoff.’",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Surikoff",
+     "also": [],
+     "line": "Surikoff, who lived above us, annoyed me, too.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Nicolai Ardalionovitch",
+     "also": [],
+     "line": "I don’t know why Nicolai Ardalionovitch has brought up the joke now.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Varvara Ardalionovna Ptitsin",
+     "also": [],
+     "line": "Such were, for instance, Varvara Ardalionovna Ptitsin, her husband, and her brother, Gania.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Mrs. Ptitsin",
+     "also": [],
+     "line": "…friends on the green bench in the park, when, one fine morning at about half-past ten o’clock, Varvara Ardalionovna, otherwise Mrs. Ptitsin, who had been out to visit a friend, returned home in a state of considerable mental depression.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Captain Eropegoff",
+     "also": [],
+     "line": "He came to me himself and began telling me about some Captain Eropegoff.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "Napoleon",
+     "also": [],
+     "line": "I suppose you imagine yourself a field-marshal, and think you have conquered Napoleon?”",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Davoust",
+     "also": [],
+     "line": "I remember there was one—Davoust—nearly always with him—a big man with spectacles.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Petroff",
+     "also": [],
+     "line": "…out that the hedgehog was not theirs, but the property of a schoolmate, one Petroff, who had given them some money to buy Schlosser’s History for him, from another schoolfellow who at that moment was driven to raising money by the sale…",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Ivan Petrovitch",
+     "also": [],
+     "line": "“That gentleman—Ivan Petrovitch—is a relation of your late friend, Mr. Pavlicheff.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Believers",
+     "also": [],
+     "line": "That is not my own expression; it is the expression of a merchant, one of the Old Believers, whom I once met while travelling.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Countess Levitsky",
+     "also": [],
+     "line": "“Come, come, I’ve always heard that you ran away with the beautiful Countess Levitsky that time—throwing up everything in order to do it—and not from the Jesuits at all,” said Princess Bielokonski, suddenly.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Mr. Turgenieff",
+     "also": [],
+     "line": "…always in haste to explain every event to their neighbours—the young gentleman concerned was of good family—a prince—fairly rich—weak of intellect, but a democrat and a dabbler in the Nihilism of the period, as exposed by Mr. Turgenieff.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Madam Bovary",
+     "also": [],
+     "line": "He observed an open book on the table, Madam Bovary, and requested the leave of the lady of the house to take it with him.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [
+    {
+     "name": "Dr. Schneider",
+     "also": [],
+     "line": "…in a long letter, full of detail, that while paying his last visit to Dr. Schneider’s establishment, he had there come across the whole Epanchin family (excepting the general, who had remained in St. Petersburg) and Prince S.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ]
+  }
+ ]
+}

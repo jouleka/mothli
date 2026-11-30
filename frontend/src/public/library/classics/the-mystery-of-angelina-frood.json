@@ -1,0 +1,445 @@
+{
+ "slug": "the-mystery-of-angelina-frood",
+ "rank": 257,
+ "built": "2026-11-30",
+ "pg": 76072,
+ "title": "The Mystery of Angelina Frood",
+ "author": "R. Austin Freeman",
+ "blurb": "\"The Mystery of Angelina Frood\" by R. Austin Freeman is a detective novel written in the early 20th century. The story centers around Dr.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 364,
+ "short": "The Mystery of Angelina Frood",
+ "chapters": 19,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Dr. Pumphrey",
+     "also": [],
+     "line": "…probable that my patient was an actress; a probability that was strengthened by the hour at which I had been summoned and by certain other appearances in the room with which Dr. Pumphrey’s largely theatrical practice had made me familiar.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Johnson",
+     "also": [],
+     "line": "“Her name,” he replied, in a somewhat hesitating manner, “is—she is a Mrs. Johnson.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Bundy",
+     "also": [
+      "Bundy"
+     ],
+     "line": "I’ll write to the local agents, Japp and Bundy, and they will show you the house and effects.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Frood",
+     "also": [
+      "Angelina",
+      "Frood"
+     ],
+     "line": "He thanked me and turned away, and I walked on, but no longer at a saunter, wondering who Mrs. Frood might be and keeping an eye on the numbers of the houses on the opposite side of the street.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Dunk",
+     "also": [],
+     "line": "He concluded the presentation by a ceremonious bow and a sweep of his hat, which Mrs. Dunk acknowledged by turning her back on him and producing a large bunch of keys, with which she proceeded to unlock the doors that opened on the hall.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Dr. Strangeways",
+     "also": [],
+     "line": "“I am Dr. Strangeways,” said I, drawing a bundle of papers from my pocket.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Dr. Partridge",
+     "also": [],
+     "line": "The position is this: Old Dr. Partridge died about three weeks ago, and the executor of his will, who lives in Northumberland, has instructed us to realize his estate.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Turcival",
+     "also": [],
+     "line": "As it was not, I betook myself to Adam-street, Adelphi, to confer with my trusty medical agent, Mr. Turcival, and from that conference was born my connexion with the strange events which will be hereafter related.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mr. Japp",
+     "also": [
+      "Japp"
+     ],
+     "line": "I’ll write to the local agents, Japp and Bundy, and they will show you the house and effects.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Simmonds",
+     "also": [],
+     "line": "“Well, Simmonds,” said the matron, “you haven’t wasted much time.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Nicholas",
+     "also": [],
+     "line": "There I found Nicholas, who had seen our arrival from the window, and was in a state of furious jealousy.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Fordyce",
+     "also": [],
+     "line": "The gentleman who came for you was a Mr. Fordyce, the lessee of one or two provincial theatres—I was on the stage then; but perhaps you guessed that.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Georgian",
+     "also": [],
+     "line": "A few minutes’ walk brought into view the number I was seeking, painted in the tympanum of a handsome Georgian portico appertaining to one of a pair of pleasant old redbrick houses.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mrs. Gillow",
+     "also": [],
+     "line": "That’s Mrs. Gillow.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Richard Watts",
+     "also": [],
+     "line": "…Immediately after breakfast on the following morning I made my way to Mr. Richard Watts’s establishment, where I learned that all the poor travellers had departed with the exception of my patient, who had been allowed to stay…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Bates",
+     "also": [],
+     "line": "But I suppose you will say that she might be that without competing with the late Mrs. Bates.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Dr. Thorndyke",
+     "also": [
+      "Dr. John Thorndyke",
+      "Thorndyke"
+     ],
+     "line": "Since then, as I had learned, he had qualified as a barrister and specialized in legal medicine as the coadjutor of the famous medical jurist, Dr. John Thorndyke.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Dr. Jervis",
+     "also": [
+      "Jervis"
+     ],
+     "line": "…moments later another visitor arrived, but not a stranger this time; for in this newcomer I recognized an old acquaintance, a Dr. Jervis, whom I had known when I was a student and when he had taken temporary charge of my uncle’s practice.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Prince Charlie",
+     "also": [],
+     "line": "“You make me feel like a sort of feminine Prince Charlie, lying perdu in the robbers’ cavern; whereas, I have actually been taking my walks abroad and brazenly looking in the shop windows.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Tucker",
+     "also": [
+      "Tucker"
+     ],
+     "line": "Very superior wine merchant is Tucker.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Blote",
+     "also": [],
+     "line": "“It was when we had the feeble-minded children to tea, and Mr. Blote showed them the gold fish trick—at least he tried to, but the glass bowl stuck in the bag under his coat-tails and wouldn’t come out; and when he tried to pull it out it…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mr. Krook",
+     "also": [],
+     "line": "The yarn recalls the tragic end of Mr. Krook in ‘Bleak House,’ only that Krook went one better than Bill, for he managed to combust himself in an hour or two without any lime at all.”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Sergeant Cobbledick",
+     "also": [],
+     "line": "“Sergeant Cobbledick.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Cumbers",
+     "also": [],
+     "line": "…in my note-book before I should forget them the name and address of that lady—Miss Cumbers—and of the photographers, together with the number of the photograph; for I had decided to obtain a copy of the latter for myself, and it now…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Borden",
+     "also": [],
+     "line": "Mr. Japp was a native of Rochester and had lived in the town all his life, having taken over his business establishment from his late partner, a Mr. Borden.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mrs. Pawnbroker",
+     "also": [],
+     "line": "“If I come across a man who answers the description, I shall hang on to him until Mrs. Pawnbroker has had a look at him.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Hooper",
+     "also": [],
+     "line": "“It was wrapped up in paper when I found it,” said Hooper, “but I took off the paper to see what was inside, and, yer see, my ’ands wasn’t very clean, a-grubbin’ about in the mud.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mr. Willard",
+     "also": [],
+     "line": "From the Guildhall we passed on to the Corn Exchange, the quaint and handsome overhanging clock of which had evidently captured Mr. Willard’s fancy.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Noah",
+     "also": [],
+     "line": "Having made this pronouncement, Mr. Noah looked inquiringly into the pannikin, emptied it at a draught, and, turning abruptly, retired into the ark, shutting the door after him with a care suited to its evident physical infirmity.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Sir Cloudesley Shovel",
+     "also": [],
+     "line": "“If good Sir Cloudesley Shovel, who gave it to the town, could rise from his grave and look at it, now he’d—bah!",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Israel Bangs",
+     "also": [],
+     "line": "This, Doctor, is Mr. Israel Bangs, the eminent long-shoreman, a sort of hereditary Grand Duke of the Rochester foreshore.”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Foul Anchor Alley",
+     "also": [],
+     "line": "…shoe was found (to Israel Bangs’ unspeakable indignation) by Samuel Hooper of Foul Anchor Alley, who discovered it shortly after high-water, lying on the gridiron close to Gas-house Point, and brought it in triumph to the police station.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Dr. George Bertillon",
+     "also": [],
+     "line": "“But you may remember that Dr. George Bertillon was accustomed to apply his system, not only to suspected persons who had been arrested, but also to stray garments, hat, gloves, shoes, and so forth, that came into the possession of the…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Miss Barman",
+     "also": [],
+     "line": "I fancy he had reckoned on getting an inspectorship out of this case, whereas, if he doesn’t reach some sort of conclusion, he is likely to get his rapples knucked, as old Miss Barman would say.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Captain Bunsby",
+     "also": [],
+     "line": "“Captain Bunsby is the classical instance of oracular safety.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Dr. Baines",
+     "also": [],
+     "line": "Dr. Baines—he’s rather a scientific gentleman—is to make the post-mortem examination, and tell us the cause of death, if he can.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Sergeant Brown",
+     "also": [],
+     "line": "“Take this down to the station and give it to Sergeant Brown.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Mr. Anstey",
+     "also": [
+      "Anstey"
+     ],
+     "line": "My name is Anstey.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. Pilley",
+     "also": [],
+     "line": "“That question, Mr. Pilley,” said the coroner, “is not quite in order.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. Polton",
+     "also": [
+      "Polton"
+     ],
+     "line": "“This is Mr. Polton, Strangeways,” said Thorndyke, presenting him to me, “who relieves me of all the physical labour of laboratory work.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Professor Pepper",
+     "also": [],
+     "line": "…question was raised, and one of the expert witnesses—no less an authority than Professor Pepper—gave it as his considered opinion that quick-lime has these destructive properties, and that if a body were buried in a sufficient quantity of…",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Mr. Chairman",
+     "also": [],
+     "line": "“Well, Mr. Chairman,” he said cheerfully, “I suppose we can consider the inquest practically over.”",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Dunk",
+     "also": [],
+     "line": "She was at first decidedly shocked, but a vivid and detailed description of the late Mr. Frood produced a complete revulsion; so complete, in fact, as to lead me to speculate on the personal characteristics of the late Mr. Dunk.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  }
+ ]
+}

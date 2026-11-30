@@ -1,0 +1,496 @@
+{
+ "slug": "the-problem-of-cell-13",
+ "rank": 41,
+ "built": "2026-11-30",
+ "pg": 57669,
+ "title": "The Problem of Cell 13",
+ "author": "Jacques Futrelle",
+ "blurb": "\"The Problem of Cell 13\" by Jacques Futrelle is a short story first published in 1905. The tale features Augustus S. F. X. Van Dusen, \"The Thinking Machine,\" who claims nothing is impossible when the human mind is properly applied.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 314,
+ "short": "The Problem of Cell 13",
+ "chapters": 11,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Hutchinson Hatch",
+     "also": [
+      "Mr. Hatch",
+      "Hatch"
+     ],
+     "line": "Hutchinson Hatch, the reporter, took in the scene with greedy eyes.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Professor Van Dusen",
+     "also": [],
+     "line": "It was an impatient supper party in the rooms of Professor Van Dusen and a somewhat silent one.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Ransome",
+     "also": [],
+     "line": "It was with a feeling of having done his duty that the warden received Dr. Ransome and Mr. Fielding shortly after seven o'clock.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Fielding",
+     "also": [],
+     "line": "It was with a feeling of having done his duty that the warden received Dr. Ransome and Mr. Fielding shortly after seven o'clock.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Warden",
+     "also": [],
+     "line": "I knew instantly that some one had overheard, and when I heard you coming, Mr. Warden, I feigned sleep.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Thinking Machine",
+     "also": [
+      "Machine"
+     ],
+     "line": "That day, the fourth since the incarceration of The Thinking Machine, was enlivened considerably by the volunteer prisoner, who spent most of his time at the little window of his cell.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Henley",
+     "also": [
+      "Henley",
+      "Mr. Weldon Henley"
+     ],
+     "line": "Henley has never denied or affirmed this rumor, although he has been asked about it often.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Cabell",
+     "also": [
+      "Cabell"
+     ],
+     "line": "As a matter of fact, Cabell took the thing to heart.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Detective Mallory",
+     "also": [
+      "Mr. Mallory",
+      "Mallory"
+     ],
+     "line": "Detective Mallory, whom both knew, was moving about in the apartment where the girl had been found dead.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Regnier",
+     "also": [],
+     "line": "\"Superficially, the death of Miss Regnier, the maid, looks to be suicide.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Austin",
+     "also": [],
+     "line": "\"The valet gave up the suite to Miss Austin entirely, and until Mr. Cabell returned occupied a room in the quarters we have for our own employees.\"",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Lipscomb",
+     "also": [
+      "Miss Lipscomb--Charlotte Lipscomb"
+     ],
+     "line": "Miss Lipscomb is impossible of access even when she visits Boston.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Bill",
+     "also": [],
+     "line": "I presume in daytime, eh Bill?\" and he turned to the day engineer.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Southerner",
+     "also": [],
+     "line": "The young Southerner had apartments on the fourth floor of the big house off Commonwealth Avenue, directly over those Henley occupied, but two flights higher up.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. Standing",
+     "also": [],
+     "line": "Mr. and Mrs. Standing, her employers, have gone to New York for a few days.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Jean",
+     "also": [],
+     "line": "As Jean passed the reporter an end of the robe caught on a corner of the trunk, and, stopping, the reporter unfastened it.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Austin--is",
+     "also": [],
+     "line": "\"Do you know where the woman--Miss Austin--is now?\" was the first.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mr. Manning",
+     "also": [
+      "Manning"
+     ],
+     "line": "The reporter shook hands with Manning eagerly; he saw now a new line of possibilities suddenly revealed.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Pittsburg",
+     "also": [],
+     "line": "Here was a man who knew Doane as Harry--and then Pittsburg, too.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Doane",
+     "also": [],
+     "line": "To-morrow I shall ask you to take Mr. Doane down through the financial district, as an experiment.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Preston Bell",
+     "also": [],
+     "line": "The next act of The Thinking Machine was to write a telegram addressed to Mrs. Preston Bell, Butte, Montana.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. John Doane",
+     "also": [
+      "Mrs. Doane"
+     ],
+     "line": "\"Mrs. Doane, do you happen to be acquainted with a drug which produces temporary loss of memory?\"",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Jack Curtis",
+     "also": [
+      "Curtis"
+     ],
+     "line": "Jack Curtis laughed.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Charles Reid",
+     "also": [
+      "Reid"
+     ],
+     "line": "He tied on his own mask with its bleary goggles, while Reid did the same.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Melrose",
+     "also": [
+      "Miss Marguerite Melrose"
+     ],
+     "line": "Warm-hearted and perfectly at home with both Curtis and Reid, Miss Melrose, the actress, frequently took occasion to scold them.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Dow",
+     "also": [
+      "Miss Elizabeth Dow"
+     ],
+     "line": "Reid was in Boston to lay siege to the heart of a young woman of society, Miss Elizabeth Dow, whom he first met in San Francisco.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Dr. Leonard",
+     "also": [],
+     "line": "Dr. Leonard appeared.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Bell",
+     "also": [],
+     "line": "Possibly Harrison, even Mr. Bell here, knew of it.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Harrison",
+     "also": [],
+     "line": "I can't believe she is Mrs. Harrison, yet he has, I suppose, a wife.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Harrison",
+     "also": [],
+     "line": "Meanwhile, Mr. Harrison, we know all about the little affair of the drug, the battle for new copper workings in Honolulu, and your partner there has been arrested.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Dr. Francis",
+     "also": [],
+     "line": "Dr. Francis makes that a rule.\"",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Mr. Weston",
+     "also": [],
+     "line": "A few days after Mr. Weston was down here a gang of laborers, mostly Italians, came down to work and decided to sleep in the house--sort of camp out--until they could repair a leak in the barn and move in there.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Mason",
+     "also": [],
+     "line": "\"Is there any question but that Miss Dow did elope with Mr. Mason and not some other man?\" he asked.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Donald MacLean",
+     "also": [
+      "Mrs. MacLean"
+     ],
+     "line": "Finally he advanced to Miss Melrose, or Mrs. MacLean, with outstretched hand.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. MacLean",
+     "also": [],
+     "line": "When we reached the automobile--The Green Dragon, I mean--I saw Miss Melrose getting into Mr. MacLean's automobile, which had come up meanwhile.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Miss Katherine Everard",
+     "also": [],
+     "line": "\"Miss Katherine Everard, daughter of Curtis Everard, a banker up in Boston,\" was the reply.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Curtis--I",
+     "also": [],
+     "line": "Then I tricked Mr. Curtis--I suppose it is only fair to use the proper word--into telling me his story by making him believe he made compromising admissions while unconscious.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Miss Melrose--dead",
+     "also": [],
+     "line": "\"There we had a girl--presumably Miss Melrose--dead, by a knife owned by Mr. Curtis, last in the possession of Mr. Reid.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Miss Dow--had",
+     "also": [],
+     "line": "Mr. Hatch told me this girl--Miss Dow--had eloped the night before with Morgan Mason from Monarch Inn--or, to be exact, that her family had received a letter from her stating that she was eloping; that Mason had taken out a marriage…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Curtis's--I",
+     "also": [],
+     "line": "\"Previously, with the idea of fixing for all time the ownership of the knife--yet knowing in my own mind it was Mr. Curtis's--I had sent for Mr. Reid.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "George Weston",
+     "also": [
+      "George"
+     ],
+     "line": "\"By George!\" he exclaimed.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Ernest Weston",
+     "also": [],
+     "line": "House is owned by Ernest Weston, a broker.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Weston--Ernest Weston--and",
+     "also": [],
+     "line": "\"Mr. Hatch, will you wire to Mr. Weston--Ernest Weston--and ask him to come to-night, sure.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Miss Clarke",
+     "also": [],
+     "line": "Miss Clarke, dressed for the street, her handsome face almost concealed by a veil which was intended to protect her pink cheeks from boisterous winds, was standing in the door of the president's office.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "President Fraser",
+     "also": [
+      "Mr. Fraser",
+      "Fraser"
+     ],
+     "line": "West was disposing of the last bundle when Miss Clarke--Louise Clarke--private secretary to President Fraser, came out of his office with a long envelope in her hand.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Dunston",
+     "also": [],
+     "line": "Dunston gathered up the packages of money and took them into the cashier's private office, where he dumped them on the great flat-top desk at which that official, Randolph West, sat figuring.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Miss Willis",
+     "also": [],
+     "line": "It was Miss Willis, one of the outside stenographers; Miss Clarke and the other woman were pale, but neither had spoken.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Miss Clarke--Louise Clarke--private",
+     "also": [],
+     "line": "West was disposing of the last bundle when Miss Clarke--Louise Clarke--private secretary to President Fraser, came out of his office with a long envelope in her hand.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Professor Van Dusen--The Thinking",
+     "also": [],
+     "line": "President Fraser called Professor Van Dusen--The Thinking Machine--and talked for a moment through the 'phone.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Miss Stanford",
+     "also": [],
+     "line": "He went first to the department store, where he was told Miss Stanford had not appeared that day, sending a note that she was ill.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Miss Field",
+     "also": [],
+     "line": "\"I suppose you'll do everything possible to find Miss Field?\" he asked.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Mr. Meyer",
+     "also": [],
+     "line": "\"It may enlighten at least one of you in this room,\" he said, \"to tell you that these two men are Frank Seranno and Gustave Meyer, Mr. Meyer being a pupil and former associate of the notorious bank burglar, William Dineen.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Miss Field's--and",
+     "also": [],
+     "line": "\"If they are Miss Field's--and you can swear to that, I suppose--it may mean that we have a clew.\"",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Willis--you",
+     "also": [],
+     "line": "\"And you were in love with Mr. Willis--you _are_ in love with him?\"",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "slug": "the-land-that-time-forgot",
+ "rank": 198,
+ "built": "2026-11-30",
+ "pg": 551,
+ "title": "The Land That Time Forgot",
+ "author": "Edgar Rice Burroughs",
+ "blurb": "\"The Land That Time Forgot\" by Edgar Rice Burroughs is a fantasy novel first published in 1918. When a German U-boat and its captors are sabotaged off course during World War I, they discover Caspak, a mysterious island where prehistoric creatures still roam and evolution unfolds in strange ways.",
+ "genres": [
+  "Adventure",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 150,
+ "short": "The Land That Time Forgot",
+ "chapters": 10,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Nobs",
+     "also": [],
+     "line": "Nobs braced himself with all four feet to keep from slipping into the scuppers and looked up into my face with a questioning whine.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Prince Nobbler",
+     "also": [],
+     "line": "…sitting on deck with some of the fellows who were going into the American ambulance service with me, my Airedale, Crown Prince Nobbler, asleep at my feet, when the first blast of the whistle shattered the peace and security of the ship.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Bradley",
+     "also": [],
+     "line": "“Not a bad day’s work,” said Bradley, the mate, when he had completed his roll.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Olson",
+     "also": [],
+     "line": "Olson—who in spite of his name was Irish, and in spite of his not being Scotch had been the tug’s engineer—was standing with Bradley and me.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Baron Friedrich von Schoenvorts",
+     "also": [
+      "Schoenvorts"
+     ],
+     "line": "I hated Baron Friedrich von Schoenvorts with such utter intensity that the emotion thrilled me with a species of exaltation.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Benson",
+     "also": [],
+     "line": "I recognized him as Benson, the man who, Wilson had said, reported having seen Lys with von Schoenvorts two nights before.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss La Rue",
+     "also": [],
+     "line": "And please, when you address me, remember that to others than my intimates I am Miss La Rue.”",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Germans",
+     "also": [],
+     "line": "Germans were emerging from the open hatch to take part in the battle on deck.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Whitely",
+     "also": [],
+     "line": "Motioning for silence and having the rest of the party lie down, I crept toward the quarry, accompanied only by Whitely.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Ahm",
+     "also": [],
+     "line": "It was he—his name he says is Am, or Ahm—who told us that this country is called Caspak.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Lys",
+     "also": [],
+     "line": "Those were anxious days, during which I had but little opportunity to associate with Lys.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Wilson",
+     "also": [],
+     "line": "I called Bradley and Olson on deck and told them what had happened, but for the life of me I couldn’t bring myself to repeat what Wilson had reported to me the previous night.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Plesser",
+     "also": [],
+     "line": "Just before making camp we were charged by an enormous woolly rhinoceros, which Plesser dropped with a perfect shot.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Caspak",
+     "also": [],
+     "line": "At least I have had that great happiness in life; nor can Caspak, with all her horrors, expunge that which has been.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "So-ta",
+     "also": [],
+     "line": "The comely woman of whom I spoke was called So-ta, and she took such a lively interest in me that To-jo finally objected to her attentions, emphasizing his displeasure by knocking her down and kicking her into a corner of the cavern.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "To-jo",
+     "also": [],
+     "line": "The chief’s name was To-jo, and his household consisted of seven females and himself.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Alus",
+     "also": [],
+     "line": "Below these in the scale of evolution came the Bo-lu, or club-men, and then the Alus, who had no weapons and no language.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  }
+ ]
+}

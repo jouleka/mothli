@@ -1,0 +1,686 @@
+{
+ "slug": "what-will-people-say-a-novel",
+ "rank": 174,
+ "built": "2026-11-30",
+ "pg": 38311,
+ "title": "What Will People Say? A Novel",
+ "author": "Rupert Hughes",
+ "blurb": "\"What Will People Say?\" by Rupert Hughes is a novel written in the early 20th century. It follows the story of Lieutenant Harvey Forbes, a young soldier recently returned from the Philippines, as he navigates the vibrant yet perplexing world of New York City.",
+ "genres": [
+  "Romance"
+ ],
+ "minutes": 584,
+ "short": "What Will People Say? A Novel",
+ "chapters": 75,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr. Forbes",
+     "also": [],
+     "line": "Mr. Forbes had not seen Fifth Avenue since the pathetic old horse-coaches were changed to the terrific motor-stages.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lieutenant Forbes",
+     "also": [],
+     "line": "As Lieutenant Forbes watched the surge of automobiles from the superior height of a motor-bus it amused him to see how little people lose of the childhood spirit of truancy and adventure.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Canute",
+     "also": [],
+     "line": "But at nearly every corner a policeman succeeded where King Canute had failed, and checked the sea or let it pass with a nod or a jerk of thumb.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Persis",
+     "also": [],
+     "line": "Persis is a corker.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Winifred",
+     "also": [],
+     "line": "\"Your own mother is learning it,\" said Winifred.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Mu'y",
+     "also": [],
+     "line": "It was not till Murray Ten Eyck flung down his cigarette and made to leave that Forbes mustered courage enough to speak, in his Virginian voice: \"Pardon me, suh, but aren't you Mr. Mu'y Ten Eyck?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Willie Enslee",
+     "also": [
+      "Willie",
+      "Mr. Enslee"
+     ],
+     "line": "Willie gasped.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Neff",
+     "also": [],
+     "line": "And equally unafraid and unashamed stood Winifred and Mrs. Neff.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Eyck",
+     "also": [],
+     "line": "By the time he was in the open Ten Eyck had disappeared.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Bob",
+     "also": [],
+     "line": "He included Forbes with the three women, and remained behind with Willie and Bob.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Miss Cabot",
+     "also": [],
+     "line": "You made a hell of a hit with Miss Cabot last night.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Mr. Rothschild",
+     "also": [],
+     "line": "\"I'll call for you at four, Mr. Rothschild,\" said Ten Eyck.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "King Cole",
+     "also": [],
+     "line": "They went to the bar-room, where, under the felicitous longitude of Maxfield Parrish's fresco of \"King Cole,\" they fortified themselves with gin rickeys, and set forth for the short walk down Broadway and across to Bustanoby's.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Alice",
+     "also": [],
+     "line": "…mother of a more beautiful daughter; but he could not frame it into a speech, before Persis startled the girl beyond reach of a pretty phrase, by casually asking: \"Were you expecting to meet your mother here this afternoon, Alice?",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Webb",
+     "also": [
+      "Stowe"
+     ],
+     "line": "Stowe!",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Miss Mather",
+     "also": [],
+     "line": "Persis murmured, subduingly; and Miss Mather subsided like a retreating thunder-storm.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Dad",
+     "also": [],
+     "line": "If everything goes right, Dad and I will get out of town—to the other side, perhaps.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mrs. Clifton Ranger",
+     "also": [],
+     "line": "\"So Willie Enslee's mother, and Mrs. Clifton Ranger, and the Atterby girls, and a gang of other busybodies got ourselves together and cooked up a scheme— la-de-de-da-de-da! —to encourage the girls to stay home— ta-ra-rum! —from a few…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Isolde",
+     "also": [],
+     "line": "…just as ignorant of the poem, and though he bought a libretto from an unpromising vocalist in the lobby, he had time only to skim the argument, and to learn with surprise that Isolde was Irish, and her royal husband, Mark, a Cornishman.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Ward",
+     "also": [],
+     "line": "Everybody greeted Forbes with the casual informality of old friendship, except Willie Enslee, who nodded obliquely, and murmured: \"H' are yu, Mr. Ward.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Mrs. Astor",
+     "also": [],
+     "line": "And Forbes had heard an anecdote, probably untrue, of the great Mrs. Astor; according to this legend, a man, hankering for a cigar, yet hesitating to suggest it, asked her casually: \"What would you say if a man asked you for permission to…",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Mr. Mendelssohn",
+     "also": [],
+     "line": "By one of those splendid coincidences in which dreams are so fertile, a thicket of trees proved to be a pipe-organ, and began to blare a popular tune of Mr. Mendelssohn's.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Mr. Cabot",
+     "also": [],
+     "line": "Here he learned only that Mr. Cabot had left the office, and it was contrary to orders to give his house number.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Fernand",
+     "also": [],
+     "line": "He drew the money, strolled to the hotel, asked for Fernand, and found him at a glass screen in a superb room that ran from street to street.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Prout",
+     "also": [],
+     "line": "Enslee's voice came out of the silence: \"That you, Prout?",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Mrs. Tom Corliss",
+     "also": [],
+     "line": "\"Here's a snapshot of Mrs. Tom Corliss at the Meadowbrook Steeplechase.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Goliath",
+     "also": [],
+     "line": "He was as ill-equipped for a contest with the Enslee Estates as David was for the bout with Goliath.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mrs. Richard Lanthorpe",
+     "also": [
+      "Mrs. Lanthorpe"
+     ],
+     "line": "Here's a big portrait of Mrs. Richard Lanthorpe and her two children.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Major André",
+     "also": [],
+     "line": "…Ferry and Tarrytown the journey took them, passing an occasional monument of our brief history, a tablet to mark where Rochambeau met Washington and brought France to our rescue, or a memorial to the cowboys that arrested Major André.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Mrs. Dicky",
+     "also": [],
+     "line": "\"Mrs. Dicky was up here last spring for a week-end with her husband,\" said Willie.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Cupid",
+     "also": [],
+     "line": "And up a noble hill a stairway, as beautiful as a sea-gull's wings, soared to a parked space where a little marble temple sheltered an image which he judged to be Cupid's.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Mrs. Enslee",
+     "also": [],
+     "line": "Do you want to buy it to be near Mrs. Enslee?",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Mrs. Jimmie Chives",
+     "also": [],
+     "line": "Mrs. Jimmie Chives wanted to sell her place for a song, and nearly every room in it was imported bodily from some European castle or mansion.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Harvey",
+     "also": [],
+     "line": "Harvey, my boy!",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Mildred",
+     "also": [],
+     "line": "\"Did you see my daughter Mildred at the club-house?",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Senator",
+     "also": [],
+     "line": "\"You can have him!\" snapped Alice, with a flare of temper that she regretted instantly, and the more sincerely since she knew that Winifred had long been angling vainly and desperately for the Senator.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Tait",
+     "also": [],
+     "line": "\"It's a shame to waste these in the open air,\" he said, and sprung a cigar-lighter he carried, holding the flame to Tait, who waived it with a sigh: \"Doctor's orders.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Mr. Montague",
+     "also": [],
+     "line": "But if young Mr. Montague had been poor we might have had a different story.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Mrs. William Jones",
+     "also": [],
+     "line": "…man: 'Whatever do you suppose I turned up this morning whilst I was unpacking the mahster's bag after his trip to Philadelphia—a receipted bill for five-and-twenty dollars for Mr. and Mrs. William Jones, one night's lodging, so 'elp me!",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Miss Aluss",
+     "also": [],
+     "line": "Mrs. Neff smiled and retaliated: \"Now I'm Alice's Hibernian maid: 'At that the ould shrew had nothin' on Miss Aluss.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Major General Forbes",
+     "also": [],
+     "line": "\"I choose to dance with Major General Forbes,\" said Mrs. Neff, \"unless he's otherwise engaged.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Mrs. William",
+     "also": [],
+     "line": "\"Some time ago Miss Persis—er—Cabot, whom you all know, did me the—er—unspeakable honor of consenting to become Mrs. William—er—Enslee.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Captain Forbes",
+     "also": [],
+     "line": "He was no longer to be called \"Mr. Forbes,\" but \"Captain Forbes.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Mr. Wa",
+     "also": [],
+     "line": "Good-by Mr. Wa—er—Forbes.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Major Chatham",
+     "also": [],
+     "line": "One of these officers, Major Chatham, dragged Forbes to his home for dinner—as pretty a home as a man could wish, with as pretty a wife and two children.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "General Sherman",
+     "also": [],
+     "line": "…southernmost path till he reached the Plaza, where he paused a moment to admire Saint-Gaudens' statue of General Sherman, a gilded warrior on a gilded horse squired by a gilded girl—Victory or Peace or something, he was not sure just what.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Mrs. William Enslee",
+     "also": [],
+     "line": "\"You'll be Mrs. Enslee, and I suppose I'll be Mrs. William Enslee, or Mrs. Little Willie, sha'n't I, mama?",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Lady Maude Hadham",
+     "also": [],
+     "line": "He sent a long cablegram to Persis' sister, insisting that she come over at once for the wedding and bring the Earl and the eight-year-old Viscount of Selden, the six-year-old Honorable Paul Hadham, and the five-year-old Lady Maude Hadham.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Mme. Chatenay",
+     "also": [],
+     "line": "Her only ornament was a solitaire diamond suspended on an invisible platinum chain, and she carried a bouquet of Mme. Chatenay roses.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Lady Crainleigh",
+     "also": [],
+     "line": "Lady Crainleigh, whom Persis had once beaten in a potato-race at a country horse-show in Westchester, gave a dance where seven hundred guests were present and where titles were as common as pebbles on a shore.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Lieutenant What's-his-name",
+     "also": [],
+     "line": "By the way, wasn't that tall fella in the uniform the same Lieutenant What's-his-name that was honeying around Mrs. Neff?",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [
+    {
+     "name": "Captain Harvey Forbes",
+     "also": [],
+     "line": "Captain Harvey Forbes, U.",
+     "from": 57,
+     "from_label": "Chapter 57"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [
+    {
+     "name": "Ambassador",
+     "also": [],
+     "line": "She had eluded Willie, and appeared in the garden just as the Ambassador was being haled away.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [
+    {
+     "name": "Nichette",
+     "also": [],
+     "line": "\"Nichette—she's my maid—would make an awful row, and my chauffeur—I suppose we could keep him?",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Americans",
+     "also": [],
+     "line": "She had married a title and was unhappy; but for the matter of that, so were the wives of most of the stanch Americans she knew, rich and poor.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Madame Enslee",
+     "also": [],
+     "line": "…paces he whirled about and hurried back to the hotel; asked for Monsieur et Madame Enslee; sent up his card; wished he had it back; received a summons to come up; cursed the slowness of the Parisian ascenseur ; wished it would fall and…",
+     "from": 60,
+     "from_label": "Chapter 60"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [
+    {
+     "name": "Mrs. Grundy",
+     "also": [],
+     "line": "But the honor system is not infallible; and not all the spies of Mrs. Grundy can coerce from without those who are not coerced from within their own hearts.",
+     "from": 62,
+     "from_label": "Chapter 62"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "General Branscomb",
+     "also": [],
+     "line": "And everybody says you are flirting dreadfully with old General Branscomb.",
+     "from": 63,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Crofts",
+     "also": [],
+     "line": "She was about to rend the tardy footman to pieces when the door was opened by Crofts, the superannuated butler, an heirloom from Enslee's father.",
+     "from": 63,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [
+    {
+     "name": "General Branscombe",
+     "also": [],
+     "line": "She has General Branscombe under her thumb.",
+     "from": 65,
+     "from_label": "Chapter 65"
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [
+    {
+     "name": "Deacon",
+     "also": [],
+     "line": "\"Anyway, Tom Corliss came in unexpectedly just then, and—well, when the Deacon finally got home his wife met him in the hall; he told her he had been sandbagged by a footpad; and she believed him!",
+     "from": 67,
+     "from_label": "Chapter 67"
+    }
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [
+    {
+     "name": "Roake",
+     "also": [],
+     "line": "He gave Crofts the blame in a sullen look, then went back to the table and sat in the chair that Roake pushed under him.",
+     "from": 67,
+     "from_label": "Chapter 67"
+    },
+    {
+     "name": "Dr. Thill",
+     "also": [],
+     "line": "So Roake called the family physician, Dr. Thill; caught him dressing for the opera.",
+     "from": 70,
+     "from_label": "Chapter 70"
+    }
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 71",
+   "people": [
+    {
+     "name": "Mr. Hallard",
+     "also": [
+      "Hallard"
+     ],
+     "line": "When this reporter—Hallard, his name was—was comfortably drunk he would discuss New York society's rotten state of morals, usually with a horrified barkeeper, forgetting his own morals and that of his class and of the other classes low and…",
+     "from": 59,
+     "from_label": "Chapter 59"
+    }
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [
+    {
+     "name": "Sir Launcelot",
+     "also": [],
+     "line": "Sir Launcelot was an adulterer and a welcher.",
+     "from": 72,
+     "from_label": "Chapter 72"
+    }
+   ]
+  }
+ ]
+}

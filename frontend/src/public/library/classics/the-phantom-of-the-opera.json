@@ -1,0 +1,634 @@
+{
+ "slug": "the-phantom-of-the-opera",
+ "rank": 64,
+ "built": "2026-11-30",
+ "pg": 175,
+ "title": "The Phantom of the Opera",
+ "author": "Gaston Leroux",
+ "blurb": "\"The Phantom of the Opera\" by Gaston Leroux is a Gothic horror novel first published in 1909-1910. Set beneath the grand Paris Opera House, the story follows a mysterious, disfigured figure known as the Phantom who haunts the theater's depths.",
+ "genres": [
+  "Mystery & crime",
+  "Horror & gothic"
+ ],
+ "minutes": 337,
+ "short": "The Phantom of the Opera",
+ "chapters": 29,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mme. Giry",
+     "also": [
+      "Meg"
+     ],
+     "line": "…who was once the \"little Meg\" of the story (and who is not ashamed of it), the most charming star of our admirable corps de ballet, the eldest daughter of the worthy Mme. Giry, now deceased, who had charge of the ghost's private box.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Count Philippe",
+     "also": [],
+     "line": "…kidnapping of Christine Daae, the disappearance of the Vicomte de Chagny and the death of his elder brother, Count Philippe, whose body was found on the bank of the lake that exists in the lower cellars of the Opera on the Rue-Scribe side.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Mifroid",
+     "also": [],
+     "line": "For the present, I must conclude this very necessary introduction by thanking M. Mifroid (who was the commissary of police called in for the first investigations after the disappearance of Christine Daae), M. Remy, the late secretary, M.…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Remy",
+     "also": [],
+     "line": "…in for the first investigations after the disappearance of Christine Daae), M. Remy, the late secretary, M. Mercier, the late acting-manager, M. Gabriel, the late chorus-master, and more particularly Mme. la Baronne de…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Faure",
+     "also": [],
+     "line": "The acting-manager knew all about my investigations and how eagerly and unsuccessfully I had been trying to discover the whereabouts of the examining magistrate in the famous Chagny case, M. Faure.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Mercier",
+     "also": [],
+     "line": "…after the disappearance of Christine Daae), M. Remy, the late secretary, M. Mercier, the late acting-manager, M. Gabriel, the late chorus-master, and more particularly Mme. la Baronne de Castelot-Barbezac, who was once the \"little…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Gabriel",
+     "also": [],
+     "line": "…Daae), M. Remy, the late secretary, M. Mercier, the late acting-manager, M. Gabriel, the late chorus-master, and more particularly Mme. la Baronne de Castelot-Barbezac, who was once the \"little Meg\" of the story (and who is not…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Messager",
+     "also": [],
+     "line": "…management the Opera, which has so kindly assisted me in all my inquiries, and M. Messager in particular, together with M. Gabion, the acting-manager, and that most amiable of men, the architect intrusted with the preservation of the…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Gabion",
+     "also": [],
+     "line": "…assisted me in all my inquiries, and M. Messager in particular, together with M. Gabion, the acting-manager, and that most amiable of men, the architect intrusted with the preservation of the building, who did not hesitate to lend me the…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Opera",
+     "also": [],
+     "line": "But none of those witnesses had until that day thought that there was any reason for connecting the more or less legendary figure of the Opera ghost with that terrible story.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Moncharmin",
+     "also": [],
+     "line": "In his Memoirs of Manager, M. Moncharmin, one of the joint managers who succeeded MM.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "La Sorelli",
+     "also": [
+      "Sorelli"
+     ],
+     "line": "Sorelli, who wished to be alone for a moment to \"run through\" the speech which she was to make to the resigning managers, looked around angrily at the mad and tumultuous crowd.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Jammes",
+     "also": [],
+     "line": "\"As plainly as I see you now!\" said little Jammes, whose legs were giving way beneath her, and she dropped with a moan into a chair.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "M. Pedro Gailhard",
+     "also": [],
+     "line": "[1] I have the anecdote, which is quite authentic, from M. Pedro Gailhard himself, the late manager of the Opera.",
+     "from": 2,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Christine Daae",
+     "also": [
+      "Christine",
+      "Daae"
+     ],
+     "line": "…the mysterious and dramatic conditions that attended the kidnapping of Christine Daae, the disappearance of the Vicomte de Chagny and the death of his elder brother, Count Philippe, whose body was found on the bank of the lake…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Raoul",
+     "also": [],
+     "line": "The Comtesse de Chagny, nee de Moerogis de La Martyniere, had died in giving birth to Raoul, who was born twenty years after his elder brother.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "M. Poligny",
+     "also": [
+      "Poligny"
+     ],
+     "line": "Debienne and Poligny, the managers of the Opera, were giving a last gala performance to mark their retirement.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Joseph Buquet",
+     "also": [],
+     "line": "The truth is that the idea of the skeleton came from the description of the ghost given by Joseph Buquet, the chief scene-shifter, who had really seen the ghost.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "M. Debienne",
+     "also": [
+      "Debienne"
+     ],
+     "line": "Debienne and Poligny, the managers of the Opera, were giving a last gala performance to mark their retirement.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Comte de Chagny",
+     "also": [],
+     "line": "On the first landing, Sorelli ran against the Comte de Chagny, who was coming up-stairs.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mlle. Krauss",
+     "also": [],
+     "line": "Mlle. Krauss had sung the bolero in the Vespri Siciliani; and Mlle. Denise Bloch the drinking song in Lucrezia Borgia.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mlle. Denise Bloch",
+     "also": [],
+     "line": "Mlle. Krauss had sung the bolero in the Vespri Siciliani; and Mlle. Denise Bloch the drinking song in Lucrezia Borgia.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mme. Carvalho",
+     "also": [],
+     "line": "It was the first time that the young artist sang in this work of Gounod, which had not been transferred to the Opera and which was revived at the Opera Comique after it had been produced at the old Theatre Lyrique by Mme. Carvalho.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Count Philibert",
+     "also": [],
+     "line": "On the death of old Count Philibert, he became the head of one of the oldest and most distinguished families in France, whose arms dated back to the fourteenth century.",
+     "from": 3,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Firmin Richard",
+     "also": [
+      "M. Firmin Richard"
+     ],
+     "line": "Here they found the new managers, M. Armand Moncharmin and M. Firmin Richard, whom they hardly knew; nevertheless, they were lavish in protestations of friendship and received a thousand flattering compliments in reply, so that those of…",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Armand Moncharmin",
+     "also": [
+      "M. Armand Moncharmin"
+     ],
+     "line": "M. Armand Moncharmin, in chapter eleven of his Memoirs, says:",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Parisian",
+     "also": [],
+     "line": "And, besides, there are places where a true Parisian, when he has the rank of the Comte de Chagny, is bound to show himself; and at that time the foyer of the ballet at the Opera was one of those places.",
+     "from": 3,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "M. Richard",
+     "also": [],
+     "line": "M. Moncharmin could not help smiling as he looked at M. Richard; but M. Richard did not smile.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "La Carlotta",
+     "also": [
+      "Carlotta"
+     ],
+     "line": "…who heard her say that her voice, in these passages, was seraphic; but this was nothing to the superhuman notes that she gave forth in the prison scene and the final trio in FAUST, which she sang in the place of La Carlotta, who was ill.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "M. Maniera",
+     "also": [],
+     "line": "That night, M. Maniera and his lady, the jewelers in the Rue Mogador, were sitting in the front of the box, with their great friend, M. Isidore Saack, sitting behind Mme. Maniera.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "M. Isidore Saack",
+     "also": [],
+     "line": "They could ask M. Debienne and M. Poligny, and anybody who knew her; and also M. Isidore Saack, who had had a leg broken by the ghost!",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Manager",
+     "also": [],
+     "line": "Believe me to be, dear Mr. Manager, without prejudice to these little observations,",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mme. Jules",
+     "also": [],
+     "line": "And then I heard a voice say, 'Mme. Jules' my poor husband's name was Jules—'a footstool, please.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mme. Maniera",
+     "also": [],
+     "line": "That night, M. Maniera and his lady, the jewelers in the Rue Mogador, were sitting in the front of the box, with their great friend, M. Isidore Saack, sitting behind Mme. Maniera.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mamma Valerius",
+     "also": [
+      "Professor Valerius"
+     ],
+     "line": "At the aunt's request, seconded by Professor Valerius, Daae consented to give the young viscount some violin lessons.",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Swedish",
+     "also": [],
+     "line": "The nearer he drew to her, the more fondly he remembered the story of the little Swedish singer.",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lotte",
+     "also": [],
+     "line": "While the old man told this story, Raoul looked at Christine's blue eyes and golden hair; and Christine thought that Lotte was very lucky to hear the Angel of Music when she went to sleep.",
+     "from": 6,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Pandora",
+     "also": [],
+     "line": "Yes, Arethusa herself and Pandora, whom we all know by her box, looked down upon the two new managers of the Opera, who ended by clutching at some piece of wreckage and from there stared silently at Box Five on the grand tier.",
+     "from": 7,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Arethusa",
+     "also": [],
+     "line": "Their names were Isis, Amphitrite, Hebe, Pandora, Psyche, Thetis, Pomona, Daphne, Clytie, Galatea and Arethusa.",
+     "from": 7,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "M. Lenepveu",
+     "also": [],
+     "line": "At the top, right on top of the cliff, lost in M. Lenepveu's copper ceiling, figures grinned and grimaced, laughed and jeered at MM.",
+     "from": 7,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Margarita",
+     "also": [],
+     "line": "Daae revealed a new Margarita that night, a Margarita of a splendor, a radiance hitherto unsuspected.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "M. Lachenel",
+     "also": [],
+     "line": "M. Lachenel is very clever at it.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Doctor Faust",
+     "also": [],
+     "line": "The famous baritone, Carolus Fonta, had hardly finished Doctor Faust's first appeal to the powers of darkness, when M. Firmin Richard, who was sitting in the ghost's own chair, the front chair on the right, leaned over to his partner and…",
+     "from": 8,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "M. Raoul",
+     "also": [],
+     "line": "I am very fond of you, M. Raoul, you know.",
+     "from": 9,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Vicomte de Chagny",
+     "also": [],
+     "line": "The Vicomte de Chagny hurriedly consulted a railway guide, dressed as quickly as he could, wrote a few lines for his valet to take to his brother and jumped into a cab which brought him to the Gare Montparnasse just in time to miss the…",
+     "from": 6,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Prince Charming",
+     "also": [],
+     "line": "She knocked at their door and introduced Raoul to them as a Prince Charming who had asked for her hand; and the two of them, sitting on some worm-eaten \"property,\" would listen to the legends of the Opera, even as, in their childhood, they…",
+     "from": 12,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Erik",
+     "also": [],
+     "line": "What had this Erik to do with Christine's sighs and why was she pitying Erik when Raoul was so unhappy?",
+     "from": 10,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Music",
+     "also": [],
+     "line": "Debienne and Poligny were retiring from the management of the National Academy of Music.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Apollo",
+     "also": [],
+     "line": "…to their steps; and the two children little suspected its presence when they at last sat down, trustingly, under the mighty protection of Apollo, who, with a great bronze gesture, lifted his huge lyre to the heart of a crimson sky.",
+     "from": 13,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Othello",
+     "also": [],
+     "line": "We at once began the duet in Othello and already the catastrophe was upon us.",
+     "from": 13,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Carolus Fonta",
+     "also": [],
+     "line": "The famous baritone, Carolus Fonta, had hardly finished Doctor Faust's first appeal to the powers of darkness, when M. Firmin Richard, who was sitting in the ghost's own chair, the front chair on the right, leaned over to his partner and…",
+     "from": 8,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mr. Acting-Manager",
+     "also": [],
+     "line": "You're wanted, Mr. Acting-Manager.\"",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "M. Parabise",
+     "also": [],
+     "line": "And that M. Parabise, the manager of the Credit Central, noticed nothing? ...",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Mlle. Menetrier",
+     "also": [],
+     "line": "Mlle. Menetrier, leader of the ballet, became Marquise de Cussy.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mlle. Marie Taglioni",
+     "also": [],
+     "line": "Mlle. Marie Taglioni, a dancer, became Comtesse Gilbert des Voisins.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "King Louis",
+     "also": [],
+     "line": "Lola Montes, a dancer, became the morganatic wife of King Louis of Bavaria and was created Countess of Landsfeld.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mlle. Maria",
+     "also": [],
+     "line": "Mlle. Maria, a dancer, became Baronne d'Herneville.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. Manager Richard",
+     "also": [],
+     "line": "And Mme. Giry caught Mr. Manager Richard a mighty box on the ear, before Mr. Manager Moncharmin had time to intervene.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. Manager Moncharmin",
+     "also": [],
+     "line": "And Mme. Giry caught Mr. Manager Richard a mighty box on the ear, before Mr. Manager Moncharmin had time to intervene.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Persian",
+     "also": [],
+     "line": "I was at first inclined to be suspicious; but when the Persian had told me, with child-like candor, all that he knew about the ghost and had handed me the proofs of the ghost's existence—including the strange correspondence of Christine…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Mr. Toad",
+     "also": [],
+     "line": "It says, 'It's I, Mr. Toad, it's I singing!",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Darius",
+     "also": [],
+     "line": "\"If only Darius has come!\" said the Persian.",
+     "from": 20,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "M. Dujardin-Beaumetz",
+     "also": [],
+     "line": "I was speaking about it to M. Dujardin-Beaumetz, the under-secretary for fine arts, only forty-eight hours before the publication of this book.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Mr. Leroux",
+     "also": [],
+     "line": "That Mr. Leroux has used, for the scene of his story, the Paris Opera House as it really is and has not created a building out of his imagination, is shown by this interesting description of it taken from an article which appeared in…",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "M. Lequesne",
+     "also": [],
+     "line": "…with the towers of Notre-Dame, is the gable end of the roof of the stage, a 'Pegasus', by M. Lequesne, rising at either end of the roof, and a bronze group by M. Millet, representing 'Apollo lifting his golden lyre', commanding the apex.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "M. Millet",
+     "also": [],
+     "line": "…with the towers of Notre-Dame, is the gable end of the roof of the stage, a 'Pegasus', by M. Lequesne, rising at either end of the roof, and a bronze group by M. Millet, representing 'Apollo lifting his golden lyre', commanding the apex.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "M. Boulanger",
+     "also": [],
+     "line": "…medallions, in which are portrayed the twenty danseuses of most celebrity since the opera has existed in France, and four panels by M. Boulanger, typifying 'The War Dance', 'The Rustic Dance', 'The Dance of Love' and 'The Bacchic Dance.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Mr. Andre Castaigne",
+     "also": [],
+     "line": "In a recent letter Mr. Andre Castaigne, whose remarkable pictures illustrate the text, speaks of a river or lake under the Opera House and mentions the fact that there are now also three metropolitan railway tunnels, one on top of the…",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  }
+ ]
+}

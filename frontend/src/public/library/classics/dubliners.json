@@ -1,0 +1,933 @@
+{
+ "slug": "dubliners",
+ "rank": 74,
+ "built": "2026-11-30",
+ "pg": 2814,
+ "title": "Dubliners",
+ "author": "James Joyce",
+ "blurb": "\"Dubliners\" by James Joyce is a collection of fifteen short stories written from 1904 to 1907 and published in 1914. Set in early twentieth-century Dublin, these stories portray Irish middle-class life through a lens of paralysis and disillusionment.",
+ "genres": [
+  "Short stories"
+ ],
+ "minutes": 270,
+ "short": "Dubliners",
+ "chapters": 15,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr Cotter",
+     "also": [
+      "Cotter"
+     ],
+     "line": "My uncle explained to old Cotter.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Eliza",
+     "also": [],
+     "line": "My aunt waited until Eliza sighed and then said:",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "James",
+     "also": [],
+     "line": "It was him brought us all them flowers and them two candlesticks out of the chapel and wrote out the notice for the Freeman’s General and took charge of all the papers for the cemetery and poor James’s insurance.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Father O’Rourke",
+     "also": [],
+     "line": "Only for Father O’Rourke I don’t know what we’d have done at all.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Rev. James Flynn",
+     "also": [
+      "Father Flynn",
+      "Miss Flynn"
+     ],
+     "line": "July 1st, 1895 The Rev. James Flynn (formerly of S.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Nannie",
+     "also": [],
+     "line": "Nannie received us in the hall; and, as it would have been unseemly to have shouted at her, my aunt shook hands with her for all.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mahony",
+     "also": [],
+     "line": "Mahony’s big sister was to write an excuse for him and Leo Dillon was to tell his brother to say he was sick.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Father Butler",
+     "also": [],
+     "line": "One day when Father Butler was hearing the four pages of Roman History clumsy Leo Dillon was discovered with a copy of The Halfpenny Marvel .",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Joe Dillon",
+     "also": [
+      "Mrs Dillon"
+     ],
+     "line": "It was Joe Dillon who introduced the Wild West to us.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lord Lytton",
+     "also": [],
+     "line": "He asked us whether we had read the poetry of Thomas Moore or the works of Sir Walter Scott and Lord Lytton.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Walter Scott",
+     "also": [],
+     "line": "He asked us whether we had read the poetry of Thomas Moore or the works of Sir Walter Scott and Lord Lytton.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr Ryan",
+     "also": [],
+     "line": "We revenged ourselves on Leo Dillon by saying what a funk he was and guessing how many he would get at three o’clock from Mr Ryan.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mangan",
+     "also": [],
+     "line": "Or if Mangan’s sister came out on the doorstep to call her brother in to his tea we watched her from our shadow peer up and down the street.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs Mercer",
+     "also": [],
+     "line": "When I came downstairs again I found Mrs Mercer sitting at the fire.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Harry",
+     "also": [],
+     "line": "Ernest was dead and Harry, who was in the church decorating business, was nearly always down somewhere in the country.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Keogh",
+     "also": [],
+     "line": "The children of the avenue used to play together in that field—the Devines, the Waters, the Dunns, little Keogh the cripple, she and her brothers and sisters.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Gavan",
+     "also": [],
+     "line": "Miss Gavan would be glad.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Jimmy",
+     "also": [],
+     "line": "The two cousins sat on the front seat; Jimmy and his Hungarian friend sat behind.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Hungarian",
+     "also": [],
+     "line": "…was unusually friendly with Villona and his manner expressed a real respect for foreign accomplishments; but this subtlety of his host was probably lost upon the Hungarian, who was beginning to have a sharp desire for his dinner.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Villona",
+     "also": [],
+     "line": "They were Charles Ségouin, the owner of the car; André Rivière, a young electrician of Canadian birth; a huge Hungarian named Villona and a neatly groomed young man named Doyle.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Routh",
+     "also": [],
+     "line": "Jimmy, under generous influences, felt the buried zeal of his father wake to life within him: he aroused the torpid Routh at last.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Corley",
+     "also": [],
+     "line": "Corley ran his tongue swiftly along his upper lip.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Lenehan",
+     "also": [],
+     "line": "Most people considered Lenehan a leech but, in spite of this reputation, his adroitness and eloquence had always prevented his friends from forming any general policy against him.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Donnybrook",
+     "also": [],
+     "line": "We went out to Donnybrook and I brought her into a field there.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Mrs Mooney",
+     "also": [],
+     "line": "Mrs Mooney was a butcher’s daughter.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Polly",
+     "also": [],
+     "line": "Polly was a slim girl of nineteen; she had light soft hair and a small full mouth.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr Doran",
+     "also": [],
+     "line": "Mr Doran was very anxious indeed this Sunday morning.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr Meade",
+     "also": [],
+     "line": "If it had been Mr Sheridan or Mr Meade or Bantam Lyons her task would have been much harder.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr Mooney",
+     "also": [],
+     "line": "But as soon as his father-in-law was dead Mr Mooney began to go to the devil.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr Sheridan",
+     "also": [],
+     "line": "If it had been Mr Sheridan or Mr Meade or Bantam Lyons her task would have been much harder.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr Leonard",
+     "also": [],
+     "line": "He felt his heart leap warmly in his throat as he heard in his excited imagination old Mr Leonard calling out in his rasping voice: “Send Mr Doran here, please.”",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Ignatius Gallaher",
+     "also": [
+      "Mrs Ignatius Gallaher"
+     ],
+     "line": "People used to say that Ignatius Gallaher was wild.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr Chandler",
+     "also": [
+      "Chandler"
+     ],
+     "line": "Little Chandler’s thoughts ever since lunch-time had been of his meeting with Gallaher, of Gallaher’s invitation and of the great city London where Gallaher lived.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Annie",
+     "also": [],
+     "line": "To save money they kept no servant but Annie’s young sister Monica came for an hour or so in the morning and an hour or so in the evening to help.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Mr Alleyne",
+     "also": [],
+     "line": "He went heavily upstairs until he came to the second landing, where a door bore a brass plate with the inscription Mr Alleyne .",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Farrington",
+     "also": [],
+     "line": "Nosey Flynn was sitting up in his usual corner of Davy Byrne’s and, when he heard the story, he stood Farrington a half-one, saying it was as smart a thing as ever he heard.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Weathers",
+     "also": [],
+     "line": "Leonard introduced them to a young fellow named Weathers who was performing at the Tivoli as an acrobat and knockabout artiste .",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Miss Delacour",
+     "also": [],
+     "line": "Miss Delacour was a middle-aged woman of Jewish appearance.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Miss Parker",
+     "also": [],
+     "line": "The bell rang furiously and, when Miss Parker went to the tube, a furious voice called out in a piercing North of Ireland accent:",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr Shelley",
+     "also": [],
+     "line": "Kindly attend to what I say and not to what Mr Shelley says, sir .",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "O’Halloran",
+     "also": [],
+     "line": "He knew where he would meet the boys: Leonard and O’Halloran and Nosey Flynn.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr Crosbie",
+     "also": [],
+     "line": "Let me tell you that if the contract is not copied before this evening I’ll lay the matter before Mr Crosbie....",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Duke Street Higgins",
+     "also": [],
+     "line": "At the corner of Duke Street Higgins and Nosey Flynn bevelled off to the left while the other three turned back towards the city.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Maria",
+     "also": [],
+     "line": "Maria was a very, very small person indeed but she had a very long nose and a very long chin.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Mrs Donnelly",
+     "also": [],
+     "line": "Maria gave the bag of cakes to the eldest boy, Alphy, to divide and Mrs Donnelly said it was too good of her to bring such a big bag of cakes and made all the children say:",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Miss McCloud",
+     "also": [],
+     "line": "After that Mrs Donnelly played Miss McCloud’s Reel for the children and Joe made Maria take a glass of wine.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Mr Duffy",
+     "also": [
+      "Mr James Duffy"
+     ],
+     "line": "Mr James Duffy lived in Chapelizod because he wished to live as far as possible from the city of which he was a citizen and because he found all the other suburbs of Dublin mean, modern and pretentious.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mrs Sinico",
+     "also": [],
+     "line": "The end of these discourses was that one night during which she had shown every sign of unusual excitement, Mrs Sinico caught up his hand passionately and pressed it to her cheek.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Captain Sinico",
+     "also": [],
+     "line": "Captain Sinico encouraged his visits, thinking that his daughter’s hand was in question.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr Leverett",
+     "also": [],
+     "line": "Today at the City of Dublin Hospital the Deputy Coroner (in the absence of Mr Leverett) held an inquest on the body of Mrs Emily Sinico, aged forty-three years, who was killed at Sydney Parade Station yesterday evening.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mrs Emily Sinico",
+     "also": [],
+     "line": "Today at the City of Dublin Hospital the Deputy Coroner (in the absence of Mr Leverett) held an inquest on the body of Mrs Emily Sinico, aged forty-three years, who was killed at Sydney Parade Station yesterday evening.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sergeant Croly",
+     "also": [],
+     "line": "Police Sergeant Croly deposed that when he arrived he found the deceased lying on the platform apparently dead.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Dr Halpin",
+     "also": [],
+     "line": "Dr Halpin, assistant house surgeon of the City of Dublin Hospital, stated that the deceased had two lower ribs fractured and had sustained severe contusions of the right shoulder.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Miss Mary Sinico",
+     "also": [],
+     "line": "Miss Mary Sinico said that of late her mother had been in the habit of going out at night to buy spirits.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Mr Henchy",
+     "also": [],
+     "line": "Mr Henchy began to snuffle and to rub his hands over the fire at a terrific speed.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr O’Connor",
+     "also": [],
+     "line": "Mr O’Connor, a grey-haired young man, whose face was disfigured by many blotches and pimples, had just brought the tobacco for a cigarette into a shapely cylinder but when spoken to he undid his handiwork meditatively.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr Hynes",
+     "also": [],
+     "line": "Mr Hynes leaned against the mantelpiece and asked:",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr Crofton",
+     "also": [
+      "Crofton"
+     ],
+     "line": "I got him one or two sure things in Dawson Street, Crofton and myself.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr Lyons",
+     "also": [],
+     "line": "Mr Lyons sat on the edge of the table, pushed his hat towards the nape of his neck and began to swing his legs.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Father Keon",
+     "also": [],
+     "line": "“O, no, no, no!” said Father Keon quickly, pursing his lips as if he were addressing a child.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Pat",
+     "also": [],
+     "line": "‘And how do you like your new master, Pat?’ says I to him.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr Fanning",
+     "also": [],
+     "line": "Couldn’t he pay up like a man instead of: ‘O, now, Mr Henchy, I must speak to Mr Fanning....",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "“You must owe the City Fathers money nowadays if you want to be made Lord Mayor.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr Tierney",
+     "also": [],
+     "line": "He had been a canvasser for Wilkins, the Conservative, but when the Conservatives had withdrawn their man and, choosing the lesser of two evils, given their support to the Nationalist candidate, he had been engaged to work for Mr Tierney.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Father Burke",
+     "also": [],
+     "line": "I mentioned Father Burke’s name.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "King Eddie",
+     "also": [],
+     "line": "“It’ll be all right when King Eddie comes,” he said.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Major Sirr",
+     "also": [],
+     "line": "“There’s a lineal descendant of Major Sirr for you if you like!",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "King Edward",
+     "also": [],
+     "line": "“But after all now,” said Mr Lyons argumentatively, “King Edward’s life, you know, is not the very....”",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mrs Kearney",
+     "also": [
+      "Miss Kathleen Kearney"
+     ],
+     "line": "He walked up and down constantly, stood by the hour at street corners arguing the point and made notes; but in the end it was Mrs Kearney who arranged everything.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr Holohan",
+     "also": [],
+     "line": "As Mr Holohan was a novice in such delicate matters as the wording of bills and the disposing of items for a programme, Mrs Kearney helped him.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr Fitzpatrick",
+     "also": [],
+     "line": "In the dressing-room behind the stage she was introduced to the secretary of the Society, Mr Fitzpatrick.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Miss Healy",
+     "also": [],
+     "line": "Their conversation was evidently about Kathleen for they both glanced at her often as she stood chatting to one of her Nationalist friends, Miss Healy, the contralto.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Kathleen",
+     "also": [],
+     "line": "He sent the elder daughter, Kathleen, to a good convent, where she learned French and music, and afterward paid her fees at the Academy.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr O’Madden Burke",
+     "also": [],
+     "line": "One of these gentlemen was Mr O’Madden Burke, who had found out the room by instinct.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr Bell",
+     "also": [],
+     "line": "Mr Bell, the second tenor, was a fair-haired little man who competed every year for prizes at the Feis Ceoil.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr Kearney",
+     "also": [],
+     "line": "However, when she drew near the limit and her friends began to loosen their tongues about her, she silenced them by marrying Mr Kearney, who was a bootmaker on Ormond Quay.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Miss Beirne",
+     "also": [],
+     "line": "She asked the stewards was any member of the Committee in the hall and, after a great deal of trouble, a steward brought out a little woman named Miss Beirne to whom Mrs Kearney explained that she wanted to see one of the secretaries.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Madam Glynn",
+     "also": [],
+     "line": "Someone said that she was Madam Glynn, the soprano.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr Duggan",
+     "also": [],
+     "line": "The bass, Mr Duggan, was a slender young man with a scattered black moustache.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr Hendrick",
+     "also": [],
+     "line": "“Thank you very much, Mr Hendrick,” said Mr Holohan, “you’ll see it in, I know.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Miss Devlin",
+     "also": [],
+     "line": "Miss Devlin had become Mrs Kearney out of spite.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mrs Pat Campbell",
+     "also": [],
+     "line": "“Have you seen Mrs Pat Campbell this week?”",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Mr Kernan",
+     "also": [],
+     "line": "Mr Kernan was hoisted on to the car and, while Mr Power was giving directions to the carman, he expressed his gratitude to the young man and regretted that they could not have a little drink together.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr Cunningham",
+     "also": [],
+     "line": "Mr Cunningham was the very man for such a case.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr Power",
+     "also": [],
+     "line": "“Come now, Tom,” said Mr Power, taking his friend by the arm.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr M’Coy",
+     "also": [],
+     "line": "He was quite unconscious that he was the victim of a plot which his friends, Mr Cunningham, Mr M’Coy and Mr Power had disclosed to Mrs Kernan in the parlour.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Jack",
+     "also": [],
+     "line": "When he reached the foot of the staircase he glanced up and saw Jack regarding him from the door of the return-room.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs Kernan",
+     "also": [],
+     "line": "After a while Mrs Kernan entered the kitchen, exclaiming:",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr Fogarty",
+     "also": [],
+     "line": "Mr Fogarty was a modest grocer.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Pope",
+     "also": [],
+     "line": "O yes, it was on the Pope, the late Pope.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Father Purdon",
+     "also": [],
+     "line": "“Father Purdon is giving it.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr Harford",
+     "also": [],
+     "line": "He wished his friends to think there had been some mistake, that Mr Harford and he had missed each other.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Father Tom Burke",
+     "also": [
+      "Father Tom"
+     ],
+     "line": "“O, Father Tom Burke,” said Mr Cunningham, “that was a born orator.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "John MacHale",
+     "also": [],
+     "line": "On the very moment John MacHale, who had been arguing and arguing against it, stood up and shouted out with the voice of a lion: ‘ Credo! ’”",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Jew",
+     "also": [],
+     "line": "Though he had never embraced more than the Jewish ethical code his fellow-Catholics, whenever they had smarted in person or by proxy under his exactions, spoke of him bitterly as an Irish Jew and an illiterate and saw divine disapproval of…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Sandymount",
+     "also": [],
+     "line": "A very sullen-faced man stood at the corner of O’Connell Bridge waiting for the little Sandymount tram to take him home.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr Goldberg",
+     "also": [],
+     "line": "Later on he had become the partner of a very fat short gentleman, Mr Goldberg, in the Liffey Loan Bank.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mrs M’Coy",
+     "also": [],
+     "line": "He was not straight-laced, but he could not forget that Mr M’Coy had recently made a crusade in search of valises and portmanteaus to enable Mrs M’Coy to fulfil imaginary engagements in the country.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Gabriel",
+     "also": [],
+     "line": "And then it was long after ten o’clock and yet there was no sign of Gabriel and his wife.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Aunt Kate",
+     "also": [],
+     "line": "Aunt Kate was more vivacious.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Aunt Julia",
+     "also": [
+      "Miss Julia",
+      "Miss Julia Morkan",
+      "Miss Morkan"
+     ],
+     "line": "But Miss Kate and Miss Julia had thought of that and had converted the bathroom upstairs into a ladies’ dressing-room.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mary Jane",
+     "also": [],
+     "line": "…the death of their brother Pat, had left the house in Stoney Batter and taken Mary Jane, their only niece, to live with them in the dark gaunt house on Usher’s Island, the upper part of which they had rented from Mr Fulham, the…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mr Browne",
+     "also": [],
+     "line": "Mr Browne led his charges thither and invited them all, in jest, to some ladies’ punch, hot, strong and sweet.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Freddy Malins",
+     "also": [
+      "Mrs Malins"
+     ],
+     "line": "Besides they were dreadfully afraid that Freddy Malins might turn up screwed.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mr Bartell D’Arcy",
+     "also": [
+      "Mr D’Arcy"
+     ],
+     "line": "“But I’ve a nice partner for you, Mr Bartell D’Arcy, the tenor.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Miss Ivors",
+     "also": [],
+     "line": "Gabriel found himself partnered with Miss Ivors.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Gretta",
+     "also": [],
+     "line": "Don’t you remember, Aunt Kate, what a cold Gretta got out of it?",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mrs Conroy",
+     "also": [],
+     "line": "Mrs Conroy laughed.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Lily",
+     "also": [],
+     "line": "Lily, the caretaker’s daughter, was literally run off her feet.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Julia",
+     "also": [],
+     "line": "Everybody who knew them came to it, members of the family, old friends of the family, the members of Julia’s choir, any of Kate’s pupils that were grown up enough, and even some of Mary Jane’s pupils too.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Miss Daly",
+     "also": [],
+     "line": "Julia, there’s Miss Daly and Miss Power will take some refreshment.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Miss O’Callaghan",
+     "also": [],
+     "line": "A few steps behind her were Mr Bartell D’Arcy and Miss O’Callaghan.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Miss Furlong",
+     "also": [],
+     "line": "Miss Furlong, who was one of Mary Jane’s pupils, asked Miss Daly what was the name of the pretty waltz she had played; and Mr Browne, seeing that he was ignored, turned promptly to the two young men who were more appreciative.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Michael Furey",
+     "also": [],
+     "line": "“It was a young boy I used to know,” she answered, “named Michael Furey.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  }
+ ]
+}

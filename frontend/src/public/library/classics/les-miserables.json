@@ -1,0 +1,3710 @@
+{
+ "slug": "les-miserables",
+ "rank": 92,
+ "built": "2026-11-30",
+ "pg": 135,
+ "title": "Les Misérables",
+ "author": "Victor Hugo",
+ "blurb": "\"Les Misérables\" by Victor Hugo is a French epic historical novel published in 1862. Beginning in 1815 and culminating in the 1832 June Rebellion in Paris, it follows ex-convict Jean Valjean's struggle for redemption.",
+ "genres": [
+  "Classics",
+  "Historical fiction"
+ ],
+ "minutes": 2246,
+ "short": "Les Misérables",
+ "chapters": 377,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 3,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Madame Magloire",
+     "also": [],
+     "line": "…domestic was a female servant of the same age as Mademoiselle Baptistine, and named Madame Magloire, who, after having been the servant of M. le Curé , now assumed the double title of maid to Mademoiselle and housekeeper to Monseigneur.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Emperor",
+     "also": [],
+     "line": "One day, when the Emperor had come to visit his uncle, the worthy Curé, who was waiting in the anteroom, found himself present when His Majesty passed.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mademoiselle Baptistine",
+     "also": [],
+     "line": "M. Myriel had arrived at D—— accompanied by an elderly spinster, Mademoiselle Baptistine, who was his sister, and ten years his junior.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Myriel",
+     "also": [],
+     "line": "M. Myriel was the son of a councillor of the Parliament of Aix; hence he belonged to the nobility of the bar.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Curé",
+     "also": [],
+     "line": "One day, when the Emperor had come to visit his uncle, the worthy Curé, who was waiting in the anteroom, found himself present when His Majesty passed.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Charles-François-Bienvenu Myriel",
+     "also": [],
+     "line": "In 1815, M. Charles-François-Bienvenu Myriel was Bishop of D—— He was an old man of about seventy-five years of age; he had occupied the see of D—— since 1806.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Charles Myriel",
+     "also": [],
+     "line": "M. Charles Myriel emigrated to Italy at the very beginning of the Revolution.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Bishop",
+     "also": [],
+     "line": "In 1815, M. Charles-François-Bienvenu Myriel was Bishop of D—— He was an old man of about seventy-five years of age; he had occupied the see of D—— since 1806.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Monseigneur",
+     "also": [],
+     "line": "…domestic was a female servant of the same age as Mademoiselle Baptistine, and named Madame Magloire, who, after having been the servant of M. le Curé , now assumed the double title of maid to Mademoiselle and housekeeper to Monseigneur.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Henri Puget",
+     "also": [],
+     "line": "The episcopal palace was a huge and beautiful house, built of stone at the beginning of the last century by M. Henri Puget, Doctor of Theology of the Faculty of Paris, Abbé of Simore, who had been Bishop of D—— in 1712.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "General Council",
+     "also": [],
+     "line": "Some time afterwards the General Council took this demand under consideration, and voted him an annual sum of three thousand francs, under this heading: Allowance to M. the Bishop for expenses of carriage, expenses of posting, and expenses…",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "M. Bigot de Préameneu",
+     "also": [],
+     "line": "…with a magnificent senatorial office in the vicinity of the town of D——, wrote to M. Bigot de Préameneu, the minister of public worship, a very angry and confidential note on the subject, from which we extract these authentic lines:—",
+     "from": 4,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "M. Géborand",
+     "also": [],
+     "line": "Among the audience there was a wealthy retired merchant, who was somewhat of a usurer, named M. Géborand, who had amassed two millions in the manufacture of coarse cloth, serges, and woollen galloons.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Lord Germain",
+     "also": [],
+     "line": "We now have under our eyes a note written by him on the margin of a quarto entitled Correspondence of Lord Germain with Generals Clinton, Cornwallis, and the Admirals on the American station.",
+     "from": 7,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Gaspard Bès",
+     "also": [],
+     "line": "After the destruction of the band of Gaspard Bès, who had infested the gorges of Ollioules, one of his lieutenants, Cravatte, took refuge in the mountains.",
+     "from": 9,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "M. Naigeon",
+     "also": [],
+     "line": "“I declare to you,” continued the senator, “that the Marquis d’Argens, Pyrrhon, Hobbes, and M. Naigeon are no rascals.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Monsieur Naigeon",
+     "also": [],
+     "line": "I oppose no objection to that; but I reserve Monsieur Naigeon for myself.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Madam Magloire",
+     "also": [],
+     "line": "Just imagine, while washing and dusting the ceilings and walls, Madam Magloire has made some discoveries; now our two chambers hung with antique paper whitewashed over, would not discredit a château in the style of yours.",
+     "from": 11,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Duke Louis de Gramont",
+     "also": [],
+     "line": "His daughter, Marie-Louise, married Adrien-Charles de Gramont, son of the Duke Louis de Gramont, peer of France, colonel of the French guards, and lieutenant-general of the army.",
+     "from": 11,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Convention",
+     "also": [],
+     "line": "This man, we will state at once, was a former member of the Convention.",
+     "from": 12,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Monsieur Priest",
+     "also": [],
+     "line": "“Ah, Monsieur Priest, you love not the crudities of the true.",
+     "from": 12,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Napoleon",
+     "also": [],
+     "line": "Napoleon, on finding himself observed with a certain curiosity by this old man, turned round and said abruptly:—",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Labarre",
+     "also": [],
+     "line": "This inn had for a landlord a certain Jacquin Labarre, a man of consideration in the town on account of his relationship to another Labarre, who kept the inn of the Three Dauphins in Grenoble, and had served in the Guides.",
+     "from": 17,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "General Drouot",
+     "also": [],
+     "line": "A gendarme was seated near the door, on the stone bench which General Drouot had mounted on the 4th of March to read to the frightened throng of the inhabitants of D—— the proclamation of the Gulf Juan.",
+     "from": 17,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "General Bertrand",
+     "also": [],
+     "line": "It was said that General Bertrand, disguised as a carter, had made frequent trips thither in the month of January, and that he had distributed crosses of honor to the soldiers and handfuls of gold to the citizens.",
+     "from": 17,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Mayor",
+     "also": [],
+     "line": "The police was very badly organized, moreover, because there was no love lost between the Prefect and the Mayor, who sought to injure each other by making things happen.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Jean Valjean",
+     "also": [
+      "Monsieur Jean Valjean",
+      "Monsieur Valjean"
+     ],
+     "line": "Your name is Jean Valjean.",
+     "from": 17,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Pontarlier",
+     "also": [],
+     "line": "I was liberated four days ago, and am on my way to Pontarlier, which is my destination.",
+     "from": 19,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Madame Boischevron",
+     "also": [],
+     "line": "…at that table, we cannot do better than to transcribe here a passage from one of Mademoiselle Baptistine’s letters to Madame Boischevron, wherein the conversation between the convict and the Bishop is described with ingenious minuteness.",
+     "from": 20,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "M. Gédéon le Prévost",
+     "also": [],
+     "line": "…beginning to end, even to me he was the same as he is every evening, and he supped with this Jean Valjean with the same air and in the same manner in which he would have supped with M. Gédéon le Prévost, or with the curate of the parish.",
+     "from": 20,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Gervais",
+     "also": [],
+     "line": "“Little Gervais, sir.”",
+     "from": 29,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Savoyard",
+     "also": [],
+     "line": "He turned his head and saw a little Savoyard, about ten years of age, coming up the path and singing, his hurdy-gurdy on his hip, and his marmot-box on his back.",
+     "from": 29,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Fourier",
+     "also": [],
+     "line": "There was a celebrated Fourier at the Academy of Science, whom posterity has forgotten; and in some garret an obscure Fourier, whom the future will recall.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "M. François de Neufchâteau",
+     "also": [],
+     "line": "M. François de Neufchâteau, the praiseworthy cultivator of the memory of Parmentier, made a thousand efforts to have pomme de terre [potato] pronounced parmentière , and succeeded therein not at all.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "M. Bruguière de Sorsum",
+     "also": [],
+     "line": "It is the year in which M. Bruguière de Sorsum was celebrated.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Count Lynch",
+     "also": [],
+     "line": "It was the candid time at which Count Lynch sat every Sunday as church-warden in the church-warden’s pew of Saint-Germain-des-Prés, in his costume of a peer of France, with his red ribbon and his long nose and the majesty of profile…",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "M. Lynch",
+     "also": [],
+     "line": "The brilliant action performed by M. Lynch was this: being mayor of Bordeaux, on the 12th of March, 1814, he had surrendered the city a little too promptly to M. the Duke d’Angoulême.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Mademoiselle Bigottini",
+     "also": [],
+     "line": "In 1817 Pelligrini sang; Mademoiselle Bigottini danced; Potier reigned; Odry did not yet exist.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Madame Saqui",
+     "also": [],
+     "line": "Madame Saqui had succeeded to Forioso.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "M. Delalot",
+     "also": [],
+     "line": "M. Delalot was a personage.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Colonel Selves",
+     "also": [],
+     "line": "Colonel Selves was going to Egypt to become Soliman-Pasha.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "M. Bellart",
+     "also": [],
+     "line": "M. Bellart was officially eloquent.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Madame Cottin",
+     "also": [],
+     "line": "Claire d’Albe and Malek-Adel were masterpieces; Madame Cottin was proclaimed the chief writer of the epoch.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "M. Paër",
+     "also": [],
+     "line": "M. Paër, the author of Agnese , a good sort of fellow, with a square face and a wart on his cheek, directed the little private concerts of the Marquise de Sasenaye in the Rue Ville l’Évêque.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "M. Piet",
+     "also": [],
+     "line": "M. Piet, in the Rue Thérèse, No. 4, was making the rough draft of his privy assembly to consolidate the monarchy.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "M. Decazes",
+     "also": [],
+     "line": "M. Decazes, who was liberal to a degree, reigned.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "M. Pilorge",
+     "also": [],
+     "line": "…his gray hair, with his eyes fixed on a mirror, a complete set of dentist’s instruments spread out before him, cleaning his teeth, which were charming, while he dictated The Monarchy according to the Charter to M. Pilorge, his secretary.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "M. Hoffmann",
+     "also": [],
+     "line": "M. de Féletez signed himself A.; M. Hoffmann signed himself Z.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Fantine",
+     "also": [],
+     "line": "Not to conceal anything, the three first were more experienced, more heedless, and more emancipated into the tumult of life than Fantine the Blonde, who was still in her first illusions.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Blachevelle",
+     "also": [],
+     "line": "These Oscars bore the names, one of Félix Tholomyès, of Toulouse; the second, Listolier, of Cahors; the next, Fameuil, of Limoges; the last, Blachevelle, of Montauban.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Dahlia",
+     "also": [],
+     "line": "…loved Favourite, so named because she had been in England; Listolier adored Dahlia, who had taken for her nickname the name of a flower; Fameuil idolized Zéphine, an abridgment of Joséphine; Tholomyès had Fantine, called the Blonde…",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Blonde",
+     "also": [],
+     "line": "Not to conceal anything, the three first were more experienced, more heedless, and more emancipated into the tumult of life than Fantine the Blonde, who was still in her first illusions.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Fameuil",
+     "also": [],
+     "line": "These Oscars bore the names, one of Félix Tholomyès, of Toulouse; the second, Listolier, of Cahors; the next, Fameuil, of Limoges; the last, Blachevelle, of Montauban.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "M. Delvincourt",
+     "also": [],
+     "line": "Listolier and Fameuil, who were engaged in discussing their professors, explained to Fantine the difference that existed between M. Delvincourt and M. Blondeau.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "M. Blondeau",
+     "also": [],
+     "line": "Listolier and Fameuil, who were engaged in discussing their professors, explained to Fantine the difference that existed between M. Delvincourt and M. Blondeau.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Tholomyès",
+     "also": [],
+     "line": "…she had been in England; Listolier adored Dahlia, who had taken for her nickname the name of a flower; Fameuil idolized Zéphine, an abridgment of Joséphine; Tholomyès had Fantine, called the Blonde, because of her beautiful, sunny hair.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Favourite",
+     "also": [],
+     "line": "Dahlia, Zéphine, and especially Favourite, could not have said as much.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Count Anglès",
+     "also": [],
+     "line": "Moreover, the cat so despised by Count Anglès possessed the esteem of the republics of old.",
+     "from": 34,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Listolier",
+     "also": [],
+     "line": "These Oscars bore the names, one of Félix Tholomyès, of Toulouse; the second, Listolier, of Cahors; the next, Fameuil, of Limoges; the last, Blachevelle, of Montauban.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Orient",
+     "also": [],
+     "line": "O Fantine, maid worthy of being called Marguerite or Pearl, you are a woman from the beauteous Orient.",
+     "from": 36,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Zéphine",
+     "also": [],
+     "line": "…she had been in England; Listolier adored Dahlia, who had taken for her nickname the name of a flower; Fameuil idolized Zéphine, an abridgment of Joséphine; Tholomyès had Fantine, called the Blonde, because of her beautiful, sunny hair.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Monsieur Bombarda",
+     "also": [],
+     "line": "Attention while you drink! three hundred and seventeen fathoms! and Monsieur Bombarda, the magnificent eating-house keeper, gives you those three hundred and seventeen fathoms for four francs and fifty centimes.”",
+     "from": 37,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Madame Thénardier",
+     "also": [],
+     "line": "This Madame Thénardier was a sandy-complexioned woman, thin and angular—the type of the soldier’s wife in all its unpleasantness; and what was odd, with a languishing air, which she owed to her perusal of romances.",
+     "from": 39,
+     "from_label": "Chapter 37"
+    },
+    {
+     "name": "King Louis Philippe",
+     "also": [],
+     "line": "Let us confine ourselves to saying, that, twenty years later, under King Louis Philippe, he was a great provincial lawyer, wealthy and influential, a wise elector, and a very severe juryman; he was still a man of pleasure.",
+     "from": 39,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Madame Bournon-Malarme",
+     "also": [],
+     "line": "…but ever more and more vulgar, having fallen from Mademoiselle de Scudéri to Madame Bournon-Malarme, and from Madame de Lafayette to Madame Barthélemy-Hadot, was setting the loving hearts of the portresses of Paris aflame, and even…",
+     "from": 40,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Madame Barthélemy-Hadot",
+     "also": [],
+     "line": "…having fallen from Mademoiselle de Scudéri to Madame Bournon-Malarme, and from Madame de Lafayette to Madame Barthélemy-Hadot, was setting the loving hearts of the portresses of Paris aflame, and even ravaging the suburbs to some extent.",
+     "from": 40,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Cosette",
+     "also": [],
+     "line": "But out of Euphrasie the mother had made Cosette by that sweet and graceful instinct of mothers and of the populace which changes Josepha into Pepita, and Françoise into Sillette.",
+     "from": 39,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Father Madeleine",
+     "also": [],
+     "line": "He was called Father Madeleine.",
+     "from": 42,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Monsieur Madeleine",
+     "also": [],
+     "line": "…in society” bowed to him, and he received invitations in the town; he was called, in town, Monsieur Madeleine; his workmen and the children continued to call him Father Madeleine, and that was what was most adapted to make him smile.",
+     "from": 43,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "M. Madeleine",
+     "also": [],
+     "line": "…with this peculiar feature, that they were always at his immediate disposal, so that, it was added, M. Madeleine could make his appearance at Laffitte’s any morning, sign a receipt, and carry off his two or three millions in ten minutes.",
+     "from": 44,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "M. Chabouillet",
+     "also": [],
+     "line": "Javert owed the post which he occupied to the protection of M. Chabouillet, the secretary of the Minister of State, Comte Anglès, then prefect of police at Paris.",
+     "from": 46,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Father Fauchelevent",
+     "also": [],
+     "line": "An old man named Father Fauchelevent had just fallen beneath his cart, his horse having tumbled down.",
+     "from": 47,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Monsieur Thénardier",
+     "also": [],
+     "line": "They managed to obtain the address: Monsieur, Monsieur Thénardier, inn-keeper at Montfermeil .",
+     "from": 49,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Madame Victurnien",
+     "also": [],
+     "line": "The gossip who did this thing was a gorgon named Madame Victurnien, the guardian and door-keeper of every one’s virtue.",
+     "from": 49,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Mr. So-and-So",
+     "also": [],
+     "line": "Why does Mr. So-and-So never hang his key on its nail on Tuesday?",
+     "from": 49,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Marguerite",
+     "also": [],
+     "line": "O Fantine, maid worthy of being called Marguerite or Pearl, you are a woman from the beauteous Orient.",
+     "from": 36,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Lark",
+     "also": [],
+     "line": "She was called the Lark in the neighborhood.",
+     "from": 41,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "M. Bamatabois",
+     "also": [],
+     "line": "This gentleman was known as M. Bamatabois.",
+     "from": 53,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "Monsieur Javert",
+     "also": [],
+     "line": "Monsieur Javert, good Monsieur Inspector! is there not some person here who saw it and can tell you that this is quite true?",
+     "from": 54,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Inspector Javert",
+     "also": [],
+     "line": "…may be, when M. Madeleine uttered that word, I , as we have just heard, Police Inspector Javert was seen to turn toward the mayor, pale, cold, with blue lips, and a look of despair, his whole body agitated by an imperceptible quiver and…",
+     "from": 54,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Mr. Inspector",
+     "also": [],
+     "line": "“And yet, you see, Mr. Inspector, it is necessary to be just.",
+     "from": 54,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Monsieur Inspector",
+     "also": [],
+     "line": "Monsieur Javert, good Monsieur Inspector! is there not some person here who saw it and can tell you that this is quite true?",
+     "from": 54,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Monsieur Bamatabois",
+     "also": [],
+     "line": "This woman flung herself on Monsieur Bamatabois, who is an elector and the proprietor of that handsome house with a balcony, which forms the corner of the esplanade, three stories high and entirely of cut stone.",
+     "from": 54,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Monsieur Chabouillet",
+     "also": [],
+     "line": "The next morning be posted it himself at the office of M. sur M. It was addressed to Paris, and the superscription ran: To Monsieur Chabouillet, Secretary of Monsieur le Préfet of Police .",
+     "from": 55,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Father Champmathieu",
+     "also": [
+      "Champmathieu"
+     ],
+     "line": "It seems that there was in the neighborhood near Ailly-le-Haut-Clocher an old fellow who was called Father Champmathieu.",
+     "from": 56,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Faverolles",
+     "also": [],
+     "line": "When he reached man’s estate, he became a tree-pruner at Faverolles.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Brevet",
+     "also": [],
+     "line": "In this prison at Arras there is an ex-convict named Brevet, who is detained for I know not what, and who has been appointed turnkey of the house, because of good behavior.",
+     "from": 56,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "M. Charcellay",
+     "also": [],
+     "line": "You will then go to M. Charcellay, Rue Montre-de-Champigny.",
+     "from": 56,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Madame Renée le Bossé",
+     "also": [],
+     "line": "After that, you will verify the infractions of police regulations which have been reported to me in the Rue Guibourg, at Widow Doris’s, and Rue du Garraud-Blanc, at Madame Renée le Bossé’s, and you will prepare documents.",
+     "from": 56,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Sister Simplice",
+     "also": [],
+     "line": "The two nuns who performed the services of nurse in the infirmary, Lazariste ladies, like all sisters of charity, bore the names of Sister Perpétue and Sister Simplice.",
+     "from": 57,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Sister Perpétue",
+     "also": [],
+     "line": "Sister Perpétue was an ordinary villager, a sister of charity in a coarse style, who had entered the service of God as one enters any other service.",
+     "from": 57,
+     "from_label": "Chapter 55"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 56",
+   "people": [
+    {
+     "name": "Fleming",
+     "also": [],
+     "line": "From the town-hall he betook himself to the extremity of the town, to a Fleming named Master Scaufflaer, French Scaufflaire, who let out “horses and cabriolets as desired.”",
+     "from": 58,
+     "from_label": "Chapter 56"
+    },
+    {
+     "name": "Master Scaufflaire",
+     "also": [],
+     "line": "M. Madeleine found Master Scaufflaire at home, engaged in stitching a harness over.",
+     "from": 58,
+     "from_label": "Chapter 56"
+    },
+    {
+     "name": "Master Scaufflaer",
+     "also": [],
+     "line": "From the town-hall he betook himself to the extremity of the town, to a Fleming named Master Scaufflaer, French Scaufflaire, who let out “horses and cabriolets as desired.”",
+     "from": 58,
+     "from_label": "Chapter 56"
+    },
+    {
+     "name": "Monsieur Scaufflaire",
+     "also": [],
+     "line": "“Monsieur Scaufflaire,” said he, “at what sum do you estimate the value of the horse and tilbury which you are to let to me,—the one bearing the other?”",
+     "from": 58,
+     "from_label": "Chapter 56"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 57",
+   "people": [
+    {
+     "name": "M. Laffitte",
+     "also": [],
+     "line": "When he had finished the letter to M. Laffitte, he put it into his pocket, together with the pocket-book, and began his walk once more.",
+     "from": 59,
+     "from_label": "Chapter 57"
+    },
+    {
+     "name": "Monsieur Laffitte",
+     "also": [],
+     "line": "He wrote and sealed a letter, and on the envelope it might have been read, had there been any one in his chamber at the moment, To Monsieur Laffitte, Banker, Rue d’Artois, Paris .",
+     "from": 59,
+     "from_label": "Chapter 57"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 58",
+   "people": [
+    {
+     "name": "M. Scaufflaire",
+     "also": [],
+     "line": "“M. Scaufflaire’s coachman.”",
+     "from": 60,
+     "from_label": "Chapter 58"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 59",
+   "people": [
+    {
+     "name": "Assizes",
+     "also": [],
+     "line": "It is no longer a question of correctional police; it is a matter for the Court of Assizes.",
+     "from": 56,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Master Bourgaillard",
+     "also": [],
+     "line": "Master Bourgaillard, the wheelwright, was standing on his own threshold.",
+     "from": 61,
+     "from_label": "Chapter 59"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 62",
+   "people": [
+    {
+     "name": "Douai",
+     "also": [],
+     "line": "The Councillor of the Royal Court of Douai, who was presiding over this session of the Assizes at Arras, was acquainted, in common with the rest of the world, with this name which was so profoundly and universally honored.",
+     "from": 64,
+     "from_label": "Chapter 62"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "M. Baloup",
+     "also": [],
+     "line": "Two or three times the spectators who were nearest to him heard him say in a low voice, “That is what comes of not having asked M. Baloup.",
+     "from": 65,
+     "from_label": "Chapter 63"
+    },
+    {
+     "name": "General Commandant",
+     "also": [],
+     "line": "…family, the august blood of our kings ; a concert, a musical solemnity ; the General Commandant of the province, the illustrious warrior, who, etc. ; the pupils in the seminary, these tender levities ; errors imputed to newspapers, the…",
+     "from": 65,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Mr. President",
+     "also": [
+      "President"
+     ],
+     "line": "“The President of the Court of Assizes presents his respects to M. Madeleine.”",
+     "from": 64,
+     "from_label": "Chapter 62"
+    },
+    {
+     "name": "Cochepaille",
+     "also": [],
+     "line": "Besides Brevet, there are only two convicts in existence who have seen Jean Valjean; they are Cochepaille and Chenildieu, and are sentenced for life.",
+     "from": 56,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Monsieur Baloup",
+     "also": [],
+     "line": "That I have been a wheelwright in Paris, and that it was with Monsieur Baloup.",
+     "from": 66,
+     "from_label": "Chapter 64"
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 65",
+   "people": [
+    {
+     "name": "Chenildieu",
+     "also": [],
+     "line": "Besides Brevet, there are only two convicts in existence who have seen Jean Valjean; they are Cochepaille and Chenildieu, and are sentenced for life.",
+     "from": 56,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Mr. District-Attorney",
+     "also": [],
+     "line": "“I thank you, Mr. District-Attorney, but I am not mad; you shall see; you were on the point of committing a great error; release this man!",
+     "from": 67,
+     "from_label": "Chapter 65"
+    }
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 73",
+   "people": [
+    {
+     "name": "Waterloo",
+     "also": [],
+     "line": "People had just emerged from Ossian; elegance was Scandinavian and Caledonian; the pure English style was only to prevail later, and the first of the Arthurs, Wellington, had but just won the battle of Waterloo.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Guillaume van Kylsom",
+     "also": [],
+     "line": "The family who occupy the house had for their grandfather Guillaume van Kylsom, the old gardener, dead long since.",
+     "from": 75,
+     "from_label": "Chapter 73"
+    },
+    {
+     "name": "Major Blackmann",
+     "also": [],
+     "line": "Major Blackmann leaned against it to die.",
+     "from": 75,
+     "from_label": "Chapter 73"
+    }
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 77",
+   "people": [
+    {
+     "name": "Wellington",
+     "also": [],
+     "line": "People had just emerged from Ossian; elegance was Scandinavian and Caledonian; the pure English style was only to prevail later, and the first of the Arthurs, Wellington, had but just won the battle of Waterloo.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Chassé",
+     "also": [],
+     "line": "He summoned thither Hill, who was at Merle-Braine; he summoned Chassé, who was at Braine-l’Alleud.",
+     "from": 79,
+     "from_label": "Chapter 77"
+    }
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 78",
+   "people": [
+    {
+     "name": "Cæsar",
+     "also": [],
+     "line": "I have the prudence of Amphiaraüs and the baldness of Cæsar.",
+     "from": 36,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Ney",
+     "also": [],
+     "line": "The Emperor jested with Ney, who said, “Wellington will not be so simple as to wait for Your Majesty.",
+     "from": 80,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "…in the same attitude, a little in advance of the old mill of Mont-Saint-Jean, which is still in existence, beneath an elm, which an Englishman, an enthusiastic vandal, purchased later on for two hundred francs, cut down, and carried off.",
+     "from": 79,
+     "from_label": "Chapter 77"
+    },
+    {
+     "name": "Haxo",
+     "also": [],
+     "line": "…incontestably authorized by war, which permits traps, was so well done, that Haxo, who had been despatched by the Emperor at nine o’clock in the morning to reconnoitre the enemy’s batteries, had discovered nothing of it, and had…",
+     "from": 79,
+     "from_label": "Chapter 77"
+    },
+    {
+     "name": "Monsieur Bernard Debrye",
+     "also": [],
+     "line": "…cross which stands near the cemetery, and which gives the name of the dead, Monsieur Bernard Debrye, Merchant of Brussels , and the date of the accident, February, 1637 . 8 It was so deep on the table-land of Mont-Saint-Jean that a…",
+     "from": 80,
+     "from_label": "Chapter 78"
+    }
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 79",
+   "people": [
+    {
+     "name": "Lieutenant Vieux",
+     "also": [],
+     "line": "…on their flank; Bourgeois, Donzelot, and Durutte compromised; Quiot repulsed; Lieutenant Vieux, that Hercules graduated at the Polytechnic School, wounded at the moment when he was beating in with an axe the door of La Haie-Sainte under…",
+     "from": 81,
+     "from_label": "Chapter 79"
+    }
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 81",
+   "people": [
+    {
+     "name": "Clinton",
+     "also": [],
+     "line": "This extraordinary cavalry petrified Clinton, who had seen Talavera and Badajoz.",
+     "from": 83,
+     "from_label": "Chapter 81"
+    },
+    {
+     "name": "General Delort",
+     "also": [],
+     "line": "The intrepid General Delort made the military salute to the English battery.",
+     "from": 83,
+     "from_label": "Chapter 81"
+    },
+    {
+     "name": "Lord Uxbridge",
+     "also": [],
+     "line": "Lord Uxbridge, who had his leg buried on the following day, had his knee shattered.",
+     "from": 83,
+     "from_label": "Chapter 81"
+    },
+    {
+     "name": "Colonel Hacke",
+     "also": [],
+     "line": "The Hanoverian hussars of Cumberland, a whole regiment, with Colonel Hacke at its head, who was destined to be tried later on and cashiered, had turned bridle in the presence of the fray, and had fled to the forest of Soignes, sowing…",
+     "from": 83,
+     "from_label": "Chapter 81"
+    }
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 82",
+   "people": [
+    {
+     "name": "Prince William",
+     "also": [],
+     "line": "…Hiller, Hacke, and Ryssel deployed before Lobau’s corps, the cavalry of Prince William of Prussia debouched from the forest of Paris, Plancenoit was in flames, and the Prussian cannon-balls began to rain even upon the ranks of the…",
+     "from": 84,
+     "from_label": "Chapter 82"
+    }
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 86",
+   "people": [
+    {
+     "name": "Blücher",
+     "also": [],
+     "line": "Under the third arch of the Pont de Jéna, the new stone with which, the two years previously, the mining aperture made by Blücher to blow up the bridge had been stopped up, was still recognizable on account of its whiteness.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Cambronne",
+     "also": [],
+     "line": "It was commanded by an obscure officer named Cambronne.",
+     "from": 87,
+     "from_label": "Chapter 85"
+    }
+   ]
+  },
+  {
+   "chapter": 89,
+   "label": "Chapter 87",
+   "people": [
+    {
+     "name": "Lord Bathurst",
+     "also": [],
+     "line": "Wellington, oddly ungrateful, declares in a letter to Lord Bathurst, that his army, the army which fought on the 18th of June, 1815, was a “detestable army.",
+     "from": 89,
+     "from_label": "Chapter 87"
+    },
+    {
+     "name": "Lord Paglan",
+     "also": [],
+     "line": "…that at the battle of Inkermann a sergeant who had, it appears, saved the army, could not be mentioned by Lord Paglan, as the English military hierarchy does not permit any hero below the grade of an officer to be mentioned in the reports.",
+     "from": 89,
+     "from_label": "Chapter 87"
+    }
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 88",
+   "people": [
+    {
+     "name": "Foy",
+     "also": [],
+     "line": "Napoleon sent his brother Jérôme against Hougomont; the divisions of Foy, Guilleminot, and Bachelu hurled themselves against it; nearly the entire corps of Reille was employed against it, and miscarried; Kellermann’s balls were exhausted…",
+     "from": 75,
+     "from_label": "Chapter 73"
+    },
+    {
+     "name": "Father Élysée",
+     "also": [],
+     "line": "It does not become disconcerted, but adjusts to its divine work the man who has bestridden the Alps, and the good old tottering invalid of Father Élysée.",
+     "from": 90,
+     "from_label": "Chapter 88"
+    }
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 90",
+   "people": [
+    {
+     "name": "La Haie-Sainte",
+     "also": [],
+     "line": "At the same time Napoleon attacked the centre by hurling Quiot’s brigade on La Haie-Sainte, and Ney pushed forward the right wing of the French against the left wing of the English, which rested on Papelotte.",
+     "from": 78,
+     "from_label": "Chapter 76"
+    },
+    {
+     "name": "Picard",
+     "also": [],
+     "line": "The comedian Picard, who belonged to the Academy, which the comedian Molière had not been able to do, had The Two Philiberts played at the Odéon, upon whose pediment the removal of the letters still allowed THEATRE OF THE EMPRESS to be…",
+     "from": 30,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 91",
+   "people": [
+    {
+     "name": "Alexander",
+     "also": [],
+     "line": "Babylon violated lessens Alexander, Rome enchained lessens Cæsar, Jerusalem murdered lessens Titus, tyranny follows the tyrant.",
+     "from": 77,
+     "from_label": "Chapter 75"
+    },
+    {
+     "name": "Villèle",
+     "also": [],
+     "line": "…of seven years the expense of collecting the taxes had diminished three-fourths in the arrondissement of M. sur M., and this led to this arrondissement being frequently cited from all the rest by M. de Villèle, then Minister of Finance.",
+     "from": 48,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 92",
+   "people": [
+    {
+     "name": "Montfermeil",
+     "also": [],
+     "line": "There was, at Montfermeil, near Paris, during the first quarter of this century, a sort of cook-shop which no longer exists.",
+     "from": 39,
+     "from_label": "Chapter 37"
+    },
+    {
+     "name": "Father Six-Fours",
+     "also": [],
+     "line": "However, he might have supposed that they were probably the shovel and pick of Father Six-Fours, the water-carrier, and would have thought no more about it.",
+     "from": 94,
+     "from_label": "Chapter 92"
+    }
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 93",
+   "people": [
+    {
+     "name": "Restoration",
+     "also": [],
+     "line": "At the Restoration she had turned bigot, and that with so much energy that the priests had forgiven her her monk.",
+     "from": 49,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Bonaparte",
+     "also": [],
+     "line": "I regret the time when I saw Bonaparte and Talma enter the Bel Sauvage, arm in arm.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Chapter 96",
+   "people": [
+    {
+     "name": "Mademoiselle Dog-lack-name",
+     "also": [],
+     "line": "“Mademoiselle Dog-lack-name, go and water that horse.”",
+     "from": 98,
+     "from_label": "Chapter 96"
+    }
+   ]
+  },
+  {
+   "chapter": 103,
+   "label": "Chapter 101",
+   "people": [
+    {
+     "name": "Éponine",
+     "also": [],
+     "line": "The result was that her eldest daughter was named Éponine; as for the younger, the poor little thing came near being called Gulnare; I know not to what diversion, effected by a romance of Ducray-Dumenil, she owed the fact that she merely…",
+     "from": 40,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Azelma",
+     "also": [],
+     "line": "…eldest daughter was named Éponine; as for the younger, the poor little thing came near being called Gulnare; I know not to what diversion, effected by a romance of Ducray-Dumenil, she owed the fact that she merely bore the name of Azelma.",
+     "from": 40,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 104,
+   "label": "Chapter 102",
+   "people": [
+    {
+     "name": "Prussian",
+     "also": [],
+     "line": "By any other route than that below Plancenoit, the Prussian army would have come out upon a ravine impassable for artillery, and Bülow would not have arrived.",
+     "from": 84,
+     "from_label": "Chapter 82"
+    }
+   ]
+  },
+  {
+   "chapter": 112,
+   "label": "Chapter 110",
+   "people": [
+    {
+     "name": "Monsieur Dumont",
+     "also": [],
+     "line": "“And who is this Monsieur Dumont?”",
+     "from": 112,
+     "from_label": "Chapter 110"
+    }
+   ]
+  },
+  {
+   "chapter": 122,
+   "label": "Chapter 120",
+   "people": [
+    {
+     "name": "M. Javert",
+     "also": [],
+     "line": "They sought the ex-mayor of M. sur M. Javert was summoned to Paris to throw light on their researches.",
+     "from": 122,
+     "from_label": "Chapter 120"
+    },
+    {
+     "name": "Prince Generalissimo",
+     "also": [],
+     "line": "…the wolf of yesterday,—when, in December, 1823, he read a newspaper, he who never read newspapers; but Javert, a monarchical man, had a desire to know the particulars of the triumphal entry of the “Prince Generalissimo” into Bayonne.",
+     "from": 122,
+     "from_label": "Chapter 120"
+    },
+    {
+     "name": "M. Guillaume Lambert",
+     "also": [],
+     "line": "I think his name was M. Guillaume Lambert.”",
+     "from": 122,
+     "from_label": "Chapter 120"
+    }
+   ]
+  },
+  {
+   "chapter": 124,
+   "label": "Chapter 122",
+   "people": [
+    {
+     "name": "Holy Sacrament",
+     "also": [],
+     "line": "…of Martin Verga practise the Perpetual Adoration, like the Benedictines called Ladies of the Holy Sacrament, who, at the beginning of this century, had two houses in Paris,—one at the Temple, the other in the Rue Neuve-Sainte-Geneviève.",
+     "from": 124,
+     "from_label": "Chapter 122"
+    },
+    {
+     "name": "Benedictines",
+     "also": [],
+     "line": "The Bernardines-Benedictines of Martin Verga practise the Perpetual Adoration, like the Benedictines called Ladies of the Holy Sacrament, who, at the beginning of this century, had two houses in Paris,—one at the Temple, the other in the…",
+     "from": 124,
+     "from_label": "Chapter 122"
+    }
+   ]
+  },
+  {
+   "chapter": 126,
+   "label": "Chapter 124",
+   "people": [
+    {
+     "name": "Punchinello",
+     "also": [],
+     "line": "“It was Punchinello who bestowed it on the cat.",
+     "from": 126,
+     "from_label": "Chapter 124"
+    },
+    {
+     "name": "Sister Agatha",
+     "also": [],
+     "line": "There was a stout portress who could always be seen hurrying through the corridors with her bunch of keys, and whose name was Sister Agatha.",
+     "from": 126,
+     "from_label": "Chapter 124"
+    },
+    {
+     "name": "Madame Campan",
+     "also": [],
+     "line": "Madame Campan used to quote this saying of a “little one” of seven years, to a “big girl” of sixteen, who took the head of the procession, while she, the little one, remained at the rear, “You are a virgin, but I am not.”",
+     "from": 126,
+     "from_label": "Chapter 124"
+    }
+   ]
+  },
+  {
+   "chapter": 127,
+   "label": "Chapter 125",
+   "people": [
+    {
+     "name": "Madame Albertine",
+     "also": [],
+     "line": "About this time there was in the convent a mysterious person who was not a nun, who was treated with great respect, and who was addressed as Madame Albertine .",
+     "from": 127,
+     "from_label": "Chapter 125"
+    },
+    {
+     "name": "Mademoiselle Bouchard",
+     "also": [],
+     "line": "…epoch of the visit from the archbishop to the convent—one of the young girls, Mademoiselle Bouchard, who was connected with the Montmorency family, laid a wager that she would ask for a day’s leave of absence—an enormity in so austere a…",
+     "from": 127,
+     "from_label": "Chapter 125"
+    },
+    {
+     "name": "M. Saint John",
+     "also": [
+      "Monsieur Saint John"
+     ],
+     "line": "Madame the Virgin was walking through the meadows, weeping for God, when she met M. Saint John.",
+     "from": 127,
+     "from_label": "Chapter 125"
+    },
+    {
+     "name": "M. Le Duc de Rohan",
+     "also": [],
+     "line": "One day the pulpit was occupied by a young priest of high rank, M. Le Duc de Rohan, peer of France, officer of the Red Musketeers in 1815 when he was Prince de Léon, and who died afterward, in 1830, as cardinal and Archbishop of Besançon.",
+     "from": 127,
+     "from_label": "Chapter 125"
+    }
+   ]
+  },
+  {
+   "chapter": 128,
+   "label": "Chapter 126",
+   "people": [
+    {
+     "name": "Orléans",
+     "also": [],
+     "line": "…her Royal Highness Madame, the portrait, everywhere exhibited, of M. the Duc d’Orléans, who made a better appearance in his uniform of a colonel-general of hussars than M. the Duc de Berri, in his uniform of colonel-general of dragoons—a…",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Madame Beaufort",
+     "also": [],
+     "line": "Among the number were Madame Beaufort d’Hautpoul and Marquise Dufresne.",
+     "from": 128,
+     "from_label": "Chapter 126"
+    },
+    {
+     "name": "Madame Vacarmini",
+     "also": [],
+     "line": "The pupils called her Madame Vacarmini (hubbub).",
+     "from": 128,
+     "from_label": "Chapter 126"
+    }
+   ]
+  },
+  {
+   "chapter": 129,
+   "label": "Chapter 127",
+   "people": [
+    {
+     "name": "de Genlis",
+     "also": [],
+     "line": "About 1820 or 1821, Madame de Genlis, who was at that time editing a little periodical publication called l’Intrépide , asked to be allowed to enter the convent of the Petit-Picpus as lady resident.",
+     "from": 128,
+     "from_label": "Chapter 126"
+    },
+    {
+     "name": "Mademoiselle Gauvain",
+     "also": [],
+     "line": "…the only one in the convent who was malicious; then Mother Sainte-Mechtilde (Mademoiselle Gauvain), very young and with a beautiful voice; Mother des Anges (Mademoiselle Drouet), who had been in the convent of the Filles-Dieu, and in…",
+     "from": 129,
+     "from_label": "Chapter 127"
+    },
+    {
+     "name": "Mademoiselle Drouet",
+     "also": [],
+     "line": "…Gauvain), very young and with a beautiful voice; Mother des Anges (Mademoiselle Drouet), who had been in the convent of the Filles-Dieu, and in the convent du Trésor, between Gisors and Magny; Mother Saint-Joseph (Mademoiselle…",
+     "from": 129,
+     "from_label": "Chapter 127"
+    },
+    {
+     "name": "Mademoiselle Roze",
+     "also": [],
+     "line": "There was also, among the prettiest of them, a charming girl of three and twenty, who was from the Isle de Bourbon, a descendant of the Chevalier Roze, whose name had been Mademoiselle Roze, and who was called Mother Assumption.",
+     "from": 129,
+     "from_label": "Chapter 127"
+    },
+    {
+     "name": "Sister Euphrasie",
+     "also": [],
+     "line": "Those of the lay-sisters whom the scholars loved most were Sister Euphrasie, Sister Sainte-Marguérite, Sister Sainte-Marthe, who was in her dotage, and Sister Sainte-Michel, whose long nose made them laugh.",
+     "from": 129,
+     "from_label": "Chapter 127"
+    },
+    {
+     "name": "Sister Sainte-Marguérite",
+     "also": [],
+     "line": "Those of the lay-sisters whom the scholars loved most were Sister Euphrasie, Sister Sainte-Marguérite, Sister Sainte-Marthe, who was in her dotage, and Sister Sainte-Michel, whose long nose made them laugh.",
+     "from": 129,
+     "from_label": "Chapter 127"
+    },
+    {
+     "name": "Sister Sainte-Marthe",
+     "also": [],
+     "line": "Those of the lay-sisters whom the scholars loved most were Sister Euphrasie, Sister Sainte-Marguérite, Sister Sainte-Marthe, who was in her dotage, and Sister Sainte-Michel, whose long nose made them laugh.",
+     "from": 129,
+     "from_label": "Chapter 127"
+    },
+    {
+     "name": "Sister Sainte-Michel",
+     "also": [],
+     "line": "Those of the lay-sisters whom the scholars loved most were Sister Euphrasie, Sister Sainte-Marguérite, Sister Sainte-Marthe, who was in her dotage, and Sister Sainte-Michel, whose long nose made them laugh.",
+     "from": 129,
+     "from_label": "Chapter 127"
+    },
+    {
+     "name": "M. Ansiaux",
+     "also": [],
+     "line": "…ugly, whom they were permitted to contemplate in the choir, through a grating; the other the drawing-master, M. Ansiaux, whom the letter, of which we have perused a few lines, calls M. Anciot , and describes as a frightful old hunchback .",
+     "from": 129,
+     "from_label": "Chapter 127"
+    },
+    {
+     "name": "M. Anciot",
+     "also": [],
+     "line": "…ugly, whom they were permitted to contemplate in the choir, through a grating; the other the drawing-master, M. Ansiaux, whom the letter, of which we have perused a few lines, calls M. Anciot , and describes as a frightful old hunchback .",
+     "from": 129,
+     "from_label": "Chapter 127"
+    }
+   ]
+  },
+  {
+   "chapter": 131,
+   "label": "Chapter 129",
+   "people": [
+    {
+     "name": "Loves",
+     "also": [],
+     "line": "It was a Faenza platter representing little Loves flitting away pursued by apothecary lads armed with enormous syringes.",
+     "from": 131,
+     "from_label": "Chapter 129"
+    }
+   ]
+  },
+  {
+   "chapter": 132,
+   "label": "Chapter 130",
+   "people": [
+    {
+     "name": "Madame Courtin",
+     "also": [],
+     "line": "But this expiation did not satisfy two sainted women, Madame Courtin, Marquise de Boucs, and the Comtesse de Châteauvieux.",
+     "from": 132,
+     "from_label": "Chapter 130"
+    }
+   ]
+  },
+  {
+   "chapter": 133,
+   "label": "Chapter 131",
+   "people": [
+    {
+     "name": "Voltaire",
+     "also": [],
+     "line": "Voltaire made sport of Needham, and he was wrong, for Needham’s eels prove that God is useless.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Joseph de Maistre",
+     "also": [],
+     "line": "We are equally far removed from the hosanna of Joseph de Maistre, who wound up by anointing the executioner, and from the sneer of Voltaire, who even goes so far as to ridicule the cross.",
+     "from": 133,
+     "from_label": "Chapter 131"
+    }
+   ]
+  },
+  {
+   "chapter": 142,
+   "label": "Chapter 140",
+   "people": [
+    {
+     "name": "Father Mestienne",
+     "also": [],
+     "line": "I have a friend there, Father Mestienne, the grave-digger.",
+     "from": 142,
+     "from_label": "Chapter 140"
+    }
+   ]
+  },
+  {
+   "chapter": 143,
+   "label": "Chapter 141",
+   "people": [
+    {
+     "name": "Father Fauvent",
+     "also": [],
+     "line": "“Ah! it is you, Father Fauvent.”",
+     "from": 143,
+     "from_label": "Chapter 141"
+    },
+    {
+     "name": "Mother Innocente",
+     "also": [],
+     "line": "At the moment when Fauchelevent entered, this double form of preoccupation was imprinted on the countenance of the prioress, who was that wise and charming Mademoiselle de Blemeur, Mother Innocente, who was ordinarily cheerful.",
+     "from": 143,
+     "from_label": "Chapter 141"
+    }
+   ]
+  },
+  {
+   "chapter": 144,
+   "label": "Chapter 142",
+   "people": [
+    {
+     "name": "Reverend Mother",
+     "also": [],
+     "line": "“Reverend Mother, I did not say more often than what, I said more often.”",
+     "from": 144,
+     "from_label": "Chapter 142"
+    },
+    {
+     "name": "Huguenot",
+     "also": [],
+     "line": "The name of Father Coton is known, not because he was one of the three who urged the foundation of the Oratorie, but because he furnished Henri IV., the Huguenot king, with the material for an oath.",
+     "from": 144,
+     "from_label": "Chapter 142"
+    },
+    {
+     "name": "Saint Benoît",
+     "also": [],
+     "line": "In other words, they were the subjects, not of Saint Bernard, but of Saint Benoît.",
+     "from": 124,
+     "from_label": "Chapter 122"
+    },
+    {
+     "name": "King Louis",
+     "also": [],
+     "line": "…condemnation of Éon de l’Étoile, arranged the disputes of princes, enlightened King Louis the Young, advised Pope Eugene III., regulated the Temple, preached the crusade, performed two hundred and fifty miracles during his lifetime, and…",
+     "from": 144,
+     "from_label": "Chapter 142"
+    },
+    {
+     "name": "Father Sainte-Marthe",
+     "also": [],
+     "line": "The last arch-bishop, the Cardinal de Périgord, did not even know that Charles de Gondren succeeded to Berulle, and François Bourgoin to Gondren, and Jean-François Senault to Bourgoin, and Father Sainte-Marthe to Jean-François Senault.",
+     "from": 144,
+     "from_label": "Chapter 142"
+    },
+    {
+     "name": "Father Coton",
+     "also": [],
+     "line": "The name of Father Coton is known, not because he was one of the three who urged the foundation of the Oratorie, but because he furnished Henri IV., the Huguenot king, with the material for an oath.",
+     "from": 144,
+     "from_label": "Chapter 142"
+    }
+   ]
+  },
+  {
+   "chapter": 146,
+   "label": "Chapter 144",
+   "people": [
+    {
+     "name": "Father Lenoir",
+     "also": [],
+     "line": "Father Mestienne is dead, but long live little Father Lenoir!",
+     "from": 146,
+     "from_label": "Chapter 144"
+    }
+   ]
+  },
+  {
+   "chapter": 148,
+   "label": "Chapter 146",
+   "people": [
+    {
+     "name": "Gribier",
+     "also": [],
+     "line": "Fauchelevent, who was deadly pale, stared at this Gribier.",
+     "from": 146,
+     "from_label": "Chapter 144"
+    },
+    {
+     "name": "Argenteuil",
+     "also": [],
+     "line": "“They have such a nice little Argenteuil wine,” murmured Fauchelevent.",
+     "from": 146,
+     "from_label": "Chapter 144"
+    }
+   ]
+  },
+  {
+   "chapter": 150,
+   "label": "Chapter 148",
+   "people": [
+    {
+     "name": "Ultime",
+     "also": [],
+     "line": "He really had had a brother named Ultime, who was dead.",
+     "from": 149,
+     "from_label": "Chapter 147"
+    }
+   ]
+  },
+  {
+   "chapter": 154,
+   "label": "Chapter 152",
+   "people": [
+    {
+     "name": "Mademoiselle Muche",
+     "also": [],
+     "line": "The gamin called her Mademoiselle Muche —“hide yourself.”",
+     "from": 154,
+     "from_label": "Chapter 152"
+    }
+   ]
+  },
+  {
+   "chapter": 157,
+   "label": "Chapter 155",
+   "people": [
+    {
+     "name": "Bohemia",
+     "also": [],
+     "line": "This curious money, which receives the name of loques —rags—has an invariable and well-regulated currency in this little Bohemia of children.",
+     "from": 153,
+     "from_label": "Chapter 151"
+    }
+   ]
+  },
+  {
+   "chapter": 158,
+   "label": "Chapter 156",
+   "people": [
+    {
+     "name": "Father So-and-So",
+     "also": [],
+     "line": "Surely, this saying of a peasant is a fine one: “Father So-and-So, your wife has died of her malady; why did you not send for the doctor?",
+     "from": 158,
+     "from_label": "Chapter 156"
+    }
+   ]
+  },
+  {
+   "chapter": 161,
+   "label": "Chapter 159",
+   "people": [
+    {
+     "name": "Mademoiselle Lenormand",
+     "also": [],
+     "line": "Paris has an Æsop-Mayeux, and a Canidia, Mademoiselle Lenormand.",
+     "from": 161,
+     "from_label": "Chapter 159"
+    },
+    {
+     "name": "Madame Dubarry",
+     "also": [],
+     "line": "It places the grisette on the throne, as Rome placed the courtesan there; and, taking it altogether, if Louis XV. is worse than Claudian, Madame Dubarry is better than Messalina.",
+     "from": 161,
+     "from_label": "Chapter 159"
+    }
+   ]
+  },
+  {
+   "chapter": 164,
+   "label": "Chapter 162",
+   "people": [
+    {
+     "name": "M. Marius",
+     "also": [],
+     "line": "The cell next to it was occupied by a very poor young man who was called M. Marius.",
+     "from": 164,
+     "from_label": "Chapter 162"
+    },
+    {
+     "name": "Madame Bourgon",
+     "also": [],
+     "line": "This new old woman was named Madame Bourgon, and had nothing remarkable about her life except a dynasty of three paroquets, who had reigned in succession over her soul.",
+     "from": 164,
+     "from_label": "Chapter 162"
+    }
+   ]
+  },
+  {
+   "chapter": 165,
+   "label": "Chapter 163",
+   "people": [
+    {
+     "name": "M. Gillenormand",
+     "also": [],
+     "line": "M. Gillenormand, who was as much alive as possible in 1831, was one of those men who had become curiosities to be viewed, simply because they have lived a long time, and who are strange because they formerly resembled everybody, and now…",
+     "from": 165,
+     "from_label": "Chapter 163"
+    }
+   ]
+  },
+  {
+   "chapter": 167,
+   "label": "Chapter 165",
+   "people": [
+    {
+     "name": "M. Gillenorman",
+     "also": [],
+     "line": "I can imagine this in a journal: ‘M. Gillenorman, minister!’ that would be a farce.",
+     "from": 167,
+     "from_label": "Chapter 165"
+    }
+   ]
+  },
+  {
+   "chapter": 168,
+   "label": "Chapter 166",
+   "people": [
+    {
+     "name": "General Lamotte",
+     "also": [],
+     "line": "…subject: “The elixir of gold,” he exclaimed, “the yellow dye of Bestucheff, General Lamotte’s drops, in the eighteenth century,—this was the great remedy for the catastrophes of love, the panacea against Venus, at one louis the…",
+     "from": 168,
+     "from_label": "Chapter 166"
+    }
+   ]
+  },
+  {
+   "chapter": 170,
+   "label": "Chapter 168",
+   "people": [
+    {
+     "name": "Empire",
+     "also": [],
+     "line": "This deputy had been a member of the legislative body of the Empire, and shared the religious ideas of a father of the Oratoire, known under the name of Fouché, Duc d’Otrante, whose creature and friend he had been.",
+     "from": 43,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "M. Virginal",
+     "also": [],
+     "line": "…Majesty Charles IX., married a silly jade of fifteen when he was eighty-five; M. Virginal, Marquis d’Alluye, brother to the Cardinal de Sourdis, Archbishop of Bordeaux, had, at the age of eighty-three, by the maid of Madame la Présidente…",
+     "from": 170,
+     "from_label": "Chapter 168"
+    }
+   ]
+  },
+  {
+   "chapter": 171,
+   "label": "Chapter 169",
+   "people": [
+    {
+     "name": "M. Luc-Esprit Gillenormand",
+     "also": [],
+     "line": "Such was M. Luc-Esprit Gillenormand, who had not lost his hair,—which was gray rather than white,—and which was always dressed in “dog’s ears.",
+     "from": 171,
+     "from_label": "Chapter 169"
+    }
+   ]
+  },
+  {
+   "chapter": 172,
+   "label": "Chapter 170",
+   "people": [
+    {
+     "name": "Mademoiselle Gillenormand",
+     "also": [],
+     "line": "She was called Mademoiselle Gillenormand, the elder .",
+     "from": 172,
+     "from_label": "Chapter 170"
+    },
+    {
+     "name": "Mademoiselle Vaubois",
+     "also": [],
+     "line": "She had a chapel friend, an ancient virgin like herself, named Mademoiselle Vaubois, who was a positive blockhead, and beside whom Mademoiselle Gillenormand had the pleasure of being an eagle.",
+     "from": 172,
+     "from_label": "Chapter 170"
+    }
+   ]
+  },
+  {
+   "chapter": 173,
+   "label": "Chapter 171",
+   "people": [
+    {
+     "name": "M. Bengy-Puy-Vallée",
+     "also": [],
+     "line": "It had happened to him to hold his own against M. de Bonald, and even against M. Bengy-Puy-Vallée.",
+     "from": 173,
+     "from_label": "Chapter 171"
+    }
+   ]
+  },
+  {
+   "chapter": 174,
+   "label": "Chapter 172",
+   "people": [
+    {
+     "name": "Father Gillenormand",
+     "also": [],
+     "line": "The inheritance of Father Gillenormand did not amount to much; but the inheritance of Mademoiselle Gillenormand the elder was considerable.",
+     "from": 174,
+     "from_label": "Chapter 172"
+    },
+    {
+     "name": "Saint-Sulpice",
+     "also": [],
+     "line": "She lived in a poor street near Saint-Sulpice, in the Rue du Gindre.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Colonel Pontmercy",
+     "also": [],
+     "line": "One day, having gone to Vernon to see his brother, he had encountered Colonel Pontmercy on the bridge, and had recognized the man of Saint-Sulpice.",
+     "from": 174,
+     "from_label": "Chapter 172"
+    },
+    {
+     "name": "Madame Pontmercy",
+     "also": [],
+     "line": "In 1815, Madame Pontmercy, an admirable woman in every sense, by the way, lofty in sentiment and rare, and worthy of her husband, died, leaving a child.",
+     "from": 174,
+     "from_label": "Chapter 172"
+    },
+    {
+     "name": "Colonel Maupetit",
+     "also": [],
+     "line": "At Weltingen he received into his arms, beneath a storm of bullets, Colonel Maupetit, mortally wounded at the head of the 9th Dragoons.",
+     "from": 174,
+     "from_label": "Chapter 172"
+    },
+    {
+     "name": "Captain Louis Hugo",
+     "also": [],
+     "line": "At Eylau he was in the cemetery where, for the space of two hours, the heroic Captain Louis Hugo, the uncle of the author of this book, sustained alone with his company of eighty-three men every effort of the hostile army.",
+     "from": 174,
+     "from_label": "Chapter 172"
+    },
+    {
+     "name": "Sir Hudson Lowe",
+     "also": [],
+     "line": "At the same moment, Napoleon at Saint Helena was treating in the same fashion the missives of Sir Hudson Lowe addressed to General Bonaparte .",
+     "from": 174,
+     "from_label": "Chapter 172"
+    },
+    {
+     "name": "Mr. Crown Attorney",
+     "also": [],
+     "line": "One day he encountered the district-attorney in one of the streets of Vernon, stepped up to him, and said: “Mr. Crown Attorney, am I permitted to wear my scar?”",
+     "from": 174,
+     "from_label": "Chapter 172"
+    }
+   ]
+  },
+  {
+   "chapter": 175,
+   "label": "Chapter 173",
+   "people": [
+    {
+     "name": "M. Thibord du Chalard",
+     "also": [],
+     "line": "Some deputies of the undiscoverable variety played their whist there; M. Thibord du Chalard, M. Lemarchant de Gomicourt, and the celebrated scoffer of the right, M. Cornet-Dincourt.",
+     "from": 175,
+     "from_label": "Chapter 173"
+    },
+    {
+     "name": "M. Lemarchant de Gomicourt",
+     "also": [],
+     "line": "Some deputies of the undiscoverable variety played their whist there; M. Thibord du Chalard, M. Lemarchant de Gomicourt, and the celebrated scoffer of the right, M. Cornet-Dincourt.",
+     "from": 175,
+     "from_label": "Chapter 173"
+    },
+    {
+     "name": "M. Cornet-Dincourt",
+     "also": [],
+     "line": "Some deputies of the undiscoverable variety played their whist there; M. Thibord du Chalard, M. Lemarchant de Gomicourt, and the celebrated scoffer of the right, M. Cornet-Dincourt.",
+     "from": 175,
+     "from_label": "Chapter 173"
+    },
+    {
+     "name": "M. Larose",
+     "also": [],
+     "line": "As for the priests, there was the Abbé Halma, the same to whom M. Larose, his collaborator on la Foudre , said: “Bah!",
+     "from": 175,
+     "from_label": "Chapter 173"
+    },
+    {
+     "name": "M. Martainville",
+     "also": [],
+     "line": "Such was the physiognomy of the salons of those distant and candid times when M. Martainville had more wit than Voltaire.",
+     "from": 175,
+     "from_label": "Chapter 173"
+    },
+    {
+     "name": "M. Agier",
+     "also": [],
+     "line": "M. Agier laid down the law in them.",
+     "from": 175,
+     "from_label": "Chapter 173"
+    },
+    {
+     "name": "M. Colnet",
+     "also": [],
+     "line": "They commentated M. Colnet, the old bookseller and publicist of the Quay Malaquais.",
+     "from": 175,
+     "from_label": "Chapter 173"
+    }
+   ]
+  },
+  {
+   "chapter": 176,
+   "label": "Chapter 174",
+   "people": [
+    {
+     "name": "Basque",
+     "also": [],
+     "line": "There he had for servants, in addition to the porter, that chambermaid, Nicolette, who had succeeded to Magnon, and that short-breathed and pursy Basque, who have been mentioned above.",
+     "from": 176,
+     "from_label": "Chapter 174"
+    },
+    {
+     "name": "Nicolette",
+     "also": [],
+     "line": "There he had for servants, in addition to the porter, that chambermaid, Nicolette, who had succeeded to Magnon, and that short-breathed and pursy Basque, who have been mentioned above.",
+     "from": 176,
+     "from_label": "Chapter 174"
+    },
+    {
+     "name": "M. Pontmercy",
+     "also": [],
+     "line": "He asked the first person whom he met for “M. Pontmercy’s house.",
+     "from": 176,
+     "from_label": "Chapter 174"
+    }
+   ]
+  },
+  {
+   "chapter": 177,
+   "label": "Chapter 175",
+   "people": [
+    {
+     "name": "Monsieur Mabeuf",
+     "also": [],
+     "line": "…behind a pillar, being more absent-minded and thoughtful than usual on that occasion, and knelt down, without paying any special heed, upon a chair of Utrecht velvet, on the back of which was inscribed this name: Monsieur Mabeuf, warden .",
+     "from": 177,
+     "from_label": "Chapter 175"
+    }
+   ]
+  },
+  {
+   "chapter": 179,
+   "label": "Chapter 177",
+   "people": [
+    {
+     "name": "Théodule",
+     "also": [],
+     "line": "We think we have said that Théodule was the favorite of Aunt Gillenormand, who preferred him because she did not see him.",
+     "from": 179,
+     "from_label": "Chapter 177"
+    }
+   ]
+  },
+  {
+   "chapter": 180,
+   "label": "Chapter 178",
+   "people": [
+    {
+     "name": "Monsieur Gillenormand",
+     "also": [],
+     "line": "Marius was convinced that “Monsieur Gillenormand”—from that day forth he never alluded to him otherwise—had flung “his father’s testament” in the fire.",
+     "from": 180,
+     "from_label": "Chapter 178"
+    }
+   ]
+  },
+  {
+   "chapter": 181,
+   "label": "Chapter 179",
+   "people": [
+    {
+     "name": "Enjolras",
+     "also": [],
+     "line": "Enjolras, whose name we have mentioned first of all,—the reader shall see why later on,—was an only son and wealthy.",
+     "from": 181,
+     "from_label": "Chapter 179"
+    },
+    {
+     "name": "Jean Prouvaire",
+     "also": [],
+     "line": "Jean Prouvaire was a still softer shade than Combeferre.",
+     "from": 181,
+     "from_label": "Chapter 179"
+    },
+    {
+     "name": "Danton",
+     "also": [],
+     "line": "Braid them, twist them together; the result is enormous: it is Attila hesitating between Marcian on the east and Valentinian on the west; it is Hannibal tarrying at Capua; it is Danton falling asleep at Arcis-sur-Aube.",
+     "from": 122,
+     "from_label": "Chapter 120"
+    },
+    {
+     "name": "Washington",
+     "also": [],
+     "line": "…talons, the beauty of progress lies in being spotless; and there exists between Washington, who represents the one, and Danton, who incarnates the other, that difference which separates the swan from the angel with the wings of an eagle.",
+     "from": 181,
+     "from_label": "Chapter 179"
+    },
+    {
+     "name": "Benjamin Constant",
+     "also": [],
+     "line": "M. de Chauvelin had himself called M. Chauvelin; M. de Caumartin, M. Caumartin; M. de Constant de Robecque, Benjamin Constant; M. de Lafayette, M. Lafayette.",
+     "from": 181,
+     "from_label": "Chapter 179"
+    },
+    {
+     "name": "M. Chauvelin",
+     "also": [],
+     "line": "M. de Chauvelin had himself called M. Chauvelin; M. de Caumartin, M. Caumartin; M. de Constant de Robecque, Benjamin Constant; M. de Lafayette, M. Lafayette.",
+     "from": 181,
+     "from_label": "Chapter 179"
+    },
+    {
+     "name": "M. Caumartin",
+     "also": [],
+     "line": "M. de Chauvelin had himself called M. Chauvelin; M. de Caumartin, M. Caumartin; M. de Constant de Robecque, Benjamin Constant; M. de Lafayette, M. Lafayette.",
+     "from": 181,
+     "from_label": "Chapter 179"
+    },
+    {
+     "name": "M. Lafayette",
+     "also": [],
+     "line": "M. de Chauvelin had himself called M. Chauvelin; M. de Caumartin, M. Caumartin; M. de Constant de Robecque, Benjamin Constant; M. de Lafayette, M. Lafayette.",
+     "from": 181,
+     "from_label": "Chapter 179"
+    }
+   ]
+  },
+  {
+   "chapter": 182,
+   "label": "Chapter 180",
+   "people": [
+    {
+     "name": "Laigle de Meaux",
+     "also": [
+      "Laigle"
+     ],
+     "line": "They belong, in a certain measure, to history: Enjolras, Combeferre, Jean Prouvaire, Feuilly, Courfeyrac, Bahorel, Lesgle or Laigle, Joly, Grantaire.",
+     "from": 181,
+     "from_label": "Chapter 179"
+    },
+    {
+     "name": "Monsieur Pontmercy",
+     "also": [],
+     "line": "It is to you that I am indebted for it, Monsieur Pontmercy.",
+     "from": 182,
+     "from_label": "Chapter 180"
+    }
+   ]
+  },
+  {
+   "chapter": 183,
+   "label": "Chapter 181",
+   "people": [
+    {
+     "name": "Bahorel",
+     "also": [],
+     "line": "They belong, in a certain measure, to history: Enjolras, Combeferre, Jean Prouvaire, Feuilly, Courfeyrac, Bahorel, Lesgle or Laigle, Joly, Grantaire.",
+     "from": 181,
+     "from_label": "Chapter 179"
+    }
+   ]
+  },
+  {
+   "chapter": 184,
+   "label": "Chapter 182",
+   "people": [
+    {
+     "name": "Grantaire",
+     "also": [],
+     "line": "Grantaire was a man who took good care not to believe in anything.",
+     "from": 181,
+     "from_label": "Chapter 179"
+    },
+    {
+     "name": "Brutus",
+     "also": [],
+     "line": "It was implacable duty; the police understood, as the Spartans understood Sparta, a pitiless lying in wait, a ferocious honesty, a marble informer, Brutus in Vidocq.",
+     "from": 46,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Holy Alliance",
+     "also": [],
+     "line": "There was a Holy Alliance; Belle-Alliance , Beautiful Alliance, the fatal field of Waterloo had said in advance.",
+     "from": 91,
+     "from_label": "Chapter 89"
+    },
+    {
+     "name": "Touquet Charter",
+     "also": [],
+     "line": "On the table lay an unfortunate copy of the famous Touquet Charter.",
+     "from": 184,
+     "from_label": "Chapter 182"
+    },
+    {
+     "name": "Brother Jonathan",
+     "also": [],
+     "line": "If I do not admire John Bull, shall I admire Brother Jonathan?",
+     "from": 184,
+     "from_label": "Chapter 182"
+    },
+    {
+     "name": "Queen Isabella",
+     "also": [],
+     "line": "…you find to laugh at in the Grand Lama, you peoples of the west, who have mingled with your fashions and your elegances all the complicated filth of majesty, from the dirty chemise of Queen Isabella to the chamber-chair of the Dauphin.",
+     "from": 184,
+     "from_label": "Chapter 182"
+    },
+    {
+     "name": "Monsieur Dorimon",
+     "also": [],
+     "line": "“Monsieur Dorimon.”",
+     "from": 184,
+     "from_label": "Chapter 182"
+    },
+    {
+     "name": "Colonel Sainval",
+     "also": [],
+     "line": "“Colonel Sainval.”",
+     "from": 184,
+     "from_label": "Chapter 182"
+    }
+   ]
+  },
+  {
+   "chapter": 185,
+   "label": "Chapter 183",
+   "people": [
+    {
+     "name": "Combeferre",
+     "also": [],
+     "line": "They belong, in a certain measure, to history: Enjolras, Combeferre, Jean Prouvaire, Feuilly, Courfeyrac, Bahorel, Lesgle or Laigle, Joly, Grantaire.",
+     "from": 181,
+     "from_label": "Chapter 179"
+    }
+   ]
+  },
+  {
+   "chapter": 186,
+   "label": "Chapter 184",
+   "people": [
+    {
+     "name": "Monsieur Courfeyrac",
+     "also": [],
+     "line": "“Monsieur Courfeyrac answered for you.”",
+     "from": 186,
+     "from_label": "Chapter 184"
+    }
+   ]
+  },
+  {
+   "chapter": 188,
+   "label": "Chapter 186",
+   "people": [
+    {
+     "name": "Madam Rousseau",
+     "also": [],
+     "line": "When he paid at the desk where Madam Rousseau, at that period still plump and rosy majestically presided, he gave a sou to the waiter, and Madam Rousseau gave him a smile.",
+     "from": 188,
+     "from_label": "Chapter 186"
+    }
+   ]
+  },
+  {
+   "chapter": 189,
+   "label": "Chapter 187",
+   "people": [
+    {
+     "name": "M. Mabeuf",
+     "also": [],
+     "line": "Marius had two friends: one young, Courfeyrac; and one old, M. Mabeuf.",
+     "from": 189,
+     "from_label": "Chapter 187"
+    },
+    {
+     "name": "M. Magimel",
+     "also": [],
+     "line": "One of the publishers for whom he worked, M. Magimel, I think, offered to take him into his own house, to lodge him well, to furnish him with regular occupation, and to give him fifteen hundred francs a year.",
+     "from": 189,
+     "from_label": "Chapter 187"
+    }
+   ]
+  },
+  {
+   "chapter": 190,
+   "label": "Chapter 188",
+   "people": [
+    {
+     "name": "Mother Plutarque",
+     "also": [],
+     "line": "M. Mabeuf had nicknamed her Mother Plutarque.",
+     "from": 190,
+     "from_label": "Chapter 188"
+    },
+    {
+     "name": "Greeks",
+     "also": [],
+     "line": "These Scotchmen died thinking of Ben Lothian, as did the Greeks recalling Argos.",
+     "from": 83,
+     "from_label": "Chapter 81"
+    }
+   ]
+  },
+  {
+   "chapter": 191,
+   "label": "Chapter 189",
+   "people": [
+    {
+     "name": "General Bellavesne",
+     "also": [],
+     "line": "Thus he went from time to time, to Comte Pajol, to General Bellavesne, to General Fririon, to the Invalides.",
+     "from": 191,
+     "from_label": "Chapter 189"
+    },
+    {
+     "name": "General Fririon",
+     "also": [],
+     "line": "Thus he went from time to time, to Comte Pajol, to General Bellavesne, to General Fririon, to the Invalides.",
+     "from": 191,
+     "from_label": "Chapter 189"
+    }
+   ]
+  },
+  {
+   "chapter": 193,
+   "label": "Chapter 191",
+   "people": [
+    {
+     "name": "M. Leblanc",
+     "also": [],
+     "line": "We shall follow their example, and we shall say M. Leblanc, in order to facilitate this tale.",
+     "from": 193,
+     "from_label": "Chapter 191"
+    },
+    {
+     "name": "Monsieur Leblanc",
+     "also": [],
+     "line": "…the child’s gown and the old man’s hair, he had dubbed the daughter Mademoiselle Lanoire, and the father, Monsieur Leblanc, so that as no one knew them under any other title, this nickname became a law in the default of any other name.",
+     "from": 193,
+     "from_label": "Chapter 191"
+    },
+    {
+     "name": "Mademoiselle Lanoire",
+     "also": [],
+     "line": "…with the child’s gown and the old man’s hair, he had dubbed the daughter Mademoiselle Lanoire, and the father, Monsieur Leblanc, so that as no one knew them under any other title, this nickname became a law in the default of any…",
+     "from": 193,
+     "from_label": "Chapter 191"
+    }
+   ]
+  },
+  {
+   "chapter": 197,
+   "label": "Chapter 195",
+   "people": [
+    {
+     "name": "Bougon",
+     "also": [],
+     "line": "On the following day, Ma’am Bougon, as Courfeyrac styled the old portress-principal-tenant, housekeeper of the Gorbeau hovel, Ma’am Bougon, whose name was, in reality, Madame Burgon, as we have found out, but this iconoclast, Courfeyrac…",
+     "from": 197,
+     "from_label": "Chapter 195"
+    },
+    {
+     "name": "Madame Burgon",
+     "also": [],
+     "line": "…housekeeper of the Gorbeau hovel, Ma’am Bougon, whose name was, in reality, Madame Burgon, as we have found out, but this iconoclast, Courfeyrac, respected nothing,—Ma’am Bougon observed, with stupefaction, that M. Marius was going out…",
+     "from": 197,
+     "from_label": "Chapter 195"
+    }
+   ]
+  },
+  {
+   "chapter": 202,
+   "label": "Chapter 200",
+   "people": [
+    {
+     "name": "Diogenes",
+     "also": [],
+     "line": "It mingles Diogenes, Job, and Jack-pudding, dresses up a spectre in old numbers of the Constitutional , and makes Chodruc Duclos.",
+     "from": 161,
+     "from_label": "Chapter 159"
+    }
+   ]
+  },
+  {
+   "chapter": 204,
+   "label": "Chapter 202",
+   "people": [
+    {
+     "name": "Babet",
+     "also": [],
+     "line": "A quartette of ruffians, Claquesous, Gueulemer, Babet, and Montparnasse governed the third lower floor of Paris, from 1830 to 1835.",
+     "from": 204,
+     "from_label": "Chapter 202"
+    }
+   ]
+  },
+  {
+   "chapter": 205,
+   "label": "Chapter 203",
+   "people": [
+    {
+     "name": "Patron-Minette",
+     "also": [],
+     "line": "Patron-Minette ,—such was the name which was bestowed in the subterranean circulation on the association of these four men.",
+     "from": 205,
+     "from_label": "Chapter 203"
+    },
+    {
+     "name": "Monsieur Dupont",
+     "also": [],
+     "line": "Barrecarrosse (Stop-carriage), called Monsieur Dupont.",
+     "from": 205,
+     "from_label": "Chapter 203"
+    }
+   ]
+  },
+  {
+   "chapter": 208,
+   "label": "Chapter 206",
+   "people": [
+    {
+     "name": "Mistress Balizard",
+     "also": [],
+     "line": "Then, they seemed to come from four different individuals, Don Alvarès, Mistress Balizard, the poet Genflot, and dramatic artist Fabantou; but the singular thing about these letters was, that all four were written by the same hand.",
+     "from": 208,
+     "from_label": "Chapter 206"
+    },
+    {
+     "name": "Madame Pabourgeot",
+     "also": [],
+     "line": "To Monsieur and Madame Pabourgeot, My most respectful complements, G ENFLOT , man of letters.",
+     "from": 208,
+     "from_label": "Chapter 206"
+    }
+   ]
+  },
+  {
+   "chapter": 209,
+   "label": "Chapter 207",
+   "people": [
+    {
+     "name": "Jondrette",
+     "also": [],
+     "line": "At first sight, this family presented no very special feature except its extreme destitution; the father, when he hired the chamber, had stated that his name was Jondrette.",
+     "from": 164,
+     "from_label": "Chapter 162"
+    },
+    {
+     "name": "Father Mabeuf",
+     "also": [],
+     "line": "I meet you here on the staircase, and then I often see you going to a person named Father Mabeuf who lives in the direction of Austerlitz, sometimes when I have been strolling in that quarter.",
+     "from": 209,
+     "from_label": "Chapter 207"
+    },
+    {
+     "name": "Captain Don Alvarès",
+     "also": [],
+     "line": "The Spanish Captain Don Alvarès, the unhappy Mistress Balizard, the dramatic poet Genflot, the old comedian Fabantou, were all four named Jondrette, if, indeed, Jondrette himself were named Jondrette.",
+     "from": 209,
+     "from_label": "Chapter 207"
+    },
+    {
+     "name": "General Bauduin",
+     "also": [],
+     "line": "“—General Bauduin received orders to take the château of Hougomont which stands in the middle of the plain of Waterloo, with five battalions of his brigade.”",
+     "from": 209,
+     "from_label": "Chapter 207"
+    }
+   ]
+  },
+  {
+   "chapter": 214,
+   "label": "Chapter 212",
+   "people": [
+    {
+     "name": "Monsieur Fabantou",
+     "also": [],
+     "line": "“Monsieur Fabantou,” he said, “these five francs are all that I have about me, but I shall now take my daughter home, and I will return this evening,—it is this evening that you must pay, is it not?”",
+     "from": 214,
+     "from_label": "Chapter 212"
+    },
+    {
+     "name": "Madame Everybody",
+     "also": [],
+     "line": "One is Mamselle Nobody, and one becomes Madame Everybody.",
+     "from": 214,
+     "from_label": "Chapter 212"
+    }
+   ]
+  },
+  {
+   "chapter": 215,
+   "label": "Chapter 213",
+   "people": [
+    {
+     "name": "Bigrenaille",
+     "also": [],
+     "line": "…from saying to himself that this prowler of the barriers with whom Jondrette was talking resembled a certain Panchaud, alias Printanier, alias Bigrenaille, whom Courfeyrac had once pointed out to him as a very dangerous nocturnal roamer.",
+     "from": 215,
+     "from_label": "Chapter 213"
+    }
+   ]
+  },
+  {
+   "chapter": 218,
+   "label": "Chapter 216",
+   "people": [
+    {
+     "name": "Father What’s-his-name",
+     "also": [],
+     "line": "“Father What’s-his-name’s team will be already harnessed.”",
+     "from": 218,
+     "from_label": "Chapter 216"
+    }
+   ]
+  },
+  {
+   "chapter": 224,
+   "label": "Chapter 222",
+   "people": [
+    {
+     "name": "Madame Fabantou",
+     "also": [],
+     "line": "“Madame Fabantou seems to me to be better,” went on M. Leblanc, casting his eyes on the eccentric costume of the Jondrette woman, as she stood between him and the door, as though already guarding the exit, and gazed at him in an attitude…",
+     "from": 224,
+     "from_label": "Chapter 222"
+    },
+    {
+     "name": "M. Fabantou",
+     "also": [],
+     "line": "“Excuse me; what were you saying, M. Fabantou?”",
+     "from": 224,
+     "from_label": "Chapter 222"
+    }
+   ]
+  },
+  {
+   "chapter": 225,
+   "label": "Chapter 223",
+   "people": [
+    {
+     "name": "Ursule",
+     "also": [],
+     "line": "Since we have pronounced the word modesty, and since we conceal nothing, we ought to say that once, nevertheless, in spite of his ecstasies, “his Ursule” caused him very serious grief.",
+     "from": 200,
+     "from_label": "Chapter 198"
+    },
+    {
+     "name": "M. Urbain Fabre",
+     "also": [
+      "Monsieur Urbain Fabre",
+      "Monsieur Fabre"
+     ],
+     "line": "Rue Saint-Dominique, No. 17, no Monsieur Urbain Fabre!",
+     "from": 225,
+     "from_label": "Chapter 223"
+    },
+    {
+     "name": "Mademoiselle Fabre",
+     "also": [],
+     "line": "“Mademoiselle Fabre, at M. Urbain Fabre’s, Rue Saint-Dominique-D’Enfer, No. 17.”",
+     "from": 225,
+     "from_label": "Chapter 223"
+    }
+   ]
+  },
+  {
+   "chapter": 231,
+   "label": "Chapter 229",
+   "people": [
+    {
+     "name": "Prince Equality",
+     "also": [],
+     "line": "To be Prince Equality, to bear in his own person the contradiction of the Restoration and the Revolution, to have that disquieting side of the revolutionary which becomes reassuring in governing power, therein lay the fortune of Louis…",
+     "from": 231,
+     "from_label": "Chapter 229"
+    }
+   ]
+  },
+  {
+   "chapter": 232,
+   "label": "Chapter 230",
+   "people": [
+    {
+     "name": "Casimir Périer",
+     "also": [],
+     "line": "…“practical men” felt the necessity of a quasi-legitimate guillotine; and this was one of the victories of Casimir Périer, who represented the narrow sides of the bourgeoisie, over Louis Philippe, who represented its liberal sides.",
+     "from": 231,
+     "from_label": "Chapter 229"
+    }
+   ]
+  },
+  {
+   "chapter": 234,
+   "label": "Chapter 232",
+   "people": [
+    {
+     "name": "Aix",
+     "also": [],
+     "line": "M. Myriel was the son of a councillor of the Parliament of Aix; hence he belonged to the nobility of the bar.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Carmelites",
+     "also": [],
+     "line": "After the rule of the Carmelites, who go barefoot, wear a bit of willow on their throats, and never sit down, the harshest rule is that of the Bernardines-Benedictines of Martin Verga.",
+     "from": 124,
+     "from_label": "Chapter 122"
+    }
+   ]
+  },
+  {
+   "chapter": 236,
+   "label": "Chapter 234",
+   "people": [
+    {
+     "name": "Brujon",
+     "also": [],
+     "line": "[There was a Brujon dynasty; we cannot refrain from interpolating this word.]",
+     "from": 205,
+     "from_label": "Chapter 203"
+    },
+    {
+     "name": "Magnon",
+     "also": [],
+     "line": "All the female servants in his house were called Nicolette (even the Magnon, of whom we shall hear more farther on).",
+     "from": 169,
+     "from_label": "Chapter 167"
+    }
+   ]
+  },
+  {
+   "chapter": 239,
+   "label": "Chapter 237",
+   "people": [
+    {
+     "name": "M. Fauchelevent",
+     "also": [],
+     "line": "He had hired the house under the name of M. Fauchelevent, independent gentleman.",
+     "from": 239,
+     "from_label": "Chapter 237"
+    },
+    {
+     "name": "Toussaint",
+     "also": [],
+     "line": "The servant was a woman named Toussaint, whom Jean Valjean had saved from the hospital and from wretchedness, and who was elderly, a stammerer, and from the provinces, three qualities which had decided Jean Valjean to take her with him.",
+     "from": 239,
+     "from_label": "Chapter 237"
+    },
+    {
+     "name": "Reverend Prioress",
+     "also": [],
+     "line": "…vows, should have received her education gratuitously, he humbly begged the Reverend Prioress to see fit that he should offer to the community, as indemnity, for the five years which Cosette had spent there, the sum of five thousand…",
+     "from": 239,
+     "from_label": "Chapter 237"
+    }
+   ]
+  },
+  {
+   "chapter": 241,
+   "label": "Chapter 239",
+   "people": [
+    {
+     "name": "Parisian",
+     "also": [],
+     "line": "The most recent Parisian sensation was the crime of Dautun, who had thrown his brother’s head into the fountain of the Flower-Market.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 243,
+   "label": "Chapter 241",
+   "people": [
+    {
+     "name": "Mademoiselle So-and-So",
+     "also": [],
+     "line": "Am I to be like Mademoiselle So-and-So?”",
+     "from": 243,
+     "from_label": "Chapter 241"
+    },
+    {
+     "name": "Madame Mad-dog",
+     "also": [],
+     "line": "With that machine on my head, I have the air of Madame Mad-dog.”",
+     "from": 243,
+     "from_label": "Chapter 241"
+    }
+   ]
+  },
+  {
+   "chapter": 247,
+   "label": "Chapter 245",
+   "people": [
+    {
+     "name": "Sister Sainte-Mechtilde",
+     "also": [],
+     "line": "Sister Sainte-Mechtilde had taught Cosette music in the convent; Cosette had the voice of a linnet with a soul, and sometimes, in the evening, in the wounded man’s humble abode, she warbled melancholy songs which delighted Jean Valjean.",
+     "from": 247,
+     "from_label": "Chapter 245"
+    }
+   ]
+  },
+  {
+   "chapter": 248,
+   "label": "Chapter 246",
+   "people": [
+    {
+     "name": "Gavroche",
+     "also": [],
+     "line": "We have forgotten to mention, that on the Boulevard du Temple this child was called Little Gavroche.",
+     "from": 164,
+     "from_label": "Chapter 162"
+    },
+    {
+     "name": "Montparnasse",
+     "also": [],
+     "line": "Montparnasse was a child; less than twenty years of age, with a handsome face, lips like cherries, charming black hair, the brilliant light of springtime in his eyes; he had all vices and aspired to all crimes.",
+     "from": 204,
+     "from_label": "Chapter 202"
+    }
+   ]
+  },
+  {
+   "chapter": 255,
+   "label": "Chapter 253",
+   "people": [
+    {
+     "name": "M. Barge",
+     "also": [],
+     "line": "These eighty francs were punctually paid in the name of M. Gillenormand, by collector of his rents, M. Barge, a retired tip-staff, in the Rue du Roi-de-Sicile.",
+     "from": 255,
+     "from_label": "Chapter 253"
+    },
+    {
+     "name": "Mademoiselle Mar",
+     "also": [],
+     "line": "This English woman, who had become a naturalized Parisienne, recommended by very wealthy relations, intimately connected with the medals in the Library and Mademoiselle Mar’s diamonds, became celebrated later on in judicial accounts.",
+     "from": 255,
+     "from_label": "Chapter 253"
+    }
+   ]
+  },
+  {
+   "chapter": 256,
+   "label": "Chapter 254",
+   "people": [
+    {
+     "name": "Molière",
+     "also": [],
+     "line": "The comedian Picard, who belonged to the Academy, which the comedian Molière had not been able to do, had The Two Philiberts played at the Odéon, upon whose pediment the removal of the letters still allowed THEATRE OF THE EMPRESS to be…",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "General Lafayette",
+     "also": [],
+     "line": "Long live General Lafayette!”",
+     "from": 256,
+     "from_label": "Chapter 254"
+    },
+    {
+     "name": "Monsieur Sanson",
+     "also": [],
+     "line": "Monsieur Sanson.",
+     "from": 256,
+     "from_label": "Chapter 254"
+    },
+    {
+     "name": "M. Paul de Kock",
+     "also": [],
+     "line": "We haven’t the time to read M. Paul de Kock’s romances.",
+     "from": 256,
+     "from_label": "Chapter 254"
+    }
+   ]
+  },
+  {
+   "chapter": 257,
+   "label": "Chapter 255",
+   "people": [
+    {
+     "name": "Guelemer",
+     "also": [],
+     "line": "The first thing he found in the New Building was Guelemer, the second was a nail; Guelemer, that is to say, crime; a nail, that is to say, liberty.",
+     "from": 257,
+     "from_label": "Chapter 255"
+    }
+   ]
+  },
+  {
+   "chapter": 259,
+   "label": "Chapter 257",
+   "people": [
+    {
+     "name": "Middle Ages",
+     "also": [],
+     "line": "The convent—the ancient female convent in particular, such as it still presents itself on the threshold of this century, in Italy, in Austria, in Spain—is one of the most sombre concretions of the Middle Ages.",
+     "from": 135,
+     "from_label": "Chapter 133"
+    },
+    {
+     "name": "Academician",
+     "also": [],
+     "line": "The classic Academician who calls flowers “Flora,” fruits, “Pomona,” the sea, “Neptune,” love, “fires,” beauty, “charms,” a horse, “a courser,” the white or tricolored cockade, “the rose of Bellona,” the three-cornered hat, “Mars’…",
+     "from": 259,
+     "from_label": "Chapter 257"
+    }
+   ]
+  },
+  {
+   "chapter": 261,
+   "label": "Chapter 259",
+   "people": [
+    {
+     "name": "Miracles",
+     "also": [],
+     "line": "It no longer walks, it hobbles; it limps on the crutch of the Court of Miracles, a crutch metamorphosable into a club; it is called vagrancy; every sort of spectre, its dressers, have painted its face, it crawls and rears, the double gait…",
+     "from": 259,
+     "from_label": "Chapter 257"
+    }
+   ]
+  },
+  {
+   "chapter": 266,
+   "label": "Chapter 264",
+   "people": [
+    {
+     "name": "Monsieur Claquesous",
+     "also": [],
+     "line": "Good day, Monsieur Claquesous.",
+     "from": 266,
+     "from_label": "Chapter 264"
+    }
+   ]
+  },
+  {
+   "chapter": 267,
+   "label": "Chapter 265",
+   "people": [
+    {
+     "name": "Rue Plumet",
+     "also": [],
+     "line": "Éponine went to the Rue Plumet, recognized the gate and the garden, observed the house, spied, lurked, and, a few days later, brought to Magnon, who delivers in the Rue Clocheperce, a biscuit, which Magnon transmitted to Babet’s mistress…",
+     "from": 236,
+     "from_label": "Chapter 234"
+    }
+   ]
+  },
+  {
+   "chapter": 269,
+   "label": "Chapter 267",
+   "people": [
+    {
+     "name": "M. Humblot-Conté",
+     "also": [],
+     "line": "He had viewed, almost tranquilly, that coupling of words, in the Moniteur: M. Humblot-Conté, peer of France.",
+     "from": 269,
+     "from_label": "Chapter 267"
+    },
+    {
+     "name": "Lieutenant Gillenormand",
+     "also": [],
+     "line": "And then, Lieutenant Gillenormand sometimes came in his uniform, with the tricolored cockade.",
+     "from": 269,
+     "from_label": "Chapter 267"
+    },
+    {
+     "name": "Mademoiselle Fauchelevent",
+     "also": [],
+     "line": "“Mademoiselle Fauchelevent.”",
+     "from": 269,
+     "from_label": "Chapter 267"
+    },
+    {
+     "name": "Monsieur No-matter-what",
+     "also": [],
+     "line": "…idiot, I want to marry, I desire to wed Mamselle No-matter-whom, daughter of Monsieur No-matter-what, I have no shoes, she has no chemise, that just suits; I want to throw my career, my future, my youth, my life to the dogs; I wish to…",
+     "from": 269,
+     "from_label": "Chapter 267"
+    }
+   ]
+  },
+  {
+   "chapter": 271,
+   "label": "Chapter 269",
+   "people": [
+    {
+     "name": "General Lamarque",
+     "also": [],
+     "line": "“Are you coming to General Lamarque’s funeral?”",
+     "from": 271,
+     "from_label": "Chapter 269"
+    }
+   ]
+  },
+  {
+   "chapter": 272,
+   "label": "Chapter 270",
+   "people": [
+    {
+     "name": "Minister",
+     "also": [],
+     "line": "Javert owed the post which he occupied to the protection of M. Chabouillet, the secretary of the Minister of State, Comte Anglès, then prefect of police at Paris.",
+     "from": 46,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 274,
+   "label": "Chapter 272",
+   "people": [
+    {
+     "name": "Madam Lamballe",
+     "also": [],
+     "line": "…of September, the manslaughterers of Avignon, the assassins of Coligny, the assassins of Madam Lamballe, the assassins of Brune, Miquelets, Verdets, Cadenettes, the companions of Jéhu, the chevaliers of Brassard,—behold an uprising.",
+     "from": 274,
+     "from_label": "Chapter 272"
+    }
+   ]
+  },
+  {
+   "chapter": 275,
+   "label": "Chapter 273",
+   "people": [
+    {
+     "name": "People",
+     "also": [],
+     "line": "People had spoken of a prowler of evil appearance; a suspicious vagabond had arrived who must be somewhere about the town, and those who should take it into their heads to return home late that night might be subjected to unpleasant…",
+     "from": 18,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Lombier",
+     "also": [],
+     "line": "A carpenter named Lombier met a comrade, who asked him: “Whither are you going?",
+     "from": 275,
+     "from_label": "Chapter 273"
+    },
+    {
+     "name": "Mavot",
+     "also": [],
+     "line": "Among them was observed a certain Mavot, who never remained more than a week in one shop, as the masters always discharged him “because they were obliged to dispute with him every day.",
+     "from": 275,
+     "from_label": "Chapter 273"
+    }
+   ]
+  },
+  {
+   "chapter": 276,
+   "label": "Chapter 274",
+   "people": [
+    {
+     "name": "General Bugeaud",
+     "also": [
+      "Bugeaud"
+     ],
+     "line": "Two intrepid men, tried in great wars, the Marshal Lobau and General Bugeaud, were in command, Bugeaud under Lobau.",
+     "from": 276,
+     "from_label": "Chapter 274"
+    }
+   ]
+  },
+  {
+   "chapter": 277,
+   "label": "Chapter 275",
+   "people": [
+    {
+     "name": "Marshal Soult",
+     "also": [],
+     "line": "The Minister of War at that time, Marshal Soult, who had seen Austerlitz, regarded this with a gloomy air.",
+     "from": 276,
+     "from_label": "Chapter 274"
+    }
+   ]
+  },
+  {
+   "chapter": 278,
+   "label": "Chapter 276",
+   "people": [
+    {
+     "name": "M. Baour-Lormian",
+     "also": [],
+     "line": "He had one day executed a commission for M. Baour-Lormian, one of the Forty.",
+     "from": 278,
+     "from_label": "Chapter 276"
+    }
+   ]
+  },
+  {
+   "chapter": 279,
+   "label": "Chapter 277",
+   "people": [
+    {
+     "name": "Pontoise",
+     "also": [],
+     "line": "Sister Perpétue was a robust nun from Marines near Pontoise, who chattered her patois, droned, grumbled, sugared the potion according to the bigotry or the hypocrisy of the invalid, treated her patients abruptly, roughly, was crabbed with…",
+     "from": 57,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Patagon",
+     "also": [],
+     "line": "The one who answered to the name of Patagon clapped her hands together in horror.",
+     "from": 279,
+     "from_label": "Chapter 277"
+    }
+   ]
+  },
+  {
+   "chapter": 280,
+   "label": "Chapter 278",
+   "people": [
+    {
+     "name": "Mr. Veteran",
+     "also": [],
+     "line": "“And you, Mr. Veteran, you must have been often wounded?”",
+     "from": 280,
+     "from_label": "Chapter 278"
+    }
+   ]
+  },
+  {
+   "chapter": 284,
+   "label": "Chapter 282",
+   "people": [
+    {
+     "name": "Mame Hucheloup",
+     "also": [
+      "Father Hucheloup"
+     ],
+     "line": "The last proprietor of the dynasty, Father Hucheloup, no longer acquainted even with the tradition, had the post painted blue.",
+     "from": 284,
+     "from_label": "Chapter 282"
+    }
+   ]
+  },
+  {
+   "chapter": 285,
+   "label": "Chapter 283",
+   "people": [
+    {
+     "name": "Joly",
+     "also": [],
+     "line": "They belong, in a certain measure, to history: Enjolras, Combeferre, Jean Prouvaire, Feuilly, Courfeyrac, Bahorel, Lesgle or Laigle, Joly, Grantaire.",
+     "from": 181,
+     "from_label": "Chapter 179"
+    },
+    {
+     "name": "Night",
+     "also": [],
+     "line": "Night was drawing near.",
+     "from": 17,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Monsieur Bossuet",
+     "also": [],
+     "line": "“Are you Monsieur Bossuet?”",
+     "from": 285,
+     "from_label": "Chapter 283"
+    },
+    {
+     "name": "M. Bossuet",
+     "also": [],
+     "line": "There you will find M. Bossuet.",
+     "from": 285,
+     "from_label": "Chapter 283"
+    }
+   ]
+  },
+  {
+   "chapter": 288,
+   "label": "Chapter 286",
+   "people": [
+    {
+     "name": "Rue Mondétour",
+     "also": [
+      "Mondétour"
+     ],
+     "line": "…who nowadays on entering on the Rue Rambuteau at the end near the Halles, notice on their right, opposite the Rue Mondétour, a basket-maker’s shop having for its sign a basket in the form of Napoleon the Great with this inscription:—",
+     "from": 284,
+     "from_label": "Chapter 282"
+    }
+   ]
+  },
+  {
+   "chapter": 290,
+   "label": "Chapter 288",
+   "people": [
+    {
+     "name": "M. Gisquet",
+     "also": [],
+     "line": "…on one side the arms of France, engraved, and with this motto: Supervision and vigilance , and on the other this note: “JAVERT, inspector of police, aged fifty-two,” and the signature of the Prefect of Police of that day, M. Gisquet.",
+     "from": 290,
+     "from_label": "Chapter 288"
+    }
+   ]
+  },
+  {
+   "chapter": 291,
+   "label": "Chapter 289",
+   "people": [
+    {
+     "name": "Le Cabuc",
+     "also": [
+      "Cabuc"
+     ],
+     "line": "This Cabuc, while making those who vied with him drunk seemed to be examining with a thoughtful air the large house at the extremity of the barricade, whose five stories commanded the whole street and faced the Rue Saint-Denis.",
+     "from": 291,
+     "from_label": "Chapter 289"
+    }
+   ]
+  },
+  {
+   "chapter": 294,
+   "label": "Chapter 292",
+   "people": [
+    {
+     "name": "Moscow",
+     "also": [],
+     "line": "…had beheld Genoa, Alexandria, Milan, Turin, Madrid, Vienna, Dresden, Berlin, Moscow, who had left on all the victorious battle-fields of Europe drops of that same blood, which he, Marius, had in his veins, who had grown gray before his…",
+     "from": 294,
+     "from_label": "Chapter 292"
+    }
+   ]
+  },
+  {
+   "chapter": 302,
+   "label": "Chapter 300",
+   "people": [
+    {
+     "name": "Chanvrerie",
+     "also": [],
+     "line": "It was there that lay the Rue de la Chanvrerie, which ancient deeds spell Chanverrerie, and the celebrated public-house called Corinthe .",
+     "from": 284,
+     "from_label": "Chapter 282"
+    },
+    {
+     "name": "Mademoiselle Cosette",
+     "also": [
+      "Mademoiselle Cosette Fauchelevent"
+     ],
+     "line": "“To Mademoiselle Cosette Fauchelevent, at M. Fauchelevent’s, Rue de l’Homme Armé, No. 7.”",
+     "from": 302,
+     "from_label": "Chapter 300"
+    },
+    {
+     "name": "M. Courfeyrac",
+     "also": [],
+     "line": "“To Monsieur, Monsieur Marius Pontmercy, at M. Courfeyrac’s, Rue de la Verrerie, No. 16.”",
+     "from": 302,
+     "from_label": "Chapter 300"
+    }
+   ]
+  },
+  {
+   "chapter": 304,
+   "label": "Chapter 302",
+   "people": [
+    {
+     "name": "Monsieur What’s-your-name",
+     "also": [],
+     "line": "“And make haste, Monsieur What’s-your-name, for Mamselle Cosette is waiting.”",
+     "from": 304,
+     "from_label": "Chapter 302"
+    }
+   ]
+  },
+  {
+   "chapter": 306,
+   "label": "Chapter 304",
+   "people": [
+    {
+     "name": "Monsieur Orfila",
+     "also": [],
+     "line": "“Les drôlesses sont fort gentilles, Leur poison qui m’ensorcela Griserait Monsieur Orfila.",
+     "from": 306,
+     "from_label": "Chapter 304"
+    }
+   ]
+  },
+  {
+   "chapter": 308,
+   "label": "Chapter 306",
+   "people": [
+    {
+     "name": "Colonel Monteynard",
+     "also": [],
+     "line": "The valiant Colonel Monteynard admired this barricade with a shudder.—“How that is built!” he said to a Representative.",
+     "from": 308,
+     "from_label": "Chapter 306"
+    }
+   ]
+  },
+  {
+   "chapter": 319,
+   "label": "Chapter 317",
+   "people": [
+    {
+     "name": "Captain Fannicot",
+     "also": [],
+     "line": "Captain Fannicot, a bold and impatient bourgeois, a sort of condottiere of the order of those whom we have just characterized, a fanatical and intractable governmentalist, could not resist the temptation to fire prematurely, and the…",
+     "from": 319,
+     "from_label": "Chapter 317"
+    }
+   ]
+  },
+  {
+   "chapter": 320,
+   "label": "Chapter 318",
+   "people": [
+    {
+     "name": "General Cavaignac de Barague",
+     "also": [],
+     "line": "At the entrance to the Rue Bertin-Poirée, a very lively and utterly unexpected fusillade welcomed a regiment of cuirrassiers, at whose head marched Marshal General Cavaignac de Barague.",
+     "from": 320,
+     "from_label": "Chapter 318"
+    }
+   ]
+  },
+  {
+   "chapter": 321,
+   "label": "Chapter 319",
+   "people": [
+    {
+     "name": "Madame Scarron",
+     "also": [],
+     "line": "Courfeyrac and Bossuet, whose brave good humor increased with the peril, like Madame Scarron, replaced nourishment with pleasantry, and, as wine was lacking, they poured out gayety to all.",
+     "from": 321,
+     "from_label": "Chapter 319"
+    }
+   ]
+  },
+  {
+   "chapter": 322,
+   "label": "Chapter 320",
+   "people": [
+    {
+     "name": "National Guardsmen",
+     "also": [],
+     "line": "They disarmed isolated sentinels and National Guardsmen in the streets on their way to the Townhall.",
+     "from": 276,
+     "from_label": "Chapter 274"
+    }
+   ]
+  },
+  {
+   "chapter": 325,
+   "label": "Chapter 323",
+   "people": [
+    {
+     "name": "Feuilly",
+     "also": [],
+     "line": "Feuilly was a workingman, a fan-maker, orphaned both of father and mother, who earned with difficulty three francs a day, and had but one thought, to deliver the world.",
+     "from": 181,
+     "from_label": "Chapter 179"
+    },
+    {
+     "name": "M. Clermont-Tonnerre",
+     "also": [],
+     "line": "They were, evidently, on the brink of that moment which M. Clermont-Tonnerre, in 1822, called “the tug of war.”",
+     "from": 325,
+     "from_label": "Chapter 323"
+    }
+   ]
+  },
+  {
+   "chapter": 327,
+   "label": "Chapter 325",
+   "people": [
+    {
+     "name": "Greece",
+     "also": [],
+     "line": "He would equal Munophis of Elephanta if he could but get me an Indian dancing-girl, and Thygelion of Chæronea if he could bring me a Greek courtesan; for, oh, ladies! there were Bombardas in Greece and in Egypt.",
+     "from": 37,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 328,
+   "label": "Chapter 326",
+   "people": [
+    {
+     "name": "Homer",
+     "also": [],
+     "line": "Homer would have bound Polyphemus with it, and Shakespeare, Caliban.",
+     "from": 39,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 330,
+   "label": "Chapter 328",
+   "people": [
+    {
+     "name": "National Guardsman",
+     "also": [],
+     "line": "Another spread out over his coat the cross-belt and cartridge-box of a National Guardsman, the cover of the cartridge-box being ornamented with this inscription in red worsted: Public Order .",
+     "from": 287,
+     "from_label": "Chapter 285"
+    }
+   ]
+  },
+  {
+   "chapter": 333,
+   "label": "Chapter 331",
+   "people": [
+    {
+     "name": "Richelieu",
+     "also": [],
+     "line": "…with Tristan, François I. with Duprat, Charles IX. is there with his mother, Richelieu is there with Louis XIII., Louvois is there, Letellier is there, Hébert and Maillard are there, scratching the stones, and trying to make the traces…",
+     "from": 333,
+     "from_label": "Chapter 331"
+    }
+   ]
+  },
+  {
+   "chapter": 335,
+   "label": "Chapter 333",
+   "people": [
+    {
+     "name": "Bruneseau",
+     "also": [],
+     "line": "Hardly had Bruneseau crossed the first articulations of that subterranean network, when eight laborers out of the twenty refused to go any further.",
+     "from": 335,
+     "from_label": "Chapter 333"
+    }
+   ]
+  },
+  {
+   "chapter": 340,
+   "label": "Chapter 338",
+   "people": [
+    {
+     "name": "Colonel Brack",
+     "also": [],
+     "line": "This point on the quay is not very far distant from the house brought to Paris from Moret in 1824, by Colonel Brack, and designated as “the house of François I.",
+     "from": 340,
+     "from_label": "Chapter 338"
+    }
+   ]
+  },
+  {
+   "chapter": 350,
+   "label": "Chapter 348",
+   "people": [
+    {
+     "name": "Mme. Henry",
+     "also": [],
+     "line": "“Tenthly: Mme. Henry is an honest woman; her canteen is very neat; but it is bad to have a woman keep the wicket to the mouse-trap of the secret cells.",
+     "from": 350,
+     "from_label": "Chapter 348"
+    }
+   ]
+  },
+  {
+   "chapter": 351,
+   "label": "Chapter 349",
+   "people": [
+    {
+     "name": "Boulatruelle",
+     "also": [],
+     "line": "This Boulatruelle was a man who was viewed with disfavor by the inhabitants of the district as too respectful, too humble, too prompt in removing his cap to every one, and trembling and smiling in the presence of the gendarmes,—probably…",
+     "from": 94,
+     "from_label": "Chapter 92"
+    }
+   ]
+  },
+  {
+   "chapter": 353,
+   "label": "Chapter 351",
+   "people": [
+    {
+     "name": "Mr. Lawyer",
+     "also": [],
+     "line": "You did not expect to find your grandfather still more foolish than yourself, you are wasting the discourse which you meant to bestow upon me, Mr. Lawyer, and that’s vexatious.",
+     "from": 353,
+     "from_label": "Chapter 351"
+    }
+   ]
+  },
+  {
+   "chapter": 354,
+   "label": "Chapter 352",
+   "people": [
+    {
+     "name": "Monsieur Fauchelevent",
+     "also": [],
+     "line": "It was “Monsieur Fauchelevent”; it was Jean Valjean.",
+     "from": 354,
+     "from_label": "Chapter 352"
+    },
+    {
+     "name": "Monsieur Tranchelevent",
+     "also": [],
+     "line": "“Monsieur Tranchelevent, I have the honor of asking you, on behalf of my grandson, Baron Marius Pontmercy, for the hand of Mademoiselle.”",
+     "from": 354,
+     "from_label": "Chapter 352"
+    },
+    {
+     "name": "Monsieur Boulard",
+     "also": [],
+     "line": "Monsieur Boulard, one of my acquaintances, never walked out without a book under his arm either, and he always had some old volume hugged to his heart like that.”",
+     "from": 354,
+     "from_label": "Chapter 352"
+    }
+   ]
+  },
+  {
+   "chapter": 356,
+   "label": "Chapter 354",
+   "people": [
+    {
+     "name": "Mademoiselle Clutch-penny",
+     "also": [],
+     "line": "Make way! the Sieur Curmudgeon is marrying Mademoiselle Clutch-penny.",
+     "from": 356,
+     "from_label": "Chapter 354"
+    },
+    {
+     "name": "M. Royer-Collard",
+     "also": [],
+     "line": "The ideal of an urchin of twenty when he marries, is to resemble M. Royer-Collard.",
+     "from": 356,
+     "from_label": "Chapter 354"
+    },
+    {
+     "name": "Prince Aldobrandini",
+     "also": [],
+     "line": "My friends, every recently made bridegroom ought to be Prince Aldobrandini.",
+     "from": 356,
+     "from_label": "Chapter 354"
+    }
+   ]
+  },
+  {
+   "chapter": 358,
+   "label": "Chapter 356",
+   "people": [
+    {
+     "name": "Deux-Milliards",
+     "also": [],
+     "line": "Panchaud, alias Printanier, alias Bigrenaille, and Demi-Liard, alias Deux-Milliards, who had been inconsistently condemned, after a hearing of both sides of the case, to ten years in the galleys.",
+     "from": 358,
+     "from_label": "Chapter 356"
+    }
+   ]
+  },
+  {
+   "chapter": 359,
+   "label": "Chapter 357",
+   "people": [
+    {
+     "name": "Lord Seymour",
+     "also": [],
+     "line": "In this gayety of Paris, England cracked her whip; Lord Seymour’s post-chaise, harassed by a nickname from the populace, passed with great noise.",
+     "from": 359,
+     "from_label": "Chapter 357"
+    }
+   ]
+  },
+  {
+   "chapter": 360,
+   "label": "Chapter 358",
+   "people": [
+    {
+     "name": "Robespierre",
+     "also": [],
+     "line": "On the 18th of June, 1815, the mounted Robespierre was hurled from his saddle.",
+     "from": 90,
+     "from_label": "Chapter 88"
+    },
+    {
+     "name": "Madame Thou",
+     "also": [],
+     "line": "I am Madame Thou.”",
+     "from": 360,
+     "from_label": "Chapter 358"
+    }
+   ]
+  },
+  {
+   "chapter": 364,
+   "label": "Chapter 362",
+   "people": [
+    {
+     "name": "Baron Pontmercy",
+     "also": [],
+     "line": "Monsieur le Baron Pontmercy, I am a peasant of Faverolles.",
+     "from": 364,
+     "from_label": "Chapter 362"
+    },
+    {
+     "name": "Captain Cook",
+     "also": [],
+     "line": "Cosette will arrange your books for you, your Voyages of Captain Cook and the other,—Vancouver’s and all your affairs.",
+     "from": 364,
+     "from_label": "Chapter 362"
+    }
+   ]
+  },
+  {
+   "chapter": 367,
+   "label": "Chapter 365",
+   "people": [
+    {
+     "name": "Monsieur Jean",
+     "also": [],
+     "line": "‘Monsieur Jean’?",
+     "from": 367,
+     "from_label": "Chapter 365"
+    }
+   ]
+  },
+  {
+   "chapter": 368,
+   "label": "Chapter 366",
+   "people": [
+    {
+     "name": "M. Tranchelevent",
+     "also": [],
+     "line": "M. Fauchelevent, M. Tranchelevent, Father Gillenormand asked nothing better than to be relieved from “that gentleman.",
+     "from": 368,
+     "from_label": "Chapter 366"
+    }
+   ]
+  },
+  {
+   "chapter": 369,
+   "label": "Chapter 367",
+   "people": [
+    {
+     "name": "M. Jean",
+     "also": [],
+     "line": "Nicolette on entering M. Jean’s had repeated to him her mistress’ very words.",
+     "from": 369,
+     "from_label": "Chapter 367"
+    }
+   ]
+  },
+  {
+   "chapter": 374,
+   "label": "Chapter 372",
+   "people": [
+    {
+     "name": "Changer",
+     "also": [],
+     "line": "On the following day, the clothes were faithfully returned, and the Changer, who trusted the thieves with everything, was never robbed.",
+     "from": 374,
+     "from_label": "Chapter 372"
+    },
+    {
+     "name": "Baron Pommerci",
+     "also": [],
+     "line": "He looked at the superscription: “To Monsieur, Monsieur le Baron Pommerci.",
+     "from": 374,
+     "from_label": "Chapter 372"
+    },
+    {
+     "name": "Monsieur Thénard",
+     "also": [],
+     "line": "“Monsieur Thénard.”",
+     "from": 374,
+     "from_label": "Chapter 372"
+    },
+    {
+     "name": "Madame Bagration",
+     "also": [],
+     "line": "“I know neither Madame Bagration nor M. Dambray,” said he.",
+     "from": 374,
+     "from_label": "Chapter 372"
+    },
+    {
+     "name": "M. Dambray",
+     "also": [],
+     "line": "“I know neither Madame Bagration nor M. Dambray,” said he.",
+     "from": 374,
+     "from_label": "Chapter 372"
+    }
+   ]
+  },
+  {
+   "chapter": 377,
+   "label": "Chapter 375",
+   "people": [
+    {
+     "name": "Jeanne",
+     "also": [],
+     "line": "His sister, mother Jeanne, often took the best part of his repast from his bowl while he was eating,—a bit of meat, a slice of bacon, the heart of the cabbage,—to give to one of her children.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Diana",
+     "also": [],
+     "line": "“As for me, I sing her, and I love, more than Diana herself, Jeanne and her firm Breton breasts.”]",
+     "from": 377,
+     "from_label": "Chapter 375"
+    },
+    {
+     "name": "Charras",
+     "also": [],
+     "line": "The right wing , as Charras says, was thrown back on the centre .",
+     "from": 79,
+     "from_label": "Chapter 77"
+    },
+    {
+     "name": "Charlot",
+     "also": [],
+     "line": "When shall we go to the forest, Charlot asked Charlotte.",
+     "from": 377,
+     "from_label": "Chapter 375"
+    },
+    {
+     "name": "Sainte-Catherine",
+     "also": [],
+     "line": "There is a certain Sainte-Catherine whom I should always like to see uncoiffed. 62 It’s a fine thing to remain a spinster, but it is chilly.",
+     "from": 354,
+     "from_label": "Chapter 352"
+    },
+    {
+     "name": "King Bootkick",
+     "also": [],
+     "line": "31 ( return ) [King Bootkick went a-hunting after crows, mounted on two stilts.",
+     "from": 377,
+     "from_label": "Chapter 375"
+    }
+   ]
+  }
+ ]
+}

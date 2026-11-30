@@ -1,0 +1,690 @@
+{
+ "slug": "pride-and-prejudice",
+ "rank": 1,
+ "built": "2026-11-30",
+ "pg": 1342,
+ "title": "Pride and Prejudice",
+ "author": "Jane Austen",
+ "blurb": "\"Pride and Prejudice\" by Jane Austen is a novel published in 1813. It follows Elizabeth Bennet, who must learn to see past first impressions and hasty judgments. With five daughters and an estate that can only pass to male heirs, the Bennet family faces financial pressure to marry well.",
+ "genres": [
+  "Classics",
+  "Romance"
+ ],
+ "minutes": 515,
+ "short": "Pride and Prejudice",
+ "chapters": 61,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr. Bingley",
+     "also": [],
+     "line": "You and the girls may go—or you may send them by themselves, which perhaps will be still better; for as you are as handsome as any of them, Mr. Bingley might like you the best of the party.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Bennet",
+     "also": [],
+     "line": "“My dear Mr. Bennet,” replied his wife, “how can you be so tiresome?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lizzy",
+     "also": [],
+     "line": "Lizzy is not a bit better than the others: and I am sure she is not half so handsome as Jane, nor half so good-humoured as Lydia.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir William",
+     "also": [],
+     "line": "Sir William and Lady Lucas are determined to go, merely on that account; for in general, you know, they visit no new comers.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lady Lucas",
+     "also": [],
+     "line": "Sir William and Lady Lucas are determined to go, merely on that account; for in general, you know, they visit no new comers.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Long",
+     "also": [],
+     "line": "“But it is,” returned she; “for Mrs. Long has just been here, and she told me all about it.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Morris",
+     "also": [],
+     "line": "…four to see the place, and was so much delighted with it that he agreed with Mr. Morris immediately; that he is to take possession before Michaelmas, and some of his servants are to be in the house by the end of next week. ” “What is…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mrs. Bennet",
+     "also": [],
+     "line": "Mrs. Bennet deigned not to make any reply; but, unable to contain herself, began scolding one of her daughters.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lydia",
+     "also": [],
+     "line": "Lydia, my love, though you are the youngest, I dare say Mr. Bingley will dance with you at the next ball.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Kitty",
+     "also": [],
+     "line": "“Kitty has no discretion in her coughs,” said her father; “she times them ill.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Elizabeth",
+     "also": [],
+     "line": "…not in a way to know what Mr. Bingley likes,” said her mother, resentfully, “since we are not to visit. ” “But you forget, mamma,” said Elizabeth, “that we shall meet him at the assemblies, and that Mrs. Long has promised to introduce him.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Darcy",
+     "also": [],
+     "line": "His brother-in-law, Mr. Hurst, merely looked the gentleman; but his friend Mr. Darcy soon drew the attention of the room by his fine, tall person, handsome features, noble mien, and the report, which was in general circulation within five…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Bingley",
+     "also": [],
+     "line": "Mr. Darcy danced only once with Mrs. Hurst and once with Miss Bingley, declined being introduced to any other lady, and spent the rest of the evening in walking about the room, speaking occasionally to one of his own party.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Bennet",
+     "also": [],
+     "line": "…met with so many pleasant girls in my life as I have this evening; and there are several of them, you see, uncommonly pretty.” “ You are dancing with the only handsome girl in the room,” said Mr. Darcy, looking at the eldest Miss Bennet.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Lucas",
+     "also": [],
+     "line": "First of all, he asked Miss Lucas.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Hurst",
+     "also": [],
+     "line": "Mr. Darcy danced only once with Mrs. Hurst and once with Miss Bingley, declined being introduced to any other lady, and spent the rest of the evening in walking about the room, speaking occasionally to one of his own party.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Hurst",
+     "also": [],
+     "line": "His brother-in-law, Mr. Hurst, merely looked the gentleman; but his friend Mr. Darcy soon drew the attention of the room by his fine, tall person, handsome features, noble mien, and the report, which was in general circulation within five…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss King",
+     "also": [],
+     "line": "Then, the two third he danced with Miss King, and the two fourth with Maria Lucas, and the two fifth with Jane again, and the two sixth with Lizzy, and the Boulanger ——” “If he had had any compassion for me ,” cried her husband…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Jane",
+     "also": [],
+     "line": "Jane was as much gratified by this as her mother could be, though in a quieter way.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Charlotte",
+     "also": [],
+     "line": "Well, that was very decided, indeed—that does seem as if—but, however, it may all come to nothing, you know.” “ My overhearings were more to the purpose than yours , Eliza,” said Charlotte.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "Mary wished to say something very sensible, but knew not how.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Robinson",
+     "also": [],
+     "line": "To be sure that did seem as if he admired her—indeed, I rather believe he did —I heard something about it—but I hardly know what—something about Mr. Robinson.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Colonel Forster",
+     "also": [],
+     "line": "“What does Mr. Darcy mean,” said she to Charlotte, “by listening to my conversation with Colonel Forster?",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Miss Eliza",
+     "also": [],
+     "line": "“He is, indeed: but considering the inducement, my dear Miss Eliza, we cannot wonder at his complaisance; for who would object to such a partner?",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Miss Elizabeth Bennet",
+     "also": [],
+     "line": "Mr. Darcy replied, with great intrepidity,— “Miss Elizabeth Bennet.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Mrs. Philips",
+     "also": [],
+     "line": "Their visits to Mrs. Philips were now productive of the most interesting intelligence.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Catherine",
+     "also": [],
+     "line": "The two youngest of the family, Catherine and Lydia, were particularly frequent in these attentions: their minds were more vacant than their sisters’, and when nothing better offered, a walk to Meryton was necessary to amuse their morning…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Philips",
+     "also": [],
+     "line": "She had a sister married to a Mr. Philips, who had been a clerk to their father and succeeded him in the business, and a brother settled in London in a respectable line of trade.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Jones",
+     "also": [],
+     "line": "They insist also on my seeing Mr. Jones—therefore do not be alarmed if you should hear of his having been to me—and, excepting a sore throat and a headache, there is not much the matter with me.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Captain Carter",
+     "also": [],
+     "line": "Catherine was disconcerted, and made no answer; but Lydia, with perfect indifference, continued to express her admiration of Captain Carter, and her hope of seeing him in the course of the day, as he was going the next morning to London.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Miss Watson",
+     "also": [],
+     "line": "…William’s in his regimentals. ” “Mamma,” cried Lydia, “my aunt says that Colonel Forster and Captain Carter do not go so often to Miss Watson’s as they did when they first came; she sees them now very often standing in Clarke’s library.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Miss Darcy",
+     "also": [],
+     "line": "“Is Miss Darcy much grown since the spring?” said Miss Bingley: “will she be as tall as I am?",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Charles",
+     "also": [],
+     "line": "Charles, when you build your house, I wish it may be half as delightful as Pemberley.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Miss Grantley",
+     "also": [],
+     "line": "“Tell your sister I am delighted to hear of her improvement on the harp, and pray let her know that I am quite in raptures with her beautiful little design for a table, and I think it infinitely superior to Miss Grantley’s.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Caroline",
+     "also": [],
+     "line": "“That will not do for a compliment to Darcy, Caroline,” cried her brother, “because he does not write with ease.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mr. Collins",
+     "also": [],
+     "line": "It is from my cousin, Mr. Collins, who, when I am dead, may turn you all out of this house as soon as he pleases.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Lady Catherine",
+     "also": [
+      "Lady Catherine de Bourgh"
+     ],
+     "line": "…till the Saturday se’nnight following, which I can do without any inconvenience, as Lady Catherine is far from objecting to my occasional absence on a Sunday, provided that some other clergyman is engaged to do the duty of the day.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Sir Lewis de Bourgh",
+     "also": [],
+     "line": "…by the patronage of the Right Honourable Lady Catherine de Bourgh, widow of Sir Lewis de Bourgh, whose bounty and beneficence has preferred me to the valuable rectory of this parish, where it shall be my earnest endeavour to demean…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Mr. Denny",
+     "also": [],
+     "line": "I shall walk to Meryton to-morrow to hear more about it, and to ask when Mr. Denny comes back from town.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Mr. Wickham",
+     "also": [],
+     "line": "Mr. Denny addressed them directly, and entreated permission to introduce his friend, Mr. Wickham, who had returned with him the day before from town, and, he was happy to say, had accepted a commission in their corps.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Miss Lydia",
+     "also": [],
+     "line": "…to the door of Mr. Philips’s house, and then made their bows, in spite of Miss Lydia’s pressing entreaties that they would come in, and even in spite of Mrs. Philips’s throwing up the parlour window, and loudly seconding the…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Miss De Bourgh",
+     "also": [],
+     "line": "I happened to overhear the gentleman himself mentioning to the young lady who does the honours of this house the names of his cousin Miss De Bourgh, and of her mother, Lady Catherine.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Mrs. Jenkinson",
+     "also": [],
+     "line": "…(unasked too!) on this subject; and it was but the very Saturday night before I left Hunsford,—between our pools at quadrille, while Mrs. Jenkinson was arranging Miss De Bourgh’s footstool,—that she said, ‘Mr. Collins, you must marry.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Louisa",
+     "also": [],
+     "line": "“My dear friend, “If you are not so compassionate as to dine to-day with Louisa and me, we shall be in danger of hating each other for the rest of our lives; for a whole day’s tête-à-tête between two women can never end without a quarrel.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Eliza",
+     "also": [],
+     "line": "Well, that was very decided, indeed—that does seem as if—but, however, it may all come to nothing, you know.” “ My overhearings were more to the purpose than yours , Eliza,” said Charlotte.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Mrs. Gardiner",
+     "also": [],
+     "line": "Mrs. Gardiner, who was several years younger than Mrs. Bennet and Mrs. Philips, was an amiable, intelligent, elegant woman, and a great favourite with her Longbourn nieces.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Gardiner",
+     "also": [],
+     "line": "Mr. Gardiner was a sensible, gentlemanlike man, greatly superior to his sister, as well by nature as education.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Maria Lucas",
+     "also": [
+      "Maria"
+     ],
+     "line": "“My father and Maria are to come to me in March,” added Charlotte, “and I hope you will consent to be of the party.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Mrs. Collins",
+     "also": [],
+     "line": "Mrs. Collins welcomed her friend with the liveliest pleasure, and Elizabeth was more and more satisfied with coming, when she found herself so affectionately received.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Miss Webbs",
+     "also": [],
+     "line": "The Miss Webbs all play, and their father has not so good an income as yours.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Lady Metcalfe",
+     "also": [],
+     "line": "Mrs. Collins, did I tell you of Lady Metcalfe’s calling yesterday to thank me?",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Miss Pope",
+     "also": [],
+     "line": "She finds Miss Pope a treasure.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Fitzwilliam",
+     "also": [],
+     "line": "…been soon and repeatedly turned towards them with a look of curiosity; and that her Ladyship, after a while, shared the feeling, was more openly acknowledged, for she did not scruple to call out,— “What is that you are saying, Fitzwilliam?",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Mrs. Younge",
+     "also": [],
+     "line": "Regard for my sister’s credit and feelings prevented any public exposure; but I wrote to Mr. Wickham, who left the place immediately, and Mrs. Younge was of course removed from her charge.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Mr. Darc",
+     "also": [],
+     "line": "…but that after their removal, it had been everywhere discussed; that he had then no reserves, no scruples in sinking Mr. Darc y’s character, though he had assured her that respect for the father would always prevent his exposing the son.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Georgiana",
+     "also": [],
+     "line": "…deceived; and by her connivance and aid he so far recommended himself to Georgiana, whose affectionate heart retained a strong impression of his kindness to her as a child, that she was persuaded to believe herself in love and to…",
+     "from": 35,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Mrs. Forster",
+     "also": [],
+     "line": "Not a soul knew of it, but Colonel and Mrs. Forster, and Kitty and me, except my aunt, for we were forced to borrow one of her gowns; and you cannot imagine how well he looked!",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Colonel Miller",
+     "also": [],
+     "line": "“I am sure,” said she, “I cried for two days together when Colonel Miller’s regiment went away.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Mrs. Reynolds",
+     "also": [],
+     "line": "Mrs. Reynolds’ respect for Elizabeth seemed to increase on this intimation of her knowing her master.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Mrs. Annesley",
+     "also": [],
+     "line": "It was first broken by Mrs. Annesley, a genteel, agreeable-looking woman, whose endeavour to introduce some kind of discourse proved her to be more truly well-bred than either of the others; and between her and Mrs. Gardiner, with…",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Lizzie",
+     "also": [],
+     "line": "Breakfast was scarcely over when a servant from Netherfield brought the following note for Elizabeth:— “My dearest Lizzie, “I find myself very unwell this morning, which, I suppose, is to be imputed to my getting wet through yesterday.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Harriet",
+     "also": [],
+     "line": "…to have a little dance in the evening; (by-the-bye, Mrs. Forster and me are such friends!) and so she asked the two Harringtons to come: but Harriet was ill, and so Pen was forced to come by herself; and then, what do you think we did?",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "Mr. Stone",
+     "also": [],
+     "line": "“Well, and so, just as the carriage came to the door, my uncle was called away upon business to that horrid man Mr. Stone.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "M. Gardiner",
+     "also": [],
+     "line": "“Yours, very sincerely, “ M. Gardiner .",
+     "from": 52,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Mrs. Nichols",
+     "also": [],
+     "line": "“You may depend on it,” replied the other, “for Mrs. Nichols was in Meryton last night: I saw her passing by, and went out myself on purpose to know the truth of it; and she told me that it was certainly true.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    },
+    {
+     "name": "Mrs. Gardine",
+     "also": [],
+     "line": "But Elizabeth had sources of uneasiness which could not yet be suspected by Jane, to whom she had never yet had courage to show Mrs. Gardine r’s letter, or to relate her own change of sentiment towards him.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "Mrs. Bingley",
+     "also": [],
+     "line": "With what delighted pride she afterwards visited Mrs. Bingley, and talked of Mrs. Darcy, may be guessed.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    }
+   ]
+  }
+ ]
+}

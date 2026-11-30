@@ -1,0 +1,4538 @@
+{
+ "slug": "the-journals-of-lewis-and-clark-1804-1806",
+ "rank": 278,
+ "built": "2026-11-30",
+ "pg": 8419,
+ "title": "The Journals of Lewis and Clark, 1804-1806",
+ "author": "Meriwether Lewis, William Clark",
+ "blurb": "\"The Journals of Lewis and Clark, 1804-1806\" by Meriwether Lewis and William Clark is a historical account written in the early 19th century. It chronicles the famous Lewis and Clark Expedition, which aimed to explore the uncharted territories of the American West after the Louisiana Purchase.",
+ "genres": [
+  "Adventure",
+  "History",
+  "Biography",
+  "Travel"
+ ],
+ "minutes": 2427,
+ "short": "The Journals of Lewis and Clark, 1804-1806",
+ "chapters": 1606,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Capt. Lewis",
+     "also": [],
+     "line": "…a french Village 7 Leags. up the Missourie, and wait at that place untill Capt. Lewis Could finish the business in which he was obliged to attend to at St Louis and join me by Land from that place 24 miles; by this movement I…",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mr. Fifer",
+     "also": [],
+     "line": "…the Prarty proceeded, passed two Islands and incamped on the Stard. shore at Mr. Fifer's landing opposite an Island, the evening was fair. some wild gees with their young brudes were seen today. the barge run foul three several times—on…",
+     "from": 3,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mr. Pipers Landing",
+     "also": [],
+     "line": "…the N E—Passed a Place Lbord Called the Plattes, a flat rock projecting from the foot of a hill, where there is a farm, (5) pass an Small Isld near the Center of the river, run on Several logs this after noon, Camped at Mr. Pipers Landing.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr Pip",
+     "also": [],
+     "line": "…all last night and this morning untill 7 oClock, all our fire extinguished, Some Provisions on the top of the Perogus wet, I sent two men to the Countrey to hunt, & proceed on at 9 oClock, and proceeded on 9 miles and Camped at a Mr Pip.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Mr. Ducett",
+     "also": [],
+     "line": "…those people appear pore, polite & harmonious—I was invited to Dine with a Mr. Ducett this gentleman was once a merchant from Canadia, from misfortunes aded to the loss of a Cargo Sold to the late judge Turner he has become Somewhat…",
+     "from": 7,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Mr. Lyon",
+     "also": [],
+     "line": "I had the Boat & Pierogue reloded So as to Cause them to be heavyer in bow than asturn recved of Mr. Lyon 136 lb.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Choteau Gave",
+     "also": [],
+     "line": "Tobacco on act. of Mr. Choteau Gave out tin Cups & 3 Knives to the French hands, Mr. Lauriesme returned from the Kickapoo Town to day delayed a Short time & Set out for St. Louis, I Sent George Drewyer with Mr. Lauriesmus to St Louis &…",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Lauriesme",
+     "also": [],
+     "line": "…on act. of Mr. Choteau Gave out tin Cups & 3 Knives to the French hands, Mr. Lauriesme returned from the Kickapoo Town to day delayed a Short time & Set out for St. Louis, I Sent George Drewyer with Mr. Lauriesmus to St Louis &…",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Lauriesmus",
+     "also": [],
+     "line": "…day delayed a Short time & Set out for St. Louis, I Sent George Drewyer with Mr. Lauriesmus to St Louis & wrote to Cap Lewis Mr. Ducett made me a present of rivr Catts & Some Herbs our french hands bring me eggs milk &c. &. to day The…",
+     "from": 10,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Mr. Lauremus",
+     "also": [],
+     "line": "…and changed So as the Bow of each may be heavyer laded than the Stern, Mr. Lauremus who had been Sent by Cap Lewis to the Kickapoo Town on public business return'd and after a Short delay proceeded on to St Louis, I Sent George…",
+     "from": 11,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Capt Clark",
+     "also": [],
+     "line": "…that there was now no time to be lost I set forward in the rain, most of the gentlemen continued with me, we arrived at half after six and joined Capt Clark, found the party in good health and sperits. suped this evening with Monsr.",
+     "from": 14,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Louis",
+     "also": [],
+     "line": "…returned from the Kickapoo Town to day delayed a Short time & Set out for St. Louis, I Sent George Drewyer with Mr. Lauriesmus to St Louis & wrote to Cap Lewis Mr. Ducett made me a present of rivr Catts & Some Herbs our french hands…",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Capt. Stoddard",
+     "also": [],
+     "line": "Sunday May 20th 1804 The morning was fair, and the weather pleasent; at 10 oCk A M. agreably to an appointment of the preceeding day, I was joined by Capt. Stoddard, Lieuts.",
+     "from": 14,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Capt. William Clark",
+     "also": [],
+     "line": "…to that village in order to join my friend companion and fellow labourer Capt. William Clark who had previously arrived at that place with the party destined for the discovery of the interior of the continent of North America the…",
+     "from": 14,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Peter Chouteau",
+     "also": [],
+     "line": "…bidding an affectionate adieu to my Hostis, that excellent woman the spouse of Mr. Peter Chouteau, and some of my fair friends of St. Louis, we set forward to that village in order to join my friend companion and fellow labourer Capt.…",
+     "from": 14,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Mr. Choteau Grattiot",
+     "also": [],
+     "line": "Mr. Choteau Grattiot, Deloney, Laber Dee Ranken Dr. SoDrang rained the greater part of this evening.",
+     "from": 16,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Dr. SoDrang",
+     "also": [],
+     "line": "Mr. Choteau Grattiot, Deloney, Laber Dee Ranken Dr. SoDrang rained the greater part of this evening.",
+     "from": 16,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mr. Charles Tayon",
+     "also": [],
+     "line": "Suped with Mr. Charles Tayon, the late Comdt. of St Charles a Spanish Ensign.",
+     "from": 16,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Mr. Ducete",
+     "also": [],
+     "line": "Monday 21st May Dine with Mr. Ducete & Set out from St. Charles at three oClock after getting every matter arranged, proceeded on under a jentle Breese, at one mile a Violent rain with Wind from the S.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Small Creek",
+     "also": [
+      "Creek"
+     ],
+     "line": "On the evening of the 14th the party halted and encamped on the upper point of the first Island which lyes near the Larbord shore, on the same side and nearly opposite the center of this Island a small Creek disimbogues called Couldwater.",
+     "from": 14,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Side",
+     "also": [],
+     "line": "Landing just below a Coal Bank on the South Side the prarie Comes with 1/4 of a mile of the river on the N.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Village",
+     "also": [],
+     "line": "This Village is about one mile in length, Situated on the North Side of the Missourie at the foot of a hill from which it takes its name Petiete Coete or the Little hill This village Contns. about 100 houses, the most of them Small and…",
+     "from": 7,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Mr. Louisell",
+     "also": [],
+     "line": "…of a Creek called River a Chauritte, above a Small french Village of 7 houses and as many families, Settled at this place to be convt. to hunt, & trade with the Indians, here we met with Mr. Louisell imedeately down from the Seeeder Isld.",
+     "from": 28,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Ms Passed",
+     "also": [],
+     "line": "…rain (George Drewyer & John Shields, Sent by Land with the two horses with directions to proceed on one day & hunt the next) The wind favourable from the E N E passed Beef Island and river on Lbd Side at 31/2 Ms Passed a Creek on the Lbd.",
+     "from": 30,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Privates",
+     "also": [],
+     "line": "Charles Floyd. (1) Privates: 2 Hugh McNeal 3 Patric Gass 4 Reubin Fields (2) 5 John B Thompson + 6 John Newman 7 Richard Winsor + Francis Rivet & 8 Joseph Fields (3) 9 Sergt.",
+     "from": 31,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Capt. Wm",
+     "also": [],
+     "line": "Meriwether Lewis Capt. Wm.",
+     "from": 31,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Cap Lewis",
+     "also": [
+      "Lewis"
+     ],
+     "line": "[Lewis, May 15, 1804]",
+     "from": 3,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Mr. Choteau Sent",
+     "also": [],
+     "line": "…Osarge, one french man one Indian, and a Squar, they had letters from the man Mr. Choteau Sent to that part of the Osarge Nation Settled on Arkansa River mentioning that his letter was Commited to the flaims, the Inds. not believeing…",
+     "from": 41,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "John Shields",
+     "also": [
+      "Shields"
+     ],
+     "line": "Nathaniel Pryor. (6) Privates. 19 George Gibson (7) 20 George Shannon (8) 21 John Shields (9) 22 John Collins 23 Joseph Whitehouse 24 Peter Wiser F 25 Peter Crusat & F 26 Francis Labuche",
+     "from": 31,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "M Cloudy",
+     "also": [
+      "Cloudy"
+     ],
+     "line": "Sunday 20th May a Cloudy morning rained and a hard wind last night I continue to write Rolls, Send 20 men to Church to day one man Sick Capt Lewis and Several Gentlemen arrive from St Louis thro a violent Shoure of rain, the most of the…",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "M Altitudes",
+     "also": [],
+     "line": "…3rd 1804 the fore part of the day fair I attempted to take equal alltitudes, & M Altitudes, but was disapointed, the Clouds obsured the Sun, took the D. of sun & moon Capt Lewis & George Drewyer went out & Killed a Deer, We Set out at 5…",
+     "from": 46,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Capt Lewis Camped",
+     "also": [
+      "Camped"
+     ],
+     "line": "…all last night and this morning untill 7 oClock, all our fire extinguished, Some Provisions on the top of the Perogus wet, I sent two men to the Countrey to hunt, & proceed on at 9 oClock, and proceeded on 9 miles and Camped at a Mr Pip.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 59",
+   "people": [
+    {
+     "name": "Capt Lewis Killed",
+     "also": [],
+     "line": "S. 11/2 Ms. We halted and Capt Lewis Killed a Buck the Current is excessively Swift about this place N. 80° W. 3 ms to a pt. on S.",
+     "from": 60,
+     "from_label": "Chapter 59"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "Mr. Duriaur",
+     "also": [],
+     "line": "…the Soux nation, we found in the party an old man who had been with the Soux 20 years & had great influence with them, we provld. on this old man Mr. Duriaur to return with us, with a view to get Some of the Soux Chiefs to go to the U.",
+     "from": 64,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Mr. Durioun",
+     "also": [],
+     "line": "…buffalow grease & tallow We purchased 300 lb. of Greese, and finding that old Mr. Durioun was of the party we questioned him untill it was too late to Go further and Concluded to Camp for the night, those people inform nothing of much…",
+     "from": 65,
+     "from_label": "Chapter 64"
+    }
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 69",
+   "people": [
+    {
+     "name": "Osarge",
+     "also": [],
+     "line": "…the Little osage Village formerly Stood on the Missouries, & heads between the Osarge & Kansias Rivers, the left hand fork head with nearer Branches of the Osage River, The french inform that Lead Ore has been found in defferent parts of…",
+     "from": 57,
+     "from_label": "Chapter 56"
+    }
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 71",
+   "people": [
+    {
+     "name": "Mr. Mackey",
+     "also": [],
+     "line": "Mr. Mackey has Laid down the rems. of an old fort in this Prarie, which I cannot find S 85 W. 1 me. along the Isd.",
+     "from": 72,
+     "from_label": "Chapter 71"
+    }
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 83",
+   "people": [
+    {
+     "name": "M. Ferents Thermometer Stood",
+     "also": [],
+     "line": "Capt. L walked on Shore a few miles this after noon (at 3 oClock P M. Ferents Thermometer Stood at 87°: = to 11 d above Summer heat) we came to on the L.",
+     "from": 84,
+     "from_label": "Chapter 83"
+    }
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 86",
+   "people": [
+    {
+     "name": "George Drewyer",
+     "also": [],
+     "line": "Several Kickapoos Indians Visit me to day, George Drewyer arrive.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 92",
+   "people": [
+    {
+     "name": "Saukees",
+     "also": [],
+     "line": "Called Creeks of the round Bend, between those Creeks Stbd S. is a butifull Prarie, in which the antient Missourie Indians had a Village, at this place 300 of them were killed by the Saukees, a fair Day.",
+     "from": 66,
+     "from_label": "Chapter 65"
+    }
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 94",
+   "people": [
+    {
+     "name": "Sergeant Floyd",
+     "also": [],
+     "line": "Ordered a Court martial will Set this day at 11 oClock, to Consist of five members, for the trial of John Collins and Hugh Hall, Confined on Charges exhibited against them by Sergeant Floyd, agreeable to the articles of War.",
+     "from": 95,
+     "from_label": "Chapter 94"
+    }
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Chapter 97",
+   "people": [
+    {
+     "name": "Isd",
+     "also": [],
+     "line": "Steered N. 15° W 13/4 Ms N 52°W to the upper point of the Island and Camped dureing a rain which had been falling half an hour, opposit this Isd.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 106,
+   "label": "Chapter 105",
+   "people": [
+    {
+     "name": "York",
+     "also": [],
+     "line": "Hunter & 4 Horses 1 Corpl & 4 Privates in a Perogue to be Sent back from Plate river Mr. Dueron inteptr for the Sues Capt. Lewis my Self & York in all 46 men July 4th 4 horses & a Dog H2 anchor",
+     "from": 106,
+     "from_label": "Chapter 105"
+    },
+    {
+     "name": "Mr. Dueron",
+     "also": [],
+     "line": "Hunter & 4 Horses 1 Corpl & 4 Privates in a Perogue to be Sent back from Plate river Mr. Dueron inteptr for the Sues Capt. Lewis my Self & York in all 46 men July 4th 4 horses & a Dog H2 anchor",
+     "from": 106,
+     "from_label": "Chapter 105"
+    }
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Chapter 108",
+   "people": [
+    {
+     "name": "Mr. Du Pratz",
+     "also": [],
+     "line": "…at that time the nation was noumerous & well desposed towards the french Mr. Du Pratz must have been badly informed as to the Cane opposd this place we have not Seen one Stalk of reed or cane on the Missouries, he States that the…",
+     "from": 109,
+     "from_label": "Chapter 108"
+    },
+    {
+     "name": "M De Bourgmont Crossed",
+     "also": [],
+     "line": "…Pratz must have been badly informed as to the Cane opposd this place we have not Seen one Stalk of reed or cane on the Missouries, he States that the \"Indians that accompanied M De Bourgmont Crossed to the Canzes Village on floats of Cane\"",
+     "from": 109,
+     "from_label": "Chapter 108"
+    }
+   ]
+  },
+  {
+   "chapter": 120,
+   "label": "Chapter 119",
+   "people": [
+    {
+     "name": "See",
+     "also": [],
+     "line": "Fields who had been Sent to purchase Corn & Butter &c. many people Came to See us, we passed a large Cave on the Lbd.",
+     "from": 23,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 128,
+   "label": "Chapter 127",
+   "people": [
+    {
+     "name": "Men",
+     "also": [],
+     "line": "…made 41/2 miles, the Party Consisted of 2, Self one frenchman and 22 Men in the Boat of 20 ores, 1 Serjt. & 7 french in a large Perogue, a Corp and 6 Soldiers in a large Perogue. a Cloudy rainey day. wind from the N E. men in…",
+     "from": 1,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Mr. Bennet",
+     "also": [],
+     "line": "Fields who has charge of the horses &c. on Shore did not join us last night-. passed a old fort where Mr. Bennet of St Louis winttered 2 years & traded with the Otteaus & Parties on the S.",
+     "from": 128,
+     "from_label": "Chapter 127"
+    }
+   ]
+  },
+  {
+   "chapter": 137,
+   "label": "Chapter 136",
+   "people": [
+    {
+     "name": "Capt. Louis",
+     "also": [],
+     "line": "Capt. Louis returned in the evening. he Saw Som hand Some Countrey & Says that the aforesaid Creek is rapid muddey and running—This Creek which is at 10 or 12 from its mouth, within 300 yds of the river is at least 16 foot Lower than the…",
+     "from": 137,
+     "from_label": "Chapter 136"
+    },
+    {
+     "name": "Capt. Lewis Concid",
+     "also": [],
+     "line": "…Correct the cromometer run down Sunday) Several men out by day light hunting Capt. Lewis Concid. to ride out to Neesh-nah-ba-to-na Creek which passes under the ball hills near this place and at one place a little above this Camp is…",
+     "from": 137,
+     "from_label": "Chapter 136"
+    }
+   ]
+  },
+  {
+   "chapter": 141,
+   "label": "Chapter 140",
+   "people": [
+    {
+     "name": "Sand",
+     "also": [],
+     "line": "Side and a Sand bar in the middle of the river, we hove up near the head of the Sand bar, the Sand moveing & banking caused us to run on the Sand.",
+     "from": 26,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 146,
+   "label": "Chapter 145",
+   "people": [
+    {
+     "name": "Islands",
+     "also": [],
+     "line": "May 15th Tuesday Rained the greater part of the last night, and this morning untile 7 oClock—at 9 oClock Set out and proceeded on 9 miles passed two Islands & incamped on the Starbd.",
+     "from": 5,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 147,
+   "label": "Chapter 146",
+   "people": [
+    {
+     "name": "Party",
+     "also": [],
+     "line": "Side opposit the mouth of a large Creek Called the River of the Fire Prarie, at the mouth of this Creek the Party on Shore were waiting our arrival, they informed that the Lands thro which they passed was fine & well watered H2 anchor",
+     "from": 84,
+     "from_label": "Chapter 83"
+    }
+   ]
+  },
+  {
+   "chapter": 151,
+   "label": "Chapter 150",
+   "people": [
+    {
+     "name": "Mr. Andrw",
+     "also": [],
+     "line": "3rd—An Artificial Horizon on the construction recommended and practiced by Mr. Andrw.",
+     "from": 151,
+     "from_label": "Chapter 150"
+    },
+    {
+     "name": "Mr. Patterson",
+     "also": [],
+     "line": "4th—An Artificial Horizon constructed in the manner recommended by Mr. Patterson of Philadelphia; glass is here used as the reflecting surface. this horizon consists of a glass plane with a single reflecting surface, cemented to the flat…",
+     "from": 151,
+     "from_label": "Chapter 150"
+    },
+    {
+     "name": "Mr. Andrew Ellicott",
+     "also": [],
+     "line": "This is nearly the same result as that found by Mr. Andrew Ellicott who was so obliging as to examine her rate of going for the space of fourteen days, in the summer 1803. her rate of going as ascertained by that gentleman was 15.6 s too…",
+     "from": 151,
+     "from_label": "Chapter 150"
+    }
+   ]
+  },
+  {
+   "chapter": 165,
+   "label": "Chapter 164",
+   "people": [
+    {
+     "name": "Dogs",
+     "also": [],
+     "line": "Those people must have been verry noumerous at that time as Mr. De B. was accompanied by 300 Warriers, 500 young people & 300 Dogs of burthen out of this Village",
+     "from": 109,
+     "from_label": "Chapter 108"
+    }
+   ]
+  },
+  {
+   "chapter": 173,
+   "label": "Chapter 172",
+   "people": [
+    {
+     "name": "Colter",
+     "also": [],
+     "line": "The Two men Drewyer & Colter returned with the horses loaded with Elk, those horses they found about 12 miles in a Southerly Derection from Camp.",
+     "from": 173,
+     "from_label": "Chapter 172"
+    },
+    {
+     "name": "Mr. Fairfong",
+     "also": [],
+     "line": "…one Beaver & a foot of Beaver caught in trap Cought this morning at Sunset Mr. Fairfong and a pt. of Otteau & Missourie Nation Came to Camp, among those Indians 6 were Chiefs, the principal Chiefs Capt. Lewis & myself met those…",
+     "from": 173,
+     "from_label": "Chapter 172"
+    }
+   ]
+  },
+  {
+   "chapter": 175,
+   "label": "Chapter 174",
+   "people": [
+    {
+     "name": "Powder",
+     "also": [],
+     "line": "This day we met 3 men on a Cajaux from the River of the Soux above the Mahar nation those men had been hunting 12 mo. & made about 900$ in pelts. & furs they were out of Provesions and out of Powder. rained this night H2 anchor",
+     "from": 57,
+     "from_label": "Chapter 56"
+    },
+    {
+     "name": "M Ba Za",
+     "also": [],
+     "line": "Au-ho-ning ga M Ba Za con ja Ottoe Au-ho-ne-ga Miss.",
+     "from": 175,
+     "from_label": "Chapter 174"
+    },
+    {
+     "name": "Mr. Faufong",
+     "also": [],
+     "line": "from this place I am told by Mr. Faufong the interpeter that it will take a man 25 Days to go to St. a fee pass, the heads of Arkansas, round the Kansas head, across Some mountains from the top of which the City may be Seen the Spaniards…",
+     "from": 175,
+     "from_label": "Chapter 174"
+    }
+   ]
+  },
+  {
+   "chapter": 176,
+   "label": "Chapter 175",
+   "people": [
+    {
+     "name": "M. Baza",
+     "also": [],
+     "line": "…Viz Indian name English signftn. 1st We ar ruge nor Ottoe Called Little Theif 2 Shon go ton go \" \" Big Horse We the a Miss. \" Hospatality Shon Guss Con Ottoe \" White horse Wau pe uh M. Ah ho ning ga M. Baza cou ja Ottoe Ah ho ne ga M.",
+     "from": 176,
+     "from_label": "Chapter 175"
+    }
+   ]
+  },
+  {
+   "chapter": 187,
+   "label": "Chapter 186",
+   "people": [
+    {
+     "name": "Mr. Durion Says",
+     "also": [],
+     "line": "…call this river Petite Rivre de Cuouex it is about 80 yards wide and as (Mr. Durion Says whos been on the heads of it and the Country abt) is navagable for Perogues Som Distance runs Parrelel to the Missourie Some Distance, then…",
+     "from": 187,
+     "from_label": "Chapter 186"
+    },
+    {
+     "name": "Mr. MacKay",
+     "also": [],
+     "line": "…respective places—this day after we had passed the river Souix as called by Mr. MacKay (or as is more properly called the stone river,) I saw a great number of feathers floating down the river those feathers had a very extraordinary…",
+     "from": 187,
+     "from_label": "Chapter 186"
+    }
+   ]
+  },
+  {
+   "chapter": 192,
+   "label": "Chapter 191",
+   "people": [
+    {
+     "name": "King Black Bird",
+     "also": [],
+     "line": "…which there was Some fine Springs to the top of a high point where the Mahars King Black Bird was burried 4 years ago. a mound of earth about 12 Diamuter at the base & 6 feet high is raised over him turfed, and a pole 8 feet high in the…",
+     "from": 192,
+     "from_label": "Chapter 191"
+    }
+   ]
+  },
+  {
+   "chapter": 198,
+   "label": "Chapter 197",
+   "people": [
+    {
+     "name": "Capt Lewis Send",
+     "also": [],
+     "line": "…in the Beaver Pond is emince beads of Mustles Verry large & fat—in my absence Capt Lewis Send the Souex interpr & a party to a Smoke which appeared to rise at no great distance to the north with a view to find Some Band of that nation…",
+     "from": 198,
+     "from_label": "Chapter 197"
+    }
+   ]
+  },
+  {
+   "chapter": 200,
+   "label": "Chapter 199",
+   "people": [
+    {
+     "name": "Capt. Lewis Sent",
+     "also": [],
+     "line": "…Verry fat, Ducks, Pliver of different Kinds are on those Ponds as well as on the river in My absence Capt. Lewis Sent Mr. Durioue the Souix interpeter & three men to examine a fire which threw up an emence Smoke from the Praries on the N.",
+     "from": 200,
+     "from_label": "Chapter 199"
+    },
+    {
+     "name": "Mr. Durioue",
+     "also": [],
+     "line": "…Verry fat, Ducks, Pliver of different Kinds are on those Ponds as well as on the river in My absence Capt. Lewis Sent Mr. Durioue the Souix interpeter & three men to examine a fire which threw up an emence Smoke from the Praries on the N.",
+     "from": 200,
+     "from_label": "Chapter 199"
+    }
+   ]
+  },
+  {
+   "chapter": 205,
+   "label": "Chapter 204",
+   "people": [
+    {
+     "name": "Ottoes",
+     "also": [],
+     "line": "Fields returned at 10 oClock the Killed 3 Deer, and lost the horses, Cought a Small Beever which is already taim, Several men out hunting the horses without Sukcess, The Ottoes not yet arrived, I complete the Copy of the Courses &c. &c.",
+     "from": 168,
+     "from_label": "Chapter 167"
+    },
+    {
+     "name": "Panies",
+     "also": [],
+     "line": "S. where, Mr. Bennet of St. Louis Traded with the Otteaus & Panies two years.",
+     "from": 129,
+     "from_label": "Chapter 128"
+    }
+   ]
+  },
+  {
+   "chapter": 207,
+   "label": "Chapter 206",
+   "people": [
+    {
+     "name": "Mr. Faufon",
+     "also": [],
+     "line": "2nd Speech of the Little Thief I want Mr. Faufon & Mr. La bieche to make a piece with the Panies Loups.",
+     "from": 207,
+     "from_label": "Chapter 206"
+    },
+    {
+     "name": "Mr. La",
+     "also": [],
+     "line": "2nd Speech of the Little Thief I want Mr. Faufon & Mr. La bieche to make a piece with the Panies Loups.",
+     "from": 207,
+     "from_label": "Chapter 206"
+    }
+   ]
+  },
+  {
+   "chapter": 210,
+   "label": "Chapter 209",
+   "people": [
+    {
+     "name": "Mr. Fauforn",
+     "also": [],
+     "line": "Made Mr. Fauforn the interpter a fiew presents, and the Indians a Canister of whisky we Set out under a gentle breeze from the S.",
+     "from": 210,
+     "from_label": "Chapter 209"
+    }
+   ]
+  },
+  {
+   "chapter": 211,
+   "label": "Chapter 210",
+   "people": [
+    {
+     "name": "Mr. Durien",
+     "also": [],
+     "line": "…river heads with the St. peters and is navagable 75 Leagues (by the act. of Mr. Durien) to a fall of near 200 for, 2 large & Som Small Pitchs below the falls on the right a Creek corns in on which the red pipe Stone is percured, & in…",
+     "from": 211,
+     "from_label": "Chapter 210"
+    },
+    {
+     "name": "Mr. Durrien",
+     "also": [],
+     "line": "S. this River is about the Size of Grand river and as Mr. Durrien our Scones intptr. says \"navagable to the falls 70 or 80 Leagues and above these falls\" Still further, those falls are 200 feet or there abouts & has two princapal pitches…",
+     "from": 211,
+     "from_label": "Chapter 210"
+    }
+   ]
+  },
+  {
+   "chapter": 221,
+   "label": "Chapter 220",
+   "people": [
+    {
+     "name": "Pryor",
+     "also": [],
+     "line": "Floyd Ordway and Pryor heretofore forming two messes each, shall untill further orders constitute three messes only, the same being altered and organized as follows (viz) 1 Sergt.",
+     "from": 31,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 225,
+   "label": "Chapter 224",
+   "people": [
+    {
+     "name": "M. Set",
+     "also": [],
+     "line": "26th August Sunday 1804 arrived at the boat at 9 oClock A.M. Set out at 10 oClock after Jurking the meet & Cutting the Elk Skins for a Toe Roap and proceeded, leaveing G.",
+     "from": 225,
+     "from_label": "Chapter 224"
+    },
+    {
+     "name": "Sergeant Vice Floyd Dicesed",
+     "also": [],
+     "line": "Pat Gass Sergeant Vice Floyd Dicesed, Geathered great quantites of Grapes & three Kinds of Plumbs, one yellow round, & one ovel, & the Common wild Plumb.",
+     "from": 225,
+     "from_label": "Chapter 224"
+    }
+   ]
+  },
+  {
+   "chapter": 226,
+   "label": "Chapter 225",
+   "people": [
+    {
+     "name": "Bow",
+     "also": [],
+     "line": "July 4th Wednesday ussered in the day by a discharge of one shot from our Bow piece, proceeded on, passed the mouth of a (1) Bayeau lading from a large Lake on the S.",
+     "from": 107,
+     "from_label": "Chapter 106"
+    }
+   ]
+  },
+  {
+   "chapter": 228,
+   "label": "Chapter 227",
+   "people": [
+    {
+     "name": "Mr. Durion",
+     "also": [],
+     "line": "Mr. Durion to the Camp to See & invite their Great Chiefs to Come and Counsel with us at the Callemet Bluffs ____ Mile abov on L.",
+     "from": 228,
+     "from_label": "Chapter 227"
+    }
+   ]
+  },
+  {
+   "chapter": 229,
+   "label": "Chapter 228",
+   "people": [
+    {
+     "name": "Mr. Durioin",
+     "also": [],
+     "line": "Pryor & a Frenchman with Mr. Durioin the Souls interpeter to the Camp with derections to invite the Principal Chiefs to councel with us at a Bluff above Called the Calumet—two of those Indians accompanied them and the third continued in…",
+     "from": 229,
+     "from_label": "Chapter 228"
+    }
+   ]
+  },
+  {
+   "chapter": 233,
+   "label": "Chapter 232",
+   "people": [
+    {
+     "name": "M. Lewis",
+     "also": [],
+     "line": "M. Lewis Capt. 1st US.",
+     "from": 233,
+     "from_label": "Chapter 232"
+    }
+   ]
+  },
+  {
+   "chapter": 234,
+   "label": "Chapter 233",
+   "people": [
+    {
+     "name": "Son",
+     "also": [],
+     "line": "June 2nd—Took the Dirts. of Son & moon &c &c.",
+     "from": 44,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 235,
+   "label": "Chapter 234",
+   "people": [
+    {
+     "name": "M. Sergt",
+     "also": [],
+     "line": "29th August Wednesday 1804 Some rain last night & this morning, Sent on Colter with Provisions in pursute of Shannon, had a Toe roap made of Elk Skin, I am much engaged reriteing—at 4 oClock P M. Sergt.",
+     "from": 235,
+     "from_label": "Chapter 234"
+    },
+    {
+     "name": "Mr. Dorion",
+     "also": [],
+     "line": "Pryor & Mr. Dorion with 5 Chiefs and about 70 men &c. arrived on the opposite Side we Sent over a Perogue & Mr. Dorrion & his Son who was tradeing with the Indians Came over with Serjt Pryer, and informed us that the Chiefs were there we…",
+     "from": 235,
+     "from_label": "Chapter 234"
+    },
+    {
+     "name": "Mr. Dorrion",
+     "also": [],
+     "line": "…Dorion with 5 Chiefs and about 70 men &c. arrived on the opposite Side we Sent over a Perogue & Mr. Dorrion & his Son who was tradeing with the Indians Came over with Serjt Pryer, and informed us that the Chiefs were there we Sent Serjt.",
+     "from": 235,
+     "from_label": "Chapter 234"
+    }
+   ]
+  },
+  {
+   "chapter": 236,
+   "label": "Chapter 235",
+   "people": [
+    {
+     "name": "Mr. Durions Sun",
+     "also": [
+      "Sun"
+     ],
+     "line": "June 2nd Satturday Cap Lewis Took the Time & Distance of suns & moons nearest limbs, the Sun East—and Meridean altitude of Suns U.",
+     "from": 45,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Mr. Doroun",
+     "also": [],
+     "line": "…Thursday 1804 A Foggeie morning I am much engagd. after Brackfast we sent Mr. Doroun in a Perogue to the other Side i'e L S. for the Chiefs and warriers of the Soues, he returned at 10 oClock with the Chiefs, at 12 oClock I finished…",
+     "from": 236,
+     "from_label": "Chapter 235"
+    }
+   ]
+  },
+  {
+   "chapter": 237,
+   "label": "Chapter 236",
+   "people": [
+    {
+     "name": "Crow Indians",
+     "also": [
+      "Crow"
+     ],
+     "line": "a Meddel to Car ka pa ha or Crow's head",
+     "from": 207,
+     "from_label": "Chapter 206"
+    },
+    {
+     "name": "Mr. Daurion Jr",
+     "also": [],
+     "line": "…Capt Lewis & my Self retired to dinner and Consult about other measures—Mr. Daurion Jr. much displeased that we did not invite him to dine with us (which he was Sorry for after wards)—The Souix is a Stout bold looking people, (the…",
+     "from": 237,
+     "from_label": "Chapter 236"
+    }
+   ]
+  },
+  {
+   "chapter": 238,
+   "label": "Chapter 237",
+   "people": [
+    {
+     "name": "Dressed",
+     "also": [],
+     "line": "My Father.—The Spaniards did not keep the Medal of the Token of our Great Chief when they gave him one You have Dressed him and I like it I am pore & take pitey on me",
+     "from": 238,
+     "from_label": "Chapter 237"
+    },
+    {
+     "name": "Mr. Darion",
+     "also": [],
+     "line": "…of the Great Chief gave them Some tobacco and prepared a Commission for Mr. Darion to make a peace with all the nations in the neighbourhood, Mahas, Porncases, Panic, Loups, Ottoes and Missouries—& to take to the President Some of…",
+     "from": 238,
+     "from_label": "Chapter 237"
+    },
+    {
+     "name": "Mr. Durion Stay",
+     "also": [],
+     "line": "My Father—I opend my ears and all my yound men and we wish you to let Mr. Durion Stay, and a Perogue for to take us down in the Spring.",
+     "from": 238,
+     "from_label": "Chapter 237"
+    }
+   ]
+  },
+  {
+   "chapter": 239,
+   "label": "Chapter 238",
+   "people": [
+    {
+     "name": "Nation",
+     "also": [],
+     "line": "Dumoin The Aieways Nation have a Village on the head of these River they run through an even Countrey and is navagable for Perogues Cap Lewis took Medn. altd. of sun U.",
+     "from": 61,
+     "from_label": "Chapter 60"
+    },
+    {
+     "name": "Peter Crusat",
+     "also": [
+      "Crusat",
+      "Peter"
+     ],
+     "line": "Nathaniel Pryor. (6) Privates. 19 George Gibson (7) 20 George Shannon (8) 21 John Shields (9) 22 John Collins 23 Joseph Whitehouse 24 Peter Wiser F 25 Peter Crusat & F 26 Francis Labuche",
+     "from": 31,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Demoin",
+     "also": [],
+     "line": "…at war with twenty odd.—Their trade Corns from the British, except this Band and one on Demoin who trade with the Traders of St Louis—The furnish Beaver Martain, Loues Pikon, Bear and Deer Skins-and have about 40 Traders among them.",
+     "from": 239,
+     "from_label": "Chapter 238"
+    },
+    {
+     "name": "Mr. Dourion",
+     "also": [],
+     "line": "…neither of the Souex's interpters could inform me. in the evening late we gave Mr. Dourion a bottle of whiskey, & he with the Cheifs & his Son Crossed the river and Camped on the Opposit bank—Soon after night a violent wind from the N W.…",
+     "from": 239,
+     "from_label": "Chapter 238"
+    }
+   ]
+  },
+  {
+   "chapter": 269,
+   "label": "Chapter 268",
+   "people": [
+    {
+     "name": "Mr. McKey",
+     "also": [],
+     "line": "…on Shore with a view to find an old Volcano Said to be in this neghbourhood by Mr. McKey I was Some distance out Could not See any Signs of a Volcanoe, I killed a Goat, which is peculier to this Countrey about the hite of a Grown Deer…",
+     "from": 269,
+     "from_label": "Chapter 268"
+    }
+   ]
+  },
+  {
+   "chapter": 273,
+   "label": "Chapter 272",
+   "people": [
+    {
+     "name": "Mr. Clintens",
+     "also": [],
+     "line": "…the Mouth of a creek on the L S. where Shannon lived on grapes waiting for Mr. Clintens boat Supposeing we had went on, Capt Lewis and my Self halted at the mouth of White River & wend up a Short Crossed &, this river is about 400…",
+     "from": 273,
+     "from_label": "Chapter 272"
+    }
+   ]
+  },
+  {
+   "chapter": 277,
+   "label": "Chapter 276",
+   "people": [
+    {
+     "name": "Timber",
+     "also": [],
+     "line": "S. opsd. a bad Sand bar passed Some high land covered with Timber, in this Hill is Semented rock & Limestone the water runs out and forms Several little Islands in (2) high water on the S.",
+     "from": 146,
+     "from_label": "Chapter 145"
+    }
+   ]
+  },
+  {
+   "chapter": 280,
+   "label": "Chapter 279",
+   "people": [
+    {
+     "name": "Capt. Lewis Saw",
+     "also": [],
+     "line": "8 fallow Deer 5 Common & 3 buffalow killed to day, Capt. Lewis Saw a hare & Killed a Rattle Snake in a village of B. squerels The wind from S.",
+     "from": 280,
+     "from_label": "Chapter 279"
+    }
+   ]
+  },
+  {
+   "chapter": 293,
+   "label": "Chapter 292",
+   "people": [
+    {
+     "name": "Mr. Louiselle",
+     "also": [],
+     "line": "Side a Tradeing fort is Situated built of Cedar-by a Mr. Louiselle of St Louis, for the purpose of Tradeing with the Teton Bands of Soues (or \"Sieux\") about this Fort I saw numbers of Indians Temporary Lodges, & horse Stables, all of them…",
+     "from": 293,
+     "from_label": "Chapter 292"
+    }
+   ]
+  },
+  {
+   "chapter": 299,
+   "label": "Chapter 298",
+   "people": [
+    {
+     "name": "Chief",
+     "also": [],
+     "line": "Paint & a med. or Contn a Small Corns. was delivered for the whole each Chief & principal man delivered a Speech acknowledging ther approbation to what they had heard and promised to prosue the good advice and Caustion, they were happy w…",
+     "from": 175,
+     "from_label": "Chapter 174"
+    },
+    {
+     "name": "Mr. Evins",
+     "also": [],
+     "line": "…11/2 miles above off the mouth of a Small river about 70 yards wide Called by Mr. Evins the Little Mississou River, The Tribes of the Scouix Called the Teton, is Camped about 2 miles up on the N W Side and we Shall Call the River after…",
+     "from": 299,
+     "from_label": "Chapter 298"
+    }
+   ]
+  },
+  {
+   "chapter": 300,
+   "label": "Chapter 299",
+   "people": [
+    {
+     "name": "Soon",
+     "also": [],
+     "line": "W. we landed at the upper point of the first Island on the Stbd Side & Camped, Soon after it commenced raining & continued the greater part of the night; 3 french men got leave to return to Town, and return early (refur to Fig. 2.)",
+     "from": 17,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 303,
+   "label": "Chapter 302",
+   "people": [
+    {
+     "name": "Captain Lewis",
+     "also": [],
+     "line": "…Shore with the Chiefs, who appeared desposed to make up & be friendly, after Captain Lewis had been on Shore about 3 hours I became uneasy for fear of Some Deception & sent a Serjeant to See him and know his treatment which he reported…",
+     "from": 303,
+     "from_label": "Chapter 302"
+    }
+   ]
+  },
+  {
+   "chapter": 304,
+   "label": "Chapter 303",
+   "people": [
+    {
+     "name": "Sign",
+     "also": [],
+     "line": "Several Deer Killed to dayat the mouth of the Murow Creek I Saw much Sign of war parties of Inds. haveing Crossed from the mouth of this Creek.",
+     "from": 47,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Dance",
+     "also": [],
+     "line": "the evening was Closed with an extra Gill of Whiskey & a Dance untill 11 oClock.",
+     "from": 206,
+     "from_label": "Chapter 205"
+    }
+   ]
+  },
+  {
+   "chapter": 305,
+   "label": "Chapter 304",
+   "people": [
+    {
+     "name": "Bowman",
+     "also": [],
+     "line": "Called Monter's Creek, about two mile above is some Cabins where our Bowman & Several frenchmen Campd. two years (4) passed an Island on the S.",
+     "from": 118,
+     "from_label": "Chapter 117"
+    }
+   ]
+  },
+  {
+   "chapter": 306,
+   "label": "Chapter 305",
+   "people": [
+    {
+     "name": "Cheif",
+     "also": [],
+     "line": "Cheif I have mentioned before The Big horse Crows Head (or) Kar Ka paha—Missory Black Cat (or) Ne ma Sa wa—do Iron Eyes (or) Sar na no no—Ottoe Big ax (or) Nee Swar Un ja—do Big Blue Eyes—Star gea Hun ja—do Brave Man (or) War Sar Sha co",
+     "from": 208,
+     "from_label": "Chapter 207"
+    }
+   ]
+  },
+  {
+   "chapter": 311,
+   "label": "Chapter 310",
+   "people": [
+    {
+     "name": "Mr. Duron",
+     "also": [],
+     "line": "…after Staying 2 days for them, we Could not delay any time, & refured them to Mr. Duron for a full account of us and to here our talk Sent by him to the Tetons, those were verry Selecitious for us to land and eate with them, that they…",
+     "from": 311,
+     "from_label": "Chapter 310"
+    }
+   ]
+  },
+  {
+   "chapter": 312,
+   "label": "Chapter 311",
+   "people": [
+    {
+     "name": "Mr. Valles",
+     "also": [],
+     "line": "…I call lookout Creek, Camped on a Sand bar, opposit a Tradeing house, where a Mr. Valles & 2 men had Some fiew goods to trade with the Sioux, a boy came to us, This Mr. Vallie informed us he wintered last winter 300 Legus up the Chyemne…",
+     "from": 312,
+     "from_label": "Chapter 311"
+    },
+    {
+     "name": "Mr. Vallie",
+     "also": [],
+     "line": "…& 2 men had Some fiew goods to trade with the Sioux, a boy came to us, This Mr. Vallie informed us he wintered last winter 300 Legus up the Chyemne River under the Black mountains, he Sais the River is rapid and bad to navagate, it…",
+     "from": 312,
+     "from_label": "Chapter 311"
+    }
+   ]
+  },
+  {
+   "chapter": 313,
+   "label": "Chapter 312",
+   "people": [
+    {
+     "name": "Mr. Jon Vallie",
+     "also": [],
+     "line": "…of Seauex Set out from the rics for this place to trade with those men—This Mr. Jon Vallie informs us that he wintered last winter 300 Leagues up the Chien River under the Black mountains, he informs that this river is verry rapid and…",
+     "from": 313,
+     "from_label": "Chapter 312"
+    }
+   ]
+  },
+  {
+   "chapter": 316,
+   "label": "Chapter 315",
+   "people": [
+    {
+     "name": "Mr. Vallie Came",
+     "also": [],
+     "line": "2nd of October Tuesday 1804, Mr. Vallie Came on board, Lat. 44° 19' 36 N. we observed Some Indians on a hill on the S.",
+     "from": 316,
+     "from_label": "Chapter 315"
+    }
+   ]
+  },
+  {
+   "chapter": 317,
+   "label": "Chapter 316",
+   "people": [
+    {
+     "name": "Mr. Jon Vallee Came",
+     "also": [],
+     "line": "Mr. Jon Vallee Came on board and proceeded on 2 miles with us, a verry Cold morning Some black clouds flying took a meridian altitude & made the Lattitude 44° 19' 36\" North this was taken at the upper part of the gouge of the Lookout bend…",
+     "from": 317,
+     "from_label": "Chapter 316"
+    }
+   ]
+  },
+  {
+   "chapter": 322,
+   "label": "Chapter 321",
+   "people": [
+    {
+     "name": "Several Indians",
+     "also": [],
+     "line": "…a fine Day 3 men Confined for misconduct, I had a Court martial & punishment Several Indians, who informed me that the Saukees had lately Crossed to war against the Osage Nation Som aplicasions, I took equal altitudes made the m a. to…",
+     "from": 8,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 327,
+   "label": "Chapter 326",
+   "people": [
+    {
+     "name": "Shole",
+     "also": [],
+     "line": "…Morng Saw a verry large wolf on the Sand bar this morning walking near a gange of Turkeys (1) at 10 miles above the Kansis passed the mouth of a Small River Call the (Petite Plate) or the little Shole river, this river is about 70 yds.",
+     "from": 98,
+     "from_label": "Chapter 97"
+    }
+   ]
+  },
+  {
+   "chapter": 330,
+   "label": "Chapter 329",
+   "people": [
+    {
+     "name": "Mr. Gravelin",
+     "also": [],
+     "line": "…the Island Corn Beens Simmins, Tobacco &c &c. after Landing Capt. Lewis with Mr. Gravelin and 3 men went to the Village, I formd a Camp on Shore with the Perogue crew & guard, with the Boat at Anchor, Capt Lewis returned late, a french…",
+     "from": 330,
+     "from_label": "Chapter 329"
+    },
+    {
+     "name": "Mr. Gravotine",
+     "also": [],
+     "line": "(Mr. Gravotine a French man joined us as an interpeter) The Island on which is Ricara Village is Situated, is about 3 miles long Seperated from the Main L.",
+     "from": 330,
+     "from_label": "Chapter 329"
+    }
+   ]
+  },
+  {
+   "chapter": 331,
+   "label": "Chapter 330",
+   "people": [
+    {
+     "name": "Sergeant Gass",
+     "also": [
+      "Gass"
+     ],
+     "line": "ordered a Vote of the men for a Sergeant of the three highest numbers a choice to be made Gass Bratton & Gibson—Gass is worth remark, that my Ink after Standing in the pot 3 or four days Soaks up & becons thick H2 anchor",
+     "from": 213,
+     "from_label": "Chapter 212"
+    },
+    {
+     "name": "Mr. Gravellin",
+     "also": [],
+     "line": "…Several french men Came up with Capt Lewis in a Perogue, one of which is a Mr. Gravellin a man well versed in the language of this nation and gave us Some information relitive to the Countrey naton &c [Clark, October 8, 1804] Orders…",
+     "from": 331,
+     "from_label": "Chapter 330"
+    }
+   ]
+  },
+  {
+   "chapter": 332,
+   "label": "Chapter 331",
+   "people": [
+    {
+     "name": "Mr Taboe",
+     "also": [],
+     "line": "…them we would Speek tomorrow, all the grand Chiefs visited us to day also Mr Taboe, a trader from St. Louis—Many Canoes of a Single Buffalow Skin made in the form of a Bowl Carrying generally 3 and Sometimes 5 & 6 men, those Canoes…",
+     "from": 332,
+     "from_label": "Chapter 331"
+    }
+   ]
+  },
+  {
+   "chapter": 333,
+   "label": "Chapter 332",
+   "people": [
+    {
+     "name": "Servent",
+     "also": [],
+     "line": "…Damsen and is now fine and makes a Delightful) Tart above this Bluff I took my Servent and a french boy I have and walked on Shore I killed a Deer which york Packed on his back In the evening I Killed two Buck Elk and wounded two others…",
+     "from": 217,
+     "from_label": "Chapter 216"
+    }
+   ]
+  },
+  {
+   "chapter": 335,
+   "label": "Chapter 334",
+   "people": [
+    {
+     "name": "Mr. Tabo",
+     "also": [],
+     "line": "W. we prepare all things ready to Speak to the Indians, Mr. Tabo & Mr. Gravolin Came to brackfast with us the Chiefs &. came from the lower Town, but none from the 2 upper Towns, which is the largest, we Continue to delay & waite for them…",
+     "from": 335,
+     "from_label": "Chapter 334"
+    },
+    {
+     "name": "Mr. Gravolin Came",
+     "also": [],
+     "line": "W. we prepare all things ready to Speak to the Indians, Mr. Tabo & Mr. Gravolin Came to brackfast with us the Chiefs &. came from the lower Town, but none from the 2 upper Towns, which is the largest, we Continue to delay & waite for them…",
+     "from": 335,
+     "from_label": "Chapter 334"
+    }
+   ]
+  },
+  {
+   "chapter": 339,
+   "label": "Chapter 338",
+   "people": [
+    {
+     "name": "Mr. Cameron",
+     "also": [],
+     "line": "…earth—The Sioux exchange, Some merchndze of Small value which they get from Mr. Cameron of St. Peters for Corn &c and have great influence over this people treat them roughly and keep them in contineal dread—The Ricaras are at war with…",
+     "from": 339,
+     "from_label": "Chapter 338"
+    }
+   ]
+  },
+  {
+   "chapter": 340,
+   "label": "Chapter 339",
+   "people": [
+    {
+     "name": "Salt",
+     "also": [],
+     "line": "Side a large Salt Lick & Spring 9 me. up the Creek, one bushel of water will make 7 lb. of good Salt",
+     "from": 52,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Seaux",
+     "also": [],
+     "line": "…which is Small 12 yards wide, and on it but little timber, on this Creek the Seaux has frequently Camped, as appears by the Signs—the lands betwen those two Creeks in a purpindicular bluff of about 80 feet with a butifull Plain & gentle…",
+     "from": 286,
+     "from_label": "Chapter 285"
+    },
+    {
+     "name": "Pania",
+     "also": [],
+     "line": "…turning, if She had turned She must have overset. we met a Causseu from the Pania on the River Platt, we detained 2 hours with a view of engageing one of the hands to go to the Pania nation with a View to get those people to meet us on…",
+     "from": 69,
+     "from_label": "Chapter 68"
+    },
+    {
+     "name": "General Satisfaction",
+     "also": [],
+     "line": "…answering those parts of the 2d Chiefs Speech which required it, which appeared to give General Satisfaction we went to the Village of the 3rd Chief and as usial Some Serimony took place before he Could Speek to us on the Great Subject.",
+     "from": 340,
+     "from_label": "Chapter 339"
+    }
+   ]
+  },
+  {
+   "chapter": 344,
+   "label": "Chapter 343",
+   "people": [
+    {
+     "name": "Sergeant Pat",
+     "also": [],
+     "line": "John Ordaway Sergeant Pat.",
+     "from": 344,
+     "from_label": "Chapter 343"
+    }
+   ]
+  },
+  {
+   "chapter": 352,
+   "label": "Chapter 351",
+   "people": [
+    {
+     "name": "Mr. Graveline",
+     "also": [],
+     "line": "E. is about 40 mes. to the Chien a fork of R Rogue 20 passing the Souix River near the Chien this from information of Mr. Graveline who passed through this Countrey H2 anchor",
+     "from": 352,
+     "from_label": "Chapter 351"
+    }
+   ]
+  },
+  {
+   "chapter": 361,
+   "label": "Chapter 360",
+   "people": [
+    {
+     "name": "Day",
+     "also": [],
+     "line": "This Day we passed Several Islands, and Some high lands on the Starboard Side, Verry hard water.",
+     "from": 20,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 367,
+   "label": "Chapter 366",
+   "people": [
+    {
+     "name": "Snow",
+     "also": [],
+     "line": "Some rain in the night which feesed as it fell, at Day began to Snow and Continued all the fore part of the day, at 1/4 of a mile passed the Mouth of Chess-che tar (or Heart) River L.",
+     "from": 361,
+     "from_label": "Chapter 360"
+    }
+   ]
+  },
+  {
+   "chapter": 371,
+   "label": "Chapter 370",
+   "people": [
+    {
+     "name": "Mr. Jessomme",
+     "also": [],
+     "line": "…them, but Could not eat, which did displease them a little, here I met with a Mr. Jessomme, who lived in this nation 13 years, I got him to interpet & he proceedd on with us we proceeded on to a Centeral point opposit the Knife River, &…",
+     "from": 371,
+     "from_label": "Chapter 370"
+    }
+   ]
+  },
+  {
+   "chapter": 375,
+   "label": "Chapter 374",
+   "people": [
+    {
+     "name": "Fox",
+     "also": [],
+     "line": "Septr. 18 I Killed a prarie wolf to day about the Sise of a Gray fox with a bushey tail the head and ears like a Fox wolf, and barks like a Small Dog—The annimale which we have taken for the Fox is this wolf, we have seen no Foxes.",
+     "from": 282,
+     "from_label": "Chapter 281"
+    }
+   ]
+  },
+  {
+   "chapter": 376,
+   "label": "Chapter 375",
+   "people": [
+    {
+     "name": "Snake Indians",
+     "also": [],
+     "line": "…this Man has Given his power to his Son who is now on a war party against the Snake Indians who inhabit the Rockey Mountains, the S W wind verry high—we met in Council under an orning and our Sales Stretched round to keep out as much…",
+     "from": 375,
+     "from_label": "Chapter 374"
+    }
+   ]
+  },
+  {
+   "chapter": 380,
+   "label": "Chapter 379",
+   "people": [
+    {
+     "name": "Mr. McCruckin",
+     "also": [],
+     "line": "…returned to the boat, In the evening the Chief Visited us Dressed in his new Suit, &delayed untill late the men Dancd untill 10 oClock which was common with them wrote to the N W Copanys agent on the Ossinniboin River by a Mr. McCruckin.",
+     "from": 380,
+     "from_label": "Chapter 379"
+    }
+   ]
+  },
+  {
+   "chapter": 385,
+   "label": "Chapter 384",
+   "people": [
+    {
+     "name": "Capt Lewis Came",
+     "also": [],
+     "line": "…1st Timber on the Starboard Side after landing & Continuinge—all night droped down to a proper place to build Capt Lewis Came down after night, and informed me he intended to return the next morning by the perticular Request of the Chiefs.",
+     "from": 385,
+     "from_label": "Chapter 384"
+    },
+    {
+     "name": "Ossiniboin",
+     "also": [],
+     "line": "…& Stole the horses of the Big belley, on their way home they fell in with the Ossiniboin who killed them and took the horses—a frenchman has latterly been killed by the Indians on the Track to the tradeing establishment on the Ossinebine…",
+     "from": 367,
+     "from_label": "Chapter 366"
+    },
+    {
+     "name": "Mr. McCrackin",
+     "also": [],
+     "line": "Mr. McCrackin a Trader Set out at 7 oClock to the fort on the Ossiniboin by him Send a letter, (incloseing a Copy of the British Ministers protection) to the principal agent of the Company—at about 10 OClock the Cheifs of the Lower Village…",
+     "from": 385,
+     "from_label": "Chapter 384"
+    }
+   ]
+  },
+  {
+   "chapter": 394,
+   "label": "Chapter 393",
+   "people": [
+    {
+     "name": "Mr. Chaubonee",
+     "also": [],
+     "line": "…Mandan a fine morning we Continued to Cut Down trees and raise our houses, a Mr. Chaubonee, interpeter for the Gross Vintre nation Came to See us, and informed that he came Down with Several Indians from a Hunting expedition up the…",
+     "from": 394,
+     "from_label": "Chapter 393"
+    }
+   ]
+  },
+  {
+   "chapter": 396,
+   "label": "Chapter 395",
+   "people": [
+    {
+     "name": "Canoe",
+     "also": [],
+     "line": "…The water of this River is confined within 40 yards—we met 2 french men in a Canoe, who informed us they wer trapping near the mandans and were robed of 4 Traps, & part of their Skins and Several other articles by Indians he took to be…",
+     "from": 354,
+     "from_label": "Chapter 353"
+    }
+   ]
+  },
+  {
+   "chapter": 397,
+   "label": "Chapter 396",
+   "people": [
+    {
+     "name": "Mr. Gravilin",
+     "also": [
+      "Mr. Jo Gravilin"
+     ],
+     "line": "…the wind begun to blow hard from the N W. and Cold, and Continud all Day Mr. Jo Gravilin our ricare interpeter Paul premor, Lajuness & 2 french Boys, who Came with us, Set out in a Small perogue, on their return to the ricaree…",
+     "from": 397,
+     "from_label": "Chapter 396"
+    }
+   ]
+  },
+  {
+   "chapter": 404,
+   "label": "Chapter 403",
+   "people": [
+    {
+     "name": "Assinniboins",
+     "also": [],
+     "line": "…Big Bellies or Minitaries and on their way homerwards they fell in with the Assinniboins who killed them and took the horses & a frenchman Menard who resided with the Mandan for 20 years past was Killed a fiew days ago on his way from…",
+     "from": 367,
+     "from_label": "Chapter 366"
+    }
+   ]
+  },
+  {
+   "chapter": 405,
+   "label": "Chapter 404",
+   "people": [
+    {
+     "name": "Ice",
+     "also": [],
+     "line": "My Father.—I have your word I am glad of it & as Soon as the Ice is don running I will go down & take with me, Some great men of the other bands of the Soues",
+     "from": 238,
+     "from_label": "Chapter 237"
+    }
+   ]
+  },
+  {
+   "chapter": 411,
+   "label": "Chapter 410",
+   "people": [
+    {
+     "name": "Mr. La Roche",
+     "also": [],
+     "line": "…2 Chiefs &c. &c. and told me that 2 Clerks & 5 men of the N W Company & Several of the hudsons Bay Company had arrived with goods to trade with the Indians a Mr. La Roche & Mc Kinzey are the Celerks (Distant 150 Miles across) H2 anchor",
+     "from": 411,
+     "from_label": "Chapter 410"
+    }
+   ]
+  },
+  {
+   "chapter": 415,
+   "label": "Chapter 414",
+   "people": [
+    {
+     "name": "Sentinal",
+     "also": [],
+     "line": "S. which we Call the Sentinal, this part of the river has but little timber, the hills not so high. the Sand bars now noumerous, & river more than one mile wide including the Sand bars. (2) pass a Small Creek above the latter which we Call…",
+     "from": 313,
+     "from_label": "Chapter 312"
+    }
+   ]
+  },
+  {
+   "chapter": 420,
+   "label": "Chapter 419",
+   "people": [
+    {
+     "name": "Mr. La Rock",
+     "also": [],
+     "line": "…took upon himself to speak unfavourably of our intentions &. the princpal Mr. La Rock, (& Mr. McKensey) was informed of the Conduct of their interpeter & the Consiquinces if they did not put a Stop to unfavourable & ill founded…",
+     "from": 420,
+     "from_label": "Chapter 419"
+    },
+    {
+     "name": "Mr. McKensey",
+     "also": [],
+     "line": "…himself to speak unfavourably of our intentions &. the princpal Mr. La Rock, (& Mr. McKensey) was informed of the Conduct of their interpeter & the Consiquinces if they did not put a Stop to unfavourable & ill founded assursions &c. &.",
+     "from": 420,
+     "from_label": "Chapter 419"
+    }
+   ]
+  },
+  {
+   "chapter": 421,
+   "label": "Chapter 420",
+   "people": [
+    {
+     "name": "Mr. Le",
+     "also": [],
+     "line": "…at parting we had Some little talk on the Subject of the British Trader Mr. Le rock Giveing Meadils & Flags, and told those Chiefs to impress it on the minds of their nations that those Simbells were not to be recved by any from…",
+     "from": 421,
+     "from_label": "Chapter 420"
+    }
+   ]
+  },
+  {
+   "chapter": 425,
+   "label": "Chapter 424",
+   "people": [
+    {
+     "name": "Ricare",
+     "also": [],
+     "line": "…and they Shall See that we will not be the Ogressors, but we fear the Ricares will not be at peace-long—My father those are the words I Spoke to the Ricare in Your presents—you See they have not opened their ears to your good…",
+     "from": 425,
+     "from_label": "Chapter 424"
+    },
+    {
+     "name": "Winitarees",
+     "also": [],
+     "line": "…will Chastize the enimies of his dutifull Children the Mandans, wetersoons & Winitarees, who have opend. their ears to his advice—you Say that the Panies or Ricares were with the Sciaux, Some bad men may have been with the Sciaux you…",
+     "from": 425,
+     "from_label": "Chapter 424"
+    }
+   ]
+  },
+  {
+   "chapter": 427,
+   "label": "Chapter 426",
+   "people": [
+    {
+     "name": "Tobacco",
+     "also": [],
+     "line": "Tobacco on act. of Mr. Choteau Gave out tin Cups & 3 Knives to the French hands, Mr. Lauriesme returned from the Kickapoo Town to day delayed a Short time & Set out for St. Louis, I Sent George Drewyer with Mr. Lauriesmus to St Louis &…",
+     "from": 10,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 429,
+   "label": "Chapter 428",
+   "people": [
+    {
+     "name": "Mrs. Tabbo",
+     "also": [],
+     "line": "…to Deliver to their nation on theire return, also Sent by them a letter to Mrs. Tabbo & Gravoline, at the Ricares Village, to interseid in proventing Hostilities, and if they Could not effect those measures to Send & informe us of…",
+     "from": 429,
+     "from_label": "Chapter 428"
+    }
+   ]
+  },
+  {
+   "chapter": 430,
+   "label": "Chapter 429",
+   "people": [
+    {
+     "name": "Mandan",
+     "also": [],
+     "line": "…requested us to take a Chief of their nation and make a good peace with the Mandan for them, that they Knew that they were the Cause of the war by Killing the 2 Mandan Chiefs—this Chief & people gave us about 7 bushels of Corn, Some…",
+     "from": 339,
+     "from_label": "Chapter 338"
+    }
+   ]
+  },
+  {
+   "chapter": 434,
+   "label": "Chapter 433",
+   "people": [
+    {
+     "name": "Mr Hainey",
+     "also": [],
+     "line": "N W. & H Bay Clerks Visit us the 16th also Mr Hainey, Cold Tem. 74° below freesing",
+     "from": 434,
+     "from_label": "Chapter 433"
+    }
+   ]
+  },
+  {
+   "chapter": 443,
+   "label": "Chapter 442",
+   "people": [
+    {
+     "name": "Mr. Henny",
+     "also": [],
+     "line": "…appearance of the Moon last night, as She appeared thro The frosty atmispear—Mr. Henny, from the Establishment on River Ossinnniboin, with a letter from, Mr Charles Chaboillez one of the Cos arrived in 6 Days, Mr. C in his letters…",
+     "from": 443,
+     "from_label": "Chapter 442"
+    },
+    {
+     "name": "Mr Charles Chaboillez",
+     "also": [],
+     "line": "…The frosty atmispear—Mr. Henny, from the Establishment on River Ossinnniboin, with a letter from, Mr Charles Chaboillez one of the Cos arrived in 6 Days, Mr. C in his letters expressed a great anxiety to Serve us in any thing in his power-",
+     "from": 443,
+     "from_label": "Chapter 442"
+    }
+   ]
+  },
+  {
+   "chapter": 444,
+   "label": "Chapter 443",
+   "people": [
+    {
+     "name": "Mr. Henry",
+     "also": [],
+     "line": "a root Discribed by Mr. Henry for the Cure of a Mad Dog",
+     "from": 444,
+     "from_label": "Chapter 443"
+    },
+    {
+     "name": "Mr. George Bunch",
+     "also": [],
+     "line": "Mr. Le rock a Clerk, of the N W Company and Mr. George Bunch a Clerk of the Hudsons bay Compy accompanied Mr. Henny from the Village H2 anchor",
+     "from": 444,
+     "from_label": "Chapter 443"
+    }
+   ]
+  },
+  {
+   "chapter": 446,
+   "label": "Chapter 445",
+   "people": [
+    {
+     "name": "Mr. Haney",
+     "also": [],
+     "line": "18th December Tuesday 1804 The Themometer the Same as last night Mr. Haney & La Rocke left us for the Grossventre Camp, Sent out 7 men to hunt for the Buffalow They found the weather too cold & returned, Several Indians Came, who had Set…",
+     "from": 446,
+     "from_label": "Chapter 445"
+    },
+    {
+     "name": "Several Indians Came",
+     "also": [],
+     "line": "…Camp, Sent out 7 men to hunt for the Buffalow They found the weather too cold & returned, Several Indians Came, who had Set out with a veiw to Kill buffalow, The river rise a little I imploy my Self makeing a Small map of Connection &.",
+     "from": 446,
+     "from_label": "Chapter 445"
+    }
+   ]
+  },
+  {
+   "chapter": 460,
+   "label": "Chapter 459",
+   "people": [
+    {
+     "name": "Gross Ventres",
+     "also": [],
+     "line": "…of our interpeters to assist them in trade This man informed that the Party of Gross Ventres who persued the Ossinboins that Stold their horses, has all returned in their usial way by Small parties, the last of the party bringing 8 horses…",
+     "from": 454,
+     "from_label": "Chapter 453"
+    }
+   ]
+  },
+  {
+   "chapter": 464,
+   "label": "Chapter 463",
+   "people": [
+    {
+     "name": "Husband",
+     "also": [],
+     "line": "…have any intercourse with this woman under the penelty of Punishment—he the Husband observed that one of our Serjeants Slept with his wife & if he wanted her he would give her to him, We derected the Serjeant Odway to give the man Some…",
+     "from": 415,
+     "from_label": "Chapter 414"
+    }
+   ]
+  },
+  {
+   "chapter": 472,
+   "label": "Chapter 471",
+   "people": [
+    {
+     "name": "Mr. Chabonee",
+     "also": [],
+     "line": "…nation passed this to day to hunt on the river below, they will Stay out Some Days, Mr. Chabonee (our inturpeter) and one man that accompanied him to Some loges of the Minatarees near the Turtle Hill returned, both frosed in their faces.",
+     "from": 472,
+     "from_label": "Chapter 471"
+    }
+   ]
+  },
+  {
+   "chapter": 487,
+   "label": "Chapter 486",
+   "people": [
+    {
+     "name": "Boy",
+     "also": [],
+     "line": "…feet put in Cold water and they are Comeing too- Soon after the arrival of the Boy, a man Came in who had also Stayed out without fire, and verry thinly Clothed, this man was not the least injured Customs & the habits of those people has…",
+     "from": 468,
+     "from_label": "Chapter 467"
+    },
+    {
+     "name": "Assiniboins",
+     "also": [],
+     "line": "The Assiniboins &c have the trade of those nations in their power and treat them badly as the Soux does the Ricarees and they cannot resent for fear of loseing their trade &.",
+     "from": 410,
+     "from_label": "Chapter 409"
+    },
+    {
+     "name": "Mr. Laroches",
+     "also": [],
+     "line": "…our interpeter returned, & informed that the Assiniboins had returned to their Camps, & brough 3 horses of Mr. Laroches to Stay here for fear of their being Stolen by the Assiniboins who are great rogues—Cut off the boy toes H2 anchor",
+     "from": 487,
+     "from_label": "Chapter 486"
+    }
+   ]
+  },
+  {
+   "chapter": 488,
+   "label": "Chapter 487",
+   "people": [
+    {
+     "name": "Mr. Jessome",
+     "also": [],
+     "line": "…ice &c get our Boat and Canoo out without Suckcess, Several Indians here wishing to get war hatchets made this shape the man Sick yesterday is getting well Mr. Jessome our interpeter was taken verry unwell this evening warm day H2 anchor",
+     "from": 488,
+     "from_label": "Chapter 487"
+    }
+   ]
+  },
+  {
+   "chapter": 490,
+   "label": "Chapter 489",
+   "people": [
+    {
+     "name": "Mr. La Rocke",
+     "also": [],
+     "line": "30th January Wednesday 1805 a fine morning, Clouded up at 9 oClock, Mr. La Rocke paid us a Visit, & we gave him an answer respecting the request he made when last here of accompanying us on our journey &c.",
+     "from": 490,
+     "from_label": "Chapter 489"
+    }
+   ]
+  },
+  {
+   "chapter": 493,
+   "label": "Chapter 492",
+   "people": [
+    {
+     "name": "Mr. Larocke",
+     "also": [],
+     "line": "…Satturday 1805 a find Day one Deer Killed our interpeter Still unwell, one of the wives of the Big belley interptr taken Sick—Mr. Larocke leave us to day (this man is a Clerk to the N W Company, & verry anxious to accompany us) H2 anchor",
+     "from": 493,
+     "from_label": "Chapter 492"
+    }
+   ]
+  },
+  {
+   "chapter": 501,
+   "label": "Chapter 500",
+   "people": [
+    {
+     "name": "Howard",
+     "also": [],
+     "line": "Howard and the men who are assigned to the two bow and the two stern oars.—For the present one man will be furnished daily to assist the crew of the white perogue; this man must be an expert boatman.",
+     "from": 31,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Mr. McKinzey",
+     "also": [],
+     "line": "E.—visted by Mr. McKinzey one the N.",
+     "from": 501,
+     "from_label": "Chapter 500"
+    }
+   ]
+  },
+  {
+   "chapter": 504,
+   "label": "Chapter 503",
+   "people": [
+    {
+     "name": "Charbono",
+     "also": [],
+     "line": "Charbono returned with one of the Frenchmen and informed that he had left the three Horses and two men with the meat which Capt. Clark had sent at some distance below on the river—he told me that the horses were heavy loaded and that not…",
+     "from": 502,
+     "from_label": "Chapter 501"
+    },
+    {
+     "name": "Horse",
+     "also": [],
+     "line": "…Drewyer our hunter and one man came in with 2 Deer & a Bear, also a young Horse, they had found in the Prarie, this horse has been in the Prarie a long time and is fat, I suppose he has been left by Some war party against the Osage…",
+     "from": 76,
+     "from_label": "Chapter 75"
+    }
+   ]
+  },
+  {
+   "chapter": 507,
+   "label": "Chapter 506",
+   "people": [
+    {
+     "name": "Sioux",
+     "also": [],
+     "line": "I walked on Shore to See this great Pass of the Sioux and Calumet ground, found it a handsom Situation, and Saw the remains of their Campt on the 2d river, for many years passed—(3) passed a Creek on the L.",
+     "from": 285,
+     "from_label": "Chapter 284"
+    }
+   ]
+  },
+  {
+   "chapter": 512,
+   "label": "Chapter 511",
+   "people": [
+    {
+     "name": "Mr. McKinsey",
+     "also": [],
+     "line": "17th of February Sunday 1805 this morning worm & a little Cloudy, the Coal & his Son visited me to day with about 30 w. of Drid Buffalow meat, & Some Tallow Mr. McKinsey one of the N W.",
+     "from": 512,
+     "from_label": "Chapter 511"
+    }
+   ]
+  },
+  {
+   "chapter": 518,
+   "label": "Chapter 517",
+   "people": [
+    {
+     "name": "Big Bellies",
+     "also": [],
+     "line": "Sunday 28th of October 1804 a windey Day, fair and Clear many of the Grosvantres (or Big Bellies) and Watersons Came to See us and hear the Council the wind being So violently hard from the S.",
+     "from": 374,
+     "from_label": "Chapter 373"
+    }
+   ]
+  },
+  {
+   "chapter": 523,
+   "label": "Chapter 522",
+   "people": [
+    {
+     "name": "Mr. Tahoe",
+     "also": [],
+     "line": "…Gravilin 2 frenchmen and 2 Ricaras arrived from the Ricaras with letters from Mr. Tahoe &c. informing us of the Deturmination of the Ricaras to follow our councils—and the threts & intintions of the Sioux in Killing us whenever they…",
+     "from": 523,
+     "from_label": "Chapter 522"
+    }
+   ]
+  },
+  {
+   "chapter": 524,
+   "label": "Chapter 523",
+   "people": [
+    {
+     "name": "Mr. Anty Tabeaux",
+     "also": [],
+     "line": "…two frenchmen & two Inds. arrive from the Ricara Nation with Letters from Mr. Anty Tabeaux, informing us of the peaceable dispositions of that nation towards the Mandans & Me ne to res & their avowed intentions of pursueing our…",
+     "from": 524,
+     "from_label": "Chapter 523"
+    }
+   ]
+  },
+  {
+   "chapter": 526,
+   "label": "Chapter 525",
+   "people": [
+    {
+     "name": "Mr. La Rocque",
+     "also": [],
+     "line": "…Satturday a fine Day the river brake up in places all engaged about Something Mr. La Rocque a Clerk of the N W Company visit us, he has latterly returned from the Establishments on the Assinniboin River with Merchindize to tarade with…",
+     "from": 526,
+     "from_label": "Chapter 525"
+    },
+    {
+     "name": "Mr. McTavish",
+     "also": [],
+     "line": "Co. is Dead Mr. McTavish of Monteral,- visted by the Coal & Several Indians H2 anchor",
+     "from": 526,
+     "from_label": "Chapter 525"
+    }
+   ]
+  },
+  {
+   "chapter": 528,
+   "label": "Chapter 527",
+   "people": [
+    {
+     "name": "Big White",
+     "also": [],
+     "line": "Mar-too-ton-ha or Lower Village of the Mandans 1st Cheif Sha-ha-ka or Big White 2 do Ka-goh-ha-mi or Little raven",
+     "from": 376,
+     "from_label": "Chapter 375"
+    }
+   ]
+  },
+  {
+   "chapter": 531,
+   "label": "Chapter 530",
+   "people": [
+    {
+     "name": "Mr. Chaboilleiz",
+     "also": [],
+     "line": "…to whome I gave Some of rushes Pills—Shabounar returned this evening from the Gross Vintres & informed that all the nation had returned from the hunting—he our menetarre interpeter had received a present from Mr. Chaboilleiz of the N.",
+     "from": 531,
+     "from_label": "Chapter 530"
+    }
+   ]
+  },
+  {
+   "chapter": 533,
+   "label": "Chapter 532",
+   "people": [
+    {
+     "name": "Mr. Tabboe",
+     "also": [],
+     "line": "Sent a French Man & a Indian with a letter to Mr. Tabboe informing them the Ricarras of the desire the Mandans had to See them &. &.",
+     "from": 533,
+     "from_label": "Chapter 532"
+    }
+   ]
+  },
+  {
+   "chapter": 541,
+   "label": "Chapter 540",
+   "people": [
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "S. which we discovd. to be a Frenchman, a little of the willows we observed a house, we Call to them to come over, a boy Came in a Canoo & informed that 2 french men were at the house with good to trade with the Seauex which he expected…",
+     "from": 313,
+     "from_label": "Chapter 312"
+    },
+    {
+     "name": "Mr. Gurrow",
+     "also": [],
+     "line": "Mr. Gurrow a Frenchman who has lived many years with the Ricares & Mandans shewed us the process used by those Indians to make beads. the discovery of this art these nations are said to have derived from the Snake Indians who have been…",
+     "from": 541,
+     "from_label": "Chapter 540"
+    }
+   ]
+  },
+  {
+   "chapter": 542,
+   "label": "Chapter 541",
+   "people": [
+    {
+     "name": "Mr. Garrow Shew'd",
+     "also": [],
+     "line": "Mr. Garrow Shew'd us the way the ricaras made their large Beeds H2 anchor",
+     "from": 542,
+     "from_label": "Chapter 541"
+    }
+   ]
+  },
+  {
+   "chapter": 543,
+   "label": "Chapter 542",
+   "people": [
+    {
+     "name": "Mr. Chabonah Sent",
+     "also": [],
+     "line": "Mr. Chabonah Sent a french man of our party that he was Sorry for the foolissh part he had acted and if we pleased he would accompany us agreeabley to the terms we had perposed and doe every thing we wished him to doe &c. &c. he had…",
+     "from": 543,
+     "from_label": "Chapter 542"
+    }
+   ]
+  },
+  {
+   "chapter": 544,
+   "label": "Chapter 543",
+   "people": [
+    {
+     "name": "Mr. Cammeron",
+     "also": [],
+     "line": "…50 in Number near the Estableishments on the assinniboin R. a fiew days ago (the effect of Mr. Cammeron, revenge on the Chipaway for Killing 3 of his men) Mr. Tousent Chabono, Enlisted as an Interpreter this evening, I am not well to day.",
+     "from": 544,
+     "from_label": "Chapter 543"
+    },
+    {
+     "name": "Mr. Tousent Chabono",
+     "also": [],
+     "line": "…50 in Number near the Estableishments on the assinniboin R. a fiew days ago (the effect of Mr. Cammeron, revenge on the Chipaway for Killing 3 of his men) Mr. Tousent Chabono, Enlisted as an Interpreter this evening, I am not well to day.",
+     "from": 544,
+     "from_label": "Chapter 543"
+    }
+   ]
+  },
+  {
+   "chapter": 551,
+   "label": "Chapter 550",
+   "people": [
+    {
+     "name": "Mrs. Lack McKinsey",
+     "also": [],
+     "line": "March 22, 1805 23rd of March Friday 1805 a Cloudy Day visited by Mrs. Lack McKinsey & the 2d Chief of the Bigbellies, the white wolf and many other Menataries, we gave a Medal Some Clothes and wampoms to the 2 Chief and Delivered a Speach…",
+     "from": 551,
+     "from_label": "Chapter 550"
+    }
+   ]
+  },
+  {
+   "chapter": 569,
+   "label": "Chapter 568",
+   "people": [
+    {
+     "name": "Mrs. La Roche",
+     "also": [],
+     "line": "Mrs. La Roche & McKinsey Clerk to the N W.",
+     "from": 569,
+     "from_label": "Chapter 568"
+    }
+   ]
+  },
+  {
+   "chapter": 572,
+   "label": "Chapter 571",
+   "people": [
+    {
+     "name": "Capt. Cook",
+     "also": [],
+     "line": "This little fleet altho not quite so rispectable as those of Columbus or Capt. Cook were still viewed by us with as much pleasure as those deservedly famed adventurers ever beheld theirs; and I dare say with quite as much anxiety for their…",
+     "from": 572,
+     "from_label": "Chapter 571"
+    },
+    {
+     "name": "Mr. Tiebeau",
+     "also": [],
+     "line": "…and a Ricara Indian also take their passage in her as far as the Ricara Vilages, at which place we expect Mr. Tiebeau to embark with his peltry who in that case will make an addition of two, perhaps four men to the crew of the barge.",
+     "from": 572,
+     "from_label": "Chapter 571"
+    },
+    {
+     "name": "Mr. Gravlin",
+     "also": [],
+     "line": "Mr. Gravlin who speaks the Ricara language extreemly well, has been imployed to conduct a few of the Recara Chiefs to the seat of government who have promised us to decend in the barge to St. Liwis with that view.-",
+     "from": 572,
+     "from_label": "Chapter 571"
+    }
+   ]
+  },
+  {
+   "chapter": 573,
+   "label": "Chapter 572",
+   "people": [
+    {
+     "name": "Seoux",
+     "also": [],
+     "line": "…of put'g on board the boat 3000 w of Skins &c. & adding 4 hands and himself to the party. this preposeal we Shall agree to, as that addition will make the party in the boat 15 Strong and more able to defend themselves from the Seoux &c.",
+     "from": 573,
+     "from_label": "Chapter 572"
+    }
+   ]
+  },
+  {
+   "chapter": 577,
+   "label": "Chapter 576",
+   "people": [
+    {
+     "name": "Minetares",
+     "also": [],
+     "line": "…with a young child, and a Mandan man who had promised us to accompany us as far as the Snake Indians with a view to bring about a good understanding and friendly intercourse between that nation and his own, the Minetares and Ahwahharways.",
+     "from": 572,
+     "from_label": "Chapter 571"
+    }
+   ]
+  },
+  {
+   "chapter": 582,
+   "label": "Chapter 581",
+   "people": [
+    {
+     "name": "Missouri",
+     "also": [],
+     "line": "Persons accustomed to the navigation of the Missouri and the Mississippi also below the mouth of this river, uniformly take the precaution to load their vessels heavyest in the bow when they ascend the stream in order to avoid the danger…",
+     "from": 3,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 587,
+   "label": "Chapter 586",
+   "people": [
+    {
+     "name": "Sharbono",
+     "also": [],
+     "line": "…of wind struck us and turned the perogue so much on the side as to allarm Sharbono who was steering at the time, in this state of alarm he threw the perogue with her side to the wind, when the spritsail gibing was as near overseting…",
+     "from": 585,
+     "from_label": "Chapter 584"
+    },
+    {
+     "name": "Frenchmen",
+     "also": [],
+     "line": "One of the Frenchmen by the Name of Gravline an honest discrete man and an excellent boat-man is imployed to conduct the barge as a pilot; we have therefore every hope that the barge and with her our dispatches will arrive safe at St.…",
+     "from": 572,
+     "from_label": "Chapter 571"
+    }
+   ]
+  },
+  {
+   "chapter": 588,
+   "label": "Chapter 587",
+   "people": [
+    {
+     "name": "Capt. Lewis Shot",
+     "also": [],
+     "line": "…on the Side of those hills we Saw two white bear running from the report of Capt. Lewis Shot, those animals assended those Steep hills with Supprising ease & verlocity. they were too far to discover their prosise Colour & Size—Saw…",
+     "from": 588,
+     "from_label": "Chapter 587"
+    }
+   ]
+  },
+  {
+   "chapter": 594,
+   "label": "Chapter 593",
+   "people": [
+    {
+     "name": "Ossinniboins",
+     "also": [],
+     "line": "S. with horses and dogs loaded going down, those are a part of the Menetarras who camped a little above this with the Ossinniboins at the mouth of the little Missouri all the latter part of the winter we Camped on the S.",
+     "from": 582,
+     "from_label": "Chapter 581"
+    }
+   ]
+  },
+  {
+   "chapter": 618,
+   "label": "Chapter 617",
+   "people": [
+    {
+     "name": "Slope",
+     "also": [],
+     "line": "I Killed four, this village is 800 yards wide & 970 yds. long on a jentle Slope of a hill in a plain, those animals are noumerous) the other two Islands are on the S.",
+     "from": 264,
+     "from_label": "Chapter 263"
+    }
+   ]
+  },
+  {
+   "chapter": 625,
+   "label": "Chapter 624",
+   "people": [
+    {
+     "name": "Sunrise",
+     "also": [],
+     "line": "July 18th Wednesday a fair morning the river falling fast, Set out at Sunrise under a gentle Breeze from S.",
+     "from": 138,
+     "from_label": "Chapter 137"
+    }
+   ]
+  },
+  {
+   "chapter": 649,
+   "label": "Chapter 648",
+   "people": [
+    {
+     "name": "Squar",
+     "also": [],
+     "line": "Squar no timbr high and Covered with grass wild rye and Contains Great numbers of Grouse, we proceeded on a Short distance above the Island and Camped on the S.",
+     "from": 329,
+     "from_label": "Chapter 328"
+    }
+   ]
+  },
+  {
+   "chapter": 669,
+   "label": "Chapter 668",
+   "people": [
+    {
+     "name": "Bratton",
+     "also": [],
+     "line": "Boils and imposthumes have been very common with the party Bratton is now unable to work with one on his hand; soar eyes continue also to be common to all of us in a greater or less degree. for the imposthume I use emmolient poltices, and…",
+     "from": 641,
+     "from_label": "Chapter 640"
+    }
+   ]
+  },
+  {
+   "chapter": 672,
+   "label": "Chapter 671",
+   "people": [
+    {
+     "name": "Short",
+     "also": [],
+     "line": "S W accompanied with a hard rain, which lasted with Short intervales all night, opposit our Camp a Small creek corns in on the Lbd Side- H2 anchor",
+     "from": 18,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 678,
+   "label": "Chapter 677",
+   "people": [
+    {
+     "name": "Missoury",
+     "also": [],
+     "line": "The sediment it deposits, consists of very fine particles of white sand while that of the Missoury is composed principally of a dark rich loam-in much greater quantity",
+     "from": 145,
+     "from_label": "Chapter 144"
+    }
+   ]
+  },
+  {
+   "chapter": 681,
+   "label": "Chapter 680",
+   "people": [
+    {
+     "name": "Menetares",
+     "also": [],
+     "line": "…be makeing up the river—Those Indians we believe to be the Blackfoot Inds. or Menetares who inhabit the heads of the Saskashowin & north of this place and trade a little in the Fort de Prarie establishments. we Camped in a grove of…",
+     "from": 681,
+     "from_label": "Chapter 680"
+    }
+   ]
+  },
+  {
+   "chapter": 686,
+   "label": "Chapter 685",
+   "people": [
+    {
+     "name": "Wind",
+     "also": [],
+     "line": "The course and distance of this day was West 4 Miles the Wind from N.",
+     "from": 14,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 695,
+   "label": "Chapter 694",
+   "people": [
+    {
+     "name": "Windsor",
+     "also": [],
+     "line": "Pryor Drewyer, Shields, Windsor, Cruzatte and La Page to hold themselves in readiness to accompany me in the morning.",
+     "from": 689,
+     "from_label": "Chapter 688"
+    }
+   ]
+  },
+  {
+   "chapter": 699,
+   "label": "Chapter 698",
+   "people": [
+    {
+     "name": "Mr. Fidler",
+     "also": [],
+     "line": "I now began more than ever to suspect the varacity of Mr. Fidler or the correctness of his instruments. for I see that Arrasmith in his late map of N.",
+     "from": 699,
+     "from_label": "Chapter 698"
+    },
+    {
+     "name": "Miss Maria W-d",
+     "also": [],
+     "line": "…be advisable for us to take, I determined to give it a name and in honour of Miss Maria W-d. called it Maria's River. it is true that the hue of the waters of this turbulent and troubled stream but illy comport with the pure celestial…",
+     "from": 699,
+     "from_label": "Chapter 698"
+    }
+   ]
+  },
+  {
+   "chapter": 701,
+   "label": "Chapter 700",
+   "people": [
+    {
+     "name": "Cruzatte",
+     "also": [],
+     "line": "Pryor Drewyer, Shields, Windsor, Cruzatte and La Page to hold themselves in readiness to accompany me in the morning.",
+     "from": 689,
+     "from_label": "Chapter 688"
+    }
+   ]
+  },
+  {
+   "chapter": 709,
+   "label": "Chapter 708",
+   "people": [
+    {
+     "name": "Goodrich",
+     "also": [],
+     "line": "…fork or Missouri leaving Capt. Clark to compleat the deposit and follow me by water with the party; accordingly gave orders to Drewyer, Joseph Fields, Gibson and Goodrich to hold themselves in readiness to accompany me in the morning.",
+     "from": 703,
+     "from_label": "Chapter 702"
+    }
+   ]
+  },
+  {
+   "chapter": 725,
+   "label": "Chapter 724",
+   "people": [
+    {
+     "name": "Willard",
+     "also": [],
+     "line": "S. at the lower point Drewer & Willard had camped & had with them 2 bear & 2 Deer we took in the meat & proceeded on.",
+     "from": 72,
+     "from_label": "Chapter 71"
+    }
+   ]
+  },
+  {
+   "chapter": 727,
+   "label": "Chapter 726",
+   "people": [
+    {
+     "name": "Capt. Clarke",
+     "also": [],
+     "line": "Capt. Clarke piloted us through the plains. about noon we reached a little stream about 8 miles on the portage where we halted and dined; we were obliged here to renew both axeltrees and the tongues and howns of one set of wheels which…",
+     "from": 727,
+     "from_label": "Chapter 726"
+    }
+   ]
+  },
+  {
+   "chapter": 728,
+   "label": "Chapter 727",
+   "people": [
+    {
+     "name": "Sar",
+     "also": [],
+     "line": "Cheif I have mentioned before The Big horse Crows Head (or) Kar Ka paha—Missory Black Cat (or) Ne ma Sa wa—do Iron Eyes (or) Sar na no no—Ottoe Big ax (or) Nee Swar Un ja—do Big Blue Eyes—Star gea Hun ja—do Brave Man (or) War Sar Sha co",
+     "from": 208,
+     "from_label": "Chapter 207"
+    },
+    {
+     "name": "Sergeant Ordway Guterich",
+     "also": [],
+     "line": "…Satturday 1805 a fine morning, Capt Lewis my Self and all the party except a Sergeant Ordway Guterich and the Interpreter and his wife Sar car gah we a (who are left at Camp to take Care of the baggage left) across the portage with one…",
+     "from": 728,
+     "from_label": "Chapter 727"
+    }
+   ]
+  },
+  {
+   "chapter": 733,
+   "label": "Chapter 732",
+   "people": [
+    {
+     "name": "Coffee",
+     "also": [],
+     "line": "…put out the Stores to dry & Set Chabonah &c to Cook for the party against their return-he being the only man left on this Side with me I had a little Coffee for brackfast which was to me a riarity as I had not tasted any Since last winter.",
+     "from": 733,
+     "from_label": "Chapter 732"
+    }
+   ]
+  },
+  {
+   "chapter": 735,
+   "label": "Chapter 734",
+   "people": [
+    {
+     "name": "Capt Lewiss Desk",
+     "also": [],
+     "line": "I assort our articles for to be left at this place buried, ____ Kegs of Pork, 1/2 a Keg of flour, 2 blunderbuts, ____ Caterrages a few Small lumbersom articles Capt Lewiss Desk and Some books & Small articles in it",
+     "from": 735,
+     "from_label": "Chapter 734"
+    }
+   ]
+  },
+  {
+   "chapter": 741,
+   "label": "Chapter 740",
+   "people": [
+    {
+     "name": "Spirits",
+     "also": [],
+     "line": "…Deer, & Collins 3. emince number of Deer on both Sides of the river, we pass between two Sand bars at head of which we had to raise the boat 8 Inch to get her over, Camped at the Lower point of a Isd. on the L S. the Party in high Spirits.",
+     "from": 87,
+     "from_label": "Chapter 86"
+    },
+    {
+     "name": "Interpreter",
+     "also": [],
+     "line": "Thompson and my Servent york, George Drewyer who acts as a hunter & interpreter, Shabonah and his Indian Squar to act as an Interpreter & interpretress for the snake Indians-one Mandan & Shabonahs infant.",
+     "from": 574,
+     "from_label": "Chapter 573"
+    }
+   ]
+  },
+  {
+   "chapter": 742,
+   "label": "Chapter 741",
+   "people": [
+    {
+     "name": "M. Capt",
+     "also": [],
+     "line": "…in; which Capt. C. had been seting yesterday, filled with huge rocks. at 11 A.M. Capt. Clark dispatched the party with a load of the baggage as far as the 6 miles stake, with orders to deposit it there and return with the carriages which…",
+     "from": 742,
+     "from_label": "Chapter 741"
+    }
+   ]
+  },
+  {
+   "chapter": 746,
+   "label": "Chapter 745",
+   "people": [
+    {
+     "name": "Capt. Lewis Camp",
+     "also": [],
+     "line": "…verry unwell, his legs & theis broke out and Swelled the hail which fell at Capt. Lewis Camp 27 Ins was 7 Inches in circumfrance & waied 3 ounces, fortunately for us it was not So large in the plains, if it had we Should most certainly…",
+     "from": 746,
+     "from_label": "Chapter 745"
+    }
+   ]
+  },
+  {
+   "chapter": 747,
+   "label": "Chapter 746",
+   "people": [
+    {
+     "name": "Capt. Clark Myself",
+     "also": [],
+     "line": "After I had completed my observation of Equal Altitudes today Capt. Clark Myself and 12 men passed over to the large Island to hunt bear. the brush in that part of it where the bear frequent is an almost impenetrable thicket of the broad…",
+     "from": 747,
+     "from_label": "Chapter 746"
+    }
+   ]
+  },
+  {
+   "chapter": 761,
+   "label": "Chapter 760",
+   "people": [
+    {
+     "name": "Capt. Clark Determined",
+     "also": [],
+     "line": "Capt. Clark Determined to make a second effort to replace the notes which he had made with rispect to the river and falls accordingly he set out after an early breakfast and took with him the greater part of the men with a view also to…",
+     "from": 761,
+     "from_label": "Chapter 760"
+    }
+   ]
+  },
+  {
+   "chapter": 772,
+   "label": "Chapter 771",
+   "people": [
+    {
+     "name": "Buffalow Bull",
+     "also": [],
+     "line": "Side we Call hunting Creek, I turned out with the hunters, I Killed 2 Deer the hunters killed an Elk, Buffalow Bull & 5 Deer. all Meager",
+     "from": 506,
+     "from_label": "Chapter 505"
+    }
+   ]
+  },
+  {
+   "chapter": 775,
+   "label": "Chapter 774",
+   "people": [
+    {
+     "name": "Mr. Robert Smith",
+     "also": [],
+     "line": "…just above the entrance of a beautifull river 80 yards wide which falls in on the Lard. side which in honour of Mr. Robert Smith the Secretary of the Navy we called Smith's River. this stream meanders through a most lovely valley to the S.",
+     "from": 775,
+     "from_label": "Chapter 774"
+    }
+   ]
+  },
+  {
+   "chapter": 776,
+   "label": "Chapter 775",
+   "people": [
+    {
+     "name": "Capt Lew Killed",
+     "also": [],
+     "line": "Capt Lew Killed 2 Elk & the hunters killed 2 Deer & a Ortter, we Camped on the Stard Side at which place I Saw many beaver, the timber on the edge of the river more Common than below the falls—as I am compelled to walk on Shore find it…",
+     "from": 776,
+     "from_label": "Chapter 775"
+    }
+   ]
+  },
+  {
+   "chapter": 778,
+   "label": "Chapter 777",
+   "people": [
+    {
+     "name": "General Course",
+     "also": [],
+     "line": "…than the Water in the river faced with a hard black rock the current of the River from the Medison river to the mountain is gentle bottoms low and extensive, and its General Course is S. 10° W. about 30 miles on a direct line H2 anchor",
+     "from": 778,
+     "from_label": "Chapter 777"
+    }
+   ]
+  },
+  {
+   "chapter": 789,
+   "label": "Chapter 788",
+   "people": [
+    {
+     "name": "Capt. Carks",
+     "also": [],
+     "line": "…the bear appear to feed much on the currants. late this evening we arrived at Capt. Carks camp on the stard. side of the river; we took them on board with the meat they had collected and proceeded a short distance and encamped on an…",
+     "from": 789,
+     "from_label": "Chapter 788"
+    }
+   ]
+  },
+  {
+   "chapter": 791,
+   "label": "Chapter 790",
+   "people": [
+    {
+     "name": "Whitehous",
+     "also": [],
+     "line": "May 30th, Wednesday, Set out at 7 oClock after a heavy rain, rained all last night, a little after Dark last night Several guns were herd below, I expect the French men fireing for Whitehous who was lost in the woods.",
+     "from": 39,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 798,
+   "label": "Chapter 797",
+   "people": [
+    {
+     "name": "Self",
+     "also": [],
+     "line": "…lands about this place is either Plain or over flown bottom Capt Lewis and my Self walked to the hill from the top of which we had a butifull prospect of Serounding Countrey in the open Prarie we Caught a racoon, our hunters brought in a…",
+     "from": 67,
+     "from_label": "Chapter 66"
+    }
+   ]
+  },
+  {
+   "chapter": 815,
+   "label": "Chapter 814",
+   "people": [
+    {
+     "name": "M. Drewyer",
+     "also": [],
+     "line": "…our rout through the valley on the Lard. side of the river. at eleven A.M. Drewyer killed a doe and we halted and took breakfast. the mountains continue high on either side of the valley, and are but skantily supplyed with timber…",
+     "from": 815,
+     "from_label": "Chapter 814"
+    }
+   ]
+  },
+  {
+   "chapter": 822,
+   "label": "Chapter 821",
+   "people": [
+    {
+     "name": "M Murcury",
+     "also": [],
+     "line": "…brackfast on one of them and proceeded on with great dificuelety from the rapidity of the Current, and numerable rapids we had to encounter, at 4 oClock P M Murcury 49 ab. 0, passed the mouth of principal fork which falls in on the Lard.",
+     "from": 822,
+     "from_label": "Chapter 821"
+    }
+   ]
+  },
+  {
+   "chapter": 833,
+   "label": "Chapter 832",
+   "people": [
+    {
+     "name": "McNeal",
+     "also": [],
+     "line": "…down the Jefferson's river as far as he was up it. immediately after breakfast I slung my pack and set out accompanyed by Drewyer Shields and McNeal who had been previously directed to hold themselves in readiness for this service.",
+     "from": 829,
+     "from_label": "Chapter 828"
+    },
+    {
+     "name": "Sheilds",
+     "also": [],
+     "line": "Send after Stone Several men with bad Colds, one man Sheilds with the Rhumitism the river on a Stand haveing rose 4 Inches in all H2 anchor",
+     "from": 416,
+     "from_label": "Chapter 415"
+    }
+   ]
+  },
+  {
+   "chapter": 842,
+   "label": "Chapter 841",
+   "people": [
+    {
+     "name": "Capt Lewis Sence",
+     "also": [],
+     "line": "I have no accounts of Capt Lewis Sence he Set out",
+     "from": 842,
+     "from_label": "Chapter 841"
+    }
+   ]
+  },
+  {
+   "chapter": 845,
+   "label": "Chapter 844",
+   "people": [
+    {
+     "name": "Mr. Jefferson",
+     "also": [],
+     "line": "…he said were Chiefs we gave him a medal of the small size with the likeness of Mr. Jefferson the President of the U States in releif on one side and clasp hands with a pipe and tomahawk on the other, to the other Chiefs we gave each a…",
+     "from": 845,
+     "from_label": "Chapter 844"
+    }
+   ]
+  },
+  {
+   "chapter": 852,
+   "label": "Chapter 851",
+   "people": [
+    {
+     "name": "Pork",
+     "also": [],
+     "line": "…glad to See them, and would Speak to them tomorrow, Sent them Som rosted meat Pork flour & meal, in return they Sent us Water millions. every man on his Guard & ready for any thing Three fat Bucks Killed this evening the 4 qtrs. of one…",
+     "from": 173,
+     "from_label": "Chapter 172"
+    },
+    {
+     "name": "Consideration",
+     "also": [],
+     "line": "…met a number of men women children & horses, met a man who appeared of Some Consideration who turned back with us, he halted a woman & gave us 3 Small Sammon, this man continued with me all night and partook of what I had which was a…",
+     "from": 852,
+     "from_label": "Chapter 851"
+    },
+    {
+     "name": "Capt Leiwis",
+     "also": [],
+     "line": "…&c. for them-. and requested them all to take over their horses & assist Capt Leiwis across &c. also informing them the oject of my journey down the river and requested a guide to accompany me, all of which was repeited by the Chief…",
+     "from": 852,
+     "from_label": "Chapter 851"
+    }
+   ]
+  },
+  {
+   "chapter": 853,
+   "label": "Chapter 852",
+   "people": [
+    {
+     "name": "Collins",
+     "also": [],
+     "line": "Called River of the Fire Prarie at the mouth of this creek the party on Shore Shields & Collins was camped waiting for our arrival & inform that they Pass'd thro Some fine Lands, and well watered G D.",
+     "from": 83,
+     "from_label": "Chapter 82"
+    }
+   ]
+  },
+  {
+   "chapter": 859,
+   "label": "Chapter 858",
+   "people": [
+    {
+     "name": "Ordway",
+     "also": [],
+     "line": "Floyd, Ordway and Pryor shall untill further orders form the crew of the Batteaux; the Mess of the Patroon La Jeunesse will form the permanent crew of the red Perogue; Corpl.",
+     "from": 31,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 872,
+   "label": "Chapter 871",
+   "people": [
+    {
+     "name": "Corn",
+     "also": [],
+     "line": "Fields who had been Sent to purchase Corn & Butter &c. many people Came to See us, we passed a large Cave on the Lbd.",
+     "from": 23,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 899,
+   "label": "Chapter 898",
+   "people": [
+    {
+     "name": "Capt Lewis Encamped",
+     "also": [],
+     "line": "…fresh & proced on this horse threw me 3 times which hurt me Some. at Dark met Capt Lewis Encamped at the first Village men much fatigued & reduced, the Supply which I sent by R Flds. was timely, they all eate hartily of roots & fish, 2…",
+     "from": 899,
+     "from_label": "Chapter 898"
+    }
+   ]
+  },
+  {
+   "chapter": 903,
+   "label": "Chapter 902",
+   "people": [
+    {
+     "name": "Capt Lewis Sick",
+     "also": [],
+     "line": "…at which place I had found the Chief & formed a Camp several 8 or 9 men Sick, Capt Lewis Sick all Complain of a Lax & heaviness at the Stomack, I gave rushes Pills to Several hot day maney Indians & thier gangues of horses follow us hot…",
+     "from": 903,
+     "from_label": "Chapter 902"
+    }
+   ]
+  },
+  {
+   "chapter": 904,
+   "label": "Chapter 903",
+   "people": [
+    {
+     "name": "Capt Lewis Scercely",
+     "also": [],
+     "line": "…I found the Twisted hare and formed a Camp on a large Island a littl below, Capt Lewis Scercely able to ride on a jentle horse which was furnishd by the Chief, Several men So unwell that they were Compelled to lie on the Side of the…",
+     "from": 904,
+     "from_label": "Chapter 903"
+    }
+   ]
+  },
+  {
+   "chapter": 927,
+   "label": "Chapter 926",
+   "people": [
+    {
+     "name": "Col Easterley",
+     "also": [],
+     "line": "October 6th Sunday 1805 A Col Easterley wind which Spring up in the latter part of the night and Continues untill about 7 or 8 oClock A.M. had all our Saddles Collected a whole dug and in the night buried them, also a Canister of powder…",
+     "from": 927,
+     "from_label": "Chapter 926"
+    }
+   ]
+  },
+  {
+   "chapter": 953,
+   "label": "Chapter 952",
+   "people": [
+    {
+     "name": "Cours",
+     "also": [],
+     "line": "October 22nd Tuesday 1805 a fine morning Calm. we Set out at 9 oClock and on the Course S. 52° W. 10 miles passed lodges & Inds. and rapids as mentioned in the Cours of yesterday, from the expiration of",
+     "from": 953,
+     "from_label": "Chapter 952"
+    }
+   ]
+  },
+  {
+   "chapter": 958,
+   "label": "Chapter 957",
+   "people": [
+    {
+     "name": "Lodges",
+     "also": [],
+     "line": "…distance we dig under 6 feet thro rich hard clay without getting to their Lodges Some of their wholes we put in 5 barrels of water without driveing them out, we caught one by the water forceing him out. ther mouth resemble the rabit…",
+     "from": 255,
+     "from_label": "Chapter 254"
+    }
+   ]
+  },
+  {
+   "chapter": 984,
+   "label": "Chapter 983",
+   "people": [
+    {
+     "name": "Mr. Haley",
+     "also": [],
+     "line": "…fiew words of english and Said that the principal man who traded with them was Mr. Haley, and that he had a woman in his Canoe who Mr. Haley was fond of &c. he Showed us a Bow of Iron and Several other things which he Said Mr. Haley gave…",
+     "from": 984,
+     "from_label": "Chapter 983"
+    }
+   ]
+  },
+  {
+   "chapter": 986,
+   "label": "Chapter 985",
+   "people": [
+    {
+     "name": "Strings",
+     "also": [],
+     "line": "…in the evening, at night the party except 6 returned, with 3 robes, an 13 Strings of Corn which the indians had given them, The Day was worm, Themtr. 34° abov 0, Some fiew Drops of rain about Sunset, at Dark it began to Snow, and…",
+     "from": 460,
+     "from_label": "Chapter 459"
+    }
+   ]
+  },
+  {
+   "chapter": 999,
+   "label": "Chapter 998",
+   "people": [
+    {
+     "name": "Capt. Lewis Drewyer Jo",
+     "also": [],
+     "line": "The rain Continue all day all wet as usial, killed only 2 fish to day for the whole Party, at 3 oClock Capt. Lewis Drewyer Jo. & R.",
+     "from": 999,
+     "from_label": "Chapter 998"
+    }
+   ]
+  },
+  {
+   "chapter": 1015,
+   "label": "Chapter 1014",
+   "people": [
+    {
+     "name": "Salmon",
+     "also": [],
+     "line": "…and haulted up the Creek, and Cought 318 fish of different kind i'e Peke, Bass, Salmon, perch, red horse, Small Cat, and a kind of perch Called Silverfish, on the Ohio.—I cought a Srimp prosisely of Shape Size & flavour of those about N.",
+     "from": 200,
+     "from_label": "Chapter 199"
+    }
+   ]
+  },
+  {
+   "chapter": 1018,
+   "label": "Chapter 1017",
+   "people": [
+    {
+     "name": "Capt Lewis Branded",
+     "also": [],
+     "line": "I marked my name the Day of the month & year on a Beech trees & (By Land) Capt Lewis Branded his and the men all marked their nams on trees about the Camp. one Indian Came up from their village on some lakes near Haleys bay.",
+     "from": 1018,
+     "from_label": "Chapter 1017"
+    }
+   ]
+  },
+  {
+   "chapter": 1028,
+   "label": "Chapter 1027",
+   "people": [
+    {
+     "name": "Pounded",
+     "also": [],
+     "line": "…rapids & above the Camp 5 large Loges of Indians, great numbers of baskets of Pounded fish on the rocks Islands & near their Lodges thos are neetly pounded & put in verry new baskets of about 90 or 100 pounds wight. hire Indians to take…",
+     "from": 953,
+     "from_label": "Chapter 952"
+    }
+   ]
+  },
+  {
+   "chapter": 1041,
+   "label": "Chapter 1040",
+   "people": [
+    {
+     "name": "Elk",
+     "also": [],
+     "line": "S. and observed two Elk on a land in the river, in attempting to get near those elk obseved one near us I Shot one. continued on Shore & thro the bottom which was extensive, Some Small Praries, and a peponce of high rich & well timbered…",
+     "from": 128,
+     "from_label": "Chapter 127"
+    },
+    {
+     "name": "Gibson",
+     "also": [],
+     "line": "ordered a Vote of the men for a Sergeant of the three highest numbers a choice to be made Gass Bratton & Gibson—Gass is worth remark, that my Ink after Standing in the pot 3 or four days Soaks up & becons thick H2 anchor",
+     "from": 213,
+     "from_label": "Chapter 212"
+    }
+   ]
+  },
+  {
+   "chapter": 1083,
+   "label": "Chapter 1082",
+   "people": [
+    {
+     "name": "Town",
+     "also": [],
+     "line": "W. we landed at the upper point of the first Island on the Stbd Side & Camped, Soon after it commenced raining & continued the greater part of the night; 3 french men got leave to return to Town, and return early (refur to Fig. 2.)",
+     "from": 17,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 1091,
+   "label": "Chapter 1090",
+   "people": [
+    {
+     "name": "Sheep Skin",
+     "also": [],
+     "line": "…the fort to day, Some for trade, the most as lookers on, we gave a fellet of Sheep Skin (which we brought for Spunging) to 3 Chiefs one to each of 2 inches wide, which they lay great value (priseing those felets equal to a fine horse)…",
+     "from": 452,
+     "from_label": "Chapter 451"
+    }
+   ]
+  },
+  {
+   "chapter": 1100,
+   "label": "Chapter 1099",
+   "people": [
+    {
+     "name": "Clat Sops",
+     "also": [],
+     "line": "With the party of Clat Sops who visited us last was a man of much lighter Coloured than the nativs are generaly, he was freckled with long duskey red hair, about 25 years of age, and must Certainly be half white at least, this man appeared…",
+     "from": 1100,
+     "from_label": "Chapter 1099"
+    }
+   ]
+  },
+  {
+   "chapter": 1101,
+   "label": "Chapter 1100",
+   "people": [
+    {
+     "name": "Wiser",
+     "also": [],
+     "line": "I directed the party to halt at a small run which falls into the creek on Lard. at the lower part of the Cove and rode back about 2 Miles where I found Wiser very ill with a fit of the cholic.",
+     "from": 859,
+     "from_label": "Chapter 858"
+    },
+    {
+     "name": "Clotsops",
+     "also": [],
+     "line": "…or Bands Some of the Chiltz Nation who reside on the Sea Coast near Point Lewis, Several of the Clotsops who reside on the opposit Side of the Columbia imediately opposit to us, and a Chief from the Grand rapid to whome we gave a Medal.",
+     "from": 1015,
+     "from_label": "Chapter 1014"
+    }
+   ]
+  },
+  {
+   "chapter": 1104,
+   "label": "Chapter 1103",
+   "people": [
+    {
+     "name": "Guard",
+     "also": [],
+     "line": "Instant\" (by John Ordway Sergeant of the Guard)",
+     "from": 125,
+     "from_label": "Chapter 124"
+    }
+   ]
+  },
+  {
+   "chapter": 1130,
+   "label": "Chapter 1129",
+   "people": [
+    {
+     "name": "Catsops",
+     "also": [],
+     "line": "…piece of tobacco. these people speak the same language with the Chinnooks and Catsops whom they also resemble in their dress customs manners &c. they brought some dryed salmon, wappetoe, dogs, and mats made of rushes and flags, to…",
+     "from": 1127,
+     "from_label": "Chapter 1126"
+    }
+   ]
+  },
+  {
+   "chapter": 1133,
+   "label": "Chapter 1132",
+   "people": [
+    {
+     "name": "M Serjt",
+     "also": [],
+     "line": "M Serjt.",
+     "from": 1133,
+     "from_label": "Chapter 1132"
+    }
+   ]
+  },
+  {
+   "chapter": 1146,
+   "label": "Chapter 1145",
+   "people": [
+    {
+     "name": "Chinnooks",
+     "also": [],
+     "line": "The principal Chief of the Chinnooks & his familey came up to See us this evening- H2 anchor",
+     "from": 1006,
+     "from_label": "Chapter 1005"
+    }
+   ]
+  },
+  {
+   "chapter": 1150,
+   "label": "Chapter 1149",
+   "people": [
+    {
+     "name": "Labuish",
+     "also": [],
+     "line": "Two of the hunters Shannon & Labuish returned having killed three Elk.",
+     "from": 1150,
+     "from_label": "Chapter 1149"
+    }
+   ]
+  },
+  {
+   "chapter": 1151,
+   "label": "Chapter 1150",
+   "people": [
+    {
+     "name": "Labieche",
+     "also": [],
+     "line": "at 6 oClock this evening Labieche one of the Party Sent to the Ottoes joined, and informed that the Party was behind with one of the Deserters M B.",
+     "from": 204,
+     "from_label": "Chapter 203"
+    }
+   ]
+  },
+  {
+   "chapter": 1159,
+   "label": "Chapter 1158",
+   "people": [
+    {
+     "name": "Saltmakers",
+     "also": [],
+     "line": "…Creek about 2 miles and crossed on a pine tree which had been fallen by the Saltmakers on their first going out, on this tree we crossed the deepest of the water and waded on the opposit Side for 30 yards, from thence to the ocian 3/4…",
+     "from": 1120,
+     "from_label": "Chapter 1119"
+    }
+   ]
+  },
+  {
+   "chapter": 1163,
+   "label": "Chapter 1162",
+   "people": [
+    {
+     "name": "Chippeways",
+     "also": [],
+     "line": "…with but little inconvenience for many years, and even enjoy a tolerable share of health; particularly so among the Chippeways who I believe to be better skilled in the uce of those simples than any nation of Savages in North America.",
+     "from": 1162,
+     "from_label": "Chapter 1161"
+    }
+   ]
+  },
+  {
+   "chapter": 1164,
+   "label": "Chapter 1163",
+   "people": [
+    {
+     "name": "States",
+     "also": [],
+     "line": "…of wind and rain (I have observed that Thundor & lightning is not as common in this Countrey as it is in the atlantic States) Snakes are not plenty, one was killed to day large and resembling the rattle Snake only Something lighter-.",
+     "from": 180,
+     "from_label": "Chapter 179"
+    },
+    {
+     "name": "Werner",
+     "also": [],
+     "line": "Fields with biles on his legs, & Werner with a Strained Knee.",
+     "from": 1058,
+     "from_label": "Chapter 1057"
+    }
+   ]
+  },
+  {
+   "chapter": 1177,
+   "label": "Chapter 1176",
+   "people": [
+    {
+     "name": "LaPage",
+     "also": [],
+     "line": "…I continued my walk all the evening and took our only invalledes Potts an LaPage with me. we passed the river near where we dined and just above the entrance of a beautifull river 80 yards wide which falls in on the Lard. side which…",
+     "from": 775,
+     "from_label": "Chapter 774"
+    }
+   ]
+  },
+  {
+   "chapter": 1200,
+   "label": "Chapter 1199",
+   "people": [
+    {
+     "name": "Sosones",
+     "also": [],
+     "line": "Among the Sosones of the upper part of the S.",
+     "from": 1200,
+     "from_label": "Chapter 1199"
+    }
+   ]
+  },
+  {
+   "chapter": 1201,
+   "label": "Chapter 1200",
+   "people": [
+    {
+     "name": "M. Bratten",
+     "also": [
+      "Bratten"
+     ],
+     "line": "Bratten hunting on the L.",
+     "from": 141,
+     "from_label": "Chapter 140"
+    }
+   ]
+  },
+  {
+   "chapter": 1202,
+   "label": "Chapter 1201",
+   "people": [
+    {
+     "name": "Dr. Rush",
+     "also": [],
+     "line": "…fever still continues obstenate tho not very high; I gave him a doze of Dr. Rush's which in many instances I have found extreemly efficatious in fevers which are in any measure caused by the presence of boil. the nitre has produced…",
+     "from": 1202,
+     "from_label": "Chapter 1201"
+    }
+   ]
+  },
+  {
+   "chapter": 1204,
+   "label": "Chapter 1203",
+   "people": [
+    {
+     "name": "Frazier",
+     "also": [],
+     "line": "Fields and Drewyer in one of the canoes up the river to hunt Elk. set Frazier at work to sew the skins together for the covering of the boat.",
+     "from": 734,
+     "from_label": "Chapter 733"
+    }
+   ]
+  },
+  {
+   "chapter": 1205,
+   "label": "Chapter 1204",
+   "people": [
+    {
+     "name": "Joseph Field",
+     "also": [
+      "M. Joseph Field"
+     ],
+     "line": "…which is in fact the cause of my disorder at present—The men are generally Complaining of a lax and gripeing—In the evening Joseph Field came in with the Marrow bones of a elk which he killed at 6 miles distant, this welcome news to us.",
+     "from": 1040,
+     "from_label": "Chapter 1039"
+    }
+   ]
+  },
+  {
+   "chapter": 1208,
+   "label": "Chapter 1207",
+   "people": [
+    {
+     "name": "Labuishe",
+     "also": [],
+     "line": "…he had killed six Elk on the East side of the Netul a little above us; and that yesterday he had heard Shannon and Labuishe fire six or seven shots after he had seperated from them and supposed that they had also killed several other Elk.",
+     "from": 1180,
+     "from_label": "Chapter 1179"
+    }
+   ]
+  },
+  {
+   "chapter": 1212,
+   "label": "Chapter 1211",
+   "people": [
+    {
+     "name": "Clatsop",
+     "also": [],
+     "line": "…river, who reside in the order in which their names are mentioned, begining at the entrance of the river (viz) The Clatsop, Killamuck, Ne-cost, Nat-ti, Nat-chies, Tarl-che, E-slitch, You-cone and So-see. secondly those inhabiting the N.",
+     "from": 1134,
+     "from_label": "Chapter 1133"
+    }
+   ]
+  },
+  {
+   "chapter": 1215,
+   "label": "Chapter 1214",
+   "people": [
+    {
+     "name": "Baptiest Lapage",
+     "also": [],
+     "line": "…beef much to the comfort of our hungry stomachs. here I larnt that one of the Packhorses with his load was missing and immediately dispatched Baptiest Lapage who had charge of him, to surch for him. he returned at ;3 OC. without the horse.",
+     "from": 893,
+     "from_label": "Chapter 892"
+    }
+   ]
+  },
+  {
+   "chapter": 1219,
+   "label": "Chapter 1218",
+   "people": [
+    {
+     "name": "Labiche",
+     "also": [],
+     "line": "Shannon and Labiche returned in the forenoon, they had killed no Elk, and reported that they believe the Elk have returned from their former haunts and gorn further back in the mountains to a considerable distance from this place. this is…",
+     "from": 1219,
+     "from_label": "Chapter 1218"
+    }
+   ]
+  },
+  {
+   "chapter": 1223,
+   "label": "Chapter 1222",
+   "people": [
+    {
+     "name": "Reubin Field",
+     "also": [],
+     "line": "The hunter provd. to be Reubin Field, who reported that he had killed Six Elk on the East Side of the Netul a little above us; and that he had parted with Shannon and Labiesh yesterday after he had herd them fire Six or Seven Shot after he…",
+     "from": 1181,
+     "from_label": "Chapter 1180"
+    }
+   ]
+  },
+  {
+   "chapter": 1233,
+   "label": "Chapter 1232",
+   "people": [
+    {
+     "name": "Sometimes",
+     "also": [],
+     "line": "…round this Small Isd. for the best water, we Set out determined to assd. on the North Side, and Sometimes rowing Poleing & Drawing up with a Strong Rope we assended without wheeling or receving any damige more than breakeing one of my S.",
+     "from": 81,
+     "from_label": "Chapter 80"
+    }
+   ]
+  },
+  {
+   "chapter": 1237,
+   "label": "Chapter 1236",
+   "people": [
+    {
+     "name": "Singing",
+     "also": [],
+     "line": "…Delay and Dried our wet articles examined provisons and Cleaned arms, my Cold is yet verry bad—the river begining to fall our hunters killed two Deer, G Drewry killed 2 Bear in the Prareie to day, men verry lively Danceing & Singing &c.",
+     "from": 62,
+     "from_label": "Chapter 61"
+    }
+   ]
+  },
+  {
+   "chapter": 1241,
+   "label": "Chapter 1240",
+   "people": [
+    {
+     "name": "Labiesh",
+     "also": [],
+     "line": "Labiesh killed 2 gees & 2 Ducks of the large kind. at two oClock we loaded & Set out, our Powder & Provisions of roots not Sufficently dry. we Shall put them out at the forks or mouth of this river which is at no great distance, and at…",
+     "from": 940,
+     "from_label": "Chapter 939"
+    }
+   ]
+  },
+  {
+   "chapter": 1243,
+   "label": "Chapter 1242",
+   "people": [
+    {
+     "name": "Frasure",
+     "also": [],
+     "line": "Ordway, J Colter, Can, and Corp Worbington & Frasure, also G.",
+     "from": 223,
+     "from_label": "Chapter 222"
+    }
+   ]
+  },
+  {
+   "chapter": 1245,
+   "label": "Chapter 1244",
+   "people": [
+    {
+     "name": "Union",
+     "also": [],
+     "line": "I have frequently eaten of them in several parts of the Union and I think those of the Columbia equally as delicious. this duck is never found above tide-water; we did not meet with them untill after we reached the marshey Islands; and I…",
+     "from": 1244,
+     "from_label": "Chapter 1243"
+    }
+   ]
+  },
+  {
+   "chapter": 1249,
+   "label": "Chapter 1248",
+   "people": [
+    {
+     "name": "Continent",
+     "also": [],
+     "line": "…this to be an essential point in the geography of this western part of the Continent I determined to remain at all events untill I obtained the necessary data for fixing it's latitude Longitude &c. after fixing my camp I had the…",
+     "from": 799,
+     "from_label": "Chapter 798"
+    }
+   ]
+  },
+  {
+   "chapter": 1250,
+   "label": "Chapter 1249",
+   "people": [
+    {
+     "name": "Osages",
+     "also": [],
+     "line": "I expect that those Indians are on their way to war against the Osages nation probably they are the Saukees H2 anchor",
+     "from": 51,
+     "from_label": "Chapter 50"
+    }
+   ]
+  },
+  {
+   "chapter": 1252,
+   "label": "Chapter 1251",
+   "people": [
+    {
+     "name": "Cathlahmahs",
+     "also": [],
+     "line": "…nations below the grand chatarac of this river they are as follow. this is the smallest size about 15 feet long and calculated for one or two persons, and are most common among the Cathlahmahs and Wack ki a cums among the marshey Islands.",
+     "from": 1172,
+     "from_label": "Chapter 1171"
+    },
+    {
+     "name": "Thompson",
+     "also": [],
+     "line": "Thompson",
+     "from": 96,
+     "from_label": "Chapter 95"
+    }
+   ]
+  },
+  {
+   "chapter": 1255,
+   "label": "Chapter 1254",
+   "people": [
+    {
+     "name": "Moore",
+     "also": [],
+     "line": "Those people have also informed us that one Moore who sometimes touches at this place and traded with the nativs of this Coast, had on board his Ship 3 Cows, and that when he left them he continued his course along the N W.",
+     "from": 1197,
+     "from_label": "Chapter 1196"
+    }
+   ]
+  },
+  {
+   "chapter": 1257,
+   "label": "Chapter 1256",
+   "people": [
+    {
+     "name": "Hunter",
+     "also": [],
+     "line": "Hunter & 4 Horses 1 Corpl & 4 Privates in a Perogue to be Sent back from Plate river Mr. Dueron inteptr for the Sues Capt. Lewis my Self & York in all 46 men July 4th 4 horses & a Dog H2 anchor",
+     "from": 106,
+     "from_label": "Chapter 105"
+    }
+   ]
+  },
+  {
+   "chapter": 1263,
+   "label": "Chapter 1262",
+   "people": [
+    {
+     "name": "Coast",
+     "also": [],
+     "line": "Sholey Some distance out from the mouth The Coast from the Cape N W is open for a Short distance back then it becomes thick piney Countrey intersperced with ponds",
+     "from": 1007,
+     "from_label": "Chapter 1006"
+    }
+   ]
+  },
+  {
+   "chapter": 1265,
+   "label": "Chapter 1264",
+   "people": [
+    {
+     "name": "Strangers",
+     "also": [],
+     "line": "Those Indians are verry attentive to Strangers &c.",
+     "from": 852,
+     "from_label": "Chapter 851"
+    }
+   ]
+  },
+  {
+   "chapter": 1278,
+   "label": "Chapter 1277",
+   "people": [
+    {
+     "name": "Wackiacums",
+     "also": [],
+     "line": "…prevented his going to the fisery on the opposite side of the river above the Wackiacums, and also as we had suspected, prevented his return as early as he would otherwise have been back.—The dogs at the Cathlahmahs had bitten the trong…",
+     "from": 1248,
+     "from_label": "Chapter 1247"
+    }
+   ]
+  },
+  {
+   "chapter": 1280,
+   "label": "Chapter 1279",
+   "people": [
+    {
+     "name": "Skillutes",
+     "also": [],
+     "line": "The Indians who visited us today understood us sufficiently to inform us that the whites did not barter for the pounded fish; that it was purchased and consumed by the Clatsops, Chinnooks, Cathlahmah's and Skillutes.",
+     "from": 1148,
+     "from_label": "Chapter 1147"
+    }
+   ]
+  },
+  {
+   "chapter": 1281,
+   "label": "Chapter 1280",
+   "people": [
+    {
+     "name": "Warkiacums",
+     "also": [],
+     "line": "The two Warkiacums who had been pursueing us Since yester day morning with two dogs for Sale, arrived. they wish Tobacco in exchange for their dogs which we are not disposed to give, as our Stock is now reduced to 3 carrots. our men who…",
+     "from": 1279,
+     "from_label": "Chapter 1278"
+    }
+   ]
+  },
+  {
+   "chapter": 1287,
+   "label": "Chapter 1286",
+   "people": [
+    {
+     "name": "Spred",
+     "also": [],
+     "line": "…I was Disposed to go to Sleep the man who had been most attentive named Cus-ka-lah producd 2 new mats and Spred them near the fire, and derected his wife to go to his bead which was the Signal for all to retire which they did emediately.",
+     "from": 1054,
+     "from_label": "Chapter 1053"
+    }
+   ]
+  },
+  {
+   "chapter": 1297,
+   "label": "Chapter 1296",
+   "people": [
+    {
+     "name": "Windser",
+     "also": [],
+     "line": "Monday February 17th 1806 Collins and Windser were permited to hunt to day towards the praries in point Adams with a view to obtain Some fresh meat for the Sick. a little before noon Shannon and Labiesh & frazier Came with the flesh and…",
+     "from": 1205,
+     "from_label": "Chapter 1204"
+    }
+   ]
+  },
+  {
+   "chapter": 1300,
+   "label": "Chapter 1299",
+   "people": [
+    {
+     "name": "Cush-hooks",
+     "also": [],
+     "line": "The first is Clark a-mus nation reside on a Small river which takes its rise in Mount Jefferson and falls into the Moltnomar about 40 miles up. this nation is noumerous and inhabit 11 Towns. the 2d is the Cush-hooks who reside on the N E.",
+     "from": 1295,
+     "from_label": "Chapter 1294"
+    }
+   ]
+  },
+  {
+   "chapter": 1301,
+   "label": "Chapter 1300",
+   "people": [
+    {
+     "name": "M. Shannon",
+     "also": [],
+     "line": "at 6 P.M. Shannon and party returned with the flesh of five Elk. the two he had wounded in the morning he found dead near the place he had Shot them. we had the meat cut into thin pices and Scaffored with a fire under it to dry out, which…",
+     "from": 1301,
+     "from_label": "Chapter 1300"
+    }
+   ]
+  },
+  {
+   "chapter": 1305,
+   "label": "Chapter 1304",
+   "people": [
+    {
+     "name": "Woman",
+     "also": [],
+     "line": "…also a Black man by the name of York, servant to Capt. Clark, an Indian Woman wife to Charbono with a young child, and a Mandan man who had promised us to accompany us as far as the Snake Indians with a view to bring about a good…",
+     "from": 572,
+     "from_label": "Chapter 571"
+    },
+    {
+     "name": "M Collins Shannon",
+     "also": [],
+     "line": "…to attribute this prevalent deficientcy of the eye except it be their exposure to the reflection of the Sun on the water to which they are constantly exposed in the Occupation of fishing. about 1 P M Collins Shannon and Colter returned.",
+     "from": 1305,
+     "from_label": "Chapter 1304"
+    }
+   ]
+  },
+  {
+   "chapter": 1310,
+   "label": "Chapter 1309",
+   "people": [
+    {
+     "name": "Wah-clel-lahs",
+     "also": [],
+     "line": "…the Clah-clel-lah tribe informed us that there were two very bad men among the Wah-clel-lahs who had been the principal actors in these seenes of outradge of which we complained, and that it was not the wish of the nation by any means to…",
+     "from": 1310,
+     "from_label": "Chapter 1309"
+    }
+   ]
+  },
+  {
+   "chapter": 1312,
+   "label": "Chapter 1311",
+   "people": [
+    {
+     "name": "War-clel-lars",
+     "also": [],
+     "line": "I went up to the head of the rapids and left Capt. C. below. during the day I obtained a vocabulary of the language of the War-clel-lars &c.",
+     "from": 1312,
+     "from_label": "Chapter 1311"
+    }
+   ]
+  },
+  {
+   "chapter": 1317,
+   "label": "Chapter 1316",
+   "people": [
+    {
+     "name": "Current",
+     "also": [],
+     "line": "…6 Miles, Several Small Islands in the river the wind a head from the West the Current exceedingly rapid Came to on the point of the Osarges River on the Labd Side of Missouries this osages river Verry high, felled all the Trees in the…",
+     "from": 43,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 1321,
+   "label": "Chapter 1320",
+   "people": [
+    {
+     "name": "Frazer",
+     "also": [],
+     "line": "Fields and Frazer returned; they had killed two Elk and two deer.",
+     "from": 1253,
+     "from_label": "Chapter 1252"
+    }
+   ]
+  },
+  {
+   "chapter": 1331,
+   "label": "Chapter 1330",
+   "people": [
+    {
+     "name": "Smoked",
+     "also": [],
+     "line": "I went & Smoked with the Chief who Came to See us here all well, we prepare to Speek with the Indians tomorrow at which time we are informed the Indians will be here, The French man who had for Some time been Sick, began to blead which…",
+     "from": 299,
+     "from_label": "Chapter 298"
+    },
+    {
+     "name": "M. Several Showers",
+     "also": [],
+     "line": "…at half past 5 P.M. for the Enesher Village at which place I arrived at 8 P.M. Several Showers of rain in the after part of to day, and the S W wind very high. there was great joy with the nativs last night in consequence of the…",
+     "from": 1331,
+     "from_label": "Chapter 1330"
+    }
+   ]
+  },
+  {
+   "chapter": 1341,
+   "label": "Chapter 1340",
+   "people": [
+    {
+     "name": "Labiech",
+     "also": [],
+     "line": "We Labiech killed 14 Geese & a Brant, Collins one Jos.",
+     "from": 975,
+     "from_label": "Chapter 974"
+    }
+   ]
+  },
+  {
+   "chapter": 1345,
+   "label": "Chapter 1344",
+   "people": [
+    {
+     "name": "Capt. L-s",
+     "also": [],
+     "line": "…horses with nearly the Same articles we had offered at the Village. these Nags Capt. L-s and myself intend rideing ourselves; haveing now a Sufficency to transport with ease all our baggage and the packs of the men.—we killed 6 ducks in…",
+     "from": 1345,
+     "from_label": "Chapter 1344"
+    }
+   ]
+  },
+  {
+   "chapter": 1351,
+   "label": "Chapter 1350",
+   "people": [
+    {
+     "name": "Shabono",
+     "also": [],
+     "line": "Shabono, our interpreter requested to go, which was granted &c.",
+     "from": 790,
+     "from_label": "Chapter 789"
+    }
+   ]
+  },
+  {
+   "chapter": 1354,
+   "label": "Chapter 1353",
+   "people": [
+    {
+     "name": "Yellept",
+     "also": [],
+     "line": "This morning early Yellept brought a very eligant white horse to our camp and presented him to Capt. C. signifying his wish to get a kettle but on being informed that we had already disposed of every kettle we could possibly spear he said…",
+     "from": 1350,
+     "from_label": "Chapter 1349"
+    }
+   ]
+  },
+  {
+   "chapter": 1357,
+   "label": "Chapter 1356",
+   "people": [
+    {
+     "name": "Narrows",
+     "also": [],
+     "line": "Those tribes I believe to be all the Same Nation their Language habits manners dress &c. are presisely alike and differ but little from those below the Great Narrows of this river.",
+     "from": 1313,
+     "from_label": "Chapter 1312"
+    }
+   ]
+  },
+  {
+   "chapter": 1360,
+   "label": "Chapter 1359",
+   "people": [
+    {
+     "name": "Columbia",
+     "also": [],
+     "line": "…river platte, and I think probably with some of the South branch of the Columbia river. the first part of its course lies through a mountanous rocky country tho well timbered and in many parts fertile; the middle, and much the most…",
+     "from": 611,
+     "from_label": "Chapter 610"
+    },
+    {
+     "name": "Wallahwollahs",
+     "also": [],
+     "line": "…Chymnahpos arrived; they were about 100 men and a few women; they joined the Wallahwollahs who were about the same number and formed a half circle arround our camp where they waited very patiently to see our party dance. the fiddle was…",
+     "from": 1350,
+     "from_label": "Chapter 1349"
+    }
+   ]
+  },
+  {
+   "chapter": 1367,
+   "label": "Chapter 1366",
+   "people": [
+    {
+     "name": "We-ark-koomt",
+     "also": [],
+     "line": "East 4 Ms. up the creek. here we met with We-ark-koomt whom we have usually distinguished by the name of the bighorn Cheif from the circumstance of his always wearing a horn of that animal suspended by a cord to he left arm. he is the 1st…",
+     "from": 1360,
+     "from_label": "Chapter 1359"
+    }
+   ]
+  },
+  {
+   "chapter": 1369,
+   "label": "Chapter 1368",
+   "people": [
+    {
+     "name": "Sticks",
+     "also": [],
+     "line": "…of Smoke from the Bars when the wind Blows, the Sand being fine and containing a breat perpotion of earth and when it lights it Sticks to every thing it touches at this time the grass is white S 48° 3 miles to a point of willows on the S.",
+     "from": 215,
+     "from_label": "Chapter 214"
+    }
+   ]
+  },
+  {
+   "chapter": 1370,
+   "label": "Chapter 1369",
+   "people": [
+    {
+     "name": "Cutnose",
+     "also": [],
+     "line": "…our horses on his return and took charge of them, that about this time the Cutnose or Neeshneparkkeook and Tun-nach'-emoo-tools or the broken arm returned from a war excurtion against the Shoshonees on the South branch of Lewis's…",
+     "from": 1370,
+     "from_label": "Chapter 1369"
+    }
+   ]
+  },
+  {
+   "chapter": 1377,
+   "label": "Chapter 1376",
+   "people": [
+    {
+     "name": "M. Geo",
+     "also": [],
+     "line": "…is not very common but We have Seen 3 instances of it among the Chopunnish. a very extroadinery complnt. about 3 P.M. Geo. drewyer arived with 2 deer which he had killed. he informed us that the Snow Still Continued to cover the plains.",
+     "from": 1377,
+     "from_label": "Chapter 1376"
+    }
+   ]
+  },
+  {
+   "chapter": 1383,
+   "label": "Chapter 1382",
+   "people": [
+    {
+     "name": "M Labiech",
+     "also": [],
+     "line": "…it to remain about 3 hours when they took it out fit for use. at 6 oClock P M Labiech returned and informed us that he had killed a female Bear and two Cubs, at a long distance from Camp towards the mountains. he brought in two large…",
+     "from": 1383,
+     "from_label": "Chapter 1382"
+    }
+   ]
+  },
+  {
+   "chapter": 1391,
+   "label": "Chapter 1390",
+   "people": [
+    {
+     "name": "M Jo",
+     "also": [],
+     "line": "…as all communication is cut off between us and the nativs on the opposit Side of the river, we cannot Say by whome or for what service that lodge has been errected as no one has been near it Since it was errected this morning. at 3 P M Jo.",
+     "from": 1391,
+     "from_label": "Chapter 1390"
+    }
+   ]
+  },
+  {
+   "chapter": 1393,
+   "label": "Chapter 1392",
+   "people": [
+    {
+     "name": "M. Potts",
+     "also": [
+      "Potts"
+     ],
+     "line": "Potts",
+     "from": 9,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 1395,
+   "label": "Chapter 1394",
+   "people": [
+    {
+     "name": "M Frazur",
+     "also": [],
+     "line": "Several Indians came to the opposit side of the River and viewed us some time. at 5 P M Frazur who had leave to go to the Village returned with Some roots which he had purchased. cloudy &c.",
+     "from": 1395,
+     "from_label": "Chapter 1394"
+    }
+   ]
+  },
+  {
+   "chapter": 1403,
+   "label": "Chapter 1402",
+   "people": [
+    {
+     "name": "Contracted",
+     "also": [],
+     "line": "I Saw a man who had his knee Contracted who had previously applyed to me for Some Medisene, that if he would fournish another Canoe I would give him Some Medisene. he readily Consented and went himself with his Canoe by means of which we…",
+     "from": 1351,
+     "from_label": "Chapter 1350"
+    }
+   ]
+  },
+  {
+   "chapter": 1406,
+   "label": "Chapter 1405",
+   "people": [
+    {
+     "name": "M. Joseph",
+     "also": [],
+     "line": "…sulpher and Creem of tartar & some portable soupe and directed them to take him home. they seemed unwilling to comply with the latter part of the injunction for they consumed the day and remained with us all night. at 1 P.M. Joseph and R.",
+     "from": 1406,
+     "from_label": "Chapter 1405"
+    }
+   ]
+  },
+  {
+   "chapter": 1409,
+   "label": "Chapter 1408",
+   "people": [
+    {
+     "name": "Mound",
+     "also": [],
+     "line": "Fields & Shannon had brough in. from the Mound to the Hill S.",
+     "from": 221,
+     "from_label": "Chapter 220"
+    }
+   ]
+  },
+  {
+   "chapter": 1411,
+   "label": "Chapter 1410",
+   "people": [
+    {
+     "name": "Cotter",
+     "also": [],
+     "line": "Fields & Cotter to hunt Elk & Labich to kill some Brant for our brackfast The Morning Cleared up fare and we proceeded on by the Same rout we went out, at the River we found no Indians. made a raft & Ruben Fields Crossed and took over a…",
+     "from": 1012,
+     "from_label": "Chapter 1011"
+    }
+   ]
+  },
+  {
+   "chapter": 1412,
+   "label": "Chapter 1411",
+   "people": [
+    {
+     "name": "Lizzard",
+     "also": [],
+     "line": "The reptiles of this country are the rattlesnake garter snake and the common brown Lizzard.",
+     "from": 1248,
+     "from_label": "Chapter 1247"
+    }
+   ]
+  },
+  {
+   "chapter": 1420,
+   "label": "Chapter 1419",
+   "people": [
+    {
+     "name": "Hohastillpilp",
+     "also": [],
+     "line": "…ourselves that Tunnachemootoolt, Neeshneparkkeeook, Yoomparkkartim and Hohastillpilp were the principal Cheif of the Chopunnish nation and ranked in the order here mentioned; as all those cheifs were present in our lodge we…",
+     "from": 1376,
+     "from_label": "Chapter 1375"
+    },
+    {
+     "name": "Wizer",
+     "also": [],
+     "line": "…when it Cleared off and became fair-. we Sent Shabono, Thomson, Potts, Hall & Wizer over to the Villages above to purchase Some roots to eate with our pore bear meat, for which purchase we gave them a fiew Awls, Knitting pins, & arm bans…",
+     "from": 1393,
+     "from_label": "Chapter 1392"
+    }
+   ]
+  },
+  {
+   "chapter": 1422,
+   "label": "Chapter 1421",
+   "people": [
+    {
+     "name": "Flatheads",
+     "also": [],
+     "line": "…in order to collect and join other bands either of their own nation or the Flatheads, and having become sufficiently strong as they conceive venture on the Eastern side of the Rockey mountains into the plains, where the buffaloe…",
+     "from": 849,
+     "from_label": "Chapter 848"
+    }
+   ]
+  },
+  {
+   "chapter": 1439,
+   "label": "Chapter 1438",
+   "people": [
+    {
+     "name": "Whitehouse",
+     "also": [],
+     "line": "…on the ice to joine those that passed yesterday, we Sent Sergt Pryor and five men with those indians to hunt one of our hunters Sent out Several days arived & informs that one Man (Whitehouse) is frost bit and Can't walk home- H2 anchor",
+     "from": 473,
+     "from_label": "Chapter 472"
+    }
+   ]
+  },
+  {
+   "chapter": 1457,
+   "label": "Chapter 1456",
+   "people": [
+    {
+     "name": "Shoshones",
+     "also": [],
+     "line": "…hunters returned this evening with two deer. from what has been said of the Shoshones it will be readily perceived that they live in a wretched stait of poverty. yet notwithstanding their extreem poverty they are not only cheerfull but…",
+     "from": 849,
+     "from_label": "Chapter 848"
+    }
+   ]
+  },
+  {
+   "chapter": 1460,
+   "label": "Chapter 1459",
+   "people": [
+    {
+     "name": "Dinner",
+     "also": [],
+     "line": "…Verry bad Sand bar of Several ms. in extent, which we named Sand C here my Servent York Swam to the Sand bar to geather greens for our Dinner and returnd with a Sufficent quantity wild Creases or Teng grass, we passed up for 2 ms on the L.",
+     "from": 51,
+     "from_label": "Chapter 50"
+    }
+   ]
+  },
+  {
+   "chapter": 1463,
+   "label": "Chapter 1462",
+   "people": [
+    {
+     "name": "M. Drewyer Shannon",
+     "also": [],
+     "line": "…that manner kill them with more facility and ease. the indians pursue the game so much on horseback in this neighbourhood that it is very shye. our hunters killed 4 deer and a bear today. at 4 P.M. Drewyer Shannon and Whitehouse returned.",
+     "from": 1463,
+     "from_label": "Chapter 1462"
+    }
+   ]
+  },
+  {
+   "chapter": 1464,
+   "label": "Chapter 1463",
+   "people": [
+    {
+     "name": "M. Shannon Drewyer",
+     "also": [],
+     "line": "…and in that manner kill them with more facillity and ease. the indians pursue the game So much on horse back in this neighbourhood that it is very Shye. our hunters killed ____ deer today. at 4 P.M. Shannon Drewyer & Whitehouse returned.",
+     "from": 1464,
+     "from_label": "Chapter 1463"
+    }
+   ]
+  },
+  {
+   "chapter": 1472,
+   "label": "Chapter 1471",
+   "people": [
+    {
+     "name": "Bears Oil",
+     "also": [
+      "Bears"
+     ],
+     "line": "…goose & Pheasent, one man giged a Salmon trout which we had fried in a little Bears oil which a Chief gave us yesterday and I think the finest fish I ever tasted, Saw great numbers of white Crams flying in Different directions verry high.",
+     "from": 961,
+     "from_label": "Chapter 960"
+    }
+   ]
+  },
+  {
+   "chapter": 1480,
+   "label": "Chapter 1479",
+   "people": [
+    {
+     "name": "Mr. Heney",
+     "also": [],
+     "line": "…Mandans and thence to the British posts on the Assinniboin with a letter to Mr. Heney whom we wish to engage to prevail on the Sioux Chefs to join us on the Missouri, and accompany them with us to the seat of the general government.…",
+     "from": 1480,
+     "from_label": "Chapter 1479"
+    }
+   ]
+  },
+  {
+   "chapter": 1546,
+   "label": "Chapter 1545",
+   "people": [
+    {
+     "name": "Labeech",
+     "also": [],
+     "line": "Labeech do do S R Peter Crusatte do do S R J.",
+     "from": 1020,
+     "from_label": "Chapter 1019"
+    }
+   ]
+  },
+  {
+   "chapter": 1549,
+   "label": "Chapter 1548",
+   "people": [
+    {
+     "name": "Study",
+     "also": [],
+     "line": "…the largest of those trees and lash them together which will Cause them to be Study and fully Sufficient to take my Small party & Self with what little baggage we have down this river. had handles put in the 3 Axes and after Sharpening…",
+     "from": 1544,
+     "from_label": "Chapter 1543"
+    }
+   ]
+  },
+  {
+   "chapter": 1567,
+   "label": "Chapter 1566",
+   "people": [
+    {
+     "name": "Clerks",
+     "also": [],
+     "line": "Clerks visited me (one of the hoses the Sous robed a fiew Days past belonged to this man) The after part of the day fair, H2 anchor",
+     "from": 512,
+     "from_label": "Chapter 511"
+    },
+    {
+     "name": "Mr. Coartong",
+     "also": [],
+     "line": "The Tetons gave Mr. Coartong Some fiew robes for the articles they took from him.",
+     "from": 1567,
+     "from_label": "Chapter 1566"
+    },
+    {
+     "name": "Mr. Deurion",
+     "also": [],
+     "line": "…board of which was a Chief of the Ricaras, that he met the Yankton Chiefs with Mr. Deurion, McClellen & Several other traders on their way down. that the Mandans and Menitarrais wer at war with the Ricaras and had killed two of the…",
+     "from": 1567,
+     "from_label": "Chapter 1566"
+    },
+    {
+     "name": "Mr. McKenzey",
+     "also": [],
+     "line": "…&c and had prohibited the N W. traders from Comeing to the Missouri to trade. they have latterly killed one Trader near the Mous River and are now in wait for Mr. McKenzey one of the Clerks who have been for a long time with Menetarias.",
+     "from": 1567,
+     "from_label": "Chapter 1566"
+    }
+   ]
+  },
+  {
+   "chapter": 1570,
+   "label": "Chapter 1569",
+   "people": [
+    {
+     "name": "Children",
+     "also": [],
+     "line": "Children When we Sent the 4 men to your towns, we expected to See & Speake with the Mahas by the time you would arrive and to lay the foundation of a peace between you and them",
+     "from": 207,
+     "from_label": "Chapter 206"
+    },
+    {
+     "name": "Scioux",
+     "also": [],
+     "line": "Haney to endeaver to get Some of the principal Chiefs of the Scioux to accompany us to the Seat of our government &. we divide the Loading and apportion the horses.",
+     "from": 1481,
+     "from_label": "Chapter 1480"
+    },
+    {
+     "name": "Menetarias",
+     "also": [],
+     "line": "…&c and had prohibited the N W. traders from Comeing to the Missouri to trade. they have latterly killed one Trader near the Mous River and are now in wait for Mr. McKenzey one of the Clerks who have been for a long time with Menetarias.",
+     "from": 1567,
+     "from_label": "Chapter 1566"
+    }
+   ]
+  },
+  {
+   "chapter": 1571,
+   "label": "Chapter 1570",
+   "people": [
+    {
+     "name": "Menetarras",
+     "also": [],
+     "line": "S. with horses and dogs loaded going down, those are a part of the Menetarras who camped a little above this with the Ossinniboins at the mouth of the little Missouri all the latter part of the winter we Camped on the S.",
+     "from": 582,
+     "from_label": "Chapter 581"
+    },
+    {
+     "name": "Sieux",
+     "also": [],
+     "line": "…that they were afraid to Send any one for fear of their being killed by the Sieux. after Smoking a pipe and relateing Some passages I recrossed to our Camp-. being informed by one of our enterpreters that the 2d Chief of the Mandans…",
+     "from": 1571,
+     "from_label": "Chapter 1570"
+    }
+   ]
+  },
+  {
+   "chapter": 1572,
+   "label": "Chapter 1571",
+   "people": [
+    {
+     "name": "Cherry",
+     "also": [],
+     "line": "5th Village Ad hako ho pin nee Little Wolfs medisons Ar-rat-toe-no mook-gu (man wolf Chief) (at war) Cal-tar co ta—(Cherry grows on a bush) old Chief and father to the above mentd.",
+     "from": 376,
+     "from_label": "Chapter 375"
+    }
+   ]
+  },
+  {
+   "chapter": 1573,
+   "label": "Chapter 1572",
+   "people": [
+    {
+     "name": "Child",
+     "also": [],
+     "line": "Mabie we will not tell the trooth, as to the Child perhaps they will not wish to go.",
+     "from": 341,
+     "from_label": "Chapter 340"
+    }
+   ]
+  },
+  {
+   "chapter": 1575,
+   "label": "Chapter 1574",
+   "people": [
+    {
+     "name": "Capt. Lewis'es",
+     "also": [],
+     "line": "Capt. Lewis'es wounds are heeling very fast, I am much in hope of his being able to walk in 8 or 10 days-. at 4 P.",
+     "from": 1575,
+     "from_label": "Chapter 1574"
+    }
+   ]
+  },
+  {
+   "chapter": 1577,
+   "label": "Chapter 1576",
+   "people": [
+    {
+     "name": "Sieoux",
+     "also": [],
+     "line": "…further informs that the Party which Robed us of the 2 horses laterly were all Sieoux 100 in number, they Called at the Ricaras on their return, the Ricares being displeased at their Conduct would not give them any thing to eate, that…",
+     "from": 524,
+     "from_label": "Chapter 523"
+    },
+    {
+     "name": "Chyennes",
+     "also": [],
+     "line": "…he had opened his ears and followed our Councils, he had made peace with the Chyennes and rocky mountains indians, and repieted the same objecctions as mentioned. that he went to war against none and was willing to receive all nations…",
+     "from": 1571,
+     "from_label": "Chapter 1570"
+    },
+    {
+     "name": "Seeoux",
+     "also": [],
+     "line": "The Seeoux they Said they had no dependance in and Should kill them whenever they Came into their Country to do them harm &c.",
+     "from": 1573,
+     "from_label": "Chapter 1572"
+    },
+    {
+     "name": "M. Met",
+     "also": [],
+     "line": "…and we Set out at 5 a.m. over took Sergt. ordway with wood for oars &c. at 8 A.M. Met three french men Comeing up, they proved to be three men from the Ricaras two of them Reevea & Greinyea wintered with us at the mandans in 1804 we Came…",
+     "from": 1577,
+     "from_label": "Chapter 1576"
+    }
+   ]
+  },
+  {
+   "chapter": 1584,
+   "label": "Chapter 1583",
+   "people": [
+    {
+     "name": "Joseph Feild",
+     "also": [],
+     "line": "I begin to entertain strong hope of his restoration by these sweats. in the evening Joseph Feild returned in surch of his horses which had left them last evening and returned to camp.",
+     "from": 1414,
+     "from_label": "Chapter 1413"
+    }
+   ]
+  },
+  {
+   "chapter": 1586,
+   "label": "Chapter 1585",
+   "people": [
+    {
+     "name": "Jo Field",
+     "also": [],
+     "line": "Saturday 30th of August 1806 Capt. Lewis is mending Slowly. we set out at the usial hour and proceeded on very well a fiew miles Jo Field who was on the Shore being behind I derected one of the Small Canoes with R.",
+     "from": 1586,
+     "from_label": "Chapter 1585"
+    }
+   ]
+  },
+  {
+   "chapter": 1590,
+   "label": "Chapter 1589",
+   "people": [
+    {
+     "name": "Mr. Aires",
+     "also": [],
+     "line": "I set up late and partook of the tent of Mr. Aires which was dry.",
+     "from": 1590,
+     "from_label": "Chapter 1589"
+    },
+    {
+     "name": "Mr. James Airs",
+     "also": [],
+     "line": "…men of these boats Saluted us with their Small arms I landed & was met by a Mr. James Airs from Mackanaw by way of Prarie Dechien and St. Louis. this Gentleman is of the house of Dickson & Co. of Prarie de Chian who has a Licence to…",
+     "from": 1590,
+     "from_label": "Chapter 1589"
+    },
+    {
+     "name": "Mr. Burr",
+     "also": [],
+     "line": "…in the Mediteranean, Two British Ships of the line had fired on an American Ship in the port of New York, and killed the Capts. brother. 2 Indians had been hung in St. Louis for murder and several others in jale. and that Mr. Burr & Genl.",
+     "from": 1590,
+     "from_label": "Chapter 1589"
+    }
+   ]
+  },
+  {
+   "chapter": 1591,
+   "label": "Chapter 1590",
+   "people": [
+    {
+     "name": "Sleep",
+     "also": [],
+     "line": "Guilty of Lying Down, and not Guilty, of Going to Sleep.",
+     "from": 125,
+     "from_label": "Chapter 124"
+    },
+    {
+     "name": "Mr. McClellin",
+     "also": [],
+     "line": "…and in a direction towards the Mahar village which induced us to suspect that Mr. McClellin who we was informed was on his way up to trade with the Mahars had arived at the Creek below and that those reports of Guns was Some of his party…",
+     "from": 1591,
+     "from_label": "Chapter 1590"
+    }
+   ]
+  },
+  {
+   "chapter": 1592,
+   "label": "Chapter 1591",
+   "people": [
+    {
+     "name": "Mahars",
+     "also": [],
+     "line": "Sunday May 27th as we were Setting out this morning two Canoos loaded with Bever elk Deer Skins & Buffalow Robes, from the Mahars nation, they inform that they left that place 2 months, a gentle Breese from the S.",
+     "from": 32,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 1593,
+   "label": "Chapter 1592",
+   "people": [
+    {
+     "name": "Mr. Ag",
+     "also": [],
+     "line": "…on a head with derections to hunt in two bottoms below, and after a delay of half an hour proceeded on wind-hard a head at the lower point 7 of Pelecan Island a little above the Petite River de Seeoux we met a tradeing boat of Mr. Ag.",
+     "from": 1593,
+     "from_label": "Chapter 1592"
+    }
+   ]
+  },
+  {
+   "chapter": 1597,
+   "label": "Chapter 1596",
+   "people": [
+    {
+     "name": "Mr. Alexander La",
+     "also": [],
+     "line": "…and proceeded on very well with wind moderately a head at ____ P M we met a Mr. Alexander La fass and three french men from St. Louis in a Small perogue on his way to the River Platt to trade with the Pania Luup or Wolf Indians. this…",
+     "from": 1597,
+     "from_label": "Chapter 1596"
+    },
+    {
+     "name": "Mr. Pike",
+     "also": [],
+     "line": "Wilkinson and all the troops had decended the Mississippi and Mr. Pike and young Mr. Wilkinson had Set out on an expedition up the Arkansaw river or in that direction after a delay of half an hour we proceedd on about 3 miles and met a…",
+     "from": 1597,
+     "from_label": "Chapter 1596"
+    },
+    {
+     "name": "Mr. Wilkinson",
+     "also": [],
+     "line": "…and all the troops had decended the Mississippi and Mr. Pike and young Mr. Wilkinson had Set out on an expedition up the Arkansaw river or in that direction after a delay of half an hour we proceedd on about 3 miles and met a…",
+     "from": 1597,
+     "from_label": "Chapter 1596"
+    }
+   ]
+  },
+  {
+   "chapter": 1599,
+   "label": "Chapter 1598",
+   "people": [
+    {
+     "name": "Shore",
+     "also": [],
+     "line": "…Mr. Pipers Landing opposit an Island, the Boat run on Logs three times to day, owing her being too heavyly loaded a Sturn, a fair after noon, I Saw a number of Goslings to day on the Shore, the water excessively rapid, & Banks falling in-.",
+     "from": 5,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. McClellen",
+     "also": [],
+     "line": "…french men who had accompanied us as high as the Mandans he informed us that Mr. McClellen was a fiew miles below the wind blew a head Soon after we pased those perogues, we Saw a man on Shore who informed us that he was one of Mr.…",
+     "from": 1599,
+     "from_label": "Chapter 1598"
+    },
+    {
+     "name": "Mr. Choteau",
+     "also": [],
+     "line": "…well about 7 miles met 2 perogues from St. Louis one contained the property of Mr. Choteau bound to the panias on River Platt, the other going up trapping as high as the Mahars. here we met one of the french men who had accompanied us as…",
+     "from": 1599,
+     "from_label": "Chapter 1598"
+    },
+    {
+     "name": "Mr. Jo",
+     "also": [],
+     "line": "Prarie we came too here we found Mr. Jo.",
+     "from": 1599,
+     "from_label": "Chapter 1598"
+    }
+   ]
+  },
+  {
+   "chapter": 1601,
+   "label": "Chapter 1600",
+   "people": [
+    {
+     "name": "Mr. Lacroy",
+     "also": [],
+     "line": "…we met three large boats bound to the Yanktons and Mahars the property of Mr. Lacroy, Mr. Aiten & Mr. Coutau all from St. Louis, those young men received us with great friendship and pressed on us Some whisky for our men, Bisquet…",
+     "from": 1601,
+     "from_label": "Chapter 1600"
+    },
+    {
+     "name": "Mr. Aiten",
+     "also": [],
+     "line": "…three large boats bound to the Yanktons and Mahars the property of Mr. Lacroy, Mr. Aiten & Mr. Coutau all from St. Louis, those young men received us with great friendship and pressed on us Some whisky for our men, Bisquet, Pork and…",
+     "from": 1601,
+     "from_label": "Chapter 1600"
+    },
+    {
+     "name": "Mr. Coutau",
+     "also": [],
+     "line": "…boats bound to the Yanktons and Mahars the property of Mr. Lacroy, Mr. Aiten & Mr. Coutau all from St. Louis, those young men received us with great friendship and pressed on us Some whisky for our men, Bisquet, Pork and Onions, & part of…",
+     "from": 1601,
+     "from_label": "Chapter 1600"
+    }
+   ]
+  },
+  {
+   "chapter": 1603,
+   "label": "Chapter 1602",
+   "people": [
+    {
+     "name": "Mr. Bobidoux",
+     "also": [],
+     "line": "M we met young Mr. Bobidoux with a large boat of six ores and 2 Canoes, the licenes of this young man was to trade with the Panias Mahars and ottoes reather an extroadanary a license for young a man and without the Seal of the teritory…",
+     "from": 1603,
+     "from_label": "Chapter 1602"
+    },
+    {
+     "name": "Mr. Browns Signeture",
+     "also": [],
+     "line": "Mr. Browns Signeture we were not acquainted with without the Teritorial Seal. we made Some enquireys of this young man and Cautioned him against prosueing the Steps of his brother in attempting to degrade the American Charector in the eyes…",
+     "from": 1603,
+     "from_label": "Chapter 1602"
+    }
+   ]
+  },
+  {
+   "chapter": 1604,
+   "label": "Chapter 1603",
+   "people": [
+    {
+     "name": "Capt. McClellin",
+     "also": [],
+     "line": "States had yet hopes of us; we received some civilities of Capt. McClellin, he gave us Some Buisquit, Chocolate Sugar & whiskey, for which our party were in want and for which we made a return of a barrel of corn & much obliges to him.",
+     "from": 1604,
+     "from_label": "Chapter 1603"
+    },
+    {
+     "name": "Captain McClellin",
+     "also": [],
+     "line": "…velocity against the banks which cause them to fall &c. at 11 A.M. we met a Captain McClellin late a Capt. of Artily of the U States Army assending in a large boat. this gentleman an acquaintance of my friend Capt. Lewis was Somewhat…",
+     "from": 1604,
+     "from_label": "Chapter 1603"
+    }
+   ]
+  }
+ ]
+}

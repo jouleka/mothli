@@ -1,0 +1,505 @@
+{
+ "slug": "a-tale-of-two-cities",
+ "rank": 16,
+ "built": "2026-11-30",
+ "pg": 98,
+ "title": "A Tale of Two Cities",
+ "author": "Charles Dickens",
+ "blurb": "\"A Tale of Two Cities\" by Charles Dickens is a historical novel published in 1859. Set in London and Paris during the tumultuous French Revolution, it follows Dr. Alexandre Manette after his mysterious 18-year imprisonment in the Bastille and his reunion with his daughter Lucie.",
+ "genres": [
+  "Classics",
+  "Historical fiction"
+ ],
+ "minutes": 538,
+ "short": "A Tale of Two Cities",
+ "chapters": 45,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mrs. Southcott",
+     "also": [],
+     "line": "Mrs. Southcott had recently attained her five-and-twentieth blessed birthday, of whom a prophetic private in the Life Guards had heralded the sublime appearance by announcing that arrangements were made for the swallowing up of London and…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "…after which the mail was robbed in peace; that magnificent potentate, the Lord Mayor of London, was made to stand and deliver on Turnham Green, by one highwayman, who despoiled the illustrious creature in sight of all his retinue…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mr. Lorry",
+     "also": [
+      "Mr. Jarvis Lorry",
+      "Lorry"
+     ],
+     "line": "“Mr. Jarvis Lorry.”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Jerry",
+     "also": [],
+     "line": "(“I don’t like Jerry’s voice, if it is Jerry,” growled the guard to himself.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Temple Bar",
+     "also": [],
+     "line": "The real Banking-house by Temple Bar, the real business of the past day, the real strong rooms, the real express sent after him, and the real message returned, would all be there.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Miss Manette",
+     "also": [],
+     "line": "In a very few minutes the waiter came in to announce that Miss Manette had arrived from London, and would be happy to see the gentleman from Tellson’s.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Monsieur Manette",
+     "also": [],
+     "line": "Like Monsieur Manette, your father, the gentleman was of Beauvais.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Madame Defarge",
+     "also": [
+      "Monsieur Defarge",
+      "Defarge"
+     ],
+     "line": "Madame Defarge, his wife, sat in the shop behind the counter as he came in.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Mr. Cruncher",
+     "also": [],
+     "line": "The scene was Mr. Cruncher’s private lodging in Hanging-sword-alley, Whitefriars: the time, half-past seven of the clock on a windy March morning, Anno Domini seventeen hundred and eighty.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Crunches",
+     "also": [],
+     "line": "“Don’t do it!” said Mr. Crunches looking about, as if he rather expected to see the loaf disappear under the efficacy of his wife’s petitions.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Master Cruncher",
+     "also": [],
+     "line": "Master Cruncher (who was in his shirt) took this very ill, and, turning to his mother, strongly deprecated any praying away of his personal board.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Mr. Attorney-General",
+     "also": [],
+     "line": "…had gone in the general direction, recalled them, leaned back in his seat, and looked steadily at the man whose life was in his hand, as Mr. Attorney-General rose to spin the rope, grind the axe, and hammer the nails into the scaffold.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Lord Chief Justice",
+     "also": [],
+     "line": "…most kinds of debauchery and villainy were practised, and where dire diseases were bred, that came into court with the prisoners, and sometimes rushed straight from the dock at my Lord Chief Justice himself, and pulled him off the bench.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Mr. Carton",
+     "also": [
+      "Carton"
+     ],
+     "line": "Mr. Carton, who had so long sat looking at the ceiling of the court, changed neither his place nor his attitude, even in this excitement.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Doctor Manette",
+     "also": [],
+     "line": "Mr. Attorney-General now signified to my Lord, that he deemed it necessary, as a matter of precaution and form, to call the young lady’s father, Doctor Manette.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Charles Darnay",
+     "also": [
+      "Mr. Darnay"
+     ],
+     "line": "…circuitously at the understanding that the aforesaid, and over and over again aforesaid, Charles Darnay, stood there before him upon his trial; that the jury were swearing in; and that Mr. Attorney-General was making ready to speak.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Stryver",
+     "also": [],
+     "line": "My Lord inquired of Mr. Stryver (the prisoner’s counsel), whether they were next to try Mr. Carton (name of my learned friend) for treason?",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Solicitor-General",
+     "also": [],
+     "line": "Mr. Solicitor-General then, following his leader’s lead, examined the patriot: John Barsad, gentleman, by name.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Miss Lucie",
+     "also": [
+      "Lucie"
+     ],
+     "line": "“My father,” said Lucie, softly laying her hand on his.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Miss Pross",
+     "also": [],
+     "line": "It proceeded from Miss Pross, the wild red woman, strong of hand, whose acquaintance he had first made at the Royal George Hotel at Dover, and had since improved.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Solomon",
+     "also": [],
+     "line": "…into Miss Pross’s personal history had established the fact that her brother Solomon was a heartless scoundrel who had stripped her of everything she possessed, as a stake to speculate with, and had abandoned her in her poverty for…",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Art",
+     "also": [],
+     "line": "…arrangements made by his own mind—we all make such arrangements, more or less—he stationed Miss Pross much nearer to the lower Angels than many ladies immeasurably better got up both by Nature and Art, who had balances at Tellson’s.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Monseigneur",
+     "also": [],
+     "line": "Monseigneur was in his inner room, his sanctuary of sanctuaries, the Holiest of Holiests to the crowd of worshippers in the suite of rooms without.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Marquis",
+     "also": [],
+     "line": "“Pardon, Monsieur the Marquis!” said a ragged and submissive man, “it is a child.”",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Monsieur Orleans",
+     "also": [],
+     "line": "At the gallows and the wheel—the axe was a rarity—Monsieur Paris, as it was the episcopal mode among his brother Professors of the provinces, Monsieur Orleans, and the rest, to call him, presided in this dainty dress.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Monsieur Gabelle",
+     "also": [],
+     "line": "Monsieur Gabelle was the Postmaster, and some other taxing functionary united; he had come out with great obsequiousness to assist at this examination, and had held the examined by the drapery of his arm in an official manner.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Mr. Jeremiah Cruncher",
+     "also": [],
+     "line": "T o the eyes of Mr. Jeremiah Cruncher, sitting on his stool in Fleet-street with his grisly urchin beside him, a vast number and variety of objects in movement were every day presented.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Jacques",
+     "also": [],
+     "line": "“How goes it, Jacques?” said one of these three to Monsieur Defarge.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Number",
+     "also": [],
+     "line": "“Listen then, Jacques,” Number One of that name sternly interposed.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Mr. Barsad",
+     "also": [
+      "Barsad"
+     ],
+     "line": "…on the jury, like a compact suit of clothes; showing them how the patriot, Barsad, was a hired spy and traitor, an unblushing trafficker in blood, and one of the greatest scoundrels upon earth since accursed Judas—which he certainly…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Gaspard",
+     "also": [],
+     "line": "“A bad business this, madame, of Gaspard’s execution.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Love",
+     "also": [],
+     "line": "“And, O my dearest Love!” she urged, clinging nearer to him, laying her head upon his breast, and raising her eyes to his, “remember how strong we are in our happiness, and how weak he is in his misery!”",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Saint Antoine",
+     "also": [],
+     "line": "The wine was red wine, and had stained the ground of the narrow street in the suburb of Saint Antoine, in Paris, where it was spilled.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "People",
+     "also": [],
+     "line": "People understood that Tellson’s, in a stately way, tolerated the odd-job-man.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Stryver",
+     "also": [],
+     "line": "He was also in the habit of declaiming to Mrs. Stryver, over his full-bodied wine, on the arts Mrs. Darnay had once put in practice to “catch” him, and on the diamond-cut-diamond arts in himself, madam, which had rendered him “not to be…",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Foulon",
+     "also": [],
+     "line": "“Does everybody here recall old Foulon, who told the famished people that they might eat grass, and who died, and went to Hell?”",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Monsieur Heretofore",
+     "also": [],
+     "line": "“June 21, 1792. “ Monsieur Heretofore The Marquis .",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Evrémonde",
+     "also": [],
+     "line": "To Monsieur heretofore the Marquis St. Evrémonde, of France.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Vengeance",
+     "also": [],
+     "line": "The short, rather plump wife of a starved grocer, and the mother of two children withal, this lieutenant had already earned the complimentary name of The Vengeance.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Tribunal",
+     "also": [],
+     "line": "…the table, that his son-in-law was among the living prisoners, and had pleaded hard to the Tribunal—of whom some members were asleep and some awake, some dirty with murder and some clean, some sober and some not—for his life and liberty.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "President",
+     "also": [],
+     "line": "That, the man sitting as President had then informed Doctor Manette that the prisoner must remain in custody, but should, for his sake, be held inviolate in safe custody.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Jury",
+     "also": [],
+     "line": "T he dread tribunal of five Judges, Public Prosecutor, and determined Jury, sat every day.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Fairy",
+     "also": [],
+     "line": "…with her hands clasped through his arm: and he, in a tone not rising much above a whisper, began to tell her a story of a great and powerful Fairy who had opened a prison-wall and let out a captive who had once done the Fairy a service.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    },
+    {
+     "name": "King George",
+     "also": [],
+     "line": "…short and the long of it is, that I am a subject of His Most Gracious Majesty King George the Third;” Miss Pross curtseyed at the name; “and as such, my maxim is, Confound their politics, Frustrate their knavish tricks, On him our hopes…",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Sheep",
+     "also": [],
+     "line": "Sheep was a cant word of the time for a spy, under the gaolers.",
+     "from": 38,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Spy",
+     "also": [],
+     "line": "My Spy will find a place for me.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  }
+ ]
+}

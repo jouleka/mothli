@@ -1,0 +1,149 @@
+{
+ "slug": "red-nails",
+ "rank": 212,
+ "built": "2026-11-30",
+ "pg": 32759,
+ "title": "Red Nails",
+ "author": "Robert E. Howard",
+ "blurb": "\"Red Nails\" by Robert E. Howard is a novella serialized in Weird Tales magazine from July to October 1936. It follows Conan the Cimmerian and warrior Valeria as they discover Xuchotl, a mysterious jade city enclosed by an emerald dome.",
+ "genres": [
+  "Adventure",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 134,
+ "short": "Red Nails",
+ "chapters": 7,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Conan",
+     "also": [],
+     "line": "Nearly four years ago, WEIRD TALES published a story called \"The Phoenix on the Sword,\" built around a barbarian adventurer named Conan, who had become king of a country by sheer force of valor and brute strength.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Valeria",
+     "also": [],
+     "line": "And that was as it should have been, because this was Valeria of the Red Brotherhood, whose deeds are celebrated in song and ballad wherever seafarers gather.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Zarallo",
+     "also": [],
+     "line": "Did you really follow me from Zarallo's camp, or were you whipped forth for a rogue?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Techotl",
+     "also": [],
+     "line": "She turned toward the skull, which still glowed and pulsed on the floor, and was reaching a booted toe tentatively toward it, when the man who called himself Techotl sprang forward with a cry.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Xotalanc",
+     "also": [],
+     "line": "The wizards of Xotalanc understand its secret—they found it in the catacombs, where lie the bones of terrible kings who ruled in Xuchotl in the black centuries of the past.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Prince Olmec",
+     "also": [
+      "Olmec"
+     ],
+     "line": "Olmec shall tell you all when we reach Tecuhltli.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Xotalancas",
+     "also": [],
+     "line": "I and this man who lies with his throat cut came into the Halls of Science to try and ambush some of the Xotalancas.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Tolkemec",
+     "also": [],
+     "line": "…our fathers slew the people of Xuchotl, all except a hundred which were given living into the hands of Tolkemec, who had been their slave; and for many days and nights the halls re-echoed to their screams under the agony of his tortures.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Tascela",
+     "also": [],
+     "line": "His eyes kept wandering to Tascela, but the princess had eyes only for his white-skinned companion.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Yasala",
+     "also": [],
+     "line": "Tascela leaned back in her seat, whispering to the sullen-faced maid, Yasala, who leaned over her shoulder, her ear to the princess' moving lips.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Tecuhltli",
+     "also": [],
+     "line": "How you came here I do not know, but if you were a goddess or a demon, come to aid Tecuhltli, you would know all the things you have asked me.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Topal",
+     "also": [],
+     "line": "As they stooped to pick up a woman who had been stunned by a war-club, Olmec's beard brushed Topal's ear.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Yanath",
+     "also": [],
+     "line": "To Yanath and Topal that bronze door was like the portal of hell.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Xatmec",
+     "also": [],
+     "line": "\"Why,\" returned Xatmec, \"we will drive red nails for them all.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  }
+ ]
+}

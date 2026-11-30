@@ -1,0 +1,4558 @@
+{
+ "slug": "vanity-fair",
+ "rank": 148,
+ "built": "2026-11-30",
+ "pg": 599,
+ "title": "Vanity Fair",
+ "author": "William Makepeace Thackeray",
+ "blurb": "\"Vanity Fair\" by William Makepeace Thackeray is a novel published serially from 1847 to 1848. Set during and after the Napoleonic Wars, it follows two contrasting women: the cunning, ambitious Becky Sharp, who schemes her way through society despite having no money, and the gentle, wealthy Amelia…",
+ "genres": [
+  "Classics",
+  "Historical fiction"
+ ],
+ "minutes": 1177,
+ "short": "Vanity Fair",
+ "chapters": 67,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Miss Amelia",
+     "also": [
+      "Miss Amelia Sedley",
+      "Amelia"
+     ],
+     "line": "In leaving the Mall, Miss Amelia carries with her the hearts of her companions, and the affectionate regards of her mistress, who has the honour to subscribe herself,",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Becky",
+     "also": [],
+     "line": "\"Well, sister, it's only two-and-ninepence, and poor Becky will be miserable if she don't get one.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Sharp",
+     "also": [],
+     "line": "Miss Sedley's papa was a merchant in London, and a man of some wealth; whereas Miss Sharp was an articled pupil, for whom Miss Pinkerton had done, as she thought, quite enough, without conferring upon her at parting the high honour of the…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Briggs",
+     "also": [],
+     "line": "Even envious Miss Briggs never spoke ill of her; high and mighty Miss Saltire (Lord Dexter's granddaughter) allowed that her figure was genteel; and as for Miss Swartz, the rich woolly-haired mulatto from St. Kitt's, on the day Amelia went…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Sedley",
+     "also": [],
+     "line": "\"It is Mrs. Sedley's coach, sister,\" said Miss Jemima.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Pinkerton",
+     "also": [
+      "Miss Jemima Pinkerton",
+      "Miss Jemima"
+     ],
+     "line": "…and on one sunshiny morning in June, there drove up to the great iron gate of Miss Pinkerton's academy for young ladies, on Chiswick Mall, a large family coach, with two fat horses in blazing harness, driven by a fat coachman in a…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Sedley",
+     "also": [],
+     "line": "…which become her birth and station, will not be found wanting in the amiable Miss Sedley, whose INDUSTRY and OBEDIENCE have endeared her to her instructors, and whose delightful sweetness of temper has charmed her AGED and her YOUTHFUL…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Swartz",
+     "also": [],
+     "line": "…who had just arrived; and there was such a scuffling, and hugging, and kissing, and crying, with the hysterical YOOPS of Miss Swartz, the parlour-boarder, from her room, as no pen can depict, and as the tender heart would fain pass over.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Sambo",
+     "also": [
+      "Sambo"
+     ],
+     "line": "\"Sambo, the black servant, has just rung the bell; and the coachman has a new red waistcoat.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Jemima",
+     "also": [],
+     "line": "\"Say a bouquet, sister Jemima, 'tis more genteel.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Minerva",
+     "also": [],
+     "line": "…species; and deserved not only all that Miss Pinkerton said in her praise, but had many charming qualities which that pompous old Minerva of a woman could not see, from the differences of rank and age between her pupil and herself.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Doctor Johnson",
+     "also": [
+      "Doctor Samuel Johnson"
+     ],
+     "line": "…all the necessary preparations incident to Miss Sedley's departure, Miss Jemima?\" asked Miss Pinkerton herself, that majestic lady; the Semiramis of Hammersmith, the friend of Doctor Johnson, the correspondent of Mrs. Chapone herself.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Saltire",
+     "also": [],
+     "line": "Even envious Miss Briggs never spoke ill of her; high and mighty Miss Saltire (Lord Dexter's granddaughter) allowed that her figure was genteel; and as for Miss Swartz, the rich woolly-haired mulatto from St. Kitt's, on the day Amelia went…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Laura Martin",
+     "also": [],
+     "line": "For three days before, little Laura Martin, the orphan, followed her about like a little dog.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Chapone",
+     "also": [],
+     "line": "…all the necessary preparations incident to Miss Sedley's departure, Miss Jemima?\" asked Miss Pinkerton herself, that majestic lady; the Semiramis of Hammersmith, the friend of Doctor Johnson, the correspondent of Mrs. Chapone herself.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Birch",
+     "also": [],
+     "line": "…the establishment, or when they were about to be married, and once, when poor Miss Birch died of the scarlet fever, was Miss Pinkerton known to write personally to the parents of her pupils; and it was Jemima's opinion that if anything…",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Rebecca Sharp",
+     "also": [
+      "Rebecca",
+      "Miss Rebecca Sharp"
+     ],
+     "line": "\"How could you do so, Rebecca?\" at last she said, after a pause.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Sedley",
+     "also": [],
+     "line": "She was quite disappointed that Mr. Sedley was not married; she was sure Amelia had said he was, and she doted so on little children.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Joseph Sedley",
+     "also": [
+      "Joseph",
+      "Mr. Joseph Sedley"
+     ],
+     "line": "Could she not spare it? and had not her brother Joseph just brought her two from India?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir Pitt Crawley",
+     "also": [],
+     "line": "…remove this rebel, this monster, this serpent, this firebrand; and hearing about this time that Sir Pitt Crawley's family was in want of a governess, she actually recommended Miss Sharp for the situation, firebrand and serpent as she was.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Rebecca",
+     "also": [],
+     "line": "Miss Rebecca was not, then, in the least kind or placable.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Dr. Raine",
+     "also": [],
+     "line": "Dr. Raine and his rod were just as awful to him in his heart, then, at sixty-eight, as they had been at thirteen.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Crisp",
+     "also": [],
+     "line": "…affair, the tart-woman hinted to somebody, who took an affidavit of the fact to somebody else, that there was a great deal more than was made public regarding Mr. Crisp and Miss Sharp, and that his letter was in answer to another letter).",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Jemmy",
+     "also": [],
+     "line": "…at Chiswick; after which she brought back Jemima, and erected another doll as Miss Jemmy: for though that honest creature had made and given her jelly and cake enough for three children, and a seven-shilling piece at parting, the girl's…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Sedley Prepare",
+     "also": [],
+     "line": "In Which Miss Sharp and Miss Sedley Prepare to Open the Campaign",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Crump",
+     "also": [],
+     "line": "…what on earth was to have prevented us from putting up Miss Swartz, or Miss Crump, or Miss Hopkins, as heroine in her place!) it could not be expected that every one should be of the humble and gentle temper of Miss Amelia Sedley…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Hopkins",
+     "also": [],
+     "line": "…earth was to have prevented us from putting up Miss Swartz, or Miss Crump, or Miss Hopkins, as heroine in her place!) it could not be expected that every one should be of the humble and gentle temper of Miss Amelia Sedley; should take…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Crisp",
+     "also": [],
+     "line": "Mrs. Crisp was summoned from Buxton, and abruptly carried off her darling boy; but the idea, even, of such an eagle in the Chiswick dovecot caused a great flutter in the breast of Miss Pinkerton, who would have sent away Miss Sharp but…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Swindle",
+     "also": [],
+     "line": "…when Rebecca was sixteen years old, Miss Pinkerton majestically, and with a little speech, made her a present of a doll—which was, by the way, the confiscated property of Miss Swindle, discovered surreptitiously nursing it in school-hours.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Lawrence",
+     "also": [],
+     "line": "…when they came to take their gin-and-water with their lazy, dissolute, clever, jovial senior, used regularly to ask Rebecca if Miss Pinkerton was at home: she was as well known to them, poor soul! as Mr. Lawrence or President West.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "…a great deal of conversation had taken place about the Drawing-room, and whether or not young ladies wore powder as well as hoops when presented, and whether she was to have that honour: to the Lord Mayor's ball she knew she was to go.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Joe",
+     "also": [],
+     "line": "\"You won't like EVERYTHING from India now, Miss Sharp,\" said the old gentleman; but when the ladies had retired after dinner, the wily old fellow said to his son, \"Have a care, Joe; that girl is setting her cap at you.\"",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mulligatawney",
+     "also": [],
+     "line": "…to Lance, the surgeon, who made a dead set at me in the year '4—at me and Mulligatawney, whom I mentioned to you before dinner—a devilish good fellow Mulligatawney—he's a magistrate at Budgebudge, and sure to be in council in five…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Dr. Gollop",
+     "also": [],
+     "line": "But he was always exceedingly communicative in a man's party, and has told this delightful tale many scores of times to his apothecary, Dr. Gollop, when he came to inquire about the liver and the blue-pill.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Decamp",
+     "also": [],
+     "line": "\"I'll go and see the Forty Thieves,\" said he, \"and Miss Decamp's dance\"; and he slipped away gently on the pointed toes of his boots, and disappeared, without waking his worthy parent.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Jos Sedley",
+     "also": [
+      "Mr. Jos",
+      "Jos"
+     ],
+     "line": "\"Order Mr. Jos's elephant, Sambo!\" cried the father.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Osborne",
+     "also": [],
+     "line": "\"Did you ever hear anything like your brother's eloquence?\" whispered Mr. Osborne to Amelia.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Emmy",
+     "also": [],
+     "line": "Have you and Emmy been quarrelling already with Joseph, that he wants to be off?\"",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "George Osborne",
+     "also": [],
+     "line": "\"Amelia had better write a note,\" said her father; \"and let George Osborne see what a beautiful handwriting we have brought back from Miss Pinkerton's.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mamma",
+     "also": [],
+     "line": "\"You know, her father was our drawing-master, Mamma, at Chiswick, and used to do all the best parts of our drawings.\"",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Papa",
+     "also": [],
+     "line": "\"There's a pillau, Joseph, just as you like it, and Papa has brought home the best turbot in Billingsgate.\"",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Collector",
+     "also": [],
+     "line": "…common, nor more justifiable, than maternal jealousy, yet she could not bring herself to suppose that the little, humble, grateful, gentle governess would dare to look up to such a magnificent personage as the Collector of Boggley Wollah.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Blenkinsop",
+     "also": [],
+     "line": "…of a sentimental sort, befitting the subject, was carried on between the songs, to which Sambo, after he had brought the tea, the delighted cook, and even Mrs. Blenkinsop, the housekeeper, condescended to listen on the landing-place.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Dr. Swishtail",
+     "also": [],
+     "line": "\"Well, do you remember coming down in a gig to Dr. Swishtail's to see me, before you went to India, and giving me half a guinea and a pat on the head?",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Cutler",
+     "also": [],
+     "line": "\"She's devilish like Miss Cutler that I used to meet at Dumdum, only fairer.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Sir Something Crawley",
+     "also": [],
+     "line": "\"Never mind about telling that; but persuade Mamma to write to Sir Something Crawley for leave of absence for poor dear Rebecca: here she comes, her eyes red with weeping.\"",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Sed",
+     "also": [],
+     "line": "\"You don't suppose that I'm going, Mrs. Sed?\" said her husband, \"and that a woman of your years and size is to catch cold, in such an abominable damp place?\"",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lord Minto",
+     "also": [],
+     "line": "…contrivances; and he was very witty regarding the number of Scotchmen whom Lord Minto, the Governor-General, patronised; and then he described a tiger-hunt; and the manner in which the mahout of his elephant had been pulled off his…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Lee",
+     "also": [],
+     "line": "(And I think for a kiss from such a dear creature as Amelia, I would purchase all Mr. Lee's conservatories out of hand.)",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "William Dobbin",
+     "also": [
+      "Captain William Dobbin",
+      "Mr. William Dobbin",
+      "William"
+     ],
+     "line": "…that Mr. Cuff, on a sunshiny afternoon, was in the neighbourhood of poor William Dobbin, who was lying under a tree in the playground, spelling over a favourite copy of the Arabian Nights which he had apart from the rest of the…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Captain Dobbin",
+     "also": [],
+     "line": "\"I don't care about Captain Dobbin's complexion,\" she said, \"or about his awkwardness.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Cuff",
+     "also": [
+      "Cuff",
+      "Mr. Reginald Cuff"
+     ],
+     "line": "Cuff, the unquestioned king of the school, ruled over his subjects, and bullied them, with splendid superiority.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Dobbin",
+     "also": [],
+     "line": "But he never meddled personally with the grocer's boy after that; though we must do him the justice to say he always spoke of Mr. Dobbin with contempt behind his back.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Figs",
+     "also": [],
+     "line": "Figs, alone in the schoolroom, was blundering over a home letter; when Cuff, entering, bade him go upon some message, of which tarts were probably the subject.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lieutenant Osborne",
+     "also": [],
+     "line": "So that Lieutenant Osborne, when coming to Russell Square on the day of the Vauxhall party, said to the ladies, \"Mrs. Sedley, Ma'am, I hope you have room; I've asked Dobbin of ours to come and dine here, and go with us to Vauxhall.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Kean",
+     "also": [],
+     "line": "He had been to the Opera, and knew the merits of the principal actors, preferring Mr. Kean to Mr. Kemble.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lady Dobbin",
+     "also": [],
+     "line": "Lady Dobbin was at Highbury last night with three of them.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Colonel Dobbin",
+     "also": [],
+     "line": "Colonel Dobbin's corps, in which old Mr. Osborne himself was but an indifferent corporal, had been reviewed by the Sovereign and the Duke of York; and the colonel and alderman had been knighted.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Prince Ahmed",
+     "also": [],
+     "line": "…world, and was away with Sindbad the Sailor in the Valley of Diamonds, or with Prince Ahmed and the Fairy Peribanou in that delightful cavern where the Prince found her, and whither we should all like to make a tour; when shrill cries, as…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Doctor Swishtail",
+     "also": [],
+     "line": "…book the Eton Latin Grammar, was compelled to remain among the very last of Doctor Swishtail's scholars, and was \"taken down\" continually by little fellows with pink faces and pinafores when he marched up with the lower form, a giant…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Kemble",
+     "also": [],
+     "line": "He had been to the Opera, and knew the merits of the principal actors, preferring Mr. Kean to Mr. Kemble.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mrs. Flamingo",
+     "also": [],
+     "line": "\"Over Mrs. Flamingo's crimson silk gown,\" said good-natured Mrs. Sedley.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lord Wellington",
+     "also": [],
+     "line": "They talked about war and glory, and Boney and Lord Wellington, and the last Gazette.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. George",
+     "also": [],
+     "line": "\"Joke away, Mr. George; there's nobody to defend ME.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Brush",
+     "also": [],
+     "line": "…away the page, Mr. Sambo's aide-de-camp, to Mr. Joseph's lodgings, to ask for some book he had promised, and how he was; and the reply through Jos's man, Mr. Brush, was, that his master was ill in bed, and had just had the doctor with him.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Madame Saqui",
+     "also": [],
+     "line": "…amidst jumping, thumping and laughter; the signal which announced that Madame Saqui was about to mount skyward on a slack-rope ascending to the stars; the hermit that always sat in the illuminated hermitage; the dark walks, so…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mrs. Salmon",
+     "also": [],
+     "line": "…white cashmere shawl, and having attended under the gilt cockle-shell, while Mrs. Salmon performed the Battle of Borodino (a savage cantata against the Corsican upstart, who had lately met with his Russian reverses)—Mr. Dobbin tried to…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Dr. Lempriere",
+     "also": [],
+     "line": "…of wine the cause of the demise of Alexander the Great, or, at least, does not Dr. Lempriere say so?—so did this bowl of rack punch influence the fates of all the principal characters in this \"Novel without a Hero,\" which we are now…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Hosbin",
+     "also": [],
+     "line": "A momentary smile flickered over Mr. Brush's features as he spoke; instantly, however, they relapsed into their usual unfathomable calm, as he flung open the drawing-room door, and announced \"Mr. Hosbin.\"",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Doctor Gollop",
+     "also": [],
+     "line": "Osborne said to his friend's remonstrances, when they quitted the invalid, leaving him under the hands of Doctor Gollop.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Sister Anne",
+     "also": [],
+     "line": "\"Sister Anne is on the watch-tower,\" said he to Amelia, \"but there's nobody coming\"; and laughing and enjoying the joke hugely, he described in the most ludicrous terms to Miss Sedley, the dismal condition of her brother.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Sir Pitt",
+     "also": [],
+     "line": "Sir Pitt was first married to Grizzel, sixth daughter of Mungo Binkie, Lord Binkie, and cousin, in consequence, of Mr. Dundas.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Baronet",
+     "also": [],
+     "line": "…Crawley (named after the great Commoner) was the son of Walpole Crawley, first Baronet, of the Tape and Sealing-Wax Office in the reign of George II., when he was impeached for peculation, as were a great number of other honest gentlemen…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Lady Crawley",
+     "also": [],
+     "line": "The bed and chamber were so funereal and gloomy, you might have fancied, not only that Lady Crawley died in the room, but that her ghost inhabited it.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Tinker",
+     "also": [
+      "Tinker"
+     ],
+     "line": "Mrs. Tinker, Miss Sharp; Miss Governess, Mrs. Charwoman.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Cambridge",
+     "also": [],
+     "line": "…and rage in his soul (for he had promised the box to a young gentleman from Cambridge, who would have given a crown to a certainty), and Miss Sharp was accommodated with a back seat inside the carriage, which might be said to be…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Queen Elizabeth",
+     "also": [],
+     "line": "…mentions Charles Stuart, afterwards called Barebones Crawley, son of the Crawley of James the First's time; and finally, Queen Elizabeth's Crawley, who is represented as the foreground of the picture in his forked beard and armour.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Reverend Bute Crawley",
+     "also": [],
+     "line": "…(the subject of the present memoir), are written that of his brother, the Reverend Bute Crawley (the great Commoner was in disgrace when the reverend gentleman was born), rector of Crawley-cum-Snailby, and of various other male and…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Lord Binkie",
+     "also": [],
+     "line": "Sir Pitt was first married to Grizzel, sixth daughter of Mungo Binkie, Lord Binkie, and cousin, in consequence, of Mr. Dundas.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Sir Walpole Crawley",
+     "also": [],
+     "line": "…have disappeared under all sorts of shabby envelopes: the marble bust of Sir Walpole Crawley is looking from its black corner at the bare boards and the oiled fire-irons, and the empty card-racks over the mantelpiece: the cellaret…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Queen Bess",
+     "also": [],
+     "line": "…boroughs, Queen's Crawley was no longer so populous a place as it had been in Queen Bess's time—nay, was come down to that condition of borough which used to be denominated rotten—yet, as Sir Pitt Crawley would say with perfect justice…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Queen Anne",
+     "also": [],
+     "line": "…for peculation, as were a great number of other honest gentlemen of those days; and Walpole Crawley was, as need scarcely be said, son of John Churchill Crawley, named after the celebrated military commander of the reign of Queen Anne.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Dundas",
+     "also": [],
+     "line": "Sir Pitt was first married to Grizzel, sixth daughter of Mungo Binkie, Lord Binkie, and cousin, in consequence, of Mr. Dundas.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Wroughton",
+     "also": [],
+     "line": "But he will be very handsomely dressed in a court suit, with ruffles, and his hair a little powdered, like Mr. Wroughton at Covent Garden.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Miss Governess",
+     "also": [],
+     "line": "Mrs. Tinker, Miss Sharp; Miss Governess, Mrs. Charwoman.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Charwoman",
+     "also": [],
+     "line": "Mrs. Tinker, Miss Sharp; Miss Governess, Mrs. Charwoman.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Miss Crawley",
+     "also": [],
+     "line": "\"Miss Crawley, Miss Rose Crawley,\" said Mr. Crawley, \"your laughter strikes me as being exceedingly out of place.\"",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Crawley",
+     "also": [],
+     "line": "Then there are Mr. Pitt's apartments—Mr. Crawley, he is called—the eldest son, and Mr. Rawdon Crawley's rooms—he is an officer like SOMEBODY, and away with his regiment.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Rawdon Crawley",
+     "also": [
+      "Mr. Rawdon Crawley"
+     ],
+     "line": "She brought him two sons: Pitt, named not so much after his father as after the heaven-born minister; and Rawdon Crawley, from the Prince of Wales's friend, whom his Majesty George IV forgot so completely.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mudbury",
+     "also": [],
+     "line": "Dawson, of Mudbury, by whom he had two daughters, for whose benefit Miss Rebecca Sharp was now engaged as governess.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Pitt",
+     "also": [],
+     "line": "Then there are Mr. Pitt's apartments—Mr. Crawley, he is called—the eldest son, and Mr. Rawdon Crawley's rooms—he is an officer like SOMEBODY, and away with his regiment.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Horrocks",
+     "also": [],
+     "line": "That she might, when on her knees, have been thinking of something better than Miss Horrocks's ribbons, has possibly struck both of us.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Hodson",
+     "also": [
+      "Hodson"
+     ],
+     "line": "He pronounced avenue—EVENUE, and nothing—NOTHINK, so droll; and he had a Mr. Hodson, his hind from Mudbury, into the carriage with him, and they talked about distraining, and selling up, and draining and subsoiling, and a great deal about…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Horrocks",
+     "also": [],
+     "line": "And with this, he and Mr. Horrocks the butler went off laughing.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Master Jack",
+     "also": [],
+     "line": "When I comprehended the meaning of this phrase, and that Master Jack intended to drive the rest of the way, and revenge himself on Sir Pitt's horses, of course I laughed too.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Becky",
+     "also": [],
+     "line": "\"No candles after eleven o'clock, Miss Becky,\" said he.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Rose Crawley",
+     "also": [],
+     "line": "\"Miss Crawley, Miss Rose Crawley,\" said Mr. Crawley, \"your laughter strikes me as being exceedingly out of place.\"",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Lord Orville",
+     "also": [],
+     "line": "Anything, indeed, less like Lord Orville cannot be imagined.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Scratchleys",
+     "also": [],
+     "line": "Don't you remember the two Miss Scratchleys at Chiswick, how they used always to fight and quarrel—and Mary Box, how she was always thumping Louisa?",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mrs. Pinner",
+     "also": [],
+     "line": "I came down in your dear muslin gown (about which that odious Mrs. Pinner was so rude, because you gave it me); for I am to be treated as one of the family, except on company days, when the young ladies and I are to dine upstairs.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Blunt",
+     "also": [],
+     "line": "\"Will you take some potage, Miss ah—Miss Blunt? said Mr. Crawley.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Short",
+     "also": [],
+     "line": "…ladies,\" said he, \"and you shall each read a page by turns; so that Miss a—Miss Short may have an opportunity of hearing you\"; and the poor girls began to spell a long dismal sermon delivered at Bethesda Chapel, Liverpool, on behalf…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Rector",
+     "also": [],
+     "line": "Even Mrs. Bute Crawley, the Rector's wife, refused to visit her, as she said she would never give the pas to a tradesman's daughter.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Lord Southdown",
+     "also": [],
+     "line": "He was said to be paying his addresses to Lady Jane Sheepshanks, Lord Southdown's third daughter, and whose sister, Lady Emily, wrote those sweet tracts, \"The Sailor's True Binnacle,\" and \"The Applewoman of Finchley Common.\"",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Lady Emily",
+     "also": [],
+     "line": "He was said to be paying his addresses to Lady Jane Sheepshanks, Lord Southdown's third daughter, and whose sister, Lady Emily, wrote those sweet tracts, \"The Sailor's True Binnacle,\" and \"The Applewoman of Finchley Common.\"",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Sir Huddleston Fuddleston",
+     "also": [],
+     "line": "Sir Huddleston Fuddleston had three daughters who all hoped to be Lady Crawley.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Lady Jane Sheepshanks",
+     "also": [],
+     "line": "He was said to be paying his addresses to Lady Jane Sheepshanks, Lord Southdown's third daughter, and whose sister, Lady Emily, wrote those sweet tracts, \"The Sailor's True Binnacle,\" and \"The Applewoman of Finchley Common.\"",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Sir Giles Wapshot",
+     "also": [],
+     "line": "Sir Giles Wapshot's family were insulted that one of the Wapshot girls had not the preference in the marriage, and the remaining baronets of the county were indignant at their comrade's misalliance.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Miss MacWhirter",
+     "also": [],
+     "line": "She is my aunt, say you, in an easy careless way, when your friend asks if Miss MacWhirter is any relative.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Wilberforce",
+     "also": [],
+     "line": "Then he became a friend of Mr. Wilberforce's, whose politics he admired, and had that famous correspondence with the Reverend Silas Hornblower, on the Ashantee Mission.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Reverend Silas Hornblower",
+     "also": [],
+     "line": "Then he became a friend of Mr. Wilberforce's, whose politics he admired, and had that famous correspondence with the Reverend Silas Hornblower, on the Ashantee Mission.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Miss Rose Dawson",
+     "also": [],
+     "line": "…jade that when she died he was hanged if he would ever take another of her sort, at her ladyship's demise he kept his promise, and selected for a second wife Miss Rose Dawson, daughter of Mr. John Thomas Dawson, ironmonger, of Mudbury.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. John Thomas Dawson",
+     "also": [],
+     "line": "…jade that when she died he was hanged if he would ever take another of her sort, at her ladyship's demise he kept his promise, and selected for a second wife Miss Rose Dawson, daughter of Mr. John Thomas Dawson, ironmonger, of Mudbury.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Quadroon",
+     "also": [],
+     "line": "…a year which was brought in by the second seat (at this period filled by Mr. Quadroon, with carte blanche on the Slave question); indeed the family estate was much embarrassed, and the income drawn from the borough was of great use…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Miss Violet",
+     "also": [],
+     "line": "Miss Violet's tastes were, on the contrary, more rude and boisterous than those of her sister.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Fox",
+     "also": [],
+     "line": "She had pictures of Mr. Fox in every room in the house: when that statesman was in opposition, I am not sure that she had not flung a main with him; and when he came into office, she took great credit for bringing over to him Sir Pitt and…",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Prince Regent",
+     "also": [],
+     "line": "…belonged to the household troops, who, as it was their duty to rally round the Prince Regent, had not shown their valour in foreign service yet, Rawdon Crawley had already (apropos of play, of which he was immoderately fond) fought three…",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss Rose",
+     "also": [],
+     "line": "She and Miss Rose thus read together many delightful French and English works, among which may be mentioned those of the learned Dr. Smollett, of the ingenious Mr. Henry Fielding, of the graceful and fantastic Monsieur Crebillon the…",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss Sharp Begins",
+     "also": [],
+     "line": "Miss Sharp Begins to Make Friends",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Dr. Smollett",
+     "also": [],
+     "line": "…French and English works, among which may be mentioned those of the learned Dr. Smollett, of the ingenious Mr. Henry Fielding, of the graceful and fantastic Monsieur Crebillon the younger, whom our immortal poet Gray so much admired…",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Henry Fielding",
+     "also": [],
+     "line": "…which may be mentioned those of the learned Dr. Smollett, of the ingenious Mr. Henry Fielding, of the graceful and fantastic Monsieur Crebillon the younger, whom our immortal poet Gray so much admired, and of the universal Monsieur de…",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Monsieur Crebillon",
+     "also": [],
+     "line": "…may be mentioned those of the learned Dr. Smollett, of the ingenious Mr. Henry Fielding, of the graceful and fantastic Monsieur Crebillon the younger, whom our immortal poet Gray so much admired, and of the universal Monsieur de Voltaire.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Hume",
+     "also": [],
+     "line": "\"His history is more dull, but by no means so dangerous as that of Mr. Hume.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Humphrey Clinker",
+     "also": [],
+     "line": "\"Yes,\" said Miss Rose; without, however, adding that it was the history of Mr. Humphrey Clinker.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mrs. Crawley",
+     "also": [],
+     "line": "Mrs. Crawley, the rector's wife, was a smart little body, who wrote this worthy divine's sermons.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Firkin",
+     "also": [
+      "Firkin"
+     ],
+     "line": "In fact, Mrs. Firkin had that natural jealousy which is one of the main principles of every honest woman.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Captain Crawley",
+     "also": [],
+     "line": "…beloved friend the account of the little ball at Queen's Crawley, and the manner in which, for the first time, Captain Crawley had distinguished her, she did not, strange to relate, give an altogether accurate account of the transaction.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Jim",
+     "also": [],
+     "line": "…in these solemn speculations, and thinking about his debts, and his son Jim at College, and Frank at Woolwich, and the four girls, who were no beauties, poor things, and would not have a penny but what they got from the aunt's…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Captain Rawdon",
+     "also": [],
+     "line": "P.S.—I wish you could have seen the faces of the Miss Blackbrooks (Admiral Blackbrook's daughters, my dear), fine young ladies, with dresses from London, when Captain Rawdon selected poor me for a partner!",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Captain Marker",
+     "also": [],
+     "line": "Didn't he shoot Captain Marker?",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Lady Fuddleston",
+     "also": [],
+     "line": "When my friend, Lady Fuddleston, mentioned that her dear girls required an instructress (I am too poor to engage a governess for mine, but was I not educated at Chiswick?)—\"Who,\" I exclaimed, \"can we consult but the excellent, the…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Miss Tuffin",
+     "also": [
+      "Reverend Thomas Tuffin"
+     ],
+     "line": "In addition to these Miss Tuffin, who is daughter of the late Reverend Thomas Tuffin (Fellow of Corpus College, Cambridge), can instruct in the Syriac language, and the elements of Constitutional law.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Miss Letitia Hawky",
+     "also": [
+      "Miss Hawky"
+     ],
+     "line": "Presenting my respectful compliments to Lady Fuddleston, I have the honour (epistolarily) to introduce to her ladyship my two friends, Miss Tuffin and Miss Hawky.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Lord Dovedale",
+     "also": [],
+     "line": "Didn't he rob young Lord Dovedale at the Cocoa-Tree?",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Rougemont",
+     "also": [],
+     "line": "…poor Vere Vane, a gentleman who, up to forty, had maintained a most respectable character and reared a numerous family, suddenly and outrageously left his home, for the sake of Mrs. Rougemont, the actress, who was sixty-five years of age.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Colonel Hector McTavish",
+     "also": [],
+     "line": "…off the young Rector of Queen's Crawley (she was of a good family, daughter of the late Lieut.-Colonel Hector McTavish, and she and her mother played for Bute and won him at Harrowgate), she had been a prudent and thrifty wife to him.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Cramp",
+     "also": [],
+     "line": "Mr. Cramp from Mudbury, over with Sir Pitt about putting John Blackmore in gaol—Mr. Pitt at meeting (with all the names of the people who attended)—my lady as usual—the young ladies with the governess.\"",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Miss Martha MacTavish",
+     "also": [],
+     "line": "…in my most arduous position to find that my maternal cares have elicited a responsive affection; and to recognize in the amiable Mrs. Bute Crawley my excellent pupil of former years, the sprightly and accomplished Miss Martha MacTavish.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Glauber",
+     "also": [],
+     "line": "The young doctor gave a certain friend of yours to understand that, if she chose to be Mrs. Glauber, she was welcome to ornament the surgery!",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Glauber",
+     "also": [],
+     "line": "Mr. Glauber went home seriously indisposed at his rebuff, took a cooling draught, and is now quite cured.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Miss Osborne",
+     "also": [],
+     "line": "Miss Osborne and Miss Maria Osborne, and Miss Wirt, the vestal governess, asked each other with increased wonder, \"What could George find in that creature?\"",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Chiswick",
+     "also": [],
+     "line": "The Mall, Chiswick, June 15, 18",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Wirt",
+     "also": [],
+     "line": "Miss Osborne and Miss Maria Osborne, and Miss Wirt, the vestal governess, asked each other with increased wonder, \"What could George find in that creature?\"",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Major Jones",
+     "also": [
+      "Jones"
+     ],
+     "line": "Yes; I can see Jones at this minute (rather flushed with his joint of mutton and half pint of wine), taking out his pencil and scoring under the words \"foolish, twaddling,\" &c., and adding to them his own remark of \"QUITE TRUE.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Bullock",
+     "also": [],
+     "line": "\"I'm so delighted you like dear Amelia,\" she said quite eagerly to Mr. Bullock after the dance.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Misses Osborne",
+     "also": [],
+     "line": "For instance, there was scarcely any point upon which the Misses Osborne, George's sisters, and the Mesdemoiselles Dobbin agreed so well as in their estimate of her very trifling merits: and their wonder that their brothers could find any…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Maria",
+     "also": [],
+     "line": "…Bullock (of the firm of Hulker, Bullock & Co., Bankers, Lombard Street), who had been making up to Miss Maria the last two seasons, actually asked Amelia to dance the cotillon, could you expect that the former young lady should be pleased?",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mrs. White",
+     "also": [],
+     "line": "…I have the greatest respect, that Miss Brown is an insignificant chit, and Mrs. White has nothing but her petit minois chiffonne, and Mrs. Black has not a word to say for herself; yet I know that I have had the most delightful…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Maria Osborne",
+     "also": [],
+     "line": "Miss Osborne and Miss Maria Osborne, and Miss Wirt, the vestal governess, asked each other with increased wonder, \"What could George find in that creature?\"",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Jane",
+     "also": [],
+     "line": "\"What an innocent it is, that pet of yours,\" Miss Maria would then say to Miss Jane, upon the Captain's departure.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Lord Methuselah",
+     "also": [],
+     "line": "The other day I saw Miss Trotter (that was), arrayed in them, trip into the travelling carriage at St. George's, Hanover Square, and Lord Methuselah hobbled in after.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Smith",
+     "also": [],
+     "line": "…remarks by good-natured female friends; who always wonder what you CAN see in Miss Smith that is so fascinating; or what COULD induce Major Jones to propose for that silly insignificant simpering Miss Thompson, who has nothing but her…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Brown",
+     "also": [],
+     "line": "…been repeatedly told by persons for whom I have the greatest respect, that Miss Brown is an insignificant chit, and Mrs. White has nothing but her petit minois chiffonne, and Mrs. Black has not a word to say for herself; yet I know…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mrs. Black",
+     "also": [],
+     "line": "…chit, and Mrs. White has nothing but her petit minois chiffonne, and Mrs. Black has not a word to say for herself; yet I know that I have had the most delightful conversations with Mrs. Black (of course, my dear Madam, they are…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Captain Cannon",
+     "also": [],
+     "line": "I believe George was playing billiards with Captain Cannon in Swallow Street at the time when Amelia was asking Captain Dobbin about him; for George was a jolly sociable fellow, and excellent in all games of skill.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Thompson",
+     "also": [],
+     "line": "…friends; who always wonder what you CAN see in Miss Smith that is so fascinating; or what COULD induce Major Jones to propose for that silly insignificant simpering Miss Thompson, who has nothing but her wax-doll face to recommend her?",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mr. Chopper",
+     "also": [],
+     "line": "…leave of her the next morning; and then hurried off to the City, where he visited Mr. Chopper, his father's head man, and received from that gentleman a document which he exchanged at Hulker & Bullock's for a whole pocketful of money.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mrs. Major O'Dowd",
+     "also": [],
+     "line": "Stubble and Spooney thought him a sort of Apollo; Dobbin took him to be an Admirable Crichton; and Mrs. Major O'Dowd acknowledged he was an elegant young fellow, and put her in mind of Fitzjurld Fogarty, Lord Castlefogarty's second son.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Queen Charlotte",
+     "also": [],
+     "line": "…assistant-surgeon, and the two above-named worthies were speculating upon Osborne's intrigue—Stubble holding out that the lady was a Duchess about Queen Charlotte's court, and Cackle vowing she was an opera-singer of the worst reputation.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "General Daguilet",
+     "also": [],
+     "line": "General Daguilet had kept him waiting at the Horse Guards.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Deuceace",
+     "also": [],
+     "line": "Haven't I heard of your doings, sir, with Lord Tarquin, Captain Crawley of the Guards, the Honourable Mr. Deuceace and that set.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Driver",
+     "also": [],
+     "line": "…& Co. closed upon Mr. Sedley, Mr. Quill, the cashier (whose benevolent occupation it is to hand out crisp bank-notes from a drawer and dispense sovereigns out of a copper shovel), winked at Mr. Driver, the clerk at the desk on his right.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Miss Pye",
+     "also": [],
+     "line": "There was a judge's daughter at Demerara went almost mad about him; then there was that beautiful quadroon girl, Miss Pye, at St. Vincent's, you know; and since he's been home, they say he's a regular Don Giovanni, by Jove.\"",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Lord Castlefogarty",
+     "also": [],
+     "line": "Stubble and Spooney thought him a sort of Apollo; Dobbin took him to be an Admirable Crichton; and Mrs. Major O'Dowd acknowledged he was an elegant young fellow, and put her in mind of Fitzjurld Fogarty, Lord Castlefogarty's second son.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Captain Osbin",
+     "also": [],
+     "line": "Sambo, whose face as he announced Captain Osbin (having conferred a brevet rank on that young officer) blazed with a sympathetic grin, saw the little girl start, and flush, and jump up from her watching-place in the window; and Sambo…",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Hicks",
+     "also": [],
+     "line": "When they brought her coffee, she started as though it were a cup of poison which Mr. Hicks, the butler, wished to propose to her.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Colonel Heavytop",
+     "also": [],
+     "line": "Colonel Heavytop took off three bottles of that you sent me down, under his belt the other day.\"",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Lord Tarquin",
+     "also": [],
+     "line": "Haven't I heard of your doings, sir, with Lord Tarquin, Captain Crawley of the Guards, the Honourable Mr. Deuceace and that set.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Quill",
+     "also": [],
+     "line": "And as the swinging doors of Hulker, Bullock & Co. closed upon Mr. Sedley, Mr. Quill, the cashier (whose benevolent occupation it is to hand out crisp bank-notes from a drawer and dispense sovereigns out of a copper shovel), winked at Mr.…",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mr. Bowls",
+     "also": [],
+     "line": "\"Had you not better give Miss Briggs a glass of wine?\" said the person to Mr. Bowls, the large confidential man.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Matilda",
+     "also": [],
+     "line": "And it's to this man's son—this scoundrel, gambler, swindler, murderer of a Rawdon Crawley, that Matilda leaves the bulk of her money.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Rose",
+     "also": [],
+     "line": "What a happy woman was Rose to be my Lady Crawley!",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Arabella",
+     "also": [],
+     "line": "\"Don't cry too much, poor Arabella,\" the other said (with ever so little of a grin); \"she only won't see you, because she says you don't nurse her as well as I do.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Reverend Lionel Delamere",
+     "also": [],
+     "line": "I little thought, while enjoying my Christmas revels in the elegant home of my firm friends, the Reverend Lionel Delamere and his amiable lady, to find a stranger had taken my place in the affections of my dearest, my still dearest Matilda!",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mr. Joe Sedley",
+     "also": [],
+     "line": "You can't help your pedigree, and I quite agree with you that I would have married Mr. Joe Sedley; for could a poor penniless girl do better?",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Vanity Fair",
+     "also": [],
+     "line": "But my kind reader will please to remember that this history has \"Vanity Fair\" for a title, and that Vanity Fair is a very vain, wicked, foolish place, full of all sorts of humbugs and falsenesses and pretensions.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Beauty",
+     "also": [],
+     "line": "Every reader of a sentimental turn (and we desire no other) must have been pleased with the tableau with which the last act of our little drama concluded; for what can be prettier than an image of Love on his knees before Beauty?",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mrs. Rebecca",
+     "also": [],
+     "line": "What think you were the private feelings of Miss, no (begging her pardon) of Mrs. Rebecca?",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Miss Toady",
+     "also": [],
+     "line": "I observed old Miss Toady there also present, single out for her special attentions and flattery little Mrs. Briefless, the barrister's wife, who is of a good family certainly, but, as we all know, is as poor as poor can be.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mrs. Briefless",
+     "also": [],
+     "line": "I observed old Miss Toady there also present, single out for her special attentions and flattery little Mrs. Briefless, the barrister's wife, who is of a good family certainly, but, as we all know, is as poor as poor can be.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Miss Eliza Styles",
+     "also": [],
+     "line": "To Miss Eliza Styles, At Mr. Barnet's, Saddler, Knightsbridge.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Sir John Redhand",
+     "also": [],
+     "line": "\"You know,\" she said, \"Mrs Briefless is granddaughter of Sir John Redhand, who is so ill at Cheltenham that he can't last six months.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Barnet",
+     "also": [],
+     "line": "To Miss Eliza Styles, At Mr. Barnet's, Saddler, Knightsbridge.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Brompton",
+     "also": [],
+     "line": "\"Suppose the old lady doesn't come to,\" Rawdon said to his little wife, as they sate together in the snug little Brompton lodgings.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Lord Eldon",
+     "also": [],
+     "line": "Did not Lord Eldon himself, the most prudent of men, make a runaway match?",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. Rawdon",
+     "also": [],
+     "line": "It seems to me, for my part, that Mr. Rawdon's marriage was one of the honestest actions which we shall have to record in any portion of that gentleman's biography which has to do with the present history.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Lady Belgravia Green Parker",
+     "also": [],
+     "line": "When my friend, the fashionable John Pimlico, married the lovely Lady Belgravia Green Parker, the excitement was so general that even the little snuffy old pew-opener who let me into the seat was in tears.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Mr. Moss",
+     "also": [],
+     "line": "\"Don't be trying to deprecate the value of the lot, Mr. Moss,\" Mr. Hammerdown said; \"let the company examine it as a work of art—the attitude of the gallant animal quite according to natur'; the gentleman in a nankeen jacket, his gun in…",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Clapp",
+     "also": [],
+     "line": "…whither of evenings you see City clerks padding wearily: here it was that Mr. Clapp, the clerk of Mr. Sedley, had his domicile, and in this asylum the good old gentleman hid his head with his wife and daughter when the crash came.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Lord Dives",
+     "also": [
+      "Dives"
+     ],
+     "line": "My Lord Dives's remains are in the family vault: the statuaries are cutting an inscription veraciously commemorating his virtues, and the sorrows of his heir, who is disposing of his goods.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Hammerdown",
+     "also": [],
+     "line": "\"No. 369,\" roared Mr. Hammerdown.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "John Osborne",
+     "also": [],
+     "line": "To be sister-in-law to George Osborne, Esquire, son of John Osborne, Esquire, son of—what was your grandpapa, Mr. Osborne?",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mr. Lewis",
+     "also": [],
+     "line": "…had been prolonged for some time, the elephant captain and lady desisted from the race; and the hammer coming down, the auctioneer said:—\"Mr. Lewis, twenty-five,\" and Mr. Lewis's chief thus became the proprietor of the little square piano.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Captain Dobbin Bought",
+     "also": [],
+     "line": "How Captain Dobbin Bought a Piano",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Davids",
+     "also": [],
+     "line": "…enthusiasm, entreaty, reason, despair; shouting to his people; satirizing Mr. Davids for his sluggishness; inspiriting Mr. Moss into action; imploring, commanding, bellowing, until down comes the hammer like fate, and we pass to the…",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. George Robins",
+     "also": [],
+     "line": "…and cynical with perfect propriety: it is at one of those public assemblies, a crowd of which are advertised every day in the last page of the Times newspaper, and over which the late Mr. George Robins used to preside with so much dignity.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Blowman",
+     "also": [],
+     "line": "A long, pale, military-looking gentleman, seated demurely at the mahogany table, could not help grinning as this valuable lot was shown by Mr. Blowman.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Miss Louisa Cutts",
+     "also": [],
+     "line": "He married Miss Louisa Cutts (daughter of Higham and Cutts, the eminent cornfactors) with a handsome fortune in 1820; and is now living in splendour, and with a numerous family, at his elegant villa, Muswell Hill.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Major Martingale",
+     "also": [],
+     "line": "Major Martingale never thought about asking to see the marriage licence, Captain Cinqbars was perfectly enchanted with her skill in making punch.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Captain Cinqbars",
+     "also": [],
+     "line": "Major Martingale never thought about asking to see the marriage licence, Captain Cinqbars was perfectly enchanted with her skill in making punch.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Lieutenant Spatterdash",
+     "also": [],
+     "line": "And young Lieutenant Spatterdash (who was fond of piquet, and whom Crawley would often invite) was evidently and quickly smitten by Mrs. Crawley; but her own circumspection and modesty never forsook her for a moment, and Crawley's…",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "General Blazes",
+     "also": [],
+     "line": "Ask Martingale; he was in Spain, aide-de-camp to General Blazes.\"",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Captain Osborne",
+     "also": [],
+     "line": "\"Captain Osborne, of course, could not marry a bankrupt's daughter,\" the Misses Dobbin said.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "John Sedley",
+     "also": [
+      "Mr. John Sedley"
+     ],
+     "line": "Be kind enough to address it to John Sedley, Esquire, and to seal this billet which I have written to his lady.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Brown",
+     "also": [],
+     "line": "Such criminal imprudence Mrs. Smith never knew of; such horrid familiarities Mrs. Brown had always condemned, and the end might be a warning to HER daughters.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Miss Ann",
+     "also": [],
+     "line": "Miss Ann asked sarcastically.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Miss Bullock",
+     "also": [],
+     "line": "My dear Miss Bullock, I do not think your heart would break in this way.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Prince Hardenberg",
+     "also": [],
+     "line": "…a corner, and Talleyrand and Metternich to wag their heads together, while Prince Hardenberg, and even the present Marquis of Londonderry, were puzzled; but how was this intelligence to affect a young lady in Russell Square, before…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mrs. Smith",
+     "also": [],
+     "line": "Such criminal imprudence Mrs. Smith never knew of; such horrid familiarities Mrs. Brown had always condemned, and the end might be a warning to HER daughters.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mrs. Colonel O'Dowd",
+     "also": [],
+     "line": "Before the end of the campaign (which she resolved to share), Mrs. Major O'Dowd hoped to write herself Mrs. Colonel O'Dowd, C.B.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "James",
+     "also": [],
+     "line": "…mentions Charles Stuart, afterwards called Barebones Crawley, son of the Crawley of James the First's time; and finally, Queen Elizabeth's Crawley, who is represented as the foreground of the picture in his forked beard and armour.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Clump",
+     "also": [
+      "Clump"
+     ],
+     "line": "\"I am sure, my dear Mr. Clump,\" she said, \"no efforts of mine have been wanting to restore our dear invalid, whom the ingratitude of her nephew has laid on the bed of sickness.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Dr. Squills",
+     "also": [],
+     "line": "But Dr. Squills and I were thinking that our amiable friend is not in such a state as renders confinement to her bed necessary.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "de Voltaire",
+     "also": [],
+     "line": "…may be mentioned those of the learned Dr. Smollett, of the ingenious Mr. Henry Fielding, of the graceful and fantastic Monsieur Crebillon the younger, whom our immortal poet Gray so much admired, and of the universal Monsieur de Voltaire.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mrs. Stokes",
+     "also": [],
+     "line": "Mrs. Stokes was a communicative person, and quickly told all she knew about Mr. Sharp; how dissolute and poor he was; how good-natured and amusing; how he was always hunted by bailiffs and duns; how, to the landlady's horror, though she…",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Sir Lapin Warren",
+     "also": [],
+     "line": "The night before, Mr. Clump and Dr. Squills had had a consultation (over a bottle of wine at the house of Sir Lapin Warren, whose lady was about to present him with a thirteenth blessing), regarding Miss Crawley and her case.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Mrs. Haggistoun",
+     "also": [
+      "Colonel Haggistoun",
+      "Mrs. Colonel Haggistoun"
+     ],
+     "line": "Mrs. Haggistoun, Colonel Haggistoun's widow, her relative, \"chaperoned\" her, and kept her house.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Boney",
+     "also": [],
+     "line": "They talked about war and glory, and Boney and Lord Wellington, and the last Gazette.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Captain Dobbin Acts",
+     "also": [],
+     "line": "In Which Captain Dobbin Acts as the Messenger of Hymen",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Jane",
+     "also": [],
+     "line": "Awkwardness you mean, Jane.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Rhoda",
+     "also": [
+      "Rhoda"
+     ],
+     "line": "You'll find us a united, simple, happy, and I think I may say respected, family—a plain table, a plain people, but a warm welcome, my dear Miss Rhoda—Rhoda, let me say, for my heart warms to you, it does really.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Lord Fitzrufus",
+     "also": [],
+     "line": "…in a few weeks some d—— fellow from the West End will come in with a title and a rotten rent-roll and cut all us City men out, as Lord Fitzrufus did last year with Miss Grogram, who was actually engaged to Podder, of Podder & Brown's.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Miss Grogram",
+     "also": [],
+     "line": "…in a few weeks some d—— fellow from the West End will come in with a title and a rotten rent-roll and cut all us City men out, as Lord Fitzrufus did last year with Miss Grogram, who was actually engaged to Podder, of Podder & Brown's.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Mrs. Clapp",
+     "also": [],
+     "line": "As the service went on, Mrs. Sedley sat and whimpered a great deal in a pew, consoled by the Irish maid-servant and Mrs. Clapp from the lodgings.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Mrs. George",
+     "also": [],
+     "line": "\"How's Amelia—Mrs. George?",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Major Wagstaff",
+     "also": [],
+     "line": "Dobbin laughed, and said he would send his acquaintance (Major Wagstaff of the Engineers) a piece of cake when that event took place.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Master Omnium",
+     "also": [],
+     "line": "…to the delight of the fellow-lodgers: at another, lovely Polly, the nurse-maid, may be seen dandling Master Omnium in her arms: whilst Jacob, his papa, is beheld eating prawns, and devouring the Times for breakfast, at the window below.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Miss Jane Osborne",
+     "also": [],
+     "line": "This adroit question touched the heart of Miss Jane Osborne not a little.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Mr. Frederick Bullock",
+     "also": [],
+     "line": "It was only Mr. Frederick Bullock, who had come from the City according to appointment, to conduct the ladies to a flower-show.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Captain Dobbin Proceeds",
+     "also": [],
+     "line": "Captain Dobbin Proceeds on His Canvass",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Dr. Elliotson",
+     "also": [],
+     "line": "As Alexis, after a few passes from Dr. Elliotson, despises pain, reads with the back of his head, sees miles off, looks into next week, and performs other wonders, of which, in his own private normal condition, he is quite incapable; so…",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Captain William",
+     "also": [],
+     "line": "She could not answer it, so she parried it by saying, \"Well, if you are not a deceiver, at least you are very romantic\"; and Captain William let this observation pass without challenge.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Mrs. Osborne",
+     "also": [],
+     "line": "…of the family over the mantelpiece, removed thither from the front room after Mrs. Osborne's death—George was on a pony, the elder sister holding him up a bunch of flowers; the younger led by her mother's hand; all with red cheeks and…",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Ensign Stubble",
+     "also": [
+      "Stubble",
+      "Mr. Stubble"
+     ],
+     "line": "Stubble and Spooney thought him a sort of Apollo; Dobbin took him to be an Admirable Crichton; and Mrs. Major O'Dowd acknowledged he was an elegant young fellow, and put her in mind of Fitzjurld Fogarty, Lord Castlefogarty's second son.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Master George",
+     "also": [],
+     "line": "This time there was no mistaking the matter; all the household knew that some great catastrophe was going to happen which was likely direly to affect Master George.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Captain George",
+     "also": [],
+     "line": "He respected the house of Osborne before all others in the City of London: and his hope and wish was that Captain George should marry a nobleman's daughter.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mr. Higgs",
+     "also": [],
+     "line": "At twelve o'clock Mr. Higgs (of the firm of Higgs & Blatherwick, solicitors, Bedford Row) called by appointment, and was ushered into the governor's private room, and closeted there for more than an hour.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mr. Frederick",
+     "also": [],
+     "line": "Nothing occurred during dinner-time except smiling Mr. Frederick's flagging confidential whispers, and the clinking of plate and china, to interrupt the silence of the repast.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mrs. Chopper",
+     "also": [],
+     "line": "The invitation and the rough draft of the answer were shown to Mrs. Chopper and her daughters on his return to Somers' Town that evening, and they talked about military gents and West End men with great exultation as the family sate and…",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mr. Osborne Takes Down",
+     "also": [],
+     "line": "In Which Mr. Osborne Takes Down the Family Bible",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mr. Birch",
+     "also": [],
+     "line": "A short time afterwards Mr. Chopper and Mr. Birch, the next clerk, were summoned, and requested to witness a paper.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mr. Washington",
+     "also": [],
+     "line": "…the old General hoped that the regiment which had helped to beat Montcalm in Canada, and to rout Mr. Washington on Long Island, would prove itself worthy of its historical reputation on the oft-trodden battle-grounds of the Low Countries.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mademoiselle Amenaide",
+     "also": [],
+     "line": "…a finger to shake, and a good-natured nod of his powdered and pigtailed head; and the door being closed upon Dobbin, sate down to pen a poulet (he was exceedingly vain of his French) to Mademoiselle Amenaide of His Majesty's Theatre.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Mrs. O'Dowd",
+     "also": [],
+     "line": "\"We'll have Mrs. O'Dowd to chaperon you,\" he said.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mrs. Rawdon",
+     "also": [],
+     "line": "…patience has its limits; and mind, my dear, I respectfully decline to receive Mrs. Rawdon—I can't support that quite\"—and Miss Briggs was fain to be content with this half-message of conciliation; and thought that the best method of…",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "General Tufto",
+     "also": [],
+     "line": "General Tufto is a great flirt of mine.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Captain Cupid",
+     "also": [
+      "Cupid"
+     ],
+     "line": "Get the money from Cupid tonight, as he'll be off to-morrow most likely.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mr. Creamer",
+     "also": [],
+     "line": "…and say you are desired by Miss Crawley—no, by Miss Crawley's medical man, by Mr. Creamer, to state that my health is such that all strong emotions would be dangerous in my present delicate condition—and that I must decline any family…",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mr. Moses",
+     "also": [],
+     "line": "\"Think of those two aides-de-camp of Mr. Moses, the sheriff's-officer, who watched our lodging for a week.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Miss Maria Frances Osborne",
+     "also": [],
+     "line": "…Osborne and which reverted to you at her decease, and to Miss Jane Osborne and Miss Maria Frances Osborne); yet I am instructed by Mr. Osborne to say, that he waives all claim upon your estate, and that the sum of 2,000 pounds, 4 per…",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Aunt Crawley",
+     "also": [],
+     "line": "…one morning?\" she said; \"I find I can swim beautifully, and some day, when my Aunt Crawley's companion—old Briggs, you know—you remember her—that hook-nosed woman, with the long wisps of hair—when Briggs goes out to bathe, I intend to…",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mr. Under-Secretary",
+     "also": [],
+     "line": "…or some eminent personage enters the apartment, and instantly walks into Mr. Under-Secretary over the heads of all the people present: so in the conduct of a tale, the romancer is obliged to exercise this most partial sort of…",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Miss Sh",
+     "also": [],
+     "line": "\"Miss Sh—Mrs. Crawley,\" she said.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Frederick",
+     "also": [],
+     "line": "I don't want Frederick to trample a hole in my muslin frock, as Captain Dobbin did in yours at Mrs. Perkins'.\"",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. Poe",
+     "also": [],
+     "line": "Mr. Poe, get the release papers, if you please\"; and then he fell to writing again.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Miss Flannigan",
+     "also": [],
+     "line": "…kitchen-parlour (occupied by Mr. and Mrs. Clapp, and in the evening, when her dishes were washed and her curl-papers removed, by Miss Flannigan, the Irish servant), there to take measures for the preparing of a magnificent ornamented tea.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Mrs. Highflyer",
+     "also": [],
+     "line": "\"He's only married a week, and I saw him and some other military chaps handing Mrs. Highflyer to her carriage after the play.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Glorvina",
+     "also": [],
+     "line": "The story was over the regiment in half-an-hour; and that very evening Mrs. Major O'Dowd wrote off to her sister Glorvina at O'Dowdstown not to hurry from Dublin—young Osborne being prematurely engaged already.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mick",
+     "also": [],
+     "line": "…Cheltenham, and not finding a partner for life, Miss Malony ordered her cousin Mick to marry her when she was about thirty-three years of age; and the honest fellow obeying, carried her off to the West Indies, to preside over the ladies…",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Bishop",
+     "also": [],
+     "line": "…turn up her lobster eyes forsooth at the idea of an honest round game (wherein me fawther, as pious a man as ever went to church, me uncle Dane Malony, and our cousin the Bishop, took a hand at loo, or whist, every night of their lives).",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Mrs. Kirk",
+     "also": [
+      "Mrs. Captain Kirk"
+     ],
+     "line": "Mrs. Captain Kirk must turn up her lobster eyes forsooth at the idea of an honest round game (wherein me fawther, as pious a man as ever went to church, me uncle Dane Malony, and our cousin the Bishop, took a hand at loo, or whist, every…",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Mrs. Magenis",
+     "also": [
+      "Mrs. Captain Magenis"
+     ],
+     "line": "Mrs. Magenis, though without education, was a good woman, but she had the divvle's tongue, and would cheat her own mother at whist.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Mrs. Captain Osborne",
+     "also": [],
+     "line": "In the sitting-room which was awaiting the travellers, Amelia, to her surprise, found a letter addressed to Mrs. Captain Osborne.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Major O'Dowd",
+     "also": [],
+     "line": "Major O'Dowd, who had served his sovereign in every quarter of the world, and had paid for every step in his profession by some more than equivalent act of daring and gallantry, was the most modest, silent, sheep-faced and meek of little…",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Dr. Ramshorn",
+     "also": [],
+     "line": "…hard by London, though she's always bragging of her father's ships, and pointing them out to us as they go up the river: and Mrs. Kirk and her children will stop here in Bethesda Place, to be nigh to her favourite preacher, Dr. Ramshorn.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Mrs. Bunny",
+     "also": [],
+     "line": "Mrs. Bunny's in an interesting situation—faith, and she always is, then—and has given the Lieutenant seven already.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Major Michael O'Dowd",
+     "also": [],
+     "line": "\"Otherwise called Peggy, lady of Major Michael O'Dowd, of our regiment, and daughter of Fitzjurld Ber'sford de Burgo Malony of Glenmalony, County Kildare.\"",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Miss Malony",
+     "also": [],
+     "line": "…at Dublin and two at Bath and Cheltenham, and not finding a partner for life, Miss Malony ordered her cousin Mick to marry her when she was about thirty-three years of age; and the honest fellow obeying, carried her off to the West…",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Lord Poldoody",
+     "also": [],
+     "line": "Introduce me to your brother now; sure he's a mighty fine man, and reminds me of me cousin, Dan Malony (Malony of Ballymalony, my dear, you know who mar'ied Ophalia Scully, of Oystherstown, own cousin to Lord Poldoody).",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Colonel Tavish",
+     "also": [],
+     "line": "Run in a hurry, with Mrs. Major O'Dowd's compliments to Colonel Tavish, and Captain Osborne has brought his brothernlaw down, and will bring him to the 150th mess at five o'clock sharp—when you and I, my dear, will take a snack here, if…",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Mrs. Heavytop",
+     "also": [],
+     "line": "\"Mrs. Heavytop, the Colonel's wife, died in Jamaica of the yellow faver and a broken heart comboined, for the horrud old Colonel, with a head as bald as a cannon-ball, was making sheep's eyes at a half-caste girl there.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Madame Flanahan",
+     "also": [],
+     "line": "I had moin, and no expince spared, at Madame Flanahan's, at Ilyssus Grove, Booterstown, near Dublin, wid a Marchioness to teach us the true Parisian pronunciation, and a retired Mejor-General of the French service to put us through the…",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Captain Porter",
+     "also": [],
+     "line": "But he and Captain Porter of the 150th took home Jos to the hotel, who was in a very maudlin state, and had told his tiger-hunt story with great effect, both at the mess-table and at the soiree, to Mrs. O'Dowd in her turban and bird of…",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Earl",
+     "also": [],
+     "line": "I am as well bred as the Earl's grand-daughter, for all her fine pedigree; and yet every one passes me by here.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lady Bareacres",
+     "also": [],
+     "line": "…daughter; he bustled for ices and refreshments for the two noble ladies; he pushed and squeezed for Lady Bareacres' carriage; he bragged about the Countess when he got home, in a way which his own father could not have surpassed.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Peggy O'Dowd",
+     "also": [
+      "Peggy"
+     ],
+     "line": "At which the children got up from the puddle instantly, and ran off to pay their court to Peggy.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Lady Blanche",
+     "also": [
+      "Lady Blanche Thistlewood"
+     ],
+     "line": "\"Gracious Heaven, Mamma—you don't suppose the man would bring his wife,\" shrieked Lady Blanche, who had been languishing in George's arms in the newly imported waltz for hours the night before.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Lord Bareacres",
+     "also": [],
+     "line": "…regiment belonged, he had the honour of dancing with Lady Blanche Thistlewood, Lord Bareacres' daughter; he bustled for ices and refreshments for the two noble ladies; he pushed and squeezed for Lady Bareacres' carriage; he bragged about…",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Prince Charles",
+     "also": [],
+     "line": "Then there are the Austrians, they are five hundred thousand if a man, and they are within ten marches of the frontier by this time, under Schwartzenberg and Prince Charles.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Prince Marshal",
+     "also": [],
+     "line": "Then there are the Prooshians under the gallant Prince Marshal.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Juke",
+     "also": [],
+     "line": "\"Sure it's the Juke himself,\" cried Mrs. Major O'Dowd to Jos, who began to blush violently; \"and that's Lord Uxbridge on the bay.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Lord Uxbridge",
+     "also": [],
+     "line": "\"Sure it's the Juke himself,\" cried Mrs. Major O'Dowd to Jos, who began to blush violently; \"and that's Lord Uxbridge on the bay.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Mrs. Tufto",
+     "also": [],
+     "line": "…had no watch, though, to do George justice, she might have had one for the asking, and the Honourable Mrs. Tufto in England had an old instrument of her mother's that might have served for the plate-warming pan which Rawdon talked about.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Monsieur Isidor",
+     "also": [
+      "Isidor"
+     ],
+     "line": "He sate on the roof of the cabin all day drinking Flemish beer, shouting for Isidor, his servant, and talking gallantly to the ladies.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Belgian",
+     "also": [],
+     "line": "…being summoned on duty elsewhere, Jos Sedley was left in command of the little colony at Brussels, with Amelia invalided, Isidor, his Belgian servant, and the bonne, who was maid-of-all-work for the establishment, as a garrison under him.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Prussians",
+     "also": [],
+     "line": "Soldiers! these same Prussians who are so arrogant to-day, were three to one against you at Jena, and six to one at Montmirail.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Mademoiselle Reine",
+     "also": [],
+     "line": "…and the Captain's gold-headed cane, and the great double ring with the rubies, which he would have made into a pair of beautiful earrings, he calculated would make a perfect Adonis of himself, and render Mademoiselle Reine an easy prey.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Mr. Paynter",
+     "also": [],
+     "line": "So Jos's man was marking his victim down, as you see one of Mr. Paynter's assistants in Leadenhall Street ornament an unconscious turtle with a placard on which is written, \"Soup to-morrow.\"",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Waterloo",
+     "also": [],
+     "line": "…life which now ensued was so full of incident, that it served him for conversation for many years after, and even the tiger-hunt story was put aside for more stirring narratives which he had to tell about the great campaign of Waterloo.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Pauline",
+     "also": [],
+     "line": "Pauline, the bonne, was on her knees at church hard by, praying for son homme a elle.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Lady Jane",
+     "also": [],
+     "line": "…bodily medicament, according as my Lady Southdown saw meet; and her ladyship would have kept her daughter in pinafores up to her present age of six-and-twenty, but that they were thrown off when Lady Jane was presented to Queen Charlotte.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Lady Southdown",
+     "also": [],
+     "line": "The strong-minded Lady Southdown quite agreed in both proposals of her son-in-law, and was for converting Miss Crawley off-hand.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Colonel Crawley",
+     "also": [],
+     "line": "…I know that she has destroyed the will which was made in my brother's (Colonel Crawley's) favour: it is by soothing that wounded spirit that we must lead it into the right path, and not by frightening it; and so I think you will…",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Guard",
+     "also": [],
+     "line": "…flapping his napkin, and with a swaggering bow, opened the door for the ladies to leave the room; and filling himself a glass of wine, smacked it, and looked his father full in the face, as if to say, \"Gentlemen of the Guard, fire first.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Reverend Bartholomew Irons",
+     "also": [
+      "Mr. Irons"
+     ],
+     "line": "Jane, write a line to the Reverend Bartholomew Irons, in the third person, and say that I desire the pleasure of his company this evening at tea at half-past six.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Mr. Waxy",
+     "also": [],
+     "line": "But you will find yourself disappointed in my will, I can tell you: and you will have the goodness to write to Mr. Waxy, and say that I desire to see him immediately.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Countess Southdown",
+     "also": [],
+     "line": "Her Ladyship and her sisters lived at Brighton with their mamma, the Countess Southdown, that strong-minded woman so favourably known in the serious world.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Emily",
+     "also": [],
+     "line": "And Emily, my love, get ready a packet of books for Miss Crawley.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Miss Grains",
+     "also": [],
+     "line": "…an irretrievable step in the world!\" his aunt said; \"with his rank and distinction he might have married a brewer's daughter with a quarter of a million—like Miss Grains; or have looked to ally himself with the best families in England.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Lord Wolsey",
+     "also": [],
+     "line": "…fourth Earl of Southdown, little need be told, except that his Lordship came into Parliament (as Lord Wolsey) under the auspices of Mr. Wilberforce, and for a time was a credit to his political sponsor, and decidedly a serious young man.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Reverend Saunders McNitre",
+     "also": [],
+     "line": "Thus whether she received the Reverend Saunders McNitre, the Scotch divine; or the Reverend Luke Waters, the mild Wesleyan; or the Reverend Giles Jowls, the illuminated Cobbler, who dubbed himself Reverend as Napoleon crowned himself…",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Reverend Luke Waters",
+     "also": [],
+     "line": "…whether she received the Reverend Saunders McNitre, the Scotch divine; or the Reverend Luke Waters, the mild Wesleyan; or the Reverend Giles Jowls, the illuminated Cobbler, who dubbed himself Reverend as Napoleon crowned himself…",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Reverend Giles Jowls",
+     "also": [],
+     "line": "…the Scotch divine; or the Reverend Luke Waters, the mild Wesleyan; or the Reverend Giles Jowls, the illuminated Cobbler, who dubbed himself Reverend as Napoleon crowned himself Emperor—the household, children, tenantry of my Lady…",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "General Glanders",
+     "also": [],
+     "line": "I could not save poor dear General Glanders, who was dying under the hands of that ignorant man—dying.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Rectory",
+     "also": [],
+     "line": "She had signified, however, her intention of leaving her inheritance between Sir Pitt's second son and the family at the Rectory, and had once or twice paid the debts of Rawdon Crawley in his career at college and in the army.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. James",
+     "also": [
+      "Mr. James Crawley"
+     ],
+     "line": "…the Tutbury champion and the Rottingdean man, and their friends, twice or thrice to the refreshment of gin-and-water—so that no less than eighteen glasses of that fluid at eightpence per glass were charged in Mr. James Crawley's bill.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Tutbury Pet",
+     "also": [
+      "Pet"
+     ],
+     "line": "…is, that on the Southampton coach, the day previous, James Crawley had met the Tutbury Pet, who was coming to Brighton to make a match with the Rottingdean Fibber; and enchanted by the Pet's conversation, had passed the evening in company…",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Barbara",
+     "also": [],
+     "line": "It was you that frightened her, Barbara,\" the divine interposed.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "European",
+     "also": [],
+     "line": "Meanwhile, she was the gayest and most admired of Englishwomen: and had a little European congress on her reception-night.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Lady Jane Crawley",
+     "also": [],
+     "line": "And she announced that it was her intention to allow the young couple a thousand a year during her lifetime, at the expiration of which the bulk of her property would be settled upon her nephew and her dear niece, Lady Jane Crawley.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Arms",
+     "also": [],
+     "line": "Arms and Hatchments, Resurgam.—Here is an opportunity for moralising!",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Dr. Podgers",
+     "also": [],
+     "line": "…of Miss Crawley's soul; but talked with much discretion about the weather: about the war and the downfall of the monster Bonaparte: and above all, about doctors, quacks, and the particular merits of Dr. Podgers, whom she then patronised.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Countess Dowager",
+     "also": [],
+     "line": "When the Countess Dowager of Southdown fell foul of the Corsican upstart, as the fashion was in those days, and showed that he was a monster stained with every conceivable crime, a coward and a tyrant not fit to live, one whose fall was…",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Squire Pitt",
+     "also": [],
+     "line": "When the time for coffee came, Mr. Bowls used to enter in a noisy manner, and summon Squire Pitt, who would be found in the dark very busy with his pamphlet.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Lord Cinqbars",
+     "also": [],
+     "line": "…I mean just before I had the measles, ha, ha—there was me and Ringwood of Christchurch, Bob Ringwood, Lord Cinqbars' son, having our beer at the Bell at Blenheim, when the Banbury bargeman offered to fight either of us for a bowl of punch.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Mr. Sheridan",
+     "also": [],
+     "line": "Mr. Fox and Mr. Sheridan drank claret.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Georgy",
+     "also": [],
+     "line": "…cab drove up to Fulham, and he descended from it, bringing out a wooden horse, a drum, a trumpet, and other warlike toys, for little Georgy, who was scarcely six months old, and for whom the articles in question were entirely premature.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Major Dobbin",
+     "also": [],
+     "line": "But his honour had seen Major Dobbin, no doubt, the brave Captain's great friend; and Mrs. Osborne, who was here too, and had been very bad, he heard everybody say.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "But Mr. Joseph Sedley, luckily for his own peace, no more knew what was passing in his domestic's mind than the respected reader, and I suspect what John or Mary, whose wages we pay, think of ourselves.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Major Sugarplums",
+     "also": [],
+     "line": "He brought, on one pretext or another, presents to everybody, and almost every day; and went, with the landlord's little girl, who was rather a favourite with Amelia, by the name of Major Sugarplums.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Captain Raymond",
+     "also": [],
+     "line": "\"The Sergeant of the Captain's company (Captain Raymond had it now), was in town, though, and was just well of a shot in the shoulder.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Madame Crawley",
+     "also": [],
+     "line": "They had been especially recommended to him by Madame Crawley.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Colonel O'Dowd",
+     "also": [],
+     "line": "Colonel O'Dowd, of the —th regiment, one of those occupying in Paris, warned Lieutenant Spooney of that corps.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Mrs. Brent",
+     "also": [],
+     "line": "It was to Mrs. Brent, the beetle-browed wife of Mr. Commissary Brent, to whom the general transferred his attentions now—his bouquets, his dinners at the restaurateurs', his opera-boxes, and his knick-knacks.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Britons",
+     "also": [],
+     "line": "Times are altered at Ostend now; of the Britons who go thither, very few look like lords, or act like those members of our hereditary aristocracy.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Lieutenant Spooney",
+     "also": [],
+     "line": "…when he heard she was gone, and Mrs. Brent furious with him for being furious; Lieutenant Spooney was cut to the heart; and the landlord got ready his best apartments previous to the return of the fascinating little woman and her husband.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Miss Flint",
+     "also": [],
+     "line": "Pooh!—Miss Flint—one of eleven children of a small squire in Buckinghamshire.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Mrs. Grundy",
+     "also": [],
+     "line": "\"I\" is here introduced to personify the world in general—the Mrs. Grundy of each respected reader's private circle—every one of whom can point to some families of his acquaintance who live nobody knows how.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Count Punter",
+     "also": [],
+     "line": "He had lost just as much himself to Blackstone of the Hussars, and Count Punter of the Hanoverian Cavalry.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Mr. Commissary Brent",
+     "also": [],
+     "line": "It was to Mrs. Brent, the beetle-browed wife of Mr. Commissary Brent, to whom the general transferred his attentions now—his bouquets, his dinners at the restaurateurs', his opera-boxes, and his knick-knacks.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Madame Marabou",
+     "also": [],
+     "line": "…residence at Paris found out the losses which he had sustained: not until Madame Marabou, the milliner, made repeated visits with her little bill for articles supplied to Madame Crawley; not until Monsieur Didelot from Boule d'Or in…",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Monsieur Didelot",
+     "also": [],
+     "line": "…visits with her little bill for articles supplied to Madame Crawley; not until Monsieur Didelot from Boule d'Or in the Palais Royal had asked half a dozen times whether cette charmante Miladi who had bought watches and bracelets of him…",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Colonel Lor Crawley",
+     "also": [],
+     "line": "He asked all travellers whether they knew a certain Colonel Lor Crawley—avec sa femme une petite dame, tres spirituelle.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Mr. Manasseh",
+     "also": [],
+     "line": "…Mr. Lewis representing Mr. Davids, of Red Lion Square, and Mr. Moss acting for Mr. Manasseh of Cursitor Street (chief creditors of the Colonel's), complimented his lady upon the brilliant way in which she did business, and declared that…",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Mademoiselle Genevieve",
+     "also": [],
+     "line": "…the latter, he had been considerably neglected during his mother's absence by Mademoiselle Genevieve, her French maid; for that young woman, contracting an attachment for a soldier in the garrison of Calais, forgot her charge in the…",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Lord Steyne",
+     "also": [],
+     "line": "(I propose, if you please); or a little pug that would go into one of Lord Steyne's snuff-boxes?",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Mrs. Raggles",
+     "also": [],
+     "line": "And the old man not only let his house to the Colonel but officiated as his butler whenever he had company; Mrs. Raggles operating in the kitchen below and sending up dinners of which old Miss Crawley herself might have approved.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Mr. Raggles",
+     "also": [],
+     "line": "Before Mr. Bowls came to preside over Miss Crawley's house and cellar in Park Lane, that lady had had for a butler a Mr. Raggles, who was born on the family estate of Queen's Crawley, and indeed was a younger son of a gardener there.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Mrs. Firebrace",
+     "also": [],
+     "line": "What? even battered, brazen, beautiful, conscienceless, heartless, Mrs. Firebrace, whose father died of her shame: even lovely, daring Mrs. Mantrap, who will ride at any fence which any man in England will take, and who drives her greys in…",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Clink",
+     "also": [],
+     "line": "\"Good morning, your Honour,\" said Clink, in reply to the \"How do, Clink?\" of the Colonel.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Mr. Landlord",
+     "also": [],
+     "line": "…railing, treated him with respect; the cook took her green stuff at his house and called him Mr. Landlord, and there was not one thing the tenants did, or one dish which they had for dinner, that Raggles might not know of, if he liked.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Miss Peckover",
+     "also": [],
+     "line": "…that he was determined to send his children to good schools, and accordingly, regardless of expense, Charles was sent to boarding at Dr. Swishtail's, Sugar-cane Lodge, and little Matilda to Miss Peckover's, Laurentinum House, Clapham.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Mrs. Rockwood",
+     "also": [],
+     "line": "Mrs. Rockwood is another, whose parties are announced laboriously in the fashionable newspapers and with whom you see that all sorts of ambassadors and great noblemen dine; and many more might be mentioned had they to do with the history…",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Sir Rawdon",
+     "also": [],
+     "line": "I will get you a good place before that; or Pitt and his little boy will die, and we will be Sir Rawdon and my lady.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Mrs. Mantrap",
+     "also": [],
+     "line": "…heartless, Mrs. Firebrace, whose father died of her shame: even lovely, daring Mrs. Mantrap, who will ride at any fence which any man in England will take, and who drives her greys in the park, while her mother keeps a huckster's stall in…",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Lady O'Dowd",
+     "also": [],
+     "line": "…was about to be married—and to a relation of a very dear friend of Amelia's—to Miss Glorvina O'Dowd, Sir Michael O'Dowd's sister, who had gone out to join Lady O'Dowd at Madras—a very beautiful and accomplished girl, everybody said.\"",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Fulham",
+     "also": [],
+     "line": "Early the next morning, Rebecca had an opportunity of seeing them as she skirted that suburb on her road to old Mrs. Sedley's house at Fulham, whither she went to look for her dear Amelia and her Brighton friends.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Misses Dobbin",
+     "also": [],
+     "line": "Sometimes, too, and by the Major's desire no doubt, his sisters, the Misses Dobbin, would call in the family carriage to take Amelia and the little boy to drive if they were so inclined.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Lady Mary Mango",
+     "also": [
+      "Mrs. Mango"
+     ],
+     "line": "…could not turn out—I say had she been Mrs. Mango herself, or her son's wife, Lady Mary Mango (daughter of the Earl of Castlemouldy, who condescended to marry the head of the firm), the tradesmen of the neighbourhood could not pay her…",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mr. Pestler",
+     "also": [],
+     "line": "Thus it was not only Mr. Pestler, the medical man, but Mr. Linton the young assistant, who doctored the servant maids and small tradesmen, and might be seen any day reading the Times in the surgery, who openly declared himself the slave of…",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Miss Glorvina O'Dowd",
+     "also": [],
+     "line": "…was about to be married—and to a relation of a very dear friend of Amelia's—to Miss Glorvina O'Dowd, Sir Michael O'Dowd's sister, who had gone out to join Lady O'Dowd at Madras—a very beautiful and accomplished girl, everybody said.\"",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mr. Binny",
+     "also": [],
+     "line": "Did not Mr. Binny, the mild and genteel curate of the district chapel, which the family attended, call assiduously upon the widow, dandle the little boy on his knee, and offer to teach him Latin, to the anger of the elderly virgin, his…",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Miss Grits",
+     "also": [],
+     "line": "Miss Grits, who has five thousand pounds, and expectations besides, has twice as much character, and is a thousand times more agreeable to my taste; and if she were good-looking I know that you would think her perfection.\"",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Miss Binny",
+     "also": [],
+     "line": "Very likely Miss Binny was right to a great extent.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mr. Woolsey",
+     "also": [],
+     "line": "…accompanied by a servant, drove up to Mr. Sedley's house and asked to see Master George Osborne: it was Mr. Woolsey, military tailor, of Conduit Street, who came at the Major's order to measure the young gentleman for a suit of clothes.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mrs. Pestler",
+     "also": [],
+     "line": "She flung up her head when Mrs. Pestler, the apothecary's lady, drove by in her husband's professional one-horse chaise.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Dr. Pestler",
+     "also": [],
+     "line": "I was told by Dr. Pestler (now a most flourishing lady's physician, with a sumptuous dark green carriage, a prospect of speedy knighthood, and a house in Manchester Square) that her grief at weaning the child was a sight that would have…",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mr. Linton",
+     "also": [],
+     "line": "Thus it was not only Mr. Pestler, the medical man, but Mr. Linton the young assistant, who doctored the servant maids and small tradesmen, and might be seen any day reading the Times in the surgery, who openly declared himself the slave of…",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mistress Osborne",
+     "also": [],
+     "line": "…arcades at the present day—whenever the old Chevalier de Talonrouge spoke of Mistress Osborne, he would first finish his pinch of snuff, flick away the remaining particles of dust with a graceful wave of his hand, gather up his fingers…",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [
+    {
+     "name": "Ribbons",
+     "also": [],
+     "line": "The rise and progress of those Ribbons had been marked with dismay by the county and family.",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    },
+    {
+     "name": "Betsy",
+     "also": [],
+     "line": "\"What have we for dinner, Betsy?\" said the Baronet.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Buty",
+     "also": [],
+     "line": "Buty's my brother Bute, my dear—my brother the parson.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mrs. Rincer",
+     "also": [],
+     "line": "Naw, naw, goo back to Mudbury and give Mrs. Rincer a benefit; or drive down to the Rectory and ask Buty for a dinner.",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [
+    {
+     "name": "Lady Macbeth",
+     "also": [],
+     "line": "Hearing these decisive and terrible words, Lady Macbeth, who had been waiting for a sign of weakness or vacillation on the part of her son-in-law, rose and, with a scared look, left the library.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Silenus",
+     "also": [],
+     "line": "\"I might have been Silenus's widow,\" said Rebecca.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Mrs. Bowls",
+     "also": [],
+     "line": "Mrs. Bowls, late Firkin, came and listened grimly in the passage to the hysterical sniffling and giggling which went on in the front parlour.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Miss Hester",
+     "also": [],
+     "line": "As for Sir Pitt he retired into those very apartments where Lady Crawley had been previously extinguished, and here was tended by Miss Hester, the girl upon her promotion, with constant care and assiduity.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Mrs. Siddons",
+     "also": [],
+     "line": "Lady Southdown rose up as magnificent as Mrs. Siddons in Lady Macbeth and ordered that horses might be put to her carriage.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Madam Brunoy",
+     "also": [],
+     "line": "\"Run out now to Madam Brunoy's, for I must have some mourning: and get a crape on your hat, and a black waistcoat—I don't think you've got one; order it to be brought home to-morrow, so that we may be able to start on Thursday.\"",
+     "from": 40,
+     "from_label": "Chapter XL"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Rawdy",
+     "also": [],
+     "line": "He about Eton, and his mother, whom he remembered, a frigid demure woman, and a sister who died, of whom he had been passionately fond; and how he used to thrash Pitt; and about little Rawdy at home.",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Mrs. Lock",
+     "also": [],
+     "line": "They were going through the lodge-gates kept by old Mrs. Lock, whose hand Rebecca insisted upon shaking, as she flung open the creaking old iron gate, and the carriage passed between the two moss-grown pillars surmounted by the dove and…",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Miss Rosalind",
+     "also": [],
+     "line": "\"She is stouter, too, and altogether improved,\" continued Miss Rosalind, who was disposed to be very fat.",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Master Rawdon",
+     "also": [],
+     "line": "Master Rawdon, hey?",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Reverend Lawrence Grills",
+     "also": [
+      "Rev. Lawrence Grills"
+     ],
+     "line": "…how often she had heard of Lady Southdown from that excellent man the Reverend Lawrence Grills, Minister of the chapel in May Fair, which she frequented; and how her views were very much changed by circumstances and misfortunes…",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [
+    {
+     "name": "Maria",
+     "also": [],
+     "line": "\"It's a pity Frederick Bullock hadn't some of his modesty, Maria,\" replies the elder sister, with a toss of he head.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mrs. Frederick Bullock",
+     "also": [
+      "Mrs. Frederick"
+     ],
+     "line": "\"So Russell Square is not good enough for Mrs. Maria, hay?\" said the old gentleman, rattling up the carriage windows as he and his daughter drove away one night from Mrs. Frederick Bullock's, after dinner.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Mr. Smee",
+     "also": [],
+     "line": "This secret was connected with Miss Wirt, who had a cousin an artist, Mr. Smee, very celebrated since as a portrait-painter and R.A., but who once was glad enough to give drawing lessons to ladies of fashion.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Mrs. Bullock",
+     "also": [],
+     "line": "\"Jane and I do not move in the same sphere of life,\" Mrs. Bullock said.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Fred",
+     "also": [],
+     "line": "But not being able to secure her as a wife, the disinterested Fred quite approved of her as a sister-in-law.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Castlemouldy",
+     "also": [],
+     "line": "…Mango herself, or her son's wife, Lady Mary Mango (daughter of the Earl of Castlemouldy, who condescended to marry the head of the firm), the tradesmen of the neighbourhood could not pay her more honour than they invariably showed to…",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mr. Mango",
+     "also": [],
+     "line": "Mr. Mango and Lady Mary Mango were there, with the dear young Gwendoline and Guinever Mango as bridesmaids; Colonel Bludyer of the Dragoon Guards (eldest son of the house of Bludyer Brothers, Mincing Lane), another cousin of the…",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Colonel Bludyer",
+     "also": [],
+     "line": "…were there, with the dear young Gwendoline and Guinever Mango as bridesmaids; Colonel Bludyer of the Dragoon Guards (eldest son of the house of Bludyer Brothers, Mincing Lane), another cousin of the bridegroom, and the Honourable Mrs.…",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Mrs. Bludyer",
+     "also": [],
+     "line": "…Brothers, Mincing Lane), another cousin of the bridegroom, and the Honourable Mrs. Bludyer; the Honourable George Boulter, Lord Levant's son, and his lady, Miss Mango that was; Lord Viscount Castletoddy; Honourable James McMull and Mrs.…",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Lord Levant",
+     "also": [],
+     "line": "…bridegroom, and the Honourable Mrs. Bludyer; the Honourable George Boulter, Lord Levant's son, and his lady, Miss Mango that was; Lord Viscount Castletoddy; Honourable James McMull and Mrs. McMull (formerly Miss Swartz); and a host of…",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Lord Viscount Castletoddy",
+     "also": [],
+     "line": "…George Boulter, Lord Levant's son, and his lady, Miss Mango that was; Lord Viscount Castletoddy; Honourable James McMull and Mrs. McMull (formerly Miss Swartz); and a host of fashionables, who have all married into Lombard Street…",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Mrs. McMull",
+     "also": [],
+     "line": "…and his lady, Miss Mango that was; Lord Viscount Castletoddy; Honourable James McMull and Mrs. McMull (formerly Miss Swartz); and a host of fashionables, who have all married into Lombard Street and done a great deal to ennoble Cornhill.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Mrs. Maria",
+     "also": [],
+     "line": "\"So Russell Square is not good enough for Mrs. Maria, hay?\" said the old gentleman, rattling up the carriage windows as he and his daughter drove away one night from Mrs. Frederick Bullock's, after dinner.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Lady Frederica Bullock",
+     "also": [],
+     "line": "Bullock's costume, when presented at the drawing room by Lady Frederica Bullock.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Dr. Gulp",
+     "also": [],
+     "line": "Old Dr. Gulp and his lady from Bloomsbury Square; old Mr. Frowser, the attorney, from Bedford Row, a very great man, and from his business, hand-in-glove with the \"nobs at the West End\"; old Colonel Livermore, of the Bombay Army, and Mrs.…",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Mr. Frowser",
+     "also": [],
+     "line": "Old Dr. Gulp and his lady from Bloomsbury Square; old Mr. Frowser, the attorney, from Bedford Row, a very great man, and from his business, hand-in-glove with the \"nobs at the West End\"; old Colonel Livermore, of the Bombay Army, and Mrs.…",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [
+    {
+     "name": "Bath",
+     "also": [],
+     "line": "…in presence of the enemy, or, in other words, faced the ladies at Cheltenham and Bath, our friend, the Collector, had lost a great deal of his pristine timidity, and was now, especially when fortified with liquor, as talkative as might be.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Mrs. Posky",
+     "also": [
+      "Posky"
+     ],
+     "line": "\"If a reformed rake makes a good husband, sure it's she will have the fine chance with Garge,\" Mrs. O'Dowd remarked to Posky, who had lost her position as bride in the regiment, and was quite angry with the usurper.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Miss O'Dowd",
+     "also": [],
+     "line": "We have said how the two Misses Dobbin and Amelia, the Major's correspondents in Europe, wrote him letters from England, Mrs. Osborne congratulating him with great candour and cordiality upon his approaching nuptials with Miss O'Dowd.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Miss Dobbin",
+     "also": [],
+     "line": "In the postscript of Miss Dobbin's cross-letter, the Major had just come upon a paragraph, to the following effect:—\"I drove yesterday to see your old ACQUAINTANCE, Mrs. Osborne.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Sir Minos Smith",
+     "also": [
+      "Lieutenant Smith"
+     ],
+     "line": "…ladies in the Presidency of Madras—her quarrel with Lady Smith, wife of Sir Minos Smith the puisne judge, is still remembered by some at Madras, when the Colonel's lady snapped her fingers in the Judge's lady's face and said SHE'D…",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Lady Smith",
+     "also": [],
+     "line": "…is one of the greatest ladies in the Presidency of Madras—her quarrel with Lady Smith, wife of Sir Minos Smith the puisne judge, is still remembered by some at Madras, when the Colonel's lady snapped her fingers in the Judge's lady's…",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Mr. Chutney",
+     "also": [],
+     "line": "…with the Judge's lady, she would have made a good match at Madras, where old Mr. Chutney, who was at the head of the civil service (and who afterwards married Miss Dolby, a young lady only thirteen years of age who had just arrived from…",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Miss Dolby",
+     "also": [],
+     "line": "…Madras, where old Mr. Chutney, who was at the head of the civil service (and who afterwards married Miss Dolby, a young lady only thirteen years of age who had just arrived from school in Europe), was just at the point of proposing to her.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Mrs. Tozer",
+     "also": [],
+     "line": "\"Bah!\" said he, \"she is only keeping her hand in—she practises upon me as she does upon Mrs. Tozer's piano, because it's the most handy instrument in the station.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Captain Bangles",
+     "also": [],
+     "line": "Glorvina danced past him in a fury with all the young subalterns of the station, and the Major was not in the least jealous of her performance, or angry because Captain Bangles of the Cavalry handed her to supper.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [
+    {
+     "name": "Rawdon Minor",
+     "also": [],
+     "line": "\"I like to dine here,\" said Rawdon Minor, looking up at his relation's kind face.",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [
+    {
+     "name": "Lady Steyne",
+     "also": [],
+     "line": "…(for Great Gaunt Street leads into Gaunt Square, whereof Gaunt House, as everybody knows, forms one side) my lord hoped that as soon as Lady Steyne arrived in London she would have the honour of making the acquaintance of Lady Crawley.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Sir Huddlestone",
+     "also": [
+      "Sir Huddlestone Fuddlestone"
+     ],
+     "line": "But the greatest day of all was that on which Sir Huddlestone Fuddlestone's hounds met upon the lawn at Queen's Crawley.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Tom Moody",
+     "also": [],
+     "line": "Next comes boy Jack, Tom Moody's son, who weighs five stone, measures eight-and-forty inches, and will never be any bigger.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Baron Crawley",
+     "also": [],
+     "line": "And you want to be Baron Crawley of Queen's Crawley, and will be before you die.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [
+    {
+     "name": "Sir William",
+     "also": [],
+     "line": "…and jealousy; she asked him always if he had seen any gentleman—\"Only old Sir William, who drove him about in the four-wheeled chaise, and Mr. Dobbin, who arrived on the beautiful bay horse in the afternoon—in the green coat and pink…",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "Mr. Ward",
+     "also": [],
+     "line": "…came in a carriage to fetch him every Saturday, and how Neat had straps to his trowsers—might he have straps?—and how Bull Major was so strong (though only in Eutropius) that it was believed he could lick the Usher, Mr. Ward, himself.",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "Lord Claud Lollypop",
+     "also": [],
+     "line": "…tone cackled to her sister about her fine acquaintance, and how her little Frederick was the image of Lord Claud Lollypop and her sweet Maria had been noticed by the Baroness as they were driving in their donkey-chaise at Roehampton.",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLVII",
+   "people": [
+    {
+     "name": "George Gaunt",
+     "also": [
+      "Lord Gaunt",
+      "Lord George Gaunt",
+      "Lady Gaunt"
+     ],
+     "line": "…governesses with wan-faced pupils wandering round and round it, and round the dreary grass-plot in the centre of which rises the statue of Lord Gaunt, who fought at Minden, in a three-tailed wig, and otherwise habited like a Roman Emperor.",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Tom Eaves",
+     "also": [
+      "Mrs. Eaves",
+      "Mr. Eaves"
+     ],
+     "line": "But many a little close carriage has stopped at that door, as my informant (little Tom Eaves, who knows everything, and who showed me the place) told me.",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Father Mole",
+     "also": [
+      "Mole"
+     ],
+     "line": "When Lady de la Mole, who had ridden a score of times by Becky's side at Brussels, met Mrs. Crawley's open carriage in Hyde Park, her Ladyship was quite blind, and could not in the least recognize her former friend.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Lady Crackenbury",
+     "also": [],
+     "line": "…women with whom I would rather die than allow Mrs. Eaves to associate—with Lady Crackenbury, with Mrs. Chippenham, with Madame de la Cruchecassee, the French secretary's wife (from every one of which ladies Tom Eaves—who would have…",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Wales",
+     "also": [],
+     "line": "She brought him two sons: Pitt, named not so much after his father as after the heaven-born minister; and Rawdon Crawley, from the Prince of Wales's friend, whom his Majesty George IV forgot so completely.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Camelot",
+     "also": [],
+     "line": "…Steyne was of the renowned and ancient family of the Caerlyons, Marquises of Camelot, who have preserved the old faith ever since the conversion of the venerable Druid, their first ancestor, and whose pedigree goes far beyond the date…",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Lady Mary Caerlyon",
+     "also": [],
+     "line": "Lady Mary Caerlyon was brought up at a Parisian convent; the Dauphiness Marie Antoinette was her godmother.",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Marche",
+     "also": [],
+     "line": "The Earl of Gaunt's famous duel with the Count de la Marche, of the Grey Musqueteers, was attributed by common report to the pretensions of that officer (who had been a page, and remained a favourite of the Queen) to the hand of the…",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Lady Slingstone",
+     "also": [],
+     "line": "\"Lord Steyne is really too bad,\" Lady Slingstone said, \"but everybody goes, and of course I shall see that my girls come to no harm.",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Reverend Doctor Trail",
+     "also": [
+      "Mrs. Trail"
+     ],
+     "line": "\"His lordship is a man to whom I owe much, everything in life,\" said the Right Reverend Doctor Trail, thinking that the Archbishop was rather shaky, and Mrs. Trail and the young ladies would as soon have missed going to church as to one of…",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "King Brute",
+     "also": [],
+     "line": "…of the Caerlyons, Marquises of Camelot, who have preserved the old faith ever since the conversion of the venerable Druid, their first ancestor, and whose pedigree goes far beyond the date of the arrival of King Brute in these islands.",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Mrs. Chippenham",
+     "also": [],
+     "line": "…rather die than allow Mrs. Eaves to associate—with Lady Crackenbury, with Mrs. Chippenham, with Madame de la Cruchecassee, the French secretary's wife (from every one of which ladies Tom Eaves—who would have sacrificed his wife for…",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Reverend Colonel",
+     "also": [],
+     "line": "…in the year '86—that he and the Marchioness met again—that it was after the Reverend Colonel was shot in Brittany that Lady Steyne took to those extreme practices of devotion which she carries on now; for she is closeted with her…",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Prince Hal",
+     "also": [],
+     "line": "Shakespeare knew the world, my good sir, and when he describes Prince Hal (from whose family the Gaunts pretend to be descended, though they are no more related to John of Gaunt than you are) trying on his father's coronet, he gives you a…",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Lord Bajazet",
+     "also": [],
+     "line": "I have often heard George Mac Turk, Lord Bajazet's eldest son, say that if he had his will when he came to the title, he would do what the sultans do, and clear the estate by chopping off all his younger brothers' heads at once; and so the…",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Baron Helvellyn",
+     "also": [],
+     "line": "…alliance with the Honourable Joan, only daughter of John Johnes, First Baron Helvellyn, and head of the firm of Jones, Brown, and Robinson, of Threadneedle Street, Bankers; from which union sprang several sons and daughters, whose…",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [
+    {
+     "name": "Peer",
+     "also": [],
+     "line": "Pitt was struck too by the deference with which the great Peer treated his sister-in-law, by her ease and sprightliness in the conversation, and by the delight with which the other men of the party listened to her talk.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Mr. Polonius",
+     "also": [],
+     "line": "The diamonds, which had created Rawdon's admiration, never went back to Mr. Polonius, of Coventry Street, and that gentleman never applied for their restoration, but they retired into a little private repository, in an old desk, which…",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    },
+    {
+     "name": "Lord Chamberlain",
+     "also": [],
+     "line": "The Lord Chamberlain gives them a certificate of virtue.",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    },
+    {
+     "name": "Lady Tufto",
+     "also": [],
+     "line": "It might be very well for my Lady Bareacres, my Lady Tufto, Mrs. Bute Crawley in the country, and other ladies who had come into contact with Mrs. Rawdon Crawley to cry fie at the idea of the odious little adventuress making her curtsey…",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    },
+    {
+     "name": "Madame Bobinot",
+     "also": [],
+     "line": "…know the new velvet gown from the old one, or the new bracelet from last year's, or has any notion that the ragged-looking yellow lace scarf cost forty guineas and that Madame Bobinot is writing dunning letters every week for the money!",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter XLIX",
+   "people": [
+    {
+     "name": "Marquis",
+     "also": [],
+     "line": "…to wag their heads together, while Prince Hardenberg, and even the present Marquis of Londonderry, were puzzled; but how was this intelligence to affect a young lady in Russell Square, before whose door the watchman sang the hours…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Marchioness",
+     "also": [],
+     "line": "The Marchioness of Steyne was of the renowned and ancient family of the Caerlyons, Marquises of Camelot, who have preserved the old faith ever since the conversion of the venerable Druid, their first ancestor, and whose pedigree goes far…",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Blanche",
+     "also": [],
+     "line": "\"Well, my dear Blanche,\" said the mother, \"I suppose, as Papa wants to go, we must go; but we needn't know them in England, you know.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Lady George",
+     "also": [],
+     "line": "\"The money which I brought into the family, sir,\" Lady George cried out—",
+     "from": 49,
+     "from_label": "Chapter XLIX"
+    },
+    {
+     "name": "Mr. John Paul Jefferson",
+     "also": [],
+     "line": "There was Mr. John Paul Jefferson Jones, titularly attached to the American Embassy and correspondent of the New York Demagogue, who, by way of making himself agreeable to the company, asked Lady Steyne, during a pause in the conversation…",
+     "from": 49,
+     "from_label": "Chapter XLIX"
+    },
+    {
+     "name": "Miss Hardcastle",
+     "also": [],
+     "line": "…for female friendships too, but that was twenty years ago, and the ladies were of the rank of those with whom Young Marlow in the comedy is represented as having been familiar before he became abashed in the presence of Miss Hardcastle.",
+     "from": 49,
+     "from_label": "Chapter XLIX"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [
+    {
+     "name": "City",
+     "also": [],
+     "line": "We call him Figs because his father is a Grocer—Figs & Rudge, Thames St., City—I think as he fought for me you ought to buy your Tea & Sugar at his father's.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Brown",
+     "also": [],
+     "line": "Amelia passes the door wistfully many a time, in hopes that Mr. Brown will have some news to give her, but he never beckons her in.",
+     "from": 50,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "Samuel",
+     "also": [],
+     "line": "That night Amelia made the boy read the story of Samuel to her, and how Hannah, his mother, having weaned him, brought him to Eli the High Priest to minister before the Lord.",
+     "from": 50,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "Mrs. Pride",
+     "also": [],
+     "line": "Mrs. Pride has come down, has she?\" old Osborne said, when with a tremulous eager voice Miss Osborne read him the letter.",
+     "from": 50,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "Lady Jane Grey",
+     "also": [],
+     "line": "She was trying the separation—as that poor gentle Lady Jane Grey felt the edge of the axe that was to come down and sever her slender life.",
+     "from": 50,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "Father Beneficent",
+     "also": [],
+     "line": "Many hundred fresh children's voices rose up there and sang hymns to the Father Beneficent, and little George's soul thrilled with delight at the burst of glorious psalmody.",
+     "from": 50,
+     "from_label": "Chapter L"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter LI",
+   "people": [
+    {
+     "name": "Mr. Wenham",
+     "also": [],
+     "line": "His lordship's vizier and chief confidential servant (with a seat in parliament and at the dinner table), Mr. Wenham, was much more prudent in his behaviour and opinions than Mr. Wagg.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Mr. Wagg",
+     "also": [],
+     "line": "His lordship's vizier and chief confidential servant (with a seat in parliament and at the dinner table), Mr. Wenham, was much more prudent in his behaviour and opinions than Mr. Wagg.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Peterwaradin",
+     "also": [],
+     "line": "There was his Excellency the Prince of Peterwaradin, with his Princess—a nobleman tightly girthed, with a large military chest, on which the plaque of his order shone magnificently, and wearing the red collar of the Golden Fleece round his…",
+     "from": 49,
+     "from_label": "Chapter XLIX"
+    },
+    {
+     "name": "Lady Stunnington",
+     "also": [],
+     "line": "The brilliant Lady Stunnington tried a passage of arms with her, but was routed with great slaughter by the intrepid little Becky.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Mrs. Winkworth",
+     "also": [],
+     "line": "It is Mrs. Winkworth (she was a Miss Absolom) with the beautiful eyes and hair.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Zuleikah",
+     "also": [],
+     "line": "Hassan, in another dress, is in an attitude by Zuleikah, who is perfectly reconciled to him.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Lady Hester",
+     "also": [],
+     "line": "What would not your grandmothers have given to be asked to Lady Hester's parties in that now decayed mansion?",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Jabotiere",
+     "also": [],
+     "line": "At Levant House Becky met one of the finest gentlemen and greatest ministers that Europe has produced—the Duc de la Jabotiere, then Ambassador from the Most Christian King, and subsequently Minister to that monarch.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Madame Ravdonn Cravley",
+     "also": [
+      "Madame Ravdonn"
+     ],
+     "line": "She became a constant guest at the French Embassy, where no party was considered to be complete without the presence of the charming Madame Ravdonn Cravley.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Lady Fitz-Willis",
+     "also": [],
+     "line": "Not that my Lady Fitz-Willis is any better than anybody else, being, on the contrary, a faded person, fifty-seven years of age, and neither handsome, nor wealthy, nor entertaining; but it is agreed on all sides that she is of the \"best…",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Lady Squeams",
+     "also": [],
+     "line": "Lady Squeams (the Right Honourable Lord Southdown), her lap-dog, her bags, reticules, and husband sit down, and cling hold of some ropes.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Marquise",
+     "also": [],
+     "line": "More applause—it is Mrs. Rawdon Crawley in powder and patches, the most ravissante little Marquise in the world.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Lady Slowbore",
+     "also": [],
+     "line": "…or the richest, or the best born, but \"the best,\"—in a word, people about whom there is no question—such as the great Lady Fitz-Willis, that Patron Saint of Almack's, the great Lady Slowbore, the great Lady Grizzel Macbeth (she was Lady G.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Lord Grey",
+     "also": [],
+     "line": "Glowry, daughter of Lord Grey of Glowry), and the like.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Lady Blinkey",
+     "also": [],
+     "line": "\"How Lady Blinkey would open her eyes, and Lady Grizzel Macbeth would stare!",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Baron Schapzuger",
+     "also": [],
+     "line": "…had an assembly which was attended by the Duchess (Dowager) of Stilton, Duc de la Gruyere, Marchioness of Cheshire, Marchese Alessandro Strachino, Comte de Brie, Baron Schapzuger, Chevalier Tosti, Countess of Slingstone, and Lady F.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [
+    {
+     "name": "Blackball",
+     "also": [],
+     "line": "His father sagaciously tipped Blackball, his master, a sovereign, and secured that young gentleman's good-will towards his fag.",
+     "from": 52,
+     "from_label": "Chapter LII"
+    },
+    {
+     "name": "Mrs. Pilkington",
+     "also": [],
+     "line": "Mrs. Pilkington, the housekeeper at Gauntly Hall, was growing exceedingly old, feeble, and rheumatic: she was not equal to the work of superintending that vast mansion, and must be on the look out for a successor.",
+     "from": 52,
+     "from_label": "Chapter LII"
+    },
+    {
+     "name": "Mr. Fiche",
+     "also": [],
+     "line": "And one day when Mrs. Rawdon had gone out to drive (as Mr. Fiche, his lordship's confidential servant, easily learned at the livery stables where the Crawleys kept their carriage and horses, or rather, where the livery-man kept a carriage…",
+     "from": 52,
+     "from_label": "Chapter LII"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter LIII",
+   "people": [
+    {
+     "name": "Miss Moss",
+     "also": [],
+     "line": "Miss Moss, a dark-eyed maid in curl-papers, appeared with the teapot, and, smiling, asked the Colonel how he had slep?",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Mrs. Moss",
+     "also": [],
+     "line": "I've got a Doctor of Diwinity upstairs, five gents in the coffee-room, and Mrs. Moss has a tably-dy-hoty at half-past five, and a little cards or music afterwards, when we shall be most happy to see you.\"",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Finette",
+     "also": [],
+     "line": "So that my poor old man's messenger, who had bien mauvaise mine Finette says, and sentoit le Genievre, remained in the hall for some hours waiting my bell.",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Captain Famish",
+     "also": [],
+     "line": "And so, thinking about little Rawdon (whom he would not have know that he was in such a queer place), the Colonel turned into the bed lately occupied by Captain Famish and fell asleep.",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Captain Walker",
+     "also": [],
+     "line": "…these pretty cheerfully in smoking, in reading the paper, and in the coffee-room with an acquaintance, Captain Walker, who happened to be there, and with whom he cut for sixpences for some hours, with pretty equal luck on either side.",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Miss Hem",
+     "also": [],
+     "line": "…and with which Mr. Crawley's temporary lodging communicated, when Miss M. (Miss Hem, as her papa called her) appeared without the curl-papers of the morning, and Mrs. Hem did the honours of a prime boiled leg of mutton and turnips, of…",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Mrs. Hem",
+     "also": [],
+     "line": "…communicated, when Miss M. (Miss Hem, as her papa called her) appeared without the curl-papers of the morning, and Mrs. Hem did the honours of a prime boiled leg of mutton and turnips, of which the Colonel ate with a very faint appetite.",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Mr. Blench",
+     "also": [],
+     "line": "…of what had become of my odious old monstre, and only got to rest in the morning after sending for Mr. Blench (for I was in a fever), who gave me a composing draught and left orders with Finette that I should be disturbed ON NO ACCOUNT.",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter LIV",
+   "people": [
+    {
+     "name": "Captain Macmurdo",
+     "also": [],
+     "line": "…Colonel was much too busy to take any heed of these phenomena, and, arriving at Knightsbridge, speedily made his way up to the room of his old friend and comrade Captain Macmurdo, who Crawley found, to his satisfaction, was in barracks.",
+     "from": 54,
+     "from_label": "Chapter LIV"
+    },
+    {
+     "name": "Mac",
+     "also": [],
+     "line": "\"What the devil do you mean?\" roared out Rawdon; \"do you mean that you ever heard a fellow doubt about my wife and didn't tell me, Mac?\"",
+     "from": 54,
+     "from_label": "Chapter LIV"
+    },
+    {
+     "name": "Mr. Macmurdo",
+     "also": [],
+     "line": "Mr. Macmurdo had also occasion to take off his silk night-cap and rub it across his eyes.",
+     "from": 54,
+     "from_label": "Chapter LIV"
+    },
+    {
+     "name": "Lord Ragland",
+     "also": [],
+     "line": "There was George Kitely, Lord Ragland's son, went through the Court last week, and was what they call whitewashed, I believe.",
+     "from": 54,
+     "from_label": "Chapter LIV"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter LV",
+   "people": [
+    {
+     "name": "Mrs. Wenham",
+     "also": [],
+     "line": "\"I believe that Mrs. Crawley is as innocent as my wife, Mrs. Wenham,\" Mr. Wenham said with great energy.",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Mr. Trotter",
+     "also": [],
+     "line": "It was evident, from Mr. Trotter's flushed countenance and defective intonation, that he, too, had had recourse to vinous stimulus.",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Simpson",
+     "also": [],
+     "line": "And Simpson, the man as was very noisy and drunk indeed, says nothing shall go out of the house until his wages is paid up.\"",
+     "from": 54,
+     "from_label": "Chapter LIV"
+    },
+    {
+     "name": "Mademoiselle Fifine",
+     "also": [],
+     "line": "…the last occasion, she rang with such vehemence as to pull down the bell-rope, Mademoiselle Fifine did not make her appearance—no, not though her mistress, in a great pet, and with the bell-rope in her hand, came out to the landing-place…",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Mrs. Cook",
+     "also": [],
+     "line": "Mrs. Cook said.",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Mr. Martyr",
+     "also": [],
+     "line": "Mr. Martyr, the Colonial Secretary, told him yesterday that it was made out.",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Mademoiselle Ariane",
+     "also": [],
+     "line": "…pigeon-match at Battersea, with relative bets upon Ross and Osbaldiston; about Mademoiselle Ariane of the French Opera, and who had left her, and how she was consoled by Panther Carr; and about the fight between the Butcher and the Pet…",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Lord Varinas",
+     "also": [],
+     "line": "Young Lord Varinas was smoking an immense Meerschaum pipe, while Captain Hugues was employed with a cigar: that violent little devil Tandyman, with his little bull-terrier between his legs, was tossing for shillings with all his might…",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Captain Hugues",
+     "also": [],
+     "line": "Young Lord Varinas was smoking an immense Meerschaum pipe, while Captain Hugues was employed with a cigar: that violent little devil Tandyman, with his little bull-terrier between his legs, was tossing for shillings with all his might…",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Captain Deuceace",
+     "also": [],
+     "line": "…for shillings with all his might (that fellow was always at some game or other) against Captain Deuceace; and Mac and Rawdon walked off to the Club, neither, of course, having given any hint of the business which was occupying their minds.",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Sir Thomas Liverseege",
+     "also": [],
+     "line": "Sir Thomas Liverseege had fallen a victim to the prevailing fever at Swampton.",
+     "from": 55,
+     "from_label": "Chapter LV"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LVI",
+   "people": [
+    {
+     "name": "Mrs. Veal",
+     "also": [
+      "Reverend Lawrence Veal",
+      "Mr. Veal",
+      "Veal"
+     ],
+     "line": "It was in this way that the Reverend Lawrence Veal of Hart Street, Bloomsbury, and domestic Chaplain to the Earl of Bareacres, strove with Mrs. Veal his wife to entice pupils.",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Master Todd",
+     "also": [
+      "Mr. Osborne Todd"
+     ],
+     "line": "The family of this Master Todd were hangers-on of the house of Osborne.",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Master Osborne",
+     "also": [],
+     "line": "(By the way, Master Osborne, you came a little late this morning, and have been a defaulter in this respect more than once.",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Mrs. Todd",
+     "also": [
+      "Miss Maria Todd"
+     ],
+     "line": "Coram Street trembled and looked up to Russell Square indeed, and Mrs. Todd, who had a pretty hand at cutting out paper trimmings for haunches of mutton, and could make flowers, ducks, &c., out of turnips and carrots in a very creditable…",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Mr. Rowson",
+     "also": [],
+     "line": "We may be pretty certain that Mr. Rowson profited in his turn by his young master's liberality and gratitude for the pleasures to which the footman inducted him.",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Mr. Bluck",
+     "also": [],
+     "line": "…young gentleman, and half-brother to the Honourable Mrs. Mac Mull, and Mr. Bluck, the neglected young pupil of three-and-twenty from the agricultural district, and that idle young scapegrace of a Master Todd before mentioned…",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Prince Royal",
+     "also": [],
+     "line": "If he had been a Prince Royal he could not have been better brought up to think well of himself.",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Mr. Justice Coffin",
+     "also": [],
+     "line": "It gave Mr. Justice Coffin no pleasure to hear Georgy cut into the conversation and spoil his stories.",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Dr. Tickleus",
+     "also": [],
+     "line": "…she better pleased, although old Osborne was highly delighted, when Georgy \"whopped\" her third boy (a young gentleman a year older than Georgy, and by chance home for the holidays from Dr. Tickleus's at Ealing School) in Russell Square.",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Doctor Bulders",
+     "also": [],
+     "line": "…indulgence of an evening's scientific conversation with my excellent friend Doctor Bulders—a true archaeologian, gentlemen, a true archaeologian—that the windows of your venerated grandfather's almost princely mansion in Russell Square…",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Mr. Swartz",
+     "also": [],
+     "line": "Even Mr. Swartz, the wooly-headed young gentleman, and half-brother to the Honourable Mrs. Mac Mull, and Mr. Bluck, the neglected young pupil of three-and-twenty from the agricultural district, and that idle young scapegrace of a Master…",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Mrs. Mac Mull",
+     "also": [],
+     "line": "…Swartz, the wooly-headed young gentleman, and half-brother to the Honourable Mrs. Mac Mull, and Mr. Bluck, the neglected young pupil of three-and-twenty from the agricultural district, and that idle young scapegrace of a Master Todd…",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LVII",
+   "people": [
+    {
+     "name": "Commander-in-Chief",
+     "also": [],
+     "line": "The General liked it just as well—wanted a pipe for the Commander-in-Chief.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Captain Bragg",
+     "also": [],
+     "line": "There were no ladies on board; the Major gave the pas of precedency to the civilian, so that he was the first dignitary at table, and treated by Captain Bragg and the officers of the Ramchunder with the respect which his rank warranted.",
+     "from": 57,
+     "from_label": "Chapter LVII"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter LVIII",
+   "people": [
+    {
+     "name": "Miss Polly",
+     "also": [
+      "Polly"
+     ],
+     "line": "…six hours daily, to the delight of the fellow-lodgers: at another, lovely Polly, the nurse-maid, may be seen dandling Master Omnium in her arms: whilst Jacob, his papa, is beheld eating prawns, and devouring the Times for breakfast…",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Miss Mary",
+     "also": [],
+     "line": "…for a moment, silent, with open mouth, looking after the retreating young couple, while Miss Mary told their history; but he did not hear beyond the announcement of the reverend gentleman's marriage; his head was swimming with felicity.",
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    },
+    {
+     "name": "Mrs. Dobbin",
+     "also": [],
+     "line": "\"Mrs. Dobbin?",
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    },
+    {
+     "name": "Captain Humby",
+     "also": [],
+     "line": "No, it was Captain Humby of the thirty-third, as was quartered with the —th in Injee.",
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    },
+    {
+     "name": "Mrs. Binny",
+     "also": [],
+     "line": "…to worret us at Sunday-school; and the other lady, the little one with a cast in her eye and the handsome watch, is Mrs. Binny—Miss Grits that was; her pa was a grocer, and kept the Little Original Gold Tea Pot in Kensington Gravel Pits.",
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter LIX",
+   "people": [
+    {
+     "name": "Dob",
+     "also": [],
+     "line": "And—I say—Dob—don't be angry with me, and I'll give you a hundred next month, when I know my father will stand something handsome; and I'll ask Heavytop for leave, and I'll go to town, and see Amelia to-morrow—there now, will that satisfy…",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Major William",
+     "also": [],
+     "line": "\"Colonel O'Dowd never could have a sister fit for such an accomplished man as Major William.",
+     "from": 59,
+     "from_label": "Chapter LIX"
+    },
+    {
+     "name": "Caliban",
+     "also": [],
+     "line": "If you had told Sycorax that her son Caliban was as handsome as Apollo, she would have been pleased, witch as she was.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Chaffers",
+     "also": [],
+     "line": "Young Ricketts and little Chaffers went away on the coach that day—Ricketts on the box, and taking the reins from Botley; the Doctor was off to his family at Portsea; Bragg gone to town to his co-partners; and the first mate busy in the…",
+     "from": 59,
+     "from_label": "Chapter LIX"
+    },
+    {
+     "name": "Bessy",
+     "also": [],
+     "line": "The old man walked very slowly and told a number of ancient histories about himself and his poor Bessy, his former prosperity, and his bankruptcy.",
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    },
+    {
+     "name": "Mr. Tomkins",
+     "also": [],
+     "line": "Poor Polly sighed: she thought what she should do if young Mr. Tomkins, at the surgery, who always looked at her so at church, and who, by those mere aggressive glances had put her timorous little heart into such a flutter that she was…",
+     "from": 59,
+     "from_label": "Chapter LIX"
+    },
+    {
+     "name": "Lady Kicklebury",
+     "also": [],
+     "line": "…showed his dusky countenance in the street, was sent back to Calcutta in the Lady Kicklebury East Indiaman, in which Sir William Dobbin had a share, having previously taught Jos's European the art of preparing curries, pilaus, and pipes.",
+     "from": 59,
+     "from_label": "Chapter LIX"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter LX",
+   "people": [
+    {
+     "name": "Mr. Scape",
+     "also": [
+      "Scape"
+     ],
+     "line": "Scape, ruined, honest, and broken-hearted at sixty-five years of age, went out to Calcutta to wind up the affairs of the house.",
+     "from": 60,
+     "from_label": "Chapter LX"
+    },
+    {
+     "name": "Colonel Buckler",
+     "also": [],
+     "line": "…and when we go out together he tells me stories about my Papa, and never about himself; though I heard Colonel Buckler, at Grandpapa's, say that he was one of the bravest officers in the army, and had distinguished himself ever so much.",
+     "from": 60,
+     "from_label": "Chapter LX"
+    },
+    {
+     "name": "Sir Horace Fogle",
+     "also": [],
+     "line": "…to a princely park in Sussex (the Fogles have been long out of the firm, and Sir Horace Fogle is about to be raised to the peerage as Baron Bandanna)—admitted, I say, partner into the great agency house of Fogle and Fake two years…",
+     "from": 60,
+     "from_label": "Chapter LX"
+    },
+    {
+     "name": "Baron Bandanna",
+     "also": [],
+     "line": "…out of the firm, and Sir Horace Fogle is about to be raised to the peerage as Baron Bandanna)—admitted, I say, partner into the great agency house of Fogle and Fake two years before it failed for a million and plunged half the Indian…",
+     "from": 60,
+     "from_label": "Chapter LX"
+    },
+    {
+     "name": "Mr. Chummy",
+     "also": [],
+     "line": "Mr. Chummy, the chimney-purifier, who had swept the last three families, tried to coax the butler and the boy under him, whose duty it was to go out covered with buttons and with stripes down his trousers, for the protection of Mrs. Amelia…",
+     "from": 60,
+     "from_label": "Chapter LX"
+    },
+    {
+     "name": "Mrs. Hardyman",
+     "also": [],
+     "line": "…all hours, and losing themselves as they were riding out at the Cape; how Mrs. Hardyman had had out her thirteen sisters, daughters of a country curate, the Rev: Felix Rabbits, and married eleven of them, seven high up in the…",
+     "from": 60,
+     "from_label": "Chapter LX"
+    },
+    {
+     "name": "Lady Bludyer",
+     "also": [],
+     "line": "Before long Emmy had a visiting-book, and was driving about regularly in a carriage, calling upon Lady Bludyer (wife of Major-General Sir Roger Bludyer, K.C.B., Bengal Army); Lady Huff, wife of Sir G.",
+     "from": 60,
+     "from_label": "Chapter LX"
+    },
+    {
+     "name": "Lady Huff",
+     "also": [],
+     "line": "Before long Emmy had a visiting-book, and was driving about regularly in a carriage, calling upon Lady Bludyer (wife of Major-General Sir Roger Bludyer, K.C.B., Bengal Army); Lady Huff, wife of Sir G.",
+     "from": 60,
+     "from_label": "Chapter LX"
+    },
+    {
+     "name": "Mrs. Pice",
+     "also": [],
+     "line": "Huff, Bombay ditto; Mrs. Pice, the Lady of Pice the Director, &c.",
+     "from": 60,
+     "from_label": "Chapter LX"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter LXI",
+   "people": [
+    {
+     "name": "Mrs. Rowdy",
+     "also": [
+      "Rowdy"
+     ],
+     "line": "Her father paid more money into Stumpy and Rowdy's.",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "Rosa",
+     "also": [],
+     "line": "Many years after her ladyship's demise, Sir Pitt led to the altar Rosa, daughter of Mr. G.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Grandpapa",
+     "also": [],
+     "line": "There were the rooms in which Grandpapa died, and by which the children walked with terrified looks.",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    },
+    {
+     "name": "Master Tommy",
+     "also": [],
+     "line": "…muslins, brilliant and beautiful, and prepared for conquest and the ball; or Master Tommy slides, preferring the banisters for a mode of conveyance, and disdaining danger and the stair; down which the mother is fondly carried smiling in…",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    },
+    {
+     "name": "Mrs. Somerville",
+     "also": [],
+     "line": "Some of the ladies were very blue and well informed, reading Mrs. Somerville and frequenting the Royal Institution; others were severe and Evangelical, and held by Exeter Hall.",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    },
+    {
+     "name": "Mr. Peel",
+     "also": [],
+     "line": "…article in the Edinburgh, and did not in the least deplore, or otherwise, Mr. Peel's late extraordinary tergiversation on the fatal Catholic Relief Bill, sat dumb amongst the ladies in the grand drawing-room, looking out upon velvet…",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    },
+    {
+     "name": "Mrs. Hollyock",
+     "also": [],
+     "line": "\"She wants ton sadly,\" said Mrs. Hollyock.",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    },
+    {
+     "name": "Mrs. Glowry",
+     "also": [],
+     "line": "\"She is dreadfully ignorant or indifferent,\" said Mrs. Glowry with a voice as if from the grave, and a sad shake of the head and turban.",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter LXII",
+   "people": [
+    {
+     "name": "Mr. Kirsch",
+     "also": [],
+     "line": "…him in the English language or in such an imitation of it as he could command—for though he was familiar with all languages, Mr. Kirsch was not acquainted with a single one, and spoke all with indifferent volubility and incorrectness.",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Secretary",
+     "also": [],
+     "line": "I mean that Lord Steyne shall have your vote and his, my dear, old silly man; and that you shall be an Irish Secretary, or a West Indian Governor: or a Treasurer, or a Consul, or some such thing.\"",
+     "from": 40,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Englishmen",
+     "also": [],
+     "line": "Centuries hence, we Frenchmen and Englishmen might be boasting and killing each other still, carrying out bravely the Devil's code of honour.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Sir John",
+     "also": [],
+     "line": "There was Sir John's great carriage that would hold thirteen people; my Lord Methuselah's carriage, my Lord Bareacres' chariot, britzska, and fourgon, that anybody might pay for who liked.",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Captain Papillon",
+     "also": [],
+     "line": "…going; there was old Methuselah, who had married his young wife, with Captain Papillon of the Guards holding her parasol and guide-books; there was young May who was carrying off his bride on a pleasure tour (Mrs. Winter that…",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Mrs. Winter",
+     "also": [],
+     "line": "…there was young May who was carrying off his bride on a pleasure tour (Mrs. Winter that was, and who had been at school with May's grandmother); there was Sir John and my Lady with a dozen children, and corresponding nursemaids…",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Monsieur George",
+     "also": [],
+     "line": "\"Nous allons avoir une belle traversee, Monsieur George,\" said the courier with a grin, as he lifted his gold-laced cap.",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Herr Graf",
+     "also": [],
+     "line": "Here the carriage and the family took to the shore, and Jos was not a little gratified to see his arrival announced in the Cologne newspapers as \"Herr Graf Lord von Sedley nebst Begleitung aus London.",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Herr Kirsch",
+     "also": [],
+     "line": "In the course of a few weeks, and by assiduously conversing with Herr Kirsch on the box of the carriage, Georgy made prodigious advance in the knowledge of High Dutch, and could talk to hotel waiters and postilions in a way that charmed…",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Madame Schroeder Devrient",
+     "also": [],
+     "line": "…they call a gast-rolle night at the Royal Grand Ducal Pumpernickelisch Hof—or Court theatre—and Madame Schroeder Devrient, then in the bloom of her beauty and genius, performed the part of the heroine in the wonderful opera of Fidelio.",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Lady Bullminster",
+     "also": [],
+     "line": "…music, every one of them, we young fellows in the stalls, Sir John and Lady Bullminster (who had taken a house at Pumpernickel for the education of their nine children), the fat gentleman with the mustachios, the long Major in…",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Duchess Dowager",
+     "also": [],
+     "line": "The Duchess Dowager went off in her jingling old coach, attended by two faithful and withered old maids of honour, and a little snuffy spindle-shanked gentleman in waiting, in a brown jasey and a green coat covered with orders—of which the…",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter LXIII",
+   "people": [
+    {
+     "name": "Lord Tapeworm",
+     "also": [
+      "Tapeworm"
+     ],
+     "line": "As for Tapeworm, the Charge d'Affaires, he rose up in his box and bowed and simpered, as if he would represent the whole empire.",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Madame Lederlung",
+     "also": [
+      "Lederlung"
+     ],
+     "line": "There was the Strumpff faction and the Lederlung party, the one supported by our envoy and the other by the French Charge d'Affaires, M. de Macabau.",
+     "from": 63,
+     "from_label": "Chapter LXIII"
+    },
+    {
+     "name": "Turkish",
+     "also": [],
+     "line": "The Turkish dignitary yawns and expresses signs of weariness and idleness.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Mahometan",
+     "also": [],
+     "line": "The odious Mahometan expresses himself charmed by her beauty.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Madame Strumpff",
+     "also": [],
+     "line": "Indeed it sufficed for our Minister to stand up for Madame Strumpff, who was clearly the greater singer of the two, and had three more notes in her voice than Madame Lederlung her rival—it sufficed, I say, for our Minister to advance any…",
+     "from": 63,
+     "from_label": "Chapter LXIII"
+    },
+    {
+     "name": "Baroness Glauber",
+     "also": [],
+     "line": "I sent him back qvite tin after tree months, and he danced vid Baroness Glauber at the end of two.\"",
+     "from": 63,
+     "from_label": "Chapter LXIII"
+    },
+    {
+     "name": "Duchess Sophia",
+     "also": [],
+     "line": "…orchestra, when he attended a rehearsal, broke a bassoon on the head of the Chapel Master, who was conducting, and led too slow; and during which time the Duchess Sophia wrote domestic comedies, which must have been very dreary to witness.",
+     "from": 63,
+     "from_label": "Chapter LXIII"
+    },
+    {
+     "name": "Madam Strumpff",
+     "also": [],
+     "line": "…subsequently in the grammar so as to be able to teach it to George; and Madam Strumpff came to give her lessons in singing, which she performed so well and with such a true voice that the Major's windows, who had lodgings opposite…",
+     "from": 63,
+     "from_label": "Chapter LXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter LXIV",
+   "people": [
+    {
+     "name": "Major Loder",
+     "also": [],
+     "line": "It is said she was ordered out of Munich, and my friend Mr. Frederick Pigeon avers that it was at her house at Lausanne that he was hocussed at supper and lost eight hundred pounds to Major Loder and the Honourable Mr. Deuceace.",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "Monsieur Fiche",
+     "also": [],
+     "line": "\"Not at this season, Monsieur Fiche—not till after Easter.\"",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "de Borodino",
+     "also": [],
+     "line": "Second-rate dandies and roues, widow-ladies who always have a lawsuit, and very simple English folks, who fancy they see \"Continental society\" at these houses, put down their money, or ate their meals, at Madame de Borodino's tables.",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "Mrs. Burjoice",
+     "also": [
+      "Burjoice"
+     ],
+     "line": "Mrs. Burjoice, the printer's lady, who was boarding with her family at the hotel for the summer, and to whom her Burjoice came of a Saturday and Sunday, voted her charming, until that little rogue of a Burjoice began to pay her too much…",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "Mrs. Newbright",
+     "also": [],
+     "line": "There was Mrs. Newbright, who took her up for some time, attracted by the sweetness of her singing at church and by her proper views upon serious subjects, concerning which in former days, at Queen's Crawley, Mrs. Becky had had a good deal…",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "Mrs. Eagles",
+     "also": [
+      "Mrs. Hook Eagles"
+     ],
+     "line": "But Eagles was only a quiet old gentleman, husband to Mrs. Eagles, with a taste for geology, and not tall enough to reach anybody's ears.",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "Captain Rook",
+     "also": [],
+     "line": "…was, what a brilliant wit, what a rich fund of talk, what a grand manner!—and she had exchanged this for Major Loder, reeking of cigars and brandy-and-water, and Captain Rook with his horsejockey jokes and prize-ring slang, and their like.",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "de Raudon",
+     "also": [],
+     "line": "There was a Madame de Raudon, who certainly had a matinee musicale at Wildbad, accompanied by Herr Spoff, premier pianist to the Hospodar of Wallachia, and my little friend Mr. Eaves, who knew everybody and had travelled everywhere, always…",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "Lady Partlet",
+     "also": [],
+     "line": "One day it was Lady Partlet and her daughters whom Becky confronted as she was walking modestly on Boulogne pier, the cliffs of Albion shining in the distance across the deep blue sea.",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "Mrs. Alderney",
+     "also": [],
+     "line": "She gained good Mrs. Alderney's heart in that way, who was rather the Queen of British Boulogne and gave the most dinners and balls of all the residents there, by weeping when Master Alderney came from Dr. Swishtail's academy to pass his…",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "Mr. Eagles",
+     "also": [],
+     "line": "\"If you were a man of any spirit, Mr. Eagles, you would box the wretch's ears the next time you see him at the Club,\" she said to her husband.",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "Muff",
+     "also": [],
+     "line": "…and of the drinking, and of the going down on her knees to the Reverend Mr. Muff, Ministre Anglican, and borrowing money of him, and of her coaxing and flirting with Milor Noodle, son of Sir Noodle, pupil of the Rev. Mr. Muff, whom she…",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "Mr. Spooney",
+     "also": [],
+     "line": "…away without paying—they have duels with French and German officers—they cheat Mr. Spooney at ecarte—they get the money and drive off to Baden in magnificent britzkas—they try their infallible martingale and lurk about the tables with…",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "Mrs. Rebecca Crawley",
+     "also": [],
+     "line": "We must pass over a part of Mrs. Rebecca Crawley's biography with that lightness and delicacy which the world demands—the moral world, that has, perhaps, no particular objection to vice, but an insuperable repugnance to hearing vice called…",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "Aunt Jane",
+     "also": [],
+     "line": "\"Oh, Aunt Jane, you are my mother!\" he said; \"and not—and not that one.",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    },
+    {
+     "name": "Lord Heehaw",
+     "also": [],
+     "line": "…cap in hand to her three months before, and would walk a mile in the rain to see for her carriage in the line at Gaunt House, was talking to Fitzoof of the Guards (Lord Heehaw's son) one day upon the jetty, as Becky took her walk there.",
+     "from": 64,
+     "from_label": "Chapter LXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter LXV",
+   "people": [
+    {
+     "name": "Elephant",
+     "also": [],
+     "line": "She carries laudanum with her—I saw the bottle in her room—such a miserable little room—at a third-rate house, the Elephant, up in the roof at the top of all.",
+     "from": 65,
+     "from_label": "Chapter LXV"
+    },
+    {
+     "name": "Miladi",
+     "also": [],
+     "line": "…her little bill for articles supplied to Madame Crawley; not until Monsieur Didelot from Boule d'Or in the Palais Royal had asked half a dozen times whether cette charmante Miladi who had bought watches and bracelets of him was de retour.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Herr Major",
+     "also": [],
+     "line": "…landlord of the Elephant, who knew that Mrs. Osborne was a great favourite at the Serene Court, and respected her accordingly, led the way up the stairs to the roof story, encouraging Miladi and the Herr Major as they achieved the ascent.",
+     "from": 65,
+     "from_label": "Chapter LXV"
+    }
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter LXVI",
+   "people": [
+    {
+     "name": "Frenchmen",
+     "also": [],
+     "line": "\"She is a godless woman of the world,\" would Mr. Crawley say; \"she lives with atheists and Frenchmen.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Francis",
+     "also": [],
+     "line": "Francis came out with his master's sword, cane, and umbrella tied up together, and laid them in the well, and his desk and old tin cocked-hat case, which he placed under the seat.",
+     "from": 66,
+     "from_label": "Chapter LXVI"
+    },
+    {
+     "name": "Fritz",
+     "also": [],
+     "line": "Max and Fritz were at the door, listening with wonder to Mrs. Becky's sobs and cries.",
+     "from": 65,
+     "from_label": "Chapter LXV"
+    },
+    {
+     "name": "Max",
+     "also": [],
+     "line": "Max and Fritz were at the door, listening with wonder to Mrs. Becky's sobs and cries.",
+     "from": 65,
+     "from_label": "Chapter LXV"
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter LXVII",
+   "people": [
+    {
+     "name": "Duchy",
+     "also": [],
+     "line": "…place was shut up by Barbara, Aurelius XV's widow, a severe and devout Princess of the House of Bolkum and Regent of the Duchy during her son's glorious minority, and after the death of her husband, cut off in the pride of his pleasures.",
+     "from": 63,
+     "from_label": "Chapter LXIII"
+    },
+    {
+     "name": "Arab",
+     "also": [],
+     "line": "…in the prettiest and tightest of riding-habits, mounted on a beautiful little Arab, which she rode to perfection (having acquired the art at Queen's Crawley, where the Baronet, Mr. Pitt, and Rawdon himself had given her many lessons)…",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Somersetshire",
+     "also": [],
+     "line": "…off, persons who are better instructed could inform them that these envied ladies have no more chance of establishing themselves in \"society,\" than the benighted squire's wife in Somersetshire who reads of their doings in the Morning Post.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Miss Payne",
+     "also": [],
+     "line": "…conclaves in which the two ladies indulged after their parties, and while Miss Payne was \"brushing their 'airs,\" as she called the yellow locks of the one and the soft brown tresses of the other, this girl always put in her word for…",
+     "from": 67,
+     "from_label": "Chapter LXVII"
+    },
+    {
+     "name": "Mrs. Payne",
+     "also": [],
+     "line": "Emmy, whose shawl and bonnet were off in the passage in the hands of Mrs. Payne, now went to undo the clasp of William's cloak, and—we will, if you please, go with George, and look after breakfast for the Colonel.",
+     "from": 67,
+     "from_label": "Chapter LXVII"
+    }
+   ]
+  }
+ ]
+}

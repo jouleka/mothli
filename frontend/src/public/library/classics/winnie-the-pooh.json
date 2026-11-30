@@ -1,0 +1,123 @@
+{
+ "slug": "winnie-the-pooh",
+ "rank": 107,
+ "built": "2026-11-30",
+ "pg": 67098,
+ "title": "Winnie-the-Pooh",
+ "author": "A. A. Milne",
+ "blurb": "\"Winnie-the-Pooh\" by A. A. Milne is a children's book published in 1926. Set in the fictional Hundred Acre Wood, this collection of short stories follows the adventures of a lovable teddy bear named Winnie-the-Pooh and his friends, including Christopher Robin, Piglet, Eeyore, and Rabbit.",
+ "genres": [
+  "Humour",
+  "Children’s"
+ ],
+ "minutes": 102,
+ "short": "Winnie-the-Pooh",
+ "chapters": 8,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Pooh Bear",
+     "also": [
+      "Pooh",
+      "Bear"
+     ],
+     "line": "The next drawing shows Pooh halfway out of Rabbit's house.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Piglet",
+     "also": [],
+     "line": "Here's a picture of Christopher Robin, Rabbit, Rabbit's firends and relations, Piglet, some mice and even a hedgehog, all pulling together on Pooh, still stuck.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Christopher Robin",
+     "also": [],
+     "line": "\"Well, well, I shall go and fetch Christopher Robin.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Rabbit",
+     "also": [],
+     "line": "The next drawing shows Pooh halfway out of Rabbit's house.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Winnie-the-Pooh",
+     "also": [],
+     "line": "And Christopher Robin and Rabbit and all Rabbit's friends and relations went head-over-heels backwards ... and on the top of them came Winnie-the-Pooh—free!",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Eeyore",
+     "also": [],
+     "line": "So when Winnie-the-Pooh came stumping along, Eeyore was very glad to be able to stop thinking for a little, in order to say \"How do you do?\" in a gloomy manner to him.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Owl",
+     "also": [],
+     "line": "For it was in the Hundred Acre Wood that Owl lived.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mr. Sanders",
+     "also": [],
+     "line": "In the drawing, Pooh sees Piglet at Pooh's door (under the sign saying \"Mr. Sanders\") and looks puzzled.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Kanga",
+     "also": [],
+     "line": "Nobody seemed to know where they came from, but there they were in the Forest: Kanga and Baby Roo.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Roo",
+     "also": [],
+     "line": "If Roo had jumped out of Kanga's pocket and Piglet had jumped in, Kanga wouldn't know the difference, because Piglet is a Very Small Animal. 5.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "General Remarks",
+     "also": [],
+     "line": "General Remarks.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  }
+ ]
+}

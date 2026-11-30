@@ -1,0 +1,502 @@
+{
+ "slug": "his-last-bow",
+ "rank": 111,
+ "built": "2026-11-30",
+ "pg": 2350,
+ "title": "His Last Bow : $b Some Later Reminiscences of Sherlock Holmes",
+ "author": "Arthur Conan Doyle",
+ "blurb": "\"His last bow : Some later reminiscences of Sherlock Holmes\" by Arthur Conan Doyle is a collection published in 1917. This volume gathers eight previously published Sherlock Holmes stories, spanning cases from 1893 to 1917.",
+ "genres": [
+  "Mystery & crime",
+  "Short stories"
+ ],
+ "minutes": 238,
+ "short": "His Last Bow",
+ "chapters": 7,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Sherlock Holmes",
+     "also": [
+      "Holmes",
+      "Mr. Holmes"
+     ],
+     "line": "Holmes had received a telegram while we sat at our lunch, and he had scribbled a reply.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Watson",
+     "also": [
+      "Watson"
+     ],
+     "line": "“You are like my friend, Dr. Watson, who has a bad habit of telling his stories wrong end foremost.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Garcia",
+     "also": [
+      "Garcia",
+      "Mr. Aloysius Garcia"
+     ],
+     "line": "It was at his table that I met some weeks ago a young fellow named Garcia.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Scott Eccles",
+     "also": [
+      "Mr. Scott Eccles"
+     ],
+     "line": "“Pray sit down, Mr. Scott Eccles,” said Holmes in a soothing voice.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Inspector Baynes",
+     "also": [],
+     "line": "It was nearly six o’clock before we found ourselves in the pretty Surrey village of Esher, with Inspector Baynes as our companion.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Baynes",
+     "also": [],
+     "line": "“I must compliment you, Mr. Baynes, upon your attention to detail in your examination of it.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Henderson",
+     "also": [
+      "Henderson"
+     ],
+     "line": "Henderson has two children—girls of eleven and thirteen.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Burnet",
+     "also": [],
+     "line": "Their governess is a Miss Burnet, an Englishwoman of forty or thereabouts.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Hudson",
+     "also": [],
+     "line": "There was a bustle outside, and Mrs. Hudson opened the door to usher in two robust and official-looking individuals, one of whom was well known to us as Inspector Gregson of Scotland Yard, an energetic, gallant, and, within his…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Gregson",
+     "also": [],
+     "line": "I wired to Mr. Gregson to run you down in London while I examined Wisteria Lodge.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. John Scott Eccles",
+     "also": [],
+     "line": "The Singular Experience of Mr. John Scott Eccles",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Warner",
+     "also": [],
+     "line": "‘Sold his soul to the devil in exchange for money,’ says Warner, ‘and expects his creditor to come up and claim his own.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Inspector Gregson",
+     "also": [],
+     "line": "…and Mrs. Hudson opened the door to usher in two robust and official-looking individuals, one of whom was well known to us as Inspector Gregson of Scotland Yard, an energetic, gallant, and, within his limitations, a capable officer.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Colonel Carruthers",
+     "also": [],
+     "line": "“My dear Watson, you know how bored I have been since we locked up Colonel Carruthers.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Eccles",
+     "also": [],
+     "line": "“Mr. Eccles was going to tell us about it when you entered the room.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Inspector",
+     "also": [],
+     "line": "But now, Mr. Inspector, I understand, from what you said when you entered the room, that you can carry the story on, and that some tragedy had occurred.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Brother Mycroft",
+     "also": [
+      "Mycroft"
+     ],
+     "line": "But that Mycroft should break out in this erratic fashion!",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Lestrade",
+     "also": [
+      "Lestrade"
+     ],
+     "line": "At his heels came our old friend Lestrade, of Scotland Yard—thin and austere.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Hugo Oberstein",
+     "also": [
+      "Oberstein",
+      "Mr. Oberstein"
+     ],
+     "line": "Oberstein lived there with a single valet, who was probably a confederate entirely in his confidence.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir James",
+     "also": [],
+     "line": "“Yes; his brother, Colonel Valentine Walter, has testified to his departure from Woolwich, and Admiral Sinclair to his arrival in London; so Sir James is no longer a direct factor in the problem.”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Westbury",
+     "also": [
+      "Miss Violet Westbury"
+     ],
+     "line": "Was last seen by his fiancée, Miss Violet Westbury, whom he left abruptly in the fog about 7:30 that evening.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir James Walter",
+     "also": [],
+     "line": "The actual official guardian of the papers is the famous government expert, Sir James Walter, whose decorations and sub-titles fill two lines of a book of reference.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Colonel Valentine Walter",
+     "also": [
+      "Colonel Valentine"
+     ],
+     "line": "“Yes; his brother, Colonel Valentine Walter, has testified to his departure from Woolwich, and Admiral Sinclair to his arrival in London; so Sir James is no longer a direct factor in the problem.”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Sidney Johnson",
+     "also": [],
+     "line": "Mr. Sidney Johnson, the senior clerk, met us at the office and received us with that respect which my companion’s card always commanded.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Colonel Walter",
+     "also": [],
+     "line": "Colonel Walter died in prison towards the end of the second year of his sentence.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mortimer Tregennis",
+     "also": [
+      "Mr. Mortimer Tregennis",
+      "Mr. Tregennis"
+     ],
+     "line": "At his invitation we had taken tea at the vicarage and had come to know, also, Mr. Mortimer Tregennis, an independent gentleman, who increased the clergyman’s scanty resources by taking rooms in his large, straggling house.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Sterndale",
+     "also": [
+      "Dr. Leon Sterndale"
+     ],
+     "line": "…the lips, save for the nicotine stain from his perpetual cigar—all these were as well known in London as in Africa, and could only be associated with the tremendous personality of Dr. Leon Sterndale, the great lion-hunter and explorer.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Porter",
+     "also": [],
+     "line": "There was no sign of the presence of anyone in the house, except Mrs. Porter, the old cook and housekeeper, who declared that she had slept deeply and heard no sound during the night.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Roundhay",
+     "also": [],
+     "line": "“It was Mr. Roundhay, the vicar, who sent me the telegram which recalled me.”",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Brenda",
+     "also": [],
+     "line": "I may explain, then, that our friend here spent last evening in the company of his two brothers, Owen and George, and of his sister Brenda, at their house of Tredannick Wartha, which is near the old stone cross upon the moor.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "George",
+     "also": [],
+     "line": "I may explain, then, that our friend here spent last evening in the company of his two brothers, Owen and George, and of his sister Brenda, at their house of Tredannick Wartha, which is near the old stone cross upon the moor.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Owen",
+     "also": [],
+     "line": "I may explain, then, that our friend here spent last evening in the company of his two brothers, Owen and George, and of his sister Brenda, at their house of Tredannick Wartha, which is near the old stone cross upon the moor.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Moore Agar",
+     "also": [],
+     "line": "In March of that year Dr. Moore Agar, of Harley Street, whose dramatic introduction to Holmes I may some day recount, gave positive injunctions that the famous private agent lay aside all his cases and surrender himself to complete rest if…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Richards",
+     "also": [],
+     "line": "This morning, being an early riser, he walked in that direction before breakfast and was overtaken by the carriage of Dr. Richards, who explained that he had just been sent for on a most urgent call to Tredannick Wartha.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Brenda Tregennis",
+     "also": [],
+     "line": "Miss Brenda Tregennis had been a very beautiful girl, though now verging upon middle age.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mrs. Warren",
+     "also": [],
+     "line": "“Well, Mrs. Warren, I cannot see that you have any particular cause for uneasiness, nor do I understand why I, whose time is of some value, should interfere in the matter.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Warren",
+     "also": [],
+     "line": "I’m a poor woman, sir, and Mr. Warren earns little, and the money meant much to me.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Fairdale Hobbs",
+     "also": [],
+     "line": "“You arranged an affair for a lodger of mine last year,” she said—“Mr. Fairdale Hobbs.”",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Gennaro",
+     "also": [],
+     "line": "Where is Gennaro?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Signor Castalotte",
+     "also": [
+      "Castalotte"
+     ],
+     "line": "Signor Castalotte was a bachelor, and I believe that he felt as if Gennaro was his son, and both my husband and I loved him as if he were our father.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Leverton",
+     "also": [],
+     "line": "“This is Mr. Leverton, of Pinkerton’s American Agency.”",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Lucca",
+     "also": [],
+     "line": "“Well, Mrs. Lucca,” said the prosaic Gregson, laying his hand upon the lady’s sleeve with as little sentiment as if she were a Notting Hill hooligan, “I am not very clear yet who you are or what you are; but you’ve said enough to make it…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Signor Zamba",
+     "also": [],
+     "line": "Signor Zamba is an invalid, and our new friend Castalotte has all power within the firm, which employs more than three hundred men.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Lady Frances",
+     "also": [
+      "Lady Frances Carfax"
+     ],
+     "line": "“Lady Frances,” he continued, “is the sole survivor of the direct family of the late Earl of Rufton.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Miss Dobney",
+     "also": [],
+     "line": "She is a lady of precise habits, and for four years it has been her invariable custom to write every second week to Miss Dobney, her old governess, who has long retired and lives in Camberwell.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Dr. Shlessinger",
+     "also": [],
+     "line": "While there she had made the acquaintance of a Dr. Shlessinger and his wife, a missionary from South America.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Miss Marie Devine",
+     "also": [],
+     "line": "Miss Marie Devine was the maid of Lady Frances Carfax.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. Green",
+     "also": [],
+     "line": "Good morning, Mr. Green; I think that the sooner we can move the Lady Frances the better.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "M. Moser",
+     "also": [],
+     "line": "Two days later found me at the Hôtel National at Lausanne, where I received every courtesy at the hands of M. Moser, the well-known manager.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Jules Vibart",
+     "also": [],
+     "line": "Only Jules Vibart, the lover of the maid, had any suggestion to offer.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mrs. Shlessinger",
+     "also": [],
+     "line": "She had helped Mrs. Shlessinger in the nursing of the convalescent saint.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. Peters",
+     "also": [],
+     "line": "“Mr. Peters will be with you in an instant,” she said.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mrs. Peters",
+     "also": [],
+     "line": "She attached herself to Mrs. Peters and me at Baden—it is a fact that I was using another name at the time—and she stuck on to us until we came to London.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Dr. Horsom",
+     "also": [],
+     "line": "We brought her round here, called in Dr. Horsom, of 13, Firbank Villas—mind you take the address, Mr. Holmes—and had her carefully tended, as Christian folk should.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Mr. Culverton Smith",
+     "also": [
+      "Mr. Smith",
+      "Smith"
+     ],
+     "line": "Mr. Culverton Smith is a well-known resident of Sumatra, now visiting London.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Inspector Morton",
+     "also": [],
+     "line": "It was an old acquaintance, Inspector Morton, of Scotland Yard, dressed in unofficial tweeds.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Sir Jasper Meek",
+     "also": [],
+     "line": "Let me bring Sir Jasper Meek or Penrose Fisher, or any of the best men in London.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Dr. Ainstree",
+     "also": [],
+     "line": "But I happen to know that Dr. Ainstree, the greatest living authority upon tropical disease, is now in London.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  }
+ ]
+}

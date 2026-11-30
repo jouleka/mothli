@@ -1,0 +1,75 @@
+{
+ "slug": "the-vidiot",
+ "rank": 63,
+ "built": "2026-11-30",
+ "pg": 78057,
+ "title": "The Vidiot",
+ "author": "Ib Melchior",
+ "blurb": "The vidiot by Ib Melchior is a science fiction short story written in the mid-20th century. It centers on a television technician who accidentally discovers a way to see through walls, raising questions about surveillance, power, and moral responsibility.",
+ "genres": [
+  "Science fiction & fantasy",
+  "Short stories"
+ ],
+ "minutes": 27,
+ "short": "The Vidiot",
+ "chapters": 2,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "the opening pages",
+   "people": [
+    {
+     "name": "Mr. Melchior",
+     "also": [],
+     "line": "For Mr. Melchior is the son of a singer so famous that to mention his name would be redundant.",
+     "from": 1,
+     "from_label": "the opening pages"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr. Hartley",
+     "also": [
+      "Mr. Don Hartley"
+     ],
+     "line": "“Mr. Don Hartley to see you, sir,” she announced.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "George",
+     "also": [],
+     "line": "George picked up his earphones from the desk and spoke into the tiny mike.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Barnes",
+     "also": [],
+     "line": "If he could have everything set up when George returned the director was bound to send a note of commendation to Barnes, the big brass in the front office.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "General Electric",
+     "also": [],
+     "line": "He’d let someone like General Electric handle it.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Kenmore",
+     "also": [],
+     "line": "“I was hooking up the matting amplifier for Mr. Kenmore on the ‘Planeteer’ show—and I dropped the worklight into it.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  }
+ ]
+}

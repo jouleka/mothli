@@ -1,0 +1,485 @@
+{
+ "slug": "the-dangerous-game",
+ "rank": 49,
+ "built": "2026-11-30",
+ "pg": 78029,
+ "title": "The Dangerous Game",
+ "author": "William Le Queux",
+ "blurb": "The dangerous game by William Le Queux is a novel written in the early 20th century. It’s a cosmopolitan espionage thriller following Seton Darville, a bestselling novelist who secretly directs a powerful British intelligence network, as he shadows the elusive Joan and George Caborn.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 294,
+ "short": "The Dangerous Game",
+ "chapters": 29,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Seton Darville",
+     "also": [
+      "Darville",
+      "Mr. Darville"
+     ],
+     "line": "Darville accepted the invitation, and for an hour the trio strolled along the sea road, with its wonderful profusion of palms, aloes, oranges, wild geraniums and other flowers in full blossom, even though it was winter.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Joan Caborn",
+     "also": [
+      "Mrs. Caborn",
+      "Monsieur Caborn",
+      "Mr. Caborn",
+      "Joan"
+     ],
+     "line": "In such a mood, he was that morning killing time by chatting with little Mrs. Caborn, who, dressed ready to go out, was awaiting her husband.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Rene",
+     "also": [],
+     "line": "Because of his awful loneliness amid the vortex of society he had, years before, adopted as his daughter, Rene, a little girl left penniless and alone.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Madame Texardis",
+     "also": [],
+     "line": "The Anglo-Greek seemed to neglect his wife in favor of a stout, flashily-dressed widow named Madame Texardis, hence he and Joan Caborn had been thrown much together, and frequently went for walks alone.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Peke O’Brien",
+     "also": [],
+     "line": "Inside were several letters written to Joan to an address c/o Mr. Peke O’Brien, in Longridge Road, Earl’s Court.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Deputy",
+     "also": [],
+     "line": "In the document he penned he mentioned certain of those names which the Deputy and his friend had inadvertently disclosed.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Adriatic",
+     "also": [],
+     "line": "Of all the islands in the Adriatic, Corfu is the most picturesque and beautiful, calm and glorious, with its riot of flowers, a veritable paradise for those seeking sunshine and peace.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Taylor",
+     "also": [],
+     "line": "It’s fortunate that we coaled the day before yesterday, as Mr. Taylor goes to Constantinople next Sunday.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Captain Merton",
+     "also": [],
+     "line": "A few minutes later he mounted the bridge where Captain Merton, a well-known English yacht skipper, a smart sailor-like man with iron-gray hair, stood on duty.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Madame Pastore",
+     "also": [],
+     "line": "She seemed greatly agitated and traveling alone, so I took her to a friend of mine, a Madame Pastore, who lives in the Via Farneto, No. 168.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "On arrival there he was met by a smartly dressed, middle-aged Frenchman who, gesticulating in his excitement, said:",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Alexander Paton",
+     "also": [],
+     "line": "“Yes, sir,” replied Mr. Alexander Paton seating himself, while Drew got out cigars and cigarettes.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Bennett",
+     "also": [],
+     "line": "One man, whom he addressed as Bennett, he asked to come round to see him at eleven that night.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sandy",
+     "also": [],
+     "line": "“Hulloa, Sandy?” exclaimed the novelist, greeting him warmly.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Paton",
+     "also": [],
+     "line": "Have another drink to wish Mrs. Paton continued happiness.”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "General Mitchell",
+     "also": [],
+     "line": "“ Weiss, Karl .—Adverse-report from General Mitchell.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Piper",
+     "also": [],
+     "line": "“Except—well, I might help Mr. Piper with the reports which come through from Germany,” she suggested.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "McLay",
+     "also": [],
+     "line": "The taxi-driver, who had given his name as McLay, instantly realized the presence of a fellow-countryman.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Miss Temperley",
+     "also": [],
+     "line": "“Your servant rang up at eleven, sir, last night, and said that when he got into touch with you I was to tell you that a Miss Temperley wished to speak to you very urgently.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Howard",
+     "also": [],
+     "line": "A few moments later the night secretary placed before Darville a rather voluminous document of some dozen pages of close typewriting, which Darville commenced to study, while Howard went to the telephone to execute his instructions.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Armand",
+     "also": [],
+     "line": "“Yes, my dear Armand, I’m here,” was the quick reply.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Godal",
+     "also": [],
+     "line": "“Mr. Godal is coming over from Paris to-day to take charge of it.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Prime Minister",
+     "also": [],
+     "line": "In certain directions his power equaled that of the Prime Minister, while his scribbly signature, often only half legible, controlled the expenditure of huge sums of the public money.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Lord Heverbridge",
+     "also": [],
+     "line": "…hall, he turned down a short passage and entered the private sanctum of old Lord Heverbridge, the Prime Minister of Great Britain, a thin-faced, white-haired, rather sour-looking man, who, at the moment, was standing at the window with…",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Lord Simba",
+     "also": [],
+     "line": "“But how different he is from Lord Simba!",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Lyddington",
+     "also": [],
+     "line": "Elaine was her name, wife of the Earl of Lyddington, who was ten years her senior, and one of the wealthiest men in the peerage.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Edris",
+     "also": [],
+     "line": "Mention of Edris caused him to reflect.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lionel",
+     "also": [],
+     "line": "“And are you going to tear yourself away from Lionel for a whole month?” he asked seriously.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Bundle",
+     "also": [],
+     "line": "When at Hove, Seton Darville was never seen without the intelligent Bundle, who was for ever yapping, as Poms do, and straining at his plated chain.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Mr. Gale",
+     "also": [
+      "Mr. Norman Gale"
+     ],
+     "line": "With him had traveled a Mr. Norman Gale, a personal friend, who was a representative of that world-wide organization that protects and assists travelers in every part of the globe, Messrs. Thomas Cook & Son.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Mrs. Temperley",
+     "also": [],
+     "line": "…was very fond of the General because of his breezy manner and unfailing good humor, even though he now lived in retirement, while Mrs. Temperley, a good-looking and well-preserved woman, was of that intellectual type which appealed to him.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "General Temperley",
+     "also": [],
+     "line": "Edris’s big blue open car met them at the station, and quickly took them up the hill to General Temperley’s fine house, which stood in extensive grounds, commanding a magnificent view of woods and pastures.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Karl",
+     "also": [],
+     "line": "“ Weiss, Karl .—Adverse-report from General Mitchell.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Interlaken",
+     "also": [],
+     "line": "I hear there’s an awful rush for sleepers to Interlaken this season.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Haller",
+     "also": [],
+     "line": "Weiss and Edris walked in front, while Darville and his elderly friend, Müller, walked behind, until they arrived at the Hotel du Lac, where all four lunched together, the good-humored Mr. Haller joining them at coffee.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Reichel",
+     "also": [],
+     "line": "…du Lac at the East Station, and one of the most popular men in the Canton of Berne, and Mr. Reichel, of the Information Bureau of Interlaken, who had come to the train to greet their English friends and welcome them back to Switzerland.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Burckard",
+     "also": [],
+     "line": "As Darville descended the stairs after the gong had gone he met Mr. Burckard, the handsome young proprietor, who was, indeed, often in London.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Weiss",
+     "also": [],
+     "line": "Seti, you’re an infernal brute—and as for Mr. Weiss—well—it’s quite horrid!",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Müller",
+     "also": [],
+     "line": "Luncheon ended, they went into the lounge, when Mr. Müller said to Darville:",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Herr Weiss",
+     "also": [],
+     "line": "He was only there ten minutes, but when he returned to the hotel the concierge informed him that the lady had gone out with Herr Weiss.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Hatton",
+     "also": [],
+     "line": "…the little table before him in her cloche hat and rich fur coat, and, on their arrival at Dover, Mr. Hatton, the popular station-inspector, came forward and greeted them, for he was an old friend of Darville, constant traveler that he was.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mrs. Burckard",
+     "also": [],
+     "line": "Notwithstanding the fact that they were tired, they spent an hour with Mrs. Burckard, a charming lady, and her son, and afterwards Edris danced till midnight.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Herr Haller",
+     "also": [],
+     "line": "…by a crowd of hungry English travelers, most of whom are known to the smiling, dark-haired, well-groomed Herr Haller, whose fame for geniality and good fellowship has been carried by travelers to the uttermost corners of the world.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Mr. Younger",
+     "also": [],
+     "line": "“I’m going out for a run with the Bayntons and Mr. Younger.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Swiss",
+     "also": [],
+     "line": "It was the picture of a smart, well-set-up young man of thirty, evidently a foreigner, and had been taken at the edge of one of the Swiss lakes.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Seti",
+     "also": [],
+     "line": "“Is it not delightful to be back here in this glorious country once again, Seti, my beloved—and with you?”",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Frau Weiss",
+     "also": [],
+     "line": "“This invitation of Frau Weiss is rather sudden, is it not?” he asked.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Elaine",
+     "also": [],
+     "line": "Elaine was her name, wife of the Earl of Lyddington, who was ten years her senior, and one of the wealthiest men in the peerage.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Mrs. Hatherley",
+     "also": [],
+     "line": "…saw that Edris wanted to be alone with him, so, when they rose from the table, in order to escape Mrs. Hatherley, who was a charming young woman and a great friend of Edris’s, he made excuse, and a few minutes later she came into his room.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  }
+ ]
+}

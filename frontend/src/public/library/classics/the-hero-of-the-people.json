@@ -1,0 +1,1037 @@
+{
+ "slug": "the-hero-of-the-people",
+ "rank": 195,
+ "built": "2026-11-30",
+ "pg": 42681,
+ "title": "The Hero of the People: A Historical Romance of Love, Liberty and Loyalty",
+ "author": "Alexandre Dumas",
+ "blurb": "\"The Hero of the People: A Historical Romance of Love, Liberty and Loyalty\" by Alexandre Dumas is a historical novel written in the late 19th century.",
+ "genres": [
+  "Romance",
+  "Historical fiction"
+ ],
+ "minutes": 319,
+ "short": "The Hero of the People",
+ "chapters": 29,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Versailles",
+     "also": [],
+     "line": "This man had only arrived from Versailles since an hour, and perfectly well knew what had happened there: for to the landlord’s questions as he supplied him with a bottle of wine which he did not touch, he had answered as follows: “The…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Queen Marie Antoinette",
+     "also": [],
+     "line": "…on the Fourteenth of July, 1789, but it seemed to have reached the high tide by King Louis XVI, with his Queen Marie Antoinette and others of the Royal Family, leaving Versailles, after some sanguinary rioting, for the Capital, Paris.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "General Lafayette",
+     "also": [
+      "Lafayette"
+     ],
+     "line": "He may flounder out as best he can, with the help of General Lafayette and Mayor Bailly, and Lord Mirabeau.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Master Gamain",
+     "also": [
+      "Gamain"
+     ],
+     "line": "“Oho,” said the other rising and burlesquing the military salute, “have I the honor of addressing Master Gamain, the King of Locksmiths?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lord Coigny",
+     "also": [],
+     "line": "One day he wanted to cut down Lord Coigny’s appointments, and the gentleman waylaid him at our forge door: after going out for five minutes, the King came back, pale as a ghost, muttering: ‘Faith, I believe he would have caned me.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Duchess Polignac",
+     "also": [],
+     "line": "Another time he wanted to scold the Queen for giving Duchess Polignac three hundred thousand francs for the linen for her baby, and what do you think?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lord Mirabeau",
+     "also": [],
+     "line": "He may flounder out as best he can, with the help of General Lafayette and Mayor Bailly, and Lord Mirabeau.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Countess Andrea",
+     "also": [
+      "Andrea"
+     ],
+     "line": "Falling in love with his master’s lovely daughter, Andrea, since Countess of Charny, he had followed her to court.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Dr. Gilbert",
+     "also": [],
+     "line": "She called Dr. Gilbert.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Baker",
+     "also": [],
+     "line": "…decided to live at the Tuileries; in consequence of which for the future Paris would no longer want for bread, as it would have in her midst, the Baker, the Baker’s Wife and the Baker’s Boy, as the popular slang dubbed the three ‘Royals'.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Count Provence",
+     "also": [],
+     "line": "In the royal coach were the Queen, her son, her daughter, called Madam Royale though a child, Count Provence, the King’s brother.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Rousseau",
+     "also": [],
+     "line": "At Paris he became favorite pupil of Rousseau, the revolutionist, and this farther confirmed him in his subversive principles.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lady Elizabeth",
+     "also": [],
+     "line": "Lady Elizabeth was the angel of sweetness and resignation placed by heaven beside those doomed creatures to console the King during the Queen’s absence; and the Queen after the King’s death.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Baron Taverney",
+     "also": [],
+     "line": "Born a Frenchman, of humble degree, a boy on the estate of the ultra-royalist Baron Taverney, he had educated himself in democratic learning.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Prince Royal",
+     "also": [],
+     "line": "It was the advance guard of the procession around the King, Queen and the Prince Royal, leaving the court suburb at half past one.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Baron Balsamo",
+     "also": [],
+     "line": "But, restored to life by his friend, the Baron Balsamo, otherwise Cagliostro the Magician he accompanied him to America.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Madam Royale",
+     "also": [],
+     "line": "In the royal coach were the Queen, her son, her daughter, called Madam Royale though a child, Count Provence, the King’s brother.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Dr. Honore Gilbert",
+     "also": [],
+     "line": "This was the royal honorary physician, Dr. Honore Gilbert.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Count George Charny",
+     "also": [],
+     "line": "Yes, the baron’s daughter had married the Queen’s favorite, thought by some to be her paramour, Count George Charny, very rich, very brave and altogether fit to create her a power in the realm.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lord Brissac",
+     "also": [],
+     "line": "…people, were yours in former times, and it is less than twenty years ago when Lord Brissac, a delightful courtier whom I look in vain for here, showed you the same people shouting for the Dauphin under the City Hall windows and said…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lady Deficit",
+     "also": [],
+     "line": "“Just as they called me Lady Deficit before.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Count Cagliostro",
+     "also": [
+      "Cagliostro"
+     ],
+     "line": "But, restored to life by his friend, the Baron Balsamo, otherwise Cagliostro the Magician he accompanied him to America.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Count Charny",
+     "also": [],
+     "line": "Andrea Taverney, become Countess Charny, which she deserves, to save the Queen’s reputation, compromised by the King coming upon her and Count Charny by surprise.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Countess Charny",
+     "also": [],
+     "line": "Andrea Taverney, become Countess Charny, which she deserves, to save the Queen’s reputation, compromised by the King coming upon her and Count Charny by surprise.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Voltaire",
+     "also": [],
+     "line": "It must be allowed that they were prepared for me by Voltaire, Alembert and Diderot, admirable Mecaenases, sublime contemners of the gods, and also by the example of Frederick the Great, whom we have the misfortune to lose.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Alembert",
+     "also": [],
+     "line": "It must be allowed that they were prepared for me by Voltaire, Alembert and Diderot, admirable Mecaenases, sublime contemners of the gods, and also by the example of Frederick the Great, whom we have the misfortune to lose.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "General Washington",
+     "also": [],
+     "line": "His embroidered coat and his hands glittering with rings in the Italian style, strongly contrasted with Gilbert’s American black coat and his plain gold ring, a keepsake from General Washington.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Baron Zanone",
+     "also": [],
+     "line": "I am now Baron Zanone, a Genoese banker.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Prince Rohan",
+     "also": [],
+     "line": "I discount the paper of princes—good paper in the sort of Cardinal Prince Rohan’s, you know.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Dr. Louis Guillotin",
+     "also": [],
+     "line": "Well, my dear Gilbert, do you believe that so human a philanthropist, so distinguished a physician as Dr. Louis Guillotin, would busy himself about such an instrument unless he felt the want of it?",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Countess Lamarck",
+     "also": [],
+     "line": "Weber had located the Royal Family in Countess Lamarck’s rooms, but the comforts were limited.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Madam Lebrun",
+     "also": [],
+     "line": "She recalled that in Madam Lebrun’s portrait she had unwittingly made her pose as the unfortunate Henrietta Maria of England, in her portrait, as Wife of Charles I. the Beheaded.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Pitou",
+     "also": [],
+     "line": "Besides Pitou had kept a helmet and a sabre picked up on the battlefield where he had shown himself more brave than he had expected.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Sebastian Gilbert",
+     "also": [
+      "Sebastian",
+      "Master Sebastian Gilbert"
+     ],
+     "line": "“Well, you came to have your son Sebastian educated in a boarding school not far from Paris in quiet, and to settle business affairs with your farmer, an honest fellow whom you are now retaining in town against his wishes.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Abbé Fortier",
+     "also": [
+      "Father Fortier"
+     ],
+     "line": "After giving the doctor’s letter and money for the schooling to Abbé Fortier’s sister, the priest being out for a walk with the pupils, Pitou left the house, cocking his helmet quite dashingly on the side of his head.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Aunt Angelique",
+     "also": [],
+     "line": "Her living home, sold by Pitou’s Aunt Angelique, her sister-in-law, had been razed by the new owner, and a black cat snarled at the young men from the wall built round the garden.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Catherine Billet",
+     "also": [],
+     "line": "But I begged the grain from Miss Catherine Billet; as I procured the bird and the food, I had a lien on him, as the lawyers say.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Empress Catherine",
+     "also": [
+      "Catherine"
+     ],
+     "line": "We have the Empress Catherine, who made such giant strides in philosophy that—while she dismembered Poland, Voltaire wrote to her: ‘Diderot, Alembert and myself are raising altars to you.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Isidore",
+     "also": [],
+     "line": "Catherine smiled and Isidore pressed her hand so tenderly that Pitou felt upon thorns.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mother Billet",
+     "also": [
+      "Master Billet"
+     ],
+     "line": "Through the dininghall window pane Mother Billet saw the military visitor.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Miss Catherine",
+     "also": [],
+     "line": "“I am wearing helmet and sabre,” he retorted proudly, “because I have been fighting and have killed Swiss and dragoons: and if you doubt me, Miss Catherine, you can ask your father, and that is all.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Billet",
+     "also": [],
+     "line": "“Do tell us what our master has done,” pleaded Mrs. Billet, proud and tremulous at the same time.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Master Isidore",
+     "also": [],
+     "line": "“Lord Berthier Sauvigny, for instance, who gave you those gold earrings you wore on the day you danced with Master Isidore.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mistress Billet",
+     "also": [],
+     "line": "As he looked round him, seeking someone, Mistress Billet smiled, divining who he was after.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Lord Berthier Sauvigny",
+     "also": [
+      "Lord Berthier"
+     ],
+     "line": "“Lord Berthier Sauvigny, for instance, who gave you those gold earrings you wore on the day you danced with Master Isidore.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Master Isidor Charny",
+     "also": [],
+     "line": "She is in love with Master Isidor Charny, that is what it is. ” He sighed again, much more lamentably than before.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Madam Billet",
+     "also": [],
+     "line": "“Is this also in my husband’s instructions?” queried Madam Billet who showed some tendency towards cutting sayings.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Ange",
+     "also": [],
+     "line": "Ange walked directly to it, and the pair said their prayers under the lithe branches which Pitou took in his arms as they were his mother’s tresses.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Frenchmen",
+     "also": [],
+     "line": "The two formed part of the legion of Frenchmen who helped the revolted Thirteen Colonies to throw off the British yoke.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Prince Joseph Philip",
+     "also": [],
+     "line": "Among the effects of the hunting establishment of the Duke of Orleans were old weapons and particularly some fifty musketoons, brought home from the Ouessant battle by Prince Joseph Philip, which he had given to the township.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Sergeant Claude",
+     "also": [],
+     "line": "“Who will sting if trodden on,” retorted Sergeant Claude, joining in.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Caesar",
+     "also": [],
+     "line": "On the contrary, they were preparing for a feast and they had set aside the chair of honor for their Caesar who had overcome the other villages’ Pompeys.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Lord Charny",
+     "also": [],
+     "line": "What would he say if he heard that, instead of looking after the working people, his daughter goes to keep appointments with the aristocrat, Lord Charny?",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Valence",
+     "also": [],
+     "line": "He held out his arms to her, lifted her on the stirrup, kissed her and said: “My brother Valence was killed yesterday at Versailles and my brother the count calls me.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Lord Valence Charny",
+     "also": [],
+     "line": "It appears, my dear Pitou, that the people stormed Versailles and killed a great many royalists, among them Lord Valence Charny.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Lord Viscount",
+     "also": [],
+     "line": "“My Lord Viscount,” said the lackey to his master, “do you not recognize that youth?",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Louis",
+     "also": [],
+     "line": "Alas, Louis was not the man for emergencies, and this was a period of emergencies.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Count Artois",
+     "also": [
+      "Artois"
+     ],
+     "line": "Count Provence, here as everywhere, had the squinting glance of a false man; he knew that he ran no present danger; he was the popular member of the family—no one knew why—perhaps because he remained in France when his brother Artois fled.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lady Louise",
+     "also": [],
+     "line": "My happiest days were those spent as a girl at Taverney and in the convent of St. Denis with the noble princess of the House of France, the Lady Louise.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Nicole",
+     "also": [],
+     "line": "…he had contemplated Andrea at her own casement, under the hands of her maid, Nicole, his first sweetheart, and to that window he had made his way by a rope and by scaling the wall, to view more closely and satisfy his passion for the…",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "National Assembly",
+     "also": [
+      "Assembly"
+     ],
+     "line": "…know whom I expect this evening? one of our brother medicos, a member of the National Assembly whom you must know by name, Dr. Guillotin——“ “The one who moved that the Assembly, expelled from the Session Hall at Versailles, should meet…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Marat",
+     "also": [],
+     "line": "So, it is not merely a newspaper—but a personality—it is Marat!",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Austrian",
+     "also": [],
+     "line": "Here the Queen perceived her foster-brother, and confidential servant, Weber, an Austrian who had followed her fortunes from home, and was trying to pass the cordon and go in with her.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Albertine",
+     "also": [],
+     "line": "“Look, Albertine,” said he, “and with me thank the chance enabling me to do a good turn for one of my brothers.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Master Philosopher",
+     "also": [],
+     "line": "“Because, Master Philosopher, I am a sound patriot writing to decry the ambitious; Bailly fears me, Necker detests me, and Lafayette sets the National Guard on to hunt me down and has put a price on my head—the aspiring dictator! but I…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Marquis Favras",
+     "also": [
+      "Favras"
+     ],
+     "line": "This gentleman was Marquis Favras, whom he had met at Cagliostro’s a week or so before and to whom the magician had predicted a near and shameful death.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Orleans",
+     "also": [],
+     "line": "He remembered an old friend, also an old soldier, who had lost a leg at the Battle of Fontenoy; the Duke of Orleans gave him the privilege to live in the woods, and kill either a hare or a rabbit a-day.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Lifeguardsmen",
+     "also": [],
+     "line": "Not he—he would sooner have it swilled by his Lifeguardsmen, the Swiss, or his Flanders Regiment.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lady Dubarry",
+     "also": [],
+     "line": "“In Lady Dubarry’s house, when I was a boy, but it deeply struck me.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Countess Lamotte Valois",
+     "also": [],
+     "line": "Beside him is Calonne, in other words, the Queen’s worst enemy, the one who annotated with his own hand the pamphlet of the Countess Lamotte Valois anent the conspiracy of the Queen’s Necklace, for which she was branded.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Prince Conde",
+     "also": [],
+     "line": "Prince Conde suggested marching with an enemy upon Lyons, ‘whatever happened me at Paris!",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Count Lamarck",
+     "also": [],
+     "line": "“Count Lamarck?",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Lady Taverney",
+     "also": [],
+     "line": "You must treat the lady ungratefully, for she loves you dearly—or did when Lady Taverney.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Austria",
+     "also": [],
+     "line": "On her part, Austria places a hundred thousand men at my call; but I do not like my brother-in-law Leopold, a two-faced Janus, whose mother, Marie Theresa, had my father poisoned.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "General Governor",
+     "also": [],
+     "line": "…he not only protected our possessions in the Antilles, but captured some islands from the British: he had been charged with various commands, and at present he is General Governor, I believe, at Metz—this is the Marquis of Bouille.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Lord François Claude Amour",
+     "also": [],
+     "line": "The address ran: “To Lord François Claude Amour, Marquis of Bouille, General Commander at Metz.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "General Commander",
+     "also": [],
+     "line": "The address ran: “To Lord François Claude Amour, Marquis of Bouille, General Commander at Metz.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Lord Breteuil",
+     "also": [],
+     "line": "After ten years’ struggle it was despite my will that I had to charge Lord Breteuil with the management of my household and the government of Paris; make the Premier of the Archbishop of Toulouse, an atheist; lastly, pay to Austria the…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Princess Lamballe",
+     "also": [],
+     "line": "On his leaving, the Queen went to Princess Lamballe, on whom she made it a habit to pour her woes or her joys in the absence of her other favorites, Andrea or the Polignacs.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "King Richard",
+     "also": [],
+     "line": "“Ah, he wrote to you?” exclaimed the Queen in a burst which, like King Richard’s cry: “My kingdom for a horse!” implied that she would give her crown for that letter.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Chief",
+     "also": [],
+     "line": "Gilbert started: this was the second time that this brother Invisible reminded him of the Chief, Cagliostro; no doubt this death-machine was the same he had spoken of.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Benzenval",
+     "also": [],
+     "line": "It was not so with Benzenval, who was notorious.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Baron Zannone",
+     "also": [],
+     "line": "They were Dr. Gilbert and Baron Zannone, as Cagliostro chose to call himself at this epoch.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Inspector General Pierre Victor",
+     "also": [],
+     "line": "Both the accused prisoners were on the court side, the contractor Augeard and Inspector General Pierre Victor Benzenval, of the Swiss Guards.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Lord Protector",
+     "also": [],
+     "line": "“You ask that as Strafford did of the future Lord Protector: ‘What is this Cromwell? a brewer!",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Count Louis Bouille",
+     "also": [
+      "Bouille",
+      "Count Bouille"
+     ],
+     "line": "The address ran: “To Lord François Claude Amour, Marquis of Bouille, General Commander at Metz.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Count Louis",
+     "also": [],
+     "line": "The sentinels presented arms and the footmen bowed, so that Count Louis could see that his relative was the real King of Paris.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Sire",
+     "also": [],
+     "line": "‘How goes it with you, Sire? but I know it is rough—but that will be a lesson to you.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Captain Beausire",
+     "also": [
+      "Beausire"
+     ],
+     "line": "Tut, tut, come and embrace your poor Beausire who will be rich as a King in a week; come, my little Nicole.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Toussaint",
+     "also": [],
+     "line": "“Toussaint, my boy, I advise you to give us quiet or papa will take you in hand,” said the parent.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Oliva",
+     "also": [],
+     "line": "“Then, if you have the money,” said the child to the woman whom Beausire called indifferently Nicole or Oliva, “give me a penny to buy candy.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Lord Richelieu",
+     "also": [],
+     "line": "Dear, dear, if Lord Richelieu were not dead, if Cardinal Rohan were not ruined, if Lady Lamotte Valois were not in London dodging the sheriff’s officers——“ “What are you talking about?",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Master Grocer",
+     "also": [],
+     "line": "“Master Grocer says: ‘I don’t know whether he is a gentleman or not, but his name is Beausire,’ ‘Does he live by here?’ went on the gentleman.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Madam Legay",
+     "also": [],
+     "line": "“Personal security, Madam Legay.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Man",
+     "also": [],
+     "line": "“Ask General Lafayette, who has proclaimed the Rights of Man.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Œdipus",
+     "also": [],
+     "line": "“Not to go into details, suffice it that Œdipus, whom I knew as a boy at one royal court and as a man at another, was predicted to be the murderer of his father and the husband of his mother.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Count Louis Narbonne",
+     "also": [],
+     "line": "Wait a bit, do they not say that old King Louis XIV, and his daughter the Lady Adeliade——“ “You are getting warm, captain——“ “In that case the Masked Man would be Count Louis Narbonne!",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Count Horn",
+     "also": [],
+     "line": "…decapitated for having fought a duel; the Knight of Rohan who suffered the same fate for conspiring against the Government; Count Horn broken on the wheel for murdering a Jew; Damiens who tried to kill Louis XVI., and lots more.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "King Polybius",
+     "also": [],
+     "line": "Believing King Polybius this father, he departed from his realm, but would not take a hint from me about the road.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Lady Adeliade",
+     "also": [],
+     "line": "Wait a bit, do they not say that old King Louis XIV, and his daughter the Lady Adeliade——“ “You are getting warm, captain——“ “In that case the Masked Man would be Count Louis Narbonne!",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "King Louis",
+     "also": [],
+     "line": "Though there was nothing in the pair aristocratic, King Louis ran to the forge door on hearing the announcement and bade them enter.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Hue",
+     "also": [],
+     "line": "A S the King had undertaken a very important piece of locksmith work, he sent his valet Hue to beg General Lafayette to come into his smithy.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Durey",
+     "also": [],
+     "line": "“Very well; thank you, marquis; I might want him in a week or ten days—him and his ’prentice,” he added, with a glance at Bouille; “I could notify him by my valet Durey, who is a friend of his.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Master Veto",
+     "also": [],
+     "line": "It is no mystery that I am master locksmith to Master Veto.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Suleau",
+     "also": [],
+     "line": "“But,” proceeded Suleau, “there are others who try to find means to kill the hale while they had a thousand to send the ailing out of this life.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Dr. Raynal",
+     "also": [],
+     "line": "He went forth, and was followed by Pitou, but Dr. Raynal detained the latter.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Lady Lamballe",
+     "also": [],
+     "line": "At nine the young viscount went to Lady Lamballe’s.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Master Populus",
+     "also": [],
+     "line": "Take care that you do not offend Master Populus.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Lady Guillotine",
+     "also": [],
+     "line": "“Who knows,” said Suleau obeying, “but that one of us may make the acquaintance of Lady Guillotine?",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Bony",
+     "also": [],
+     "line": "Lean People. —It also gives directions, the following of which will enable Lean, Angular, Bony or Sharp Visaged People, to be Plump and Rosy Skinned.",
+     "from": 29,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Father Clovis",
+     "also": [],
+     "line": "“Father Clovis,” he was hailed by the master.",
+     "from": 29,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "M. Brown",
+     "also": [],
+     "line": "DIARY OF A MINISTER’S WIFE. —By Almedia M. Brown.",
+     "from": 29,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mrs. Lemcke",
+     "also": [],
+     "line": "Hats off to Mrs. Lemcke!",
+     "from": 29,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mrs. Minnie Hardscrabble",
+     "also": [],
+     "line": "…bound in cloth, with fine full-page illustrations, including portraits of Mrs. Minnie Hardscrabble, the minister’s wife, from the facts and incidents in whose life the story was written; also Rev. John Hardscrabble, with three other…",
+     "from": 29,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Rev. John Hardscrabble",
+     "also": [],
+     "line": "…of Mrs. Minnie Hardscrabble, the minister’s wife, from the facts and incidents in whose life the story was written; also Rev. John Hardscrabble, with three other characteristic engravings, which will amuse and interest every reader.",
+     "from": 29,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Professor Wood",
+     "also": [],
+     "line": "…Restorative for the Hair, Chevalier’s Life for the Hair, Ayer’s Hair Vigor, Professor Wood’s Hair Restorative, Hair Restorer America, Gray’s Hair Restorative, Phalon’s Vitalia, Ring’s Vegetable Ambrosia, Mrs. Allen’s World’s Hair…",
+     "from": 29,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mrs. Allen",
+     "also": [],
+     "line": "…America, Gray’s Hair Restorative, Phalon’s Vitalia, Ring’s Vegetable Ambrosia, Mrs. Allen’s World’s Hair Restorer, Hall’s Vegetable Sicilian Hair Renewer, Martha Washington Hair Restorative, etc., etc. (no room for more), showing how the…",
+     "from": 29,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "M. Sonini",
+     "also": [],
+     "line": "It is the only authentic and complete copy extant, being translated into English from a German translation of an ancient Egyptian manuscript found in the year 1801 by M. Sonini, in one of the royal tombs near Mount Libycus, in Upper Egypt.",
+     "from": 29,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  }
+ ]
+}

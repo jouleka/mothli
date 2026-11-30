@@ -1,0 +1,531 @@
+{
+ "slug": "the-treasure-of-pearls",
+ "rank": 196,
+ "built": "2026-11-30",
+ "pg": 46276,
+ "title": "The Treasure of Pearls: A Romance of Adventures in California",
+ "author": "Gustave Aimard",
+ "blurb": "\"The Treasure of Pearls: A Romance of Adventures in California\" by Gustave Aimard is a historical novel written in the mid-19th century.",
+ "genres": [
+  "Adventure",
+  "Romance",
+  "Historical fiction",
+  "Westerns"
+ ],
+ "minutes": 306,
+ "short": "The Treasure of Pearls",
+ "chapters": 28,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Benito",
+     "also": [],
+     "line": "Benito was tall, well and stoutly built; his form even stylish, his features fine and regular; his complexion seemed rather pale for a native, from his silky hair, which came down disorderly on his square shoulders, being of a jet black.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Dolores",
+     "also": [],
+     "line": "Poor Dolores, my poor child!",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Miranda",
+     "also": [],
+     "line": "Captain Miranda was very fond of the youth, and it was agreed ere long that there should be a wedding at the Noria de las Pasioneras (Well house of the Passionflowers) as soon as Benito reached the age of five-and-twenty.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "General Bustamente",
+     "also": [],
+     "line": "Don Benito Vázquez de Bustamente was the son of that General Bustamente, twice president of the Mexican Republic.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mexican",
+     "also": [],
+     "line": "This mounted Mexican took a line, not so straight as the footmen were pursuing, which would bring him to the spot whither they were converging.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "Meanwhile, the young roaming Englishman became so thorough a proficient in the honourable calling, and had so much courage and intelligence that, even in the merchant service, where the prizes are few and hotly fought for, he must have…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Pepillo",
+     "also": [],
+     "line": "\"If we cut his throat, Pepillo, then we shall make a clearance of the whole cluster,\" returned Farruco, complacently, even laying his hand on the buckhorn haft of a knife.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Farruco",
+     "also": [],
+     "line": "\"The captain will be gratified, Farruco,\" said he, pushing the Indian's weapons within his sash; \"there they all lie, in a heap, the don, the daughter and their young companion, with the Chiricahua who was hired to dog them to the death…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Captain Saone",
+     "also": [],
+     "line": "He feared that to jump towards the Apache would not stay that ugly knife, so he lifted the gun which was Captain Saone's parting gift, and sent a bullet through the warrior's head.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Colonel Dartois",
+     "also": [],
+     "line": "\"I am the last of the band of Colonel Dartois the Filibuster, and I tell you I am the sole treasurer of the crew.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Master Pepillo Santamaria",
+     "also": [],
+     "line": "The next thing is, where shall I find your brother Ignacio and the rest of the family, Master Pepillo Santamaria?",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Gladsden",
+     "also": [],
+     "line": "Neither he nor his brother had arrived, that was the answer, to Mr. Gladsden's chagrin.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Ignacio",
+     "also": [],
+     "line": "The next thing is, where shall I find your brother Ignacio and the rest of the family, Master Pepillo Santamaria?",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Ricardo",
+     "also": [],
+     "line": "\"It is true, Ricardo, that the red men do never approach the Owl Tower; but what is that?",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "European",
+     "also": [],
+     "line": "The gallery, as the surrounding bystanders of a game are styled, cooped the pair in so that the European could not easily have withdrawn.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Captain Matasiete",
+     "also": [],
+     "line": "\"You are very right,\" remarked Captain Matasiete, with a scowl and an angry glance at the banker; \"for it is the right one.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Colonel Fontoro",
+     "also": [],
+     "line": "…stand no nonsense from the robber chief and his more or less public allies; Colonel Fontoro stamped the transfer paper of the late owner of the Burlonilla , and authorised captain Gladsden to defend his property against all illegal…",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Madam Bustamente",
+     "also": [],
+     "line": "It is needless to say that Madam Bustamente shall be treated on my ship with all the respectful consideration which is her due.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Burlonilla",
+     "also": [],
+     "line": "But there arose no question of the sale of the Burlonilla , or of anything connected with business.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Lyons",
+     "also": [],
+     "line": "\"Glad to see you, Mr. Lyons,\" said Gladsden, receiving the deputy-consul, warmly.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Holdfast",
+     "also": [],
+     "line": "But Mr. Holdfast—whose enforced stay in the fort, penniless, scornfully used by the Guaymasians, had filled him with terrible detestation of all Mexicans in general, and Western ones in particular—gleefully obeyed his orders by bidding…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Madam Vázquez",
+     "also": [],
+     "line": "\"Lieutenant,\" said he, sternly, \"it is a honour for me to have Madam Vázquez, the bride of Benito Vázquez, the pearl diver, to present to you.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Don Aníbal",
+     "also": [],
+     "line": "Don Aníbal had excellent credentials from a banker's at Guaymas, but, somehow, the gentlemen farmers received him with cold courtesy.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Master Matasiete",
+     "also": [],
+     "line": "As for this gentleman,\" he went on, spinning round so fiercely on Master Matasiete, with the new log line of nominatives, \"I warn him charitably that if he does not stick his long cabbage cutter between his legs and scuttle off instanter …",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Dame Nature",
+     "also": [],
+     "line": "Alas, for the trickiness of Dame Nature.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Father Serafino",
+     "also": [],
+     "line": "…had been so informally and unceremoniously performed by a friendly priest—Father Serafino—they received the grand nuptial benediction in the presence of a numerous assembly of the best society, among whom Captain Gladsden had the…",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Captain Gladsden",
+     "also": [],
+     "line": "Captain Gladsden sailed to San Francisco, where he disposed of the Little Joker , and of some of the pearls, and travelled overland to take steamship for England.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Oregon Oliver",
+     "also": [
+      "Oliver"
+     ],
+     "line": "\"Quite certain, eh, Oliver?\" remarked the English gentleman.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "States",
+     "also": [],
+     "line": "…schooling army officers in frontier warfare, to some relation in the Eastern States, who had succeeded his parents as the embodiment of the ideal of home; but death having removed this claim, as he generously conceived it to be, upon…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Oregonian",
+     "also": [],
+     "line": "He riz up a-whooping his triumph over the old Oregonian, a-thinking me without a load in!",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Uncle Sweet-potato",
+     "also": [],
+     "line": "The American uttered the religious greeting customary among the Mexicans, to which the regular counter speech was grumblingly accorded, and, alighting, he subjoined: \"Well, Tío Camote (Uncle Sweet-potato), hosquillo as ever!",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Uncle Al",
+     "also": [],
+     "line": "\"Good boy, Uncle Al!",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "…de Luna was not wholly above complicity with a troop of robbers who lately infested Sonora, and caused as much dread and more damage, forasmuch as they were intelligently directed to the best stores of plunder as the Indians themselves.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Apache",
+     "also": [],
+     "line": "He feared that to jump towards the Apache would not stay that ugly knife, so he lifted the gun which was Captain Saone's parting gift, and sent a bullet through the warrior's head.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Tiger Cat",
+     "also": [],
+     "line": "No, Tiger Cat, the Ocelot never owns on to being wore out, I opine.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Camote",
+     "also": [],
+     "line": "Indeed, Camote, who probably was not insured and preferred running the risk of being butchered in his house to being certainly baked when it should be fired over his head for his resistance to the command to open, bowed in the chiefs of…",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Uncle Sweet Potato",
+     "also": [],
+     "line": "Uncle Sweet Potato, who had so completely kept to himself whilst the scuffle had lasted, now appeared suddenly at the ranch door, with the alacrity of a man close to whose rear a red-hot branding iron was being approached.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Captain Pedrillo",
+     "also": [
+      "Pedrillo"
+     ],
+     "line": "\"Captain Pedrillo el Manco,\" repeated the bar tender.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Rough-on-the-Herdsman",
+     "also": [],
+     "line": "\"Oh, you air Mr. Rough-on-the-Herdsman, you air?\" hissed Oregon Oliver, tightening a hug which the grizzly would not have disdained to borrow.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Death-to-the-Cowboys",
+     "also": [],
+     "line": "\"Well, Mr. Death-to-the-Cowboys, how like you that?",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "El Manco",
+     "also": [
+      "Manco"
+     ],
+     "line": "\"That's very true; but El Manco (the Maimed) is not at hand.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "La Perla",
+     "also": [],
+     "line": "I was christened La Perla from the main incident in my father's early life—\" \"Indeed, indeed!",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Jorge",
+     "also": [],
+     "line": "It was don Jorge, the bereaved father, though quite a boy in Mr. Gladsden's opinion.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "King Lear",
+     "also": [],
+     "line": "Like the old wars man he was, Oliver had hinted that he wanted his troop with muffled hoofs, and the delicate trick over which King Lear was ecstatic, had been performed by swathing them in strips of blanket around cotton wool pads.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Oregon Ol",
+     "also": [],
+     "line": "Towards this beacon Oregon Ol. directed their way.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Silvano",
+     "also": [],
+     "line": "That Old Silvano could be trusted to see all that I shall see, but he hasn't a passle ( parcelle , particle, used in that sense by the Canadian French trappers) o' jedgment, and on jedgment depends the ha'r o' them Spanish in the hacienda.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Lieutenant Garcia",
+     "also": [
+      "Garcia"
+     ],
+     "line": "He heard at the Heaven-and-Liberty Tavern that she was consigned to don Stefano Garcia, kinsman of the general Garcia, mixed up with the intrigues of Santa Anna, a rich merchant-banker, and hide dealer.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Iron Shirt",
+     "also": [],
+     "line": "Iron Shirt was a notorious villain, having twice at least mingled with the Cheyennes and passed himself off for one of them in order to obtain from the United States agent arms and ammunition which he meant, even as he received them with…",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Diego",
+     "also": [],
+     "line": "Old Diego and young Diego play swordfish—we scuttle the steamer, see?",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Yaqui",
+     "also": [],
+     "line": "But it's all one, Mr. Gladsden; here is the point of the Yaqui.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Mayo",
+     "also": [],
+     "line": "The captain will go with the Mayo, and when the big gun is fired, we all set to our work.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Zagal",
+     "also": [],
+     "line": "\"They have drawn in their sentries,\" said Zagal, a quick-eyed, nimble half-breed, \"or they have fallen back under the verandah for protection.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  }
+ ]
+}

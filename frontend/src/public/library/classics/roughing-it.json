@@ -1,0 +1,1185 @@
+{
+ "slug": "roughing-it",
+ "rank": 140,
+ "built": "2026-11-30",
+ "pg": 3177,
+ "title": "Roughing It",
+ "author": "Mark Twain",
+ "blurb": "\"Roughing It\" by Mark Twain is a semi-autobiographical travel book written in 1870–71 and published in 1872. The work chronicles young Twain's adventures across the American West from 1861 to 1867, joining his brother on a stagecoach journey to Nevada Territory.",
+ "genres": [
+  "Humour",
+  "Travel"
+ ],
+ "minutes": 664,
+ "short": "Roughing It",
+ "chapters": 82,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Captain Cook",
+     "also": [],
+     "line": "Kealakekua Bay—Death of Captain Cook—His Monument—Its Construction—On Board the Schooner CHAPTER LXXII.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Wagner",
+     "also": [],
+     "line": "Jim Blaine and his Grandfather’s Ram—Filkin’s Mistake—Old Miss Wagner and her Glass Eye—Jacobs, the Coffin Dealer—Waiting for a Customer—His Bargain With Old Robbins—Robbins Sues for Damage and Collects—A New Use for Missionaries—The…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Captain Phillips",
+     "also": [],
+     "line": "An Excursion—Captain Phillips and his Turn-Out—A Horseback Ride—A Vicious Animal—Nature and Art—Interesting Ruins—All Praise to the Missionaries CHAPTER LXV.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. O’Flannigan",
+     "also": [],
+     "line": "…Hours—Governor’s Palace—Government Offices—Our French Landlady Bridget O’Flannigan—Shadow Secrets—Cause for a Disturbance at Once—The Irish Brigade—Mrs. O’Flannigan’s Boarders—The Surveying Expedition—Escape of the Tarantulas CHAPTER XXII.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "General Buncombe",
+     "also": [],
+     "line": "Morgan—How Hyde Lost His Ranch—The Great Landslide Case—The Trial—General Buncombe in Court—A Wonderful Decision—A Serious Afterthought CHAPTER XXXV.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Uncle Lem",
+     "also": [],
+     "line": "…Customer—His Bargain With Old Robbins—Robbins Sues for Damage and Collects—A New Use for Missionaries—The Effect—His Uncle Lem and the Use Providence Made of Him—Sad Fate of Wheeler—Devotion of His Wife—A Model Monument—What About the Ram?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Captain Nye",
+     "also": [],
+     "line": "A New Travelling Companion—All Full and No Accommodations—How Captain Nye found Room—and Caused Our Leaving to be Lamented—The Uses of Tunnelling—A Notable Example—We Go into the “Claim” Business and Fail—At the Bottom CHAPTER XXXVI.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Captain Ned Blakely",
+     "also": [
+      "Captain Blakely"
+     ],
+     "line": "Captain Ned Blakely—Bill Nookes Receives Desired Information—Killing of Blakely’s Mate—A Walking Battery—Blakely Secures Nookes—Hang First and Be Tried Afterwards—Captain Blakely as a Chaplain—The First Chapter of Genesis Read at a…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Street Astonished",
+     "also": [],
+     "line": "Mormon Contractors—How Mr. Street Astonished Them—The Case Before Brigham Young, and How he Disposed of it—Polygamy Viewed from a New Position CHAPTER XV.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Ballou Objects",
+     "also": [],
+     "line": "Our manner of going—Incidents of the Trip—A Warm but Too Familiar a Bedfellow—Mr. Ballou Objects—Sunshine amid Clouds—Safely Arrived CHAPTER XXVIII.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. Beazely",
+     "also": [],
+     "line": "A Droll Character—Mrs. Beazely and Her Son—Meditations on Turnips—A Letter from Horace Greeley—An Indignant Rejoinder—The Letter Translated but too Late CHAPTER LXXI.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mr. Secretary",
+     "also": [
+      "Secretary"
+     ],
+     "line": "My brother had just been appointed Secretary of Nevada Territory—an office of such majesty that it concentrated in itself the duties and dignities of Treasurer, Comptroller, Secretary of State, and Acting Governor in the Governor’s absence.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Mr. George Bemis",
+     "also": [
+      "Bemis"
+     ],
+     "line": "Overland City—Crossing the Platte—Bemis’s Buffalo Hunt—Assault by a Buffalo—Bemis’s Horse Goes Crazy—An Impromptu Circus—A New Departure—Bemis Finds Refuge in a Tree—Escapes Finally by a Wonderful Method CHAPTER VIII.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Jack",
+     "also": [],
+     "line": "…is not about Ben Holliday, but about a young New York boy by the name of Jack, who traveled with our small party of pilgrims in the Holy Land (and who had traveled to California in Mr. Holliday’s overland coaches three years before…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Moses",
+     "also": [],
+     "line": "The Division Superintendent—The Conductor—The Driver—One Hundred and Fifty Miles’ Drive Without Sleep—Teaching a Subordinate—Our Old Friend Jack and a Pilgrim—Ben Holliday Compared to Moses CHAPTER VII.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Ben Holliday",
+     "also": [
+      "Mr. Holliday"
+     ],
+     "line": "A great portion of this vast machinery—these hundreds of men and coaches, and thousands of mules and horses—was in the hands of Mr. Ben Holliday.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Eckert",
+     "also": [],
+     "line": "The European citizens of a town in the neighborhood of Bangkok had a prodigy among them by the name of Eckert, an Englishman—a person famous for the number, ingenuity and imposing magnitude of his lies.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Bascom",
+     "also": [],
+     "line": "One day a planter named Bascom, an influential man, and a proud and sometimes irascible one, invited me to ride over with him and call on Eckert.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Slade",
+     "also": [],
+     "line": "History of Slade—A Proposed Fist-fight—Encounter with Jules—Paradise of Outlaws—Slade as Superintendent—As Executioner—A Doomed Whisky Seller—A Prisoner—A Wife’s Bravery—An Ancient Enemy Captured—Enjoying a Luxury—Hob-nobbing with…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mr. Jules",
+     "also": [
+      "Jules"
+     ],
+     "line": "The first prominent difficulty he had was with the ex-agent Jules, who bore the reputation of being a reckless and desperate man himself.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Montana",
+     "also": [],
+     "line": "Slade in Montana—“On a Spree”—In Court—Attack on a Judge—Arrest by the Vigilantes—Turn out of the Miners—Execution of Slade—Lamentations of His Wife—Was Slade a Coward?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Prof. Thos",
+     "also": [],
+     "line": "From a bloodthirstily interesting little Montana book.—[“The Vigilantes of Montana,” by Prof. Thos.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "Finally, however, he went to the Frenchman’s house very late one night, knocked, and when his enemy opened the door, shot him dead—pushed the corpse inside the door with his foot, set the house on fire and burned up the dead man, his widow…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Mr. Dimsdale",
+     "also": [],
+     "line": "Mr. Dimsdale’s chapter is well worth reading, as a specimen of how the people of the frontier deal with criminals when the courts of law prove inefficient.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Judge Alex",
+     "also": [],
+     "line": "…here be mentioned that the overt act which was the last round on the fatal ladder leading to the scaffold on which Slade perished, was the tearing in pieces and stamping upon a writ of this court, followed by his arrest of the Judge Alex.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "M. Fox",
+     "also": [],
+     "line": "M. Fox, the sheriff, met him, arrested him, took him into court and commenced reading a warrant that he had for his arrest, by way of arraignment.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Judge Davis",
+     "also": [],
+     "line": "Several gentlemen were sent for to see him, in his last moments, one of whom (Judge Davis) made a short address to the people; but in such low tones as to be inaudible, save to a few in his immediate vicinity.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "Among the Indians—An Unfair Advantage—Laying on our Arms—A Midnight Murder—Wrath of Outlaws—A Dangerous, yet Valuable Citizen CHAPTER X.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Latter-Day Saints",
+     "also": [],
+     "line": "We did not tarry long to observe it, but hurried on to the home of the Latter-Day Saints, the stronghold of the prophets, the capital of the only absolute monarch in America—Great Salt Lake City.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Gentile",
+     "also": [],
+     "line": "But at last a Gentile said, ‘Go to Brigham Young!—these small fry cannot do you any good.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Johnson",
+     "also": [],
+     "line": "…some pride that for many years he had been the heaviest contributor in that line to one of the Eastern magazines; and then he wanted to show Mr. Johnson one of the pets that had said the last good thing, but he could not find the child.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mrs. Youngs",
+     "also": [],
+     "line": "And presently three Mrs. Youngs entered in a body and opened on their husband a tempest of tears, abuse, and entreaty.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Coriantumr",
+     "also": [],
+     "line": "“And it came to pass,” after a deal of fighting, that Coriantumr, upon making calculation of his losses, found that “there had been slain two millions of mighty men, and also their wives and their children”—say 5,000,000 or 6,000,000 in…",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Smith",
+     "also": [],
+     "line": "I was armed to the teeth with a pitiful little Smith & Wesson’s seven-shooter, which carried a ball like a homoeopathic pill, and it took the whole seven to make a dose for an adult.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lamanites",
+     "also": [],
+     "line": "Behold, the Lamanites your brethren, whom ye hate, because of their filthiness and the cursings which hath come upon their skins, are more righteous than you; for they have not forgotten the commandment of the Lord, which was given unto…",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Jared",
+     "also": [],
+     "line": "An abridgment taken from the Book of Ether also; which is a record of the people of Jared; who were scattered at the time the Lord confounded the language of the people when they were building a tower to get to Heaven.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "King James",
+     "also": [],
+     "line": "The author labored to give his words and phrases the quaint, old-fashioned sound and structure of our King James’s translation of the Scriptures; and the result is a mongrel—half modern glibness, and half ancient simplicity and gravity.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Mrs. Waite",
+     "also": [],
+     "line": "…all these different shapes, but it was not till several years afterward that Mrs. Waite’s book, “The Mormon Prophet,” came out with Judge Cradlebaugh’s trial of the accused parties in it and revealed the truth that the latter version…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Judge Cradlebaugh",
+     "also": [],
+     "line": "…years afterward that Mrs. Waite’s book, “The Mormon Prophet,” came out with Judge Cradlebaugh’s trial of the accused parties in it and revealed the truth that the latter version was the correct one and that the Mormons were the…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Judge Mott",
+     "also": [],
+     "line": "At the driver’s call Judge Mott swung himself out, clambered to the box and seized the reins of the team, and away they plunged, through the racing mob of skeletons and under a hurtling storm of missiles.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Hank Monk",
+     "also": [],
+     "line": "The Great American Desert—Forty Miles on Bones—Lakes Without Outlets—Greely’s Remarkable Ride—Hank Monk, the Renowned Driver—Fatal Effects of “Corking” a Story—Bald-Headed Anecdote CHAPTER XXI.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Governor",
+     "also": [],
+     "line": "My brother had just been appointed Secretary of Nevada Territory—an office of such majesty that it concentrated in itself the duties and dignities of Treasurer, Comptroller, Secretary of State, and Acting Governor in the Governor’s absence.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Harris",
+     "also": [],
+     "line": "We were introduced to several citizens, at the stage-office and on the way up to the Governor’s from the hotel—among others, to a Mr. Harris, who was on horseback; he began to say something, but interrupted himself with the remark:",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "United States",
+     "also": [],
+     "line": "My brother, the Secretary, took along about four pounds of United States statutes and six pounds of Unabridged Dictionary; for we did not know—poor innocents—that such things could be bought in San Francisco on one day and received in…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Curry",
+     "also": [],
+     "line": "…rent for a legislative hall, and that that money was saved to the country by Mr. Curry’s generosity, the United States said that did not alter the matter, and the three dollars and forty cents would be subtracted from the Secretary’s…",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Lady Franklin",
+     "also": [],
+     "line": "Johnny Morgan, a common loafer, had gone to sleep in the gutter and waked up worth a hundred thousand dollars, in consequence of the decision in the “Lady Franklin and Rough and Ready” lawsuit.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Col. Whitman",
+     "also": [],
+     "line": "I told Col. Whitman, in times past, that the neighborhood of Dayton (Nevada) betrayed no present or previous manifestations of a ligneous foundation, and that hence I had no confidence in his lauded coal mines.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Captain Burch",
+     "also": [],
+     "line": "I talked with my friend Captain Burch on the subject.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Ballou",
+     "also": [],
+     "line": "“I should say he was as crazy as a loon!” said old Ballou, but wild with excitement, nevertheless.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Oliphant",
+     "also": [],
+     "line": "Young Clagett (now member of Congress from Montana) unharnessed and fed and watered the horses; Oliphant and I cut sagebrush, built the fire and brought water to cook with; and old Mr. Ballou the blacksmith did the cooking.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Uncle Abe",
+     "also": [],
+     "line": "That’s from the ‘Uncle Abe.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Mr. Arkansas",
+     "also": [
+      "Arkansas"
+     ],
+     "line": "The landlord, Johnson, was a meek, well-meaning fellow, and Arkansas fastened on him early, as a promising subject, and gave him no rest day or night, for awhile.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Ollendorff",
+     "also": [],
+     "line": "I bought a horse and started, in company with Mr. Ballou and a gentleman named Ollendorff, a Prussian—not the party who has inflicted so much suffering on the world with his wretched foreign grammars, with their interminable repetitions of…",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Swede",
+     "also": [],
+     "line": "One was a little Swede, about twenty-five years old, who knew only one song, and he was forever singing it.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Hyde",
+     "also": [],
+     "line": "This rest, together with preparations for the journey to Esmeralda, kept us there a week, and the delay gave us the opportunity to be present at the trial of the great land-slide case of Hyde vs .",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Mr. Morgan",
+     "also": [],
+     "line": "When the General sat down, he did it with the conviction that if there was anything in good strong testimony, a great speech and believing and admiring countenances all around, Mr. Morgan’s case was killed.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Mr. Higbie",
+     "also": [
+      "Higbie"
+     ],
+     "line": "A new partner of ours, a Mr. Higbie, knew Whiteman well by sight, and a friend of ours, a Mr. Van Dorn, was well acquainted with him, and not only that, but had Whiteman’s promise that he should have a private hint in time to enable him to…",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Mr. Van Dorn",
+     "also": [],
+     "line": "…of ours, a Mr. Higbie, knew Whiteman well by sight, and a friend of ours, a Mr. Van Dorn, was well acquainted with him, and not only that, but had Whiteman’s promise that he should have a private hint in time to enable him to join the…",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Mr. Gardiner",
+     "also": [],
+     "line": "…the middle of the afternoon, as I was coming out of the post office, I met a Mr. Gardiner, who told me that Capt. John Nye was lying dangerously ill at his place (the “Nine-Mile Ranch”), and that he and his wife were not able to give…",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Mr. Goodman",
+     "also": [],
+     "line": "Mr. Goodman said that I was as good a reporter as Dan.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Mr. Stewart",
+     "also": [],
+     "line": "Mr. Stewart (Senator, now, from Nevada) one day told me he would give me twenty feet of “Justis” stock if I would walk over to his office.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Mr. Gridley",
+     "also": [],
+     "line": "Mr. Gridley was a soldier in the Mexican war and a pioneer Californian.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Col. Jim",
+     "also": [],
+     "line": "Col. Jim had seen somewhat of the world, and knew more or less of its ways; but Col. Jack was from the back settlements of the States, had led a life of arduous toil, and had never seen a city.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    },
+    {
+     "name": "Mexican",
+     "also": [],
+     "line": "But they were wild Mexican fellows, and a man had to stand at the head of each of them and hold him fast while the driver gloved and got himself ready.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Silverland",
+     "also": [],
+     "line": "The traditions of Silverland are filled with instances like these, and I would never get through enumerating them were I to attempt do it.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [
+    {
+     "name": "Scotty",
+     "also": [],
+     "line": "“I was a-sayin’ to Scotty that my father was up’ards of eighty year old when he died.”",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "Reeder",
+     "also": [],
+     "line": "It appears that Tom Reeder, a friend of Williams, and George Gumbert were talking, at the meat market of the latter, about the killing of Williams the previous night, when Reeder said it was a most cowardly act to shoot a man in such a…",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Gumbert",
+     "also": [],
+     "line": "At this, Gumbert drew a knife and stabbed Reeder, cutting him in two places in the back.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Mr. Foster",
+     "also": [],
+     "line": "…wrenched the pistol from him; walked to the end of the billiard-table and told a party that I had Brown’s pistol, and to stop shooting; I think four shots were fired in all; after walking out, Mr. Foster remarked that Brown was shot dead.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Dr. Owens",
+     "also": [],
+     "line": "In the meantime Reeder had been taken into the office of Dr. Owens, where his wounds were properly dressed.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Californians",
+     "also": [],
+     "line": "I had never seen such wild, free, magnificent horsemanship outside of a circus as these picturesquely-clad Mexicans, Californians and Mexicanized Americans displayed in Carson streets every day.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Roscicrucian",
+     "also": [],
+     "line": "Then he made the blonde discover, through the help of the Roscicrucian and the melodramatic miscreant, that while the Duke loved her money ardently and wanted it, he secretly felt a sort of leaning toward the society-young-lady.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Lord Byron",
+     "also": [],
+     "line": "So overboard a keg of nails And anvils three we threw, Likewise four bales of gunny-sacks, Two hundred pounds of glue, Two sacks of corn, four ditto wheat, A box of books, a cow, A violin, Lord Byron’s works, A rip-saw and a sow.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Mr. Valentine",
+     "also": [],
+     "line": "[Mr. Valentine, Wells Fargo’s agent, has handled all the bullion shipped through the Virginia office for many a month.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Mr. Sutro",
+     "also": [],
+     "line": "Mr. Sutro, the originator of this prodigious enterprise, is one of the few men in the world who is gifted with the pluck and perseverance necessary to follow up and hound such an undertaking to its completion.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [
+    {
+     "name": "Blaine",
+     "also": [],
+     "line": "I got to haunting Blaine; but it was of no use, the boys always found fault with his condition; he was often moderately but never satisfactorily drunk.",
+     "from": 56,
+     "from_label": "Chapter 56"
+    },
+    {
+     "name": "Miss Jacops",
+     "also": [],
+     "line": "She was as bald as a jug, and so she used to borrow Miss Jacops’s wig—Miss Jacops was the coffin-peddler’s wife—a ratty old buzzard, he was, that used to go roosting around where people was sick, waiting for ’em; and there that old rip…",
+     "from": 56,
+     "from_label": "Chapter 56"
+    },
+    {
+     "name": "Miss Jefferson",
+     "also": [],
+     "line": "…but he was a stump—come into pra’r meeting drunk, one night, hooraying for Nixon, becuz he thought it was a primary; and old deacon Ferguson up and scooted him through the window and he lit on old Miss Jefferson’s head, poor old filly.",
+     "from": 56,
+     "from_label": "Chapter 56"
+    },
+    {
+     "name": "Miss Higgins",
+     "also": [],
+     "line": "When she had a quilting, or Dorcas S’iety at her house she gen’ally borrowed Miss Higgins’s wooden leg to stump around on; it was considerable shorter than her other pin, but much she minded that.",
+     "from": 56,
+     "from_label": "Chapter 56"
+    },
+    {
+     "name": "Squire Hogadorn",
+     "also": [],
+     "line": "Old Squire Hogadorn could carry around more mixed licker, and cuss better than most any man I ever see.",
+     "from": 56,
+     "from_label": "Chapter 56"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [
+    {
+     "name": "Mr. Sing",
+     "also": [],
+     "line": "Mr. Sing had in his store a thousand articles of merchandise, curious to behold, impossible to imagine the uses of, and beyond our ability to describe.",
+     "from": 57,
+     "from_label": "Chapter 57"
+    },
+    {
+     "name": "Mr. Burlingame",
+     "also": [],
+     "line": "Mr. Burlingame said that herein lay China’s bitter opposition to railroads; a road could not be built anywhere in the empire without disturbing the graves of their ancestors or friends.",
+     "from": 57,
+     "from_label": "Chapter 57"
+    },
+    {
+     "name": "Mr. Hong Wo",
+     "also": [],
+     "line": "We found Mr. Hong Wo, No. 37 Chow-chow street, making up a lottery scheme—in fact we found a dozen others occupied in the same way in various parts of the quarter, for about every third Chinaman runs a lottery, and the balance of the tribe…",
+     "from": 57,
+     "from_label": "Chapter 57"
+    },
+    {
+     "name": "Mr. See Yup",
+     "also": [],
+     "line": "Mr. See Yup keeps a fancy store on Live Fox street.",
+     "from": 57,
+     "from_label": "Chapter 57"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [
+    {
+     "name": "Dan",
+     "also": [],
+     "line": "Just at this juncture, Dan, my associate in the reportorial department, told me, casually, that two citizens had been trying to persuade him to go with them to New York and aid in selling a rich silver mine which they had discovered and…",
+     "from": 58,
+     "from_label": "Chapter 58"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "M. Marshall",
+     "also": [],
+     "line": "M. Marshall, Sheba Hurs and Amos H.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [
+    {
+     "name": "Mr. Martin",
+     "also": [
+      "Martin"
+     ],
+     "line": "He passed before the lights of Martin’s restaurant, the most aristocratic in the city, and stopped.",
+     "from": 62,
+     "from_label": "Chapter 62"
+    },
+    {
+     "name": "Captain Ogden",
+     "also": [],
+     "line": "But the journal still languished, and the printers sold out to Captain Ogden, a rich man and a pleasant gentleman who chose to amuse himself with such an expensive luxury without much caring about the cost of it.",
+     "from": 62,
+     "from_label": "Chapter 62"
+    },
+    {
+     "name": "Mr. Blucher",
+     "also": [],
+     "line": "“All right, Mr. Blucher,” said Martin.",
+     "from": 62,
+     "from_label": "Chapter 62"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Mr. Baker",
+     "also": [],
+     "line": "I said, “Well, Mr. Baker, his prejudice against quartz-mining was remarkable, considering how he came by it.",
+     "from": 64,
+     "from_label": "Chapter 64"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [
+    {
+     "name": "Admiral",
+     "also": [],
+     "line": "Nobody could know the “Admiral” without liking him; and in a sudden and dire emergency I think no friend of his would know which to choose—to be cursed by him or prayed for by a less efficient person.",
+     "from": 65,
+     "from_label": "Chapter 65"
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [
+    {
+     "name": "Captain Fish",
+     "also": [],
+     "line": "I was at the Government prison, (with Captain Fish and another whaleship-skipper, Captain Phillips,) and got so interested in its examination that I did not notice how quickly the time was passing.",
+     "from": 67,
+     "from_label": "Chapter 67"
+    }
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [
+    {
+     "name": "Mr. Jarves",
+     "also": [],
+     "line": "The story is pretty enough, but Mr. Jarves’ excellent history says the Oahuans were intrenched in Nuuanu Valley; that Kamehameha ousted them, routed them, pursued them up the valley and drove them over the precipice.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [
+    {
+     "name": "Washoe",
+     "also": [],
+     "line": "But seriously a Washoe wind is by no means a trifling matter.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Major General",
+     "also": [],
+     "line": "“Major General in the household troops, no doubt?",
+     "from": 69,
+     "from_label": "Chapter 69"
+    }
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [
+    {
+     "name": "War",
+     "also": [],
+     "line": "Next we have his Excellency the Minister of War, who holds sway over the royal armies—they consist of two hundred and thirty uniformed Kanakas, mostly Brigadier Generals, and if the country ever gets into trouble with a foreign power we…",
+     "from": 70,
+     "from_label": "Chapter 70"
+    },
+    {
+     "name": "Prince William",
+     "also": [],
+     "line": "The nobles and Ministers (about a dozen of them altogether) occupied the extreme left of the hall, with David Kalakaua (the King’s Chamberlain) and Prince William at the head.",
+     "from": 70,
+     "from_label": "Chapter 70"
+    },
+    {
+     "name": "M. Kekuanaoa",
+     "also": [],
+     "line": "The President of the Assembly, His Royal Highness M. Kekuanaoa, [Kekuanaoa is not of the blood royal.",
+     "from": 70,
+     "from_label": "Chapter 70"
+    },
+    {
+     "name": "Princess So-and-so",
+     "also": [],
+     "line": "…customary hive of royal brothers, sisters, cousins and other noble drones and vagrants usual to monarchy,—all with a spoon in the national pap-dish, and all bearing such titles as his or her Royal Highness the Prince or Princess So-and-so.",
+     "from": 70,
+     "from_label": "Chapter 70"
+    },
+    {
+     "name": "Lord Bishop",
+     "also": [],
+     "line": "And next comes his Grace the Lord Bishop of Honolulu, the chief dignitary of the “Established Church”—for when the American Presbyterian missionaries had completed the reduction of the nation to a compact condition of Christianity, native…",
+     "from": 70,
+     "from_label": "Chapter 70"
+    }
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 71",
+   "people": [
+    {
+     "name": "Kamehameha",
+     "also": [],
+     "line": "Other people believe that Kamehameha I. fought his first battle here.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    },
+    {
+     "name": "King Liholiho",
+     "also": [
+      "Liholiho"
+     ],
+     "line": "This information was derived from Liholiho, his son.",
+     "from": 71,
+     "from_label": "Chapter 71"
+    },
+    {
+     "name": "Kaahumanu",
+     "also": [],
+     "line": "Then Kaikioewa addressed him thus: ‘Here we all are, your younger brethren, your son Liholiho and your foreigner; impart to us your dying charge, that Liholiho and Kaahumanu may hear.",
+     "from": 71,
+     "from_label": "Chapter 71"
+    },
+    {
+     "name": "Princess Victoria",
+     "also": [],
+     "line": "While I was in Honolulu I witnessed the ceremonious funeral of the King’s sister, her Royal Highness the Princess Victoria.",
+     "from": 71,
+     "from_label": "Chapter 71"
+    },
+    {
+     "name": "Rev. Bishop",
+     "also": [],
+     "line": "His Lordship Louis Maigret, The Right Rev. Bishop of Arathea, Vicar-Apostolic of the Hawaiian Islands.",
+     "from": 71,
+     "from_label": "Chapter 71"
+    },
+    {
+     "name": "Queen Emma",
+     "also": [],
+     "line": "Her Majesty Queen Emma’s Carriage.",
+     "from": 71,
+     "from_label": "Chapter 71"
+    },
+    {
+     "name": "Queen Dowager",
+     "also": [],
+     "line": "Carriage of Her Majesty the Queen Dowager.",
+     "from": 71,
+     "from_label": "Chapter 71"
+    },
+    {
+     "name": "General Van Valkenburgh",
+     "also": [],
+     "line": "The coffin was borne through the door of the mausoleum, followed by the King and his chiefs, the great officers of the kingdom, foreign Consuls, Embassadors and distinguished guests (Burlingame and General Van Valkenburgh).",
+     "from": 71,
+     "from_label": "Chapter 71"
+    }
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [
+    {
+     "name": "Mr. Billings",
+     "also": [],
+     "line": "When the Captain and my comrade (a Mr. Billings), myself and four other persons were all assembled on the little after portion of the deck which is sacred to the cabin passengers, it was full—there was not room for any more quality folks.",
+     "from": 72,
+     "from_label": "Chapter 72"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [
+    {
+     "name": "Mr. Greeley",
+     "also": [],
+     "line": "She desired me to confer with Mr. Greeley about turnips.",
+     "from": 73,
+     "from_label": "Chapter 73"
+    },
+    {
+     "name": "Mrs. Jackson Beazeley",
+     "also": [
+      "Mrs. Beazeley"
+     ],
+     "line": "“Mrs. Beazeley—Mrs. Jackson Beazeley, widow, of the village of Campbellton, Kansas,—wrote me about a matter which was near her heart—a matter which many might think trivial, but to her it was a thing of deep concern.",
+     "from": 73,
+     "from_label": "Chapter 73"
+    },
+    {
+     "name": "Queen Victoria",
+     "also": [],
+     "line": "“Queen Victoria wrote me that she felt just as I did about it—she said that as much as she was opposed to Greeley and the spirit he showed in the correspondence with me, she would not have had Sadowa happen for hundreds of dollars.",
+     "from": 73,
+     "from_label": "Chapter 73"
+    },
+    {
+     "name": "Mr. Greely",
+     "also": [],
+     "line": "“In the course of a few days, Mr. Greely did what would have saved a world of trouble, and much mental and bodily suffering and misunderstanding, if he had done it sooner.",
+     "from": 73,
+     "from_label": "Chapter 73"
+    }
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter 76",
+   "people": [
+    {
+     "name": "Kanaka",
+     "also": [],
+     "line": "In hiring a horse from a Kanaka, you must have all your eyes about you, because you can rest satisfied that you are dealing with a shrewd unprincipled rascal.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    }
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 78",
+   "people": [
+    {
+     "name": "Marlette",
+     "also": [],
+     "line": "So the native guides refused to continue the venture, and then every body deserted except a stranger named Marlette.",
+     "from": 78,
+     "from_label": "Chapter 78"
+    }
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [
+    {
+     "name": "Mr. Jones",
+     "also": [],
+     "line": "I wish I may hang if—Mr. Jones, you remember that chimney— you must remember that chimney!",
+     "from": 80,
+     "from_label": "Chapter 80"
+    },
+    {
+     "name": "Captain Saltmarsh",
+     "also": [],
+     "line": "Captain Saltmarsh .—“Come, now, cat your anchor, lad—you’re heaving too taut.",
+     "from": 80,
+     "from_label": "Chapter 80"
+    },
+    {
+     "name": "Colonel Bilgewater",
+     "also": [],
+     "line": "I started her out once, sir—Colonel Bilgewater, you recollect that animal perfectly well—I started her out about thirty or thirty-five yards ahead of the awfullest storm I ever saw in my life, and it chased us upwards of eighteen miles!",
+     "from": 80,
+     "from_label": "Chapter 80"
+    },
+    {
+     "name": "Captain Perkins",
+     "also": [],
+     "line": "But one evening I dropped in on Captain Perkins and his friends, and we had a sociable time.",
+     "from": 80,
+     "from_label": "Chapter 80"
+    }
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 82",
+   "people": [
+    {
+     "name": "Mike",
+     "also": [],
+     "line": "Then three of them, with the small, spry leader, adjourned to Mike and fell to searching him.",
+     "from": 82,
+     "from_label": "Chapter 82"
+    }
+   ]
+  }
+ ]
+}

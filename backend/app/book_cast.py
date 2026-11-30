@@ -208,7 +208,7 @@ def _signals(sentence: str, words: tuple) -> int:
         rf"\b{name}\s+(?:{_SPEECH})\b",
         rf"\b{name}(?:’s|'s)\s+(?:\w+\s+)?(?:{_KIN})\b",
         rf"\b(?:his|her|my|their|your|our)\s+(?:\w+\s+)?(?:{_KIN}),?\s+{name}\b",
-        rf"\b{name},?\s+(?:who|whom|whose)\b",
+        rf"\b{name},?\s+(?:who|whom)\b",  # not "whose": "the Pacific, whose waves"
         rf"\b(?:poor|dear|little|my dear|dearest)\s+{name}\b",
         rf"\b{name}\s+(?:and I|and myself|herself|himself)\b",
     )

@@ -1,0 +1,1198 @@
+{
+ "slug": "little-women",
+ "rank": 12,
+ "built": "2026-11-30",
+ "pg": 37106,
+ "title": "Little Women; Or, Meg, Jo, Beth, and Amy",
+ "author": "Louisa May Alcott",
+ "blurb": "\"Little Women; Or, Meg, Jo, Beth, and Amy\" by Louisa May Alcott is a coming-of-age novel published in 1868-1869. The story follows four sisters—Meg, Jo, Beth, and Amy March—as they navigate the passage from childhood to womanhood in Civil War-era Massachusetts.",
+ "genres": [
+  "Classics",
+  "Children’s"
+ ],
+ "minutes": 742,
+ "short": "Little Women",
+ "chapters": 47,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Beth",
+     "also": [],
+     "line": "\"We've got father and mother and each other,\" said Beth contentedly, from her corner.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Hannah",
+     "also": [],
+     "line": "There never was such a woman for givin' away vittles and drink, clothes and firin',\" replied Hannah, who had lived with the family since Meg was born, and was considered by them all more as a friend than a servant.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Laurence",
+     "also": [],
+     "line": "\"My mother knows old Mr. Laurence; but says he's very proud, and doesn't like to mix with his neighbors.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Zara",
+     "also": [],
+     "line": "After pacing to and fro in much agitation, he struck his forehead, and burst out in a wild strain, singing of his hatred to Roderigo, his love for Zara, and his pleasing resolution to kill the one and win the other.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Hagar",
+     "also": [],
+     "line": "…Don Pedro defied the world in a speech of two pages without a single break; Hagar, the witch, chanted an awful incantation over her kettleful of simmering toads, with weird effect; Roderigo rent his chains asunder manfully, and Hugo…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Hugo",
+     "also": [],
+     "line": "A moment was allowed for the first thrill to subside; then Hugo, the villain, stalked in with a clanking sword at his side, a slouched hat, black beard, mysterious cloak, and the boots.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Operatic Tragedy",
+     "also": [],
+     "line": "Presently a bell sounded, the curtains flew apart, and the Operatic Tragedy began.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Laurie",
+     "also": [],
+     "line": "\"My first name is Theodore, but I don't like it, for the fellows called me Dora, so I made them say Laurie instead.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Sallie",
+     "also": [],
+     "line": "Sallie's friend, Annie Moffat, took a fancy to me, and asked me to come and spend a week with her, when Sallie does.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Margaret",
+     "also": [],
+     "line": "Margaret, the eldest of the four, was sixteen, and very pretty, being plump and fair, with large eyes, plenty of soft, brown hair, a sweet mouth, and white hands, of which she was rather vain.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Jo",
+     "also": [],
+     "line": "\"Don't you like to dance, Miss Jo?\" asked Laurie, looking as if he thought the name suited her.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Gardiner",
+     "also": [],
+     "line": "Mrs. Gardiner greeted them Down they went, feeling a trifle timid, for they seldom went to parties, and, informal as this little gathering was, it was an event to them.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Josephine",
+     "also": [],
+     "line": "…from Mrs. Gardiner for to-morrow night!\" cried Meg, waving the precious paper, and then proceeding to read it, with girlish delight. \"'Mrs. Gardiner would be happy to see Miss March and Miss Josephine at a little dance on New-Year's Eve.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Gardiner",
+     "also": [],
+     "line": "old Mr. Gardiner was taking a little private refreshment.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Davis",
+     "also": [],
+     "line": "Well, she drew a picture of Mr. Davis, with a monstrous nose and a hump, and the words, 'Young ladies, my eye is upon you!' coming out of his mouth in a balloon thing.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Susie",
+     "also": [],
+     "line": "We were laughing over it, when all of a sudden his eye was on us, and he ordered Susie to bring up her slate.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Cutter",
+     "also": [],
+     "line": "\"When I went to get some oysters for Hannah, Mr. Laurence was in the fish-shop; but he didn't see me, for I kept behind a barrel, and he was busy with Mr. Cutter, the fish-man.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. King",
+     "also": [],
+     "line": "I heard Mrs. King crying and Mr. King talking very loud, and Grace and Ellen turned away their faces when they passed me, so I shouldn't see how red their eyes were.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. King",
+     "also": [],
+     "line": "I heard Mrs. King crying and Mr. King talking very loud, and Grace and Ellen turned away their faces when they passed me, so I shouldn't see how red their eyes were.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Uncle Tom",
+     "also": [],
+     "line": "If we do, you just say to us, as old Chloe did in 'Uncle Tom,' 'Tink ob yer marcies, chillen! tink ob yer marcies!'\" added Jo, who could not, for the life of her, help getting a morsel of fun out of the little sermon, though she took it to…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mr. Brooke",
+     "also": [],
+     "line": "Mr. Brooke, my tutor, doesn't stay here, you know, and I have no one to go about with me, so I just stop at home and get on as I can.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Marmee",
+     "also": [],
+     "line": "Beth put a pair of slippers down to warm \"They are quite worn out; Marmee must have a new pair.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Doctor Jo",
+     "also": [],
+     "line": "Good-night, Doctor Jo.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Miss Elizabeth",
+     "also": [],
+     "line": "Beth did look, and turned pale with delight and surprise; for there stood a little cabinet-piano, with a letter lying on the glossy lid, directed, like a sign-board, to \"Miss Elizabeth March.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Miss Snow",
+     "also": [],
+     "line": "…personage happened to visit the school that morning, and Amy's beautifully drawn maps received praise, which honor to her foe rankled in the soul of Miss Snow, and caused Miss March to assume the airs of a studious young peacock.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Dr. Blimber",
+     "also": [],
+     "line": "Boys are trying enough to human patience, goodness knows! but girls are infinitely more so, especially to nervous gentlemen, with tyrannical tempers, and no more talent for teaching than Dr. Blimber.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Miss Belle",
+     "also": [
+      "Belle"
+     ],
+     "line": "…about it, but Sallie offered to dress her hair, and Annie to tie her sash, and Belle, the engaged sister, praised her white arms; but in their kindness Meg saw only pity for her poverty, and her heart felt very heavy as she stood by…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mrs. Moffat",
+     "also": [],
+     "line": "Mr. Moffat was a fat, jolly old gentleman, who knew her father; and Mrs. Moffat, a fat, jolly old lady, who took as great a fancy to Meg as her daughter had done.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Annie",
+     "also": [],
+     "line": "No one said a word about it, but Sallie offered to dress her hair, and Annie to tie her sash, and Belle, the engaged sister, praised her white arms; but in their kindness Meg saw only pity for her poverty, and her heart felt very heavy as…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Hortense",
+     "also": [],
+     "line": "A set of silver filagree was added, bracelets, necklace, brooch, and even ear-rings, for Hortense tied them on, with a bit of pink silk, which did not show.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Moffat",
+     "also": [],
+     "line": "Mr. Moffat was a fat, jolly old gentleman, who knew her father; and Mrs. Moffat, a fat, jolly old lady, who took as great a fancy to Meg as her daughter had done.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Major Lincoln",
+     "also": [],
+     "line": "As she stood there, Major Lincoln passed by; and, a minute after, she heard him saying to his mother,— \"They are making a fool of that little girl; I wanted you to see her, but they have spoilt her entirely; she's nothing but a doll…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Miss Clara",
+     "also": [],
+     "line": "What is his age, I beg to know!\" cried Miss Clara.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Fisher",
+     "also": [],
+     "line": "…till supper-time, when he saw her drinking champagne with Ned and his friend Fisher, who were behaving \"like a pair of fools,\" as Laurie said to himself, for he felt a brotherly sort of right to watch over the Marches, and fight their…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mr. Snodgrass",
+     "also": [
+      "Snodgrass"
+     ],
+     "line": "…put on a pair of spectacles without any glasses, rapped upon the table, hemmed, and, having stared hard at Mr. Snodgrass, who was tilting back in his chair, till he arranged himself properly, began to read:— \"The Pickwick Portfolio.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Pickwick",
+     "also": [
+      "Pickwick"
+     ],
+     "line": "Pickwick, the president, read the paper, which was filled with original tales, poetry, local news, funny advertisements, and hints, in which they good-naturedly reminded each other of their faults and short-comings.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. President",
+     "also": [
+      "President"
+     ],
+     "line": "On rushing, in a body, to the cellar, we discovered our beloved President prostrate upon the floor, having tripped and fallen while getting wood for domestic purposes.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Winkle",
+     "also": [
+      "Winkle"
+     ],
+     "line": "Prim little Winkle too is here, With every hair in place, A model of propriety, Though he hates to wash his face.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Count Antonio",
+     "also": [],
+     "line": "Her dress is well chosen, too, for in a week she weds Count Antonio, whom she passionately hates.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Aunt Cockle-top",
+     "also": [],
+     "line": "Jo's bed was never alike two seasons, for she was always trying experiments; this year it was to be a plantation of sun-flowers, the seeds of which cheerful and aspiring plant were to feed \"Aunt Cockle-top\" and her family of chicks.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Lady Viola",
+     "also": [],
+     "line": "\"Has your Highness seen the Lady Viola to-night?\" asked a gallant troubadour of the fairy queen who floated down the hall upon his arm.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mrs. Snowball Pat Paw",
+     "also": [],
+     "line": "It is our painful duty to record the sudden and mysterious disappearance of our cherished friend, Mrs. Snowball Pat Paw.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss Oranthy Bluggage",
+     "also": [],
+     "line": "Miss Oranthy Bluggage , the accomplished Strong-Minded Lecturer, will deliver her famous Lecture on \" Woman and Her Position ,\" at Pickwick Hall, next Saturday Evening, after the usual performances.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mrs. Beth Bouncer",
+     "also": [],
+     "line": "Mrs. Beth Bouncer will open her new assortment of Doll's Millinery next week.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Weller",
+     "also": [],
+     "line": "Great applause as Mr. Weller deposited a little key on the table, and subsided; the warming-pan clashed and waved wildly, and it was some time before order could be restored.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Miss Crocker",
+     "also": [],
+     "line": "A strange sense of helplessness fell upon the girls as the gray bonnet vanished round the corner; and despair seized them, when, a few minutes later, Miss Crocker appeared, and said she'd come to dinner.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Joanna",
+     "also": [],
+     "line": "On the afternoon of the second day, she went out to do an errand, and give poor Joanna, the invalid doll, her daily exercise.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Pip",
+     "also": [],
+     "line": "Feeling very much out of sorts herself, Jo hurried into the parlor to find Beth sobbing over Pip, the canary, who lay dead in the cage, with his little claws pathetically extended, as if imploring the food for want of which he had died.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Miss Malaprop",
+     "also": [],
+     "line": "…the summer would be delightful; but to stay at home with three selfish sisters and a grown-up boy was enough to try the patience of a Boaz,\" complained Miss Malaprop, after several days devoted to pleasure, fretting, and ennui .",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Fred",
+     "also": [],
+     "line": "Sallie Gardiner was absorbed in keeping her white piqué dress clean, and chattering with the ubiquitous Fred, who kept Beth in constant terror by his pranks.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Kate",
+     "also": [
+      "Kate"
+     ],
+     "line": "Kate is older than you, Fred and Frank (twins) about my age, and a little girl (Grace), who is nine or ten.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. Ned",
+     "also": [
+      "Ned"
+     ],
+     "line": "…Mrs. Moffat reply to one of them,— \"Daisy March—father a colonel in the army—one of our first families, but reverses of fortune, you know; intimate friends of the Laurences; sweet creature, I assure you; my Ned is quite wild about her.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Frank",
+     "also": [],
+     "line": "Kate is older than you, Fred and Frank (twins) about my age, and a little girl (Grace), who is nine or ten.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Friend",
+     "also": [],
+     "line": "You say nothing about your trials, failures, or successes, and think, perhaps, that no one sees them but the Friend whose help you daily ask, if I may trust the well-worn cover of your guide-book.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Meg",
+     "also": [],
+     "line": "\"Miss Meg March, one letter and a glove,\" continued Beth, delivering the articles to her sister, who sat near her mother, stitching wristbands.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mrs. Barker",
+     "also": [],
+     "line": "I see Mrs. Barker doing up the lunch in a hamper and a great basket.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Count Gustave",
+     "also": [],
+     "line": "…beheld—\" \"A ravishingly lovely lady, who exclaimed, with a cry of rapture, 'At last! at last!'\" continued Kate, who had read French novels, and admired the style. \"''Tis she!' cried Count Gustave, and fell at her feet in an ecstasy of joy.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Sir What's-his-name",
+     "also": [],
+     "line": "\"Instantly Sir What's-his-name recovered himself, pitched the tyrant out of the window, and turned to join the lady, victorious, but with a bump on his brow; found the door locked, tore up the curtains, made a rope ladder, got half-way…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Scrabble",
+     "also": [],
+     "line": "…the old sofa, writing busily, with her papers spread out upon a trunk before her, while Scrabble, the pet rat, promenaded the beams overhead, accompanied by his oldest son, a fine young fellow, who was evidently very proud of his whiskers.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Miss Burney",
+     "also": [],
+     "line": "\"Stop jabbering, girls, and I'll tell you everything,\" said Jo, wondering if Miss Burney felt any grander over her \"Evelina\" than she did over her \"Rival Painters.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Madam Mother",
+     "also": [],
+     "line": "\"Can I do anything for you, Madam Mother?\" asked Laurie, leaning over Mrs. March's chair, with the affectionate look and tone he always gave her.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Lady Something",
+     "also": [],
+     "line": "…good enough already, so I'd have some rich relation leave you a fortune unexpectedly; then you'd dash out as an heiress, scorn every one who has slighted you, go abroad, and come home my Lady Something, in a blaze of splendor and elegance.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Colonel Teddy",
+     "also": [],
+     "line": "Commander-in-chief sends best wishes, in which he is heartily joined by \" Colonel Teddy. \" \" Dear Madam ,— \"The little girls are all well; Beth and my boy report daily; Hannah is a model servant, and guards pretty Meg like a dragon.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. Greatheart",
+     "also": [],
+     "line": "Laurie and his grandfather came over to see her off, and Mr. Brooke looked so strong and sensible and kind that the girls christened him \"Mr. Greatheart\" on the spot.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Major Lion",
+     "also": [],
+     "line": "…commissary department well conducted, the Home Guard under Colonel Teddy always on duty, Commander-in-chief General Laurence reviews the army daily, Quartermaster Mullett keeps order in camp, and Major Lion does picket duty at night.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Polly",
+     "also": [],
+     "line": "Amy was on the point of crying, but Laurie slyly pulled the parrot's tail, which caused Polly to utter an astonished croak, and call out,— \"Bless my boots!\" in such a funny way, that she laughed instead.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Dr. Bangs",
+     "also": [],
+     "line": "Dr. Bangs came, said Beth had symptoms of the fever, but thought she would have it lightly, though he looked sober over the Hummel story.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mrs. Hummel",
+     "also": [],
+     "line": "Mrs. Hummel goes away to work, and Lottchen takes care of it; but it gets sicker and sicker, and I think you or Hannah ought to go.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Lottchen",
+     "also": [],
+     "line": "I saw in a minute that it was sicker, but Lottchen said her mother had gone for a doctor, so I took baby and let Lotty rest.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Washington",
+     "also": [],
+     "line": "Hale, \"Blank Hospital, Washington\" How still the room was as they listened breathlessly, how strangely the day darkened outside, and how suddenly the whole world seemed to change, as the girls gathered about their mother, feeling as if all…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Minna",
+     "also": [],
+     "line": "He said it was dead, and looked at Heinrich and Minna, who have got sore throats.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Esther",
+     "also": [],
+     "line": "If it had not been for Laurie, and old Esther, the maid, she felt that she never could have got through that dreadful time.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Frenchwoman",
+     "also": [],
+     "line": "On his back, with all his legs in the air Esther was a Frenchwoman, who had lived with \"Madame,\" as she called her mistress, for many years, and who rather tyrannized over the old lady, who could not get along without her.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Mrs. John Brooke",
+     "also": [],
+     "line": "…Jo, rummaging her sister's desk for stamps, found a bit of paper scribbled over with the words, \"Mrs. John Brooke;\" whereat she groaned tragically, and cast it into the fire, feeling that Laurie's prank had hastened the evil day for her.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Queen Bess",
+     "also": [],
+     "line": "\"God bless you, dear Queen Bess!",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Madam Purrer",
+     "also": [],
+     "line": "\"Accept a ribbon red, I beg, For Madam Purrer's tail; And ice-cream made by lovely Peg,— A Mont Blanc in a pail.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "John",
+     "also": [],
+     "line": "I call him 'John' now; we fell into the way of doing so at the hospital, and he likes it.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Sister Jo",
+     "also": [],
+     "line": "Meg jumped up, looking both proud and shy; but \"that man,\" as Jo called him, actually laughed, and said coolly, as he kissed the astonished new-comer, \"Sister Jo, congratulate us!",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Mrs. Carrol",
+     "also": [],
+     "line": "Mrs. Carrol, Florence's mamma, was ordered to buy, have made, and marked, a generous supply of house and table linen, and send it as her present, all of which was faithfully done; but the secret leaked out, and was greatly enjoyed by the…",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Miss Randal",
+     "also": [],
+     "line": "\"How is the lovely Miss Randal?\" asked Amy, with a significant smile.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Parker",
+     "also": [],
+     "line": "Mercy on us, what are the children thinking of?\" and Jo looked as much scandalized as if Amy and little Parker were not yet in their teens.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mr. Toodles",
+     "also": [],
+     "line": "John laughed at him, and Jo called him \"Mr. Toodles.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mrs. Meg",
+     "also": [],
+     "line": "A small watchman's rattle \"Any time when John is away, and you get frightened, Mrs. Meg, just swing that out of the front window, and it will rouse the neighborhood in a jiffy.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mrs. Gummidge",
+     "also": [],
+     "line": "…of your character; and if a fellow gets a peep at it by accident, and can't help showing that he likes it, you treat him as Mrs. Gummidge did her sweetheart,—throw cold water over him,—and get so thorny no one dares touch or look at you.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Uncle Carrol",
+     "also": [],
+     "line": "Mr. and Mrs. March, Aunt and Uncle Carrol, began it; others rapidly joined in; even Sallie Moffat, after a moment's hesitation, threw her train over her arm, and whisked Ned into the ring.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Tudor",
+     "also": [],
+     "line": "In stumbling to the door, she upset the basket, and—oh, horror!—the lobster, in all its vulgar size and brilliancy, was revealed to the highborn eyes of a Tudor.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Mrs. Grundy",
+     "also": [],
+     "line": "Much against her will, Jo at length consented to sacrifice a day to Mrs. Grundy, and help her sister through what she regarded as \"a nonsensical business.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Miss Amy",
+     "also": [],
+     "line": "Children were enticed in as models, till their incoherent accounts of her mysterious doings caused Miss Amy to be regarded in the light of a young ogress.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Miss Eliott",
+     "also": [],
+     "line": "\"Miss Eliott is a very sweet girl, and seemed to enjoy herself, I thought,\" observed Beth, with unusual warmth.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Prof. Sands",
+     "also": [],
+     "line": "Here the lecture began, but Jo heard very little of it, for while Prof. Sands was prosing away about Belzoni, Cheops, scarabei, and hieroglyphics, she was covertly taking down the address of the paper, and boldly resolving to try for the…",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Dr. Jo",
+     "also": [],
+     "line": "Hurrah for Dr. Jo, who always cures her patients!",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Mr. Allen",
+     "also": [],
+     "line": "\"But Mr. Allen says, 'Leave out the explanations, make it brief and dramatic, and let the characters tell the story,'\" interrupted Jo, turning to the publisher's note.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Mr. Scott",
+     "also": [],
+     "line": "What those two creatures did in her absence, she never knew; but Mr. Scott was not taken \"up to mother's,\" and when Meg descended, after they had strolled away together, she found traces of a promiscuous lunch which filled her with horror.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Mrs. Cornelius",
+     "also": [],
+     "line": "While the cooking mania lasted she went through Mrs. Cornelius's Receipt Book as if it were a mathematical exercise, working out the problems with patience and care.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Mr. Mantalini",
+     "also": [],
+     "line": "\"Well, dear, what is the 'dem'd total,' as Mr. Mantalini says?",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Uncle Teddy",
+     "also": [],
+     "line": "Kiss them, Uncle Teddy,\" said wicked Jo.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Aunt Carrol",
+     "also": [],
+     "line": "They found Aunt Carrol with the old lady, both absorbed in some very interesting subject; but they dropped it as the girls came in, with a conscious look which betrayed that they had been talking about their nieces.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Mrs. Chester",
+     "also": [],
+     "line": "Mrs. Chester asked me if I would, and I offered to tend a table, as I have nothing but my time to give.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "There was a queer smile about Mr. Brooke's mouth as he opened at poor Mary's lament.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Lamb",
+     "also": [],
+     "line": "\"Isn't that an original idea?\" cried Miss Lamb, who found Jo great fun.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Mr. Lamb",
+     "also": [],
+     "line": "\"Well, I call that plucky!\" and young Mr. Lamb turned an approving glance upon Amy, wondering what his mother could be saying to make the girl look so red and uncomfortable.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Mrs. Lamb",
+     "also": [],
+     "line": "Amy was taken possession of by Mrs. Lamb, with whom she was a favorite, and forced to hear a long account of Lucretia's last attack, while three delightful young gentlemen hovered near, waiting for a pause when they might rush in and…",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Lady Bountiful",
+     "also": [],
+     "line": "I'm sure I wish it would, for if I can't be an artist myself, I should like to be able to help those who are,\" said Amy, smiling, as if the part of Lady Bountiful would suit her better than that of a poor drawing-teacher.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Flo",
+     "also": [],
+     "line": "Amy is more docile, will make a good companion for Flo, and receive gratefully any help the trip may give her.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Ward",
+     "also": [],
+     "line": "He got his friend Ward, who came on with us, to order a bouquet for me, and the first thing I saw in my room was a lovely one, with 'Robert Lennox's compliments,' on the card.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Mr. Lennox",
+     "also": [],
+     "line": "\"At Queenstown one of my new acquaintances left us,—Mr. Lennox,—and when I said something about the Lakes of Killarney, he sighed and sung, with a look at me,— 'Oh, have you e'er heard of Kate Kearney?",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Capt. Cavendish",
+     "also": [],
+     "line": "'Geese, young ladies,' returns uncle, in a tone that keeps us quiet till Flo settles down to enjoy 'The Flirtations of Capt. Cavendish,' and I have the scenery all to myself.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Mrs. Kirke",
+     "also": [],
+     "line": "You know Mrs. Kirke wrote to you for some respectable young person to teach her children and sew.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Friedrich Bhaer",
+     "also": [
+      "Professor Bhaer",
+      "Mr. Bhaer"
+     ],
+     "line": "Professor Bhaer was there; and while he arranged his books, I took a good look at him.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Tina",
+     "also": [],
+     "line": "It seems that Tina is the child of the Frenchwoman who does the fine ironing in the laundry here.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Miss Norton",
+     "also": [],
+     "line": "Poor as he is, he didn't forget a servant or a child in the house; and not a soul here, from the French laundry-woman to Miss Norton, forgot him.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Kitty",
+     "also": [],
+     "line": "She wasn't there, but Minnie, who is a little old woman, introduced me very prettily: 'This is mamma's friend, Miss March.' \"'Yes; and she's jolly and we like her lots,' added Kitty, who is an enfant terrible .",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Minnie",
+     "also": [],
+     "line": "She wasn't there, but Minnie, who is a little old woman, introduced me very prettily: 'This is mamma's friend, Miss March.' \"'Yes; and she's jolly and we like her lots,' added Kitty, who is an enfant terrible .",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Mrs. Malaprop",
+     "also": [],
+     "line": "I didn't mean to go down, having no dress; but at the last minute, Mrs. Kirke remembered some old brocades, and Miss Norton lent me lace and feathers; so I dressed up as Mrs. Malaprop, and sailed in with a mask on.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Mr. Dashwood",
+     "also": [],
+     "line": "While she blushed and blundered, Mr. Dashwood had taken the manuscript, and was turning over the leaves with a pair of rather dirty fingers, and casting critical glances up and down the neat pages.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Mrs. Northbury",
+     "also": [],
+     "line": "Following Mr. Dashwood's directions, and making Mrs. Northbury her model, Jo rashly took a plunge into the frothy sea of sensational literature; but, thanks to the life-preserver thrown her by a friend, she came up again, not much the…",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Mrs. Sherwood",
+     "also": [],
+     "line": "…other extreme, as is the way with people of her stamp, she took a course of Mrs. Sherwood, Miss Edgeworth, and Hannah More; and then produced a tale which might have been more properly called an essay or a sermon, so intensely moral…",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Miss Edgeworth",
+     "also": [],
+     "line": "…extreme, as is the way with people of her stamp, she took a course of Mrs. Sherwood, Miss Edgeworth, and Hannah More; and then produced a tale which might have been more properly called an essay or a sermon, so intensely moral was it.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Hamlet",
+     "also": [],
+     "line": "A Russian prince condescended to sit in a corner for an hour, and talk with a massive lady, dressed like Hamlet's mother, in black velvet, with a pearl bridle under her chin.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "…upon the world, as if his master's name crowned him with a golden halo; a stout Frenchman, who knew the Emperor, came to indulge his mania for dancing, and Lady de Jones, a British matron, adorned the scene with her little family of eight.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Emperor",
+     "also": [],
+     "line": "But the Emperor's friend covered himself with glory, for he danced everything, whether he knew it or not, and introduced impromptu pirouettes when the figures bewildered him.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Baron Rothschild",
+     "also": [],
+     "line": "Baron Rothschild's private secretary, a large-nosed Jew, in tight boots, affably beamed upon the world, as if his master's name crowned him with a golden halo; a stout Frenchman, who knew the Emperor, came to indulge his mania for dancing…",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Master Demi",
+     "also": [
+      "Demi"
+     ],
+     "line": "\"Name him Demijohn, and call him 'Demi' for short,\" said Laurie.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Mrs. Scott",
+     "also": [],
+     "line": "Mrs. Scott was a lively, pretty girl, with nothing to do but be agreeable, and she performed her mission most successfully.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [
+    {
+     "name": "Mentor",
+     "also": [],
+     "line": "…call, Amy received a note which made her smile at the beginning and sigh at the end:— \"My dear Mentor,— \"Please make my adieux to your aunt, and exult within yourself, for 'Lazy Laurence' has gone to his grandpa, like the best of boys.",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    },
+    {
+     "name": "Baptiste",
+     "also": [],
+     "line": "Laurie lifted his eyebrows, and followed at a leisurely pace as she ran downstairs; but when they got into the carriage he took the reins himself, and left little Baptiste nothing to do but fold his arms and fall asleep on his perch.",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [
+    {
+     "name": "Mrs. Laurence",
+     "also": [],
+     "line": "Mr. March proudly escorted \"Mrs. Laurence;\" Mrs. March as proudly leaned on the arm of \"my son;\" the old gentleman took Jo, with a whispered \"You must be my girl now,\" and a glance at the empty corner by the fire, that made Jo whisper…",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "David",
+     "also": [],
+     "line": "…Laurie, standing in the shadow of the curtain, listened to the little David, whose simple music always quieted his moody spirit, and watched the old man, who sat with his gray head on his hand, thinking tender thoughts of the…",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Miss Marsch",
+     "also": [],
+     "line": "O Mr. Bhaer, I am so glad to see you \"And I to see Miss Marsch,—but no, you haf a party—\" and the Professor paused as the sound of voices and the tap of dancing feet came down to them.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Aunt Priscilla",
+     "also": [],
+     "line": "…that can part mother and son, should rob you of yours, you will be sure to find a tender welcome and maternal cherishing from some Aunt Priscilla, who has kept the warmest corner of her lonely old heart for \"the best nevvy in the world.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [
+    {
+     "name": "Madame Récamier",
+     "also": [],
+     "line": "That's about it, isn't it, Madame Récamier?\" asked Laurie, with a quizzical look at Amy.",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [
+    {
+     "name": "Daisy",
+     "also": [],
+     "line": "All this surprised and flattered her, though she did not understand it till Miss Belle looked up from her writing, and said, with a sentimental air,— \"Daisy, dear, I've sent an invitation to your friend, Mr. Laurence, for Thursday.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Aunt Dodo",
+     "also": [],
+     "line": "Aunt Amy was as yet only a name to them, Aunt Beth soon faded into a pleasantly vague memory, but Aunt Dodo was a living reality, and they made the most of her, for which compliment she was deeply grateful.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Aunt Amy",
+     "also": [],
+     "line": "Aunt Amy was as yet only a name to them, Aunt Beth soon faded into a pleasantly vague memory, but Aunt Dodo was a living reality, and they made the most of her, for which compliment she was deeply grateful.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    }
+   ]
+  }
+ ]
+}

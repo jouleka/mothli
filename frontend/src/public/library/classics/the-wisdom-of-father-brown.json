@@ -1,0 +1,592 @@
+{
+ "slug": "the-wisdom-of-father-brown",
+ "rank": 72,
+ "built": "2026-11-30",
+ "pg": 223,
+ "title": "The Wisdom of Father Brown",
+ "author": "G. K. Chesterton",
+ "blurb": "\"The Wisdom of Father Brown\" by G. K. Chesterton is a collection of mystery stories written in the early 20th century. The book introduces Father Brown, an unconventional priest with a knack for solving crimes that baffle the authorities, using his keen insight into human nature rather than…",
+ "genres": [
+  "Mystery & crime",
+  "Short stories"
+ ],
+ "minutes": 290,
+ "short": "The Wisdom of Father Brown",
+ "chapters": 9,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Father Brown",
+     "also": [],
+     "line": "Father Brown looked at the banker; then he put his hand instinctively as if on his heart, but really on the little bottle of poison; and a great light came into his face like the light of the revelation of death.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Flambeau",
+     "also": [],
+     "line": "He did not lift his eyes from his plate, round which red pepper, lemons, brown bread and butter, etc., were rigidly ranked, until a tall shadow fell across the table, and his friend Flambeau sat down opposite.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr Hirsch",
+     "also": [
+      "Hirsch"
+     ],
+     "line": "They were both pupils of the great Dr Hirsch, scientist, publicist and moralist.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Signor Muscari",
+     "also": [
+      "Muscari"
+     ],
+     "line": "He had held back in a hang-dog style when his son and Muscari had made a bold movement to break out of the brigand trap.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Armagnac",
+     "also": [
+      "M. Armand Armagnac",
+      "Armagnac"
+     ],
+     "line": "M. MAURICE BRUN and M. Armand Armagnac were crossing the sunlit Champs Elysee with a kind of vivacious respectability.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Brun",
+     "also": [
+      "Brun"
+     ],
+     "line": "M. Brun had a dark wedge of beard apparently affixed under his lower lip.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Duc de Valognes",
+     "also": [
+      "Valognes"
+     ],
+     "line": "I am the Duc de Valognes.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Harrogate",
+     "also": [],
+     "line": "As four of you left the room, you and Miss Harrogate went ahead, talking and laughing; the banker and the courier came behind, speaking sparely and rather low.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Simon",
+     "also": [],
+     "line": "The door was opened to them by the doctor’s old servant, Simon, who might very well have passed for a doctor himself, having a strict suit of black, spectacles, grey hair, and a confidential manner.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Colonel Dubosc",
+     "also": [],
+     "line": "Two men were instantly found in the crowd itself to offer their services to Colonel Dubosc, who came out presently, satisfied.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr Harrogate",
+     "also": [],
+     "line": "Mr Harrogate answered nothing; so the words must have had some meaning.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Dubosc",
+     "also": [],
+     "line": "To my foes I say: It is true I will not meet M. Dubosc, though he is storming outside this very room.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Sir Wilson Seymour",
+     "also": [
+      "Sir Wilson",
+      "Seymour"
+     ],
+     "line": "Sir Wilson Seymour was the kind of man whose importance is known to everybody who knows.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Captain Cutler",
+     "also": [
+      "Cutler"
+     ],
+     "line": "You did not have to be in the best society to have heard of Captain Cutler, of the siege of Hong-Kong, and the great march across China.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Parkinson",
+     "also": [],
+     "line": "…that daily hardening concentration with which old Hedonists take to a hobby; nay, even the abject Parkinson, who had known her before her triumphs, and who followed her about the room with eyes or feet, with the dumb fascination of a dog.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Aurora",
+     "also": [
+      "Aurora"
+     ],
+     "line": "They both spoke to the dingy dresser by name, calling him Parkinson, and asking for the lady as Miss Aurora Rome.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr Butler",
+     "also": [
+      "Mr Patrick Butler"
+     ],
+     "line": "“I shall only detain you a moment,” said Mr Butler, who was a rustic-looking person with red eyebrows and an expression of partial slumber.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Walter Cowdray",
+     "also": [],
+     "line": "The third, witness called by Sir Walter Cowdray was the little Catholic clergyman, so little, compared with the others, that his head seemed hardly to come above the box, so that it was like cross-examining a child.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Walter",
+     "also": [],
+     "line": "But unfortunately Sir Walter had somehow got it into his head (mostly by some ramifications of his family’s religion) that Father Brown was on the side of the prisoner, because the prisoner was wicked and foreign and even partly black.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr Max Beerbohm",
+     "also": [],
+     "line": "Indeed, in the wild school of caricature then current, Mr Max Beerbohm had represented him as a proposition in the fourth book of Euclid.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "King Oberon",
+     "also": [],
+     "line": "The dresser went round the room, pulling out looking-glasses and pushing them in again, his dingy dark coat and trousers looking all the more dismal since he was still holding the festive fairy spear of King Oberon.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr Justice Monkhouse",
+     "also": [],
+     "line": "The trial was presided over by Mr Justice Monkhouse, one of those who are jeered at as humorous judges, but who are generally much more serious than the serious judges, for their levity comes from a living impatience of professional…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Lord Falconroy",
+     "also": [],
+     "line": "This would be all the more telling, as hospitable Todd is entertaining in Lord Falconroy, the famous traveller, a true-blooded aristocrat fresh from England’s oak-groves.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Greywood Usher",
+     "also": [],
+     "line": "The official second-in-command under the Governor was an ex-detective named Greywood Usher, a cadaverous, careful-spoken Yankee philosopher, occasionally varying a very rigid visage with an odd apologetic grimace.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Ireton Todd",
+     "also": [
+      "Mr Ireton Todd",
+      "Mr Todd"
+     ],
+     "line": "You will notice that these two cuttings have only one thing in common, which is the mention of Pilgrim’s Pond, the estate, as you know, of the millionaire Ireton Todd.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr Usher",
+     "also": [],
+     "line": "Mr Usher prided himself on having seen most of the roughest specimens in the State, but he thought he had never seen such a baboon dressed as a scarecrow as this.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Canterbury",
+     "also": [],
+     "line": "It sounds to you like saying the Archbishop of Canterbury’s daughter will be married in St George’s, Hanover Square, to a crossing-sweeper on ticket-of-leave.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Etta Todd",
+     "also": [],
+     "line": "Miss Etta Todd is one of our deep-souled New Yorkers, and comes into an income of nearly twelve hundred million dollars.”",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr Davis",
+     "also": [],
+     "line": "Mr Davis is innocent of that crime, at any rate.”",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr Greenwood Usher",
+     "also": [],
+     "line": "Mr Greenwood Usher lifted his eyes, but Father Brown was gone.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Philip",
+     "also": [],
+     "line": "Then I suddenly remembered Giles telling Philip of a coin that was like him, and Philip wishing he had it.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Arthur",
+     "also": [],
+     "line": "He then made a will leaving the Carstairs Collection, actually with a yet smaller allowance, to my brother Arthur.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Hawker",
+     "also": [],
+     "line": "The Australian chap did know that Hawker wanted the coin.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Giles",
+     "also": [],
+     "line": "Poor Giles was the same; and I think the atmosphere of coins might count in excuse for him; though he really did wrong and nearly went to prison.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr Arthur Carstairs",
+     "also": [
+      "Colonel Carstairs"
+     ],
+     "line": "Well, my name is Christabel Carstairs; and my father was that Colonel Carstairs you’ve probably heard of, who made the famous Carstairs Collection of Roman coins.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Carstairs",
+     "also": [],
+     "line": "“Miss Carstairs, will you be at home if we call at your Fulham place in an hour and a half hence?”",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Miss Barlow",
+     "also": [],
+     "line": "This elaborate epistle he articulated as if it were all one word; and Miss Barlow rattled it down as if it were all one word.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr Finn",
+     "also": [],
+     "line": "In such happy, healthful activities did Mr Nutt disport himself, until the ensuing Saturday found him at the same desk, dictating to the same typist, and using the same blue pencil on the first instalment of Mr Finn’s revelations.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr Nutt",
+     "also": [],
+     "line": "In such happy, healthful activities did Mr Nutt disport himself, until the ensuing Saturday found him at the same desk, dictating to the same typist, and using the same blue pencil on the first instalment of Mr Finn’s revelations.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr Green",
+     "also": [
+      "Green"
+     ],
+     "line": "I learned from an old apothecary in the village that there was a bald man in evening dress, giving the name of Green, who came to him one night to have a three-cornered cut on his forehead plastered.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Dr Mull",
+     "also": [],
+     "line": "Now Dr Mull told his story with rather wild theatrical gestures, and with a passion I think at least partisan.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lord Jones Dead",
+     "also": [
+      "Lord Jones"
+     ],
+     "line": "I know that journalism largely consists in saying “Lord Jones Dead” to people who never knew that Lord Jones was alive.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Doctor Mull",
+     "also": [],
+     "line": "Then, before I could collect my scattered senses, he added equally quietly, but with an air of regularizing things: “My friend here is Doctor Mull, the Duke’s librarian.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lord Exmoor",
+     "also": [],
+     "line": "Another tradition says that Cavaliers just after James I began to wear their hair long only to cover the ear of the first Lord Exmoor.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr Brown",
+     "also": [],
+     "line": "I’ve altered him to Mr Brown, a Spiritualist.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "King Midas",
+     "also": [],
+     "line": "“I dare say he’s got good reason to cover his ears, like King Midas,” went on the priest, with a cheerful simplicity which somehow seemed rather flippant under the circumstances.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Sir Cecil Fanshaw",
+     "also": [
+      "Sir Cecil",
+      "Fanshaw"
+     ],
+     "line": "He had lately fallen ill with over-work, and when he began to recover, his friend Flambeau had taken him on a cruise in a small yacht with Sir Cecil Fanshaw, a young Cornish squire and an enthusiast for Cornish coast scenery.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Admiral",
+     "also": [],
+     "line": "This place belongs to Old Pendragon, whom we call the Admiral; though he retired before getting the rank.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Spaniard",
+     "also": [],
+     "line": "A second Spaniard, who was the brother of the first, instantly drew his sword and flew at Pendragon, and after a short but furious combat in which both got three wounds in as many minutes, Pendragon drove his blade through the other’s body…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Peter Pendragon",
+     "also": [
+      "Sir Peter"
+     ],
+     "line": "The story goes that Sir Peter Pendragon, who (I fear) had some of the faults of the pirates as well as the virtues of the sailor, was bringing home three Spanish gentlemen in honourable captivity, intending to escort them to Elizabeth’s…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Queen Elizabeth",
+     "also": [],
+     "line": "If Queen Elizabeth were to rise from the grave and come up this river in a gilded barge, she would be received by the Admiral in a house exactly such as she was accustomed to, in every corner and casement, in every panel on the wall or…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr Walter Pendragon",
+     "also": [],
+     "line": "She might have seen something to interest her: the sign of the ship, or Mr Walter Pendragon coming home, and perhaps even the sign of the half-man, for though he is certainly safe by now, he may very well have waded ashore.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Lord Pooley",
+     "also": [
+      "Pooley"
+     ],
+     "line": "Lord Pooley was a gentleman, and, like most of the few remaining to our race, was worried—especially about money.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Malvoli",
+     "also": [],
+     "line": "Highly coloured bills announcing the glove-fight between Nigger Ned and Malvoli were slapped about the walls.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Nigger Ned",
+     "also": [],
+     "line": "Highly coloured bills announcing the glove-fight between Nigger Ned and Malvoli were slapped about the walls.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Colonel Cray",
+     "also": [
+      "Cray"
+     ],
+     "line": "TEN — The Salad of Colonel Cray",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Major Putnam",
+     "also": [
+      "Putnam"
+     ],
+     "line": "Major Putnam was a bald-headed, bull-necked man, short and very broad, with one of those rather apoplectic faces that are produced by a prolonged attempt to combine the oriental climate with the occidental luxuries.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Dr Oman",
+     "also": [
+      "Dr Oliver Oman",
+      "Cousin Oliver",
+      "Oman"
+     ],
+     "line": "She was going there under the escort of a relative and old friend of hers, Dr Oliver Oman, who, though a scientific man of a somewhat bitter type, was enthusiastic for music, and would go even to church to get it.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Malta",
+     "also": [],
+     "line": "He was indeed emphatic, but then he was talking to his cook—the swarthy son of Malta, whose lean, yellow and rather careworn face contrasted quaintly with his snow-white cap and costume.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Watson",
+     "also": [],
+     "line": "There was nothing in all this that could conceivably concern the tragedy in Miss Watson’s face; and by a half conscious instinct, Father Brown turned again to the seeming lunatic grubbing about in the grass.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "John Boulnois",
+     "also": [
+      "John",
+      "Mrs Boulnois",
+      "Mr Boulnois",
+      "Boulnois"
+     ],
+     "line": "He was just tall enough, or short enough, for his head alone to stick out of the hole in the broken wood, looking like St John the Baptist’s head on a charger.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Calhoun Kidd",
+     "also": [
+      "Kidd",
+      "Mr Calhoun Kidd",
+      "Mr Kidd"
+     ],
+     "line": "…his cynical negligence from the dapper dryness of the young American; but something in his pencil and open notebook, and perhaps in the expression of his alert blue eye, caused Kidd to guess, correctly, that he was a brother journalist.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Claude Champion",
+     "also": [
+      "Sir Claude"
+     ],
+     "line": "Sir Claude Champion was known to the readers of the Western Sun as well as Mr Boulnois.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "James Dalroy",
+     "also": [
+      "Dalroy"
+     ],
+     "line": "His name, which came out in the course of talk, was James Dalroy; he was the son of a bankrupt Irish landlord, and attached to a pink paper which he heartily despised, called Smart Society, in the capacity of reporter and of something…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Yankee",
+     "also": [],
+     "line": "Who but a Yankee would think of proving anything from heart-throbs?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Byron",
+     "also": [],
+     "line": "Would you be ashamed, wouldn’t you be a little proud, if the heir of the Glamis horror called you his friend? or if Byron’s family had confided, to you only, the evil adventures of their race?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  }
+ ]
+}

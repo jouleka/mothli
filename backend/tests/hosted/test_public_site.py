@@ -399,7 +399,8 @@ def test_the_proxy_serves_the_library_book_pages_as_plain_files_for_everyone() -
     assert 'coverPath = (book: Book) => `/book-covers/${book.pg}.webp`' in model
     assert not any(path.startswith("/book-covers") for path in matched[0].split())
     covers = ROOT / "frontend" / "public" / "book-covers"
-    books = sorted((ROOT / "frontend" / "src" / "public" / "library" / "books").glob("*.json"))
+    books = sorted((ROOT / "frontend" / "src" / "public" / "library" / "classics").glob("*.json"))
+    assert books  # (a folder named books/ would be git-ignored, and the site would ship none)
     for file in books:
         book = json.loads(file.read_text(encoding="utf-8"))
         assert file.stem == book["slug"] and re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", book["slug"])

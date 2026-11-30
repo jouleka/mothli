@@ -1,0 +1,472 @@
+{
+ "slug": "the-nowadays-girls-in-the-adirondacks",
+ "rank": 236,
+ "built": "2026-11-30",
+ "pg": 76084,
+ "title": "The Nowadays Girls in the Adirondacks : $b Or, The Deserted Bungalow on Saranac Lake",
+ "author": "Gertrude Hall Brownell",
+ "blurb": "\"The Nowadays Girls in the Adirondacks: or, The Deserted Bungalow on Saranac…\" by Gertrude Calvert Hall is a juvenile adventure novel written in the early 20th century.",
+ "genres": [
+  "Adventure",
+  "Mystery & crime",
+  "Children’s"
+ ],
+ "minutes": 266,
+ "short": "The Nowadays Girls in the Adirondacks",
+ "chapters": 35,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Sylvia Pursell",
+     "also": [
+      "Miss Pursell",
+      "Sylvia"
+     ],
+     "line": "What did concern her was reaching her friend Sylvia Pursell as soon as possible.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Rose",
+     "also": [],
+     "line": "So Rose, as she was shot upward in the smooth-running elevator, wondered whether the coloured maid at the Grand Central had made sure that there was no cinder dust on the end of her nose.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Alice",
+     "also": [],
+     "line": "I'm not so sure when Alice will arrive.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Aunt Theodora Leigh Brownley",
+     "also": [],
+     "line": "Of course Aunt Theodora Leigh Brownley is rather a handicap in ways, but she is so good, and she doesn't mind sitting up until all hours at a dance.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Harrow",
+     "also": [],
+     "line": "She can't call me the late Miss Harrow now.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Blake",
+     "also": [],
+     "line": "Mrs. Blake, mamma's friend, you know, came part way with me.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Bancroft",
+     "also": [],
+     "line": "Janet, take Miss Bancroft's things, and then tell Perkins we'll have tea in here.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Hazel",
+     "also": [],
+     "line": "Hazel was away when my telegram reached her, but she left Chicago last night, and ought to be here now.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Stevenson",
+     "also": [],
+     "line": "…came from an old Southern family, whose estate was in the vicinity of Baltimore, and Hazel Reed, of breezy Chicago, had been chums, roommates, classmates and various other sort of mates at the fashionable boarding school of Miss Stevenson.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Madam President",
+     "also": [],
+     "line": "\"Pardon me, Madam President.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Roy",
+     "also": [],
+     "line": "\"Don't mind them,\" advised Sylvia, but at the mention of the name Roy a shadow seemed to pass over her face.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Harry Montray",
+     "also": [
+      "Mr. Montray",
+      "Harry"
+     ],
+     "line": "So Roy went off with Harry Montray, and he was more than kind to my brother and all of us.\"",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Aunt Theodora-and-all-the-rest-of-it",
+     "also": [],
+     "line": "When does Aunt Theodora-and-all-the-rest-of-it arrive?\"",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Baby",
+     "also": [],
+     "line": "\"It is Baby!\" called out a breezy voice in answer, for the pretty hostess had spoken even as the maid opened the door.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Jack",
+     "also": [],
+     "line": "\"Poor fellow!\" murmured Sylvia, trying her best not to laugh, for Jack was certainly embarrassed and making a \"mess of it.\"",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Ruth",
+     "also": [],
+     "line": "\"I intend to call you that, as I call your sister Ruth.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Hazel Reed",
+     "also": [],
+     "line": "Sylvia—Miss Pursell—this is Jack Benton—Miss Hazel Reed——\"",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Watson",
+     "also": [],
+     "line": "I remember that Mr. Watson remarked upon it, and when I danced with the fellow he introduced—I think his name was Tupson—the ring really hurt my hand, he squeezed it so!\"",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Tupson",
+     "also": [],
+     "line": "Among them was young Tupson, and there was an eager look on his face.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Jimmie",
+     "also": [],
+     "line": "\"I guess it did, miss,\" was the cool answer of the guide called Jimmie.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Natalie",
+     "also": [],
+     "line": "\"Suzanne is my maid,\" filled in the bride, Natalie.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Bob",
+     "also": [],
+     "line": "Bob doesn't know a thing about the woods, nor do I, though he thinks he does because he went camping once,\" and she laughed merrily, as though it were a great joke—all of it, rain included.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Suzanne",
+     "also": [],
+     "line": "\"Suzanne is my maid,\" filled in the bride, Natalie.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mrs. Parson",
+     "also": [],
+     "line": "Mrs. Parson seemed to be used to being waited on, and her maid took from the valise some dry garments, and retired with Natalie, as the girls liked to think of her, to the other bedroom.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. Parson",
+     "also": [],
+     "line": "\"At your service!\" said Mr. Parson, with an exaggerated bow.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Ritz",
+     "also": [],
+     "line": "We carried our luggage, with the help of Suzanne and Ritz, but at last we could go no farther.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mr. Wrack",
+     "also": [],
+     "line": "It developed that he was not the owner of the craft, but had been engaged to pilot it about Raquette Lake for a party of summer visitors, who chartered the boat from the owner, who had engaged Mr. Wrack.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Charon",
+     "also": [],
+     "line": "He'll begin inquiring who Mr. Charon was, and when we explain that he was the dog-faced ferryman of the underworld, why then he'll up and act mean.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Harrison",
+     "also": [],
+     "line": "Mr. Harrison, who owns the Clytie , left her to me after them other folks backed out.\"",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Syracuse",
+     "also": [],
+     "line": "\"It was so sweet of you to come down from Syracuse, my dear!\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Mrs. Rachlin",
+     "also": [],
+     "line": "But they did not go far enough to get lost, and Mrs. Rachlin was almost as expert in the woods as was her guide-husband.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Spaniard",
+     "also": [],
+     "line": "It was a hesitation waltz, and Sylvia presently found herself whirling through it with a Spaniard who danced wonderfully well.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Miss Muffett",
+     "also": [],
+     "line": "Rose was a Columbine, in a voluminous clown suit of white with black spots, and a peaked hat, while Baby Reed was Little Miss Muffett.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Antlers",
+     "also": [],
+     "line": "This they all decided when one of the guides went out to find the nearest telephone to communicate with the Antlers.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mephistopheles",
+     "also": [],
+     "line": "However, the music had played but a few more measures when Sylvia saw approaching her a masker in the red suit and face-covering of Mephistopheles.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Felton Ware",
+     "also": [
+      "Felton"
+     ],
+     "line": "\"We haven't been to camp,\" replied Felton Ware—he who had been disguised as the cavalier.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "James Pendleton",
+     "also": [],
+     "line": "\"Yes, we couldn't very well get back to camp,\" said James Pendleton, who had been the Dutchman.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Mr. Russman",
+     "also": [],
+     "line": "Mr. Russman is a German whom, it seems, Roy met while at college, and also later, after he came to our firm.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Professor Russman",
+     "also": [],
+     "line": "\"You see he and Mr. Russman—Professor Russman it really is—are great friends.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Hank Wherry",
+     "also": [
+      "Mr. Hank Wherry",
+      "Mr. Wherry"
+     ],
+     "line": "You'd think so if you heard Hank Wherry talk about it.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Mrs. Russman",
+     "also": [],
+     "line": "Mrs. Russman, who had been made acquainted, as had her husband, with Mrs. Brownley and the others, had made them welcome most hospitably.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Sam",
+     "also": [],
+     "line": "Leaving the servants and Mrs. Russman in the bungalow, the girls accompanied the professor into the woods, along the forest trail that led to the cabin of Old Sam, a veteran guide.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Adolph",
+     "also": [],
+     "line": "\"But my son Adolph and Roy's friend, Harry Montray, are searching for him,\" went on the scientist, with as cheerful a smile as he could summon in the emergency.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Pete",
+     "also": [],
+     "line": "Pete knew every trail in the woods, and had them in his head as a sort of map.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Sir Hubert Stanley",
+     "also": [],
+     "line": "\"Sir Hubert Stanley?\" queried Rose.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  }
+ ]
+}

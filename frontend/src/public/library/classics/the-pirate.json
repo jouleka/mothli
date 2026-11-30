@@ -1,0 +1,1438 @@
+{
+ "slug": "the-pirate",
+ "rank": 167,
+ "built": "2026-11-30",
+ "pg": 42389,
+ "title": "The Pirate: Andrew Lang Edition",
+ "author": "Walter Scott",
+ "blurb": "\"The Pirate\" by Walter Scott is a novel published in 1821. Set in the Shetland Islands at the end of the 17th century, it tells the story of young Mordaunt, whose friendship with the Troil sisters is shattered by the arrival of a mysterious shipwrecked captain named Cleveland.",
+ "genres": [
+  "Adventure",
+  "Romance",
+  "Historical fiction"
+ ],
+ "minutes": 789,
+ "short": "The Pirate",
+ "chapters": 47,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Zetland Isles",
+     "also": [
+      "Zetland"
+     ],
+     "line": "He was an honest, plain Zetland gentleman, somewhat passionate, the necessary result of being surrounded by dependents; and somewhat over-convivial in his habits, the consequence, per haps, of having too much time at his disposal; but…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Magnus Troil",
+     "also": [],
+     "line": "Magnus Troil, who deduced his descent from the very Earl who was supposed to have founded Jarlshof, was peculiarly of this opinion.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Jarlshof",
+     "also": [],
+     "line": "…few most wretched cottages for the inhabitants and tenants of the township of Jarlshof, who held the whole district of the landlord upon such terms as were in those days usually granted to persons of this description, and which, of…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Mertoun",
+     "also": [],
+     "line": "Mr. Mertoun had come to Lerwick, then rising into some importance, but not yet acknowledged as the principal town of the island, in a Dutch vessel, accompanied only by his son, a handsome boy of about fourteen years old.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Zetlander",
+     "also": [],
+     "line": "“Rent?” answered the Zetlander; “why, no great rent for an old house which no one has lived in since my mother’s time—God rest her!—and as for shelter, the old walls are thick enough, and will bear many a bang yet.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Earl",
+     "also": [],
+     "line": "Against the main structure had rested, in former times, certain smaller co-partments of the mansion-house, containing offices, or subordinate apartments, necessary for the accommodation of the Earl’s retainers and menials.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Troil",
+     "also": [],
+     "line": "So name your rent, Mr. Troil, and let me be your tenant at Jarlshof.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Basil Mertoun",
+     "also": [
+      "Mr. Basil Mertoun"
+     ],
+     "line": "Unless called forth in the manner we have mentioned, the habits of Basil Mertoun were retired and gloomy.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Edmonston",
+     "also": [],
+     "line": "…last degree of contempt is inferred of an avaricious man, when a Zetlander says he would not hold a plantie cruive of him. [10] A lispund is about thirty pounds English, and the value is averaged by Dr. Edmonston at ten shillings sterling.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mordaunt Mertoun",
+     "also": [
+      "Mordaunt"
+     ],
+     "line": "Now, I would rather listen to their little voices, than the skylark which I once heard in Caithness, or the nightingale that I have read of.—What will the girls do for want of their playmate Mordaunt?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Laird",
+     "also": [],
+     "line": "“Not a herring’s scale,” answered the Laird; “only that I like you the better for being no Scot, as I trust you are not one.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Master Mertoun",
+     "also": [],
+     "line": "…but fled at a precipitate rate to the small hamlet, to tell his comrades that if they provoked Master Mertoun any farther, he would turn an absolute Pate Stewart [13] on their hand, and head and hang without either judgment or mercy.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Minna Troil",
+     "also": [
+      "Minna"
+     ],
+     "line": "We have already mentioned Minna and Brenda, the daughters of Magnus Troil.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lord Byron",
+     "also": [],
+     "line": "…to have anticipated, though only in a rude outline, the exquisite lines of Lord Byron,— “She walks in beauty, like the night Of cloudless climes and starry skies; And all that’s best of dark and bright Meet in her aspect, and her…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Triptolemus Yellowley",
+     "also": [
+      "Triptolemus",
+      "Mr. Triptolemus Yellowley"
+     ],
+     "line": "Old Jasper Yellowley, the father of Triptolemus, (though born at the foot of Roseberry-Topping,) had been come over by a certain noble Scottish Earl, who, proving too far north for canny Yorkshire, had persuaded him to accept of a farm in…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lord Chamberlain",
+     "also": [],
+     "line": "…therefore, which was to be expected, would bear a double proportion, and the Lord Chamberlain was to reap all the profit, deducting a handsome salary for his steward Yellowley, together with the accommodation of a house and domestic…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Yellowley",
+     "also": [],
+     "line": "On this occasion, Mrs. Yellowley had a remarkable dream, as is the usual practice of teeming mothers previous to the birth of an illustrious offspring.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Barbara",
+     "also": [],
+     "line": "…the failure of Triptolemus’s projects, there was to be balanced against the expenditure which they occasioned, all the savings which the extreme economy of his sister Barbara could effect; and in truth her exertions were wonderful.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Barbara",
+     "also": [],
+     "line": "But although Mrs. Barbara brought faithfully to the joint stock all savings which her awful powers of economy accomplished to scrape together, and although the dower of their mother was by degrees expended, or nearly so, in aiding them…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Dame Yellowley",
+     "also": [],
+     "line": "…to the light a being destined to such high and doubtful fates, or whether poor Dame Yellowley was rather frightened at the hurly-burly which had taken place in her presence, but she was taken suddenly ill; and, contrary to the formula in…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Tusser",
+     "also": [],
+     "line": "…could be made to stick upon his own bread, any more than on that of poor Tusser, whose Hundred Points of Good Husbandry, so useful to others of his day, were never to himself worth as many pennies. [22] In fact, excepting an hundred…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mistress Barbara",
+     "also": [],
+     "line": "Joy seized the heart of Mistress Barbara, at hearing this happy termination of what threatened to be so very bad an affair as the lease of Cauldacres.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Babie",
+     "also": [],
+     "line": "But Miss Babie had her handsome fortune of two thousand marks at her own disposal, was a woman of spirit who had been major and sui juris , (as the writer who drew the contract assured her,) for full twenty years; so she set consequences…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Curate",
+     "also": [],
+     "line": "…should be immediately christened, it had received the name of Triptolemus; the Curate, who was a man of some classical skill, conceiving that this epithet contained a handsome and classical allusion to the visionary plough, with its…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Sir Lawrence Dundas",
+     "also": [
+      "Lord Dundas"
+     ],
+     "line": "In 1766 this property was sold by the then Earl of Morton to Sir Lawrence Dundas, by whose son, Lord Dundas, it is now held.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Barbara Clinkscale",
+     "also": [],
+     "line": "This was, indeed, balanced in some sort by the impression which his ruddy cheek and robust form had the fortune to make upon Miss Barbara Clinkscale, daughter to the umquhile, and sister to the then existing, Clinkscale of that ilk.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lady Glenprosing",
+     "also": [],
+     "line": "“Now the deil’s in your whiggery,” said the old Lady Glenprosing; “wad ye hae our cummer’s bonny lad-bairn wag the head aff his shouthers like your godly Mess James Guthrie, ( g ) that ye hald such a clavering about?—Na, na, he sall walk a…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Norna",
+     "also": [],
+     "line": "…she could for some time articulate, and then followed them up with, “The best in the house—the best in the house—set a’ on the board, and a’ will be little aneugh—There is auld Norna of Fitful-head, the most fearful woman in all the isles!",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Orkney",
+     "also": [],
+     "line": "…to the current of a strong and furious tide, which, setting in betwixt the Orkney and Zetland Islands, and running with force only inferior to that of the Pentland Frith, takes its name from the headland we have mentioned, and is…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Baby",
+     "also": [],
+     "line": "“I say, Mr. Yellowley,” said sister Baby, coming into the middle of the room, “what for are ye crying on me, and me in the midst of my housewifeskep?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mistress Baby",
+     "also": [
+      "Mrs. Baby",
+      "Mrs. Baby Yellowley",
+      "Dame Baby"
+     ],
+     "line": "Mrs. Baby, as we have described her, was no willing renderer of the rites of hospitality.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Tronda Dronsdaughter",
+     "also": [
+      "Tronda"
+     ],
+     "line": "I would take the lad for a jagger, [25] but he has rather ower good havings, and he has no pack. ” “Ye ken as little as ane of your ain bits o’ nowt, man,” retorted sister Baby; “if ye ken na him, do ye ken Tronda Dronsdaughter?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Pythoness",
+     "also": [],
+     "line": "…have represented on the stage, so far as features, voice, and stature, were concerned, the Bonduca or Boadicea of the Britons, or the sage Velleda, Aurinia, or any other fated Pythoness, who ever led to battle a tribe of the ancient Goths.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Yellowley",
+     "also": [],
+     "line": "“I say, Mr. Yellowley,” said sister Baby, coming into the middle of the room, “what for are ye crying on me, and me in the midst of my housewifeskep?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Thou",
+     "also": [],
+     "line": "Thou who canst mock at the scream of the drowning mariner, And the crash of the ravaged forest, And the groan of the overwhelmed crowds, When the church hath fallen in the moment of prayer, There are sounds which thou also must list, When…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Swertha",
+     "also": [],
+     "line": "…settled their own matters, took next under their consideration the case of Swertha, the banished matron who had been expelled from the Castle, whom, as an experienced and useful ally, they were highly desirous to restore to her office…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Fitful-head",
+     "also": [],
+     "line": "…she could for some time articulate, and then followed them up with, “The best in the house—the best in the house—set a’ on the board, and a’ will be little aneugh—There is auld Norna of Fitful-head, the most fearful woman in all the isles!",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Ranzelman",
+     "also": [],
+     "line": "But gang your ways round, and ye shall have plenty of supper—ours is nae toom pantry, and still less a locked ane, though my master be a stranger, and no just that tight in the upper rigging, as the Ranzelman says.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "King Erick",
+     "also": [],
+     "line": "“What! the mistress of the potent spell,” answered Mertoun, with a sneer—“she who can change the wind by pulling her curch on one side, as King Erick used to do by turning his cap?",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "King Charlie",
+     "also": [],
+     "line": "…home, and lose the best chance of getting a new rokelay and owerlay that I have had these ten years? by my certie, na—It’s seldom sic rich godsends come on our shore—no since the Jenny and James came ashore in King Charlie’s time.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Captain Cleveland",
+     "also": [],
+     "line": "“Your father? pooh!” said Captain Cleveland;—“but you are very right,” he added, checking himself; “Gad, I have lived so long at sea, that I cannot imagine any body has a right to think except the captain and the master.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Margery",
+     "also": [],
+     "line": "“And what was the use of your seamanship, then,” said Margery, “that you couldna keep off the Sumburgh-head?",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Arthegal",
+     "also": [],
+     "line": "One would think they had studied under Sir Arthegal, who pronounces— ‘For equal right in equal things doth stand, And what the mighty sea hath once possess’d, And plucked quite from all possessors’ hands, Or else by wrecks that wretches…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Bryce Snailsfoot",
+     "also": [
+      "Snailsfoot",
+      "Bryce"
+     ],
+     "line": "…haaf, and care not that bale and chest are dashing against the shores. ” “Na, na, good mother,” answered Snailsfoot, “I desire no man’s life for my private advantage, and am just grateful for the blessing of Providence on my sma’ trade.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Francis Drake",
+     "also": [],
+     "line": "But war was again raging, the history of Sir Francis Drake, Captain Morgan, and other bold adventurers, an account of whose exploits he had purchased from Bryce Snailsfoot, had made much impression on his mind, and the offer of Captain…",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Captain Morgan",
+     "also": [],
+     "line": "But war was again raging, the history of Sir Francis Drake, Captain Morgan, and other bold adventurers, an account of whose exploits he had purchased from Bryce Snailsfoot, had made much impression on his mind, and the offer of Captain…",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Captain Plunket",
+     "also": [],
+     "line": "I dinna ken if I tell’d ye it was out o’ the kist of Captain Plunket, that perished on the Scaw of Unst, wi’ the armed brig Mary, sax years syne.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Udaller",
+     "also": [],
+     "line": "There was metal yet more attractive, and younger hearts, whose welcome, if less loud, was as sincere as that of the jolly Udaller.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Dr. Edmonstone",
+     "also": [],
+     "line": "See Dr. Edmonstone’s Zetland , vol. ii., p. 294.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Claud Halcro",
+     "also": [
+      "Mr. Halcro",
+      "Halcro"
+     ],
+     "line": "“And wit and song, too, my good old friend,” said Mordaunt, half-serious, half-jesting, as he shook the old man cordially by the hand.—“These cannot be wanting, where Claud Halcro comes!",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Bet Stimbister",
+     "also": [],
+     "line": "Did you never hear my Adieu to the Lass of Northmaven—that was poor Bet Stimbister, whom I call Mary for the sound’s sake, as I call myself Hacon after my great ancestor Hacon Goldemund, or Haco with the golden mouth, who came to the…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Spenser",
+     "also": [],
+     "line": "…turned to Mordaunt Mertoun, and added—“The girls are possessed with the spirit of mutability, showing, as our master Spenser well saith, that ‘Among all living creatures, more or lesse, Change still doth reign, and keep the greater sway.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mrs. Barbara Yellowley",
+     "also": [
+      "Mistress Barbara Yellowley"
+     ],
+     "line": "…attire, as well as an air of determined bustle in the gait and appearance of Mrs. Barbara Yellowley, seemed to bespeak that she was prepared to take a journey, and cared not, as the saying goes, who knew that such was her determination.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mistress Yel",
+     "also": [],
+     "line": "Mordaunt gallantly lifted up the fair Mistress Yel lowley, and at the expense of very slight exertion, placed her upon the summit of her mountainous saddle.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Cleveland",
+     "also": [],
+     "line": "Mr. Cleveland has a fine bass, that must be allowed; but I would have you trust for the first effect to one of the twenty fine airs you can sing where Mordaunt’s tenor joins so well with your own witchery—here is my lovely Day approves of…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Sir Lucius O’Trigger",
+     "also": [],
+     "line": "As Sir Lucius O’Trigger says, there was an air of success about Captain Cleveland which was mighty provoking.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Master Fashioner",
+     "also": [],
+     "line": "“O ay,” he resumed, with the self-satisfied air of one who has recovered the thread of a story, “I was in my old lodgings in Russel Street, with old Timothy Thimblethwaite, the Master Fashioner, then the best-known man about town.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Thule",
+     "also": [],
+     "line": "The storm had ceased its wintry roar, Hoarse dash the billows of the sea; But who on Thule’s desert shore, Cries, Have I burnt my harp for thee?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lady Glowrowrum",
+     "also": [],
+     "line": "…somewhat beyond the sphere of vigilance influenced by their aunt, the good old Lady Glowrowrum, met and requited the attempts which Mordaunt made to be lively and entertaining; and they were soon engaged in a gay conversation, to which…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Eric Scambester",
+     "also": [],
+     "line": "…to a grey-headed domestic, who stood behind him in the dress of a Dantzic skipper, and who added to many other occupations that of butler, “Eric Scambester,” he said, “has the good ship the Jolly Mariner of Canton, got her cargo on board?",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Miss Groatsettars",
+     "also": [],
+     "line": "As he revolved these thoughts, his attention to the Miss Groatsettars gradually diminished, and perhaps he might altogether have forgotten the necessity of his appearing an uninterested spectator of what was passing, had not the signal…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Captain Coolie",
+     "also": [],
+     "line": "Magnus Troil, having been a large customer, besides otherwise obliging Captain Coolie, had been remunerated, on the departure of the ship, with this splendid vehicle of conviviality, at the very sight of which, as old Eric Scambester bent…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "John Dryden",
+     "also": [
+      "John",
+      "Mr. Dryden",
+      "Dryden"
+     ],
+     "line": "But ye will be for the dance, I sall warrant, that’s to be at Burgh-Westra, on John’s Even, ( Saunt John’s, as the blinded creatures ca’ him,) and nae doubt ye will be for some warldly braws—hose, waistcoats, or sic like?",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Master Yellowley",
+     "also": [],
+     "line": "Now, having taken the level of both”—— “There is a third way, Master Yellowley,” answered the landlord.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Monsieur Tim Thimblethwaite",
+     "also": [
+      "Thimblethwaite"
+     ],
+     "line": "…Halcro, “in the two principal points, of bearing and forbearing; for my friend Thimblethwaite was a person of wit himself, and never quarrelled with any jest which the wags who frequented that house were flinging about, like squibs and…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Tim",
+     "also": [],
+     "line": "…Lady Elizabeth had chose for her nightgown.—‘And which of your geese is that, Tim, who has got it tucked under his wing?’—‘He is an Orkney goose, if it please you, Mr. Dryden,’ said Tim, who had wit at will, ‘and he hath brought you a…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Master Factor Yellowley",
+     "also": [
+      "Mr. Factor",
+      "Sir Factor"
+     ],
+     "line": "“I will hear no more on it, Mr. Factor!” he exclaimed.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Sir Charles Sedley",
+     "also": [],
+     "line": "…to do there, for you are to think there was no admittance at the Wits’ for strangers who had no business there.—I have heard that Sir Charles Sedley said a good thing about that”—— “Nay, but you forget glorious John,” said Mordaunt.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Lady Elizabeth",
+     "also": [],
+     "line": "…he would to a duke, said he had made bold to come and show him the stuff which Lady Elizabeth had chose for her nightgown.—‘And which of your geese is that, Tim, who has got it tucked under his wing?’—‘He is an Orkney goose, if it please…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Odin",
+     "also": [],
+     "line": "Let the thunderbolt sleep in the armoury of Odin; Be thou still at my bidding, viewless racer of the north-western heaven, Sleep thou at the voice of Norna the Reim-kennar!",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir John Urry",
+     "also": [],
+     "line": "Sir John Urry, a brave soldier of fortune, was at that time in Montrose’s army, and made prisoner along with him.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Nereid",
+     "also": [],
+     "line": "…more fairy-formed siren, who had preceded him with as light a trip as if she had been a real Nereid, who, having remained too late upon the shore, was, under the dread of Amphitrite’s displeasure, hastening to regain her native element.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Quendale",
+     "also": [],
+     "line": "There are the families of Muness, Quendale, Thorslivoe, and I know not who else, are expected; and, besides the thirty that were in house this blessed night, we shall have as many more as chamber and bower, and barn and boat-house, can…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Neptune",
+     "also": [],
+     "line": "…to those of fear of the Udaller, and shame to seem less courageous than others, so inflamed the agriculturist’s spirits, that he shook his graip aloft, and entered the boat with the air of Neptune himself, carrying on high his trident.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Captain Donderdrecht",
+     "also": [],
+     "line": "“I hope Captain Donderdrecht of the Eintracht of Rotterdam will never hear of it,” said Magnus; “he would swear, donner and blitzen, we were only fit to fish flounders.” [46]",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "King James",
+     "also": [],
+     "line": "“There is not another Revolution, is there?” said Halcro; “King James has not come back, as blithe as King Charlie did, has he?",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Erland",
+     "also": [],
+     "line": "Your grandsire Olave, was the brother of Erland.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Dr. Wallace",
+     "also": [],
+     "line": "So says the geographer Bleau, although, according to Dr. Wallace, it cannot be the true body of the sun which is visible, but only its image refracted through some watery cloud upon the horizon. [49] Note VIII. —The Dwarfie Stone. [50]…",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Norway",
+     "also": [],
+     "line": "“I am a daughter of the old dames of Norway, who could send their lovers to battle with a smile, and slay them, with their own hands, if they returned with dishonour.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Euphane Fea",
+     "also": [],
+     "line": "I will call Euphane Fea, the housekeeper, and she will find you a bed for the night.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Dennis",
+     "also": [],
+     "line": "Brave champion Dennis, a French knight, Who stout and bold is to be seen, Present thyself here in our sight, Thou brave French knight, Who bold hast been; Since thou such valiant acts hast done, Come let us see some of them now With…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Olaus Magnus",
+     "also": [],
+     "line": "The Sword-Dance is celebrated in general terms by Olaus Magnus.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Bessie Millie",
+     "also": [],
+     "line": "At the village of Stromness, on the Orkney main island, called Pomona, lived, in 1814, an aged dame, called Bessie Millie, who helped out her subsistence by selling favourable winds to mariners.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Norwegians",
+     "also": [],
+     "line": "…the isles by the name of the Punch-maker, after the fashion of the ancient Norwegians, who conferred on Rollo the Walker, and other heroes of their strain, epithets expressive of the feats of strength or dexterity in which they…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. William Henderson",
+     "also": [
+      "Mr. Henderson"
+     ],
+     "line": "Mr. Henderson’s copy is not dated, but bears his own signature, and, from various circumstances, it is known to have been written about the year 1788.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Baikie",
+     "also": [],
+     "line": "Mr. Baikie of Tankerness, a most respectable inhabitant of Kirkwall, and an Orkney proprietor, assured me of the following curious fact.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mrs. Hemans",
+     "also": [],
+     "line": "They had their origin probably from the eagerness of curiosity manifested by our elegant poetess, Mrs. Hemans: “What hidest thou in thy treasure-caves and cells, Thou ever-sounding and mysterious Sea?",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Sir Joseph Banks",
+     "also": [],
+     "line": "Part of the bones were sent to London, and pronounced by Sir Joseph Banks to be those of a basking shark; yet it would seem that an animal so well known, ought to have been immediately distinguished by the northern fishermen.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Dr. Scott",
+     "also": [],
+     "line": "This dramatic curiosity was most kindly procured for my use by Dr. Scott of Hazlar Hospital, son of my friend Mr. Scott of Mewbie, Zetland.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Scott",
+     "also": [],
+     "line": "This dramatic curiosity was most kindly procured for my use by Dr. Scott of Hazlar Hospital, son of my friend Mr. Scott of Mewbie, Zetland.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Hibbert",
+     "also": [],
+     "line": "Mr. Hibbert has, in his Description of the Zetland Islands, given an account of the sword-dance, but somewhat less full than the following: “ Words used as a prelude to the Sword-Dance, a Danish or Norwegian Ballet, composed some centuries…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Barry",
+     "also": [],
+     "line": "This is one of the wonders of the Orkney Islands, though it has been rather undervalued by their late historian, Mr. Barry.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Morris",
+     "also": [],
+     "line": "An account of a battle for a stranded whale may be read in the Saga of Grettir, translated by Mr. Morris and Mr. Magnussen. ( o ) p. 279.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Magnussen",
+     "also": [],
+     "line": "An account of a battle for a stranded whale may be read in the Saga of Grettir, translated by Mr. Morris and Mr. Magnussen. ( o ) p. 279.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Fowd",
+     "also": [],
+     "line": "Mordaunt mentioned Magnus Troil, the principal proprietor, as well as the Fowd, or provincial judge, of the district, as the person from whom he was most likely to obtain redress; and regretted that his own youth, and his father’s…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Come",
+     "also": [],
+     "line": "Come, my good master and dame, this may be Scottish jesting, but it sounds strange in Zetland ears.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Admiral",
+     "also": [],
+     "line": "…of siccan size as may not be masterfully dragged on shore by the instrumentality of one wain with six owsen, are the right and property of the Admiral, who is at this time the same noble lord who is, moreover, Chamberlain of these isles.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mistress Yellowley",
+     "also": [],
+     "line": "They will hae time to repent, ye ken, in the course of nature, if there be ony thing wrang in it, Mistress Yellowley.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Sir Robert Sibbald",
+     "also": [],
+     "line": "Now, the Udaller, like many persons of consequence in Zetland, who, as Sir Robert Sibbald has testified for them, had begun thus early to apply both to commerce and navigation, was concerned to some extent in the whale-fishery of the…",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Captain Tragendeck",
+     "also": [],
+     "line": "…potential—“There is never peace with Spaniards beyond the Line,—I have heard Captain Tragendeck and honest old Commodore Rummelaer say so an hundred times, and they have both been down in the Bay of Honduras, and all thereabouts.—I hate…",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Spaniards",
+     "also": [],
+     "line": "…rather a Norwegian, ” said Minna, “one of an oppressed race, who will not care whether you fought against the Spaniards, who are the tyrants of the New World, or against the Dutch and English, who have succeeded to their usurped dominions.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Miss Troil",
+     "also": [],
+     "line": "…word, both remained silent for a little space, when Cleveland again resumed the discourse:— “You are silent,” he said, “Miss Troil, and I have injured myself in your opinion by the frankness with which I have laid my character before you.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Beauty",
+     "also": [],
+     "line": "“Love wakes and weeps While Beauty sleeps: O for Music’s softest numbers, To prompt a theme, For Beauty’s dream, Soft as the pillow of her slumbers! 2.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Mrs. Arkwright",
+     "also": [],
+     "line": "…the pride of saying, that these lines have been beautifully set to original music, by Mrs. Arkwright, of Derbyshire. [13] The celebrated Sortes Virgilianæ were resorted to by Charles I. and his courtiers, as a mode of prying into futurity.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Niel Ronaldson",
+     "also": [
+      "Ronaldson"
+     ],
+     "line": "“Your pleasure shall be done, mother,” said Ronaldson.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Dunrossness",
+     "also": [],
+     "line": "I must trip it to-night through the Wastes of Dunrossness.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Ye",
+     "also": [],
+     "line": "I would take the lad for a jagger, [25] but he has rather ower good havings, and he has no pack. ” “Ye ken as little as ane of your ain bits o’ nowt, man,” retorted sister Baby; “if ye ken na him, do ye ken Tronda Dronsdaughter?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Lady Ann Lindsay",
+     "also": [],
+     "line": "Continuation of Auld Robin Gray . [14] ( d ) The condition of Minna much resembled that of the village heroine in Lady Ann Lindsay’s beautiful ballad.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Trolld",
+     "also": [],
+     "line": "…stone, which, adapted to grooves still visible in the entrance, once had served to open and to close this extraordinary dwelling, which Trolld, a dwarf famous in the northern Sagas, is said to have framed for his own favourite residence.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Nick Strumpfer",
+     "also": [],
+     "line": "But you will laugh to see her house, and Nick Strumpfer, whom she calls Pacolet—many folks think Nick is the devil; but he is flesh and blood, like any of us—his father lived in Græmsay—I shall be glad to see Nick again. ” While the…",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Pacolet",
+     "also": [],
+     "line": "How dost thou do, Nick, or Pacolet, if you like that better?",
+     "from": 32,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Factor",
+     "also": [],
+     "line": "Magnus gave the signal to venture nearer to the whale, calling out at the same time, “Close in, lads, he is not half so mad now—The Factor may look for a winter’s oil for the two lamps at Harfra—Pull close in, lads.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mistress Brenda",
+     "also": [],
+     "line": "“To say the truth, it was I, Mistress Brenda, who recommended to our friend the Factor, whose house I chanced to call at just after this mischance, (and where, by the way, owing doubtless to the hurry of their spirits, I was but poorly…",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Ganymede",
+     "also": [],
+     "line": "“Will you be this honest gentleman’s cup-bearer—his Ganymede, friend Yellowley, or shall I?” said Claud Halcro aside to the Factor; while Magnus Troil, having carefully wiped his spectacles, which he produced from a large copper case, had…",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Laurence Scholey",
+     "also": [],
+     "line": "The trusty Laurence Scholey, who kept close behind his master, now whispered into his ear, “So help me, sir, as I believe that the ghaist, if ghaist it be, that plays so bravely on the fiddle, must be the ghaist of Maister Claud Halcro, or…",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Giles",
+     "also": [],
+     "line": "“None,” replied Claud Halcro, “but that poor creature, the Factor, and my imp of a boy Giles.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Mistress Minnie",
+     "also": [],
+     "line": "“Your humble servant to command, Mistress Minnie,” said Triptolemus; “I thank ye for the hint,—and I am blithe that you have gotten your wits—I beg pardon, I meant your health—into the barn-yard again.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Captain Goffe",
+     "also": [
+      "Goffe"
+     ],
+     "line": "I have lost my ship, and having been once a Captain, I will not go to sea under command of Goffe or any other man.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Norsemen",
+     "also": [],
+     "line": "None excelled him in performing the warlike sword-dance, a species of amusement which had been derived from the habits of the ancient Norsemen.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Frederick Altamont",
+     "also": [],
+     "line": "…tell me, which of your names will sound best at the head of the Last Speech, Confession, and Dying Words of John Bunce, alias Frederick Altamont, who was this morning hanged at Execution-dock, for the crime of Piracy upon the High Seas?",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Revenge",
+     "also": [],
+     "line": "…abroad, that the celebrated pirate Captain Cleveland, with his good sloop the Revenge, had been lost on the Mainland of Zetland, and all hands perished; so you would have remained hid both from friend and enemy, and might have married…",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Prince Volscius",
+     "also": [],
+     "line": "Why, this is worse than Prince Volscius in love, ha! ha! ha!",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Judge Marshal",
+     "also": [],
+     "line": "Then we have cold looks, and it may be a hint is given to the Judge Marshal; for, when our pockets are worth nothing, our honest friends, rather than want, will make money upon our heads.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Queen Bess",
+     "also": [],
+     "line": "Old Drake, in Queen Bess’s time, could plunder Peru and Mexico without a line of commission to show for it, and, blessed be her memory! he was knighted for it on his return.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Jagger",
+     "also": [],
+     "line": "Jagger , a pedlar.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Master John Bunce",
+     "also": [],
+     "line": "Meanwhile, Master John Bunce, who considered the whole affair as an excellent good jest, and not the worse one that it made Cleveland very angry, seized hold of the Captain’s arm, and, without any idea of ultimately preventing him from…",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Provost",
+     "also": [],
+     "line": "“Your ship, sir?” said the Provost, who was a man of sense and spirit,—“how do we know that you are her Captain? ” “Look at me,” said Cleveland, “and you will, I think, scarce ask the question again.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Jack Bunce",
+     "also": [
+      "Jack"
+     ],
+     "line": "“And why so, I pray you?” said Cleveland; “you know well enough my aim, Jack.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Derrick",
+     "also": [],
+     "line": "“Well said, old Hawkins!” observed Derrick the quarter-master, who was an officer of very considerable importance among these rovers; “I say, if the two captains won’t agree to live together quietly, and club both heart and head to defend…",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Hawkins",
+     "also": [],
+     "line": "I had made some progress in your father’s favour, and, with time, might have made more, when hither come Hawkins and the rest to blight my prospects for ever.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Magistrate",
+     "also": [],
+     "line": "The Magistrate looked at Kim, and accordingly did not think proper to pursue that part of the enquiry, but proceeded to say—“And if you are her Captain, whence comes she, and where is she bound for?",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Mr. Mayor",
+     "also": [],
+     "line": "“And how many of these guns are honeycombed, Mr. Mayor?” said Cleveland.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Master Quarter-Master",
+     "also": [],
+     "line": "“Meaning yourself, I suppose, Master Quarter-Master!” said Jack Bunce; “but that cock won’t fight.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Town-clerk",
+     "also": [],
+     "line": "…it please your noble Mayorship’s honour and glory,” said Derrick, the fellow at whom the Town-clerk pointed, “it was not I that brought to the bit of a tender that carried the lantern in the poop—it was quite a different sort of a person.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "I wish to speak with your Lord Mayor, or whatever you call him.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Triton",
+     "also": [],
+     "line": "The song was alternate betwixt a Nereid or Mermaid, and a Merman or Triton—the males and females on either part forming a semi-chorus, which accompanied and bore burden to the principal singer.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Haagen",
+     "also": [],
+     "line": "“And so I think, too,” said the pacific Triton, old Haagen, who had been an unwilling follower of the daring Montrose; “if you had been in the Glen of Edderachyllis, when we were sae sair worried by Sir John Worry”—— “You have forgot the…",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Treasurer",
+     "also": [],
+     "line": "…of my office, cannot be well spared—the eldest Bailie’s wife is lying-in—the Treasurer does not agree with the sea—two Bailies have the gout—the other two are absent from town—and the other fifteen members of council are all engaged on…",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Sir John Worry",
+     "also": [],
+     "line": "…you had been in the Glen of Edderachyllis, when we were sae sair worried by Sir John Worry”—— “You have forgot the whole matter, neighbour Haagen,” said the Factor; “Sir John Urry was on your side, and was ta’en with Montrose; by the…",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Dick Fletcher",
+     "also": [
+      "Fletcher",
+      "Dick"
+     ],
+     "line": "…his companion; “are you Clement Cleveland, our own old true-hearted Clem of the Cleugh, and do you talk of being afraid of Hawkins and Goffe, and a score of such fellows, when you have myself, and Barlowe, and Dick Fletcher at your back?",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Magnate",
+     "also": [],
+     "line": "It was not entirely the hearty and sincere welcome of the worthy old Magnate, nor the sense that he was in effect his father’s patron, which occasioned these frequent visits.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Being",
+     "also": [],
+     "line": "…casting a slow awestruck, yet determined look all around, as if to see the Being, who, according to the doubtful words of Norna, hovered in their neighbourhood; while Brenda’s fears were mingled with some share both of anger and of…",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Master Punch-maker",
+     "also": [],
+     "line": "“Why, we will have Master Punch-maker here,” answered Bunce, “to give us toasts, and sing us songs.—And, in the meantime, you there, stand by sheets and tacks, and get her under way!—and you, steersman, as you would keep your brains in…",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Captain Glen",
+     "also": [],
+     "line": "…he sung, with the doleful tone of a north-easter whistling through sheet and shrouds,— “Captain Glen was our captain’s name; A very gallant and brisk young man; As bold a sailor as e’er went to sea, And we were bound for High Barbary.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Mr. Bunce",
+     "also": [],
+     "line": "“O, what!” retorted the satirical Mr. Bunce, “you are come from the happy climate where gin is a groat a-bottle, and where there is daylight for ever?",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Mr. Fashioner",
+     "also": [],
+     "line": "But never mind—here goes the aforesaid toast—and do you sing me a song, Mr. Fashioner; and look it be as good as your punch.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Lieutenant Bunce",
+     "also": [],
+     "line": "Meanwhile, the ships being brought to anchor, the valiant Lieutenant Bunce called upon Fletcher, and, resuming his seat by his unwilling passengers, he told them they should see what message he was about to send to the wittols of Kirkwall…",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Prince Prettyman",
+     "also": [],
+     "line": "D—n me, I was the best Prince Prettyman ever walked the boards— ‘Sometimes a fisher’s son, sometimes a prince.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Mr. Gadabout",
+     "also": [],
+     "line": "…performer who came out in Don Sebastian, and judiciously added, that the muse of glorious John had never received such excellent support during the time that he was first (he might have added, and only) violin to Mr. Gadabout’s company.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "Fortune",
+     "also": [],
+     "line": "Fortune, who seems at times to bear a conscience, owed the hospitable Udaller some amends, and accordingly repaid to Burgh-Westra the disappointment occasioned by the unsuccessful whale-fishing, by sending thither, on the evening of the…",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Orcadians",
+     "also": [],
+     "line": "…and richly-ornamented Gothic window; and the pavement is covered with inscriptions, in different languages, distinguishing the graves of noble Orcadians, who have at different times been deposited within the sacred precincts.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    },
+    {
+     "name": "Ulla Troil",
+     "also": [],
+     "line": "…the Kirk of St. Magnus this day, we know well enough that your cousin, old Ulla Troil, whom you Zetlanders call Norna of Fitful-head, has been cruising up and down, upon sea and land, and air, for what I know, in boats and on ponies…",
+     "from": 42,
+     "from_label": "Chapter 42"
+    },
+    {
+     "name": "Kirkwallers",
+     "also": [],
+     "line": "…is half an Orkneyman, and has both estate and friends among us, I would, I give you my word, do as much for a Zetlander in distress as I would for any one, excepting one of our own native Kirkwallers, who are doubtless to be preferred.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    },
+    {
+     "name": "Miss Brenda",
+     "also": [],
+     "line": "“Miss Brenda is right,” said Claud Halcro; “I am for let-a-be for let-a-be, as the boys say; and never fash about a warrant of liberation, Provost, but just take a fool’s counsel, and let the goodman of the jail forget to draw his bolt on…",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Burgh-Westra",
+     "also": [],
+     "line": "…about it to render it safe for any one to become an unauthorized intermeddler with his family affairs; and thus stood the relation of Mordaunt Mertoun to the family of Mr. Troil of Burgh-Westra, when the following incidents took place.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Boatswain",
+     "also": [],
+     "line": "“Or to-morrow’s tide, at farthest?” said the Boatswain—“Why, what have we been slaving the whole company for, to get all these stores aboard?",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Hoy",
+     "also": [],
+     "line": "It is a huge fragment of rock, which lies in a broken and rude valley, full of stones and precipices, in the recesses of the Ward-hill of Hoy.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Master Lieutenant",
+     "also": [],
+     "line": "“Here comes he can tell us,” said Derrick.—“So, Master Lieutenant, for so we must call you now, I think, let us have a peep into your counsels—When will the anchor be a-trip?",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "King Duncan",
+     "also": [],
+     "line": "“He did so purpose,” said Bunce; “but more folks than King Duncan change the course of their voyage.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Master Troil",
+     "also": [],
+     "line": "…a trip ashore this morning to the village, and had a can with an old acquaintance, who had been sent by Master Troil to look after matters, and I fished it all out of him, and more, too, than I am desirous of telling you, noble Captain.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Captain Weatherport",
+     "also": [],
+     "line": "Shortly after the action was over, Captain Weatherport of the Halcyon sent an officer and a party of marines to the House of Stennis, to demand from the little garrison the pirate seamen who were their prisoners, and, in particular…",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Kirkwall",
+     "also": [],
+     "line": "…appeased, he announced, with the sense of importance attached to distant travels, that he had just yesterday arrived at Lerwick from Kirkwall, the capital of Orkney, and would have been here yesterday, but it blew hard off the Fitful-head.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Captain Clement Vaughan",
+     "also": [
+      "Vaughan"
+     ],
+     "line": "“By Vaughan?” said Brenda, “the lover of poor Norna, doubtless!—what sort of man was he, father?",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  }
+ ]
+}

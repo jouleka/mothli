@@ -1,0 +1,350 @@
+{
+ "slug": "the-double-dagger",
+ "rank": 266,
+ "built": "2026-11-30",
+ "pg": 75909,
+ "title": "The Double Dagger : $b Or, Nat Ridley's Mexican Trail",
+ "author": "Nat Ridley",
+ "blurb": "\"The Double Dagger: or, Nat Ridley's Mexican Trail\" by Nat Ridley, Jr. is a detective novel written in the mid-1920s. The story centers on Nat Ridley, a well-known detective in New York, who is drawn into a dangerous mystery involving the notorious Tola society, a secretive and deadly group linked…",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 182,
+ "short": "The Double Dagger",
+ "chapters": 25,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Nat Ridley",
+     "also": [
+      "Nat"
+     ],
+     "line": "With a vicious bang, which indicated that his thoughts were not on what he was doing, Nat Ridley hung the receiver on the telephone hook.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Berry Todd",
+     "also": [
+      "Berry"
+     ],
+     "line": "\"That's a new one, all right!\" exclaimed the famous detective, more to himself than to anyone else, though Berry Todd, his capable assistant, was at a desk near by.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Carl Lemberg",
+     "also": [
+      "Lemberg"
+     ],
+     "line": "The joke, if such it was, was all the more appreciated by Berry Todd, for of all the private detectives in New York, Nat Ridley's chief rival was this Carl Lemberg.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Henry",
+     "also": [],
+     "line": "\"My brother, Henry, and my uncle, August, some years ago bought the rights to several valuable oil properties in the neighborhood of Rolamotaza, in Mexico.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Dan Steele",
+     "also": [
+      "Steele",
+      "Dan"
+     ],
+     "line": "\"You don't mean to tell me Steele has been killed?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Baldy Stoler",
+     "also": [
+      "Baldy"
+     ],
+     "line": "\"But I never,\" declared Nat, telling of the matter later to his two assistants, Berry Todd and Baldy Stoler, \"saw a man in such a state of fear as Lemberg was.\"",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Professor Watson",
+     "also": [],
+     "line": "\"I want you to take this pin to Professor Watson, of Columbia University, and have him analyze it for possible poison,\" said Nat to Berry at the end of the conference.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Dotley",
+     "also": [],
+     "line": "It was about five o'clock, and nearly time for Nat's office to close, when Tommy Ray, or more popularly \"Toodles,\" the office boy, came rushing into the office, having gone to the street to get a paper for Miss Dotley.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Lieutenant Kelly",
+     "also": [
+      "Kelly"
+     ],
+     "line": "Baldy Stoler was well known to Lieutenant Kelly and to others of the regular New York police, since he had been on the force before leaving to join Nat's agency.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Inspector Rossberg",
+     "also": [],
+     "line": "\"Whatever in reason Nat Ridley wants, let him have,\" had been the standing orders of Inspector Rossberg of the metropolitan force.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Captain Flood",
+     "also": [],
+     "line": "Whereupon the lieutenant proceeded to give details, adding that the taxi was even then in the garage of the police station and the driver was in Captain Flood's room being questioned.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Miss Anna",
+     "also": [],
+     "line": "However, she and Miss Anna brought out some papers from the desk of the dead detective, and Nat delved into them.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Toodles",
+     "also": [],
+     "line": "\"There he is!\" murmured Nat, and, stepping to a button near the signal, he pressed it, indicating to Toodles, the office boy in the front office, that the chief would receive a visitor.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mexican",
+     "also": [],
+     "line": "He spread out on a desk the various reports Dan Steele had sent in from Rolamotaza, the town nearest the Mexican oil wells.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Spaniard",
+     "also": [],
+     "line": "Then the Mexican, Spaniard, or whatever he was, let his eyes fall before the steady gaze of the detective and thrust one leg out over the edge of the berth.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "El Capitan",
+     "also": [],
+     "line": "\"He is called El Capitan, señor,\" said the other, making three, full syllables of the name.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. Brice",
+     "also": [
+      "Mr. Bill Brice"
+     ],
+     "line": "\"This is the life for me!\" boasted Mr. Brice, who still had in front of him the same first glass of champagne he had ordered at the start of the evening.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Señor Valdez",
+     "also": [],
+     "line": "Meanwhile, he had talked further with Señor Valdez, his nearest neighbor, about investing in oil wells, and had received the promise of an introduction to El Capitan later in the evening.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "National Hardware Corporation",
+     "also": [],
+     "line": "I'm traveling for the National Hardware Corporation and I'm taking a night off.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Cora Ardell",
+     "also": [
+      "Miss Ardell",
+      "Cora"
+     ],
+     "line": "He also saw the name Cora Ardell.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Negro",
+     "also": [],
+     "line": "The girl moved into a position of safety just as a big husky Negro followed by two Mexicans entered the dungeon.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Negress",
+     "also": [],
+     "line": "His interference seemed to anger the Negress, for she took a step nearer her captive, again raising the lash as she exclaimed:",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "James Stanton",
+     "also": [],
+     "line": "\"But I fancy they will have no use for Miss Belle Stanton, the sister of James Stanton, who has come here looking for a ranch to buy.\"",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Miss Belle Stanton",
+     "also": [],
+     "line": "\"But I fancy they will have no use for Miss Belle Stanton, the sister of James Stanton, who has come here looking for a ranch to buy.\"",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Lazy Ike",
+     "also": [
+      "Ike"
+     ],
+     "line": "\"There goes his last dollar—I know the signs,\" whispered Lazy Ike to his new friend as they neared the poker table.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Pocus Pete",
+     "also": [
+      "Pete"
+     ],
+     "line": "Following the crowd, Pocus Pete found himself near a combined hotel, saloon, and gambling hall, evidences of all three branches of trade being well in evidence.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Slim Jim",
+     "also": [
+      "Slim"
+     ],
+     "line": "It was evident that a final play was being made, and as Pocus Pete watched the dealing he suddenly stepped forward, laid a hand on the shoulder of Slim Jim and exclaimed in a drawling but loud voice:",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Mr. Detective",
+     "also": [],
+     "line": "By thunder, Mr. Detective, you've struck it!\"",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Don Castro",
+     "also": [],
+     "line": "Not for nothing shall a Gringo step on Don Castro!\"",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Tola",
+     "also": [],
+     "line": "I have reason to believe they will kill me next—those mysterious murderers of the Tola!\" and, with a shaking hand, Carl Lemberg again mopped his face.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Americano",
+     "also": [],
+     "line": "\"El Capitan said he would send to me this evening an Americano who would dine in seclusion with a lady.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Uncle Sam",
+     "also": [],
+     "line": "They could come in here and imbibe and still be on Uncle Sam's land.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  }
+ ]
+}

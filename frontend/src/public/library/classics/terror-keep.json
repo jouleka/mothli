@@ -1,0 +1,373 @@
+{
+ "slug": "terror-keep",
+ "rank": 270,
+ "built": "2026-11-30",
+ "pg": 75949,
+ "title": "Terror Keep",
+ "author": "Edgar Wallace",
+ "blurb": "\"Terror Keep\" by Edgar Wallace is a novel written in the early 20th century. The story revolves around the enigmatic criminal John Flack, his escape from a criminal asylum, and the various characters who are drawn into his orbit, most notably the detective J. G.",
+ "genres": [
+  "Romance",
+  "Mystery & crime"
+ ],
+ "minutes": 224,
+ "short": "Terror Keep",
+ "chapters": 22,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Reeder",
+     "also": [
+      "Reeder"
+     ],
+     "line": "Reeder, that mild and middle-aged man.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Margaret Belman",
+     "also": [
+      "Miss Belman",
+      "Margaret"
+     ],
+     "line": "CHAPTER I There were two subjects which irritated the mind of Margaret Belman as the Southern Express carried her towards Selford Junction and the branch-line train which crawled from the junction to Siltbury.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Daver",
+     "also": [],
+     "line": "“I ast you,” he explained carefully, “because lots of young wimmin have come up to Larmes without appointments and Mr. Daver wouldn’t see ’em.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Burton",
+     "also": [],
+     "line": "“Mrs. Burton, this is the new secretary to the company.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Olga Crewe",
+     "also": [],
+     "line": "“The clergyman’s a Reverend Dean from South Africa, the young lady’s Miss Olga Crewe, the other gent is Colonel Hothling—they’re boarders.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Colonel Hothling",
+     "also": [],
+     "line": "“The clergyman’s a Reverend Dean from South Africa, the young lady’s Miss Olga Crewe, the other gent is Colonel Hothling—they’re boarders.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Reverend Dean",
+     "also": [],
+     "line": "“The clergyman’s a Reverend Dean from South Africa, the young lady’s Miss Olga Crewe, the other gent is Colonel Hothling—they’re boarders.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Ravini",
+     "also": [],
+     "line": "The human mind, Mr. Ravini, is a curious and complex thing.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "George",
+     "also": [],
+     "line": "And the smile was justified, for George knew most of the things that were happening in London or likely to happen.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lord Fallon",
+     "also": [],
+     "line": "“At the Flotsam,” he went on, “you would have been able to show the young lady where your friends caught young Lord Fallon for three thousand pounds only the night before last—so they tell me.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "John Flack",
+     "also": [
+      "Mr. Flack",
+      "Flack"
+     ],
+     "line": "Mr. Flack was the kind of person one so frequently reads about in the pages of the sensational novelist—who has not too keen a regard for the probabilities and facts of life.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Georgio",
+     "also": [],
+     "line": "That is why I am thinking of our friend Georgio; for it was Mr. Ravini who betrayed him to us for two thousand pounds.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Reverend John Quinton",
+     "also": [],
+     "line": "“The Reverend John Quinton?",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Bagley",
+     "also": [],
+     "line": "Mrs. Bagley wishes to bring her daughter?",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Baron Augernvert",
+     "also": [],
+     "line": "“Some sort of tradition, I suppose, that goes back to the days of the Baron Augernvert, who built it.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Simpson",
+     "also": [],
+     "line": "“The only thing they have done away with is one of Mr. Simpson’s pet theories.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Inspector Simpson",
+     "also": [],
+     "line": "“And will you ring up Inspector Simpson and tell him that if he comes this way I should like to see him?”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Fornese",
+     "also": [
+      "Mrs. Granville Fornese"
+     ],
+     "line": "Mrs. Fornese was still standing in the open doorway, and he went back to her.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Dyer",
+     "also": [],
+     "line": "Mr. Dyer surveyed the lighted window dubiously.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Lew",
+     "also": [],
+     "line": "“You could show him a few points,” said the sycophantic Lew, and Mr. Ravini smiled and stroked his trim moustache.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Big Bill",
+     "also": [],
+     "line": "“You were nearly killed, they tell me, Reeder?” said Big Bill.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mr. Lew Steyne",
+     "also": [],
+     "line": "They were still talking of Flack and his passion for ready gold when Mr. Lew Steyne arrived in the charge of a local detective.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Larmes Keep",
+     "also": [],
+     "line": "He was a shrewd old man, who had driven many applicants for the post of secretary to Larmes Keep, and he guessed that this, the prettiest of all, did not come as a guest.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. George Ravini",
+     "also": [],
+     "line": "“I refer to the disappearance of Mr. George Ravini, a guest of Larmes Keep, who left this house at a quarter to five yesterday morning and was seen making his way into Siltbury.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Willington",
+     "also": [],
+     "line": "“You were talking about two gentlemen, Mr. Willington and Mr. Holden,” he said.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Holden",
+     "also": [],
+     "line": "“You were talking about two gentlemen, Mr. Willington and Mr. Holden,” he said.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Biggerthorpe",
+     "also": [],
+     "line": "May I add”—he smiled good-humouredly—“that Mr. Biggerthorpe has never stayed here?",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Dean",
+     "also": [],
+     "line": "The Colonel, he thought, was a little haggard; Mr. Dean gave him a scowl as he passed.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Kimpon",
+     "also": [],
+     "line": "Old Mr. Kimpon used to work the quarries many years ago, and it broke him.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Mr. Gregory Dones",
+     "also": [],
+     "line": "That is it—Mr. Gregory Dones!",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Yard",
+     "also": [],
+     "line": "Give my regards to your criminal associates, and if you find yourself shadowed by a gentleman from Scotland Yard, bear him no resentment.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Becontree",
+     "also": [],
+     "line": "“They seem to have turned up north towards Becontree,” he said.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Commissioner",
+     "also": [],
+     "line": "It was at Scotland Yard, in the presence of an incredulous and horrified Commissioner, that Mr. J.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Sergeant Gray",
+     "also": [],
+     "line": "Sergeant Gray, C.I.D.”",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mr. Gray",
+     "also": [],
+     "line": "“Mr. Gray, what does all this mean?",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Big Bill Gordon",
+     "also": [],
+     "line": "“They’ve taken her to the house,” said Big Bill Gordon, who had made a mysterious appearance from nowhere.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Engineers",
+     "also": [],
+     "line": "The officer in charge of the Engineers asked the question, and Reeder shook his head.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Captain Merriman",
+     "also": [],
+     "line": "“Excuse me, sir,” he said, “but Captain Merriman thinks we ought to abandon this house.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "slug": "the-hunniwell-boys-and-the-platinum-mystery",
+ "rank": 238,
+ "built": "2026-11-30",
+ "pg": 76521,
+ "title": "The Hunniwell Boys and the Platinum Mystery",
+ "author": "L. P. Wyman",
+ "blurb": "\"The Hunniwell boys and the platinum mystery\" by L. P. Wyman is a juvenile aviation adventure novel written in the early 20th century.",
+ "genres": [
+  "Adventure",
+  "Mystery & crime",
+  "Children’s"
+ ],
+ "minutes": 182,
+ "short": "The Hunniwell Boys and the Platinum Mystery",
+ "chapters": 12,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Gordon",
+     "also": [],
+     "line": "“We don’t seem to be getting anywhere and that’s a fact,” Gordon told him.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Bill",
+     "also": [],
+     "line": "So Bill pulled the switch back and they began to sink.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Rogers",
+     "also": [],
+     "line": "It was Rogers who gave the command and for a moment they strained their ears.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Jap",
+     "also": [],
+     "line": "Hardly had the plane struck the earth when Gordon was over the side of the cockpit and after the Jap.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Doctor Horn",
+     "also": [],
+     "line": "But a few days later a man came into the store and said he was Doctor Horn from the health department.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Steve",
+     "also": [],
+     "line": "Say, Steve, just what do you take us for?",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Mr. Mann",
+     "also": [],
+     "line": "Seated on the broad porch Rogers asked Mr. Mann if he knew of their Jap friend and was told that he knew of him although he had never met him.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mrs. Mann",
+     "also": [],
+     "line": "“I reckon he planned it so that he could stay longer with, er, with Mr. and Mrs. Mann,” Gordon grinned turning to Rogers who, as usual, was in the back seat.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Laura",
+     "also": [],
+     "line": "Laura and both her parents insisted that they remain with them all night, but the boys assured them that it was impossible on account of their friend, Steve.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  }
+ ]
+}

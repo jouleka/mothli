@@ -1,0 +1,796 @@
+{
+ "slug": "an-old-fashioned-girl",
+ "rank": 286,
+ "built": "2026-11-30",
+ "pg": 2787,
+ "title": "An Old-Fashioned Girl",
+ "author": "Louisa May Alcott",
+ "blurb": "\"An Old-Fashioned Girl\" by Louisa May Alcott is a novel first published in 1869. The story follows Polly Milton, a simple country girl who visits her wealthy friend Fanny Shaw's sophisticated Boston family.",
+ "genres": [
+  "Children’s"
+ ],
+ "minutes": 393,
+ "short": "An Old-Fashioned Girl",
+ "chapters": 19,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Polly",
+     "also": [],
+     "line": "Should n't have a crimp left if I went out such a day as this; and I want to look nice when Polly comes.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Tom",
+     "also": [],
+     "line": "And Tom looked as much alarmed as if his sister had proposed to him to escort the wild woman of Australia.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Fanny",
+     "also": [],
+     "line": "“If I was the President, I'd make a law to shut up all boys till they were grown; for they certainly are the most provoking toads in the world,” said Fanny, as she watched the slouchy figure of her brother strolling down the street.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Maud",
+     "also": [],
+     "line": "“It's only Maud; she fusses all day long,” began Fanny; and the words were hardly out of her mouth, when the door was thrown open, and a little girl, of six or seven, came roaring in.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Shaw",
+     "also": [],
+     "line": "Mr. Shaw, a busy-looking gentleman, said, “How do you do, my dear?",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Shaw",
+     "also": [],
+     "line": "Mrs. Shaw, a pale, nervous woman, greeted her little guest kindly, and took care that she wanted for nothing.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Madam Shaw",
+     "also": [],
+     "line": "Madam Shaw, a quiet old lady, with an imposing cap, exclaimed on seeing Polly, “Bless my heart! the image of her mother a sweet woman how is she, dear?” and kept peering at the new-comer over her glasses, till, between Madam and Tom, poor…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Smythe Perkins",
+     "also": [],
+     "line": "I heard Mrs. Smythe Perkins say, 'It was charming; so like dear Paris;' and she has lived abroad; so, of course, she knows what is what.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "King Charlie",
+     "also": [],
+     "line": "The more she sung, the better she did it; and when she wound up with “A Health to King Charlie,” the room quite rung with the stirring music made by the big piano and the little maid.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Bird",
+     "also": [],
+     "line": "Old Mr. Bird sat on one side, Fanny on the other, and both let her alone, for which she was very grateful, as her whole attention was so absorbed in the scene around her, that she could n't talk.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mademoiselle Therese",
+     "also": [],
+     "line": "As Polly freed her mind, and emphasized her opinion with a decided rap of the boot she had just taken off, Fanny laughed, and said, while she pirouetted about the room, like Mademoiselle Therese, “Polly was shocked, grandma.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Fan",
+     "also": [],
+     "line": "You'll have to come too, Fan,” he added, pausing on his way to the door, arrested by the awful idea that he might have to address several strange girls before he got the right one.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Belle",
+     "also": [
+      "Belle"
+     ],
+     "line": "Polly had nothing to say to lively Miss Belle; but Fanny observed, “I like to read about such things; but it's so inconvenient to have it happen right here, because it makes it harder for us.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Sydney",
+     "also": [],
+     "line": "“My mother says a real gentleman is as polite to a little girl as to a woman; so I like Mr. Sydney best, because he was kind to me.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "…spared the mortification of owning that she had never read any, by the appearance of Monsieur, a gray-headed old Frenchman, who went through his task with the resigned air of one who was used to being the victim of giggling school-girls.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Thomas",
+     "also": [
+      "Thomas"
+     ],
+     "line": "“Will you if I promise never, never to do so any more?” asked Fanny, meekly; for when Thomas took matters into his own hands, his sister usually submitted in spite of herself.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Gus",
+     "also": [],
+     "line": "Before Polly could answer, Mr. Gus joined them as a matter of course, and Polly soon found herself trotting on behind, feeling that things were not “all right,” though she did n't know how to mend them.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "General Grant",
+     "also": [],
+     "line": "And casting himself upon his sled, with the most reckless disregard for his ribs, off whizzed Tom after her, and came alongside just as she reined up “General Grant” on the broad path below.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lady Audley",
+     "also": [],
+     "line": "“Your nose is as red as that cranberry sauce,” answered Fan, coming out of the big chair where she had been curled up for an hour or two, deep in “Lady Audley's Secret.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Kitty",
+     "also": [],
+     "line": "Polly laughed with the rest at the time; but when she thought of it afterward, and wondered what her own mother would have said, if little Kitty had put such a question, she did n't find it cunning or funny, but ridiculous and unnatural.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Clara",
+     "also": [],
+     "line": "…deserted dining-room, the children fell to work; and when Fanny discovered them, Maud was laughing with all her heart at poor Clara, who, denuded of her finery, was cutting up all sorts of capers in the hands of her merry little mistress.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Jim",
+     "also": [],
+     "line": "“And I just wish I had a brother like Jim,” cried Fanny, for she felt the reproach in Tom's words, and knew she deserved it.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Jimmy",
+     "also": [],
+     "line": "“I studied with Jimmy, and kept up with him, for father let us be together in all our lessons.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Shaw",
+     "also": [],
+     "line": "Fan has n't treated you well, and it will serve her right if you introduce me as your dear friend, Miss Shaw.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Frank",
+     "also": [],
+     "line": "She would n't go sleigh-riding, though Mr. Frank teased, and she wanted to ever so much.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Prim",
+     "also": [],
+     "line": "“How will you help it, Miss Prim?”",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Sally",
+     "also": [],
+     "line": "As none of us could get out alone, we resolved to lower Sally from the window, for she was light and small, and very smart.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Cotton",
+     "also": [],
+     "line": "“Miss Cotton and her brother sat in the back parlor after school was over, and the young ladies were sent to bed.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Nelly",
+     "also": [],
+     "line": "“My sister Nelly and I went to visit an aunt of ours, when we were little girls, but we did n't have a very good time, for she was extremely strict.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Jack",
+     "also": [],
+     "line": "…and sat himself cross-legged on the floor, before the lower drawer of the cabinet, which grandma opened for him, saying, with a benign stroke of the curly head, “There, dear, that's where I keep the little memorials of my brother Jack.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Governor",
+     "also": [],
+     "line": "Our Aunt Hancock lived in the Governor's house, on Beacon Hill, at that time.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Aunt Betsey",
+     "also": [],
+     "line": "…lie white and weak, thought I was dying, and went over to the neighbor's for Aunt Betsey, and burst in upon the old ladies sitting primly at, their tea, crying, distractedly, 'Oh, Aunt Betsey, come quick! for the saucepan fell off the…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "I went and found Mary, the picket guard half asleep, and longing for her share of the feast.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Anne",
+     "also": [],
+     "line": "This will suit you better, Fan,” and grandma read what a friend had sent her as a pendant to Anne's little picture of London life long ago:",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Uncle Joe",
+     "also": [],
+     "line": "That was in war times, 1812, my dear, and Uncle Joe was in the army, so he had to go, and he took that very little pin-ball with him.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. John",
+     "also": [],
+     "line": "Mr. John was very deaf, and Miss Priscilla very near-sighted, two convenient afflictions for the girls on some occasions, but once they proved quite the reverse, as you shall hear.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Biddy",
+     "also": [],
+     "line": "Biddy, who slept in the attic, practised getting out on the shed roof, so that she might run away at the first alarm.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Madam Hancock",
+     "also": [],
+     "line": "Hurrah for Madam Hancock and the pretty girls!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Aunt Dolly",
+     "also": [],
+     "line": "'Very well, Joe,' says Aunt Dolly, and down she went to the parlor, where the minister was waiting, never stopping to change the dimity dress she wore, and was actually married with her scissors and pin-ball at her side, and her thimble on.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Lazybones",
+     "also": [],
+     "line": "'Don't ask questions, but be ready to pick'em up when they fall, Miss Lazybones.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Priscilla",
+     "also": [],
+     "line": "Mr. John was very deaf, and Miss Priscilla very near-sighted, two convenient afflictions for the girls on some occasions, but once they proved quite the reverse, as you shall hear.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Cotton",
+     "also": [],
+     "line": "'Draw up the basket and then get me in, for I saw Mr. Cotton in the market, and ran all the way home, so that I might get in before he came.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Trix",
+     "also": [],
+     "line": "I don't care a bit for him, and he likes Trix; only they have quarrelled, and he wants to make her mad by flirting a little with me.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Katy",
+     "also": [],
+     "line": "Fanny chatted like a magpie, and Maud fidgeted, till Tom proposed to put her under the big dish-cover, which produced such an explosion, that the young lady was borne screaming away, by the much-enduring Katy.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Pug",
+     "also": [],
+     "line": "The smart one for Fan, the sweet one for Polly, and the gay one for Pug.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Blanche",
+     "also": [],
+     "line": "“Well, I don't care if my dress is n't imported; my cousin had three kinds of wine at her party; so, now,” said Blanche.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Miss Milton",
+     "also": [],
+     "line": "He took Miss Milton down, of course, put her in a corner, and having served her to a dab of ice and one macaroon, he devoted himself to his own supper with such interest, that Polly would have fared badly, if Tom had not come and rescued…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Miss Alice Lovett",
+     "also": [
+      "Miss Lovett"
+     ],
+     "line": "Here, I regret to say, Miss Shaw slapped Miss Lovett, who promptly returned the compliment, and both began to cry.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Alice",
+     "also": [],
+     "line": "“My mother says your mother's coup, is n't half so stylish as ours,” put in Alice.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Miss Mills",
+     "also": [],
+     "line": "“My old friend Miss Mills has taken me in, and I am nicely settled.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mrs. Davenport",
+     "also": [],
+     "line": "“Mrs. Davenport and mother are relations, you know.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Brown",
+     "also": [],
+     "line": "Next, my kitty got away, and I had a chase over walls and brooks before I got her, while Mr. Brown sat shaking with fun, to see me run.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mrs. Dodd",
+     "also": [],
+     "line": "How we did laugh when he came up and explained that our neighbor, old Mrs. Dodd, had sent in a hop-pillow for me, in case of headache, and a pie to begin housekeeping with.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Ashputtel",
+     "also": [],
+     "line": "“I can't do those things, you know; there's no need of it, and I don't think they'd cure my worrying,” said Fanny, languidly feeding Ashputtel, who sat decorously beside her, at the table, winking at the cream pot.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Banks",
+     "also": [],
+     "line": "…prettily; let Tom amuse her, and led him on till the poor fellow lost his wits, and finding her crying one day (about her hat, which was n't becoming), he thought she was mourning for Mr. Banks, and so, to comfort her, the goose proposed.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Jenny",
+     "also": [],
+     "line": "“Do you live here?” asked Jenny, when her tears were wiped away, still clinging to the new-found friend.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Puttel",
+     "also": [],
+     "line": "Then she scalded poor Puttel by upsetting her coffee-pot; and instead of a leisurely, cosy meal, had to hurry away uncomfortably, for everything went wrong even to the coming off of both bonnet strings in the last dreadful scramble.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Jane",
+     "also": [],
+     "line": "'Little Jane has killed herself, and I don't know what to do,' she said, leading me up to the attic.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Nick",
+     "also": [],
+     "line": "Such a peal of laughter greeted Maud's pensive aspiration, that Miss Mills smiled over her solitary cup of tea, and little Nick burst into a perfect ecstasy of song, as he sat on the sugar-bowl helping himself.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mrs. Finn",
+     "also": [],
+     "line": "Mrs. Finn told me she was poor, but a busy, honest, little thing, who did n't mix with the other folks, but lived and worked alone.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Maudie",
+     "also": [],
+     "line": "Butter the toast, Maudie, and put that little cover over it.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Miss Perkins",
+     "also": [],
+     "line": "Miss Perkins, a grave, cold-looking young lady, with an aristocratic nose, bowed politely, and then went on with her work, which displayed two diamond rings to great advantage.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Buckminster",
+     "also": [],
+     "line": "A third circulated a whisper to the effect that though Mrs. Buckminster wore a thousand-dollar cloak, her boys were not allowed but one sheet to their beds.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Fitz George",
+     "also": [],
+     "line": "Do you know our branch sent in less work than any of the others last month, and Mrs. Fitz George said, she did n't see how fifteen young ladies could manage to do so little?”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Curtis",
+     "also": [],
+     "line": "“She pays her chamber girl with old finery; and the other day, when Betsey was out parading in her missis's cast-off purple plush suit, Mr. Curtis thought she was mademoiselle, and bowed to her.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Syd",
+     "also": [],
+     "line": "Tom did n't know what to make of her at first, though he thought the change uncommonly becoming and finally decided that Polly had taken his advice and was “setting her cap for Syd,” as he gracefully expressed it.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Cinderella",
+     "also": [],
+     "line": "“Here's richness!” said Polly to herself as she rolled away, feeling as Cinderella probably did when the pumpkin-coach bore her to the first ball, only Polly had two princes to think about, and poor Cinderella, on that occasion, had not…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mrs. Sydney",
+     "also": [],
+     "line": "Allow me to congratulate you, Mrs. Sydney,” added Tom, advancing with his wedding-reception bow and a wicked look at Fanny.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mistress Milton",
+     "also": [],
+     "line": "Good-night, 'sweet Mistress Milton,' as Syd called you.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Becky",
+     "also": [],
+     "line": "Polly instantly decided that she would n't borrow Becky's best bonnet, as she at first intended, but get a new one, for in her present excited state, no extravagance seemed too prodigal in honor of this grand occasion.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Kate",
+     "also": [],
+     "line": "Polly danced all over the room, Bess and Becky hugged one another, and Kate laughed with her eyes full, while even Fanny felt a glow of, pride and pleasure at the kind act.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Bess",
+     "also": [],
+     "line": "As Polly spoke, both girls looked up and nodded, smilingly; Bess gave Fan the one easy-chair; Becky took an artistic survey of the new-comer, with eyes that seemed to see everything; then each went on with her work, and all began to talk.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Rebecca",
+     "also": [],
+     "line": "“What does it mean to you?” asked Rebecca, turning to her with a sudden shine in her keen eyes.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Miss Burton",
+     "also": [],
+     "line": "Miss Burton wants, her as a friend, asks nothing of her but her company, and Anna will go through fire and water for her, of course.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mrs. Kean",
+     "also": [],
+     "line": "Two old widow ladies live below me, several students overhead, poor Mrs. Kean and her lame boy have the back parlor, and Jenny the little bedroom next Miss Mills.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Minnie",
+     "also": [],
+     "line": "Minnie happened to be poorly that week and took no lesson, so Uncle Syd was deprived of his last hope, and looked as if his allowance of sunshine had been suddenly cut off.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Master Charley",
+     "also": [],
+     "line": "“Take hold of Master Charley's hand, Miss Mamie, and walk pretty, like Willy and Flossy,” said the maid.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Miss Mamie",
+     "also": [],
+     "line": "“Take hold of Master Charley's hand, Miss Mamie, and walk pretty, like Willy and Flossy,” said the maid.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Miss Edgeworth",
+     "also": [],
+     "line": "“Do you remember the talk we once had after reading one of Miss Edgeworth's stories about not letting one's lovers come to a declaration if one did n't love them?”",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Mr. Merton",
+     "also": [],
+     "line": "At the study door they found Maud, whose courage had given out, for Mr. Merton's fit rather haunted her.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Miss Paulina Pry",
+     "also": [],
+     "line": "Having got rid of “Miss Paulina Pry,” as Tom called Maud, who was immediately absorbed by her cupboard, the older girls soberly discussed the sudden change which had come, and Polly was surprised to see what unexpected strength and sense…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Mother",
+     "also": [],
+     "line": "Mother and aunt were very timid, and the children weren't old enough to be of any use, so Jack and I were the home-guard, and vowed to defend the family manfully.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Sir Philip",
+     "also": [],
+     "line": "“I think Sir Philip was hit harder than was supposed,” said Fan.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Queen Elizabeth",
+     "also": [],
+     "line": "“A famous man who lived in the time of Queen Elizabeth,” answered Fan, with a look at Polly.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mrs. O'Grady",
+     "also": [],
+     "line": "Usually, you know, I just go to Mrs. O'Grady and tell her what I want; she makes my spring wardrobe, Papa pays the bill, and there I am.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mrs. Grundy",
+     "also": [],
+     "line": "Maud, being relieved from the fear of back-door beggary, soon became reconciled to bankruptcy; thought it rather a good joke, on the whole, for children like novelty, and don't care much for Mrs. Grundy.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. Shakespeare",
+     "also": [],
+     "line": "“I think that Will is going to be as nice a poet as Mr. Shakespeare,” remarked Maud in a tone of serious conviction.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Lady Fitz Perkins",
+     "also": [],
+     "line": "…the house rattled Ned in full costume, wheeling Kitty in a barrow, while Jimmy, Will, and I ran screaming after, looking like Bedlamites; for we were playing that Lady Fitz Perkins had fainted, and was being borne home senseless in a cab.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Ned",
+     "also": [],
+     "line": "Ned, the other brother, has a business talent, and don't care for books, so he has gone out West, and will make his own way anywhere.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Grandma",
+     "also": [],
+     "line": "Grandma was the only one who stood by poor old Tom; and Polly more than once discovered him doing something kind for Madam, and seeming very much ashamed when it was found out.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Bell",
+     "also": [],
+     "line": "But Mr. Bell was not in a good humor, and only gave Tom a severe lecture on the error of his ways, which sent him home much depressed, and caused the horizon to lower again.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Papa",
+     "also": [],
+     "line": "…these unusual demonstrations, Maud crept quietly to her father's knee, and whispered, with a great tear shining on her little pug nose, “Papa, we don't mind it much, and I'm going to help Fan keep house for you; I'd like to do it, truly.”",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Miss Bailey",
+     "also": [],
+     "line": "…unsatisfactory replies from Tom, who sang the praises of “the beautiful Miss Bailey,” and professed to be consumed by a hopeless passion for somebody, in such half-comic, half-tragic terms, that the girls could not decide whether…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "William",
+     "also": [],
+     "line": "“Will's a'dig,'” growled Tom, shutting his eyes again, as if nothing more could be said of the delinquent William.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  }
+ ]
+}

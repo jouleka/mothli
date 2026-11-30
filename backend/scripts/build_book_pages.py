@@ -16,7 +16,7 @@ chapters named by the book's own headings). A book is kept when at least ``MIN_P
 is written as a small WebP to ``frontend/public/book-covers/<number>.webp`` (Project Gutenberg's
 cover, the same one the free library shows).
 
-Writes one JSON file a book to ``frontend/src/public/library/books/`` and removes the files of books
+Writes one JSON file a book to ``frontend/src/public/library/classics/`` and removes the files of books
 no longer kept (only on a run without ``--limit``). Run by hand when the catalogue or the cast rules
 change; the build only reads the files.
 """
@@ -43,7 +43,7 @@ from app.ingest.extraction.chapter_text import chapter_texts  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 REVIEWED = ROOT / "backend" / "app" / "classics_reviewed.tsv"
-OUT = ROOT / "frontend" / "src" / "public" / "library" / "books"
+OUT = ROOT / "frontend" / "src" / "public" / "library" / "classics"
 COVERS = ROOT / "frontend" / "public" / "book-covers"
 EPUB_URL = "https://gutenberg.pglaf.org/cache/epub/{pg}/pg{pg}.epub"
 COVER_URL = "https://gutenberg.pglaf.org/cache/epub/{pg}/pg{pg}.cover.medium.jpg"
@@ -52,7 +52,12 @@ MAX_EPUB_BYTES = 40 * 1024 * 1024
 MIN_PEOPLE = 5
 MAX_TEXT_KB = 4500
 # Kinds of book that have a cast to follow ("classics" alone does not say).
-STORIES = frozenset("adventure romance mystery scifi horror historical humour children stories plays myths western".split())
+STORIES = frozenset("adventure romance mystery scifi horror historical humour children stories myths western".split())
+# Plays have no "said Romeo" to find a cast by, and old ones are in old spelling; books of ideas have
+# no cast at all. Left out until the cast can be read from a list of persons.
+LEFT_OUT_GENRES = frozenset("plays philosophy essays".split())
+# Catalogued as a story, but not one: no cast of characters to list.
+NOT_STORIES = frozenset({63469})  # Washington Confidential (1951), an exposé
 COLLECTED = re.compile(r"(?i)\b(complete|collected) (works|plays|poems|novels|stories)\b|\bworks of\b")
 _SMALL = frozenset("a an and as at but by for from in into nor of on or the to with".split())
 
@@ -96,7 +101,7 @@ def candidates(limit: int | None) -> list[dict]:
     for row in _rows():
         if row.pg not in clean or row.language != "en":
             continue
-        if not set(row.genres) & STORIES:
+        if not set(row.genres) & STORIES or set(row.genres) & LEFT_OUT_GENRES or row.pg in NOT_STORIES:
             continue  # philosophy, history, essays: no cast of characters to follow
         if COLLECTED.search(row.title) or row.kb > MAX_TEXT_KB:
             continue  # a whole shelf in one file: no one cast to list
@@ -242,6 +247,10 @@ def main() -> None:
         for stale in OUT.glob("*.json"):
             if stale.name not in written:
                 stale.unlink()
+        kept = {f"{page['pg']}.webp" for page in slugs.values()}
+        for cover in COVERS.glob("*.webp"):
+            if cover.name not in kept:
+                cover.unlink()
     print(f"{len(written)} book pages -> {OUT.relative_to(ROOT)}", flush=True)
 
 

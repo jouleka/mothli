@@ -1,0 +1,152 @@
+{
+ "slug": "law-star-for-an-outlaw",
+ "rank": 264,
+ "built": "2026-11-30",
+ "pg": 76995,
+ "title": "Law-star for an Outlaw",
+ "author": "W. C. Tuttle",
+ "blurb": "\"Law-star for an outlaw by W. C. Tuttle\" is a Western crime novelette written in the mid-20th century. The story centers on Irish Delaney, a hard-riding cowhand who returns to Dancing Flats to clear his uncle’s name and take on a secret vigilante outfit known as the Night Hawks.",
+ "genres": [
+  "Adventure",
+  "Mystery & crime",
+  "Short stories",
+  "Westerns"
+ ],
+ "minutes": 73,
+ "short": "Law-star for an Outlaw",
+ "chapters": 8,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Johnny McCune",
+     "also": [
+      "Mr. McCune",
+      "Johnny",
+      "McCune"
+     ],
+     "line": "Irish Delaney rode out of Dancing Flats, heading for the one friend he used to have in the valley, Johnny McCune, who owned a small ranch south of town.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Tucson",
+     "also": [],
+     "line": "Tucson came to the doorway, his skinny waist encircled with a flour-sack, a skillet in his hand.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Hank Farley",
+     "also": [],
+     "line": "“Even if Hank Farley was the devil himself, Jim.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Reverend John Calvin",
+     "also": [],
+     "line": "“Reverend John Calvin?",
+     "from": 1,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Buck",
+     "also": [],
+     "line": "Only a short time ago I was arrested for brandin’ an unweaned calf, belongin’ to Buck French.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Nell",
+     "also": [],
+     "line": "Irish went into the store to buy some tobacco, and ran face to face with Nell, who worked there at times.",
+     "from": 2,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Briggs",
+     "also": [],
+     "line": "“I thought for a moment you were really quarreling with someone, Briggs.",
+     "from": 2,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Shearer",
+     "also": [
+      "Shearer"
+     ],
+     "line": "“I heard you was back, Irish,” Shearer said.",
+     "from": 2,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Shorty Long",
+     "also": [
+      "Shorty"
+     ],
+     "line": "Shorty Long, the deputy sheriff, with the longest neck in the country, shook his head.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Slim Duarte",
+     "also": [
+      "Duarte"
+     ],
+     "line": "She heard what Slim Duarte said, too, and she rode him with hot spurs.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Jim Corwin",
+     "also": [],
+     "line": "“You can take that remark out and bury it,” said Jim Corwin.",
+     "from": 1,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "M. Inside",
+     "also": [],
+     "line": "It was poorly addressed in pencil to Irish Delaney, care of the Flying M. Inside was a sheet of paper on which was penciled: DELANEY, YOU ARE A FOOL AND A BRAGGART.",
+     "from": 4,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Mrs. Delaney",
+     "also": [],
+     "line": "“She’s Mrs. Delaney.",
+     "from": 8,
+     "from_label": "Chapter IX"
+    }
+   ]
+  }
+ ]
+}

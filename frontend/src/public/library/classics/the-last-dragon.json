@@ -1,0 +1,263 @@
+{
+ "slug": "the-last-dragon",
+ "rank": 205,
+ "built": "2026-11-30",
+ "pg": 76411,
+ "title": "The Last Dragon",
+ "author": "Dan Totheroh",
+ "blurb": "\"The Last Dragon\" by Dan Totheroh is a children's fantasy novel written in the early 20th century. It follows siblings Johnathan, Janet Jane, and Peter Baxter, their intrepid Grandma, and two dogs as they befriend a gentle, blue‑eyed dragon—the last of his kind—and ride him back into the Dark Ages.",
+ "genres": [
+  "Adventure",
+  "Science fiction & fantasy",
+  "Children’s"
+ ],
+ "minutes": 128,
+ "short": "The Last Dragon",
+ "chapters": 23,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 4,
+   "label": "the opening pages",
+   "people": [
+    {
+     "name": "Mr. Dragon Meets",
+     "also": [],
+     "line": "III Mr. Dragon Meets the Children 30",
+     "from": 4,
+     "from_label": "the opening pages"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Peter",
+     "also": [],
+     "line": "Peter, just six, said he had heard a lion roaring in the thimble berry thicket one stilly evening when he had gone back to find his lost cap in the meadow, but then Peter had a generous share of imagination too.",
+     "from": 6,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Johnathan",
+     "also": [],
+     "line": "…thicket had never been completely explored, and as for the oozy cave—well, Johnathan had ventured in as far as the first bend once, holding a bit of lighted candle, but the candle had been blown out, and he had rushed back to…",
+     "from": 6,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Janet Jane",
+     "also": [],
+     "line": "…had ventured in as far as the first bend once, holding a bit of lighted candle, but the candle had been blown out, and he had rushed back to wide-eyed Peter and Janet Jane who had stayed outside, peering in at the cave’s black mouth.",
+     "from": 6,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Janet Jane Baxter",
+     "also": [
+      "Mrs. Baxter",
+      "Baxter"
+     ],
+     "line": "Close on his majesty’s heels walked her majesty, Queen Guinevere, Janet Jane Baxter, resplendent in a long pink mother hubbard, one of Mrs. Baxter’s cast-off garments, made theatrical and queenly by the silver paper stars that were pinned…",
+     "from": 6,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Arthur",
+     "also": [],
+     "line": "First, as we said before, there was Johnathan Baxter, King Arthur, dressed in the green and red portiere with tassels, that had graced so many courtly ceremonies.",
+     "from": 6,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Launcelot",
+     "also": [],
+     "line": "After Susan Oliver came the two knights carrying their wooden swords, the chubby and blond-curled Peter Baxter as Sir Launcelot, and the taller and older Billy Rose as Sir Galahad.",
+     "from": 6,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Polly",
+     "also": [],
+     "line": "Directly behind the knights was the public, three small girls, Mary, Kath and Polly, who were allowed to furnish their own costumes.",
+     "from": 6,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Queen Guinevere",
+     "also": [],
+     "line": "Close on his majesty’s heels walked her majesty, Queen Guinevere, Janet Jane Baxter, resplendent in a long pink mother hubbard, one of Mrs. Baxter’s cast-off garments, made theatrical and queenly by the silver paper stars that were pinned…",
+     "from": 6,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Galahad",
+     "also": [],
+     "line": "After Susan Oliver came the two knights carrying their wooden swords, the chubby and blond-curled Peter Baxter as Sir Launcelot, and the taller and older Billy Rose as Sir Galahad.",
+     "from": 6,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Billy Rose",
+     "also": [],
+     "line": "Johnathan and Billy Rose had fixed it after school on Friday.",
+     "from": 6,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mr. Dwagon",
+     "also": [],
+     "line": "Johnathan, I want you to meet Mr. Dwagon, the last dwagon in the whole, whole world.”",
+     "from": 8,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Grandma",
+     "also": [],
+     "line": "Grandma and the Children Come to Be Measured for Suits of Mail 111",
+     "from": 5,
+     "from_label": "the opening pages"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Crubby",
+     "also": [],
+     "line": "My old friend Crubby!",
+     "from": 13,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Princess Silver Toes",
+     "also": [],
+     "line": "…me, Crubby!” begged the dragon, but Crubby took his time, cleared his throat, adjusted his brown belt, took a few turns up and down, and then said planting himself very firmly with his legs wide apart, “Your Princess Silver Toes is gone.”",
+     "from": 13,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Count Ganneymeade",
+     "also": [],
+     "line": "…like the flapping of great wings, and I thought maybe it was the big black crow who lives on the battlements of Count Ganneymeade’s castle, come to pay me a visit, but when I called his name there was no answer, and the noise had stopped.",
+     "from": 14,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "King Egbert",
+     "also": [],
+     "line": "In fact, anything that dipped into that river became silver at once, so King Egbert had warned his daughter not to go near it.",
+     "from": 14,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Allan",
+     "also": [],
+     "line": "Allan was very busy just at this time, for there was a war going on, the siege of the castle that the children had glimpsed from the dragon’s back, and Crubby had to do much pleading with him before he would stop work to measure the little…",
+     "from": 15,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Master Popinjay",
+     "also": [],
+     "line": "“I won’t harm you,” Peter said in a manly little voice, which instantly made the girl laugh, and the mountebank flipped himself to his feet and said, shaking his bauble of bells, “Good Master Popinjay, he’s nothing but a child, heigho!”",
+     "from": 16,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Beppo",
+     "also": [],
+     "line": "Then the bear danced all by himself, using the silver chain for a skipping rope, and then Beppo asked Peter for his sword, and after balancing it on his chin, he put the sharp tip of it into his mouth and began to swallow it slowly!",
+     "from": 17,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Riggy",
+     "also": [],
+     "line": "Riggy was a very sad looking lad with a long pair of thin legs and long, dangling arms and hair as yellow as a buttercup with a little of it spread like butter on his cheeks and chin, and he looked as sad as the dragon had looked when…",
+     "from": 18,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mig",
+     "also": [],
+     "line": "XIV Peter and Mig, the Magician 151",
+     "from": 4,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Sir Knight",
+     "also": [],
+     "line": "Now, this is how you must help, Sir Knight.",
+     "from": 18,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Dallahan",
+     "also": [],
+     "line": "“Now, what does that look like?” demanded Crubby, and the dragon said immediately, his brow all puckered—“Why, that’s the footprint of Dallahan, the Irish dragon.”",
+     "from": 13,
+     "from_label": "Chapter 8"
+    }
+   ]
+  }
+ ]
+}

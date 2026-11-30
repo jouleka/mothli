@@ -1,0 +1,495 @@
+{
+ "slug": "arsene-lupin-intervenes",
+ "rank": 258,
+ "built": "2026-11-30",
+ "pg": 75896,
+ "title": "Arsène Lupin Intervenes",
+ "author": "Maurice Leblanc",
+ "blurb": "\"Arsène Lupin Intervenes\" by Maurice Leblanc is a novel—more specifically, a work of detective fiction—written in the early 20th century.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 258,
+ "short": "Arsène Lupin Intervenes",
+ "chapters": 11,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Inspector Béchoux",
+     "also": [],
+     "line": "What a contrast to his friend, Inspector Béchoux, that immaculate sprig of the Paris Police Force.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Jim Barnett",
+     "also": [
+      "Barnett"
+     ],
+     "line": "Just as really good wine differs from that modern depravity, the cocktail, so does the finished artistry of Jim Barnett compare with the outrages of bobbed-hair bandits and cat-burglars.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Valérie",
+     "also": [],
+     "line": "Valérie Assermann—the beautiful Valérie she had been called for some thirty years—still retained a measure of good looks, although she was now thick-set, past middle-age and elaborately made-up.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Baron Assermann",
+     "also": [],
+     "line": "Baron Assermann had been confined to his bed for several weeks with heart trouble, and Valérie rearranged the pillows under his thin shoulders and asked him, rather absent-mindedly, how he was feeling, before proceeding to her boudoir.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Madame Assermann",
+     "also": [],
+     "line": "Then he returned to Madame Assermann and continued:",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Barrett",
+     "also": [],
+     "line": "“Mr. Barrett?",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Monsieur Leboc",
+     "also": [
+      "Leboc"
+     ],
+     "line": "He had no visitors except his friend, Leboc, who lived at Fontines.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Monsieur Formerie",
+     "also": [
+      "Formerie"
+     ],
+     "line": "Formerie, who’s conducting the inquiry, hopes to attract attention and get a Paris appointment.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Monsieur Vaucherel",
+     "also": [
+      "Vaucherel"
+     ],
+     "line": "…before Béchoux’s conversation with Jim Barnett, the cottage was still inhabited by a retired bookseller, old Vaucherel, who never left his little domain of flowers and vegetables except to browse in the bookstalls along the Paris quays.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Lovendale",
+     "also": [
+      "Miss Elizabeth Lovendale"
+     ],
+     "line": "He opened it and took out a visiting card pierced with four holes arranged in a lozenge and bearing the name: Miss Elizabeth Lovendale , with an address in blue pencil: Grand Hotel Vendôme, Paris .",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "King George",
+     "also": [],
+     "line": "Three months later there called upon Elizabeth Lovendale, then in London, a highly distinguished [ 60 ] gentleman, who assured her that he could lay hands on King George’s love-letter to great-grandmother Dorothy.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mère Denise",
+     "also": [],
+     "line": "“On the other hand, an old woman, Mère Denise, who was out gathering firewood, states that she was talking with the men when they first heard the screams.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Paul Erstein",
+     "also": [
+      "Monsieur Erstein",
+      "Erstein"
+     ],
+     "line": "Paul Erstein, an enthusiastic and regular player, held the bank.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Maxime Tuillier",
+     "also": [
+      "Monsieur Tuillier",
+      "Tuillier",
+      "Maxime"
+     ],
+     "line": "The fourth, Maxime Tuillier, was a younger, unmarried man in the same set.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Madame Fougeraie",
+     "also": [],
+     "line": "Barnett, let me introduce Madame Fougeraie—the wife of Monsieur Fougeraie, the engineer.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Monsieur Auvard",
+     "also": [
+      "Auvard"
+     ],
+     "line": "Barnett, turning to the three manufacturers who were talking together in low tones, went up to them and tapped Monsieur Auvard gently on the shoulder.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Monsieur Fougeraie",
+     "also": [],
+     "line": "Barnett, let me introduce Madame Fougeraie—the wife of Monsieur Fougeraie, the engineer.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Madam Fougeraie",
+     "also": [],
+     "line": "During Béchoux’s reconstruction of what had happened, Madam Fougeraie had got up and come over to where the two men stood.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Alexandre Vernisson",
+     "also": [
+      "Monsieur Vernisson",
+      "Madame Vernisson"
+     ],
+     "line": "Two minutes later Monsieur Vernisson was ushered in.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Abbé Dessole",
+     "also": [],
+     "line": "Béchoux, accompanied by Barnett, entered the latter building, walked straight into the dining-room and there presented his friend to the Abbé Dessole.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mademoiselle Angélique",
+     "also": [
+      "Angélique"
+     ],
+     "line": "“Eighteen years ago Alexandre Vernisson, who was then already a traveller in pins, met here, in Vaneuil, a girl called Angélique, the little dressmaker of the village.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Baron de Gravières",
+     "also": [],
+     "line": "Luckily, the only person who heard my shouting was my neighbor, Baron de Gravières.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Madame Honorine",
+     "also": [],
+     "line": "“So, each year, Monsieur Vernisson plans his rounds so as to call at Vaneuil in his gig, unknown to Madame Honorine.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Monsieur Quatre-Mars",
+     "also": [],
+     "line": "This man, he said, was a traveller in pins, known in Vaneuil as Monsieur Quatre-Mars, because he was in the habit of coming each year on the Fourth of March.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Monsieur Gassire",
+     "also": [
+      "Gassire",
+      "Monsieur Nicolas Gassire"
+     ],
+     "line": "Gassire’s economy led him to do without a servant.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Monsieur Touffémont",
+     "also": [],
+     "line": "On the second dwelt Monsieur Touffémont, an ex-Cabinet Minister.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Nigger Boys",
+     "also": [
+      "Boys"
+     ],
+     "line": "…the Béchoux-Barnett [ 11 ] cases was always either their apparent insolubility ( e.g. , the Disappearance of the Twelve Little Nigger Boys) or the fact that they seemed solved at the outset (as in the case of the Man with the Gold Teeth).",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mademoiselle Haveline",
+     "also": [],
+     "line": "The top floor was partitioned off into two flatlets, occupied by Mademoiselle Legoffier, the typist, and Mademoiselle Haveline, who taught the flute.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Madame Alain",
+     "also": [],
+     "line": "It’s the concierge, Madame Alain.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mademoiselle Legoffier",
+     "also": [],
+     "line": "The top floor was partitioned off into two flatlets, occupied by Mademoiselle Legoffier, the typist, and Mademoiselle Haveline, who taught the flute.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Monsieur Béchoux",
+     "also": [],
+     "line": "Why don’t you ask him, Monsieur Béchoux, what his game’s been up here all this week, questioning the two of us and poking his nose everywhere?",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Thérèse Saint-Prix",
+     "also": [
+      "Professor Saint-Prix",
+      "Mademoiselle Saint-Prix",
+      "Thérèse"
+     ],
+     "line": "He rang up on Monday morning to say there was going to be an inquest at Beauvray—Professor Saint-Prix, the scientist, had been killed by falling into the stream at the bottom of his garden.”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Madame Lenormand",
+     "also": [],
+     "line": "“Almost as soon as they had got Madame Lenormand to bed, and were breaking the news of her father’s death to Thérèse Saint-Prix, Louis Lenormand arrived in his car, driving like a fury.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Monsieur Lenormand",
+     "also": [],
+     "line": "And what the maid heard was Monsieur Lenormand switching off his light when he really went to bed at last.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Cécile",
+     "also": [],
+     "line": "His wife, Cécile, is a delicate, beautiful girl.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Doctor Desportes",
+     "also": [],
+     "line": "They were met outside the house by Doctor Desportes, who announced:",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Alescar",
+     "also": [],
+     "line": "The opposite bank of the river was the property of the d’Alescar family, and on it, about forty yards away from where Béchoux stood with Cazévon, rose a rubble wall, glistening with moisture and forming a kind of dam.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Georges Cazévon",
+     "also": [
+      "Monsieur Georges Cazévon",
+      "Monsieur Cazévon",
+      "Cazévon"
+     ],
+     "line": "Georges Cazévon was a rich manufacturer of about forty—handsome in a florid style, and not without a certain animal attraction.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Jean",
+     "also": [],
+     "line": "Jean and I were driven out of our home and were taken in by our uncle, who lived in this very house, and was himself far from wealthy.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Comte",
+     "also": [],
+     "line": "It is especially important that [ 166 ] you should call on Mademoiselle d’Alescar, the young Comte’s sister, and the last surviving member of the family.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Elizabeth",
+     "also": [],
+     "line": "Elizabeth took counsel with her brothers, the renowned provision merchants.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Gréaume",
+     "also": [],
+     "line": "For example, do you know a man called Gréaume, who is the Guéret newsagent, and was at one time an accountant in your factory?”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Olga Vaubant",
+     "also": [
+      "Madame Olga",
+      "Olga"
+     ],
+     "line": "Olga Vaubant is a superb artiste.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Del Prego",
+     "also": [
+      "Signor Del Prego"
+     ],
+     "line": "“May I present Del Prego, my gym instructor?",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Turk",
+     "also": [],
+     "line": "But they never managed to lay hands on the assassin, nor on the Turk.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Ben-Vali",
+     "also": [],
+     "line": "Well, one evening, on a day when Ben-Vali had called several times at his flat, Saurois came back from the theatre and found his father stabbed to death, and all his jewels gone.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Albert",
+     "also": [],
+     "line": "Without further hesitation, Béchoux took up the telephone and called up one, Albert, who was the right-hand man of the chief.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Count Avernoff",
+     "also": [],
+     "line": "It was established that the man who killed him was brought to his place and hidden by a Count Avernoff, a Russian, who wore an astrakhan cap and a long overcoat.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Madame Béchoux",
+     "also": [],
+     "line": "If it weren’t for her profession, Olga would still be Madame Béchoux.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Madame Veraldy",
+     "also": [
+      "Veraldy"
+     ],
+     "line": "Nor did there seem any possible doubt that the man who had been observed talking with Madame Veraldy in the Bois was indeed Desroques.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Constable Rimbourg",
+     "also": [
+      "Monsieur Rimbourg"
+     ],
+     "line": "Two days later, Sylvestre, the general’s rotund man-servant, gravely ushered Béchoux and Constable Rimbourg into the drawing-room.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Christiane",
+     "also": [],
+     "line": "He testified to having frequently [ 232 ] spoken disparagingly about him to Christiane, who had invariably refrained from comment.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Sister Anne",
+     "also": [],
+     "line": "Now, while Béchoux crouched, like Sister Anne, at his window, and kept watch on the square, the general would come in and sit near him.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  }
+ ]
+}

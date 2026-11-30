@@ -1,0 +1,807 @@
+{
+ "slug": "the-devils-dictionary",
+ "rank": 216,
+ "built": "2026-11-30",
+ "pg": 972,
+ "title": "The Devil's Dictionary",
+ "author": "Ambrose Bierce",
+ "blurb": "\"The Devil's Dictionary\" by Ambrose Bierce is a satirical dictionary written over three decades and published in complete form in 1911. This lexicon offers humorous and biting definitions of common words, transforming ordinary language into sharp social commentary.",
+ "genres": [
+  "Humour"
+ ],
+ "minutes": 263,
+ "short": "The Devil's Dictionary",
+ "chapters": 25,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Father Gassalasca Jape",
+     "also": [],
+     "line": "Its origin is related as follows by the ingenious Father Gassalasca Jape, S.J.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "General Sense",
+     "also": [],
+     "line": "O, I love to hear That word make clear Humanity's General Sense of Things.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Samuel Johnson",
+     "also": [],
+     "line": "Dr. Samuel Johnson beautifully said of another author's ideas that they were \"concatenated without abruption.\"",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Dr. Jamrach Holobom",
+     "also": [],
+     "line": "The word seems to be somewhat loosely used in Dr. Jamrach Holobom's translation of the following lines from the Dies Irae :",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Professor Graybill",
+     "also": [],
+     "line": "Professor Graybill, whose clerky erudition and profound knowledge of Greek give his opinion great weight, has averaged all the estimates, and makes the number twenty-seven—a judgment that would be entirely conclusive if Professor Graybill…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "M. Bobe",
+     "also": [],
+     "line": "Anita M. Bobe",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir James Merivale",
+     "also": [],
+     "line": "Sir James Merivale",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Dr. Dolabelly Gak",
+     "also": [],
+     "line": "By the learned Dr. Dolabelly Gak it is believed to have been a term of satisfaction, implying the highest possible degree of mental tranquillity.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Professor Groke",
+     "also": [],
+     "line": "Professor Groke, on the contrary, thinks it expressed an emotion of tumultuous delight, because it so frequently occurs in combination with the word jod or god , meaning \"joy.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Dr. Jeremiah Blenn",
+     "also": [],
+     "line": "When the process is imperfect, vices are evolved instead—a circumstance from which that wicked writer, Dr. Jeremiah Blenn, infers that the ladies are the greater sufferers from dyspepsia.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Sir Lavender Portwine",
+     "also": [],
+     "line": "Sir Lavender Portwine, in favor at court, Was wroth at his master, who'd kissed Lady Port.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lady Port",
+     "also": [],
+     "line": "Sir Lavender Portwine, in favor at court, Was wroth at his master, who'd kissed Lady Port.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "State",
+     "also": [],
+     "line": "Megaceph, chosen to serve the State In the halls of legislative debate, One day with all his credentials came To the capitol's door and announced his name.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Death",
+     "also": [],
+     "line": "As Death was a-riding out one day, Across Mount Carmel he took his way, Where he met a mendicant monk, Some three or four quarters drunk, With a holy leer and a pious grin, Ragged and fat and as saucy as sin, Who held out his hands and…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Franklin",
+     "also": [],
+     "line": "It is the same thing as lightning, and its famous attempt to strike Dr. Franklin is one of the most picturesque incidents in that great and good man's career.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Monsieur Franqulin",
+     "also": [],
+     "line": "\"Monsieur Franqulin, inventor of electricity.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Adam",
+     "also": [],
+     "line": "The Dullards came in with Adam, and being both numerous and sturdy have overrun the habitable world.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Pharaoh",
+     "also": [],
+     "line": "One of the forms of moral suasion by which Pharaoh was besought to favor the Israelities was a plague of frogs, but Pharaoh, who liked them fricasees , remarked, with truly oriental stoicism, that he could stand it as long as the frogs and…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Prior",
+     "also": [],
+     "line": "…the friar got hold of its tail, And steered it within the pale Of the monastery gray, Where the beast was stabled and fed With barley and oil and bread Till fatter it grew than the fattest friar, And so in due course was appointed Prior.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Schliemann",
+     "also": [],
+     "line": "Skeptical persons have doubted Homer's authorship of the work, but the learned, ingenious and industrious Dr. Schliemann has set the question forever at rest by uncovering the bones of the slain frogs.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Father Secchi",
+     "also": [],
+     "line": "In 1640 Father Secchi saw one in a cemetery near Florence and frightened it away with the sign of the cross.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Professor Brayfugle",
+     "also": [],
+     "line": "In his great work on Divergent Lines of Racial Evolution , the learned Professor Brayfugle argues from the prevalence of this gesture —the shrug—among Frenchmen, that they are descended from turtles and it is simply a survival of the habit…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Professor Howison",
+     "also": [
+      "Howison"
+     ],
+     "line": "According to Professor Howison, of the California State University, Hebrews are heathens.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "White Man",
+     "also": [],
+     "line": "The Savage concurred, and that weapon interred, With imposing rites, in the White Man's head.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Father Aldrovinus",
+     "also": [],
+     "line": "…to whether Omniscience could part an object into three halves; and the pious Father Aldrovinus publicly prayed in the cathedral at Rouen that God would demonstrate the affirmative of the proposition in some signal and unmistakable way…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Dr. Mary Walker",
+     "also": [],
+     "line": "…introducing it into the play of \"Othello\" is an anachronism: Desdemona dried her nose with her skirt, as Dr. Mary Walker and other reformers have done with their coattails in our own day—an evidence that revolutions sometimes go backward.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "M. Pasteur",
+     "also": [],
+     "line": "…marvelous functional methods of converting a hard-boiled egg into religious contrition, or a cream-puff into a sigh of sensibility—these things have been patiently ascertained by M. Pasteur, and by him expounded with convincing lucidity.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Professor Dam",
+     "also": [],
+     "line": "…I believe, Delectatio Demonorum (John Camden Hotton, London, 1873) this view of the sentiments receives a striking illustration; and for further light consult Professor Dam's famous treatise on Love as a Product of Alimentary Maceration .",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Professor Tyndall",
+     "also": [],
+     "line": "Heat, says Professor Tyndall, is a mode Of motion, but I know now how he's proving His point; but this I know—hot words bestowed With skill will set the human fist a-moving, And where it stops the stars burn free and wild.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Rockefeller",
+     "also": [],
+     "line": "Mr. Rockefeller did not discover the hog, but it is considered his by right of resemblance.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Twiddle",
+     "also": [],
+     "line": "Down upon the middle Of his legs fell Twaddle And astonished Mr. Twiddle, Who began to lift his noddle.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Mumble",
+     "also": [],
+     "line": "Dumble was an ignoramus, Mumble was for learning famous.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Sycophas Chrysolater",
+     "also": [],
+     "line": "…accepted standards being artificial, arbitrary and fallacious; for, as \"Sir Sycophas Chrysolater\" in the play has justly remarked, \"the true use and function of property (in whatsoever it consisteth—coins, or land, or houses, or…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Thomas Brewbold",
+     "also": [],
+     "line": "The chief element of success; \"for whereas,\" saith Sir Thomas Brewbold, \"there is but one way to do nothing and divers way to do something, whereof, to a surety, only one is the right way, it followeth that he who from indecision standeth…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "General Grant",
+     "also": [],
+     "line": "\"Your prompt decision to attack,\" said General Grant on a certain occasion to General Gordon Granger, \"was admirable; you had but five minutes to make up your mind in.\"",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "General Gordon Granger",
+     "also": [],
+     "line": "\"Your prompt decision to attack,\" said General Grant on a certain occasion to General Gordon Granger, \"was admirable; you had but five minutes to make up your mind in.\"",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "M. Gokul",
+     "also": [],
+     "line": "Apuleius M. Gokul",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Lord Decreed",
+     "also": [],
+     "line": "…as they wended their way To chapel, engaged in colloquial fray— An earnest logomachy, bitter as gall, Concerning poor Adam and what made him fall. \"'Twas Predestination,\" cried one—\"for the Lord Decreed he should fall of his own accord.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Dr. Gunsaulus",
+     "also": [],
+     "line": "Many eminent investigators do not class the soul as an in'ard, but that acute observer and renowned authority, Dr. Gunsaulus, is persuaded that the mysterious organ known as the spleen is nothing less than our immortal part.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Dr. Jocolpus Bumer",
+     "also": [],
+     "line": "This is the origin of the letter, as expounded by the renowned Dr. Jocolpus Bumer, of the University of Belgrade, who established his conclusions on the subject in a work of three quarto volumes and committed suicide on being reminded that…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Dr. Snedeker",
+     "also": [],
+     "line": "The form of the letter was originally precisely that of our H, but the erudite Dr. Snedeker explains that it was altered to its present shape to commemorate the destruction of the great temple of Jarute by an earthquake, circa 730 B.C.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Knights Jawy",
+     "also": [],
+     "line": "Brave Knights Kennelers then shall be, Noble Knights of the Golden Flea, Knights of the Order of St. Steboy, Knights of St. Gorge and Sir Knights Jawy.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Shakespeare",
+     "also": [],
+     "line": "At one time hag was not a word of reproach: Drayton speaks of a \"beautiful hag, all smiles,\" much as Shakespeare said, \"sweet wench.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Milton",
+     "also": [],
+     "line": "Milton says it was invented by the devil to dispel angels with, and this opinion seems to derive some support from the scarcity of angels.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Dr. Meir Witchell",
+     "also": [],
+     "line": "Dr. Meir Witchell holds that the infectious character of laughter is due to the instantaneous fermentation of sputa diffused in a spray.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mrs. Silcox",
+     "also": [],
+     "line": "It should be explained that Mrs. Silcox does not undertake to teach pronunciation of the Greek and Latin tongues.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Dr. Jordan",
+     "also": [],
+     "line": "Some suppose it to have been the whale, but that distinguished ichthyologer, Dr. Jordan, of Stanford University, maintains with considerable heat that it was a species of gigantic Tadpole ( Thaddeus Polandensis ) or Polliwig— Maria…",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Rev. John",
+     "also": [],
+     "line": "The name of the Rev. John Satan has been suggested as a suitable recipient by a lover of consistency, who points out that Professor Harry Thurston Peck has long enjoyed the advantage of a degree.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Professor Harry Thurston Peck",
+     "also": [],
+     "line": "The name of the Rev. John Satan has been suggested as a suitable recipient by a lover of consistency, who points out that Professor Harry Thurston Peck has long enjoyed the advantage of a degree.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Major Premise",
+     "also": [],
+     "line": "Major Premise : Sixty men can do a piece of work sixty times as quickly as one man.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Lord Hartisan",
+     "also": [],
+     "line": "In American society, an English tourist above the state of a costermonger, as, lord 'Aberdasher, Lord Hartisan and so forth.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Miss Sallie Ann Splurge",
+     "also": [],
+     "line": "Miss Sallie Ann Splurge, of her own accord, Wedded a wandering English lord— Wedded and took him to dwell with her \"paw,\" A parent who throve by the practice of Draw.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Lord Cadde",
+     "also": [],
+     "line": "Lord Cadde I don't hesitate to declare Unworthy the father-in-legal care Of that elderly sport, notwithstanding the truth That Cadde had renounced all the follies of youth; For, sad to relate, he'd arrived at the stage Of existence that's…",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Splurge",
+     "also": [],
+     "line": "Re-outfitted thus, Mr. Splurge without fear Began as Lord Splurge his recouping career.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Lord Splurge",
+     "also": [],
+     "line": "Re-outfitted thus, Mr. Splurge without fear Began as Lord Splurge his recouping career.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Lady Cadde Fell",
+     "also": [],
+     "line": "For, smit with his Old World ways, Lady Cadde Fell—suffering Caesar!—in love with her dad!",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Professor Newcomb",
+     "also": [],
+     "line": "For example, Bragellos avers their anatomical identity with Man, but Professor Newcomb says they are more like the hill tribes of Vermont.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Moses",
+     "also": [],
+     "line": "There have been famous babes; for example, little Moses, from whose adventure in the bulrushes the Egyptian hierophants of seven centuries before doubtless derived their idle tale of the child Osiris being preserved on a floating lotus…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Nature",
+     "also": [],
+     "line": "Enough collected (but no more, For niggard Nature hoards her store) He kneaded it to flexible clay, While Nick unseen threw some away.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Prime Minister",
+     "also": [],
+     "line": "Forty of these he named the Party of Opposition and had his Prime Minister carefully instruct them in their duty of opposing every royal measure.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Ghargaroo",
+     "also": [],
+     "line": "The King of Ghargaroo, who had been abroad to study the science of government, appointed one hundred of his fattest subjects as members of a parliament to make laws for the collection of revenue.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Roman",
+     "also": [],
+     "line": "Of Roman history, great Niebuhr's shown 'Tis nine-tenths lying.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Edward Bok",
+     "also": [],
+     "line": "No successor worthy of the title has appeared, though Mr. Edward Bok, of The Ladies' Home Journal , is much respected for the purity and sweetness of his personal character.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Archbishop",
+     "also": [],
+     "line": "\"What is your religion my son?\" inquired the Archbishop of Rheims.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Eve",
+     "also": [],
+     "line": "When Adam long ago in Cupid's awful court (For Cupid ruled ere Adam was invented) Sued for Eve's favor, says an ancient law report, He stood and pleaded unhabilimented.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Rochebriant",
+     "also": [],
+     "line": "\"What!\" interrupted Rochebriant; \"eating dinner in a drawing-room?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Debs",
+     "also": [],
+     "line": "Mr. Debs is a redundant citizen.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Sir Abednego Bink",
+     "also": [],
+     "line": "…was once universally believed to be derived directly from the will of God; and this is still sometimes affirmed in partibus infidelium outside the enlightened realms of Democracy; as the well known lines of Sir Abednego Bink, following:",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Dr. Drigge",
+     "also": [],
+     "line": "According to the learned Dr. Drigge, however, the letters originally meant nothing more than reductus in pulvis .",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Mr. Clark",
+     "also": [
+      "Clark"
+     ],
+     "line": "Pretty soon a neighbor came in and seeing Clark, said:",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mikado",
+     "also": [],
+     "line": "When the great Gichi-Kuktai was Mikado he condemned to decapitation Jijiji Ri, a high officer of the Court.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mr. Joy",
+     "also": [
+      "Joy"
+     ],
+     "line": "Joy were standing near the Peace Monument, in Washington, discussing the question, Is success a failure?",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mr. Percival Pollard",
+     "also": [
+      "Mr. Pollard"
+     ],
+     "line": "One evening Mr. Rudolph Block, of New York, found himself seated at dinner alongside Mr. Percival Pollard, the distinguished critic.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Vasquez",
+     "also": [],
+     "line": "San Jose was at that time believed to be haunted by the visible spirit of a noted bandit named Vasquez, who had been hanged there.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "General Miles",
+     "also": [],
+     "line": "While the Admiral was digesting this hasty meal of philosophy General Miles passed in review, a spectacle of impressive dignity.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Admiral",
+     "also": [],
+     "line": "While the Admiral was digesting this hasty meal of philosophy General Miles passed in review, a spectacle of impressive dignity.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "General Barry",
+     "also": [],
+     "line": "The next day he met General Barry, who said:",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Col. Bryan",
+     "also": [],
+     "line": "Col. Bryan had the talent (For the busted man is him) And it shot him up right gallant Till his head begun to swim.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Miss Charlotte",
+     "also": [],
+     "line": "With lifted hands Miss Charlotte stands, Good-Lording and O-mying, Her rheumatism forgotten quite, Her fat with anger frying.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mr. Rudolph Block",
+     "also": [],
+     "line": "One evening Mr. Rudolph Block, of New York, found himself seated at dinner alongside Mr. Percival Pollard, the distinguished critic.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mr. Clarke",
+     "also": [],
+     "line": "The boys did not have any fun out of Mr. Clarke, who looked at the body and, with the non-committal expression to which he owes so much of his political preferment, went away.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "General Wotherspoon",
+     "also": [],
+     "line": "General Wotherspoon did not deign to reply, but walked away.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "David",
+     "also": [],
+     "line": "No, David served not Naked Truth when he Struck that sledge-hammer blow at all his race; Nor did he hit the nail upon the head: For reason shows that it could never be, And the facts contradict him to his face.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Miss Russell",
+     "also": [
+      "Miss Lillian Russell"
+     ],
+     "line": "Public attention was once somewhat diverted from this garment to Miss Lillian Russell's refusal to wear it, and many were the conjectures as to her motive, the guess of Miss Pauline Hall showing a high order of ingenuity and sustained…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Republicans",
+     "also": [],
+     "line": "Now, the Republicans, who all Are saints, began at once to bawl Against his competition; so There was a devil of a go!",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Dr. Brownrigg",
+     "also": [],
+     "line": "In the alphabet whence ours comes it had the form of the rude corkscrew of the period, and when it stood alone (which was more than the Phoenicians could always do) signified Tallegal , translated by the learned Dr. Brownrigg, \"tanglefoot.\"",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Lord Monboddo",
+     "also": [],
+     "line": "The tailed men described by Lord Monboddo are now generally regarded as a product of an imagination unusually susceptible to influences generated in the golden age of our pithecan past.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Sir Thomas Holt",
+     "also": [],
+     "line": "His exact words were: \"Sir Thomas Holt hath taken a cleaver and stricken his cook upon the head, so that one side of the head fell upon one shoulder and the other side upon the other shoulder.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Madame Blavatsky",
+     "also": [],
+     "line": "The greatest and fattest of recent Theosophists was the late Madame Blavatsky, who had no cat.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Miss Hall",
+     "also": [],
+     "line": "It was Miss Hall's belief that nature had not endowed Miss Russell with beautiful legs.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Dr. Huggyns",
+     "also": [],
+     "line": "…long tenanted it is considered no sin to break them open and rifle them, the famous Egyptologist, Dr. Huggyns, explaining that a tomb may be innocently \"glened\" as soon as its occupant is done \"smellynge,\" the soul being then all exhaled.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Judge Lynch",
+     "also": [],
+     "line": "That the legitimate relation of the tree to justice was no discovery of Judge Lynch (who, indeed, conceded it no primacy over the lamp-post and the bridge-girder) is made plain by the following passage from Morryster, who antedated him by…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Locke",
+     "also": [],
+     "line": "Its nature and laws have been exhaustively expounded by Locke, who rode a house, and Kant, who lived in a horse.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Sheik",
+     "also": [],
+     "line": "\"O servant of the Prophet,\" said the Sheik of the Imperial Chibouk to the Mamoosh of the Invincible Army, \"how many unconquerable soldiers have we in arms?\"",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Sir Boyle Roche",
+     "also": [],
+     "line": "In recent times ubiquity has not always been understood—not even by Sir Boyle Roche, for example, who held that a man cannot be in two places at once unless he is a bird.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  }
+ ]
+}

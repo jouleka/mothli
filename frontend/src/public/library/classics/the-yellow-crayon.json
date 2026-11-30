@@ -1,0 +1,502 @@
+{
+ "slug": "the-yellow-crayon",
+ "rank": 119,
+ "built": "2026-11-30",
+ "pg": 1849,
+ "title": "The Yellow Crayon",
+ "author": "E. Phillips Oppenheim",
+ "blurb": "\"The Yellow Crayon\" by E. Phillips Oppenheim is a novel likely written in the early 20th century. The story introduces Mr. Sabin, a man of apparent prominence who is engulfed in a mysterious and troubling circumstance—the disappearance of his wife, the Duchess of Souspennier.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 312,
+ "short": "The Yellow Crayon",
+ "chapters": 43,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Sabin",
+     "also": [],
+     "line": "Mr. Sabin is a cosmopolitan of English proclivities.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Duson",
+     "also": [],
+     "line": "“Duson.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Peterson",
+     "also": [],
+     "line": "“You were Mrs. Peterson’s servant, Duson, before you were mine!”",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mr. Skinner",
+     "also": [],
+     "line": "An elevator transported them to the twelfth floor in little more than as many seconds, and Mr. Skinner ushered his visitor into a somewhat bare-looking office, smelling strongly of stale tobacco smoke.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Horser",
+     "also": [
+      "Horser"
+     ],
+     "line": "Mr. Horser did not immediately reply, but he accepted the glass which the waiter brought him, and after a moment’s hesitation drained its contents.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Lady Carey",
+     "also": [
+      "Lady Muriel Carey"
+     ],
+     "line": "I ask you, Lady Carey, to remember the last time when chance brought you and me together.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Lucille",
+     "also": [],
+     "line": "But here at least Mr. Sabin’s incognito had been unavailing, for he had stayed at the hotel several times—as he remembered with an odd little pang—with Lucille, and the head-waiter, with a low bow, ushered them to their table.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Felix",
+     "also": [],
+     "line": "“To Felix, “No 27, Rue de St. Pierre, “Avenue de L’Opera, Paris.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Duke Souspennier",
+     "also": [
+      "Souspennier"
+     ],
+     "line": "“On Friday last,” Mr. Sabin said, “at four o’clock, the Duchess of Souspennier, whose picture I will presently show you, left the Holland House Hotel for the New York, New Haven & Hartford Depot, presumably for her home at Lenox, to which…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Mace",
+     "also": [
+      "Mace"
+     ],
+     "line": "“Here is the despatch, Mr. Mace,” he said, “and here is the translation.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Helene",
+     "also": [],
+     "line": "“To be the most beautiful peeress in England is perhaps for Helene a happier fate than to be the first queen of a new dynasty.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Lord Camperdown",
+     "also": [],
+     "line": "Lord Camperdown asked courteously.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mr. Brott",
+     "also": [
+      "Brott"
+     ],
+     "line": "The Princess de Catelan is here, and I am expecting also Mr. Brott, the Home Secretary—our one great politician, you know.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Lord Kilbrooke",
+     "also": [],
+     "line": "I happened to be the only man available who could do the work when Lord Kilbrooke died.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Lady Camperdown",
+     "also": [],
+     "line": "“Your UNCLE, Lady Camperdown,” he said, “is delightful.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Countess Radantz",
+     "also": [],
+     "line": "“I shall never, be able to believe,” he said, “that the Countess Radantz was able to do more than support existence in a small American town—without society, with no scope for her ambitions, detached altogether from the whole civilized…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Sir George Nomsom",
+     "also": [],
+     "line": "“Do you remember the old days, when you were a very timid young secretary of Sir George Nomsom, and I was a maid-of-honour at the Viennese Court?",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Lord Robert",
+     "also": [
+      "Lord Robert Foulkes"
+     ],
+     "line": "Lord Robert Foulkes was a small young man, very carefully groomed, nondescript in appearance.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Radical",
+     "also": [],
+     "line": "“He came to us because my husband is one of the few Radical peers.”",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "General Dolinski",
+     "also": [],
+     "line": "Felix was standing out from the next table whilst his hand was being played by General Dolinski, his partner.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Professor Penningram",
+     "also": [],
+     "line": "“Professor Penningram of Chicago will supply you too with an outfit.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Wolfendon",
+     "also": [],
+     "line": "“Well, I did hear Wolfendon chaffing him the other day about somebody,” she said.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Lady Carmarthen",
+     "also": [],
+     "line": "Lady Carmarthen is Wolfendon’s cousin, you know, and a very good friend of mine.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Saxe Leinitzer",
+     "also": [],
+     "line": "The Prince of Saxe Leinitzer twirled his heavy moustache and sank into a chair between the two women.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Captain Horton",
+     "also": [],
+     "line": "Captain Horton found his vis-a-vis a somewhat unsatisfactory companion.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Ferdinand",
+     "also": [],
+     "line": "But, after all, my dear Ferdinand, what of last night.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Lady Surbiton",
+     "also": [],
+     "line": "A really wicked woman, I once heard pious old Lady Surbiton call me!",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Dorset",
+     "also": [],
+     "line": "He has been going often to the Duchess of Dorset’s.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Grahame",
+     "also": [],
+     "line": "Don’t look at me as though I were insane, Grahame.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Mr. Letheringham",
+     "also": [],
+     "line": "“I suppose,” she said, “this means that you have refused Mr. Letheringham’s offer.”",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Emil Sachs",
+     "also": [
+      "Emil"
+     ],
+     "line": "…three steps from the court into which he had been directed, and pushed open the swing door, behind which Emil Sachs announced his desire to supply the world with dinners at eightpence and vin ordinaire at fourpence the small bottle.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Annette",
+     "also": [],
+     "line": "His steadfast gaze seemed to reduce Annette into a state of nervous panic.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Mr. Sahin",
+     "also": [],
+     "line": "“Nor I,” Mr. Sahin said softly.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Dr. Carson",
+     "also": [],
+     "line": "You should see Dr. Carson in Brook Street.”",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Baron Opperman",
+     "also": [],
+     "line": "“Without doubt,” Baron Opperman answered.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Mr. Hertz",
+     "also": [],
+     "line": "“Your Grace will, I trust, accept my most sincere apologies for disturbing you,” Mr. Hertz, the manager, said, rising and bowing at his entrance.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Herr Estentrauzen",
+     "also": [],
+     "line": "You procured from Emil a small quantity of the powder prepared according to the recipe of Herr Estentrauzen, and for which we paid him ten thousand marks.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "James",
+     "also": [],
+     "line": "“I imagine,” he said, “that I should be an embarrassing guest to you just now at, say the Mallborough, or even at the St. James.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Mr. Passmore",
+     "also": [
+      "Passmore"
+     ],
+     "line": "Passmore seated himself in an easy-chair and accepted the cigar which his host himself selected for him.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [
+    {
+     "name": "Hedley",
+     "also": [],
+     "line": "“If you are going to talk like that to me, Hedley,” he said, “the less you have to say the better.”",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [
+    {
+     "name": "Emperor",
+     "also": [],
+     "line": "Saxe Leinitzer, as you know, is a kingdom of its own, and, Lucille, I stand well with the Emperor.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Herr Krettingen",
+     "also": [],
+     "line": "…of this third order Lavinski died suddenly in the Hungarian House of Parliament, Herr Krettingen was involved in a duel, the result of which was assured beforehand, and Reginald Brott, the great English statesman, was ruined and disgraced.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    }
+   ]
+  }
+ ]
+}

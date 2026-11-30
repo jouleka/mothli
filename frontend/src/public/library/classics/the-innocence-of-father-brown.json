@@ -1,0 +1,700 @@
+{
+ "slug": "the-innocence-of-father-brown",
+ "rank": 46,
+ "built": "2026-11-30",
+ "pg": 204,
+ "title": "The Innocence of Father Brown",
+ "author": "G. K. Chesterton",
+ "blurb": "\"The Innocence of Father Brown\" by G. K. Chesterton is a collection of detective stories written in the early 20th century.",
+ "genres": [
+  "Mystery & crime",
+  "Short stories"
+ ],
+ "minutes": 318,
+ "short": "The Innocence of Father Brown",
+ "chapters": 11,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Father Brown",
+     "also": [
+      "Brown"
+     ],
+     "line": "Valentin had learned by his inquiries that morning that a Father Brown from Essex was bringing up a silver cross with sapphires, a relic of considerable value, to show some of the foreign priests at the congress.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Flambeau",
+     "also": [],
+     "line": "But in his best days (I mean, of course, his worst) Flambeau was a figure as statuesque and international as the Kaiser.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Valentin",
+     "also": [
+      "Valentin"
+     ],
+     "line": "For this was Valentin himself, the head of the Paris police and the most famous investigator of the world; and he was coming from Brussels to London to make the greatest arrest of the century.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Essex",
+     "also": [],
+     "line": "It was his friend of the Harwich train, the stumpy little cure of Essex whom he had warned about his brown paper parcels.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Dr. Simon",
+     "also": [
+      "Simon"
+     ],
+     "line": "He saw Dr. Simon, a typical French scientist, with glasses, a pointed brown beard, and a forehead barred with those parallel wrinkles which are the penalty of superciliousness, since they come through constantly elevating the eyebrows.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Neil O’Brien",
+     "also": [
+      "O’Brien",
+      "Mr. O’Brien"
+     ],
+     "line": "So long as Lady Margaret did not take the arm of that adventurer O’Brien, her father was quite satisfied; and she had not done so, she had decorously gone in with Dr. Simon.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Ivan",
+     "also": [],
+     "line": "These were, however, reassured by his confidential servant, Ivan, the old man with a scar, and a face almost as grey as his moustaches, who always sat at a table in the entrance hall—a hall hung with weapons.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lord Galloway",
+     "also": [],
+     "line": "He saw all the other pillars of the little party; he saw Lord Galloway, the English Ambassador—a choleric old man with a russet face like an apple, wearing the blue ribbon of the Garter.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Brayne",
+     "also": [],
+     "line": "Nobody could quite make out whether Mr. Brayne was an atheist or a Mormon or a Christian Scientist; but he was ready to pour money into any intellectual vessel, so long as it was an untried vessel.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lady Margaret",
+     "also": [
+      "Lady Margaret Graham"
+     ],
+     "line": "He saw her daughter, Lady Margaret Graham, a pale and pretty girl with an elfish face and copper-coloured hair.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lady Galloway",
+     "also": [],
+     "line": "When he bowed to the Ambassador’s family, Lord and Lady Galloway bent stiffly, and Lady Margaret looked away.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Irishman",
+     "also": [],
+     "line": "The length and grace of the Irishman’s stride enraged him as if he were a rival instead of a father; the moonlight maddened him.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Yankee",
+     "also": [],
+     "line": "He was left over the coffee with Brayne, the hoary Yankee who believed in all religions, and Valentin, the grizzled Frenchman who believed in none.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Louis Becker",
+     "also": [],
+     "line": "But, oddly enough, there was a twin brother of his, named Louis Becker, whom we had a great deal to do with.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "His quaint blending of Essex flatness with saintly simplicity continuously amused the Frenchman till the priest arrived (somehow) at Tottenham with all his parcels, and came back for his umbrella.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Ambassador",
+     "also": [],
+     "line": "When he bowed to the Ambassador’s family, Lord and Lady Galloway bent stiffly, and Lady Margaret looked away.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Margaret",
+     "also": [],
+     "line": "He was stung every sixty seconds with the thought that the scamp O’Brien might be signalling to Margaret somehow; he did not attempt to imagine how.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Neil",
+     "also": [],
+     "line": "Do you hate Neil so much as to put your own daughter—”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mr. Audley",
+     "also": [],
+     "line": "Mr. Audley, the chairman, was an amiable, elderly man who still wore Gladstone collars; he was a kind of symbol of all that phantasmal and yet fixed society.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Colonel Pound",
+     "also": [
+      "Pound"
+     ],
+     "line": "Mr. Audley still looked rather too bewildered to be really the man the empire wants; none of the company could say anything except the man of wood—Colonel Pound—who seemed galvanised into an unnatural life.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Lever",
+     "also": [
+      "Lever"
+     ],
+     "line": "The existing owner of the hotel was a Jew named Lever; and he made nearly a million out of it, by making it difficult to get into.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Chester",
+     "also": [],
+     "line": "The Duke of Chester, the vice-president, was a young and rising politician.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Jew",
+     "also": [],
+     "line": "The existing owner of the hotel was a Jew named Lever; and he made nearly a million out of it, by making it difficult to get into.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Sir Leopold",
+     "also": [
+      "Sir Leopold Fischer",
+      "Fischer"
+     ],
+     "line": "John Crook, journalist, had heard of that eminent City magnate; and it was not his fault if the City magnate had not heard of him; for in certain articles in The Clarion or The New Age Sir Leopold had been dealt with austerely.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Crook",
+     "also": [
+      "Crook"
+     ],
+     "line": "“Oh, don’t jump, Mr. Crook,” she called out in some alarm; “it’s much too high.”",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "James Blount",
+     "also": [
+      "Mr. Blount",
+      "Blount"
+     ],
+     "line": "With him was his brother-in-law, lately come from Canada, a big and rather boisterous young gentleman-farmer, with a yellow beard, by name James Blount.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Ruby",
+     "also": [],
+     "line": "“I think,” said Sir Leopold, with a supercilious smile, “that Ruby means a Socialist.”",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Colonel Adams",
+     "also": [],
+     "line": "Long before this revelation was complete the two big doors of the porch had opened in the middle, and Colonel Adams (father of the furry young lady) had come out himself to invite his eminent guest inside.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Socialist",
+     "also": [],
+     "line": "Neither, I assure you, does a Socialist mean a man who desires a social evening with the chimney-sweep.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Canadian",
+     "also": [],
+     "line": "The boisterous Canadian, Mr. Blount, was lifting his loud voice in applause, and the astonished financier his (in some considerable deprecation), when a knock sounded at the double front doors.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Adams",
+     "also": [],
+     "line": "I didn’t know, Miss Adams, that your Santa Claus was so modern as this.”",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Adams",
+     "also": [],
+     "line": "It was clever to come from Canada (with a Paris ticket, I suppose) just a week after Mrs. Adams died, when no one was in a mood to ask questions.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lord Amber",
+     "also": [],
+     "line": "Lord Amber went into wild society in a sort of chivalry; now he’s paying blackmail to the lowest vultures in London.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Captain Barillon",
+     "also": [],
+     "line": "Captain Barillon was the great gentleman-apache before your time; he died in a madhouse, screaming with fear of the “narks” and receivers that had betrayed him and hunted him down.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Isidore Smythe",
+     "also": [
+      "Mr. Smythe",
+      "Smythe"
+     ],
+     "line": "His name was Isidore Smythe; and I can see him still, with his little dark face, just coming up to the counter, making a jumping kangaroo out of five cigars.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Welkin",
+     "also": [
+      "Welkin"
+     ],
+     "line": "Just then, I heard Welkin say, ‘He shan’t have you, though.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Laura",
+     "also": [],
+     "line": "“Well, you must listen to the story first,” said Laura, persistently.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Angus",
+     "also": [],
+     "line": "But I came to think of him through two or three little things in the tale Mr. Angus told us.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Hope",
+     "also": [],
+     "line": "Mr. Smythe, however, made no allusion to the ultimate ground of their antagonism, but said simply and explosively, “Has Miss Hope seen that thing on the window?”",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Angus",
+     "also": [],
+     "line": "“The wedding-cake, Mrs. Angus,” he said.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Catholic",
+     "also": [],
+     "line": "With him also was the more insignificant figure of the priest from the neighbouring Roman Church; for the colonel’s late wife had been a Catholic, and the children, as is common in such cases, had been trained to follow her.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lord Glengyle",
+     "also": [],
+     "line": "By then the body of Lord Glengyle (if it was the body) had lain for some time in the little churchyard on the hill.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Inspector Craven",
+     "also": [],
+     "line": "The great door was opened by Flambeau himself, who had with him a lean man with iron-grey hair and papers in his hand: Inspector Craven from Scotland Yard.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. Craven",
+     "also": [],
+     "line": "“Well,” said Flambeau, “you just listen to the list of things Mr. Craven has found in the house.”",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Dr. Harris",
+     "also": [],
+     "line": "“In that case, Dr. Harris,” said Flambeau, “we might as well walk round at the back by the end of the conservatory.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Quinton",
+     "also": [],
+     "line": "He’s a dirty little scamp, though he is Mrs. Quinton’s brother, and she’s as fine a woman as ever walked.”",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Quinton",
+     "also": [],
+     "line": "The first of these two rooms was the study in which the celebrated Mr. Quinton wrote his wild Oriental poems and romances.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Atkinson",
+     "also": [],
+     "line": "“Make it up with Mr. Atkinson, my friend,” he said.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Doctor Harris",
+     "also": [],
+     "line": "“What do you mean?” asked Doctor Harris, with a frowning stare.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Prince Saradine",
+     "also": [],
+     "line": "It was opened by a butler of the drearier type—long, lean, grey and listless—who murmured that Prince Saradine was from home at present, but was expected hourly; the house being kept ready for him and his guests.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Paul",
+     "also": [
+      "Prince Paul Saradine",
+      "Prince Paul"
+     ],
+     "line": "Mr. Paul, the butler, also had a faintly foreign air, but he was in tongue and training English, as are many of the most polished men-servants of the cosmopolitan nobility.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Norfolk",
+     "also": [],
+     "line": "The little priest was so much the essence of those Eastern flats; he had a face as round and dull as a Norfolk dumpling; he had eyes as empty as the North Sea; he had several brown paper parcels, which he was quite incapable of collecting.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Anthony",
+     "also": [],
+     "line": "This latter lady went by the name of Mrs. Anthony, but she spoke with a slight Italian accent, and Flambeau did not doubt that Anthony was a Norfolk version of some more Latin name.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Captain Stephen Saradine",
+     "also": [
+      "Captain Stephen",
+      "Mr. Stephen"
+     ],
+     "line": "Captain Stephen was a ne’er-do-well, apparently, and had drained his benevolent brother of hundreds and thousands; forced him to fly from fashionable life and live quietly in this retreat.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Wilfred Bohun",
+     "also": [
+      "Rev. Wilfred Bohun",
+      "Reverend Wilfred",
+      "Rev. Wilfred",
+      "Wilfred"
+     ],
+     "line": "Wilfred Bohun was very devout, and was making his way to some austere exercises of prayer or contemplation at dawn.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Greenford",
+     "also": [],
+     "line": "“The blacksmith is away at Greenford,” said Wilfred quietly; “the time of his return is unsettled.”",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Gibbs",
+     "also": [
+      "Gibbs"
+     ],
+     "line": "In this place half an hour afterwards he was found by Gibbs, the village cobbler, who had been sent for him in some haste.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Bohun",
+     "also": [],
+     "line": "“Mr. Bohun,” said the doctor in a low voice, “metaphors literally fail me.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Roman",
+     "also": [],
+     "line": "It was a ponderous, yellow face, at once sunken and swollen, with a hawk-like nose and heavy lids—a face of a wicked Roman emperor, with, perhaps, a distant touch of a Chinese emperor.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Colonel Bohun",
+     "also": [],
+     "line": "But in an instant Colonel Bohun had recovered his own cruel good humour and laughed, showing two dog-like front teeth under his yellow moustache.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Joe",
+     "also": [],
+     "line": "“When I went into the church this morning I found a madman praying there—that poor Joe, who has been wrong all his life.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Simeon",
+     "also": [],
+     "line": "Everyone turned round and peered at the pathway which wound across the plain below, along which was indeed walking, at his own huge stride and with a hammer on his shoulder, Simeon the smith.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Inspector",
+     "also": [],
+     "line": "If I were a heathen, Mr. Inspector, I would let you walk on to your downfall.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Queen Anne",
+     "also": [],
+     "line": "The Bohuns had been Mohocks under Queen Anne and Mashers under Queen Victoria.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Queen Victoria",
+     "also": [],
+     "line": "The Bohuns had been Mohocks under Queen Anne and Mashers under Queen Victoria.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Barnes",
+     "also": [],
+     "line": "“I won’t ask you, Mr. Barnes,” he said, “whether you know anything about what has happened here.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Colonel Norman Bohun",
+     "also": [],
+     "line": "But I must go through the form of arresting you in the King’s name for the murder of Colonel Norman Bohun.”",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Kalon",
+     "also": [],
+     "line": "The man who called himself Kalon was a magnificent creature, worthy, in a physical sense, to be the pontiff of Apollo.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Apollo",
+     "also": [],
+     "line": "But if he had been as splendid as Apollo no one would have looked at him at that moment.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Pauline Stacey",
+     "also": [
+      "Miss Pauline",
+      "Pauline"
+     ],
+     "line": "For Pauline Stacey, the elder, was actually the heiress of a crest and half a county, as well as great wealth; she had been brought up in castles and gardens, before a frigid fierceness (peculiar to the modern woman) had driven her to what…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Miss Joan Stacey",
+     "also": [
+      "Miss Joan"
+     ],
+     "line": "If Miss Joan Stacey was a criminal, she was a cool one.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Joan",
+     "also": [],
+     "line": "How far Joan, her sister and partner, shared this slightly prosaic idealism no one could be very sure.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Miss Stacey",
+     "also": [],
+     "line": "There was one thing about that will that I think nobody noticed: although it was unfinished and without signature, the other Miss Stacey and some servant of hers had already signed it as witnesses.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Clare",
+     "also": [],
+     "line": "I’ve seen a memorial to General St. Clare in Westminster Abbey.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Paul",
+     "also": [],
+     "line": "That was all Paul, the butler, would say, and Paul was obviously a partisan.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Major Murray",
+     "also": [
+      "Murray"
+     ],
+     "line": "What struck our friend the diarist most was his special disposition to discuss matters with Major Murray; but, indeed, such a selection, so long as it was not marked, was in no way unnatural.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Captain Keith",
+     "also": [],
+     "line": "In the luckless and unsupported regiment which made that rash attempt at the Black River there was a certain Captain Keith, who was at that time engaged to St. Clare’s daughter, and who afterwards married her.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Colonel Clancy",
+     "also": [],
+     "line": "This latter was a certain Colonel Clancy, a big bull of an Irishman; and it would seem that he died almost as much of rage as of bullets.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Espado",
+     "also": [],
+     "line": "It was managed by my old friend Espado; he was the bright-clad fop, whose hook nose got him called the Vulture.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Arthur",
+     "also": [],
+     "line": "“Sir Arthur St. Clare was a soldier of the old religious type—the type that saved us during the Mutiny,” continued Brown.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Colonel Newcome",
+     "also": [],
+     "line": "The venerable face was bearded, or rather whiskered, in the old, heavy Colonel Newcome fashion.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  }
+ ]
+}

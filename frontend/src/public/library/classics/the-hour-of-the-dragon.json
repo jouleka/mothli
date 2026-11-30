@@ -1,0 +1,414 @@
+{
+ "slug": "the-hour-of-the-dragon",
+ "rank": 251,
+ "built": "2026-11-30",
+ "pg": 42243,
+ "title": "The Hour of the Dragon",
+ "author": "Robert E. Howard",
+ "blurb": "\"The Hour of the Dragon\" by Robert E. Howard is a fantasy novel first published serially from December 1935 to April 1936. King Conan of Aquilonia faces his greatest challenge when conspirators resurrect an ancient sorcerer to overthrow him.",
+ "genres": [
+  "Adventure",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 293,
+ "short": "The Hour of the Dragon",
+ "chapters": 19,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "King Conan",
+     "also": [
+      "Conan"
+     ],
+     "line": "Of that long ride in the chariot of Xaltotun, Conan knew nothing.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Xaltotun",
+     "also": [],
+     "line": "Of that long ride in the chariot of Xaltotun, Conan knew nothing.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Tarascus",
+     "also": [
+      "Tarascus"
+     ],
+     "line": "'A chamber in the palace of King Tarascus, in Belverus.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Count Trocero",
+     "also": [],
+     "line": "Count Trocero of Poitain commands the kingdom in my absence, and he'll drive these Nemedian dogs howling back to their kennels.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "King Nimed",
+     "also": [],
+     "line": "And I have loved you, King Conan, ever since I saw you riding at the head of your knights along the streets of Belverus when you visited King Nimed, years ago.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Nemedian",
+     "also": [],
+     "line": "'How went the battle, my fair lord?' spoke an eager voice, in the Nemedian tongue.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Nemedia",
+     "also": [],
+     "line": "'You speak in the Nemedian tongue, and I have no friends in Nemedia.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Orastes",
+     "also": [],
+     "line": "With it Orastes brought him back to life.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Arideus",
+     "also": [],
+     "line": "I heard him whisper to his squire, Arideus, that despite Xaltotun you should die.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Adventurer",
+     "also": [],
+     "line": "'I was riding for Belverus on Amalric's business,' said the Adventurer, advancing warily.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Amalric",
+     "also": [],
+     "line": "'Amalric wants to keep me as a check on Valerius, in case the impossible happens and he becomes king of Aquilonia.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Zelata",
+     "also": [],
+     "line": "As he came he saw the eagle reappear, dropping lazily down from the sky, and rest an instant on Zelata's shoulder, spreading its great wings lightly so as not to crush her with its weight.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Valerius",
+     "also": [],
+     "line": "'Amalric wants to keep me as a check on Valerius, in case the impossible happens and he becomes king of Aquilonia.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Countess Albiona",
+     "also": [
+      "Albiona"
+     ],
+     "line": "Tonight, for instance, the Countess Albiona dies under the headsman's ax.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Servius",
+     "also": [],
+     "line": "Dismounting and tying his horse, he approached the thick, arched door with the intention of sending the keeper after Servius.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Aquilonian",
+     "also": [],
+     "line": "The lords of the keeps were following the banner of Amalric; the pennons that were wont to wave over these towers were now floating over the Aquilonian plains.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Acheron",
+     "also": [],
+     "line": "'I speak of Xaltotun of Acheron, who died three thousand years ago, yet walks the earth today.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Hadrathus",
+     "also": [],
+     "line": "'You were our friend when you sat upon your throne,' answered Hadrathus.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Count Thespius",
+     "also": [],
+     "line": "He bore also the news that Count Thespius, to whom the execution of Albiona's sentence had been entrusted, was dying and begging for a word with Valerius before he passed.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Beloso",
+     "also": [],
+     "line": "'He is stubborn,' muttered Beloso, shooting a glance of suspicion at Conan.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Free Companies",
+     "also": [],
+     "line": "His harness proclaimed him a veteran of the Free Companies, who were of all races.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Count Valbroso",
+     "also": [],
+     "line": "And so he came to the castle of Count Valbroso, perched like a vulture's eyrie on a bare hill overlooking the road.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Lord Valbroso",
+     "also": [],
+     "line": "Where's Lord Valbroso?",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Publio",
+     "also": [],
+     "line": "Publio sat at a carved teakwood desk writing on rich parchment with a golden quill.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Argos",
+     "also": [],
+     "line": "'I dare not show my head in Argos, because of the matter of a murder or so—' 'I care not, so it is done.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Zingaran",
+     "also": [],
+     "line": "Before he could make up his mind, the Zingaran spoke again: 'You rogues of the Free Companies always know tricks to make men talk.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Stygian",
+     "also": [],
+     "line": "Men say our cult is a survival of the ancient Stygian serpent-worship.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Khitan",
+     "also": [],
+     "line": "'When I found you starving in the Khitan jungles,' he said abruptly, 'exiles from your kingdom, you swore to serve me.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Shemites",
+     "also": [],
+     "line": "'The Venturer , out of Messantia, with a cargo of mirrors, scarlet silk cloaks, shields, gilded helmets and swords to trade to the Shemites for copper and gold ore.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Cimmerian",
+     "also": [],
+     "line": "'What place is this?' the Cimmerian next demanded.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Thutothmes",
+     "also": [],
+     "line": "Men say that he has opposed Thoth-Amon, who is the master of all priests of Set, and dwells in Luxur, and that Thutothmes seeks hidden power to overthrow the Great One.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Kushites",
+     "also": [],
+     "line": "Most of these were Kushites, but some thirty of the blacks who now rested on their idle oars and stared up at the stranger with dull curiosity were from the far southern isles, the homelands of the corsairs.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Set",
+     "also": [],
+     "line": "But what means this glimpse of Zamorian thieves sneaking through a subterranean temple of Set, in Stygia?",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Stygia",
+     "also": [],
+     "line": "In Stygia, that ancient and evil kingdom that lay far to the south, he had seen such black dust before.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Thoth-Amon",
+     "also": [],
+     "line": "Men say that he has opposed Thoth-Amon, who is the master of all priests of Set, and dwells in Luxur, and that Thutothmes seeks hidden power to overthrow the Great One.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Princess Akivasha",
+     "also": [],
+     "line": "'You have heard of Princess Akivasha?' inquired the girl on the couch.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Asura",
+     "also": [],
+     "line": "'Your disguise would have deceived any but a follower of Asura, whose cult it is to seek below the aspect of illusion.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Tanasul",
+     "also": [],
+     "line": "All the country east of the Shirki was in the hands of the Nemedians, and it was logical to assume that the Gundermen would attempt to cross either at Galparan, or at Tanasul, which lay to the south of Galparan.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Tiberias",
+     "also": [],
+     "line": "Valerius rode at their head, and beside him rode Tiberias, a leather thong about his wrist gripped by a man-at-arms who rode on the other side of him.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Gundermen",
+     "also": [],
+     "line": "'We could seize Tarantia and hold it against Amalric until the Gundermen and Poitanians could get here.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Tor",
+     "also": [],
+     "line": "It's well known that the baron of Tor is behind this move to seat Valerius on my throne.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  }
+ ]
+}

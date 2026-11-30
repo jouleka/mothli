@@ -1,0 +1,87 @@
+{
+ "slug": "confessions-of-an-english-opium-eater",
+ "rank": 153,
+ "built": "2026-11-30",
+ "pg": 2040,
+ "title": "Confessions of an English Opium-Eater",
+ "author": "Thomas De Quincey",
+ "blurb": "\"Confessions of an English Opium-Eater\" by Thomas De Quincey is an autobiographical account published in 1821. De Quincey chronicles his laudanum addiction and its profound effects on his life, from the pleasures of early use to the nightmares and visions of dependency.",
+ "genres": [
+  "Horror & gothic",
+  "Biography"
+ ],
+ "minutes": 162,
+ "short": "Confessions of an English Opium-Eater",
+ "chapters": 4,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr. Wordsworth",
+     "also": [],
+     "line": "…even in their choice of a grave will sometimes sequester themselves from the general population of the churchyard, as if declining to claim fellowship with the great family of man, and wishing (in the affecting language of Mr. Wordsworth)",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Ann",
+     "also": [],
+     "line": "But one amongst them, the one on whose account I have at all introduced this subject—yet no! let me not class the, oh! noble-minded Ann—with that order of women.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Etonian",
+     "also": [],
+     "line": "A miserable contrast he presented, in my eyes, to the Etonian brilliancy of my favourite master; and beside, he could not disguise from my hourly notice the poverty and meagreness of his understanding.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Dr. Johnson",
+     "also": [],
+     "line": "It is a just remark of Dr. Johnson’s (and, what cannot often be said of his remarks, it is a very feeling one), that we never do anything consciously for the last time (of things, that is, which we have long been in the habit of doing)…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. Betty",
+     "also": [],
+     "line": "This advice certainly was not without reasonable grounds, but rather fitted to be stored up for Mrs. Betty’s private meditations than specially reported to me.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Shelley",
+     "also": [],
+     "line": "Certainly, Mr. Shelley is right in his notions about old age: unless powerfully counteracted by all sorts of opposite agencies, it is a miserable corrupter and blighter to the genial charities of the human heart.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Douglas",
+     "also": [],
+     "line": "…indeed, with girls of humble rank in her unhappy condition, not (as novel-reading women of higher pretensions) to style themselves Miss Douglas , Miss Montague , &c., but simply by their Christian names— Mary , Jane , Frances , &c.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Montague",
+     "also": [],
+     "line": "…indeed, with girls of humble rank in her unhappy condition, not (as novel-reading women of higher pretensions) to style themselves Miss Douglas , Miss Montague , &c., but simply by their Christian names— Mary , Jane , Frances , &c.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  }
+ ]
+}

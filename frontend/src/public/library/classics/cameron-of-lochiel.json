@@ -1,0 +1,780 @@
+{
+ "slug": "cameron-of-lochiel",
+ "rank": 213,
+ "built": "2026-11-30",
+ "pg": 53154,
+ "title": "Cameron of Lochiel",
+ "author": "Philippe Aubert de Gaspé",
+ "blurb": "\"Cameron of Lochiel\" by Philippe Aubert de Gaspé is a historical romance written in the mid-19th century. The narrative centers around Archibald Cameron of Lochiel, a young Scotch exile in Canada, and his friendship with Jules D'Haberville, a Canadian seigneur's son.",
+ "genres": [
+  "Romance",
+  "Historical fiction"
+ ],
+ "minutes": 350,
+ "short": "Cameron of Lochiel",
+ "chapters": 18,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Jules D'Haberville",
+     "also": [
+      "Jules"
+     ],
+     "line": "Out of twenty canings and impositions bestowed upon his class, Jules D'Haberville was sure to pocket at least nineteen for his share.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Archie",
+     "also": [],
+     "line": "An uncle of Archie's, who had also followed the standard and fortunes of the unhappy prince, had the good fortune, after the disaster of Culloden, to save his head from the scaffold.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lochiel",
+     "also": [],
+     "line": "Archibald Cameron of Lochiel, whom the harsh hand of misfortune had brought to an early maturity, knew not at first what to make of a boy noisy, troublesome and mocking, who seemed the despair alike of masters and students.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain D'Haberville",
+     "also": [],
+     "line": "I shall write at once to Captain D'Haberville, and thank him with my whole heart for his noble generosity to the exiled orphan.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Scotchman",
+     "also": [],
+     "line": "…the time Lochiel was at college he spent his vacations with the D'Habervilles, who made no difference between the two boys unless to lavish the more marked attentions upon the young Scotchman who had become as it were a son of the house.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dubuc",
+     "also": [],
+     "line": "…rejecting certain more or less ingenious schemes of vengeance, Jules resolved to catch his enemy asleep and shave his eyebrows—a punishment which would be easy to inflict, as Dubuc, the youth who had kicked him, was a mighty heavy sleeper.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Madeleine",
+     "also": [],
+     "line": "Madeleine hardly knew whether to laugh or be angry at this fantastic preamble; but, as she was fond of the boy, for all his tricks, she took the wiser course and smiled good-naturedly.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Letourneau",
+     "also": [],
+     "line": "Just think of him running to me all out of breath and exclaiming: 'I've just snatched an egg from that greedy Letourneau, who had stolen it out of the refectory.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Master D'Haberville",
+     "also": [],
+     "line": "\"Indeed, now, Master D'Haberville,\" answered the old dame, \"if that were all I had in the world, I would give it all to save your father any trouble.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "José",
+     "also": [],
+     "line": "In the box which José will hand you there is a parcel for him which he would grieve me greatly by refusing.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "De Chavigny",
+     "also": [],
+     "line": "You know, however, that that was only another trick of that scamp De Chavigny, who had stolen my exercise and rolled up another in place of it, which I handed in to the teacher.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Brother Frog",
+     "also": [],
+     "line": "Brother Frog of tainted blood!",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Brother Wart",
+     "also": [],
+     "line": "Brother Wart and Brother Pimple;",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Brother Pimple",
+     "also": [],
+     "line": "Brother Wart and Brother Pimple;",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "La Corriveau",
+     "also": [],
+     "line": "He turned around horrified, and found himself face to face with La Corriveau, who was climbing on his back.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Francis",
+     "also": [],
+     "line": "\"'My dear Francis,' said La Corriveau, 'do me the pleasure of taking me to dance with my friends of Isle d'Orléans?' \"'Oh, you devil's wench!' cried my late father.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Captain Marcheterre",
+     "also": [],
+     "line": "Captain Marcheterre, an old sailor of powerful frame, was returning to the village toward dusk at a brisk pace, when he heard out on the river a noise like some heavy body falling into the water, and immediately afterward the groans and…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Father Almighty",
+     "also": [],
+     "line": "…he cried: \"Blessed soul, we dismiss you from the body in the name of God the Father Almighty who created you, in the name of Jesus Christ who suffered for you, in the name of the Holy Ghost in whom you were regenerate and born again, in…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Davy",
+     "also": [],
+     "line": "\"It happened that one morning Davy got up earlier than usual, put through his chores in the stable, returned to the house, fixed his whiskers as if it were Sunday, and got himself up in his best clothes. \"'Where are you going, my good…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Seigneur de Beaumont",
+     "also": [],
+     "line": "Eight persons sat down at the table—the Seigneur de Beaumont and his wife; their sister, Madame Descarrières; the old priest; Captain Marcheterre and his son Henri; and lastly Archie and Jules.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Larouche",
+     "also": [],
+     "line": "Larouche said he had never seen any one so beautiful as this stranger, and that the loveliest woman was ugly in comparison. \"'Peace be with you, my brother,' said the traveler. \"'I thank you for your good wishes,' answered Davy; 'a good…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lizett",
+     "also": [],
+     "line": "And he took his dear Lizett', so proud of his display:",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Madame Marcheterre",
+     "also": [],
+     "line": "Three cheers and a tiger!' \"'My husband has come!' exclaimed Madame Marcheterre.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Madame Descarrières",
+     "also": [],
+     "line": "Eight persons sat down at the table—the Seigneur de Beaumont and his wife; their sister, Madame Descarrières; the old priest; Captain Marcheterre and his son Henri; and lastly Archie and Jules.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mrs. Couture",
+     "also": [],
+     "line": "Have no anxiety as to Dumais and his wife; their friend Mrs. Couture is with them.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Abbé",
+     "also": [],
+     "line": "\"You see, Mr. Abbé,\" said Jules, \"that all that was only a bit of fun to enable me to share the happiness of that estimable family.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Diver",
+     "also": [],
+     "line": "\"It seems to me, Mr. Diver,\" continued Marcheterre, addressing Archie, \"that, in spite of your reserved and philosophical demeanor, you were an accomplice of Master Jules.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Uncle Bernuchon Castonguay",
+     "also": [],
+     "line": "As for La Thèque herself, she was the most facetious little body on the whole south side, inheriting it from her old Uncle Bernuchon Castonguay.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Madame Lestin",
+     "also": [],
+     "line": "\"It seems to me,\" said Jules, \"that Madame Lestin must have had a mighty dread of cross-eyed children if she could not be content to present her dear husband with one even after twenty years of married life.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Uncle Raoul",
+     "also": [
+      "Lieutenant Raoul D'Haberville"
+     ],
+     "line": "Lieutenant Raoul D'Haberville, or rather the Chevalier D'Haberville, whom everybody called Uncle Raoul, was a younger brother of the captain by two years.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Madame D'Haberville",
+     "also": [],
+     "line": "Madame D'Haberville, a devout and gentle woman of thirty-six, was endowed with that mature beauty which men often prefer to the freshness of youth.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Niger",
+     "also": [],
+     "line": "They have an animal resembling our horses, but not much taller than my big dog Niger.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Virgil",
+     "also": [],
+     "line": "…learned man, Mr. Jules, used to read to us about out of that big book of his, all Latin, like the priest's prayer-book, which he called his Virgil—those that had but one eye held each by the claw two novices with the proper number of eyes.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Father Chouinard",
+     "also": [],
+     "line": "\"What, you here!\" exclaimed Jules, grasping their hands cordially; \"you, Father Chouinard! you, Julien! and Alexis Dubé, and Father Tontaine, and François Maurice, the incorrigible!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Father Tontaine",
+     "also": [],
+     "line": "\"What, you here!\" exclaimed Jules, grasping their hands cordially; \"you, Father Chouinard! you, Julien! and Alexis Dubé, and Father Tontaine, and François Maurice, the incorrigible!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mademoiselle Blanche D'Haberville",
+     "also": [],
+     "line": "Mademoiselle Blanche D'Haberville, younger than her brother Jules, was the image of her mother, but of a somewhat graver temperament.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Madame Louise de Beaumont",
+     "also": [],
+     "line": "Madame Louise de Beaumont, younger sister of Madame D'Haberville, had lived with her ever since her marriage.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lieutenant D'Haberville",
+     "also": [],
+     "line": "For all that, Lieutenant D'Haberville was everybody's uncle.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Captain Besse",
+     "also": [],
+     "line": "Anne were going to present to Captain Besse.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Blanche",
+     "also": [],
+     "line": "When points were attacked which he durst not yield he was wont to call in the aid of Blanche, whom her uncle idolized.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "M. D'Haberville",
+     "also": [],
+     "line": "As every pleasure comes to an end, M. D'Haberville seized a moment when the firing appeared to slacken a little to invite the crowd in to breakfast.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "De Beaumont",
+     "also": [],
+     "line": "My uncle De Beaumont takes supper at seven.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lady D'Haberville",
+     "also": [],
+     "line": "The seigneur occupied a great arm-chair, with Lady D'Haberville seated at his right and his son Jules at his left.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Marie",
+     "also": [],
+     "line": "The dwelling of old Marie by no means resembled that of the Cumæan sybil, or of any other sorceress, ancient or modern.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mademoiselle D'Haberville",
+     "also": [],
+     "line": "They surrounded the chevalier's carriage, the chain reunited, and they began dancing round and round, crying to Mademoiselle D'Haberville, \"Descend, fair shepherdess.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "André",
+     "also": [],
+     "line": "When D'Egmont and his young friend entered the house, André set before them a dish of fine trout and a plate of broiled pigeons, garnished with chives.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "D'Egmont",
+     "also": [],
+     "line": "Having been the playfellow of his childhood, and the trusted friend rather than the valet of his riper years, André Francœur had found it as natural to follow D'Egmont's fortunes in adversity as in prosperity.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Major Montgomery",
+     "also": [
+      "Montgomery"
+     ],
+     "line": "…the contrary, Lochiel saw the division of his superior officer, following in his rear, come to a halt on a piece of rising ground, doubtless for the purpose of permitting Major Montgomery to gloat over the results of his barbarous order.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Abénaquis",
+     "also": [],
+     "line": "These were four warriors of the Abénaquis, who had been spying upon the movements of the English ever since their landing at Rivière Ouelle.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "General Wolfe",
+     "also": [],
+     "line": "…by a number of transports, and carrying eighteen thousand men, was ascending the St. Lawrence under the command of General Wolfe; while two land armies, yet more numerous, were moving to effect a junction under the very walls of Quebec.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "M. Garneau",
+     "also": [],
+     "line": "Honor, a hundred times honor, to our fellow-countryman, M. Garneau, who has rent the veil that covered your exploits!",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mister Englishman",
+     "also": [],
+     "line": "A little boy eleven or twelve years old grasped him about the knees and exclaimed: \"Mister Englishman, do not kill grandpapa!",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Father Dupont",
+     "also": [],
+     "line": "Father Dupont and his sons would hasten to put up the horses and give them a generous measure of oats.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Canadian",
+     "also": [],
+     "line": "A thick woolen carpet, of Canadian manufacture and of a diamond pattern, covered the greater part of the dining-room floor.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "…room he and his companion laid down two bundles of merchandise of great value—the richest furs, moccasins splendidly embroidered with porcupine quills, and exquisite pieces of work in birch bark, such as the Indians alone know how to make.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Grand-Loutre",
+     "also": [],
+     "line": "\"What does the dog want?\" said Grand-Loutre to his companion.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Talamousse",
+     "also": [],
+     "line": "One of them, however, by name Talamousse, speaking to the man of the island, made inquiry:",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Highlanders",
+     "also": [],
+     "line": "Lochiel, indeed, accustomed from his infancy to the trying sports of the young Highlanders, was at fourteen marvelously strong for his years.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Spirit",
+     "also": [],
+     "line": "You have done more, for you know the words which reach the heart; dog of a drunkard as I was, I am become once more a man as I was created by the Great Spirit.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Captain Launière",
+     "also": [],
+     "line": "\"We are going to take the prisoner to the camp at Petit-Marigotte, where we will wait three days for my brother and the warriors from the Portage, and then go to the camp of Captain Launière.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "General Murray",
+     "also": [
+      "Murray"
+     ],
+     "line": "His dashing courage tempered with prudence in the attack on the French lines at Montmorency and on the field of the first Battle of the Plains had been noticed by General Murray, who commended him publicly.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "His Britannic Majesty, richer or more generous, was paying a hundred for the scalp of a Frenchman!",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "General Montcalm",
+     "also": [],
+     "line": "We would never have imputed to General Montcalm any jealous and unworthy motives.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "General Lévis",
+     "also": [],
+     "line": "This foresight was justified, for in the following spring General Lévis took the offensive with an army of eight thousand men, made up of regulars and militia in about equal numbers.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Archibald Cameron",
+     "also": [],
+     "line": "\"You are Mr. Archibald Cameron of Lochiel.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Saint-Luc",
+     "also": [],
+     "line": "\"Instead of cursing your enemies,\" said M. de Saint-Luc in a hoarse voice, \"thank God that you and your family got leave to remain in the colony two years longer.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "M. Saint-Luc de Lacorne",
+     "also": [],
+     "line": "The silence of M. Saint-Luc de Lacorne, the grief stamped upon his countenance, confirmed Captain D'Haberville's worst fears.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Lisette",
+     "also": [],
+     "line": "In the kitchen, getting dinner, he found the mulatto woman Lisette, who threw herself upon his neck as she used to do when he came home for his holidays with Jules.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Germain",
+     "also": [],
+     "line": "…Archie, \"after having stayed a month with him at the house of his uncle M. de Germain, who did not wish me to be separated from my friend during my stay in France; but it will be pleasanter for you to learn all from his own hand, so…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Trojan",
+     "also": [],
+     "line": "\"Never mind Hector the Trojan, who was not greatly concerned with our family affairs.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Sir Guy Carleton",
+     "also": [],
+     "line": "My brother Archie, who has influential friends in England, has sent me a letter of recommendation from one high in authority to your governor, Sir Guy Carleton, who, they say, shows great consideration for the Canadian nobility.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "M. Biron",
+     "also": [],
+     "line": "It was cruel of him, however, to hang this poor M. Biron.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Prince Biron",
+     "also": [],
+     "line": "\"The king he had been warned by one of his gens d'armes , (His name it was La Fin, that gave him the alarm,) 'Your Majesty, I pray you, of Prince Biron beware, For he's plotting wicked deeds, and there's treason in the air.'",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Elise",
+     "also": [],
+     "line": "Give us the song, and you can teach it to Elise at your leisure.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Nadeau",
+     "also": [],
+     "line": "The fate of the unhappy miller Nadeau, my fellow-prisoner, who was accused of the same crime as myself, and who was not tried until after his execution—the sad fate of this respectable man, whose innocence he heard too late, led him to…",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Madame Vincelot",
+     "also": [],
+     "line": "That contributed by Madame Vincelot wrought up the merriment of the party to a high pitch.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mademoiselle Vincelot",
+     "also": [],
+     "line": "\"No,\" said Jules, \"I am keeping it for Mademoiselle Vincelot, to whom I wish to teach it.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Mr. Stephens",
+     "also": [],
+     "line": "Mr. Stephens's novels all bear the hall-mark of success, for his men are always live, his women are always worthy of their cavaliers, and his adventures are of the sort to stir the most sluggish blood without overstepping the bounds of…",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Roberts",
+     "also": [],
+     "line": "Mr. Roberts's reputation as a scientifically accurate writer, whose literary skill transforms his animal stories into masterpieces, stands unrivalled in his particular field.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mrs. Jim",
+     "also": [],
+     "line": "This new book is in a sense a sequel to \"The Second Mrs. Jim,\" since it gives further glimpses of that delightful step-mother and her philosophy.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Lady Penelope",
+     "also": [],
+     "line": "Lady Penelope is quite the most up-to-date young lady imaginable and equally charming.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. LeGallienne",
+     "also": [],
+     "line": "The theme of Mr. LeGallienne's new romance deals with the instinct of wildness in human nature,—the wander spirit and impatience of tame domesticity, the preference for wild flowers and fruits, and the glee in summer storms and elemental…",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Francœur",
+     "also": [],
+     "line": "\"My dear master,\" said Francœur, sobbing, \"the poor will not have long to wait for their inheritance.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Albion",
+     "also": [],
+     "line": "All obstacles being at length overcome, and the consent of both families obtained, in the following year Jules married the fair daughter of Albion, who soon won the hearts of all about her.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Sergeant Dumais",
+     "also": [],
+     "line": "\"This is the house of Sergeant Dumais, I believe,\" said Archie.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Madame Dumais",
+     "also": [],
+     "line": "Lochiel continued to chat with Madame Dumais till the latter heard her husband's voice at the barn.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mrs. Jimmie",
+     "also": [],
+     "line": "Mrs. Jim and Mrs. Jimmie By Stephen Conrad , author of \"The Second Mrs. Jim.\"",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Hiram",
+     "also": [],
+     "line": "Merodach, the Assyrian, Tanith, the daughter of the richest merchant of Tyre, Miriam, her Hebrew slave, and the dwarf Hiram, who was the greatest artist of his day, are a quartette of characters hard to surpass in individuality.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Professor Roberts",
+     "also": [],
+     "line": "This interesting and valuable romance is fortunate in having for its translator Professor Roberts, who has caught perfectly the spirit of the original.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Flower",
+     "also": [],
+     "line": "Another striking book by Mr. Flower, whose work is already so well known, both through his long stories and his contributions to Collier's , the Saturday Evening Post , etc.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Captain Ravenshaw",
+     "also": [],
+     "line": "…the roisterer and the rake, the fop and the maid, are all here: foremost among them Captain Ravenshaw himself, soldier of fortune and adventurer, who, after escapades of binding interest, finally wins a way to fame and to matrimony.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Prince Charlie",
+     "also": [],
+     "line": "The career of \"Bonnie Prince Charlie\" was full of romance, intrigue, and adventure; his life was a series of episodes to delight the soul of a reader of fiction, and Mr. Stephens is to be congratulated for his selection of such a promising…",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Bull",
+     "also": [],
+     "line": "Mr. Bull, as usual, fits his pictures to the text as hand to glove, and the ensemble becomes a book as near perfection as it is possible to attain.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  }
+ ]
+}

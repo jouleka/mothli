@@ -1,0 +1,608 @@
+{
+ "slug": "crime-and-punishment",
+ "rank": 10,
+ "built": "2026-11-30",
+ "pg": 2554,
+ "title": "Crime and Punishment",
+ "author": "Fyodor Dostoyevsky",
+ "blurb": "\"Crime and Punishment\" by Fyodor Dostoevsky is a novel published in 1866. It follows Rodion Raskolnikov, an impoverished former law student in Saint Petersburg who plans to murder an unscrupulous pawnbroker.",
+ "genres": [
+  "Classics",
+  "Mystery & crime"
+ ],
+ "minutes": 801,
+ "short": "Crime and Punishment",
+ "chapters": 41,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Raskolnikov",
+     "also": [],
+     "line": "“Raskolnikov, a student, I came here a month ago,” the young man made haste to mutter, with a half bow, remembering that he ought to be more polite.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Sonia",
+     "also": [],
+     "line": "Sonia, as you may well fancy, has had no education.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Katerina Ivanovna",
+     "also": [],
+     "line": "I have the semblance of a beast, but Katerina Ivanovna, my spouse, is a person of education and an officer’s daughter.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Marmeladov",
+     "also": [],
+     "line": "Marmeladov struck his fist resolutely on the table.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Lebeziatnikov",
+     "also": [],
+     "line": "Honoured sir, a month ago Mr. Lebeziatnikov gave my wife a beating, and my wife is a very different matter from me!",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Amalia Fyodorovna",
+     "also": [],
+     "line": "For our landlady, Amalia Fyodorovna would not hear of it (though she had backed up Darya Frantsovna before) and Mr. Lebeziatnikov too... hm....",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Amalia Lippevechsel",
+     "also": [],
+     "line": "The door leading to the other rooms, or rather cupboards, into which Amalia Lippevechsel’s flat was divided stood half open, and there was shouting, uproar and laughter within.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Dounia",
+     "also": [],
+     "line": "What made it all so difficult was that Dounia received a hundred roubles in advance when she took the place as governess in their family, on condition of part of her salary being deducted every month, and so it was impossible to throw up…",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Rodya",
+     "also": [],
+     "line": "In the first place, would you have guessed, dear Rodya, that your sister has been living with me for the last six weeks and we shall not be separated in the future.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Pyotr Petrovitch",
+     "also": [],
+     "line": "And Pyotr Petrovitch, judging by many indications, is a thoroughly estimable man.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Marfa Petrovna",
+     "also": [],
+     "line": "…her situation at once was impossible not only on account of the money debt, but also to spare the feelings of Marfa Petrovna, whose suspicions would have been aroused: and then Dounia would have been the cause of a rupture in the family.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Svidrigaïlov",
+     "also": [],
+     "line": "In short, in spite of the kind and generous behaviour of Marfa Petrovna, Mr. Svidrigaïlov’s wife, and all the rest of the household, Dounia had a very hard time, especially when Mr. Svidrigaïlov, relapsing into his old regimental habits…",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mr. Luzhin",
+     "also": [
+      "Luzhin"
+     ],
+     "line": "Simply as a descriptive touch, or with the idea of prepossessing me in favour of Mr. Luzhin?",
+     "from": 5,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Lizaveta Ivanovna",
+     "also": [
+      "Lizaveta"
+     ],
+     "line": "This friend was Lizaveta Ivanovna, or, as everyone called her, Lizaveta, the younger sister of the old pawnbroker, Alyona Ivanovna, whom Raskolnikov had visited the previous day to pawn his watch and make his experiment ....",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Alyona Ivanovna",
+     "also": [],
+     "line": "“I may be bringing you something else in a day or two, Alyona Ivanovna—a valuable thing—silver—a cigarette-box, as soon as I get it back from a friend...” he broke off in confusion.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mikolka",
+     "also": [],
+     "line": "They all clambered into Mikolka’s cart, laughing and making jokes.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Nastasya",
+     "also": [],
+     "line": "Nastasya, the cook and only servant, was rather pleased at the lodger’s mood and had entirely given up sweeping and doing his room, only once a week or so she would stray into his room with a broom.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Koch",
+     "also": [],
+     "line": "“Good evening, Koch.”",
+     "from": 8,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Ilya Petrovitch",
+     "also": [],
+     "line": "“Ilya Petrovitch!” the head clerk was beginning anxiously, but stopped short, for he knew from experience that the enraged assistant could not be stopped except by force.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Nikodim Fomitch",
+     "also": [],
+     "line": "“Poverty is not a vice, my friend, but we know you go off like powder, you can’t bear a slight, I daresay you took offence at something and went too far yourself,” continued Nikodim Fomitch, turning affably to Raskolnikov.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Captain",
+     "also": [],
+     "line": "Mine is an honourable house, Mr. Captain, and honourable behaviour, Mr. Captain, and I always, always dislike any scandal myself.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Tchebarov",
+     "also": [],
+     "line": "…U for a hundred and fifteen roubles, legally attested, and due for payment, has been brought us for recovery, given by you to the widow of the assessor Zarnitsyn, nine months ago, and paid over by the widow Zarnitsyn to one Mr. Tchebarov.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Razumihin",
+     "also": [],
+     "line": "And what put the idea of going to Razumihin into my head just now?",
+     "from": 5,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Mr. Zametov",
+     "also": [
+      "Zametov"
+     ],
+     "line": "I made the acquaintance of Nikodim Fomitch and Ilya Petrovitch, and the house-porter and Mr. Zametov, Alexandr Grigorievitch, the head clerk in the police office, and, last, but not least, of Pashenka; Nastasya here knows....”",
+     "from": 11,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "General Kobelev",
+     "also": [],
+     "line": "“I should think so; and yet a General Kobelev they could not find while I was there.",
+     "from": 11,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Zossimov",
+     "also": [],
+     "line": "Zossimov is a first-rate fellow!",
+     "from": 11,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Nikolay",
+     "also": [],
+     "line": "…just after eight o’clock’—mark the day and the hour!—‘a journeyman house-painter, Nikolay, who had been in to see me already that day, brought me this box of gold ear-rings and stones, and asked me to give him two roubles for them.",
+     "from": 12,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Dmitri",
+     "also": [],
+     "line": "And though Nikolay is not a drunkard, he drinks, and I knew he had a job in that house, painting, working with Dmitri, who comes from the same village, too.",
+     "from": 12,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Dushkin",
+     "also": [],
+     "line": "A peasant called Dushkin, who keeps a dram-shop facing the house, brought to the police office a jeweller’s case containing some gold ear-rings, and told a long rigamarole.",
+     "from": 12,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Polenka",
+     "also": [],
+     "line": "Of late she had begun to talk more than ever to her eldest girl, Polenka, a child of ten, who, though there was much she did not understand, understood very well that her mother needed her, and so always watched her with her big clever…",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Lida",
+     "also": [],
+     "line": "Soon his eyes rested on little Lida, his favourite, who was shaking in the corner, as though she were in a fit, and staring at him with her wondering childish eyes.",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Princess Bezzemelny",
+     "also": [],
+     "line": "Princess Bezzemelny saw me—who gave me the blessing when your father and I were married, Polenka—she asked at once ‘Isn’t that the pretty girl who danced the shawl dance at the breaking-up?",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Prince Schegolskoy",
+     "also": [],
+     "line": "“Prince Schegolskoy, a kammerjunker, had just come from Petersburg then... he danced the mazurka with me and wanted to make me an offer next day; but I thanked him in flattering expressions and told him that my heart had long been…",
+     "from": 15,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Avdotya Romanovna",
+     "also": [],
+     "line": "Avdotya Romanovna was pale; her hand trembled in her brother’s.",
+     "from": 16,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Pulcheria Alexandrovna",
+     "also": [],
+     "line": "Pulcheria Alexandrovna was beginning, once more pressing Razumihin’s hands, but Raskolnikov interrupted her again.",
+     "from": 16,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Rodion Romanovitch",
+     "also": [],
+     "line": "I have the honour to inform you, in anticipation, that if, in spite of my request, I meet Rodion Romanovitch, I shall be compelled to withdraw immediately and then you have only yourself to blame.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Praskovya Pavlovna",
+     "also": [],
+     "line": "But, talking of foolishness, do you know Praskovya Pavlovna is not nearly so foolish as you would think at first sight?”",
+     "from": 11,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Lieutenant Potanchikov",
+     "also": [],
+     "line": "I couldn’t help thinking of the tragic end of Lieutenant Potanchikov, a friend of your father’s—you can’t remember him, Rodya—who ran out in the same way in a high fever and fell into the well in the court-yard and they couldn’t pull him…",
+     "from": 18,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Sofya Semyonovna",
+     "also": [],
+     "line": "“Why, that Sofya Semyonovna, who was there just now.”",
+     "from": 19,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Madame Resslich",
+     "also": [],
+     "line": "I am staying close here at Madame Resslich’s.",
+     "from": 19,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Porfiry Petrovitch",
+     "also": [
+      "Porfiry"
+     ],
+     "line": "Porfiry Petrovitch, the head of the Investigation Department here...",
+     "from": 12,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Napoleons",
+     "also": [],
+     "line": "“Oh, come, don’t we all think ourselves Napoleons now in Russia?",
+     "from": 20,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Prince Svirbey",
+     "also": [],
+     "line": "…intrusive; I used to get on all right with card-sharpers, and I never bored Prince Svirbey, a great personage who is a distant relation of mine, and I could write about Raphael’s Madonna in Madam Prilukov’s album, and I never left…",
+     "from": 22,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Madam Prilukov",
+     "also": [],
+     "line": "…is a distant relation of mine, and I could write about Raphael’s Madonna in Madam Prilukov’s album, and I never left Marfa Petrovna’s side for seven years, and I used to stay the night at Viazemsky’s house in the Hay Market in the old…",
+     "from": 22,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Philip",
+     "also": [],
+     "line": "“I only heard a queer story that Philip was a sort of hypochondriac, a sort of domestic philosopher, the servants used to say, ‘he read himself silly,’ and that he hanged himself partly on account of Mr. Svidrigaïlov’s mockery of him and…",
+     "from": 23,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mr. Razsudkin",
+     "also": [],
+     "line": "Your son,” he turned to Pulcheria Alexandrovna, “yesterday in the presence of Mr. Razsudkin (or...",
+     "from": 23,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Jews",
+     "also": [],
+     "line": "“And many of the Jews came to Martha and Mary to comfort them concerning their brother.",
+     "from": 25,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "General Mack",
+     "also": [],
+     "line": "…I can judge of military matters, that is: on paper they’d beaten Napoleon and taken him prisoner, and there in their study they worked it all out in the cleverest fashion, but look you, General Mack surrendered with all his army, he-he-he!",
+     "from": 26,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Amalia Ivanovna",
+     "also": [],
+     "line": "“I have you once before told that you to call me Amalia Ludwigovna may not dare; I am Amalia Ivanovna.”",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Andrey Semyonovitch",
+     "also": [],
+     "line": "He had heard of Andrey Semyonovitch, who had once been his ward, as a leading young progressive who was taking an important part in certain interesting circles, the doings of which were a legend in the provinces.",
+     "from": 28,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Pole",
+     "also": [],
+     "line": "I should have gone perhaps on an expedition to the North Pole, because j’ai le vin mauvais and hate drinking, and there’s nothing left but wine.",
+     "from": 22,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Madame Kobilatnikov",
+     "also": [],
+     "line": "But on my way I went first to Madame Kobilatnikov’s to take them the ‘General Treatise on the Positive Method’ and especially to recommend Piderit’s article (and also Wagner’s); then I come on here and what a state of things I find!",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "General Treatise",
+     "also": [],
+     "line": "But on my way I went first to Madame Kobilatnikov’s to take them the ‘General Treatise on the Positive Method’ and especially to recommend Piderit’s article (and also Wagner’s); then I come on here and what a state of things I find!",
+     "from": 30,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Semyon Zaharovitch",
+     "also": [],
+     "line": "‘Semyon Zaharovitch is tired with his work at the office, he is resting, shh!",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Tsar",
+     "also": [],
+     "line": "We shall perform under his windows every day, and if the Tsar drives by, I’ll fall on my knees, put the children before me, show them to him, and say ‘Defend us, father.",
+     "from": 32,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Petersburg",
+     "also": [],
+     "line": "It was nearly eleven o’clock and although in summer in Petersburg there is no real night, yet it was quite dark at the top of the stairs.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Katia",
+     "also": [],
+     "line": "Katia drank off her glass of wine, as women do, without putting it down, in twenty gulps, took the note and kissed Svidrigaïlov’s hand, which he allowed quite seriously.",
+     "from": 35,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Parasha",
+     "also": [],
+     "line": "There happened to be a girl in the house then, Parasha, a black-eyed wench, whom I had never seen before—she had just come from another village—very pretty, but incredibly stupid: she burst into tears, wailed so that she could be heard all…",
+     "from": 36,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Achilles",
+     "also": [],
+     "line": "At the great closed gates of the house, a little man stood with his shoulder leaning against them, wrapped in a grey soldier’s coat, with a copper Achilles helmet on his head.",
+     "from": 38,
+     "from_label": "Chapter 37"
+    }
+   ]
+  }
+ ]
+}

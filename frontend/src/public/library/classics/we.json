@@ -1,0 +1,83 @@
+{
+ "slug": "we",
+ "rank": 242,
+ "built": "2026-11-30",
+ "pg": 61963,
+ "title": "We",
+ "author": "Evgenii Ivanovich Zamiatin",
+ "blurb": "\"We\" by Evgenii Ivanovich Zamiatin is a dystopian novel written in 1920–1921. In a future totalitarian state built of glass, citizens live by strict schedules and are known only by numbers.",
+ "genres": [
+  "Science fiction & fantasy"
+ ],
+ "minutes": 259,
+ "short": "We",
+ "chapters": 39,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Number",
+     "also": [],
+     "line": "To my left, O-, totally different, made all of circles with a child-like dimple on her wrist; and at the very end of our row, an unknown he-Number, double-curved like the letter S.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Guardians",
+     "also": [],
+     "line": "And in order to eliminate a broken peg we have the skillful heavy hand of the Well-Doer, we have the experienced eyes of the Guardians....",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Well-Doer",
+     "also": [],
+     "line": "“In the name of The Well-Doer, the following is announced herewith to all Numbers of the United State: “Whoever feels capable must consider it his duty to write treatises, poems, manifestoes, odes and other compositions on the greatness…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Integral",
+     "also": [],
+     "line": "The great historic hour is near, when the first Integral will rise into the limitless space of the universe.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Venerians",
+     "also": [],
+     "line": "You ripe-bodied, bright Venerians; you sooty, blacksmith-like Uranians, I almost hear your protests in this silence.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  }
+ ]
+}

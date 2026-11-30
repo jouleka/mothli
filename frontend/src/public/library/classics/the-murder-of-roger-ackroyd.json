@@ -1,0 +1,527 @@
+{
+ "slug": "the-murder-of-roger-ackroyd",
+ "rank": 35,
+ "built": "2026-11-30",
+ "pg": 69087,
+ "title": "The Murder of Roger Ackroyd",
+ "author": "Agatha Christie",
+ "blurb": "\"The Murder of Roger Ackroyd\" by Agatha Christie is a detective novel published in 1926. When wealthy Roger Ackroyd is found stabbed in his study, the recently retired Hercule Poirot is called to investigate.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 300,
+ "short": "The Murder of Roger Ackroyd",
+ "chapters": 29,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 3,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mrs. Ferrars",
+     "also": [],
+     "line": "Mrs. Ferrars’ husband died just over a year ago, and Caroline has constantly asserted, without the least foundation for the assertion, that his wife poisoned him.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Annie",
+     "also": [],
+     "line": "Annie is the house parlormaid.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Ferrars",
+     "also": [],
+     "line": "She scorns my invariable rejoinder that Mr. Ferrars died of acute gastritis, helped on by habitual over-indulgence in alcoholic beverages.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Kipling",
+     "also": [],
+     "line": "The motto of the mongoose family, so Mr. Kipling tells us, is: “Go and find out.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Roger Ackroyd",
+     "also": [
+      "Mrs. Roger Ackroyd",
+      "Mr. Ackroyd"
+     ],
+     "line": "Now when Roger Ackroyd was a lad of twenty-one, he fell in love with, and married, a beautiful woman some five or six years his senior.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. Ackroyd",
+     "also": [],
+     "line": "To put it bluntly, Mrs. Ackroyd was a dipsomaniac.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Dr. Sheppard",
+     "also": [],
+     "line": "“Good morning, Dr. Sheppard,” said Miss Russell.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Russell",
+     "also": [],
+     "line": "Mrs. Cecil Ackroyd, widow of Ackroyd’s ne’er-do-well younger brother, has taken up her residence at Fernly Park, and has succeeded, according to Caroline, in putting Miss Russell in her proper place.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Ganett",
+     "also": [],
+     "line": "Miss Ganett has all the characteristics of my sister Caroline, but she lacks that unerring aim in jumping to conclusions which lends a touch of greatness to Caroline’s maneuvers.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. Cecil Ackroyd",
+     "also": [],
+     "line": "Mrs. Cecil Ackroyd, widow of Ackroyd’s ne’er-do-well younger brother, has taken up her residence at Fernly Park, and has succeeded, according to Caroline, in putting Miss Russell in her proper place.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "General Stores",
+     "also": [],
+     "line": "We have a large railway station, a small post office, and two rival “General Stores.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Ralph Paton",
+     "also": [
+      "Captain Ralph Paton",
+      "Captain Paton",
+      "Ralph"
+     ],
+     "line": "Nevertheless we are all very fond of Ralph Paton in King’s Abbot.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Flora",
+     "also": [],
+     "line": "“But if it wasn’t Flora, who could it have been?”",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Flora",
+     "also": [],
+     "line": "“And so he is engaged to Mr. Ackroyd’s niece, the charming Miss Flora.”",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Porrott",
+     "also": [],
+     "line": "It was our mysterious neighbor, Mr. Porrott.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Hector Blunt",
+     "also": [
+      "Major Blunt",
+      "Blunt"
+     ],
+     "line": "A lot of people know Hector Blunt—at least by repute.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "King Charles",
+     "also": [],
+     "line": "There were one or two pieces of old silver, a baby shoe belonging to King Charles the First, some Chinese jade figures, and quite a number of African implements and curios.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "George Eliot",
+     "also": [],
+     "line": "The pen that George Eliot wrote The Mill on the Floss with—that sort of thing—well, it’s only just a pen after all.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Bates",
+     "also": [],
+     "line": "“Mrs. Bates,” said Caroline immediately.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Parker",
+     "also": [],
+     "line": "The door was opened with admirable promptitude by Parker, the butler.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Geoffrey Raymond",
+     "also": [
+      "Raymond",
+      "Mr. Raymond"
+     ],
+     "line": "Just then Ackroyd’s secretary, a pleasant young fellow by the name of Raymond, passed through the hall on his way to Ackroyd’s study, his hands full of papers.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Ackroyd",
+     "also": [],
+     "line": "I can return here after I’ve heard what Miss Ackroyd has to tell me.",
+     "from": 7,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Colonel Melrose",
+     "also": [],
+     "line": "I want Colonel Melrose to see everything exactly as it is.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Inspector Davis",
+     "also": [
+      "Davis"
+     ],
+     "line": "Inspector Davis unlocked the door of the lobby, we passed through, and he locked the door again behind him.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "M. Poirot",
+     "also": [],
+     "line": "Dr. Sheppard, let us go at once to this M. Poirot.",
+     "from": 9,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Inspector Raglan",
+     "also": [],
+     "line": "A man from Cranchester turned up this morning—Inspector Raglan, a horrid, weaselly little man.",
+     "from": 9,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Poirot",
+     "also": [],
+     "line": "“I see you don’t let the grass grow under your feet, Mr. Poirot.",
+     "from": 9,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Miss Sheppard",
+     "also": [],
+     "line": "“I’d rather the doctor came with me if you don’t mind, Miss Sheppard,” said Flora.",
+     "from": 9,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Mr. Hammond",
+     "also": [],
+     "line": "“Mr. Hammond has just arrived, sir,” he said.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Belgian",
+     "also": [],
+     "line": "“There is nothing in that, then,” declared the Belgian.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mrs. Raglan",
+     "also": [],
+     "line": "“Mrs. Raglan would not agree, I am sure, to that,” said Poirot, making him a little bow.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mrs. Cooper",
+     "also": [],
+     "line": "Mrs. Cooper (cook).—In Servants’ Hall.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Hercule Poirot",
+     "also": [
+      "M. Hercule Poirot"
+     ],
+     "line": "But it is not easy to hide things from Hercule Poirot.",
+     "from": 11,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Mrs. Folliott",
+     "also": [
+      "Mrs. Richard Folliott"
+     ],
+     "line": "Mrs. Richard Folliott, Marby Grange, Marby.",
+     "from": 12,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Cecil",
+     "also": [],
+     "line": "So difficult for me—in my position, as poor Cecil’s widow.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Prince Paul",
+     "also": [],
+     "line": "You know that Prince Paul of Mauretania—the one who’s just married a dancer?”",
+     "from": 13,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mrs. Bennett",
+     "also": [],
+     "line": "“There was old Mrs. Bennett, and that boy from the farm with the bad finger, Dolly Grice to have a needle out of her finger; that American steward off the liner.",
+     "from": 13,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Papa Poirot",
+     "also": [],
+     "line": "The old Papa Poirot who has much knowledge and much experience.",
+     "from": 14,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Hastings",
+     "also": [],
+     "line": "“You must have indeed been sent from the good God to replace my friend Hastings,” he said, with a twinkle.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "That dreadful little Frenchman—or Belgian—or whatever he is.",
+     "from": 16,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Bruce MacPherson",
+     "also": [],
+     "line": "Mr. Bruce MacPherson was one, and the other were Colin MacDonald.",
+     "from": 16,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Mademoiselle Caroline",
+     "also": [],
+     "line": "“How kind of Mademoiselle Caroline.",
+     "from": 17,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Colonel Carter",
+     "also": [],
+     "line": "On this particular night our guests were Miss Ganett, and Colonel Carter, who lives near the church.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mah Jong",
+     "also": [],
+     "line": "Miss Ganett drank coffee whilst Caroline got out the Mah Jong box and poured out the tiles upon the table.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Miss Caroline",
+     "also": [],
+     "line": "“We’re waiting for you to discard, Miss Caroline,” said the colonel.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "James",
+     "also": [],
+     "line": "I believe, James, that in your heart of hearts, you think very much as I do.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Major Ellerby",
+     "also": [],
+     "line": "Major Ellerby was addicted to drugs, was he not?",
+     "from": 19,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "M. Hammond",
+     "also": [],
+     "line": "But our visit to M. Hammond will accomplish one purpose.",
+     "from": 19,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Inspector Japp",
+     "also": [],
+     "line": "Inspector Japp of Scotland Yard was asking after you the other day.",
+     "from": 20,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Monsieur Poirot",
+     "also": [],
+     "line": "I don’t know whether you’ve realized it, Monsieur Poirot?”",
+     "from": 22,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Ursula",
+     "also": [],
+     "line": "“And then to find that you knew,” continued Ursula.",
+     "from": 24,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Mademoiselle Sheppard",
+     "also": [],
+     "line": "I consult Mademoiselle Sheppard as to suitable homes.",
+     "from": 26,
+     "from_label": "Chapter 24"
+    }
+   ]
+  }
+ ]
+}

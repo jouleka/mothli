@@ -1,0 +1,463 @@
+{
+ "slug": "the-dryad",
+ "rank": 279,
+ "built": "2026-11-30",
+ "pg": 76442,
+ "title": "The Dryad : $b a Novel",
+ "author": "Justin H. McCarthy",
+ "blurb": "\"The dryad : a novel\" by Justin H. McCarthy is a novel written in the early 20th century. Set amid medieval Frankish-ruled Greece, it weaves chivalric romance with lingering Greek pagan enchantment as a rough soldier of fortune, a high-minded young prince, and an immortal forest nymph collide.",
+ "genres": [
+  "Romance",
+  "Science fiction & fantasy",
+  "Historical fiction"
+ ],
+ "minutes": 300,
+ "short": "The Dryad",
+ "chapters": 29,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Captain Fox",
+     "also": [],
+     "line": "Among the light-fingered of that bright city I am Captain Fox, at your service,\" and the lean, leather-faced rascal made Simon a bow; \"and this my comrade goes as Captain Gander,\" and he pointed to the fat rogue, his companion, who had…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Gander",
+     "also": [],
+     "line": "…service,\" and the lean, leather-faced rascal made Simon a bow; \"and this my comrade goes as Captain Gander,\" and he pointed to the fat rogue, his companion, who had seated himself on a tree-trunk to await the result of the negotiations.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Rat",
+     "also": [],
+     "line": "\"We have comrades otherwhere in the wood that we will call to our comfort: Captain Rat and Captain Badger, Captain Bat and Captain Chanticleer, no less—valiant captains all.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Badger",
+     "also": [],
+     "line": "\"We have comrades otherwhere in the wood that we will call to our comfort: Captain Rat and Captain Badger, Captain Bat and Captain Chanticleer, no less—valiant captains all.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Bat",
+     "also": [],
+     "line": "\"We have comrades otherwhere in the wood that we will call to our comfort: Captain Rat and Captain Badger, Captain Bat and Captain Chanticleer, no less—valiant captains all.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Chanticleer",
+     "also": [],
+     "line": "\"We have comrades otherwhere in the wood that we will call to our comfort: Captain Rat and Captain Badger, Captain Bat and Captain Chanticleer, no less—valiant captains all.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Duke Baldwin",
+     "also": [],
+     "line": "…not unnatural that Isabeau of Hainault, having known what it meant to be companion for a season to Duke Baldwin, was honestly and honorably determined to bring up her son to be as unlike his father as, God willing, might be accomplished.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Fair",
+     "also": [],
+     "line": "He had brought it with him from the court of Philip the Fair, who had given it to the young knight on the occasion of his departure from Greece.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Rock",
+     "also": [],
+     "line": "…of the Rose was, in the first place, a youth of a high mind and gentle heart, whose spirit swam in the clearest ether of chivalry; and, in the second place, he was son and heir of the reigning Duke of Athens, Duke Baldwin of the Rock.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Count Baldwin",
+     "also": [],
+     "line": "She recognized very frankly and very fully from the first how she had been deceived in Count Baldwin, and she made it her whole purpose and endeavor that no other woman should be so deceived by Count Baldwin's son.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lady Isabeau",
+     "also": [],
+     "line": "Baldwin had been married himself years before in France to the Lady Isabeau of Hainault.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "King Philip",
+     "also": [],
+     "line": "So messengers were sent speeding across seas to the court of King Philip the Fair, summoning the young man by his filial allegiance to Athens and to the father whom he had never seen.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Bayonne",
+     "also": [],
+     "line": "…that showed their longing, most notably of all the beautiful Esclaramonde of Bayonne, whom most men worshipped for her dark, imperious loveliness, and whom all the women, her rivals, hated for a witch, and upbraided beneath their…",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Athens",
+     "also": [],
+     "line": "If Simon had been travelling from Athens instead of travelling towards Athens he might not have chosen to journey through the wood, at least when night was near.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Argathona",
+     "also": [],
+     "line": "\"My mother was a true dryad,\" Argathona answered, \"born in a tree, living the tree's life, and dying when the tree died.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Athenian",
+     "also": [],
+     "line": "The French masters of Attica, taking everything they could take from their Athenian subjects, took their superstitions as well and gave the wood a wide berth.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Love",
+     "also": [],
+     "line": "Love of women, love of wine; and for result, your penniless misanthrope yawning in a forest.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Queen Venus",
+     "also": [],
+     "line": "And even as he despaired of success Queen Venus came to his aid—Venus with roses in her hair and roses at her feet, a beautiful, alluring presence, and cheered him with sweet smiles and urged him with sweet words to complete the…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Thebes",
+     "also": [],
+     "line": "Esclaramonde of Bayonne, in chagrin, it was whispered, married the ancient, doting Lord of Nemours, who had gained a duchy in Greece, where he reigned as Duke of Thebes, and whither he carried his passionate, magical, dangerous lady.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Duchess Esclaramonde",
+     "also": [],
+     "line": "Meanwhile the Duchess Esclaramonde kneeled down on the grass beside Rainouart, watching him with malign eyes.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Sir Rainouart",
+     "also": [],
+     "line": "\"How did Sir Rainouart come here?\" she demanded, and Simon answered:",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Nemours",
+     "also": [],
+     "line": "Esclaramonde of Bayonne, in chagrin, it was whispered, married the ancient, doting Lord of Nemours, who had gained a duchy in Greece, where he reigned as Duke of Thebes, and whither he carried his passionate, magical, dangerous lady.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lord Rainouart",
+     "also": [],
+     "line": "\"This is the young Lord Rainouart of Athens,\" she cried.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Lady Esclaramonde",
+     "also": [],
+     "line": "\"Lady Esclaramonde of Thebes is a great lady and a wealthy and a fair, with broad lands for her dower—a better match, saving your presence, for young Athens than a wood-wench in a wood.\"",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Master Simon",
+     "also": [],
+     "line": "…ever straddled a broomstick she was as fair as fair, and it occurred to the lantern-carrier hopefully that perhaps now that her prince was thus beraped from her she might be more willing to let Master Simon from Corinth play lieutenant.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Greece",
+     "also": [],
+     "line": "But he added that he could not tell him for sure, as he was himself but newly come to Greece.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Catalans",
+     "also": [],
+     "line": "The Catalans had gone hither and thither serving this master and that, till at last their baleful star had led them, maugre the teeth of the Byzantine tyrant, to the land of Greece.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Count Ernault",
+     "also": [],
+     "line": "Count Ernault, coming from the palace and conference with Duke Baldwin, spied the excited group and drew nigh.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Jaufre de Brabant",
+     "also": [
+      "Sir Jaufre de Brabant",
+      "Sir Jaufre"
+     ],
+     "line": "In the quietest corner of the court-yard, and in that court-yard quiet was indeed only a relative term, Sir Jaufre de Brabant, whose brown curls the ladies had praised, sat apart picking at the strings of a lute and humming to himself.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Sir Guy",
+     "also": [
+      "Sir Guy de Hainault",
+      "Guy"
+     ],
+     "line": "The slender fellow with the yellow hair was Sir Guy de Hainault.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Fernand Ximenes",
+     "also": [
+      "Ximenes"
+     ],
+     "line": "Fernand Ximenes was captain of the Catalan Grand Company, so far as the Catalan Grand Company could be said to have any single captain.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Sir Ambrose",
+     "also": [
+      "Ambrose"
+     ],
+     "line": "The two who walked and talked together in the shade, talking very surely of women and deeds of war, were Sir Ambrose of Blois and Sir Raymond of Provence.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Sir Raymond",
+     "also": [
+      "Raymond"
+     ],
+     "line": "The two who walked and talked together in the shade, talking very surely of women and deeds of war, were Sir Ambrose of Blois and Sir Raymond of Provence.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Blois",
+     "also": [],
+     "line": "The two who walked and talked together in the shade, talking very surely of women and deeds of war, were Sir Ambrose of Blois and Sir Raymond of Provence.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Andronicus Palæologus",
+     "also": [],
+     "line": "The two who sat and diced upon a drum-head, with faces as grave as if every cast gave or took great slices of empire, were Demetrius, the vassal prince of Epirus, and Andronicus Palæologus, the great noble from Constantinople.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Sir Gaston",
+     "also": [],
+     "line": "Andronicus Palæologus overcame Sir Gaston of Nîmes.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Prince Rainouart",
+     "also": [],
+     "line": "…mysteries that might not be revealed, and went on to explain, what every one of course knew, that Prince Rainouart carried a golden shield with no charge upon it, and that the lord-marshal, Count Ernault, carried potent blue and silver.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Eleusis",
+     "also": [],
+     "line": "Sir Guy saluted Eleusis and turned and joined his fellows.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Sir Ernault",
+     "also": [],
+     "line": "She propped herself on one elbow and smiled first at Sir Ernault and then at the fair face of the victor.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Rouen",
+     "also": [],
+     "line": "Simon of Rouen—Simon, the soldier of fortune—trampled the grass of the Eleusinian wood with a heart as light as his wallet.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Hildeletha",
+     "also": [],
+     "line": "Amicia and Hildeletha, Yelette and Aveline, were huddled together in the alcove of the window, looking out upon the moonlit plain and listening to the sounds of revelry in the rooms below.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Aveline",
+     "also": [],
+     "line": "Amicia and Hildeletha, Yelette and Aveline, were huddled together in the alcove of the window, looking out upon the moonlit plain and listening to the sounds of revelry in the rooms below.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Yelette",
+     "also": [],
+     "line": "Amicia and Hildeletha, Yelette and Aveline, were huddled together in the alcove of the window, looking out upon the moonlit plain and listening to the sounds of revelry in the rooms below.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Prince Demetrius",
+     "also": [],
+     "line": "…Sir Jaufre de Brabant, Sir Raymond of Provence, Sir Ambrose of Blois, and the rest of Duke Baldwin's chivalry; Andronicus Palæologus, Prince Demetrius of Epirus, and the other noble visitors, squiring and gallanting smiling women.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Sir Simon",
+     "also": [],
+     "line": "Therefore Duke Baldwin raised his voice and trumpeted loudly for Sir Simon of Florency, and instantly Simon lifted the curtain and came into the room and looked with some compassion at the young knight on the couch.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Boniface",
+     "also": [],
+     "line": "For when I lived in the world, who have long left the world, I sat in the seat of St. Peter in Rome, and I held the keys of heaven and hell, and men called me by the name of Boniface the Seventh.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Olympians",
+     "also": [],
+     "line": "They came to say us farewell, the great gods, the Cloud-Compeller and his queen, and the Lord of the Sun and the Lady of the Moon and sea-born Aphrodite and Virgin Athena and all the Olympians with them.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  }
+ ]
+}

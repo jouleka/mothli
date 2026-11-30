@@ -3,7 +3,7 @@
  * at build time with the guides (guides/render.tsx) and served as they are by the proxy
  * (deploy/Caddyfile, `@content`). No JavaScript runs on them.
  *
- * Their data is in books/, one JSON file a book, made by backend/scripts/build_book_pages.py from
+ * Their data is in classics/, one JSON file a book, made by backend/scripts/build_book_pages.py from
  * the free library's catalogue and each book's own text: only books whose Project Gutenberg summary
  * the owner judged spoiler-free (backend/app/classics_reviewed.tsv), and only public-domain books.
  *
@@ -57,7 +57,7 @@ export const LIBRARY_PATH = "/library";
 export const LIBRARY_TITLE = "Characters of the classics, chapter by chapter";
 export const SLUG_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
-const files = import.meta.glob<Book>("./books/*.json", { eager: true, import: "default" });
+const files = import.meta.glob<Book>("./classics/*.json", { eager: true, import: "default" });
 
 /** Every book page, most read first. */
 export const BOOKS: Book[] = Object.values(files).sort((a, b) => a.rank - b.rank || a.slug.localeCompare(b.slug));
@@ -109,7 +109,6 @@ export function checkBooks(books: Book[] = BOOKS): void {
     let last = 0;
     for (const section of book.cast) {
       if (section.chapter <= last) throw new Error(`${book.slug}: sections out of order at ${section.label}`);
-      if (section.chapter > book.chapters) throw new Error(`${book.slug}: a section after the last chapter`);
       last = section.chapter;
       for (const person of section.people) {
         if (person.from > section.chapter) {

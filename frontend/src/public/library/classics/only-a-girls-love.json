@@ -1,0 +1,786 @@
+{
+ "slug": "only-a-girls-love",
+ "rank": 193,
+ "built": "2026-11-30",
+ "pg": 53416,
+ "title": "Only a Girl's Love",
+ "author": "Charles Garvice",
+ "blurb": "\"Only a Girl's Love\" by Charles Garvice is a novel likely written in the late 19th century. The story centers around a young girl named Stella, who seeks refuge with her uncle, James Etheridge, after running away from a strict and unhappy school in Florence.",
+ "genres": [
+  "Romance"
+ ],
+ "minutes": 588,
+ "short": "Only a Girl's Love",
+ "chapters": 48,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "the opening pages",
+   "people": [
+    {
+     "name": "Mrs. Georgie Sheldon",
+     "also": [],
+     "line": "Foremost among these is Mrs. Georgie Sheldon, whose works are contained in this line exclusively.",
+     "from": 1,
+     "from_label": "the opening pages"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mrs. Alex",
+     "also": [],
+     "line": "Bryan 584—Mabel's Fate By Mrs. Alex.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Harriet Lewis",
+     "also": [],
+     "line": "…of Stone By Wenona Gilman 714—Ethel's Secret By Charlotte M. Stanley 715—Amber, the Adopted By Mrs. Harriet Lewis 716—No Man's Wife By Ida Reade Allen 717—Wild and Willful By Lucy Randall Comfort 718—When We Two Parted By Mrs. Alex.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Stanley",
+     "also": [],
+     "line": "…By Lucy Randall Comfort 604—Only a Working Girl By Geraldine Fleming 605—Love, the Tyrant By Charles Garvice 606—Mabel's Sacrifice By Charlotte M. Stanley 607—Sybilla, the Siren By Ida Reade Allen 608—Love is Love Forevermore By Mrs. Alex.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. White",
+     "also": [],
+     "line": "Bryan 575—A Blue Grass Heroine By Ida Reade Allen 576—The Yellow Face By Fred M. White 577—The Story of a Passion By Charles Garvice 579—The Curse of Beauty By Geraldine Fleming 580—The Great Awakening By E.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Georgie Sheldon Sequel",
+     "also": [],
+     "line": "…372—A Girl in a Thousand By Mrs. Georgie Sheldon 373—A Thorn Among Roses By Mrs. Georgie Sheldon Sequel to \"A Girl in a Thousand\" 382—Mona By Mrs. Georgie Sheldon 391—Marguerite's Heritage By Mrs. Georgie Sheldon 399—Betsey's…",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir William Magnay",
+     "also": [],
+     "line": "…Allen 660—The Mills of the Gods By Wenona Gilman 661—The Man of the Hour By Sir William Magnay 662—A Little Barbarian By Charlotte Kingsley 663—Creatures of Destiny By Charles Garvice 664—A Southern Princess By Emma Garrison Jones…",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Queen Bess",
+     "also": [],
+     "line": "…which case four cents must be added to the price per copy to cover postage. 1—Queen Bess By Mrs. Georgie Sheldon 2—Ruby's Reward By Mrs. Georgie Sheldon 7—Two Keys By Mrs. Georgie Sheldon 12—Edrie's Legacy By Mrs. Georgie Sheldon 44—That…",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Whirlwind",
+     "also": [],
+     "line": "…Sheldon 291—A Mysterious Wedding Ring By Mrs. Georgie Sheldon 299—Little Miss Whirlwind By Mrs. Georgie Sheldon 311—Wedded by Fate By Mrs. Georgie Sheldon 339—His Heart's Queen By Mrs. Georgie Sheldon 351—The Churchyard Betrothal By…",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Queen Kate",
+     "also": [],
+     "line": "…in a Life By Charles Garvice 548—'Twas Love's Fault By Charles Garvice 553—Queen Kate By Charles Garvice 554—Step by Step By Mrs. Georgie Sheldon 555—Put to the Test By Ida Reade Allen 556—With Love's Aid By Wenona Gilman 557—In…",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Charlotte",
+     "also": [],
+     "line": "McVeigh Miller 571—Two Wild Girls By Mrs. Charlotte May Kingsley 572—Amid Scarlet Roses By Emma Garrison Jones 573—Heart for Heart By Charles Garvice 574—The Fugitive Bride By Mary E.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Russell",
+     "also": [],
+     "line": "Phillips Oppenheim 581—A Modern Juliet By Charles Garvice 582—Virgie Talcott's Mission By Lucy M. Russell 583—His Greatest Sacrifice; or, Manch By Mary E.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lady Delia",
+     "also": [],
+     "line": "McVeigh Miller 633—The Strange Disappearance of Lady Delia By Louis Tracy 634—Love's Golden Spell By Geraldine Fleming 635—A Coronet of Shame By Charles Garvice 636—Sinned Against By Mary E.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Alex McVeigh Miller",
+     "also": [],
+     "line": "…Corner House By Fred M. White 650—Diana's Destiny By Charles Garvice 651—Love's Clouded Dawn By Wenona Gilman 652—Little Vixen By Mrs. Alex McVeigh Miller 653—Her Heart's Challenge By Barbara Howard 654—Vivian's Love Story By Mrs. E.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lady Beth",
+     "also": [],
+     "line": "McVeigh Miller 674—The Heart of Hetta By Effie Adelaide Rowlands 675—The Breath of Slander By Ida Reade Allen 676—My Lady Beth By Mrs. Georgie Sheldon 677—The Wooing of Esther Gray By Louis Tracy 678—The Shadow Between Them By Mrs. Alex.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Marx",
+     "also": [],
+     "line": "Drayton 703—Mr. Marx's Secret By E.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Princess Sylvia",
+     "also": [],
+     "line": "By Laura Jean Libbey 705—The Adventure of Princess Sylvia By Mrs. C.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Stella",
+     "also": [],
+     "line": "By May Agnes Fleming 158—Stella, the Star By Wenona Gilman 159—Out of Eden By Dora Russell 160—His Way and Her Will By Frances Aymar Mathews 161—Miss Fairfax of Virginia By St. George Rathborne 162—A Man of the Name of John By Florence…",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Etheridge",
+     "also": [],
+     "line": "Mr. Etheridge dropped the bell, and without a word of explanation, exclaimed—\"Bring something to eat at once, Mrs. Penfold, and some wine, at once, please.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Penfold",
+     "also": [],
+     "line": "Mr. Etheridge dropped the bell, and without a word of explanation, exclaimed—\"Bring something to eat at once, Mrs. Penfold, and some wine, at once, please.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lady Wyndward",
+     "also": [],
+     "line": "\"No, there is a Lady Wyndward, and a daughter—poor girl.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Stella",
+     "also": [],
+     "line": "\"Miss Stella must be starving, sir!\" she said, suggestively.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "M. Clay",
+     "also": [],
+     "line": "Smith 11—The Gipsy's Daughter By Bertha M. Clay 13—The Little Widow By Julia Edwards 14—Violet Lisle By Bertha M. Clay 15—Dr. Jack By St. George Rathborne 16—The Fatal Card By Haddon Chambers and B.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Harriet Lewis Sequel",
+     "also": [],
+     "line": "Hoffman 345—Tresillian Court By Mrs. Harriet Lewis 346—Guy Tresillian's Fate By Mrs. Harriet Lewis Sequel to \"Tresillian Court\" 347—The Eyes of Love By Charles Garvice 348—My Florida Sweetheart By St. George Rathborne 349—Marion Grey By…",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Jack",
+     "also": [],
+     "line": "Smith 11—The Gipsy's Daughter By Bertha M. Clay 13—The Little Widow By Julia Edwards 14—Violet Lisle By Bertha M. Clay 15—Dr. Jack By St. George Rathborne 16—The Fatal Card By Haddon Chambers and B.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "M. Howard",
+     "also": [],
+     "line": "Holmes 342—Her Little Highness By Nataly Von Eschstruth 343—Little Sunshine By Adah M. Howard 344—Leah's Mistake By Mrs. H.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Harold",
+     "also": [],
+     "line": "Not Mr. Harold's daughter that you so often have spoken of!",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lord Wyndward",
+     "also": [],
+     "line": "\"Yes, Lord Wyndward, the head of the family; the Lord of Wyndward they call him.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "M. Minton",
+     "also": [],
+     "line": "Walworth 164—Couldn't Say No By John Habberton 165—The Road of the Rough By Maurice M. Minton 167—The Manhattaners By Edward S.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Capt. Fred'k Whittaker",
+     "also": [],
+     "line": "Connelly 404—The Captive Bride By Capt. Fred'k Whittaker 405—The Haunted Husband By Mrs. Harriet Lewis 406—Felipe's Pretty Sister By St. George Rathborne 408—On a False Charge By Seward W.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "M. Lowrey",
+     "also": [],
+     "line": "M. Lowrey 438—So Like a Man By Effie Adelaide Rowlands 439—Little Nan By Mary A.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Capt. Frederick Whittaker",
+     "also": [],
+     "line": "Heimburg 411—Fettered and Freed By Eugene Charvette 412—The Love that Lives By Capt. Frederick Whittaker 413—Were They Married?",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "M. Douglas",
+     "also": [],
+     "line": "M. Douglas 8—Beautiful But Poor By Julia Edwards 9—The Virginia Heiress By May Agnes Fleming 10—Little Sunshine By Francis S.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Leycester",
+     "also": [],
+     "line": "\"Sometimes, not often, the son Leycester comes down.",
+     "from": 5,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Oliver",
+     "also": [],
+     "line": "Oliver passed noiselessly into the other room and assisted his master to change the velvet smoking-jacket for the dress coat, brushed the thick, short-cut chestnut hair into order, and opened the door.",
+     "from": 6,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Captain Halliday",
+     "also": [],
+     "line": "\"Yes, my lord, Lord Barton and Captain Halliday; the Marquis of Sandford and Sir William are in the billiard-room.",
+     "from": 6,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Fielding",
+     "also": [],
+     "line": "\"Mr. Fielding, the clergyman?",
+     "from": 6,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Hamilton",
+     "also": [],
+     "line": "If so, you have made an acquaintance with the great Mrs. Hamilton, the doctor's wife.",
+     "from": 6,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lord Barton",
+     "also": [],
+     "line": "\"Yes, my lord, Lord Barton and Captain Halliday; the Marquis of Sandford and Sir William are in the billiard-room.",
+     "from": 6,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lady Constance",
+     "also": [],
+     "line": "\"But, you see, I should have bored you, Lady Constance,\" he said.",
+     "from": 6,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Algernon",
+     "also": [],
+     "line": "Of all things, beware of this: don't let Algernon interfere with him.",
+     "from": 7,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "\"What has he been doing now, burning a church or running off with a Lord Mayor's daughter?",
+     "from": 7,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Jasper Adelstone",
+     "also": [
+      "Mr. Adelstone",
+      "Jasper"
+     ],
+     "line": "\"Well, then there was a Mr. Adelstone, a young gentleman from London.",
+     "from": 8,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mrs. Penford",
+     "also": [],
+     "line": "In the kitchen Mrs. Penford was awaiting her with unconcealed impatience.",
+     "from": 8,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Lady Lilian",
+     "also": [
+      "Lilian"
+     ],
+     "line": "\"I meant it for a present to my sister Lilian.",
+     "from": 9,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lord Leicester",
+     "also": [],
+     "line": "\"And there will be all the things to drag down——\" Lord Leicester strode to an old-fashioned cabinet.",
+     "from": 9,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Lady Lenore",
+     "also": [
+      "Lady Lenore Beauchamp"
+     ],
+     "line": "\"Lady Lenore is—is\"—he thought a moment—\"just twenty-three.",
+     "from": 12,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Lady Longford",
+     "also": [],
+     "line": "\"Mr. Etheridge's niece,\" she said; then, to Stella, \"This is Lady Longford.",
+     "from": 13,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Lady Ethel",
+     "also": [
+      "Ethel"
+     ],
+     "line": "Then the old countess said without looking at her— \"The boy grows handsomer every day, Ethel!",
+     "from": 7,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lord Devereux",
+     "also": [],
+     "line": "\"Lord Devereux is master of fine phrases, Leycester.",
+     "from": 18,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Mrs. Grundy",
+     "also": [],
+     "line": "She would not move a step in any direction excepting that properly mapped out by Mrs. Grundy.",
+     "from": 21,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Brown",
+     "also": [],
+     "line": "You wish that I were plain Mr. Brown.",
+     "from": 21,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Lady Len",
+     "also": [],
+     "line": "…their faces are easily recognized even in the moonlight; such an one is the Lady Len——\" She put up her hand, white and glittering with priceless gems, and at the commanding gesture he stopped, but the smile swept across his face again…",
+     "from": 21,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Frank",
+     "also": [],
+     "line": "\"Frank, Frank,\" she murmured; \"I know no one of that name.",
+     "from": 17,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Uncle Harold",
+     "also": [],
+     "line": "\"You are Stella, Uncle Harold's daughter, are you not?",
+     "from": 22,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Lenore",
+     "also": [],
+     "line": "\"I am not sure, Lenore is proud; she might guess why we wanted her.",
+     "from": 7,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Impertinence",
+     "also": [],
+     "line": "\"No, Mr. Impertinence.",
+     "from": 26,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Charles",
+     "also": [],
+     "line": "McVeigh Miller 670—Better Than Riches By Wenona Gilman 671—When Love Is Young By Charles Garvice 672—Craven Fortune By Fred M. White 673—Her Life's Burden By Mrs. Alex.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Dalton",
+     "also": [],
+     "line": "Miss Dalton, or Miss any one else, would as soon have thought of disobeying Lady Wyndward as jumping off the top story of the Hall, and the girl rose obediently and took the racquet which Lenore smilingly held out to her.",
+     "from": 27,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Lady Trevor",
+     "also": [],
+     "line": "I shall be the chosen husband of Stella Etheridge and you will be the Lady Trevor and future Countess of Wyndward.",
+     "from": 29,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Scrivell",
+     "also": [],
+     "line": "Some of Jasper's friends were often curious as to where Jasper had picked him up, but Jasper always evaded the question or put it by with some jest, and Scrivell's antecedents remained a mystery.",
+     "from": 19,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Ley",
+     "also": [],
+     "line": "\"You shall take it to your own room, Ley,\" she said.",
+     "from": 7,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Lord Norbury",
+     "also": [],
+     "line": "He was compared with the lost characters of past generations—likened to Lord Norbury, the Marquis of Waterford, and similar dissipated individuals.",
+     "from": 37,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Lord Bellamy",
+     "also": [],
+     "line": "A young fellow—a mere boy—the heir to a marquisate, Lord Bellamy—the reader will not have forgotten him—had dropped suddenly across the table, his outstretched hands still clutching the cards.",
+     "from": 37,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Mr. Hamilton",
+     "also": [],
+     "line": "…been arranged that he should go up to the university for the next term, but Mr. Hamilton, the old doctor, who had been called in to see to a slight cough which the boy had started, had hummed and hawed, and advised that the 'varsity…",
+     "from": 38,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Dr. Hamilton",
+     "also": [],
+     "line": "But it is strange Dr. Hamilton doesn't get rid of it for him.",
+     "from": 38,
+     "from_label": "Chapter XXXV"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Charlie",
+     "also": [],
+     "line": "Leycester had grown from a tall lad into a stalwart man; Lord Charles—or Charlie, as he was called—had fulfilled the promise of his frail boyhood, and developed into a slight, thin, fair-haired youth, with the indolent grace which…",
+     "from": 6,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Lord Beauchamp",
+     "also": [],
+     "line": "Lord Beauchamp was a tall, stately old gentleman who hated traveling as he hated anything else that gave him any trouble or inconvenience, and the rest were tired and dusty, and generally pining for soap and water.",
+     "from": 44,
+     "from_label": "Chapter XLI"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLII",
+   "people": [
+    {
+     "name": "Mr. Jackanapes",
+     "also": [],
+     "line": "\"We are going to take you to Paris, and then will come and stay with you——\" \"Oh, will you? and who asked you, Mr. Jackanapes?",
+     "from": 45,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Lord Byron",
+     "also": [],
+     "line": "Like Lord Byron, she woke one morning to find herself famous; the world had pronounced her a beauty, and had elected her to one of its thrones.",
+     "from": 45,
+     "from_label": "Chapter XLII"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Mr. Cook",
+     "also": [],
+     "line": "The reason is that Mr. Cook is a widely traveled man and has, therefore, been enabled to lay the plot of one of his stories in the \"land of little rain,\" another on the high seas, another in Spain and Spanish America, and to write a…",
+     "from": 46,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Miss Vassar",
+     "also": [],
+     "line": "…5—The Gold Gleaners. 28—The Cotton Bag. 6—The Spur of Necessity. 29—Little Miss Vassar. 7—The Mysterious Mission. 30—Cast Away at the Pole. 8—The Goal of a Million. 31—The Testing of Noyes. 9—Marooned in 1492. 32—The Fateful Seventh.…",
+     "from": 47,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Lord Lynne",
+     "also": [],
+     "line": "…must be added to the price per copy to cover postage. 1—A Bitter Atonement. 32—Lord Lynne's Choice. 2—Dora Thorne. 33—Set in Diamonds. 3—A Golden Heart. 34—The Romance of a Young Girl; or, The Heiress of Hill-drop. 4—Lord Lisle's…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Lord Lisle",
+     "also": [],
+     "line": "…Golden Heart. 34—The Romance of a Young Girl; or, The Heiress of Hill-drop. 4—Lord Lisle's Daughter. 35—A Woman's War. 5—The Mystery of Colde Fell; or, \"Not Proven.\" 36—On Her Wedding Morn, and Her Only Sin. 6—Diana's Discipline; or…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Lady Hutton",
+     "also": [],
+     "line": "…38—Love's Warfare. 8—Hilda's Lover; or, The False Vow; 40—A Nameless Sin. or, Lady Hutton's Ward. 9—Her Mother's Sin; or, A Bright Wedding Day. 41—A Mad Love. 10—One Against Many. 42—Hilary's Folly; or, Her Marriage Vow. 11—For Another's…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Lady Damer",
+     "also": [],
+     "line": "…and Husband. 14—A Haunted Life. 46—Beauty's Marriage, and Between Two Sins. 15—Lady Damer's Secret. 47—The Duke's Secret. 16—His Wife's Judgment. 48—Her Second Love. 17—Lady Castlemaine's Divorce; or, Put Asunder. 49—Addie's Husband, and…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Lady Castlemaine",
+     "also": [],
+     "line": "…Secret. 47—The Duke's Secret. 16—His Wife's Judgment. 48—Her Second Love. 17—Lady Castlemaine's Divorce; or, Put Asunder. 49—Addie's Husband, and Arnold's Promise. 19—Two Fair Women; or, Which Loved Him Best? 50—A True Magdalen; or, One…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Lady Gwendoline",
+     "also": [],
+     "line": "…67—In Love's Crucible. 128—Society's Verdict. 68—'Twixt Love and Hate. 129—Lady Gwendoline's Dream. 69—Fair But Faithless. 130—The Rival Heiresses. 70—A Heart's Bitterness. 131—A Bride from the Sea, and Other Stories. 71—Marjorie…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Lady Latimer",
+     "also": [],
+     "line": "…143—How Will It End? 83—A Fatal Dower. 144—The Hand Without a Wedding Ring. 84—Lady Latimer's Escape, and Other Stories. 145—A Sinful Secret. 85—A Woman's Error. 146—Lady Marchmont's Widowhood. 86—Guelda. 147—The Broken Trust. 87—Beyond…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Lady Marchmont",
+     "also": [],
+     "line": "…Escape, and Other Stories. 145—A Sinful Secret. 85—A Woman's Error. 146—Lady Marchmont's Widowhood. 86—Guelda. 147—The Broken Trust. 87—Beyond Pardon. 148—Lady Ethel's Whim. 88—If Love Be Love. 149—A Wife's Peril. 89—A Coquette's…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Lady Ona",
+     "also": [],
+     "line": "…Tragedy of Lime Hall. 90—In Cupid's Net, and So Near and Yet So Far. 151—Lady Ona's Sin. 91—Under a Shadow. 152—A Bitter Courtship. 92—At Any Cost, and A Modern Cinderella. 153—A Tragedy of Love and Hate. 94—Margery Daw. 154—A…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Lady Aurelia",
+     "also": [],
+     "line": "More Bitter Than Death. 100—In Shallow Waters. 160—The Love of Lady Aurelia. 101—A Broken Wedding Ring. 161—His Great Temptation. 102—Dream Faces. 162—An Evil Heart. 103—Two Kisses, and The Fatal Lilies. 163—Gladys' Wedding Day. 105—A…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Lord Elesmere",
+     "also": [],
+     "line": "…Vow. 172—A Purchased Love. 112—His Wedded Wife. 173—The Queen of His Soul. 113—Lord Elesmere's Wife. 174—A Pilgrim of Love. 114—A Woman's Vengeance. 175—The Girl of His Heart. 115—A Queen Amongst Women, 176—A Wife's Devotion. and An…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Queen Amongst Women",
+     "also": [],
+     "line": "…Pilgrim of Love. 114—A Woman's Vengeance. 175—The Girl of His Heart. 115—A Queen Amongst Women, 176—A Wife's Devotion. and An Unnatural Bondage. 116—The Queen of the County. 177—The Price of Love. 117—A Struggle for the Right.…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Lady Muriel",
+     "also": [],
+     "line": "…182—A Loveless Engagement. 121—The White Witch. 183—A Heart's Worship. 123—Lady Muriel's Secret. 184—A Queen Triumphant. 190—The Old Love or the New? 185—Between Love and Ambition. 191—Her Honored Name. 186—True Love's Reward. 192—A…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Queen Triumphant",
+     "also": [],
+     "line": "…121—The White Witch. 183—A Heart's Worship. 123—Lady Muriel's Secret. 184—A Queen Triumphant. 190—The Old Love or the New? 185—Between Love and Ambition. 191—Her Honored Name. 186—True Love's Reward. 192—A Coquette's Victim. 187—A…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Lady Viola",
+     "also": [],
+     "line": "…Vain. 255—Her Heart's Victory. 321—In Love's Bondage. 256—Tender and True. 322—Lady Viola's Secret. 257—The Love He Spurned. 323—Adrift on Love's Tide. 258—Withered Flowers. 324—The Quest of His Heart. 259—When Woman Wills. 325—Under…",
+     "from": 48,
+     "from_label": "Chapter 47"
+    }
+   ]
+  }
+ ]
+}

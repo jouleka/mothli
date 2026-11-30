@@ -1,0 +1,303 @@
+{
+ "slug": "the-mystery-of-the-missing-eyebrows",
+ "rank": 276,
+ "built": "2026-11-30",
+ "pg": 76914,
+ "title": "The Mystery of the Missing Eyebrows",
+ "author": "Stephen Rudd",
+ "blurb": "\"The mystery of the missing eyebrows\" by Stephen Rudd is a juvenile detective novel written in the early 20th century. The story follows Renfro Horn, an alert newspaper carrier whose curiosity about eerie lights at a dilapidated country house, a grim old hunter, and a prowler at a judge’s window…",
+ "genres": [
+  "Mystery & crime",
+  "Children’s"
+ ],
+ "minutes": 180,
+ "short": "The Mystery of the Missing Eyebrows",
+ "chapters": 33,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 3,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Renfro Horn",
+     "also": [
+      "Renfro"
+     ],
+     "line": "…books written about newspaper boys by an old newspaper boy, and the picture of Renfro Horn is the likeness of a flesh and blood newspaper carrier, the real Renfro Horn, who inspired these twelve books, that the newspaper boys of these…",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "General Offices",
+     "also": [],
+     "line": "Gore Publishing Co., General Offices, Myers Building, Terre Haute, Ind.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Captain Pete",
+     "also": [
+      "Captain Pete Hall"
+     ],
+     "line": "Renfro Horn was quite sure that Captain Pete would never have spoken had he not dropped the rabbit.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Clint",
+     "also": [],
+     "line": "The dusk was beginning to get heavy, but he could still see Clint’s eyes and he knew he was telling the truth.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Pete",
+     "also": [],
+     "line": "The hired man had never told him anything about the length of the sentence Pete’s brother had gotten.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Miss Newell",
+     "also": [],
+     "line": "“Miss Newell,” he said, and there was a gleam of interest in his keen blue eyes, “I’m anxious to see that boy.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Morrison",
+     "also": [],
+     "line": "He was still studying Renfro when Morrison, the route manager, for the south side of Lindendale entered the office.",
+     "from": 7,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Judge Wier",
+     "also": [],
+     "line": "“Everybody takes the paper here and everybody pays for it,” he had given the information proudly, “Even to Judge Wier, the old duffer.”",
+     "from": 7,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "George Bruce",
+     "also": [
+      "Mr. Bruce",
+      "Bruce"
+     ],
+     "line": "But now he was in Mr. Bruce’s office and looking directly at that man, who was dictating a letter to Miss Newell, his stenographer.",
+     "from": 7,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Andy",
+     "also": [],
+     "line": "Now get good ears, listen to what Andy tells you tonight and I tell you later.",
+     "from": 7,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Lang Tammy",
+     "also": [],
+     "line": "The dog barked sharply and tugged at the strap, but the man quieted him without a jerk or command—just a simple Scotch name muttered in a tone rich with a Scotch accent “Lang Tammy.”",
+     "from": 7,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "And then Mary, the second maid, brought one directly to his room.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Turpin",
+     "also": [],
+     "line": "Miss Turpin, the English teacher, allowed the members of her classes to discuss the affair.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Chief",
+     "also": [],
+     "line": "“All right, Mr. Chief,” he thought to himself, “I’ll work on my own clue.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Jimmie Noel",
+     "also": [
+      "Jimmie"
+     ],
+     "line": "It was Jimmie Noel who at noon suggested to Renfro that he go see his route manager for suggestions about securing his new subscribers.",
+     "from": 12,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Bill",
+     "also": [],
+     "line": "Bill was inclined to want all the company he could get.",
+     "from": 13,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Merle",
+     "also": [],
+     "line": "Renfro turned to Merle as they walked toward the street.",
+     "from": 15,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Lindendale",
+     "also": [],
+     "line": "From this they passed into the street on which lived the old residents of Lindendale, who would not leave their ancestral homes.",
+     "from": 15,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Mr. Renny",
+     "also": [],
+     "line": "“A pretty detective you are, Mr. Renny,” she refused to use his manly nickname at the hour of his failure in her eyes.",
+     "from": 16,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Hooch",
+     "also": [],
+     "line": "“I’ll give you a good one—Hooch, if you please—Hooch Horn.",
+     "from": 7,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Brother Sam",
+     "also": [],
+     "line": "“My Brother Sam—he allus says if you wants to be friends with a dog just give him some candy.”",
+     "from": 17,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Mr. Bottleman",
+     "also": [],
+     "line": "And Mr. Bottleman had been out making some early morning calls on the sick.",
+     "from": 19,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Dr. Bottleman",
+     "also": [],
+     "line": "Renfro was glad of that for John went to Dr. Bottleman’s church.",
+     "from": 19,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mrs. Bottleman",
+     "also": [],
+     "line": "There was no use for him to come out there to wait, Mrs. Bottleman told him, for her husband had telephoned that he was going out to a country parishioner’s home after some supplies for a poor family.",
+     "from": 19,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Rev. Bottleman",
+     "also": [],
+     "line": "Straight from Washington Street he went across the town to the Methodist parsonage in which the Rev. Bottleman lived.",
+     "from": 19,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Mrs. Willis",
+     "also": [],
+     "line": "Mrs. Willis, the wittiest woman in the community, he often said, and the wife of his best friend was on the porch.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Mrs. Laidlaw Garth",
+     "also": [
+      "Mrs. Garth"
+     ],
+     "line": "The jewels of Mrs. Laidlaw Garth have mysteriously disappeared.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    }
+   ]
+  }
+ ]
+}

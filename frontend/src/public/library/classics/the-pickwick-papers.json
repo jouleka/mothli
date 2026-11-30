@@ -1,0 +1,1904 @@
+{
+ "slug": "the-pickwick-papers",
+ "rank": 147,
+ "built": "2026-11-30",
+ "pg": 580,
+ "title": "The Pickwick Papers",
+ "author": "Charles Dickens",
+ "blurb": "\"The Pickwick Papers\" by Charles Dickens is a novel serialized from March 1836 to November 1837. It follows the kindly gentleman Samuel Pickwick and three companions as they journey through the English countryside, reporting their adventures to their club.",
+ "genres": [
+  "Classics",
+  "Humour"
+ ],
+ "minutes": 1237,
+ "short": "The Pickwick Papers",
+ "chapters": 57,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Pickwick",
+     "also": [
+      "Pickwick"
+     ],
+     "line": "…when, starting into full life and animation, as a simultaneous call for ‘Pickwick’ burst from his followers, that illustrious man slowly mounted into the Windsor chair, on which he had been previously seated, and addressed the club…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Tracy Tupman",
+     "also": [
+      "Tupman"
+     ],
+     "line": "…was dear to the heart of his friend Snodgrass; the fame of conquest was equally dear to his friend Tupman; and the desire of earning fame in the sports of the field, the air, and the water was uppermost in the breast of his friend Winkle.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Pickwickian",
+     "also": [],
+     "line": "He would take the assertion of that honourable Pickwickian whose voice he had just heard—it was celebrated; but if the fame of that treatise were to extend to the farthest confines of the known world, the pride with which he should reflect…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "General Chairman",
+     "also": [],
+     "line": "[General Chairman—Member Pickwick Club], entitled “Speculations on the Source of the Hampstead Ponds, with some Observations on the Theory of Tittlebats;” and that this Association does hereby return its warmest thanks to the said Samuel…",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Winkle",
+     "also": [
+      "Mr. Nathaniel Winkle"
+     ],
+     "line": "Mr. Tupman, Mr. Snodgrass, and Mr. Winkle, who had been anxiously waiting the arrival of their illustrious leader, crowded to welcome him. 0044m ‘Here’s your fare,’ said Mr. Pickwick, holding out the shilling to the driver.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Snodgrass",
+     "also": [
+      "Mr. Augustus Snodgrass"
+     ],
+     "line": "Mr. Tupman, Mr. Snodgrass, and Mr. Winkle, who had been anxiously waiting the arrival of their illustrious leader, crowded to welcome him. 0044m ‘Here’s your fare,’ said Mr. Pickwick, holding out the shilling to the driver.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Jingle",
+     "also": [],
+     "line": "* A remarkable instance of the prophetic force of Mr. Jingle’s imagination; this dialogue occurring in the year 1827, and the Revolution in 1830.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Doctor Slammer",
+     "also": [],
+     "line": "One of the most popular personages, in his own circle, present, was a little fat man, with a ring of upright black hair round his head, and an extensive bald plain on the top of it—Doctor Slammer, surgeon to the 97th.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Colonel Bulder",
+     "also": [
+      "Mrs. Colonel Bulder",
+      "Miss Bulder"
+     ],
+     "line": "‘Colonel Bulder, Mrs. Colonel Bulder, and Miss Bulder,’ were the next arrivals.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lieutenant Tappleton",
+     "also": [],
+     "line": "Thereupon the doctor and Mr. Winkle shook hands, and then Mr. Winkle and Lieutenant Tappleton (the doctor’s second), and then Mr. Winkle and the man with the camp-stool, and, finally, Mr. Winkle and Mr. Snodgrass—the last-named gentleman…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir Thomas Clubber",
+     "also": [],
+     "line": "‘Commissioner—head of the yard—great man—remarkably great man,’ whispered the stranger in Mr. Tupman’s ear, as the charitable committee ushered Sir Thomas Clubber and family to the top of the room.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lady Clubber",
+     "also": [],
+     "line": "Lady Clubber took a telescopic view of Mrs. Smithie and family through her eye-glass and Mrs. Smithie stared in her turn at Mrs. Somebody-else, whose husband was not in the dockyard at all.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Smithie",
+     "also": [],
+     "line": "‘Mr. Smithie, Mrs. Smithie, and the Misses Smithie,’ was the next announcement.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Smithie",
+     "also": [],
+     "line": "Lady Clubber took a telescopic view of Mrs. Smithie and family through her eye-glass and Mrs. Smithie stared in her turn at Mrs. Somebody-else, whose husband was not in the dockyard at all.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Budger",
+     "also": [],
+     "line": "The stranger walked boldly up to, and returned with, the master of the ceremonies; a little introductory pantomime; and the stranger and Mrs. Budger took their places in a quadrille.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Boots",
+     "also": [],
+     "line": "‘Thank’ee, sir,’ said the Boots, and away he went.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Somebody-else",
+     "also": [],
+     "line": "Lady Clubber took a telescopic view of Mrs. Smithie and family through her eye-glass and Mrs. Smithie stared in her turn at Mrs. Somebody-else, whose husband was not in the dockyard at all.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Tomlinson",
+     "also": [],
+     "line": "The solicitors’ wives, and the wine-merchant’s wife, headed another grade (the brewer’s wife visited the Bulders); and Mrs. Tomlinson, the post-office keeper, seemed by mutual consent to have been chosen the leader of the trade party.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Doctor Payne",
+     "also": [],
+     "line": "‘Lieutenant Tappleton,’ said Mr. Winkle, ‘Lieutenant Tappleton, Mr. Pickwick—Doctor Payne, Mr. Pickwick—Mr. Snodgrass you have seen before, my friend Mr. Tupman, Doctor Payne—Doctor Slammer, Mr. Pickwick—Mr. Tupman, Doctor Slam—’",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Hutley",
+     "also": [],
+     "line": "‘“Mr. Hutley, John,” said his wife; “Mr. Hutley, that you sent for to-night, you know.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Doctor Slam",
+     "also": [],
+     "line": "‘Lieutenant Tappleton,’ said Mr. Winkle, ‘Lieutenant Tappleton, Mr. Pickwick—Doctor Payne, Mr. Pickwick—Mr. Snodgrass you have seen before, my friend Mr. Tupman, Doctor Payne—Doctor Slammer, Mr. Pickwick—Mr. Tupman, Doctor Slam—’",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Payne",
+     "also": [],
+     "line": "The little doctor looked wrathful, but confounded; and Mr. Payne gazed with a ferocious aspect on the beaming countenance of the unconscious Pickwick.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Wardle",
+     "also": [
+      "Miss Emily Wardle",
+      "Emily"
+     ],
+     "line": "…one of them up in the carriage, while Mr. Snodgrass supported the other; and Mr. Wardle’s sister suffered under such a dreadful state of nervous alarm, that Mr. Tupman found it indispensably necessary to put his arm round her waist, to…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Trundle",
+     "also": [],
+     "line": "Gentlemen, I beg your pardon; this is my friend Mr. Trundle.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Wardle",
+     "also": [],
+     "line": "‘Lor, brother!’ said Miss Wardle, with a deprecating smile.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Isabella Wardle",
+     "also": [],
+     "line": "‘Aunt and the little old gentleman want to have it all to themselves, I think,’ whispered Miss Isabella Wardle to her sister Emily.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Isabella",
+     "also": [],
+     "line": "‘You mean,’ said the amiable aunt, sinking her voice still lower—‘you mean, that you don’t think Isabella’s stooping is as bad as Emily’s boldness.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Rachael Wardle",
+     "also": [],
+     "line": "My daughters, gentlemen—my gals these are; and that’s my sister, Miss Rachael Wardle.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mrs. Edmunds",
+     "also": [
+      "Edmunds"
+     ],
+     "line": "‘When I first settled in this village,’ said the old gentleman, ‘which is now just five-and-twenty years ago, the most notorious person among my parishioners was a man of the name of Edmunds, who leased a small farm near this spot.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Miller",
+     "also": [],
+     "line": "…was so boisterously merry as materially to interrupt the contemplations of Mr. Miller, who, not being quite so much absorbed as he ought to have been, contrived to commit various high crimes and misdemeanours, which excited the wrath…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mr. Luffey",
+     "also": [],
+     "line": "Mr. Luffey, the highest ornament of Dingley Dell, was pitched to bowl against the redoubtable Dumkins, and Mr. Struggles was selected to do the same kind office for the hitherto unconquered Podder.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Dumkins",
+     "also": [],
+     "line": "All-Muggleton had the first innings; and the interest became intense when Mr. Dumkins and Mr. Podder, two of the most renowned members of that most distinguished club, walked, bat in hand, to their respective wickets.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Struggles",
+     "also": [],
+     "line": "Mr. Luffey, the highest ornament of Dingley Dell, was pitched to bowl against the redoubtable Dumkins, and Mr. Struggles was selected to do the same kind office for the hitherto unconquered Podder.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Sir Thomas Blazo",
+     "also": [],
+     "line": "Played a match once—single wicket—friend the colonel—Sir Thomas Blazo—who should get the greatest number of runs.—Won the toss—first innings—seven o’clock A.M.—six natives to look out—went in; kept in—heat intense—natives all fainted—taken…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Podder",
+     "also": [],
+     "line": "All-Muggleton had the first innings; and the interest became intense when Mr. Dumkins and Mr. Podder, two of the most renowned members of that most distinguished club, walked, bat in hand, to their respective wickets.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Staple",
+     "also": [],
+     "line": "‘Mr. Staple.’",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Rachael",
+     "also": [],
+     "line": "‘Will you permit me?’ said Mr. Tupman, in his blandest manner, touching the enchanting Rachael’s wrist with one hand, and gently elevating the bottle with the other.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Emma",
+     "also": [],
+     "line": "Emma, bring out the cherry brandy; now, Jane, a needle and thread here; towels and water, Mary.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Sam",
+     "also": [],
+     "line": "‘Go to vork, Sam!—and they crowded with great glee round the party.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Perker",
+     "also": [],
+     "line": "‘He’s my lawyer, Mr. Perker, of Gray’s Inn.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Samuel Weller",
+     "also": [],
+     "line": "Mr. Samuel Weller happened to be at that moment engaged in burnishing a pair of painted tops, the personal property of a farmer who was refreshing himself with a slight lunch of two or three pounds of cold beef and a pot or two of porter…",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Samuel",
+     "also": [],
+     "line": "Stimulated by this inspiring reflection, Mr. Samuel brushed away with such hearty good-will, that in a few minutes the boots and shoes, with a polish which would have struck envy to the soul of the amiable Mr. Warren (for they used Day &…",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Warren",
+     "also": [],
+     "line": "…with such hearty good-will, that in a few minutes the boots and shoes, with a polish which would have struck envy to the soul of the amiable Mr. Warren (for they used Day & Martin at the White Hart), had arrived at the door of number five.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mrs. Clarke",
+     "also": [],
+     "line": "…the lawyer.—“Wery well,” says my father, after he’d thought a moment, “put down Mrs. Clarke.”—“What Clarke?” says the lawyer, dipping his pen in the ink.—“Susan Clarke, Markis o’ Granby, Dorking,” says my father; “she’ll have me, if I ask.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Blotton",
+     "also": [],
+     "line": "Mr. Blotton, indeed—and the name will be doomed to the undying contempt of those who cultivate the mysterious and the sublime—Mr. Blotton, we say, with the doubt and cavilling peculiar to vulgar minds, presumed to state a view of the case…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "General Club Meeting",
+     "also": [],
+     "line": "…of the Club, then, that Mr. Pickwick lectured upon the discovery at a General Club Meeting, convened on the night succeeding their return, and entered into a variety of ingenious and erudite speculations on the meaning of the…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Stumps",
+     "also": [],
+     "line": "…more or less than the simple construction of—‘BILL STUMPS, HIS MARK’; and that Mr. Stumps, being little in the habit of original composition, and more accustomed to be guided by the sound of words than by the strict rules of orthography…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Mr. Weller",
+     "also": [],
+     "line": "On the delivery of this sentiment, Mr. Weller smiled agreeably upon the assembled Pickwickians.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mrs. Bardell",
+     "also": [],
+     "line": "His landlady, Mrs. Bardell—the relict and sole executrix of a deceased custom-house officer—was a comely woman of bustling manners and agreeable appearance, with a natural genius for cooking, improved by study and long practice, into an…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Master Bardell",
+     "also": [],
+     "line": "…and remonstrance were alike unavailing; for Mrs. Bardell had fainted in Mr. Pickwick’s arms; and before he could gain time to deposit her on a chair, Master Bardell entered the room, ushering in Mr. Tupman, Mr. Winkle, and Mr. Snodgrass.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mr. Pott",
+     "also": [],
+     "line": "The new-comer was introduced to Mr. Pickwick as Mr. Pott, the editor of the Eatanswill Gazette .",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mrs. Pott",
+     "also": [],
+     "line": "They have two beds at the Peacock, and I can boldly say, on behalf of Mrs. Pott, that she will be delighted to accommodate Mr. Pickwick and any one of his friends, if the other two gentlemen and their servant do not object to shifting, as…",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Samuel Slumkey",
+     "also": [
+      "Mr. Samuel Slumkey",
+      "Mr. Slumkey",
+      "Slumkey"
+     ],
+     "line": "The Honourable Samuel Slumkey, of Slumkey Hall, was the Blue candidate; and Horatio Fizkin, Esq., of Fizkin Lodge, near Eatanswill, had been prevailed upon by his friends to stand forward on the Buff interest.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Fizkin",
+     "also": [
+      "Mr. Horatio Fizkin"
+     ],
+     "line": "…talking himself very red in the face in Mr. Slumkey’s behalf; but the force and point of whose arguments were somewhat impaired by the perpetual beating of four large drums which Mr. Fizkin’s committee had stationed at the street corner.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Tom Smart",
+     "also": [
+      "Tom"
+     ],
+     "line": "Joe—damn that boy, he’s gone to sleep again—Joe, help Tom put in the horses.’",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Mrs. Leo Hunter",
+     "also": [
+      "Mrs. Hunter"
+     ],
+     "line": "‘My wife, sir—Mrs. Leo Hunter—is proud to number among her acquaintance all those who have rendered themselves celebrated by their works and talents.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Leo Hunter",
+     "also": [
+      "Mr. Hunter"
+     ],
+     "line": "…discussion has reached the ears of Mrs. Leo Hunter—my wife, sir; I am Mr. Leo Hunter’—the stranger paused, as if he expected that Mr. Pickwick would be overcome by the disclosure; but seeing that he remained perfectly calm…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Count Smorltork",
+     "also": [],
+     "line": "‘Mr. Pickwick, I have great pleasure in introducing you to Count Smorltork.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Charles Fitz-Marshall",
+     "also": [
+      "Mr. Fitz-Marshall"
+     ],
+     "line": "Tell Mr. Fitz-Marshall, my dear, to come up to me directly, to be scolded for coming so late.’",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Solomon Lucas",
+     "also": [],
+     "line": "Mr. Leo Hunter had not exaggerated the resources of Mr. Solomon Lucas.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mrs. Hunt",
+     "also": [],
+     "line": "Introduced to Snowgrass—great poet, friend of Peek Weeks—by Mrs. Hunt, which wrote other sweet poem—what is that name?—Fog—Perspiring Fog—ver good—ver good indeed.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Minerva",
+     "also": [],
+     "line": "And above all, there was Mrs. Leo Hunter in the character of Minerva, receiving the company, and overflowing with pride and gratification at the notion of having called such distinguished individuals together.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Doctor Faustus",
+     "also": [],
+     "line": "‘He wants you partickler; and no one else ‘ll do, as the devil’s private secretary said ven he fetched avay Doctor Faustus,’ replied Mr. Weller.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Job Trotter",
+     "also": [
+      "Mr. Trotter",
+      "Mr. Job Trotter",
+      "Job"
+     ],
+     "line": "Will you take a drop o’ somethin’ this mornin’, Mr. Trotter?’",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Miss Tomkins",
+     "also": [],
+     "line": "This revived the others; and Miss Tomkins having been brought to, and brought down, the conference began.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. Walker",
+     "also": [],
+     "line": "‘I might have some hope of preventing the elopement; but there’s the same difficulty, Mr. Walker, just the same.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Miss Smithers",
+     "also": [],
+     "line": "‘What is the matter with Miss Smithers?’ said the lady abbess, as the aforesaid Miss Smithers proceeded to go into hysterics of four young lady power.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Miss Gwynn",
+     "also": [],
+     "line": "‘I think you are very right, Miss Gwynn,’ responded Miss Tomkins.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Maria Lobbs",
+     "also": [
+      "Miss Lobbs",
+      "Mr. Lobbs",
+      "Lobbs"
+     ],
+     "line": "…slate on which he was devising some tremendous problem in compound addition for an offending urchin to solve, they suddenly rested on the blooming countenance of Maria Lobbs, the only daughter of old Lobbs, the great saddler over the way.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Nathaniel Pipkin",
+     "also": [
+      "Mr. Nathaniel Pipkin",
+      "Mr. Pipkin"
+     ],
+     "line": "…town, at a considerable distance from London, there lived a little man named Nathaniel Pipkin, who was the parish clerk of the little town, and lived in a little house in the little High Street, within ten minutes’ walk from the little…",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Kate",
+     "also": [],
+     "line": "There was something in Kate’s manner that was not to be resisted, and so Nathaniel Pipkin complied with the invitation; and after a great deal of blushing on his part, and immoderate laughter on that of the wicked little cousin, Nathaniel…",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Goodwin",
+     "also": [],
+     "line": "‘Oh, don’t leave me—don’t leave me, Goodwin,’ murmured Mrs. Pott, clutching at the wrist of the said Goodwin with an hysteric jerk.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Sir Geoffrey Manning",
+     "also": [],
+     "line": "‘Next day is the first of September, and you’re pledged to ride out with us, as far as Sir Geoffrey Manning’s grounds at all events, and to meet us at lunch, if you don’t take the field.’",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Captain Boldwig",
+     "also": [],
+     "line": "Captain Boldwig was a little fierce man in a stiff black neckerchief and blue surtout, who, when he did condescend to walk about his property, did it in company with a thick rattan stick with a brass ferrule, and a gardener and…",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Wilkins",
+     "also": [],
+     "line": "‘My name’s Walker; my master’s name’s Wilkins.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. Veller",
+     "also": [],
+     "line": "‘Give my compliments—Mr. Veller’s compliments—to the justice, and tell him I’ve spiled his beadle, and that, if he’ll swear in a new ‘un, I’ll come back again to-morrow and spile him.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Mr. Brooks",
+     "also": [],
+     "line": "“What a number o’ cats you keep, Mr. Brooks,” says I, when I’d got intimate with him.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Mr. Fogg",
+     "also": [
+      "Fogg"
+     ],
+     "line": "We are, Sir, Your obedient servants, Dodson & Fogg.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Dodson",
+     "also": [
+      "Dodson"
+     ],
+     "line": "We are, Sir, Your obedient servants, Dodson & Fogg.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Lowten",
+     "also": [
+      "Lowten"
+     ],
+     "line": "If you just go to the Magpie and Stump, and ask at the bar for Mr. Lowten, they’ll show you in to him, and he’s Mr. Perker’s clerk.’",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Mr. Jackson",
+     "also": [
+      "Jackson"
+     ],
+     "line": "Hasn’t Mr. Jackson gone to file that declaration in Bullman and Ramsey, Mr. Wicks?",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Mr. Wicks",
+     "also": [
+      "Wicks"
+     ],
+     "line": "Hasn’t Mr. Jackson gone to file that declaration in Bullman and Ramsey, Mr. Wicks?",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Ramsey",
+     "also": [],
+     "line": "‘Ramsey,’ said the clerk who had spoken to Mr. Pickwick.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Mr. Grundy",
+     "also": [],
+     "line": "‘Mr. Grundy’s going to oblige the company with a song,’ said the chairman.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Mr. Chairman",
+     "also": [],
+     "line": "‘Why don’t you enliven us yourself, Mr. Chairman?’ said a young man with a whisker, a squint, and an open shirt collar (dirty), from the bottom of the table.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Mr. Heyling",
+     "also": [
+      "Heyling"
+     ],
+     "line": "‘“Great God!” exclaimed the old man, recoiling, “Heyling!”",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Mr. Magnus",
+     "also": [
+      "Mr. Peter Magnus"
+     ],
+     "line": "‘Curious circumstance about those initials, sir,’ said Mr. Magnus.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Mrs. Weller",
+     "also": [],
+     "line": "Secretary, Mrs. Weller”; and when I got home there was the committee a-sittin’ in our back parlour.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Mr. Jinks",
+     "also": [
+      "Jinks"
+     ],
+     "line": "‘Send Mr. Jinks here, directly!",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mr. Grummer",
+     "also": [
+      "Grummer"
+     ],
+     "line": "‘Nothing but vigorous measures will do in these times, Grummer,’ said the magistrate, in a determined manner.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mr. Nupkins",
+     "also": [],
+     "line": "And Mr. Nupkins was sitting in his easy-chair, frowning with majesty, and boiling with rage, when a lady was announced on pressing, private, and particular business.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Miss Witherfield",
+     "also": [],
+     "line": "‘Miss Witherfield,’ said Mr. Magnus, ‘allow me to introduce my very particular friend, Mr. Pickwick.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mr. Dubbley",
+     "also": [],
+     "line": "Mr. Dubbley, who was a man of few words, nodded assent.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mrs. Magnus",
+     "also": [],
+     "line": "…no sooner put on his spectacles, than he at once recognised in the future Mrs. Magnus the lady into whose room he had so unwarrantably intruded on the previous night; and the spectacles had no sooner crossed Mr. Pickwick’s nose, than…",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "Emma, bring out the cherry brandy; now, Jane, a needle and thread here; towels and water, Mary.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Muzzle",
+     "also": [
+      "Muzzle"
+     ],
+     "line": "Muzzle was an undersized footman, with a long body and short legs.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mrs. Nupkins",
+     "also": [],
+     "line": "Mrs. Nupkins was a majestic female in a pink gauze turban and a light brown wig.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Miss Nupkins",
+     "also": [],
+     "line": "Miss Nupkins possessed all her mamma’s haughtiness without the turban, and all her ill-nature without the wig; and whenever the exercise of these two amiable qualities involved mother and daughter in some unpleasant dilemma, as they not…",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mr. Sidney Porkenham",
+     "also": [],
+     "line": "What would be the triumph of Mr. Sidney Porkenham when he found that his addresses had been slighted for such a rival!",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Henrietta",
+     "also": [],
+     "line": "‘Didn’t I say so, Henrietta?’ cried Mrs. Nupkins, appealing to her daughter with the air of a much-injured female.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "King Richard",
+     "also": [],
+     "line": "Business first, pleasure arterwards, as King Richard the Third said when he stabbed the t’other king in the Tower, afore he smothered the babbies.’",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mr. Perceval",
+     "also": [],
+     "line": "He was a public man; and he turned paler, as he thought of Julius Caesar and Mr. Perceval.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mrs. Porkenham",
+     "also": [],
+     "line": "…and hurled Captain Fitz-Marshall at the devoted heads of their select circle of acquaintance, until their bosom friends, Mrs. Porkenham and the Misses Porkenhams, and Mr. Sidney Porkenham, were ready to burst with jealousy and despair.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Mrs. Cluppins",
+     "also": [],
+     "line": "Mrs. Cluppins was a little, brisk, busy-looking woman; Mrs. Sanders was a big, fat, heavy-faced personage; and the two were the company.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Mrs. Sanders",
+     "also": [],
+     "line": "Mrs. Cluppins was a little, brisk, busy-looking woman; Mrs. Sanders was a big, fat, heavy-faced personage; and the two were the company.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Mr. Stiggins",
+     "also": [],
+     "line": "‘I don’t know, and, what’s more, I don’t care.—Ask a blessin’, Mr. Stiggins.’",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Mr. Clarke",
+     "also": [],
+     "line": "‘No, he isn’t,’ replied Mrs. Weller; for the rather stout lady was no other than the quondam relict and sole executrix of the dead-and-gone Mr. Clarke; ‘no, he isn’t, and I don’t expect him, either.’",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Lady Tollimglower",
+     "also": [],
+     "line": "…and some particulars concerning the life and adventures of the beautiful Lady Tollimglower, deceased; at all of which the old lady herself laughed very heartily indeed, and so did the young ladies too, for they were wondering among…",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Mrs. Wardle",
+     "also": [],
+     "line": "‘Mrs. Wardle,’ said Mr. Pickwick, ‘we old folks must have a glass of wine together, in honour of this joyful event.’",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Gabriel Grub",
+     "also": [
+      "Mr. Grub",
+      "Gabriel"
+     ],
+     "line": "It was a Christmas Eve, too; and I remember that on that very night he told us the story about the goblins that carried away old Gabriel Grub.’",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Bob Sawyer",
+     "also": [
+      "Bob",
+      "Mr. Bob Sawyer"
+     ],
+     "line": "Bob and his very particular friend then applied themselves most assiduously to the eatables before them; and Mr. Pickwick had an opportunity of glancing at them both.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Arabella",
+     "also": [],
+     "line": "‘Why, Ben!’ said Arabella, in a tone which expressed more surprise than pleasure at the sight of her brother.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Benjamin Allen",
+     "also": [
+      "Mr. Benjamin Allen",
+      "Mr. Benjamin",
+      "Benjamin"
+     ],
+     "line": "Mr. Benjamin Allen was a coarse, stout, thick-set young man, with black hair cut rather short, and a white face cut rather long.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Ben",
+     "also": [],
+     "line": "‘Why, Ben!’ said Arabella, in a tone which expressed more surprise than pleasure at the sight of her brother.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mr. Allen",
+     "also": [],
+     "line": "‘Peg away, Bob,’ said Mr. Allen, to his companion, encouragingly.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Miss Allen",
+     "also": [],
+     "line": "‘Pickwick, this is Miss Allen’s brother, Mr. Benjamin Allen.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Serjeant Snubbin",
+     "also": [
+      "Mr. Serjeant Snubbin"
+     ],
+     "line": "‘Good man!’ replied Perker; ‘bless your heart and soul, my dear Sir, Serjeant Snubbin is at the very top of his profession.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Mr. Phunky",
+     "also": [],
+     "line": "‘Mr. Phunky, Serjeant Snubbin,’ replied the attorney.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Mr. Mallard",
+     "also": [],
+     "line": "‘But, Mr. Mallard, my dear friend,’ said Perker, suddenly recovering his gravity, and drawing the great man’s great man into a Corner, by the lappel of his coat; ‘you must persuade the Serjeant to see me, and my client here.’",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Mr. Watty",
+     "also": [],
+     "line": "‘Well, will you leave a message, Mr. Watty, or will you call again?’",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Mrs. Raddle",
+     "also": [],
+     "line": "‘I am very sorry to put you to any inconvenience, Mrs. Raddle,’ said Bob Sawyer deferentially, ‘but—’",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Mr. Sawyer",
+     "also": [],
+     "line": "‘Now, Mr. Sawyer,’ said the little, fierce woman, trying to appear very calm, ‘if you’ll have the kindness to settle that little bill of mine I’ll thank you, because I’ve got my rent to pay this afternoon, and my landlord’s a-waiting below…",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Mr. Raddle",
+     "also": [],
+     "line": "‘Yes, of course you did,’ said Mrs. Raddle, backing gradually to the door, and raising her voice to its loudest pitch, for the special behoof of Mr. Raddle in the kitchen.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Jack Hopkins",
+     "also": [
+      "Mr. Hopkins",
+      "Hopkins"
+     ],
+     "line": "‘I hope that’s Jack Hopkins!’ said Mr. Bob Sawyer.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Mr. Gunter",
+     "also": [],
+     "line": "‘I should be very sorry, Sawyer,’ said Mr. Noddy, ‘to create any unpleasantness at any friend’s table, and much less at yours, Sawyer—very; but I must take this opportunity of informing Mr. Gunter that he is no gentleman.’",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Mr. Noddy",
+     "also": [],
+     "line": "‘I should be very sorry, Sawyer,’ said Mr. Noddy, ‘to create any unpleasantness at any friend’s table, and much less at yours, Sawyer—very; but I must take this opportunity of informing Mr. Gunter that he is no gentleman.’",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Betsy",
+     "also": [],
+     "line": "‘Now, Betsy,’ said Mr. Bob Sawyer, with great suavity, and dispersing, at the same time, the tumultuous little mob of glasses the girl had collected in the centre of the table—‘now, Betsy, the warm water; be brisk, there’s a good girl.’",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Mister Sawyer",
+     "also": [],
+     "line": "‘Please, Mister Sawyer, Missis Raddle wants to speak to you.’",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Mr. Slasher",
+     "also": [],
+     "line": "‘You consider Mr. Slasher a good operator?’ said Mr. Pickwick.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Mr. Anthony Humm",
+     "also": [
+      "Mr. Humm"
+     ],
+     "line": "The president was the straight-walking Mr. Anthony Humm, a converted fireman, now a schoolmaster, and occasionally an itinerant preacher; and the secretary was Mr. Jonas Mudge, chandler’s shopkeeper, an enthusiastic and disinterested…",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Brother Tadger",
+     "also": [],
+     "line": "‘Brother Tadger, let him come forth and greet us.’",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Blue Boar",
+     "also": [],
+     "line": "‘Why then,’ said the boy, ‘you was to come to him at six o’clock to our ‘ouse, ‘cos he wants to see you—Blue Boar, Leaden’all Markit.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Brother Stiggins",
+     "also": [],
+     "line": "…Humm, holding up his hand in a deprecatory manner, to bespeak the silence of such of the stout old ladies as were yet a line or two behind; ‘my friends, a delegate from the Dorking Branch of our society, Brother Stiggins, attends below.’",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Mrs. Veller",
+     "also": [],
+     "line": "‘Mrs. Veller passed a very good night, but is uncommon perwerse, and unpleasant this mornin’.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Mr. Jonas Mudge",
+     "also": [],
+     "line": "…Mr. Anthony Humm, a converted fireman, now a schoolmaster, and occasionally an itinerant preacher; and the secretary was Mr. Jonas Mudge, chandler’s shopkeeper, an enthusiastic and disinterested vessel, who sold tea to the members.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "‘Thomas Burton is purveyor of cat’s meat to the Lord Mayor and Sheriffs, and several members of the Common Council (the announcement of this gentleman’s name was received with breathless interest).",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Brother Mordlin",
+     "also": [],
+     "line": "With a view to their rational and moral enjoyment, Brother Mordlin had adapted the beautiful words of ‘Who hasn’t heard of a Jolly Young Waterman?’ to the tune of the Old Hundredth, which he would request them to join him in singing (great…",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Mr. Dibdin",
+     "also": [],
+     "line": "He might take that opportunity of expressing his firm persuasion that the late Mr. Dibdin, seeing the errors of his former life, had written that song to show the advantages of abstinence.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Serjeant Buzfuz",
+     "also": [
+      "Mr. Serjeant Buzfuz",
+      "Brother Buzfuz"
+     ],
+     "line": "…of inquiring, with great abhorrence of the man’s cold-blooded villainy, how Mr. Serjeant Buzfuz, who was counsel for the opposite party, dared to presume to tell Mr. Serjeant Snubbin, who was counsel for him, that it was a fine…",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Mr. Skimpin",
+     "also": [],
+     "line": "That gentleman behind him is Mr. Skimpin, his junior.’",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Mr. Justice Stareleigh",
+     "also": [],
+     "line": "Mr. Justice Stareleigh (who sat in the absence of the Chief Justice, occasioned by indisposition) was a most particularly short man, and so fat, that he seemed all face and waistcoat.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Bar",
+     "also": [],
+     "line": "He rolled in, upon two little turned legs, and having bobbed gravely to the Bar, who bobbed gravely to him, put his little legs underneath his table, and his little three-cornered hat upon it; and when Mr. Justice Stareleigh had done this…",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Mr. Sanders",
+     "also": [],
+     "line": "By the court .—During the period of her keeping company with Mr. Sanders, had received love letters, like other ladies.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Mrs. Mudberry",
+     "also": [],
+     "line": "…topic of conversation in the neighbourhood, after the fainting in July; had been told it herself by Mrs. Mudberry which kept a mangle, and Mrs. Bunkin which clear-starched, but did not see either Mrs. Mudberry or Mrs. Bunkin in court.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Mrs. Bunkin",
+     "also": [],
+     "line": "…topic of conversation in the neighbourhood, after the fainting in July; had been told it herself by Mrs. Mudberry which kept a mangle, and Mrs. Bunkin which clear-starched, but did not see either Mrs. Mudberry or Mrs. Bunkin in court.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Mr. Monkey",
+     "also": [],
+     "line": "‘Serjeant Buzfuz and Mr. Skimpin for the plaintiff,’ said the judge, writing down the names in his note-book, and reading as he wrote; ‘for the defendant, Serjeant Snubbin and Mr. Monkey.’",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Mr. Cluppins",
+     "also": [],
+     "line": "…she straightway proceeded to inform the court that she was the mother of eight children at that present speaking, and that she entertained confident expectations of presenting Mr. Cluppins with a ninth, somewhere about that day six months.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Mr. Dowler",
+     "also": [],
+     "line": "As Mr. Dowler concluded, he pointed to a stage which had just driven up, from the open window of which a rather pretty face in a bright blue bonnet was looking among the crowd on the pavement, most probably for the rash man himself.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Mrs. Dowler",
+     "also": [],
+     "line": "Mr. Pickwick and Mr. Winkle listened with great admiration, and at intervals conversed with Mrs. Dowler, who was a very agreeable and fascinating person.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Mrs. Colonel Wugsby",
+     "also": [],
+     "line": "‘Mr. Pickwick, Lady Snuphanuph—Mrs. Colonel Wugsby—Miss Bolo.’ 20141m Mr. Pickwick bowed to each of the ladies, and, finding escape impossible, cut.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Lady Snuphanuph",
+     "also": [],
+     "line": "‘My dear Bantam,’ said the Dowager Lady Snuphanuph coaxingly, ‘find us some nice creature to make up this table; there’s a good soul.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Mr. Crushton",
+     "also": [],
+     "line": "The other gentleman with him, in the red under-waistcoat and dark moustache, is the Honourable Mr. Crushton, his bosom friend.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Angelo Cyrus Bantam",
+     "also": [],
+     "line": "‘Mr. Pickwick,’ said Mr. Dowler; ‘my friend, Angelo Cyrus Bantam, Esquire, M.C.; Bantam; Mr. Pickwick.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Angelo Bantam",
+     "also": [],
+     "line": "At the appointed hour, Mr. Pickwick and his friends, escorted by Dowler, repaired to the Assembly Rooms, and wrote their names down in the book—an instance of condescension at which Angelo Bantam was even more overpowered than before.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Lord Mutanhed",
+     "also": [],
+     "line": "Then, drawing his arm through that of the obsequious Mr. Crushton, Lord Mutanhed walked away.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Miss Bolo",
+     "also": [],
+     "line": "If he played a wrong card, Miss Bolo looked a small armoury of daggers; if he stopped to consider which was the right one, Lady Snuphanuph would throw herself back in her chair, and smile with a mingled glance of impatience and pity to…",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Mr. Bantam",
+     "also": [],
+     "line": "‘Is this here Mr. Bantam’s, old feller?’ inquired Sam Weller, nothing abashed by the blaze of splendour which burst upon his sight in the person of the powdered-headed footman with the gorgeous livery.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Dowager",
+     "also": [],
+     "line": "‘My dear Bantam,’ said the Dowager Lady Snuphanuph coaxingly, ‘find us some nice creature to make up this table; there’s a good soul.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Grand",
+     "also": [],
+     "line": "‘Never in Ba—ath, Mr. Pickwick!’ exclaimed the Grand Master, letting the hand fall in astonishment.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Mr. Crawley",
+     "also": [],
+     "line": "I came to ask, ma, whether I might dance with the youngest Mr. Crawley,’ whispered the prettier and younger of the two.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Mrs. Craddock",
+     "also": [],
+     "line": "‘Beg your pardon, Sir,’ said Mrs. Craddock, the landlady, peeping in; ‘but did you want anything more, sir?’",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Prince Bladud",
+     "also": [],
+     "line": "…(who was the weaker of the two) replied that he was very much obliged to his friend and brother for all his goodness and magnanimity, and that his daughter was quite ready to be married, whenever Prince Bladud liked to come and fetch her.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "King Lud",
+     "also": [],
+     "line": "‘When King Lud saw the prince his son, and found he had grown up such a fine young man, he perceived what a grand thing it would be to have him married without delay, so that his children might be the means of perpetuating the glorious…",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "King Cole",
+     "also": [],
+     "line": "If any degenerate monarch of modern times could be in any way compared with him, I should say the venerable King Cole would be that illustrious potentate.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Mr. Pick-wick",
+     "also": [],
+     "line": "…no private document; and as it seemed to relate to Bath, and was very short: Mr. Pick-wick unfolded it, lighted his bedroom candle that it might burn up well by the time he finished; and drawing his chair nearer the fire, read as…",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Mr. John Smauker",
+     "also": [
+      "Mr. Smauker"
+     ],
+     "line": "‘Mr. John Smauker, the gentleman who had the pleasure of meeting Mr. Weller at the house of their mutual acquaintance, Mr. Bantam, a few days since, begs to inclose Mr. Weller the herewith invitation.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Mr. Tuckle",
+     "also": [
+      "Tuckle"
+     ],
+     "line": "At this, the assembled selections laughed very heartily; and one gentleman in a yellow waistcoat, with a coach-trimming border, whispered a neighbour in green-foil smalls, that Tuckle was in spirits to-night.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Mr. Whiffers",
+     "also": [],
+     "line": "Gentlemen, our friend Mr. Whiffers (everybody looked at the individual in orange), our friend Mr. Whiffers has resigned.’",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Harris",
+     "also": [],
+     "line": "‘I tell you what my opinion of you is, Harris,’ said Mr. Tuckle, with a most impressive air, ‘you’re a wulgar beast.’",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [
+    {
+     "name": "Miss Arabella Allen",
+     "also": [
+      "Miss Arabella"
+     ],
+     "line": "But as none among these young ladies was Miss Arabella Allen, the information left Sam at exactly the old point of wisdom at which he had stood before.",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    },
+    {
+     "name": "Mr. Pruffle",
+     "also": [
+      "Pruffle"
+     ],
+     "line": "‘Pruffle,’ said the scientific gentleman, ‘there is something very extraordinary in the air to-night?",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    },
+    {
+     "name": "Mr. Vinkle",
+     "also": [],
+     "line": "‘Here’s Mr. Vinkle reg’larly sewed up vith desperation, miss.’",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    },
+    {
+     "name": "Miss Sawbones",
+     "also": [],
+     "line": "Here, young ‘ooman, Miss Sawbones, Mrs. Vinkle, don’t!’",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    },
+    {
+     "name": "Mrs. Vinkle",
+     "also": [],
+     "line": "Here, young ‘ooman, Miss Sawbones, Mrs. Vinkle, don’t!’",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [
+    {
+     "name": "Mr. Price",
+     "also": [
+      "Price"
+     ],
+     "line": "Mr. Price confirmed the assertion with an oath, and then laughed again, when of course the boy (who thought his companion one of the most dashing fellows alive) laughed also.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Mr. Smouch",
+     "also": [],
+     "line": "Mr. Smouch, who was troubled with a hoarse cough, remained below, and expectorated in the passage.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Mr. Namby",
+     "also": [],
+     "line": "At this point, Sam Weller, who had had his eyes fixed hitherto on Mr. Namby’s shining beaver, interfered.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Mr. Ayresleigh",
+     "also": [],
+     "line": "‘You’d better have the loan of my razor this morning, Mr. Ayresleigh,’ said the man who was stirring the fire, tipping the wink to his friend the boy.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Mrs. Namby",
+     "also": [],
+     "line": "Here he had the advantage of hearing Mrs. Namby’s performance on a square piano overhead, while the breakfast was getting ready; when it came, Mr. Perker came too.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Mr. Roker",
+     "also": [
+      "Roker"
+     ],
+     "line": "‘Don’t I?’ replied Mr. Roker, with indignant astonishment; ‘why shouldn’t I?’",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Mr. Smangle",
+     "also": [
+      "Smangle"
+     ],
+     "line": "‘My name is Smangle, sir,’ said the man with the whiskers.",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Mr. Mivins",
+     "also": [],
+     "line": "Unwilling to hazard another quarrel, Mr. Pickwick gladly assented to the proposition, and consigned the money to Mr. Mivins, who, as it was nearly eleven o’clock, lost no time in repairing to the coffee-room on his errand.",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Zephyr",
+     "also": [],
+     "line": "Heel over toe—cut and shuffle—pay away at it, Zephyr!",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [
+    {
+     "name": "Mr. Martin",
+     "also": [
+      "Martin"
+     ],
+     "line": "‘Sir Geoffrey still in Scotland, of course, Martin?’",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Neddy",
+     "also": [],
+     "line": "‘What is that Simpson, Neddy?’ said Mr. Roker, turning to his companion.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Mr. Simpson",
+     "also": [],
+     "line": "‘I think Roker might have chummed you somewhere else,’ said Mr. Simpson (for it was the leg), after a very discontented sort of a pause.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [
+    {
+     "name": "Sammy",
+     "also": [],
+     "line": "‘Wy, Sammy,’ said the father, ‘I ha’n’t seen you, for two year and better.’",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Mr. Pell",
+     "also": [
+      "Mr. Solomon Pell"
+     ],
+     "line": "Mr. Solomon Pell, one of this learned body, was a fat, flabby, pale man, in a surtout which looked green one minute, and brown the next, with a velvet collar of the same chameleon tints.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "George",
+     "also": [],
+     "line": "‘“It is very hard to leave you, George,” she said; “but it is God’s will, and you must bear it for my sake.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Lord Chancellor",
+     "also": [],
+     "line": "‘The late Lord Chancellor, gentlemen, was very fond of me,’ said Mr. Pell.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Bishop",
+     "also": [],
+     "line": "ROMANCE I Bold Turpin vunce, on Hounslow Heath, His bold mare Bess bestrode—er; Ven there he see’d the Bishop’s coach A-coming along the road—er.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Lord Chancellorship",
+     "also": [],
+     "line": "…brains like the frogs, dispersed all over his body, and reachin’ to the wery tips of his fingers; a friend of the Lord Chancellorship’s, Sammy, who’d only have to tell him what he wanted, and he’d lock you up for life, if that wos all.’",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [
+    {
+     "name": "India-rubber",
+     "also": [],
+     "line": "There was one young gentleman in an India-rubber cloak, who smoked cigars all day; and there was another young gentleman in a parody upon a greatcoat, who lighted a good many, and feeling obviously unsettled after the second whiff, threw…",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [
+    {
+     "name": "Tommy",
+     "also": [],
+     "line": "‘Only a bob’s vorth, Tommy,’ cried the driver sulkily, for the information of his friend the waterman, as the cab drove off.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Rogers",
+     "also": [],
+     "line": "Mrs. Rogers is a-goin’,’ replied Master Bardell, opening his eyes very wide as he delivered the intelligence.",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLVII",
+   "people": [
+    {
+     "name": "Mrs. Winkle",
+     "also": [],
+     "line": "‘Mrs. Winkle.",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Mr. Snicks",
+     "also": [],
+     "line": "…time, an agreeable little party had been got together to meet them, comprising Mr. Snicks, the Life Office Secretary, Mr. Prosee, the eminent counsel, three solicitors, one commissioner of bankrupts, a special pleader from the Temple, a…",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Mr. Prosee",
+     "also": [],
+     "line": "…got together to meet them, comprising Mr. Snicks, the Life Office Secretary, Mr. Prosee, the eminent counsel, three solicitors, one commissioner of bankrupts, a special pleader from the Temple, a small-eyed peremptory young gentleman…",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Mrs. Perker",
+     "also": [],
+     "line": "The wine being by this time poured out, Lowten drank to Mrs. Perker and the children, and Job to Perker.",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [
+    {
+     "name": "Mr. Robert Sawyer",
+     "also": [],
+     "line": "‘She’s a very charming and delightful creature,’ quoth Mr. Robert Sawyer, in reply; ‘and has only one fault that I know of, Ben.",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [
+    {
+     "name": "Mrs. Cripps",
+     "also": [],
+     "line": "Mrs. Cripps is my boy’s mother.",
+     "from": 50,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "Mr. Grimaldi",
+     "also": [],
+     "line": "Just at this moment, Mr. Bob Sawyer, whose wit had lain dormant for some minutes, placed his hands on his knees, and made a face after the portraits of the late Mr. Grimaldi, as clown.",
+     "from": 50,
+     "from_label": "Chapter L"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter LI",
+   "people": [
+    {
+     "name": "Mr. Slurk",
+     "also": [
+      "Slurk"
+     ],
+     "line": "It is enough,’ said the agitated Mr. Slurk, pacing to and fro, ‘to curdle the ink in one’s pen, and induce one to abandon their cause for ever.’",
+     "from": 51,
+     "from_label": "Chapter LI"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter LIII",
+   "people": [
+    {
+     "name": "Liverpool",
+     "also": [],
+     "line": "‘The agent at Liverpool said he had been obliged to you many times when you were in business, and he would be glad to take him on your recommendation.’",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter LIV",
+   "people": [
+    {
+     "name": "Joe",
+     "also": [],
+     "line": "‘Joe!—damn that boy, he’s gone to sleep again.—Joe, let down the steps.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Bella",
+     "also": [],
+     "line": "But don’t be frightened,’ said the good-humoured old man; ‘it’s only Trundle there, and Bella.’",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter LV",
+   "people": [
+    {
+     "name": "Esquire",
+     "also": [],
+     "line": "And when he said it was Horatio Fizkin, Esquire, of Fizkin Lodge, near Eatanswill, the Fizkinites applauded, and the Slumkeyites groaned, so long, and so loudly, that both he and the seconder might have sung comic songs in lieu of…",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Simmery",
+     "also": [],
+     "line": "‘I see there’s a notice up this morning about Boffer,’ observed Mr. Simmery.",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Mrs. Pell",
+     "also": [],
+     "line": "‘Now, it’s curious,’ said Pell, looking round with a sorrowful smile; ‘Mrs. Pell was a widow.’",
+     "from": 55,
+     "from_label": "Chapter LV"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LVI",
+   "people": [
+    {
+     "name": "Samivel",
+     "also": [],
+     "line": "‘I’m a-goin’ to leave you, Samivel, my boy, and there’s no telling ven I shall see you again.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LVII",
+   "people": [
+    {
+     "name": "Mrs. Trundle",
+     "also": [],
+     "line": "Mrs. Trundle had to be informed of all the mighty preparations that were making in London; and, being in a delicate state of health, was informed thereof through Mr. Trundle, lest the news should be too much for her; but it was not too…",
+     "from": 57,
+     "from_label": "Chapter LVII"
+    },
+    {
+     "name": "Mrs. Snodgrass",
+     "also": [],
+     "line": "Mr. and Mrs. Snodgrass settled at Dingley Dell, where they purchased and cultivated a small farm, more for occupation than profit.",
+     "from": 57,
+     "from_label": "Chapter LVII"
+    }
+   ]
+  }
+ ]
+}

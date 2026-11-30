@@ -1,0 +1,225 @@
+{
+ "slug": "the-life-and-adventures-of-robinson-crusoe",
+ "rank": 108,
+ "built": "2026-11-30",
+ "pg": 521,
+ "title": "The Life and Adventures of Robinson Crusoe",
+ "author": "Daniel Defoe",
+ "blurb": "\"The Life and Adventures of Robinson Crusoe\" by Daniel Defoe is a novel first published in 1719. After ignoring his parents' wishes, young Robinson Crusoe pursues a life at sea, only to be shipwrecked on a remote tropical island.",
+ "genres": [
+  "Classics",
+  "Adventure"
+ ],
+ "minutes": 436,
+ "short": "The Life and Adventures of Robinson Crusoe",
+ "chapters": 20,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Colonel Lockhart",
+     "also": [],
+     "line": "I had two elder brothers, one of whom was lieutenant-colonel to an English regiment of foot in Flanders, formerly commanded by the famous Colonel Lockhart, and was killed at the battle near Dunkirk against the Spaniards.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Xury",
+     "also": [],
+     "line": "When he was gone, I turned to the boy, whom they called Xury, and said to him, “Xury, if you will be faithful to me, I’ll make you a great man; but if you will not stroke your face to be true to me”—that is, swear by Mahomet and his…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sallee",
+     "also": [],
+     "line": "…our ship making her course towards the Canary Islands, or rather between those islands and the African shore, was surprised in the grey of the morning by a Turkish rover of Sallee, who gave chase to us with all the sail she could make.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mr. Englishman",
+     "also": [],
+     "line": "No, no,” says he: “Seignior Inglese” (Mr. Englishman), “I will carry you thither in charity, and those things will help to buy your subsistence there, and your passage home again.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Power",
+     "also": [],
+     "line": "Sure we are all made by some secret Power, who formed the earth and sea, the air and sky.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Father Abraham",
+     "also": [],
+     "line": "…ever likely to have, so I thought it looked, as we may perhaps look upon it hereafter—viz. as a place I had lived in, but was come out of it; and well might I say, as Father Abraham to Dives, “Between me and thee is a great gulf fixed.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Poll",
+     "also": [],
+     "line": "…myself here a week, to rest and regale myself after my long journey; during which most of the time was taken up in the weighty affair of making a cage for my Poll, who began now to be a mere domestic, and to be well acquainted with me.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Robin Crusoe",
+     "also": [],
+     "line": "Where are you, Robin Crusoe?",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Nature",
+     "also": [],
+     "line": "And as Nature, who gives supplies of food to every creature, dictates even naturally how to make use of it, so I, that had never milked a cow, much less a goat, or seen butter or cheese made only when I was a boy, after a great many essays…",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Scripture",
+     "also": [],
+     "line": "I was earnestly begging of God to give me repentance, when it happened providentially, the very day, that, reading the Scripture, I came to these words: “He is exalted a Prince and a Saviour, to give repentance and to give remission.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Benamuckee",
+     "also": [],
+     "line": "…day, that if our God could hear us, up beyond the sun, he must needs be a greater God than their Benamuckee, who lived but a little way off, and yet could not hear till they went up to the great mountains where he dwelt to speak to them.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Spaniard",
+     "also": [],
+     "line": "…I was loading these pieces, there happened a fierce engagement between the Spaniard and one of the savages, who made at him with one of their great wooden swords, the weapon that was to have killed him before, if I had not prevented…",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Portuguese",
+     "also": [],
+     "line": "I had a neighbour, a Portuguese, of Lisbon, but born of English parents, whose name was Wells, and in much such circumstances as I was.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Englishmen",
+     "also": [],
+     "line": "…glad of them; but I was warned by my experience to eat sparingly of them; remembering that when I was ashore in Barbary, the eating of grapes killed several of our Englishmen, who were slaves there, by throwing them into fluxes and fevers.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Atkins",
+     "also": [],
+     "line": "…all been as bad as I:” which, by the way, was not true; for it seems this Will Atkins was the first man that laid hold of the captain when they first mutinied, and used him barbarously in tying his hands and giving him injurious language.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Robinson",
+     "also": [],
+     "line": "…at York, from whence he had married my mother, whose relations were named Robinson, a very good family in that country, and from whom I was called Robinson Kreutznaer; but, by the usual corruption of words in England, we are now…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Tom Smith",
+     "also": [
+      "Smith"
+     ],
+     "line": "So he calls out as loud as he could to one of them, “Tom Smith!",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Lisbon",
+     "also": [],
+     "line": "I had a neighbour, a Portuguese, of Lisbon, but born of English parents, whose name was Wells, and in much such circumstances as I was.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  }
+ ]
+}

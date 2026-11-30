@@ -1,0 +1,580 @@
+{
+ "slug": "the-air-pirate",
+ "rank": 222,
+ "built": "2026-11-30",
+ "pg": 40361,
+ "title": "The Air Pirate",
+ "author": "Guy Thorne",
+ "blurb": "\"The Air Pirate\" by Guy Thorne is a novel written in the early 20th century. The story revolves around Sir John Custance, the Chief Commissioner of Air Police for Great Britain, as he grapples with a series of audacious air pirate attacks threatening civilian airliners.",
+ "genres": [
+  "Adventure",
+  "Mystery & crime",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 259,
+ "short": "The Air Pirate",
+ "chapters": 21,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Sir John",
+     "also": [
+      "Sir John Custance"
+     ],
+     "line": "Sir John, though barely thirty years of age, is an official in every way worthy of his high position, an organizer of exceptional ability and a pilot of practical experience.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Thumbwood",
+     "also": [
+      "Thumbwood"
+     ],
+     "line": "Thumbwood was a jockey before I took him into my service.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Connie",
+     "also": [],
+     "line": "I had completely forgotten what a tremendous celebrity dear little Connie was.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Joshua",
+     "also": [
+      "Sir Joshua Johnson"
+     ],
+     "line": "Sir Joshua Johnson, Controller of the White Star Line, did not, of course, know that.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Danjuro",
+     "also": [],
+     "line": "\"Though I rode part of the course alongside of you; to say nothing of Mr. Danjuro.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Charles",
+     "also": [],
+     "line": "\"I wouldn't say that, Sir John,\" said Charles, brushing my light overcoat.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Helzephron",
+     "also": [],
+     "line": "But Mr. Helzephron, and all other men alive, were about six a penny to me just then.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Constance Shepherd",
+     "also": [],
+     "line": "On this morning Miss Constance Shepherd, the young light-comedy actress, adored of London, and to me the rose of all the roses, was travelling down to Plymouth to catch the air-liner starting from that port to New York at eight-thirty this…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Swainson",
+     "also": [],
+     "line": "Her crew numbered forty, and she was commanded by Captain Swainson, one of the most reliable pilot commanders in the air.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Lashmar",
+     "also": [],
+     "line": "\"I came down by train, Mr. Lashmar,\" I said, realizing in an instant that there really was something important afoot, and that by bad luck I was behind time.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Custance",
+     "also": [],
+     "line": "\"I'll have a special licence ready, and the day you land again on this side you shall be Lady Custance, darling!",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Van Adams",
+     "also": [],
+     "line": "The May Flower belongs to Mr. Van Adams, the Philadelphia millionaire, who is crossing to England with a party of friends.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Captain Pring",
+     "also": [
+      "Pring"
+     ],
+     "line": "Pring reports that she was doing a sixteen to eighteen second mile, but there is doubtless a mistake in the message.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lady Johnson",
+     "also": [],
+     "line": "By a fortunate coincidence I was attending a performance at the Theatre Royal close by, with Lady Johnson and my daughters.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir Francis Drake",
+     "also": [],
+     "line": "It is perched on the edge of the cliff, and within five yards of the spot where Sir Francis Drake is said to have finished his game of bowls when the Armada was coming up Channel.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mr. Rickaby",
+     "also": [],
+     "line": "Station on him, Mr. Van Adams, the multi-millionaire, and Mr. Rickaby, second officer of the Albatros .",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Captain Kidd'll",
+     "also": [],
+     "line": "It stands to reason that Captain Kidd'll know that the police boats of two hemispheres are out looking for him in swarms by now.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Whitehall",
+     "also": [],
+     "line": "Think it over I did as I drove to my offices in Whitehall—the Scotland Yard of the Air—and I discussed it afterwards with a certain lady....",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Wilson",
+     "also": [
+      "Wilson"
+     ],
+     "line": "I found that Mr. Thumbwood had been making excellent use of his time, even as his master had, for the little man was assisting a demure and well-looking maiden to collect luggage, who turned out to be Connie's maid, Wilson.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Hercules",
+     "also": [
+      "General Hercules Nichelson"
+     ],
+     "line": "\"It was your suggestion, Sir Hercules, and since it came from you, I do think it would be best.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Captain Lashmar",
+     "also": [],
+     "line": "Captain Lashmar was shot dead, and with him perished all of the crew except three men, one of whom was so seriously wounded that his life is despaired of, the other two being only slightly wounded.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Paul Pry",
+     "also": [],
+     "line": "He is an energetic and hefty young man, and though I had little hopes that he would discover anything of value, I had a shrewd suspicion that Mr. Paul Pry was about to experience a peculiarly unpleasant ten minutes.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Bootfeller",
+     "also": [],
+     "line": "Mr. Bootfeller, of the United States Senate, Mr. Greenwell, the well-known publisher, the Duke of Perth, and 'Walty Priest,' the cinema 'star,' were among the men, while in the list of ladies was Miss Constance Shepherd, a young actress…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Greenwell",
+     "also": [],
+     "line": "Mr. Bootfeller, of the United States Senate, Mr. Greenwell, the well-known publisher, the Duke of Perth, and 'Walty Priest,' the cinema 'star,' were among the men, while in the list of ladies was Miss Constance Shepherd, a young actress…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Dr. Weatherall",
+     "also": [],
+     "line": "\"When rescue ships arrived at early dawn, they found that the patrol ship had drifted close to the Atlantis , and that Dr. Weatherall, the surgeon of the liner, had swum aboard the No. 1 and rendered what help he could to the wounded men.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Government",
+     "also": [],
+     "line": "For our own part we accept that assurance, and we do not think that the Commissioner of Air Police for the British Government will be caught napping again.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Muir Lockhart",
+     "also": [
+      "Mr. Muir Lockhart"
+     ],
+     "line": "Muir Lockhart, my assistant, would perfectly understand, and was quite capable of dealing with anything that might come along.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Home Secretary",
+     "also": [],
+     "line": "VAN ADAMS At mid-day I had an appointment with the Home Secretary.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Japanese",
+     "also": [],
+     "line": "Standing some yard or so away was a little Japanese gentleman, not much more than five feet high.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Major Helzephron",
+     "also": [],
+     "line": "A certain person appears dimly on the scene—this Major Helzephron.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Brookfield",
+     "also": [],
+     "line": "Mr. Brookfield is very acute, and a great student of character.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mrs. Jessop",
+     "also": [],
+     "line": "\"You were talking to old Mrs. Jessop, the dresser at the Parthenon Theatre.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Meggit",
+     "also": [],
+     "line": "And Mr. Meggit, the commission agent, knows him well.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lord Slidon",
+     "also": [],
+     "line": "\"Lord Slidon's son?",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Herbert Gascoigne",
+     "also": [],
+     "line": "\"Two years ago a certain Mr. Herbert Gascoigne was expelled from Christ Church College, Oxford.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mr. Ashton",
+     "also": [
+      "Mr. Wag Ashton"
+     ],
+     "line": "\"That was Mr. Wag Ashton, the pugilist,\" he remarked.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Asiatic",
+     "also": [],
+     "line": "So this natty, commonplace little Asiatic was the millionaire's \"familiar spirit\"!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Nicholas",
+     "also": [],
+     "line": "Most people know that expensive and luxurious home of epicures, with Nicholas, its stout and arrogant proprietor, and M. Dulac, its famous chef.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "M. Dulac",
+     "also": [],
+     "line": "Most people know that expensive and luxurious home of epicures, with Nicholas, its stout and arrogant proprietor, and M. Dulac, its famous chef.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mr. Mayor",
+     "also": [],
+     "line": "So, you see how it is, Mr. Mayor?",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mr. Vargus",
+     "also": [],
+     "line": "There's Mr. Helzephron, a Cornishman himself, and should know better, Mr. Vargus, you seed, Mr. Gascoigne, a mad young devil if you like, and near a dozen more.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Trewhella",
+     "also": [],
+     "line": "CHAPTER X SIR JOHN CUSTANCE COMES UPON THE HOUSE OF HELZEPHRON Mr. Trewhella was an elderly Cornishman, with welcoming manners, the native shrewdness of his race, but without guile.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Cornishman",
+     "also": [],
+     "line": "CHAPTER X SIR JOHN CUSTANCE COMES UPON THE HOUSE OF HELZEPHRON Mr. Trewhella was an elderly Cornishman, with welcoming manners, the native shrewdness of his race, but without guile.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Mr. Feddon",
+     "also": [],
+     "line": "Mr. Feddon would feed no more canaries.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Constance",
+     "also": [],
+     "line": "I dared not think too much of Constance and her fate.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "John",
+     "also": [],
+     "line": "What lovely flowers you have got for me, John!",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Master Criminal",
+     "also": [],
+     "line": "He rolled a cigarette in his conjuring way as I spoke, and yet, a few moments ago those slender hands had just broken the neck of the Master Criminal of Europe!",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Chief",
+     "also": [],
+     "line": "I said from the first that when the Chief brought those two women here we ran more risk than ever before.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Pirate Ship",
+     "also": [],
+     "line": "Perhaps to-night the Pirate Ship will make its last cruise!",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "M. Visguis",
+     "also": [],
+     "line": "It was, moreover, always let in the time of the last owner, M. Visguis, of Nice.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Princess Troubetzkoy",
+     "also": [],
+     "line": "Le Queux The Ides of March Mrs. Baillie Reynolds Worlds End Amelie Rives (Princess Troubetzkoy) Shadows of Flames Amelie Rives (Princess Troubetzkoy) Pan's Mountain Amelie Rives (Princess Troubetzkoy) The Long Lane's Turning Hallie Erminie…",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mr. Berry",
+     "also": [],
+     "line": "Mr. Berry's book deals with the last year or two of aviation, the present position and what may be expected in the future.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Countess Barcynska",
+     "also": [],
+     "line": "Each volume bound and with a most attractive picture wrapper Drusilla's Point of View By Madame Albanesi A Question of Quality Madame Albanesi The Honey Pot Countess Barcynska The Youngest Miss Mowbray Mrs. B.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Madame Albanesi",
+     "also": [],
+     "line": "Each volume bound and with a most attractive picture wrapper Drusilla's Point of View By Madame Albanesi A Question of Quality Madame Albanesi The Honey Pot Countess Barcynska The Youngest Miss Mowbray Mrs. B.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Lady Catherine Milnes Gaskell",
+     "also": [],
+     "line": "Under a thin guise of fiction Lady Catherine Milnes Gaskell has written a most sympathetic and entertaining account of her experiences during the war, and those of her friends and neighbours.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Miss Peterson",
+     "also": [],
+     "line": "As in her last novel, \"The Sword Points of Love,\" Miss Peterson has chosen East Africa as the background for her new story.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mrs. Dudeney",
+     "also": [],
+     "line": "…a duchess who has had to do the work of a cook, and Enoch Wood, the musician who demands fame above all things, and Juniper Sadgrove, with her glorious voice, are the characters whose interplay form the plot of Mrs. Dudeney's latest novel.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Miss Macnamara",
+     "also": [],
+     "line": "It is, as one expects from Miss Macnamara, unusually well written with excellent character drawing.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Master Mind",
+     "also": [],
+     "line": "The Master Mind By FERGUS HUME Author of \"The Mystery of A Hansom Cab,\" \"Heart of Ice.\" etc.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mr. Douglas Newton",
+     "also": [],
+     "line": "Mr. Douglas Newton goes a long step forward with this novel, which reveals him in a new capacity.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Captain Hayes",
+     "also": [],
+     "line": "FRIEDBERGER & FROHNER'S VETERINARY PATHOLOGY Translated and Edited by Captain Hayes .",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Miss Mowbray",
+     "also": [],
+     "line": "Each volume bound and with a most attractive picture wrapper Drusilla's Point of View By Madame Albanesi A Question of Quality Madame Albanesi The Honey Pot Countess Barcynska The Youngest Miss Mowbray Mrs. B.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "M. Croker Red Bob",
+     "also": [],
+     "line": "M. Croker Red Bob of the Islands Beatrice Grimshaw Behold and See Lilith Hope Heart of Ice Fergus Hume The Hardy Norseman Edna Lyall Knight Errant Edna Lyall We Two Edna Lyall Won by Waiting Edna Lyall In the Golden Days Edna Lyall Donovan…",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mrs. Baillie Reynolds Worlds",
+     "also": [],
+     "line": "Le Queux The Ides of March Mrs. Baillie Reynolds Worlds End Amelie Rives (Princess Troubetzkoy) Shadows of Flames Amelie Rives (Princess Troubetzkoy) Pan's Mountain Amelie Rives (Princess Troubetzkoy) The Long Lane's Turning Hallie Erminie…",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  }
+ ]
+}

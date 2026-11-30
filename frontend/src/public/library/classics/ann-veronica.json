@@ -1,0 +1,523 @@
+{
+ "slug": "ann-veronica",
+ "rank": 128,
+ "built": "2026-11-30",
+ "pg": 524,
+ "title": "Ann Veronica: A Modern Love Story",
+ "author": "H. G. Wells",
+ "blurb": "\"Ann Veronica: A Modern Love Story\" by H. G. Wells is a novel published in 1909. It follows twenty-one-year-old Ann Veronica Stanley as she rebels against her controlling father's patriarchal authority in Edwardian London.",
+ "genres": [
+  "Romance"
+ ],
+ "minutes": 396,
+ "short": "Ann Veronica",
+ "chapters": 123,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Ann Veronica",
+     "also": [],
+     "line": "Ann Veronica forgot him as soon as she was through the gate, and her face resumed its expression of stern preoccupation.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Vee",
+     "also": [],
+     "line": "She had asked about that already, and her father had replied, evasively: “We’ll have to see about that, little Vee; we’ll have to see about that.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Moffatt",
+     "also": [],
+     "line": "Miss Moffatt, the history and moral instruction mistress, was particularly explicit upon this score, and they all agreed in indicating contempt and pity for girls whose minds ran on such matters, and who betrayed it in their conversation…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Widgett",
+     "also": [],
+     "line": "Mr. Widgett was a journalist and art critic, addicted to a greenish-gray tweed suit and “art” brown ties; he smoked corncob pipes in the Avenue on Sunday morning, travelled third class to London by unusual trains, and openly despised golf.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mr. Stanley",
+     "also": [],
+     "line": "There one comes to a relationship that Mr. Stanley had never thought out.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Miss Stanley",
+     "also": [],
+     "line": "Miss Stanley had determined from the outset to have the warmest affection for her youngest niece and to be a second mother in her life—a second and a better one; but she had found much to battle with, and there was much in herself that Ann…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Stanley",
+     "also": [],
+     "line": "…rather old-fashioned conception of life had jarred with the suburban atmosphere, the High School spirit and the memories of the light and little Mrs. Stanley, whose family had been by any reckoning inconsiderable—to use the kindliest term.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Aunt Molly",
+     "also": [],
+     "line": "“It really seems as if we shall have to put down marigolds altogether next year,” Aunt Molly repeated three times, “and do away with marguerites.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Ramage",
+     "also": [],
+     "line": "“How’s Mrs. Ramage?” he asked.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Ogilvy",
+     "also": [],
+     "line": "He lunched in the Legal Club in Chancery Lane, and met Ogilvy.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Miss Miniver",
+     "also": [],
+     "line": "Miss Miniver looked out on the world through large emotional blue eyes that were further magnified by the glasses she wore, and her nose was pinched and pink, and her mouth was whimsically petulant.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Teddy",
+     "also": [],
+     "line": "Teddy was the hatless young man who had turned Ann Veronica aside from the Avenue two days before.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Constance",
+     "also": [],
+     "line": "“Auntie?” asked Constance, who was conversant with Ann Veronica’s affairs.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Hetty",
+     "also": [],
+     "line": "They were in the elder Widgett girl’s bedroom; Hetty was laid up, she said, with a sprained ankle, and a miscellaneous party was gossiping away her tedium.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mrs. Shalford",
+     "also": [],
+     "line": "It’s—Mrs. Shalford says—the accidental conquering the essential.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Mr. Manning",
+     "also": [],
+     "line": "…hovering indecisively, Ann Veronica saw and immediately affected not to see Mr. Manning, Lady Palsworthy’s nephew, a tall young man of seven-and-thirty with a handsome, thoughtful, impassive face, a full black mustache, and a certain…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Lady Palsworthy",
+     "also": [],
+     "line": "Lady Palsworthy was the widow of a knight who had won his spurs in the wholesale coal trade, she was of good seventeenth-century attorney blood, a county family, and distantly related to Aunt Mollie’s deceased curate.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mrs. Pramlay",
+     "also": [],
+     "line": "With her lived a Mrs. Pramlay, a sister of the Morningside Park doctor, and a very active and useful member of the Committee of the Impoverished Gentlewomen’s Aid Society.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Gladstone",
+     "also": [],
+     "line": "The call Ann Veronica paid with her aunt that afternoon had at first much the same relation to the Widgett conversation that a plaster statue of Mr. Gladstone would have to a carelessly displayed interior on a dissecting-room table.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Aunt Mollie",
+     "also": [],
+     "line": "Lady Palsworthy was the widow of a knight who had won his spurs in the wholesale coal trade, she was of good seventeenth-century attorney blood, a county family, and distantly related to Aunt Mollie’s deceased curate.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Alice",
+     "also": [],
+     "line": "Her first intimations of marriage as a fact of extreme significance in a woman’s life had come with the marriage of Alice and the elopement of her second sister, Gwen.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Gwen",
+     "also": [],
+     "line": "Her first intimations of marriage as a fact of extreme significance in a woman’s life had come with the marriage of Alice and the elopement of her second sister, Gwen.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Roddy",
+     "also": [],
+     "line": "Afterward her brother Roddy, also strange in velveteen, feeling rather than knowing of this relationship, punched this Adonis’s head.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Doctor Ralph",
+     "also": [],
+     "line": "It was Doctor Ralph, formerly the partner of Doctor Stickell in the Avenue, and now with a thriving practice of his own in Wamblesmith.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Rev. Edward Bribble",
+     "also": [
+      "Mr. Bribble"
+     ],
+     "line": "Also she remembered very vividly the smell of orange blossom, and Alice, drooping and spiritless, mumbling responses, facing Doctor Ralph, while the Rev. Edward Bribble stood between them with an open book.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Doctor Stickell",
+     "also": [],
+     "line": "It was Doctor Ralph, formerly the partner of Doctor Stickell in the Avenue, and now with a thriving practice of his own in Wamblesmith.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mrs. Ralph",
+     "also": [],
+     "line": "Alice was going to be Mrs. Ralph.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Mr. Fortescue",
+     "also": [],
+     "line": "“You see, Vee,” said Mrs. Stanley, “Mr. Fortescue is an actor, and your father does not approve of the profession.”",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Mr. Ramage",
+     "also": [],
+     "line": "Mr. Ramage, that iron-gray man of the world, appeared dressed in a bowler hat and a suit of hard gray, astride of a black horse.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Mr. Pragmar",
+     "also": [],
+     "line": "…as she was coming unaided to an adequate realization of this, she discovered Mr. Pragmar, the wholesale druggist, who lived three gardens away, and who had been mowing his lawn to get an appetite for dinner, standing in a fascinated…",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Mrs. Warren",
+     "also": [],
+     "line": "Her ideas of women’s employment and a modern woman’s pose in life were based largely on the figure of Vivie Warren in Mrs. Warren’s Profession.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Peter",
+     "also": [],
+     "line": "His name was Peter.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Mr. Haldane",
+     "also": [],
+     "line": "In the bad light he looked at once military and sentimental and studious, like one of Ouida’s guardsmen revised by Mr. Haldane and the London School of Economics and finished in the Keltic school.",
+     "from": 38,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Women",
+     "also": [],
+     "line": "Women are made like the potter’s vessels—either for worship or contumely, and are withal fragile vessels.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Doctor Tumpany",
+     "also": [],
+     "line": "There is Shaw, and Webb, and Wilkins the author, and Toomer, and Doctor Tumpany—the most wonderful people!",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "Alderman Dunstable",
+     "also": [
+      "Mrs. Alderman Dunstable",
+      "Mrs. Dunstable",
+      "Alderman"
+     ],
+     "line": "Then Alderman Dunstable, who had hitherto been silent, broke out into speech and went off at a tangent, and gave his personal impressions of quite a number of his fellow-councillors.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    },
+    {
+     "name": "Mrs. Goopes",
+     "also": [],
+     "line": "They talked of a new substitute for dripping in vegetarian cookery that Mrs. Goopes was convinced exercised an exceptionally purifying influence on the mind.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    },
+    {
+     "name": "Mr. Goopes",
+     "also": [],
+     "line": "Their very furniture had mysteriously a high-browed quality, and Mr. Goopes when at home dressed simply in a pajama-shaped suit of canvas sacking tied with brown ribbons, while his wife wore a purple djibbah with a richly embroidered yoke.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Miss Klegg",
+     "also": [],
+     "line": "There were two school-mistresses, one of whom—Miss Klegg—might have been a first cousin to Miss Miniver, she had so many Miniver traits; there was a preoccupied girl whose name Ann Veronica never learned, but who worked remarkably well…",
+     "from": 48,
+     "from_label": "Chapter 48"
+    },
+    {
+     "name": "Miss Garvice",
+     "also": [],
+     "line": "And a custom had grown up of a general tea at four o’clock, under the auspices of a Miss Garvice, a tall and graceful girl of distinguished intellectual incompetence, in whom the hostess instinct seemed to be abnormally developed.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [
+    {
+     "name": "King Mark",
+     "also": [],
+     "line": "The lovers broke into passionate knowledge of themselves and each other, and then, a jarring intervention, came King Mark amidst the shouts of the sailormen, and stood beside them.",
+     "from": 58,
+     "from_label": "Chapter 58"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "Aunt Jane",
+     "also": [],
+     "line": "Aunt Jane had her quiet moments.",
+     "from": 63,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Mr. Capes",
+     "also": [],
+     "line": "Have you ever tried to run and jump in petticoats, Mr. Capes?",
+     "from": 64,
+     "from_label": "Chapter 64"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [
+    {
+     "name": "Professor Russell",
+     "also": [],
+     "line": "If it hadn’t been for Professor Russell standing up for him, they say he would have had to leave.”",
+     "from": 65,
+     "from_label": "Chapter 65"
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [
+    {
+     "name": "Miss Kitty Brett",
+     "also": [],
+     "line": "Miss Kitty Brett was one of the most conspicuous leaders of the movement.",
+     "from": 69,
+     "from_label": "Chapter 69"
+    }
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 75",
+   "people": [
+    {
+     "name": "Father Almighty",
+     "also": [],
+     "line": "I suppose my creed is, ‘I believe rather indistinctly in God the Father Almighty, substratum of the evolutionary process, and, in a vein of vague sentimentality that doesn’t give a datum for anything at all, in Jesus Christ, His Son.’...",
+     "from": 75,
+     "from_label": "Chapter 75"
+    }
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 82",
+   "people": [
+    {
+     "name": "Lord Morley",
+     "also": [],
+     "line": "…to life than I ignorantly supposed it to be, and I have been trying to get Lord Morley’s book on that subject, but it does not appear to be available in the prison library, and the chaplain seems to regard him as an undesirable…",
+     "from": 82,
+     "from_label": "Chapter 82"
+    }
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 84",
+   "people": [
+    {
+     "name": "Mr. Russell",
+     "also": [],
+     "line": "“Still, these Mendelian fellows seem likely to give Mr. Russell trouble, a good lot of trouble.",
+     "from": 84,
+     "from_label": "Chapter 84"
+    }
+   ]
+  },
+  {
+   "chapter": 121,
+   "label": "Chapter 121",
+   "people": [
+    {
+     "name": "Mrs. Capes",
+     "also": [],
+     "line": "…and a quarter later—to be exact, it was four years and four months—Mr. and Mrs. Capes stood side by side upon an old Persian carpet that did duty as a hearthrug in the dining-room of their flat and surveyed a shining dinner-table set…",
+     "from": 121,
+     "from_label": "Chapter 121"
+    }
+   ]
+  }
+ ]
+}

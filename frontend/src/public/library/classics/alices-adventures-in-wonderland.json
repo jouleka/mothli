@@ -1,0 +1,242 @@
+{
+ "slug": "alices-adventures-in-wonderland",
+ "rank": 4,
+ "built": "2026-11-30",
+ "pg": 11,
+ "title": "Alice's Adventures in Wonderland",
+ "author": "Lewis Carroll",
+ "blurb": "\"Alice's Adventures in Wonderland\" by Lewis Carroll is a children's novel published in 1865. When a curious girl named Alice spots a White Rabbit with a pocket watch, she tumbles down a rabbit hole into an extraordinary fantasy world filled with peculiar anthropomorphic creatures.",
+ "genres": [
+  "Classics",
+  "Science fiction & fantasy",
+  "Children’s"
+ ],
+ "minutes": 116,
+ "short": "Alice's Adventures in Wonderland",
+ "chapters": 12,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Alice",
+     "also": [],
+     "line": "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use…",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mouse",
+     "also": [],
+     "line": "The Mouse looked at her rather inquisitively, and seemed to her to wink with one of its little eyes, but it said nothing.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Dodo",
+     "also": [],
+     "line": "It was high time to go, for the pool was getting quite crowded with the birds and animals that had fallen into it: there were a Duck and a Dodo, a Lory and an Eaglet, and several other curious creatures.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Dinah",
+     "also": [],
+     "line": "(Dinah was the cat.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lory",
+     "also": [],
+     "line": "Indeed, she had quite a long argument with the Lory, who at last turned sulky, and would only say, “I am older than you, and must know better;” and this Alice would not allow without knowing how old it was, and, as the Lory positively…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Duck",
+     "also": [],
+     "line": "It was high time to go, for the pool was getting quite crowded with the birds and animals that had fallen into it: there were a Duck and a Dodo, a Lory and an Eaglet, and several other curious creatures.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Eaglet",
+     "also": [],
+     "line": "It was high time to go, for the pool was getting quite crowded with the birds and animals that had fallen into it: there were a Duck and a Dodo, a Lory and an Eaglet, and several other curious creatures.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "White Rabbit",
+     "also": [
+      "Rabbit"
+     ],
+     "line": "…she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Caterpillar",
+     "also": [],
+     "line": "The Caterpillar and Alice looked at each other for some time in silence: at last the Caterpillar took the hookah out of its mouth, and addressed her in a languid, sleepy voice.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Pigeon",
+     "also": [],
+     "line": "“Serpent, I say again!” repeated the Pigeon, but in a more subdued tone, and added with a kind of sob, “I’ve tried every way, and nothing seems to suit them!”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Father William",
+     "also": [],
+     "line": "“In my youth,” Father William replied to his son, “I feared it might injure the brain; But, now that I’m perfectly sure I have none, Why, I do it again and again.”",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Cat",
+     "also": [],
+     "line": "The Cat only grinned when it saw Alice.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Footman",
+     "also": [],
+     "line": "“There’s no sort of use in knocking,” said the Footman, “and that for two reasons.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Hatter",
+     "also": [],
+     "line": "“In that direction,” the Cat said, waving its right paw round, “lives a Hatter: and in that direction,” waving the other paw, “lives a March Hare.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Dormouse",
+     "also": [],
+     "line": "“You might just as well say,” added the Dormouse, who seemed to be talking in his sleep, “that ‘I breathe when I sleep’ is the same thing as ‘I sleep when I breathe’!”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Hare",
+     "also": [],
+     "line": "Alice waited a little, half expecting to see it again, but it did not appear, and after a minute or two she walked on in the direction in which the March Hare was said to live.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Hearts",
+     "also": [],
+     "line": "She said it to the Knave of Hearts, who only bowed and smiled in reply.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Gryphon",
+     "also": [],
+     "line": "They very soon came upon a Gryphon, lying fast asleep in the sun.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mock Turtle",
+     "also": [],
+     "line": "The Mock Turtle’s Story",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Lizard",
+     "also": [],
+     "line": "The poor little Lizard, Bill, was in the middle, being held up by two guinea-pigs, who were giving it something out of a bottle.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Bill",
+     "also": [],
+     "line": "The Rabbit Sends in a Little Bill",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Knave",
+     "also": [],
+     "line": "Then followed the Knave of Hearts, carrying the King’s crown on a crimson velvet cushion; and, last of all this grand procession, came THE KING AND QUEEN OF HEARTS.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  }
+ ]
+}

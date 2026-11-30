@@ -1,0 +1,671 @@
+{
+ "slug": "the-mystery-of-the-blue-train",
+ "rank": 86,
+ "built": "2026-11-30",
+ "pg": 72824,
+ "title": "The Mystery of the Blue Train",
+ "author": "Agatha Christie",
+ "blurb": "\"The Mystery of the Blue Train\" by Agatha Christie is a detective novel published in 1928. When an American heiress is found strangled aboard the luxurious Le Train Bleu bound for the French Riviera, her priceless ruby missing, Hercule Poirot must unravel a web of unhappy marriages, secret lovers…",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 286,
+ "short": "The Mystery of the Blue Train",
+ "chapters": 36,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "M. Krassnine",
+     "also": [
+      "Krassnine"
+     ],
+     "line": "After a moment's hesitation, Krassnine gestured towards the small parcel on the table.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Olga",
+     "also": [],
+     "line": "\"The American is punctual,\" said Olga, with a glance at the clock.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Brother Apache",
+     "also": [],
+     "line": "Well, well, I wish Brother Apache good hunting.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "M. Papopolous",
+     "also": [],
+     "line": "When the man-servant returned with the information that M. Papopolous would be pleased to receive the visitor a further change had taken place in the stranger's appearance.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Zia",
+     "also": [],
+     "line": "\"Well, Zia?\" he asked.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Van Aldin",
+     "also": [
+      "Mr. Van Aldin"
+     ],
+     "line": "\"Pleased to see you back again, Mr. Van Aldin,\" he said.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Major Knighton",
+     "also": [
+      "Knighton"
+     ],
+     "line": "Knighton, for instance, he had met casually at a Swiss resort two months previously.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Kettering",
+     "also": [],
+     "line": "\"I can understand now Mrs. Kettering's anxiety over the telephone,\" he murmured.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "But I am likely to be in England for the next six months, and I want an Englishman who—well, knows the ropes—and can attend to the social side of things for me.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Derek Kettering",
+     "also": [
+      "Mrs. Derek Kettering",
+      "Derek"
+     ],
+     "line": "Derek Kettering.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Ruth Kettering",
+     "also": [
+      "Ruth"
+     ],
+     "line": "\"Ruth is my only child,\" said Van Aldin, \"and there is no one on this earth who knows quite what she means to me.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Kettering",
+     "also": [],
+     "line": "\"I also want to see Mr. Kettering.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lord Leconbury",
+     "also": [
+      "Leconbury"
+     ],
+     "line": "Poor old Leconbury is a wash-out.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Rufus Van Aldin",
+     "also": [],
+     "line": "The butler who opened the door recognized Rufus Van Aldin at once and permitted himself a discreet smile of greeting.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Mr. Goby",
+     "also": [],
+     "line": "Mr. Goby sat down with his hands on his knees, and gazed earnestly at the radiator.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Mirelle",
+     "also": [],
+     "line": "He had a solitary lunch, and after it, frowning to himself a little, he went around to the sumptuous flat that housed the lady known as Mirelle.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Dereek",
+     "also": [],
+     "line": "\"What is that you say, Dereek?",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Katherine Grey",
+     "also": [
+      "Miss Katherine Grey",
+      "Katherine",
+      "Miss Grey"
+     ],
+     "line": "It was duly sealed and stamped and addressed to Miss Katherine Grey, Little Crampton, St. Mary Mead, Kent, and it lay beside that lady's plate on the following morning at breakfast-time in company with a more important looking…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Miss Viner",
+     "also": [],
+     "line": "Miss Viner was two years older than Mrs. Harfield, and her mind was mainly taken with her own success in outliving her dead friend.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Harfield",
+     "also": [
+      "Mrs. Samuel Harfield",
+      "Mrs. Samuel"
+     ],
+     "line": "It was not until four false starts had been made that Mrs. Harfield at last produced an epistle that satisfied her.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Harrison",
+     "also": [],
+     "line": "Mrs. Harrison gave an exasperated sigh, and the doctor rose preparatory to starting on his rounds.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Cousin Jane",
+     "also": [
+      "Jane"
+     ],
+     "line": "The finished production ran as follows: \" Dear Miss Grey—My husband and I wish to express our thanks to you for your services to my poor cousin, Jane.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Dr. Harrison",
+     "also": [],
+     "line": "In another minute the little maid-servant opened the door and announced rather breathlessly: \"Dr. Harrison.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Alice",
+     "also": [],
+     "line": "Half the village came to see her off at the station, including the little maid of all work, Alice, who brought a stiff wired nosegay and cried openly.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Doctor Harrison",
+     "also": [],
+     "line": "Doctor Harrison retailed the great news to his wife at lunch-time.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lord Charles",
+     "also": [],
+     "line": "When Lord Charles admired my gown?",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Lady Tamplin",
+     "also": [],
+     "line": "That the golden hair owed something to art, as did the pink-and-white complexion, was undeniable, but the blue of the eyes was Nature's gift, and at forty-four Lady Tamplin could still rank as a beauty.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Lenox",
+     "also": [],
+     "line": "A daughter such as Lenox was a sad thorn in Lady Tamplin's side, a girl with no kind of tact, who actually looked older than her age, and whose peculiar sardonic form of humour was, to say the least of it, uncomfortable.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Lady Tamplin Writes",
+     "also": [],
+     "line": "Lady Tamplin Writes a Letter \"Well,\" said Lady Tamplin, \"well.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Lord Tamplin",
+     "also": [],
+     "line": "…had left his widow a considerable fortune, but, as Lady Tamplin was wont to say, \"what with one thing and another—\" (one thing being the depreciation of stocks owing to the War, and the other the extravagances of the late Lord Tamplin).",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Hercule Poirot",
+     "also": [
+      "M. Poirot",
+      "Poirot"
+     ],
+     "line": "\"Not,\" the Commissary stammered, \"not the Hercule Poirot?",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Commissary",
+     "also": [],
+     "line": "The Commissary eyed her keenly and gave a little grunt.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "M. Caux",
+     "also": [],
+     "line": "I am M. Caux, the Commissary of Police.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Evans",
+     "also": [],
+     "line": "\"So like the French,\" murmured Mr. Evans.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Chubby Evans",
+     "also": [],
+     "line": "Mr. Chubby Evans listened with a very imperfect comprehension, his French being of a limited order.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Chubby",
+     "also": [],
+     "line": "What with one thing and another—the War—your poor father—\" \"And Chubby now,\" said Lenox.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "M. Carrège",
+     "also": [],
+     "line": "Thus M. Carrège, the Juge d'Instruction, addressed Van Aldin.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mason",
+     "also": [],
+     "line": "And we can understand, Mason, that this has all been very distressing.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Examining Magistrate",
+     "also": [
+      "Magistrate"
+     ],
+     "line": "She cast a look round the Examining Magistrate's office in some trepidation, and seemed relieved at the presence of her mistress's father.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Madame Kettering",
+     "also": [],
+     "line": "By an easy stratagem he induces Madame Kettering to bring the stones with her.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "M. Kettering",
+     "also": [],
+     "line": "\"Permit me to ask, M. Van Aldin, does M. Kettering benefit by the death of his wife?",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Monsieur Kettering",
+     "also": [],
+     "line": "\"Monsieur Kettering has told the police that he neither saw nor spoke to his wife on the journey from England.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "George",
+     "also": [],
+     "line": "George was an intensely English, rather wooden-faced individual.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Lord Edward Frampton",
+     "also": [],
+     "line": "I was here two years ago when I was in the service of Lord Edward Frampton.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Comte",
+     "also": [],
+     "line": "\"You mean\"—she hesitated—\"you mean the Comte de la Roche?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Marie",
+     "also": [],
+     "line": "They will endeavour to scrape acquaintance with you and with Marie.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Mother",
+     "also": [],
+     "line": "She left her there, remarking kindly before she went: \"You mustn't mind Mother; she would make a few pennies' profit out of her dying grandmother if she could.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Lady Clanravon",
+     "also": [],
+     "line": "I remember I was staying at a house in Yorkshire, and Lady Clanravon's jewels were stolen.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Papopolous",
+     "also": [],
+     "line": "Papopolous, dealer in antiques, was so known to fame that he needed no advertisement, and indeed most of his business was not done over a counter.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Inspector Japp",
+     "also": [],
+     "line": "It purported to deal with a missing scarf-pin, and was addressed to Inspector Japp, Scotland Yard.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Nice",
+     "also": [],
+     "line": "\"I want to go to Nice next week.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Belgian",
+     "also": [],
+     "line": "Some quick rejoinder was springing to Derek's lips, but he checked it as though something in the little Belgian's twinkling eyes had made him suddenly alert.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Dr. Crippen",
+     "also": [],
+     "line": "\"I always heard, sir, that Dr. Crippen was a pleasant-spoken gentleman.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Lady Mary Fox",
+     "also": [],
+     "line": "\"Then there was Lady Mary Fox's daughter,\" continued the valet in a mood of reminiscence.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Mademoiselle Papopolous",
+     "also": [],
+     "line": "He remained in thought for a few moments and then said: \"You rang up Mademoiselle Papopolous?",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Roche",
+     "also": [],
+     "line": "\"You mean\"—she hesitated—\"you mean the Comte de la Roche?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Hippolyte",
+     "also": [],
+     "line": "Hippolyte looked at his master in intelligent anticipation.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Dr. Harris",
+     "also": [],
+     "line": "I have had a lot of pain with my rheumatism one way and another, and Dr. Harris persuaded me to go and see a London specialist—a waste of three guineas and a railway fare, as I told him; but by waiting until Wednesday I managed to get a…",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Riviera",
+     "also": [],
+     "line": "She is going to the Riviera, so she says, but in reality the Comte meets her in Paris and—who knows!",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Vicar",
+     "also": [],
+     "line": "Vicar's wife or no vicar's wife, that woman is a cat.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Mrs. Somebody",
+     "also": [],
+     "line": "Mrs. Somebody or other Jones-Williams, at the something or other Point-to-point, usually carrying a shooting-stick and having one foot lifted up in the air.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "King Solomon",
+     "also": [],
+     "line": "It would be, with my father talking up and down the village and bragging about it until you might have thought he kept all King Solomon's diamonds there.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Mr. Aarons",
+     "also": [],
+     "line": "Finally, with a long sigh, Mr. Aarons laid down his spoon and fork preparatory to toying with some cheese before turning his mind to other matters.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Mr. Joseph Aarons",
+     "also": [],
+     "line": "\"I said to myself, 'If you want to know anything about the dramatic profession there is one person who knows all that is to be known and that is my old friend, Mr. Joseph Aarons.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Mr. Aarons Lunches",
+     "also": [],
+     "line": "Mr. Aarons Lunches \"Ah!\" said Mr. Joseph Aarons, appreciatively.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Monsieur Aarons",
+     "also": [],
+     "line": "Now I want to ask you, Monsieur Aarons, what you know about a young woman called Kidd.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Mademoiselle Lenox",
+     "also": [],
+     "line": "\"Tell me, Mademoiselle, have you heard from Mademoiselle Lenox lately?",
+     "from": 32,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Dieu",
+     "also": [],
+     "line": "Trust the train, Mademoiselle, for it is le bon Dieu who drives it.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    }
+   ]
+  }
+ ]
+}

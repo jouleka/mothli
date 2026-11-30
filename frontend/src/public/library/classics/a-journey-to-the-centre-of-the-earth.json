@@ -1,0 +1,299 @@
+{
+ "slug": "a-journey-to-the-centre-of-the-earth",
+ "rank": 137,
+ "built": "2026-11-30",
+ "pg": 18857,
+ "title": "A Journey to the Centre of the Earth",
+ "author": "Jules Verne",
+ "blurb": "\"A Journey to the Centre of the Earth\" by Jules Verne is a science fiction novel first published in 1864. Professor Otto Lidenbrock, an eccentric German scientist, discovers a cryptic message suggesting a path to Earth's center through an Icelandic volcano.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 345,
+ "short": "A Journey to the Centre of the Earth",
+ "chapters": 39,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Professor Hardwigg",
+     "also": [],
+     "line": "I afterwards heard, however, that Baron Trampe placed himself entirely at the beck and call of Professor Hardwigg.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Fridriksson",
+     "also": [],
+     "line": "His absence was, however, more than compensated by the presence of M. Fridriksson, professor of natural science in the college of Reykjavik, a man of invaluable ability.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Baron Trampe",
+     "also": [],
+     "line": "He was, however, but a civil servant, a magistrate, the governor of the island—Baron Trampe.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Pictursson",
+     "also": [],
+     "line": "The night before, the worthy Mr. Thompson brought us the most cordial letters of introduction for Baron Trampe, Governor of Iceland, for M. Pictursson, coadjutor to the bishop, and for M. Finsen, mayor of the town of Reykjavik.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Finsen",
+     "also": [],
+     "line": "My uncle was most graciously received by M. Finsen, the mayor, who as far as costume went, was quite as military as the governor, but also from character and occupation quite as pacific.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Captain Bjarne",
+     "also": [],
+     "line": "This mal de mer troubled him the more that it prevented him from questioning Captain Bjarne as to the subject of Sneffels, as to the means of communication, and the facilities of transport.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Thompson",
+     "also": [],
+     "line": "The night before, the worthy Mr. Thompson brought us the most cordial letters of introduction for Baron Trampe, Governor of Iceland, for M. Pictursson, coadjutor to the bishop, and for M. Finsen, mayor of the town of Reykjavik.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Hardwigg",
+     "also": [],
+     "line": "\"No, Mr. Hardwigg,\" said the captain, \"no fear of that.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Icelander",
+     "also": [],
+     "line": "\"Very good! capital!\" murmured my uncle, to the great astonishment of the worthy Icelander.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Doctor Hyaltalin",
+     "also": [],
+     "line": "In the evening we dined with Baron Trampe, in company with the Mayor of Reykjavik, and Doctor Hyaltalin, the great medical man of Iceland.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Hans",
+     "also": [],
+     "line": "Hans, the guide, told us the distance was about twenty-two miles, a journey which my uncle supposed would take about two days.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Harry",
+     "also": [],
+     "line": "\"Now, Harry,\" said my uncle, rubbing his hands, \"an goes well, the worse difficulty is now over.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Sir Humphry Davy",
+     "also": [],
+     "line": "If so, if this were true, away with the theories of Sir Humphry Davy; away with the authority of the parchment of Arne Saknussemm; the wonderful pretensions to discovery on the part of my uncle—and to our journey!",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Hamburg",
+     "also": [],
+     "line": "From hence I went to the house of the Governor—a mere hut in comparison with the Mansion House of Hamburg—but a palace alongside the other Icelandic houses.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Henry",
+     "also": [],
+     "line": "\"Well, my dear Henry, it can't be helped.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Gretchen",
+     "also": [],
+     "line": "Hamburg, the house on the Konigstrasse, my dear cousin Gretchen—all that world which had before vanished like a shadow floated before my now vivid imagination.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Uncle Hardwigg",
+     "also": [],
+     "line": "I again therefore crawled towards the wall, and said as clearly and distinctly as I could: \"Uncle Hardwigg.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Sir James Ross",
+     "also": [],
+     "line": "…\"and it is quite probable that if we succeed in getting toward the polar regions—somewhere near the seventy-third degree of latitude, where Sir James Ross discovered the magnetic pole, we shall behold the needle point directly upward.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Mr. Milne-Edwards",
+     "also": [],
+     "line": "Mr. Milne-Edwards—ah!",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Mr. De Quatrefages",
+     "also": [],
+     "line": "Mr. De Quatrefages—why are you not here where I am—I, Professor Hardwigg!",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "M. Elie de Beaumont",
+     "also": [],
+     "line": "…uncle, Professor Hardwigg, in concert with the great majority of geologists, had held firm, had disputed, discussed, and finally, after considerable talking and writing, M. Elie de Beaumont had been pretty well left alone in his opinions.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "M. Boucher de Perthes",
+     "also": [],
+     "line": "On the 28th of March, 1863, some navigators under the direction of M. Boucher de Perthes, were at work in the great quarries of Moulin-Quignon, near Abbeville, in the department of the Somme, in France.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Doctor Felix Plater",
+     "also": [],
+     "line": "You are well aware as I am, gentlemen, of the existence of the celebrated analysis made near Lucerne, in 1577, of the great bones which the celebrated Doctor Felix Plater declared belonged to a giant about nineteen feet high.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "M. Lartet",
+     "also": [],
+     "line": "I am rather inclined to admit the existence of some animal resembling in structure the human race—of some monkey of the first geological epochs, like that discovered by M. Lartet in the ossiferous deposit of Sansan.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Johanneum Institution",
+     "also": [],
+     "line": "A public meeting of the Johanneum Institution was held, at which the Professor related the whole story of his adventures, omitting only the facts in connection with the compass.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Mr. Barnum",
+     "also": [],
+     "line": "…his lifetime all the glory he deserved; and he was even offered a large sum of money, by Mr. Barnum, to exhibit himself in the United States; while I am credibly informed by a traveler that he is to be seen in waxwork at Madame Tussaud's!",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Madame Tussaud",
+     "also": [],
+     "line": "…his lifetime all the glory he deserved; and he was even offered a large sum of money, by Mr. Barnum, to exhibit himself in the United States; while I am credibly informed by a traveler that he is to be seen in waxwork at Madame Tussaud's!",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  }
+ ]
+}

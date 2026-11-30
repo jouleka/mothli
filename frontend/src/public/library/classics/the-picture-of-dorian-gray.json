@@ -1,0 +1,694 @@
+{
+ "slug": "the-picture-of-dorian-gray",
+ "rank": 15,
+ "built": "2026-11-30",
+ "pg": 174,
+ "title": "The Picture of Dorian Gray",
+ "author": "Oscar Wilde",
+ "blurb": "\"The Picture of Dorian Gray\" by Oscar Wilde is a philosophical fiction and Gothic horror novel published in 1890. When a beautiful young man wishes that his portrait would age instead of himself, his desire becomes terrifyingly real.",
+ "genres": [
+  "Classics",
+  "Horror & gothic"
+ ],
+ "minutes": 311,
+ "short": "The Picture of Dorian Gray",
+ "chapters": 21,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Dorian Gray",
+     "also": [
+      "Mr. Dorian Gray",
+      "Mr. Gray",
+      "Dorian"
+     ],
+     "line": "I want you to explain to me why you won’t exhibit Dorian Gray’s picture.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Henry",
+     "also": [],
+     "line": "Lord Henry elevated his eyebrows and looked at him in amazement through the thin blue wreaths of smoke that curled up in such fanciful whorls from his heavy, opium-tainted cigarette.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Basil Hallward",
+     "also": [
+      "Mr. Hallward",
+      "Hallward",
+      "Basil"
+     ],
+     "line": "…beauty, and in front of it, some little distance away, was sitting the artist himself, Basil Hallward, whose sudden disappearance some years ago caused, at the time, such public excitement and gave rise to so many strange conjectures.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Agatha",
+     "also": [],
+     "line": "It was at my aunt, Lady Agatha’s.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Henry Wotton",
+     "also": [],
+     "line": "…on which he was lying, smoking, as was his custom, innumerable cigarettes, Lord Henry Wotton could just catch the gleam of the honey-sweet and honey-coloured blossoms of a laburnum, whose tremulous branches seemed hardly able to bear…",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Brandon",
+     "also": [],
+     "line": "There, of course, I stumbled against Lady Brandon.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Goodbody",
+     "also": [],
+     "line": "Had he gone to his aunt’s, he would have been sure to have met Lord Goodbody there, and the whole conversation would have been about the feeding of the poor and the necessity for model lodging-houses.",
+     "from": 2,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Aunt Agatha",
+     "also": [],
+     "line": "When Aunt Agatha sits down to the piano, she makes quite enough noise for two people.”",
+     "from": 3,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mr. Erskine",
+     "also": [],
+     "line": "The post on her left was occupied by Mr. Erskine of Treadley, an old gentleman of considerable charm and culture, who had fallen, however, into bad habits of silence, having, as he explained once to Lady Agatha, said everything that he had…",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Sir Thomas",
+     "also": [
+      "Sir Thomas Burdon"
+     ],
+     "line": "Next to her sat, on her right, Sir Thomas Burdon, a Radical member of Parliament, who followed his leader in public life and in private life followed the best cooks, dining with the Tories and thinking with the Liberals, in accordance with…",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Uncle George",
+     "also": [],
+     "line": "“Pure family affection, I assure you, Uncle George.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Dartmoor",
+     "also": [],
+     "line": "And by the way, Harry, talking about silly marriages, what is this humbug your father tells me about Dartmoor wanting to marry an American?",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lord Fermor",
+     "also": [],
+     "line": "…Wotton strolled from Curzon Street over to the Albany to call on his uncle, Lord Fermor, a genial if somewhat rough-mannered old bachelor, whom the outside world called selfish because it derived no particular benefit from him, but who…",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lord Kelso",
+     "also": [],
+     "line": "He is the last Lord Kelso’s grandson.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Radical",
+     "also": [],
+     "line": "Next to her sat, on her right, Sir Thomas Burdon, a Radical member of Parliament, who followed his leader in public life and in private life followed the best cooks, dining with the Tories and thinking with the Liberals, in accordance with…",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Vandeleur",
+     "also": [],
+     "line": "His own neighbour was Mrs. Vandeleur, one of his aunt’s oldest friends, a perfect saint amongst women, but so dreadfully dowdy that she reminded one of a badly bound hymn-book.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lady Margaret Devereux",
+     "also": [],
+     "line": "His mother was a Devereux, Lady Margaret Devereux.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lord Faudel",
+     "also": [],
+     "line": "Fortunately for him she had on the other side Lord Faudel, a most intelligent middle-aged mediocrity, as bald as a ministerial statement in the House of Commons, with whom she was conversing in that intensely earnest manner which is the…",
+     "from": 4,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Harry",
+     "also": [],
+     "line": "“You don’t understand me, Harry,” answered the artist.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sibyl Vane",
+     "also": [
+      "Miss Sibyl Vane",
+      "Miss Sibyl",
+      "Sibyl"
+     ],
+     "line": "Your voice and the voice of Sibyl Vane are two things that I shall never forget.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Prince Charming",
+     "also": [],
+     "line": "I must call you Prince Charming.’”",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lady Henry",
+     "also": [],
+     "line": "Dorian smiled and shook his head: “I am afraid I don’t think so, Lady Henry.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lohengrin",
+     "also": [],
+     "line": "“That was at Lohengrin, Lady Henry, I think?”",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lady Thornbury",
+     "also": [],
+     "line": "Perhaps I shall see you at Lady Thornbury’s.”",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lady Capulet",
+     "also": [],
+     "line": "She lives with her mother, a faded tired woman who played Lady Capulet in a sort of magenta dressing-wrapper on the first night, and looks as if she had seen better days.”",
+     "from": 5,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mrs. Vane",
+     "also": [],
+     "line": "Mrs. Vane winced and put her thin, bismuth-whitened hands on her daughter’s head.",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Isaacs",
+     "also": [],
+     "line": "Mr. Isaacs has been very good to us, and we owe him money.”",
+     "from": 6,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Lord Radley",
+     "also": [],
+     "line": "Lord Radley is sure to be furious.",
+     "from": 7,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Miss Vane",
+     "also": [],
+     "line": "“My dear Dorian, I should think Miss Vane was ill,” interrupted Hallward.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Lady Hampshire",
+     "also": [],
+     "line": "Well—would you believe it?—a week ago, at Lady Hampshire’s, I found myself seated at dinner next the lady in question, and she insisted on going over the whole thing again, and digging up the past, and raking up the future.",
+     "from": 9,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Adonis",
+     "also": [],
+     "line": "Upon my word, Basil, I didn’t know you were so vain; and I really can’t see any resemblance between you, with your rugged strong face and your coal-black hair, and this young Adonis, who looks as if he was made out of ivory and rose-leaves.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Gwendolen",
+     "also": [],
+     "line": "I met Lady Gwendolen, Harry’s sister, for the first time.",
+     "from": 10,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mr. Hubbard",
+     "also": [],
+     "line": "Mr. Hubbard was a florid, red-whiskered little man, whose admiration for art was considerably tempered by the inveterate impecuniosity of most of the artists who dealt with him.",
+     "from": 11,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Shakespeare",
+     "also": [],
+     "line": "I have been right, Basil, haven’t I, to take my love out of poetry and to find my wife in Shakespeare’s plays?",
+     "from": 7,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mrs. Leaf",
+     "also": [],
+     "line": "After a few moments, in her black silk dress, with old-fashioned thread mittens on her wrinkled hands, Mrs. Leaf bustled into the library.",
+     "from": 11,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Lady Radley",
+     "also": [],
+     "line": "…table of dark perfumed wood thickly incrusted with nacre, a present from Lady Radley, his guardian’s wife, a pretty professional invalid, who had spent the preceding winter in Cairo, was lying a note from Lord Henry, and beside it…",
+     "from": 11,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Danby",
+     "also": [],
+     "line": "I NQUEST ON AN A CTRESS .—An inquest was held this morning at the Bell Tavern, Hoxton Road, by Mr. Danby, the District Coroner, on the body of Sibyl Vane, a young actress recently engaged at the Royal Theatre, Holborn.",
+     "from": 11,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Dr. Birrell",
+     "also": [],
+     "line": "Considerable sympathy was expressed for the mother of the deceased, who was greatly affected during the giving of her own evidence, and that of Dr. Birrell, who had made the post-mortem examination of the deceased.",
+     "from": 11,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "James Vane",
+     "also": [
+      "King James"
+     ],
+     "line": "James Vane looked into his sister’s face with tenderness.",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Parisian",
+     "also": [],
+     "line": "The hero, the wonderful young Parisian in whom the romantic and the scientific temperaments were so strangely blended, became to him a kind of prefiguring type of himself.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Queen Elizabeth",
+     "also": [
+      "Lady Elizabeth Devereux"
+     ],
+     "line": "Here, from the fading canvas, smiled Lady Elizabeth Devereux, in her gauze hood, pearl stomacher, and pink slashed sleeves.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "King Perozes",
+     "also": [],
+     "line": "A sea-monster had been enamoured of the pearl that the diver brought to King Perozes, and had slain the thief, and mourned for seven moons over its loss.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "King Chilperic",
+     "also": [],
+     "line": "…dainties and viands that could be wanted for a feast; the mortuary cloth of King Chilperic, with its three hundred golden bees; the fantastic robes that excited the indignation of the Bishop of Pontus and were figured with “lions…",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Queen Joan",
+     "also": [],
+     "line": "He read of the room that was prepared at the palace at Rheims for the use of Queen Joan of Burgundy and was decorated with “thirteen hundred and twenty-one parrots, made in broidery, and blazoned with the king’s arms, and five hundred and…",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Sir Anthony Sherard",
+     "also": [],
+     "line": "Here, in gold-embroidered red doublet, jewelled surcoat, and gilt-edged ruff and wristbands, stood Sir Anthony Sherard, with his silver-and-black armour piled at his feet.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Lord Ferrars",
+     "also": [],
+     "line": "He had been a macaroni of the eighteenth century, and the friend, in his youth, of Lord Ferrars.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Lord Beckenham",
+     "also": [],
+     "line": "What of the second Lord Beckenham, the companion of the Prince Regent in his wildest days, and one of the witnesses at the secret marriage with Mrs. Fitzherbert?",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Prince Regent",
+     "also": [],
+     "line": "What of the second Lord Beckenham, the companion of the Prince Regent in his wildest days, and one of the witnesses at the secret marriage with Mrs. Fitzherbert?",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Fitzherbert",
+     "also": [],
+     "line": "What of the second Lord Beckenham, the companion of the Prince Regent in his wildest days, and one of the witnesses at the secret marriage with Mrs. Fitzherbert?",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Lady Hamilton",
+     "also": [],
+     "line": "And his mother with her Lady Hamilton face and her moist, wine-dashed lips—he knew what he had got from her.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Sir Henry Ashton",
+     "also": [],
+     "line": "There was Sir Henry Ashton, who had to leave England with a tarnished name.",
+     "from": 13,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Lord Staveley",
+     "also": [],
+     "line": "You used to be a friend of Lord Staveley.",
+     "from": 13,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Lord Kent",
+     "also": [],
+     "line": "What about Lord Kent’s only son and his career?",
+     "from": 13,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Lord Gloucester",
+     "also": [],
+     "line": "Lord Gloucester was one of my greatest friends at Oxford.",
+     "from": 13,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mr. Campbell",
+     "also": [
+      "Campbell"
+     ],
+     "line": "Campbell was always either at Selby Royal or in Grosvenor Square.",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Gautier",
+     "also": [],
+     "line": "Was it not Gautier who used to write about la consolation des arts ?",
+     "from": 10,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Richmond",
+     "also": [],
+     "line": "It is a lovely day, Francis, and Richmond is a very pretty place—otherwise I wouldn’t bother you about it.”",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Parliament",
+     "also": [],
+     "line": "Next to her sat, on her right, Sir Thomas Burdon, a Radical member of Parliament, who followed his leader in public life and in private life followed the best cooks, dining with the Tories and thinking with the Liberals, in accordance with…",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lady Berkshire",
+     "also": [],
+     "line": "They had met at Lady Berkshire’s the night that Rubinstein played there, and after that used to be always seen together at the opera and wherever good music was going on.",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Lady Narborough",
+     "also": [],
+     "line": "It was a small party, got up rather in a hurry by Lady Narborough, who was a very clever woman with what Lord Henry used to describe as the remains of really remarkable ugliness.",
+     "from": 16,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Lady Ruxton",
+     "also": [],
+     "line": "…clubs who have no enemies, but are thoroughly disliked by their friends; Lady Ruxton, an overdressed woman of forty-seven, with a hooked nose, who was always trying to get herself compromised, but was so peculiarly plain that to her…",
+     "from": 16,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Chapman",
+     "also": [],
+     "line": "The men laughed, and Mr. Chapman got up solemnly from the foot of the table and came up to the top.",
+     "from": 16,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Florentine",
+     "also": [],
+     "line": "Then, after his valet had reminded him several times of the lateness of the hour, he got up, and going into the next room, placed the book on the little Florentine table that always stood at his bedside and began to dress for dinner.",
+     "from": 11,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mrs. Erlynne",
+     "also": [],
+     "line": "…to her great disappointment no one would ever believe anything against her; Mrs. Erlynne, a pushing nobody, with a delightful lisp and Venetian-red hair; Lady Alice Chapman, his hostess’s daughter, a dowdy dull girl, with one of those…",
+     "from": 16,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Lady Alice Chapman",
+     "also": [],
+     "line": "…Mrs. Erlynne, a pushing nobody, with a delightful lisp and Venetian-red hair; Lady Alice Chapman, his hostess’s daughter, a dowdy dull girl, with one of those characteristic British faces that, once seen, are never remembered; and her…",
+     "from": 16,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Sir Andrew",
+     "also": [],
+     "line": "You are really an admirable tonic, much better than what Sir Andrew prescribes for me.",
+     "from": 16,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Lord Rugby",
+     "also": [],
+     "line": "“Oh, the Willoughbys, Lord Rugby and his wife, our hostess, Geoffrey Clouston, the usual set.",
+     "from": 16,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Lord Grotrian",
+     "also": [],
+     "line": "I have asked Lord Grotrian.”",
+     "from": 16,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Adrian Singleton",
+     "also": [],
+     "line": "If Adrian Singleton writes his friend’s name across a bill, am I his keeper?",
+     "from": 13,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Gladys",
+     "also": [],
+     "line": "“I hope Dorian has told you about my plan for rechristening everything, Gladys.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Monmouth",
+     "also": [],
+     "line": "A week later Dorian Gray was sitting in the conservatory at Selby Royal, talking to the pretty Duchess of Monmouth, who with her husband, a jaded-looking man of sixty, was amongst his guests.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Prince Paradox",
+     "also": [],
+     "line": "“His name is Prince Paradox,” said Dorian.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Lady Hilstone",
+     "also": [],
+     "line": "You remember the one I wore at Lady Hilstone’s garden-party?",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Sir Geoffrey",
+     "also": [
+      "Sir Geoffrey Clouston"
+     ],
+     "line": "At the corner of the pine-wood he caught sight of Sir Geoffrey Clouston, the duchess’s brother, jerking two spent cartridges out of his gun.",
+     "from": 19,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Lord Poole",
+     "also": [],
+     "line": "There is some one at White’s who wants immensely to know you—young Lord Poole, Bournemouth’s eldest son.",
+     "from": 20,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Lady Branksome",
+     "also": [],
+     "line": "We might go together, and I will take you to lunch afterwards with Lady Branksome.",
+     "from": 20,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Cupids",
+     "also": [],
+     "line": "It was a tawdry affair, all Cupids and cornucopias, like a third-rate wedding-cake.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    }
+   ]
+  }
+ ]
+}

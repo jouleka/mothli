@@ -1,0 +1,928 @@
+{
+ "slug": "the-adventures-of-heine",
+ "rank": 260,
+ "built": "2026-11-30",
+ "pg": 76462,
+ "title": "The Adventures of Heine",
+ "author": "Edgar Wallace",
+ "blurb": "\"The adventures of Heine\" by Edgar Wallace is a collection of espionage stories written in the early 20th century. The narrative follows Heine, a boastful German secret agent, as he recounts his wartime exploits in Britain with sardonic humor and self-aggrandizing flair.",
+ "genres": [
+  "Mystery & crime",
+  "Short stories"
+ ],
+ "minutes": 358,
+ "short": "The Adventures of Heine",
+ "chapters": 20,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Herr Baron",
+     "also": [],
+     "line": "I told the Herr Baron what I had said about the British Secret Service, and he quite agreed.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Alexander",
+     "also": [],
+     "line": "I was feeling very cheerful, for Stein, Besser, and Kahn had sent in most excellent reports, and it only needed Alexander’s encouraging news to complete my sum of happiness.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Koos",
+     "also": [],
+     "line": "Koos was a staff officer of the Imperial Service, and though he was not noble, he was held in the greatest respect.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "General Staff",
+     "also": [],
+     "line": "…Christian name, for I was at college with many of the officials who are prominent in the world to-day, and I served as volunteer in the engineers of the guard and afterwards served a probation on the Great General Staff, Survey Department.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Secretary",
+     "also": [],
+     "line": "The New York papers published the story on that day and on the Monday afternoon I was summoned to Washington, and saw the Secretary, who was in charge of our Department, on the Tuesday evening after dinner.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Herr Kressler",
+     "also": [],
+     "line": "Even Herr Kressler, of the Bremen-America Line, who gave me my monthly cheque, used to nod and wink when he handed over my two hundred marks.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Emil Stein",
+     "also": [],
+     "line": "There were Emil Stein, who called himself Robinson, Karl Besser—I need not give all their aliases—Heine von Wetzl, Fritz von Kahn and Alexander Koos.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Prince Rupprecht",
+     "also": [],
+     "line": "…kilt, hateful Scotch (it is not generally known that the Royal and High-Born Prince Rupprecht of Bavaria is rightful King of Scotland), tremble, wild Wales and unreliable Ireland, when you come in arms against a land which can produce…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Frau Koos-Mettleheim",
+     "also": [],
+     "line": "So he had promised that—what would the gracious Frau Koos-Mettleheim have said to this perfidy on the part of her husband?",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Kahn",
+     "also": [],
+     "line": "I sent Kahn and his family on a motor-car tour to the East Coast with instructions to find out what new coast defences were being instituted.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Herr Heine",
+     "also": [],
+     "line": "But, Herr Heine, not even the high officers of State know discretion.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Brown",
+     "also": [],
+     "line": "In Scotland, living not a very long way from Dundee, was one whom for certain reasons I regarded as a good friend of ours and who was known locally as “Mr. Brown from Australia.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "State",
+     "also": [],
+     "line": "The Scotch, or Scots, are shrewder in business, but very simple people, practically ignorant, as are the English, of European politics, and very naïve in all matters affecting the State.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Jones",
+     "also": [],
+     "line": "“ ‘I wish you’d take me with you, Sir Jones,’ I said; he was well-born and had been created a Sir for war knowledge.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Shmidt",
+     "also": [],
+     "line": "My local agent here was a barber named Shmidt, and the first thing I did on my arrival at the hotel was to send for a barber!",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Zimmwald",
+     "also": [],
+     "line": "Inspector Macguire, of the Stirling Constabulary, stated that the prisoner Zimmwald, who called himself Brown, rented a cottage at Glen Macintyre, Swart posing as his valet.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Herr Brown",
+     "also": [],
+     "line": "“No, I assure you, Herr Brown,” said von Kahn, “I came alone.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Inspector Macguire",
+     "also": [],
+     "line": "Inspector Macguire, of the Stirling Constabulary, stated that the prisoner Zimmwald, who called himself Brown, rented a cottage at Glen Macintyre, Swart posing as his valet.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Fatherland",
+     "also": [],
+     "line": "I shrugged my shoulders and steeled my soul with the thought that she was English and that it was all for the Fatherland.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Herr Klein",
+     "also": [
+      "Klein"
+     ],
+     "line": "One, of course, was my friend Posser, and the other was young Klein, one of those brilliant children of the Fatherland, who had been in the service of the department ever since he left Heidelberg.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Posser",
+     "also": [],
+     "line": "One, of course, was my friend Posser, and the other was young Klein, one of those brilliant children of the Fatherland, who had been in the service of the department ever since he left Heidelberg.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Harrymore",
+     "also": [
+      "Miss Angela Harrymore"
+     ],
+     "line": "Miss Harrymore had been a dancer; but apparently had retired from the stage—at least that was the story which her maid told Posser, who investigated the matter.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Bluer",
+     "also": [],
+     "line": "…called in the assistance of Craigmair, who apparently was in touch with workmen in most of the big factories, and fortunately numbered among his acquaintances a wretched German named Bluer, who was employed in the laboratories of the firm.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Craigmair",
+     "also": [
+      "Mr. William Craigmair"
+     ],
+     "line": "After the meeting was over Klein told us to go out and wait for him, and presently he rejoined us accompanied by a man whom I recognized as the speaker, Mr. Craigmair.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Inspector Lovell",
+     "also": [],
+     "line": "Our big Mercédès was waiting round the corner and dawn found me in London, so changed in appearance that I doubt if the admirable Inspector Lovell would have recognized the man who had trapped Miss Harrymore.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Tyson",
+     "also": [],
+     "line": "…formed certain conclusions, especially after I had learnt that on the nights Mr. Tyson was working late the lady had driven down to the factory in her car, had spent some little time in the manager’s office, and had driven that…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Prince Bismarck",
+     "also": [],
+     "line": "Prince Bismarck said: “We Germans fear God and nothing else,” but the Illustrious Highness was either a very religious man or he had never engaged himself in espionage work in an enemy country in the days of war; he had never looked into…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Herr Cannelli",
+     "also": [],
+     "line": "“Good day, Herr Cannelli,” she said (Cannelli being the name I traded under), and she spoke in faultless German.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Government",
+     "also": [],
+     "line": "People talk of the fabulous sums of money which our Government spend on this kind of work, and I have no doubt a very large sum was spent every year, but it had to go a long way.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mister Haynes",
+     "also": [],
+     "line": "It was on the very day that I read this doleful news of Herr Blaumberg’s sad end, that I made the acquaintance of Mister Haynes.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Intelligence Department",
+     "also": [],
+     "line": "He picked up his hat and went out, the picture of a broken-down journalist, and I did not see him again until one day in Whitehall I passed an officer, wearing the badge of the Intelligence Department, who smiled and waved his hand to me.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Herr Blaumberg",
+     "also": [],
+     "line": "The event I refer to was the arrest of Herr Blaumberg, who was sent from America without my knowledge to secure an accurate list—“accurate” mark you!—of the warships which the British were laying down, especially in reference to the…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Churchill",
+     "also": [],
+     "line": "…without my knowledge to secure an accurate list—“accurate” mark you!—of the warships which the British were laying down, especially in reference to the super-X battleships which were destined to prove Mr. Churchill’s happiest experiment.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Cannelli",
+     "also": [],
+     "line": "“Mr. Cannelli,” he said, “I don’t know very much about you.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Englishmen",
+     "also": [],
+     "line": "Of how the cowardly Englishmen trembled beneath the midnight hail of bombs, you have read.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Deutschland",
+     "also": [],
+     "line": "I was merely a cog in the wheel of the great machine and stood ready at all hours and all days to sacrifice myself for our dear Deutschland.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Paddington",
+     "also": [],
+     "line": "They left by the night train from Paddington and I saw them off.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Herr Wilhelm Peters",
+     "also": [],
+     "line": "I could not understand this message, and my new assistant, who had arrived from America, Herr Wilhelm Peters, was as much puzzled as I.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Major Haynes",
+     "also": [],
+     "line": "An officer with the green tabs of the British Intelligence Department stood smiling on the mat and I recognized my treacherous “friend” of other days, Mister Haynes or rather Major Haynes.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lord Leatham",
+     "also": [],
+     "line": "That it was something more than a legend Lord Leatham discovered twenty years ago, for a portion of this tunnel was unearthed, but it seemed to lead to nowhere.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Baron von Hertz-Missenger",
+     "also": [],
+     "line": "I was not so calm that night when I ran down in my car to Gorselton, where our very good friend, the Baron von Hertz-Missenger, had a nice little estate.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Swartz",
+     "also": [],
+     "line": "“My dear good Swartz,” said I testily, “why should I go with you?",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Hermann",
+     "also": [],
+     "line": "Hermann knelt down and tried to lift the slab, but without success.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Herr Lieutenant",
+     "also": [],
+     "line": "I went straight up to Scotland and found the Herr Lieutenant living at the hotel and very weary.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Heine",
+     "also": [],
+     "line": "“Pray do not excite yourself unduly, Mr. Heine,” he said; “for any trouble you may take, my father, the Colonial Secretary, will repay you.”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Miss Kathleen O’Mara",
+     "also": [
+      "Miss O’Mara"
+     ],
+     "line": "Miss O’Mara and I met in the halcyon days at a ball.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Kathleen",
+     "also": [],
+     "line": "“Any friend of Kathleen’s is a friend of mine,” I said: “sit down.”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Theopholos Hagan",
+     "also": [
+      "Captain Hagan"
+     ],
+     "line": "This was a Mrs. Hagan, the wife of Captain Hagan of the United States Secret Service.”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Doctor Prinz",
+     "also": [],
+     "line": "“When you fixed this scheme with His Excellency the Councillor of State, Doctor Prinz, was it by writing?”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Hagan",
+     "also": [],
+     "line": "This was a Mrs. Hagan, the wife of Captain Hagan of the United States Secret Service.”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Herr Prinz",
+     "also": [],
+     "line": "Herr Prinz, however, had received a message from his father by some secret cipher to the effect that four times each month a submarine would come in-shore off the Scottish coast.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Herr Doctor Councillor",
+     "also": [],
+     "line": "This system would be put into operation the moment the Herr Doctor Councillor of State, Prinz, learnt from me that he was free.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Big Jim",
+     "also": [
+      "Jim"
+     ],
+     "line": "“Why, don’t you recognize your old friend, Big Jim?”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Ritten",
+     "also": [
+      "Mr. Mathew Ritten",
+      "Ritten"
+     ],
+     "line": "I saw the advertisements as everybody else saw them, but to me, Mr. Ritten was a name and nothing more.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Chilian",
+     "also": [],
+     "line": "…and it was not a financial success, but it was a good start in case one ever had to operate in London, since I was registered as a naturalised Chilian and it was extremely unlikely that Chili would be at war with any European Power.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Thompson",
+     "also": [
+      "Thompson"
+     ],
+     "line": "My servant knocked at the door and told me that there was an urgent message awaiting me from “Mr. Thompson.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Herr Pretzl",
+     "also": [
+      "Pretzl"
+     ],
+     "line": "Pretzl told me I was to come along and report to you and that you might put some good work in my way.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "General Stanley Magward",
+     "also": [
+      "Lord Magward",
+      "Sir Stanley Magward"
+     ],
+     "line": "It would not be well for my Lord Magward that the mighty War Office should know one of their trusted generals was borrowing money.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Dutchman",
+     "also": [],
+     "line": "“Sure, ’tis the little Dutchman, Mr. Heine,” she smiled.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Rostenberg",
+     "also": [],
+     "line": "Mr. Rostenberg, the manager, would occasionally give little dinner parties, to which he would invite one of his more exalted clients, on the understanding that he would bring two or three friends.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Haynes",
+     "also": [],
+     "line": "I had higher game than Mr. Haynes.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "General Reserve",
+     "also": [],
+     "line": "…division to which the 10th Blankshires were attached were being withdrawn to General Reserve, and the 19th Wessex were training for attack behind the lines and being taught by means of models the topography of the country to the east of…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Berlin",
+     "also": [],
+     "line": "In that case, my friend, will be enough material to keep our friends in Berlin busy for a month.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Collingrey",
+     "also": [],
+     "line": "There never was a man who so hated the Italian Government as he, and with good reason, for Mr. Collingrey, a year before the war started, had invested all his fortune in the purchase of two pictures by that master, Leonardo di Vinci.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Heigl",
+     "also": [],
+     "line": "Mr. Heigl proved to be a very pleasant gentleman, a merchant of Stockholm, a short man with an untidy grey beard, well dressed and having the appearance of prosperity.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Professor Zollernborn",
+     "also": [
+      "Herr Professor von Zollernborn",
+      "Herr Professor"
+     ],
+     "line": "I claim, and I would like to know who would dare refute my claim, that I have rendered invaluable service to the Herr Professor von Zollernborn, the head of that department.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Shauns O’Gorman",
+     "also": [],
+     "line": "…before leaving New York I dined with two true-born patriotic Americans, the Mr. Shauns O’Gorman and Mr. Adolph Dinklewurtt, who assured me solemnly, that any movement of the President toward assisting the English would result in…",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Adolph Dinklewurtt",
+     "also": [],
+     "line": "…I dined with two true-born patriotic Americans, the Mr. Shauns O’Gorman and Mr. Adolph Dinklewurtt, who assured me solemnly, that any movement of the President toward assisting the English would result in revolution from one end of the…",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "General Brackenhurst",
+     "also": [],
+     "line": "“Will you ask General Brackenhurst if he can come,” he said.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Jabowski",
+     "also": [
+      "Jabowski"
+     ],
+     "line": "The yard was a small one shut in on three sides by very high walls, and on the fourth by the stable (Jabowski was a tailor in a large way of business and employed two carts for the collection and distribution of goods.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Kattz",
+     "also": [
+      "Kattz"
+     ],
+     "line": "Kattz was a thin man of about thirty-five.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Victor",
+     "also": [],
+     "line": "They had heard the whirr of airship engines, and a bag of yellow dust had fallen, in Victor’s case upon the roof of the bakehouse, and in Kurt’s case on a chicken house in his back garden.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Kurt",
+     "also": [],
+     "line": "They had heard the whirr of airship engines, and a bag of yellow dust had fallen, in Victor’s case upon the roof of the bakehouse, and in Kurt’s case on a chicken house in his back garden.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Kister",
+     "also": [],
+     "line": "“When I say a friend,” said Mr. Kister apologetically, “I mean one who had been a friend.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Geisslers",
+     "also": [],
+     "line": "Whilst I was talking, there was a knock at the hall-door of my flat, and my servant (an excellent Swiss youth who had the good fortune to be born in Breslau, of German parents) announced that the two Mr. Geisslers wished to see me.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Major",
+     "also": [],
+     "line": "“Good morning, Mr. Major,” said I with a ready-adopted smile, “you are looking inside the pink this morning.”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Bristol",
+     "also": [],
+     "line": "I descended from the car on the outskirts of Bristol and made my way to the place where friend Gustav told me I should meet the sailor.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Commander von Gwinner",
+     "also": [],
+     "line": "What information to carry to Commander von Gwinner!",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mr. Clarkson",
+     "also": [],
+     "line": "…aware that my host would not care to discuss so weighty a secret, and I was surprised in the afternoon to receive a visit from Mr. Clarkson, who was accompanied by a short, stout man, who was also very pale and wore powerful spectacles.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Kriessler",
+     "also": [],
+     "line": "Through a call office I got into touch with Kriessler, who was one of our subsidiary agents in London, and had rendered me and the Fatherland great services.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mr. Moore",
+     "also": [],
+     "line": "“This, sir,” said he, “is my friend, Mr. Moore, who will act as your sponsor to-night.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Sir Haynes",
+     "also": [],
+     "line": "In the meantime, dear Sir Haynes, thanking you for your past favours, and hoping by a constant attention to your wishes to merit the continuance of your patronage.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Brother Moore",
+     "also": [],
+     "line": "“I think that is satisfactory, Brother Moore?”",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Brother Clarkson",
+     "also": [],
+     "line": "“Eminently satisfactory, Brother Clarkson,” said the other.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Highest",
+     "also": [],
+     "line": "Here again, what a contrast to a major of the Highest German Staff!",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Lord Seabury",
+     "also": [],
+     "line": "Lord Seabury was until recently an English colonial governor, who was now one of the members of the War Cabinet.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "M. Tarakanova",
+     "also": [
+      "Tarakanova"
+     ],
+     "line": "He made no further explanation until later that night when we were working in the study, a stealthy reconnaissance having revealed to me that M. Tarakanova had disappeared.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Lord Catherton",
+     "also": [],
+     "line": "Do you know Lord Catherton?”",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Smith",
+     "also": [],
+     "line": "“It is true, Mr. Smith,” he said (Smith had been the name I had given him), “that I am dictating the policy of the Cabinet, which reminds me that I must draft a letter to-night to the commander-in-chief of the battle fleet.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Bilbury",
+     "also": [],
+     "line": "You see, Heine,” Major Haynes went on in his fearfully monotonous voice—how that man irritates me!—“the plutocratic Mr. Bilbury, who is a very rich gentleman, went off his head about four years ago.”",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Professor Heinrich von Stosselkopf",
+     "also": [],
+     "line": "…been observed by impartial and neutral observers, as, for example, the learned Professor Heinrich von Stosselkopf, of Zurich, the Italian Professor Emil Zonnernheimer, of Verona, and Captain Albert von Zohm, the brilliant writer of Sweden…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Professor Emil Zonnernheimer",
+     "also": [],
+     "line": "…the learned Professor Heinrich von Stosselkopf, of Zurich, the Italian Professor Emil Zonnernheimer, of Verona, and Captain Albert von Zohm, the brilliant writer of Sweden (you will observe that I have an excellent memory for…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Captain Albert von Zohm",
+     "also": [],
+     "line": "…of Zurich, the Italian Professor Emil Zonnernheimer, of Verona, and Captain Albert von Zohm, the brilliant writer of Sweden (you will observe that I have an excellent memory for names, as indeed all true Germans have) that…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Jacobson",
+     "also": [],
+     "line": "Mr. Jacobson here, is, if I may put it crudely, his keeper.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "It is quite a common thing to hear the expressions of scorn as a “close-fisted Scot” or “a pudding-headed Englishman,” whilst in Wales neither the Scots nor the English are popular.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Intelligence Officer",
+     "also": [],
+     "line": "“Have you not the highest instructions in your pockets to avoid bombing an Intelligence Officer?”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Perkins",
+     "also": [],
+     "line": "He led me into an office which was comfortably furnished, and here I met Mr. Perkins, a well-fed typical Englishman who hoped I had had a pleasant journey down.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "General So-and-so",
+     "also": [],
+     "line": "Would they not stand stiffly to attention and refer to them as “Illustrious General So-and-so,” or “The Noble and Illustrious Well-Born General So-and-so”?",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. Samson",
+     "also": [],
+     "line": "I think that is all, isn’t it, Mr. Samson?”",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Missovitch",
+     "also": [],
+     "line": "There is a man in London named Missovitch who I know is in correspondence with the Loski crowd and is their agent in London.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Captain Baron von Hazfeld",
+     "also": [],
+     "line": "…of encouragement which had come to me from the well-born and illustrious Captain Baron von Hazfeld, the chief of the Military Intelligence Department; and of how I was now without recognition, a fugitive hunted on the face of the…",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Intelligence Bureau",
+     "also": [],
+     "line": "…was on my feet, clicking my heels, my hand raised to my forehead, for this gentleman was none other than that illustrious Chief of the Intelligence Bureau, whom I had had the honour and privilege to see on one occasion through the window.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Brantl",
+     "also": [],
+     "line": "Mr. Brantl was a short, thick-set man with a close-cropped beard who looked at me sharply through his gold-rimmed spectacles.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Bolshevik",
+     "also": [],
+     "line": "He is a member of the Supreme Council at Petrograd, and is a Bolshevik—hang all Bolsheviks! but they are very useful to us.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "M. Loski",
+     "also": [],
+     "line": "I don’t know anything about the Bolsheviks, anything about M. Loski.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Mike",
+     "also": [],
+     "line": "Implex did not win, and if he had won I should not have got the money, because my new friend, whose name was Mike, did not, so far as I could see, go near a bookmaker.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Herr Loski",
+     "also": [],
+     "line": "Knowing that the English agent of the bank, M. Alexis Ivanoff, had procured a police warrant to arrest M. Loski, should the money be found in his possession, Herr Loski employed another gentleman to take the bag direct to M. Missovitch.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Russians",
+     "also": [],
+     "line": "They were foreign-looking men and I knew instinctively that the majority of them were Russians.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Speddings",
+     "also": [],
+     "line": "“This must be the one, Mr. Speddings,” he said.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "M. Alexis Ivanoff",
+     "also": [],
+     "line": "Knowing that the English agent of the bank, M. Alexis Ivanoff, had procured a police warrant to arrest M. Loski, should the money be found in his possession, Herr Loski employed another gentleman to take the bag direct to M. Missovitch.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  }
+ ]
+}

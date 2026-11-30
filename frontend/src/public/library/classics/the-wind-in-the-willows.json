@@ -1,0 +1,173 @@
+{
+ "slug": "the-wind-in-the-willows",
+ "rank": 136,
+ "built": "2026-11-30",
+ "pg": 289,
+ "title": "The Wind in the Willows",
+ "author": "Kenneth Grahame",
+ "blurb": "\"The Wind in the Willows\" by Kenneth Grahame is a children's novel published in 1908. It follows Mole, Ratty, and Badger as they attempt to help the wealthy but reckless Mr. Toad, who becomes dangerously obsessed with motorcars and lands himself in serious trouble.",
+ "genres": [
+  "Classics",
+  "Science fiction & fantasy",
+  "Humour",
+  "Children’s"
+ ],
+ "minutes": 239,
+ "short": "The Wind in the Willows",
+ "chapters": 12,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Mole",
+     "also": [
+      "Mole"
+     ],
+     "line": "He was bowled over in an instant by the impatient and contemptuous Mole, who trotted along the side of the hedge chaffing the other rabbits as they peeped hurriedly from their holes to see what the row was about.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Water Rat",
+     "also": [],
+     "line": "It was the Water Rat!",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Otter",
+     "also": [],
+     "line": "A broad glistening muzzle showed itself above the edge of the bank, and the Otter hauled himself out and shook the water from his coat.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Toad",
+     "also": [
+      "Toad"
+     ],
+     "line": "The Rat stood up and hailed him, but Toad—for it was he—shook his head and settled sternly to his work.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Ratty",
+     "also": [],
+     "line": "When all was ready for a start once more, the Mole, limp and dejected, took his seat in the stern of the boat; and as they set off, he said in a low voice, broken with emotion, “Ratty, my generous friend!",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mr. Badger",
+     "also": [
+      "Badger"
+     ],
+     "line": "And then there’s Badger, of course.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Billy",
+     "also": [],
+     "line": "The front-door bell clanged loudly, and the Rat, who was very greasy with buttered toast, sent Billy, the smaller hedgehog, to see who it might be.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Rat",
+     "also": [],
+     "line": "It was the talk of the burrows, he said, how Mole, Mr. Rat’s particular friend, was in a bad fix; how he had lost his way, and ‘They’ were up and out hunting, and were chivvying him round and round.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Queen Victoria",
+     "also": [],
+     "line": "On the walls hung wire baskets with ferns in them, alternating with brackets carrying plaster statuary—Garibaldi, and the infant Samuel, and Queen Victoria, and other heroes of modern Italy.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Chairman",
+     "also": [],
+     "line": "“An excellent suggestion!” said the Chairman approvingly.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Clerk",
+     "also": [],
+     "line": "Mr. Clerk, will you tell us, please, what is the very stiffest penalty we can impose for each of these offences?",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mr. Engine-driver",
+     "also": [],
+     "line": "Then Toad fell on his knees among the coals and, raising his clasped paws in supplication, cried, “Save me, only save me, dear kind Mr. Engine-driver, and I will confess everything!",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Sea Rat",
+     "also": [],
+     "line": "“My last voyage,” began the Sea Rat, “that landed me eventually in this country, bound with high hopes for my inland farm, will serve as a good example of any of them, and, indeed, as an epitome of my highly-coloured life.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Sigurd",
+     "also": [],
+     "line": "When Sigurd returned home, many of his Northmen remained behind and entered the Emperor’s body-guard, and my ancestor, a Norwegian born, stayed behind too, with the ships that Sigurd gave the Emperor.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  }
+ ]
+}

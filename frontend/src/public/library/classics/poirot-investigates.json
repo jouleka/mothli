@@ -1,0 +1,697 @@
+{
+ "slug": "poirot-investigates",
+ "rank": 36,
+ "built": "2026-11-30",
+ "pg": 61262,
+ "title": "Poirot Investigates",
+ "author": "Agatha Christie",
+ "blurb": "\"Poirot Investigates\" by Agatha Christie is a short story collection first published in 1924. The eleven tales follow the eccentric Belgian detective Hercule Poirot as he unravels mysteries driven by greed, jealousy, and revenge.",
+ "genres": [
+  "Mystery & crime",
+  "Short stories"
+ ],
+ "minutes": 223,
+ "short": "Poirot Investigates",
+ "chapters": 11,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Captain Hastings",
+     "also": [
+      "Hastings"
+     ],
+     "line": "And, en passant , my dear Hastings, she is quite aware of the fact!",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Monsieur Poirot",
+     "also": [],
+     "line": "“You will probably think me very foolish, Monsieur Poirot, but Lord Cronshaw was telling me last night how wonderfully you cleared up the mystery of his nephew’s death, and I felt that I just must have your advice.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mary Marvell",
+     "also": [
+      "Miss Mary Marvell",
+      "Miss Marvell"
+     ],
+     "line": "That is Miss Mary Marvell, the film star.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Yardly",
+     "also": [],
+     "line": "Then he said aloud, with his usual uncanny luck in hitting the bull’s-eye (he dignifies it by the name of psychology): “Then you are without doubt already acquainted with Lady Yardly, or perhaps your husband is?",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Yardly",
+     "also": [],
+     "line": "An ancestor of the present Lord Yardly brought it back with him from China, and a romantic story is said to attach to it.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Gregory Rolf",
+     "also": [
+      "Gregory",
+      "Mr. Rolf",
+      "Rolf"
+     ],
+     "line": "I dare say it’s only a silly hoax—Gregory says so—but it’s just worrying me to death.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Poirot",
+     "also": [],
+     "line": "“It’s another lady to see Mr. Poirot, sir.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Greg",
+     "also": [],
+     "line": "But he wants a pretty stiff price, and of course I don’t know yet whether the deal will go through, but Greg and I always like to combine business with pleasure.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mary Cavendish",
+     "also": [],
+     "line": "It was Mary Cavendish who sent me to Monsieur Poirot.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Cronshaw",
+     "also": [],
+     "line": "“You will probably think me very foolish, Monsieur Poirot, but Lord Cronshaw was telling me last night how wonderfully you cleared up the mystery of his nephew’s death, and I felt that I just must have your advice.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Murchison",
+     "also": [],
+     "line": "“Oh, show her in here, Mrs. Murchison.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Baron Cotteril",
+     "also": [],
+     "line": "Maude Stopperton, fourth daughter of 3rd Baron Cotteril’ . . . um, um, um, . . . ‘has iss. two daughters, born 1908, 1910. . . .",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Hoffberg",
+     "also": [],
+     "line": "“A gentleman from Mr. Hoffberg’s, m’lord.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mrs. Maltravers",
+     "also": [],
+     "line": "Poirot handed her his card, and a letter from the Insurance Company for Mrs. Maltravers.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Captain Black",
+     "also": [
+      "Black"
+     ],
+     "line": "A few minutes’ chat ensued, in the course of which Poirot elicited the fact that Captain Black was putting up at the Anchor Inn.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Maltravers",
+     "also": [],
+     "line": "The Northern Union Insurance Company have asked me to investigate the death of a Mr. Maltravers who a few weeks ago insured his life with them for the large sum of fifty thousand pounds.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Inspector Japp",
+     "also": [],
+     "line": "Inspector Japp is outside the window.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Dr. Bernard",
+     "also": [],
+     "line": "Dr. Bernard was an elderly man, high-shouldered and stooping, with a pleasant vagueness of manner.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Dr. Ralph Bernard",
+     "also": [],
+     "line": "I have ascertained that there is only one doctor in Marsdon Leigh, Dr. Ralph Bernard.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Everett",
+     "also": [],
+     "line": "Oh, by the way, this is Mr. Everett, rather a fine member of the theatrical profession.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mrs. Robinson",
+     "also": [],
+     "line": "Finally the floor was left to Mrs. Robinson, a charming little bride who was there with her husband.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Parker",
+     "also": [
+      "Parker"
+     ],
+     "line": "There had been, perhaps, about half a dozen people there besides my host and myself, and the talk fell, as it was bound to do sooner or later wherever Parker found himself, on the subject of house-hunting in London.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Elsa Hardt",
+     "also": [],
+     "line": "Now for some time past Luigi Valdarno had been going about with a Miss Elsa Hardt, a young concert singer who had recently appeared and who lived with a brother in an apartment in Washington.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Burt",
+     "also": [],
+     "line": "“Mr. Poirot, this is Mr. Burt of the United States Secret Service.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Ferguson",
+     "also": [],
+     "line": "“And what about Mrs. Ferguson?” asked Parker.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mrs. Havering",
+     "also": [],
+     "line": "Now I wonder if I can see Mrs. Havering?",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Pace",
+     "also": [
+      "Mr. Harrington Pace"
+     ],
+     "line": "My uncle, Mr. Harrington Pace (as you may know, my mother was a Miss Pace of New York), has, for the last three years, made his home with us.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Havering",
+     "also": [
+      "Mr. Roger Havering"
+     ],
+     "line": "To this I willingly agreed. • • • • • • • An hour later I was sitting opposite Mr. Havering in a first-class carriage on the Midland Railway, speeding rapidly away from London.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Middleton",
+     "also": [],
+     "line": "My wife telegraphed to Mrs. Middleton, the housekeeper, and we went down that same afternoon.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Baron Windsor",
+     "also": [],
+     "line": "“Second son of fifth Baron Windsor.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Pace",
+     "also": [],
+     "line": "My uncle, Mr. Harrington Pace (as you may know, my mother was a Miss Pace of New York), has, for the last three years, made his home with us.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Emery",
+     "also": [],
+     "line": "From Mrs. Havering we elicited all the facts we could: “I engaged her about three weeks ago when Mrs. Emery, our former housekeeper, left.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Selbourne",
+     "also": [],
+     "line": "She came to me from Mrs. Selbourne’s Agency in Mount Street—a very well-known place.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mr. Ridgeway",
+     "also": [
+      "Mr. Philip Ridgeway",
+      "Ridgeway"
+     ],
+     "line": "You see, Monsieur Poirot, I am engaged to Mr. Philip Ridgeway.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Farquhar",
+     "also": [
+      "Miss Esmée Farquhar"
+     ],
+     "line": "The card bore the inscription: Miss Esmée Farquhar, and Poirot, after diving under the table to retrieve a stray crumb, and putting it carefully in the waste-paper-basket, nodded to the landlady to admit her.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Vavasour",
+     "also": [],
+     "line": "Mr. Vavasour selected his nephew, who had occupied a position of trust in the Bank for many years and who was conversant with all the details of the Bank’s dealings in New York, to make the trip.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Shaw",
+     "also": [],
+     "line": "The Olympia sailed from Liverpool on the 23rd, and the bonds were handed over to Philip on the morning of that day by Mr. Vavasour and Mr. Shaw, the two joint general managers of the London and Scottish Bank.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Inspector McNeil",
+     "also": [],
+     "line": "Inspector McNeil has charge of the case.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Ventnor",
+     "also": [],
+     "line": "The description appeared to tally with one Mr. Ventnor who had occupied the cabin C 24 which was next to that of Philip Ridgeway.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Monsieur Hercule Poirot",
+     "also": [],
+     "line": "“Let me introduce you to Monsieur Hercule Poirot, of whom you must often have heard, and his friend, Captain Hastings.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Bleibner",
+     "also": [
+      "Bleibner"
+     ],
+     "line": "A fortnight later Mr. Bleibner died of acute blood poisoning, and a few days afterwards a nephew of his shot himself in New York.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Dr. Tosswill",
+     "also": [
+      "Tosswill"
+     ],
+     "line": "“Well, there is Dr. Tosswill, a minor official connected with the British Museum; Mr. Schneider of the Metropolitan Museum in New York; a young American secretary; Dr. Ames, who accompanies the expedition in his professional capacity; and…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Dr. Ames",
+     "also": [],
+     "line": "…connected with the British Museum; Mr. Schneider of the Metropolitan Museum in New York; a young American secretary; Dr. Ames, who accompanies the expedition in his professional capacity; and Hassan, my husband’s devoted native servant.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lady Willard",
+     "also": [],
+     "line": "Lady Willard was a tall, thin woman, dressed in deep mourning.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Sir Guy",
+     "also": [
+      "Sir Guy Willard"
+     ],
+     "line": "“If you will come with me,” continued Dr. Tosswill, “I will take you to Sir Guy Willard.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Sir John Willard",
+     "also": [],
+     "line": "Hard upon the discovery of the Tomb of Tut-ankh-Amen by Lord Carnarvon, Sir John Willard and Mr. Bleibner of New York, pursuing their excavations not far from Cairo, in the vicinity of the Pyramids of Gizeh, came unexpectedly on a series…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Schneider",
+     "also": [],
+     "line": "…there is Dr. Tosswill, a minor official connected with the British Museum; Mr. Schneider of the Metropolitan Museum in New York; a young American secretary; Dr. Ames, who accompanies the expedition in his professional capacity; and…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Harper",
+     "also": [],
+     "line": "He introduced his two companions, Dr. Ames, a capable looking man of thirty odd, with a touch of greying hair at the temples, and Mr. Harper, the secretary, a pleasant lean young man wearing the national insignia of horn-rimmed spectacles.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "King Men-her-Ra",
+     "also": [],
+     "line": "The Tomb appeared to be that of King Men-her-Ra, one of those shadowy kings of the Eighth Dynasty, when the Old Kingdom was falling to decay.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lord Carnarvon",
+     "also": [],
+     "line": "Hard upon the discovery of the Tomb of Tut-ankh-Amen by Lord Carnarvon, Sir John Willard and Mr. Bleibner of New York, pursuing their excavations not far from Cairo, in the vicinity of the Pyramids of Gizeh, came unexpectedly on a series…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Sir John",
+     "also": [],
+     "line": "As far as I could see, nobody could derive any particular profit from Sir John’s death.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mrs. Opalsen",
+     "also": [],
+     "line": "He went on to narrate, with discreet pseudonyms, the story of the historic jewels of a reigning house, and Mrs. Opalsen listened with bated breath.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Opalsen",
+     "also": [],
+     "line": "“Mr. Opalsen’s compliments, and would you step upstairs.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Major Norman",
+     "also": [
+      "Norman"
+     ],
+     "line": "I talked to Norman, whom I found quite an amusing fellow.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Lord Estair",
+     "also": [],
+     "line": "…my heart gave a leap as in the foremost I recognized no less a personage than Lord Estair, Leader of the House of Commons; whilst his companion, Mr. Bernard Dodge, was also a member of the War Cabinet, and, as I knew, a close personal…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Dodge",
+     "also": [
+      "Mr. Bernard Dodge"
+     ],
+     "line": "…the foremost I recognized no less a personage than Lord Estair, Leader of the House of Commons; whilst his companion, Mr. Bernard Dodge, was also a member of the War Cabinet, and, as I knew, a close personal friend of the Prime Minister.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. MacAdam",
+     "also": [
+      "Mr. David MacAdam"
+     ],
+     "line": "I was attempting to discuss with him the sensational news of that day—no less than an attempted assassination of Mr. David MacAdam, England’s Prime Minister.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Captain Daniels",
+     "also": [],
+     "line": "“Last night, the Prime Minister, accompanied by one of his secretaries, Captain Daniels——” “The same who accompanied him to France?",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mrs. Everard",
+     "also": [],
+     "line": "A Mrs. Everard, who lives at Hampstead, and a Miss Daniels, who lives near Ascot.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "General Headquarters",
+     "also": [],
+     "line": "At Boulogne he was met by a car from General Headquarters and one of the Commander-in-Chief’s A.D.C.s.” “ Eh bien ?",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Daniels",
+     "also": [],
+     "line": "A Mrs. Everard, who lives at Hampstead, and a Miss Daniels, who lives near Ascot.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Monsieur O’Murphy",
+     "also": [],
+     "line": "Eh bien , let me present to you, Monsieur O’Murphy!",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Captain Lyall",
+     "also": [],
+     "line": "“This is Captain Lyall, who will fly you over to France.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. John Smith",
+     "also": [],
+     "line": "The Prime Minister of England is far easier to understudy than Mr. John Smith of Clapham, say.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Frau Bertha Ebenthal",
+     "also": [],
+     "line": "In reality, she is Frau Bertha Ebenthal, and the police have been looking for her for some time.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Mr. Davenheim",
+     "also": [
+      "Mr. Davenheim Poirot",
+      "Monsieur Davenheim"
+     ],
+     "line": "IX The Disappearance of Mr. Davenheim Poirot and I were expecting our old friend Inspector Japp of Scotland Yard to tea.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Davenheim",
+     "also": [],
+     "line": "For the last three days the papers had been full of the strange disappearance of Mr. Davenheim, senior partner of Davenheim and Salmon, the well-known bankers and financiers.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mrs. Davenheim",
+     "also": [],
+     "line": "Mrs. Davenheim apologized for her husband’s absence, which seemed unaccountable, as she knew him to have been expecting the visitor.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Lowen",
+     "also": [],
+     "line": "He added that he was expecting a Mr. Lowen, on business.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "M. Lowen",
+     "also": [],
+     "line": "“Well, is he arrested, ce pauvre M. Lowen ?",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Inspector Miller",
+     "also": [],
+     "line": "“And you will bring me any fresh developments that arise—the result of the labours of the hard-working and lynx-eyed Inspector Miller, for instance?",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Madame Davenheim",
+     "also": [],
+     "line": "“You tell me Madame Davenheim is not a very intelligent woman.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Count Foscatini",
+     "also": [],
+     "line": "Mr. Graves—that’s Count Foscatini’s man—went out about half an hour ago, and he said nothing.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Signor Ascanio",
+     "also": [
+      "Signor Paolo Ascanio",
+      "Ascanio"
+     ],
+     "line": "They were Italians, and the elder of the two, a man of about forty, gave his name as Signor Ascanio.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Dr. Hawker",
+     "also": [],
+     "line": "Amongst these was to be numbered Dr. Hawker, a near neighbour of ours, and a member of the medical profession.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss Rider",
+     "also": [],
+     "line": "I recognized in our new visitor Dr. Hawker’s housekeeper, Miss Rider.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Graves",
+     "also": [],
+     "line": "Mr. Graves—that’s Count Foscatini’s man—went out about half an hour ago, and he said nothing.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Miss Marsh",
+     "also": [
+      "Miss Violet Marsh",
+      "Miss Violet"
+     ],
+     "line": "XI The Case of the Missing Will The problem presented to us by Miss Violet Marsh made rather a pleasant change from our usual routine work.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Marsh",
+     "also": [],
+     "line": "We had now disposed of an excellent breakfast, and were sitting in a small panelled room which had been the late Mr. Marsh’s study and living-room.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Baker",
+     "also": [
+      "Baker"
+     ],
+     "line": "Mr. and Mrs. Baker, having received a telegram from Miss Marsh, were expecting us.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Uncle Andrew",
+     "also": [],
+     "line": "My only living relation then was my Uncle Andrew, who had recently returned from Australia and bought a small place, Crabtree Manor, in his native county.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  }
+ ]
+}

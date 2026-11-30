@@ -1,0 +1,232 @@
+{
+ "slug": "fairy-dreams",
+ "rank": 215,
+ "built": "2026-11-30",
+ "pg": 76391,
+ "title": "Fairy Dreams : $b Or, Wanderings in Elf-land",
+ "author": "Jane G. Austin",
+ "blurb": "\"Fairy dreams; or, Wanderings in Elf-land\" by Jane G. Austin is a collection of fairy tales written in the mid-19th century.",
+ "genres": [
+  "Science fiction & fantasy",
+  "Children’s",
+  "Short stories",
+  "Myths & folklore"
+ ],
+ "minutes": 113,
+ "short": "Fairy Dreams",
+ "chapters": 8,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 4,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Prince Rudolf",
+     "also": [
+      "Rudolf"
+     ],
+     "line": "…and then a breathless silence filled that vast chamber; for the graceful youth kneeling so humbly there, his arms crossed, his head bowed low upon his breast, was Rudolf, the only and well-beloved son of the monarch before whom he knelt.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sunbeam",
+     "also": [],
+     "line": "…king bestowed upon him, not without tears; and, wiping his own eyes, Rudolf kissed his father’s hand, and descended to the stables, where he called for his own horse, Sunbeam, and springing upon his back, rode bravely out into the world.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Prince Rudolph",
+     "also": [],
+     "line": "Prince Rudolph sees Rosa Munda",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Merowald",
+     "also": [],
+     "line": "…twelve sonorous peals announced the hour of noon; and as the last vibrating echo died away, King Merowald entered the audience-chamber and seated himself upon the throne, looking around upon the nobles and courtiers who stood about him.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mabel",
+     "also": [],
+     "line": "Far in the depths of the wild and gloomy forests of the Hartz mountains stood a little hut, where dwelt the charcoal-burner, Karl Gatz and his daughter Mabel.",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "King Tolv",
+     "also": [],
+     "line": "…chief among all these wonders was the dreamy child impressed with the story of King Tolv, who, every midsummer night, rides, at speed, with all his gallant retinue, through lonely woods and mountain gorges, and if in his wild career he…",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Fraulein von Rosenberg",
+     "also": [
+      "Fraulein"
+     ],
+     "line": "…of the Holy Book, prepared for convents and the Catholic use, while the Fraulein von Rosenberg, one of the noble young ladies who boarded and were educated at the convent, called her to the dormitory, and, producing from her trunk…",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Father Franz",
+     "also": [],
+     "line": "As Father Franz went into his cave to make his simple preparations, the bridegroom followed him.",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lady Superior",
+     "also": [],
+     "line": "…this wish one day at the convent, sister Benedicta, with the consent of the Lady Superior, gave her a copy of the mangled and corrupted edition of the Holy Book, prepared for convents and the Catholic use, while the Fraulein von…",
+     "from": 5,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Ernest",
+     "also": [],
+     "line": "Once upon a time there was a young man named Ernest, who lived all alone in a little hut upon the sea-shore.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Wind",
+     "also": [],
+     "line": "Next him sat the West Wind, whose name was Zephyrus, and Ernest at once decided that he was by far the most prepossessing of the four brothers.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Gnomes",
+     "also": [],
+     "line": "Ernest and the Gnomes",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Princess Phelia",
+     "also": [
+      "Phelia"
+     ],
+     "line": "I am the princess Phelia, only daughter of the king of Catland.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Zephyrus",
+     "also": [],
+     "line": "Next him sat the West Wind, whose name was Zephyrus, and Ernest at once decided that he was by far the most prepossessing of the four brothers.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Oriphera",
+     "also": [],
+     "line": "Here I met his daughter Oriphera, who is an enchantress, and of a very bad disposition.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Auster",
+     "also": [],
+     "line": "Next came the South Wind, sometimes called Auster, a slight, dark-skinned youth, with straight, purple-black hair and glowing, dark eyes.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Eurus",
+     "also": [],
+     "line": "Thus spake Eurus, the East Wind, a thin, sallow, unhappy looking person, with watery blue eyes, a peaked blue nose, and a withered, crooked form.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Breezes",
+     "also": [],
+     "line": "For drink he pressed some orange juice into a jar, and then sent one of the Breezes to fill it with snow, remarking at the same time with a sigh, that sherbet was the only luxury which he gained by living in this horribly cold cave with…",
+     "from": 6,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Claude",
+     "also": [],
+     "line": "Still, little Claude found pictures all about him.",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "King Frost",
+     "also": [],
+     "line": "Beyond here lies only the country of King Frost; a country in which no man can live a day.”",
+     "from": 7,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Sulemair",
+     "also": [],
+     "line": "“Then come with me and see our palace,—your home, now,” said Sulemair, bashfully drawing back, but holding out her cool, white hand to take that of her lover.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Princess Su-le-mair",
+     "also": [],
+     "line": "“I am the Princess Su-le-mair, daughter of the great King Maro,” replied the maiden, a little proudly; but added, in a more tender voice, “And you, beautiful mortal,—what do they call you, above there?”",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "King Maro",
+     "also": [],
+     "line": "“I am the Princess Su-le-mair, daughter of the great King Maro,” replied the maiden, a little proudly; but added, in a more tender voice, “And you, beautiful mortal,—what do they call you, above there?”",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Susu",
+     "also": [],
+     "line": "But if you and I together, dearest, could make just a little visit up above,—eh, Susu?”",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Queen Nymphia",
+     "also": [],
+     "line": "…just presiding at his council table, so that he could not receive them; but Queen Nymphia, Sulemair’s mother, professed herself very much pleased with their visit, and welcomed Ernest to the kingdom under the sea very warmly and…",
+     "from": 8,
+     "from_label": "Chapter 5"
+    }
+   ]
+  }
+ ]
+}

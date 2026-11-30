@@ -1,0 +1,440 @@
+{
+ "slug": "the-strange-countess",
+ "rank": 272,
+ "built": "2026-11-30",
+ "pg": 75858,
+ "title": "The Strange Countess",
+ "author": "Edgar Wallace",
+ "blurb": "\"The Strange Countess\" by Edgar Wallace is a novel written in the early 20th century. The story centers on Lois Margeritta Reddle, a young woman navigating a series of personal and professional mysteries in London, including a new position as secretary to the enigmatic Countess of Moron.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 256,
+ "short": "The Strange Countess",
+ "chapters": 36,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Lois",
+     "also": [],
+     "line": "Chapter One Lois Margeritta Reddle sat on the edge of her bed, a thick and heavy cup of pallid tea in one hand, a letter in the other.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lizzy",
+     "also": [],
+     "line": "The door was thrust open and the red and shining face of Lizzy was thrust in.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Reddle",
+     "also": [],
+     "line": "The Countess of Moron is pleased to learn that Miss Reddle will take up her duties as resident secretary on Monday, the 17th.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Dorn",
+     "also": [],
+     "line": "Mr. Dorn——”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Mackenzie",
+     "also": [
+      "Mackenzie"
+     ],
+     "line": "“Did you hear old Mackenzie last night?” she asked, and when Lois shook her head: “He was playing that dreamy bit from the Tales of Hoggenheim — Hoffmann is it?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Smith",
+     "also": [],
+     "line": "“Well, did he warn you off the boards?” asked Miss Smith, as she strolled to the little mirror and dabbed her nose untidily with powder.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mr. Shaddles",
+     "also": [
+      "Mr. Oliver Shaddles",
+      "Shaddles"
+     ],
+     "line": "Two hours later, Mr. Oliver Shaddles picked up some documents from the table, read through with quick and skilful eyes, rubbed the grey stubble on his unshaven chin irritably, and glared out upon Bedford Row.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Elizabetta",
+     "also": [],
+     "line": "“You’re the first person that’s called me Elizabetta since I was christened,” remarked the stenographer calmly, “but even that doesn’t change the subject so far as I am concerned.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Lizzy Smith",
+     "also": [],
+     "line": "But as I told your ambassador, Miss Lizzy Smith——”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Dorling",
+     "also": [],
+     "line": "“I think Mr. Dorling had it——” she began.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mary Pinder",
+     "also": [
+      "Mrs. Pinder"
+     ],
+     "line": "“Mary Pinder,” he said briefly, and she saw that the book was open at the page which was headed by that name.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Curtain",
+     "also": [],
+     "line": "Her landlady, Mrs. Curtain, was a wealthy widow, somewhat eccentric, believed to be on the border line of insanity.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Desmond",
+     "also": [],
+     "line": "“I’ve come to see Mrs. Desmond,” and displayed her papers before the grey-haired governor.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Stannard",
+     "also": [],
+     "line": "Dr. Stannard did not answer her.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Lady Moron",
+     "also": [],
+     "line": "Lady Moron withdrew her scrutiny and turned her eyes slowly to the lawyer.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Reddle",
+     "also": [],
+     "line": "“A kind neighbour took the child”—Mrs. Reddle was the kind neighbour, and had brought her up in ignorance of her origin.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Amelia Reddle",
+     "also": [],
+     "line": "It was the name of a witness who had been called by the defence—Mrs. Amelia Reddle!",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Chesney Praye",
+     "also": [
+      "Mr. Chesney Praye",
+      "Mr. Praye",
+      "Chesney",
+      "Praye"
+     ],
+     "line": "“Let me introduce Mr. Chesney Praye,” said her ladyship, and Lois found her hand engulfed in a large moist palm.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Lord Moron",
+     "also": [],
+     "line": "It was the silent Lord Moron, and his tone had a note of sulkiness which was surprising.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Dr. Tappatt",
+     "also": [
+      "Tappatt"
+     ],
+     "line": "“It was I—by the way, where is your dissolute friend, Dr. Tappatt, located?",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Miss Elizabetta Smith",
+     "also": [],
+     "line": "“Lizzy, I’m going to tell you something,” she said, and the interest of Miss Elizabetta Smith quickened.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Braime",
+     "also": [],
+     "line": "The only servant present throughout the meal was the butler, Braime, for whom Lois conceived an instant dislike.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Jean",
+     "also": [],
+     "line": "“It was the butler’s fault,” said Jean maliciously.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Earl",
+     "also": [],
+     "line": "“May I introduce my son, the Earl of Moron?” said her ladyship, and Lois bowed.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Under-Secretary",
+     "also": [],
+     "line": "There was very little possibility, she told herself that the august Under-Secretary, with whom she craved an interview, would grant her that privilege, in spite of the pressing nature of the note which she had sent with the official form.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Miss What’s-er-name",
+     "also": [],
+     "line": "“I appeal to Miss What’s-er-name.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Selwyn",
+     "also": [],
+     "line": "“You will never go on the stage, Selwyn,” she said firmly.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Mike",
+     "also": [],
+     "line": "“Didn’t he tell you his name was Mike?” asked Lizzy contemptuously.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Sergeant Lighton",
+     "also": [],
+     "line": "“This is Sergeant Lighton, of the Criminal Investigation Department,” he said, and then indicated the girl: “This is Lois Reddle.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Sir Charles",
+     "also": [],
+     "line": "“In the old days, when they couldn’t get a man to tell the truth, what did they do with him, Sir Charles?”",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Mr. Stone",
+     "also": [],
+     "line": "I’m Mr. Stone,” he said.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Criminal Investigation Department",
+     "also": [],
+     "line": "“Braime is an officer of the Criminal Investigation Department, who has been in the countess’ household for six months,” was the staggering reply.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Lord Kelver",
+     "also": [],
+     "line": "“That’s Lord Kelver’s place.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "General Medical Council",
+     "also": [],
+     "line": "There is a movement to get you brought before the General Medical Council for that Indian trouble, which means, I suppose, that you will be struck off the medical register.”",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Mr. Wills",
+     "also": [
+      "Mr. John Wills"
+     ],
+     "line": "Chapter Twenty-nine Dear Miss Smith ,—I have been trying to get into communication with a Mr. John Wills, who is an assistant of mine, and possibly I have succeeded.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Mr. Smith",
+     "also": [],
+     "line": "I’m going to call myself Mr. Smith——”",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Mrs. Rooks",
+     "also": [],
+     "line": "But it seemed that Mrs. Rooks, who, she guessed, was the sallow-faced woman, had come heavily laden, for the sound of her complaining reached the girl.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Leonora",
+     "also": [],
+     "line": "“My dear Leonora,” Chesney’s voice was pained, “surely you can trust me?”",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Miss Elizabeth Smith",
+     "also": [],
+     "line": "“Miss Elizabeth Smith.”",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Queen Victoria",
+     "also": [],
+     "line": "William was a high-spirited, honourable young man, who served Her Majesty Queen Victoria in a regiment of Highlanders.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    }
+   ]
+  }
+ ]
+}

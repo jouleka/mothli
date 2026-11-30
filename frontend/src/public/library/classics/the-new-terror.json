@@ -1,0 +1,203 @@
+{
+ "slug": "the-new-terror",
+ "rank": 275,
+ "built": "2026-11-30",
+ "pg": 76493,
+ "title": "The New Terror",
+ "author": "Gaston Leroux",
+ "blurb": "\"The new terror\" by Gaston Leroux is a novel written in the early 20th century. It appears to be a romantic-psychological mystery with occult overtones, in which a devoted young man, Hector, sees his lifelong love for his cousin Cordélia undermined by an enigmatic English painter whose art exerts…",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 180,
+ "short": "The New Terror",
+ "chapters": 20,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Cordélia",
+     "also": [],
+     "line": "Cordélia, who possessed an inclination for reading and the arts, acquired her taste for outdoor life from me.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Hector",
+     "also": [],
+     "line": "…and me, of upsetting the entire household, hiding behind doors, chasing one another like school children and kissing until Cordélia, all flushed, gently pushed me away exclaiming: “Hector that will do ... leave some for to-morrow!”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Surdon",
+     "also": [],
+     "line": "Old Surdon, the man-servant, who was never a gossip, gave me to understand by a gesture that he knew nothing.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mathilde",
+     "also": [],
+     "line": "My dislike was still further increased when I found myself there with old Surdon and Mathilde, his wife, but without Cordélia.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Dr. Thurel",
+     "also": [],
+     "line": "I at once sent Surdon in the car to Rouen, whence he was to bring back Dr. Thurel, celebrated in the district for certain unusual cures which bordered on the miraculous.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Dr. Charcot",
+     "also": [],
+     "line": "Dr. Charcot, the master of us all, made an experiment in this regard by applying a sheet of paper to the epidermis of a patient whom he had hypnotized, and indicated by suggestion that he had employed a blistering plaster.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Dr. Grasset",
+     "also": [],
+     "line": "The doctor vouchsafed the explanation that these were figures of psychical speech employed by Dr. Grasset in his work entitled “Spiritualism in relation to Science” in order to explain fully certain characteristics.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Patrick",
+     "also": [],
+     "line": "Patrick, for such is his christian name, and the only one by which he signs his paintings, lived in a cottage on the borders of Tongues forest.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Dr. Rochas",
+     "also": [],
+     "line": "In regard to pains and wounds transmitted to a subject from a distance as in the peculiar case of the glass of water mentioned by Dr. Rochas, see also instances quoted by Dr. Chazalin in his work on “Materializations.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Dr. Chazalin",
+     "also": [],
+     "line": "In regard to pains and wounds transmitted to a subject from a distance as in the peculiar case of the glass of water mentioned by Dr. Rochas, see also instances quoted by Dr. Chazalin in his work on “Materializations.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Madame Beauvisage",
+     "also": [
+      "Captain Gérard Beauvisage",
+      "Captain Beauvisage",
+      "Captain Gérard"
+     ],
+     "line": "“‘Have I the honor of speaking to Madame Beauvisage, the wife of Captain Gérard Beauvisage?",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Captain Michel",
+     "also": [
+      "Captain Michel Alban"
+     ],
+     "line": "Captain Michel alone never indulged in any reminiscences.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Gérard",
+     "also": [],
+     "line": "I shall be particularly obliged if you will tell Gérard that I’m coming to shake hands with him this very evening.’",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Michel",
+     "also": [],
+     "line": "Do you know, my dear Michel, you haven’t altered much....’",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Miss Madge",
+     "also": [],
+     "line": "“Miss Madge, a beautiful young girl who lost her parents in the catastrophe, was also picked up by the raft.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Lord Wilmer",
+     "also": [],
+     "line": "“To my horror Lord Wilmer, who until then had been most correct, nearly ‘came to hooks’ with the cripple with the monocle, because the latter had once on the raft complained of the former being tough, and the mistress of the house had the…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Captain Dorat",
+     "also": [],
+     "line": "The four old marines were known as Zinzin, Dorat—Captain Dorat—Bagatelle, and Chanlieu—that old fellow Chanlieu.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "slug": "the-black-abbot",
+ "rank": 179,
+ "built": "2026-11-30",
+ "pg": 75643,
+ "title": "The Black Abbot",
+ "author": "Edgar Wallace",
+ "blurb": "\"The Black Abbot\" by Edgar Wallace is a mystery novel written in the late 1920s. Set in an English estate, the story opens with the Earl of Chelford, who is embroiled in a discussion surrounding the myth of the Black Abbot, a ghost said to haunt Fossaway Manor.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 363,
+ "short": "The Black Abbot",
+ "chapters": 66,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Miss Wenner",
+     "also": [],
+     "line": "“Good-morning, Miss Wenner—this is a bit of a surprise!”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Alford",
+     "also": [],
+     "line": "Don’t blame me, miss, it’s Mr. Alford’s orders.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Chelford",
+     "also": [],
+     "line": "For Lord Chelford believed in the Black Abbot as religiously as he proclaimed his scepticism.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Richard",
+     "also": [
+      "Mr. Richard Alford"
+     ],
+     "line": "Even Mr. Richard Alford, who knew most things, was unaware of this interesting fact.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Chelford",
+     "also": [],
+     "line": "Lady Chelford had been the most famous débutante of her time, and her tragic end had been the sensation of the early ’nineties.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Leslie Gwyn",
+     "also": [],
+     "line": "The present Earl of Chelford, who, by the way, is engaged to be married to Miss Leslie Gwyn, the only sister of Mr. Arthur Gwyn, the well-known solicitor, informed our local representative that he had no doubt that the apparition of the…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Glover",
+     "also": [],
+     "line": "Thomas had a letter to write, for he maintained a lucrative correspondence with one who had an especial interest in Fossaway Manor, but first he had to report the gist of the conversation to Mr. Glover, the butler.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Arthur Gwyn",
+     "also": [],
+     "line": "…by the way, is engaged to be married to Miss Leslie Gwyn, the only sister of Mr. Arthur Gwyn, the well-known solicitor, informed our local representative that he had no doubt that the apparition of the Black Abbot was a practical joke…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Herr Lubitz",
+     "also": [],
+     "line": "‘Herr Lubitz, Frankfurterstrasse 35, Leipsic,’ m’lord.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Blooming Alford",
+     "also": [],
+     "line": "“And we’ll get rid of Mr. Blooming Alford—eh, Mr. Glover?”",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Dick Alford",
+     "also": [
+      "Dick"
+     ],
+     "line": "…gladly have admitted her and felt that his lordship would have been pleased to see her, but in the background somewhere hovered Dick Alford, a man of curt speech, who was not only capable of showing him the door but kicking him through it.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Harry",
+     "also": [],
+     "line": "Harry was something of a novice at the love game; once he had had a pretty secretary, and on a warm June afternoon Dick had interrupted what was tantamount to a proposal from the enterprising young lady.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Thomas",
+     "also": [],
+     "line": "Thomas the footman waited, a look of concentrated interest on his unprepossessing face, whilst the pale man behind the big library desk sorted out a small pile of treasury notes.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Walter Hythe",
+     "also": [],
+     "line": "To Sir Walter Hythe, Kt., I had given permission that he keep for himself one hundred bars of like weight and this he did, thanking me civilly, and sailed off from Chichester in his ship the Good Father which ship was wrecked on the…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Cartwright",
+     "also": [],
+     "line": "But Mr. Cartwright, the grocer down in Chelford village…”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Queen Elizabeth",
+     "also": [],
+     "line": "“If I know anything about Queen Elizabeth, she bagged it!",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Gilder",
+     "also": [],
+     "line": "Gilder nodded and Arthur Gwyn turned over the papers idly.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Gwyn",
+     "also": [],
+     "line": "His head clerk, a gray-haired man of fifty, who was generally supposed by Mr. Gwyn’s brother solicitors to be the brains of the business, prepared most of the briefs, interviewed the majority of clients, leaving to his employer the most…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Miss Gwyn",
+     "also": [],
+     "line": "Miss Gwyn came to tea yesterday with his lordship and Mr. Alford, and afterward Miss Gwyn and his lordship went for a walk in the home park.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Leonard",
+     "also": [],
+     "line": "His lordship’s brother, Mr. Alford, has sold Red Farm to Mr. Leonard for £3,500 [here Mr. Gilder smiled].",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Ravensrill",
+     "also": [],
+     "line": "The ground sloped steeply from where he stood to the little Ravensrill, the broad brook which had for a thousand years marked the boundary of the manor.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Queen Bess",
+     "also": [],
+     "line": "I’m perfectly sure in my own mind that Good Queen Bess of pious memory bagged every bar of it!”",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Mr. Puttler",
+     "also": [],
+     "line": "Poor Mr. Puttler was not unaware of the simian mould in which his frame was cast, and it was, apparently, a matter which alternately depressed and pleased him.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Sergeant Puttler",
+     "also": [],
+     "line": "Sergeant Puttler he recognized, though he had never seen him before, from the description that his friend had sent him.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Fra Hickler",
+     "also": [],
+     "line": "“You’ll have to be civil and come to tea, and after that I’ve no doubt Leslie will not object to your going back to Fra Hickler, who was a German, I presume?”",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mr. Tuttler",
+     "also": [],
+     "line": "“Do you know Mr. Tuttler?”",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Monkey",
+     "also": [],
+     "line": "Anyway, Monkey caught me and pushed me over the Alps for three long and weary ones.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Gill",
+     "also": [],
+     "line": "Gill, the gamekeeper up at Long Meadow Cottage, saw him at four o’clock this morning walking through the long meadow.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Sir Galahad",
+     "also": [],
+     "line": "“Good-morning, Sir Galahad!”",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Howard",
+     "also": [],
+     "line": "Mr. Alford said he thought that the marriage settlement should be fixed by Sampson & Howard, who were the old Lord Chelford’s solicitors, but his lordship said that he thought the settlement had better be in Mr. Gwyn’s hands.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Lord Clanfield",
+     "also": [],
+     "line": "The war had turned plain Mr. Jarvis, a country banker of the ’eighties, into Lord Clanfield, the head of the greatest banking corporation in Europe.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mr. Jarvis",
+     "also": [],
+     "line": "The war had turned plain Mr. Jarvis, a country banker of the ’eighties, into Lord Clanfield, the head of the greatest banking corporation in Europe.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [
+    {
+     "name": "Mr. Steele",
+     "also": [],
+     "line": "“That’s in order, Mr. Steele,” said the official.",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter XLIX",
+   "people": [
+    {
+     "name": "King Henry",
+     "also": [],
+     "line": "You probably know that the charter by which we received these lands from King Henry confines the northern boundary of the estate to the course of the Ravensrill, and the ingenious Chelford of the times had the idea of changing the course…",
+     "from": 49,
+     "from_label": "Chapter XLIX"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [
+    {
+     "name": "Sussex",
+     "also": [],
+     "line": "Chelfordbury, a sleepy Sussex village, is engaged in the thrilling sport of ghost-hunting.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter LIV",
+   "people": [
+    {
+     "name": "Black Abbot",
+     "also": [],
+     "line": "Even in broad daylight, with the sun streaming through the stained windows and marking the parquet with arabesques of crimson and blue and amethyst, the very mention of the Black Abbot set his heart beating faster.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter LVIII",
+   "people": [
+    {
+     "name": "Baron Alford",
+     "also": [],
+     "line": "You have treated with contempt Harry Alford, Eighteenth Earl of Chelford, Viscount of Carberry, Baron Alford.…”",
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,780 @@
+{
+ "slug": "mr-standfast",
+ "rank": 103,
+ "built": "2026-11-30",
+ "pg": 560,
+ "title": "Mr. Standfast",
+ "author": "John Buchan",
+ "blurb": "\"Mr. Standfast\" by John Buchan is a novel published in 1919. Brigadier-General Richard Hannay is pulled from the Western Front for a dangerous secret mission: hunting a German spy network operating in Britain.",
+ "genres": [
+  "Adventure",
+  "Mystery & crime",
+  "Historical fiction"
+ ],
+ "minutes": 483,
+ "short": "Mr. Standfast",
+ "chapters": 22,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Peter",
+     "also": [],
+     "line": "Peter, you must know, had shaved his beard and joined the Royal Flying Corps the summer before when we got back from the Greenmantle affair.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Launcelot Wake",
+     "also": [
+      "Mr Wake",
+      "Wake"
+     ],
+     "line": "“My cousin Launcelot Wake—Mr Brand.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr Brand",
+     "also": [],
+     "line": "“My cousin Launcelot Wake—Mr Brand.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr Macgillivray",
+     "also": [
+      "Macgillivray"
+     ],
+     "line": "I had had the queerest interview with Bullivant and Macgillivray.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "General Hannay",
+     "also": [
+      "Hannay"
+     ],
+     "line": "You know both of us, Hannay, and you know we wouldn’t waste the time of a good man on folly.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Walter Bullivant",
+     "also": [
+      "Bullivant"
+     ],
+     "line": "Then suddenly I was ordered home to report to the War Office, and passed on by them to Bullivant and his merry men.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Doria",
+     "also": [
+      "Miss Doria Wymondham"
+     ],
+     "line": "Miss Doria Wymondham was tall and thin with a mass of nondescript pale hair confined by a black velvet fillet.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Lamington",
+     "also": [],
+     "line": "Miss Lamington’s brows were slightly bent, as if in disapproval, and my own temper began to rise.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Claire",
+     "also": [
+      "Miss Claire Wymondham"
+     ],
+     "line": "Miss Claire Wymondham was shorter and plumper and had done her best by ill-applied cosmetics to make herself look like a foreign demi-mondaine .",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lieutenant Blank",
+     "also": [],
+     "line": "If the reports had mentioned names he would have been a national hero, but he was only “Lieutenant Blank,” and the newspapers, which expatiated on his deeds, had to praise the Service and not the man.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Moxon Ivery",
+     "also": [
+      "Mr Ivery",
+      "Ivery"
+     ],
+     "line": "It belonged to a man called Moxon Ivery, who was a kind of academic pacificist and a great god in the place.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Letchford",
+     "also": [],
+     "line": "An unwholesome youth was Aronson, the great novelist; a sturdy, bristling fellow with a fierce moustache was Letchford, the celebrated leader-writer of the Critic .",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr Blenkiron",
+     "also": [],
+     "line": "“I have now the privilege,” said the chairman, “of introducing to you the speaker whom we so warmly welcome, our fearless and indefatigable American friend, Mr Blenkiron.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs Jimson",
+     "also": [],
+     "line": "Mrs Jimson, who came in while I was unpacking to see if the room was to my liking, approved my taste.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr Tancred Jimson",
+     "also": [],
+     "line": "But for the present I was in a backwater, no less than the Garden City of Biggleswick, where Mr Cornelius Brand, a South African gentleman visiting England on holiday, lodged in a pair of rooms in the cottage of Mr Tancred Jimson.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir Thomas Browne",
+     "also": [],
+     "line": "Izaak Walton had got to the left of Sir Thomas Browne, and the poet Burns was wedged disconsolately between two volumes of Hazlitt.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr Aronson",
+     "also": [],
+     "line": "Mr Aronson’s strong point was jokes about the war.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Uncle Sam",
+     "also": [],
+     "line": "He was mad with President Wilson, and he prophesied a great awakening when Uncle Sam got up against John Bull in Europe and found out the kind of standpatter he was.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Doctor Chirk",
+     "also": [],
+     "line": "We had Doctor Chirk, who lectured on “God”, which, as far as I could make out, was a new name he had invented for himself.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr Balfour",
+     "also": [],
+     "line": "I remember that he expressed great admiration for Mr Balfour.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Blenkiron",
+     "also": [],
+     "line": "I thought of Sandy far off in Mesopotamia, and old Blenkiron groaning with dyspepsia somewhere in America, and I considered that they were the kind of fellows who did their jobs without complaining.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Gresson",
+     "also": [],
+     "line": "This Gresson he discovered was the same as one Wrankester, who as a leader of the Industrial Workers of the World had been mixed up in some ugly cases of sabotage in Colorado.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "General Staff",
+     "also": [],
+     "line": "Every word he dispatches goes straight to the Grand High Secret General Staff, and old Hindenburg and Ludendorff put towels round their heads and cipher it out.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr Amos",
+     "also": [
+      "Amos"
+     ],
+     "line": "A stout and dishevelled lady at a close-mouth directed me to Mr Amos’s dwelling.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Germans",
+     "also": [],
+     "line": "But the average man on the Clyde, like the average man in ither places, hates just three things, and that’s the Germans, the profiteers, as they call them, and the Irish.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr Norie",
+     "also": [],
+     "line": "Presently came Niven, a bearded giant, and Mr Norie, the editor, a fat dirty fellow smoking a rank cigar.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Gilkison",
+     "also": [],
+     "line": "He asked endless questions, chiefly of Gilkison, who was the only one who really understood his language.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Macnab",
+     "also": [],
+     "line": "These were Macnab and Wilkie: the one a decent middle-aged man with a fresh-washed face and a celluloid collar, the other a round-shouldered youth, with lank hair and the large eyes and luminous skin which are the marks of phthisis.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr Gladstone",
+     "also": [],
+     "line": "I mind the day when I followed Mr Gladstone’s Home Rule policy, and used to threep about the noble, generous, warm-hearted sister nation held in a foreign bondage.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr Tombs",
+     "also": [],
+     "line": "“Mr Tombs, I’ll conduct ye the morn over the Brigend works, but I’ve had enough clavers for one evening.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Captain Robert Blaikie",
+     "also": [
+      "Captain Blaikie"
+     ],
+     "line": "My name is Blaikie, Captain Robert Blaikie, of the Scots Fusiliers.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Colonel Broadbury",
+     "also": [],
+     "line": "But Colonel Broadbury—for he told me his name—volunteered another piece of news which set my mind at rest.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Prince Charlie",
+     "also": [],
+     "line": "I said that was not my purpose, and pitched him a yarn about Prince Charlie and how my mother’s great-grandfather had played some kind of part in that show.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Black Stone",
+     "also": [],
+     "line": "I can explain to you who don’t need the explanation, every step in the business of the Black Stone.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Stumm",
+     "also": [],
+     "line": "…about the earth, beginning with the business I had set out on, and presently—by way of recollections of Blenkiron and Peter—reaching the German forest where, in the Christmas of 1915, I had been nearly done in by fever and old Stumm.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mr McCaskie",
+     "also": [],
+     "line": "“Mr McCaskie, sir,” he said, “ye’re the very model of a publisher’s traveller.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Fusilier",
+     "also": [],
+     "line": "He had been a friend of mine in Rhodesia, and after the German South-West affair was over had come home to a Fusilier battalion, which was in my brigade at Arras.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr Linklater",
+     "also": [],
+     "line": "I offered the selection to Mr Linklater, who grinned and chose the Missionary Child.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Sir Archibald Roylance",
+     "also": [],
+     "line": "I want to know if that was Sir Archibald Roylance.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr Johnstone",
+     "also": [],
+     "line": "‘Mr Johnstone,’ they said, ‘ye’re no dam good.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Archie Roylance",
+     "also": [
+      "Sir Archie",
+      "Archie"
+     ],
+     "line": "Sir Archie had been one of my subalterns in the old Lennox Highlanders, and had left us before the Somme to join the Flying Corps.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Gibbons",
+     "also": [],
+     "line": "Gibbons, who seemed to be a jack-of-all-trades, cooked us some bacon and an omelette, and as he ate Archie yarned.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr Emmott",
+     "also": [],
+     "line": "“Mr Emmott’s my very good friend and won’t object.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Colonel Edgeworth",
+     "also": [],
+     "line": "“Colonel Edgeworth wants to see you,” he panted.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Yard",
+     "also": [],
+     "line": "Much of it, I should have thought, was in stark defiance of the Defence of the Realm Acts, but if any wise Scotland Yard officer had listened to it he would probably have considered it harmless because of its contradictions.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr Standfast",
+     "also": [],
+     "line": "He thought that he might with luck resemble Mr Standfast, for like him he had not much trouble in keeping wakeful, and was also as “poor as a howler”, and didn’t care for women.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Scudder",
+     "also": [],
+     "line": "Twice in the past three years I had had two such riddles to solve—Scudder’s scribble in his pocket-book, and Harry Bullivant’s three words.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr Valiant-for-Truth",
+     "also": [],
+     "line": "…that after much consideration he had reached the conclusion that the three greatest men he had ever heard of or met were Mr Valiant-for-Truth, the Apostle Paul, and a certain Billy Strang who had been with him in Mashonaland in ’92.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr Greatheart",
+     "also": [],
+     "line": "Peter preferred Valiant-for-Truth to Mr Greatheart, I think, because of his superior truculence, for, being very gentle himself, he loved a bold speaker.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Lord Alloa",
+     "also": [],
+     "line": "As sure as that he knew I recognised him in your hall three years ago when he was swaggering as Lord Alloa.”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Sir Douglas Haig",
+     "also": [],
+     "line": "I shall always know him again, though he appeared as Sir Douglas Haig.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Dr Livingstone",
+     "also": [],
+     "line": "Whenever and wherever and howsoever we meet again on the face of the earth, it will be ‘Dr Livingstone, I presume’ between him and me.”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Intelligence",
+     "also": [],
+     "line": "Intelligence, who knew I liked to follow what the Boche was saying.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Cameron",
+     "also": [],
+     "line": "He seemed a bit of a scholar and explained the Cameron business in a lot of long words.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr Gussiter",
+     "also": [],
+     "line": "This struck me as fishy, and I started to write a letter to Macgillivray pointing out what seemed to be a case of trading with the enemy, and advising him to get on to Mr Gussiter’s financial backing.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "I felt it was up to me to be extra violent, for I wanted to establish my character with Wake, seeing that he was a friend of Mary and Mary would know that I was playing the game.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Switzerland",
+     "also": [],
+     "line": "But there was no message—only a line from Peter, saying he had hopes of being sent to Switzerland.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Geordie Hamilton",
+     "also": [
+      "Hamilton"
+     ],
+     "line": "There’s naebody can hit Geordie Hamilton without Geordie gettin’ his ain back some day.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "There was a second American, an Englishman called Halford, a Paris Jew-banker, and an Egyptian prince.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Marquise",
+     "also": [],
+     "line": "It had belonged since long before Agincourt to the noble house of the D’Eaucourts, now represented by an ancient Marquise who dwelt at Biarritz.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Lille",
+     "also": [],
+     "line": "I thought of Ivery only as a would-be lover of Mary, and forgot the manufacturer from Lille who had rented his house for the partridge-shooting.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "M. Bommaerts",
+     "also": [],
+     "line": "That may be the way M. Bommaerts visits his country home....",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Dick",
+     "also": [],
+     "line": "“I guess, Dick, if I told you all I’ve been doing since I reached these shores you would call me a romancer.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "Blenkiron, I remember, got very hurt about being called a business man by the Frenchman, who thought he was paying him a compliment.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Lady Manorwater",
+     "also": [],
+     "line": "Presently the pace became too hot, and after some anguished arguments with Bullivant on the long-distance telephone she went off to Douvecourt to Lady Manorwater’s hospital.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "General Pétain",
+     "also": [],
+     "line": "“That page when I got it yesterday,” he said, “was an unassuming picture of General Pétain presenting military medals.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Uncle Charlie",
+     "also": [],
+     "line": "“I think I have heard Uncle Charlie speak of him,” said Mary, wrinkling her brows.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Lensch",
+     "also": [],
+     "line": "Lensch was a mighty man of valour and a good sportsman after his fashion.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Chelius",
+     "also": [],
+     "line": "I heard two names— Chelius and what sounded like a Dutch word, Bommaerts .",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Arosa",
+     "also": [],
+     "line": "…a new name and an old aunt, who a little later received him with open arms and explained to her friends that he was her brother’s son from Arosa who three winters ago had hurt his leg wood-cutting and had been discharged from the levy.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr Donne",
+     "also": [],
+     "line": "“Mr Donne?",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Orion",
+     "also": [],
+     "line": "I saw my old friend Orion, the hunter’s star, looking through the bars.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Conradi",
+     "also": [],
+     "line": "You are Conradi, who did so nobly in Italy?”",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Shakespeare",
+     "also": [],
+     "line": "He could make himself look like Shakespeare or Julius Caesar or Billy Sunday or Brigadier-General Richard Hannay if he wanted to.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Kansas City",
+     "also": [],
+     "line": "He had struck a countryman, one Clarence Donne, a journalist of Kansas City, whom he had taken into the business.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Mr Martin Tupper",
+     "also": [],
+     "line": "“Drop your proverbial philosophy, Mr Martin Tupper, and look up there.”",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Wild Birds",
+     "also": [],
+     "line": "But who were Chelius and Bommaerts , and what in the name of goodness were the Wild Birds and the Cage Birds?",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Herr Kronig",
+     "also": [],
+     "line": "At the head of the pass stands an inn, the comfortable hostelry of Herr Kronig, well known to all who clamber among the lesser peaks of the Staubthal.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Herr Graf von Schwabing",
+     "also": [],
+     "line": "“I say I call you, Herr Graf von Schwabing.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Cambrai",
+     "also": [],
+     "line": "From that front we were hurried down to Cambrai in support, but came in only for the last backwash of that singular battle.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Army Commander",
+     "also": [],
+     "line": "I knew the Army Commander thought a lot of me.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Division",
+     "also": [],
+     "line": "The General of Division was an Algerian veteran with a brush of grizzled hair, whose eye kept wandering to a map on the wall where pins and stretched thread made a spider’s web.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Masterton",
+     "also": [],
+     "line": "I don’t know who’s got the brigades, but Masterton’s carrying on with the division....",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "General Mitchinson",
+     "also": [],
+     "line": "If I get over, you may be sure I’ll get to General Mitchinson.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Corps",
+     "also": [],
+     "line": "I got instructions from the Corps, but, as I have said, they were usually out of date before they arrived, and most of my tactics I had to invent myself.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Gladas",
+     "also": [],
+     "line": "Archie achieved a clever descent in the lee of a belt of firs, and got out full of imprecations against the Gladas engine.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "General Peguy",
+     "also": [],
+     "line": "General Peguy would arrive about ten o’clock, but his men couldn’t take over till well after midday.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  }
+ ]
+}

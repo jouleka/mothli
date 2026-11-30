@@ -1,0 +1,338 @@
+{
+ "slug": "the-enchanted-april",
+ "rank": 20,
+ "built": "2026-11-30",
+ "pg": 16389,
+ "title": "The Enchanted April",
+ "author": "Elizabeth Von Arnim",
+ "blurb": "\"The Enchanted April\" by Elizabeth von Arnim is a novel published in 1922. Four dissimilar women escape their dreary lives in 1920s England for a month-long holiday at a medieval Italian castle. Mrs. Arbuthnot and Mrs.",
+ "genres": [
+  "Romance"
+ ],
+ "minutes": 317,
+ "short": "The Enchanted April",
+ "chapters": 22,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mrs. Wilkins",
+     "also": [],
+     "line": "…on a February afternoon—an uncomfortable club, and a miserable afternoon—when Mrs. Wilkins, who had come down from Hampstead to shop and had lunched at her club, took up The Times from the table in the smoking-room, and running her…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Arbuthnot",
+     "also": [],
+     "line": "Mrs. Wilkins had never yet spoken to Mrs. Arbuthnot, who belonged to one of the various church sets, and who analysed, classified, divided and registered the poor; whereas she and Mellersh, when they did go out, went to the parties of…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Wilkins",
+     "also": [],
+     "line": "Mr. Wilkins, a solicitor, encouraged thrift, except that branch of it which got into his food.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Mellersh-Wilkins",
+     "also": [],
+     "line": "…remain; and though her husband encouraged her to give it on all occasions as Mrs. Mellersh-Wilkins she only did that when he was within earshot, for she thought Mellersh made Wilkins worse, emphasising it in the way Chatsworth on the…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mrs. Fisher",
+     "also": [],
+     "line": "They interviewed Lady Caroline, and they interviewed the other applicant, a Mrs. Fisher.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lady Caroline",
+     "also": [
+      "Lady Caroline Dester"
+     ],
+     "line": "She felt she would be terribly shy of Lady Caroline.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Briggs",
+     "also": [],
+     "line": "The owner of the mediaeval castle was an Englishman, a Mr. Briggs, who was in London at the moment and wrote that it had beds enough for eight people, exclusive of servants, three sitting-rooms, battlements, dungeons, and electric light.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Fisher",
+     "also": [],
+     "line": "…garden and the battlements at San Salvatore, so that there would be opportunities of withdrawal from Mrs. Wilkins; but it would be disagreeable to Mrs. Fisher, for instance, if Mrs. Wilkins were suddenly to assert that she saw Mr. Fisher.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Domenico",
+     "also": [],
+     "line": "…downpour, their skirts sweeping off great pools of sooty wet because their hands were full of suit-cases, if it had not been for the vigilance of Domenico, the gardener at San Salvatore, they would have found nothing for them to drive in.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Beppo",
+     "also": [],
+     "line": "Beppo, who had been searching for them, emerged from the dark with a kind of pounce and talked Italian to them vociferously.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Rose",
+     "also": [],
+     "line": "When she was ready she opened her door to go across to see if Rose, who had been put the night before by a sleepy maidservant into a cell opposite, were awake.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mellersh",
+     "also": [],
+     "line": "…belonged to one of the various church sets, and who analysed, classified, divided and registered the poor; whereas she and Mellersh, when they did go out, went to the parties of impressionist painters, of whom in Hampstead there were many.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "General Thanksgiving",
+     "also": [],
+     "line": "The familiar words of the General Thanksgiving came quite naturally into her mind, and she found herself blessing God for her creation, preservation, and all the blessings of this life, but above all for His inestimable Love; out loud; in…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Carlyle",
+     "also": [],
+     "line": "Considering her, she thought what a splendid wife she would have been for poor Carlyle.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Scrap",
+     "also": [],
+     "line": "…month with queer people she had got out of an advertisement, refusing even to take her maid, the only explanation her friends could imagine was that poor Scrap—such was her name among them—had overdone it and was feeling a little nervy.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Francesca",
+     "also": [],
+     "line": "She was Francesca, the elderly parlour-maid, who had been with the owner, he had said, for years, and whose presence made inventories unnecessary; and after wishing them good-morning and hoping they had slept well, she told them breakfast…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Costanza",
+     "also": [],
+     "line": "She was Costanza, the sister of that one of his cousins who kept a restaurant down on the piazza.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Castagneto",
+     "also": [],
+     "line": "…aunt’s fly, driven by her son his cousin; and his aunt and her fly lived in Castagneto, the village crouching at the feet of San Salvatore, and therefore, however late the train was, the fly would not dare come home without containing…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Lotty",
+     "also": [],
+     "line": "Of course they were all sharing San Salvatore equally, but it was she herself and Lotty, Mrs. Arbuthnot mildly reflected, who had found it, who had had the work of getting it, who had chosen to admit Mrs. Fisher into it.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Mr. Gladstone",
+     "also": [],
+     "line": "Even Mr. Gladstone, that great wise statesman, whose hand had once rested for an unforgettable moment solemnly on her head, would have, she felt, on perceiving Lady Caroline left off talking sense and horribly embarked on badinage.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Frederick",
+     "also": [],
+     "line": "Frederick had been the kind of husband whose wife betakes herself early to the feet of God.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Arbuthnot",
+     "also": [],
+     "line": "“Who should he be,” said Rose quickly, roused at once by Mrs. Fisher to irritation, “except Mr. Arbuthnot?”",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Giuseppe",
+     "also": [],
+     "line": "…than anyone she had ever seen; and so did Domenico; and so did the boy Giuseppe who helped Domenico and was, besides, his nephew; and so did the girl Angela who helped Francesca and was, besides, Domenico’s niece; and so did…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Angela",
+     "also": [],
+     "line": "…anyone she had ever seen; and so did Domenico; and so did the boy Giuseppe who helped Domenico and was, besides, his nephew; and so did the girl Angela who helped Francesca and was, besides, Domenico’s niece; and so did Francesca herself.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Mellersh-Wilkins",
+     "also": [],
+     "line": "“Do let me,” she said gracefully, “introduce Mr. Mellersh-Wilkins.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Lord Winchcombe",
+     "also": [],
+     "line": "…of course, with proper tact; a sentence or two about her eldest brother Lord Winchcombe, who had won his V.C. in the late war under circumstances which could only cause—he might or might not add this—every Englishman’s heart to…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Ruskin",
+     "also": [],
+     "line": "How well she remembered Ruskin—no, it was not Ruskin, it was the Bible that said a man should leave his father and mother and cleave only to his wife; showing that she became by marriage an even more than blood relation.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Matthew Arnold",
+     "also": [],
+     "line": "Carlyle had scowled at her; Matthew Arnold had held her on his knee; Tennyson had sonorously rallied her on the length of her pig-tail.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "San Salvatore",
+     "also": [],
+     "line": "Having got San Salvatore—the beautiful, the religious name, fascinated them—they in their turn would advertise in the Agony Column of The Times , and would inquire after two more ladies, of similar desires to their own, to join them and…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Arundel",
+     "also": [
+      "Mr. Ferdinand Arundel",
+      "Arundel"
+     ],
+     "line": "…sounds of the steps she took them to belong to a man—did not move, she turned her head, and beheld with astonishment a person she had seen a good deal of lately in London, the well-known writer of amusing memoirs, Mr. Ferdinand Arundel.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Lady Droitwich",
+     "also": [],
+     "line": "Lady Droitwich said you were with people here she didn’t know.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Miss Lumley",
+     "also": [],
+     "line": "“Miss Lumley,” said Mr. Wilkins, “—or should I,” he inquired of Mrs. Fisher, “say Mrs.?”",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Mother",
+     "also": [],
+     "line": "They were beautiful ladies, he thought, and their eyes, looking at him over the tops of the suit-cases watching his every movement—there were no trunks, only numbers of suit-cases—were like the eyes of the Mother of God.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  }
+ ]
+}

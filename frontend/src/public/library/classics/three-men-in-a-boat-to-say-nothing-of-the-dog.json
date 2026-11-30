@@ -1,0 +1,393 @@
+{
+ "slug": "three-men-in-a-boat-to-say-nothing-of-the-dog",
+ "rank": 163,
+ "built": "2026-11-30",
+ "pg": 308,
+ "title": "Three Men in a Boat (to Say Nothing of the Dog)",
+ "author": "Jerome K. Jerome",
+ "blurb": "\"Three Men in a Boat (To Say Nothing of the Dog)\" by Jerome K. Jerome is a humorous novel published in 1889. Three friends and a dog embark on a two-week boating holiday up the Thames from Kingston to Oxford.",
+ "genres": [
+  "Classics",
+  "Humour"
+ ],
+ "minutes": 263,
+ "short": "Three Men in a Boat (to Say Nothing of the Dog)",
+ "chapters": 20,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Harris",
+     "also": [],
+     "line": "Three invalids.—Sufferings of George and Harris.—A victim to one hundred and seven fatal maladies.—Useful prescriptions.—Cure for liver complaint in children.—We agree that we are overworked, and need rest.—A week on the rolling…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "George",
+     "also": [],
+     "line": "Three invalids.—Sufferings of George and Harris.—A victim to one hundred and seven fatal maladies.—Useful prescriptions.—Cure for liver complaint in children.—We agree that we are overworked, and need rest.—A week on the rolling…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Poppets",
+     "also": [],
+     "line": "At this point, Mrs. Poppets knocked at the door to know if we were ready for supper.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Cook",
+     "also": [],
+     "line": "You wave an airy adieu to the boys on shore, light your biggest pipe, and swagger about the deck as if you were Captain Cook, Sir Francis Drake, and Christopher Columbus all rolled into one.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Francis Drake",
+     "also": [],
+     "line": "You wave an airy adieu to the boys on shore, light your biggest pipe, and swagger about the deck as if you were Captain Cook, Sir Francis Drake, and Christopher Columbus all rolled into one.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Uncle Podger",
+     "also": [],
+     "line": "You never saw such a commotion up and down a house, in all your life, as when my Uncle Podger undertook to do a job.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Aunt Maria",
+     "also": [],
+     "line": "And Aunt Maria would say that she would not allow the children to stand round and hear such language.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Aunt Podger",
+     "also": [],
+     "line": "A picture would have come home from the frame-maker’s, and be standing in the dining-room, waiting to be put up; and Aunt Podger would ask what was to be done with it, and Uncle Podger would say: “Oh, you leave that to me .",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Goggles",
+     "also": [],
+     "line": "…me the rule, Tom; and I shall want the step-ladder, and I had better have a kitchen-chair, too; and, Jim! you run round to Mr. Goggles, and tell him, ‘Pa’s kind regards, and hopes his leg’s better; and will he lend him his spirit-level?",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Queen Bess",
+     "also": [],
+     "line": "Cæsar, like, in later years, Elizabeth, seems to have stopped everywhere: only he was more respectable than good Queen Bess; he didn’t put up at the public-houses.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "King Edwy",
+     "also": [],
+     "line": "How poor weak-minded King Edwy must have hated Kyningestun!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Smith",
+     "also": [],
+     "line": "They say they would rather be without them, that they bother them, and why don’t they go and make love to Miss Smith and Miss Brown, who are plain and elderly, and haven’t got any lovers?",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Brown",
+     "also": [],
+     "line": "They say they would rather be without them, that they bother them, and why don’t they go and make love to Miss Smith and Miss Brown, who are plain and elderly, and haven’t got any lovers?",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mrs. Thomas",
+     "also": [],
+     "line": "Harris wanted to get out at Hampton Church, to go and see Mrs. Thomas’s tomb.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Bow",
+     "also": [],
+     "line": "Washing up “Now then, you girls,” said our friend Bow to them, cheerily, after it was all over, “come along, you’ve got to wash up!",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Herr Slossenn Boschen",
+     "also": [
+      "Herr Boschen"
+     ],
+     "line": "The young men said it was the funniest song that had ever been written, and that, if we liked, they would get Herr Slossenn Boschen, whom they knew very well, to sing it.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Queen Elizabeth",
+     "also": [],
+     "line": "Also Queen Elizabeth, she was there, too.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "General Chorus",
+     "also": [],
+     "line": "General Chorus : “And he diddle-diddle-diddle-diddle-diddle-diddle-dee’d, Till now he is the ruler of the Queen’s navee.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "King Charles",
+     "also": [],
+     "line": "Cromwell and Bradshaw (not the guide man, but the King Charles’s head man) likewise sojourned here.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Montmorency",
+     "also": [],
+     "line": "…for liver complaint in children.—We agree that we are overworked, and need rest.—A week on the rolling deep?—George suggests the River.—Montmorency lodges an objection.—Original motion carried by majority of three to one.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Joe",
+     "also": [],
+     "line": "There was silence for a moment, and then George’s father said: “Joe!",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "King John",
+     "also": [],
+     "line": "And front and rear, and either flank, there ride the yeomen of the Barons, and in the midst King John.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Gippings",
+     "also": [],
+     "line": "George said that the same kind of thing, only worse, had happened to him some eighteen months ago, when he was lodging by himself in the house of a certain Mrs. Gippings.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Emily",
+     "also": [],
+     "line": "…noise as if somebody had suddenly recollected something, and, when you get in, Emily is over by the window, full of interest in the opposite side of the road, and your friend, John Edward, is at the other end of the room with his whole…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Anne",
+     "also": [],
+     "line": "It must have been much like this when that foolish boy Henry VIII. was courting his little Anne.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Queen Matilda",
+     "also": [],
+     "line": "…to the days when Marlow Manor owned Saxon Algar for its lord, ere conquering William seized it to give to Queen Matilda, ere it passed to the Earls of Warwick or to worldly-wise Lord Paget, the councillor of four successive sovereigns.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Lord Paget",
+     "also": [],
+     "line": "…to the days when Marlow Manor owned Saxon Algar for its lord, ere conquering William seized it to give to Queen Matilda, ere it passed to the Earls of Warwick or to worldly-wise Lord Paget, the councillor of four successive sovereigns.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Lady Holy",
+     "also": [],
+     "line": "The ghost of the Lady Holy, who beat her little boy to death, still walks there at night, trying to wash its ghostly hands clean in a ghostly basin.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "King Sebert",
+     "also": [],
+     "line": "The village of Hurley, five minutes’ walk from the lock, is as old a little spot as there is on the river, dating, as it does, to quote the quaint phraseology of those dim days, “from the times of King Sebert and King Offa.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "King Offa",
+     "also": [],
+     "line": "The village of Hurley, five minutes’ walk from the lock, is as old a little spot as there is on the river, dating, as it does, to quote the quaint phraseology of those dim days, “from the times of King Sebert and King Offa.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Lord Fitznoodle",
+     "also": [],
+     "line": "Few folk, except at twilight, a pair or two of rustic lovers, walk along its banks. ’Arry and Lord Fitznoodle have been left behind at Henley, and dismal, dirty Reading is not yet reached.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mr. Jefferson",
+     "also": [],
+     "line": "…over the town, the next morning, that a fearful murder had been committed at Mr. Jefferson’s the night before; and would describe how they had heard the victim’s shrieks and the brutal oaths and curses of the murderer, followed by the…",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Jack",
+     "also": [],
+     "line": "Jack, who has made himself a bed up in the prow of all the rugs and coats he can collect, and who has been lying there asleep for the last two hours, partially wakes up on being thus appealed to, and recollects all about the matter, and…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Joskins",
+     "also": [],
+     "line": "…one Saturday, with the idea of hiring a boat there, and pulling to Richmond and back; one of their number, a shock-headed youth, named Joskins, who had once or twice taken out a boat on the Serpentine, told them it was jolly fun, boating!",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Earl",
+     "also": [],
+     "line": "During the Parliamentary struggle, Reading was besieged by the Earl of Essex, and, a quarter of a century later, the Prince of Orange routed King James’s troops there.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Alfred",
+     "also": [],
+     "line": "…when the Danes anchored their warships in the Kennet, and started from Reading to ravage all the land of Wessex; and here Ethelred and his brother Alfred fought and defeated them, Ethelred doing the praying and Alfred the fighting.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "King Ethelred",
+     "also": [],
+     "line": "The town itself is a famous old place, dating from the dim days of King Ethelred, when the Danes anchored their warships in the Kennet, and started from Reading to ravage all the land of Wessex; and here Ethelred and his brother Alfred…",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "King James",
+     "also": [],
+     "line": "During the Parliamentary struggle, Reading was besieged by the Earl of Essex, and, a quarter of a century later, the Prince of Orange routed King James’s troops there.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Lady Blanche",
+     "also": [],
+     "line": "Henry I. lies buried at Reading, in the Benedictine abbey founded by him there, the ruins of which may still be seen; and, in this same abbey, great John of Gaunt was married to the Lady Blanche.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Thames",
+     "also": [],
+     "line": "It was clear that the upper reaches of the Thames would not allow of the navigation of a boat sufficiently large to take the things we had set down as indispensable; so we tore the list up, and looked at one another!",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Streatley",
+     "also": [],
+     "line": "Reading.—We are towed by steam launch.—Irritating behaviour of small boats.—How they get in the way of steam launches.—George and Harris again shirk their work.—Rather a hackneyed story.—Streatley and Goring.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. Jones",
+     "also": [],
+     "line": "“Fancy Jim Bates and Joe Muggles and Mr. Jones and old Billy Maunders all telling you that they had caught it.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  }
+ ]
+}

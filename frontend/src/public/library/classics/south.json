@@ -1,0 +1,545 @@
+{
+ "slug": "south",
+ "rank": 202,
+ "built": "2026-11-30",
+ "pg": 5199,
+ "title": "South: The Story of Shackleton's Last Expedition, 1914-1917",
+ "author": "Ernest Henry Shackleton, Sir",
+ "blurb": "\"South: The Story of Shackleton's Last Expedition, 1914-1917\" by Ernest Shackleton is a firsthand account published in 1919. It chronicles the Imperial Trans-Antarctic Expedition, an ambitious attempt to cross the Antarctic continent via the South Pole.",
+ "genres": [
+  "Adventure",
+  "History",
+  "Biography",
+  "Travel"
+ ],
+ "minutes": 578,
+ "short": "South",
+ "chapters": 23,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Worsley",
+     "also": [],
+     "line": "Worsley’s observations indicated that Sanders Island was, roughly, three miles east and five miles north of the charted position.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Hussey",
+     "also": [],
+     "line": "There was a clatter aft during the afternoon, and Hussey, who was at the wheel, explained that “The wheel spun round and threw me over the top of it!",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Endurance",
+     "also": [],
+     "line": "I was anxious for certain reasons to winter the Endurance in the Weddell Sea, but the difficulty of finding a safe harbour might be very great.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dr. Bruce",
+     "also": [],
+     "line": "Dr. Bruce encountered an ice-barrier in lat. 72° 18´ S., long. 10° W., stretching from north-east to south-west.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Crean",
+     "also": [],
+     "line": "Later in the day Crean and two other men were over the side on a stage chipping at a large piece of ice that had got under the ship and appeared to be impeding her movement.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir Ernest",
+     "also": [],
+     "line": "Sir Ernest met us with a lantern and guided us into the lead astern and thence to the ship.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Hercules",
+     "also": [],
+     "line": "The biggest dog was Hercules, who tipped the beam at 86 lbs.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Wild",
+     "also": [],
+     "line": "Worsley, Wild, and I, with three officers, kept three watches while we were working through the pack, so that we had two officers on deck all the time.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Clark",
+     "also": [],
+     "line": "Clark put down a net in search of specimens, and at two fathoms it was carried south-west by the current and fouled the propeller.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Queen Alexandra",
+     "also": [],
+     "line": "I tore the fly-leaf out of the Bible that Queen Alexandra had given to the ship, with her own writing in it, and also the wonderful page of Job containing the verse:",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Chippy",
+     "also": [],
+     "line": "“This afternoon Sallie’s three youngest pups, Sue’s Sirius, and Mrs. Chippy, the carpenter’s cat, have to be shot.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "McIlroy",
+     "also": [],
+     "line": "Wild, Crean, Macklin, McIlroy, Marston, and Hurley each had charge of a team, and were fully responsible for the exercising, training, and feeding of their own dogs.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "James Caird",
+     "also": [],
+     "line": "They started off at 1 a.m., towing the empty boat-sledge on which the James Caird had rested, and reached Ocean Camp about 3.30 a.m.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Stancomb Wills",
+     "also": [],
+     "line": "As it is we left one boat, the Stancomb Wills , behind at Ocean Camp, and the remaining two will barely accommodate the whole party when we leave the floe.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Hurley",
+     "also": [],
+     "line": "A platform was rigged under the jib-boom in order that Hurley might secure some kinematograph pictures of the ship breaking through the ice.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lees",
+     "also": [],
+     "line": "Lees, who was in charge of the food and responsible for its safe keeping, wrote in his diary: “The shorter the provisions the more there is to do in the commissariat department, contriving to eke out our slender stores as the weeks pass by.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Macklin",
+     "also": [],
+     "line": "Wild, Crean, Macklin, McIlroy, Marston, and Hurley each had charge of a team, and were fully responsible for the exercising, training, and feeding of their own dogs.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Vincent",
+     "also": [],
+     "line": "Wild was to proceed westwards along the coast and was to take with him four of the fittest men, Marston, Crean, Vincent, and McCarthy.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "McCarthy",
+     "also": [],
+     "line": "Wild was to proceed westwards along the coast and was to take with him four of the fittest men, Marston, Crean, Vincent, and McCarthy.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mr. Sorlle",
+     "also": [],
+     "line": "I asked him if Mr. Sorlle (the manager) was in the house.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Yelcho",
+     "also": [],
+     "line": "The Chilian Government lent us a small steamer, the Yelcho , to tow us part of the way.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Governor",
+     "also": [],
+     "line": "The harbour-master came out to meet us, and after we had dropped anchor I went ashore and met the Governor, Mr. Douglas Young.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Montevideo",
+     "also": [],
+     "line": "Then the British Minister in Montevideo telegraphed me regarding a trawler named Instituto de Pesca No. 1 , belonging to the Uruguayan Government.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Bernsten",
+     "also": [],
+     "line": "When we reached Husvik that Sunday morning we were warmly greeted by the magistrate (Mr. Bernsten), whom I knew of old, and the other members of the little community.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Captain Thom",
+     "also": [],
+     "line": "Captain Thom, an old friend of the Expedition, happened to be in Husvik with his ship, the Orwell , loading oil for use in Britain’s munition works, and he at once volunteered to come with us in any capacity.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Douglas",
+     "also": [],
+     "line": "The harbour-master came out to meet us, and after we had dropped anchor I went ashore and met the Governor, Mr. Douglas Young.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Harding",
+     "also": [],
+     "line": "He telephoned to Mr. Harding, the manager of the Falkland Islands station, and I learned, to my keen regret, that no ship of the type required was available at the islands.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Allan McDonald",
+     "also": [],
+     "line": "Mr. Allan McDonald was especially prominent in his untiring efforts to assist in the rescue of our twenty-two companions on Elephant Island.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Hudson",
+     "also": [],
+     "line": "Hudson jumped down, bent a line on to the seal, and the pair of them were hauled up.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Boss",
+     "also": [],
+     "line": "“ November 21, 1915.—This evening, as we were lying in our tents we heard the Boss call out, ‘She’s going, boys!",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Blackborrow",
+     "also": [],
+     "line": "…had charge of No. 4 hoop-tent with Hussey, Marston, and Cheetham; and Worsley had the other pole-tent, No. 5, with Greenstreet, Lees, Clark, Kerr, Rickenson, Macklin, and Blackborrow, the last named being the youngest of the forward hands.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Rickenson",
+     "also": [],
+     "line": "Rickenson and Worsley started back for Dump Camp at 7 a.m. to get some wood and blubber for the fire, and an hour later we had hoosh, with one biscuit each.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Cerebos",
+     "also": [],
+     "line": "A little Cerebos salt had been saved, and this was issued out at the rate of three-quarters of an ounce per man per week.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "General Post",
+     "also": [],
+     "line": "So that all should benefit equally by this, a sort of “General Post” was carried out, each man occupying his place at meal-times for one day only, moving up one the succeeding day.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Captain Mackintosh",
+     "also": [
+      "Mackintosh",
+      "Captain Æneas Mackintosh"
+     ],
+     "line": "It is more than regrettable that after having gone through those many months of hardship and toil, Mackintosh and Hayward should have been lost.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Joyce",
+     "also": [],
+     "line": "…owed their lives on that journey to the unremitting care and strenuous endeavours of Joyce, Wild, and Richards, who, also scurvy-stricken but fitter than their comrades, dragged them through the deep snow and blizzards on the sledges.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Richards",
+     "also": [],
+     "line": "…owed their lives on that journey to the unremitting care and strenuous endeavours of Joyce, Wild, and Richards, who, also scurvy-stricken but fitter than their comrades, dragged them through the deep snow and blizzards on the sledges.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Stenhouse",
+     "also": [],
+     "line": "The ship was off the Cape on the afternoon of January 9, and a boat put off with Stenhouse, Cope, Joyce, Ninnis, Mauger, and Aitken to search for a landing-place.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Gaze",
+     "also": [],
+     "line": "We soon were telling each other’s adventures, and we heard then how the ship had called here on March 11 and picked up Spencer-Smith, Richards, Ninnis, Hooke, and Gaze, the present members here being Cope, Hayward, and Jack.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Captain Scott",
+     "also": [],
+     "line": "We shaped course for these and found Captain Scott’s Safety Camp.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Cope",
+     "also": [],
+     "line": "This turned out to be Cope, who was by himself.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Smith",
+     "also": [],
+     "line": "Smith scraped round this with his ice-axe and presently discovered one of the motor-sledges Captain Scott used.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Tulloch",
+     "also": [],
+     "line": "This hut was still occupied by a meteorological staff, and later in the day the meteorologist, Mr. Tulloch, came off to the ship and had dinner aboard.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Cape Royds",
+     "also": [],
+     "line": "At Cape Royds is the hut used by the Shackleton Expedition of 1907–1909, and the stores and supplies it contains might have proved very useful.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Mr. Hayward",
+     "also": [
+      "Hayward"
+     ],
+     "line": "It is more than regrettable that after having gone through those many months of hardship and toil, Mackintosh and Hayward should have been lost.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Spencer-Smith",
+     "also": [],
+     "line": "Spencer-Smith during those long days, dragged by his comrades on the sledge, suffering but never complaining, became an example to all men.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Skipper",
+     "also": [],
+     "line": "Sang out to the Skipper’s party that we should shift as soon as we had a meal.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Oscar",
+     "also": [],
+     "line": "The dogs have lost their lassitude and are quite frisky, except Oscar, who is suffering from over-feeding.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Cherry Garrard",
+     "also": [],
+     "line": "The most interesting incident of the return journey was the discovery of a note left by Mr. Cherry Garrard for Captain Scott on March 19, 1912, only a few days before the latter perished at his camp farther south.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Lieutenant Armitage",
+     "also": [],
+     "line": "When we were coming down the bay I could fancy the Discovery there when Scott arrived from his Farthest South in 1902, the ship decorated rainbow fashion, and Lieutenant Armitage giving out the news that Captain Scott had got to 82° 17´ S.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Aurora",
+     "also": [],
+     "line": "I heard the first rumour of the Aurora’s misadventures in the Ross Sea from Mr. Sorlle.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Hooke",
+     "also": [],
+     "line": "We soon were telling each other’s adventures, and we heard then how the ship had called here on March 11 and picked up Spencer-Smith, Richards, Ninnis, Hooke, and Gaze, the present members here being Cope, Hayward, and Jack.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Ice",
+     "also": [],
+     "line": "[Illustration: ] Trying to cut a way for the Ship through the Ice to a Lead ahead (February 14, 1915)",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "M. King George",
+     "also": [],
+     "line": "M. King George asking for a relief ship.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Captain Davis",
+     "also": [
+      "Davis"
+     ],
+     "line": "Davis, who was a member of my first Antarctic Expedition in 1907–1909, and who subsequently commanded Dr. Mawson’s ship in the Australian Antarctic Expedition, had been placed in command of the Aurora by the Governments, and he had engaged…",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Dr. Robert McNab",
+     "also": [
+      "Dr. McNab"
+     ],
+     "line": "I had interviews also with the Minister for Marine, the late Dr. Robert McNab, a kindly and sympathetic Scotsman who took a deep personal interest in the Expedition.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Antarctic",
+     "also": [],
+     "line": "The strong currents, pressing the ice masses against the coasts, create heavier pressure than is found in any other part of the Antarctic.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Kerr",
+     "also": [],
+     "line": "Kerr and Cheetham fight a valiant action with two large birds.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "King Edward Cove",
+     "also": [],
+     "line": "The Endurance reached South Georgia on November 5, 1914, and anchored in King Edward Cove, Cumberland Bay, off Grytviken, the shore station of the Argentina Pesca Company.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  }
+ ]
+}

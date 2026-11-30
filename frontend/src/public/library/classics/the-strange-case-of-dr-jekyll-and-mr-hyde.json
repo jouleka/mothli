@@ -1,0 +1,161 @@
+{
+ "slug": "the-strange-case-of-dr-jekyll-and-mr-hyde",
+ "rank": 7,
+ "built": "2026-11-30",
+ "pg": 43,
+ "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+ "author": "Robert Louis Stevenson",
+ "blurb": "\"The Strange Case of Dr. Jekyll and Mr. Hyde\" by Robert Louis Stevenson is a Gothic horror novella published in 1886. When London lawyer Gabriel John Utterson investigates strange occurrences involving his old friend Dr.",
+ "genres": [
+  "Classics",
+  "Mystery & crime",
+  "Science fiction & fantasy",
+  "Horror & gothic"
+ ],
+ "minutes": 109,
+ "short": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+ "chapters": 9,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr. Utterson",
+     "also": [
+      "Utterson"
+     ],
+     "line": "Mr. Utterson the lawyer was a man of a rugged countenance that was never lighted by a smile; cold, scanty and embarrassed in discourse; backward in sentiment; lean, long, dusty, dreary and yet somehow lovable.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Enfield",
+     "also": [
+      "Mr. Richard Enfield",
+      "Enfield"
+     ],
+     "line": "Hence, no doubt the bond that united him to Mr. Richard Enfield, his distant kinsman, the well-known man about town.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Henry Jekyll",
+     "also": [
+      "Dr. Jekyll",
+      "Jekyll"
+     ],
+     "line": "There he opened his safe, took from the most private part of it a document endorsed on the envelope as Dr. Jekyll’s Will and sat down with a clouded brow to study its contents.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Poole",
+     "also": [],
+     "line": "He was ashamed of his relief, when Poole presently returned to announce that Dr. Jekyll was gone out.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Hyde",
+     "also": [],
+     "line": "And hitherto it was his ignorance of Mr. Hyde that had swelled his indignation; now, by a sudden turn, it was his knowledge.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Dr. Lanyon",
+     "also": [
+      "Lanyon"
+     ],
+     "line": "With that he blew out his candle, put on a greatcoat, and set forth in the direction of Cavendish Square, that citadel of medicine, where his friend, the great Dr. Lanyon, had his house and received his crowding patients.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Harry",
+     "also": [],
+     "line": "It turns me cold to think of this creature stealing like a thief to Harry’s bedside; poor Harry, what a wakening!",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Seek",
+     "also": [],
+     "line": "“If he be Mr. Hyde,” he had thought, “I shall be Mr. Seek.”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Dr. Fell",
+     "also": [],
+     "line": "Something troglodytic, shall we say? or can it be the old story of Dr. Fell? or is it the mere radiance of a foul soul that thus transpires through, and transfigures, its clay continent?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Master Hyde",
+     "also": [],
+     "line": "“This Master Hyde, if he were studied,” thought he, “must have secrets of his own; black secrets, by the look of him; secrets compared to which poor Jekyll’s worst would be like sunshine.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Sir Danvers Carew",
+     "also": [],
+     "line": "I am sorry to say that this is Sir Danvers Carew.”",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Inspector Newcomen",
+     "also": [],
+     "line": "“This is Inspector Newcomen of Scotland Yard.”",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Mr. Guest",
+     "also": [
+      "Guest"
+     ],
+     "line": "Presently after, he sat on one side of his own hearth, with Mr. Guest, his head clerk, upon the other, and midway between, at a nicely calculated distance from the fire, a bottle of a particular old wine that had long dwelt unsunned in the…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Dr. Denman",
+     "also": [],
+     "line": "The tradesmen came while we were yet speaking; and we moved in a body to old Dr. Denman’s surgical theatre, from which (as you are doubtless aware) Jekyll’s private cabinet is most conveniently entered.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  }
+ ]
+}

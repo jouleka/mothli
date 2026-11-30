@@ -1,0 +1,385 @@
+{
+ "slug": "snow-blind",
+ "rank": 280,
+ "built": "2026-11-30",
+ "pg": 76689,
+ "title": "Snow-blind",
+ "author": "Albert M. Treynor",
+ "blurb": "\"Snow-blind\" by Albert M. Treynor is a novel written in the early 20th century. It’s a northern adventure-mystery set among the Royal Canadian Mounted Police and the subarctic wilderness.",
+ "genres": [
+  "Adventure",
+  "Mystery & crime"
+ ],
+ "minutes": 330,
+ "short": "Snow-blind",
+ "chapters": 29,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Kitchener Tearl",
+     "also": [
+      "Kitchener"
+     ],
+     "line": "The fascination of the northland for Kitchener Tearl was a part of the tradition of his blood and kind.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dad",
+     "also": [],
+     "line": "Dad thought grandfather was a stupendous man, and Jerry worshiped Dad, and you adore Jerry, and here am I, the last, with nothing to do but to be simply foolish about you.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Bill Tearl",
+     "also": [
+      "Inspector Bill Tearl"
+     ],
+     "line": "The story of Inspector Bill Tearl was left a grim, unwritten chapter in the territorial records.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sergeant Buck Tearl",
+     "also": [],
+     "line": "I have a letter for Sergeant Buck Tearl at Port-o’-Prayer in North Saskatchewan.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sergeant Tearl",
+     "also": [],
+     "line": "Of course the broadcaster could not know whether Sergeant Tearl had a radio receiver or was tuned-in that night on the wavelength of WBZ.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Jane",
+     "also": [],
+     "line": "With her were her three children, Gerald, who was sixteen years old, Kitchener, twelve, and Jane, an elfish, jewel-eyed girl of nine.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Uncle Jack",
+     "also": [],
+     "line": "“Baby Nellie, born August second, is waiting for her first glimpse of Uncle Jack.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Tearl",
+     "also": [],
+     "line": "An inheritance of money from her own side of the family had enabled Mrs. Tearl to provide for the three fatherless youngsters, to send them one after another to college, and to plan for a life of future comfort.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Kit",
+     "also": [],
+     "line": "After long dickering Kit purchased a couple of undersized, slinking starvelings, which he had to accept because his sharp-dealing hosts would not part with any others.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Jerry",
+     "also": [],
+     "line": "And then, the year Jerry graduated from the university, where he won renown as one of the most ferocious half-backs who ever tore cleat-marks in the Yale bowl, his charming mother was taken ill and suddenly died, and Jerry became the head…",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Inspector Tearl",
+     "also": [],
+     "line": "If he had any part in the tragedy of Inspector Tearl’s disappearance, it would be insanity to question him or put him on his guard.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Ottawa",
+     "also": [],
+     "line": "The people of Ottawa were wearing overcoats and keeping their hands in their pockets.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Stoutenberg",
+     "also": [],
+     "line": "“I’ve got to use you, Mr. Stoutenberg, now that I’ve got you.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Inspector Bowman",
+     "also": [],
+     "line": "Inspector Bowman’s in charge just now.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Jim",
+     "also": [],
+     "line": "Jim, the stranger, was stretched out in the open space between, a relaxed and quiet shape, breathing slowly and regularly.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Bent",
+     "also": [],
+     "line": "She was looking for some man who was coming in from Port-o’-Prayer, and it struck me that it might be this Bent onion.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Sergeant Bowman",
+     "also": [],
+     "line": "“I was just thinking,” he remarked, “that Dad and Sergeant Bowman wouldn’t have been skeptical or even astonished when this stranger and his beautiful sister arrived at the police cabin to tell them that they had found in the woods farther…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Dog Rib",
+     "also": [],
+     "line": "It came to me in a roundabout way from a Cree Indian, who had it from a Dog Rib, who had it from a Yellow Knife, who had it from a Bathurst Inlet Esquimau.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Diane Durand",
+     "also": [
+      "Diane",
+      "Miss Durand",
+      "Durand"
+     ],
+     "line": "“I don’t know whether I pronounce the Esquimaux names correctly,” ended the announcer, “but anyhow, that’s the letter, and it’s signed—Diane.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Uncle Jim’ll",
+     "also": [],
+     "line": "“Uncle Jim’ll be up there somewhere,” she said serenely, “and if we keep on the way we’re going we’ll surely find him.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Devon",
+     "also": [],
+     "line": "You ought to get friendly enough with Cross and Devon to persuade them to keep their mouths shut if I come back in the spring and resume my job.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Jean Bruyas",
+     "also": [
+      "Bruyas"
+     ],
+     "line": "Bruyas was a great tree of a man, black and hairy, slow and thick of body and wits, unsmiling, unfriendly, utterly fearless, with remorseless slits for eyes and a loose-lipped mouth from which half the front teeth were missing.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Yellow Knife",
+     "also": [],
+     "line": "It came to me in a roundabout way from a Cree Indian, who had it from a Dog Rib, who had it from a Yellow Knife, who had it from a Bathurst Inlet Esquimau.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Runt",
+     "also": [],
+     "line": "A couple of trappers, Jean Bruyas and Giffard the Runt, who kept hunting shacks somewhere in the neighborhood, had wound up their circles at the police post where they knew the radio would be working and a Christmas Eve mulligan would be…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Chippewyans",
+     "also": [],
+     "line": "The Chippewyans gave the two white men a sleeping space in one of their skin teepees, and after taking potluck at the camp kettle, Kit rolled up in his grandfather’s red blankets and went to bed.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "…baggage dumped on the shore near a Chippewyan encampment, and although sheet ice enclosed a part of the lake, he hired two Indians with a canoe, and crossed in a headwind and a heavy sea to his destination at the farthest lonesome harbor.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Giffard",
+     "also": [],
+     "line": "A couple of trappers, Jean Bruyas and Giffard the Runt, who kept hunting shacks somewhere in the neighborhood, had wound up their circles at the police post where they knew the radio would be working and a Christmas Eve mulligan would be…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Oogly",
+     "also": [],
+     "line": "“Oogly,” said Giffard.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Yellow Knives",
+     "also": [],
+     "line": "There was a police look-out station there at Saut Sauvage , on the ground that vaguely divided the Esquimaux from the forest tribes of the Cree and Yellow Knives.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Tom Salmonfish",
+     "also": [
+      "Salmonfish"
+     ],
+     "line": "They were known severally as Tom Salmonfish, Athu, which was short for Athulejeray , the musk-ox, and Pete Tomorrow.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Esquimau",
+     "also": [],
+     "line": "“You remember the name of the Esquimau mentioned in the WBZ message?",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Mayauk",
+     "also": [],
+     "line": "And if he dies there’s nobody to look after Mayauk and Uttaktuak, and they’d both die.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Pettijohn",
+     "also": [],
+     "line": "His name is— um —” “Pettijohn,” supplied the stranger.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Uttaktuak",
+     "also": [],
+     "line": "And if he dies there’s nobody to look after Mayauk and Uttaktuak, and they’d both die.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Mrs. William Tearl",
+     "also": [],
+     "line": "The slips were all made out in the name of Mrs. William Tearl, New York City.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Gerald",
+     "also": [],
+     "line": "With her were her three children, Gerald, who was sixteen years old, Kitchener, twelve, and Jane, an elfish, jewel-eyed girl of nine.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  }
+ ]
+}

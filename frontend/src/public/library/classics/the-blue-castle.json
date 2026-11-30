@@ -1,0 +1,765 @@
+{
+ "slug": "the-blue-castle",
+ "rank": 9,
+ "built": "2026-11-30",
+ "pg": 67979,
+ "title": "The Blue Castle: a Novel",
+ "author": "L. M. Montgomery",
+ "blurb": "\"The Blue Castle: a novel by L. M. Montgomery\" is a novel published in 1926. Twenty-nine-year-old Valancy Stirling has spent her entire life suffocated by her controlling family's expectations.",
+ "genres": [
+  "Romance"
+ ],
+ "minutes": 285,
+ "short": "The Blue Castle",
+ "chapters": 45,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Uncle Benjamin",
+     "also": [],
+     "line": "In the first place, the Stirlings simply did not throw things; in the second place, Uncle Benjamin was a wealthy and childless old widower and Valancy had been brought up in the fear and admonition of his money.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Cousin Stickles",
+     "also": [],
+     "line": "Mother and Cousin Stickles would have been aghast, or, as Valancy irreverently expressed it in her thoughts, would have had a fit.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Cousin Georgiana",
+     "also": [],
+     "line": "Cousin Georgiana—named after her great-great-grandmother, who had been named after George the Fourth—would recount dolorously the names of all relatives and friends who had died since the last picnic and wonder “which of us will be the…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Doss",
+     "also": [],
+     "line": "And then everybody would laugh over the excessively humorous idea of poor, scrawny little Doss getting fat.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Uncle James",
+     "also": [],
+     "line": "None of the Stirlings ever consulted a doctor without holding a family council and getting Uncle James’ approval.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Trent",
+     "also": [],
+     "line": "She would have gone, with the rest of her clan, to Aunt Wellington’s engagement picnic and Dr. Trent would have gone to Montreal.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Aunt Wellington",
+     "also": [],
+     "line": "She would have gone, with the rest of her clan, to Aunt Wellington’s engagement picnic and Dr. Trent would have gone to Montreal.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Port Lawrence",
+     "also": [],
+     "line": "Then , they went to Dr. Ambrose Marsh of Port Lawrence, who had married Second Cousin Adelaide Stirling.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Uncle Wellington",
+     "also": [],
+     "line": "After all, she thought, being an old maid couldn’t possibly be as dreadful as being married to an Uncle Wellington or an Uncle Benjamin, or even an Uncle Herbert.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Aunt Isabel",
+     "also": [],
+     "line": "Aunt Isabel, downright and disagreeable as an east wind, would criticise her in some way—Valancy could not predict just how, for Aunt Isabel never repeated a criticism—she found something new with which to jab you every time.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Cousin Gladys",
+     "also": [],
+     "line": "None of the Stirling clan had ever gone to him since he had told Cousin Gladys, ten years before, that her neuritis was all imaginary and that she enjoyed it.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Uncle Herbert",
+     "also": [],
+     "line": "After all, she thought, being an old maid couldn’t possibly be as dreadful as being married to an Uncle Wellington or an Uncle Benjamin, or even an Uncle Herbert.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Aunt Alberta",
+     "also": [],
+     "line": "Aunt Alberta, enormously fat, with an amiable habit of always referring to her husband as “he,” as if he were the only male creature in the world, who could never forget that she had been a great beauty in her youth, would condole with…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Aunt Mildred",
+     "also": [],
+     "line": "Oppressively competent, Aunt Mildred would talk endlessly of her husband and her odious prodigies of babies to Valancy, because Valancy would be the only one she could find to put up with it.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Stirling",
+     "also": [],
+     "line": "Mrs. Stirling would sulk for days if offended, with the airs of an insulted duchess.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Ambrose Marsh",
+     "also": [],
+     "line": "Then , they went to Dr. Ambrose Marsh of Port Lawrence, who had married Second Cousin Adelaide Stirling.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "John Foster",
+     "also": [],
+     "line": "Since there would be no picnic, Valancy made up her mind that, if the rain held up in the afternoon, she would go up to the library and get another of John Foster’s books.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Olive",
+     "also": [],
+     "line": "And Olive, the wonder girl of the whole Stirling clan, who had everything Valancy had not—beauty, popularity, love,—would show off her beauty and presume on her popularity and flaunt her diamond insignia of love in Valancy’s dazzled…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Dr. Stalling",
+     "also": [],
+     "line": "Valancy was afraid of Dr. Stalling—had been afraid of him ever since the Sunday, twenty-three years before, when he had first come to St. Albans’.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Valancy Stirling",
+     "also": [],
+     "line": "And here was she, Valancy Stirling, who could not get a solitary beau!",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Cousin Geraldine",
+     "also": [],
+     "line": "Had they not cured Second Cousin Geraldine when five doctors had given her up?",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Dr. Redfern",
+     "also": [],
+     "line": "She hated the smell of Redfern’s Liniment—she hated the smug, beaming, portly, be-whiskered, be-spectacled picture of Dr. Redfern on the bottle.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Stirling",
+     "also": [],
+     "line": "You’ll have to come again, Miss Stirling.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Cousin Lilian",
+     "also": [],
+     "line": "They discussed Second Cousin Lilian’s approaching wedding in all its bearings.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mrs. Patterson",
+     "also": [],
+     "line": "“Well, that’s too bad,” said Mrs. Patterson sympathetically.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Cousin Aaron Gray",
+     "also": [],
+     "line": "Third Cousin Aaron Gray had been scratched by a cat and had blood-poisoning in his finger.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Pepys",
+     "also": [],
+     "line": "Half-past nine o’clock and so, as Mr. Pepys would say, to bed.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mr. Carewe",
+     "also": [],
+     "line": "But Valancy rather liked to stand in the office and watch Mr. Carewe, the grey-bearded, Santa-Clausy old clerk, handing out letters to the lucky people who did get them.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Miss Sterling",
+     "also": [],
+     "line": "“Dear Miss Sterling”—and then a page of black, positive writing.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "General Delivery",
+     "also": [],
+     "line": "She got Cousin Stickles’ bottle of bitters and then she went to the post-office and asked for her mail at the General Delivery.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Doctor Trent",
+     "also": [],
+     "line": "It must be from Doctor Trent.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Judd",
+     "also": [],
+     "line": "“Mrs. Judd was talking to her uptown.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Uncle David",
+     "also": [],
+     "line": "He said she had put the kitten up on her chair and was playing with it when she should have been listening to Uncle David’s prayer.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Cousin Betty Stirling",
+     "also": [],
+     "line": "The time Cousin Betty Stirling was married.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Deerwood",
+     "also": [],
+     "line": "Deerwood and the Stirlings had long since relegated Valancy to hopeless old maidenhood.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Cousin Sarah Taylor",
+     "also": [],
+     "line": "Second Cousin Sarah Taylor, with her great, pale, expressionless eyes, who was noted for the variety of her pickle recipes and for nothing else.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Amelia",
+     "also": [],
+     "line": "Cousin Stickles did not tell Mrs. Frederick this—poor Amelia was worried enough as it was.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Cecily Gay",
+     "also": [],
+     "line": "And why, out of them all, did it seem most intolerable that he should have been poor, pitiful little Cecily Gay’s false lover?",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Uncle Ben",
+     "also": [],
+     "line": "“You have asked that riddle at least fifty times in my recollection, Uncle Ben.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Cousin Jane",
+     "also": [],
+     "line": "Second Cousin Jane described all her sufferings with an ulcerating tooth.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Aunt Matilda",
+     "also": [],
+     "line": "And it was my wedding-present from dear old Aunt Matilda.”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Cousin Mildred",
+     "also": [],
+     "line": "“Have you tried to find out if she has a temperature?” asked Cousin Mildred.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Mrs. Tredgold",
+     "also": [],
+     "line": "The lombardies in Mrs. Tredgold’s lawn, off to the left—Valancy could just see them between the stable and the old carriage-shop—were in dark purple silhouette against a clear sky and there was a milk-white, pulsating star just over one of…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Roaring Abel",
+     "also": [
+      "Abel"
+     ],
+     "line": "…and a defaulting bank clerk and a murderer in hiding and an infidel and an illegitimate son of old Roaring Abel Gay and the father of Roaring Abel’s illegitimate grandchild and a counterfeiter and a forger and a few other awful things.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Cissy Gay",
+     "also": [
+      "Cissy"
+     ],
+     "line": "Abel had seen that Cissy was properly baptised—jovially drunk at the same time himself.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Cecilia Gay",
+     "also": [],
+     "line": "In this unpromising environment little Cecilia Gay had grown up.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mr. Bently",
+     "also": [],
+     "line": "He told Mr. Bently that he was a sound Presbyterian and sure of his election.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Christine",
+     "also": [],
+     "line": "She hasn’t been a bit like herself—Christine could tell you.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Barney Snaith",
+     "also": [
+      "Barney"
+     ],
+     "line": "It was Barney Snaith’s car and Barney himself was just scrambling up from under it, in overalls plastered with mud.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lady Jane",
+     "also": [],
+     "line": "Barney had gone away, then, in his Lady Jane, and Valancy stood in the garden for a long time.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Gay",
+     "also": [],
+     "line": "Mr. Gay is paying me fair wages.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Lady Jane Grey Slosson",
+     "also": [],
+     "line": "Lots of room in Lady Jane Grey Slosson.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Mister Stirling",
+     "also": [],
+     "line": "“Were you by any chance referring to me , Mister Stirling?” demanded Roaring Abel, suddenly appearing in the doorway of the back verandah where he had been smoking a peaceful pipe and listening to “old Jim Stirling’s” tirade with huge…",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Miss Gay",
+     "also": [],
+     "line": "“—this place and return to your home, Mr. James Stirling will himself pay for a good nurse to come here and wait on Miss Gay.”",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Mr. Towers",
+     "also": [],
+     "line": "Old Mr. Towers believed exactly what he preached and somehow it made a tremendous difference.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Free Methodist",
+     "also": [],
+     "line": "The rumour reached Deerwood that she had “turned Free Methodist” and sent Mrs. Frederick to bed for a day.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Mr. Stirling",
+     "also": [],
+     "line": "“Mr. Stirling, I asked you if you could let me have some gas.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Cousin Herbert",
+     "also": [],
+     "line": "And he must have been spending the evening up at Mistawis with Cousin Herbert.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Mr. Bradly",
+     "also": [],
+     "line": "Mr. Bradly was very tactful.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mr. Beck",
+     "also": [],
+     "line": "No beauty—but a fifty-year-old widower, Mr. Beck told himself very reasonably, couldn’t expect everything.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Lady Jane Grey",
+     "also": [],
+     "line": "Valancy heard Lady Jane Grey far back in the woods.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Mrs. Snaith",
+     "also": [],
+     "line": "“Mrs. Snaith, I hope you will be very happy,” Mr. Towers was saying.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Mrs. Bartlett",
+     "also": [],
+     "line": "She went stupidly down the street to Mrs. Bartlett’s.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Mrs. Grundy",
+     "also": [],
+     "line": "No Mrs. Grundy.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Union Jack",
+     "also": [],
+     "line": "One day Valancy had heaped up the sand in the little island cove in a tremendous cone and stuck a gay little Union Jack on top of it.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Banjo",
+     "also": [],
+     "line": "Banjo is a big, enchanting, grey devil-cat.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Valancy Snaith",
+     "also": [],
+     "line": "It was as if they had all happened to some other person—not to her, Valancy Snaith, who had always been happy.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Ned",
+     "also": [],
+     "line": "I don’t know what he’ll do if anything happens to Ned—he’s just bound up in the boy.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss S-t",
+     "also": [],
+     "line": "But you got her letter—look here, ‘Dear Miss S-t- e -r-l-i-n-g.’”",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Bernie",
+     "also": [],
+     "line": "“Yes, I understand Bernie’s been calling himself Snaith.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Doc Redfern",
+     "also": [
+      "Mr. Redfern"
+     ],
+     "line": "But old Doc Redfern can yell with the best of them yet, and ain’t above doing it.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mr. Snaith",
+     "also": [],
+     "line": "“No—that house belongs to Mr. Snaith.”",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Mistawis",
+     "also": [],
+     "line": "Rob Walker was to be there; and two nights before, on the moonlit verandah of Uncle Herbert’s cottage at Mistawis, Rob had really seemed attracted to her.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [
+    {
+     "name": "Ethel",
+     "also": [],
+     "line": "Ethel would never make strawberry jam or dance to old Abel’s fiddle or fry bacon for Barney over a camp-fire.",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Sister Anne",
+     "also": [],
+     "line": "I’m not going to kill you and hang you up on the wall, so there’s no need to call for Sister Anne.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [
+    {
+     "name": "Tierney",
+     "also": [],
+     "line": "Tierney was a bit squiffy.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [
+    {
+     "name": "Miss Olive Stirling",
+     "also": [],
+     "line": "E xtract from letter written by Miss Olive Stirling to Mr. Cecil Bruce:",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    },
+    {
+     "name": "Mr. Cecil Bruce",
+     "also": [],
+     "line": "E xtract from letter written by Miss Olive Stirling to Mr. Cecil Bruce:",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    },
+    {
+     "name": "Mrs. Bernard Redfern",
+     "also": [],
+     "line": "To hear Aunt Amelia talking of ‘my son-in-law, Bernard Redfern’ and ‘my daughter, Mrs. Bernard Redfern.",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    }
+   ]
+  }
+ ]
+}

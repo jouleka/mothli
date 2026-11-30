@@ -1,0 +1,1112 @@
+{
+ "slug": "hesiod-the-homeric-hymns-and-homerica",
+ "rank": 139,
+ "built": "2026-11-30",
+ "pg": 348,
+ "title": "Hesiod, the Homeric Hymns, and Homerica",
+ "author": "Hesiod",
+ "blurb": "\"Hesiod, the Homeric Hymns, and Homerica\" by Hesiod is a collection of ancient Greek poetry that includes works attributed to both Hesiod and Homer, likely compiled during the 8th to 7th century BC.",
+ "genres": [
+  "Classics",
+  "Poetry",
+  "Myths & folklore"
+ ],
+ "minutes": 365,
+ "short": "Hesiod, the Homeric Hymns, and Homerica",
+ "chapters": 78,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Hesiod",
+     "also": [],
+     "line": "In the case of Hesiod I have been able to use independent collations of several MSS. by Dr. W.H.D.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Muses",
+     "also": [],
+     "line": "Its attitude is summed up in the words of the Muses to the writer of the Theogony : ‘We can tell many a feigned tale to look like truth, but we can, when we will, utter the truth’ ( Theogony 26-27).",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Perses",
+     "also": [],
+     "line": "Either in Cyme or Ascra, two sons, Hesiod and Perses, were born to the settler, and these, after his death, divided the farm between them.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Amphidamas",
+     "also": [],
+     "line": "The only other personal reference is to his victory in a poetical contest at the funeral games of Amphidamas at Chalcis in Euboea, where he won the prize, a tripod, which he dedicated to the Muses of Helicon ( Works and Days , 651-9).",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Evelyn-White",
+     "also": [],
+     "line": "A few endnotes have been added by the preparer, and some additions have been supplied to the original endnotes of Mr. Evelyn-White’s.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Miletus",
+     "also": [],
+     "line": "Of these the Aegimius (also ascribed by Athenaeus to Cercops of Miletus), is thought by Valckenaer to deal with the war of Aegimus against the Lapithae and the aid furnished to him by Heracles, and with the history of Aegimius and his sons.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "M. Croiset",
+     "also": [],
+     "line": "As M.M. Croiset remark, the abusive Thersites in the Aethiopis is clearly copied from the Thersites of the Iliad ; in the same poem Antilochus, slain by Memnon and avenged by Achilles, is obviously modelled on Patroclus. (4) The…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "M Florence",
+     "also": [],
+     "line": "M Florence, Bibl.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Prof. Murray",
+     "also": [],
+     "line": "The summary account in Prof. Murray’s Anc.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "M Leyden",
+     "also": [],
+     "line": "M Leyden (the Moscow MS.) 33 H (14th cent.).",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Prof. James Mair",
+     "also": [],
+     "line": "Banks, M.A.; “Hesiod”, by Prof. James Mair, Oxford, 1908 1203 .",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Olympian Zeus",
+     "also": [
+      "Zeus"
+     ],
+     "line": "Cronos knowing that he is destined to be overcome by one of his children, swallows each one of them as they are born, until Zeus, saved by Rhea, grows up and overcomes Cronos in some struggle which is not described.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Cronos",
+     "also": [],
+     "line": "The Titans, oppressed by their father, revolt at the instigation of Earth, under the leadership of Cronos, and as a result Heaven and Earth are separated, and Cronos reigns over the universe.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Strife",
+     "also": [],
+     "line": "(ll. 11-24) So, after all, there was not one kind of Strife alone, but all over the earth there are two.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Hephaestus",
+     "also": [],
+     "line": "Then he came to Lemnos as a beggar and there met Hephaestus who took pity on him and gave him Cedalion his own servant to guide him.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Merope",
+     "also": [],
+     "line": "When he was come to Chios, he outraged Merope, the daughter of Oenopion, being drunken; but Oenopion when he learned of it was greatly vexed at the outrage and blinded him and cast him out of the country.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Earth",
+     "also": [],
+     "line": "The Titans, oppressed by their father, revolt at the instigation of Earth, under the leadership of Cronos, and as a result Heaven and Earth are separated, and Cronos reigns over the universe.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Athena",
+     "also": [],
+     "line": "In it the poet invokes Athena to protect certain potters and their craft, if they will, according to promise, give him a reward for his song; if they prove false, malignant gnomes are invoked to wreck the kiln and hurt the potters.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Artemis",
+     "also": [],
+     "line": "She chose to occupy herself with wild-beasts in the mountains together with Artemis, and, when she was seduced by Zeus, continued some time undetected by the goddess, but afterwards, when she was already with child, was seen by her bathing…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Persephone",
+     "also": [],
+     "line": "The Hymn to Demeter , extant only in the MS. discovered by Matthiae at Moscow, describes the seizure of Persephone by Hades, the grief of Demeter, her stay at Eleusis, and her vengeance on gods and men by causing famine.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Tartarus",
+     "also": [],
+     "line": "…in ordering and disposing long lists of names, sure judgment in seasoning a monotonous subject with marvellous incidents or episodes, and no mean imagination in depicting the awful, as is shown in the description of Tartarus (ll. 736-745).",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Helios",
+     "also": [],
+     "line": "And Aeetes, the son of Helios who shows light to men, took to wife fair-cheeked Idyia, daughter of Ocean the perfect stream, by the will of the gods: and she was subject to him in love through golden Aphrodite and bare him neat-ankled…",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Nymphs",
+     "also": [],
+     "line": "…of aged men, but a stag’s life is four times a crow’s, and a raven’s life makes three stags old, while the phoenix outlives nine ravens, but we, the rich-haired Nymphs, daughters of Zeus the aegis-holder, outlive ten phoenixes.’",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Hecate",
+     "also": [],
+     "line": "And she conceived and bare Hecate whom Zeus the son of Cronos honoured above all.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Prometheus",
+     "also": [],
+     "line": "From Prometheus and Pronoia sprang Deucalion and Pyrrha, the only survivors of the deluge, who had a son Hellen (frag. 1), the reputed ancestor of the whole Hellenic race.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Themis",
+     "also": [],
+     "line": "But afterwards she lay with Heaven and bare deep-swirling Oceanus, Coeus and Crius and Hyperion and Iapetus, Theia and Rhea, Themis and Mnemosyne and gold-crowned Phoebe and lovely Tethys.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Styx",
+     "also": [],
+     "line": "(ll. 383-403) And Styx the daughter of Ocean was joined to Pallas and bare Zelus (Emulation) and trim-ankled Nike (Victory) in the house.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Pieria",
+     "also": [],
+     "line": "HESIOD’S WORKS AND DAYS (ll. 1-10) Muses of Pieria who give glory through song, come hither, tell of Zeus your father and chant his praise.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Hyperion",
+     "also": [],
+     "line": "(ll. 1011-1016) And Circe the daughter of Helius, Hyperion’s son, loved steadfast Odysseus and bare Agrius and Latinus who was faultless and strong: also she brought forth Telegonus by the will of golden Aphrodite.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Cottus",
+     "also": [],
+     "line": "(ll. 147-163) And again, three other sons were born of Earth and Heaven, great and doughty beyond telling, Cottus and Briareos and Gyes, presumptuous children.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Typhoeus",
+     "also": [],
+     "line": "(ll. 820-868) But when Zeus had driven the Titans from heaven, huge Earth bare her youngest child Typhoeus of the love of Tartarus, by the aid of golden Aphrodite.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Hesperides",
+     "also": [],
+     "line": "And again the goddess murky Night, though she lay with none, bare Blame and painful Woe, and the Hesperides who guard the rich, golden apples and the trees bearing fruit beyond glorious Ocean.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Phoebus Apollo",
+     "also": [
+      "Apollo",
+      "Phoebus"
+     ],
+     "line": "Finally the contest, in which the two poets contended with hymns to Apollo 1104 , was transferred to Delos.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Odysseus",
+     "also": [],
+     "line": "In the end there existed a kind of epic history of the world, as known to the Greeks, down to the death of Odysseus, when the heroic age ended.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Eoiae",
+     "also": [],
+     "line": "This work was divided into four (Suidas says five) books, the last one (or two) of which was known as the Eoiae and may have been again a distinct poem: the curious title will be explained presently.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Menelaus",
+     "also": [],
+     "line": "It told of the dispute between Agamemnon and Menelaus, the departure from Troy of Menelaus, the fortunes of the lesser heroes, the return and tragic death of Agamemnon, and the vengeance of Orestes on Aegisthus.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Argos",
+     "also": [],
+     "line": "Fragment #17—Hecataeus 1715 in Scholiast on Euripides, Orestes, 872: Aegyptus himself did not go to Argos, but sent his sons, fifty in number, as Hesiod represented.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Iris",
+     "also": [],
+     "line": "Rarely does the daughter of Thaumas, swift-footed Iris, come to her with a message over the sea’s wide back.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Deucalion",
+     "also": [],
+     "line": "…OF WOMEN AND EOIAE 1701 Fragment #1—Scholiast on Apollonius Rhodius, Arg. iii. 1086: That Deucalion was the son of Prometheus and Pronoea, Hesiod states in the first Catalogue , as also that Hellen was the son of Deucalion and Pyrrha.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Lycaon",
+     "also": [],
+     "line": "Fragment #3—Pseudo-Eratosthenes Catast. frag. 1: 1402 The Great Bear.]—Hesiod says she (Callisto) was the daughter of Lycaon and lived in Arcadia.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Aeacus",
+     "also": [],
+     "line": "(ll. 1003-1007) But of the daughters of Nereus, the Old man of the Sea, Psamathe the fair goddess, was loved by Aeacus through golden Aphrodite and bare Phocus.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Aeson",
+     "also": [],
+     "line": "But when the son of Aeson had finished them, he came to Iolcus after long toil bringing the coy-eyed girl with him on his swift ship, and made her his buxom wife.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Cyrene",
+     "also": [],
+     "line": "Fragment #93—Servius on Vergil, Georg. i. 14: He invoked Aristaeus, that is, the son of Apollo and Cyrene, whom Hesiod calls ‘the shepherd Apollo.’ 1760",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Actor",
+     "also": [],
+     "line": "Fragment #9—Scholiast Ven. on Homer, Il. xi. 750: The two sons of Actor and Molione...",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Schoeneus",
+     "also": [],
+     "line": "…3: ‘....of the glorious lord ....fair Atalanta, swift of foot, the daughter of Schoeneus, who had the beaming eyes of the Graces, though she was ripe for wedlock rejected the company of her equals and sought to avoid marriage with men who…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Agenor",
+     "also": [],
+     "line": "Fragment #20—Scholiast on Apollonius Rhodius, Arg. ii. 178: But according to Hesiod (Phineus) was the son of Phoenix, Agenor’s son and Cassiopea.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Hipponous",
+     "also": [],
+     "line": "Fragment #51—Apollodorus, i. 8.4.1: When Althea was dead, Oeneus married Periboea, the daughter of Hipponous.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Pandion",
+     "also": [],
+     "line": "After him the shrilly wailing daughter of Pandion, the swallow, appears to men when spring is just beginning.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Leto",
+     "also": [],
+     "line": "The Delian hymn describes how Leto, in travail with Apollo, sought out a place in which to bear her son, and how Apollo, born in Delos, at once claimed for himself the lyre, the bow, and prophecy.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Ares",
+     "also": [],
+     "line": "With the exception perhaps of the Hymn to Ares (viii), no item in the collection can be regarded as either devotional or liturgical.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Iolaus",
+     "also": [],
+     "line": "And her Heracles, the son of Zeus, of the house of Amphitryon, together with warlike Iolaus, destroyed with the unpitying sword through the plans of Athene the spoil-driver.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Amphitryon",
+     "also": [],
+     "line": "And her Heracles, the son of Zeus, of the house of Amphitryon, together with warlike Iolaus, destroyed with the unpitying sword through the plans of Athene the spoil-driver.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Gorgons",
+     "also": [],
+     "line": "And after him rushed the Gorgons, unapproachable and unspeakable, longing to seize him: as they trod upon the pale adamant, the shield rang sharp and clear with a loud clanging.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Tritogeneia",
+     "also": [],
+     "line": "(ll. 197-200) There, too, was the daughter of Zeus, Tritogeneia who drives the spoil 1803 .",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Perseus",
+     "also": [],
+     "line": "Perseus himself, the son of Danae, was at full stretch, like one who hurries and shudders with horror.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Melampus",
+     "also": [],
+     "line": "Afterwards they were cured by Melampus, the son of Amythaon.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Porthaon",
+     "also": [],
+     "line": "Fragment #10—Pausanias, vi. 21. 10: According to the poem the Great Eoiae , these were killed by Oenomaus 2002 : Alcathous the son of Porthaon next after Marmax, and after Alcathous, Euryalus, Eurymachus and Crotalus.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Chalcis",
+     "also": [],
+     "line": "The only other personal reference is to his victory in a poetical contest at the funeral games of Amphidamas at Chalcis in Euboea, where he won the prize, a tripod, which he dedicated to the Muses of Helicon ( Works and Days , 651-9).",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mopsus",
+     "also": [],
+     "line": "But happening to find near Clarus a seer greater than himself, Mopsus, the son of Manto, Teiresias’ daughter, he died of vexation.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Argus",
+     "also": [],
+     "line": "And he charged Hermes the guide, the Slayer of Argus, to put in her a shameless mind and a deceitful nature.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Semele",
+     "also": [],
+     "line": "(ll. 940-942) And Semele, daughter of Cadmus was joined with him in love and bare him a splendid son, joyous Dionysus,—a mortal woman an immortal son.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Queen Demeter",
+     "also": [
+      "Demeter"
+     ],
+     "line": "To the same scholar and to the Delegates of the Clarendon Press I am greatly indebted for permission to use the restorations of the Hymn to Demeter , lines 387-401 and 462-470, printed in the Oxford Text of 1912.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Rhea",
+     "also": [],
+     "line": "Cronos knowing that he is destined to be overcome by one of his children, swallows each one of them as they are born, until Zeus, saved by Rhea, grows up and overcomes Cronos in some struggle which is not described.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Celeus",
+     "also": [],
+     "line": "And straightway the unwed maiden Callidice, goodliest in form of the daughters of Celeus, answered her and said:",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Pallas",
+     "also": [],
+     "line": "(ll. 383-403) And Styx the daughter of Ocean was joined to Pallas and bare Zelus (Emulation) and trim-ankled Nike (Victory) in the house.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Plutus",
+     "also": [],
+     "line": "…hero Iasion in a thrice-ploughed fallow in the rich land of Crete, and bare Plutus, a kindly god who goes everywhere over land and the sea’s wide back, and him who finds him and into whose hands he comes he makes rich, bestowing great…",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Hera",
+     "also": [],
+     "line": "…slay; but Echidna was subject in love to Orthus and brought forth the deadly Sphinx which destroyed the Cadmeans, and the Nemean lion, which Hera, the good wife of Zeus, brought up and made to haunt the hills of Nemea, a plague to men.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Cretans",
+     "also": [],
+     "line": "Then in this condition he made her live with Asterion the king of the Cretans.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Hermes",
+     "also": [],
+     "line": "The Hymns to Pan (xix), to Dionysus (xxvi), to Hestia and Hermes (xxix), seem to have been designed for use at definite religious festivals, apart from recitations.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Maia",
+     "also": [],
+     "line": "(ll. 938-939) And Maia, the daughter of Atlas, bare to Zeus glorious Hermes, the herald of the deathless gods, for she went up into his holy bed.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Hades",
+     "also": [],
+     "line": "The Hymn to Demeter , extant only in the MS. discovered by Matthiae at Moscow, describes the seizure of Persephone by Hades, the grief of Demeter, her stay at Eleusis, and her vengeance on gods and men by causing famine.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Far-shooter",
+     "also": [],
+     "line": "And Hermes loved the son of Leto continually, even as he does now, when he had given the lyre as token to the Far-shooter, who played it skilfully, holding it upon his arm.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Aphrodite",
+     "also": [],
+     "line": "The Hymn to Aphrodite is not the least remarkable, from a literary point of view, of the whole collection, exhibiting as it does in a masterly manner a divine being as the unwilling victim of an irresistible force.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Anchises",
+     "also": [],
+     "line": "(ll. 1008-1010) And Cytherea with the beautiful crown was joined in sweet love with the hero Anchises and bare Aeneas on the peaks of Ida with its many wooded glens.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Cyprian",
+     "also": [],
+     "line": "TO APHRODITE (ll. 1-6) Muse, tell me the deeds of golden Aphrodite the Cyprian, who stirs up sweet passion in the gods and subdues the tribes of mortal men and birds that fly in air and all the many creatures that the dry land rears, and…",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Tithonus",
+     "also": [],
+     "line": "(ll. 984-991) And Eos bare to Tithonus brazen-crested Memnon, king of the Ethiopians, and the Lord Emathion.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Dionysus",
+     "also": [],
+     "line": "The Hymns to Pan (xix), to Dionysus (xxvi), to Hestia and Hermes (xxix), seem to have been designed for use at definite religious festivals, apart from recitations.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "King Eurystheus",
+     "also": [],
+     "line": "Once he used to wander over unmeasured tracts of land and sea at the bidding of King Eurystheus, and himself did many deeds of violence and endured many; but now he lives happily in the glorious home of snowy Olympus, and has neat-ankled…",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "King Phlegyas",
+     "also": [],
+     "line": "In the Dotian plain fair Coronis, daughter of King Phlegyas, bare him, a great joy to men, a soother of cruel pangs.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Olympus",
+     "also": [],
+     "line": "And he called this woman Pandora 1302 , because all they who dwelt on Olympus gave each a gift, a plague to men who eat bread.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [
+    {
+     "name": "Tyndaridae",
+     "also": [],
+     "line": "TO THE DIOSCURI (ll. 1-17) Bright-eyed Muses, tell of the Tyndaridae, the Sons of Zeus, glorious children of neat-ankled Leda, Castor the tamer of horses, and blameless Polydeuces.",
+     "from": 60,
+     "from_label": "Chapter 60"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "Hermus",
+     "also": [],
+     "line": "…who needs a home and stranger’s dole, all ye who dwell in the high city of Cyme, the lovely maiden, hard by the foothills of lofty Sardene, ye who drink the heavenly water of the divine stream, eddying Hermus, whom deathless Zeus begot.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [
+    {
+     "name": "Titans",
+     "also": [],
+     "line": "Of these three, Earth produces Heaven to whom she bears the Titans, the Cyclopes and the hundred-handed giants.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Giants",
+     "also": [],
+     "line": "Fragment #6—Scholiast on Apollonius Rhodius, Arg. i. 554: The author of the War of the Giants says that Cronos took the shape of a horse and lay with Philyra, the daughter of Ocean.",
+     "from": 62,
+     "from_label": "Chapter 62"
+    },
+    {
+     "name": "Eumelus",
+     "also": [],
+     "line": "Fragment #3—Scholiast on Apollonius Rhodius, Arg. i. 1165: Eumelus says that Aegaeon was the son of Earth and Sea and, having his dwelling in the sea, was an ally of the Titans.",
+     "from": 62,
+     "from_label": "Chapter 62"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "Epic",
+     "also": [],
+     "line": "Fragment #2—Pausanias, ix. 5.10: Judging by Homer I do not believe that Oedipus had children by Iocasta: his sons were born of Euryganeia as the writer of the Epic called the Story of Oedipus clearly shows.",
+     "from": 63,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Thebais",
+     "also": [],
+     "line": "The Thebais seems to have begun with the origin of the fatal quarrel between Eteocles and Polyneices in the curse called down upon them by their father in his misery.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Periclymenus",
+     "also": [],
+     "line": "This Asphodicus killed Parthenopaeus the son of Talaus in the battle against the Argives, as the Thebans say; though that part of the Thebais which tells of the death of Parthenopaeus says that it was Periclymenus who killed him.",
+     "from": 64,
+     "from_label": "Chapter 64"
+    },
+    {
+     "name": "Parthenopaeus",
+     "also": [],
+     "line": "This Asphodicus killed Parthenopaeus the son of Talaus in the battle against the Argives, as the Thebans say; though that part of the Thebais which tells of the death of Parthenopaeus says that it was Periclymenus who killed him.",
+     "from": 64,
+     "from_label": "Chapter 64"
+    }
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [
+    {
+     "name": "Homer",
+     "also": [],
+     "line": "The texts of the Batrachomyomachia and of the Contest of Homer and Hesiod are those of Baumeister and Flach respectively: where I have diverged from these, the fact has been noted.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Achilles",
+     "also": [],
+     "line": "The Precepts of Chiron was a didactic poem made up of moral and practical precepts, resembling the gnomic sections of the Works and Days , addressed by the Centaur Chiron to his pupil Achilles.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Helen",
+     "also": [],
+     "line": "The Cypria begins with the first causes of the war, the purpose of Zeus to relieve the overburdened earth, the apple of discord, the rape of Helen.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Theseus",
+     "also": [],
+     "line": "Fragment #76—Plutarch, Theseus 20: There are many tales.... about Ariadne...., how that she was deserted by Theseua for love of another woman: ‘For strong love for Aegle the daughter of Panopeus overpowered him.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Cypria",
+     "also": [],
+     "line": "The Cypria begins with the first causes of the war, the purpose of Zeus to relieve the overburdened earth, the apple of discord, the rape of Helen.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Telemachus",
+     "also": [],
+     "line": "Fragment #12—Eustathius 1709 , Hom. 1796.39: ‘So well-girded Polycaste, the youngest daughter of Nestor, Neleus’ son, was joined in love with Telemachus through golden Aphrodite and bare Persepolis.’",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Telephus",
+     "also": [],
+     "line": "…and his cure, the coming to the war of Neoptolemus who slays Eurypylus, son of Telephus, the making of the wooden horse, the spying of Odysseus and his theft, along with Diomedes, of the Palladium: the analysis concludes with the…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Stasinus",
+     "also": [],
+     "line": "The Cyprian Lays , ascribed to Stasinus of Cyprus 1114 (but also to Hegesinus of Salamis) was designed to do for the events preceding the action of the Iliad what Arctinus had done for the later phases of the Trojan War.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [
+    {
+     "name": "Aethiopis",
+     "also": [],
+     "line": "The Trojan Cycle Six epics with the Iliad and the Odyssey made up the Trojan Cycle—The Cyprian Lays , the Iliad , the Aethiopis , the Little Iliad , the Sack of Troy , the Returns , the Odyssey , and the Telegony .",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [
+    {
+     "name": "Iliad",
+     "also": [],
+     "line": "The second period, which produced the Iliad and the Odyssey , needs no description here: but it is very important to observe the effect of these poems on the course of post-Homeric epic.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Neoptolemus",
+     "also": [],
+     "line": "After this Deiphobus marries Helen, Odysseus brings Neoptolemus from Scyros and gives him his father’s arms, and the ghost of Achilles appears to him.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    },
+    {
+     "name": "Lescheos",
+     "also": [],
+     "line": "…#12—Pausanias, x. 25. 5: Meges is represented 3103 wounded in the arm just as Lescheos the son of Aeschylinus of Pyrrha describes in his Sack of Ilium where it is said that he was wounded in the battle which the Trojans fought in the…",
+     "from": 68,
+     "from_label": "Chapter 68"
+    },
+    {
+     "name": "Helenus",
+     "also": [],
+     "line": "Next Odysseus lies in wait and catches Helenus, who prophesies as to the taking of Troy, and Diomede accordingly brings Philoctetes from Lemnos.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [
+    {
+     "name": "Sack",
+     "also": [],
+     "line": "The Trojan Cycle Six epics with the Iliad and the Odyssey made up the Trojan Cycle—The Cyprian Lays , the Iliad , the Aethiopis , the Little Iliad , the Sack of Troy , the Returns , the Odyssey , and the Telegony .",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Aias",
+     "also": [],
+     "line": "…included the adjudgment of the arms of Achilles to Odysseus, the madness of Aias, the bringing of Philoctetes from Lemnos and his cure, the coming to the war of Neoptolemus who slays Eurypylus, son of Telephus, the making of the wooden…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Priam",
+     "also": [],
+     "line": "He also says that Priam was not killed at the heart of Zeus Herceius, but was dragged away from the altar and destroyed off hand by Neoptolemus at the doors of the house...",
+     "from": 68,
+     "from_label": "Chapter 68"
+    },
+    {
+     "name": "Ileus",
+     "also": [],
+     "line": "Iliad. 126: ‘...Ileus whom the lord Apollo, son of Zeus, loved.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Demophon",
+     "also": [],
+     "line": "Pausanias, x. 25. 8: Concerning Aethra Lesches relates that when Ilium was taken she stole out of the city and came to the Hellenic camp, where she was recognised by the sons of Theseus; and that Demophon asked her of Agamemnon.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    }
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [
+    {
+     "name": "Teiresias",
+     "also": [],
+     "line": "But happening to find near Clarus a seer greater than himself, Mopsus, the son of Manto, Teiresias’ daughter, he died of vexation.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Returns",
+     "also": [],
+     "line": "The Trojan Cycle Six epics with the Iliad and the Odyssey made up the Trojan Cycle—The Cyprian Lays , the Iliad , the Aethiopis , the Little Iliad , the Sack of Troy , the Returns , the Odyssey , and the Telegony .",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Phoenix",
+     "also": [],
+     "line": "And Zeus received the gift, and gave it in turn to the daughter of proud Phoenix.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [
+    {
+     "name": "Gods",
+     "also": [],
+     "line": "(ll. 371-374) And Theia was subject in love to Hyperion and bare great Helius (Sun) and clear Selene (Moon) and Eos (Dawn) who shines upon all that are on earth and upon the deathless Gods who live in the wide heaven.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [
+    {
+     "name": "Creophylus",
+     "also": [],
+     "line": "Homer also seems to have written on this subject, as that historian shows who relates that Creophylus of Samos once had Homer for his guest and for a reward received the attribution of the poem which they call the Taking of Oechalia .",
+     "from": 73,
+     "from_label": "Chapter 73"
+    },
+    {
+     "name": "Creon",
+     "also": [],
+     "line": "Fragment #3—Scholiast on Euripides Phoen., 1750: The authors of the Story of Oedipus (say) of the Sphinx: ‘But furthermore (she killed) noble Haemon, the dear son of blameless Creon, the comeliest and loveliest of boys.’",
+     "from": 63,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 75",
+   "people": [
+    {
+     "name": "Mausolus",
+     "also": [],
+     "line": "A Carian of Halicarnassus and brother of Artemisia, wife of Mausolus, who distinguished herself in war... 3401 He also wrote the Margites attributed to Homer and the Battle of the Frogs and Mice .",
+     "from": 75,
+     "from_label": "Chapter 75"
+    }
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter 77",
+   "people": [
+    {
+     "name": "Puff-jaw",
+     "also": [],
+     "line": "I am the king Puff-jaw, and am honoured in all the pond, being ruler of the Frogs continually.",
+     "from": 77,
+     "from_label": "Chapter 77"
+    },
+    {
+     "name": "Mouse",
+     "also": [],
+     "line": "(ll. 9-12) One day a thirsty Mouse who had escaped the ferret, dangerous foe, set his soft muzzle to the lake’s brink and revelled in the sweet water.",
+     "from": 77,
+     "from_label": "Chapter 77"
+    },
+    {
+     "name": "Crumb-snatcher",
+     "also": [],
+     "line": "Crumb-snatcher am I called, and I am the son of Bread-nibbler—he was my stout-hearted father—and my mother was Quern-licker, the daughter of Ham-gnawer the king: she bare me in the mouse-hole and nourished me with food, figs and nuts and…",
+     "from": 77,
+     "from_label": "Chapter 77"
+    }
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 78",
+   "people": [
+    {
+     "name": "Achaeans",
+     "also": [],
+     "line": "Then follow the incidents connected with the gathering of the Achaeans and their ultimate landing in Troy; and the story of the war is detailed up to the quarrel between Achilles and Agamemnon with which the Iliad begins.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Hellenes",
+     "also": [],
+     "line": "…#18— 1716 Strabo, viii. p. 370: And Apollodorus says that Hesiod already knew that the whole people were called both Hellenes and Panhellenes, as when he says of the daughters of Proetus that the Panhellenes sought them in marriage.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Nestor",
+     "also": [],
+     "line": "Fragment #12—Eustathius 1709 , Hom. 1796.39: ‘So well-girded Polycaste, the youngest daughter of Nestor, Neleus’ son, was joined in love with Telemachus through golden Aphrodite and bare Persepolis.’",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Argives",
+     "also": [],
+     "line": "According to the opinion of the Argives and the epic poem, the Great Eoiae , Argos the son of Zeus was father of Epidaurus.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Phrygians",
+     "also": [],
+     "line": "HESIOD: ‘And the Phrygians, who of all men are handiest at ships—’",
+     "from": 78,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Smyrna",
+     "also": [],
+     "line": "She waters her horses from Meles deep in reeds, and swiftly drives her all-golden chariot through Smyrna to vine-clad Claros where Apollo, god of the silver bow, sits waiting for the far-shooting goddess who delights in arrows.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Maeon",
+     "also": [],
+     "line": "Hellanicus and Cleanthes say his father was Maeon, but Eugaeon says Meles; Callicles is for Mnesagoras, Democritus of Troezen for Daemon, a merchant-trader.",
+     "from": 78,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "King Paneides",
+     "also": [],
+     "line": "But King Paneides bade each of them recite the finest passage from his own poems.",
+     "from": 78,
+     "from_label": "Chapter 78"
+    }
+   ]
+  }
+ ]
+}

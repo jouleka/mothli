@@ -1,0 +1,252 @@
+{
+ "slug": "the-thirty-nine-steps",
+ "rank": 89,
+ "built": "2026-11-30",
+ "pg": 558,
+ "title": "The Thirty-Nine Steps",
+ "author": "John Buchan",
+ "blurb": "\"The Thirty-Nine Steps\" by John Buchan is an adventure novel published in 1915. Richard Hannay, a mining engineer from Rhodesia, finds himself caught in a deadly conspiracy when his neighbor is murdered in his London flat.",
+ "genres": [
+  "Adventure",
+  "Mystery & crime"
+ ],
+ "minutes": 161,
+ "short": "The Thirty-Nine Steps",
+ "chapters": 11,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr Scudder",
+     "also": [
+      "Scudder"
+     ],
+     "line": "Just one word, Mr Scudder.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Theophilus Digby",
+     "also": [],
+     "line": "“Not Mr Scudder,” he corrected; “Captain Theophilus Digby, of the 40th Gurkhas, presently home on leave.",
+     "from": 2,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Kipling",
+     "also": [],
+     "line": "I want to see life, to travel the world, and write things like Kipling and Conrad.",
+     "from": 4,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr Hannay",
+     "also": [],
+     "line": "“What was your job in Rhodesia, Mr Hannay?” he asked.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Sir Harry",
+     "also": [],
+     "line": "I mightn’t be much of an orator, but I was a thousand per cent better than Sir Harry.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Australian",
+     "also": [],
+     "line": "I simply told them all I could remember about Australia, praying there should be no Australian there—all about its labour party and emigration and universal service.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Sir Walter Bullivant",
+     "also": [],
+     "line": "By the way, you’ll find my godfather—his name’s Sir Walter Bullivant—down at his country cottage for Whitsuntide.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "General Staffs",
+     "also": [],
+     "line": "One was that, in spite of all the nonsense talked in Parliament, there was a real working alliance between France and Britain, and that the two General Staffs met every now and then, and made plans for joint action in case of war.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mr Turnbull",
+     "also": [],
+     "line": "With a handful of dust I made a water-mark round my neck, the place where Mr Turnbull’s Sunday ablutions might be expected to stop.",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Rhodesia",
+     "also": [],
+     "line": "I remember an old scout in Rhodesia, who had done many queer things in his day, once telling me that the secret of playing a part was to think yourself into it.",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr Jopley",
+     "also": [],
+     "line": "On Mr Jopley’s head I clapped Turnbull’s unspeakable hat, and told him to keep it there.",
+     "from": 6,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr Pickwick",
+     "also": [],
+     "line": "His face was round and shiny, like Mr Pickwick’s, big glasses were stuck on the end of his nose, and the top of his head was as bright and bare as a glass bottle.",
+     "from": 7,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "General Assembly",
+     "also": [],
+     "line": "There was no mention of it, and I could find very little about anything except a thing called the General Assembly—some ecclesiastical spree, I gathered.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr Reggie",
+     "also": [],
+     "line": "“Sir Walter thought as how Mr Reggie’s things would fit you, sir,” said the butler.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Lord Alloa",
+     "also": [],
+     "line": "“Lord Alloa,” Sir Walter said, reddening with anger.",
+     "from": 9,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "General Winstanley",
+     "also": [],
+     "line": "There was a slim elderly man, who was probably Whittaker, the Admiralty official, and there was General Winstanley, conspicuous from the long scar on his forehead.",
+     "from": 9,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Sir Arthur Drew",
+     "also": [],
+     "line": "“Royer dines with my Chief, and then comes to my house where four people will see him—Whittaker from the Admiralty, myself, Sir Arthur Drew, and General Winstanley.",
+     "from": 9,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "General Royer",
+     "also": [
+      "Royer"
+     ],
+     "line": "Our enemies are not going to be such fools as to pick Royer’s pocket or any childish game like that.",
+     "from": 9,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "Then the Frenchman spoke, very slowly and in good English.",
+     "from": 10,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Whittaker",
+     "also": [],
+     "line": "At my house he will get a certain document from Whittaker, and after that he will be motored to Portsmouth where a destroyer will take him to Havre.",
+     "from": 9,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "War Minister",
+     "also": [],
+     "line": "There was Sir Walter, and Drew the War Minister, whom I knew from his photographs.",
+     "from": 9,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr MacGillivray",
+     "also": [],
+     "line": "If Mr MacGillivray will spare me ten minutes, I think we can prepare something for tomorrow.”",
+     "from": 10,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Peter",
+     "also": [],
+     "line": "Peter once discussed with me the question of disguises, and he had a theory which struck me at the time.",
+     "from": 11,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Scaife",
+     "also": [],
+     "line": "Scaife, MacGillivray’s man, who had been in the Navy, knew the boat, and told me her name and her commander’s, so I sent off a wire to Sir Walter.",
+     "from": 11,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr Appleton",
+     "also": [],
+     "line": "Mr Appleton was there a good deal in the summer time, and was in residence now—had been for the better part of a week.",
+     "from": 11,
+     "from_label": "Chapter X"
+    }
+   ]
+  }
+ ]
+}

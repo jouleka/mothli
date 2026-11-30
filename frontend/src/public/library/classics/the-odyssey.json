@@ -1,0 +1,868 @@
+{
+ "slug": "the-odyssey",
+ "rank": 19,
+ "built": "2026-11-30",
+ "pg": 1727,
+ "title": "The Odyssey: Rendered into English Prose for the Use of Those Who Cannot Read the Original",
+ "author": "Homer",
+ "blurb": "\"The Odyssey\" by Homer is an ancient Greek epic composed around the 8th or 7th century BC. It follows Odysseus, king of Ithaca, on his perilous ten-year journey home after the Trojan War.",
+ "genres": [
+  "Classics",
+  "Poetry",
+  "Myths & folklore"
+ ],
+ "minutes": 479,
+ "short": "The Odyssey",
+ "chapters": 25,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Telemachus",
+     "also": [],
+     "line": "In the meantime I will go to Ithaca, to put heart into Ulysses’ son Telemachus; I will embolden him to call the Achaeans in assembly, and speak out to the suitors of his mother Penelope, who persist in eating up any number of his sheep and…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Minerva",
+     "also": [],
+     "line": "And Minerva said, “Father, son of Saturn, King of kings, if, then, the gods now mean that Ulysses should get home, we should first send Mercury to the Ogygian island to tell Calypso that we have made up our minds and that he is to return.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Penelope",
+     "also": [],
+     "line": "…to call the Achaeans in assembly, and speak out to the suitors of his mother Penelope, who persist in eating up any number of his sheep and oxen; I will also conduct him to Sparta and to Pylos, to see if he can hear anything about the…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Neptune",
+     "also": [],
+     "line": "…to Ithaca; even then, however, when he was among his own people, his troubles were not yet over; nevertheless all the gods had now begun to pity him except Neptune, who still persecuted him without ceasing and would not let him get home.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Agamemnon",
+     "also": [],
+     "line": "At that moment he was thinking of Aegisthus, who had been killed by Agamemnon’s son Orestes; so he said to the other gods:",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Calypso",
+     "also": [],
+     "line": "…escaped death in battle or by shipwreck had got safely home except Ulysses, and he, though he was longing to return to his wife and country, was detained by the goddess Calypso, who had got him into a large cave and wanted to marry him.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Aegisthus",
+     "also": [],
+     "line": "At that moment he was thinking of Aegisthus, who had been killed by Agamemnon’s son Orestes; so he said to the other gods:",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Phemius",
+     "also": [],
+     "line": "As soon as they had had enough to eat and drink they wanted music and dancing, which are the crowning embellishments of a banquet, so a servant brought a lyre to Phemius, whom they compelled perforce to sing to them.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Atlas",
+     "also": [],
+     "line": "It is an island covered with forest, in the very middle of the sea, and a goddess lives there, daughter of the magician Atlas, who looks after the bottom of the ocean, and carries the great columns that keep heaven and earth asunder.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Ulysses",
+     "also": [],
+     "line": "…now all who escaped death in battle or by shipwreck had got safely home except Ulysses, and he, though he was longing to return to his wife and country, was detained by the goddess Calypso, who had got him into a large cave and wanted to…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Antinous",
+     "also": [],
+     "line": "Every one was very sorry for him, but they all sat still and no one ventured to make him an angry answer, save only Antinous, who spoke thus:",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Icarius",
+     "also": [],
+     "line": "Penelope, daughter of Icarius, heard his song from her room upstairs, and came down by the great staircase, not alone, but attended by two of her handmaids.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Halitherses",
+     "also": [],
+     "line": "The people wondered as they saw them, and asked each other what all this might be; whereon Halitherses, who was the best prophet and reader of omens among them, spoke to them plainly and in all honesty, saying:",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Menelaus",
+     "also": [],
+     "line": "First go to Pylos and ask Nestor; thence go on to Sparta and visit Menelaus, for he got home last of all the Achaeans; if you hear that your father is alive and on his way home, you can put up with the waste these suitors will make for yet…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Nestor",
+     "also": [],
+     "line": "First go to Pylos and ask Nestor; thence go on to Sparta and visit Menelaus, for he got home last of all the Achaeans; if you hear that your father is alive and on his way home, you can put up with the waste these suitors will make for yet…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Pisistratus",
+     "also": [],
+     "line": "…and had drunk each as much as he was minded, the others went home to bed each in his own abode; but Nestor put Telemachus to sleep in the room that was over the gateway along with Pisistratus, who was the only unmarried son now left him.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Atreus",
+     "also": [],
+     "line": "“The sons of Atreus called a meeting which was not as it should be, for it was sunset and the Achaeans were heavy with wine.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Thrasymedes",
+     "also": [],
+     "line": "Nestor’s son Pisistratus at once offered his hand to each of them, and seated them on some soft sheepskins that were lying on the sands near his father and his brother Thrasymedes.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Achaeans",
+     "also": [],
+     "line": "…Nestor; thence go on to Sparta and visit Menelaus, for he got home last of all the Achaeans; if you hear that your father is alive and on his way home, you can put up with the waste these suitors will make for yet another twelve months.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Laertes",
+     "also": [],
+     "line": "As for my ship, it lies over yonder off the open country away from the town, in the harbour Rheithron [5] under the wooded mountain Neritum. [6] Our fathers were friends before us, as old Laertes will tell you, if you will go and ask him.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Euryclea",
+     "also": [],
+     "line": "A good old woman, Euryclea, daughter of Ops, the son of Pisenor, went before him with a couple of blazing torches.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Eurymachus",
+     "also": [],
+     "line": "Then Eurymachus, son of Polybus, answered, “It rests with heaven to decide who shall be chief among us, but you shall be master in your own house and over your own possessions; no one while there is a man in Ithaca shall do you violence…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Venus",
+     "also": [],
+     "line": "This son, Megapenthes, was born to him of a bondwoman, for heaven vouchsafed Helen no more children after she had borne Hermione, who was fair as golden Venus herself.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Medon",
+     "also": [],
+     "line": "It was not long ere Penelope came to know what the suitors were plotting; for a man servant, Medon, overheard them from outside the outer court as they were laying their schemes within, and went to tell his mistress.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Antilochus",
+     "also": [],
+     "line": "Our best men all of them fell there—Ajax, Achilles, Patroclus peer of gods in counsel, and my own dear son Antilochus, a man singularly fleet of foot and in fight valiant.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Ethiopians",
+     "also": [],
+     "line": "I went to Cyprus, Phoenicia and the Egyptians; I went also to the Ethiopians, the Sidonians, and the Erembians, and to Libya where the lambs have horns as soon as they are born, and the sheep lamb down three times a year.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Noemon",
+     "also": [],
+     "line": "She went also to Noemon son of Phronius, and asked him to let her have a ship—which he was very ready to do.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Myrmidons",
+     "also": [],
+     "line": "They say the Myrmidons returned home safely under Achilles’ son Neoptolemus; so also did the valiant son of Poias, Philoctetes.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Anticlus",
+     "also": [],
+     "line": "…out then and there, or to answer you from inside, but Ulysses held us all in check, so we sat quite still, all except Anticlus, who was beginning to answer you, when Ulysses clapped his two brawny hands over his mouth, and kept them there.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Phaeacians",
+     "also": [],
+     "line": "…neither by gods nor men, but after a perilous voyage of twenty days upon a raft he is to reach fertile Scheria, [50] the land of the Phaeacians, who are near of kin to the gods, and will honour him as though he were one of ourselves.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mercury",
+     "also": [],
+     "line": "…and then kill Agamemnon, though he knew it would be the death of him; for I sent Mercury to warn him not to do either of these things, inasmuch as Orestes would be sure to take his revenge when he grew up and wanted to return home.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Father Jove",
+     "also": [],
+     "line": "“Father Jove,” said she, “and all you other gods that live in everlasting bliss, I hope there may never be such a thing as a kind and well-disposed ruler any more, nor one who will govern equitably.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Diana",
+     "also": [],
+     "line": "While he was thus in two minds Helen came down from her high vaulted and perfumed room, looking as lovely as Diana herself.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Danaans",
+     "also": [],
+     "line": "Blest and thrice blest were those Danaans who fell before Troy in the cause of the sons of Atreus.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "King Priam",
+     "also": [
+      "Priam"
+     ],
+     "line": "“My friend,” answered Nestor, “you recall a time of much sorrow to my mind, for the brave Achaeans suffered much both at sea, while privateering under Achilles, and when fighting before the great city of king Priam.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "King Alcinous",
+     "also": [
+      "Alcinous"
+     ],
+     "line": "He surrounded the city with a wall, built houses and temples, and divided the lands among his people; but he was dead and gone to the house of Hades, and King Alcinous, whose counsels were inspired of heaven, was now reigning.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Nausicaa",
+     "also": [],
+     "line": "She went straight to the beautifully decorated bedroom in which there slept a girl who was as lovely as a goddess, Nausicaa, daughter to King Alcinous.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Queen Arete",
+     "also": [
+      "Arete"
+     ],
+     "line": "…Apollo killed the first of them while he was still a bridegroom and without male issue; but he left a daughter Arete, whom Alcinous married, and honours as no other woman is honoured of all those that keep house along with their husbands.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Nausithous",
+     "also": [],
+     "line": "“Neptune, however, lay with his daughter, and she had a son by him, the great Nausithous, who reigned over the Phaeacians.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "King Vulcan",
+     "also": [
+      "Vulcan"
+     ],
+     "line": "It is a mixing bowl by Vulcan’s own hand, of pure silver, except the rim, which is inlaid with gold.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Demodocus",
+     "also": [],
+     "line": "A servant presently led in the famous bard Demodocus, whom the muse had dearly loved, but to whom she had given both good and evil, for though she had endowed him with a divine gift of song, she had robbed him of his eyesight.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mars",
+     "also": [],
+     "line": "There was also Euryalus son of Naubolus, who was like Mars himself, and was the best looking man among the Phaeacians except Laodamas.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Laodamas",
+     "also": [],
+     "line": "When Alcinous heard this he took Ulysses by the hand, raised him from the hearth, and bade him take the seat of Laodamas, who had been sitting beside him, and was his favourite son.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Euryalus",
+     "also": [],
+     "line": "There was also Euryalus son of Naubolus, who was like Mars himself, and was the best looking man among the Phaeacians except Laodamas.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "King Apollo",
+     "also": [],
+     "line": "Earth-encircling Neptune came, and Mercury the bringer of luck, and King Apollo, but the goddesses staid at home all of them for shame.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Cyclopes",
+     "also": [],
+     "line": "Bear in mind, however, that Neptune is still furious with Ulysses for having blinded an eye of Polyphemus king of the Cyclopes.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Cicons",
+     "also": [],
+     "line": "Meanwhile the Cicons cried out for help to other Cicons who lived inland.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Noman",
+     "also": [],
+     "line": "…his head, I said to him as plausibly as I could: ‘Cyclops, you ask my name and I will tell it you; give me, therefore, the present you promised me; my name is Noman; this is what my father and mother and my friends have always called me.’",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Polyphemus",
+     "also": [],
+     "line": "Polyphemus is son to Neptune by the nymph Thoosa, daughter to the sea-king Phorcys; therefore though he will not kill Ulysses outright, he torments him by preventing him from getting home.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lotus-eaters",
+     "also": [],
+     "line": "“I was driven thence by foul winds for a space of nine days upon the sea, but on the tenth day we reached the land of the Lotus-eaters, who live on a food that comes from a kind of flower.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Circe",
+     "also": [],
+     "line": "…her cave, and wanted me to marry her, as did also the cunning Aeaean goddess Circe; but they could neither of them persuade me, for there is nothing dearer to a man than his own country and his parents, and however splendid a home he…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Eurylochus",
+     "also": [],
+     "line": "They, thinking no evil, followed her, all except Eurylochus, who suspected mischief and staid outside.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Antiphates",
+     "also": [],
+     "line": "…on shore followed a level road by which the people draw their firewood from the mountains into the town, till presently they met a young woman who had come outside to fetch water, and who was daughter to a Laestrygonian named Antiphates.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Neleus",
+     "also": [],
+     "line": "“Nestor,” said he, “son of Neleus, honour to the Achaean name, you ask whence we come, and I will tell you.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Peleus",
+     "also": [],
+     "line": "Tell me also if you have heard anything about my father Peleus—does he still rule among the Myrmidons, or do they show him no respect throughout Hellas and Phthia now that he is old and his limbs fail him?",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Orestes",
+     "also": [],
+     "line": "At that moment he was thinking of Aegisthus, who had been killed by Agamemnon’s son Orestes; so he said to the other gods:",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Ajax",
+     "also": [],
+     "line": "Our best men all of them fell there—Ajax, Achilles, Patroclus peer of gods in counsel, and my own dear son Antilochus, a man singularly fleet of foot and in fight valiant.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Minos",
+     "also": [],
+     "line": "“Then I saw Phaedra, and Procris, and fair Ariadne daughter of the magician Minos, whom Theseus was carrying off from Crete to Athens, but he did not enjoy her, for before he could do so Diana killed her in the island of Dia on account of…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Echeneus",
+     "also": [],
+     "line": "Then he sat down on the hearth among the ashes and they all held their peace, till presently the old hero Echeneus, who was an excellent speaker and an elder among the Phaeacians, plainly and in all honesty addressed them thus:",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Neoptolemus",
+     "also": [],
+     "line": "They say the Myrmidons returned home safely under Achilles’ son Neoptolemus; so also did the valiant son of Poias, Philoctetes.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Amphitryon",
+     "also": [],
+     "line": "“Then I saw Alcmena, the wife of Amphitryon, who also bore to Jove indomitable Hercules; and Megara who was daughter to great King Creon, and married the redoubtable son of Amphitryon.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "King Creon",
+     "also": [],
+     "line": "“Then I saw Alcmena, the wife of Amphitryon, who also bore to Jove indomitable Hercules; and Megara who was daughter to great King Creon, and married the redoubtable son of Amphitryon.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Sirens",
+     "also": [],
+     "line": "If any one unwarily draws in too close and hears the singing of the Sirens, his wife and children will never welcome him home again, for they sit in a green field and warble him to death with the sweetness of their song.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Eumaeus",
+     "also": [],
+     "line": "Eumaeus answered, “Old man, no traveller who comes here with news will get Ulysses’ wife and son to believe his story.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Castor",
+     "also": [],
+     "line": "“And I saw Leda the wife of Tyndarus, who bore him two famous sons, Castor breaker of horses, and Pollux the mighty boxer.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "King Acastus",
+     "also": [],
+     "line": "He sent me off however before Ulysses returned, for there happened to be a Thesprotian ship sailing for the wheat-growing island of Dulichium, and he told those in charge of her to be sure and take me safely to King Acastus.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Polybus",
+     "also": [],
+     "line": "Adraste brought her a seat, Alcippe a soft woollen rug while Phylo fetched her the silver work-box which Alcandra wife of Polybus had given her.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Megapenthes",
+     "also": [],
+     "line": "This son, Megapenthes, was born to him of a bondwoman, for heaven vouchsafed Helen no more children after she had borne Hermione, who was fair as golden Venus herself.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Theoclymenus",
+     "also": [],
+     "line": "His son, Theoclymenus, it was who now came up to Telemachus as he was making drink-offerings and praying in his ship.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Melampus",
+     "also": [],
+     "line": "He was descended from Melampus, who used to live in Pylos, the land of sheep; he was rich and owned a great house, but he was driven into exile by the great and powerful king Neleus.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Amphiaraus",
+     "also": [],
+     "line": "Antiphates became father of Oicleus, and Oicleus of Amphiaraus, who was dearly loved both by Jove and by Apollo, but he did not live to old age, for he was killed in Thebes by reason of a woman’s gifts.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Ctimene",
+     "also": [],
+     "line": "…she was always grieving, I used to like seeing her and asking her how she did, for she brought me up along with her daughter Ctimene, the youngest of her children; we were boy and girl together, and she made little difference between us.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Thesprotians",
+     "also": [],
+     "line": "There Pheidon king of the Thesprotians entertained me hospitably without charging me anything at all—for his son found me when I was nearly dead with cold and fatigue, whereon he raised me by the hand, took me to his father’s house and…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Melanthius",
+     "also": [],
+     "line": "Here Melanthius son of Dolius overtook them as he was driving down some goats, the best in his flock, for the suitors’ dinner, and there were two shepherds with him.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Argos",
+     "also": [],
+     "line": "…and let them drink their wine in silence, but cease this sad tale, for it breaks my sorrowful heart, and reminds me of my lost husband whom I mourn ever without ceasing, and whose name was great over all Hellas and middle Argos.” [9]",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dolius",
+     "also": [],
+     "line": "Now, however, go some of you and call old Dolius, who was given me by my father on my marriage, and who is my gardener.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Piraeus",
+     "also": [],
+     "line": "Then he said to his friend Piraeus, “Piraeus, son of Clytius, you have throughout shown yourself the most willing to serve me of all those who have accompanied me to Pylos; I wish you would take this stranger to your own house and…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Iasus",
+     "also": [],
+     "line": "The Egyptians killed many of us, and took the rest alive to do forced labour for them; as for myself, they gave me to a friend who met them, to take to Cyprus, Dmetor by name, son of Iasus, who was a great man in Cyprus.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "King Jove",
+     "also": [],
+     "line": "Ulysses answered, “May King Jove grant all happiness to Telemachus, and fulfil the desire of his heart.”",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Eurynome",
+     "also": [],
+     "line": "“My dear child,” answered Eurynome, “all that you have said is true, go and tell your son about it, but first wash yourself and anoint your face.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Irus",
+     "also": [],
+     "line": "Irus was very angry and answered, “You filthy glutton, you run on trippingly like an old fish-fag.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Amphinomus",
+     "also": [],
+     "line": "They all held their peace until Amphinomus rose to speak.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Nisus",
+     "also": [],
+     "line": "He was the son of Nisus, who was son to king Aretias, and he was foremost among all the suitors from the wheat-growing and well grassed island of Dulichium; his conversation, moreover, was more agreeable to Penelope than that of any of the…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Echetus",
+     "also": [],
+     "line": "I say, therefore—and it shall surely be—if he beats you and proves himself the better man, I shall pack you off on board ship to the mainland and send you to king Echetus, who kills every one that comes near him.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Autolycus",
+     "also": [],
+     "line": "Then came the ghost of my dead mother Anticlea, daughter to Autolycus.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Idomeneus",
+     "also": [],
+     "line": "I have left as much more behind me for my children, but am flying because I killed Orsilochus son of Idomeneus, the fleetest runner in Crete.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Melantho",
+     "also": [],
+     "line": "The maids looked at one another and laughed, while pretty Melantho began to gibe at him contemptuously.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Hercules",
+     "also": [],
+     "line": "“Then I saw Alcmena, the wife of Amphitryon, who also bore to Jove indomitable Hercules; and Megara who was daughter to great King Creon, and married the redoubtable son of Amphitryon.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Elis",
+     "also": [],
+     "line": "The vessel made a quick passage to Pheae and thence on to Elis, where the Epeans rule.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Agelaus",
+     "also": [],
+     "line": "They all held their peace till at last Agelaus son of Damastor said, “No one should take offence at what has just been said, nor gainsay it, for it is quite reasonable.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Damastor",
+     "also": [],
+     "line": "Thus spoke the stockman, and Ulysses struck the son of Damastor with a spear in close fight, while Telemachus hit Leocritus son of Evenor in the belly, and the dart went clean through him, so that he fell forward full on his face upon the…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Scylla",
+     "also": [],
+     "line": "Inside it Scylla sits and yelps with a voice that you might take to be that of a young hound, but in truth she is a dreadful monster and no one—not even a god—could face her without being terror-struck.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Aeolus",
+     "also": [],
+     "line": "Now, Aeolus has six daughters and six lusty sons, so he made the sons marry the daughters, and they all live with their dear father and mother, feasting and enjoying every conceivable kind of luxury.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Philoetius",
+     "also": [],
+     "line": "Then a third man, Philoetius, joined them, who was bringing in a barren heifer and some goats.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Patroclus",
+     "also": [],
+     "line": "Our best men all of them fell there—Ajax, Achilles, Patroclus peer of gods in counsel, and my own dear son Antilochus, a man singularly fleet of foot and in fight valiant.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Amphimedon",
+     "also": [],
+     "line": "The ghost of Agamemnon recognised Amphimedon son of Melaneus, who lived in Ithaca and had been his host, so it began to talk to him.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Hermione",
+     "also": [],
+     "line": "This son, Megapenthes, was born to him of a bondwoman, for heaven vouchsafed Helen no more children after she had borne Hermione, who was fair as golden Venus herself.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Andrew Lang",
+     "also": [
+      "Mr. Lang"
+     ],
+     "line": "I have been unable to find grounds for asserting that B.C. 1000 there was any commerce between the Mediterranean and the “Far North,” but I shall be very ready to learn if Mr. Lang will enlighten me.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Lord Grimthorpe",
+     "also": [],
+     "line": "[178] [ Lord Grimthorpe, whose understanding does not lend itself to easy imposition, has been good enough to write to me about my conviction that the “Odyssey” was written by a woman, and to send me remarks upon the gross absurdity of the…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Dr. Orsi",
+     "also": [],
+     "line": "Modern excavations establish the existence of two and only two pre-Dorian communities at Syracuse; they were, so Dr. Orsi informed me, at Plemmirio and Cozzo Pantano.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  }
+ ]
+}

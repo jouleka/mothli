@@ -1,0 +1,847 @@
+{
+ "slug": "flower-fruit-and-thorn-pieces",
+ "rank": 60,
+ "built": "2026-11-30",
+ "pg": 36164,
+ "title": "Flower, Fruit, and Thorn Pieces; Or, the Wedded Life, Death, and Marriage of Firmian Stanislaus Siebenkaes, Parish Advocate in the Burgh of Kuhschnappel.",
+ "author": "Jean Paul",
+ "blurb": "\"Flower, Fruit, and Thorn Pieces\" by Jean Paul is a German Romantic novel published between 1796 and 1797. The story follows Firmian Stanislaus Siebenkäs, a public defender trapped in an unhappy marriage.",
+ "genres": [
+  "Humour"
+ ],
+ "minutes": 866,
+ "short": "Flower, Fruit, and Thorn Pieces",
+ "chapters": 70,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "the opening pages",
+   "people": [
+    {
+     "name": "General Dealer",
+     "also": [],
+     "line": "…the Second Edition PREFACE , with which I was obliged to put Jacob Oehrmann, General Dealer, to sleep, because I wished to narrate the “Dog Post Days,” and these present “Flower-Pieces,” &c., &c., to his Daughter Wedded Life, Death, And…",
+     "from": 1,
+     "from_label": "the opening pages"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "the opening pages",
+   "people": [
+    {
+     "name": "Mr. Everard",
+     "also": [],
+     "line": "Lenette’s Honeymoon—Book Brewing—Schulrath Stiefel—Mr. Everard—A Day before the Fair—The Red Cow—St. Michael’s Fair—The Beggars’ Opera—Diabolical Temptation in the Wilderness, or the Mannikin of Fashion—Autumn Joys—A New Labyrinth.",
+     "from": 4,
+     "from_label": "the opening pages"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "the opening pages",
+   "people": [
+    {
+     "name": "Dr. Victor",
+     "also": [],
+     "line": "Letter of Dr. Victor to Cato the Elder, on the Conversion of I into Thou , He , She , Ye , and They ; or the Feast of Kindness of the 20th March.",
+     "from": 19,
+     "from_label": "the opening pages"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "the opening pages",
+   "people": [
+    {
+     "name": "Dr. Œlhafen",
+     "also": [],
+     "line": "Dr. Œlhafen and Medical Boot and Shoemaking—The Burial Society—A Death’s Head in the Saddle—Frederick II. and his Funeral Oration.",
+     "from": 26,
+     "from_label": "the opening pages"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Jacob Oehrmann",
+     "also": [
+      "Mr. Jacob Oehrmann",
+      "Captain Oehrmann",
+      "Mr. Oehrmann",
+      "Oehrmann"
+     ],
+     "line": "…from Berlin, to the town of Scheerau, I went straight from the mail coach to the house of Mr. Jacob Oehrmann (whose law affairs I had formerly attended to), having with me letters from Vienna which might be of considerable service to him.",
+     "from": 30,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Pauline",
+     "also": [],
+     "line": "…it on to it—the tourmaline only to collect his tobacco ashes, his daughter Pauline to take the place of both (although she attracts stronger things, and with greater attractive power than either)—he knows no higher thing in the world…",
+     "from": 30,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Solomon",
+     "also": [],
+     "line": "…deal annoyed that I had been standing in awe of him, as well as talking to him, all this time unnecessarily; I had been playing the part of the Devil, and he that of King Solomon, supposed by the evil one to be alive when he was dead. [8]",
+     "from": 30,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Lenette",
+     "also": [],
+     "line": "Lenette’s Honeymoon—Book Brewing—Schulrath Stiefel—Mr. Everard—A Day before the Fair—The Red Cow—St. Michael’s Fair—The Beggars’ Opera—Diabolical Temptation in the Wilderness, or the Mannikin of Fashion—Autumn Joys—A New Labyrinth.",
+     "from": 4,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Leibgeber",
+     "also": [],
+     "line": "It was his friend Leibgeber who was standing there, having many years ago vowed to travel any distance to his marriage, solely that he might laugh at him for twelve hours’ time.",
+     "from": 33,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Schulrath",
+     "also": [],
+     "line": "The Schulrath of the place, happening to be returning from Augspurg, had promised to bring the bride with him as return cargo, strapping her wedding outfit on to his trunk behind.",
+     "from": 33,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Law",
+     "also": [],
+     "line": "…their studies, having for nurses the same branches of knowledge, including the Law herself, I do not reckon among their chief resemblances; for it is often the case that the very identity of study becomes a dissolving decomponent of…",
+     "from": 33,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Heimlicher von Blaise",
+     "also": [
+      "Herr Heimlicher von Blaise",
+      "Heimlicher",
+      "Blaise"
+     ],
+     "line": "…part of a placard of Siebenkæs’s marriage to the house of his guardian, the Heimlicher von Blaise, a tall, meagre, barge-pole of a woman, wrapped up in wimples of calico, the Heimlicher’s wife, received it indeed, and with warmth, but…",
+     "from": 34,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Siebenkæs",
+     "also": [
+      "Mr. Firmian Stanislaus Siebenkæs"
+     ],
+     "line": "At the same time, Mr. Siebenkæs, as, in my capacity of a private individual, I am more disposed to admit the validity of your claim than you perhaps suppose, you being a lawyer, know quite as well as I that my individual conviction carries…",
+     "from": 34,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Herr Heimlicher von Blasius",
+     "also": [
+      "Blasius"
+     ],
+     "line": "“Oh, of course,” said Blasius, “something, certainly, but not everything; for there were several false Neros, and three or four sham Sebastians in Portugal; suppose, now, you should be my cousin yourself, Mr. Leibgeber!”",
+     "from": 34,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Themis",
+     "also": [],
+     "line": "…before the Kuhschnappel world, great and small), he had noticed the paper-hangings there, and an exceedingly ingenious stove, in the form of the goddess of justice, Themis, who does, indeed, singe as frequently as she merely warms.",
+     "from": 34,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Herr Advocate",
+     "also": [],
+     "line": "“That may be,” said the guardian coldly, “You must prove to me, Herr Advocate, that it was to YOU I had been thinking of paying over the inheritance to-day; for your announcement that you had exchanged your family name for that of an utter…",
+     "from": 34,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Herr Grossweibel",
+     "also": [],
+     "line": "I then discussed the question with Herr Grossweibel (the President of the Chamber of Inheritance), and with my son-in-law, Herr von Knärnschilder, and they assured me I should be acting contrary to my duty and safety if I let this property…",
+     "from": 34,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Firmian",
+     "also": [],
+     "line": "Rosa von Meyern—Tone-Echoes and After-Breezes from the loveliest of all Nights—Letters of Nathalie and Firmian—Table-talk by Leibgeber.",
+     "from": 20,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Mr. Stiefel",
+     "also": [
+      "Stiefel"
+     ],
+     "line": "A Potato War with Women—and with Men—A Walk in December—Tinder for Jealousy—A War of Succession on the subject of a piece of checked calico—Rupture with Stiefel—Sad Evening Music.",
+     "from": 13,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Venner",
+     "also": [],
+     "line": "A Matrimonial Partie à la Guerre—Letter to that Hair Collector, the Venner—Self-deceptions—Adam’s Marriage Sermon—Shadowing and Over-shadowing.",
+     "from": 5,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Eve",
+     "also": [],
+     "line": "…the poor shop-wench that, besieged as she was by such a crowd of Christmas Eve customers, she hardly had a nod to throw at me, old acquaintance as I was; and, although I had only that moment arrived from Berlin, she showed me in to…",
+     "from": 30,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Madame Siebenkæs",
+     "also": [],
+     "line": "“Madame Siebenkæs,” said the Schulrath, continuing his address to her, and keeping hold of her hand, “submit yourself to the will of God, I beseech you; nothing has happened but what can be put to rights without difficulty.",
+     "from": 36,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Augspurger",
+     "also": [],
+     "line": "She was an Augspurger by birth—only daughter of the deceased Engelkraut, clerk of the Lutheran Council—and she lived in the Fuggery, in a roomy mansion which was probably bigger than many drawing-rooms are.",
+     "from": 33,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lady Day",
+     "also": [],
+     "line": "One Lady Day, towards evening, however, he hit upon an idea which will quite reassure all fair readers of his history who may be in a state of anxiety about him, and which made him happier than the receipt of the biggest basket of bread…",
+     "from": 36,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Herr Rosa von Meyern",
+     "also": [],
+     "line": "…dropped a handful of blue-bottle flies into Firmian’s wedding soup—to wit, Herr Rosa von Meyern, who graciously intimated his aristocratic intention of coming to call that afternoon, “because there was such a good view of the…",
+     "from": 36,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Professor Lang",
+     "also": [],
+     "line": "I also send, for you and the ‘Advertiser,’ a couple of programmes of Professor Lang’s of this place, relative to the General Superintendent of Bayreuth, and one of Dr. Frank’s of Pavia.",
+     "from": 37,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Dr. Frank",
+     "also": [],
+     "line": "I also send, for you and the ‘Advertiser,’ a couple of programmes of Professor Lang’s of this place, relative to the General Superintendent of Bayreuth, and one of Dr. Frank’s of Pavia.",
+     "from": 37,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "General Superintendent",
+     "also": [],
+     "line": "I also send, for you and the ‘Advertiser,’ a couple of programmes of Professor Lang’s of this place, relative to the General Superintendent of Bayreuth, and one of Dr. Frank’s of Pavia.",
+     "from": 37,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Herr Pigtail",
+     "also": [],
+     "line": "“Just listen to one word, Herr Pigtail!” said I quite quietly, taking him into the next room, where there was neither fire nor light; “just listen to one single, half -word!”",
+     "from": 38,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Aristotle",
+     "also": [],
+     "line": "The author is a promising youth of five years of age; [35] he and I have been friends since childhood, and, I think, can assert that we have but one soul between us, as Aristotle says should be the case with friends.",
+     "from": 39,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Kuhschnappel",
+     "also": [],
+     "line": "Home Fun—Sundry formal Calls—The Newspaper Article—A Love Quarrel, and a few hard words—Antipathetic ink on the wall—Friendship of the Satirists—Government of Kuhschnappel.",
+     "from": 2,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Vienna",
+     "also": [],
+     "line": "The man’s attention was wholly fixed upon the driving-wheel of the calculating machine inside his head; he hardly noticed me, well as he knew me, and though I had Vienna letters.",
+     "from": 30,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Pliny",
+     "also": [],
+     "line": "…at such treaties of peace, managed so to play his cards, that on this very day Siebenkæs chanced, in his reading, to come upon the touching anecdote of the younger Pliny’s wife holding the lamp for her husband that he might see to write.",
+     "from": 41,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Nature",
+     "also": [],
+     "line": "And indeed, the Nature freak of counterpart faces is commoner than we suppose, because we only notice it when some prince or great person casts a corporeal reflection.",
+     "from": 33,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Fecht",
+     "also": [],
+     "line": "The advocate borrowed a drawing-board, viz. the façade of a new pigeon-house, from Fecht the cobbler.",
+     "from": 37,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Madam Siebenkæs",
+     "also": [],
+     "line": "“Am I not worth a kiss, Madam Siebenkæs?”",
+     "from": 42,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Jew",
+     "also": [],
+     "line": "The sole anchor of refuge was one Jew, because there was no species of animal (in the shape of articles of merchandise) which did not flee to his Noah’s ark of a shop.",
+     "from": 43,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Women",
+     "also": [],
+     "line": "Matrimonial Jars—Extra Leaflet on the Loquacity of Women—More Pledging—The Mortar and the Snuff-mill—A Scholar’s Kiss—On the Consolations of Humanity.",
+     "from": 7,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Doctor Martin Lutherists",
+     "also": [],
+     "line": "…as to be connected with distinctive doctrines of faith; and next day these two Doctor Martin Lutherists ate up the Schmalkaldian article (and, indeed, another Schmalkaldian article, a commercial one—cold iron, namely—has often been…",
+     "from": 43,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Saxon",
+     "also": [],
+     "line": "But it ought to be coloured, and as regards the luxury of the feast, it would not be passing it over too lightly were I to compare it to a Saxon electoral banquet, by reference to which I might illustrate it.",
+     "from": 33,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "State",
+     "also": [],
+     "line": "…seize upon all strong young fellows (as soon as they attain the canonical height) and have them drilled, in order that they, the State’s children, may thus be taught mores , carriage, and all that has to be acquired in the State’s school?",
+     "from": 44,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Herr von Meyern",
+     "also": [],
+     "line": "…fights, but the fact is that everybody connected with the legal profession, Herr von Meyern (who must have something to live upon), ought to petition that a peaceable working-day or two might be abolished now and then, so that the…",
+     "from": 36,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Racine",
+     "also": [],
+     "line": "She had never in her life had the slightest idea of the enormous sums which authors are paid nowadays; she was like Racine’s wife, who did not know what a line of poetry or a tragedy was, although she kept house upon them.",
+     "from": 36,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Meiner",
+     "also": [],
+     "line": "…now; indeed, there are many ladies whose acquaintance with the Salic Law (or Mr. Meiner’s work) teaches them that in former times the penalty for touching a woman’s hand was the same as for hewing off a man’s middle finger, namely…",
+     "from": 44,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mr. Vuillaume",
+     "also": [],
+     "line": "But is Mr. Vuillaume really ignorant that scholar-drill, such as he recommends, has been long since introduced by every good prince of the empire into his dominions?",
+     "from": 44,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Peltzstiefel",
+     "also": [],
+     "line": "…there were three heavens in this letter—one for each of the party—kind remembrances for Lenette, the programmes for Peltzstiefel, the letter itself for Siebenkæs—I shouldn’t have been astonished if the terzetto of them had danced for joy.",
+     "from": 37,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Jean Paul",
+     "also": [
+      "Paul"
+     ],
+     "line": "This, I may observe, is not much encouragement for Reinhold’s ‘Lexicon to Jean Paul’s Levana,’ nor for me personally either, in some senses.",
+     "from": 41,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Rath",
+     "also": [],
+     "line": "But this beautiful blindness of the Rath was very distressing to our two dear friends; their little constellation, which was to have shone in their evening sky, fell all down in meteoric drops upon the earth.",
+     "from": 42,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mrs. Siebenkæs",
+     "also": [],
+     "line": "…any attention, but that he had been observant of it that day, because that of Mrs. Siebenkæs had appeared to such great advantage amid all her labours, particularly with all these ordinary women about her, and at them he had not so much…",
+     "from": 45,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "And all the children lay sleeping on the earth, and all were smiling—for they had seen Mary appear to them as they slept, in semblance of a mother.",
+     "from": 47,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Epictetus",
+     "also": [],
+     "line": "…themselves among men exempt from torture, so Siebenkæs had long ago fortified himself against grief and care, those torture racks of the soul (by the help of Epictetus), as effectually as he had the infanticide against bodily torture.",
+     "from": 36,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Mowser",
+     "also": [],
+     "line": "…became a blazing flame, and, regardless of all her husband’s winks and whispers, she cried aloud, “Why, it’s my very own chintz, that I got all the way from Augspurg; do you hear, Mr. Mowser, you’ve stolen my chintz, you blackguard, you!",
+     "from": 49,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Dr. Merkel",
+     "also": [],
+     "line": "For my own part, I will allow myself to be reviewed by Dr. Merkel throughout eternity if I digress again in this chapter.",
+     "from": 49,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Herr Stockfleth",
+     "also": [],
+     "line": "“I have got Professor Lang before me here—the seventh chapter of him, in which he treats of the sixth of the Superintendents-General of Bayreuth, Herr Stockfleth.",
+     "from": 49,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Mr. Schalaster",
+     "also": [],
+     "line": "She answered that it was because the evening preacher, Mr. Schalaster, always used to preach in the evenings, but that since he had put out his collar-bone the Schulrath had taken his duty.",
+     "from": 50,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Monsieur Meerbitzer",
+     "also": [],
+     "line": "Thus he said on one occasion to Meerbitzer, the hairdresser, in Lenette’s presence, “Monsieur Meerbitzer, it’s incredible what my housekeeping costs in the course of the year.",
+     "from": 50,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Bayreuth",
+     "also": [],
+     "line": "I am off at once into Bayreuth and Saxony to cut my crop—other people’s faces, to wit, and sometimes my own fool’s face into the bargain.",
+     "from": 34,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Rosa",
+     "also": [],
+     "line": "The Shooting-Match—Rosa’s Autumnal Campaign—Considerations concerning Curses, Kisses, and the Militia.",
+     "from": 9,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Lady Abbess",
+     "also": [],
+     "line": "He said, “No;” and ere he had added, more slowly, “I am a stranger,” the unknown Lady Abbess had drawn near to him, and lifted the Moses veil rapidly from her face, and asked, in a louder tone, “Don’t you, now ?",
+     "from": 51,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Nathalie",
+     "also": [],
+     "line": "The Flight out of Egypt—The Glories of Travel?—The Unknown Bayreuth—Baptism in a Storm—Nathalie and the Hermitage—The most important Conversation in all this Book—An Evening of Friendship.",
+     "from": 16,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Lady Craven",
+     "also": [],
+     "line": "…full of romantic, enthusiastic admiration for the British, and for intellectual people in general (consequently for me), and lives with an aristocratic English lady, a sort of companion to Lady Craven and the Margrave at Fantaisie yonder.",
+     "from": 53,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Cato",
+     "also": [],
+     "line": "Letter of Dr. Victor to Cato the Elder, on the Conversion of I into Thou , He , She , Ye , and They ; or the Feast of Kindness of the 20th March.",
+     "from": 19,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Luna",
+     "also": [],
+     "line": "At a quarter-past two we landed—the professor, his wife, and a girl and boy—Melchior—Jean Paul—the Government Counsellor,—Flamin—the lovely Luna—(off goes the first of your curses here!)—the undersigned, and his wife.",
+     "from": 55,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Clotilda",
+     "also": [],
+     "line": "Clotilda said (not to us, but to her Luna)—(and here, dear Cato, I am drank with remembering; and I beg, accordingly, to invite you, at once, for the 10th of April), “Ah! dearest, how beautiful the world is sometimes.",
+     "from": 55,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Melchior",
+     "also": [],
+     "line": "At a quarter-past two we landed—the professor, his wife, and a girl and boy—Melchior—Jean Paul—the Government Counsellor,—Flamin—the lovely Luna—(off goes the first of your curses here!)—the undersigned, and his wife.",
+     "from": 55,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Flamin",
+     "also": [],
+     "line": "At a quarter-past two we landed—the professor, his wife, and a girl and boy—Melchior—Jean Paul—the Government Counsellor,—Flamin—the lovely Luna—(off goes the first of your curses here!)—the undersigned, and his wife.",
+     "from": 55,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Henry",
+     "also": [],
+     "line": "Henry passed slowly and with drooping arms through the footpaths between the stubble-fields, raising neither hand nor eye, that he might give no sign of sorrow.",
+     "from": 34,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Count von Vaduz",
+     "also": [],
+     "line": "It was a letter of appointment by the Count von Vaduz, constituting Leibgeber Inspector of the Chief Bailiwick of Vaduz.",
+     "from": 53,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Love",
+     "also": [],
+     "line": "…when their hearts had shaken hands and renewed the old royal alliance of Love, he could go much more openly to work, and so, as soon as he had blackened the profile, and had only his own original creations to go on blackening— i. e…",
+     "from": 41,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Feldmann",
+     "also": [],
+     "line": "…in this connection, worthy of being handed down to posterity by me save one thing, as to which I do not find a word in my documents, which was told me by Mr. Feldmann, the keeper of the hotel, who was carving at table when it occurred.",
+     "from": 59,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Mr. Von Meyern",
+     "also": [],
+     "line": "“Mr. Von Meyern,” she answered, with her face all glowing red, “was here calling, and told it me himself.",
+     "from": 61,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Mr. Meyern",
+     "also": [],
+     "line": "No wonder Mr. Meyern said ‘Good morning’ to her, learning and all.",
+     "from": 61,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Madame Bouillon",
+     "also": [],
+     "line": "This is why Madame Bouillon’s parties quarrées consisted of three men and only one woman.",
+     "from": 61,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Sophia",
+     "also": [],
+     "line": "Of a sudden, however, Sophia saw her husband run by the window.",
+     "from": 44,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mr. Bærstel",
+     "also": [
+      "Bærstel"
+     ],
+     "line": "At length he arrived, Bærstel by name, a shrivelled and dried-up snail of a man, with a round, shy, listening button-face, all hunger, anxiety, and attention.",
+     "from": 63,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Doctor Jubilant",
+     "also": [],
+     "line": "“I am a Jubilee Doctor, or Doctor Jubilant, and have been so ever since I ceased being a fool.",
+     "from": 63,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Mr. Spœrl",
+     "also": [],
+     "line": "A man of your sense must see that it is as impossible to shave me as to shave the Torso at Rome—where were you thinking of soaping me, Mr. Spœrl?",
+     "from": 63,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Mr. Peisser",
+     "also": [],
+     "line": "‘Another time, Mr. Peisser,’ said I, ‘unless you propose to curl the circumambient air around me, or the hair on my chest, you can put your combs back into your waistcoat pocket.",
+     "from": 63,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Revel",
+     "also": [],
+     "line": "Apoplexy—The President of the Board of Health—The Notary-Public—The last Will and Testament—The Knight’s Move—Revel, the Morning Preacher—The Second Apoplectic Attack.",
+     "from": 25,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Forests",
+     "also": [],
+     "line": "And this has been in some measure attended to by careful Commissioners of Woods and Forests, who have cleared away the forests as much as they could, they being full of late winter.",
+     "from": 64,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Count Palatine",
+     "also": [],
+     "line": "So easy is it for one notary to create another, like a Count Palatine.",
+     "from": 64,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Mr. Kevel",
+     "also": [],
+     "line": "“I did not think it would have been very polite, Mr. Kevel, to mention it before—but the patient’s hearing is a good deal impaired.",
+     "from": 64,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Lavater",
+     "also": [],
+     "line": "…picket after picket, came to see the dead man and speak well of him—for it is not until they make their exit that we applaud men and actors, and we think people are morally beautified by death as Lavater thought they were physically.",
+     "from": 65,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "New Year",
+     "also": [],
+     "line": "Days in Vaduz—Nathalie’s Letter—A New Year’s Wish—Wilderness of Destiny and the Heart.",
+     "from": 28,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Rousseau",
+     "also": [],
+     "line": "The first heroic deed (like the first earned dollar, according to Rousseau) costs more than the next thousand.",
+     "from": 60,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Herr Lochmüller",
+     "also": [],
+     "line": "…would have made of the rebinding of their two folio volumes, so as to involve Herr Lochmüller (the landlord at Gefrees) in the deepest and most diverting embarrassment, which that polite gentleman could by no means have extricated…",
+     "from": 66,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Herr Heimlicher",
+     "also": [],
+     "line": "…weeks past, a ghost, in the likeness of our lamented friend, has pursued the Herr Heimlicher everywhere, who has, in consequence, become so ill and bedridden, that he has taken the Holy Sacrament, and made up his mind to pay over the…",
+     "from": 68,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Mr. Inspector",
+     "also": [],
+     "line": "…path of a morning; for he was the cause of much needless vexation between her and her husband, and she often tells me with pleasure how cleverly you, esteemed Mr. Inspector, often set this dangerous fellow down, and kept him in his place.",
+     "from": 68,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Mr. Education-Counsellor Campe",
+     "also": [],
+     "line": "On the whole, dear Mr. Education-Counsellor Campe, you really should not strike so hard upon your writing-desk with your school birch-rod whenever a solitary she-frog croaks out something or other out of the nearest marsh, which is capable…",
+     "from": 68,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Sir Roger de Coverley",
+     "also": [],
+     "line": "The appointment so named, exists, or lately existed, in Scotland. 11 : The “Grandfather Dance” is equivalent to the English “Sir Roger de Coverley.” 12 : Wilhelm’s ‘Recreations in Natural History.",
+     "from": 69,
+     "from_label": "Chapter 40"
+    }
+   ]
+  }
+ ]
+}

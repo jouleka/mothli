@@ -1,0 +1,320 @@
+{
+ "slug": "a-little-princess",
+ "rank": 170,
+ "built": "2026-11-30",
+ "pg": 146,
+ "title": "A Little Princess: Being the Whole Story of Sara Crewe Now Told for the First Time",
+ "author": "Frances Hodgson Burnett",
+ "blurb": "\"A Little Princess\" by Frances Hodgson Burnett is a children's novel published in 1905. When young Sara Crewe arrives at a London boarding school as a privileged pupil, she wins hearts with her imagination and kindness.",
+ "genres": [
+  "Children’s"
+ ],
+ "minutes": 261,
+ "short": "A Little Princess",
+ "chapters": 15,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Miss Minchin",
+     "also": [
+      "Miss Amelia"
+     ],
+     "line": "If Sara had been a different kind of child, the life she led at Miss Minchin's Select Seminary for the next few years would not have been at all good for her.",
+     "from": 1,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Ermengarde",
+     "also": [],
+     "line": "But the clever little brain told her a great many sensible and true things about herself and her circumstances, and now and then she talked these things over to Ermengarde as time went on.",
+     "from": 1,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lottie",
+     "also": [],
+     "line": "Lottie had been sent to school by a rather flighty young papa who could not imagine what else to do with her.",
+     "from": 1,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lavinia",
+     "also": [],
+     "line": "This was the result of a charitable recollection of having heard Miss Amelia say that Lavinia was growing so fast that she believed it affected her health and temper.",
+     "from": 1,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Captain Crewe",
+     "also": [],
+     "line": "She knew quite well that if Sara wrote to her papa to tell him she was uncomfortable or unhappy, Captain Crewe would remove her at once.",
+     "from": 1,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Musgrave",
+     "also": [],
+     "line": "\"'Dear Sara must come into the drawing room and talk to Mrs. Musgrave about India,'\" mimicked Lavinia, in her most highly flavored imitation of Miss Minchin. \"'Dear Sara must speak French to Lady Pitkin.",
+     "from": 1,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lady Pitkin",
+     "also": [],
+     "line": "\"'Dear Sara must come into the drawing room and talk to Mrs. Musgrave about India,'\" mimicked Lavinia, in her most highly flavored imitation of Miss Minchin. \"'Dear Sara must speak French to Lady Pitkin.",
+     "from": 1,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Legh",
+     "also": [],
+     "line": "This was a new state of affairs for little Miss Legh, who was accustomed, when she screamed, to hear other people protest and implore and command and coax by turns.",
+     "from": 1,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Becky",
+     "also": [],
+     "line": "Becky",
+     "from": 2,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Prince Merman",
+     "also": [],
+     "line": "It was a wonderful story about a princess who was loved by a Prince Merman, and went to live with him in shining caves under the sea.",
+     "from": 2,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mademoiselle Sara",
+     "also": [],
+     "line": "Ah, indeed, Mademoiselle Sara might well ask.",
+     "from": 2,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Jessie",
+     "also": [],
+     "line": "\"There's one thing about Sara Crewe,\" Jessie had enraged her \"best friend\" by saying honestly, \"she's never 'grand' about herself the least bit, and you know she might be, Lavvie.",
+     "from": 1,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Princess Sara",
+     "also": [],
+     "line": "After this, the girls who were jealous of her used to speak of her as \"Princess Sara\" whenever they wished to be particularly disdainful, and those who were fond of her gave her the name among themselves as a term of affection.",
+     "from": 3,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Miss Sara",
+     "also": [],
+     "line": "…heavy it was, and whatsoever the temper of the cook, and the hardness of the work heaped upon her shoulders, she had always the chance of the afternoon to look forward to—the chance that Miss Sara would be able to be in her sitting room.",
+     "from": 3,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Emily",
+     "also": [],
+     "line": "And Emily had been played with, and Emily's own tea service used—the one with cups which held quite a lot of much-sweetened weak tea and had blue flowers on them.",
+     "from": 1,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Barrow",
+     "also": [],
+     "line": "\"Sara,\" she said, \"your papa's solicitor, Mr. Barrow, has called to see Miss Minchin, and, as she must talk to him alone and the refreshments are laid in her parlor, you had all better come and have your feast now, so that my sister can…",
+     "from": 4,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Doll",
+     "also": [],
+     "line": "A manservant followed, carrying the box containing the Last Doll, a housemaid carried a second box, and Becky brought up the rear, carrying a third and wearing a clean apron and a new cap.",
+     "from": 4,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Mrs. Melchisedec",
+     "also": [
+      "Melchisedec"
+     ],
+     "line": "Melchisedec",
+     "from": 6,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Janet",
+     "also": [],
+     "line": "…was so unlike an ordinary street child's voice and her manner was so like the manner of a well-bred little person that Veronica Eustacia (whose real name was Janet) and Rosalind Gladys (who was really called Nora) leaned forward to listen.",
+     "from": 7,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Nora",
+     "also": [],
+     "line": "…was so unlike an ordinary street child's voice and her manner was so like the manner of a well-bred little person that Veronica Eustacia (whose real name was Janet) and Rosalind Gladys (who was really called Nora) leaned forward to listen.",
+     "from": 7,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Donald",
+     "also": [],
+     "line": "\"She wasn't angry,\" said Donald, a trifle dismayed, but still firm.",
+     "from": 7,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "King Alfred",
+     "also": [],
+     "line": "She would not have it; she was quite near her and was so enraged that she actually flew at her and boxed her ears—exactly as the neat-herd's wife had boxed King Alfred's.",
+     "from": 8,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Mr. Carrisford",
+     "also": [
+      "Carrisford"
+     ],
+     "line": "The Indian gentleman's real name was Mr. Carrisford, and Janet told Mr. Carrisford about the encounter with the little-girl-who-was-not-a-beggar.",
+     "from": 9,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Carmichael",
+     "also": [],
+     "line": "\"My dear fellow,\" Mr. Carmichael answered cheerily, \"the sooner you cease tormenting yourself the better it will be for you.",
+     "from": 9,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Madame Pascal",
+     "also": [],
+     "line": "\"If the child at Madame Pascal's school in Paris was the one you are in search of,\" he answered soothingly, \"she would seem to be in the hands of people who can afford to take care of her.",
+     "from": 9,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Montmorency",
+     "also": [],
+     "line": "If there was something else—something even servants did not hear of—she could not help believing that the father of the Large Family knew it—the gentleman she called Mr. Montmorency.",
+     "from": 9,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mrs. Montmorency",
+     "also": [],
+     "line": "Mr. Montmorency went to see him often, and Mrs. Montmorency and all the little Montmorencys went, too, though less often.",
+     "from": 9,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Guy Clarence",
+     "also": [],
+     "line": "Guy Clarence had been affected to tears that very afternoon by the reading of such a story, and he had burned with a desire to find such a poor child and give her a certain sixpence he possessed, and thus provide for her for life.",
+     "from": 7,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Ram Dass",
+     "also": [],
+     "line": "Ram Dass knew him as if he were his child, and Ram Dass he would sometimes obey, but not always.",
+     "from": 8,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Mr. Carrrisford",
+     "also": [],
+     "line": "\"God knows,\" Mr. Carrrisford answered.",
+     "from": 14,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Mrs. Carmichael",
+     "also": [],
+     "line": "It was pretty, comfortable Mrs. Carmichael who explained everything.",
+     "from": 15,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Miss Crewe",
+     "also": [],
+     "line": "The parents of Miss Crewe's fellow-pupils are not likely to refuse her invitations to visit her at her guardian's house.",
+     "from": 15,
+     "from_label": "Chapter 18"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,581 @@
+{
+ "slug": "tales-of-terror-and-mystery",
+ "rank": 104,
+ "built": "2026-11-30",
+ "pg": 537,
+ "title": "Tales of Terror and Mystery",
+ "author": "Arthur Conan Doyle",
+ "blurb": "\"Tales of Terror and Mystery\" by Arthur Conan Doyle is a collection of short stories written during the late 19th century. The book delves into supernatural and mysterious themes, showcasing a range of tales that evoke both intrigue and horror.",
+ "genres": [
+  "Mystery & crime",
+  "Short stories"
+ ],
+ "minutes": 294,
+ "short": "Tales of Terror and Mystery",
+ "chapters": 10,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr. Kennedy",
+     "also": [
+      "Kennedy"
+     ],
+     "line": "The two famous students of Roman remains sat together in Kennedy's comfortable room overlooking the Corso.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Julius Burger",
+     "also": [
+      "Dr. Julius Burger",
+      "Dr. Burger",
+      "Burger"
+     ],
+     "line": "Of a very different type was his companion, Julius Burger.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dacre",
+     "also": [],
+     "line": "Sceptical as I was, there was something impressive in the assurance of Dacre's manner, and my extraordinary surroundings, the huge room with the strange and often sinister objects which were hung round it, struck solemnity into my soul.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "But the singleness of purpose which had brought him to the same high level as the rich and brilliant Englishman, had caused him in everything outside their work to stand infinitely below him.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Mary Saunderson",
+     "also": [
+      "Miss Saunderson"
+     ],
+     "line": "But in this case, as you must be aware, it was a public matter which was the common talk of Rome, so that you are not really doing Miss Mary Saunderson any injury by discussing her case with me.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Master Dreux",
+     "also": [],
+     "line": "…and Tournelles of Parliament, sitting as a court of justice, charged with the murder of Master Dreux d'Aubray, her father, and of her two brothers, MM. d'Aubray, one being civil lieutenant, and the other a counsellor of Parliament.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lady Emily Rood",
+     "also": [],
+     "line": "There was the piquant difficulty of it also, for, as she was the companion of Lady Emily Rood, it was almost impossible to see her alone.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Douglas Stone",
+     "also": [],
+     "line": "But when Douglas Stone became the favourite all doubts as to Lord Sannox's knowledge or ignorance were set for ever at rest.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lord Sannox",
+     "also": [],
+     "line": "It may have been cause or it may have been effect that Lord Sannox looked fifty, though he was but six-and-thirty.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lady Sannox",
+     "also": [],
+     "line": "The relations between Douglas Stone and the notorious Lady Sannox were very well known both among the fashionable circles of which she was a brilliant member, and the scientific bodies which numbered him among their most illustrious…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Turk",
+     "also": [],
+     "line": "The Turk's answer was a singular one.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Marion Dawson",
+     "also": [],
+     "line": "He had at one time been fond of acting, had even rented a theatre in London, and on its boards had first seen Miss Marion Dawson, to whom he had offered his hand, his title, and the third of a county.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Dr. James Hardcastle",
+     "also": [
+      "Dr. Hardcastle"
+     ],
+     "line": "The following narrative was found among the papers of Dr. James Hardcastle, who died of phthisis on February 4th, 1908, at 36, Upper Coventry Flats, South Kensington.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Picton",
+     "also": [],
+     "line": "…he refused to discuss my adventure, saying that it was entirely beyond him, but he gave me the card of a Mr. Picton at Castleton, with the advice that I should instantly go to him and tell him the story exactly as I had done to himself.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Mark Johnson",
+     "also": [],
+     "line": "There is a Dr. Mark Johnson who practices some few miles away, to whom I had a note of recommendation from Professor Saunderson.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Johnson",
+     "also": [],
+     "line": "After all, now that I am cooler, I can afford to admit that I have been no more sympathetic to Armitage than Dr. Johnson has been to me.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Allerton",
+     "also": [],
+     "line": "Two of Miss Allerton's, one of old Pearson's of the Cat Walk, and one of Mrs. Moulton's.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Moulton",
+     "also": [],
+     "line": "Two of Miss Allerton's, one of old Pearson's of the Cat Walk, and one of Mrs. Moulton's.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Lord Southerton",
+     "also": [],
+     "line": "…a good, sanguine, easy-going man, had such confidence in the wealth and benevolence of his bachelor elder brother, Lord Southerton, that he took it for granted that I, his only son, would never be called upon to earn a living for myself.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Summers",
+     "also": [],
+     "line": "It was not a very welcome permission to me, for I feared that it would be the signal for an inrush of creditors; but it was Summers, my lawyer, who first took advantage of it.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Everard",
+     "also": [],
+     "line": "Mr. Everard King, my unknown cousin, was standing in person upon the steps of his house, for he had seen us in the distance, and guessed that it was I.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. King",
+     "also": [],
+     "line": "Mrs. King's sallow face and forbidding eyes had become more and more hateful to me.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Cousin Marshall",
+     "also": [],
+     "line": "I am delighted to make your acquaintance, Cousin Marshall, and I take it as a great compliment that you should honour this sleepy little country place with your presence.\"",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Everard",
+     "also": [],
+     "line": "The curious aversion which Mrs. Everard King had conceived towards me was so strong, that her manner at breakfast was almost offensive.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Marshall",
+     "also": [],
+     "line": "\"My husband has asked me to apologize to you, Mr. Marshall King,\" said she, standing with downcast eyes before me.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Monsieur Caratal",
+     "also": [
+      "Monsieur Louis Caratal"
+     ],
+     "line": "Monsieur Caratal was shown up to Mr. Bland's office, while his companion remained outside.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "James McPherson",
+     "also": [
+      "Mrs. McPherson",
+      "McPherson"
+     ],
+     "line": "This was nothing less than the receipt by Mrs. McPherson of a letter from her husband, James McPherson, who had been the guard on the missing train.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Bland",
+     "also": [
+      "Mr. James Bland"
+     ],
+     "line": "On the 3rd of June, 1890, a gentleman, who gave his name as Monsieur Louis Caratal, desired an interview with Mr. James Bland, the superintendent of the London and West Coast Central Station in Liverpool.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Potter Hood",
+     "also": [
+      "Mr. Hood"
+     ],
+     "line": "Mr. Bland struck the electric bell, summoned Mr. Potter Hood, the traffic manager, and had the matter arranged in five minutes.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Horace Moore",
+     "also": [
+      "Mr. Moore"
+     ],
+     "line": "This was a Mr. Horace Moore, a gentlemanly man of military appearance, who alleged that the sudden serious illness of his wife in London made it absolutely imperative that he should not lose an instant in starting upon the journey.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Inspector Collins",
+     "also": [],
+     "line": "Mr. Bland, accompanied by Inspector Collins, the senior detective officer in the service of the company, went down to Kenyon Junction the same evening, and their research lasted throughout the following day, but was attended with purely…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Lord Linchmere",
+     "also": [],
+     "line": "\"Lord Linchmere will see you at once in the library.\"",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Thomas Rossiter",
+     "also": [
+      "Sir Thomas"
+     ],
+     "line": "Sir Thomas Rossiter—he was the greatest authority upon the subject in the world.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Dr. Hamilton",
+     "also": [],
+     "line": "\"Dr. Hamilton is the very man for our purpose, Evelyn,\" said Lord Linchmere.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Lady Rossiter",
+     "also": [],
+     "line": "I may tell you that we are acting—I say 'we,' because my sister, Lady Rossiter, takes the same view as myself—with the one object of preventing anything in the nature of a family scandal.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Sparrow MacCoy",
+     "also": [
+      "Mister Sparrow MacCoy",
+      "MacCoy"
+     ],
+     "line": "He had formed a friendship with Sparrow MacCoy, who was at the head of his profession as a bunco-steerer, green goodsman and general rascal.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Edward",
+     "also": [],
+     "line": "There were only two sons: myself, James, and my brother, Edward.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "John Palmer",
+     "also": [],
+     "line": "They walked swiftly down the line of carriages, glancing in at the windows, until the guard, John Palmer, overtook them.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Inspector Vane",
+     "also": [],
+     "line": "Then, on the arrival of Inspector Vane, of Scotland Yard, and of Mr. Henderson, a detective in the service of the railway company, an exhaustive inquiry was made into all the circumstances.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Henderson",
+     "also": [],
+     "line": "Then, on the arrival of Inspector Vane, of Scotland Yard, and of Mr. Henderson, a detective in the service of the railway company, an exhaustive inquiry was made into all the circumstances.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Sir John",
+     "also": [],
+     "line": "Sir John was a widower—his wife had died three years before—and he had been left with these two lads aged eight and ten, and one dear little girl of seven.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Sir John Bollamore",
+     "also": [],
+     "line": "It was in the middle of this country, not very far from Evesham, that Sir John Bollamore lived in the old ancestral home of Thorpe Place, and thither it was that I came to teach his two little sons.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mrs. Stevens",
+     "also": [],
+     "line": "It was some time before I came to know anything about the circumstances of Sir John Bollamore's life, for Mrs. Stevens, the housekeeper, and Mr. Richards, the land-steward, were too loyal to talk easily of their employer's affairs.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Colmore",
+     "also": [],
+     "line": "If you had seen 'is eyes, Mr. Colmore, sir.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Witherton",
+     "also": [],
+     "line": "Miss Witherton, who is now my wife, was governess to this little girl.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Richards",
+     "also": [],
+     "line": "It was some time before I came to know anything about the circumstances of Sir John Bollamore's life, for Mrs. Stevens, the housekeeper, and Mr. Richards, the land-steward, were too loyal to talk easily of their employer's affairs.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mrs. Brown",
+     "also": [],
+     "line": "Sir John Bollamore's wrath was enduring as well as fiery, for from that day Mrs. Brown, the charwoman, vanished from our ken, and Thorpe Place knew her no more.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mrs. Colmore",
+     "also": [],
+     "line": "…who was at that time four-and-twenty and as pretty—well, as pretty as Mrs. Colmore is now—myself, Frank Colmore, aged thirty, Mrs. Stevens, the housekeeper, a dry, silent woman, and Mr. Richards, a tall military-looking man, who…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Master Percy",
+     "also": [],
+     "line": "The immediate cause of this was no less than the falling of Master Percy, the youngest of my pupils, into the mill-race, with imminent danger both to his life and to mine, since I had to risk myself in order to save him.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Dr. Lana",
+     "also": [
+      "Dr. Aloysius Lana",
+      "Doctor Lana"
+     ],
+     "line": "…had been in the hands of Edward Rowe, the son of Sir William Rowe, the Liverpool consultant, but he had not inherited the talents of his father, and Dr. Lana, with his advantages of presence and of manner, soon beat him out of the field.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Miss Morton",
+     "also": [],
+     "line": "Miss Morton was a young lady who was well known upon the country-side, her father, James Haldane Morton, having been the Squire of Bishop's Crossing.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Humphrey",
+     "also": [],
+     "line": "…the counsel for the prosecution, had marshalled his facts with his usual skill, and as the day wore on, it became more and more evident how difficult was the task which Mr. Humphrey, who had been retained for the defence, had before him.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mrs. Madding",
+     "also": [],
+     "line": "This late visitor was Mrs. Madding, the wife of the village grocer, who was dangerously ill of typhoid fever.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Arthur Morton",
+     "also": [
+      "Mr. Arthur Morton"
+     ],
+     "line": "Both her parents were, however, dead, and she lived with her only brother, Arthur Morton, who had inherited the family estate.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Porlock Carr",
+     "also": [],
+     "line": "Mr. Porlock Carr, the counsel for the prosecution, had marshalled his facts with his usual skill, and as the day wore on, it became more and more evident how difficult was the task which Mr. Humphrey, who had been retained for the defence…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Miss Frances Morton",
+     "also": [],
+     "line": "Considerable sensation was caused in the crowded court when the first witness called for the defence proved to be Miss Frances Morton, the sister of the prisoner.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Ernest",
+     "also": [],
+     "line": "\"I had, as I have said, a twin brother named Ernest, whose resemblance to me was so great that even when we were together people could see no difference between us.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir William Rowe",
+     "also": [],
+     "line": "The practice of that district had been in the hands of Edward Rowe, the son of Sir William Rowe, the Liverpool consultant, but he had not inherited the talents of his father, and Dr. Lana, with his advantages of presence and of manner…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Lord Belton",
+     "also": [],
+     "line": "James Lowry, the second son of Lord Belton, was the means of introducing him to county society, where he became a favourite through the charm of his conversation and the elegance of his manners.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Bankley",
+     "also": [],
+     "line": "In a small village the postmaster is also in a position to be the gossip-master, and Mr. Bankley, of Bishop's Crossing, had many of the secrets of his neighbours in his possession.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Rev. Stephen Johnson",
+     "also": [],
+     "line": "\"A marriage was solemnized upon September 19th, by the Rev. Stephen Johnson, at the parish church of Bishop's Crossing, between Aloysius Xavier Lana, son of Don Alfredo Lana, formerly Foreign Minister of the Argentine Republic, and Frances…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Ward Mortimer",
+     "also": [
+      "Mortimer",
+      "Mr. Ward Mortimer",
+      "Mr. Mortimer"
+     ],
+     "line": "He and his daughter left the comfortable suite of rooms which had formed his official residence in connection with the museum, and my friend, Mortimer, who was a bachelor, took up his quarters there.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Professor Andreas",
+     "also": [
+      "Rev. David Andreas",
+      "Miss Andreas"
+     ],
+     "line": "Professor Andreas was a profound scholar and a man of European reputation.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Mr. Jackson",
+     "also": [
+      "Jackson"
+     ],
+     "line": "\"This is no novelty to an expert like yourself, Mr. Mortimer,\" said he; \"but I daresay that your friend, Mr. Jackson, will be interested to see it.\"",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Captain Wilson",
+     "also": [],
+     "line": "The Professor's beautiful daughter and a young man, Captain Wilson, who was, as I understood, soon to be her husband, accompanied us in our inspection.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Mr. Purvis",
+     "also": [],
+     "line": "…his directions, but I found when I arrived that he had already returned with a police inspector, and another elderly gentleman, who proved to be Mr. Purvis, one of the partners of Morson and Company, the well-known diamond merchants.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  }
+ ]
+}

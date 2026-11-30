@@ -1,0 +1,526 @@
+{
+ "slug": "around-the-world-in-eighty-days",
+ "rank": 84,
+ "built": "2026-11-30",
+ "pg": 103,
+ "title": "Around the World in Eighty Days",
+ "author": "Jules Verne",
+ "blurb": "\"Around the World in Eighty Days\" by Jules Verne is an adventure novel published in 1872. When London gentleman Phileas Fogg wagers half his fortune that he can circle the globe in eighty days, he embarks on a race against time with his French valet Passepartout.",
+ "genres": [
+  "Classics",
+  "Adventure"
+ ],
+ "minutes": 269,
+ "short": "Around the World in Eighty Days",
+ "chapters": 37,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Phileas Fogg",
+     "also": [
+      "Monsieur Phileas Fogg",
+      "Mr. Phileas Fogg",
+      "Mr. Fogg"
+     ],
+     "line": "Certainly an Englishman, it was more doubtful whether Phileas Fogg was a Londoner.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Passepartout",
+     "also": [],
+     "line": "…out of place, and hearing that Monsieur Phileas Fogg was the most exact and settled gentleman in the United Kingdom, I have come to monsieur in the hope of living with him a tranquil life, and forgetting even the name of Passepartout.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Byron",
+     "also": [],
+     "line": "People said that he resembled Byron—at least that his head was Byronic; but he was a bearded, tranquil Byron, who might live on a thousand years without growing old.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Madame Tussaud",
+     "also": [],
+     "line": "“Faith,” muttered Passepartout, somewhat flurried, “I’ve seen people at Madame Tussaud’s as lively as my new master!”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lord Longferry",
+     "also": [],
+     "line": "His last master, young Lord Longferry, Member of Parliament, after passing his nights in the Haymarket taverns, was too often brought home in the morning on policemen’s shoulders.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Andrew Stuart",
+     "also": [
+      "Mr. Stuart",
+      "Stuart"
+     ],
+     "line": "They were Mr. Fogg’s usual partners at whist: Andrew Stuart, an engineer; John Sullivan and Samuel Fallentin, bankers; Thomas Flanagan, a brewer; and Gauthier Ralph, one of the Directors of the Bank of England—all rich and highly…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Gauthier Ralph",
+     "also": [
+      "Ralph"
+     ],
+     "line": "…John Sullivan and Samuel Fallentin, bankers; Thomas Flanagan, a brewer; and Gauthier Ralph, one of the Directors of the Bank of England—all rich and highly respectable personages, even in a club which comprises the princes of English…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Samuel Fallentin",
+     "also": [
+      "Fallentin"
+     ],
+     "line": "Stuart and Flanagan played together, while Phileas Fogg had Fallentin for his partner.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Thomas Flanagan",
+     "also": [],
+     "line": "…Andrew Stuart, an engineer; John Sullivan and Samuel Fallentin, bankers; Thomas Flanagan, a brewer; and Gauthier Ralph, one of the Directors of the Bank of England—all rich and highly respectable personages, even in a club which…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "John Sullivan",
+     "also": [
+      "Sullivan"
+     ],
+     "line": "They were Mr. Fogg’s usual partners at whist: Andrew Stuart, an engineer; John Sullivan and Samuel Fallentin, bankers; Thomas Flanagan, a brewer; and Gauthier Ralph, one of the Directors of the Bank of England—all rich and highly…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Daily Telegraph",
+     "also": [],
+     "line": "There were real grounds for supposing, as the Daily Telegraph said, that the thief did not belong to a professional band.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "General Guide",
+     "also": [],
+     "line": "Under his arm might have been observed a red-bound copy of Bradshaw’s Continental Railway Steam Transit and General Guide, with its timetables showing the arrival and departure of steamers and railways.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Lord Albemarle",
+     "also": [],
+     "line": "Lord Albemarle, an elderly paralytic gentleman, was now the only advocate of Phileas Fogg left.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Suez",
+     "also": [],
+     "line": "…robbery was discovered, picked detectives hastened off to Liverpool, Glasgow, Havre, Suez, Brindisi, New York, and other ports, inspired by the proffered reward of two thousand pounds, and five per cent. on the sum that might be recovered.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Fix",
+     "also": [],
+     "line": "Have patience, Mr. Fix; she will not be late.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "M. Lesseps",
+     "also": [],
+     "line": "Two men were promenading up and down the wharves, among the crowd of natives and strangers who were sojourning at this once straggling village—now, thanks to the enterprise of M. Lesseps, a fast-growing town.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Monsieur Fix",
+     "also": [],
+     "line": "“Monsieur Fix,” resumed Passepartout, “I’m charmed to find you on board.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Englishmen",
+     "also": [],
+     "line": "He sat down quietly to breakfast in his cabin, never once thinking of inspecting the town, being one of those Englishmen who are wont to see foreign countries through the eyes of their domestics.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Rev. Decimus Smith",
+     "also": [],
+     "line": "A tax-collector, on the way to his post at Goa; the Rev. Decimus Smith, returning to his parish at Bombay; and a brigadier-general of the English army, who was about to rejoin his brigade at Benares, made up the party, and, with Mr. Fogg…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Sir Francis",
+     "also": [
+      "Sir Francis Cromarty"
+     ],
+     "line": "Sir Francis was a tall, fair man of fifty, who had greatly distinguished himself in the last Sepoy revolt.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Parsee",
+     "also": [],
+     "line": "At last, having seen the Parsee carnival wind away in the distance, he was turning his steps towards the station, when he happened to espy the splendid pagoda on Malabar Hill, and was seized with an irresistible desire to see its interior.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "It takes particular care that the religious customs of the Indians should be respected, and if your servant were caught—”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Kiouni",
+     "also": [],
+     "line": "Kiouni—this was the name of the beast—could doubtless travel rapidly for a long time, and, in default of any other means of conveyance, Mr. Fogg resolved to hire him.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Aouda",
+     "also": [],
+     "line": "He told Phileas Fogg that, should Aouda remain in India, she would inevitably fall again into the hands of her executioners.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Lord Cornwallis",
+     "also": [],
+     "line": "…of Behar; or Ghazipur and its famous rose-water factories; or the tomb of Lord Cornwallis, rising on the left bank of the Ganges; the fortified town of Buxar, or Patna, a large manufacturing and trading-place, where is held the…",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Judge Obadiah",
+     "also": [],
+     "line": "Immediately after, Judge Obadiah, a fat, round man, followed by the clerk, entered.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Europeans",
+     "also": [],
+     "line": "It was evidently a court-room, and a crowd of Europeans and natives already occupied the rear of the apartment.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Oysterpuff",
+     "also": [],
+     "line": "“My dear Mr. Oysterpuff, how can a judge give a wise sentence in a clerk’s wig?”",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Sir Jametsee Jeejeebhoy",
+     "also": [],
+     "line": "Many of the Parsee merchants have made great fortunes there by dealing in cotton; and one of them, Sir Jametsee Jeejeebhoy, was made a baronet by the English government.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Jeejeeh",
+     "also": [],
+     "line": "Aouda was a relative of this great man, and it was his cousin, Jeejeeh, whom she hoped to join at Hong Kong.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "“The servant seems to me less mysterious than the master; besides, he’s a Frenchman, and can’t help talking.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "John Bunsby",
+     "also": [],
+     "line": "The crew of the “Tankadere” was composed of John Bunsby, the master, and four hardy mariners, who were familiar with the Chinese seas.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Japanese",
+     "also": [],
+     "line": "Phileas Fogg hoped to accomplish the journey in six days, so as to be in time for the steamer which would leave on the 6th of November for Yokohama, the principal Japanese port.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Batulcar",
+     "also": [],
+     "line": "Passepartout entered and asked for Mr. Batulcar, who straightway appeared in person.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Americans",
+     "also": [],
+     "line": "There was a full complement of passengers on board, among them English, many Americans, a large number of coolies on their way to California, and several East Indian officers, who were spending their vacation in making the tour of the…",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "General Grant",
+     "also": [],
+     "line": "The steamer which was about to depart from Yokohama to San Francisco belonged to the Pacific Mail Steamship Company, and was named the “General Grant.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Colonel Proctor",
+     "also": [
+      "Colonel Stamp Proctor"
+     ],
+     "line": "As he was getting in, Mr. Fogg said to Fix, “You have not seen this Colonel Proctor again?”",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mr. Camerfield",
+     "also": [],
+     "line": "“At least, there are two champions in presence of each other, the Honourable Mr. Camerfield and the Honourable Mr. Mandiboy.”",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mr. Mandiboy",
+     "also": [],
+     "line": "“At least, there are two champions in presence of each other, the Honourable Mr. Camerfield and the Honourable Mr. Mandiboy.”",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Congress",
+     "also": [],
+     "line": "It was in 1862 that, in spite of the Southern Members of Congress, who wished a more southerly route, it was decided to lay the road between the forty-first and forty-second parallels.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Mormon",
+     "also": [],
+     "line": "…words with his loud voice and frequent gestures, he related the history of the Mormons from Biblical times: how that, in Israel, a Mormon prophet of the tribe of Joseph published the annals of the new religion, and bequeathed them to his…",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Utah",
+     "also": [],
+     "line": "It was eight o’clock when the train passed through the defiles of the Humboldt Range, and half-past nine when it penetrated Utah, the region of the Great Salt Lake, the singular colony of the Mormons.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Elder William Hitch",
+     "also": [
+      "Elder"
+     ],
+     "line": "At the appointed hour Elder William Hitch rose, and, in an irritated voice, as if he had already been contradicted, said, “I tell you that Joe Smith is a martyr, that his brother Hiram is a martyr, and that the persecutions of the United…",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Forster",
+     "also": [],
+     "line": "…that he could not avoid telling his master what had occurred, and, with hanging head, he was turning towards the car, when the engineer, a true Yankee, named Forster called out, “Gentlemen, perhaps there is a way, after all, to get over.”",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "General Dodge",
+     "also": [],
+     "line": "It was here that the Union Pacific Railroad was inaugurated on the 23rd of October, 1867, by the chief engineer, General Dodge.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Mudge",
+     "also": [],
+     "line": "The snow had hardened, and Mudge was very confident of being able to transport Mr. Fogg in a few hours to Omaha.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Andrew Speedy",
+     "also": [
+      "Captain Speedy"
+     ],
+     "line": "Captain Speedy began to scratch his head.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Reverend Samuel Wilson",
+     "also": [],
+     "line": "Mr. Fogg asked him if it was not too late to notify the Reverend Samuel Wilson, of Marylebone parish, that evening.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    }
+   ]
+  }
+ ]
+}

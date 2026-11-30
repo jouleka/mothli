@@ -1,0 +1,299 @@
+{
+ "slug": "the-thing-in-the-woods",
+ "rank": 249,
+ "built": "2026-11-30",
+ "pg": 76059,
+ "title": "The Thing in the Woods",
+ "author": "Harper Williams",
+ "blurb": "\"The Thing in the Woods\" by Harper Williams is a novel written in the early 20th century. The story centers on Dr. Haverill, a young physician from the city who takes up a temporary medical practice in a secluded Pennsylvanian community.",
+ "genres": [
+  "Mystery & crime",
+  "Horror & gothic"
+ ],
+ "minutes": 242,
+ "short": "The Thing in the Woods",
+ "chapters": 18,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Miss Lessing",
+     "also": [
+      "Lessing",
+      "Mr. Lessing"
+     ],
+     "line": "When I reached the bungalow I found Lessing himself on the porch.",
+     "from": 1,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Doctor Lennox",
+     "also": [
+      "Lennox"
+     ],
+     "line": "Lennox, or someone, had been chattering; that was clear.",
+     "from": 1,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mrs. Searle",
+     "also": [],
+     "line": "A light covered wagon, such as hucksters use, was outside the gate when I got back, and a man, who had evidently been bargaining with Mrs. Searle at the back door, came round and climbed into it.",
+     "from": 1,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Doctor Haverill",
+     "also": [],
+     "line": "Do you take sugar, Doctor Haverill?\"",
+     "from": 1,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Johnson",
+     "also": [],
+     "line": "\"Well, give me some stamps, Mr. Johnson.",
+     "from": 1,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Doctor Haverhill",
+     "also": [],
+     "line": "I don't know if my sister has explained to you, Doctor Haverhill, that we are a boycotted household?",
+     "from": 2,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Doctor Herrick",
+     "also": [],
+     "line": "Doctor Herrick was rather against it from the first, but I know he used to be there.",
+     "from": 4,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Aaron",
+     "also": [],
+     "line": "\"There was two half-brothers, Jake an' Aaron, both livin' over near the Bend.",
+     "from": 1,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mister Menning",
+     "also": [],
+     "line": "\"'S Mister Menning's.\"",
+     "from": 6,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mrs. Nevill",
+     "also": [],
+     "line": "\"Aren't you Mrs. Nevill's little girl, from the Bend?\"",
+     "from": 6,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Rebecca",
+     "also": [],
+     "line": "Yesterday, as I have said, was rainy, and Rebecca had expected her sweetheart at the house.",
+     "from": 7,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Sliefer",
+     "also": [],
+     "line": "I pulled Bess up, and by the time the woman came pantingly abreast of us I recognized her for Mrs. Sliefer, who lived in the first farm-house beyond the Bend, past the cross roads.",
+     "from": 7,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Sliefer",
+     "also": [],
+     "line": "Rebecca's sweetheart had meantime arrived, and being a strong-minded young man had at once induced Mr. Sliefer to set out with him, armed with a stout cudgel and the farmer's shotgun, to investigate.",
+     "from": 7,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Mr. Crowfoot",
+     "also": [
+      "Crowfoot"
+     ],
+     "line": "\"I want to introduce Mr. Crowfoot,\" Herrick said, with a gesture which had an effect of herding the mild little man up to the porch step as he might have herded some curious and inoffensive zoological specimen.",
+     "from": 8,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mr. Herrick",
+     "also": [],
+     "line": "\"I'd be glad for the mare to be home, and Mr. Herrick and I can walk over, later.",
+     "from": 10,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Freeman",
+     "also": [],
+     "line": "Crowfoot was staying at the Sliefers', in the same house with Freeman's sweetheart, and where a young woman like Rebecca is concerned there is always a possibility of misunderstandings; but the idea of little Crowfoot playing the rustic…",
+     "from": 11,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Haskell",
+     "also": [],
+     "line": "One was Mr. Haskell, whom I think we may dismiss immediately.",
+     "from": 11,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Mr. Keary",
+     "also": [],
+     "line": "Haverill, this is Mr. Keary, the county sheriff, and Inspector McWade.\"",
+     "from": 12,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Inspector McWade",
+     "also": [],
+     "line": "Haverill, this is Mr. Keary, the county sheriff, and Inspector McWade.\"",
+     "from": 12,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Jackson",
+     "also": [],
+     "line": "Get your job through, Jackson, bring the car on to the top of the hill and wait for us there, along the road.",
+     "from": 13,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Paddy",
+     "also": [],
+     "line": "Paddy was an old sinner if there ever lived one, but now, along in the green seventies, he confined himself to the cultivation of religion and the smoking of a particularly vile corncob pipe.",
+     "from": 6,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss Mennin",
+     "also": [],
+     "line": "We got Miss Mennin' out.",
+     "from": 13,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Jakey",
+     "also": [],
+     "line": "He's a good chapel member, and he's done a lot better in the business since Jakey's out of it.",
+     "from": 1,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Dick",
+     "also": [],
+     "line": "\"Carry that dish in without spilling it, Dick, and don't talk nonsense!\"",
+     "from": 2,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mrs. Menning",
+     "also": [],
+     "line": "\"It's old Mrs. Menning,\" Mary said.",
+     "from": 15,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Lord Thingummy",
+     "also": [],
+     "line": "Can't you imagine this the deserted moat, with the ruined castle of Lord Thingummy in the background?",
+     "from": 15,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Goldstein",
+     "also": [],
+     "line": "His mother, when we first hear of her, was employed with a travelling show, owned by a German Jew called Goldstein, a sort of fourth rate circus that used to do one-night stands in the small towns and villages.",
+     "from": 16,
+     "from_label": "Chapter XX"
+    }
+   ]
+  }
+ ]
+}

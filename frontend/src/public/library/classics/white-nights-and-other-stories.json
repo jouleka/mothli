@@ -1,0 +1,374 @@
+{
+ "slug": "white-nights-and-other-stories",
+ "rank": 81,
+ "built": "2026-11-30",
+ "pg": 36034,
+ "title": "White Nights, and Other Stories",
+ "author": "Fyodor Dostoyevsky",
+ "blurb": "\"White Nights and Other Stories\" by Fyodor Dostoyevsky is a collection of short stories written in the mid-19th century. The title story, \"White Nights,\" revolves around an unnamed narrator who leads a solitary life in St.",
+ "genres": [
+  "Short stories"
+ ],
+ "minutes": 455,
+ "short": "White Nights, and Other Stories",
+ "chapters": 9,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Nastenka",
+     "also": [],
+     "line": "\"'Listen,' he began, 'listen, Nastenka, I can't do anything; I am a poor man, for I have nothing, not even a decent berth.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Matrona",
+     "also": [],
+     "line": "\"Matrona is a good woman, but she has one fault: she has no imagination, Nastenka, absolutely none; but that doesn't matter.\"",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Unapproachable",
+     "also": [],
+     "line": "But all the same, Mr. Unapproachable, you cannot blame me for being so simple; I tell you everything, everything, whatever foolish thought comes into my head.\"",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Heine",
+     "also": [],
+     "line": "I will observe, in parenthesis, that Heine says that a true autobiography is almost an impossibility, and that man is bound to lie about himself.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Anaevsky",
+     "also": [],
+     "line": "With good reason Mr. Anaevsky testifies of it that some say that it is the work of man's hands, while others maintain that it has been created by nature herself.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Monsieur Zverkov",
+     "also": [
+      "Zverkov",
+      "Mr. Lieutenant Zverkov",
+      "Mr. Zverkov"
+     ],
+     "line": "They were engaged in warm and earnest conversation about a farewell dinner which they wanted to arrange for the next day to a comrade of theirs called Zverkov, an officer in the army, who was going away to a distant province.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Simonov",
+     "also": [],
+     "line": "I had however one other acquaintance of a sort, Simonov, who was an old schoolfellow.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Ferfitchkin",
+     "also": [
+      "Ferfitchkin"
+     ],
+     "line": "Of Simonov's two visitors, one was Ferfitchkin, a Russianized German—a little fellow with the face of a monkey, a blockhead who was always deriding every one, a very bitter enemy of mine from our days in the lower forms—a vulgar, impudent…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Trudolyubov",
+     "also": [
+      "Trudolyubov"
+     ],
+     "line": "Simonov's other visitor, Trudolyubov, was a person in no way remarkable—a tall young fellow, in the army, with a cold face, fairly honest, though he worshipped success of every sort, and was only capable of thinking of promotion.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Apollon",
+     "also": [],
+     "line": "All I had was nine roubles, I had to give seven of that to my servant, Apollon, for his monthly wages.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Uncle Pyotr Ivanitchs",
+     "also": [],
+     "line": "…and critics of that day, always on the look out for Kostanzhoglos and Uncle Pyotr Ivanitchs and foolishly accepting them as our ideal; they have slandered our romantics, taking them for the same transcendental sort as in Germany…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lieutenant Pirogov",
+     "also": [],
+     "line": "But no, he was one of those gentlemen (alas, long extinct!) who preferred fighting with cues or, like Gogol's Lieutenant Pirogov, appealing to the police.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Prince Kolya",
+     "also": [],
+     "line": "…lady whom he had at last led on to declaring her love (of course, he was lying like a horse), and how he had been helped in this affair by an intimate friend of his, a Prince Kolya, an officer in the hussars, who had three thousand serfs.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Vasya",
+     "also": [],
+     "line": "He saw that Vasya had on his very best trousers and a very clean shirt front.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Arkady Ivanovitch",
+     "also": [
+      "Arkady"
+     ],
+     "line": "Arkady Ivanovitch, who was lying on the bed, woke up and looked at his friend with half-closed eyes.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Arkasha",
+     "also": [],
+     "line": "\"Arkasha, you are not asleep?\"",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Madame Leroux",
+     "also": [],
+     "line": "\"At the corner here, brother, is Madame Leroux's, a wonderful shop.\"",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Shumkov",
+     "also": [],
+     "line": "Meanwhile, Shumkov had lighted a candle, and Arkady Ivanovitch guessed immediately that his friend was intending to wake him accidentally.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Nefedevitch",
+     "also": [],
+     "line": "Here Nefedevitch smiled and winked slyly at Vasya, though with a certain timidity, not knowing how Vasya would take it.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Master Bridegroom",
+     "also": [],
+     "line": "\"I'll put you in your swaddling clothes, Master Bridegroom,\" he kept saying.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Yulian Mastakovitch",
+     "also": [],
+     "line": "And Yulian Mastakovitch?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lizanka",
+     "also": [],
+     "line": "Lizanka fell on her knees before her, I did the same ... well, she gave us her blessing.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mavra",
+     "also": [],
+     "line": "Mavra was busy getting the samovar ready in the kitchen.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Liza",
+     "also": [],
+     "line": "\"Liza,\" she answered almost in a whisper, but somehow far from graciously, and she turned her eyes away.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Fedosey Nikolaitch",
+     "also": [],
+     "line": "I can tell you a good story about Fedosey Nikolaitch!",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Petersburg",
+     "also": [],
+     "line": "…quarter of the amount which falls to the lot of a cultivated man of our unhappy nineteenth century, especially one who has the fatal ill-luck to inhabit Petersburg, the most theoretical and intentional town on the whole terrestrial globe.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Osip Mihalitch",
+     "also": [],
+     "line": "\"All right,\" said Osip Mihalitch, a little taken aback.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Madame Polzunkov",
+     "also": [],
+     "line": "\"I confess I should like to see Madame Polzunkov.\"",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Petya",
+     "also": [],
+     "line": "Even Petya, little Petya, though he could not quite understand what had happened to dear Vasya, went into a corner, hid his face in his little hands, and sobbed in the fullness of his childish heart.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mashenka",
+     "also": [],
+     "line": "He cried, his good lady cried, Mashenka cried ... there was a flaxen-headed creature there, she cried too....",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Monsieur Polzunkov",
+     "also": [],
+     "line": "\"Excuse me, Monsieur Polzunkov.\"",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Mr. Prohartchin",
+     "also": [],
+     "line": "All this had happened at Peski, where Ustinya Fyodorovna only had three lodgers, of whom, when she moved into a new flat and set up on a larger scale, letting to about a dozen new boarders, Mr. Prohartchin was the only one who remained.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Tancred",
+     "also": [],
+     "line": "Tancred, my boy, there's no one here fit for you!",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Semyon Ivanovitch",
+     "also": [],
+     "line": "Semyon Ivanovitch had become her favourite from the day when a retired, or, perhaps more correctly speaking, discharged clerk, with a weakness for strong drink, was carried to his last resting-place in Volkovo.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Zimoveykin",
+     "also": [
+      "Zimoveykin"
+     ],
+     "line": "After finishing his story, in the course of which Mr. Zimoveykin more than once kissed his sullen and unshaven friend Remnev, he bowed down to all in the room in turn, not forgetting Avdotya the servant, called them all his benefactors…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mark Ivanovitch",
+     "also": [],
+     "line": "Mark Ivanovitch, who was an intelligent person, formally undertook Semyon Ivanovitch's defence, and declared in rather happy and flowery language that Prohartchin was an elderly and respectable man, who had long, long ago passed the age of…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Zinovy Prokofyevitch",
+     "also": [],
+     "line": "…then Prepolovenko, also a nice and modest person; then there was a certain Zinovy Prokofyevitch, whose object in life was to get into aristocratic society; then there was Okeanov, the copying clerk, who had in his time almost wrested…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Okeanov",
+     "also": [
+      "Okeanov"
+     ],
+     "line": "…whose object in life was to get into aristocratic society; then there was Okeanov, the copying clerk, who had in his time almost wrested the distinction of prime favourite from Semyon Ivanovitch; then another copying clerk called…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Yaroslav Ilyitch",
+     "also": [],
+     "line": "…Zimoveykin were handed over to the custody of the proper functionaries), by Yaroslav Ilyitch, who questioned some one, adroitly took possession of the box, which the landlady was already trying to open, put the boots back in their…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Remnev",
+     "also": [],
+     "line": "…that he recognized Zimoveykin, and that Zimoveykin began waking his old friend Remnev just beside him, that they talked for a long time in a whisper; then Zimoveykin went away and could be heard trying to unlock the door into the kitchen.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Demid Vassilyevitch",
+     "also": [],
+     "line": "…truth at last to such a pitch as to venture, on two occasions, to inquire of Demid Vassilyevitch himself concerning the credibility of the strange rumours that reached him daily by dozens, and if we say nothing here of the consequence…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mademoiselle Katerina",
+     "also": [],
+     "line": "…all the other puppets, selling his soul to the devil, and who at last ends his existence, till the next performance, in the same box with the devil, the negroes, the Pierrot, and Mademoiselle Katerina with her fortunate lover, the captain.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  }
+ ]
+}

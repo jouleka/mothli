@@ -1,0 +1,474 @@
+{
+ "slug": "the-lady-with-the-dog-and-other-stories",
+ "rank": 155,
+ "built": "2026-11-30",
+ "pg": 13415,
+ "title": "The Lady with the Dog and Other Stories",
+ "author": "Anton Pavlovich Chekhov",
+ "blurb": "\"The Lady with the Dog and Other Stories\" by Anton Pavlovich Chekhov is a collection of short stories written during the late 19th century.",
+ "genres": [
+  "Short stories"
+ ],
+ "minutes": 282,
+ "short": "The Lady with the Dog and Other Stories",
+ "chapters": 41,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Gurov",
+     "also": [],
+     "line": "\"If she is here alone without a husband or friends, it wouldn't be amiss to make her acquaintance,\" Gurov reflected.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Anna Sergeyevna",
+     "also": [],
+     "line": "And Gurov learnt, too, that she was called Anna Sergeyevna.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Governor",
+     "also": [],
+     "line": "…before the beginning of the performance, with their hands behind them; in the Governor's box the Governor's daughter, wearing a boa, was sitting in the front seat, while the Governor himself lurked modestly behind the curtain with only…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Korolyov",
+     "also": [],
+     "line": "And the Professor did not go himself, but sent instead his assistant, Korolyov.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Liza",
+     "also": [],
+     "line": "Lyalikov, Liza's father, had a low forehead and a self-satisfied expression; his uniform sat like a sack on his bulky plebeian figure; on his breast was a medal and a Red Cross Badge.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Christina Dmitryevna",
+     "also": [],
+     "line": "The servants called her Christina Dmitryevna, and Korolyov guessed that this was the governess.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Madame Lyalikov",
+     "also": [],
+     "line": "The daughter of some Madame Lyalikov, apparently the owner of the factory, was ill, and that was all that one could make out of the long, incoherent telegram.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Mashenka",
+     "also": [],
+     "line": "Then Mashenka saw, running out of her room, the master of the house himself, Nikolay Sergeitch, a little man with a flabby face and a bald head, though he was not old.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Nikolay Sergeitch",
+     "also": [],
+     "line": "Then Mashenka saw, running out of her room, the master of the house himself, Nikolay Sergeitch, a little man with a flabby face and a bald head, though he was not old.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Fedosya Vassilyevna",
+     "also": [],
+     "line": "The lady of the house, Fedosya Vassilyevna, a stout, broad-shouldered, uncouth woman with thick black eyebrows, a faintly perceptible moustache, and red hands, who was exactly like a plain, illiterate cook in face and manners, was…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Madame Kushkin",
+     "also": [],
+     "line": "\"Madame Kushkin is in a fit, most likely, or else she has quarrelled with her husband,\" thought Mashenka.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Princess Tarakanov",
+     "also": [],
+     "line": "…might arrest her, strip her naked, and search her, then lead her through the street with an escort of soldiers, cast her into a cold, dark cell with mice and woodlice, exactly like the dungeon in which Princess Tarakanov was imprisoned.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Ekaterina Ivanovna",
+     "also": [],
+     "line": "The daughter, Ekaterina Ivanovna, a young girl, used to play on the piano.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Startsev",
+     "also": [],
+     "line": "Startsev was introduced to Ekaterina Ivanovna, a girl of eighteen, very much like her mother, thin and pretty.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Ivan Petrovitch",
+     "also": [],
+     "line": "In the winter he was introduced to Ivan Petrovitch in the street; they talked about the weather, about the theatre, about the cholera; an invitation followed.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Vera Iosifovna",
+     "also": [],
+     "line": "His wife, Vera Iosifovna—a thin, nice-looking lady who wore a pince-nez—used to write novels and stories, and was very fond of reading them aloud to her visitors.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Madame Zavlovsky",
+     "also": [],
+     "line": "\"No, I am only preparing for the Conservatoire, and till now have been working with Madame Zavlovsky.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Kitten",
+     "also": [],
+     "line": "\"And now, Kitten, you play something,\" Ivan Petrovitch said to his daughter.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Fedya",
+     "also": [],
+     "line": "Fedya, a boy of seven with a pale, sickly face, leaves off eating and drops his eyes.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Zhilin",
+     "also": [],
+     "line": "You, for instance, are satisfied with the behaviour of this boy\" (Zhilin with a tragic gesture points to his son Fedya); \"you are delighted with him, while I ...",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Anfissa Ivanovna",
+     "also": [],
+     "line": "That's how it is, Anfissa Ivanovna; no one likes to hear the truth nowadays....",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Kovrin",
+     "also": [],
+     "line": "Such marvellous roses, lilies, camellias; such tulips of all possible shades, from glistening white to sooty black—such a wealth of flowers, in fact, Kovrin had never seen anywhere as at Pesotsky's.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Tanya",
+     "also": [],
+     "line": "He found Tanya and her father, Yegor Semyonitch, in great anxiety.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Yegor Semyonitch",
+     "also": [],
+     "line": "He found Tanya and her father, Yegor Semyonitch, in great anxiety.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Monsieur Gaucher",
+     "also": [],
+     "line": "…directed \"at the learned ignorance of our recognised horticultural authorities, who observe Nature from the height of their university chairs,\" or at Monsieur Gaucher, \"whose success has been the work of the vulgar and the dilettanti.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Andryusha",
+     "also": [],
+     "line": "But however that may be, Andryusha, I want you to think of us as your people.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Varvara Nikolaevna",
+     "also": [],
+     "line": "…was in a calm and tranquil state of mind; he readily gave in to her, and when Varvara Nikolaevna—that was the name of his friend—decided to take him to the Crimea, he agreed, though he had a presentiment that no good would come of the…",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Volodya",
+     "also": [],
+     "line": "VOLODYA A T five o'clock one Sunday afternoon in summer, Volodya, a plain, shy, sickly-looking lad of seventeen, was sitting in the arbour of the Shumihins' country villa, feeling dreary.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Nyuta",
+     "also": [],
+     "line": "…in the arbour, thinking of his examination next day, and of his maman , at whom they laughed, he felt an intense desire to see Nyuta (that was what the Shumihins called Anna Fyodorovna), to hear her laughter and the rustle of her dress....",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Madame Shumihin",
+     "also": [],
+     "line": "He had on one occasion accidently overheard Madame Shumihin, in the verandah, telling her cousin Anna Fyodorovna that his maman still tried to look young and got herself up, that she never paid her losses at cards, and had a partiality for…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Anna Fyodorovna",
+     "also": [],
+     "line": "It seemed to him that he was in love with Anna Fyodorovna, the Shumihins' cousin, who was staying with them.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "There were three people at the samovar: maman ; an old lady with tortoiseshell pince-nez, who gave music lessons; and Avgustin Mihalitch, an elderly and very stout Frenchman, who was employed at a perfumery factory.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "General Shumihin",
+     "also": [],
+     "line": "He knew perfectly well that what his mother said was true; in what she was saying about General Shumihin and about Baroness Kolb there was not a word of lying, but nevertheless he felt that she was lying.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Baroness Kolb",
+     "also": [],
+     "line": "He knew perfectly well that what his mother said was true; in what she was saying about General Shumihin and about Baroness Kolb there was not a word of lying, but nevertheless he felt that she was lying.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Orlov",
+     "also": [],
+     "line": "I entered this Orlov's service on account of his father, a prominent political man, whom I looked upon as a serious enemy of my cause.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Polya",
+     "also": [],
+     "line": "I was offended, and was on the point of answering, and goodness knows how it would have ended if Polya, who knew her master better than I did, had not intervened.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mr. Krasnovsky",
+     "also": [],
+     "line": "But first ask the porter whether her husband —that is, Mr. Krasnovsky—has returned yet.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Pekarsky",
+     "also": [],
+     "line": "The most important and perhaps the most interesting was the one called Pekarsky—a tall, lean man of five and forty, with a long hooked nose, with a big black beard, and a bald patch on his head.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Gruzin",
+     "also": [],
+     "line": "The third guest was Gruzin, the son of a worthy and learned general; a man of Orlov's age, with long hair, short-sighted eyes, and gold spectacles.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Kukushkin",
+     "also": [],
+     "line": "The second visitor, Kukushkin, an actual civil councillor though a young man, was short, and was conspicuous for his extremely unpleasant appearance, which was due to the disproportion between his fat, puffy body and his lean little face.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "George",
+     "also": [],
+     "line": "You don't believe in God, George , but I do believe a little, and I fear retribution.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Turgenev",
+     "also": [],
+     "line": "Yes, my dear fellow, Turgenev wrote, and I have to suffer for it.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Zinaida Fyodorovna",
+     "also": [],
+     "line": "When Orlov did not want to keep an appointment with Zinaida Fyodorovna, or when he forgot that he had promised to go and see her, I drove to Znamensky Street, put a letter into her hands and told a lie.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Godmother",
+     "also": [],
+     "line": "\"Whatever you may say, Godmother, it is nice to be a father.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Oriental",
+     "also": [],
+     "line": "You are afraid of life—as afraid of it as an Oriental who sits all day on a cushion smoking his hookah.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Mr. Revolutionist",
+     "also": [],
+     "line": "\"Ah, Mr. Revolutionist!\" he said, looking at me with curiosity, and laughing.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Anna Pavlovna",
+     "also": [],
+     "line": "He stood leaning against the doorpost, his eyes fixed on his wife, Anna Pavlovna, a little brunette of thirty, with a long nose and a pointed chin.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Lieutenant Rymzov",
+     "also": [],
+     "line": "When a pock-marked soldier in a red shirt darted past the windows, they knew for certain that it was Lieutenant Rymzov's orderly running about the town, trying to get some English bitter ale on tick for his master.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  }
+ ]
+}

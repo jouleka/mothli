@@ -1,0 +1,1439 @@
+{
+ "slug": "ivanhoe",
+ "rank": 231,
+ "built": "2026-11-30",
+ "pg": 82,
+ "title": "Ivanhoe: A Romance",
+ "author": "Walter Scott",
+ "blurb": "\"Ivanhoe: A Romance\" by Walter Scott is a historical novel published in December 1819. Set in 1194 England, it tells the story of Saxon knight Wilfred of Ivanhoe, disinherited for his loyalty to Norman King Richard the Lionheart and forbidden love for Lady Rowena.",
+ "genres": [
+  "Classics",
+  "Romance",
+  "Historical fiction"
+ ],
+ "minutes": 778,
+ "short": "Ivanhoe",
+ "chapters": 55,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Robin Hood",
+     "also": [
+      "Robin"
+     ],
+     "line": "The name of Robin Hood, if duly conjured with, should raise a spirit as soon as that of Rob Roy; and the patriots of England deserve no less their renown in our modern circles, than the Bruces and Wallaces of Caledonia.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr Jonas Dryasdust",
+     "also": [
+      "Miss Dryasdust",
+      "Dr Dryasdust"
+     ],
+     "line": "…the contrary, I fear I shall incur the censure of presumption in placing the venerable name of Dr Jonas Dryasdust at the head of a publication, which the more grave antiquary will perhaps class with the idle novels and romances of the day.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr Oldbuck",
+     "also": [],
+     "line": "It is true, that such slight compositions might not suit the severer genius of our friend Mr Oldbuck.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr Strutt",
+     "also": [],
+     "line": "…reach, illustrated as they have been by the labours of Dr Henry, of the late Mr Strutt, and, above all, of Mr Sharon Turner, an abler hand would have been successful; and therefore I protest, beforehand, against any argument which may…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Ulphus",
+     "also": [],
+     "line": "…work designed to illustrate the domestic antiquities of England, and particularly of our Saxon forefathers, to the learned author of the Essays upon the Horn of King Ulphus, and on the Lands bestowed by him upon the patrimony of St Peter.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Queen Anne",
+     "also": [],
+     "line": "…such an infinite change has taken place in the manners of Scotland, that men look back upon the habits of society proper to their immediate ancestors, as we do on those of the reign of Queen Anne, or even the period of the Revolution.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr Henry",
+     "also": [],
+     "line": "…materials within his reach, illustrated as they have been by the labours of Dr Henry, of the late Mr Strutt, and, above all, of Mr Sharon Turner, an abler hand would have been successful; and therefore I protest, beforehand, against…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr Sharon Turner",
+     "also": [],
+     "line": "…been by the labours of Dr Henry, of the late Mr Strutt, and, above all, of Mr Sharon Turner, an abler hand would have been successful; and therefore I protest, beforehand, against any argument which may be founded on the failure of…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr Galland",
+     "also": [],
+     "line": "…has ever been attached to Oriental literature, equal to that produced by Mr Galland’s first translation of the Arabian Tales; in which, retaining on the one hand the splendour of Eastern costume, and on the other the wildness of…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Arthur Wardour",
+     "also": [],
+     "line": "They may be chiefly found in the singular Anglo-Norman MS., which Sir Arthur Wardour preserves with such jealous care in the third drawer of his oaken cabinet, scarcely allowing any one to touch it, and being himself not able to read one…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Gurth",
+     "also": [],
+     "line": "On this singular gorget was engraved, in Saxon characters, an inscription of the following purport:—“Gurth, the son of Beowulph, is the born thrall of Cedric of Rotherwood.”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Wamba",
+     "also": [],
+     "line": "He had thin silver bracelets upon his arms, and on his neck a collar of the same metal bearing the inscription, “Wamba, the son of Witless, is the thrall of Cedric of Rotherwood.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Jester",
+     "also": [],
+     "line": "“And swine is good Saxon,” said the Jester; “but how call you the sow when she is flayed, and drawn, and quartered, and hung up by the heels, like a traitor?”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Duke William",
+     "also": [],
+     "line": "A circumstance which greatly tended to enhance the tyranny of the nobility, and the sufferings of the inferior classes, arose from the consequences of the Conquest by Duke William of Normandy.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "King Oberon",
+     "also": [],
+     "line": "“Nay, but I must see the riders,” answered Wamba; “perhaps they are come from Fairy-land with a message from King Oberon.”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Templar",
+     "also": [],
+     "line": "“Prior Aymer,” said the Templar, “you are a man of gallantry, learned in the study of beauty, and as expert as a troubadour in all matters concerning the ‘arrets’ of love; but I shall expect much beauty in this celebrated Rowena to…",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lady Rowena",
+     "also": [
+      "Rowena"
+     ],
+     "line": "And be careful how you look on Rowena, whom he cherishes with the most jealous care; an he take the least alarm in that quarter we are but lost men.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Prior Aymer",
+     "also": [
+      "Prior",
+      "Aymer"
+     ],
+     "line": "The monk he instantly knew to be the Prior of Jorvaulx Abbey, well known for many miles around as a lover of the chase, of the banquet, and, if fame did him not wrong, of other worldly pleasures still more inconsistent with his monastic…",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Brian",
+     "also": [],
+     "line": "“I would soon have beat him into courtesy,” observed Brian; “I am accustomed to deal with such spirits: Our Turkish captives are as fierce and intractable as Odin himself could have been; yet two months in my household, under the…",
+     "from": 3,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Saxon",
+     "also": [],
+     "line": "The whole race of Saxon princes and nobles had been extirpated or disinherited, with few or no exceptions; nor were the numbers great who possessed land in the country of their fathers, even as proprietors of the second, or of yet inferior…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Sir Knight",
+     "also": [],
+     "line": "I am beset here with neighbours that match your infidels, Sir Knight, in Holy Land.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "King Richard",
+     "also": [],
+     "line": "…he meant as a conciliatory harangue, his companion said briefly and emphatically, “I speak ever French, the language of King Richard and his nobles; but I understand English sufficiently to communicate with the natives of the country.”",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Philip de Malvoisin",
+     "also": [
+      "Sir Philip de Malvoisin"
+     ],
+     "line": "One word to Reginald Front-de-Bœuf, or Philip de Malvoisin, that thou hast spoken treason against the Norman,—and thou art but a cast-away swineherd,—thou wouldst waver on one of these trees as a terror to all evil speakers against…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Oswald",
+     "also": [],
+     "line": "“The Prior Aymer!” repeated Cedric, looking to Oswald, “the brother, if I mistake not, of Giles de Mauleverer, now lord of Middleham?”",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Middleham",
+     "also": [],
+     "line": "…hold communication in that spoken by my respected grandmother, Hilda of Middleham, who died in odour of sanctity, little short, if we may presume to say so, of her glorious namesake, the blessed Saint Hilda of Whitby, God be…",
+     "from": 5,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Jew",
+     "also": [
+      "Isaac"
+     ],
+     "line": "Oswald, returning, whispered into the ear of his master, “It is a Jew, who calls himself Isaac of York; is it fit I should marshall him into the hall?”",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir Palmer",
+     "also": [
+      "Palmer"
+     ],
+     "line": "“I will wear the bracelet for you, if you will, friend Palmer,” said Wamba.",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Pilgrim",
+     "also": [],
+     "line": "“Second to NONE,” said the Pilgrim, who had stood near enough to hear, and had listened to this conversation with marked impatience.",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir Franklin",
+     "also": [],
+     "line": "“Sir Franklin,” answered the Templar, “my Saracen slaves are true Moslems, and scorn as much as any Christian to hold intercourse with a Jew.”",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir Tristrem",
+     "also": [],
+     "line": "…a ‘recheate’ or a ‘morte’—I can cheer my dogs on the prey, and I can flay and quarter the animal when it is brought down, without using the newfangled jargon of ‘curee, arbor, nombles’, and all the babble of the fabulous Sir Tristrem.” 14",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir Thomas Multon",
+     "also": [],
+     "line": "“The Earl of Leicester was the second,” continued the Pilgrim; “Sir Thomas Multon of Gilsland was the third.”",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir Foulk Doilly",
+     "also": [],
+     "line": "“Sir Foulk Doilly the fourth,” proceeded the Pilgrim.",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir Edwin Turneham",
+     "also": [],
+     "line": "“The fifth was Sir Edwin Turneham.”",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Brother Ambrose",
+     "also": [],
+     "line": "…after many genuflections and muttered prayers, he delivered the reliquary to Brother Ambrose, his attendant monk, while he himself swept up with less ceremony, but perhaps with no less internal satisfaction, the golden chain, and…",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir Cedric",
+     "also": [],
+     "line": "“And now, Sir Cedric,” he said, “my ears are chiming vespers with the strength of your good wine—permit us another pledge to the welfare of the Lady Rowena, and indulge us with liberty to pass to our repose.”",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Father Jacob",
+     "also": [],
+     "line": "…help me the God of Abraham!” said the Jew, clasping his hands; “I go but to seek the assistance of some brethren of my tribe to aid me to pay the fine which the Exchequer of the Jews have imposed upon me—Father Jacob be my speed!",
+     "from": 6,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Father Abraham",
+     "also": [
+      "Abraham"
+     ],
+     "line": "“The God of Israel requite you,” said the Jew, greatly relieved; “I dreamed—But Father Abraham be praised, it was but a dream.",
+     "from": 7,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Israelite",
+     "also": [],
+     "line": "The poor Israelite seemed so staggered by the address of the military monk, that the Templar had passed on to the extremity of the hall ere he raised his head from the humble posture which he had assumed, so far as to be sensible of his…",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Elgitha",
+     "also": [],
+     "line": "“But it will be her especial pleasure,” answered Elgitha, with great readiness, “for she is ever desirous to hear the latest news from Palestine.”",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Anwold",
+     "also": [],
+     "line": "In the anteroom he found his attendant Anwold, who, taking the torch from the hand of the waiting-maid, conducted him with more haste than ceremony to an exterior and ignoble part of the building, where a number of small apartments, or…",
+     "from": 7,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "King John",
+     "also": [],
+     "line": "It is a well-known story of King John, that he confined a wealthy Jew in one of the royal castles, and daily caused one of his teeth to be torn out, until, when the jaw of the unhappy Israelite was half disfurnished, he consented to pay a…",
+     "from": 7,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Rebecca",
+     "also": [],
+     "line": "…place in the foremost row beneath the gallery for his daughter, the beautiful Rebecca, who had joined him at Ashby, and who was now hanging on her father’s arm, not a little terrified by the popular displeasure which seemed generally…",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "John",
+     "also": [],
+     "line": "…he was strengthening his own faction in the kingdom, of which he proposed to dispute the succession, in case of the King’s death, with the legitimate heir, Arthur Duke of Brittany, son of Geoffrey Plantagenet, the elder brother of John.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Witless",
+     "also": [],
+     "line": "“A fool by right of descent,” answered the Jester; “I am Wamba, the son of Witless, who was the son of Weatherbrain, who was the son of an Alderman.”",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Jerusalem",
+     "also": [],
+     "line": "Ralph de Vipont, a knight of St John of Jerusalem, who had some ancient possessions at a place called Heather, near Ashby-de-la-Zouche, occupied the fifth pavilion.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "William Rufus",
+     "also": [],
+     "line": "This allusion to the fate of William Rufus, his Relative, at once incensed and alarmed Prince John.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Lord High Steward",
+     "also": [],
+     "line": "…Front-de-Bœuf and Richard de Malvoisin, and on the other was the pavilion of Hugh de Grantmesnil, a noble baron in the vicinity, whose ancestor had been Lord High Steward of England in the time of the Conqueror, and his son William Rufus.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "De Bracy",
+     "also": [],
+     "line": "There was a murmur even among the attendants of Prince John; but De Bracy, whose profession freed him from all scruples, extended his long lance over the space which separated the gallery from the lists, and would have executed the…",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Reginald Front-de-Bœuf",
+     "also": [
+      "Front-de-Bœuf"
+     ],
+     "line": "…our master Cedric, he hath done the work of a man in standing in the gap; but Reginald Front-de-Bœuf is coming down to this country in person, and we shall soon see how little Cedric’s trouble will avail him.—Here, here,” he exclaimed…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Disinherited Knight",
+     "also": [],
+     "line": "Few augured the possibility that the encounter could terminate well for the Disinherited Knight, yet his courage and gallantry secured the general good wishes of the spectators.",
+     "from": 9,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Waldemar Fitzurse",
+     "also": [
+      "Waldemar"
+     ],
+     "line": "“It is the mere wantonness of insult,” said one of the oldest and most important of Prince John’s followers, Waldemar Fitzurse, “and if your Grace attempt it, cannot but prove ruinous to your projects.”",
+     "from": 9,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Philip Malvoisin",
+     "also": [
+      "Sir Philip Malvoisin"
+     ],
+     "line": "Remember what I told you: this wealthy franklin is proud, fierce, jealous, and irritable, a withstander of the nobility, and even of his neighbors, Reginald Front-de-Bœuf and Philip Malvoisin, who are no babies to strive with.",
+     "from": 3,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Wardour Manuscript",
+     "also": [],
+     "line": "All were splendidly armed, and my Saxon authority (in the Wardour Manuscript) records at great length their devices, their colours, and the embroidery of their horse trappings.",
+     "from": 9,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Lady Alicia",
+     "also": [
+      "Alicia"
+     ],
+     "line": "…as a stranger in our land, you should require the aid of other judgment to guide your own, we can only say that Alicia, the daughter of our gallant knight Waldemar Fitzurse, has at our court been long held the first in beauty as in place.",
+     "from": 10,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Stephen de Martival",
+     "also": [],
+     "line": "…elevated persons, were determined by the heralds, or by the two marshals of the field, William de Wyvil, and Stephen de Martival, who, armed at all points, rode up and down the lists to enforce and preserve good order among the spectators.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Sir Thomas de Multon",
+     "also": [],
+     "line": "“Sir Thomas de Multon, the Knight of Gilsland, rather,” said Fitzurse; “Salisbury is bigger in the bones.",
+     "from": 10,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Jewess",
+     "also": [],
+     "line": "…an ostrich, fastened in her turban by an agraffe set with brilliants, was another distinction of the beautiful Jewess, scoffed and sneered at by the proud dames who sat above her, but secretly envied by those who affected to deride them.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Zion",
+     "also": [],
+     "line": "The quick eye of Prince John instantly recognised the Jew, but was much more agreeably attracted by the beautiful daughter of Zion, who, terrified by the tumult, clung close to the arm of her aged father.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Baldwin",
+     "also": [],
+     "line": "The Disinherited Knight then addressed his discourse to Baldwin, the squire of Brian de Bois-Guilbert.",
+     "from": 11,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Miller",
+     "also": [],
+     "line": "…being alike armed with quarter-staves, stepped forward into the centre of the open space, in order to have the full benefit of the moonlight; the thieves in the meantime laughing, and crying to their comrade, “Miller! beware thy toll-dish.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Locksley",
+     "also": [],
+     "line": "“Then, Locksley,” said Prince John, “thou shalt shoot in thy turn, when these yeomen have displayed their skill.",
+     "from": 14,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Hubert",
+     "also": [],
+     "line": "To the best archer a prize was to be awarded, being a bugle-horn, mounted with silver, and a silken baldric richly ornamented with a medallion of St Hubert, the patron of silvan sport.",
+     "from": 14,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Ivanhoe",
+     "also": [],
+     "line": "If Ivanhoe ever returns from Palestine, I will be his surety that he meets you.”",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir Wilfred",
+     "also": [
+      "Wilfred"
+     ],
+     "line": "“We drink this beaker,” said he, “to the health of Wilfred of Ivanhoe, champion of this Passage of Arms, and grieve that his wound renders him absent from our board—Let all fill to the pledge, and especially Cedric of Rotherwood, the…",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Lord Hastings",
+     "also": [],
+     "line": "…still interest the traveller, and which was erected at a later period by the Lord Hastings, High Chamberlain of England, one of the first victims of the tyranny of Richard the Third, and yet better known as one of Shakespeare’s…",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Sir Baron",
+     "also": [],
+     "line": "“Whoever shall call thee Saxon, Sir Baron,” replied Cedric, offended at a mode of expression by which the Normans frequently expressed their habitual contempt of the English, “will do thee an honour as great as it is undeserved.”",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Sir Athelstane",
+     "also": [],
+     "line": "He was silent, however, when the royal pledge again passed round, “To Sir Athelstane of Coningsburgh.”",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Conqueror",
+     "also": [],
+     "line": "…Front-de-Bœuf and Richard de Malvoisin, and on the other was the pavilion of Hugh de Grantmesnil, a noble baron in the vicinity, whose ancestor had been Lord High Steward of England in the time of the Conqueror, and his son William Rufus.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Duke Robert",
+     "also": [],
+     "line": "“Is Richard’s title of primogeniture more decidedly certain than that of Duke Robert of Normandy, the Conqueror’s eldest son?",
+     "from": 16,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Sir Clerk",
+     "also": [
+      "Clerk"
+     ],
+     "line": "“I have been in Palestine, Sir Clerk,” said the knight, stopping short of a sudden, “and I bethink me it is a custom there that every host who entertains a guest shall assure him of the wholesomeness of his food, by partaking of it along…",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Sir Sluggish Knight",
+     "also": [],
+     "line": "“Sir Sluggish Knight,” replied the Clerk, “these are dangerous words, and I pray you to forbear them.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Sir Sluggard",
+     "also": [],
+     "line": "…of courts and of camps, and the luxuries of cities; and now I bethink me, Sir Sluggard, that when the charitable keeper of this forest-walk left those dogs for my protection, and also those bundles of forage, he left me also some…",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Sir Hermit",
+     "also": [],
+     "line": "“A broken path—a precipice—a ford, and a morass!” said the knight interrupting him,—“Sir Hermit, if you were the holiest that ever wore beard or told bead, you shall scarce prevail on me to hold this road to-night.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Saint Dunstan",
+     "also": [
+      "Dunstan"
+     ],
+     "line": "“By St Dunstan,” answered Gurth, “thou speakest but sad truths; little is left to us but the air we breathe, and that appears to have been reserved with much hesitation, solely for the purpose of enabling us to endure the tasks they lay…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Fangs",
+     "also": [],
+     "line": "Here, Fangs!",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Black Knight",
+     "also": [],
+     "line": "…the preceding tournament,—of the unknown victor in the archery games, of the Black Knight, whose self-denial had induced him to withdraw from the honours he had won,—and of the gallant Ivanhoe, who had so dearly bought the honours of…",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Father Abbot",
+     "also": [],
+     "line": "…“and be silent; thou art as noisy as a whole convent on a holy eve, when the Father Abbot has gone to bed.—Come on you, too, my masters, tarry not to talk of it—I say, come on, we must collect all our forces, and few enough we shall…",
+     "from": 21,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Sir Traveller",
+     "also": [],
+     "line": "“Heaven forgive you, Sir Traveller!” said the hermit, whose own noise, and perhaps his nocturnal potations, prevented from recognising accents which were tolerably familiar to him—“Wend on your way, in the name of God and Saint Dunstan…",
+     "from": 21,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Sir Anthony",
+     "also": [],
+     "line": "“His name,” said the hermit—“his name is Sir Anthony of Scrabelstone—as if I would drink with a man, and did not know his name!”",
+     "from": 21,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Maurice de Bracy",
+     "also": [
+      "Sir Maurice"
+     ],
+     "line": "“It is time thou shouldst leave us, Sir Maurice,” said the Templar to De Bracy, “in order to prepare the second part of thy mystery.",
+     "from": 22,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "King Harold",
+     "also": [
+      "Harold"
+     ],
+     "line": "It was in this hall that Harold returned the magnanimous answer to the ambassador of his rebel brother.",
+     "from": 22,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Norwegian",
+     "also": [],
+     "line": "“The hall rung with acclamations, and cup and horn was filled to the Norwegian, who should be speedily in possession of his English territory.”",
+     "from": 22,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Lord King",
+     "also": [],
+     "line": "“‘What terms,’ he said, ‘Lord King, hath thy brother Tosti to hope, if he should lay down his arms, and crave peace at thy hands?’",
+     "from": 22,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Norman",
+     "also": [],
+     "line": "The power had been completely placed in the hands of the Norman nobility, by the event of the battle of Hastings, and it had been used, as our histories assure us, with no moderate hand.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Princess Matilda",
+     "also": [],
+     "line": "…and perhaps the strongest that can be quoted, we may mention, that the Princess Matilda, though a daughter of the King of Scotland, and afterwards both Queen of England, niece to Edgar Atheling, and mother to the Empress of…",
+     "from": 24,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "King William",
+     "also": [],
+     "line": "It was a matter of public knowledge, they said, that after the conquest of King William, his Norman followers, elated by so great a victory, acknowledged no law but their own wicked pleasure, and not only despoiled the conquered Saxons of…",
+     "from": 24,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Dame Urfried",
+     "also": [
+      "Urfried"
+     ],
+     "line": "“Good Dame Urfried,” said the other man, “stand not to reason on it, but up and away.",
+     "from": 25,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Sir Slothful Knight",
+     "also": [],
+     "line": "“A plague on thee, and thy advice!” said the pious hermit; “I tell thee, Sir Slothful Knight, that when I doff my friar’s frock, my priesthood, my sanctity, my very Latin, are put off along with it; and when in my green jerkin, I can…",
+     "from": 26,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Odin",
+     "also": [],
+     "line": "…deal with such spirits: Our Turkish captives are as fierce and intractable as Odin himself could have been; yet two months in my household, under the management of my master of the slaves, has made them humble, submissive, serviceable…",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Francis",
+     "also": [],
+     "line": "“Pax vobiscum,” answered the Jester, “I am a poor brother of the Order of St Francis, who come hither to do my office to certain unhappy prisoners now secured within this castle.”",
+     "from": 27,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Lord Athelstane",
+     "also": [],
+     "line": "And that is, if thou wilt make the exchange of garments with Lord Athelstane instead of me.”",
+     "from": 27,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Sir Friar",
+     "also": [
+      "Friar"
+     ],
+     "line": "Your monarch?—Pshaw! many a prince has been known To barter his robes for our cowl and our gown, But which of us e’er felt the idle desire To exchange for a crown the grey hood of a Friar!",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Rotherwood",
+     "also": [],
+     "line": "On this singular gorget was engraved, in Saxon characters, an inscription of the following purport:—“Gurth, the son of Beowulph, is the born thrall of Cedric of Rotherwood.”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Ulrica",
+     "also": [],
+     "line": "“Ask me not of them, Ulrica,” replied Cedric, in a tone of grief mixed with abhorrence; “these traces form such a resemblance as arises from the graves of the dead, when a fiend has animated the lifeless corpse.”",
+     "from": 28,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Sir Priest",
+     "also": [
+      "Priest"
+     ],
+     "line": "“Nay,” said the Priest, laughing, “it is only in our abbey that we confine ourselves to the ‘lac dulce’ or the ‘lac acidum’ either.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Edward",
+     "also": [],
+     "line": "Consider, unhappy woman, what could the sainted Edward himself do for thee, were he here in bodily presence?",
+     "from": 28,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Father Ambrose",
+     "also": [],
+     "line": "“But, noble knights,” exclaimed Father Ambrose, amidst the bustle and confusion occasioned by the preparations for defence, “will none of ye hear the message of the reverend father in God Aymer, Prior of Jorvaulx?—I beseech thee to hear…",
+     "from": 28,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Richard Cœur-de-Lion",
+     "also": [],
+     "line": "“It might be the King—it might be Richard Cœur-de-Lion himself!”",
+     "from": 10,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Ishmael",
+     "also": [],
+     "line": "…Cedric, the old Jew could for some time only answer by invoking the protection of all the patriarchs of the Old Testament successively against the sons of Ishmael, who were coming to smite them, hip and thigh, with the edge of the sword.",
+     "from": 20,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Giles",
+     "also": [],
+     "line": "Giles jailor, let them bring Cedric of Rotherwood before me, and the other churl, his companion—him I mean of Coningsburgh—Athelstane there, or what call they him?",
+     "from": 28,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Black Champion",
+     "also": [],
+     "line": "“Such is the duty of a true knight at least,” replied the Black Champion; “and I would not willingly that there were reason to think otherwise of me.”",
+     "from": 21,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "York",
+     "also": [],
+     "line": "Oswald, returning, whispered into the ear of his master, “It is a Jew, who calls himself Isaac of York; is it fit I should marshall him into the hall?”",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Saint Nicholas",
+     "also": [],
+     "line": "In the name of Saint Nicholas, whom hast thou got here?”",
+     "from": 33,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Clement",
+     "also": [],
+     "line": "“Giles—Clement—dogs and varlets!” exclaimed the furious Norman, “what have you brought me here?”",
+     "from": 28,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Outlaw",
+     "also": [],
+     "line": "1st Outlaw: Stand, sir, and throw us that you have about you; If not, we’ll make you sit, and rifle you.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Israel",
+     "also": [],
+     "line": "The reception of this person in the hall of Cedric the Saxon, was such as might have satisfied the most prejudiced enemy of the tribes of Israel.",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Chief",
+     "also": [],
+     "line": "This ill-timed defiance might have procured for De Bracy a volley of arrows, but for the hasty and imperative interference of the outlaw Chief.",
+     "from": 33,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "De Bois-Guilbert",
+     "also": [],
+     "line": "Templars love the glitter of silver shekels as well as the sparkle of black eyes.—Hasten to make thy crowns chink in the ear of De Bois-Guilbert, ere worse comes of it.",
+     "from": 34,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Queen Mother",
+     "also": [],
+     "line": "I would counsel you, my lord, either to fly to France or take the protection of the Queen Mother.”",
+     "from": 35,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "King Alfred",
+     "also": [],
+     "line": "…but now, that it interfered with and impeded his own plans, he exclaimed against the perpetrators, and spoke of the broken laws, and the infringement of public order and of private property, in a tone which might have become King Alfred.",
+     "from": 35,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Sir Guy",
+     "also": [],
+     "line": "…he, and will wander in wild adventure, trusting the prowess of his single arm, like any Sir Guy or Sir Bevis, while the weighty affairs of his kingdom slumber, and his own safety is endangered.—What dost thou propose to do De Bracy?”",
+     "from": 35,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Sir Bevis",
+     "also": [],
+     "line": "…he, and will wander in wild adventure, trusting the prowess of his single arm, like any Sir Guy or Sir Bevis, while the weighty affairs of his kingdom slumber, and his own safety is endangered.—What dost thou propose to do De Bracy?”",
+     "from": 35,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Sir Tristram",
+     "also": [],
+     "line": "“Was it in battle that Lancelot de Lac and Sir Tristram won renown? or was it not by encountering gigantic knights under the shade of deep and unknown forests?”",
+     "from": 35,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "King Henry",
+     "also": [],
+     "line": "My father, King Henry, had faithful servants—He had but to say that he was plagued with a factious priest, and the blood of Thomas-a-Becket, saint though he was, stained the steps of his own altar.—Tracy, Morville, Brito 47 loyal and…",
+     "from": 35,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Grand",
+     "also": [],
+     "line": "What thou sayst is passing true, but I like not the privileges acquired by the dispensation of the Grand Master, and the merit acquired by the slaughter of three hundred Saracens.",
+     "from": 22,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Order",
+     "also": [],
+     "line": "Marriage were an enduring crime on the part of a Templar; but what lesser folly I may practise, I shall speedily be absolved from at the next Preceptory of our Order.",
+     "from": 25,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Conrade Mont-Fitchet",
+     "also": [
+      "Conrade",
+      "Mont-Fitchet"
+     ],
+     "line": "“Conrade,” said the Grand Master, “dear companion of my battles and my toils, to thy faithful bosom alone I can confide my sorrows.",
+     "from": 36,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Preceptor",
+     "also": [],
+     "line": "This establishment of the Templars was seated amidst fair meadows and pastures, which the devotion of the former Preceptor had bestowed upon their Order.",
+     "from": 36,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Lucas Beaumanoir",
+     "also": [
+      "Beaumanoir"
+     ],
+     "line": "Peradventure, the presence of this Lucas Beaumanoir, being the chief man over them, may turn Brian de Bois-Guilbert from the ill which he doth meditate, and that he may deliver to me my beloved daughter Rebecca.”",
+     "from": 36,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Nathan",
+     "also": [],
+     "line": "On the morrow, when Isaac proposed to arise and pursue his journey, Nathan remonstrated against his purpose, both as his host and as his physician.",
+     "from": 36,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Saint Bernard",
+     "also": [],
+     "line": "His white mantle was shaped with severe regularity, according to the rule of Saint Bernard himself, being composed of what was then called Burrel cloth, exactly fitted to the size of the wearer, and bearing on the left shoulder the…",
+     "from": 36,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "King Bacchus",
+     "also": [],
+     "line": "…words: “Aymer, by divine grace, Prior of the Cistertian house of Saint Mary’s of Jorvaulx, to Sir Brian de Bois-Guilbert, a Knight of the holy Order of the Temple, wisheth health, with the bounties of King Bacchus and of my Lady Venus.",
+     "from": 36,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Lady Venus",
+     "also": [],
+     "line": "…words: “Aymer, by divine grace, Prior of the Cistertian house of Saint Mary’s of Jorvaulx, to Sir Brian de Bois-Guilbert, a Knight of the holy Order of the Temple, wisheth health, with the bounties of King Bacchus and of my Lady Venus.",
+     "from": 36,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "M. Jorvolciencis",
+     "also": [],
+     "line": "M. Jorvolciencis.",
+     "from": 36,
+     "from_label": "Chapter XXXV"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Preceptory",
+     "also": [],
+     "line": "Marriage were an enduring crime on the part of a Templar; but what lesser folly I may practise, I shall speedily be absolved from at the next Preceptory of our Order.",
+     "from": 25,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Brother Albert",
+     "also": [
+      "Albert"
+     ],
+     "line": "…on the part of the Grand Master were greatly shaken by the intelligence that Albert had received within a house of religion the Jewish captive, and, as was to be feared, the paramour of a brother of the Order; and when Albert appeared…",
+     "from": 37,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Enemy",
+     "also": [],
+     "line": "“We forgive thee, Brother Brian,” said the Grand Master; “though that thou hast boasted thy warlike achievements before us, is a glorifying of thine own deeds, and cometh of the Enemy, who tempteth us to exalt our own worship.",
+     "from": 38,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Reverend Father",
+     "also": [],
+     "line": "“I would crave to know, most Reverend Father, of our valiant brother, Brian de Bois-Guilbert, what he says to these wondrous accusations, and with what eye he himself now regards his unhappy intercourse with this Jewish maiden?”",
+     "from": 38,
+     "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Rabbi",
+     "also": [],
+     "line": "He could do not better than return to the house of the Rabbi, and endeavour, through his means, to learn how his daughter was to be disposed of.",
+     "from": 36,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Daniel",
+     "also": [],
+     "line": "“She liveth,” answered Isaac; “but it is as Daniel, who was called Beltheshazzar, even when within the den of the lions.",
+     "from": 39,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Brother Ben Samuel",
+     "also": [],
+     "line": "“Brother Ben Samuel,” said Isaac, “my soul is disquieted, and I wot not why.",
+     "from": 39,
+     "from_label": "Chapter XXXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XXXIX",
+   "people": [
+    {
+     "name": "Goodalricke",
+     "also": [],
+     "line": "Herman of Goodalricke was the Fourth Preceptor present; the other three were Conrade, Malvoisin, and Bois-Guilbert himself.",
+     "from": 38,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Adonikam",
+     "also": [],
+     "line": "“To Isaac, the son of Adonikam, whom the Gentiles call Isaac of York, peace and the blessing of the promise be multiplied unto thee!—My father, I am as one doomed to die for that which my soul knoweth not—even for the crime of witchcraft.",
+     "from": 39,
+     "from_label": "Chapter XXXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XL",
+   "people": [
+    {
+     "name": "Fetterlock",
+     "also": [],
+     "line": "Look for the Knight of the Fetterlock, fair Rebecca, and see how he bears himself; for as the leader is, so will his followers be.”",
+     "from": 30,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Saint Bees",
+     "also": [],
+     "line": "“Pray for them with all my heart,” said Wamba; “but in the town, not in the greenwood, like the Abbot of Saint Bees, whom they caused to say mass with an old hollow oak-tree for his stall.”",
+     "from": 41,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Father Diggory",
+     "also": [],
+     "line": "…ears; nor do we read of any of the fraternity, who was tempted to speculate upon the mysterious hints of their Superior, except Father Diggory, who was severely afflicted by the toothache, so that he could only eat on one side of his jaws.",
+     "from": 41,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Sir David",
+     "also": [],
+     "line": "Sir David ap Morgan ap Griffith ap Hugh Ap Tudor ap Rhice, quoth his roundelay She said that one widow for so many was too few, And she bade the Welshman wend his way.",
+     "from": 41,
+     "from_label": "Chapter XL"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Monarch",
+     "also": [],
+     "line": "“Thou dost less honour to my extended palm than to my clenched fist,” said the Monarch; “thou didst only kneel to the one, and to the other didst prostrate thyself.”",
+     "from": 41,
+     "from_label": "Chapter XL"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLII",
+   "people": [
+    {
+     "name": "Richard Plantagenet",
+     "also": [],
+     "line": "“With Richard Plantagenet, sayest thou?” continued Fitzurse.",
+     "from": 35,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Edith",
+     "also": [],
+     "line": "“But, my son,” said Edith, “consider his sacred office.”",
+     "from": 43,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Father Cedric",
+     "also": [],
+     "line": "…very composedly, “when I have collected breath, and when you give me time—Alive, saidst thou?—I am as much alive as he can be who has fed on bread and water for three days, which seem three ages—Yes, bread and water, Father Cedric!",
+     "from": 43,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Sir King",
+     "also": [],
+     "line": "“Thou sayest well, Sir King—for King I own thou art, and wilt be, despite of my feeble opposition.—I dare not take the only mode to prevent it, though thou hast placed the strong temptation within my reach!”",
+     "from": 43,
+     "from_label": "Chapter XLII"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIII",
+   "people": [
+    {
+     "name": "Temple",
+     "also": [],
+     "line": "What sayest thou, Prior Aymer?—By the Temple of that wise king, which our wiser brother Richard proved unable to recover, she is the very Bride of the Canticles!”",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Minstrel",
+     "also": [],
+     "line": "…fired to feats of might; Unnoted shall she not remain, Where meet the bright and noble train; Minstrel shall sing and herald tell— ‘Mark yonder maid of beauty well, ’Tis she for whose bright eyes were won The listed field at Askalon!",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Father Dennet",
+     "also": [
+      "Dennet"
+     ],
+     "line": "“Have you not heard, Father Dennet,” quoth one boor to another advanced in years, “that the devil has carried away bodily the great Saxon Thane, Athelstane of Coningsburgh?”",
+     "from": 44,
+     "from_label": "Chapter XLIII"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLIV",
+   "people": [
+    {
+     "name": "Lord Earl",
+     "also": [
+      "Earl"
+     ],
+     "line": "The castle and town of Ashby, at this time, belonged to Roger de Quincy, Earl of Winchester, who, during the period of our history, was absent in the Holy Land.",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Essex",
+     "also": [],
+     "line": "And forgettest thou, De Bracy, that Robert Estoteville lies betwixt thee and Hull with all his forces, and that the Earl of Essex is gathering his followers?",
+     "from": 35,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Lord High Constable",
+     "also": [],
+     "line": "“I make the arrest,” replied the Knight—“I, Henry Bohun, Earl of Essex, Lord High Constable of England.”",
+     "from": 45,
+     "from_label": "Chapter XLIV"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Mr William Stewart Rose",
+     "also": [],
+     "line": "The formation of the New Forest, bears evidence to his passion for hunting, where he reduced many a happy village to the condition of that one commemorated by my friend, Mr William Stewart Rose:",
+     "from": 46,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [
+    {
+     "name": "Mr Allan",
+     "also": [
+      "Master Allan Stewart"
+     ],
+     "line": "“Master Allan Stewart, friend to Captain James Stewart of Cardonall, by means of the Queen’s corrupted court, obtained the Abbey of Crossraguel.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Bargany",
+     "also": [],
+     "line": "The said Mr Allan being in company with the Laird of Bargany, (also a Kennedy,) was, by the Earl and his friends, enticed to leave the safeguard which he had with the Laird, and come to make good cheer with the said Earl.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Lord James Stewart",
+     "also": [
+      "Captain James Stewart"
+     ],
+     "line": "…were thus invested with ecclesiastical revenues, some were men of high birth and rank, like the famous Lord James Stewart, the Prior of St Andrews, who did not fail to keep for their own use the rents, lands, and revenues of the church.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Queen Mary",
+     "also": [],
+     "line": "But, in fact, an instance of similar barbarity is to be found nearer home, and occurs in the annals of Queen Mary’s time, containing so many other examples of atrocity.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Lord Abbot",
+     "also": [],
+     "line": "The first course was,—‘My Lord Abbot,’ (said the Earl,) ‘it will please you confess here, that with your own consent you remain in my company, because ye durst not commit yourself to the hands of others.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Mr. King",
+     "also": [],
+     "line": "Mr. King imagines this a Saxon castle of the first ages of the Heptarchy.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Mr. Watson",
+     "also": [],
+     "line": "Mr. Watson thus describes it.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  }
+ ]
+}

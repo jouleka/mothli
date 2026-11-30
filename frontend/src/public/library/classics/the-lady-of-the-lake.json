@@ -1,0 +1,713 @@
+{
+ "slug": "the-lady-of-the-lake",
+ "rank": 188,
+ "built": "2026-11-30",
+ "pg": 3011,
+ "title": "The Lady of the Lake",
+ "author": "Walter Scott",
+ "blurb": "\"The Lady of the Lake\" by Walter Scott is a narrative poem first published in 1810. Set in the Scottish Highlands, it weaves together three dramatic plots: a romantic rivalry among three men vying for Ellen Douglas's love, a conflict between an exiled noble and King James V of Scotland, and a…",
+ "genres": [
+  "Adventure",
+  "Romance",
+  "Historical fiction",
+  "Poetry"
+ ],
+ "minutes": 341,
+ "short": "The Lady of the Lake",
+ "chapters": 16,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Scott",
+     "also": [],
+     "line": "…of Gray's poems several years ago, I found that they had not been correctly printed for more than half a century; but in the case of Scott I supposed that the text of Black's so-called \"Author's Edition\" could be depended upon as accurate.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Osgood",
+     "also": [],
+     "line": "When I first saw Mr. Osgood's beautiful illustrated edition of The Lady of the Lake, I asked him to let me use some of the cuts in a cheaper annotated edition for school and household use; and the present volume is the result.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Lord Moray",
+     "also": [],
+     "line": "This morning with Lord Moray's train He chased a stalwart stag in vain, Outstripped his comrades, missed the deer, Lost his good steed, and wandered here.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dame Margaret",
+     "also": [],
+     "line": "Each hint the Knight of Snowdoun gave, Dame Margaret heard with silence grave; Or Ellen, innocently gay, Turned all inquiry light away:— 'Weird women we! by dale and down We dwell, afar from tower and town.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Ellen",
+     "also": [],
+     "line": "The mistress of the mansion came, Mature of age, a graceful dame, Whose easy step and stately port Had well become a princely court, To whom, though more than kindred knew, Young Ellen gave a mother's due.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Roderick",
+     "also": [],
+     "line": "Then, though an exile on the hill, Thy father, as the Douglas, still Be held in reverence and fear; And though to Roderick thou'rt so dear That thou mightst guide with silken thread.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Chief",
+     "also": [],
+     "line": "As Chief, who hears his warder call, 'To arms! the foemen storm the wall,' The antlered monarch of the waste Sprung from his heathery couch in haste.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Malcolm",
+     "also": [],
+     "line": "…pride, Then dashed with hasty hand away From his dimmed eye the gathering spray; And Douglas, as his hand he laid On Malcolm's shoulder, kindly said: 'Canst thou, young friend, no meaning spy In my poor follower's glistening eye?",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "King James",
+     "also": [],
+     "line": "…the nuptial torch, A thousand villages in flames Shall scare the slumbers of King James!— Nay, Ellen, blench not thus away, And, mother, cease these signs, I pray; I meant not all my heat might say.— Small need of inroad or of fight…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Sir Roderick",
+     "also": [],
+     "line": "And then for suitors proud and high, To bend before my conquering eye,— Thou, flattering bard! thyself wilt say, That grim Sir Roderick owns its sway.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lady Margaret",
+     "also": [],
+     "line": "…eye, 'My debts to Roderick's house I know: All that a mother could bestow To Lady Margaret's care I owe, Since first an orphan in the wild She sorrowed o'er her sister's child; To her brave chieftain son, from ire Of Scotland's king who…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Duncan",
+     "also": [],
+     "line": "…dirk and broadsword tied; But when he saw his mother's eye Watch him in speechless agony, Back to her opened arms he flew Pressed on her lips a fond adieu,— 'Alas' she sobbed,—'and yet be gone, And speed thee forth, like Duncan's son!",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Alpine",
+     "also": [],
+     "line": "One lingering sympathy of mind Still bound him to the mortal kind; The only parent he could claim Of ancient Alpine's lineage came.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Blanche",
+     "also": [],
+     "line": "The shaft just grazed Fitz-James's crest, And thrilled in Blanche's faded breast.— Murdoch of Alpine! prove thy speed, For ne'er had Alpine's son such need; With heart of fire, and foot of wind, The fierce avenger is behind!",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Norman",
+     "also": [],
+     "line": "Her troth Tombea's Mary gave To Norman, heir of Armandave, And, issuing from the Gothic arch, The bridal now resumed their march.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lord Hermit Monk",
+     "also": [
+      "Monk"
+     ],
+     "line": "'Peace! peace! to other than to me Thy words were evil augury; But still I hold Sir Roderick's blade Clan-Alpine's omen and her aid, Not aught that, gleaned from heaven or hell, Yon fiend-begotten Monk can tell.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Lord Richard",
+     "also": [],
+     "line": "Ballad Continued. 'tis merry, 'tis merry, in good greenwood; So blithe Lady Alice is singing; On the beech's pride, and oak's brown side, Lord Richard's axe is ringing.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Knight",
+     "also": [],
+     "line": "I'll place thee in a lovely bower, I'll guard thee like a tender flower—' 'O hush, Sir Knight! 't were female art, To say I do not read thy heart; Too much, before, my selfish ear Was idly soothed my praise to hear.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Lady Alice",
+     "also": [],
+     "line": "Ballad Continued. 'tis merry, 'tis merry, in good greenwood; So blithe Lady Alice is singing; On the beech's pride, and oak's brown side, Lord Richard's axe is ringing.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "King Douglas",
+     "also": [
+      "Douglas"
+     ],
+     "line": "Can I not frame a fevered dream, But still the Douglas is the theme?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Saxon",
+     "also": [],
+     "line": "Widow and Saxon maid Long shall lament our raid, Think of Clan-Alpine with fear and with woe; Lennox and Leven-glen Shake when they hear again, 'Roderigh Vich Alpine dhu, ho! ieroe!",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "John",
+     "also": [],
+     "line": "I guess his cognizance afar— What from our cousin, John of Mar?",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Monarch",
+     "also": [],
+     "line": "For thee, who, at thy King's command, Canst aid him with a gallant band, Submission, homage, humbled pride, Shall turn the Monarch's wrath aside.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Nature",
+     "also": [],
+     "line": "…trims his jetty wing, 'T is morning prompts the linnet's blithest lay, All Nature's children feel the matin spring Of life reviving, with reviving day; And while yon little bark glides down the bay, Wafting the stranger on his way…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lennox",
+     "also": [],
+     "line": "Widow and Saxon maid Long shall lament our raid, Think of Clan-Alpine with fear and with woe; Lennox and Leven-glen Shake when they hear again, 'Roderigh Vich Alpine dhu, ho! ieroe!",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Sir John",
+     "also": [],
+     "line": "…saw The Commons rise against the law, And to the leading soldier said: 'Sir John of Hyndford, 'twas my blade That knighthood on thy shoulder laid; For that good deed permit me then A word with these misguided men.— XXVIII, 'Hear…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Fitz-James",
+     "also": [],
+     "line": "Fitz-James, there is a noble youth— If yet he is!—exposed for me And mine to dread extremity— Thou hast the secret of my bears; Forgive, be generous, and depart!",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Allan",
+     "also": [],
+     "line": "…This little flower that loves the lea May well my simple emblem be; It drinks heaven's dew as blithe as rose That in the King's own garden grows; And when I place it in my hair, Allan, a bard is bound to swear He ne'er saw coronet so fair.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mar",
+     "also": [],
+     "line": "I guess his cognizance afar— What from our cousin, John of Mar?",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Minstrel",
+     "also": [],
+     "line": "Minstrel,' the maid replied, and high Her father's soul glanced from her eye, 'My debts to Roderick's house I know: All that a mother could bestow To Lady Margaret's care I owe, Since first an orphan in the wild She sorrowed o'er her…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Mr. Pepys",
+     "also": [],
+     "line": "This discovery, as Mr. Pepys says of the rent in his camlet cloak, was but a trifle, yet it troubled me; and I was at a good deal of pains to efface any marks by which I thought my secret could be traced before the conclusion, when I…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Queen Eleanor",
+     "also": [],
+     "line": "Accordingly, those who choose to look at the Introduction to Rokeby, will be able to trace the steps by which I declined as a poet to figure as a novelist; as the ballad says, Queen Eleanor sunk at Charing Cross to rise again at Queenhithe.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Bevis",
+     "also": [],
+     "line": "Ascapart, or Ascabart, makes a very material figure in the History of Bevis of Hampton, by whom he was conquered.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Peter Lee",
+     "also": [],
+     "line": "'Sir Peter Lee, of Lime, in Cheshire, invited my lord one summer to hunt the stagg.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Gunn",
+     "also": [],
+     "line": "\"Mr. Gunn, of Edinburgh, has lately published a curious Essay upon the Harp and Harp Music of the Highlands of Scotland.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Milton",
+     "also": [],
+     "line": "P.L., Milton's Paradise Lost.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Macgregor",
+     "also": [],
+     "line": "\"The consequences of the battle of Glen Fruin were very calamitous to the family of Macgregor, who had already been considered as an unruly clan.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Lord Ronald",
+     "also": [],
+     "line": "It is the scene of Scott's ballad, Glenfinlas, or Lord Ronald's Coronach.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Sir Humphry Colquhoun",
+     "also": [],
+     "line": "It is said that Sir Humphry Colquhoun, who was on horseback, escaped to the Castle of Benechra, or Bannochar, and was next day dragged out and murdered by the victorious Macgregors in cold blood.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Father Hierome Porter",
+     "also": [],
+     "line": "Father Hierome Porter.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Lord Lovat",
+     "also": [],
+     "line": "\"Lord Lovat is said, by the author of the Letters from Scotland (vol. ii. p. 214), to have affirmed that a number of swords that hung up in the hall of the mansion-house, leaped of themselves out of the scabbard at the instant he was born.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Dr. Beattie",
+     "also": [],
+     "line": "To this opinion Dr. Beattie has given his suffrage, in that following elegant passage:—'A pibroch is a species of tune, peculiar, I think, to the Highlands and Western Isles of Scotland.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Lord Seaforth",
+     "also": [],
+     "line": "…is derived from armorial distinctions, or the memory of some great feat; thus Lord Seaforth, as chief of the Mackenzies, or Clan-Kennet, bears the epithet of Caber-fae, or Buck's Head, as representative of Colin Fitzgerald, founder of…",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Miss Yonge",
+     "also": [],
+     "line": "The badge of the Buccleuch family (Miss Yonge).",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Sir Ewen Cameron",
+     "also": [],
+     "line": "It is reported of old Sir Ewen Cameron of Lochiel, when upwards of seventy, that he was surprised by night on a hunting or military expedition.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Buchanan",
+     "also": [],
+     "line": "The estate of a family named Buchanan, whom Scott frequently visited in his younger days.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Highlander",
+     "also": [],
+     "line": "The plaid was properly the dress of a Highlander, though it was worn also in the Lowlands.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Prince Charles Edward",
+     "also": [],
+     "line": "…two English trigates, and the flower of the young men were with the army of Prince Charles Edward, then in England; yet the summons was so effectual that even old age and childhood obeyed it; and a force was collected in a few hours…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Ruskin",
+     "also": [],
+     "line": "Mr. Ruskin says (Modern Painters, iii. 278): \"And thus Nature becomes dear to Scott in a threefold way: dear to him, first, as containing those remains or memories of the past, which he cannot find in cities, and giving hope of Praetorian…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Sir Lauchlan",
+     "also": [],
+     "line": "Coronach on Sir Lauchlan, Chief of Maclean.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Sir John Harrington",
+     "also": [],
+     "line": "Fairfax, Tasso ii. 73: \"Thus fade thy helps, and thus thy cumbers spring;\" and Sir John Harrington, Epigrams, i. 94: \"without all let [hindrance] or cumber.\"",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Alexander Campbell",
+     "also": [],
+     "line": "Perhaps this, as conjectured by Mr. Alexander Campbell (Journey from Edinburgh, 1802, p. 109), may have originally only implied its being the haunt of a ferocious banditti.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Dr. Graham",
+     "also": [],
+     "line": "'The Urisks,' says Dr. Graham, 'were a sort of lubberly supernaturals, who, like the Brownies, could be gained over by kind attention to perform the drudgery of the farm, and it was believed that many families in the Highlands had one of…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Taghairm",
+     "also": [],
+     "line": "'It is because last evening-tide Brian an augury hath tried, Of that dread kind which must not be Unless in dread extremity, The Taghairm called; by which, afar, Our sires foresaw the events of war.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Dr. Grahame",
+     "also": [],
+     "line": "It has been already noticed in the former quotations from Dr. Grahame's entertaining volume, and may be confirmed by the following Highland tradition:—'A woman, whose new-born child had been conveyed by them into their secret abodes, was…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Dr. John Leyden",
+     "also": [
+      "Dr. Leyden"
+     ],
+     "line": "…most valuable part of which was supplied by my learned and indefatigable friend, Dr. John Leyden, most of the circumstances are collected which can throw light upon the popular belief which even yet prevails respecting them in Scotland.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Grahame",
+     "also": [],
+     "line": "As this invitation was supported by a band of thirty or forty stout fellows, only one gentleman, an ancestor, if I mistake not, of the present Mr. Grahame of Gartmore, ventured to decline compliance.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Sir Tristrem",
+     "also": [],
+     "line": "In the very ancient metrical romance of Sir Tristrem, that peerless knight, who is said to have been the very deviser of all rules of chase, did not omit the ceremony:",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Dame Juliana Berners",
+     "also": [],
+     "line": "\"The raven might also challenge his rights by the Book of St. Albans; for thus says Dame Juliana Berners:",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Sir Hildebrand",
+     "also": [],
+     "line": "In the huge metrical record of German chivalry entitled the Helden-Buch, Sir Hildebrand, and the other heroes of whom it treats, are engaged in one of their most desperate adventures, from a rash violation of the rose-garden of an Elfin or…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Surtees",
+     "also": [],
+     "line": "…exactly with the following Northumberland legend, with which I was lately favored by my learned and kind friend, Mr. Surtees of Mainsforth, who has bestowed indefatigable labor upon the antiquities of the English Border counties.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Francis Douce",
+     "also": [],
+     "line": "…with this subject might enable him to do it justice,—I mean my friend Mr. Francis Douce, of the British Museum, whose usual kindness will, I hope, pardon my mentioning his name while on a subject so closely connected with his…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Lochiel",
+     "also": [],
+     "line": "Sir James Grant of Grant is in possession of a letter of apology from Cameron of Lochiel, whose men had committed some depredation upon a farm called Moines, occupied by one of the Grants.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Lockhart",
+     "also": [],
+     "line": "I have retained all Scott's Notes (a few of them have been somewhat abridged) and all those added by Lockhart. 1 My own I have made as concise as possible.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Pitscottie",
+     "also": [],
+     "line": "…wherethrough the King had great profit; for he had ten thousand sheep going in the Ettrick Forest in keeping by Andrew Bell, who made the king as good count of them as they had gone in the bounds of Fife' (Pitscottie's History, p. 153).\"",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Godscroft",
+     "also": [],
+     "line": "'And as he bore the name,' says Godscroft, 'so did he also execute the office of a grieve or overseer of the lands and rents, the corn and cattle of him with whom he lived.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Pennant",
+     "also": [],
+     "line": "This treatment was practised as late as 1790, according to Pennant, who adds that the patients were generally found in the morning relieved of their troubles—by death.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Queen Elizabeth",
+     "also": [],
+     "line": "Fuller, speaking of the swash-bucklers, or bullies, of Queen Elizabeth's time, says, 'West Smithfield was formerly called Ruffian's Hall, where such men usually met, casually or otherwise, to try masteries with sword or buckler.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Sir Ewan",
+     "also": [],
+     "line": "The skirmish is detailed in a curious memoir of Sir Ewan's life, printed in the Appendix of Pennant's Scottish Tour (vol. i. p. 375):",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Sir David Lindsay",
+     "also": [],
+     "line": "…commonly the less terrible name of Hurly-hacket, from its having been the scene of a courtly amusement alluded to by Sir David Lindsay, who says of the pastimes in which the young King was engaged: 'Some harled him to the Hurly-hacket;'",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mr. Strutt",
+     "also": [],
+     "line": "…containing a great deal of curious information on the subject of the private life and amusements of our ancestors, was thrown, by the late ingenious Mr. Strutt, into his romance entitled Queen-hoo Hall, published after his death, in 1808.\"",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mr. Lawrence",
+     "also": [],
+     "line": "Shakespeare, R. and J. ii. 3. 6: \"and night's dank dew;\" Milton, Sonnet to Mr. Lawrence: \"Now that the fields are dank, and ways are mire,\" etc.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Lord High Admiral",
+     "also": [],
+     "line": "He took refuge in France, where his son was made Lord High Admiral.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Lord Fleming",
+     "also": [],
+     "line": "'Likewise, the Laird of Drummelzier slew the Lord Fleming at the hawking; and, likewise, there was slaughter among many other great lords.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Captain Fairfoul",
+     "also": [],
+     "line": "There is adjacent to Callander a sweet villa, the residence of Captain Fairfoul, entitled the Roman Camp.\"",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Captain Grose",
+     "also": [],
+     "line": "…the civil war of 1745 most of the front rank of the clans were thus armed; and Captain Grose (Military Antiquities, vol. i. p. 164) informs us that in 1747 the privates of the 42d regiment, then in Flanders, were for the most part…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Dr. Barrett",
+     "also": [],
+     "line": "Among verses between Swift and Sheridan, lately published by Dr. Barrett, there is an account of such an encounter, in which the circumstances, and consequently the relative superiority of the combatants, are precisely the reverse of those…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mr. John Mayne",
+     "also": [],
+     "line": "The ceremony, as there performed, is the subject of an excellent Scottish poem, by Mr. John Mayne, entitled the Siller Gun 1808, which surpasses the efforts of Fergusson, and comes near those of Burns.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Turk",
+     "also": [],
+     "line": "Few were the stragglers, following far, That reached the lake of Vennachar; And when the Brigg of Turk was won, The headmost horseman rode alone.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Taylor",
+     "also": [],
+     "line": "Taylor's edition of The Lady of the Lake (London, 1875).",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Foot-Band",
+     "also": [],
+     "line": "…who wrote the prologue to his play of the Three Estaites), has introduced Finlay of the Foot-Band, who after much swaggering upon the stage is at length put to flight by the Fool, who terrifies him by means of a sheep's skull upon a pole.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Lord Jeffrey",
+     "also": [],
+     "line": "\"Lord Jeffrey has objected to the guard-room scene and its accompanying song as the greatest blemish in the whole poem.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Sir Walter",
+     "also": [],
+     "line": "…might have been satisfied without these details, it is true; but the use which Sir Walter has made of them—to show the power of beauty and innocence, and the chords of tenderness and goodness which lie ready to vibrate in the wildest…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "King Herod",
+     "also": [],
+     "line": "Her duty was tumbling and dancing; and therefore the Anglo-Saxon version of Saint Mark's Gospel states Herodias to have vaulted or tumbled before King Herod.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Riddel",
+     "also": [],
+     "line": "Such an anecdote is mentioned by the late Mr. Riddel of Glenriddel, in his collection of Border tunes, respecting an air called the 'Dandling of the Bairns,' for which a certain Gallovidian laird is said to have evinced this strong mark of…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Erskine",
+     "also": [],
+     "line": "…and they have continued in possession of the identical spot, the property of Mr. Erskine of Mar, till very lately, when this gentleman with reluctance turned out the descendant and representative of the King of the Moors, on account of…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  }
+ ]
+}

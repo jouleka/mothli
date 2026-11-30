@@ -1,0 +1,211 @@
+{
+ "slug": "space-station-1",
+ "rank": 225,
+ "built": "2026-11-30",
+ "pg": 50290,
+ "title": "Space Station 1",
+ "author": "Frank Belknap Long",
+ "blurb": "\"Space Station 1\" by Frank Belknap Long is a science fiction novel written in the late 1950s. The story follows Lieutenant David Corriston, who, upon visiting an enormous space station, becomes embroiled in a dangerous conspiracy involving kidnappings, murder, and a hidden enemy.",
+ "genres": [
+  "Romance",
+  "Mystery & crime",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 205,
+ "short": "Space Station 1",
+ "chapters": 22,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Corriston",
+     "also": [],
+     "line": "He had a knife and he was using it, slashing at Corriston when Corriston came close, then leaping back and lashing out with a hard-knuckled fist.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Ramsey",
+     "also": [],
+     "line": "\"If it's any satisfaction to you, Miss Ramsey told me nothing.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mr. Clakey",
+     "also": [
+      "Clakey"
+     ],
+     "line": "Clakey's gaze had traveled to the ladies' lounge, and for an instant he seemed unaware of Corriston's incredulous stare.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Stephen Ramsey",
+     "also": [],
+     "line": "\"You mean I've actually been sitting here talking to Stephen Ramsey's daughter?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Captain John Sanders",
+     "also": [],
+     "line": "The tall man was Captain John Sanders.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Master Sequence Selector",
+     "also": [],
+     "line": "One opens on an emergency stairway that goes down to the Master Sequence Selector compartments.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Commander Clement",
+     "also": [
+      "Clement"
+     ],
+     "line": "Commander Clement was a small man physically, with a strangely bland, almost cherubic face.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Helen Ramsey",
+     "also": [],
+     "line": "…was perhaps merciful that he couldn't, for the grate was at least ten feet above the floor and had he known beyond the faintest shadow of doubt that it was Helen Ramsey's voice, his inability to reach her would have been fiendish torment.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lieutenant Colonel Hackett",
+     "also": [],
+     "line": "The first message from the flight commander, Lieutenant Colonel Hackett, came five hours later.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Captain James Summerfield",
+     "also": [],
+     "line": "We must therefore assume complicity of a double nature: by the freighter's commanding officer, Captain James Summerfield, and by someone in a position of high command on the Station.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Lieutenant Commander Kenneth Archer",
+     "also": [],
+     "line": "But Lieutenant Commander Kenneth Archer spoke first, saying quietly: \"You have no choice, sir.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Henley",
+     "also": [],
+     "line": "Then Henley drew in his breath sharply and said: \"Are you threatening me, Corriston?",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Stone",
+     "also": [],
+     "line": "Then Stone's voice came back loud and clear.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Dr. Tomlinson",
+     "also": [],
+     "line": "\"I don't know a single one of these men, Dr. Tomlinson,\" he said.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Freddy",
+     "also": [],
+     "line": "Corriston walked across the churned up sand to where Freddy sat perched like a disconsolate gnome on a metal-rimmed food container shaped like an old-fashioned water barrel.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Dr. Drever",
+     "also": [
+      "Drever"
+     ],
+     "line": "But to bring a kid here—\" \"Drever is a widower.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Mr. Macklin",
+     "also": [],
+     "line": "The sand was trampled in a few places, because about ten minutes ago Mr. Macklin and two other men started looking too.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  }
+ ]
+}

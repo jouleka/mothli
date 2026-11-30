@@ -1,0 +1,451 @@
+{
+ "slug": "the-valley-of-fear",
+ "rank": 223,
+ "built": "2026-11-30",
+ "pg": 3289,
+ "title": "The Valley of Fear",
+ "author": "Arthur Conan Doyle",
+ "blurb": "\"The Valley of Fear\" by Arthur Conan Doyle is a novel first published in 1915. In this fourth Sherlock Holmes mystery, the detective receives a coded warning about a plot against a country gentleman named Douglas.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 233,
+ "short": "The Valley of Fear",
+ "chapters": 15,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Sherlock Holmes",
+     "also": [
+      "Mr. Holmes",
+      "Holmes"
+     ],
+     "line": "“I should do so,” Sherlock Holmes remarked impatiently.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Douglas",
+     "also": [
+      "Douglas"
+     ],
+     "line": "Then we have the name ‘Douglas’—‘rich—country—now—at Birlstone—House—Birlstone—confidence—is—pressing.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Watson",
+     "also": [
+      "Watson"
+     ],
+     "line": "Picture to yourself the pilot fish with the shark, the jackal with the lion—anything that is insignificant in companionship with what is formidable: not only formidable, Watson, but sinister—in the highest degree sinister.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Mac",
+     "also": [],
+     "line": "“You are an early bird, Mr. Mac,” said he.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Inspector MacDonald",
+     "also": [],
+     "line": "He was still chuckling over his success when Billy swung open the door and Inspector MacDonald of Scotland Yard was ushered into the room.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Professor Moriarty",
+     "also": [],
+     "line": "Number one hundred and twenty-seven is ‘Government’; which at least makes sense, though somewhat irrelevant to ourselves and Professor Moriarty.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Colonel Sebastian Moran",
+     "also": [],
+     "line": "His chief of staff is Colonel Sebastian Moran, as aloof and guarded and inaccessible to the law as himself.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Cecil Barker",
+     "also": [
+      "Mr. Barker",
+      "Barker"
+     ],
+     "line": "Cecil Barker’s tall, loose-jointed figure was a familiar one in the main street of Birlstone village; for he was a frequent and welcome visitor at the Manor House.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Ames",
+     "also": [],
+     "line": "“An easy-going, free-handed gentleman,” said Ames, the butler.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Allen",
+     "also": [],
+     "line": "Mrs. Allen, the housekeeper, came and took her away.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sergeant Wilson",
+     "also": [],
+     "line": "It was at eleven forty-five that the first alarm reached the small local police station, in charge of Sergeant Wilson of the Sussex Constabulary.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "White Mason",
+     "also": [
+      "Mr. White Mason"
+     ],
+     "line": "White Mason, the local officer, was a personal friend, and hence MacDonald had been notified much more promptly than is usual at Scotland Yard when provincials need their assistance.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. MacDonald",
+     "also": [],
+     "line": "“A real downright snorter, Mr. MacDonald!” he kept repeating.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Sir Charles Chandos",
+     "also": [],
+     "line": "“Ten years with Sir Charles Chandos—as solid as a rock.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Hargrave",
+     "also": [],
+     "line": "It was identified at once by the manager of the Eagle Commercial as belonging to a man named Hargrave, who had taken a room there two days before.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Inspector Mac",
+     "also": [],
+     "line": "Well, well, you need not be downcast; for between ourselves I don’t think that either Inspector Mac or the excellent local practitioner has grasped the overwhelming importance of this incident.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Brother Scanlan",
+     "also": [
+      "Scanlan"
+     ],
+     "line": "Scanlan descended, and McMurdo was left once again to his thoughts.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Ettie Shafter",
+     "also": [],
+     "line": "“I’m Miss Ettie Shafter, Mr. Shafter’s daughter.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Shafter",
+     "also": [],
+     "line": "“I’m Miss Ettie Shafter, Mr. Shafter’s daughter.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Brother John McMurdo",
+     "also": [],
+     "line": "I’m Brother John McMurdo, Lodge 29, Chicago.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Boss McGinty",
+     "also": [
+      "McGinty",
+      "Mr. McGinty",
+      "Boss"
+     ],
+     "line": "McGinty was the name—Bodymaster McGinty.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Ted Baldwin",
+     "also": [
+      "Brother Baldwin",
+      "Mr. Baldwin",
+      "Baldwin"
+     ],
+     "line": "Anyhow, he got both barrels in the face, and there I was, staring down at all that was left of Ted Baldwin.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Brother McMurdo",
+     "also": [],
+     "line": "You’ll have to be affiliated to Lodge 341, Brother McMurdo.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. McMurdo",
+     "also": [],
+     "line": "“Oh, hush, Mr. McMurdo, don’t speak so!” said the girl.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Hyam",
+     "also": [],
+     "line": "Vat about Milman and Van Shorst, and the Nicholson family, and old Mr. Hyam, and little Billy James, and the others?",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Boarder",
+     "also": [],
+     "line": "“Maybe you are in a humour for a fight, Mr. Boarder!”",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Uncle Sam",
+     "also": [],
+     "line": "“I was helping Uncle Sam to make dollars.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Bodymaster",
+     "also": [],
+     "line": "He is the Bodymaster of Vermissa Lodge, and nothing can happen in these parts unless Black Jack McGinty wants it.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Brother Morris",
+     "also": [],
+     "line": "“I don’t see, Brother Morris,” said the chairman, “that it matters to us who buys them, since they can’t carry them out of the district.”",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Captain Marvin",
+     "also": [],
+     "line": "“We’d do better without you, Captain Marvin,” said McGinty coldly; “for we have our own police of the township, and no need for any imported goods.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Jack McMurdo",
+     "also": [],
+     "line": "He had drunk off his glass and had turned to go, when his eyes fell upon the face of Jack McMurdo, who was scowling at his elbow.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Master Windle",
+     "also": [],
+     "line": "“The first business on the agenda paper,” said McGinty, “is to read the following letter from Division Master Windle of Merton County Lodge 249.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Mr. Treasurer",
+     "also": [],
+     "line": "“Mr. Treasurer,” he asked, “may I ask who has bought the property of this man that we have driven out of the district?”",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "General Iron",
+     "also": [],
+     "line": "We find in their places great companies like the Railroad or the General Iron, who have their directors in New York or Philadelphia, and care nothing for our threats.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Mr. Standback",
+     "also": [],
+     "line": "“And how would they bring about our destruction, Mr. Standback?” cried McGinty.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Judge Lynch",
+     "also": [],
+     "line": "“There is a Judge Lynch that might try the case,” said Brother Morris.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Mr. Stanger",
+     "also": [],
+     "line": "Mr. Stanger’s many friends will rejoice to hear that, though he has been cruelly and brutally beaten, and though he has sustained severe injuries about the head, there is no immediate danger to his life.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Morris",
+     "also": [],
+     "line": "It is not for me to open my mouth, Mr. Morris, and if you think well to say anything to me I am here to hear it.”",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Crooked McMurdo",
+     "also": [],
+     "line": "“I thought you’d be getting into trouble, Mr. Crooked McMurdo of Chicago,” said he.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Ettie",
+     "also": [],
+     "line": "You can keep on saying no, Ettie: the day will come when you will say yes, and I’m young enough to wait.”",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Andrews",
+     "also": [],
+     "line": "…one from Evans Pott, which informed him that he was sending over two good men, Lawler and Andrews, who had instructions to act in the neighbourhood; though it was best for the cause that no particulars as to their objects should be given.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Jim Carnaway",
+     "also": [],
+     "line": "There is the pension to Jim Carnaway’s widow.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Mrs. Larbey",
+     "also": [],
+     "line": "There also one may read of the shooting of Mrs. Larbey when she was nursing her husband, who had been beaten almost to death by orders of Boss McGinty.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mr. Chairman",
+     "also": [],
+     "line": "I would ask the lodge to choose a trusty committee, Mr. Chairman—yourself, if I might suggest it, and Brother Baldwin here, and five more.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Birdy Edwards",
+     "also": [
+      "Edwards"
+     ],
+     "line": "Pinkerton has taken hold under their orders, and his best man, Birdy Edwards, is operating.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Tiger Cormac",
+     "also": [
+      "Cormac"
+     ],
+     "line": "Besides the chairman and Baldwin there were the vulture-faced secretary, Harraway, Tiger Cormac, the brutal young assassin, Carter, the treasurer, and the brothers Willaby, fearless and desperate men who would stick at nothing.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Mrs. Hudson",
+     "also": [],
+     "line": "Late last night Mrs. Hudson, our landlady, brought up a message that a gentleman wished to see Mr. Holmes, and that the matter was of the utmost importance.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  }
+ ]
+}

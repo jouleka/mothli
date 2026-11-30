@@ -1,0 +1,1014 @@
+{
+ "slug": "the-countess-of-pembrokes-arcadia",
+ "rank": 73,
+ "built": "2026-11-30",
+ "pg": 70854,
+ "title": "The Countess of Pembroke's Arcadia",
+ "author": "Philip Sidney",
+ "blurb": "\"The Countess of Pembroke's Arcadia\" by Philip Sidney is a prose pastoral romance written towards the end of the 16th century. This ambitious work blends idealized shepherd life with dramatic tales of jousts, political intrigue, kidnappings, and battles.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Romance"
+ ],
+ "minutes": 1330,
+ "short": "The Countess of Pembroke's Arcadia",
+ "chapters": 25,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Philoclea",
+     "also": [],
+     "line": "Kalander answered, that it was made by Philoclea, the younger daughter of his prince, who also with his wife were contained in that table: the painter meaning to represent the present condition of the young lady, who stood watched by an…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Pyrocles",
+     "also": [],
+     "line": "Which when the matter understood, he commanded forthwith to set on all the canvas he could and fly homeward, leaving in that fort poor Pyrocles so near to be rescued.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Amphialus",
+     "also": [],
+     "line": "…two princes of Thessalia and Macedon, and hath long done of our noble prince Amphialus, who indeed in our parts is only accounted likely to match him: but I say for my part, I think no man, for valour of mind, and ability of body, to be…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Musidorus",
+     "also": [],
+     "line": "But what did not Musidorus say, what did he not offer to persuade them to venture to fight; but fear standing at the gates of their ears, put back all persuasions: so that he had nothing whatever to accompany Pyrocles but his eyes, nought…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dametas",
+     "also": [],
+     "line": "Truly with none other but one Dametas, the most arrant doltish clown that I think ever was without the privilege of a bauble, with his wife Miso and daughter Mopsa, in whom no wit can devise anything wherein they may pleasure her but to…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Palladius",
+     "also": [],
+     "line": "But Palladius having gotten his health, and only staying there to be in place where he might hear answer of the ships set forth, Kalander one afternoon led him abroad to a well-arrayed ground he had behind his house, which he thought to…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Kalander",
+     "also": [],
+     "line": "…way hence; and even upon the next confines there dwelleth a gentleman, by name Kalander, who vouchsafest much favour unto us: a man who for his hospitality is so much haunted that no news stir but comes to his ears; for his upright…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Strephon",
+     "also": [],
+     "line": "He was going on with his praises, but Strephon bade him stay and look: and so they both perceived a thing which floated, drawing nearer and nearer to the bank; but rather by the favourable working of the sea than by any self-industry.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Daiphantus",
+     "also": [],
+     "line": "…to alter their names answered that he called himself Palladius and his friend Daiphantus; “but till I have him again,” said he, “I am indeed nothing, and therefore my story is of nothing; his entertainment (since so good a man he is)…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Clitophon",
+     "also": [],
+     "line": "Myself can conjecture, and indeed more than conjecture by this accident that I will tell you: I have an only son, by name Clitophon, who is now absent, preparing for his own marriage, which I mean shortly shall be here celebrated.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Claius",
+     "also": [],
+     "line": "With that word his voice brake so with sobbing, that he could say no further; and Claius thus answered:",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Philip Sidney",
+     "also": [
+      "Sir Philip"
+     ],
+     "line": "I confess it is commonly reported that Sir Philip , [19] some hours before his death, enjoined a near friend to consign these his works to the flames, whereby posterity had been deprived of much pleasure and profit accruing thereby.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr Carew",
+     "also": [],
+     "line": "Mr Carew , in his “Survey of Cornwall,” p. 102.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr Heylin",
+     "also": [],
+     "line": "Dr Heylin , in his “Cosmography.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr Lloyd",
+     "also": [],
+     "line": "Mr Lloyd , in his “State Worthies.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Queen Elizabeth",
+     "also": [],
+     "line": "It was he whom Queen Elizabeth called her Philip, [23] the Prince of Orange his master, and whose friendship my Lord Brooks was so proud of that he would have no other epitaph on his grave than this:—",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Lord Argalus",
+     "also": [
+      "Argalus"
+     ],
+     "line": "…Gynecia, there came with her a young lord, cousin-german to herself, named Argalus, led hither partly with the love and honour of his noble kinswoman, partly with the humour of youth, which ever thinks that good, whose goodness he…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Parthenia",
+     "also": [],
+     "line": "And the day of their assurance drew near, when my young lord Clitophon brought this noble Argalus, perchance principally to see so rare a sight, as Parthenia by all well-judging eyes was judged.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Arcadians",
+     "also": [],
+     "line": "…therefore sending to view the camp, and finding that by their speech they were Arcadians, with whom they had had no war, never suspecting a private man’s credit could have gathered such a force, and that all other tokens witnessed them to…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Demagoras",
+     "also": [],
+     "line": "…to make in short time, hasted so himself that before her word could tie her to Demagoras, her heart hath vowed her to Argalus with so grateful a receipt in mutual affection that if she desired above all things to have Argalus, Argalus…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mantinea",
+     "also": [],
+     "line": "…nor all the dainty devices so much delight, as the fairness of Parthenia, the pearl of all the maids of Mantinea, who as she went to the temple to be married, her eyes themselves seemed a temple, wherein love and beauty were married.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Diaphantus",
+     "also": [],
+     "line": "Which conditions being heard and conceived by the Helots, Diaphantus persuaded them without delay to accept them.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Eurileon",
+     "also": [],
+     "line": "…more tarry here, mistaking perchance my humour, and thinking me as seditious as I am young; or else it is the king Amiclas procuring, in respect that it was my ill hap to kill his nephew Eurileon, but howsoever it be, I have condescended.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Knight",
+     "also": [],
+     "line": "But, Sir Knight,” said she, “I pray you tell me, how came you by this armour? for if it be by the death of him that owned it, then have I more to say unto you.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Zelmane",
+     "also": [],
+     "line": "…you yourself delivered unto me what you had understood of Philoclea, who much resembling (though I must say much surpassing) the lady Zelmane, whom so well I loved: there were mine eyes, infected, and at your mouth did I drink the poison.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Basilius",
+     "also": [],
+     "line": "Now then, our Basilius being so publicly happy as to be a prince, and so happy in that happiness as to be a beloved prince; and so in his private estate blessed as to have so excellent a wife and so over-excellent children, hath of late…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Gynecia",
+     "also": [],
+     "line": "“He, being already well stricken in years, married a young princess, named Gynecia, daughter to the king of Cyprus, of notable beauty, as by her picture you see: a woman of great wit, and in truth of more princely virtues than her husband…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Cecropia",
+     "also": [],
+     "line": "…heat since she hath known that such a queen as Helen is, doth offer so great a price as a kingdom, to buy his favour; for, if I be not deceived in my good sister Cecropia, she thinks no face so beautiful, as that which looks under a crown.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Helen",
+     "also": [],
+     "line": "It was that as they had newly dined, there came in to Kalander a messenger, that brought him word, a young noble lady, near kinswoman to the fair Helen, queen of Corinth, was come thither, and desired to be lodged in his house.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Artesia",
+     "also": [],
+     "line": "But in that court he saw, and was acquainted with this Artesia, whose beauty he now defends, became her servant, said himself, and perchance thought himself her lover.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Philoxenus",
+     "also": [],
+     "line": "“But while Philoxenus in good sort pursued my favour, and perchance nourished himself with overmuch hope, because he found I did in some sort acknowledge his virtue; one time among the rest he brought with him a dear friend of his.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Ismenus",
+     "also": [],
+     "line": "But Clitophon straight knew by his words and voice that it was Ismenus, the faithful and diligent page of Amphialus; and, therefore, telling him that he was Clitophon, and willing him to acknowledge his error to the other, who deserved all…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Princess Pamela",
+     "also": [],
+     "line": "…only Philoclea, the change of object made me recover my senses, so that I could with reasonable good manner receive the salutation of her, and of the Princess Pamela, doing them yet no further reverence than one princess useth to another.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Dorus",
+     "also": [],
+     "line": "…to the field, to delight themselves there a while until the shepherds coming: whither also taking Zelmane with them, as they went, Dametas told them of Dorus, and desired he might be accepted there that day instead of his brother Menalcas.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Phalantus",
+     "also": [],
+     "line": "…ceremonies observed in his master’s name, told him that he was sent from Phalantus of Corinth to crave licence that, as he had done in many other courts, so he might in his presence defy all Arcadian knights in the behalf of his…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Urania",
+     "also": [],
+     "line": "But when she was embarked, did you not mark how the winds whistled and the seas danced for joy, how the sails did swell with pride, and all because they had Urania?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Menalcas",
+     "also": [],
+     "line": "Come shepherd’s weeds, attend my woeful cries: Disuse yourselves from sweet Menalcas’ voice: For other be those tunes which sorrow ties, From those clear notes which freely may rejoice.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Nature",
+     "also": [],
+     "line": "…small birds of thoughts o’erthrown: My pastimes none: time passeth on my fall: Nature made all, but me of dolours made, I find no shade, but where my sun doth burn: No place to turn; without, within it fries: Nor help by life or death…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "King Plexirtus",
+     "also": [],
+     "line": "…because last in the time of her being captive, was Zelmane, daughter to the King Plexirtus, who at the first sight seemed to have some resembling of Philoclea, but with more marking, comparing it to the present Philoclea, who indeed…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Mopsa",
+     "also": [],
+     "line": "…(who never agreed in any humour, but in disagreeing) is issued forth mistress Mopsa, a fit woman to participate of both their perfections: but because a pleasant fellow of my acquaintance set forth her praises in verse, I will only…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miso",
+     "also": [],
+     "line": "…clown that I think ever was without the privilege of a bauble, with his wife Miso and daughter Mopsa, in whom no wit can devise anything wherein they may pleasure her but to exercise her patience and to serve for a foil of her…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Pas",
+     "also": [],
+     "line": "Geron, though old, yet gamesome, kept one end With Cosma, for whose love Pas passed in woe.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Muse",
+     "also": [],
+     "line": "DORUS Far other case, O Muse, my sorrow tries, Bent to such one in whom myself must say, Nothing can mend one point that in her lies.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Uran",
+     "also": [],
+     "line": "At other end Uran did Strephon lend Her happy making hand, of whom one look From Nous and Cosma all their beauty took.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Within",
+     "also": [],
+     "line": "…pretence from Strephon her to guard, He met her full, but full of warefulness, Within bow’d-bosom well for her prepar’d, When Strephon cursing his own backwardness, Came to her back, and so with double ward Imprison’d her who both them…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lamon",
+     "also": [],
+     "line": "…and therefore to represent them unto her, as well as in their absence it might be, he commanded one Lamon, who had at large set down their country pastimes and first love to Urania, to sing the whole discourse which he did in this manner.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Plangus",
+     "also": [],
+     "line": "For the Prince Musidorus with his cousin Pyrocles did both perish upon the coast of Laconia, as a noble gentleman called Plangus, who was well acquainted with the history, did assure my father.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Macedon",
+     "also": [],
+     "line": "…present occasion which did knit all this together, was his uncle the king of Macedon who, having lately before gotten such victories as were beyond expectation, did at this time send both for the prince his son (brought up together, to…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Dorilaus",
+     "also": [],
+     "line": "“Who hath not heard,” said Pamela, “of the valiant, wise, and just Dorilaus, whose unripe death doth yet, so many years since, draw tears from virtuous eyes; and indeed, my father is wont to speak of nothing with greater admiration, than…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Pontus",
+     "also": [],
+     "line": "…destroyed by their two lords, who having been a near kinsman to this prince of Pontus, by this envious counsellor, partly with suspicion of practice, partly with glory of, in part, revenging his cousin’s death, the king was suddenly…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Leonatus",
+     "also": [],
+     "line": "And as soon as he came, not regarding the weak, as he thought, guard but of two men, commanded some of his followers to set their hands to his, in the killing of Leonatus.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Ladon",
+     "also": [],
+     "line": "…they determined to go, while the heat of the day lasted, to bathe themselves, such being the manner of the Arcadian nymphs often to do, in the river of Ladon, and take with them a lute, meaning to delight them under some shadow.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Phrygia",
+     "also": [],
+     "line": "…to particularities, what kingdoms he should overcome, that the king of Phrygia, who over-superstitiously thought himself touched in the matter, sought by force to destroy the infant, to prevent his after expectations: because a…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Lycia",
+     "also": [],
+     "line": "…was the representation of her that next followed, which was Erona queen of Lycia, who though of so brown a hair as no man should have injured it to have called it black, and that in the mixture of her cheeks the white did so much…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Aeneas",
+     "also": [],
+     "line": "At her breast she had her babe Aeneas, who seemed, having begun to suck, to leave that to look upon her fair eyes, which smiled at the babe’s folly, meanwhile the breast running.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Antiphilus",
+     "also": [],
+     "line": "…so evil could she conceal her fire, and so wilfully persevered she in it that her father offering her the marriage of the great Tiridates, king of Armenia, who desired her more than the joys of heaven, she for Antiphilus’s sake refused it.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Artaxia",
+     "also": [],
+     "line": "…blood, and turned them in the cries of her subjects; although his fair sister Artaxia, who would accompany him in the army, sought all means to appease his fury: till lastly, he besieged Erona in her best city, vowing to win her, or lose…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "King Tiridates",
+     "also": [
+      "Tiridates"
+     ],
+     "line": "…so evil could she conceal her fire, and so wilfully persevered she in it that her father offering her the marriage of the great Tiridates, king of Armenia, who desired her more than the joys of heaven, she for Antiphilus’s sake refused it.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Armenia",
+     "also": [],
+     "line": "…so evil could she conceal her fire, and so wilfully persevered she in it that her father offering her the marriage of the great Tiridates, king of Armenia, who desired her more than the joys of heaven, she for Antiphilus’s sake refused it.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Iberia",
+     "also": [],
+     "line": "…of the time wherein they had been won, was the picture of Andromana, queen of Iberia, whom a Laconian knight, having some time, and with special favour, served, though some years since returned home, with more gratefulness than good…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lady Pamela",
+     "also": [],
+     "line": "…that, I promise you, as long as I have the government, I will first have my tale, and then my Lady Pamela, my Lady Zelmane, and my daughter Mopsa (for Mopsa was then returned from Amphialus) may draw cuts, and the shortest cut speak first.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Lydia",
+     "also": [],
+     "line": "“Of late there reigned a king in Lydia, who had, for the blessing of his marriage, this only daughter of his, Erona, a princess worthy for her beauty, as much praise, as beauty may be praise-worthy.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "King Euarchus",
+     "also": [
+      "Euarchus"
+     ],
+     "line": "…you, Dorus,” said she, “tell me, since I perceive you are well acquainted with that story, what prince was that Euarchus father to Pyrocles, of whom so much fame goes, for his rightly royal virtues, or by what ways he got that opinion.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Queen Andromana",
+     "also": [
+      "Andromana"
+     ],
+     "line": "…me run away, we were brought to receive the favour of acquaintance with the Queen Andromana, whom the princess Pamela did in so lively colours describe the last day, as still methinks the figure thereof possesseth mine eyes, confirmed…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Pamphilus",
+     "also": [],
+     "line": "…were well entered to blood on both sides, when there comes by that inconstant Pamphilus, whom I had delivered, easy to be known, for he was bare-faced, with a dozen armed men after him; but before him he had Dido, that lady, who had most…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Dido",
+     "also": [],
+     "line": "…the fight would be long between us, longing in my heart to deliver the poor Dido, giving him so great a blow as somewhat stayed him, to term it aright, I flatly ran away from him toward my horse, who trotting after the company in mine…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Lelius",
+     "also": [],
+     "line": "For Philisides breaking his staves with great commendation, Lelius, who was known to be second to none in the perfection of that art, ran ever over his head, but so finely to the skilful eyes, that one might well see he showed more…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Baccha",
+     "also": [],
+     "line": "But it is no matter, Baccha, thy new mistress, will revenge my wrongs.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Telenor",
+     "also": [],
+     "line": "…we found, with no less wonder to us than astonishment to themselves, that they were the two valiant, and indeed famous brothers, Tydeus and Telenor, whose adventure, as afterward we made that ungracious wretch confess, had thus fallen out.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Philanax",
+     "also": [],
+     "line": "It is a nobleman of his country, named Philanax, appointed by the prince regent, in this time of his retiring, and most worthy so to be: for, there lives no man whose excellent wit more simply embraceth integrity, beside his unfeigned love…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Anaxius",
+     "also": [],
+     "line": "…divers times fought with him, and never been able to master him, but so had left him, that every man thought Anaxius in that one virtue of courtesy far short of him, in all other his match; Anaxius still deeming himself for his superior.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Erona",
+     "also": [],
+     "line": "But now they were sent for to advance a conquest he was about; while Pyrocles and Musidorus pursued the delivery of the queen Erona.”",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Philisides",
+     "also": [],
+     "line": "But Philisides was much moved with it, while he thought Lelius would show a contempt of his youth: till Lelius, who therefore would satisfy him, because he was his friend, made him know that to such bondage he was for so many courses tied…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Latona",
+     "also": [],
+     "line": "…spoil of Python’s skin (So humble knowledge can throw down the snakish sin) Latona’s son, whose birth in pain and travail long Doth teach, to learn the good what travails do belong: In travail of our life, a short but tedious space…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Clinias",
+     "also": [],
+     "line": "But imagining Clinias to be one of the chief that had bred this good alteration, he gave him particular thanks, and withal willed him to make him know how this frenzy had entered into the people.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Argos",
+     "also": [],
+     "line": "…his mother (a woman of an haughty heart, being daughter to the King of Argos) either disdaining or fearing that her son should live under the power of Basilius, sent him to that lord Timotheus (between whom and her dead husband…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Diana",
+     "also": [],
+     "line": "‘By the comb case of Diana,’ sware Dametas, ‘this woman is mad: oysters and pearls? dost thou think I will buy oysters?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Jove",
+     "also": [],
+     "line": "With father’s death and mother’s guilty shame, With Jove’s disdain of such a rival’s seed:",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Phebilus",
+     "also": [],
+     "line": "…began to show his greatest countenance in his lowest estate, there came in a knight, called Phebilus, a gentleman of that country, for whom hateful fortune had borrowed the dart of love, to make him miserable by the sight of Philoclea.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Agenor",
+     "also": [],
+     "line": "…him so young, and of a most lovely presence, he rather took pity of him, meaning to take him prisoner, and then to give him to his brother Agenor to be his companion, because they were not much unlike, neither in years, nor countenance.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Leontius",
+     "also": [],
+     "line": "Which sight coming to Leontius, a dear friend of his, who in vain had lamentably cried unto him to stay when he saw him begin his career; it was hard to say whether the pity of the one, or revenge against the other held as then the…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Eschylus",
+     "also": [],
+     "line": "There died of his hand the old knight Eschylus, who though by years might well have been allowed to use rather the exercises of wisdom than of courage, yet having a lusty body and a merry heart, he ever took the summons of time in jest, or…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Euardes",
+     "also": [],
+     "line": "So it was agreed upon; and against Pyrocles was Euardes king of Bithynia; Barzanes of Hyrcania against Musidorus, two men, that thought the world scarce able to resist them; and against Antiphilus he placed this same Plangus, being his own…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Basilians",
+     "also": [],
+     "line": "…of the sconces which Basilius had builded, made way for his friend Anaxius, with great loss of both sides, but especially of the Basilians, such notable monuments had those two swords especially left of their master’s redoubted worthiness.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Amphialians",
+     "also": [],
+     "line": "His chief care therefore was, to find out among all sorts of the Amphialians, whom either like fear, tediousness of the siege, or discontent of some unsatisfied ambition would make apt to dig in the same mine that he did: and some already…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Jupiter",
+     "also": [],
+     "line": "Daiphantus marking her, “O Jupiter! (quoth he speaking to Palladius) how happens it, that beauty is only confined to Arcadia?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Delphos",
+     "also": [],
+     "line": "For having made a journey to Delphos, and safely returned, within short space, he brake up his court, and retired himself, his wife and children, into a certain forest hereby which he called his desert; wherein (besides an house appointed…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mars",
+     "also": [],
+     "line": "For if so gallant a grace his staff came swimming close over the crest of the helmet, as if he would represent the kiss, and not the stroke of Mars.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Lycurgus",
+     "also": [],
+     "line": "And they within (by reason of Anaxius’s hurt, but especially of Amphialus’s) gave themselves only to a diligent watch and ward, making no sallies out, but committing the principal trust to Zoilus and Lycurgus.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Zoilus",
+     "also": [],
+     "line": "And they within (by reason of Anaxius’s hurt, but especially of Amphialus’s) gave themselves only to a diligent watch and ward, making no sallies out, but committing the principal trust to Zoilus and Lycurgus.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Apollo",
+     "also": [],
+     "line": "But having, as he thought, gotten thus much understanding of the oracle, he determined for three days after to perform certain rites to Apollo: and even then began with his wife and daughters to sing this hymn, and by them yearly used.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Charita",
+     "also": [],
+     "line": "…great credit with the king, and withal giving her very fair presents, with promise of much more, had at length concluded together to meet that night at Mantinea in the Oudemian Street, at Charita’s uncle’s house, about ten of the clock.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Arcadia",
+     "also": [],
+     "line": "All were pleased with his ‘Arcadia’ but himself, whose years advanced him so much beyond himself as his parts did beyond others.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Kala",
+     "also": [],
+     "line": "THYRSIS Muse hold your peace, but thou my god Pan glorify My Kala’s gifts, who with all good gifts filled is.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Pan",
+     "also": [],
+     "line": "Now thanked be the great god Pan, Which thus preserves my loved life: Thanked be I that keep a man, Who ended hath this bloody strife: For if my Man must praises have, What then must I, that keep the knave?",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Nico",
+     "also": [],
+     "line": "But of the Arcadian born shepherds, thither came good old Geron, young Histor, though unwilling, and upright Dicus, merry Pas, and jolly Nico.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Geron",
+     "also": [],
+     "line": "Geron, though old, yet gamesome, kept one end With Cosma, for whose love Pas passed in woe.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lalus",
+     "also": [],
+     "line": "Basilius saw it was the fine shepherd Lalus, whom once he had afore him in pastoral sports, and had greatly delighted in his wit full of pretty simplicity, and therefore laughing at his earnestness, he bade him be content, since he saw the…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Phaeton",
+     "also": [],
+     "line": "“O good Apollo,” said Mopsa, “if ever thou didst bear love to Phaeton’s mother let me have a king to my husband.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Timautus",
+     "also": [],
+     "line": "But among the noblemen, he that most openly set himself against him was named Timautus, a man of middle age, but of extreme ambition, as one that had placed his uttermost good in greatness, thinking small difference by what means he came…",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Mantineans",
+     "also": [],
+     "line": "…help them, whom he tendered as his children, that calling his neighbours the Mantineans unto him, he told them all the praises of these two young men, swearing he thought the gods had provided for them better than they themselves could…",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Latines",
+     "also": [],
+     "line": "…that coast of his country that lay towards Italy; the occasion given by the Latines, who having already gotten into their hands, partly by conquest and partly by confederacy, the greatest part of Italy, and long gaped to devour Greece…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Thessalia",
+     "also": [],
+     "line": "And even Tempe in my Thessalia (where you and I, to my great happiness, were brought up together) is nothing inferior unto it.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Kalodulus",
+     "also": [],
+     "line": "It was indeed Kalodulus, the faithful servant of Musidorus, to whom his master, when in despite of his best-grounded determinations he first became a slave to affection, had sent the shepherd Menalcas to be arrested, by the help of whose…",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Helots",
+     "also": [],
+     "line": "…at a battle which was to be fought between the gentlemen of Lacedaemon and the Helots: who, winning the victory, he was there made prisoner going to deliver a friend of his taken prisoner by the Helots; that the poor young gentlemen had…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Rinatus",
+     "also": [],
+     "line": "“She had not long debated the reasons of her misfortune, when Rinatus (the only brother to Timotheus, but younger by many years) chanced to pass that way.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Lemnia",
+     "also": [],
+     "line": "…queen’s death (who, not long before, left him a widower) had been passed to Lemnia, a fair and virtuous lady, daughter to my keeper Pertinax, yet they wished, if so he pleased, my crown might win me to his bed, little doubting but I…",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Pertinax",
+     "also": [],
+     "line": "…opposition made, yet he thought it fit the nobility should be acquainted with so weighty a cause before he proceeded further in it, and so, for this time (being committed to the charge of Pertinax, chamberlain to the king) I was dismissed.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mylama",
+     "also": [],
+     "line": "Thus far hath Mylama discovered, who, poor lady, was there left, most cruelly beaten, to be the reporter of Rinatus’s revenge, and her mistress’s hard hap.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Satibarsis",
+     "also": [],
+     "line": "…knight, I mounted on his horse, that seemed to have regarded my haste more than mine own, and riding on the spur, I overtook my company, for so they would needs make themselves, saluting me by the name of my friend Satibarsis.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Count Brunio",
+     "also": [],
+     "line": "“‘My name is Leaucade, the only daughter to Count Brunio, a man of large possessions in this country, whom, you may well think, because in expectation of his lands, many sued for, and those not of the meanest esteem: but my carelessness of…",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Prince Fluento",
+     "also": [],
+     "line": "Fluento makes his fortunes serviceable to your will: Prince Fluento, daughter, whose powerful greatness the neighbour potentates stand in awe of: him I have won for you, and so forward we be that this day-fortnight he is to take you to…",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Eumenes",
+     "also": [],
+     "line": "…precedent of greatness to excuse affection) in her father’s life-time, though by him she was promised to Deoxippus, the tyrant of Syracusa, was enamoured of one Eumenes, governor (for the Lacedaemonians) of the island and city of Delphos.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Corinth",
+     "also": [],
+     "line": "It was that as they had newly dined, there came in to Kalander a messenger, that brought him word, a young noble lady, near kinswoman to the fair Helen, queen of Corinth, was come thither, and desired to be lodged in his house.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Alcida",
+     "also": [],
+     "line": "…was at court, during my abode there, attending upon the Duchess, a lady, by name Alcida, whose many excellencies won as many hearts as she had beholders, nature making her beauty and shape but the most fair cabinet of a far fairer mind.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Corydon",
+     "also": [],
+     "line": "…had little time to determine whether they deserved what the Prince thought them worthy of, when Corydon, who longed to hear the debate between him and Menalcas, for Kalodulus’s daughter, ended, clapping him on the shoulder, thus said:",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "King Arthur",
+     "also": [],
+     "line": "[1] The French prose says simply that King Arthur was at Carlisle: the poem takes twenty verses to tell how “When Titan with his lusty heat had made his court for twenty days in Aries, and all with divers hues had apparelled the fields and…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Sir Fulke Greville",
+     "also": [],
+     "line": "[4] See his “Life,” written by Sir Fulke Greville, Kt.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Lord Brook",
+     "also": [],
+     "line": "Lord Brook.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Sir Robert Dudley",
+     "also": [],
+     "line": "[15] Sir Robert Dudley, Earl of Leicester.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,481 @@
+{
+ "slug": "fighting-for-fortune",
+ "rank": 254,
+ "built": "2026-11-30",
+ "pg": 76812,
+ "title": "Fighting for Fortune : $b Or, Making a Place for Himself",
+ "author": "Roy Franklin",
+ "blurb": "\"Fighting for Fortune; or, Making a Place for Himself\" by Roy Franklin is a juvenile adventure novel written in the early 20th century.",
+ "genres": [
+  "Adventure",
+  "Mystery & crime",
+  "Children’s"
+ ],
+ "minutes": 222,
+ "short": "Fighting for Fortune",
+ "chapters": 44,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Captain Jack",
+     "also": [
+      "Jack"
+     ],
+     "line": "…Legacy 86—Strong and Steady 87—Lost at Sea 88—From Farm to Fortune 89—Young Captain Jack 90—Joe, the Hotel Boy 91—Out for Business 92—Falling in with Fortune 93—Nelson, the Newsboy 94—Randy of the River 95—Jerry, the Backwoods Boy…",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Horatio Alger",
+     "also": [],
+     "line": "The following list does not contain all the books that Horatio Alger wrote, but it contains most of them, and certainly the best.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Miss Vassar",
+     "also": [],
+     "line": "…Drawn 24—The Eighth Wonder 25—The Cat’s-paw 26—The Cotton Bag 27—Little Miss Vassar 28—Cast Away at the Pole 29—The Testing of Noyes 30—The Fateful Seventh 31—Montana 32—The Deserter 33—The Sheriff of Broken Bow 34—Wanted: A…",
+     "from": 3,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Dean Mercer",
+     "also": [
+      "Dean"
+     ],
+     "line": "Dean Mercer drew a breath of relief as he stepped from the musty law office of his former employer, Russell Montague, into the open air.",
+     "from": 8,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Tim Downey",
+     "also": [
+      "Tim"
+     ],
+     "line": "Tim had clenched his fists and was about to spring on Dean, when the latter said, in a clear, ringing tone:",
+     "from": 8,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Judge Oglesby",
+     "also": [],
+     "line": "“I shall have ample time to see Judge Oglesby, as I ought to, before leaving for Springfield.",
+     "from": 8,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Montague",
+     "also": [],
+     "line": "He saw at a glance that the newcomer was Mr. Montague, his recent employer and master.",
+     "from": 8,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Durand",
+     "also": [],
+     "line": "Take the papers and money to Mr. Durand, my associate at Springfield, and hand him the package as soon as possible.",
+     "from": 8,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Weymouth",
+     "also": [],
+     "line": "“Is the Warrior about to start, Captain Weymouth?”",
+     "from": 8,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Miss Eva",
+     "also": [],
+     "line": "“Indeed, Miss Eva.",
+     "from": 9,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Colonel Ebenezer Darringford",
+     "also": [],
+     "line": "The other man was Colonel Ebenezer Darringford, who owned and operated the line of packets that plied up and down the lake, getting a share of the public patronage.",
+     "from": 9,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Squire David Littleton",
+     "also": [],
+     "line": "One of these was Squire David Littleton, who owned and operated the line of stages running between Millville and Springfield, the metropolis of that section of country.",
+     "from": 9,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Colonel Darringford",
+     "also": [],
+     "line": "Fuming over what he had heard from Tim Downey, no sooner had Colonel Darringford gained the boat than he ordered that the Warrior start without longer delay.",
+     "from": 10,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Rodney Darrington",
+     "also": [],
+     "line": "See here, Mr. Rodney Darrington! no airs with me, because I won’t stand it.",
+     "from": 10,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Marcus Ellison",
+     "also": [
+      "Marcus"
+     ],
+     "line": "This is Marcus Ellison, the son of Robert Ellison, whose papers I gave you.",
+     "from": 11,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Robert Ellison",
+     "also": [],
+     "line": "This is Marcus Ellison, the son of Robert Ellison, whose papers I gave you.",
+     "from": 11,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Ellison",
+     "also": [],
+     "line": "“I am glad to meet you again, and under more pleasant circumstances, Mr. Ellison.”",
+     "from": 11,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Rodney Darringford",
+     "also": [
+      "Rodney"
+     ],
+     "line": "These were the photographs of Rodney Darringford and Abner Littleton, sons of the two men of whom he had spoken to Judge Oglesby with so much decisiveness.",
+     "from": 9,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Dolittle",
+     "also": [],
+     "line": "Mr. Dolittle was examining the coach to see if it was injured so they could not continue their journey, and he finally concluded that if they had a stout stick to place under the body on that side, it would enable the vehicle to carry the…",
+     "from": 12,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Sewall",
+     "also": [],
+     "line": "I am Mr. Sewall, of the firm of Brown, Sewall and Company.",
+     "from": 13,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Judge Olgesby",
+     "also": [],
+     "line": "It was the letter Judge Olgesby had written for Dean, and Tim asked his companion to read it.",
+     "from": 14,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. James Rawlinson",
+     "also": [],
+     "line": "“ Mr. James Rawlinson , Cashier Atlas Bank, Springfield.",
+     "from": 14,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Spray",
+     "also": [],
+     "line": "There is an important matter of which I wish to speak, and besides, I wish to introduce you to the captain of the Spray , who is just now in the dining room doing justice to the viands spread before him.",
+     "from": 9,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Manly",
+     "also": [],
+     "line": "With him were his wife and Evaline and Manly.",
+     "from": 17,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mrs. Ellison",
+     "also": [],
+     "line": "Mrs. Ellison had not been worried over his non-appearance, as she would have been had she known the truth.",
+     "from": 17,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Hume",
+     "also": [],
+     "line": "“Is Mr. Hume, the cashier, there?”",
+     "from": 18,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Captain Bumpstead",
+     "also": [
+      "Captain Martin Bumpstead"
+     ],
+     "line": "Captain Martin Bumpstead went directly to the pilot house, muttering something about “when liquor is in, wit is out.”",
+     "from": 19,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mr. Brown",
+     "also": [],
+     "line": "“I assure you we are not worried about the money, Judge Oglesby,” said Mr. Brown.",
+     "from": 20,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "James Conroyd",
+     "also": [],
+     "line": "To his surprise, when he went to his uncle, James Conroyd, for his boy, he found Conroyd in the worst possible humor.",
+     "from": 21,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Daley",
+     "also": [],
+     "line": "The reader already knows how Tim Downey decided to destroy the Spray and how he secured the co-operation of two former acquaintances and desperate villains, named Spofford and Daley.",
+     "from": 22,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Spofford",
+     "also": [],
+     "line": "The reader already knows how Tim Downey decided to destroy the Spray and how he secured the co-operation of two former acquaintances and desperate villains, named Spofford and Daley.",
+     "from": 22,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Millville",
+     "also": [],
+     "line": "Millville lacked but one quality to make it one of the most beautiful and attractive places anywhere in the country.",
+     "from": 8,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Justice Mullern",
+     "also": [
+      "Mullern"
+     ],
+     "line": "Justice Mullern stared at Daley curiously.",
+     "from": 22,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Uncle James Rawley",
+     "also": [],
+     "line": "“Uncle James Rawley?”",
+     "from": 27,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Squire Littleton",
+     "also": [],
+     "line": "It was one of the coaches owned by Squire Littleton, and ran to and from Springfield and Millville.",
+     "from": 29,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Abner Littleton",
+     "also": [
+      "Abner"
+     ],
+     "line": "These were the photographs of Rodney Darringford and Abner Littleton, sons of the two men of whom he had spoken to Judge Oglesby with so much decisiveness.",
+     "from": 9,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Littleton",
+     "also": [],
+     "line": "Mr. Littleton and the colonel were coming through the woods, and at that moment sat down on a fallen tree.",
+     "from": 30,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Captain Dodge",
+     "also": [],
+     "line": "Marcus also continued as fast as he could run, and chuckling over his triumph, no sooner had the youth gained the boat, than Captain Dodge ordered that the gangplank be taken up.",
+     "from": 36,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Captain Darringford",
+     "also": [],
+     "line": "“Don’t you start that boat till you have read this order from its owner, Captain Darringford.”",
+     "from": 36,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Dan",
+     "also": [],
+     "line": "…63—Adrift in the City 64—Tom Thatcher’s Fortune 65—Tom Turner’s Legacy 66—Dan, the Newsboy 67—Digging for Gold 68—Lester’s Luck 69—In Search of Treasure 70—Frank’s Campaign 71—Bernard Brook’s Adventures 72—Robert Coverdale’s…",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Meg",
+     "also": [],
+     "line": "The landlord told how one night recently Meg had secretly stolen into the tavern, visited the room of his two boys and gathered up all their school-books under her shawl to cart away, when the elder boy had discovered her.",
+     "from": 34,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Mr. Morton",
+     "also": [],
+     "line": "“Then come with me, only for a minute, Mr. Morton.",
+     "from": 43,
+     "from_label": "Chapter XXXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Manseur",
+     "also": [],
+     "line": "Montague believed that Manseur had murdered his employer to rob him, and had taken advantage of his quarrel with Ellison, to involve the latter.",
+     "from": 21,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  }
+ ]
+}

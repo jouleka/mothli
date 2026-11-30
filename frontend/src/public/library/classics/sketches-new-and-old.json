@@ -1,0 +1,1184 @@
+{
+ "slug": "sketches-new-and-old",
+ "rank": 201,
+ "built": "2026-11-30",
+ "pg": 3189,
+ "title": "Sketches New and Old",
+ "author": "Mark Twain",
+ "blurb": "\"Sketches New and Old\" by Mark Twain is a collection of short stories published in 1875. This diverse anthology gathers mostly fictional tales that showcase Twain's signature wit and humor.",
+ "genres": [
+  "Humour",
+  "Short stories"
+ ],
+ "minutes": 392,
+ "short": "Sketches New and Old",
+ "chapters": 97,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 6,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Smiley",
+     "also": [],
+     "line": "Smiley is a myth that my friend never knew such a personage; and that he only conjectured that if I asked old Wheeler about him, it would remind him of his infamous Jim Smiley, and he would go to work and bore me to death with some…",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Wheeler",
+     "also": [],
+     "line": "I added that if Mr. Wheeler could tell me anything about this Rev. Leonidas W.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Reverend Le",
+     "also": [],
+     "line": "H’m, Reverend Le—well, there was a feller here, once by the name of Jim Smiley, in the winter of ‘49—or maybe it was the spring of ‘50—I don’t recollect exactly, somehow, though what makes me think it was one or the other is because I…",
+     "from": 6,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Daniel",
+     "also": [],
+     "line": "Il attend assez longtemps, réflechissant tout seul, et figurez-vous qu’il prend Daniel, lui ouvre la bouche de force at avec une cuiller à thé l’emplit de menu plomb de chasse, mais l’emplit jusqu’au menton, puis il le pose par terre.",
+     "from": 7,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Colonel Blatherskite Tecumseh",
+     "also": [],
+     "line": "I believe I have the honor of addressing the putrid liar, Colonel Blatherskite Tecumseh?”",
+     "from": 10,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Jim",
+     "also": [],
+     "line": "He was named Jim, and there wasn’t anything the matter with his mother—no consumption, nor anything of that kind.",
+     "from": 11,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "George",
+     "also": [],
+     "line": "No meddling old clam of a justice dropped in to make trouble, and so the model boy George got thrashed, and Jim was glad of it because, you know, Jim hated moral boys.",
+     "from": 11,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Jacob Blivens",
+     "also": [],
+     "line": "[Written about 1865] p056.jpg (100K) Once there was a good little boy by the name of Jacob Blivens.",
+     "from": 12,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sunday-school-book",
+     "also": [],
+     "line": "He loved to live, you know, and this was the most unpleasant feature about being a Sunday-school-book boy.",
+     "from": 12,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Fall",
+     "also": [],
+     "line": "I finally fell, and brought up in a world of white foam at the foot of the Fall, whose celled and bubbly masses towered-up several inches above my head.",
+     "from": 16,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Mr. Mark Twain",
+     "also": [],
+     "line": "…poem have just come to hand from the rich gold-mining region of Sonora: To Mr. Mark Twain: The within parson, which I have set to poetry under the name and style of “He Done His Level Best,” was one among the whitest men I ever see…",
+     "from": 17,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Mrs. McWilliams",
+     "also": [],
+     "line": "But now Mrs. McWilliams said we were too far away from the other baby, and what if he were to have the symptoms in the night—and she blanched again, poor thing. p087.jpg (43K) We then restored the crib and the nurse to the nursery and put…",
+     "from": 19,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Penelope",
+     "also": [],
+     "line": "By and by a nurse brought in our Penelope to say good night and offer the customary prayer at the mother’s knee.",
+     "from": 19,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mr. McWilliams",
+     "also": [],
+     "line": "[As related to the author of this book by Mr. McWilliams, a pleasant New York gentleman whom the said author met by chance on a journey.] p085.jpg (129K) Well, to go back to where I was before I digressed to explain to you how that…",
+     "from": 19,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Sir John Moore",
+     "also": [],
+     "line": "I did it, putting the article into the form of a parody on the “Burial of Sir John Moore”—and a pretty crude parody it was, too.",
+     "from": 20,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Sunday-school",
+     "also": [],
+     "line": "…he slipped it into George Wilson’s cap—poor Widow Wilson’s son, the moral boy, the good little boy of the village, who always obeyed his mother, and never told an untruth, and was fond of his lessons, and infatuated with Sunday-school.",
+     "from": 11,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "General Sherman",
+     "also": [],
+     "line": "John Wilson Mackenzie, of Rotterdam, Chemung County, New Jersey, deceased, contracted with the General Government, on or about the 10th day of October, 1861, to furnish to General Sherman the sum total of thirty barrels of beef.",
+     "from": 24,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "General Government",
+     "also": [],
+     "line": "The origin of this distressful thing was this—and I assert here that every fact in the following résumé can be amply proved by the official records of the General Government.",
+     "from": 24,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Mr. George Fisher",
+     "also": [
+      "Fisher"
+     ],
+     "line": "…about the 1st day of September, 1813, the Creek war being then in progress in Florida, the crops, herds, and houses of Mr. George Fisher, a citizen, were destroyed, either by the Indians or by the United States troops in pursuit of them.",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mr. Floyd",
+     "also": [],
+     "line": "[What a singularly intelligent army we had in those days, according to Mr. Floyd—though not according to the Congress of 1832.]",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Auditor",
+     "also": [],
+     "line": "The Second Auditor sent me to the Third, and the Third sent me to the First Comptroller of the Corn-Beef Division.",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mr. James Guthrie",
+     "also": [],
+     "line": "But this time they stumbled upon the misfortune of an honest Secretary of the Treasury (Mr. James Guthrie), and he spoiled everything.",
+     "from": 25,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "San Francisco",
+     "also": [],
+     "line": "In San Francisco, the other day, “A well-dressed boy, on his way to Sunday-school, was arrested and thrown into the city prison for stoning Chinamen.”",
+     "from": 27,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Chinaman",
+     "also": [],
+     "line": "How should he suppose it was wrong to stone a Chinaman?",
+     "from": 27,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Confucius",
+     "also": [],
+     "line": "The great Confucius said that he would rather be a profound political economist than chief of police.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Master Tommy Jones",
+     "also": [],
+     "line": "…and efficient officer So-and-so succeeded, yesterday afternoon, in arresting Master Tommy Jones, after a determined resistance,” etc., etc., followed by the customary statistics and final hurrah, with its unconscious sarcasm: “We are…",
+     "from": 27,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Professor Woodlouse",
+     "also": [],
+     "line": "Professor Woodlouse was requested to add to and extend the tree’s name so as to make it suggest the musical quality it possessed—which he did, furnishing the addition Anthem Singer, done into the Mastodon tongue.",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Tumble-Bug",
+     "also": [],
+     "line": "The Tumble-Bug said he believed it was simply land tilted up on its edge, because he knew he could see trees on it.",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Professor Bull Frog",
+     "also": [
+      "Dr. Bull Frog"
+     ],
+     "line": "Professor Bull Frog (nephew of the late explorer) said he believed the ridge was the wall that inclosed the earth.",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Professor Snail",
+     "also": [],
+     "line": "Professor Snail adjusted his field-glass and examined the rampart critically.",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Professor Mud Turtle",
+     "also": [
+      "Turtle"
+     ],
+     "line": "But at last the bald and venerable geographer, Professor Mud Turtle, a person who, born poor, and of a drudging low family, had, by his own native force raised himself to the headship of the geographers of his generation, said:",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Lord Longlegs",
+     "also": [],
+     "line": "Further discussion followed, and then the united voice of the commission begged Lord Longlegs to speak.",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Sir Grass Hopper",
+     "also": [
+      "Sir Grass"
+     ],
+     "line": "And once government sent Sir Grass Hopper to hunt for the sources of the rill that emptied into the swamp; and afterward sent out many expeditions to hunt for Sir Grass, and at last they were successful—they found his body, but if he had…",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Professor Field-Mouse",
+     "also": [],
+     "line": "“Profound mind!” said Professor Angle-Worm to Professor Field-Mouse; “profound mind! nothing can long remain a mystery to that august brain.”",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Inspector Lizard",
+     "also": [],
+     "line": "But by and by, as emotion began to retire within bounds, and reflection to return to the front, the accomplished Chief Inspector Lizard observed:",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Herr Spider",
+     "also": [],
+     "line": "By triangulation Lord Longlegs determined its altitude; Herr Spider measured its circumference at the base and computed the circumference at its top by a mathematical demonstration based upon the warrant furnished by the uniform degree of…",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Professor Angle-Worm",
+     "also": [],
+     "line": "“Profound mind!” said Professor Angle-Worm to Professor Field-Mouse; “profound mind! nothing can long remain a mystery to that august brain.”",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Lord Grand-Daddy-Longlegs",
+     "also": [],
+     "line": "Finally the learned and aged Lord Grand-Daddy-Longlegs, who had been sitting in deep study, with his slender limbs crossed and his stemmy arms folded, said:",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Professor Dogtick",
+     "also": [],
+     "line": "He floundered a bit, but came up smiling, arranged his attitude with the same careful detail as before, only choosing Professor Dogtick’s shoulder for a support, opened his lips and—",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Lord Grand Daddy",
+     "also": [],
+     "line": "…stinking scavenger, the Tumble-Bug, and the illustrious patrician my Lord Grand Daddy, Duke of Longlegs, lying soundly steeped in sleep, and clasped lovingly in each other’s arms, the like whereof hath not been seen in all the…",
+     "from": 30,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Captain Kidd",
+     "also": [],
+     "line": "The specimen marked ‘Captain Kidd’ was examined in detail.",
+     "from": 31,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Man",
+     "also": [],
+     "line": "But here, indeed, was Man perfectly preserved, in a fossil state.",
+     "from": 31,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "King Stone",
+     "also": [],
+     "line": "…found, but none ever attained to the renown and veneration achieved by the “Mayoritish Stone” it being so called from the word “Mayor” in it, which, being translated “King,” “Mayoritish Stone” was but another way of saying “King Stone.”",
+     "from": 33,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Rev. John Halifax",
+     "also": [],
+     "line": "What did you write? “‘WASHINGTON, Nov. 24. “‘Rev. John Halifax and others. “‘GENTLEMEN: You will have to go to the state legislature about that speculation of yours—Congress don’t know anything about religion.",
+     "from": 34,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Sir Isaac Newton",
+     "also": [],
+     "line": "Sir Isaac Newton discovered an apple falling to the ground—a trivial discovery, truly, and one which a million men had made before him—but his parents were influential, and so they tortured that small circumstance into something wonderful…",
+     "from": 34,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Mr. Riley",
+     "also": [
+      "Riley"
+     ],
+     "line": "Riley says that sometimes he is so afflicted with a yearning to write a sparkling and absorbingly readable letter that he simply cannot resist it, and so he goes to his den and revels in the delight of untrammeled scribbling; and then…",
+     "from": 36,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Mr. Sturgis",
+     "also": [
+      "Sturgis"
+     ],
+     "line": "Even public sympathy was roused in behalf of Sturgis.",
+     "from": 38,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Mr. Bloke",
+     "also": [
+      "Mr. John William Bloke"
+     ],
+     "line": "[written about 1865] p167.jpg (130K) Our esteemed friend, Mr. John William Bloke, of Virginia City, walked into the office where we are sub-editor at a late hour last night, with an expression of profound and heartfelt suffering upon his…",
+     "from": 40,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Mr. William Schuyler",
+     "also": [
+      "Mr. Schuyler",
+      "Schuyler"
+     ],
+     "line": "…it in our columns: DISTRESSING ACCIDENT.—Last evening, about six o’clock, as Mr. William Schuyler, an old and respectable citizen of South Park, was leaving his residence to go down-town, as has been his usual custom for many years with…",
+     "from": 40,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Ulrich",
+     "also": [],
+     "line": "My brother Ulrich is the great Duke of Brandenburgh.",
+     "from": 41,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Count Detzin",
+     "also": [],
+     "line": "It is full three months since I sent the shrewd and handsome Count Detzin on his devilish mission to my brother’s daughter Constance.",
+     "from": 41,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Lady Constance",
+     "also": [],
+     "line": "By a window stood the duke’s only child, the Lady Constance.",
+     "from": 42,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "Princess Constance",
+     "also": [],
+     "line": "For he saw with dismay that the Princess Constance had begun to love him!",
+     "from": 43,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Duke Conrad",
+     "also": [],
+     "line": "“Long live Duke Conrad!—for lo, his crown is sure from this day forward!",
+     "from": 44,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Lord Chief Justice",
+     "also": [
+      "Lord Chief"
+     ],
+     "line": "After the heralds had made due proclamation and the other preliminaries had followed, the venerable Lord Chief justice said:",
+     "from": 45,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Baron Klugenstein",
+     "also": [],
+     "line": "The gladdest was in his father’s, for unknown to his daughter “Conrad,” the old Baron Klugenstein was come, and was among the crowd of nobles, triumphant in the swelling fortunes of his house.",
+     "from": 45,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Lord Conrad",
+     "also": [],
+     "line": "…hath given birth unto a child; and by our ancient law the penalty is death, excepting in one sole contingency whereof his Grace the acting Duke, our good Lord Conrad, will advertise you in his solemn sentence now; wherefore, give heed.”",
+     "from": 45,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "General Schenck",
+     "also": [],
+     "line": "By that one thoughtless remark General Schenck lost forty-four of the best friends he had in England.",
+     "from": 48,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "M. Tweed",
+     "also": [],
+     "line": "A great and glorious land, too—a land which has developed a Washington, a Franklin, a William M. Tweed, a Longfellow, a Motley, a Jay Gould, a Samuel C.",
+     "from": 48,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Hackett",
+     "also": [],
+     "line": "Hackett was a vain, wealthy, violent gentleman, who held his blood and family in high esteem, and believed that a reverent respect was due to his great riches.",
+     "from": 50,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "Henry",
+     "also": [],
+     "line": "…forgit it, beca’se she said it so much, an’ beca’se she said it one day when my little Henry tore his wris’ awful, and most busted ’is head, right up at de top of his forehead, an’ de niggers didn’t fly aroun’ fas’ enough to tend to him.",
+     "from": 53,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Aunt Rachel",
+     "also": [],
+     "line": "Aunt Rachel had gradually risen, while she warmed to her subject, and now she towered above us, black against the stars.",
+     "from": 53,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Chang",
+     "also": [],
+     "line": "The Twins always go to bed at the same time; but Chang usually gets up about an hour before his brother.",
+     "from": 54,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Mr. Benjamin Disraeli",
+     "also": [],
+     "line": "—[* Mr. Benjamin Disraeli, at that time Prime Minister of England, had just been elected Lord Rector of Glasgow University, and had made a speech which gave rise to a world of discussion.]",
+     "from": 55,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Lord Rector",
+     "also": [],
+     "line": "—[* Mr. Benjamin Disraeli, at that time Prime Minister of England, had just been elected Lord Rector of Glasgow University, and had made a speech which gave rise to a world of discussion.]",
+     "from": 55,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 57",
+   "people": [
+    {
+     "name": "Arkansas",
+     "also": [],
+     "line": "Bellamy Foodle of Arkansas says that my new statue of America is a clever piece of sculpture, and he is satisfied that my name will one day be famous.”",
+     "from": 58,
+     "from_label": "Chapter 57"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 58",
+   "people": [
+    {
+     "name": "John",
+     "also": [],
+     "line": "“Oh, John, friend of my boyhood, I am the unhappiest of men.”",
+     "from": 59,
+     "from_label": "Chapter 58"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 60",
+   "people": [
+    {
+     "name": "Signor John Smitthe",
+     "also": [
+      "Signor Smitthe",
+      "Mr. Smitthe"
+     ],
+     "line": "…‘Il Slangwhanger di Roma’ as follows: WONDERFUL DISCOVERY—Some six months ago Signor John Smitthe, an American gentleman now some years a resident of Rome, purchased for a trifle a small piece of ground in the Campagna, just beyond the…",
+     "from": 61,
+     "from_label": "Chapter 60"
+    },
+    {
+     "name": "Signor Arnold",
+     "also": [],
+     "line": "This morning the Venus will be removed to the Capitol, there to remain, and at noon the commission will wait upon Signor Arnold with His Holiness the Pope’s order upon the Treasury for the princely sum of five million francs in gold!",
+     "from": 61,
+     "from_label": "Chapter 60"
+    },
+    {
+     "name": "Princess Borghese",
+     "also": [],
+     "line": "…John Smitthe, an American gentleman now some years a resident of Rome, purchased for a trifle a small piece of ground in the Campagna, just beyond the tomb of the Scipio family, from the owner, a bankrupt relative of the Princess Borghese.",
+     "from": 61,
+     "from_label": "Chapter 60"
+    },
+    {
+     "name": "Mr. Arnold",
+     "also": [],
+     "line": "…with Roman law and Roman usage, the government being half-owner in all works of art found in the Campagna, the State has naught to do but pay five million francs to Mr. Arnold and take permanent possession of the beautiful statue.",
+     "from": 61,
+     "from_label": "Chapter 60"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 62",
+   "people": [
+    {
+     "name": "Mr. Batterson",
+     "also": [],
+     "line": "…of our race easy and convenient, our life insurance citizens paying for the victims when they pass away, Mr. Batterson perpetuating their memory with his stately monuments, and our fire-insurance comrades taking care of their hereafter.",
+     "from": 63,
+     "from_label": "Chapter 62"
+    }
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 69",
+   "people": [
+    {
+     "name": "Aurelia",
+     "also": [],
+     "line": "Aurelia thought to break off the engagement at first, but pity for her unfortunate lover caused her to postpone the marriage-day for a season, and give him another trial.",
+     "from": 70,
+     "from_label": "Chapter 69"
+    },
+    {
+     "name": "Williamson Breckinridge Caruthers",
+     "also": [],
+     "line": "She says that when she was sixteen years old she met and loved, with all the devotion of a passionate nature, a young man from New Jersey, named Williamson Breckinridge Caruthers, who was some six years her senior.",
+     "from": 70,
+     "from_label": "Chapter 69"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 72",
+   "people": [
+    {
+     "name": "Protestants",
+     "also": [],
+     "line": "About one-half of the people are Protestants and the other half Catholics.",
+     "from": 73,
+     "from_label": "Chapter 72"
+    }
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter 73",
+   "people": [
+    {
+     "name": "Treasury",
+     "also": [],
+     "line": "I waited two hours and a half, and then I was admitted to the First Lord of the Treasury.",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Conchology",
+     "also": [],
+     "line": "Conchology is a science which has nothing to do with mathematics; it relates only to shells.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "War",
+     "also": [],
+     "line": "I went next to the Secretary of War, who was not inclined to see me at all until he learned that I was connected with the government.",
+     "from": 74,
+     "from_label": "Chapter 73"
+    },
+    {
+     "name": "Navy",
+     "also": [],
+     "line": "I thought the matter all over and finally, the following day, I visited the Secretary of the Navy, who said, “Speak quickly, sir; do not keep me waiting.”",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "President",
+     "also": [],
+     "line": "But, sadly enough for the destitute orphans, a new President came in just at this time, Buchanan and Floyd went out, and they never got their money.",
+     "from": 26,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "General Lee",
+     "also": [],
+     "line": "…(he was smoking at the time), and then I told him I had no fault to find with his defending the parole stipulations of General Lee and his comrades in arms, but that I could not approve of his method of fighting the Indians on the Plains.",
+     "from": 74,
+     "from_label": "Chapter 73"
+    }
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 74",
+   "people": [
+    {
+     "name": "Mr. Benton",
+     "also": [],
+     "line": "The coincidence between my own experience and that here set down by the late Mr. Benton is so remarkable that I cannot forbear publishing and commenting upon the paragraph.",
+     "from": 75,
+     "from_label": "Chapter 74"
+    }
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter 76",
+   "people": [
+    {
+     "name": "Mr. Ward",
+     "also": [],
+     "line": "I said, sorrowfully: “I feel ashamed of myself, Mr. Ward.",
+     "from": 77,
+     "from_label": "Chapter 76"
+    }
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 78",
+   "people": [
+    {
+     "name": "Mr. Harris",
+     "also": [
+      "Mr. Lucius Harris",
+      "Harris"
+     ],
+     "line": "ROGERS of Missouri: ‘Mr. President—The report being properly before the House now, I move to amend it by substituting for the name of Mr. Herrman that of Mr. Lucius Harris of St. Louis, who is well and honorably known to us all.",
+     "from": 79,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Louis",
+     "also": [],
+     "line": "[Written about 1867.] p287.jpg (128K) I visited St. Louis lately, and on my way West, after changing cars at Terre Haute, Indiana, a mild, benevolent-looking gentleman of about forty-five, or maybe fifty, came in at one of the way-stations…",
+     "from": 78,
+     "from_label": "Chapter 77"
+    },
+    {
+     "name": "Indiana",
+     "also": [],
+     "line": "…(128K) I visited St. Louis lately, and on my way West, after changing cars at Terre Haute, Indiana, a mild, benevolent-looking gentleman of about forty-five, or maybe fifty, came in at one of the way-stations and sat down beside me.",
+     "from": 78,
+     "from_label": "Chapter 77"
+    },
+    {
+     "name": "Illinois",
+     "also": [],
+     "line": "WILLIAMS of Illinois rose and said: ‘Gentlemen—I nominate the Rev. James Sawyer of Tennessee.’",
+     "from": 79,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Mr. Daniel Slote",
+     "also": [
+      "Mr. Slote"
+     ],
+     "line": "ADAMS of Indiana said: ‘I nominate Mr. Daniel Slote of New York.’",
+     "from": 79,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Mr. Harvey Davis",
+     "also": [
+      "Mr. Davis"
+     ],
+     "line": "HALLIDAY of Virginia: ‘I move to further amend the report by substituting Mr. Harvey Davis of Oregon for Mr. Messick.",
+     "from": 79,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Mr. Messick",
+     "also": [],
+     "line": "HALLIDAY of Virginia: ‘I move to further amend the report by substituting Mr. Harvey Davis of Oregon for Mr. Messick.",
+     "from": 79,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Rev. James Sawyer",
+     "also": [],
+     "line": "WILLIAMS of Illinois rose and said: ‘Gentlemen—I nominate the Rev. James Sawyer of Tennessee.’",
+     "from": 79,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Mr. Samuel",
+     "also": [],
+     "line": "LANGDON: ‘I nominate Mr. Samuel A.",
+     "from": 79,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Mr. John",
+     "also": [],
+     "line": "SLOTE: ‘Gentlemen—I desire to decline in favor of Mr. John A.",
+     "from": 79,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Mr. Gaston",
+     "also": [],
+     "line": "The motion to elect officers was passed, and under it Mr. Gaston was chosen chairman, Mr. Blake, secretary, Messrs. Holcomb, Dyer, and Baldwin a committee on nominations, and Mr. R.",
+     "from": 79,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Mr. Blake",
+     "also": [],
+     "line": "The motion to elect officers was passed, and under it Mr. Gaston was chosen chairman, Mr. Blake, secretary, Messrs. Holcomb, Dyer, and Baldwin a committee on nominations, and Mr. R.",
+     "from": 79,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "M. Howland",
+     "also": [],
+     "line": "M. Howland, purveyor, to assist the committee in making selections.",
+     "from": 79,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Mr. Herrman",
+     "also": [],
+     "line": "ROGERS of Missouri: ‘Mr. President—The report being properly before the House now, I move to amend it by substituting for the name of Mr. Herrman that of Mr. Lucius Harris of St. Louis, who is well and honorably known to us all.",
+     "from": 79,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Mr. Chairman",
+     "also": [],
+     "line": "MORGAN (excitedly): ‘Mr. Chairman—I do most strenuously object to this amendment.",
+     "from": 79,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Mr. Ferguson",
+     "also": [],
+     "line": "This decision created considerable dissatisfaction among the friends of Mr. Ferguson, the defeated candidate, and there was some talk of demanding a new ballot; but in the midst of it a motion to adjourn was carried, and the meeting broke…",
+     "from": 79,
+     "from_label": "Chapter 78"
+    }
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 79",
+   "people": [
+    {
+     "name": "Mr. Decius Brutus",
+     "also": [
+      "Brutus"
+     ],
+     "line": "Brutus told his wretched accomplice to keep an eye on Lena, and a moment after Cassius urged that lean and hungry vagrant, Casca, whose reputation here is none of the best, to be sudden, for he feared prevention.",
+     "from": 80,
+     "from_label": "Chapter 79"
+    },
+    {
+     "name": "Cassius",
+     "also": [],
+     "line": "Brutus told his wretched accomplice to keep an eye on Lena, and a moment after Cassius urged that lean and hungry vagrant, Casca, whose reputation here is none of the best, to be sudden, for he feared prevention.",
+     "from": 80,
+     "from_label": "Chapter 79"
+    },
+    {
+     "name": "Mr. Caesar",
+     "also": [],
+     "line": "…Ward, and other hirelings of the disappointed candidate, hailing mostly from the Eleventh and Thirteenth and other outside districts, who were overheard speaking ironically and contemptuously of Mr. Caesar’s conduct upon that occasion.",
+     "from": 80,
+     "from_label": "Chapter 79"
+    },
+    {
+     "name": "Mr. Papilius Lena",
+     "also": [],
+     "line": "About this time the following conversation was overheard, and we consider that, taken in connection with the events which succeeded it, it bears an appalling significance: Mr. Papilius Lena remarked to George W.",
+     "from": 80,
+     "from_label": "Chapter 79"
+    }
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 80",
+   "people": [
+    {
+     "name": "Dan",
+     "also": [],
+     "line": "Well, at last Dan died; and the boys, in testimony of their esteem and respect for him, telegraphed to Mrs. Murphy to know if she would like to have him embalmed and sent home, when you know the usual custom was to dump a poor devil like…",
+     "from": 81,
+     "from_label": "Chapter 80"
+    },
+    {
+     "name": "Mrs. Murphy",
+     "also": [],
+     "line": "Mrs. Murphy jumped to the conclusion that it would only cost two or three dollars to embalm her dead husband, and so she telegraphed “Yes.",
+     "from": 81,
+     "from_label": "Chapter 80"
+    }
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 81",
+   "people": [
+    {
+     "name": "Saviour",
+     "also": [],
+     "line": "The Saviour rebukes the angry waves, and walks securely upon the bosom of the deep!’",
+     "from": 82,
+     "from_label": "Chapter 81"
+    },
+    {
+     "name": "Mr. Nickerson",
+     "also": [],
+     "line": "p296.jpg (109K) “There was a fellow traveling around in that country,” said Mr. Nickerson, “with a moral-religious show—a sort of scriptural panorama—and he hired a wooden-headed old slab to play the piano for him.",
+     "from": 82,
+     "from_label": "Chapter 81"
+    }
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 82",
+   "people": [
+    {
+     "name": "Wilson",
+     "also": [],
+     "line": "I went to Lake Bigler with my reportorial comrade, Wilson.",
+     "from": 83,
+     "from_label": "Chapter 82"
+    }
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 84",
+   "people": [
+    {
+     "name": "Mr. Barnum",
+     "also": [],
+     "line": "ADVERTISEMENT This is to inform the public that in connection with Mr. Barnum I have leased the comet for a term of years; and I desire also to solicit the public patronage in favor of a beneficial enterprise which we have in view.",
+     "from": 85,
+     "from_label": "Chapter 84"
+    }
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 86",
+   "people": [
+    {
+     "name": "Mr. Hale",
+     "also": [],
+     "line": "The whole of this vast postal system will be under the personal superintendence of Mr. Hale of Maine.",
+     "from": 87,
+     "from_label": "Chapter 86"
+    }
+   ]
+  },
+  {
+   "chapter": 89,
+   "label": "Chapter 88",
+   "people": [
+    {
+     "name": "New York",
+     "also": [],
+     "line": "It is pleasant to note that the city of Blathersville is endeavoring to contract with some New York gentlemen to pave its well-nigh impassable streets with the Nicholson pavement.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 92",
+   "people": [
+    {
+     "name": "General Butler",
+     "also": [],
+     "line": "Complimentary round-trip tickets have been tendered to General Butler, Mr. Shepherd, Mr. Richardson, and other eminent gentlemen, whose public services have entitled them to the rest and relaxation of a voyage of this kind.",
+     "from": 93,
+     "from_label": "Chapter 92"
+    },
+    {
+     "name": "Mr. Shepherd",
+     "also": [],
+     "line": "Complimentary round-trip tickets have been tendered to General Butler, Mr. Shepherd, Mr. Richardson, and other eminent gentlemen, whose public services have entitled them to the rest and relaxation of a voyage of this kind.",
+     "from": 93,
+     "from_label": "Chapter 92"
+    },
+    {
+     "name": "Mr. Richardson",
+     "also": [],
+     "line": "Complimentary round-trip tickets have been tendered to General Butler, Mr. Shepherd, Mr. Richardson, and other eminent gentlemen, whose public services have entitled them to the rest and relaxation of a voyage of this kind.",
+     "from": 93,
+     "from_label": "Chapter 92"
+    },
+    {
+     "name": "Mr. Coggia",
+     "also": [],
+     "line": "Mr. Coggia having leased his comet to us, she will no longer be called by his name, but by my partner’s.",
+     "from": 93,
+     "from_label": "Chapter 92"
+    }
+   ]
+  },
+  {
+   "chapter": 96,
+   "label": "Chapter 95",
+   "people": [
+    {
+     "name": "Mr. Twain",
+     "also": [],
+     "line": "Mr. Twain owes it to himself, as well as to the great people whose suffrages he asks, to clear this matter up.",
+     "from": 96,
+     "from_label": "Chapter 95"
+    },
+    {
+     "name": "Mr. Snub Rafferty",
+     "also": [],
+     "line": "…the sworn affidavits of Michael O’Flanagan, Esq., of the Five Points, and Mr. Snub Rafferty and Mr. Catty Mulligan, of Water Street, it is established that Mr. Mark Twain’s vile statement that the lamented grandfather of our noble…",
+     "from": 96,
+     "from_label": "Chapter 95"
+    },
+    {
+     "name": "Mr. Catty Mulligan",
+     "also": [],
+     "line": "…of Michael O’Flanagan, Esq., of the Five Points, and Mr. Snub Rafferty and Mr. Catty Mulligan, of Water Street, it is established that Mr. Mark Twain’s vile statement that the lamented grandfather of our noble standard-bearer, Blank J.",
+     "from": 96,
+     "from_label": "Chapter 95"
+    },
+    {
+     "name": "Mr. Blank",
+     "also": [],
+     "line": "And yet I can lay my hand upon the Book and say that I never slandered Mr. Blank’s grandfather.",
+     "from": 96,
+     "from_label": "Chapter 95"
+    },
+    {
+     "name": "Mr. Delirium Tremens Twain",
+     "also": [],
+     "line": "…the times were having on me when I say that I saw myself, confidently dubbed “Mr. Delirium Tremens Twain” in the next issue of that journal without a pang—notwithstanding I knew that with monotonous fidelity the paper would go on calling…",
+     "from": 96,
+     "from_label": "Chapter 95"
+    }
+   ]
+  }
+ ]
+}

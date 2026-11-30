@@ -1,0 +1,185 @@
+{
+ "slug": "the-unknown-seven",
+ "rank": 58,
+ "built": "2026-11-30",
+ "pg": 78010,
+ "title": "The Unknown Seven : $b A Detective Story",
+ "author": "Herman Landon",
+ "blurb": "\"The unknown seven\" by Herman Landon is a detective novel written in the early 20th century. It centers on criminologist Kingdon Cole, who is drawn into a shadowy conspiracy tied to a missing man, Malcolm Reeves, an enigmatic scientist named Professor Carmody, and a secret council of seven masked…",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 326,
+ "short": "The Unknown Seven",
+ "chapters": 28,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Cole",
+     "also": [
+      "Cole"
+     ],
+     "line": "Cole struck a match and, holding it in his cupped hands, lighted his dead cigar.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Malcolm Reeves",
+     "also": [
+      "Reeves"
+     ],
+     "line": "Let me see, it’s about three weeks since Malcolm Reeves disappeared.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Professor Carmody",
+     "also": [
+      "Carmody"
+     ],
+     "line": "“Wonder what the learned Professor Carmody finds so interesting,” he mumbled.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Miss Brown",
+     "also": [],
+     "line": "For the present, until we know each other better, it will have to be Miss Brown.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Doctor Latham",
+     "also": [
+      "Doctor Dickson Latham",
+      "Latham"
+     ],
+     "line": "“Well, certain circumstances, which needn’t be mentioned just now, made us believe that Doctor Latham was the man whom we were looking for.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Stone",
+     "also": [],
+     "line": "You do look a bit run down, Mr. Stone.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mr. Englebreth",
+     "also": [
+      "Englebreth"
+     ],
+     "line": "Englebreth was seated in a wheel chair before a desk of black walnut.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mr. Carlin",
+     "also": [
+      "Carlin"
+     ],
+     "line": "Cole and Carlin, walking side by side, brought up the rear.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mrs. Armstrong",
+     "also": [],
+     "line": "“That you, Mrs. Armstrong?” he asked when he had got his connection.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Miss Brownell",
+     "also": [],
+     "line": "Miss Brownell was supervising the placing of the wineglasses when he returned to the dining room.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Doctor Ballinger",
+     "also": [
+      "Ballinger"
+     ],
+     "line": "Ballinger’s grip could not have been called energetic, but it transmitted a subtle electric current.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Doctor Price",
+     "also": [],
+     "line": "He brought back with him a number of faded and forgotten manuscripts, said to be in Doctor Price’s handwriting.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. McKendrick",
+     "also": [],
+     "line": "“Now, Sambo, I want you to find Mr. McKendrick and ask him to come here at once.”",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Uncle Sam",
+     "also": [],
+     "line": "“Instead of taking the gold to Uncle Sam’s mint they set up a mint of their own.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  }
+ ]
+}

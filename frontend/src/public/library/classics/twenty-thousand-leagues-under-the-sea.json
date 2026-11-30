@@ -1,0 +1,365 @@
+{
+ "slug": "twenty-thousand-leagues-under-the-sea",
+ "rank": 112,
+ "built": "2026-11-30",
+ "pg": 164,
+ "title": "Twenty Thousand Leagues Under the Sea",
+ "author": "Jules Verne",
+ "blurb": "\"Twenty Thousand Leagues under the Sea\" by Jules Verne is a science fiction adventure novel serialized from 1869 to 1870. When ships worldwide report encounters with a mysterious sea monster, an American expedition sets out to destroy it.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 426,
+ "short": "Twenty Thousand Leagues Under the Sea",
+ "chapters": 46,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Captain Anderson",
+     "also": [],
+     "line": "At first the passengers were much frightened, but Captain Anderson hastened to reassure them.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Moravian",
+     "also": [],
+     "line": "On the 5th of March, 1867, the Moravian , of the Montreal Ocean Company, finding herself during the night in 27° 30′ lat. and 72° 15′ long., struck on her starboard quarter a rock, marked in no chart for that part of the sea.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Captain Baker",
+     "also": [],
+     "line": "Captain Baker thought at first that he was in the presence of an unknown sandbank; he even prepared to determine its exact position, when two columns of water, projected by the inexplicable object, shot with a hissing noise a hundred and…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lord Clyde",
+     "also": [],
+     "line": "…of the Inman line and the monster, a procès verbal directed by the officers of the French frigate Normandie , a very accurate survey made by the staff of Commodore Fitz-James on board the Lord Clyde , greatly influenced public opinion.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Harrington",
+     "also": [],
+     "line": "…Pontoppidan, the accounts of Paul Heggede, and, last of all, the reports of Mr. Harrington (whose good faith no one could suspect), who affirmed that, being on board the Castillan , in 1857, he had seen this enormous serpent, which had…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Conseil",
+     "also": [],
+     "line": "Conseil was my servant, a true, devoted Flemish boy, who had accompanied me in all my travels.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Abraham Lincoln",
+     "also": [],
+     "line": "A frigate of great speed, the Abraham Lincoln , was put in commission as soon as possible.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Commander Farragut",
+     "also": [],
+     "line": "The arsenals were opened to Commander Farragut, who hastened the arming of his frigate; but, as it always happens, the moment it was decided to pursue the monster, the monster did not appear.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Monsieur Pierre Aronnax",
+     "also": [],
+     "line": "“Monsieur Pierre Aronnax?” said he.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Ned Land",
+     "also": [
+      "Ned"
+     ],
+     "line": "Thus the Abraham Lincoln wanted for no means of destruction; and, what was better still, she had on board Ned Land, the prince of harpooners.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Canadian",
+     "also": [],
+     "line": "Ned Land was a Canadian, with an uncommon quickness of hand, and who knew no equal in his dangerous occupation.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Captain Nemo",
+     "also": [],
+     "line": "I followed Captain Nemo; and as soon as I had passed through the door, I found myself in a kind of passage lighted by electricity, similar to the waist of a ship.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Unknown",
+     "also": [],
+     "line": "A flash of anger and disdain kindled in the eyes of the Unknown, and I had a glimpse of a terrible past in the life of this man.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Captain Crespo",
+     "also": [],
+     "line": "…the planisphere, and in 32° 40′ north lat. and 157° 50′ west long., I found a small island, recognised in 1801 by Captain Crespo, and marked in the ancient Spanish maps as Rocca de la Plata, the meaning of which is “The Silver Rock.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Americans",
+     "also": [],
+     "line": "These last words were cowardly on my part; but, up to a certain point, I wished to shelter my dignity as Professor, and not give too much cause for laughter to the Americans, who laugh well when they do laugh.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Captain Dillon",
+     "also": [
+      "Dillon"
+     ],
+     "line": "Captain Dillon, a shrewd old Pacific sailor, was the first to find unmistakable traces of the wrecks.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Captain Bell",
+     "also": [],
+     "line": "Chance had conducted the Nautilus towards the Island of Clermont-Tonnere, one of the most curious of the group, that was discovered in 1822 by Captain Bell of the Minerva.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "M. Milne Edwards",
+     "also": [],
+     "line": "Madrepores (which must not be mistaken for corals) have a tissue lined with a calcareous crust, and the modifications of its structure have induced M. Milne Edwards, my worthy master, to class them into five sections.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Captain Hunter",
+     "also": [],
+     "line": "But D’Entrecasteaux, ignoring this communication—rather uncertain, besides—directed his course towards the Admiralty Islands, mentioned in a report of Captain Hunter’s as being the place where La Perouse was wrecked.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "M. Jacquireot",
+     "also": [],
+     "line": "However, on the 26th, appeased by some presents, and understanding that they had no reprisals to fear, they led M. Jacquireot to the scene of the wreck.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Captain Cook",
+     "also": [],
+     "line": "He is the Captain Cook of you Frenchmen.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Nautilus",
+     "also": [],
+     "line": "But I had done with the world on the day when my Nautilus plunged for the first time beneath the waters.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Mr. Darwin",
+     "also": [],
+     "line": "The morning of the 24th, in 12° 5′ S. lat., and 94° 33′ long., we observed Keeling Island, a coral formation, planted with magnificent cocos, and which had been visited by Mr. Darwin and Captain Fitzroy.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Captain Fitzroy",
+     "also": [],
+     "line": "The morning of the 24th, in 12° 5′ S. lat., and 94° 33′ long., we observed Keeling Island, a coral formation, planted with magnificent cocos, and which had been visited by Mr. Darwin and Captain Fitzroy.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "M. Lesseps",
+     "also": [],
+     "line": "…Captain, what the ancients dared not undertake, this junction between the two seas, which will shorten the road from Cadiz to India, M. Lesseps has succeeded in doing; and before long he will have changed Africa into an immense island.”",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "General Bonaparte",
+     "also": [],
+     "line": "During the expedition into Egypt, your General Bonaparte discovered traces of the works in the Desert of Suez; and, surprised by the tide, he nearly perished before regaining Hadjaroth, at the very place where Moses had encamped three…",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Sir Naturalist",
+     "also": [],
+     "line": "“Well, Sir Naturalist,” said the Canadian, in a slightly jovial tone, “and the Mediterranean?”",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Hercules",
+     "also": [],
+     "line": "Captain Nemo and one of his companions (a sort of Hercules, who must have possessed great strength), Conseil, and myself, were soon enveloped in the dresses.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Maury",
+     "also": [],
+     "line": "It has a pulse, arteries, spasms; and I agree with the learned Maury, who discovered in it a circulation as real as the circulation of blood in animals.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Captain Denham",
+     "also": [],
+     "line": "It was the same water in which Captain Denham of the Herald sounded 7,000 fathoms without finding the bottom.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Lieutenant Parker",
+     "also": [],
+     "line": "There, too, Lieutenant Parker, of the American frigate Congress, could not touch the bottom with 15,140 fathoms.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Captain Paul Bos",
+     "also": [],
+     "line": "One of my friends, Captain Paul Bos of Havre, has often affirmed that he met one of these monsters of colossal dimensions in the Indian seas.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Captain Bouguer",
+     "also": [],
+     "line": "Captain Bouguer went near to the animal, and attacked it with harpoon and guns, without much success, for balls and harpoons glided over the soft flesh.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Mr. Naturalist",
+     "also": [],
+     "line": "“Yes, indeed, Mr. Naturalist,” he replied; “and we are going to fight them, man to beast.”",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Edgar Poe",
+     "also": [],
+     "line": "I am a good swimmer (though without pretending to rival Byron or Edgar Poe, who were masters of the art), and in that plunge I did not lose my presence of mind.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  }
+ ]
+}

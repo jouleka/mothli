@@ -1,0 +1,86 @@
+{
+ "slug": "the-woman-of-andros",
+ "rank": 57,
+ "built": "2026-11-30",
+ "pg": 78024,
+ "title": "The Woman of Andros",
+ "author": "Thornton Wilder",
+ "blurb": "The Woman of Andros is a 1930 novel by Thornton Wilder. Inspired by Andria, a comedy by Terence, it was the third-best selling book in the United States in 1930. The novel is set on the fictional Greek island of Brynos in the pre-Christian era, probably around 200 B.C.",
+ "genres": [
+  "Historical fiction"
+ ],
+ "minutes": 98,
+ "short": "The Woman of Andros",
+ "chapters": 5,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 4,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Chrysis",
+     "also": [],
+     "line": "“My mistress wishes to speak to you, sir,—Chrysis, the Andrian,” and she pointed with both hands towards the waterfront.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Pamphilus",
+     "also": [],
+     "line": "My wife is after me a good deal, Simo, and she says that I’m to tell you this, that unless Pamphilus stops those visits all idea of a marriage between himself and Philumena is impossible.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Glycerium",
+     "also": [],
+     "line": "“That would be fine,” said Pamphilus, and from that moment Glycerium loved him forever.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Simo",
+     "also": [],
+     "line": "Simo was the owner of two warehouses; he was a trader and had three ships that passed continually to and fro among the islands.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mysis",
+     "also": [],
+     "line": "Between fright and suspense—for she had been waiting there for the greater part of two hours—Mysis was barely able to find her voice.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Chremes",
+     "also": [],
+     "line": "By the time the moon had risen, two of these, Simo and Chremes, had outstayed their companions.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Apollo",
+     "also": [],
+     "line": "Do you know the young priest of Æsculapius and Apollo?",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sostrata",
+     "also": [],
+     "line": "He recalled the day several months before when he and Sostrata had taken Pamphilus’s sister to the temple.",
+     "from": 5,
+     "from_label": "Chapter 2"
+    }
+   ]
+  }
+ ]
+}

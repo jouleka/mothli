@@ -1,0 +1,643 @@
+{
+ "slug": "the-seven-dials-mystery",
+ "rank": 93,
+ "built": "2026-11-30",
+ "pg": 75288,
+ "title": "The Seven Dials Mystery",
+ "author": "Agatha Christie",
+ "blurb": "\"The Seven Dials Mystery\" by Agatha Christie is a detective novel published in 1929. When a house party guest is found dead surrounded by alarm clocks, with one mysteriously missing, it appears to be a tragic accident.",
+ "genres": [
+  "Mystery & crime",
+  "Humour"
+ ],
+ "minutes": 272,
+ "short": "The Seven Dials Mystery",
+ "chapters": 34,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Jimmy Thesiger",
+     "also": [
+      "Jimmy"
+     ],
+     "line": "That amiable youth, Jimmy Thesiger, came racing down the big staircase at Chimneys two steps at a time.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Bill Eversleigh",
+     "also": [
+      "Bill"
+     ],
+     "line": "With them were his two friends, Bill Eversleigh and Ronny Devereux, who were employed in a purely ornamental capacity at the Foreign Office.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Coote",
+     "also": [],
+     "line": "Lady Coote had been disciplined to regard unpunctuality as a deadly sin of the most unpardonable nature.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Oswald",
+     "also": [
+      "Sir Oswald Coote"
+     ],
+     "line": "For the first ten years of her married life, Sir Oswald Coote (then plain Mr.) had, to put it baldly, raised hell if his morning meal were even a half minute later than eight o'clock.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Caterham",
+     "also": [],
+     "line": "Bundle Brent—Lord Caterham's daughter—is a great friend of mine.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Ronny Devereux",
+     "also": [
+      "Ronny"
+     ],
+     "line": "With them were his two friends, Bill Eversleigh and Ronny Devereux, who were employed in a purely ornamental capacity at the Foreign Office.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Gerald Wade",
+     "also": [
+      "Mr. Wade"
+     ],
+     "line": "It was eleven thirty yesterday morning when Mr. Wade came down, m'lady.\"",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Rupert Bateman",
+     "also": [
+      "Mr. Bateman"
+     ],
+     "line": "Rupert Bateman, who was Sir Oswald's private secretary, went out the other way, through the window where Jimmy Thesiger was still lounging amiably.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Socks",
+     "also": [],
+     "line": "The one that giggled most was (he thought) called Helen—and there was another called Nancy—and the third one was, for some reason, addressed as Socks.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "MacDonald",
+     "also": [],
+     "line": "Lady Coote stood for a few moments tragically on the terrace and then nerved herself to speak to MacDonald, the head gardener, who was surveying the domain over which he ruled with an autocratic eye.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Helen",
+     "also": [],
+     "line": "The one that giggled most was (he thought) called Helen—and there was another called Nancy—and the third one was, for some reason, addressed as Socks.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Nancy",
+     "also": [],
+     "line": "The one that giggled most was (he thought) called Helen—and there was another called Nancy—and the third one was, for some reason, addressed as Socks.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Murgatroyd",
+     "also": [],
+     "line": "Mr. Murgatroyd, owner of Murgatroyd's Stores, burst into eloquence.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Francis Drake",
+     "also": [],
+     "line": "Had not Sir Francis Drake and his knightly companions been playing a game of bowls when the Armada was sighted?",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Maria",
+     "also": [],
+     "line": "\"My dear Maria,\" rose the voice of Sir Oswald in mild irritation, \"I have told you over and over again not to hesitate when you are wondering whether to finesse or not.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Gerry",
+     "also": [],
+     "line": "Even old Gerry, ass as he is, couldn't miss it.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Wade",
+     "also": [],
+     "line": "\"Miss Wade,\" he said, \"I'm afraid—I mean, we've got bad news for you.\"",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Tredwell",
+     "also": [],
+     "line": "So precipitate was his descent that he collided with Tredwell, the stately butler, just as the latter was crossing the hall bearing a fresh supply of hot coffee.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dr. Cartwright",
+     "also": [],
+     "line": "Dr. Cartwright was a thin, energetic young man with a clever face.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Coker",
+     "also": [],
+     "line": "Jimmy was eloquent that they did not want to see Mrs. Coker.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Loraine",
+     "also": [],
+     "line": "Miss Loraine, the maid told them, was in the garden.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Bundle",
+     "also": [],
+     "line": "His daughter, Lady Eileen Brent, known to her friends and society in general as \"Bundle,\" laughed.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lady Eileen Brent",
+     "also": [],
+     "line": "His daughter, Lady Eileen Brent, known to her friends and society in general as \"Bundle,\" laughed.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Inspector Raglan",
+     "also": [],
+     "line": "\"Or would be to anyone but an ass like Inspector Raglan.\"",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Siddons",
+     "also": [],
+     "line": "\"Very like my idea of Mrs. Siddons,\" he said at last.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Aunt Louisa",
+     "also": [],
+     "line": "\"Well,\" said Bundle, \"Great Aunt Louisa died in your bed.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Hispano",
+     "also": [],
+     "line": "To be driven by you in the Hispano when you're in a hurry—no, it's not fair on any elderly man.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Dr. Cassell",
+     "also": [],
+     "line": "Dr. Cassell, a kindly, middle-aged man, was startled to come into his surgery and find a girl there who was evidently on the verge of collapse.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Ronald Devereux",
+     "also": [],
+     "line": "He appears to have been a Mr. Ronald Devereux, with an address in the Albany.\"",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Aunt Selina",
+     "also": [],
+     "line": "Your Great Aunt Selina married a Thesiger.\"",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Doctor Cassell",
+     "also": [],
+     "line": "\"H'm,\" said Doctor Cassell.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Loraine",
+     "also": [],
+     "line": "He had a sudden feeling that Loraine in her innocence might say too much.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Thesiger",
+     "also": [],
+     "line": "Despite Bill's knowledge of his friend's habits, she inclined to the belief that Mr. Thesiger would by now be in a fit state to receive visitors.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Aunt Jemima",
+     "also": [],
+     "line": "She couldn't be by any possible chance my Aunt Jemima, could she?",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Pongo",
+     "also": [],
+     "line": "He and Bateman had been at school together, when Bateman had been a serious, spectacled boy, and had been nicknamed Pongo for no earthly reason whatever.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Stevens",
+     "also": [],
+     "line": "Mrs. Stevens has made preparations accordingly.\"",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Superintendent Battle",
+     "also": [
+      "Superintendent",
+      "Battle"
+     ],
+     "line": "Superintendent Battle was rather a big man.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "George Lomax",
+     "also": [
+      "Mr. Lomax",
+      "George"
+     ],
+     "line": "For which, by the way, I hold George Lomax entirely to blame.\"",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Eversleigh",
+     "also": [],
+     "line": "\"You know Mr. Eversleigh, don't you?\"",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mrs. Macatta",
+     "also": [],
+     "line": "Naturally she and Mrs. Macatta want to get together.\"",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Sir Stanley Digby",
+     "also": [],
+     "line": "\"Sir Stanley Digby—\"",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Babe",
+     "also": [],
+     "line": "\"This girl, Babe St. Maur her name is—\"",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Herr Eberhard",
+     "also": [],
+     "line": "Then there's a perfectly poisonous German chap called Herr Eberhard.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Tanqueray",
+     "also": [],
+     "line": "I said why not try the legitimate stage—you know, Mrs. Tanqueray—that sort of stuff—but Babe just laughed—\"",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Lady Caterham",
+     "also": [],
+     "line": "Lady Caterham was a large woman—large in every way.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mrs. Howell",
+     "also": [],
+     "line": "Mrs. Howell was the housekeeper, that dignified, creaking lady who had struck such terror to the heart of Lady Coote.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Aunt Marcia",
+     "also": [],
+     "line": "\"Thank you, Aunt Marcia,\" said Bundle, and proceeded hastily to her second line of attack.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Colonel Melrose",
+     "also": [],
+     "line": "Colonel Melrose was Chief Constable of the county, and an old friend of Lord Caterham.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Uncle Henry",
+     "also": [
+      "Henry"
+     ],
+     "line": "Marcia, Marchioness of Caterham, the widow of his late brother Henry, was a very prominent personality.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Foreign Affairs",
+     "also": [],
+     "line": "…with that public-spirited Cabinet Minister, George Lomax, His Majesty's permanent Under Secretary of State for Foreign Affairs, who was shunned by many because of his inveterate habit of quoting from his public speeches in private.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lord Mount Vernon",
+     "also": [],
+     "line": "She was remembering that Lord Mount Vernon was at present on a shooting trip in East Africa.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Connor",
+     "also": [],
+     "line": "She called in a piercing voice, \"Miss Connor.\"",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Alfred",
+     "also": [],
+     "line": "How are you, Alfred?\"",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Mosgorovsky",
+     "also": [],
+     "line": "Mr. Mosgorovsky, he come with a party to visit Chimneys on one of the show days.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Mosgo-what-not",
+     "also": [],
+     "line": "\"Mr. Mosgo-what-not doesn't come till later, I suppose?\"",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Terence O'Rourke",
+     "also": [
+      "Mr. Terence O'Rourke"
+     ],
+     "line": "And his secretary, Terence O'Rourke.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. James Thesiger",
+     "also": [],
+     "line": "Mr. James Thesiger—\" he paused and then asked sharply:",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Countess Anna Radzky",
+     "also": [],
+     "line": "Countess Anna Radzky.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Johnny",
+     "also": [],
+     "line": "Then Coote or some clever Johnny makes a speech simply bristling with figures, but fortunately you needn't listen to it—and I can tell you, you often get a jolly good lunch out of it.\"",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Eileen",
+     "also": [],
+     "line": "You know, Eileen, I never approved of the letting of Chimneys.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. William Eversleigh",
+     "also": [],
+     "line": "She knew, only too well, the susceptibility of Mr. William Eversleigh to female charms.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Leopold",
+     "also": [],
+     "line": "\"I see,\" he remarked, \"that I shall have to show you Leopold.\"",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Harrods",
+     "also": [],
+     "line": "\"By the way,\" continued Jimmy, \"did I recognize the commissionaire from Harrods in the hall this evening, or was it our old friend Lestrade from Scotland Yard?\"",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Caterham",
+     "also": [],
+     "line": "Marcia, Marchioness of Caterham, the widow of his late brother Henry, was a very prominent personality.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Count Andras",
+     "also": [],
+     "line": "No. 5 is Count Andras of the Hungarian Embassy, a very near and dear friend of the late Mr. Gerald Wade.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Mr. Hayward Phelps",
+     "also": [],
+     "line": "No. 4 is Mr. Hayward Phelps, an American journalist, whose British sympathies are very keen and whose aptitude for scenting 'news' is remarkable.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Mr. Devereux",
+     "also": [],
+     "line": "The first hint of it I had was when I heard what Mr. Devereux's last words had been.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Maur",
+     "also": [],
+     "line": "Bundle resigned herself to the inevitable and heard the whole story of the unfortunate circumstances which had led up to Babe St. Maur's summary disappearance from the cast of \"Damn Your Eyes.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  }
+ ]
+}

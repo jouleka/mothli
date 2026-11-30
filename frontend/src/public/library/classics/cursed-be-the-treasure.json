@@ -1,0 +1,129 @@
+{
+ "slug": "cursed-be-the-treasure",
+ "rank": 246,
+ "built": "2026-11-30",
+ "pg": 75790,
+ "title": "Cursed Be the Treasure",
+ "author": "H. B. Drake",
+ "blurb": "\"Cursed be the Treasure\" by H. B. Drake is a novel written in the late 1920s. The story appears to be an adventure tale with strong elements of mystery and psychological drama, likely set in England with a focus on themes like pursuit, hidden secrets, and family bonds.",
+ "genres": [
+  "Adventure",
+  "Romance",
+  "Mystery & crime"
+ ],
+ "minutes": 362,
+ "short": "Cursed Be the Treasure",
+ "chapters": 32,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Dirk Stormaway",
+     "also": [
+      "Dirk"
+     ],
+     "line": "But once in my ramblings I came face to face with old Dirk Stormaway, whom I had always taken to be the chief of the mysterious band.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Picardino",
+     "also": [],
+     "line": "And this was the beginning of a merry contest, the guitar passing from the Italian to my father and back again, my father usually singing some gay sailor ditty, and Picardino some wavering high-pitched song of love.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Worthing Bright",
+     "also": [
+      "Worthing"
+     ],
+     "line": "But as my school-days have nothing to do with my story, except that it was at Rancey Bridge where I met Worthing Bright, I needn't dwell on them.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Staggers",
+     "also": [],
+     "line": "…the dull hours of study, and with such success that there was a sort of revolution in the affairs of Rancey Bridge, initiated by my drawing my knife on Staggers, the usher, who was threatening to birch me, and driving him from the room.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Abou",
+     "also": [],
+     "line": "\"Have courage, my master,\" Abou replied in that suave and gracious voice of his which seemed to steal about me like a charm, though I had hardly heard a dozen words of his uttering.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Jenny",
+     "also": [],
+     "line": "\"Why, Jenny!\" exclaimed her father.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Captain Field",
+     "also": [],
+     "line": "Then suddenly I told myself that Abou would be sleeping in my old room, for I knew Captain Field was in the secret room above, and somehow it seemed to me that Abou would be near him.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Master Tommy",
+     "also": [],
+     "line": "\"She say, Master Tommy may speak with her if he wish.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Shadow-of-Fear",
+     "also": [],
+     "line": "Shadow-of-Fear was the name my father had given to our secret and inexorable enemy.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  }
+ ]
+}

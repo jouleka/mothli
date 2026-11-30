@@ -1,0 +1,139 @@
+{
+ "slug": "anthem",
+ "rank": 130,
+ "built": "2026-11-30",
+ "pg": 1250,
+ "title": "Anthem",
+ "author": "Ayn Rand",
+ "blurb": "\"Anthem\" by Ayn Rand is a dystopian novella written in 1937 and first published in 1938. Set in a future Dark Age where individuality has been erased and technological progress is controlled, the story follows Equality 7-2521, a young man who commits the ultimate transgression: independent thought.",
+ "genres": [
+  "Romance",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 87,
+ "short": "Anthem",
+ "chapters": 12,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Council",
+     "also": [],
+     "line": "The Council of the Home told us so, and of all the children of that year, we were locked in the cellar most often.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "City",
+     "also": [],
+     "line": "We remember the Home of the Infants where we lived till we were five years old, together with all the children of the City who had been born in the same year.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Street Sweepers",
+     "also": [],
+     "line": "We had been a good Street Sweeper and like all our brother Street Sweepers, save for our cursed wish to know.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Ones",
+     "also": [],
+     "line": "It is only the Old Ones who whisper about it in the evenings, in the Home of the Useless.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Equality",
+     "also": [],
+     "line": "“There is evil in your bones, Equality 7-2521, for your body has grown beyond the bodies of your brothers.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Scholars",
+     "also": [],
+     "line": "…snores, we closed our eyes, and we held our lips shut, and we stopped our breath, that no shudder might let our brothers see or hear or guess, and we thought that we wished to be sent to the Home of the Scholars when our time would come.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Judges",
+     "also": [],
+     "line": "Those who had brought us departed, leaving us to the two Judges who stood in a corner of the room.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "International",
+     "also": [],
+     "line": "We Street Sweepers work in brigades of three, and we were with Union 5-3992, they of the half-brain, and with International 4-8818.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Collective",
+     "also": [],
+     "line": "Then Collective 0-0009, the oldest and wisest of the Council, spoke and asked:",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Solidarity",
+     "also": [],
+     "line": "“Many men in the Homes of the Scholars have had strange new ideas in the past,” said Solidarity 8-1164, “but when the majority of their brother Scholars voted against them, they abandoned their ideas, as all men must.”",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Unanimity",
+     "also": [],
+     "line": "“No, they shall be lashed,” said Unanimity 7-3304, “till there is nothing left under the lashes.”",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Golden",
+     "also": [],
+     "line": "Yet we call them the Golden One, for they are not like the others.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  }
+ ]
+}

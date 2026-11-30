@@ -1,0 +1,174 @@
+{
+ "slug": "sir-gawayne-and-the-green-knight",
+ "rank": 224,
+ "built": "2026-11-30",
+ "pg": 14568,
+ "title": "Sir Gawayne and the Green Knight: An Alliterative Romance-Poem (c. 1360 A.D.)",
+ "author": "",
+ "blurb": "\"Sir Gawayne and the Green Knight\" by Richard Morris is an alliterative romance-poem likely written during the 14th century.",
+ "genres": [
+  "Classics",
+  "Poetry",
+  "Myths & folklore"
+ ],
+ "minutes": 176,
+ "short": "Sir Gawayne and the Green Knight",
+ "chapters": 206,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Queen Guenever",
+     "also": [],
+     "line": "Þe best burne ay abof, as hit best semed; Queen Guenever appears gaily dressed.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Sir Gawayne",
+     "also": [
+      "Gawayne"
+     ],
+     "line": "Thus þ er stondes i n stale þe stif ky n g his-seluen, 108 Talkkande bifore þe hy3e table of trifles ful hende Gawayne, There gode Gawan wat3 g ra yþed, Gwenore bisyde Agravayn, & Ag ra uayn a la dure mayn on þat oþ er syde sittes",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Sir Gawan",
+     "also": [],
+     "line": "\"Sir Gawan, so mot I þryue, The other thereof is glad. 388 As I am ferly fayn.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Green Knight",
+     "also": [],
+     "line": "Wyth tryed tassele3 þerto tacched i n -noghe, Thus arrayed the Green Knight enters the hall, 220 On botou n 3 of þe bry3t grene brayden ful ryche.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [
+    {
+     "name": "Bot",
+     "also": [],
+     "line": "& þat þe myriest i n his muckel þat my3t ride; His back and breast were great, For of bak & of brest al were his bodi sturne, but his belly and waist were small. 144 Bot his wombe & his wast were worthily smale,",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter 76",
+   "people": [
+    {
+     "name": "Sir Gawayn",
+     "also": [],
+     "line": "Sir Gawayn þe gode, þat glad wat3 w i t h alle, where he finds Gawayne amusing the ladies.",
+     "from": 76,
+     "from_label": "Chapter 76"
+    }
+   ]
+  },
+  {
+   "chapter": 99,
+   "label": "Chapter 99",
+   "people": [
+    {
+     "name": "King Arthur",
+     "also": [
+      "Arthur"
+     ],
+     "line": "Of all Britain's kings Arthur was the noblest.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 100,
+   "label": "Chapter 100",
+   "people": [
+    {
+     "name": "Table",
+     "also": [],
+     "line": "For þat wat3 acorded þe renou n of þe Rou n de Table, who ever more honoured it. 2520 & he hono ur ed þat hit hade, eu er -more aft er ,",
+     "from": 100,
+     "from_label": "Chapter 100"
+    }
+   ]
+  },
+  {
+   "chapter": 105,
+   "label": "Chapter 105",
+   "people": [
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "To Mary made his mone.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Merlin",
+     "also": [],
+     "line": "Much has she learnt of Merlin, who knows all your knights at home.",
+     "from": 105,
+     "from_label": "Chapter 105"
+    }
+   ]
+  },
+  {
+   "chapter": 137,
+   "label": "Chapter 137",
+   "people": [
+    {
+     "name": "Blessing",
+     "also": [],
+     "line": "He rode i n his prayere, 760 & cryed for his mysdede, Blessing himself, he says, \"Cross of Christ, speed me!",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 206,
+   "label": "Chapter 206",
+   "people": [
+    {
+     "name": "Lancaster",
+     "also": [],
+     "line": "The gorger or wimple is stated first to have appeared in Edward the First's reign, and an example is found on the monument of Aveline, Countess of Lancaster, who died in 1269.",
+     "from": 100,
+     "from_label": "Chapter 100"
+    }
+   ]
+  }
+ ]
+}

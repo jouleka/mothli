@@ -1,0 +1,488 @@
+{
+ "slug": "the-insidious-dr-fu-manchu",
+ "rank": 105,
+ "built": "2026-11-30",
+ "pg": 173,
+ "title": "The Insidious Dr. Fu Manchu",
+ "author": "Sax Rohmer",
+ "blurb": "\"The Insidious Dr. Fu Manchu\" by Sax Rohmer is a novel published in 1913. When Nayland Smith arrives unexpectedly from Burma, Dr. Petrie learns of a sinister threat: the brilliant Chinese criminal Dr. Fu Manchu is targeting men connected to India.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 297,
+ "short": "The Insidious Dr. Fu Manchu",
+ "chapters": 30,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Inspector Weymouth",
+     "also": [],
+     "line": "\"Excuse me, Mr. Burboyne,\" said Smith, now turning to the secretary, \"but Inspector Weymouth will tell you that I act with authority.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Crichton",
+     "also": [
+      "Sir Crichton Davey"
+     ],
+     "line": "Constables were moving on a little crowd of curious idlers who pressed about the steps of Sir Crichton Davey's house and sought to peer in at the open door.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Burboyne",
+     "also": [],
+     "line": "Mr. Burboyne's voice shook as he spoke the words, and Smith seemed to find this evidence confusing.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dr. Cleeve",
+     "also": [],
+     "line": "As we entered Dr. Cleeve straightened himself, frowning thoughtfully.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "King Fear",
+     "also": [],
+     "line": "…household were moving about, more or less aimlessly, and the chilly hand of King Fear had touched one and all, for, as they came and went, they glanced ever over their shoulders, as if each shadow cloaked a menace, and listened, as it…",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Dr. Fu-Manchu",
+     "also": [],
+     "line": "Imagine that awful being, and you have a mental picture of Dr. Fu-Manchu, the yellow peril incarnate in one man.\"",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "M. Jules Furneaux",
+     "also": [],
+     "line": "Why did M. Jules Furneaux fall dead in a Paris opera house?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Duke Stanislaus",
+     "also": [],
+     "line": "What became of the Grand Duke Stanislaus?",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Nayland Smith",
+     "also": [
+      "Mr. Nayland Smith"
+     ],
+     "line": "It was Nayland Smith—whom I had thought to be in Burma!",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dr. Petrie",
+     "also": [],
+     "line": "\"I am Dr. Petrie,\" I said, \"and I regret that I bring bad news respecting Mr. Cadby.\"",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Cadby",
+     "also": [
+      "Cadby"
+     ],
+     "line": "\"Poor Cadby, the most promising lad at the Yard,\" he said; and his usually gruff voice had softened strangely.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Inspector Ryman",
+     "also": [],
+     "line": "He went to the telephone, and Inspector Ryman covered up the dead man's face.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Dolan",
+     "also": [],
+     "line": "Mrs. Dolan's account of the wailing became suddenly significant, for perhaps it meant that one of Fu-Manchu's dacoit followers was watching the house, to give warning of any stranger's approach!",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Chinaman",
+     "also": [],
+     "line": "From behind a curtain heavily brocaded with filth a little Chinaman appeared, dressed in a loose smock, black trousers and thick-soled slippers, and, advancing, shook his head vigorously.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Smith",
+     "also": [],
+     "line": "Mr. Smith tells me that the girl was disguised as a Chinaman.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Shen-Yan",
+     "also": [],
+     "line": "Hunchback … lascar went up … unlike others … not return … till Shen-Yan' (there is no doubt about the name, I think) 'turned me out … booming sound … lascar in … mortuary I could ident … not for days, or suspici …",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Singapore Charlie",
+     "also": [],
+     "line": "\"So has Mr. Singapore Charlie—and, I'm afraid, somebody else.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mr. Eltham",
+     "also": [],
+     "line": "Mr. Eltham's start of surprise was almost comical.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Denby",
+     "also": [
+      "Denby"
+     ],
+     "line": "\"On our way up this evening Mr. Denby was telling us about the death of his collie a few nights ago.\"",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Miss Eltham",
+     "also": [],
+     "line": "But none was before me when I leaped over the threshold and saw Miss Eltham prone by the French windows.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Edwards",
+     "also": [],
+     "line": "By the lawn edge we came upon Denby, half dressed; and almost immediately Edwards the gardener also appeared.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Caesar",
+     "also": [],
+     "line": "I only know that I saw absolutely nothing, until Caesar's lithe shape was streaked across the lawn, and the great creature went crashing into the undergrowth.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Sir Lionel",
+     "also": [
+      "Sir Lionel Barton",
+      "Barton"
+     ],
+     "line": "Sir Lionel is an impossible man to shepherd.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Maui",
+     "also": [],
+     "line": "…men of the United States Government are searching the South Sea Islands for a certain Hawaiian from the island of Maui, who, it is believed, has been selling poisonous scorpions to Chinese in Honolulu anxious to get rid of their children.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Strozza",
+     "also": [],
+     "line": "Also, there is a secretary known as Strozza, who has an unpleasant face.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss Edmonds",
+     "also": [],
+     "line": "He looked in, as apparently Miss Edmonds had done before him.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "Because, had the work he was engaged upon ever seen the light it would have shown him to be the only living Englishman who understood the importance of the Tibetan frontiers.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Professor Rembold",
+     "also": [],
+     "line": "\"I received a wire from Professor Rembold to-night,\" he continued.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "M. Page le Roi",
+     "also": [],
+     "line": "I thought the discovery unique, until Professor Rembold furnished me with some curious particulars respecting the death of M. Page le Roi, the French Egyptologist—particulars new to me.\"",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mr. Graham Guthrie",
+     "also": [
+      "Guthrie"
+     ],
+     "line": "You look the dirtiest of the troupe, Guthrie; you might drop asleep on the pavement, and Lisle can argue with you about getting home.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Doctor Petrie",
+     "also": [],
+     "line": "My Burmese friend and Doctor Petrie will lead the way, then; you and I will follow.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Mr. Norris",
+     "also": [],
+     "line": "Mr. Norris West, whose lean, stoic face had latterly figured so often in the daily press, lay upon the floor in the little entrance hall of his chambers, flat upon his back, with the telephone receiver in his hand.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Doctor Fu-Manchu",
+     "also": [],
+     "line": "Doctor Fu-Manchu was a menace to the civilized world.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Mr. Commissioner Nayland Smith",
+     "also": [],
+     "line": "\"Mr. Commissioner Nayland Smith?\" said the captain interrogatively, when we were shown into his room, and looked from one to another and back to the telegraph form which he held in his hand.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Karamaneh",
+     "also": [],
+     "line": "\"As Karamaneh I was sold to Dr. Fu-Manchu, and my brother also he purchased.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Lord Southery",
+     "also": [],
+     "line": "An hour later we stood in the silent room, with its drawn blinds and its deathful atmosphere, looking down at the pale, intellectual face of Henry Stradwick, Lord Southery, the greatest engineer of his day.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Sir Frank Narcombe",
+     "also": [
+      "Sir Frank"
+     ],
+     "line": "\"Sir Frank is a great physician,\" I said slowly; \"but we must remember he would be looking for nothing suspicious.\"",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr. Lewin",
+     "also": [],
+     "line": "\"'Mr. Lewin, the chief officer, who was in charge, stopped the engines.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Mr. Henderson",
+     "also": [
+      "Henderson"
+     ],
+     "line": "\"I am in your hands, Mr. Henderson,\" he said, and advanced upon the latter, his gray eyes ablaze.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Aziz",
+     "also": [],
+     "line": "\"It is Aziz, my brother,\" said Karamaneh.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Mr. Weymouth",
+     "also": [],
+     "line": "Your friend, Mr. Weymouth, proved the most obstinate subject; but he succumbed in fifteen seconds.\"",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Mrs. Weymouth",
+     "also": [],
+     "line": "The news of that tragic happening out in the mist upon the Thames had prostrated poor Mrs. Weymouth.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Professor Jenner Monde",
+     "also": [
+      "Professor Monde"
+     ],
+     "line": "\"Professor Jenner Monde,\" muttered my friend, \"has lived so long in China as almost to be a Chinaman.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "James Weymouth",
+     "also": [
+      "Mr. James Weymouth"
+     ],
+     "line": "James Weymouth smoked awhile in thoughtful silence.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "I heard Mary—HIS widow—sobbing, upstairs; that was all.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Jack",
+     "also": [],
+     "line": "I thought\"—his voice shook—\"of poor Jack, lying somewhere amongst the slime of the river—and, oh, my God! it came to me that it was Jack who was knocking—and I dare not think what he—what it—would look like!\"",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Inspector John Weymouth",
+     "also": [],
+     "line": "They never learned that the object of their fear was Inspector John Weymouth.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  }
+ ]
+}

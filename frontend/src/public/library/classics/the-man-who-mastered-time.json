@@ -1,0 +1,184 @@
+{
+ "slug": "the-man-who-mastered-time",
+ "rank": 227,
+ "built": "2026-11-30",
+ "pg": 76503,
+ "title": "The Man Who Mastered Time",
+ "author": "Ray Cummings",
+ "blurb": "\"The man who mastered time\" by Ray Cummings is a science fiction novel written in the early 20th century. It follows young inventor Loto and his scientist father, Rogers, who develop a way to travel through time after glimpsing a captive girl in a far-future New York.",
+ "genres": [
+  "Adventure",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 229,
+ "short": "The Man Who Mastered Time",
+ "chapters": 18,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Loto",
+     "also": [],
+     "line": "Mine and Loto's.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "George",
+     "also": [],
+     "line": "CHAPTER ONE \"Time,\" said George, \"why I can give you a definition of time.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Rogers",
+     "also": [
+      "Rogers"
+     ],
+     "line": "Some project you were about to undertake—\" Rogers raised his hand.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Banker",
+     "also": [],
+     "line": "I can understand now what you mean by a blending of—\" \"Oh, his words are clear enough,\" the Banker interjected testily.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Big Business Man",
+     "also": [
+      "Man"
+     ],
+     "line": "\"You intimated you had something vitally important to tell us,\" the Big Business Man suggested.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Azeela",
+     "also": [],
+     "line": "But now I would not, without taking the girl—whose name, by the way, is Azeela—and I could not expose her to such danger as always seemed imminent.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Toroh",
+     "also": [],
+     "line": "The younger man—the master of the house—was named Toroh.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Fahn",
+     "also": [],
+     "line": "She's the daughter of Fahn, the leading scientist of the Anglese—he's the man who holds the reins of power.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Dianne",
+     "also": [],
+     "line": "George's decision that Azeela was the prettiest girl he had ever seen was short lived, for behind Azeela now came another girl, her younger sister, Dianne.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Bas",
+     "also": [],
+     "line": "As the governing class, the Arans live for the most part in idleness and luxury, while the Bas are held down to almost universal poverty.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mme. Voluptua",
+     "also": [],
+     "line": "Instead they will think that one of their own people dared to murder Mme. Voluptua.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Dee",
+     "also": [],
+     "line": "Azeela was trying to escape from the room, but Dee captured her and pushed her back.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Mogruud",
+     "also": [],
+     "line": "Mogruud was not fooled by Toroh's emissaries, but he feared now that he could not prevent an uprising.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Orleen",
+     "also": [],
+     "line": "They had appeared only in Orleen, but the Bas there were listening to them, and all over the island the news was spreading among the Bas that Toroh was a friend, not an enemy.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Anglese",
+     "also": [],
+     "line": "She's the daughter of Fahn, the leading scientist of the Anglese—he's the man who holds the reins of power.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Aran",
+     "also": [],
+     "line": "'After us—the deluge,' has always been the Aran reasoning.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Scientist",
+     "also": [],
+     "line": "Rogers, standing beside Fahn, heard the Scientist leader mutter an oath.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    }
+   ]
+  }
+ ]
+}

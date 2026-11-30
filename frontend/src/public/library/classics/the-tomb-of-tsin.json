@@ -1,0 +1,264 @@
+{
+ "slug": "the-tomb-of-tsin",
+ "rank": 244,
+ "built": "2026-11-30",
+ "pg": 76418,
+ "title": "The Tomb of Ts'in",
+ "author": "Edgar Wallace",
+ "blurb": "\"The tomb of Ts'in\" by Edgar Wallace is an adventure-thriller novel written in the early 20th century. It centers on a dangerous hunt for the legendary tomb of China’s First Emperor, mixing crime, espionage, and archaeology.",
+ "genres": [
+  "Adventure",
+  "Mystery & crime"
+ ],
+ "minutes": 221,
+ "short": "The Tomb of Ts'in",
+ "chapters": 21,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Captain Talham",
+     "also": [
+      "Captain Ted Talham",
+      "Talham"
+     ],
+     "line": "Captain Talham held out the palm of his hand and the other impressed upon it the tiny Chinese character which stood for his name.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "De Costa",
+     "also": [],
+     "line": "Young change-counting, bill-checking, tipless De Costa, who had given her two thousand pounds in the innocence of his heart.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Yvonne Yale",
+     "also": [
+      "Yvonne"
+     ],
+     "line": "She extracted a card from her bag, and he looked at it and read: Miss Yvonne Yale .",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Chinamen",
+     "also": [],
+     "line": "He bowed, a little slyly, and glanced at the three Chinamen, who now stood a dozen paces away, as though uncertain as to what was the next best move.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Emperor",
+     "also": [],
+     "line": "“I am Shun the son of the great mechanic Chu-Shun upon whom the door fell when the Emperor passed.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Ambassador",
+     "also": [],
+     "line": "His Excellency Prince Chu-Hsi-Han , Ambassador to the Court of St. James, picked up the card from the tray, and examined it calmly through his rimless glasses.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Oriental",
+     "also": [],
+     "line": "They were small of stature, and it needed no second glance to tell him their nationality, for despite their European dress and their hard Derby hats, they wore their clothes in the négligé style which the Oriental alone can assume.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Signor Tillizinni",
+     "also": [],
+     "line": "“Signor Tillizinni.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Tillizinni",
+     "also": [],
+     "line": "“Do you realise, Mr. Tillizinni,” he asked, “that buried with Ts’in Hwang Ti are jewels computed to be worth over two million pounds?”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Prince Chu-Hsi-Han",
+     "also": [],
+     "line": "His Excellency Prince Chu-Hsi-Han , Ambassador to the Court of St. James, picked up the card from the tray, and examined it calmly through his rimless glasses.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Chinaman",
+     "also": [],
+     "line": "He was apologising for the fact that it was necessary for him to employ his pince-nez; for your well-bred Chinaman be he all but blind, does not wear his spectacles in the presence of his guest.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Gregory",
+     "also": [],
+     "line": "“Gregory,” he said after a while, “have you seen the papers this morning?”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Raymond de Costa",
+     "also": [],
+     "line": "Mr. Raymond de Costa put down his paper, and looked thoughtfully at his son who sat opposite to him at the breakfast-table.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Gregory de Costa",
+     "also": [],
+     "line": "“Phew!” said Mr. Gregory de Costa, and unwrapped the jade bracelet set about with bands of gold.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "T’si Soo",
+     "also": [],
+     "line": "In the shop above T’si Soo turned to his companion.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mrs. Smith",
+     "also": [],
+     "line": "Mrs. Smith is a lady of singular charm of manner, and has the gift which so few women, and indeed so few men, possess, of appreciating scientific endeavour at its true value.”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "King Edward",
+     "also": [],
+     "line": "She boasted that she never forgot names, and was wont to cite herself and King Edward as twin souls in this respect.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Tinker",
+     "also": [],
+     "line": "“She called me Mr. Tinker,” said Talham’s voice in the other’s ear.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mr. Soo",
+     "also": [],
+     "line": "Mr. Soo—a fine, handsome-looking young man of commanding appearance—received the representative of The Evening Megaphone in Piccadilly.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. William Dixon",
+     "also": [],
+     "line": "…to the two young men—one, as I have told you, was De Costa, and the other a Mr. William Dixon, of forty-three, Claremont Gardens, S.W.,” he added imposingly and significantly, “my suggestion was, I contend, perfectly pardonable and…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Martha",
+     "also": [],
+     "line": "When Martha came down at the conventional hour she found her young mistress fully dressed, moreover, dressed for the street.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mr. Macdougal",
+     "also": [],
+     "line": "…way or another, as a result of poetic folders and disinterested advice from Mr. Macdougal and other outside brokers with names reminiscent of the Old Testament, Mrs. Yale had lost some eight hundred pounds; not a considerable sum to…",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Mandarin",
+     "also": [],
+     "line": "“Your Excellency expected me?” he asked, and the Ambassador smiled, for Tillizinni spoke in the Chinese—that peculiar “Mandarin Chinese” which only the statesmen and diplomatists of China employ.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Soo T’si",
+     "also": [],
+     "line": "…to China, the men who called themselves “Happy Child” and “Hope of Spring”—who were wanted by the police for the murder of the Chinese Ambassador, and greatly wanted by Soo T’si, for the treacherous slaughter of their comrade—his brother.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  }
+ ]
+}
