@@ -22,6 +22,9 @@ class IdentityClaims:
     display_name: str
     email: str | None
     email_verified: bool
+    # When the person last authenticated at the provider, as Unix seconds: the ID token's
+    # ``auth_time`` (ADR 0047). None when the token has none: never its ``iat``.
+    authenticated_at: int | None = None
 
 
 @dataclass(frozen=True, slots=True)
