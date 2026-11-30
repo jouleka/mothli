@@ -20,6 +20,9 @@ to that:
 | `relocation.ts` | host | Pure decisions on a relocation: the shared-page rule, the jump guard, the offsets. |
 | `placing.ts` | host | Pure: where a book opens (`resumeTarget`). |
 | `engine.ts` | page | `ReaderEngine`: everything on foliate's `<foliate-view>` and the book's documents. It opens and lays out the book, turns relocations into anchors, guards links and contents, draws highlights, applies preferences, searches and marks names. |
+| `applyRelocation.ts` | host | A relocation's effects, from the plain `Relocation` the page computed (R11). |
+| `pagePort.ts` | both | `ReaderPagePort`: the page as the session drives it. Types only (R11). |
+| `sanitize.ts` | page | Script neutralisation on foliate's loader hook (spec 1.8 layer 2, R11). |
 | `web.ts` | page | The browser's ports: the `api` client, `localStorage`, `pwa/offline`, `window` events and timers, the EPUB download. Only the web imports it. |
 | `index.ts` | both | `createReaderCore(ports, bookId, preferences, host)` and re-exports. |
 
@@ -115,9 +118,30 @@ The page half is built by Vite.
 * **The pure preference logic is its own module.** `readerPreferenceState.ts` has no asset imports;
   `readerPreferences.ts` re-exports it for the web.
 
-## What remains coupled for R11, and why
+## The split (R11, done)
 
-The web runs both halves in one process, so these are direct calls today. R11 turns them into the
+The two halves now meet only at protocol-shaped seams (`../host/README.md`):
+
+* **Relocations are plain data.** The engine's relocate handler builds a `Relocation`
+  (`host/protocol.ts`) and hands it on; its effects (`pagesRead`, the read reporter, the anchors,
+  the position, "where you stopped") run in `applyRelocation.ts`, host-side. On the web the engine
+  calls it in the same turn, with the same arguments in the same order as before (the golden test
+  is unchanged); on mobile `host/bridgedPage.ts` calls it from `relocate` events in `seq` order.
+* **The session drives a `ReaderPagePort`** (`pagePort.ts`): `ReaderEngine` in process (the web,
+  `createReaderCore`, which still shares one `ReadingState` object, the thin in-process adapter), or
+  `BridgedPage` over the protocol (mobile), which mirrors the state writes as `setReadingState`,
+  `setHighlights` and `resetPass`.
+* **Anchors** answer at once on the web and through the `anchors` request on mobile, waiting while
+  the page navigates (`host/page.ts`).
+* **`sanitize.ts`** neutralises scripts in the section loader, without moving a node. The mobile
+  page always applies it; the web engine does not yet (an owner's one-line choice: wrap `makeBook`
+  as `host/page.ts` does).
+
+The list below is the coupling as it was before the split, kept for the record.
+
+## What was coupled before R11, and why
+
+The web runs both halves in one process, so these were direct calls. R11 turned them into the
 bridge protocol of `reader-webview.md` section 3.
 
 1. **The engine calls the reporters itself.** `session.open` hands `engine.open` a `PageReporting`

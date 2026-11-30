@@ -38,7 +38,8 @@ import {
   withAppTheme,
 } from "../readerPreferenceState";
 import { PositionReporter, type PendingPosition } from "../reporter";
-import type { EngineState, ReaderEngine } from "./engine";
+import type { EngineState } from "./engine";
+import type { ReaderPagePort } from "./pagePort";
 import { resumeTarget } from "./placing";
 import type {
   AnchorSource,
@@ -114,7 +115,8 @@ export class ReaderSession {
   preferenceSaver: ReaderPreferenceSaver | null = null;
   /** The page anchors of the last admitted relocation. */
   anchors: AnchorSource | null = null;
-  engine!: ReaderEngine;
+  /** The book page: the engine in this page (the web), or the mobile page across the bridge. */
+  engine!: ReaderPagePort;
   /** Whether a book is open (between `open` and the function it returns). */
   private opened = false;
 

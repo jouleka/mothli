@@ -11,7 +11,7 @@
 import type { GraphNode, HighlightMark, Manifest, ReadAnchor, ReaderMark } from "../../api";
 import { chapterNumber } from "../chapterPlace";
 import { jumpsAhead } from "../guard";
-import { saveLastPassage } from "../lastPassage";
+import type { Relocation } from "../host/protocol";
 import { buildNameMatcher, markNames, nameAtPoint, rectInTopWindow, type NameIndex, type NameMatcher } from "../nameTaps";
 import { buildSectionAtomMap, normalizeHref } from "../offset";
 import type { PagesRead } from "../pagesRead";
@@ -29,6 +29,7 @@ import { reportReaderPagePress } from "../readerPagePress";
 import { applyReaderPreferences, bindReaderMotion, type ReaderPreferences } from "../readerPreferences";
 import type { FoliateTTS } from "../tts";
 import type { KeyValueStore, OpeningStage, PendingJump, ReaderUi } from "./ports";
+import { applyRelocation, type PageAnchors } from "./applyRelocation";
 import type { ResumeTarget } from "./placing";
 import { admitInto, pageReport, sharedPageAtom, type GuardState } from "./relocation";
 
@@ -154,6 +155,15 @@ export type PageReporting = {
   owner(): string;
 };
 
+/** What one open's relocations go to on a page whose session is elsewhere (the mobile host page,
+ * `host/page.ts`): each one as plain data, with the anchors to answer `anchors` from. */
+export type PageSink = {
+  /** The manifest, with every atom's href a string. */
+  manifest: Manifest;
+  isDead(): boolean;
+  relocate(relocation: Relocation, anchors: PageAnchors | null): void;
+};
+
 /** The contents entry that opens exactly the piece at ``atom`` (0-based), if there is one. */
 export function findTocHref(items: ReaderTocItem[], atom: number): string | null {
   for (const item of items) {
@@ -203,12 +213,12 @@ export class ReaderEngine {
     opened: OpenedBook,
     file: Blob,
     [{ makeBook }, { Overlayer }]: FoliateModules,
-    reporting: PageReporting,
+    reporting: PageReporting | PageSink,
     preferences: ReaderPreferences,
     onStage: (stage: OpeningStage) => void,
   ): Promise<boolean> {
     const { ui, state } = this;
-    const { bookId, manifest: m, pagesRead, readReporter } = reporting;
+    const m = reporting.manifest;
     const dead = () => reporting.isDead();
     const book = await makeBook(file);
     opened.book = book as { destroy?: () => void };
@@ -325,23 +335,33 @@ export class ReaderEngine {
       });
     });
 
-    let displayedCfi: string | undefined;
+    // A relocation becomes plain data here, on the page (the DOM ranges, the guard), and its effects
+    // run on the host side (`applyRelocation.ts`): in this same turn on the web, from the page's
+    // `relocate` events on mobile (reader-webview.md 3.3, 3.6).
+    const displayed = { cfi: null as string | null };
+    const deliver = "relocate" in reporting
+      ? (relocation: Relocation, anchors: PageAnchors | null) => reporting.relocate(relocation, anchors)
+      : (relocation: Relocation, anchors: PageAnchors | null) => applyRelocation(relocation, anchors, {
+          reporting, ui, store: this.store, paused: () => state.paused, displayed,
+        });
     view.addEventListener("relocate", (e) => {
       if (dead()) return;
-      pagesRead.leave(); // the page that was on screen is gone, however the reader left it
-      ui.setFinishCandidate(null);
       const d = (e as CustomEvent).detail as {
         cfi?: string;
         range?: Range;
         section?: { current: number };
         time?: { section?: number };
       };
-      // On touchend the paginator snaps to its current page and can announce the very
-      // same position again after the character card has opened.
-      if (d.cfi !== displayedCfi) ui.setNameCard(null);
-      displayedCfi = d.cfi;
       const idx = d.section?.current;
-      if (d.cfi == null || idx == null) return;
+      const { page: shownPage, pages: shownPages } = view.renderer;
+      const relocation: Relocation = {
+        cfi: d.cfi ?? null,
+        section: idx ?? null,
+        geometry: idx != null && typeof shownPage === "number" && typeof shownPages === "number"
+          ? { section: idx, page: shownPage, pages: shownPages } : null,
+        admitted: null,
+      };
+      if (d.cfi == null || idx == null) return deliver(relocation, null);
       const range = d.range;
       let atom = range ? atomAtRange(m.atoms, bookSections[idx]?.id ?? "", range, "start")
         ?? sectionAtom[idx] ?? -1 : sectionAtom[idx] ?? -1;
@@ -350,17 +370,16 @@ export class ReaderEngine {
       // Front/back matter, in a file of its own or ahead of chapter one in that chapter's file:
       // report nothing, never guess. It is not a place in the book, so the reader's place,
       // the page the book reopens on and "where you stopped" stay with the last chapter page.
-      if (atom < 0) return;
+      if (atom < 0) return deliver(relocation, null);
       this.visibleRange = d.range?.cloneRange() ?? null;
-      if (!admitInto(atom, state)) return; // a far landing without explicit confirmation never reports
-      ui.setCurrentAtom(atom);
-      ui.setCurrentAnchor({ cfi: d.cfi, atom: atom + 1 });
-      ui.setMinutesLeft(typeof d.time?.section === "number" ? d.time.section : null);
-      if (d.range) saveLastPassage(reporting.owner(), bookId, d.range.toString(), undefined, this.store);
+      // a far landing without explicit confirmation never reports
+      if (!admitInto(atom, state)) return deliver(relocation, null);
+      let anchors: PageAnchors | null = null;
+      let page: NonNullable<Relocation["admitted"]>["page"] = null;
       if (d.range) {
         const readRange = d.range.cloneRange();
         const cfi = d.cfi;
-        const anchors = (edge: "start" | "end") => {
+        anchors = (edge: "start" | "end") => {
           if (state.paused || dead()) return null;
           const exactAtom = atomAtRange(m.atoms, bookSections[idx]?.id ?? "", readRange, edge);
           // A page of a piece in no chapter (a cover, Project Gutenberg's own page) reports
@@ -368,22 +387,23 @@ export class ReaderEngine {
           return exactAtom === null || exactAtom < 0 || chapterNumber(m.atoms, exactAtom) === null ? null
             : pageAnchor(readRange, exactAtom, cfi, state.epoch, edge);
         };
-        reporting.setAnchors(anchors);
-        const anchor = anchors("start");
-        if (anchor) readReporter.schedule(anchor);
-        const { page: shownPage, pages: shownPages } = view.renderer;
-        pagesRead.show(anchor, anchors("end"),
-          readRange.toString().split(/\s+/u).filter(Boolean).length,
-          typeof shownPage === "number" && typeof shownPages === "number"
-            ? { section: idx, page: shownPage, pages: shownPages } : null);
+        page = {
+          start: anchors("start"),
+          end: anchors("end"),
+          words: readRange.toString().split(/\s+/u).filter(Boolean).length,
+        };
       }
-      const r = view.renderer;
-      const page = r.page ?? 1;
-      const pages = r.pages ?? 1;
-      const { finalOffset, offset } = pageReport(m.atoms, m.mode, atom, page, pages);
-      if (finalOffset !== null && !state.paused)
-        ui.setFinishCandidate({ cfi: d.cfi, offset: finalOffset });
-      if (offset != null) reporting.report(d.cfi, offset, atom);
+      const { finalOffset, offset } = pageReport(m.atoms, m.mode, atom, shownPage ?? 1, shownPages ?? 1);
+      relocation.admitted = {
+        atom,
+        currentAnchor: { cfi: d.cfi, atom: atom + 1 },
+        report: offset != null ? { cfi: d.cfi, offset, completedChapter: atom } : null,
+        finishCandidate: finalOffset !== null ? { cfi: d.cfi, offset: finalOffset } : null,
+        page,
+        minutesLeft: typeof d.time?.section === "number" ? d.time.section : null,
+        lastPassageText: d.range ? d.range.toString() : null,
+      };
+      deliver(relocation, anchors);
     });
 
     // in-book links (the front-matter ToC links EVERY chapter): a leap past the next chapter
