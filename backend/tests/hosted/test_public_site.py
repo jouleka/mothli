@@ -413,3 +413,21 @@ def test_the_proxy_serves_the_library_book_pages_as_plain_files_for_everyone() -
         assert file.stem == book["slug"] and re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", book["slug"])
         if book["cover"]:
             assert (covers / f"{book['pg']}.webp").is_file(), book["slug"]
+
+
+def test_a_book_page_that_went_sends_its_readers_to_the_edition_kept() -> None:
+    """The break it catches: a shared link to a book page that was dropped for another edition of
+    the same work (the Christmas Carol page a book club was sent) answering 404, a redirect pointing
+    at a page that isn't built, or one sending a page that is still built somewhere else."""
+    import json
+
+    caddyfile = (ROOT / "deploy" / "Caddyfile").read_text(encoding="utf-8")
+    redirects = re.findall(r"^\t\tredir (/library/\S+) (/library\S*) 301$", caddyfile, flags=re.M)
+    assert ("/library/a-christmas-carol-in-prose", "/library/a-christmas-carol") in redirects
+    static = caddyfile.split("\thandle {\n", 1)[1].split("\n\t}\n", 1)[0]
+    # In the static handler, before the rewrite that would turn the old address into a missing file.
+    assert static.index("redir /library/") < static.index("rewrite @content")
+    built = {f"/library/{json.loads(file.read_text(encoding='utf-8'))['slug']}"
+             for file in (ROOT / "frontend" / "src" / "public" / "library" / "classics").glob("*.json")}
+    for old, new in redirects:
+        assert old not in built and (new in built or new == "/library"), (old, new)

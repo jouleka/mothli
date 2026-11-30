@@ -1,6 +1,6 @@
 {
  "slug": "a-connecticut-yankee-in-king-arthurs-court",
- "rank": 146,
+ "rank": 141,
  "built": "2026-11-30",
  "pg": 86,
  "title": "A Connecticut Yankee in King Arthur's Court",
@@ -13,7 +13,7 @@
  ],
  "minutes": 454,
  "short": "A Connecticut Yankee in King Arthur's Court",
- "chapters": 46,
+ "chapters": 44,
  "cover": true,
  "authors": [
   {
@@ -47,164 +47,138 @@
  ],
  "cast": [
   {
-   "chapter": 1,
-   "label": "Chapter 1",
+   "chapter": 2,
+   "label": "Chapter II",
    "people": [
-    {
-     "name": "Sir Launcelot",
-     "also": [],
-     "line": "Sir Launcelot put his shield afore him, and put the stroke away of the one giant, and with his sword he clave his head asunder.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
     {
      "name": "Sir Kay",
      "also": [],
-     "line": "And then they all three left Sir Kay, and turned unto Sir Launcelot, and there began great battle, for they alight all three, and strake many strokes at Sir Launcelot, and assailed him on every side.",
-     "from": 1,
-     "from_label": "Chapter 1"
+     "line": "That is the good knight and great lord Sir Kay the Seneschal, foster brother to our liege the king.”",
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "King Arthur",
      "also": [],
-     "line": "…shall ye, said Sir Launcelot, on Whitsunday next coming go unto the court of King Arthur, and there shall ye yield you unto Queen Guenever, and put you all three in her grace and mercy, and say that Sir Kay sent you thither to be her…",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Sir Bedivere",
-     "also": [],
-     "line": "…personal friends or enemies, or my most familiar neighbors, he spoke of Sir Bedivere, Sir Bors de Ganis, Sir Launcelot of the Lake, Sir Galahad, and all the other great names of the Table Round—and how old, old, unspeakably old and…",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Sir Galahad",
-     "also": [],
-     "line": "…he spoke of Sir Bedivere, Sir Bors de Ganis, Sir Launcelot of the Lake, Sir Galahad, and all the other great names of the Table Round—and how old, old, unspeakably old and faded and dry and musty and ancient he came to look as he…",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Queen Guenever",
-     "also": [],
-     "line": "…ye, said Sir Launcelot, on Whitsunday next coming go unto the court of King Arthur, and there shall ye yield you unto Queen Guenever, and put you all three in her grace and mercy, and say that Sir Kay sent you thither to be her prisoners.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Sir Bors de Ganis",
-     "also": [],
-     "line": "…friends or enemies, or my most familiar neighbors, he spoke of Sir Bedivere, Sir Bors de Ganis, Sir Launcelot of the Lake, Sir Galahad, and all the other great names of the Table Round—and how old, old, unspeakably old and faded and dry…",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Sir Sagramor le Desirous",
-     "also": [],
-     "line": "…time of King Arthur and the Round Table; said to have belonged to the knight Sir Sagramor le Desirous; observe the round hole through the chain-mail in the left breast; can’t be accounted for; supposed to have been done with a bullet…",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Sir Knight",
-     "also": [],
-     "line": "And then they all three cried, Sir Knight, we yield us unto you as man of might matchless.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Sir Thomas Malory",
-     "also": [],
-     "line": "From time to time I dipped into old Sir Thomas Malory’s enchanting book, and fed at its rich feast of prodigies and adventures, breathed in the fragrance of its obsolete names, and dreamed again.",
-     "from": 1,
-     "from_label": "Chapter 1"
+     "line": "…heavy drinking should begin, Sir Kay would have me in and exhibit me before King Arthur and his illustrious knights seated at the Table Round, and would brag about his exploit in capturing me, and would probably exaggerate the facts a…",
+     "from": 2,
+     "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 5,
+   "chapter": 3,
    "label": "Chapter III",
    "people": [
+    {
+     "name": "Sir Launcelot",
+     "also": [],
+     "line": "A most noble benignity and purity reposed in the countenance of him they called Sir Galahad, and likewise in the king’s also; and there was majesty and greatness in the giant frame and high bearing of Sir Launcelot of the Lake.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
     {
      "name": "Sir Arthur",
      "also": [],
      "line": "Sir Arthur King, said the damsel, that sword is mine, and if ye will give me a gift when I ask it you, ye shall have it.",
-     "from": 5,
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Sir Galahad",
+     "also": [],
+     "line": "A most noble benignity and purity reposed in the countenance of him they called Sir Galahad, and likewise in the king’s also; and there was majesty and greatness in the giant frame and high bearing of Sir Launcelot of the Lake.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Queen Guenever",
+     "also": [],
+     "line": "…that about Whitsuntide they would ride to Arthur’s court and yield them to Queen Guenever’s hands as captives of Sir Kay the Seneschal, spoil of his knightly prowess; and now here were these half dozen, and the rest would be along as…",
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Sir Pellinore",
      "also": [],
      "line": "So they rode into Carlion, and by the way they met with Sir Pellinore; but Merlin had done such a craft that Pellinore saw not Arthur, and he passed by without any words.",
-     "from": 5,
+     "from": 3,
      "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 6,
+   "chapter": 4,
    "label": "Chapter IV",
    "people": [
     {
      "name": "Sir Dinadan",
      "also": [],
      "line": "Sir Dinadan was so proud of his exploit that he could not keep from telling over and over again, to weariness, how the immortal idea happened to occur to him; and as is the way with humorists of his breed, he was still laughing at it after…",
-     "from": 6,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Sir Walter",
      "also": [],
      "line": "Suppose Sir Walter, instead of putting the conversations into the mouths of his characters, had allowed the characters to speak for themselves?",
-     "from": 6,
+     "from": 4,
      "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 8,
+   "chapter": 6,
    "label": "Chapter VI",
    "people": [
     {
      "name": "Sir King",
      "also": [],
      "line": "“I have reflected, Sir King.",
-     "from": 8,
+     "from": 6,
      "from_label": "Chapter VI"
     }
    ]
   },
   {
-   "chapter": 11,
+   "chapter": 9,
    "label": "Chapter IX",
    "people": [
+    {
+     "name": "Sir Sagramor",
+     "also": [
+      "Sir Sagramor le Desirous"
+     ],
+     "line": "But by ill-luck, before I had got half through with the words, Sir Gareth crashed into Sir Sagramor le Desirous and sent him thundering over his horse’s crupper, and Sir Sagramor caught my remark and thought I meant it for him .",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
     {
      "name": "Sir Gareth",
      "also": [],
      "line": "Then Sir Galihud gat a spear to avenge his brother, and in the same wise Sir Gareth served him, and Sir Dinadan and his brother La Cote Male Taile, and Sir Sagramore le Disirous, and Sir Dodinas le Savage; all these he bare down with one…",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sir Aglovale",
      "also": [],
      "line": "Then Sir Brian de les Isles and Grummore Grummorsum, knights of the castle, encountered with Sir Aglovale and Sir Tor, and Sir Tor smote down Sir Grummore Grummorsum to the earth.",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sir Tor",
      "also": [],
      "line": "Then Sir Brian de les Isles and Grummore Grummorsum, knights of the castle, encountered with Sir Aglovale and Sir Tor, and Sir Tor smote down Sir Grummore Grummorsum to the earth.",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sir Carados",
      "also": [],
      "line": "Then came Sir Carados of the dolorous tower, and Sir Turquine, knights of the castle, and there encountered with them Sir Percivale de Galis and Sir Lamorak de Galis, that were two brethren, and there encountered Sir Percivale with Sir…",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
@@ -213,21 +187,21 @@
       "Sir Lamorak"
      ],
      "line": "…of the castle, and there encountered with them Sir Percivale de Galis and Sir Lamorak de Galis, that were two brethren, and there encountered Sir Percivale with Sir Carados, and either brake their spears unto their hands, and then…",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "King Uriens",
      "also": [],
      "line": "And in the same wise he served King Uriens of the land of Gore.",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sir Turquine",
      "also": [],
      "line": "Then came Sir Carados of the dolorous tower, and Sir Turquine, knights of the castle, and there encountered with them Sir Percivale de Galis and Sir Lamorak de Galis, that were two brethren, and there encountered Sir Percivale with Sir…",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
@@ -236,109 +210,122 @@
       "Sir Percivale"
      ],
      "line": "…and Sir Turquine, knights of the castle, and there encountered with them Sir Percivale de Galis and Sir Lamorak de Galis, that were two brethren, and there encountered Sir Percivale with Sir Carados, and either brake their spears…",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sir Gauter",
      "also": [],
      "line": "And Sir Arnold, and Sir Gauter, knights of the castle, encountered with Sir Brandiles and Sir Kay, and these four knights encountered mightily, and brake their spears to their hands.",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sir Brandiles",
      "also": [],
      "line": "And Sir Arnold, and Sir Gauter, knights of the castle, encountered with Sir Brandiles and Sir Kay, and these four knights encountered mightily, and brake their spears to their hands.",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sir Pertolope",
      "also": [],
      "line": "Then came Sir Pertolope from the castle, and there encountered with him Sir Lionel, and there Sir Pertolope the green knight smote down Sir Lionel, brother to Sir Launcelot.",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sir Lionel",
      "also": [],
      "line": "Then came Sir Pertolope from the castle, and there encountered with him Sir Lionel, and there Sir Pertolope the green knight smote down Sir Lionel, brother to Sir Launcelot.",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sir Bleobaris",
      "also": [],
      "line": "Then Sir Bleobaris brake his spear upon Sir Gareth, but of that stroke Sir Bleobaris fell to the earth.",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sir Brian",
      "also": [],
      "line": "Then Sir Brian de les Isles and Grummore Grummorsum, knights of the castle, encountered with Sir Aglovale and Sir Tor, and Sir Tor smote down Sir Grummore Grummorsum to the earth.",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sir Grummore Grummorsum",
      "also": [],
      "line": "Then Sir Brian de les Isles and Grummore Grummorsum, knights of the castle, encountered with Sir Aglovale and Sir Tor, and Sir Tor smote down Sir Grummore Grummorsum to the earth.",
-     "from": 11,
-     "from_label": "Chapter IX"
-    },
-    {
-     "name": "Sir Arnold",
-     "also": [],
-     "line": "And Sir Arnold, and Sir Gauter, knights of the castle, encountered with Sir Brandiles and Sir Kay, and these four knights encountered mightily, and brake their spears to their hands.",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     }
    ]
   },
   {
-   "chapter": 16,
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Sir Bedivere",
+     "also": [],
+     "line": "Just as we finished, Sir Bedivere happened in, and I saw that as like as not I hadn’t chosen the most convenient outfit for a long trip.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
    "label": "Chapter XIV",
    "people": [
     {
      "name": "Sandy",
      "also": [],
      "line": "Sandy was not enough; not enough for me, anyway.",
-     "from": 14,
+     "from": 12,
      "from_label": "Chapter XII"
     }
    ]
   },
   {
-   "chapter": 17,
+   "chapter": 15,
    "label": "Chapter XV",
    "people": [
     {
      "name": "Sir Marhaus",
      "also": [],
      "line": "And therewith Sir Uwaine and Sir Gawaine departed a little from them, and then were they ware where Sir Marhaus came riding on a great horse straight toward them.",
-     "from": 17,
+     "from": 15,
      "from_label": "Chapter XV"
     },
     {
      "name": "Sir Gawaine",
      "also": [],
      "line": "…masses in the abbey, and so they rode forth till they came to a great forest; then was Sir Gawaine ware in a valley by a turret, of twelve fair damsels, and two knights armed on great horses, and the damsels went to and fro by a tree.",
-     "from": 17,
+     "from": 15,
      "from_label": "Chapter XV"
     },
     {
      "name": "Sir Uwaine",
      "also": [],
      "line": "Then Sir Gawaine and Sir Uwaine went and saluted them, and asked them why they did that despite to the shield.",
-     "from": 17,
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Sir Knight",
+     "also": [],
+     "line": "—“and so, Sir Knight, said Sir Marhaus, I have well felt that ye are a passing good knight, and a marvelous man of might as ever I felt any, while it lasteth, and our quarrels are not great, and therefore it were a pity to do you hurt, for…",
+     "from": 15,
      "from_label": "Chapter XV"
     }
    ]
   },
   {
-   "chapter": 18,
+   "chapter": 16,
    "label": "Chapter XVI",
    "people": [
     {
@@ -347,100 +334,100 @@
       "Sir La Cote Male"
      ],
      "line": "…Sir Galihud gat a spear to avenge his brother, and in the same wise Sir Gareth served him, and Sir Dinadan and his brother La Cote Male Taile, and Sir Sagramore le Disirous, and Sir Dodinas le Savage; all these he bare down with one spear.",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Maledisant",
      "also": [],
      "line": "…an excursion like this one of mine, which he had once made with a damsel named Maledisant, who was as handy with her tongue as was Sandy, though in a different way, for her tongue churned forth only railings and insult, whereas Sandy’s…",
-     "from": 18,
+     "from": 16,
      "from_label": "Chapter XVI"
     }
    ]
   },
   {
-   "chapter": 19,
+   "chapter": 17,
    "label": "Chapter XVII",
    "people": [
     {
      "name": "Queen Margaret",
      "also": [],
      "line": "Ladies answered back with historiettes that would almost have made Queen Margaret of Navarre or even the great Elizabeth of England hide behind a handkerchief, but nobody hid here, but only laughed—howled, you may say.",
-     "from": 19,
+     "from": 17,
      "from_label": "Chapter XVII"
     }
    ]
   },
   {
-   "chapter": 20,
+   "chapter": 18,
    "label": "Chapter XVIII",
    "people": [
     {
      "name": "Hugo",
      "also": [],
      "line": "The queen was a good deal outraged, next morning when she found she was going to have neither Hugo’s life nor his property.",
-     "from": 20,
+     "from": 18,
      "from_label": "Chapter XVIII"
     },
     {
      "name": "Sir Breuse Sance Pite",
      "also": [],
      "line": "She was a commoner, and had been sent here on her bridal night by Sir Breuse Sance Pite, a neighboring lord whose vassal her father was, and to which said lord she had refused what has since been called le droit du seigneur, and, moreover…",
-     "from": 20,
+     "from": 18,
      "from_label": "Chapter XVIII"
     }
    ]
   },
   {
-   "chapter": 21,
+   "chapter": 19,
    "label": "Chapter XIX",
    "people": [
     {
      "name": "Sir Boss",
      "also": [],
      "line": "“Even so standeth the history, fair Sir Boss.",
-     "from": 21,
+     "from": 19,
      "from_label": "Chapter XIX"
     }
    ]
   },
   {
-   "chapter": 22,
+   "chapter": 20,
    "label": "Chapter XX",
    "people": [
     {
      "name": "Sir Madok",
      "also": [],
      "line": "Sir Madok was very bitter, and brake out anew with cursings.",
-     "from": 22,
+     "from": 20,
      "from_label": "Chapter XX"
     },
     {
      "name": "Sir Ossaise",
      "also": [],
      "line": "The bulletin-boarder referred to was Sir Ossaise of Surluse, a brave knight, and of considerable celebrity on account of his having tried conclusions in a tournament once, with no less a Mogul than Sir Gaheris himself—although not…",
-     "from": 22,
+     "from": 20,
      "from_label": "Chapter XX"
     },
     {
      "name": "Sir Gaheris",
      "also": [],
      "line": "…referred to was Sir Ossaise of Surluse, a brave knight, and of considerable celebrity on account of his having tried conclusions in a tournament once, with no less a Mogul than Sir Gaheris himself—although not successfully.",
-     "from": 22,
+     "from": 20,
      "from_label": "Chapter XX"
     },
     {
      "name": "Miss Angela Bohun",
      "also": [],
      "line": "…Nerovens de Morganore was missing, and two of her ladies in waiting: namely, Miss Angela Bohun, and the Demoiselle Elaine Courtemains, the former of these two being a young black sow with a white star in her forehead, and the latter a…",
-     "from": 22,
+     "from": 20,
      "from_label": "Chapter XX"
     }
    ]
   },
   {
-   "chapter": 23,
+   "chapter": 21,
    "label": "Chapter XXI",
    "people": [
     {
@@ -449,13 +436,13 @@
       "Sir Ozana le Cure Hardy"
      ],
      "line": "We put up at the inn in a village just at nightfall, and when I rose next morning and looked abroad, I was ware where a knight came riding in the golden glory of the new day, and recognized him for knight of mine—Sir Ozana le Cure Hardy.",
-     "from": 23,
+     "from": 21,
      "from_label": "Chapter XXI"
     }
    ]
   },
   {
-   "chapter": 24,
+   "chapter": 22,
    "label": "Chapter XXII",
    "people": [
     {
@@ -464,148 +451,155 @@
       "Merlin"
      ],
      "line": "“Merlin, the mighty liar and magician, perdition singe him for the weariness he worketh with his one tale!",
-     "from": 5,
+     "from": 3,
      "from_label": "Chapter III"
+    },
+    {
+     "name": "Sir Bors de Ganis",
+     "also": [],
+     "line": "…something the matter with the other one; so I stocked the business and unloaded, taking Sir Bors de Ganis into camp financially along with certain of his friends; for the works stopped within a year, and the good saint got him to his rest.",
+     "from": 22,
+     "from_label": "Chapter XXII"
     }
    ]
   },
   {
-   "chapter": 27,
+   "chapter": 25,
    "label": "Chapter XXV",
    "people": [
     {
      "name": "Board",
      "also": [],
      "line": "When the Board was assembled, I followed him in; and behind us came the candidates.",
-     "from": 27,
+     "from": 25,
      "from_label": "Chapter XXV"
     },
     {
      "name": "Sir Pertipole",
      "also": [],
      "line": "“Pertipole, son of Sir Pertipole, Baron of Barley Mash.”",
-     "from": 27,
+     "from": 25,
      "from_label": "Chapter XXV"
     }
    ]
   },
   {
-   "chapter": 28,
+   "chapter": 26,
    "label": "Chapter XXVI",
    "people": [
     {
      "name": "Inde",
      "also": [],
      "line": "…com- and of the renowned Knight of the Red Lawns, assissted by Sir Persant of Inde, who is compete9t. intelligent, courte- ous, and in every way a brick, and fur- tHer assisted by Sir Palamides the Sara- cen, who is no huckleberry…",
-     "from": 28,
+     "from": 26,
      "from_label": "Chapter XXVI"
     },
     {
      "name": "King Agrivance",
      "also": [],
      "line": "Sir Launcelot met up with old King Agrivance of Ireland unexpectedly last weok over on the moor south of Sir Balmoral le Merveilleuse’s hog dasture.",
-     "from": 28,
+     "from": 26,
      "from_label": "Chapter XXVI"
     },
     {
      "name": "Sir Balmoral le Merveilleuse",
      "also": [],
      "line": "Sir Launcelot met up with old King Agrivance of Ireland unexpectedly last weok over on the moor south of Sir Balmoral le Merveilleuse’s hog dasture.",
-     "from": 28,
+     "from": 26,
      "from_label": "Chapter XXVI"
     },
     {
      "name": "Sir Sagramour le Desirous",
      "also": [],
      "line": "Expedition No. 3 will start adout the first of mext month on a search f8r Sir Sagramour le Desirous.",
-     "from": 28,
+     "from": 26,
      "from_label": "Chapter XXVI"
     },
     {
      "name": "Sir Persant",
      "also": [],
      "line": "It is in com- and of the renowned Knight of the Red Lawns, assissted by Sir Persant of Inde, who is compete9t. intelligent, courte- ous, and in every way a brick, and fur- tHer assisted by Sir Palamides the Sara- cen, who is no huckleberry…",
-     "from": 28,
+     "from": 26,
      "from_label": "Chapter XXVI"
     },
     {
      "name": "Sir Palamides",
      "also": [],
      "line": "…com- and of the renowned Knight of the Red Lawns, assissted by Sir Persant of Inde, who is compete9t. intelligent, courte- ous, and in every way a brick, and fur- tHer assisted by Sir Palamides the Sara- cen, who is no huckleberry hinself.",
-     "from": 28,
+     "from": 26,
      "from_label": "Chapter XXVI"
     },
     {
      "name": "Sir Charolais",
      "also": [],
      "line": "…readers of the Hosannah will re- gret to learn that the hadndsome and popular Sir Charolais of Gaul, who dur- ing his four weeks’ stay at the Bull and Halibut, this city, has won every heart by his polished manners and elegant…",
-     "from": 28,
+     "from": 26,
      "from_label": "Chapter XXVI"
     },
     {
      "name": "Sir Dalliance",
      "also": [],
      "line": "The bdsiness end of the funeral of the late Sir Dalliance the duke’s son of Cornwall, killed in an encounter with the Giant of the Knotted Bludgeon last Tuesday on the borders of the Plain of Enchantment was in the hands of the ever…",
-     "from": 28,
+     "from": 26,
      "from_label": "Chapter XXVI"
     },
     {
      "name": "Lord High Stew",
      "also": [],
      "line": "…are due, from editor down to devil, to the ever courteous and thought- ful Lord High Stew d of the Palace’s Third Assistant V t for several sau- ceTs of ice crEam a quality calculated to make the ey of the recipients hu- mid with grt…",
-     "from": 28,
+     "from": 26,
      "from_label": "Chapter XXVI"
     }
    ]
   },
   {
-   "chapter": 29,
+   "chapter": 27,
    "label": "Chapter XXVII",
    "people": [
     {
      "name": "Gaul",
      "also": [],
      "line": "…will re- gret to learn that the hadndsome and popular Sir Charolais of Gaul, who dur- ing his four weeks’ stay at the Bull and Halibut, this city, has won every heart by his polished manners and elegant cPnversation, will pUll out…",
-     "from": 28,
+     "from": 26,
      "from_label": "Chapter XXVI"
     }
    ]
   },
   {
-   "chapter": 33,
+   "chapter": 31,
    "label": "Chapter XXXI",
    "people": [
     {
      "name": "Dowley",
      "also": [],
      "line": "I got to know several master mechanics, but about the most interesting fellow among them was the blacksmith, Dowley.",
-     "from": 33,
+     "from": 31,
      "from_label": "Chapter XXXI"
     },
     {
      "name": "Dame Phyllis",
      "also": [],
      "line": "…and so he begged me to buy some little things and give them to you and Dame Phyllis and let him pay for them without your ever knowing they came from him—you know how a delicate person feels about that sort of thing—and so I said…",
-     "from": 33,
+     "from": 31,
      "from_label": "Chapter XXXI"
     }
    ]
   },
   {
-   "chapter": 34,
+   "chapter": 32,
    "label": "Chapter XXXII",
    "people": [
     {
      "name": "Jones",
      "also": [],
      "line": "He has died and come alive again thirteen times, and traveled under a new name every time: Smith, Jones, Robinson, Jackson, Peters, Haskins, Merlin—a new alias every time he turns up.",
-     "from": 7,
+     "from": 5,
      "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 35,
+   "chapter": 33,
    "label": "Chapter XXXIII",
    "people": [
     {
@@ -614,74 +608,74 @@
       "Marco"
      ],
      "line": "I dropped in there while Marco, the son of Marco, was haggling with a shopkeeper over a quarter of a pound of salt, and asked for change for a twenty-dollar gold piece.",
-     "from": 33,
+     "from": 31,
      "from_label": "Chapter XXXI"
     },
     {
      "name": "Smug",
      "also": [],
      "line": "…only for a moment; then he grew thoughtful, then sad; and when he heard me tell Dowley I should have Dickon, the boss mason, and Smug, the boss wheelwright, out there, too, the coal-dust on his face turned to chalk, and he lost his grip.",
-     "from": 33,
+     "from": 31,
      "from_label": "Chapter XXXI"
     },
     {
      "name": "King Bagdemagus",
      "also": [],
      "line": "At a first glance, things appeared to be exceeding prosperous in this little tributary kingdom—whose lord was King Bagdemagus—as compared with the state of things in my own region.",
-     "from": 35,
+     "from": 33,
      "from_label": "Chapter XXXIII"
     }
    ]
   },
   {
-   "chapter": 39,
+   "chapter": 37,
    "label": "Chapter XXXVII",
    "people": [
     {
      "name": "Clarence",
      "also": [],
      "line": "“Now, Clarence, my boy—if that might happen to be your name—I’ll get you to post me up a little if you don’t mind.",
-     "from": 4,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 41,
+   "chapter": 39,
    "label": "Chapter XXXIX",
    "people": [
     {
      "name": "Sir Sag",
      "also": [],
      "line": "Everybody knows and likes The Boss, everybody knows and likes Sir Sag.; come, let us give the lads a good send- off.",
-     "from": 41,
+     "from": 39,
      "from_label": "Chapter XXXIX"
     },
     {
      "name": "Sir Hervis de Revel",
      "also": [],
      "line": "Indeed, they elected one straight off—Sir Hervis de Revel.",
-     "from": 41,
+     "from": 39,
      "from_label": "Chapter XXXIX"
     }
    ]
   },
   {
-   "chapter": 44,
+   "chapter": 42,
    "label": "Chapter XLII",
    "people": [
     {
      "name": "Church",
      "also": [],
      "line": "Before the day of the Church’s supremacy in the world, men were men, and held their heads up, and had a man’s pride and spirit and independence; and what of greatness and position a person got, he got mainly by achievement, not by birth.",
-     "from": 10,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Sir Mordred",
      "also": [],
      "line": "Well, among the flayed were Sir Agravaine and Sir Mordred, nephews to the king.",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
@@ -690,131 +684,131 @@
       "Sir Lucan de Butlere"
      ],
      "line": "Then the king looked about him, and then was he ware of all his host and of all his good knights were left no more on live but two knights, that was Sir Lucan de Butlere, and his brother Sir Bedivere: and they were full sore wounded.",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
      "name": "Sir Agravaine",
      "also": [],
      "line": "Well, among the flayed were Sir Agravaine and Sir Mordred, nephews to the king.",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
      "name": "Sir Belias le Orgulous",
      "also": [],
      "line": "…and his knights rescued her, and in doing it slew certain good old friends of yours and mine—in fact, some of the best we ever had; to wit, Sir Belias le Orgulous, Sir Segwarides, Sir Griflet le Fils de Dieu, Sir Brandiles, Sir Aglovale—”",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
      "name": "Sir Segwarides",
      "also": [],
      "line": "…and his knights rescued her, and in doing it slew certain good old friends of yours and mine—in fact, some of the best we ever had; to wit, Sir Belias le Orgulous, Sir Segwarides, Sir Griflet le Fils de Dieu, Sir Brandiles, Sir Aglovale—”",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
      "name": "Sir Griflet le Fils de Dieu",
      "also": [],
      "line": "…and his knights rescued her, and in doing it slew certain good old friends of yours and mine—in fact, some of the best we ever had; to wit, Sir Belias le Orgulous, Sir Segwarides, Sir Griflet le Fils de Dieu, Sir Brandiles, Sir Aglovale—”",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
      "name": "Sir Gillimer",
      "also": [],
      "line": "“—wait, I’m not done yet—Sir Tor, Sir Gauter, Sir Gillimer—”",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
      "name": "Sir Reynold",
      "also": [],
      "line": "“—Sir Reynold’s three brothers, Sir Damus, Sir Priamus, Sir Kay the Stranger—”",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
      "name": "Sir Damus",
      "also": [],
      "line": "“—Sir Reynold’s three brothers, Sir Damus, Sir Priamus, Sir Kay the Stranger—”",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
      "name": "Sir Priamus",
      "also": [],
      "line": "“—Sir Reynold’s three brothers, Sir Damus, Sir Priamus, Sir Kay the Stranger—”",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
      "name": "Sir Driant",
      "also": [],
      "line": "“—Sir Driant, Sir Lambegus, Sir Herminde, Sir Pertilope, Sir Perimones, and—whom do you think?”",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
      "name": "Sir Lambegus",
      "also": [],
      "line": "“—Sir Driant, Sir Lambegus, Sir Herminde, Sir Pertilope, Sir Perimones, and—whom do you think?”",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
      "name": "Sir Herminde",
      "also": [],
      "line": "“—Sir Driant, Sir Lambegus, Sir Herminde, Sir Pertilope, Sir Perimones, and—whom do you think?”",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
      "name": "Sir Pertilope",
      "also": [],
      "line": "“—Sir Driant, Sir Lambegus, Sir Herminde, Sir Pertilope, Sir Perimones, and—whom do you think?”",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     },
     {
      "name": "Sir Perimones",
      "also": [],
      "line": "“—Sir Driant, Sir Lambegus, Sir Herminde, Sir Pertilope, Sir Perimones, and—whom do you think?”",
-     "from": 44,
+     "from": 42,
      "from_label": "Chapter XLII"
     }
    ]
   },
   {
-   "chapter": 45,
+   "chapter": 43,
    "label": "Chapter XLIII",
    "people": [
     {
      "name": "Hello-Central",
      "also": [],
      "line": "…in as he was passing the door and found out that his pet was sick, that was enough for him; bulls and bears might fight it out their own way for all him, he would come right in here and stand by little Hello-Central for all he was worth.",
-     "from": 42,
+     "from": 40,
      "from_label": "Chapter XL"
     },
     {
      "name": "Sir Mar",
      "also": [],
      "line": "…a moment—no doubt wondering why the other one didn’t move on; then he said, in a low voice, “Why dreamest thou here, good Sir Mar—” then he laid his hand on the corpse’s shoulder—and just uttered a little soft moan and sunk down dead.",
-     "from": 45,
+     "from": 43,
      "from_label": "Chapter XLIII"
     }
    ]
   },
   {
-   "chapter": 46,
+   "chapter": 44,
    "label": "Chapter XLIV",
    "people": [
     {
      "name": "Sir Meliagraunce",
      "also": [],
      "line": "That knight was Sir Meliagraunce, as I found out by tearing off his helmet.",
-     "from": 46,
+     "from": 44,
      "from_label": "Chapter XLIV"
     }
    ]

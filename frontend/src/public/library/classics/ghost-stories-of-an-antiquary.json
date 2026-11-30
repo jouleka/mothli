@@ -1,6 +1,6 @@
 {
  "slug": "ghost-stories-of-an-antiquary",
- "rank": 305,
+ "rank": 292,
  "built": "2026-11-30",
  "pg": 8486,
  "title": "Ghost Stories of an Antiquary",
@@ -13,7 +13,7 @@
  ],
  "minutes": 185,
  "short": "Ghost Stories of an Antiquary",
- "chapters": 9,
+ "chapters": 3,
  "cover": true,
  "authors": [
   {
@@ -39,414 +39,21 @@
  ],
  "cast": [
   {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Somerton",
+     "also": [],
+     "line": "And, as Mr. Somerton was a man of leisure, he set out on pilgrimage to the private chapel with very little delay.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
    "chapter": 2,
-   "label": "Chapter 1",
-   "people": [
-    {
-     "name": "Dennistoun",
-     "also": [],
-     "line": "Dennistoun became rather fidgety after a time.",
-     "from": 2,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Canon Alberic",
-     "also": [],
-     "line": "They must be contemporary, he decided, with the unprincipled Canon Alberic, who had doubtless plundered the Chapter library of St Bertrand to form this priceless scrap-book.",
-     "from": 2,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Mr Minor-Canon Quatremain",
-     "also": [],
-     "line": "“A good specimen of the treasure-hunter’s record—quite reminds one of Mr Minor-Canon Quatremain in Old St Paul’s ,” was Dennistoun’s comment, and he turned the leaf.",
-     "from": 2,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "King Solomon",
-     "also": [],
-     "line": "On the right was a King on his throne, the throne elevated on twelve steps, a canopy overhead, soldiers on either side—evidently King Solomon.",
-     "from": 2,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "label": "Chapter 2",
-   "people": [
-    {
-     "name": "Stephen Elliott",
-     "also": [
-      "Master Elliott",
-      "Master Stephen",
-      "Stephen"
-     ],
-     "line": "…man wrapped up in his books, and it was a matter of great surprise among his neighbours that he should ever have heard of his orphan cousin, Stephen Elliott, much more that he should have volunteered to make him an inmate of Aswarby Hall.",
-     "from": 3,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Mrs Bunch",
-     "also": [],
-     "line": "Mrs Bunch was the most comfortable and human person whom Stephen had as yet met in Aswarby.",
-     "from": 3,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Mr Abney",
-     "also": [],
-     "line": "Now, owing to the generous offer of his elderly cousin, Mr Abney, he had come to live at Aswarby.",
-     "from": 3,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Mr Parkes",
-     "also": [
-      "Parkes"
-     ],
-     "line": "Take him to Mrs Bunch’s room, Parkes, and let him have his tea—supper—whatever it is.”",
-     "from": 3,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Mrs Ellis",
-     "also": [],
-     "line": "I know master brought her back with him from his walk one day, and give orders to Mrs Ellis, as was housekeeper then, as she should be took every care with.",
-     "from": 3,
-     "from_label": "Chapter 2"
-    }
-   ]
-  },
-  {
-   "chapter": 4,
-   "label": "Chapter 3",
-   "people": [
-    {
-     "name": "Nisbet",
-     "also": [],
-     "line": "He would therefore ask his neighbour Nisbet to breakfast with him, and he would subsequently spend a morning over the gazetteer.",
-     "from": 4,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr Britnell",
-     "also": [],
-     "line": "However, as Mr Britnell, who knew his business and his customer, seemed to set store by it, Mr Williams wrote a postcard asking for the article to be sent on approval, along with some other engravings and sketches which appeared in the…",
-     "from": 4,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Professor Binks",
-     "also": [
-      "Binks"
-     ],
-     "line": "It was now that the friend—let us call him Professor Binks—took up the framed engraving, and said:",
-     "from": 4,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Gawdy",
-     "also": [],
-     "line": "And the idea was that some friend of Gawdy’s—not a relation, because he had none, poor devil! he was the last of his line: kind of spes ultima gentis —must have planned to get hold of Francis’s boy and put an end to his line, too.",
-     "from": 4,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Queen Anne",
-     "also": [],
-     "line": "It contains the tomb of the family of Francis, whose mansion, Anningley Hall, a solid Queen Anne house, stands immediately beyond the churchyard in a park of about 80 acres.",
-     "from": 4,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr Garwood",
-     "also": [],
-     "line": "In a short time he had returned, and brought Mr Garwood with him.",
-     "from": 4,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr Filcher",
-     "also": [],
-     "line": "Mr Filcher (the name is not my own invention) was a servant of considerable standing, and set the standard of etiquette to all his own college and to several neighbouring ones, and nothing could be more alien to his practice than to be…",
-     "from": 4,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr Arthur Francis",
-     "also": [],
-     "line": "The father, Mr Arthur Francis, was locally known as a talented amateur engraver in mezzotint.",
-     "from": 4,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr Green",
-     "also": [],
-     "line": "This looked like business, and, indeed, Mr Green on his return at once identified the house as Anningley Hall.",
-     "from": 4,
-     "from_label": "Chapter 3"
-    }
-   ]
-  },
-  {
-   "chapter": 5,
-   "label": "Chapter 4",
-   "people": [
-    {
-     "name": "Sir Richard",
-     "also": [],
-     "line": "Sir Richard was a pestilent innovator, it is certain.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Sir Matthew",
-     "also": [
-      "Sir Matthew Fell"
-     ],
-     "line": "But what seems to have been fatal to the woman was the evidence of the then proprietor of Castringham Hall—Sir Matthew Fell.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Bishop",
-     "also": [],
-     "line": "In the afternoon came the guests—the Bishop of Kilmore, Lady Mary Hervey, Sir William Kentfield, etc.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Mr Crome",
-     "also": [],
-     "line": "Lady Fell was with her mother, who was dangerously ill, and Sir Matthew was alone at home; so the Vicar, Mr Crome, was easily persuaded to take a late supper at the Hall.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Mrs Mothersole",
-     "also": [],
-     "line": "Mrs Mothersole was her name, and she differed from the ordinary run of village witches only in being rather better off and in a more influential position.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Sir William Kentfield",
-     "also": [
-      "Sir William"
-     ],
-     "line": "In the afternoon came the guests—the Bishop of Kilmore, Lady Mary Hervey, Sir William Kentfield, etc.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Friend",
-     "also": [],
-     "line": "The Body was very much Disorder’d as it laid in the Bed, being twisted after so extream a sort as gave too probable Conjecture that my worthy Friend and Patron had expir’d in great Pain and Agony.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Mrs Chiddock",
-     "also": [],
-     "line": "And you, Mrs Chiddock, as I said, be about airing this chamber….",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Physician",
-     "also": [],
-     "line": "This Drink was examined by the Physician from Bury, a Mr Hodgkins, who could not, however, as he afterwards declar’d upon his Oath, before the Coroner’s quest, discover that any matter of a venomous kind was present in it.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Lady Mary Hervey",
-     "also": [],
-     "line": "But Lady Mary Hervey fainted outright, and the housekeeper stopped her ears and fled till she fell on the terrace.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Lady Fell",
-     "also": [],
-     "line": "Lady Fell was with her mother, who was dangerously ill, and Sir Matthew was alone at home; so the Vicar, Mr Crome, was easily persuaded to take a late supper at the Hall.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Mr Hodgkins",
-     "also": [],
-     "line": "This Drink was examined by the Physician from Bury, a Mr Hodgkins, who could not, however, as he afterwards declar’d upon his Oath, before the Coroner’s quest, discover that any matter of a venomous kind was present in it.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "King Charles",
-     "also": [],
-     "line": "…trial of that old and by many accounted Superstitious Practice of drawing the Sortes; of which a Principall Instance, in the case of his late Sacred Majesty the Blessed Martyr King Charles and my Lord Falkland , was now much talked of.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Lord Falkland",
-     "also": [],
-     "line": "…trial of that old and by many accounted Superstitious Practice of drawing the Sortes; of which a Principall Instance, in the case of his late Sacred Majesty the Blessed Martyr King Charles and my Lord Falkland , was now much talked of.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    }
-   ]
-  },
-  {
-   "chapter": 6,
-   "label": "Chapter 5",
-   "people": [
-    {
-     "name": "Mr Anderson",
-     "also": [
-      "Anderson"
-     ],
-     "line": "The landlord was strongly in favour of Number 17, but Mr Anderson pointed out that its windows commanded only the blank wall of the next house, and that it would be very dark in the afternoon.",
-     "from": 6,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Herr Jensen",
-     "also": [
-      "Herr Anders Jensen",
-      "Jensen"
-     ],
-     "line": "“Surely, Herr Jensen, it comes from your room next door?",
-     "from": 6,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Herr Kristensen",
-     "also": [],
-     "line": "Of course, Herr Kristensen laughed this notion to scorn, as Anderson had expected, and emphasized with much iteration the fact that no Number 13 existed or had existed before him in that hotel.",
-     "from": 6,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "King Erik Glipping",
-     "also": [],
-     "line": "Near it is Hald, accounted one of the prettiest things in Denmark; and hard by is Finderup, where Marsk Stig murdered King Erik Glipping on St Cecilia’s Day, in the year 1286.",
-     "from": 6,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Herr Scavenius",
-     "also": [],
-     "line": "Herr Scavenius, the Archivist of Viborg, though very well informed as to the general run of the documents under his charge, was not a specialist in those of the Reformation period.",
-     "from": 6,
-     "from_label": "Chapter 5"
-    }
-   ]
-  },
-  {
-   "chapter": 7,
-   "label": "Chapter 6",
-   "people": [
-    {
-     "name": "Mr Wraxall",
-     "also": [],
-     "line": "It is further apparent that Mr Wraxall had published a book, and that it treated of a holiday he had once taken in Brittany.",
-     "from": 7,
-     "from_label": "Chapter 6"
-    },
-    {
-     "name": "Count Magnus",
-     "also": [],
-     "line": "He gives no detailed description of it, but I gather that the face impressed him rather by its power than by its beauty or goodness; in fact, he writes that Count Magnus was an almost phenomenally ugly man.",
-     "from": 7,
-     "from_label": "Chapter 6"
-    },
-    {
-     "name": "Herr Nielsen",
-     "also": [],
-     "line": "“Herr Nielsen,” he said, “I have found out something about the Black Pilgrimage.",
-     "from": 7,
-     "from_label": "Chapter 6"
-    }
-   ]
-  },
-  {
-   "chapter": 8,
-   "label": "Chapter 7",
-   "people": [
-    {
-     "name": "Professor Parkins",
-     "also": [
-      "Parkins"
-     ],
-     "line": "“Certainly,” said Parkins, the Professor: “if you will describe to me whereabouts the site is, I will do my best to give you an idea of the lie of the land when I get back; or I could write to you about it, if you would tell me where you…",
-     "from": 8,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Vicar",
-     "also": [],
-     "line": "He had some talk upon the matter with the Vicar of his parish, with whom he travelled home after the assize business was over.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Mr Rogers",
-     "also": [
-      "Rogers"
-     ],
-     "line": "It is to be feared that Mr Rogers sometimes practised upon his knowledge of these characteristics.",
-     "from": 8,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Globe",
-     "also": [],
-     "line": "As he went along the passages he met the boots of the Globe, who stopped and said:",
-     "from": 8,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Colonel Wilson",
-     "also": [],
-     "line": "Will you come up for a moment, Colonel Wilson?",
-     "from": 8,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Mr Simpson",
-     "also": [],
-     "line": "Another time, like a brave English boy, you just throw a stone—well, no, not that exactly, but you go and speak to the waiter, or to Mr Simpson, the landlord, and—yes—and say that I advised you to do so.”",
-     "from": 8,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Dr Blimber",
-     "also": [],
-     "line": "“Your undivided attention, was what Dr Blimber actually said ,” [4] Rogers interrupted, with every appearance of an earnest desire for accuracy.",
-     "from": 8,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Mr Disney",
-     "also": [],
-     "line": "Our Professor, however, if he felt something of this mean desire, was also truly anxious to oblige Mr Disney.",
-     "from": 8,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Mrs Simpson",
-     "also": [],
-     "line": "Mr and Mrs Simpson furthermore agreed that neither of them had given the duplicate key of the room to any person whatever during the day.",
-     "from": 8,
-     "from_label": "Chapter 7"
-    }
-   ]
-  },
-  {
-   "chapter": 9,
-   "label": "Chapter 8",
+   "label": "Chapter II",
    "people": [
     {
      "name": "Mr Gregory",
@@ -454,8 +61,8 @@
       "Gregory"
      ],
      "line": "Mr Gregory, the Rector of Parsbury, had strolled out before breakfast, it being a fine autumn morning, as far as the gate of his carriage-drive, with intent to meet the postman and sniff the cool air.",
-     "from": 9,
-     "from_label": "Chapter 8"
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "Mr Brown",
@@ -463,29 +70,28 @@
       "Brown"
      ],
      "line": "Mr Brown, a model when in his Berkshire home of the impassive whiskered race who are known as confidential valets, was now egregiously out of his element, in a light tweed suit, anxious, almost irritable, and plainly anything but master of…",
-     "from": 9,
-     "from_label": "Chapter 8"
-    },
-    {
-     "name": "Mr. Somerton",
-     "also": [],
-     "line": "And, as Mr. Somerton was a man of leisure, he set out on pilgrimage to the private chapel with very little delay.",
-     "from": 9,
-     "from_label": "Chapter 8"
-    },
-    {
-     "name": "Thomas",
-     "also": [],
-     "line": "‘Ten thousand pieces of gold are laid up in the well in the court of the Abbot’s house of Steinfeld by me, Thomas, who have set a guardian over them.",
-     "from": 9,
-     "from_label": "Chapter 8"
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "Master Has",
      "also": [],
      "line": "Master Has add a Nastey Shock and keeps His Bedd.",
-     "from": 9,
-     "from_label": "Chapter 8"
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Thomas",
+     "also": [],
+     "line": "‘Ten thousand pieces of gold are laid up in the well in the court of the Abbot’s house of Steinfeld by me, Thomas, who have set a guardian over them.",
+     "from": 3,
+     "from_label": "Chapter III"
     }
    ]
   }

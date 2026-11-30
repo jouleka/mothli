@@ -1,6 +1,6 @@
 {
  "slug": "don-quixote",
- "rank": 94,
+ "rank": 92,
  "built": "2026-11-30",
  "pg": 996,
  "title": "Don Quixote",
@@ -11,7 +11,7 @@
  ],
  "minutes": 1595,
  "short": "Don Quixote",
- "chapters": 136,
+ "chapters": 126,
  "cover": true,
  "authors": [
   {
@@ -38,292 +38,77 @@
  ],
  "cast": [
   {
-   "chapter": 3,
-   "label": "Chapter 3",
-   "people": [
-    {
-     "name": "Shelton",
-     "also": [],
-     "line": "There are some—and I confess myself to be one—for whom Shelton’s racy old version, with all its defects, has a charm that no modern translation, however skilful or correct, could possess.",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Miss Smirke",
-     "also": [],
-     "line": "…Wilmot’s (1774) was only an abridgment like Florian’s, but not so skilfully executed; and the version published by Miss Smirke in 1818, to accompany her brother’s plates, was merely a patchwork production made out of former translations.",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr. Duffield",
-     "also": [],
-     "line": "…even seen it when the present undertaking was proposed to me, and since then I may say vidi tantum, having for obvious reasons resisted the temptation which Mr. Duffield’s reputation and comely volumes hold out to every lover of Cervantes.",
-     "from": 3,
-     "from_label": "Chapter 3"
-    }
-   ]
-  },
-  {
-   "chapter": 4,
-   "label": "Chapter 4",
-   "people": [
-    {
-     "name": "Moor",
-     "also": [],
-     "line": "…he induced several of his companions to join him in trying to reach Oran, then a Spanish post, on foot; but after the first day’s journey, the Moor who had agreed to act as their guide deserted them, and they had no choice but to return.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Lope",
-     "also": [],
-     "line": "When Lope began to write for the stage is uncertain, but it was certainly after Cervantes went to Seville.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Don John",
-     "also": [],
-     "line": "…according to Navarrete, he had an interview with the commander-in-chief, Don John, who was making a personal inspection of the wounded, one result of which was an addition of three crowns to his pay, and another, apparently, the…",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Dey",
-     "also": [],
-     "line": "The upshot was that the unhappy gardener was hanged by his master, and the prisoners taken possession of by the Dey, who, however, afterwards restored most of them to their masters, but kept Cervantes, paying Dali Mami 500 crowns for him.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Rodrigo",
-     "also": [],
-     "line": "…he joined Manuel Ponce de Leon’s company of Lope de Figueroa’s regiment, in which, it seems probable, his brother Rodrigo was serving, and shared in the operations of the next three years, including the capture of the Goletta and Tunis.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Shakespeare",
-     "also": [],
-     "line": "Shakespeare himself most likely knew the book; he may have carried it home with him in his saddle-bags to Stratford on one of his last journeys, and under the mulberry tree at New Place joined hands with a kindred genius in its pages.",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Aragonese",
-     "also": [],
-     "line": "Cervantes from certain solecisms of language pronounces him to be an Aragonese, and Pellicer, an Aragonese himself, supports this view and believes him, moreover, to have been an ecclesiastic, a Dominican probably.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Navarrete",
-     "also": [],
-     "line": "Thoroughness is the chief characteristic of Navarrete’s work.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Father Gil",
-     "also": [
-      "Father Juan Gil"
-     ],
-     "line": "…Cervantes family had been all this time trying once more to raise the ransom money, and at last a sum of three hundred ducats was got together and entrusted to the Redemptorist Father Juan Gil, who was about to sail for Algiers.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Milton",
-     "also": [],
-     "line": "In 1687 John Phillips, Milton’s nephew, produced a “Don Quixote” “made English,” he says, “according to the humour of our modern language.",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Lord Carteret",
-     "also": [],
-     "line": "…de Cervantes Saavedra whose name is on the title-page; and it was too late for a satisfactory answer to the question when it was proposed to add a life of the author to the London edition published at Lord Carteret’s instance in 1738.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Andrea",
-     "also": [],
-     "line": "…wife, the natural daughter Isabel de Saavedra already mentioned, his sister Andrea, now a widow, her daughter Constanza, a mysterious Magdalena de Sotomayor calling herself his sister, for whom his biographers cannot account, and a…",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Isabel de Saavedra",
-     "also": [],
-     "line": "…it appears that his household then consisted of his wife, the natural daughter Isabel de Saavedra already mentioned, his sister Andrea, now a widow, her daughter Constanza, a mysterious Magdalena de Sotomayor calling herself his sister…",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Professor Tomas Gonzalez",
-     "also": [],
-     "line": "The only evidence is a vague statement by Professor Tomas Gonzalez, that he once saw an old entry of the matriculation of a Miguel de Cervantes.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Captain Diego Urbina",
-     "also": [],
-     "line": "…it, but in the summer of 1570 he resigned it and enlisted as a private soldier in Captain Diego Urbina’s company, belonging to Don Miguel de Moncada’s regiment, but at that time forming a part of the command of Marc Antony Colonna.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Doctor Juan Blanco de Paz",
-     "also": [],
-     "line": "…armed vessel in which he and about sixty of the leading captives were to make their escape; but just as they were about to put it into execution one Doctor Juan Blanco de Paz, an ecclesiastic and a compatriot, informed the Dey of the plot.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    }
-   ]
-  },
-  {
-   "chapter": 5,
-   "label": "Chapter 5",
-   "people": [
-    {
-     "name": "Cervantes",
-     "also": [],
-     "line": "His warmest admirers must admit that he is not a satisfactory representative of Cervantes.",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Captain George Carleton",
-     "also": [],
-     "line": "…“the world gave ground,” and which Cervantes’ single laugh demolished, may be gathered from the words of one of his own countrymen, Don Felix Pacheco, as reported by Captain George Carleton, in his “Military Memoirs from 1672 to 1713.",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Uncle Toby",
-     "also": [],
-     "line": "Even when Uncle Toby is at his best, you are always aware of “the man Sterne” behind him, watching you over his shoulder to see what effect he is producing.",
-     "from": 5,
-     "from_label": "Chapter 5"
-    }
-   ]
-  },
-  {
-   "chapter": 6,
-   "label": "Chapter 6",
+   "chapter": 1,
+   "label": "Part I, Chapter I",
    "people": [
     {
      "name": "La Mancha",
      "also": [],
-     "line": "…be going too far to say that no one can thoroughly comprehend “Don Quixote” without having seen La Mancha, but undoubtedly even a glimpse of La Mancha will give an insight into the meaning of Cervantes such as no commentator can give.",
-     "from": 5,
-     "from_label": "Chapter 5"
-    }
-   ]
-  },
-  {
-   "chapter": 7,
-   "label": "Chapter 7",
-   "people": [
-    {
-     "name": "King Francis",
-     "also": [],
-     "line": "Or does King Francis at Madrid Once more of destiny complain?”",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "line": "In a village of La Mancha, the name of which I have no desire to call to mind, there lived not long since one of those gentlemen that keep a lance in the lance-rack, an old buckler, a lean hack, and a greyhound for coursing.",
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     },
-    {
-     "name": "Sir Quixote",
-     "also": [],
-     "line": "Your fantasies, Sir Quixote, it is true, That crazy brain of yours have quite upset, But aught of base or mean hath never yet Been charged by any in reproach to you.",
-     "from": 7,
-     "from_label": "Chapter 7"
-    }
-   ]
-  },
-  {
-   "chapter": 9,
-   "label": "Chapter 9",
-   "people": [
     {
      "name": "Master Nicholas",
      "also": [],
      "line": "Master Nicholas, the village barber, however, used to say that neither of them came up to the Knight of Phœbus, and that if there was any that could compare with him it was Don Galaor, the brother of Amadis of Gaul, because he had a spirit…",
-     "from": 9,
-     "from_label": "Chapter 9"
-    },
-    {
-     "name": "Aristotle",
-     "also": [],
-     "line": "…less do I know what authors I follow in it, to place them at the beginning, as all do, under the letters A, B, C, beginning with Aristotle and ending with Xenophon, or Zoilus, or Zeuxis, though one was a slanderer and the other a painter.",
-     "from": 6,
-     "from_label": "Chapter 6"
-    },
-    {
-     "name": "Trebizond",
-     "also": [],
-     "line": "Already the poor man saw himself crowned by the might of his arm Emperor of Trebizond at least; and so, led away by the intense enjoyment he found in these pleasant fancies, he set himself forthwith to put his scheme into execution.",
-     "from": 9,
-     "from_label": "Chapter 9"
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     }
    ]
   },
   {
-   "chapter": 10,
-   "label": "Chapter 10",
+   "chapter": 2,
+   "label": "Part I, Chapter II",
    "people": [
     {
      "name": "Don Quixote",
      "also": [],
-     "line": "It was with considerable reluctance that I abandoned in favour of the present undertaking what had long been a favourite project: that of a new edition of Shelton’s “Don Quixote,” which has now become a somewhat scarce book.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "line": "…pondering over this point, till at last he made up his mind to call himself “Don Quixote,” whence, as has been already said, the authors of this veracious history have inferred that his name must have been beyond a doubt Quixada, and…",
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     },
     {
      "name": "Dulcinea del Toboso",
      "also": [
-      "Dulcinea",
       "Princess Dulcinea"
      ],
-     "line": "But in the service of such a master as Don Quixote he develops rapidly, as we see when he comes to palm off the three country wenches as Dulcinea and her ladies in waiting.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "line": "Presently he broke out again, as if he were love-stricken in earnest, “O Princess Dulcinea, lady of this captive heart, a grievous wrong hast thou done me to drive me forth with scorn, and with inexorable obduracy banish me from the…",
+     "from": 2,
+     "from_label": "Part I, Chapter II"
     },
     {
      "name": "Sir Castellan",
      "also": [],
      "line": "Don Quixote, observing the respectful bearing of the Alcaide of the fortress (for so innkeeper and inn seemed in his eyes), made answer, “Sir Castellan, for me anything will suffice, for",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 2,
+     "from_label": "Part I, Chapter II"
     }
    ]
   },
   {
-   "chapter": 11,
-   "label": "Chapter 11",
+   "chapter": 3,
+   "label": "Part I, Chapter III",
    "people": [
     {
      "name": "Toledo",
      "also": [],
-     "line": "…Alfonso was almost as distinguished in the struggle against the Moors in the reign of Alfonso VII as the Cid had been half a century before in that of Alfonso VI, and was rewarded by divers grants of land in the neighbourhood of Toledo.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "line": "She answered with great humility that she was called La Tolosa, and that she was the daughter of a cobbler of Toledo who lived in the stalls of Sanchobienaya, and that wherever she might be she would serve and esteem him as her lord.",
+     "from": 3,
+     "from_label": "Part I, Chapter III"
     }
    ]
   },
   {
-   "chapter": 12,
-   "label": "Chapter 12",
+   "chapter": 4,
+   "label": "Part I, Chapter IV",
    "people": [
     {
      "name": "Sir Knight",
      "also": [],
      "line": "“The difficulty is, Sir Knight, that I have no money here; let Andres come home with me, and I will pay him all, real by real.”",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 4,
+     "from_label": "Part I, Chapter IV"
     },
     {
      "name": "Master Andres",
@@ -331,323 +116,310 @@
       "Andres"
      ],
      "line": "“That is true,” said Andres; “but this master of mine—of what works is he the son, when he refuses me the wages of my sweat and labour?”",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 4,
+     "from_label": "Part I, Chapter IV"
     }
    ]
   },
   {
-   "chapter": 13,
-   "label": "Chapter 13",
+   "chapter": 5,
+   "label": "Part I, Chapter V",
    "people": [
     {
      "name": "Mantua",
      "also": [],
      "line": "Don Quixote was firmly persuaded that this was the Marquis of Mantua, his uncle, so the only answer he made was to go on with his ballad, in which he told the tale of his misfortune, and of the loves of the Emperor’s son and his wife all…",
-     "from": 13,
-     "from_label": "Chapter 13"
+     "from": 5,
+     "from_label": "Part I, Chapter V"
     },
     {
      "name": "Emperor",
      "also": [],
      "line": "…that this was the Marquis of Mantua, his uncle, so the only answer he made was to go on with his ballad, in which he told the tale of his misfortune, and of the loves of the Emperor’s son and his wife all exactly as the ballad sings it.",
-     "from": 13,
-     "from_label": "Chapter 13"
+     "from": 5,
+     "from_label": "Part I, Chapter V"
     }
    ]
   },
   {
-   "chapter": 14,
-   "label": "Chapter 14",
+   "chapter": 6,
+   "label": "Part I, Chapter VI",
    "people": [
     {
      "name": "Apollo",
      "also": [],
-     "line": "So long as on the round of the fourth sphere The bright Apollo shall his coursers steer, In thy renown thou shalt remain secure, Thy country’s name in story shall endure, And thy sage author stand without a peer.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "line": "…for that of the Salamancan,” replied the curate, “let it go to swell the number of the condemned in the yard, and let Gil Polo’s be preserved as if it came from Apollo himself: but get on, gossip, and make haste, for it is growing late.”",
+     "from": 6,
+     "from_label": "Part I, Chapter VI"
     },
     {
      "name": "Queen Pintiquiniestra",
      "also": [],
      "line": "…the yard with the whole of them,” said the curate; “for to have the burning of Queen Pintiquiniestra, and the shepherd Darinel and his eclogues, and the bedevilled and involved discourses of his author, I would burn with them the father…",
-     "from": 14,
-     "from_label": "Chapter 14"
+     "from": 6,
+     "from_label": "Part I, Chapter VI"
     }
    ]
   },
   {
-   "chapter": 15,
-   "label": "Chapter 15",
+   "chapter": 7,
+   "label": "Part I, Chapter VII",
    "people": [
     {
      "name": "Sancho Panza",
      "also": [
       "Sancho"
      ],
-     "line": "No doubt he had an affection for his hero, and was very proud of Sancho Panza.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "line": "On these and the like promises Sancho Panza (for so the labourer was called) left wife and children, and engaged himself as esquire to his neighbour.",
+     "from": 7,
+     "from_label": "Part I, Chapter VII"
     }
    ]
   },
   {
-   "chapter": 16,
-   "label": "Chapter 16",
+   "chapter": 8,
+   "label": "Part I, Chapter VIII",
    "people": [
     {
      "name": "Biscayan",
      "also": [],
      "line": "“‘“You will see presently,” said Agrajes,’” replied Don Quixote; and throwing his lance on the ground he drew his sword, braced his buckler on his arm, and attacked the Biscayan, bent upon taking his life.",
-     "from": 16,
-     "from_label": "Chapter 16"
+     "from": 8,
+     "from_label": "Part I, Chapter VIII"
     },
     {
      "name": "Friston",
      "also": [],
      "line": "“I don’t know whether he called himself Friston or Friton,” said the housekeeper, “I only know that his name ended with ‘ton.’”",
-     "from": 15,
-     "from_label": "Chapter 15"
+     "from": 7,
+     "from_label": "Part I, Chapter VII"
     }
    ]
   },
   {
-   "chapter": 18,
-   "label": "Chapter 18",
+   "chapter": 10,
+   "label": "Part I, Chapter X",
    "people": [
     {
      "name": "Baldwin",
      "also": [],
      "line": "…that I am!—cannot your worship see that I am not Don Rodrigo de Narvaez nor the Marquis of Mantua, but Pedro Alonso your neighbour, and that your worship is neither Baldwin nor Abindarraez, but the worthy gentleman Señor Quixada?”",
-     "from": 13,
-     "from_label": "Chapter 13"
+     "from": 5,
+     "from_label": "Part I, Chapter V"
     }
    ]
   },
   {
-   "chapter": 19,
-   "label": "Chapter 19",
+   "chapter": 11,
+   "label": "Part I, Chapter XI",
    "people": [
     {
      "name": "Love",
      "also": [],
-     "line": "But, though the Scythian or the Moor to tame Was not thy lot, still thou dost rival me: Love binds us in a fellowship of woe.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "line": "Thou dost love me well, Olalla; Well I know it, even though Love’s mute tongues, thine eyes, have never By their glances told me so.",
+     "from": 11,
+     "from_label": "Part I, Chapter XI"
     }
    ]
   },
   {
-   "chapter": 20,
-   "label": "Chapter 20",
+   "chapter": 12,
+   "label": "Part I, Chapter XII",
    "people": [
+    {
+     "name": "Moor",
+     "also": [],
+     "line": "…he began calling aloud, “Open, your worships, to Señor Baldwin and to Señor the Marquis of Mantua, who comes badly wounded, and to Señor Abindarraez, the Moor, whom the valiant Rodrigo de Narvaez, the Alcaide of Antequera, brings captive.”",
+     "from": 5,
+     "from_label": "Part I, Chapter V"
+    },
     {
      "name": "Chrysostom",
      "also": [],
      "line": "I forgot to say that Chrysostom, who is dead, was a great man for writing verses, so much so that he made carols for Christmas Eve, and plays for Corpus Christi, which the young men of our village acted, and all said they were excellent.",
-     "from": 20,
-     "from_label": "Chapter 20"
+     "from": 12,
+     "from_label": "Part I, Chapter XII"
     },
     {
      "name": "Marcela",
      "also": [],
      "line": "Her husband Guillermo died of grief at the death of so good a wife, leaving his daughter Marcela, a child and rich, to the care of an uncle of hers, a priest and prebendary in our village.",
-     "from": 20,
-     "from_label": "Chapter 20"
-    },
-    {
-     "name": "Pedro",
-     "also": [],
-     "line": "His eldest son Pedro succeeded him in the possession of the castle, and followed his example in adopting the name, an assumption at which the younger son, Gonzalo, seems to have taken umbrage.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "from": 12,
+     "from_label": "Part I, Chapter XII"
     },
     {
      "name": "Ambrosio",
      "also": [],
      "line": "…as a shepherd with his crook and sheepskin, having put off the long gown he wore as a scholar; and at the same time his great friend, Ambrosio by name, who had been his companion in his studies, took to the shepherd’s dress with him.",
-     "from": 20,
-     "from_label": "Chapter 20"
+     "from": 12,
+     "from_label": "Part I, Chapter XII"
+    },
+    {
+     "name": "Pedro",
+     "also": [],
+     "line": "Don Quixote asked Pedro to tell him who the dead man was and who the shepherdess, to which Pedro replied that all he knew was that the dead man was a wealthy gentleman belonging to a village in those mountains, who had been a student at…",
+     "from": 12,
+     "from_label": "Part I, Chapter XII"
     },
     {
      "name": "Sir Errant",
      "also": [],
      "line": "For I would have you know, Sir Errant, that in these little villages everything is talked about and everything is carped at, and rest assured, as I am, that the priest must be over and above good who forces his parishioners to speak well…",
-     "from": 20,
-     "from_label": "Chapter 20"
+     "from": 12,
+     "from_label": "Part I, Chapter XII"
     }
    ]
   },
   {
-   "chapter": 21,
-   "label": "Chapter 21",
+   "chapter": 13,
+   "label": "Part I, Chapter XIII",
    "people": [
     {
      "name": "Vivaldo",
      "also": [],
      "line": "This conversation dropped, and another was commenced by him who was called Vivaldo asking Don Quixote what was the reason that led him to go armed in that fashion in a country so peaceful.",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 13,
+     "from_label": "Part I, Chapter XIII"
     },
     {
      "name": "Queen Guinevere",
      "also": [],
      "line": "…Round Table was instituted, and the amour of Don Lancelot of the Lake with the Queen Guinevere occurred, precisely as is there related, the go-between and confidante therein being the highly honourable dame Quintañona, whence came that…",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 13,
+     "from_label": "Part I, Chapter XIII"
     },
     {
      "name": "King Arthur",
      "also": [],
      "line": "…the annals and histories of England, in which are recorded the famous deeds of King Arthur, whom we in our popular Castilian invariably call King Artus, with regard to whom it is an ancient tradition, and commonly received all over that…",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 13,
+     "from_label": "Part I, Chapter XIII"
     },
     {
      "name": "King Artus",
      "also": [],
      "line": "…famous deeds of King Arthur, whom we in our popular Castilian invariably call King Artus, with regard to whom it is an ancient tradition, and commonly received all over that kingdom of Great Britain, that this king did not die, but was…",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 13,
+     "from_label": "Part I, Chapter XIII"
     },
     {
      "name": "Sir Lancelot",
      "also": [],
      "line": "O never surely was there knight So served by hand of dame, As served was he Sir Lancelot hight When he from Britain came—",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 13,
+     "from_label": "Part I, Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 22,
-   "label": "Chapter 22",
+   "chapter": 14,
+   "label": "Part I, Chapter XIV",
    "people": [
     {
      "name": "Father Tagus",
      "also": [],
      "line": "No echoes of that discord shall be heard Where Father Tagus rolls, or on the banks Of olive-bordered Betis; to the rocks Or in deep caverns shall my plaint be told, And by a lifeless tongue in living words; Or in dark valleys or on lonely…",
-     "from": 22,
-     "from_label": "Chapter 22"
+     "from": 14,
+     "from_label": "Part I, Chapter XIV"
     }
    ]
   },
   {
-   "chapter": 23,
-   "label": "Chapter 23",
+   "chapter": 15,
+   "label": "Part I, Chapter XV",
    "people": [
     {
      "name": "Rocinante",
      "also": [],
-     "line": "On Sancho Panza and Rocinante",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "line": "…a multitude of names out of his memory and fancy, he decided upon calling him Rocinante, a name, to his thinking, lofty, sonorous, and significant of his condition as a hack before he became what he now was, the first and foremost of all…",
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     },
     {
      "name": "Princess Oriana",
      "also": [],
      "line": "…am not very sure of the reckoning; at any rate he stayed there doing penance for I know not what pique the Princess Oriana had against him; but no more of this now, Sancho, and make haste before a mishap like Rocinante’s befalls the ass.”",
-     "from": 23,
-     "from_label": "Chapter 23"
+     "from": 15,
+     "from_label": "Part I, Chapter XV"
     }
    ]
   },
   {
-   "chapter": 24,
-   "label": "Chapter 24",
+   "chapter": 16,
+   "label": "Part I, Chapter XVI",
    "people": [
     {
      "name": "Maritornes",
      "also": [],
      "line": "…hostess and her daughter soon covered him with plasters from top to toe, while Maritornes—for that was the name of the Asturian—held the light for them, and while plastering him, the hostess, observing how full of wheals Don Quixote was…",
-     "from": 24,
-     "from_label": "Chapter 24"
+     "from": 16,
+     "from_label": "Part I, Chapter XVI"
     },
     {
      "name": "Asturian",
      "also": [],
      "line": "There was besides in the inn, as servant, an Asturian lass with a broad face, flat poll, and snub nose, blind of one eye and not very sound in the other.",
-     "from": 24,
-     "from_label": "Chapter 24"
+     "from": 16,
+     "from_label": "Part I, Chapter XVI"
     }
    ]
   },
   {
-   "chapter": 26,
-   "label": "Chapter 26",
+   "chapter": 18,
+   "label": "Part I, Chapter XVIII",
    "people": [
     {
      "name": "Pentapolin",
      "also": [],
      "line": "…this Alifanfaron is a furious pagan and is in love with the daughter of Pentapolin, who is a very beautiful and moreover gracious lady, and a Christian, and her father is unwilling to bestow her upon the pagan king unless he first…",
-     "from": 26,
-     "from_label": "Chapter 26"
+     "from": 18,
+     "from_label": "Part I, Chapter XVIII"
     },
     {
      "name": "Burning Sword",
      "also": [],
      "line": "He used to say the Cid Ruy Diaz was a very good knight, but that he was not to be compared with the Knight of the Burning Sword who with one back-stroke cut in half two fierce and monstrous giants.",
-     "from": 9,
-     "from_label": "Chapter 9"
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     },
     {
      "name": "Doctor Laguna",
      "also": [],
      "line": "“For all that,” answered Don Quixote, “I would rather have just now a quarter of bread, or a loaf and a couple of pilchards’ heads, than all the herbs described by Dioscorides, even with Doctor Laguna’s notes.",
-     "from": 26,
-     "from_label": "Chapter 26"
+     "from": 18,
+     "from_label": "Part I, Chapter XVIII"
     }
    ]
   },
   {
-   "chapter": 27,
-   "label": "Chapter 27",
+   "chapter": 19,
+   "label": "Part I, Chapter XIX",
    "people": [
-    {
-     "name": "Pope",
-     "also": [],
-     "line": "It had the effect, however, of bringing out a translation undertaken and executed in a very different spirit, that of Charles Jervas, the portrait painter, and friend of Pope, Swift, Arbuthnot, and Gay.",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
     {
      "name": "Sir Bachelor Alonzo Lopez",
      "also": [],
      "line": "“Things do not all happen in the same way,” answered Don Quixote; “it all came, Sir Bachelor Alonzo Lopez, of your going, as you did, by night, dressed in those surplices, with lighted torches, praying, covered with mourning, so that…",
-     "from": 27,
-     "from_label": "Chapter 27"
+     "from": 19,
+     "from_label": "Part I, Chapter XIX"
     }
    ]
   },
   {
-   "chapter": 28,
-   "label": "Chapter 28",
+   "chapter": 20,
+   "label": "Part I, Chapter XX",
    "people": [
     {
      "name": "Torralva",
      "also": [],
      "line": "…goats—which shepherd or goatherd, as my story goes, was called Lope Ruiz, and this Lope Ruiz was in love with a shepherdess called Torralva, which shepherdess called Torralva was the daughter of a rich grazier, and this rich grazier—”",
-     "from": 28,
-     "from_label": "Chapter 28"
+     "from": 20,
+     "from_label": "Part I, Chapter XX"
     }
    ]
   },
   {
-   "chapter": 29,
-   "label": "Chapter 29",
-   "people": [
-    {
-     "name": "Helen",
-     "also": [],
-     "line": "…and done more mischief in revenging thee than the Greeks did for the rape of Helen, who, if she were alive now, or if my Dulcinea had lived then, might depend upon it she would not be so famous for her beauty as she is;” and here he…",
-     "from": 29,
-     "from_label": "Chapter 29"
-    }
-   ]
-  },
-  {
-   "chapter": 30,
-   "label": "Chapter 30",
+   "chapter": 22,
+   "label": "Part I, Chapter XXII",
    "people": [
     {
      "name": "Holy Brotherhood",
@@ -655,8 +427,8 @@
       "Brotherhood"
      ],
      "line": "“Then thou needst have no uneasiness, my friend,” said Don Quixote, “for I will deliver thee out of the hands of the Chaldeans, much more out of those of the Brotherhood.",
-     "from": 18,
-     "from_label": "Chapter 18"
+     "from": 10,
+     "from_label": "Part I, Chapter X"
     },
     {
      "name": "Gines de Pasamonte",
@@ -665,27 +437,27 @@
       "Gines"
      ],
      "line": "…said the galley slave at this, “let us have no fixing of names or surnames; my name is Gines, not Ginesillo, and my family name is Pasamonte, not Parapilla as you say; let each one mind his own business, and he will be doing enough.”",
-     "from": 30,
-     "from_label": "Chapter 30"
+     "from": 22,
+     "from_label": "Part I, Chapter XXII"
     }
    ]
   },
   {
-   "chapter": 31,
-   "label": "Chapter 31",
+   "chapter": 23,
+   "label": "Part I, Chapter XXIII",
    "people": [
     {
      "name": "Rueful Countenance",
      "also": [],
      "line": "And said Sancho, “If by chance these gentlemen should want to know who was the hero that served them so, your worship may tell them that he is the famous Don Quixote of La Mancha, otherwise called the Knight of the Rueful Countenance.”",
-     "from": 27,
-     "from_label": "Chapter 27"
+     "from": 19,
+     "from_label": "Part I, Chapter XIX"
     }
    ]
   },
   {
-   "chapter": 32,
-   "label": "Chapter 32",
+   "chapter": 24,
+   "label": "Part I, Chapter XXIV",
    "people": [
     {
      "name": "Lady Luscinda",
@@ -693,297 +465,297 @@
       "Luscinda"
      ],
      "line": "…there was a heaven in which love had placed all the glory I could desire; such was the beauty of Luscinda, a damsel as noble and as rich as I, but of happier fortunes, and of less firmness than was due to so worthy a passion as mine.",
-     "from": 32,
-     "from_label": "Chapter 32"
+     "from": 24,
+     "from_label": "Part I, Chapter XXIV"
     },
     {
      "name": "Duke Ricardo",
      "also": [],
      "line": "…as I did also to her father, entreating him to allow some delay, and to defer the disposal of her hand until I should see what the Duke Ricardo sought of me: he gave me the promise, and she confirmed it with vows and swoonings unnumbered.",
-     "from": 32,
-     "from_label": "Chapter 32"
+     "from": 24,
+     "from_label": "Part I, Chapter XXIV"
     },
     {
      "name": "Master Elisabad",
      "also": [],
      "line": "…cannot get rid of the idea, nor will anyone in the world remove it, or make me think otherwise—and he would be a blockhead who would hold or believe anything else than that that arrant knave Master Elisabad made free with Queen Madasima.”",
-     "from": 32,
-     "from_label": "Chapter 32"
+     "from": 24,
+     "from_label": "Part I, Chapter XXIV"
     },
     {
      "name": "Queen Madasima",
      "also": [],
      "line": "Queen Madasima was a very illustrious lady, and it is not to be supposed that so exalted a princess would have made free with a quack; and whoever maintains the contrary lies like a great scoundrel, and I will give him to know it, on foot…",
-     "from": 32,
-     "from_label": "Chapter 32"
+     "from": 24,
+     "from_label": "Part I, Chapter XXIV"
     }
    ]
   },
   {
-   "chapter": 33,
-   "label": "Chapter 33",
+   "chapter": 25,
+   "label": "Part I, Chapter XXV",
    "people": [
     {
      "name": "Amadis",
      "also": [],
-     "line": "Oh, could I be released from Amadis By exercise of such coy chastity As led thee gentle Quixote to dismiss!",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "line": "…if there was any that could compare with him it was Don Galaor, the brother of Amadis of Gaul, because he had a spirit that was equal to every occasion, and was no finikin knight, nor lachrymose like his brother, while in the matter of…",
+     "from": 1,
+     "from_label": "Part I, Chapter I"
+    },
+    {
+     "name": "Aristotle",
+     "also": [],
+     "line": "…this sort the poor gentleman lost his wits, and used to lie awake striving to understand them and worm the meaning out of them; what Aristotle himself could not have made out or extracted had he come to life again for that special purpose.",
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     },
     {
      "name": "Queen Majimasa",
      "also": [],
      "line": "…of the permit at once, I ask, what made your worship stand up so for that Queen Majimasa, or whatever her name is, or what did it matter whether that abbot was a friend of hers or not? for if your worship had let that pass—and you…",
-     "from": 33,
-     "from_label": "Chapter 33"
+     "from": 25,
+     "from_label": "Part I, Chapter XXV"
     },
     {
      "name": "Lady Oriana",
      "also": [],
      "line": "…valour, endurance, fortitude, and love, was when he withdrew, rejected by the Lady Oriana, to do penance upon the Peña Pobre, changing his name into that of Beltenebros, a name assuredly significant and appropriate to the life which he…",
-     "from": 33,
-     "from_label": "Chapter 33"
+     "from": 25,
+     "from_label": "Part I, Chapter XXV"
     },
     {
      "name": "Mistress Niece",
      "also": [],
      "line": "“Mistress Niece,—By this first of ass-colts please pay to Sancho Panza, my squire, three of the five I left at home in your charge: said three ass-colts to be paid and delivered for the same number received here in hand, which upon this…",
-     "from": 33,
-     "from_label": "Chapter 33"
+     "from": 25,
+     "from_label": "Part I, Chapter XXV"
     }
    ]
   },
   {
-   "chapter": 34,
-   "label": "Chapter 34",
+   "chapter": 26,
+   "label": "Part I, Chapter XXVI",
    "people": [
     {
      "name": "Bernardo del Carpio",
      "also": [],
      "line": "Though cunning devices did not avail him against Bernardo del Carpio, who knew all about them, and strangled him in his arms at Roncesvalles.",
-     "from": 34,
-     "from_label": "Chapter 34"
+     "from": 26,
+     "from_label": "Part I, Chapter XXVI"
     },
     {
      "name": "Lorenzo Corchuelo",
      "also": [],
      "line": "“So, so!” said Sancho; “Lorenzo Corchuelo’s daughter is the lady Dulcinea del Toboso, otherwise called Aldonza Lorenzo?”",
-     "from": 33,
-     "from_label": "Chapter 33"
+     "from": 25,
+     "from_label": "Part I, Chapter XXV"
     }
    ]
   },
   {
-   "chapter": 35,
-   "label": "Chapter 35",
+   "chapter": 27,
+   "label": "Part I, Chapter XXVII",
    "people": [
     {
      "name": "Don Fernando",
      "also": [],
      "line": "…disposition, who very soon made so intimate a friend of me that it was remarked by everybody; for though the elder was attached to me, and showed me kindness, he did not carry his affectionate treatment to the same length as Don Fernando.",
-     "from": 32,
-     "from_label": "Chapter 32"
+     "from": 24,
+     "from_label": "Part I, Chapter XXIV"
     },
     {
      "name": "Cardenio",
      "also": [],
      "line": "“My name is Cardenio, my birthplace one of the best cities of this Andalusia, my family noble, my parents rich, my misfortune so great that my parents must have wept and my family grieved over it without being able by their wealth to…",
-     "from": 32,
-     "from_label": "Chapter 32"
+     "from": 24,
+     "from_label": "Part I, Chapter XXIV"
     },
     {
      "name": "Sierra",
      "also": [],
      "line": "The history relates that it was with the greatest attention Don Quixote listened to the ragged knight of the Sierra, who began by saying:",
-     "from": 32,
-     "from_label": "Chapter 32"
+     "from": 24,
+     "from_label": "Part I, Chapter XXIV"
     }
    ]
   },
   {
-   "chapter": 36,
-   "label": "Chapter 36",
+   "chapter": 28,
+   "label": "Part I, Chapter XXVIII",
    "people": [
     {
      "name": "Dorothea",
      "also": [],
      "line": "When Cardenio heard her say she was called Dorothea, he showed fresh agitation and felt convinced of the truth of his former suspicion, but he was unwilling to interrupt the story, and wished to hear the end of what he already all but…",
-     "from": 36,
-     "from_label": "Chapter 36"
+     "from": 28,
+     "from_label": "Part I, Chapter XXVIII"
     }
    ]
   },
   {
-   "chapter": 37,
-   "label": "Chapter 37",
+   "chapter": 29,
+   "label": "Part I, Chapter XXIX",
    "people": [
     {
      "name": "Princess Micomicona",
      "also": [],
      "line": "…said to him very softly, “Your worship may very safely grant the boon she asks; it’s nothing at all; only to kill a big giant; and she who asks it is the exalted Princess Micomicona, queen of the great kingdom of Micomicon of Ethiopia.”",
-     "from": 37,
-     "from_label": "Chapter 37"
+     "from": 29,
+     "from_label": "Part I, Chapter XXIX"
     },
     {
      "name": "Micomicon",
      "also": [],
      "line": "…a personage than the heiress in the direct male line of the great kingdom of Micomicon, who has come in search of your master to beg a boon of him, which is that he redress a wrong or injury that a wicked giant has done her; and from…",
-     "from": 37,
-     "from_label": "Chapter 37"
+     "from": 29,
+     "from_label": "Part I, Chapter XXIX"
     }
    ]
   },
   {
-   "chapter": 38,
-   "label": "Chapter 38",
+   "chapter": 30,
+   "label": "Part I, Chapter XXX",
    "people": [
     {
      "name": "Tinacrio",
      "also": [],
      "line": "The king my father, who was called Tinacrio the Sapient, was very learned in what they call magic arts, and became aware by his craft that my mother, who was called Queen Jaramilla, was to die before he did, and that soon after he too was…",
-     "from": 38,
-     "from_label": "Chapter 38"
+     "from": 30,
+     "from_label": "Part I, Chapter XXX"
     },
     {
      "name": "Queen Jaramilla",
      "also": [],
      "line": "…what they call magic arts, and became aware by his craft that my mother, who was called Queen Jaramilla, was to die before he did, and that soon after he too was to depart this life, and I was to be left an orphan without father or mother.",
-     "from": 38,
-     "from_label": "Chapter 38"
+     "from": 30,
+     "from_label": "Part I, Chapter XXX"
     }
    ]
   },
   {
-   "chapter": 40,
-   "label": "Chapter 40",
+   "chapter": 32,
+   "label": "Part I, Chapter XXXII",
    "people": [
     {
      "name": "Captain Gonzalo Hernandez de Cordova",
      "also": [],
      "line": "The first that he opened he found to be “Don Cirongilio of Thrace,” and the second “Don Felixmarte of Hircania,” and the other the “History of the Great Captain Gonzalo Hernandez de Cordova, with the Life of Diego García de Paredes.”",
-     "from": 40,
-     "from_label": "Chapter 40"
+     "from": 32,
+     "from_label": "Part I, Chapter XXXII"
     }
    ]
   },
   {
-   "chapter": 41,
-   "label": "Chapter 41",
+   "chapter": 33,
+   "label": "Part I, Chapter XXXIII",
    "people": [
     {
      "name": "Camilla",
      "also": [],
      "line": "…that in a short time he was in possession of the object of his desires, and Camilla so happy in having won Anselmo for her husband, that she gave thanks unceasingly to heaven and to Lothario, by whose means such good fortune had fallen…",
-     "from": 41,
-     "from_label": "Chapter 41"
+     "from": 33,
+     "from_label": "Part I, Chapter XXXIII"
     },
     {
      "name": "Anselmo",
      "also": [],
      "line": "…a rich and famous city of Italy in the province called Tuscany, there lived two gentlemen of wealth and quality, Anselmo and Lothario, such great friends that by way of distinction they were called by all that knew them “The Two Friends.",
-     "from": 41,
-     "from_label": "Chapter 41"
+     "from": 33,
+     "from_label": "Part I, Chapter XXXIII"
     },
     {
      "name": "Lothario",
      "also": [],
      "line": "…a rich and famous city of Italy in the province called Tuscany, there lived two gentlemen of wealth and quality, Anselmo and Lothario, such great friends that by way of distinction they were called by all that knew them “The Two Friends.",
-     "from": 41,
-     "from_label": "Chapter 41"
-    },
-    {
-     "name": "Holy Scripture",
-     "also": [],
-     "line": "“When God created our first parent in the earthly paradise, the Holy Scripture says that he infused sleep into Adam and while he slept took a rib from his left side of which he formed our mother Eve, and when Adam awoke and beheld her he…",
-     "from": 41,
-     "from_label": "Chapter 41"
+     "from": 33,
+     "from_label": "Part I, Chapter XXXIII"
     },
     {
      "name": "Eve",
      "also": [],
      "line": "I forgot to say that Chrysostom, who is dead, was a great man for writing verses, so much so that he made carols for Christmas Eve, and plays for Corpus Christi, which the young men of our village acted, and all said they were excellent.",
-     "from": 20,
-     "from_label": "Chapter 20"
+     "from": 12,
+     "from_label": "Part I, Chapter XII"
     }
    ]
   },
   {
-   "chapter": 42,
-   "label": "Chapter 42",
+   "chapter": 34,
+   "label": "Part I, Chapter XXXIV",
    "people": [
     {
      "name": "Leonela",
      "also": [],
      "line": "Leonela alone knew of her mistress’s weakness, for the two false friends and new lovers were unable to conceal it.",
-     "from": 42,
-     "from_label": "Chapter 42"
+     "from": 34,
+     "from_label": "Part I, Chapter XXXIV"
     },
     {
      "name": "Chloris",
      "also": [],
      "line": "…not Camilla, however, been informed beforehand by Lothario that this love for Chloris was a pretence, and that he himself had told Anselmo of it in order to be able sometimes to give utterance to the praises of Camilla herself, no doubt…",
-     "from": 42,
-     "from_label": "Chapter 42"
+     "from": 34,
+     "from_label": "Part I, Chapter XXXIV"
     },
     {
      "name": "Lucretia",
      "also": [],
      "line": "…I may be, to your mind, in defending my honour, I am not going to be so much so as that Lucretia who they say killed herself without having done anything wrong, and without having first killed him on whom the guilt of her misfortune lay.",
-     "from": 42,
-     "from_label": "Chapter 42"
+     "from": 34,
+     "from_label": "Part I, Chapter XXXIV"
     }
    ]
   },
   {
-   "chapter": 43,
-   "label": "Chapter 43",
+   "chapter": 35,
+   "label": "Part I, Chapter XXXV",
    "people": [
     {
      "name": "Captain Gonzalo Fernandez de Cordova",
      "also": [],
      "line": "…reached her that Lothario had been killed in a battle in which M. de Lautrec had been recently engaged with the Great Captain Gonzalo Fernandez de Cordova in the kingdom of Naples, whither her too late repentant lover had repaired.",
-     "from": 43,
-     "from_label": "Chapter 43"
+     "from": 35,
+     "from_label": "Part I, Chapter XXXV"
     }
    ]
   },
   {
-   "chapter": 47,
-   "label": "Chapter 47",
+   "chapter": 39,
+   "label": "Part I, Chapter XXXIX",
    "people": [
     {
      "name": "Turk",
      "also": [],
      "line": "…Pope Pius V. of happy memory, had made with Venice and Spain against the common enemy, the Turk, who had just then with his fleet taken the famous island of Cyprus, which belonged to the Venetians, a loss deplorable and disastrous.",
-     "from": 47,
-     "from_label": "Chapter 47"
-    },
-    {
-     "name": "Andalusia",
-     "also": [],
-     "line": "The Cervantes branch had more tenacity; it sent offshoots in various directions, Andalusia, Estremadura, Galicia, and Portugal, and produced a goodly line of men distinguished in the service of Church and State.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "from": 39,
+     "from_label": "Part I, Chapter XXXIX"
     },
     {
      "name": "Goletta",
      "also": [],
-     "line": "…he joined Manuel Ponce de Leon’s company of Lope de Figueroa’s regiment, in which, it seems probable, his brother Rodrigo was serving, and shared in the operations of the next three years, including the capture of the Goletta and Tunis.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "line": "…cunning which all his race possess, he made peace with the Venetians (who were much more eager for it than he was), and the following year, seventy-four, he attacked the Goletta and the fort which Don John had left half built near Tunis.",
+     "from": 39,
+     "from_label": "Part I, Chapter XXXIX"
+    },
+    {
+     "name": "Andalusia",
+     "also": [],
+     "line": "“My name is Cardenio, my birthplace one of the best cities of this Andalusia, my family noble, my parents rich, my misfortune so great that my parents must have wept and my family grieved over it without being able by their wealth to…",
+     "from": 24,
+     "from_label": "Part I, Chapter XXIV"
     },
     {
      "name": "Alexander",
      "also": [],
-     "line": "…shade he finds Who shelters ’neath a goodly tree; And such a one thy kindly star In Bejar bath provided thee: A royal tree whose spreading boughs A show of princely fruit display; A tree that bears a noble Duke, The Alexander of his day.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "line": "He next proceeded to inspect his hack, which, with more quartos than a real and more blemishes than the steed of Gonela, that “ tantum pellis et ossa fuit ,” surpassed in his eyes the Bucephalus of Alexander or the Babieca of the Cid.",
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     }
    ]
   },
   {
-   "chapter": 48,
-   "label": "Chapter 48",
+   "chapter": 40,
+   "label": "Part I, Chapter XL",
    "people": [
     {
      "name": "Lela Marien",
@@ -991,75 +763,68 @@
       "Marien"
      ],
      "line": "The Christian died, and I know that she did not go to the fire, but to Allah, because since then I have seen her twice, and she told me to go to the land of the Christians to see Lela Marien, who had great love for me.",
-     "from": 48,
-     "from_label": "Chapter 48"
+     "from": 40,
+     "from_label": "Part I, Chapter XL"
     },
     {
      "name": "Murcia",
      "also": [],
      "line": "After he had gone about two miles Don Quixote perceived a large party of people, who, as afterwards appeared, were some Toledo traders, on their way to buy silk at Murcia.",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 4,
+     "from_label": "Part I, Chapter IV"
     },
     {
      "name": "El Uchali",
      "also": [],
      "line": "It happened in this way: El Uchali, the king of Algiers, a daring and successful corsair, having attacked and taken the leading Maltese galley (only three knights being left alive in it, and they badly wounded), the chief galley of John…",
-     "from": 47,
-     "from_label": "Chapter 47"
+     "from": 39,
+     "from_label": "Part I, Chapter XXXIX"
     }
    ]
   },
   {
-   "chapter": 49,
-   "label": "Chapter 49",
+   "chapter": 41,
+   "label": "Part I, Chapter XLI",
    "people": [
     {
      "name": "Zoraida",
      "also": [],
      "line": "Luscinda and Zoraida took their places next her, opposite to them were Don Fernando and Cardenio, and next the captive and the other gentlemen, and by the side of the ladies, the curate and the barber.",
-     "from": 45,
-     "from_label": "Chapter 45"
+     "from": 37,
+     "from_label": "Part I, Chapter XXXVII"
     },
     {
      "name": "Hadji Morato",
      "also": [],
      "line": "To these men I said nothing more than that the next Friday in the evening they were to come out stealthily one by one and hang about Hadji Morato’s garden, waiting for me there until I came.",
-     "from": 49,
-     "from_label": "Chapter 49"
+     "from": 41,
+     "from_label": "Part I, Chapter XLI"
     },
     {
      "name": "Frenchmen",
      "also": [],
      "line": "In short we went on board with the Frenchmen, who, after having ascertained all they wanted to know about us, rifled us of everything we had, as if they had been our bitterest enemies, and from Zoraida they took even the anklets she wore…",
-     "from": 49,
-     "from_label": "Chapter 49"
+     "from": 41,
+     "from_label": "Part I, Chapter XLI"
     }
    ]
   },
   {
-   "chapter": 50,
-   "label": "Chapter 50",
+   "chapter": 42,
+   "label": "Part I, Chapter XLII",
    "people": [
-    {
-     "name": "Cato",
-     "also": [],
-     "line": "If of the fickleness of friends, there is Cato, who will give you his distich:",
-     "from": 6,
-     "from_label": "Chapter 6"
-    },
     {
      "name": "Captain Viedma",
      "also": [],
      "line": "He whom you see here is the Captain Viedma, and this is the fair Moor who has been so good to him.",
-     "from": 50,
-     "from_label": "Chapter 50"
+     "from": 42,
+     "from_label": "Part I, Chapter XLII"
     }
    ]
   },
   {
-   "chapter": 51,
-   "label": "Chapter 51",
+   "chapter": 43,
+   "label": "Part I, Chapter XLIII",
    "people": [
     {
      "name": "Doña Clara",
@@ -1067,80 +832,80 @@
       "Clara"
      ],
      "line": "The singer had got so far when it struck Dorothea that it was not fair to let Clara miss hearing such a sweet voice, so, shaking her from side to side, she woke her, saying:",
-     "from": 51,
-     "from_label": "Chapter 51"
+     "from": 43,
+     "from_label": "Part I, Chapter XLIII"
     },
     {
      "name": "Urganda",
      "also": [],
      "line": "“Hold!” said he, “for I am badly wounded through my horse’s fault; carry me to bed, and if possible send for the wise Urganda to cure and see to my wounds.”",
-     "from": 13,
-     "from_label": "Chapter 13"
+     "from": 5,
+     "from_label": "Part I, Chapter V"
     }
    ]
   },
   {
-   "chapter": 52,
-   "label": "Chapter 52",
+   "chapter": 44,
+   "label": "Part I, Chapter XLIV",
    "people": [
     {
      "name": "Don Luis",
      "also": [],
      "line": "“But how did my father know that I had gone this road and in this dress?” said Don Luis.",
-     "from": 52,
-     "from_label": "Chapter 52"
+     "from": 44,
+     "from_label": "Part I, Chapter XLIV"
     }
    ]
   },
   {
-   "chapter": 53,
-   "label": "Chapter 53",
+   "chapter": 45,
+   "label": "Part I, Chapter XLV",
    "people": [
     {
      "name": "King Sobrino",
      "also": [],
      "line": "…and you, señor curate; let the one represent King Agramante and the other King Sobrino, and make peace among us; for by God Almighty it is a sorry business that so many persons of quality as we are should slay one another for such…",
-     "from": 53,
-     "from_label": "Chapter 53"
+     "from": 45,
+     "from_label": "Part I, Chapter XLV"
     },
     {
      "name": "King Agramante",
      "also": [],
      "line": "Come then, you, Señor Judge, and you, señor curate; let the one represent King Agramante and the other King Sobrino, and make peace among us; for by God Almighty it is a sorry business that so many persons of quality as we are should slay…",
-     "from": 53,
-     "from_label": "Chapter 53"
+     "from": 45,
+     "from_label": "Part I, Chapter XLV"
     }
    ]
   },
   {
-   "chapter": 54,
-   "label": "Chapter 54",
+   "chapter": 46,
+   "label": "Part I, Chapter XLVI",
    "people": [
     {
      "name": "Queen Micomicona",
      "also": [],
      "line": "…of going back with Don Quixote to his village under pretence of restoring Queen Micomicona, the curate and the barber might carry him away with them as they proposed, and the curate be able to take his madness in hand at home; and in…",
-     "from": 54,
-     "from_label": "Chapter 54"
+     "from": 46,
+     "from_label": "Part I, Chapter XLVI"
     }
    ]
   },
   {
-   "chapter": 56,
-   "label": "Chapter 56",
+   "chapter": 48,
+   "label": "Part I, Chapter XLVIII",
    "people": [
     {
      "name": "King Pepin",
      "also": [],
      "line": "…to be satisfied when the action is supposed to pass in the time of King Pepin or Charlemagne, and the principal personage in it they represent to be the Emperor Heraclius who entered Jerusalem with the cross and won the Holy…",
-     "from": 56,
-     "from_label": "Chapter 56"
+     "from": 48,
+     "from_label": "Part I, Chapter XLVIII"
     }
    ]
   },
   {
-   "chapter": 57,
-   "label": "Chapter 57",
+   "chapter": 49,
+   "label": "Part I, Chapter XLIX",
    "people": [
     {
      "name": "Count Pierres",
@@ -1148,687 +913,673 @@
       "Pierres"
      ],
      "line": "Then who can deny that the story of Pierres and the fair Magalona is true, when even to this day may be seen in the king’s armoury the pin with which the valiant Pierres guided the wooden horse he rode through the air, and it is a trifle…",
-     "from": 57,
-     "from_label": "Chapter 57"
+     "from": 49,
+     "from_label": "Part I, Chapter XLIX"
     },
     {
      "name": "Dame Quintañona",
      "also": [],
      "line": "…or that the loves of Tristram and the Queen Yseult are apocryphal, as well as those of Guinevere and Lancelot, when there are persons who can almost remember having seen the Dame Quintañona, who was the best cupbearer in Great Britain.",
-     "from": 57,
-     "from_label": "Chapter 57"
+     "from": 49,
+     "from_label": "Part I, Chapter XLIX"
     },
     {
      "name": "Count Fernan Gonzalez",
      "also": [],
      "line": "…a Viriatus, Rome a Cæsar, Carthage a Hannibal, Greece an Alexander, Castile a Count Fernan Gonzalez, Valencia a Cid, Andalusia a Gonzalo Fernandez, Estremadura a Diego García de Paredes, Jerez a Garci Perez de Vargas, Toledo a Garcilaso…",
-     "from": 57,
-     "from_label": "Chapter 57"
+     "from": 49,
+     "from_label": "Part I, Chapter XLIX"
     },
     {
      "name": "Princess Floripes",
      "also": [],
      "line": "What wit in the world can persuade another that the story of the Princess Floripes and Guy of Burgundy is not true, or that of Fierabras and the bridge of Mantible, which happened in the time of Charlemagne?",
-     "from": 57,
-     "from_label": "Chapter 57"
+     "from": 49,
+     "from_label": "Part I, Chapter XLIX"
     },
     {
      "name": "Queen Yseult",
      "also": [],
      "line": "…the quest of the Holy Grail, is false, or that the loves of Tristram and the Queen Yseult are apocryphal, as well as those of Guinevere and Lancelot, when there are persons who can almost remember having seen the Dame Quintañona, who…",
-     "from": 57,
-     "from_label": "Chapter 57"
+     "from": 49,
+     "from_label": "Part I, Chapter XLIX"
     }
    ]
   },
   {
-   "chapter": 59,
-   "label": "Chapter 59",
+   "chapter": 51,
+   "label": "Part I, Chapter LI",
    "people": [
     {
      "name": "Leandra",
      "also": [],
      "line": "I do not know which Leandra chose; I only know her father put us both off with the tender age of his daughter and vague words that neither bound him nor dismissed us.",
-     "from": 59,
-     "from_label": "Chapter 59"
+     "from": 51,
+     "from_label": "Part I, Chapter LI"
     }
    ]
   },
   {
-   "chapter": 60,
-   "label": "Chapter 60",
+   "chapter": 52,
+   "label": "Part I, Chapter LII",
    "people": [
     {
-     "name": "Teresa Panza",
+     "name": "Seville",
      "also": [],
-     "line": "…are you talking about, Sancho, with your ladyships, islands, and vassals?” returned Teresa Panza—for so Sancho’s wife was called, though they were not relations, for in La Mancha it is customary for wives to take their husbands’ surnames.",
-     "from": 60,
-     "from_label": "Chapter 60"
-    },
-    {
-     "name": "Than",
-     "also": [],
-     "line": "No longer now doth proud knight-errantry Regard with scorn the sickle and the spade; Of towering arrogance less count is made Than of plain esquire-like simplicity.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "line": "In the coach there was, as afterwards appeared, a Biscay lady on her way to Seville, where her husband was about to take passage for the Indies with an appointment of high honour.",
+     "from": 8,
+     "from_label": "Part I, Chapter VIII"
     },
     {
      "name": "Mars",
      "also": [],
      "line": "On that proud throne of diamantine sheen, Which the blood-reeking feet of Mars degrade, The mad Manchegan’s banner now hath been By him in all its bravery displayed.",
-     "from": 60,
-     "from_label": "Chapter 60"
+     "from": 52,
+     "from_label": "Part I, Chapter LII"
     }
    ]
   },
   {
-   "chapter": 62,
-   "label": "Chapter 62",
-   "people": [
-    {
-     "name": "Seville",
-     "also": [],
-     "line": "…followed Ferdinand III in the great campaign of 1236-48 that gave Cordova and Seville to Christian Spain and penned up the Moors in the kingdom of Granada, and his descendants intermarried with some of the noblest families of the…",
-     "from": 4,
-     "from_label": "Chapter 4"
-    }
-   ]
-  },
-  {
-   "chapter": 63,
-   "label": "Chapter 63",
+   "chapter": 53,
+   "label": "Volume II, Chapter I",
    "people": [
     {
      "name": "Gaul",
      "also": [],
      "line": "…any that could compare with him it was Don Galaor, the brother of Amadis of Gaul, because he had a spirit that was equal to every occasion, and was no finikin knight, nor lachrymose like his brother, while in the matter of valour he…",
-     "from": 9,
-     "from_label": "Chapter 9"
-    },
-    {
-     "name": "Goliath",
-     "also": [],
-     "line": "…or not in the world; but the Holy Scripture, which cannot err by a jot from the truth, shows us that there were, when it gives us the history of that big Philistine, Goliath, who was seven cubits and a half in height, which is a huge size.",
-     "from": 63,
-     "from_label": "Chapter 63"
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     },
     {
      "name": "Lady Angelica",
      "also": [],
      "line": "“Tell me, Señor Don Quixote,” said the barber here, “among all those who praised her, has there been no poet to write a satire on this Lady Angelica?”",
-     "from": 63,
-     "from_label": "Chapter 63"
+     "from": 53,
+     "from_label": "Volume II, Chapter I"
     },
     {
-     "name": "Philistine",
+     "name": "Holy Scripture",
      "also": [],
-     "line": "…you have a grand note, for you can put— The giant Golias or Goliath was a Philistine whom the shepherd David slew by a mighty stone-cast in the Terebinth valley, as is related in the Book of Kings —in the chapter where you find it…",
-     "from": 6,
-     "from_label": "Chapter 6"
+     "line": "“When God created our first parent in the earthly paradise, the Holy Scripture says that he infused sleep into Adam and while he slept took a rib from his left side of which he formed our mother Eve, and when Adam awoke and beheld her he…",
+     "from": 33,
+     "from_label": "Part I, Chapter XXXIII"
     },
     {
      "name": "Master Basin",
      "also": [],
      "line": "I say this that Master Basin may know that I understand him.”",
-     "from": 63,
-     "from_label": "Chapter 63"
+     "from": 53,
+     "from_label": "Volume II, Chapter I"
     }
    ]
   },
   {
-   "chapter": 65,
-   "label": "Chapter 65",
+   "chapter": 55,
+   "label": "Volume II, Chapter III",
    "people": [
     {
      "name": "Samson Carrasco",
      "also": [
       "Carrasco"
      ],
-     "line": "Samson Carrasco, the curate, Teresa Panza, Altisidora, even the two students met on the road to the cave of Montesinos, all live and move and have their being; and it is characteristic of the broad humanity of Cervantes that there is not a…",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "line": "Absorbed and wrapped up in these and divers other cogitations, he was found by Sancho and Carrasco, whom Don Quixote received with great courtesy.",
+     "from": 55,
+     "from_label": "Volume II, Chapter III"
     }
    ]
   },
   {
-   "chapter": 66,
-   "label": "Chapter 66",
+   "chapter": 56,
+   "label": "Volume II, Chapter IV",
    "people": [
     {
      "name": "Señor Samson",
      "also": [],
      "line": "“There’s where it is, what I abominate, Señor Samson,” said Sancho here; “my master will attack a hundred armed men as a greedy boy would half a dozen melons.",
-     "from": 66,
-     "from_label": "Chapter 66"
+     "from": 56,
+     "from_label": "Volume II, Chapter IV"
     }
    ]
   },
   {
-   "chapter": 67,
-   "label": "Chapter 67",
+   "chapter": 57,
+   "label": "Volume II, Chapter V",
    "people": [
+    {
+     "name": "Teresa Panza",
+     "also": [],
+     "line": "…are you talking about, Sancho, with your ladyships, islands, and vassals?” returned Teresa Panza—for so Sancho’s wife was called, though they were not relations, for in La Mancha it is customary for wives to take their husbands’ surnames.",
+     "from": 52,
+     "from_label": "Part I, Chapter LII"
+    },
     {
      "name": "Mari-Sancha",
      "also": [],
      "line": "Consider, too, that your daughter Mari-Sancha will not die of grief if we marry her; for I have my suspicions that she is as eager to get a husband as you to get a government; and, after all, a daughter looks better ill married than well…",
-     "from": 67,
-     "from_label": "Chapter 67"
+     "from": 57,
+     "from_label": "Volume II, Chapter V"
     }
    ]
   },
   {
-   "chapter": 68,
-   "label": "Chapter 68",
+   "chapter": 58,
+   "label": "Volume II, Chapter VI",
    "people": [
     {
      "name": "Teresa Cascajo",
      "also": [],
      "line": "While Sancho Panza and his wife, Teresa Cascajo, held the above irrelevant conversation, Don Quixote’s niece and housekeeper were not idle, for by a thousand signs they began to perceive that their uncle and master meant to give them the…",
-     "from": 68,
-     "from_label": "Chapter 68"
+     "from": 58,
+     "from_label": "Volume II, Chapter VI"
     }
    ]
   },
   {
-   "chapter": 70,
-   "label": "Chapter 70",
-   "people": [
-    {
-     "name": "Julius Cæsar",
-     "also": [],
-     "line": "Julius Cæsar, the boldest, wisest, and bravest of captains, was charged with being ambitious, and not particularly cleanly in his dress, or pure in his morals.",
-     "from": 64,
-     "from_label": "Chapter 64"
-    }
-   ]
-  },
-  {
-   "chapter": 75,
-   "label": "Chapter 75",
+   "chapter": 65,
+   "label": "Volume II, Chapter XIII",
    "people": [
     {
      "name": "Grove",
      "also": [],
      "line": "Sancho was about to reply to his master, but the Knight of the Grove’s voice, which was neither very bad nor very good, stopped him, and listening attentively the pair heard him sing this",
-     "from": 74,
-     "from_label": "Chapter 74"
+     "from": 64,
+     "from_label": "Volume II, Chapter XII"
+    },
+    {
+     "name": "Pope",
+     "also": [],
+     "line": "“I have two,” said Sancho, “that might be presented before the Pope himself, especially a girl whom I am breeding up for a countess, please God, though in spite of her mother.”",
+     "from": 65,
+     "from_label": "Volume II, Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 76,
-   "label": "Chapter 76",
+   "chapter": 66,
+   "label": "Volume II, Chapter XIV",
    "people": [
     {
      "name": "Mirrors",
      "also": [],
      "line": "“To that we answer you,” said he of the Mirrors, “that you are as like the very knight I vanquished as one egg is like another, but as you say enchanters persecute you, I will not venture to say positively whether you are the said person…",
-     "from": 76,
-     "from_label": "Chapter 76"
+     "from": 66,
+     "from_label": "Volume II, Chapter XIV"
     }
    ]
   },
   {
-   "chapter": 77,
-   "label": "Chapter 77",
+   "chapter": 67,
+   "label": "Volume II, Chapter XV",
    "people": [
     {
      "name": "Tom Cecial",
      "also": [],
      "line": "Isn’t it Tom Cecial, my neighbour and gossip?”",
-     "from": 76,
-     "from_label": "Chapter 76"
+     "from": 66,
+     "from_label": "Volume II, Chapter XIV"
     }
    ]
   },
   {
-   "chapter": 79,
-   "label": "Chapter 79",
+   "chapter": 69,
+   "label": "Volume II, Chapter XVII",
    "people": [
     {
      "name": "Don Diego",
      "also": [],
      "line": "Sancho went back and regained his pack-saddle, having extracted a laugh from his master’s profound melancholy, and excited fresh amazement in Don Diego.",
-     "from": 78,
-     "from_label": "Chapter 78"
+     "from": 68,
+     "from_label": "Volume II, Chapter XVI"
     }
    ]
   },
   {
-   "chapter": 80,
-   "label": "Chapter 80",
+   "chapter": 70,
+   "label": "Volume II, Chapter XVIII",
    "people": [
     {
      "name": "Don Lorenzo",
      "also": [],
      "line": "While Don Quixote was taking off his armour, Don Lorenzo (for so Don Diego’s son was called) took the opportunity to say to his father, “What are we to make of this gentleman you have brought home to us, sir?",
-     "from": 80,
-     "from_label": "Chapter 80"
+     "from": 70,
+     "from_label": "Volume II, Chapter XVIII"
     },
     {
      "name": "Dame Fortune",
      "also": [],
      "line": "Dame Fortune once upon a day To me was bountiful and kind; But all things change; she changed her mind, And what she gave she took away.",
-     "from": 80,
-     "from_label": "Chapter 80"
+     "from": 70,
+     "from_label": "Volume II, Chapter XVIII"
     }
    ]
   },
   {
-   "chapter": 81,
-   "label": "Chapter 81",
+   "chapter": 71,
+   "label": "Volume II, Chapter XIX",
    "people": [
     {
      "name": "Basilio",
      "also": [],
      "line": "This Basilio is a youth of the same village as Quiteria, and he lived in the house next door to that of her parents, of which circumstance Love took advantage to reproduce to the word the long-forgotten loves of Pyramus and Thisbe; for…",
-     "from": 81,
-     "from_label": "Chapter 81"
+     "from": 71,
+     "from_label": "Volume II, Chapter XIX"
     },
     {
      "name": "Quiteria",
      "also": [],
      "line": "…matched, though some knowing ones, who have all the pedigrees in the world by heart, will have it that the family of the fair Quiteria is better than Camacho’s; but no one minds that now-a-days, for wealth can solder a great many flaws.",
-     "from": 81,
-     "from_label": "Chapter 81"
+     "from": 71,
+     "from_label": "Volume II, Chapter XIX"
     },
     {
      "name": "Judas",
      "also": [],
      "line": "O, covetous Judas!",
-     "from": 35,
-     "from_label": "Chapter 35"
+     "from": 27,
+     "from_label": "Part I, Chapter XXVII"
     },
     {
      "name": "Toledans",
      "also": [],
      "line": "God bless me, it’s not fair to force a Sayago-man to speak like a Toledan; maybe there are Toledans who do not hit it off when it comes to polished talk.”",
-     "from": 81,
-     "from_label": "Chapter 81"
+     "from": 71,
+     "from_label": "Volume II, Chapter XIX"
     }
    ]
   },
   {
-   "chapter": 82,
-   "label": "Chapter 82",
+   "chapter": 72,
+   "label": "Volume II, Chapter XX",
    "people": [
     {
      "name": "Death",
      "also": [],
      "line": "If that be so, it is but folly To seek a cure for melancholy: Ask where it lies; the answer saith In Change, in Madness, or in Death.",
-     "from": 35,
-     "from_label": "Chapter 35"
+     "from": 27,
+     "from_label": "Part I, Chapter XXVII"
+    },
+    {
+     "name": "Than",
+     "also": [],
+     "line": "By the side of the knight is laid Stolid man Sancho too, Than whom a squire more true Was not in the esquire trade.",
+     "from": 52,
+     "from_label": "Part I, Chapter LII"
     },
     {
      "name": "Count Dirlos",
      "also": [],
      "line": "Talents and accomplishments that can’t be turned into money, let Count Dirlos have them; but when such gifts fall to one that has hard cash, I wish my condition of life was as becoming as they are.",
-     "from": 82,
-     "from_label": "Chapter 82"
+     "from": 72,
+     "from_label": "Volume II, Chapter XX"
     }
    ]
   },
   {
-   "chapter": 84,
-   "label": "Chapter 84",
+   "chapter": 74,
+   "label": "Volume II, Chapter XXII",
    "people": [
     {
      "name": "Ruidera",
      "also": [],
      "line": "O tearful Guadiana, and ye O hapless daughters of Ruidera who show in your waves the tears that flowed from your beauteous eyes!”",
-     "from": 84,
-     "from_label": "Chapter 84"
+     "from": 74,
+     "from_label": "Volume II, Chapter XXII"
     },
     {
      "name": "Adam",
      "also": [],
      "line": "For to my thinking it must have been our father Adam.”",
-     "from": 84,
-     "from_label": "Chapter 84"
+     "from": 74,
+     "from_label": "Volume II, Chapter XXII"
     }
    ]
   },
   {
-   "chapter": 85,
-   "label": "Chapter 85",
+   "chapter": 75,
+   "label": "Volume II, Chapter XXIII",
    "people": [
     {
      "name": "Señor Montesinos",
      "also": [
       "Montesinos"
      ],
-     "line": "…of the sort travestied in those of Dulcinea and the Trifaldi and the cave of Montesinos play a leading part in the later and inferior romances, and another distinguishing feature is caricatured in Don Quixote’s blind adoration of…",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "line": "…got Dapple ready, and stocked his alforjas, along with which went those of the cousin, likewise well filled; and so, commending themselves to God and bidding farewell to all, they set out, taking the road for the famous cave of Montesinos.",
+     "from": 74,
+     "from_label": "Volume II, Chapter XXII"
     },
     {
      "name": "Merlin",
      "also": [],
      "line": "…held enchanted here, as I myself and many others are, by that French enchanter Merlin, who, they say, was the devil’s son; but my belief is, not that he was the devil’s son, but that he knew, as the saying is, a point more than the devil.",
-     "from": 85,
-     "from_label": "Chapter 85"
+     "from": 75,
+     "from_label": "Volume II, Chapter XXIII"
     },
     {
      "name": "Durandarte",
      "also": [],
      "line": "…on the side of his heart; but before I could put any question to Montesinos, he, seeing me gazing at the tomb in amazement, said to me, ‘This is my friend Durandarte, flower and mirror of the true lovers and valiant knights of his time.",
-     "from": 85,
-     "from_label": "Chapter 85"
+     "from": 75,
+     "from_label": "Volume II, Chapter XXIII"
     },
     {
      "name": "Belerma",
      "also": [],
      "line": "O cousin Montesinos! ’Twas my last request of thee, When my soul hath left the body, And that lying dead I be, With thy poniard or thy dagger Cut the heart from out my breast, And bear it to Belerma.",
-     "from": 85,
-     "from_label": "Chapter 85"
+     "from": 75,
+     "from_label": "Volume II, Chapter XXIII"
     }
    ]
   },
   {
-   "chapter": 86,
-   "label": "Chapter 86",
+   "chapter": 76,
+   "label": "Volume II, Chapter XXIV",
    "people": [
     {
      "name": "Cide Hamete Benengeli",
      "also": [],
      "line": "A blessing on Cide Hamete Benengeli, who has written the history of your great deeds, and a double blessing on that connoisseur who took the trouble of having it translated out of the Arabic into our Castilian vulgar tongue for the…",
-     "from": 65,
-     "from_label": "Chapter 65"
+     "from": 55,
+     "from_label": "Volume II, Chapter III"
     }
    ]
   },
   {
-   "chapter": 87,
-   "label": "Chapter 87",
+   "chapter": 77,
+   "label": "Volume II, Chapter XXV",
    "people": [
     {
      "name": "Master Pedro",
      "also": [],
      "line": "“Ods body!” said the landlord, “why, it’s Master Pedro!",
-     "from": 87,
-     "from_label": "Chapter 87"
+     "from": 77,
+     "from_label": "Volume II, Chapter XXV"
     },
     {
      "name": "Alva",
      "also": [],
      "line": "“I’d make the Duke of Alva himself clear out to make room for Master Pedro,” said the landlord; “bring in the ape and the show; there’s company in the inn to-night that will pay to see that and the cleverness of the ape.",
-     "from": 87,
-     "from_label": "Chapter 87"
+     "from": 77,
+     "from_label": "Volume II, Chapter XXV"
     }
    ]
   },
   {
-   "chapter": 88,
-   "label": "Chapter 88",
+   "chapter": 78,
+   "label": "Volume II, Chapter XXVI",
    "people": [
     {
      "name": "Melisendra",
      "also": [],
      "line": "Its subject is the release by Señor Don Gaiferos of his wife Melisendra, when a captive in Spain at the hands of the Moors in the city of Sansueña, for so they called then what is now called Saragossa; and there you may see how Don…",
-     "from": 88,
-     "from_label": "Chapter 88"
+     "from": 78,
+     "from_label": "Volume II, Chapter XXVI"
     },
     {
      "name": "Don Gaiferos",
      "also": [],
      "line": "Its subject is the release by Señor Don Gaiferos of his wife Melisendra, when a captive in Spain at the hands of the Moors in the city of Sansueña, for so they called then what is now called Saragossa; and there you may see how Don…",
-     "from": 88,
-     "from_label": "Chapter 88"
+     "from": 78,
+     "from_label": "Volume II, Chapter XXVI"
     },
     {
      "name": "Don Roland",
      "also": [],
      "line": "“Wounded no,” said Don Quixote, “but bruised and battered no doubt, for that bastard Don Roland has cudgelled me with the trunk of an oak tree, and all for envy, because he sees that I alone rival him in his achievements.",
-     "from": 15,
-     "from_label": "Chapter 15"
+     "from": 7,
+     "from_label": "Part I, Chapter VII"
     },
     {
      "name": "King Marsilio",
      "also": [],
      "line": "…see everything, to see Melisendra come down and mount, and word was brought to King Marsilio, who at once gave orders to sound the alarm; and see what a stir there is, and how the city is drowned with the sound of the bells pealing in the…",
-     "from": 88,
-     "from_label": "Chapter 88"
+     "from": 78,
+     "from_label": "Volume II, Chapter XXVI"
     },
     {
      "name": "Sansueña",
      "also": [],
      "line": "…of his wife Melisendra, when a captive in Spain at the hands of the Moors in the city of Sansueña, for so they called then what is now called Saragossa; and there you may see how Don Gaiferos is playing at the tables, just as they sing it—",
-     "from": 88,
-     "from_label": "Chapter 88"
+     "from": 78,
+     "from_label": "Volume II, Chapter XXVI"
+    },
+    {
+     "name": "King Don Rodrigo",
+     "also": [],
+     "line": "“Let it live, and welcome,” said Master Pedro at this in a feeble voice, “and let me die, for I am so unfortunate that I can say with King Don Rodrigo—",
+     "from": 78,
+     "from_label": "Volume II, Chapter XXVI"
     }
    ]
   },
   {
-   "chapter": 92,
-   "label": "Chapter 92",
+   "chapter": 82,
+   "label": "Volume II, Chapter XXX",
    "people": [
     {
      "name": "Lions",
      "also": [],
      "line": "He informed them that his own name was Don Quixote of La Mancha, and that he was called, by way of surname, the Knight of the Lions.",
-     "from": 81,
-     "from_label": "Chapter 81"
+     "from": 71,
+     "from_label": "Volume II, Chapter XIX"
     }
    ]
   },
   {
-   "chapter": 94,
-   "label": "Chapter 94",
+   "chapter": 84,
+   "label": "Volume II, Chapter XXXII",
    "people": [
     {
      "name": "Señor Don Quixote",
      "also": [],
-     "line": "“In short, my friend,” I continued, “I am determined that Señor Don Quixote shall remain buried in the archives of his own La Mancha until Heaven provide someone to garnish him with all those things he stands in need of; because I find…",
-     "from": 6,
-     "from_label": "Chapter 6"
+     "line": "Sancho was the first to come to, and finding himself close to his master he called to him in a weak and doleful voice, “Señor Don Quixote, ah, Señor Don Quixote!”",
+     "from": 15,
+     "from_label": "Part I, Chapter XV"
+    },
+    {
+     "name": "Helen",
+     "also": [],
+     "line": "Therein, most assuredly, not small is the share of the peerless Dulcinea, through whom her town will be famous and celebrated in ages to come, as Troy was through Helen, and Spain through La Cava, though with a better title and tradition.",
+     "from": 84,
+     "from_label": "Volume II, Chapter XXXII"
     },
     {
      "name": "Cicero",
      "also": [],
      "line": "…the newly married couple, who felt themselves under an obligation to him for coming forward in defence of their cause; and they exalted his wisdom to the same level with his courage, rating him as a Cid in arms, and a Cicero in eloquence.",
-     "from": 84,
-     "from_label": "Chapter 84"
+     "from": 74,
+     "from_label": "Volume II, Chapter XXII"
     }
    ]
   },
   {
-   "chapter": 95,
-   "label": "Chapter 95",
+   "chapter": 85,
+   "label": "Volume II, Chapter XXXIII",
    "people": [
     {
      "name": "Doña Rodriguez",
      "also": [],
      "line": "…affront that could be offered me;” and addressing Sancho, she said to him, “You must know, friend Sancho, that Doña Rodriguez is very youthful, and that she wears that hood more for authority and custom’s sake than because of her years.”",
-     "from": 93,
-     "from_label": "Chapter 93"
+     "from": 83,
+     "from_label": "Volume II, Chapter XXXI"
     }
    ]
   },
   {
-   "chapter": 96,
-   "label": "Chapter 96",
+   "chapter": 86,
+   "label": "Volume II, Chapter XXXIV",
    "people": [
     {
      "name": "Dapple",
      "also": [],
      "line": "…of the clerical spoils, and so he marched behind his master laden with what Dapple used to carry, emptying the sack and packing his paunch, and so long as he could go that way, he would not have given a farthing to meet with another…",
-     "from": 31,
-     "from_label": "Chapter 31"
+     "from": 23,
+     "from_label": "Part I, Chapter XXIII"
     }
    ]
   },
   {
-   "chapter": 98,
-   "label": "Chapter 98",
+   "chapter": 88,
+   "label": "Volume II, Chapter XXXVI",
    "people": [
     {
      "name": "Countess Trifaldi",
-     "also": [
-      "Trifaldi"
-     ],
+     "also": [],
      "line": "…response of the duke, which was to this effect: “Many days ago, worthy squire Trifaldin of the White Beard, we heard of the misfortune of my lady the Countess Trifaldi, whom the enchanters have caused to be called the Distressed Duenna.",
-     "from": 98,
-     "from_label": "Chapter 98"
+     "from": 88,
+     "from_label": "Volume II, Chapter XXXVI"
     }
    ]
   },
   {
-   "chapter": 99,
-   "label": "Chapter 99",
+   "chapter": 89,
+   "label": "Volume II, Chapter XXXVII",
    "people": [
     {
      "name": "Countess Three-skirts",
      "also": [],
      "line": "…all duennas, of whatever sort or condition they may be, are plagues and busybodies, what must they be that are distressed, like this Countess Three-skirts or Three-tails!—for in my country skirts or tails, tails or skirts, it’s all one.”",
-     "from": 99,
-     "from_label": "Chapter 99"
+     "from": 89,
+     "from_label": "Volume II, Chapter XXXVII"
     }
    ]
   },
   {
-   "chapter": 100,
-   "label": "Chapter 100",
+   "chapter": 90,
+   "label": "Volume II, Chapter XXXVIII",
    "people": [
     {
      "name": "Princess Antonomasia",
      "also": [],
      "line": "…Archipiela, her lord and husband, and of their marriage they had issue the Princess Antonomasia, heiress of the kingdom; which Princess Antonomasia was reared and brought up under my care and direction, I being the oldest and highest…",
-     "from": 100,
-     "from_label": "Chapter 100"
+     "from": 90,
+     "from_label": "Volume II, Chapter XXXVIII"
     },
     {
      "name": "Queen Doña Maguncia",
      "also": [],
      "line": "…commended the clever acting of the Trifaldi, who, returning to her seat, said, “Queen Doña Maguncia reigned over the famous kingdom of Kandy, which lies between the great Trapobana and the Southern Sea, two leagues beyond Cape Comorin.",
-     "from": 100,
-     "from_label": "Chapter 100"
+     "from": 90,
+     "from_label": "Volume II, Chapter XXXVIII"
     },
     {
      "name": "Countess Lobuna",
      "also": [],
      "line": "…and Benengeli says it was so, and that by her right name she was called the Countess Lobuna, because wolves bred in great numbers in her country; and if, instead of wolves, they had been foxes, she would have been called the Countess…",
-     "from": 100,
-     "from_label": "Chapter 100"
+     "from": 90,
+     "from_label": "Volume II, Chapter XXXVIII"
     },
     {
      "name": "Countess Zorruna",
      "also": [],
      "line": "…and if, instead of wolves, they had been foxes, she would have been called the Countess Zorruna, as it was the custom in those parts for lords to take distinctive titles from the thing or things most abundant in their dominions; this…",
-     "from": 100,
-     "from_label": "Chapter 100"
+     "from": 90,
+     "from_label": "Volume II, Chapter XXXVIII"
     },
     {
      "name": "King Archipiela",
      "also": [],
      "line": "She was the widow of King Archipiela, her lord and husband, and of their marriage they had issue the Princess Antonomasia, heiress of the kingdom; which Princess Antonomasia was reared and brought up under my care and direction, I being…",
-     "from": 100,
-     "from_label": "Chapter 100"
+     "from": 90,
+     "from_label": "Volume II, Chapter XXXVIII"
     }
    ]
   },
   {
-   "chapter": 101,
-   "label": "Chapter 101",
+   "chapter": 91,
+   "label": "Volume II, Chapter XXXIX",
    "people": [
     {
      "name": "Trifaldin",
      "also": [],
      "line": "On hearing this Trifaldin bent the knee to the ground, and making a sign to the fifer and drummers to strike up, he turned and marched out of the garden to the same notes and at the same pace as when he entered, leaving them all amazed at…",
-     "from": 98,
-     "from_label": "Chapter 98"
+     "from": 88,
+     "from_label": "Volume II, Chapter XXXVI"
     }
    ]
   },
   {
-   "chapter": 102,
-   "label": "Chapter 102",
+   "chapter": 92,
+   "label": "Volume II, Chapter XL",
    "people": [
     {
      "name": "Distressed",
      "also": [],
      "line": "The twelve duennas halted and formed a lane, along which the Distressed One advanced, Trifaldin still holding her hand.",
-     "from": 100,
-     "from_label": "Chapter 100"
+     "from": 90,
+     "from_label": "Volume II, Chapter XXXVIII"
     },
     {
      "name": "Troy",
      "also": [],
      "line": "Therein, most assuredly, not small is the share of the peerless Dulcinea, through whom her town will be famous and celebrated in ages to come, as Troy was through Helen, and Spain through La Cava, though with a better title and tradition.",
-     "from": 94,
-     "from_label": "Chapter 94"
+     "from": 84,
+     "from_label": "Volume II, Chapter XXXII"
     }
    ]
   },
   {
-   "chapter": 103,
-   "label": "Chapter 103",
+   "chapter": 93,
+   "label": "Volume II, Chapter XLI",
    "people": [
     {
      "name": "King Don Clavijo",
      "also": [],
      "line": "…on every point, the chins of the duennas are now smooth and clean, and King Don Clavijo and Queen Antonomasia in their original form; and when the squirely flagellation shall have been completed, the white dove shall find herself…",
-     "from": 103,
-     "from_label": "Chapter 103"
+     "from": 93,
+     "from_label": "Volume II, Chapter XLI"
     },
     {
      "name": "Queen Antonomasia",
      "also": [],
      "line": "…the chins of the duennas are now smooth and clean, and King Don Clavijo and Queen Antonomasia in their original form; and when the squirely flagellation shall have been completed, the white dove shall find herself delivered from the…",
-     "from": 103,
-     "from_label": "Chapter 103"
+     "from": 93,
+     "from_label": "Volume II, Chapter XLI"
     }
    ]
   },
   {
-   "chapter": 104,
-   "label": "Chapter 104",
+   "chapter": 94,
+   "label": "Volume II, Chapter XLII",
    "people": [
     {
      "name": "Thou",
      "also": [],
      "line": "Thou canst not know it, lady mine, Or else thou art untrue.",
-     "from": 13,
-     "from_label": "Chapter 13"
+     "from": 5,
+     "from_label": "Part I, Chapter V"
     }
    ]
   },
   {
-   "chapter": 106,
-   "label": "Chapter 106",
+   "chapter": 96,
+   "label": "Volume II, Chapter XLIV",
    "people": [
     {
      "name": "Altisidora",
      "also": [],
-     "line": "Samson Carrasco, the curate, Teresa Panza, Altisidora, even the two students met on the road to the cave of Montesinos, all live and move and have their being; and it is characteristic of the broad humanity of Cervantes that there is not a…",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "line": "So having tuned the harp, Altisidora, running her hand across the strings, began this ballad:",
+     "from": 96,
+     "from_label": "Volume II, Chapter XLIV"
     },
     {
      "name": "Cide Hamete",
      "also": [],
      "line": "Cide Hamete, the chronicler of this great history, begins this chapter with these words, “I swear as a Catholic Christian;” with regard to which his translator says that Cide Hamete’s swearing as a Catholic Christian, he being—as no doubt…",
-     "from": 89,
-     "from_label": "Chapter 89"
+     "from": 79,
+     "from_label": "Volume II, Chapter XXVII"
     },
     {
      "name": "Æneas",
      "also": [],
      "line": "Æneas was not in truth and earnest so pious as Virgil represents him, nor Ulysses so wise as Homer describes him.”",
-     "from": 65,
-     "from_label": "Chapter 65"
-    },
-    {
-     "name": "Be",
-     "also": [],
-     "line": "If the fair Dulcinea, your heart’s queen, Be unrelenting in her cruelty, If still your woe be powerless to move her, In such hard case your comfort let it be That Sancho was a sorry go-between: A booby he, hard-hearted she, and you no…",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 55,
+     "from_label": "Volume II, Chapter III"
     }
    ]
   },
   {
-   "chapter": 109,
-   "label": "Chapter 109",
+   "chapter": 99,
+   "label": "Volume II, Chapter XLVII",
    "people": [
     {
      "name": "Doctor Pedro Recio",
@@ -1836,174 +1587,174 @@
       "Doctor Recio"
      ],
      "line": "“Would it be possible, carver,” said Sancho, “now that Doctor Pedro Recio is not here, to let me eat something solid and substantial, if it were even a piece of bread and an onion?”",
-     "from": 109,
-     "from_label": "Chapter 109"
+     "from": 99,
+     "from_label": "Volume II, Chapter XLVII"
     },
     {
      "name": "Doctor Pedro Recio de Aguero",
      "also": [],
      "line": "He replied, “My name, señor governor, is Doctor Pedro Recio de Aguero I am a native of a place called Tirteafuera which lies between Caracuel and Almodóvar del Campo, on the right-hand side, and I have the degree of doctor from the…",
-     "from": 109,
-     "from_label": "Chapter 109"
+     "from": 99,
+     "from_label": "Volume II, Chapter XLVII"
     },
     {
      "name": "Doctor Pedro Recio de Malaguero",
      "also": [],
      "line": "To which Sancho, glowing all over with rage, returned, “Then let Doctor Pedro Recio de Malaguero, native of Tirteafuera, a place that’s on the right-hand side as we go from Caracuel to Almodóvar del Campo, graduate of Osuna, get out of my…",
-     "from": 109,
-     "from_label": "Chapter 109"
+     "from": 99,
+     "from_label": "Volume II, Chapter XLVII"
     }
    ]
   },
   {
-   "chapter": 110,
-   "label": "Chapter 110",
+   "chapter": 100,
+   "label": "Volume II, Chapter XLVIII",
    "people": [
     {
      "name": "Señora Rodriguez",
      "also": [],
      "line": "“Well, Señora Rodriguez, Señora Trifaldi, and present company,” said Don Quixote, “I trust in Heaven that it will look with kindly eyes upon your troubles, for Sancho will do as I bid him.",
-     "from": 102,
-     "from_label": "Chapter 102"
+     "from": 92,
+     "from_label": "Volume II, Chapter XL"
     }
    ]
   },
   {
-   "chapter": 111,
-   "label": "Chapter 111",
+   "chapter": 101,
+   "label": "Volume II, Chapter XLIX",
    "people": [
     {
      "name": "Sanchica",
      "also": [],
      "line": "No, stay as you are, growing neither greater nor less, like a tapestry figure—Let us say no more about it, for Sanchica shall be a countess, say what you will.”",
-     "from": 67,
-     "from_label": "Chapter 67"
+     "from": 57,
+     "from_label": "Volume II, Chapter V"
     },
     {
      "name": "Llana",
      "also": [],
      "line": "“I am confused just now, sirs,” said the damsel, “and I don’t know what I am saying; but the truth is that I am the daughter of Diego de la Llana, whom you must all know.”",
-     "from": 111,
-     "from_label": "Chapter 111"
+     "from": 101,
+     "from_label": "Volume II, Chapter XLIX"
     },
     {
      "name": "Hippocrates",
      "also": [],
      "line": "“Because,” replied the doctor, “our master Hippocrates, the polestar and beacon of medicine, says in one of his aphorisms omnis saturatio mala, perdicis autem pessima , which means ‘all repletion is bad, but that of partridge is the worst…",
-     "from": 109,
-     "from_label": "Chapter 109"
+     "from": 99,
+     "from_label": "Volume II, Chapter XLVII"
     },
     {
      "name": "Doctor Pedro Recio Tirteafuera",
      "also": [],
      "line": "…all except myself, for in my case I give her nothing to eat, thanks to Señor Doctor Pedro Recio Tirteafuera here, who would have me die of hunger, and declares that death to be life; and the same sort of life may God give him and all…",
-     "from": 111,
-     "from_label": "Chapter 111"
+     "from": 101,
+     "from_label": "Volume II, Chapter XLIX"
     },
     {
      "name": "Doctor Pedro Recio Agilers",
      "also": [],
      "line": "At last Doctor Pedro Recio Agilers of Tirteafuera promised to let him have supper that night though it might be in contravention of all the aphorisms of Hippocrates.",
-     "from": 111,
-     "from_label": "Chapter 111"
+     "from": 101,
+     "from_label": "Volume II, Chapter XLIX"
     }
    ]
   },
   {
-   "chapter": 112,
-   "label": "Chapter 112",
+   "chapter": 102,
+   "label": "Volume II, Chapter L",
    "people": [
     {
      "name": "Señora Teresa",
      "also": [],
      "line": "…thankful to heaven that I have not made a mistake in choosing him for that same government; for I would have Señora Teresa know that a good governor is hard to find in this world and may God make me as good as Sancho’s way of governing.",
-     "from": 112,
-     "from_label": "Chapter 112"
+     "from": 102,
+     "from_label": "Volume II, Chapter L"
     }
    ]
   },
   {
-   "chapter": 113,
-   "label": "Chapter 113",
+   "chapter": 103,
+   "label": "Volume II, Chapter LI",
    "people": [
     {
      "name": "Lycurgus",
      "also": [],
      "line": "“That is true,” said the majordomo; “and I maintain that Lycurgus himself, who gave laws to the Lacedemonians, could not have pronounced a better decision than the great Panza has given; let the morning’s audience close with this, and I…",
-     "from": 113,
-     "from_label": "Chapter 113"
+     "from": 103,
+     "from_label": "Volume II, Chapter LI"
     }
    ]
   },
   {
-   "chapter": 114,
-   "label": "Chapter 114",
+   "chapter": 104,
+   "label": "Volume II, Chapter LII",
    "people": [
     {
      "name": "Barataria",
      "also": [],
-     "line": "…it is more likely that, with his plans, and projects, and hopefulness, the volume would have remained unfinished till his death, and that we should have never made the acquaintance of the Duke and Duchess, or gone with Sancho to Barataria.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "line": "They informed him that it was called the island of Barataria, either because the name of the village was Baratario, or because of the joke by way of which the government had been conferred upon him.",
+     "from": 97,
+     "from_label": "Volume II, Chapter XLV"
     },
     {
      "name": "Duchess So-and-so",
      "also": [],
      "line": "One bore by way of address, Letter for my lady the Duchess So-and-so, of I don’t know where; and the other To my husband Sancho Panza, governor of the island of Barataria, whom God prosper longer than me .",
-     "from": 114,
-     "from_label": "Chapter 114"
+     "from": 104,
+     "from_label": "Volume II, Chapter LII"
     }
    ]
   },
   {
-   "chapter": 116,
-   "label": "Chapter 116",
+   "chapter": 106,
+   "label": "Volume II, Chapter LIV",
    "people": [
     {
      "name": "Ricote",
      "also": [],
      "line": "…steadily without speaking he was still unable to recognise him; but the pilgrim perceiving his perplexity cried, “What! and is it possible, Sancho Panza, that thou dost not know thy neighbour Ricote, the Morisco shopkeeper of thy village?”",
-     "from": 116,
-     "from_label": "Chapter 116"
+     "from": 106,
+     "from_label": "Volume II, Chapter LIV"
     }
    ]
   },
   {
-   "chapter": 118,
-   "label": "Chapter 118",
+   "chapter": 108,
+   "label": "Volume II, Chapter LVI",
    "people": [
     {
      "name": "Tosilos",
      "also": [],
      "line": "…and as the young man was in Flanders, whither he had fled to escape having Doña Rodriguez for a mother-in-law, they arranged to substitute for him a Gascon lacquey, named Tosilos, first of all carefully instructing him in all he had to do.",
-     "from": 116,
-     "from_label": "Chapter 116"
+     "from": 106,
+     "from_label": "Volume II, Chapter LIV"
     }
    ]
   },
   {
-   "chapter": 121,
-   "label": "Chapter 121",
+   "chapter": 111,
+   "label": "Volume II, Chapter LIX",
    "people": [
     {
      "name": "Don Juan",
      "also": [],
      "line": "While at supper Don Juan asked Don Quixote what news he had of the lady Dulcinea del Toboso, was she married, had she been brought to bed, or was she with child, or did she in maidenhood, still preserving her modesty and delicacy, cherish…",
-     "from": 121,
-     "from_label": "Chapter 121"
+     "from": 111,
+     "from_label": "Volume II, Chapter LIX"
     },
     {
      "name": "Don Jeronimo",
      "also": [],
      "line": "“From your talk, friend,” said Don Jeronimo, “no doubt you are Sancho Panza, Señor Don Quixote’s squire.”",
-     "from": 121,
-     "from_label": "Chapter 121"
+     "from": 111,
+     "from_label": "Volume II, Chapter LIX"
     }
    ]
   },
   {
-   "chapter": 122,
-   "label": "Chapter 122",
+   "chapter": 112,
+   "label": "Volume II, Chapter LX",
    "people": [
     {
      "name": "Roque Guinart",
@@ -2011,147 +1762,160 @@
       "Roque"
      ],
      "line": "…oath on it,” said Andres, “your worship will be well advised to obey the command of that good knight—may he live a thousand years—for, as he is a valiant and just judge, by Roque, if you do not pay me, he will come back and do as he said.”",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 4,
+     "from_label": "Part I, Chapter IV"
     },
     {
      "name": "Don Vicente",
      "also": [],
      "line": "…to restore to Sancho everything they had stripped Dapple of, he directed them to return to the place where they had been quartered during the night, and then set off with Claudia at full speed in search of the wounded or slain Don Vicente.",
-     "from": 122,
-     "from_label": "Chapter 122"
+     "from": 112,
+     "from_label": "Volume II, Chapter LX"
     },
     {
      "name": "Claudia",
      "also": [],
      "line": "Roque, who was paying more attention to the fair Claudia’s adventure than to the words of master or man, did not hear them; and ordering his squires to restore to Sancho everything they had stripped Dapple of, he directed them to return to…",
-     "from": 122,
-     "from_label": "Chapter 122"
+     "from": 112,
+     "from_label": "Volume II, Chapter LX"
     }
    ]
   },
   {
-   "chapter": 123,
-   "label": "Chapter 123",
+   "chapter": 113,
+   "label": "Volume II, Chapter LXI",
    "people": [
     {
      "name": "Aurora",
      "also": [],
-     "line": "I scorned all empire, and that monarchy The rosy east held out did I resign For one glance of Claridiana’s eye, The bright Aurora for whose love I pine.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "line": "Aurora made her appearance bringing gladness to the earth but sadness to Sancho Panza, for he found that his Dapple was missing, and seeing himself bereft of him he began the saddest and most doleful lament in the world, so loud that Don…",
+     "from": 23,
+     "from_label": "Part I, Chapter XXIII"
     }
    ]
   },
   {
-   "chapter": 124,
-   "label": "Chapter 124",
+   "chapter": 114,
+   "label": "Volume II, Chapter LXII",
    "people": [
     {
      "name": "Don Antonio",
      "also": [],
      "line": "Some of Don Antonio’s friends dined with him that day, and all showed honour to Don Quixote and treated him as a knight-errant, and he becoming puffed up and exalted in consequence could not contain himself for satisfaction.",
-     "from": 124,
-     "from_label": "Chapter 124"
+     "from": 114,
+     "from_label": "Volume II, Chapter LXII"
     },
     {
      "name": "Castilian",
      "also": [],
-     "line": "Sancho’s curt comments can never fall flat, but they lose half their flavour when transferred from their native Castilian into any other medium.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "line": "“Nor would it be well that you should understand him,” said the curate, “and on that score we might have excused the Captain if he had not brought him into Spain and turned him into Castilian.",
+     "from": 6,
+     "from_label": "Part I, Chapter VI"
     },
     {
      "name": "Doctor Cristóbal de Figueroa",
      "also": [],
      "line": "This estimate does not include two famous translators, Doctor Cristóbal de Figueroa, in his Pastor Fido , and Don Juan de Jáuregui, in his Aminta , wherein by their felicity they leave it in doubt which is the translation and which the…",
-     "from": 124,
-     "from_label": "Chapter 124"
+     "from": 114,
+     "from_label": "Volume II, Chapter LXII"
     }
    ]
   },
   {
-   "chapter": 125,
-   "label": "Chapter 125",
+   "chapter": 115,
+   "label": "Volume II, Chapter LXIII",
    "people": [
     {
      "name": "Ana Felix",
      "also": [],
      "line": "…speaking he threw himself at her feet, and embracing them said in a voice broken by sobs and sighs, “O Ana Felix, my unhappy daughter, I am thy father Ricote, come back to look for thee, unable to live without thee, my soul that thou art!”",
-     "from": 125,
-     "from_label": "Chapter 125"
+     "from": 115,
+     "from_label": "Volume II, Chapter LXIII"
     }
    ]
   },
   {
-   "chapter": 126,
-   "label": "Chapter 126",
+   "chapter": 116,
+   "label": "Volume II, Chapter LXIV",
    "people": [
     {
      "name": "White Moon",
      "also": [],
      "line": "The Knight of the White Moon had been seen from the city, and it was told the viceroy how he was in conversation with Don Quixote.",
-     "from": 126,
-     "from_label": "Chapter 126"
+     "from": 116,
+     "from_label": "Volume II, Chapter LXIV"
     }
    ]
   },
   {
-   "chapter": 131,
-   "label": "Chapter 131",
+   "chapter": 121,
+   "label": "Volume II, Chapter LXIX",
    "people": [
     {
      "name": "Rhadamanthus",
      "also": [],
      "line": "Do thou, therefore, O Rhadamanthus, who sittest in judgment with me in the murky caverns of Dis, as thou knowest all that the inscrutable fates have decreed touching the resuscitation of this damsel, announce and declare it at once, that…",
-     "from": 131,
-     "from_label": "Chapter 131"
+     "from": 121,
+     "from_label": "Volume II, Chapter LXIX"
     }
    ]
   },
   {
-   "chapter": 133,
-   "label": "Chapter 133",
+   "chapter": 122,
+   "label": "Volume II, Chapter LXX",
+   "people": [
+    {
+     "name": "Aragonese",
+     "also": [],
+     "line": "…leaving Don Juan and Don Jeronimo amazed to see the medley he made of his good sense and his craziness; and they felt thoroughly convinced that these, and not those their Aragonese author described, were the genuine Don Quixote and Sancho.",
+     "from": 111,
+     "from_label": "Volume II, Chapter LIX"
+    }
+   ]
+  },
+  {
+   "chapter": 123,
+   "label": "Volume II, Chapter LXXI",
    "people": [
     {
      "name": "Úbeda",
      "also": [],
      "line": "…their name and title from the place where they were born and call themselves Pedro of Alcalá, Juan of Úbeda, and Diego of Valladolid; and it may be that over there in Guinea queens have the same way of taking the names of their kingdoms.”",
-     "from": 37,
-     "from_label": "Chapter 37"
+     "from": 29,
+     "from_label": "Part I, Chapter XXIX"
     }
    ]
   },
   {
-   "chapter": 134,
-   "label": "Chapter 134",
+   "chapter": 124,
+   "label": "Volume II, Chapter LXXII",
    "people": [
     {
      "name": "Don Álvaro",
      "also": [],
      "line": "“By God I believe it,” said Don Álvaro; “for you have uttered more drolleries, my friend, in the few words you have spoken than the other Sancho Panza in all I ever heard from him, and they were not a few.",
-     "from": 134,
-     "from_label": "Chapter 134"
+     "from": 124,
+     "from_label": "Volume II, Chapter LXXII"
     },
     {
      "name": "Don Álvaro Tarfe",
      "also": [],
      "line": "When he heard this Don Quixote said to Sancho, “Look here, Sancho; on turning over the leaves of that book of the Second Part of my history I think I came casually upon this name of Don Álvaro Tarfe.”",
-     "from": 134,
-     "from_label": "Chapter 134"
+     "from": 124,
+     "from_label": "Volume II, Chapter LXXII"
     }
    ]
   },
   {
-   "chapter": 136,
-   "label": "Chapter 136",
+   "chapter": 126,
+   "label": "Volume II, Chapter LXXIV",
    "people": [
     {
      "name": "Master Notary",
      "also": [],
      "line": "I was mad, now I am in my senses; I was Don Quixote of La Mancha, I am now, as I said, Alonso Quixano the Good; and may my repentance and sincerity restore me to the esteem you used to have for me; and now let Master Notary proceed.",
-     "from": 136,
-     "from_label": "Chapter 136"
+     "from": 126,
+     "from_label": "Volume II, Chapter LXXIV"
     }
    ]
   }

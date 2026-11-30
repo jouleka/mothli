@@ -1,6 +1,6 @@
 {
  "slug": "the-three-musketeers",
- "rank": 137,
+ "rank": 133,
  "built": "2026-11-30",
  "pg": 1257,
  "title": "The Three Musketeers",
@@ -13,7 +13,7 @@
  ],
  "minutes": 926,
  "short": "The Three Musketeers",
- "chapters": 68,
+ "chapters": 67,
  "cover": true,
  "authors": [
   {
@@ -50,14 +50,14 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter I",
    "people": [
     {
      "name": "Milady",
      "also": [],
      "line": "“It is not necessary for Milady* to be seen by this fellow,” continued the stranger.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "de Tréville",
@@ -66,35 +66,35 @@
      ],
      "line": "…at court, and have only taken part in religious wars as a volunteer; I speak of Monsieur de Tréville, who was formerly my neighbor, and who had the honor to be, as a child, the play-fellow of our king, Louis XIII., whom God preserve!",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Gascon",
      "also": [],
      "line": "You ought to be brave for two reasons: the first is that you are a Gascon, and the second is that you are my son.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mme. D’Artagnan",
      "also": [],
      "line": "…that M. d’Artagnan did not love his son, who was his only offspring, but M. d’Artagnan was a man, and he would have considered it unworthy of a man to give way to his feelings; whereas Mme. D’Artagnan was a woman, and still more, a mother.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Master Joker",
      "also": [],
      "line": "He drew his sword entirely from the scabbard, and followed him, crying, “Turn, turn, Master Joker, lest I strike you behind!”",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Father Joseph",
      "also": [],
      "line": "There was, to be sure, Father Joseph, but his name was never pronounced but with a subdued voice, such was the terror inspired by his Gray Eminence, as the cardinal’s familiar was called.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
@@ -155,7 +155,7 @@
      "also": [],
      "line": "…the gentleman made one of his most knowing and profound remarks respecting the Béarnese pony, his two auditors laughed even louder than before, and he himself, though contrary to his custom, allowed a pale smile (if I may be allowed to…",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
@@ -275,7 +275,7 @@
      "also": [],
      "line": "…conviction, he pulled his cap down over his eyes, and endeavoring to copy some of the court airs he had picked up in Gascony among young traveling nobles, he advanced with one hand on the hilt of his sword and the other resting on his hip.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Monsieur Dessessart",
@@ -453,7 +453,7 @@
      "also": [],
      "line": "Upon which M. d’Artagnan the elder girded his own sword round his son, kissed him tenderly on both cheeks, and gave him his benediction.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Monsieur Commissary",
@@ -1054,7 +1054,7 @@
      "also": [],
      "line": "…n the first Monday of the month of April, 1625, the market town of Meung, in which the author of Romance of the Rose was born, appeared to be in as perfect a state of revolution as if the Huguenots had just made a second La Rochelle of it.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
@@ -1129,7 +1129,7 @@
      "also": [],
      "line": "…n the first Monday of the month of April, 1625, the market town of Meung, in which the author of Romance of the Rose was born, appeared to be in as perfect a state of revolution as if the Huguenots had just made a second La Rochelle of it.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
@@ -1260,8 +1260,8 @@
    ]
   },
   {
-   "chapter": 68,
-   "label": "Chapter 68",
+   "chapter": 67,
+   "label": "Chapter LXVII",
    "people": [
     {
      "name": "Chevreuse",

@@ -1,6 +1,6 @@
 {
  "slug": "helen-vardons-confession",
- "rank": 221,
+ "rank": 213,
  "built": "2026-11-30",
  "pg": 76728,
  "title": "Helen Vardon's Confession",
@@ -11,7 +11,7 @@
  ],
  "minutes": 519,
  "short": "Helen Vardon's Confession",
- "chapters": 31,
+ "chapters": 28,
  "cover": true,
  "authors": [
   {
@@ -38,147 +38,134 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
-   "people": [
-    {
-     "name": "Father Time",
-     "also": [],
-     "line": "At least, that is what I understand from those who know, for I must still speak on the subject from hearsay, having received from Father Time but the very faintest and most delicate hint on the subject.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
    "label": "Chapter I",
    "people": [
     {
      "name": "Mr. Otway",
      "also": [],
      "line": "“And,” said Mr. Otway, “the maximum punishment of that misdemeanour is seven years’ penal servitude.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Queen Anne",
      "also": [],
      "line": "The book was Lecky’s “History of England in the Eighteenth Century,” and the period on which I was engaged was that of Queen Anne.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 3,
+   "chapter": 2,
    "label": "Chapter II",
    "people": [
     {
      "name": "Mr. Vardon",
      "also": [],
      "line": "“If you please, Miss Helen, shall I take Mr. Vardon’s tea to the study, or is he going to have it with you?”",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Jessie",
      "also": [],
      "line": "As our maid, Jessie, laid the tea-tray on a vacant corner of the work-bench, I examined our latest joint-production, a bronze coal-scuttle, the design of which was based on a Roman helmet that I had seen in the British Museum.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Dr. Sharpe",
      "also": [],
      "line": "“Remember what Dr. Sharpe said.”",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Jim",
      "also": [],
      "line": "“Or even a silversmith,” he continued, “if I could have my mate, Jim, to do the art with a capital A while I did the work with a capital W.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Miss Helen",
      "also": [],
      "line": "“If you please, Miss Helen, shall I take Mr. Vardon’s tea to the study, or is he going to have it with you?”",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Mr. Pater",
      "also": [],
      "line": "“You are a very frivolous old person, Mr. Pater,” said I.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 4,
+   "chapter": 3,
    "label": "Chapter III",
    "people": [
     {
      "name": "Miss Vardon",
      "also": [],
      "line": "“This is quite an unexpected pleasure, Miss Vardon,” said he.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 5,
+   "chapter": 4,
    "label": "Chapter IV",
    "people": [
     {
      "name": "Mr. Davenant",
      "also": [],
      "line": "That little episode—tame enough in all conscience—had occurred two years ago, when a Mr. Davenant had come from Oxford with a small party of fellow-undergraduates, to spend a more or less studious vacation in our neighbourhood.",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 7,
+   "chapter": 6,
    "label": "Chapter VI",
    "people": [
     {
      "name": "Helen",
      "also": [],
      "line": "“Do you suppose that Helen is a fool?”",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Mrs. Gregg",
      "also": [],
      "line": "And we shall find my housekeeper, Mrs. Gregg, inside.",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
      "name": "Dr. Bury",
      "also": [],
      "line": "The two men raised my poor father, and, while I supported his head, they carried him to the drawing-room and laid him on the sofa, when Dr. Bury, having taken an embroidered cover from a table and spread it over him, drew down the blinds.",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     }
    ]
   },
   {
-   "chapter": 9,
+   "chapter": 8,
    "label": "Chapter VIII",
    "people": [
     {
      "name": "Mrs. Otway",
      "also": [],
      "line": "“I am very glad to hear that you are married, Miss Vardon—or rather, I should say, Mrs. Otway—to a man of such very substantial means, if I am rightly informed.”",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
@@ -187,127 +174,127 @@
       "Mrs. Lewis Otway"
      ],
      "line": "“I am, dear Miss Vardon, “Your obedient servant, “ Lewis Otway .",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Mr. Jackson",
      "also": [],
      "line": "After lunch, I telephoned to the office, asking Mr. Jackson, my father’s managing clerk, to come and see me; and while I was waiting for him, I took down from the study shelves a treatise of the Law of Husband and Wife, and turned over…",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 10,
+   "chapter": 9,
    "label": "Chapter IX",
    "people": [
     {
      "name": "Dr. Thorndyke",
      "also": [],
      "line": "He was a Dr. Thorndyke, an old, though not very intimate, friend of my father’s, a famous criminal lawyer and a great authority on medical jurisprudence.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     }
    ]
   },
   {
-   "chapter": 11,
+   "chapter": 10,
    "label": "Chapter X",
    "people": [
     {
      "name": "Miss Polton",
      "also": [],
      "line": "It is conducted by a Miss Polton, who is the sister of my laboratory assistant—a most expert and talented mechanician.",
-     "from": 11,
+     "from": 10,
      "from_label": "Chapter X"
     }
    ]
   },
   {
-   "chapter": 12,
+   "chapter": 11,
    "label": "Chapter XI",
    "people": [
     {
      "name": "Lilith",
      "also": [],
      "line": "“I think, Lilith, dear, that Mrs. Otway’s griefs are too new and too real——”",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Miss Finch",
      "also": [],
      "line": "Miss Finch, too, who sat by me, was quiet and a little shy, speaking rarely but silently plying me with food.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Miss Blake",
      "also": [],
      "line": "Miss Blake, on the other hand, had a restless manner, and, though she spoke little at first, was undisguisedly interested in me, for whenever I looked at her I caught her wide-open, blue eyes fixed on me with an intensity that was almost…",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Miss Barnard",
      "also": [],
      "line": "And now, as I caught her intense gaze again and again, I had the feeling that she was wanting to say something to me; and the more so since I thought I detected a certain expectancy in the expression of her neighbour, Miss Barnard.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Miss Barton",
      "also": [],
      "line": "That jug and basin are hardly worthy of Miss Barton’s masterpiece.”",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     }
    ]
   },
   {
-   "chapter": 13,
+   "chapter": 12,
    "label": "Chapter XII",
    "people": [
     {
      "name": "Mr. Campbell",
      "also": [],
      "line": "Mr. Campbell deals in pictures and works of ancient and modern art, jewellery, goldsmith’s work, etc.; and, as he is personally known to me, I have taken the liberty of writing to him to the effect that you may possibly call on him, and…",
-     "from": 13,
+     "from": 12,
      "from_label": "Chapter XII"
     }
    ]
   },
   {
-   "chapter": 14,
+   "chapter": 13,
    "label": "Chapter XIII",
    "people": [
     {
      "name": "Sibyl",
      "also": [],
      "line": "“We have been wondering,” said the former, “what had become of our Sibyl” (she had bestowed this title on me, presumably, by reason of my peculiarly “psychic” cast of countenance).",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "Titmouse",
      "also": [],
      "line": "“As for the poor Titmouse” (this was Miss Finch’s pet name), “she has been wandering about like a cat that has lost its kitten.”",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "Mrs. Campbell",
      "also": [],
      "line": "Mrs. Campbell—as I assumed her to be—raised her eyes and bestowed on me a quietly insolent stare, but made no remark.",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 15,
+   "chapter": 14,
    "label": "Chapter XIV",
    "people": [
     {
@@ -316,193 +303,193 @@
       "Hawkesley"
      ],
      "line": "“Now, Hawkesley,” said Mr. Davenant, “my guest wants to see what really high-class modern pottery is like.",
-     "from": 15,
+     "from": 14,
      "from_label": "Chapter XIV"
     },
     {
      "name": "Miss Tallboy-Smith",
      "also": [],
      "line": "We returned to the glass case, of which Miss Tallboy-Smith opened a door and lifted from its shelf a dainty porcelain teacup.",
-     "from": 15,
+     "from": 14,
      "from_label": "Chapter XIV"
     },
     {
      "name": "Major Dewham-Brown",
      "also": [],
      "line": "“Here comes Major Dewham-Brown.",
-     "from": 15,
+     "from": 14,
      "from_label": "Chapter XIV"
     },
     {
      "name": "Mr. Udimore-Jones",
      "also": [],
      "line": "Mr. Davenant asked, as we looked into the glass case, in which a collection of very brown and cracked specimens were exhibited by a Mr. Udimore-Jones.",
-     "from": 15,
+     "from": 14,
      "from_label": "Chapter XIV"
     }
    ]
   },
   {
-   "chapter": 16,
+   "chapter": 15,
    "label": "Chapter XV",
    "people": [
     {
      "name": "Mr. Quecks",
      "also": [],
      "line": "I have a friend—a Mr. Quecks—who has given me some most remarkable demonstrations, and I have no doubt that he would be very pleased for you to accompany me to one of them.”",
-     "from": 16,
+     "from": 15,
      "from_label": "Chapter XV"
     }
    ]
   },
   {
-   "chapter": 17,
+   "chapter": 16,
    "label": "Chapter XVI",
    "people": [
     {
      "name": "Mr. Polton",
      "also": [],
      "line": "I plied it modestly, and was immediately confronted by Mr. Polton, whose countenance, at the sight of me, became covered with a network of benevolent and amicable wrinkles.",
-     "from": 17,
+     "from": 16,
      "from_label": "Chapter XVI"
     },
     {
      "name": "Mr. Goldstein",
      "also": [],
      "line": "Had Peggy, like Mr. Hawkesley, been attracted by Mr. Goldstein’s wares?",
-     "from": 17,
+     "from": 16,
      "from_label": "Chapter XVI"
     }
    ]
   },
   {
-   "chapter": 18,
+   "chapter": 17,
    "label": "Chapter XVII",
    "people": [
     {
      "name": "Mr. Taplow",
      "also": [],
      "line": "Mr. Taplow opened a door for us, and having signified a disposition to accede to the request, departed stealthily.",
-     "from": 18,
+     "from": 17,
      "from_label": "Chapter XVII"
     }
    ]
   },
   {
-   "chapter": 19,
+   "chapter": 18,
    "label": "Chapter XVIII",
    "people": [
     {
      "name": "Jasper",
      "also": [],
      "line": "…long time in a girl’s life; but still Mr. Davenant—his name, by the way, was Jasper, a pleasant-sounding name I had thought it—remained the one figure that had separated itself from the nebulous mass of humanity that had peopled my…",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 20,
+   "chapter": 19,
    "label": "Chapter XIX",
    "people": [
     {
      "name": "Miss Morgan",
      "also": [],
      "line": "The percipient, Miss Morgan, being seated, blindfolded, in the middle of the room, a pack of playing cards and another pack of cards, each of which bore a single capital letter, were produced.",
-     "from": 20,
+     "from": 19,
      "from_label": "Chapter XIX"
     }
    ]
   },
   {
-   "chapter": 21,
+   "chapter": 20,
    "label": "Chapter XX",
    "people": [
     {
      "name": "Mr. Weeble",
      "also": [],
      "line": "The young man, whom I assumed to be Mr. Weeble, inspected me critically, and then replied:",
-     "from": 21,
+     "from": 20,
      "from_label": "Chapter XX"
     },
     {
      "name": "Mr. Duskin",
      "also": [],
      "line": "Weeble could be one and the Inn porter, Mr. Duskin, the other.",
-     "from": 21,
+     "from": 20,
      "from_label": "Chapter XX"
     },
     {
      "name": "Mrs. Grundy",
      "also": [],
      "line": "“I shall write to you every day,” I said, as I drew on my gloves, “and you must promise that, if there is anything that I can do for you, you will let me know and never mind about Mrs. Grundy.",
-     "from": 21,
+     "from": 20,
      "from_label": "Chapter XX"
     }
    ]
   },
   {
-   "chapter": 24,
+   "chapter": 23,
    "label": "Chapter XXIII",
    "people": [
     {
      "name": "Mr. Hyams",
      "also": [],
      "line": "Mr. Hyams looked at me with undisguised incredulity.",
-     "from": 24,
+     "from": 23,
      "from_label": "Chapter XXIII"
     },
     {
      "name": "Mr. Isaacs",
      "also": [],
      "line": "“What is the nature and value of this property?” asked Mr. Isaacs.",
-     "from": 24,
+     "from": 23,
      "from_label": "Chapter XXIII"
     },
     {
      "name": "Mr. Smallwood",
      "also": [],
      "line": "I stood at the door with my hand on the bell, listening for Mr. Smallwood’s steps on the stair, and so might have remained until he arrived; but suddenly the door opened and Mrs. Gregg confronted me.",
-     "from": 24,
+     "from": 23,
      "from_label": "Chapter XXIII"
     }
    ]
   },
   {
-   "chapter": 25,
+   "chapter": 24,
    "label": "Chapter XXIV",
    "people": [
     {
      "name": "Somebody",
      "also": [],
      "line": "“The undersigned is writing to put you on your guard because Somebody knows something about how Mr. Vardon came by his death, and that somebody is not a friend, so you had better keep a sharp look out for your enemy and see what they mean…",
-     "from": 13,
+     "from": 12,
      "from_label": "Chapter XII"
     }
    ]
   },
   {
-   "chapter": 26,
+   "chapter": 25,
    "label": "Chapter XXV",
    "people": [
     {
      "name": "Mr. Cawley",
      "also": [],
      "line": "But I had just received instructions from the Home Office to look into the case and give evidence at the adjourned inquest; so I referred your friend to Mr. Cawley, who is an excellent counsel and will be able to do all that is necessary.",
-     "from": 26,
+     "from": 25,
      "from_label": "Chapter XXV"
     },
     {
      "name": "Mr. William Weare",
      "also": [],
      "line": "…Weare murder, forgotten of the present generation, but immortalised in those rather brutal verses of Tom Hood’s: “ ‘They cut his throat from ear to ear, His brains they battered in; His name was Mr. William Weare, He lived in Lyon’s Inn.",
-     "from": 26,
+     "from": 25,
      "from_label": "Chapter XXV"
     }
    ]
   },
   {
-   "chapter": 27,
+   "chapter": 26,
    "label": "Chapter XXVI",
    "people": [
     {
@@ -511,54 +498,48 @@
       "Mr. Samuels"
      ],
      "line": "Judith married a David Samuels, who traded under the name of Campbell as a dealer in works of art, especially goldsmith’s work and jewellery; and Morris Goldstein started as a dealer in antiques, with a shop in Hand Court, and some…",
-     "from": 27,
+     "from": 26,
      "from_label": "Chapter XXVI"
     },
     {
      "name": "Dr. Shelburn",
      "also": [],
      "line": "We, also, have surveyed these chambers, but apparently our survey doesn’t count; and Dr. Shelburn, whose evidence you have heard, examined the body within a few hours of death.",
-     "from": 27,
+     "from": 26,
      "from_label": "Chapter XXVI"
     }
    ]
   },
   {
-   "chapter": 28,
+   "chapter": 27,
    "label": "Chapter XXVII",
    "people": [
     {
      "name": "Maidstone",
      "also": [],
      "line": "“I, Helen Vardon, of Stonebury, Maidstone, in the county of Kent, spinster, hereby promise to marry Lewis Otway, of the Beeches, Maidstone, in the county of Kent, attorney-at-law, within fourteen days from this present date, in…",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 29,
+   "chapter": 28,
    "label": "Chapter XXVIII",
    "people": [
     {
      "name": "Mr. Anstey",
      "also": [],
      "line": "These weights I had conveyed to the chambers, and I carried out the experiment in the presence of Mr. Anstey, K.C., and my assistant, Francis Polton.",
-     "from": 29,
+     "from": 28,
      "from_label": "Chapter XXVIII"
-    }
-   ]
-  },
-  {
-   "chapter": 31,
-   "label": "Chapter 31",
-   "people": [
+    },
     {
      "name": "Mr. Oway",
      "also": [],
      "line": "(“Yes,” he replied, after a brief pause, “it was Mr. Oway . to Otway .",
-     "from": 31,
-     "from_label": "Chapter 31"
+     "from": 28,
+     "from_label": "Chapter XXVIII"
     }
    ]
   }

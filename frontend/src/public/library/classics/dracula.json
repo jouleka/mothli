@@ -14,7 +14,7 @@
  ],
  "minutes": 593,
  "short": "Dracula",
- "chapters": 28,
+ "chapters": 27,
  "cover": true,
  "authors": [
   {
@@ -49,34 +49,34 @@
  ],
  "cast": [
   {
-   "chapter": 2,
-   "label": "Chapter D",
+   "chapter": 1,
+   "label": "Chapter I",
    "people": [
     {
      "name": "Slovaks",
      "also": [],
      "line": "The strangest figures we saw were the Slovaks, who were more barbarian than the rest, with their big cow-boy hats, great baggy dirty-white trousers, white linen shirts, and enormous heavy leather belts, nearly a foot wide, all studded over…",
-     "from": 2,
-     "from_label": "Chapter D"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Count Dracula",
      "also": [],
      "line": "When I asked him if he knew Count Dracula, and could tell me anything of his castle, both he and his wife crossed themselves, and, saying that they knew nothing at all, simply refused to speak further.",
-     "from": 2,
-     "from_label": "Chapter D"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Herr Englishman",
      "also": [],
      "line": "When I came close she bowed and said, “The Herr Englishman?",
-     "from": 2,
-     "from_label": "Chapter D"
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 3,
+   "chapter": 2,
    "label": "Chapter II",
    "people": [
     {
@@ -85,7 +85,7 @@
       "Mr. Hawkins"
      ],
      "line": "You come to me not alone as agent of my friend Peter Hawkins, of Exeter, to tell me all about my new estate in London.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
@@ -94,53 +94,53 @@
       "Mr. Harker"
      ],
      "line": "When I go there I shall be all alone, and my friend Harker Jonathan—nay, pardon me, I fall into my country’s habit of putting your patronymic first—my friend Jonathan Harker will not be by my side to correct and aid me.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 4,
+   "chapter": 3,
    "label": "Chapter III",
    "people": [
     {
      "name": "Hamlet",
      "also": [],
      "line": "It was by this time close on morning, and we went to bed. ( Mem. , this diary seems horribly like the beginning of the “Arabian Nights,” for everything has to break off at cockcrow—or like the ghost of Hamlet’s father.)",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Herr Leutner",
      "also": [],
      "line": "Billington, No. 7, The Crescent, Whitby, another to Herr Leutner, Varna; the third was to Coutts & Co., London, and the fourth to Herren Klopstock & Billreuth, bankers, Buda-Pesth.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 5,
+   "chapter": 4,
    "label": "Chapter IV",
    "people": [
     {
      "name": "Transylvania",
      "also": [],
      "line": "…that the district he named is in the extreme east of the country, just on the borders of three states, Transylvania, Moldavia and Bukovina, in the midst of the Carpathian mountains; one of the wildest and least known portions of Europe.",
-     "from": 2,
-     "from_label": "Chapter D"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Szgany",
      "also": [],
      "line": "A band of Szgany have come to the castle, and are encamped in the courtyard.",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 6,
+   "chapter": 5,
    "label": "Chapter V",
    "people": [
     {
@@ -149,22 +149,22 @@
       "Dr. John Seward"
      ],
      "line": "I told you of him, Dr. John Seward, the lunatic-asylum man, with the strong jaw and the good forehead.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Arthur",
      "also": [],
      "line": "That is slang again, but never mind; Arthur says that every day.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Mina",
      "also": [],
      "line": "I had for dinner, or rather supper, a chicken done up some way with red pepper, which was very good but thirsty. ( Mem. , get recipe for Mina.",
-     "from": 2,
-     "from_label": "Chapter D"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Mr. Morris",
@@ -172,7 +172,7 @@
       "Morris"
      ],
      "line": "No, I don’t, for there was Mr. Morris telling us his stories, and Arthur never told any, and yet—— My dear, I am somewhat previous.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
@@ -181,115 +181,115 @@
       "Miss Lucy Westenra"
      ],
      "line": "Letter from Miss Mina Murray to Miss Lucy Westenra.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Mr. Holmwood",
      "also": [],
      "line": "Mr. Holmwood introduced him to me, and he called here to see us, and often comes now.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Miss Mina Murray",
      "also": [],
      "line": "Letter from Miss Mina Murray to Miss Lucy Westenra.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "M. Renfield",
      "also": [],
      "line": "M. Renfield, ætat 59.—Sanguine temperament; great physical strength; morbidly excitable; periods of gloom, ending in some fixed idea which I cannot make out.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 7,
+   "chapter": 6,
    "label": "Chapter VI",
    "people": [
     {
      "name": "Lucy",
      "also": [],
      "line": "“My dearest Lucy,—",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Lord Godalming",
      "also": [],
      "line": "Arthur Holmwood, only son of Lord Godalming—is coming up here very shortly—as soon as he can leave town, for his father is not very well, and I think dear Lucy is counting the moments till he comes.",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
      "name": "Mr. Swales",
      "also": [],
      "line": "Really, Mr. Swales, I don’t see anything very funny in that!",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
      "name": "Geordie",
      "also": [],
      "line": "…isn’t that stean at any rate”—he hammered it with his stick as he spoke—“a pack of lies? and won’t it make Gabriel keckle when Geordie comes pantin’ up the grees with the tombstean balanced on his hump, and asks it to be took as evidence!”",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
      "name": "Sir Oracle",
      "also": [],
      "line": "He is evidently the Sir Oracle of them, and I should think must have been in his time a most dictatorial person.",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     }
    ]
   },
   {
-   "chapter": 8,
+   "chapter": 7,
    "label": "Chapter VII",
    "people": [
     {
      "name": "M. Caffyn",
      "also": [],
      "line": "M. Caffyn, of 33, East Elliot Place—who came immediately after me, declared, after making examination, that the man must have been dead for quite two days.",
-     "from": 8,
+     "from": 7,
      "from_label": "Chapter VII"
     }
    ]
   },
   {
-   "chapter": 9,
+   "chapter": 8,
    "label": "Chapter VIII",
    "people": [
     {
      "name": "Sister Agatha",
      "also": [],
      "line": "Letter, Sister Agatha, Hospital of St. Joseph and Ste.",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Sirs",
      "also": [],
      "line": "“We are, dear Sirs, “Faithfully yours, “ Samuel F.",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Miss Wilhelmina Murray",
      "also": [],
      "line": "Mary, Buda-Pesth, to Miss Wilhelmina Murray.",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 10,
+   "chapter": 9,
    "label": "Chapter IX",
    "people": [
     {
@@ -298,167 +298,167 @@
       "Professor Van Helsing"
      ],
      "line": "I am in doubt, and so have done the best thing I know of; I have written to my old friend and master, Professor Van Helsing, of Amsterdam, who knows as much about obscure diseases as any one in the world.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Art",
      "also": [],
      "line": "“My dear Art,—",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Amsterdam",
      "also": [],
      "line": "I am in doubt, and so have done the best thing I know of; I have written to my old friend and master, Professor Van Helsing, of Amsterdam, who knows as much about obscure diseases as any one in the world.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Miss Murray",
      "also": [],
      "line": "…a child she used to walk in her sleep, and that when in Whitby the habit came back, and that once she walked out in the night and went to East Cliff, where Miss Murray found her; but she assures me that of late the habit has not returned.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     }
    ]
   },
   {
-   "chapter": 11,
+   "chapter": 10,
    "label": "Chapter X",
    "people": [
     {
      "name": "Dame Nature",
      "also": [],
      "line": "It is something like the way Dame Nature gathers round a foreign body an envelope of some insensitive tissue which can protect from evil that which it would otherwise harm by contact.",
-     "from": 11,
+     "from": 10,
      "from_label": "Chapter X"
     }
    ]
   },
   {
-   "chapter": 12,
+   "chapter": 11,
    "label": "Chapter XI",
    "people": [
     {
      "name": "Mr. Bilder",
      "also": [],
      "line": "“Now, Mr. Bilder, we’ll consider that first half-sovereign worked off, and this brother of his is waiting to be claimed when you’ve told me what you think will happen.”",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Mrs. Tom",
      "also": [],
      "line": "“Don’t you mind him, sir!” broke in Mrs. Tom, with a cheery laugh. “’E’s got mindin’ the animiles so long that blest if he ain’t like a old wolf ’isself!",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     }
    ]
   },
   {
-   "chapter": 13,
+   "chapter": 12,
    "label": "Chapter XII",
    "people": [
     {
      "name": "Jack",
      "also": [],
      "line": "“When you come back, Jack, may I have two words with you all to ourselves?",
-     "from": 13,
+     "from": 12,
      "from_label": "Chapter XII"
     }
    ]
   },
   {
-   "chapter": 14,
+   "chapter": 13,
    "label": "Chapter XIII",
    "people": [
     {
      "name": "King Laugh",
      "also": [],
      "line": "Oh, friend John, it is a strange world, a sad world, a world full of miseries, and woes, and troubles; and yet when King Laugh come he make them all dance to the tune he play.",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "Mr. Marquand",
      "also": [],
      "line": "The forenoon was a dreary time, but at noon the solicitor came: Mr. Marquand, of Wholeman, Sons, Marquand & Lidderdale.",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "Sir John Paxton",
      "also": [],
      "line": "There were only ourselves and the servants there, one or two old friends of his from Exeter, his London agent, and a gentleman representing Sir John Paxton, the President of the Incorporated Law Society.",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 16,
+   "chapter": 15,
    "label": "Chapter XV",
    "people": [
     {
      "name": "Dr. Vincent",
      "also": [],
      "line": "Dr. Vincent, of the North Hospital, where the papers say the child is, is friend of mine, and I think of yours since you were in class at Amsterdam.",
-     "from": 16,
+     "from": 15,
      "from_label": "Chapter XV"
     }
    ]
   },
   {
-   "chapter": 18,
+   "chapter": 17,
    "label": "Chapter XVII",
    "people": [
     {
      "name": "Un-Dead",
      "also": [],
      "line": "In trance she died, and in trance she is Un-Dead, too.",
-     "from": 16,
+     "from": 15,
      "from_label": "Chapter XV"
     },
     {
      "name": "Mr. Billington",
      "also": [],
      "line": "This was all the information Mr. Billington could give me, so I went down to the port and saw the coastguards, the Customs officers and the harbour-master.",
-     "from": 18,
+     "from": 17,
      "from_label": "Chapter XVII"
     }
    ]
   },
   {
-   "chapter": 19,
+   "chapter": 18,
    "label": "Chapter XVIII",
    "people": [
     {
      "name": "Mr. Renfield",
      "also": [],
      "line": "I want to see your patient, Mr. Renfield.",
-     "from": 19,
+     "from": 18,
      "from_label": "Chapter XVIII"
     },
     {
      "name": "Arminius",
      "also": [],
      "line": "The Draculas were, says Arminius, a great and noble race, though now and again were scions who were held by their coevals to have had dealings with the Evil One.",
-     "from": 19,
+     "from": 18,
      "from_label": "Chapter XVIII"
     },
     {
      "name": "Dr. Hennessey",
      "also": [],
      "line": "Harker had not yet returned from his visit to the carriers’ men, of whom Dr. Hennessey had written to me.",
-     "from": 19,
+     "from": 18,
      "from_label": "Chapter XVIII"
     }
    ]
   },
   {
-   "chapter": 21,
+   "chapter": 20,
    "label": "Chapter XX",
    "people": [
     {
@@ -468,88 +468,88 @@
       "Mr. Smollet"
      ],
      "line": "I learned, however, from his wife, who seemed a decent, poor soul, that he was only the assistant to Smollet, who of the two mates was the responsible person.",
-     "from": 21,
+     "from": 20,
      "from_label": "Chapter XX"
     },
     {
      "name": "Mr. Bloxam",
      "also": [],
      "line": "A half-crown tip put the deputy’s knowledge at my disposal, and I learned that Mr. Bloxam, who had slept off the remains of his beer on the previous night at Corcoran’s, had left for his work at Poplar at five o’clock that morning.",
-     "from": 21,
+     "from": 20,
      "from_label": "Chapter XX"
     },
     {
      "name": "Mr. Archibald Winter-Suffield",
      "also": [],
      "line": "The original vendors are the executors of the late Mr. Archibald Winter-Suffield.",
-     "from": 21,
+     "from": 20,
      "from_label": "Chapter XX"
     }
    ]
   },
   {
-   "chapter": 23,
+   "chapter": 22,
    "label": "Chapter XXII",
    "people": [
     {
      "name": "Death",
      "also": [],
      "line": "I slept till just before the dawn, and when I woke threw myself on my knees, for I determined that if Death came he should find me ready.",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 26,
+   "chapter": 25,
    "label": "Chapter XXV",
    "people": [
     {
      "name": "Judge Moneybag",
      "also": [],
      "line": "Judge Moneybag will settle this case, I think!",
-     "from": 26,
+     "from": 25,
      "from_label": "Chapter XXV"
     },
     {
      "name": "M. Vice-Consul",
      "also": [],
      "line": "M. Vice-Consul, Varna.",
-     "from": 26,
+     "from": 25,
      "from_label": "Chapter XXV"
     },
     {
      "name": "M. Vice Consul",
      "also": [],
      "line": "M. Vice Consul, Varna.",
-     "from": 26,
+     "from": 25,
      "from_label": "Chapter XXV"
     }
    ]
   },
   {
-   "chapter": 27,
+   "chapter": 26,
    "label": "Chapter XXVI",
    "people": [
     {
      "name": "Deil",
      "also": [],
      "line": "It’s no canny to run frae London to the Black Sea wi’ a wind ahint ye, as though the Deil himself were blawin’ on yer sail for his ain purpose.",
-     "from": 27,
+     "from": 26,
      "from_label": "Chapter XXVI"
     },
     {
      "name": "Petrof Skinsky",
      "also": [],
      "line": "This he was to give in charge to a certain Petrof Skinsky, who dealt with the Slovaks who traded down the river to the port.",
-     "from": 27,
+     "from": 26,
      "from_label": "Chapter XXVI"
     },
     {
      "name": "Captain Donelson",
      "also": [],
      "line": "The Czarina Catherine made a phenomenally quick journey—so much so that Captain Donelson’s suspicions were aroused; but his superstition united with his canniness played the Count’s game for him, and he ran with his favouring wind through…",
-     "from": 27,
+     "from": 26,
      "from_label": "Chapter XXVI"
     }
    ]

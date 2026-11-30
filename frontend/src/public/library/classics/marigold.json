@@ -1,6 +1,6 @@
 {
  "slug": "marigold",
- "rank": 321,
+ "rank": 308,
  "built": "2026-11-30",
  "pg": 76409,
  "title": "Marigold : $b A Story",
@@ -11,7 +11,7 @@
  ],
  "minutes": 260,
  "short": "Marigold",
- "chapters": 38,
+ "chapters": 30,
  "cover": true,
  "authors": [
   {
@@ -35,283 +35,193 @@
  "cast": [
   {
    "chapter": 2,
-   "label": "Chapter 1",
+   "label": "Chapter II",
    "people": [
     {
      "name": "Mr Barringcourt",
      "also": [],
-     "line": "Mr Barringcourt :— One of Vestasian’s household .",
+     "line": "“Damn it!” said he, as when Mr Barringcourt’s disciple, “where have I seen those eyes before?”",
      "from": 2,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "label": "Chapter 2",
-   "people": [
-    {
-     "name": "Prince Plucritus",
-     "also": [],
-     "line": "No—at home the Prince Plucritus is a simple gentleman, with simple tastes and unchanged fashion.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     },
-    {
-     "name": "Monsieur Scientist",
-     "also": [],
-     "line": "Will you, or won’t you, Monsieur Scientist?",
-     "from": 3,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Mr Scientist",
-     "also": [],
-     "line": "Now, Mr Scientist, what shall it be?",
-     "from": 3,
-     "from_label": "Chapter 2"
-    }
-   ]
-  },
-  {
-   "chapter": 4,
-   "label": "Chapter 3",
-   "people": [
-    {
-     "name": "Professor Drummond",
-     "also": [],
-     "line": "The spirit that Professor Drummond, one of God’s latter-day disciples, has learned plays such a great part in the world’s sad history.",
-     "from": 4,
-     "from_label": "Chapter 3"
-    }
-   ]
-  },
-  {
-   "chapter": 5,
-   "label": "Chapter 4",
-   "people": [
-    {
-     "name": "Vestasian",
-     "also": [],
-     "line": "Oh, why did my brother—why did Vestasian play this trick on us, of all gods—he the most trusted in, the best beloved?”",
-     "from": 5,
-     "from_label": "Chapter 4"
-    },
-    {
-     "name": "Princess Vestné",
-     "also": [],
-     "line": "It is the Princess Vestné—bend your head—his wife.",
-     "from": 5,
-     "from_label": "Chapter 4"
-    }
-   ]
-  },
-  {
-   "chapter": 7,
-   "label": "Chapter II",
-   "people": [
     {
      "name": "Chaplain",
      "also": [],
      "line": "So she followed him down the many steps with frequent repetition, but he—being a great man—was eaten up with thought, and his Chaplain tried to rebuke her, but she paid no heed.",
-     "from": 7,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 8,
+   "chapter": 3,
    "label": "Chapter III",
    "people": [
     {
      "name": "Alice",
      "also": [],
-     "line": "Alice :— A lady’s maid who, amongst other things, had learnt the art of cooking .",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "line": "Alice raised her hands and eyes in pious opposition—quite unfeigned.",
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 9,
+   "chapter": 4,
    "label": "Chapter IV",
    "people": [
     {
      "name": "Marigold",
      "also": [],
-     "line": "Marigold :— Princess of Ellel (an estate in Lucifram).",
+     "line": "At last, when the august foot was placed on the carriage step, Marigold could stand his absent mind no longer—her tiny fingers clutched at the long sleeve of his gown.",
      "from": 2,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 10,
+   "chapter": 5,
    "label": "Chapter V",
    "people": [
     {
      "name": "High Priest",
      "also": [],
-     "line": "A High Priest is the very least I could put to it—it befits his office.",
-     "from": 5,
-     "from_label": "Chapter 4"
+     "line": "I’ve fallen in love with the great High Priest.",
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 12,
+   "chapter": 7,
    "label": "Chapter VII",
    "people": [
     {
      "name": "Armand",
      "also": [],
-     "line": "St Armand :— The voice of one crying in the Spirits’ Wilderness.",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "line": "It’s strange, but to-night I envy you that quiet walk through the streets, St Armand.",
+     "from": 7,
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
-   "chapter": 13,
+   "chapter": 8,
    "label": "Chapter VIII",
    "people": [
     {
      "name": "Dr Quack",
      "also": [],
      "line": "And Dr Quack, when I told him, said it shows I was born to be a soldier.",
-     "from": 13,
+     "from": 8,
      "from_label": "Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 14,
+   "chapter": 9,
    "label": "Chapter IX",
    "people": [
     {
      "name": "Father Confessor",
      "also": [],
      "line": "“Truly I am taking Mr Barringcourt’s place,” said he, “and turning Father Confessor to the great High Priest.",
-     "from": 14,
+     "from": 9,
      "from_label": "Chapter IX"
     }
    ]
   },
   {
-   "chapter": 15,
+   "chapter": 10,
    "label": "Chapter X",
    "people": [
     {
      "name": "Miss Rags",
      "also": [],
      "line": "“Miss Rags is young and healthy.",
-     "from": 15,
+     "from": 10,
      "from_label": "Chapter X"
     },
     {
      "name": "Tim",
      "also": [],
      "line": "“Jealous,” said Marigold to herself wisely; whilst Tim answered shyly, looking at her appealingly the while:",
-     "from": 15,
+     "from": 10,
      "from_label": "Chapter X"
     }
    ]
   },
   {
-   "chapter": 16,
+   "chapter": 11,
    "label": "Chapter XI",
    "people": [
     {
      "name": "Patches",
      "also": [],
      "line": "Now Patches, does your mother allow you a whole slice of plum-cake, or have you only to have half?”",
-     "from": 13,
+     "from": 8,
      "from_label": "Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 17,
+   "chapter": 12,
    "label": "Chapter XII",
    "people": [
     {
      "name": "Alphonso",
      "also": [],
      "line": "Thus adjured, Alphonso stood and looked at her—the hard, disappointed eyes into the enigmatical eyes of youth.",
-     "from": 7,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 22,
+   "chapter": 17,
    "label": "Chapter XVII",
    "people": [
     {
      "name": "Timothy",
      "also": [],
-     "line": "Timothy :— One, not by conversion of the godhead into flesh, but by taking of Childhood into God .",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "line": "“I’ll come for you some day, Timothy, all in good time.",
+     "from": 10,
+     "from_label": "Chapter X"
     }
    ]
   },
   {
-   "chapter": 32,
+   "chapter": 27,
    "label": "Chapter XXVII",
    "people": [
     {
      "name": "Wigg",
      "also": [],
      "line": "Shall I tell you why you got to imagining great things of the little Wigg boy?”",
-     "from": 27,
+     "from": 22,
      "from_label": "Chapter XXII"
     }
    ]
   },
   {
-   "chapter": 36,
-   "label": "Chapter 35",
+   "chapter": 30,
+   "label": "Chapter XXX",
    "people": [
     {
      "name": "Mr Turner",
-     "also": [],
+     "also": [
+      "Mr. Reginald Turner"
+     ],
      "line": "Mr Turner has here something to say, and says it well.",
-     "from": 36,
-     "from_label": "Chapter 35"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
-    {
-     "name": "Lady Sothern",
-     "also": [],
-     "line": "Lady Sothern is an artistically drawn character, full of life and force.",
-     "from": 36,
-     "from_label": "Chapter 35"
-    }
-   ]
-  },
-  {
-   "chapter": 37,
-   "label": "Chapter 36",
-   "people": [
-    {
-     "name": "Mr Thorne",
-     "also": [],
-     "line": "Mr Thorne is always reverent, and is touched with the dignity of the amazing scenes which he has invented....",
-     "from": 37,
-     "from_label": "Chapter 36"
-    }
-   ]
-  },
-  {
-   "chapter": 38,
-   "label": "Chapter 37",
-   "people": [
     {
      "name": "Mr. Ranger-Gull",
      "also": [],
      "line": "Standard. —“Mr. Ranger-Gull is very clever.",
-     "from": 38,
-     "from_label": "Chapter 37"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Dr. Butler",
@@ -319,8 +229,22 @@
       "Butler"
      ],
      "line": "By Dr. Butler .",
-     "from": 38,
-     "from_label": "Chapter 37"
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Lady Sothern",
+     "also": [],
+     "line": "Lady Sothern is an artistically drawn character, full of life and force.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mr Thorne",
+     "also": [],
+     "line": "Mr Thorne is always reverent, and is touched with the dignity of the amazing scenes which he has invented....",
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Mr. Edgar Saltus",
@@ -328,99 +252,78 @@
       "Mr. Saltus"
      ],
      "line": "The Queen. —“Mr. Edgar Saltus, the famous New York novelist, has never received his due in this country; Qua style there are few writers who are his equals; he is so well read, so witty, so absolutely free from verbiage.",
-     "from": 38,
-     "from_label": "Chapter 37"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Miss Bayliss",
      "also": [],
      "line": "The toils into which this deceit led him, and his ultimate confession, are extremely well told by Miss Bayliss, who has contrived a most ingenious tale with these somewhat slight materials.",
-     "from": 38,
-     "from_label": "Chapter 37"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Dickens",
      "also": [],
      "line": "Liverpool Daily Courier. —“Might have been penned by Dickens himself.”",
-     "from": 38,
-     "from_label": "Chapter 37"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Mr. Craven",
      "also": [],
      "line": "Those who care for the Yorkshire people will find much to interest and delight them, and all to whom simplicity, naturalness, and shrewdness of character appeal will find pleasure in Mr. Craven’s Idylls.",
-     "from": 38,
-     "from_label": "Chapter 37"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Mr. Scott",
      "also": [],
      "line": "Lloyds’ Weekly. —“Mr. Scott in this story has quite caught the vein of old-fashioned romance.",
-     "from": 38,
-     "from_label": "Chapter 37"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Mr. Incoul",
      "also": [],
      "line": "Mr. Incoul’s Misadventure.",
-     "from": 38,
-     "from_label": "Chapter 37"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Lord Lansdowne",
      "also": [],
      "line": "…as well as the individuals connected with this progress, from the great Lord Lansdowne and Lord Stanhope to Lady Hayter and the Savage Club—Journalism behind the scenes, as well as before the footlights—The unpublished history of…",
-     "from": 38,
-     "from_label": "Chapter 37"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Lord Stanhope",
      "also": [],
      "line": "…individuals connected with this progress, from the great Lord Lansdowne and Lord Stanhope to Lady Hayter and the Savage Club—Journalism behind the scenes, as well as before the footlights—The unpublished history of the great…",
-     "from": 38,
-     "from_label": "Chapter 37"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Lady Hayter",
      "also": [],
      "line": "…with this progress, from the great Lord Lansdowne and Lord Stanhope to Lady Hayter and the Savage Club—Journalism behind the scenes, as well as before the footlights—The unpublished history of the great newspapers, London and…",
-     "from": 38,
-     "from_label": "Chapter 37"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Lady Windermere",
      "also": [],
      "line": "‘The Pomps of Satan,’ his new work, is not a novel, but a volume of essays bursting with point, as clever as ‘Lady Windermere’s Fan.",
-     "from": 38,
-     "from_label": "Chapter 37"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Mr. Nott",
      "also": [],
      "line": "Lloyds. —“Mr. Nott has a fantastic and, now and again, a very weird imagination, which he expresses in excellent verse.",
-     "from": 38,
-     "from_label": "Chapter 37"
-    },
-    {
-     "name": "Mr. George Alexander",
-     "also": [],
-     "line": "The book is introduced by a preface by Mr. George Alexander.”",
-     "from": 38,
-     "from_label": "Chapter 37"
-    },
-    {
-     "name": "Lord Chamberlain",
-     "also": [],
-     "line": "This play was intended for production at a West End Theatre, but the performance could not be given, as the Lord Chamberlain twice refused his license, owing to the piece containing references to the “Ragging” cases.",
-     "from": 38,
-     "from_label": "Chapter 37"
-    },
-    {
-     "name": "Sir Henry Irving",
-     "also": [],
-     "line": "…old story at once thrilling and true, but it is different from the drama which Sir Henry Irving still keeps familiarly before the present generation, a question both of personal justice and of a point of law that renders the book as…",
-     "from": 38,
-     "from_label": "Chapter 37"
+     "from": 30,
+     "from_label": "Chapter XXX"
     }
    ]
   }

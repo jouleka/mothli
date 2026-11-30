@@ -1,6 +1,6 @@
 {
  "slug": "flatland",
- "rank": 288,
+ "rank": 276,
  "built": "2026-11-30",
  "pg": 201,
  "title": "Flatland: A Romance of Many Dimensions",
@@ -11,7 +11,7 @@
  ],
  "minutes": 152,
  "short": "Flatland",
- "chapters": 26,
+ "chapters": 2,
  "cover": true,
  "authors": [
   {
@@ -36,316 +36,224 @@
  ],
  "cast": [
   {
-   "chapter": 6,
-   "label": "Chapter 3",
-   "people": [
-    {
-     "name": "Nature",
-     "also": [],
-     "line": "Of the Nature of Flatland 2.",
-     "from": 1,
-     "from_label": "the opening pages"
-    },
-    {
-     "name": "Equilateral",
-     "also": [],
-     "line": "…taken from his proud yet sorrowing parents and adopted by some childless Equilateral, who is bound by oath never to permit the child henceforth to enter his former home or so much as to look upon his relations again, for fear lest…",
-     "from": 6,
-     "from_label": "Chapter 3"
-    }
-   ]
-  },
-  {
-   "chapter": 8,
-   "label": "Chapter 5",
+   "chapter": 1,
+   "label": "Part I",
    "people": [
     {
      "name": "Circle",
      "also": [],
      "line": "…comes closer to us we see his line becomes larger; if he leaves us it becomes smaller: but still he looks like a straight line; be he a Triangle, Square, Pentagon, Hexagon, Circle, what you will—a straight Line he looks and nothing else.",
-     "from": 4,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Part I"
     },
-    {
-     "name": "University",
-     "also": [],
-     "line": "Even a Master of Arts in our University of Wentbridge has been known to confuse a ten-sided with a twelve-sided Polygon; and there is hardly a Doctor of Science in or out of that famous University who could pretend to decide promptly and…",
-     "from": 8,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Mr. So-and-so",
-     "also": [],
-     "line": "\"Permit me to ask you to feel and be felt by my friend Mr. So-and-so\"—is still, among the more old-fashioned of our country gentlemen in districts remote from towns, the customary formula for a Flatland introduction.",
-     "from": 8,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Mr. Smith",
-     "also": [],
-     "line": "…in a technical sense, meaning, \"to recommend-for-the-purposes-of-feeling-and-being-felt\"; and at this moment the \"slang\" of polite or fast society in the upper classes sanctions such a barbarism as \"Mr. Smith, permit me to feel Mr. Jones.\"",
-     "from": 8,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Mr. Jones",
-     "also": [],
-     "line": "…in a technical sense, meaning, \"to recommend-for-the-purposes-of-feeling-and-being-felt\"; and at this moment the \"slang\" of polite or fast society in the upper classes sanctions such a barbarism as \"Mr. Smith, permit me to feel Mr. Jones.\"",
-     "from": 8,
-     "from_label": "Chapter 5"
-    }
-   ]
-  },
-  {
-   "chapter": 9,
-   "label": "Chapter 6",
-   "people": [
-    {
-     "name": "Spaceland",
-     "also": [],
-     "line": "How the Stranger vainly endeavoured to reveal to me in words the mysteries of Spaceland 17.",
-     "from": 2,
-     "from_label": "the opening pages"
-    }
-   ]
-  },
-  {
-   "chapter": 10,
-   "label": "Chapter 7",
-   "people": [
-    {
-     "name": "Irregular",
-     "also": [],
-     "line": "\"The Irregular\", they say, \"is from his birth scouted by his own parents, derided by his brothers and sisters, neglected by the domestics, scorned and suspected by society, and excluded from all posts of responsibility, trust, and useful…",
-     "from": 10,
-     "from_label": "Chapter 7"
-    }
-   ]
-  },
-  {
-   "chapter": 12,
-   "label": "Chapter 9",
-   "people": [
-    {
-     "name": "Reader",
-     "also": [],
-     "line": "Let not my Reader however suppose that \"feeling\" is with us the tedious process that it would be with you, or that we find it necessary to feel right round all the sides of every individual before we determine the class to which he belongs.",
-     "from": 8,
-     "from_label": "Chapter 5"
-    }
-   ]
-  },
-  {
-   "chapter": 13,
-   "label": "Chapter 10",
-   "people": [
     {
      "name": "Women",
      "also": [],
      "line": "The two Northern sides RO, OF, constitute the roof, and for the most part have no doors; on the East is a small door for the Women; on the West a much larger one for the Men; the South side or floor is usually doorless.",
-     "from": 5,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Part I"
     },
-    {
-     "name": "Polygons",
-     "also": [],
-     "line": "By a judicious use of this Law of Nature, the Polygons and Circles are almost always able to stifle sedition in its very cradle, taking advantage of the irrepressible and boundless hopefulness of the human mind.",
-     "from": 6,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Universal Colour Bill",
-     "also": [],
-     "line": "Even in the households of the Circles, the Women were all in favour of the Universal Colour Bill.",
-     "from": 12,
-     "from_label": "Chapter 9"
-    },
-    {
-     "name": "Classes",
-     "also": [],
-     "line": "…would be in the hands of the greatest number, that is to say the Criminal Classes, who were already more numerous than the Workmen, and would soon out-number all the other Classes put together when the usual Compensative Laws of…",
-     "from": 13,
-     "from_label": "Chapter 10"
-    },
-    {
-     "name": "Artisans",
-     "also": [],
-     "line": "A subdued murmur of assent ran through the ranks of the Artisans, and Chromatistes, in alarm, attempted to step forward and address them.",
-     "from": 13,
-     "from_label": "Chapter 10"
-    }
-   ]
-  },
-  {
-   "chapter": 15,
-   "label": "Chapter 12",
-   "people": [
     {
      "name": "Woman",
      "also": [],
      "line": "For if a Soldier is a wedge, a Woman is a needle; being, so to speak, ALL point, at least at the two extremities.",
-     "from": 7,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Part I"
+    },
+    {
+     "name": "Spaceland",
+     "also": [],
+     "line": "As there is neither sun with us, nor any light of such a kind as to make shadows, we have none of the helps to the sight that you have in Spaceland.",
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Isosceles",
      "also": [],
      "line": "With them therefore the Law of Nature does not hold; and the son of an Isosceles (i.e. a Triangle with two sides equal) remains Isosceles still.",
-     "from": 6,
-     "from_label": "Chapter 3"
+     "from": 1,
+     "from_label": "Part I"
+    },
+    {
+     "name": "Nature",
+     "also": [],
+     "line": "It is a Law of Nature with us that a male child shall have one more side than his father, so that each generation shall rise (as a rule) one step in the scale of development and nobility.",
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Pentagon",
      "also": [],
      "line": "But, about three centuries afterwards, the Law decided that in all towns containing a population above ten thousand, the angle of a Pentagon was the smallest house-angle that could be allowed consistently with the public safety.",
-     "from": 5,
-     "from_label": "Chapter 2"
-    }
-   ]
-  },
-  {
-   "chapter": 17,
-   "label": "Chapter 14",
-   "people": [
-    {
-     "name": "Monarch",
-     "also": [],
-     "line": "It seemed that this poor ignorant Monarch—as he called himself—was persuaded that the Straight Line which he called his Kingdom, and in which he passed his existence, constituted the whole of the world, and indeed the whole of Space.",
-     "from": 17,
-     "from_label": "Chapter 14"
-    }
-   ]
-  },
-  {
-   "chapter": 19,
-   "label": "Chapter 16",
-   "people": [
-    {
-     "name": "Grandson",
-     "also": [],
-     "line": "With you, children are taught to honour their parents; with us—next to the Circles, who are the chief object of universal homage—a man is taught to honour his Grandson, if he has one; or, if not, his Son.",
-     "from": 15,
-     "from_label": "Chapter 12"
+     "from": 1,
+     "from_label": "Part I"
     },
     {
-     "name": "Hexagon",
+     "name": "University",
      "also": [],
-     "line": "…comes closer to us we see his line becomes larger; if he leaves us it becomes smaller: but still he looks like a straight line; be he a Triangle, Square, Pentagon, Hexagon, Circle, what you will—a straight Line he looks and nothing else.",
-     "from": 4,
-     "from_label": "Chapter 1"
+     "line": "Even a Master of Arts in our University of Wentbridge has been known to confuse a ten-sided with a twelve-sided Polygon; and there is hardly a Doctor of Science in or out of that famous University who could pretend to decide promptly and…",
+     "from": 1,
+     "from_label": "Part I"
     },
     {
-     "name": "Voice",
+     "name": "Irregular",
      "also": [],
-     "line": "As to your suggested danger of deception, it is non-existent: for the Voice, being the essence of one's Being, cannot be thus changed at will.",
-     "from": 18,
-     "from_label": "Chapter 15"
-    }
-   ]
-  },
-  {
-   "chapter": 20,
-   "label": "Chapter 17",
-   "people": [
-    {
-     "name": "Being",
-     "also": [],
-     "line": "As to your suggested danger of deception, it is non-existent: for the Voice, being the essence of one's Being, cannot be thus changed at will.",
-     "from": 18,
-     "from_label": "Chapter 15"
+     "line": "\"The Irregular\", they say, \"is from his birth scouted by his own parents, derided by his brothers and sisters, neglected by the domestics, scorned and suspected by society, and excluded from all posts of responsibility, trust, and useful…",
+     "from": 1,
+     "from_label": "Part I"
     },
     {
-     "name": "Mr. Mathematician",
+     "name": "Equilateral",
      "also": [],
-     "line": "Tell me, Mr. Mathematician; if a Point moves Northward, and leaves a luminous wake, what name would you give to the wake?",
-     "from": 20,
-     "from_label": "Chapter 17"
-    }
-   ]
-  },
-  {
-   "chapter": 21,
-   "label": "Chapter 18",
-   "people": [
-    {
-     "name": "Stranger",
-     "also": [],
-     "line": "How the Stranger vainly endeavoured to reveal to me in words the mysteries of Spaceland 17.",
-     "from": 2,
-     "from_label": "the opening pages"
-    }
-   ]
-  },
-  {
-   "chapter": 22,
-   "label": "Chapter 19",
-   "people": [
-    {
-     "name": "Sphere",
-     "also": [],
-     "line": "How the Sphere, having in vain tried words, resorted to deeds 18.",
-     "from": 2,
-     "from_label": "the opening pages"
+     "line": "…taken from his proud yet sorrowing parents and adopted by some childless Equilateral, who is bound by oath never to permit the child henceforth to enter his former home or so much as to look upon his relations again, for fear lest…",
+     "from": 1,
+     "from_label": "Part I"
     },
     {
-     "name": "Page",
+     "name": "Polygons",
      "also": [],
-     "line": "I saw your Isosceles servants, three in number, in the kitchen at supper, and the little Page in the scullery.",
-     "from": 20,
-     "from_label": "Chapter 17"
+     "line": "By a judicious use of this Law of Nature, the Polygons and Circles are almost always able to stifle sedition in its very cradle, taking advantage of the irrepressible and boundless hopefulness of the human mind.",
+     "from": 1,
+     "from_label": "Part I"
+    },
+    {
+     "name": "Reader",
+     "also": [],
+     "line": "Let not my Reader however suppose that \"feeling\" is with us the tedious process that it would be with you, or that we find it necessary to feel right round all the sides of every individual before we determine the class to which he belongs.",
+     "from": 1,
+     "from_label": "Part I"
+    },
+    {
+     "name": "Universal Colour Bill",
+     "also": [],
+     "line": "Hence, up to the date of the introduction of the Universal Colour Bill, the Circles had not only held their own, but even increased their lead of the other classes by abstinence from the popular fashion.",
+     "from": 1,
+     "from_label": "Part I"
+    },
+    {
+     "name": "Classes",
+     "also": [],
+     "line": "…would be in the hands of the greatest number, that is to say the Criminal Classes, who were already more numerous than the Workmen, and would soon out-number all the other Classes put together when the usual Compensative Laws of…",
+     "from": 1,
+     "from_label": "Part I"
+    },
+    {
+     "name": "Artisans",
+     "also": [],
+     "line": "A subdued murmur of assent ran through the ranks of the Artisans, and Chromatistes, in alarm, attempted to step forward and address them.",
+     "from": 1,
+     "from_label": "Part I"
+    },
+    {
+     "name": "Mr. So-and-so",
+     "also": [],
+     "line": "\"Permit me to ask you to feel and be felt by my friend Mr. So-and-so\"—is still, among the more old-fashioned of our country gentlemen in districts remote from towns, the customary formula for a Flatland introduction.",
+     "from": 1,
+     "from_label": "Part I"
     }
    ]
   },
   {
-   "chapter": 23,
-   "label": "Chapter 20",
+   "chapter": 2,
+   "label": "Part II",
    "people": [
     {
      "name": "Space",
      "also": [],
      "line": "I call our world Flatland, not because we call it so, but to make its nature clearer to you, my happy readers, who are privileged to live in Space.",
-     "from": 4,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Part I"
+    },
+    {
+     "name": "Sphere",
+     "also": [],
+     "line": "…rough diagram given above will make it clear to any Spaceland child that the Sphere, ascending in the three positions indicated there, must needs have manifested himself to me, or to any Flatlander, as a Circle, at first of full size…",
+     "from": 2,
+     "from_label": "Part II"
+    },
+    {
+     "name": "Wife",
+     "also": [],
+     "line": "So my Grandson had disappeared in disgrace; and there I sat by my Wife's side, endeavouring to form a retrospect of the year 1999 and of the possibilities of the year 2000, but not quite able to shake off the thoughts suggested by the…",
+     "from": 2,
+     "from_label": "Part II"
+    },
+    {
+     "name": "Grandson",
+     "also": [],
+     "line": "I was rapt in thought, pondering in my mind some words that had casually issued from the mouth of my youngest Grandson, a most promising young Hexagon of unusual brilliancy and perfect angularity.",
+     "from": 2,
+     "from_label": "Part II"
+    },
+    {
+     "name": "Stranger",
+     "also": [],
+     "line": "\"If you mean by FEELING,\" said the King, \"approaching so close as to leave no space between two individuals, know, Stranger, that this offence is punishable in my dominions by death.",
+     "from": 2,
+     "from_label": "Part II"
+    },
+    {
+     "name": "Hexagon",
+     "also": [],
+     "line": "…comes closer to us we see his line becomes larger; if he leaves us it becomes smaller: but still he looks like a straight line; be he a Triangle, Square, Pentagon, Hexagon, Circle, what you will—a straight Line he looks and nothing else.",
+     "from": 1,
+     "from_label": "Part I"
+    },
+    {
+     "name": "Monarch",
+     "also": [],
+     "line": "It seemed that this poor ignorant Monarch—as he called himself—was persuaded that the Straight Line which he called his Kingdom, and in which he passed his existence, constituted the whole of the world, and indeed the whole of Space.",
+     "from": 2,
+     "from_label": "Part II"
+    },
+    {
+     "name": "Being",
+     "also": [],
+     "line": "As to your suggested danger of deception, it is non-existent: for the Voice, being the essence of one's Being, cannot be thus changed at will.",
+     "from": 2,
+     "from_label": "Part II"
     },
     {
      "name": "Guide",
      "also": [],
      "line": "Prostrating myself mentally before my Guide, I cried, \"How is it, O divine ideal of consummate loveliness and wisdom that I see thy inside, and yet cannot discern thy heart, thy lungs, thy arteries, thy liver?",
-     "from": 22,
-     "from_label": "Chapter 19"
-    }
-   ]
-  },
-  {
-   "chapter": 25,
-   "label": "Chapter 22",
-   "people": [
-    {
-     "name": "Wife",
-     "also": [],
-     "line": "So my Grandson had disappeared in disgrace; and there I sat by my Wife's side, endeavouring to form a retrospect of the year 1999 and of the possibilities of the year 2000, but not quite able to shake off the thoughts suggested by the…",
-     "from": 19,
-     "from_label": "Chapter 16"
-    }
-   ]
-  },
-  {
-   "chapter": 26,
-   "label": "Chapter 23",
-   "people": [
+     "from": 2,
+     "from_label": "Part II"
+    },
     {
      "name": "President",
      "also": [],
      "line": "…or imprisoned, and my story was to be kept secret from the world by the simultaneous destruction of the officials who had heard it; and, this being the case, the President desired to substitute the cheaper for the more expensive victims.",
-     "from": 26,
-     "from_label": "Chapter 23"
+     "from": 2,
+     "from_label": "Part II"
+    },
+    {
+     "name": "Voice",
+     "also": [],
+     "line": "As to your suggested danger of deception, it is non-existent: for the Voice, being the essence of one's Being, cannot be thus changed at will.",
+     "from": 2,
+     "from_label": "Part II"
+    },
+    {
+     "name": "Page",
+     "also": [],
+     "line": "I saw your Isosceles servants, three in number, in the kitchen at supper, and the little Page in the scullery.",
+     "from": 2,
+     "from_label": "Part II"
     },
     {
      "name": "Prefect",
      "also": [],
      "line": "…greatly did their patriotism and reverence for the Circles predominate over mere blind affection—might not feel compelled to hand me over to the Prefect, if they found me seriously maintaining the seditious heresy of the Third Dimension.",
-     "from": 25,
-     "from_label": "Chapter 22"
+     "from": 2,
+     "from_label": "Part II"
+    },
+    {
+     "name": "Mr. Mathematician",
+     "also": [],
+     "line": "Tell me, Mr. Mathematician; if a Point moves Northward, and leaves a luminous wake, what name would you give to the wake?",
+     "from": 2,
+     "from_label": "Part II"
     }
    ]
   }

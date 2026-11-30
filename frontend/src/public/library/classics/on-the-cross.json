@@ -1,6 +1,6 @@
 {
  "slug": "on-the-cross",
- "rank": 215,
+ "rank": 207,
  "built": "2026-11-30",
  "pg": 36725,
  "title": "On the Cross: A Romance of the Passion Play at Oberammergau",
@@ -11,7 +11,7 @@
  ],
  "minutes": 667,
  "short": "On the Cross",
- "chapters": 82,
+ "chapters": 40,
  "cover": true,
  "authors": [
   {
@@ -34,28 +34,28 @@
  ],
  "cast": [
   {
-   "chapter": 43,
-   "label": "Chapter 2",
+   "chapter": 1,
+   "label": "Chapter I",
    "people": [
     {
      "name": "Countess Madeleine",
      "also": [],
      "line": "\"Tell me, Countess Madeleine,\" asks the gentleman whom she has just addressed as 'Prince,' \"what troubles you today?",
-     "from": 43,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 44,
-   "label": "Chapter 3",
+   "chapter": 2,
+   "label": "Chapter II",
    "people": [
     {
      "name": "Countess Wildenau",
      "also": [],
      "line": "A bay horse--a good-natured cart horse occupied the next room to the Countess Wildenau!",
-     "from": 44,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "Andreas Gross",
@@ -63,21 +63,21 @@
       "Andreas"
      ],
      "line": "Obeying a sudden impulse, she calls to the servant: \"Quick, ask the gentleman yonder the way to the house of Andreas Gross, where we are going.",
-     "from": 43,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Countess Madeleine--the",
      "also": [],
      "line": "And I can imagine that my worshipped Countess Madeleine--the most pampered and spoiled of all the children of fortune and the fashionable world--does not know how to help herself.",
-     "from": 44,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 45,
-   "label": "Chapter 4",
+   "chapter": 3,
+   "label": "Chapter III",
    "people": [
     {
      "name": "Ludwig Gross",
@@ -85,14 +85,14 @@
       "Ludwig"
      ],
      "line": "\"My son, Ludwig, principal of the drawing school,\" said old Gross.",
-     "from": 45,
-     "from_label": "Chapter 4"
+     "from": 3,
+     "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 46,
-   "label": "Chapter 5",
+   "chapter": 4,
+   "label": "Chapter IV",
    "people": [
     {
      "name": "Josepha Freyer",
@@ -100,28 +100,28 @@
       "Josepha"
      ],
      "line": "The countess shrieked aloud and Gross shouted: \"Josepha!",
-     "from": 46,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter IV"
     },
     {
      "name": "Herr Gross",
      "also": [],
      "line": "\"Will you go to walk with me, Herr Gross?",
-     "from": 46,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 47,
-   "label": "Chapter 6",
+   "chapter": 5,
+   "label": "Chapter V",
    "people": [
     {
      "name": "Prince Emil",
      "also": [],
      "line": "Some of the gentlemen laughed, but Prince Emil and Hohenheim were silent.",
-     "from": 47,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Prince Hohenheim",
@@ -129,22 +129,22 @@
       "Hohenheim"
      ],
      "line": "'Just think, Countess, Prince Hohenheim, the Counts Cossigny, Wengenrode, St. Génois, all Austria, France, and Bavaria have arrived!",
-     "from": 47,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Pilate",
      "also": [],
      "line": "\"Yes,\" said Wengenrode, \"and the Roman procurator, Pilate, who is a porter or a messenger and so drags various loads about, carried up my luggage to-day and dropped my dressing case containing a number of breakable jars and boxes.",
-     "from": 47,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Wengenrode",
      "also": [],
      "line": "'Just think, Countess, Prince Hohenheim, the Counts Cossigny, Wengenrode, St. Génois, all Austria, France, and Bavaria have arrived!",
-     "from": 47,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Count Cossigny",
@@ -152,49 +152,49 @@
       "Cossigny"
      ],
      "line": "Count Cossigny, don't knock!",
-     "from": 47,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Count Wildenau",
      "also": [],
      "line": "\"The will was made in that way by Count Wildenau because his jealousy extended beyond the grave.",
-     "from": 47,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Austria",
      "also": [],
      "line": "'Just think, Countess, Prince Hohenheim, the Counts Cossigny, Wengenrode, St. Génois, all Austria, France, and Bavaria have arrived!",
-     "from": 47,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Lady Bountiful",
      "also": [],
      "line": "She declares that she loves the wench most tenderly, will never be separated from her; in short, she is playing the novel character of Lady Bountiful, and does not want to be disturbed.",
-     "from": 47,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Mademoiselle Rouannet",
      "also": [],
      "line": "Mademoiselle Rouannet told me so herself.",
-     "from": 47,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Princess Prankenburg",
      "also": [],
      "line": "\"You know that she was a Princess Prankenburg, and the financial affairs of the Prankenburg family are very much embarrassed.",
-     "from": 47,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 49,
-   "label": "Chapter 8",
+   "chapter": 7,
+   "label": "Chapter VII",
    "people": [
     {
      "name": "Virgin Mary",
@@ -202,81 +202,81 @@
       "Mary"
      ],
      "line": "On the other side Mary rested under the richly carved gable with the ancient design of the clover leaf, the symbol of the Trinity, and directly opposite, the milk-wart nodded and swayed on the wall of the churchyard!",
-     "from": 46,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter IV"
     },
     {
      "name": "Judas",
      "also": [],
      "line": "…the house of Caiaphas, a handsome building, richly adorned with frescoes representing scenes from ancient history; farther on Judas was sleeping the sleep of the just, rejoicing in the consciousness of having betrayed his master so often!",
-     "from": 46,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 51,
-   "label": "Chapter 10",
+   "chapter": 9,
+   "label": "Chapter IX",
    "people": [
     {
      "name": "Herr Freyer",
      "also": [],
      "line": "\"You are not sincere with me, Herr Freyer!\" said the countess, motioning to him to sit down.",
-     "from": 51,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter IX"
     }
    ]
   },
   {
-   "chapter": 53,
-   "label": "Chapter 12",
+   "chapter": 11,
+   "label": "Chapter XI",
    "people": [
     {
      "name": "Anastasia",
      "also": [],
      "line": "…education and external appearances than his neighbor makes no difference with us and, if it did, it would be an honor for me to be permitted to address Anastasia with the familiar thou, for she and the whole Gross family are far above me.",
-     "from": 53,
-     "from_label": "Chapter 12"
+     "from": 11,
+     "from_label": "Chapter XI"
     },
     {
      "name": "Madeleine von Wildenau",
      "also": [],
      "line": "Madeleine von Wildenau stretched out her arms, throwing back her cloak, that her whole form might bathe in the pure element.",
-     "from": 46,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 54,
-   "label": "Chapter 13",
+   "chapter": 12,
+   "label": "Chapter XII",
    "people": [
     {
      "name": "Redeemer",
      "also": [],
      "line": "And as when, deceived and disappointed in everything, we seek the picture of some dead friend, long since forgotten, and press it weeping to our lips, she clung to the image of the Redeemer.",
-     "from": 48,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Peter",
      "also": [],
      "line": "…to His full height and gazed around the circle: \"Now ye are clean, but not all !\"--and His glance rested mournfully on Peter, who before the cock crew, would deny Him thrice, and on Judas, who would betray Him for thirty pieces of silver.",
-     "from": 49,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VII"
     },
     {
      "name": "Lorelei",
      "also": [],
      "line": "And his eyes glowed with a gloomy fire as he murmured, watching her: \"Who knows whether I am not harboring the Lorelei herself, who is luring me into her kingdom to destroy me!",
-     "from": 54,
-     "from_label": "Chapter 13"
+     "from": 12,
+     "from_label": "Chapter XII"
     }
    ]
   },
   {
-   "chapter": 55,
-   "label": "Chapter 14",
+   "chapter": 13,
+   "label": "Chapter XIII",
    "people": [
     {
      "name": "Joseph Freyer",
@@ -284,379 +284,379 @@
       "Joseph"
      ],
      "line": "Joseph of Arimathea and Nicodemus came with ladders and tools to take down the body.",
-     "from": 49,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
-   "chapter": 57,
-   "label": "Chapter 16",
+   "chapter": 15,
+   "label": "Chapter XV",
    "people": [
     {
      "name": "Madeleine Wildenau",
      "also": [],
      "line": "\"Your Highness forgets that I am an incorrigible heretic,\" laughed Madeleine Wildenau, kissing the two ladies in waiting, in her absence of mind, with a tenderness which they were at a loss to understand.",
-     "from": 47,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Prince Prankenberg",
      "also": [],
      "line": "Prince Prankenberg had reached Ammergau at noon that day and waited in vain for the countess.",
-     "from": 57,
-     "from_label": "Chapter 16"
+     "from": 15,
+     "from_label": "Chapter XV"
     }
    ]
   },
   {
-   "chapter": 58,
-   "label": "Chapter 17",
+   "chapter": 16,
+   "label": "Chapter XVI",
    "people": [
     {
      "name": "Sephi",
      "also": [],
      "line": "He beckoned to Sephi, the thin sister, and whispered a few words.",
-     "from": 44,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 59,
-   "label": "Chapter 18",
+   "chapter": 17,
+   "label": "Chapter XVII",
    "people": [
     {
      "name": "Ammergau",
      "also": [],
-     "line": "Old Ammergau.",
-     "from": 3,
-     "from_label": "the opening pages"
+     "line": "I really believe, Countess, that the air of Ammergau is beginning to affect you.",
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Herr Burgomaster",
      "also": [],
      "line": "\"Yes, Herr Burgomaster.",
-     "from": 59,
-     "from_label": "Chapter 18"
+     "from": 17,
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Herr Burgomaster--I",
      "also": [],
      "line": "Be strong, Herr Burgomaster--I have a great misfortune to announce.",
-     "from": 59,
-     "from_label": "Chapter 18"
+     "from": 17,
+     "from_label": "Chapter XVII"
     }
    ]
   },
   {
-   "chapter": 60,
-   "label": "Chapter 19",
+   "chapter": 18,
+   "label": "Chapter XVIII",
    "people": [
     {
      "name": "Herr Wildenau",
      "also": [],
      "line": "\"Well, we will discuss the matter some other time, belle cousine !\" said Herr Wildenau, sipping a glass of Chartreuse which the servant offered.",
-     "from": 60,
-     "from_label": "Chapter 19"
+     "from": 18,
+     "from_label": "Chapter XVIII"
     },
     {
      "name": "Princess Hohenstein",
      "also": [],
      "line": "\"Well I have better nerves than Princess Hohenstein.\"-- \"And apparently a worse conscience,\" muttered the maid, who had not failed to notice her mistress' confusion.",
-     "from": 60,
-     "from_label": "Chapter 19"
+     "from": 18,
+     "from_label": "Chapter XVIII"
     },
     {
      "name": "Lord Himself",
      "also": [],
      "line": "…lady's side knelt a gentleman who bore so remarkable a resemblance to the pictures of Christ that one might have believed it was the Risen Lord Himself who, dissatisfied with heaven, had returned repentant to His deserted resting-place.",
-     "from": 60,
-     "from_label": "Chapter 19"
+     "from": 18,
+     "from_label": "Chapter XVIII"
     },
     {
      "name": "Prince Emily",
      "also": [],
      "line": "She had unconsciously drawn nearer to Prince Emily as if seeking his protection.",
-     "from": 60,
-     "from_label": "Chapter 19"
+     "from": 18,
+     "from_label": "Chapter XVIII"
     }
    ]
   },
   {
-   "chapter": 61,
-   "label": "Chapter 20",
+   "chapter": 19,
+   "label": "Chapter XIX",
    "people": [
     {
      "name": "Raphael",
      "also": [],
      "line": "Then the works of Raphael, Titian, and Rubens must be effaced, and the unions of miracles of faith, wrought in the souls of the human race by the representations of the divine nature.",
-     "from": 52,
-     "from_label": "Chapter 11"
+     "from": 10,
+     "from_label": "Chapter X"
     }
    ]
   },
   {
-   "chapter": 62,
-   "label": "Chapter 21",
+   "chapter": 20,
+   "label": "Chapter XX",
    "people": [
     {
      "name": "Philistine",
      "also": [],
      "line": "Do you suppose that obstinate, stiff-necked Philistine could be persuaded?",
-     "from": 47,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 63,
-   "label": "Chapter 22",
+   "chapter": 21,
+   "label": "Chapter XXI",
    "people": [
     {
      "name": "Countess Wildenau--whose",
      "also": [],
      "line": "She pleased herself with the idea of doing the honors as mistress of ceremonies to kings and emperors, while yearning in the depths of her soul for a poor orphaned child, the son of the proud Countess Wildenau--whose husband was a peasant.",
-     "from": 63,
-     "from_label": "Chapter 22"
+     "from": 21,
+     "from_label": "Chapter XXI"
     }
    ]
   },
   {
-   "chapter": 64,
-   "label": "Chapter 23",
+   "chapter": 22,
+   "label": "Chapter XXII",
    "people": [
     {
      "name": "Nazarene",
      "also": [],
      "line": "This christianity of the Nazarene who walked the earth so humbly in a laborer's garb is the friend of the despised and humbled.",
-     "from": 64,
-     "from_label": "Chapter 23"
+     "from": 22,
+     "from_label": "Chapter XXII"
     },
     {
      "name": "Cousin Wildenau",
      "also": [],
      "line": "Cousin Wildenau and his brother resolved from that day forth to watch the countess' mysterious actions sharply--this was the latest and most interesting sport of the disinherited branch of the Wildenau family.",
-     "from": 64,
-     "from_label": "Chapter 23"
+     "from": 22,
+     "from_label": "Chapter XXII"
     }
    ]
   },
   {
-   "chapter": 65,
-   "label": "Chapter 24",
+   "chapter": 23,
+   "label": "Chapter XXIII",
    "people": [
     {
      "name": "Jupiter",
      "also": [],
      "line": "He stood before her as if transfigured, his eyes glowed with the sombre fire which had flashed in them a moment early that morning, a rustling like eagle's pinions ran through the forest--Jupiter was approaching in human form.",
-     "from": 54,
-     "from_label": "Chapter 13"
+     "from": 12,
+     "from_label": "Chapter XII"
     }
    ]
   },
   {
-   "chapter": 67,
-   "label": "Chapter 26",
+   "chapter": 25,
+   "label": "Chapter XXV",
    "people": [
     {
      "name": "Fräulein",
      "also": [],
      "line": "And--my poor dear Fräulein Josepha--I may call you Fräulein now, may I not, since you are no longer obliged to pass for the child's mother?--it was an unprecedented sacrifice for you--!",
-     "from": 67,
-     "from_label": "Chapter 26"
+     "from": 25,
+     "from_label": "Chapter XXV"
     },
     {
      "name": "Herr Freyer--isn't",
      "also": [],
      "line": "\"But, tell me, why does Herr Freyer--isn't that his name--submit to it?",
-     "from": 67,
-     "from_label": "Chapter 26"
+     "from": 25,
+     "from_label": "Chapter XXV"
     },
     {
      "name": "Baron Wildenau",
      "also": [],
      "line": "Baron Wildenau began to find the room too warm--and went to the window a moment to get the air, while his companion, horrified by these disclosures, shook his head.",
-     "from": 67,
-     "from_label": "Chapter 26"
+     "from": 25,
+     "from_label": "Chapter XXV"
     }
    ]
   },
   {
-   "chapter": 68,
-   "label": "Chapter 27",
+   "chapter": 26,
+   "label": "Chapter XXVI",
    "people": [
     {
      "name": "Martin",
      "also": [],
      "line": "So the proofs of the fact were limited to the marriage certificate in the husband's hands and the two witnesses, Josepha and Martin, the coachman--a chain, it is true, which bound Madeleine von Wildenau, yet which was always in her power.",
-     "from": 60,
-     "from_label": "Chapter 19"
+     "from": 18,
+     "from_label": "Chapter XVIII"
     }
    ]
   },
   {
-   "chapter": 69,
-   "label": "Chapter 28",
+   "chapter": 27,
+   "label": "Chapter XXVII",
    "people": [
     {
      "name": "Passion Play",
      "also": [],
-     "line": "And the straining eyes suddenly turn from the teachers and the dissecting tables, from the glittering visions of art and the material world to the stage of Oberammergau and the Passion Play.",
-     "from": 42,
-     "from_label": "Chapter 1"
+     "line": "But how do you explain--it would be interesting to hear from you--how do you explain, in this mood of the times, the attraction which draws such throngs to the Passion Play?",
+     "from": 3,
+     "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 72,
-   "label": "Chapter 31",
+   "chapter": 30,
+   "label": "Chapter XXX",
    "people": [
     {
      "name": "Wiesherrle",
      "also": [],
-     "line": "At times of special visitation it could sweat blood, and hundreds journeyed to the \"Wies,\" trustfully seeking the wonder-working \"Wiesherrle.",
-     "from": 72,
-     "from_label": "Chapter 31"
+     "line": "Hundreds of wax limbs and silver hearts, consecrated bones and other anomalies bore witness to past calamities where the Wiesherrle had lent its aid.",
+     "from": 30,
+     "from_label": "Chapter XXX"
     }
    ]
   },
   {
-   "chapter": 73,
-   "label": "Chapter 32",
+   "chapter": 31,
+   "label": "Chapter XXXI",
    "people": [
     {
      "name": "Thou",
      "also": [],
      "line": "Or wilt Thou only half do Thy work in me--only awake the feeling that Thou art near me, speaking to me, merely to let me die of longing for the word I have failed to comprehend.",
-     "from": 46,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter IV"
     },
     {
      "name": "Ammer",
      "also": [],
      "line": "The principal sums are swallowed by the Leine and the Ammer!",
-     "from": 45,
-     "from_label": "Chapter 4"
+     "from": 3,
+     "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 74,
-   "label": "Chapter 33",
+   "chapter": 32,
+   "label": "Chapter XXXII",
    "people": [
     {
      "name": "Stasi",
      "also": [],
      "line": "She hurried into the shop, and Rosel to her aunt Stasi.",
-     "from": 74,
-     "from_label": "Chapter 33"
+     "from": 32,
+     "from_label": "Chapter XXXII"
     }
    ]
   },
   {
-   "chapter": 75,
-   "label": "Chapter 34",
+   "chapter": 33,
+   "label": "Chapter XXXIII",
    "people": [
     {
      "name": "Herr Burgomaster--I--render",
      "also": [],
      "line": "\"You are not in earnest, Herr Burgomaster--I--render menial service in the Passion--I?",
-     "from": 75,
-     "from_label": "Chapter 34"
+     "from": 33,
+     "from_label": "Chapter XXXIII"
     },
     {
      "name": "Herr Freyer--I",
      "also": [],
      "line": "\"Herr Freyer--I am extremely sorry, and can understand how it must wound you, yet you must see yourself that we cannot instantly give a man who voluntarily, not to say wilfully , deserted us and remained absent so long that he has become a…",
-     "from": 75,
-     "from_label": "Chapter 34"
+     "from": 33,
+     "from_label": "Chapter XXXIII"
     },
     {
      "name": "Herr Freyer--the",
      "also": [],
      "line": "\"Please sit down a moment, Herr Freyer--the letter is addressed to me, but will probably concern you.",
-     "from": 75,
-     "from_label": "Chapter 34"
+     "from": 33,
+     "from_label": "Chapter XXXIII"
     },
     {
      "name": "Herr Burgomaster--and",
      "also": [],
      "line": "\"I am not proud--I begged my bread on my way here, Herr Burgomaster--and if there were no other means of livelihood, I would not be ashamed to accept the crust the poorest man would share with me--but from Countess Wildenau I will receive…",
-     "from": 75,
-     "from_label": "Chapter 34"
+     "from": 33,
+     "from_label": "Chapter XXXIII"
     }
    ]
   },
   {
-   "chapter": 77,
-   "label": "Chapter 36",
+   "chapter": 35,
+   "label": "Chapter XXXV",
    "people": [
     {
      "name": "Duke Emil",
      "also": [],
      "line": "Duke Emil was using pretexts.",
-     "from": 77,
-     "from_label": "Chapter 36"
+     "from": 35,
+     "from_label": "Chapter XXXV"
     }
    ]
   },
   {
-   "chapter": 78,
-   "label": "Chapter 37",
+   "chapter": 36,
+   "label": "Chapter XXXVI",
    "people": [
     {
      "name": "Sleeping Beauty",
      "also": [],
      "line": "A castle for a Sleeping Beauty, but without the sleeping princess.",
-     "from": 60,
-     "from_label": "Chapter 19"
+     "from": 18,
+     "from_label": "Chapter XVIII"
     }
    ]
   },
   {
-   "chapter": 80,
-   "label": "Chapter 39",
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
    "people": [
     {
      "name": "Countess Wildenau--I",
      "also": [],
      "line": "\"Ladies and gentlemen--I must beg you to clear the stage\"--shouted Caiaphas to the throng, and turning to the countess, whom he recognized, added: \"Countess Wildenau--I can permit no stranger to enter, I must beg you to withdraw.",
-     "from": 80,
-     "from_label": "Chapter 39"
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
     }
    ]
   },
   {
-   "chapter": 81,
-   "label": "Chapter 40",
+   "chapter": 39,
+   "label": "Chapter XXXIX",
    "people": [
     {
      "name": "Herr Gross--my",
      "also": [],
      "line": "But do not call me Countess any longer, Herr Gross--my name is Magdalena Freyer.",
-     "from": 81,
-     "from_label": "Chapter 40"
+     "from": 39,
+     "from_label": "Chapter XXXIX"
     }
    ]
   },
   {
-   "chapter": 82,
-   "label": "Chapter 41",
+   "chapter": 40,
+   "label": "Chapter XL",
    "people": [
     {
      "name": "Frau Freyer--how",
      "also": [],
      "line": "He was very cheerful this evening!--\" \"And you, Frau Freyer--how is it with you?",
-     "from": 82,
-     "from_label": "Chapter 41"
+     "from": 40,
+     "from_label": "Chapter XL"
     },
     {
      "name": "Princess Amalie",
      "also": [],
      "line": "Wed the lovable and charming Princess Amalie of whom you wrote, and should you ever come with your young wife into the vicinity of the little house surrounded by rustling firs, under the shadow of the Kofel, I should be cordially glad to…",
-     "from": 82,
-     "from_label": "Chapter 41"
+     "from": 40,
+     "from_label": "Chapter XL"
     }
    ]
   }

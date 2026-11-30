@@ -1,6 +1,6 @@
 {
  "slug": "a-portrait-of-the-artist-as-a-young-man",
- "rank": 145,
+ "rank": 140,
  "built": "2026-11-30",
  "pg": 4217,
  "title": "A Portrait of the Artist as a Young Man",
@@ -11,7 +11,7 @@
  ],
  "minutes": 331,
  "short": "A Portrait of the Artist as a Young Man",
- "chapters": 7,
+ "chapters": 5,
  "cover": true,
  "authors": [
   {
@@ -324,9 +324,30 @@
      "from_label": "Chapter V"
     },
     {
+     "name": "Temple",
+     "also": [],
+     "line": "—Go on, Temple, said a stout ruddy student near him.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lynch",
+     "also": [],
+     "line": "Lynch, for answer, straightened himself and thrust forward his chest.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
      "name": "Davin",
      "also": [],
      "line": "It was a Firbolg in the borrowed cloak of a Milesian; and he thought of his friend Davin, the peasant student.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Dixon",
+     "also": [],
+     "line": "—We had better go, Dixon, said Stephen in warning.",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -338,6 +359,20 @@
      "from_label": "Chapter V"
     },
     {
+     "name": "Glynn",
+     "also": [],
+     "line": "What have you there? he asked, tapping the portfolio under Glynn’s arm.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Aquinas",
+     "also": [],
+     "line": "His mind when wearied of its search for the essence of beauty amid the spectral words of Aristotle or Aquinas turned often for its pleasure to the dainty songs of the Elizabethans.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
      "name": "Moynihan",
      "also": [],
      "line": "Stephen glanced up quickly but Moynihan’s snoutish face, outlined on the grey light, was impassive.",
@@ -345,9 +380,23 @@
      "from_label": "Chapter V"
     },
     {
+     "name": "O’Keeffe",
+     "also": [],
+     "line": "—Tell us, Temple, O’Keeffe said, how many quarts of porter have you in you?",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
      "name": "Father Moran",
      "also": [],
      "line": "Is it on account of that certain young lady and Father Moran?",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Goggins",
+     "also": [],
+     "line": "I was out last night on a yellow drunk with Horan and Goggins.",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -371,95 +420,13 @@
      "line": "—Not a doubt of it, Mr Hackett!",
      "from": 5,
      "from_label": "Chapter V"
-    }
-   ]
-  },
-  {
-   "chapter": 6,
-   "label": "Chapter 6",
-   "people": [
-    {
-     "name": "Temple",
-     "also": [],
-     "line": "—Go on, Temple, said a stout ruddy student near him.",
-     "from": 5,
-     "from_label": "Chapter V"
-    },
-    {
-     "name": "Lynch",
-     "also": [],
-     "line": "Lynch, for answer, straightened himself and thrust forward his chest.",
-     "from": 5,
-     "from_label": "Chapter V"
-    },
-    {
-     "name": "Dixon",
-     "also": [],
-     "line": "—We had better go, Dixon, said Stephen in warning.",
-     "from": 6,
-     "from_label": "Chapter 6"
-    },
-    {
-     "name": "Aquinas",
-     "also": [],
-     "line": "His mind when wearied of its search for the essence of beauty amid the spectral words of Aristotle or Aquinas turned often for its pleasure to the dainty songs of the Elizabethans.",
-     "from": 5,
-     "from_label": "Chapter V"
-    },
-    {
-     "name": "O’Keeffe",
-     "also": [],
-     "line": "—Tell us, Temple, O’Keeffe said, how many quarts of porter have you in you?",
-     "from": 6,
-     "from_label": "Chapter 6"
-    },
-    {
-     "name": "Goggins",
-     "also": [],
-     "line": "I was out last night on a yellow drunk with Horan and Goggins.",
-     "from": 6,
-     "from_label": "Chapter 6"
     },
     {
      "name": "Sir Patrick Dun",
      "also": [],
      "line": "A long dray laden with old iron came round the corner of Sir Patrick Dun’s hospital covering the end of Stephen’s speech with the harsh roar of jangled and rattling metal.",
-     "from": 6,
-     "from_label": "Chapter 6"
-    },
-    {
-     "name": "Sir Philip Crampton",
-     "also": [],
-     "line": "Is the bust of Sir Philip Crampton lyrical, epical or dramatic.",
-     "from": 6,
-     "from_label": "Chapter 6"
-    }
-   ]
-  },
-  {
-   "chapter": 7,
-   "label": "Chapter 7",
-   "people": [
-    {
-     "name": "Glynn",
-     "also": [],
-     "line": "What have you there? he asked, tapping the portfolio under Glynn’s arm.",
-     "from": 7,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Father Dwyer",
-     "also": [],
-     "line": "Pays his dues regularly but not plentifully to Father Dwyer of Larras.",
-     "from": 7,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "M. Handicapped",
-     "also": [],
-     "line": "Subject: B.V.M. Handicapped by my sex and youth.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 5,
+     "from_label": "Chapter V"
     }
    ]
   }

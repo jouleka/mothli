@@ -1,0 +1,130 @@
+{
+ "slug": "the-first-book-of-adam-and-eve",
+ "rank": 256,
+ "built": "2026-11-30",
+ "pg": 398,
+ "title": "The First Book of Adam and Eve",
+ "author": "Rutherford Hayes Platt",
+ "blurb": "\"The First Book of Adam and Eve\" by Rutherford Hayes Platt is a retelling of the story of Adam and Eve after their expulsion from the Garden of Eden, likely written in the late 19th century.",
+ "genres": [
+  "Myths & folklore"
+ ],
+ "minutes": 134,
+ "short": "The First Book of Adam and Eve",
+ "chapters": 76,
+ "cover": true,
+ "authors": [
+  {
+   "name": "Rutherford Hayes Platt",
+   "born": 1894,
+   "died": 1975,
+   "gutenberg": 222
+  }
+ ],
+ "subjects": [
+  "Adam (Biblical figure)",
+  "Apocryphal books (Old Testament)",
+  "Eve (Biblical figure)"
+ ],
+ "loc_class": [
+  "BS"
+ ],
+ "shelves": [
+  "Christianity",
+  "Mythology, Legends & Folklore",
+  "Novels"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Adam",
+     "also": [],
+     "line": "- The crystal sea, God commands Adam, expelled from Eden, to live in the Cave of Treasures.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Eve",
+     "also": [],
+     "line": "1 But when our father Adam, and Eve, went out of the garden, they walked the ground on their feet, not knowing they were walking.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Creator",
+     "also": [],
+     "line": "9 For I am God the Creator, who, when I created My creatures, did not intend to destroy them.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Again",
+     "also": [],
+     "line": "8 Again, also, because God is merciful and of great pity, and governs all things in a way that He alone knows—He made our father Adam live in the western border of the garden, because on that side the earth is very broad.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter LX",
+   "people": [
+    {
+     "name": "King James",
+     "also": [],
+     "line": "God's promise to Adam, as rendered in the King James version of the Bible, was to give him an help meet for him (that is, a helper fit for him).",
+     "from": 60,
+     "from_label": "Chapter LX"
+    }
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter LXXV",
+   "people": [
+    {
+     "name": "Luluwa",
+     "also": [],
+     "line": "And Adam ministered to Eve in the cave, until the end of eight days; when they named the son Cain, and the daughter Luluwa.",
+     "from": 74,
+     "from_label": "Chapter LXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter LXXVI",
+   "people": [
+    {
+     "name": "Abel",
+     "also": [],
+     "line": "- Cain becomes jealous of Abel because of his sisters.",
+     "from": 76,
+     "from_label": "Chapter LXXVI"
+    }
+   ]
+  }
+ ]
+}

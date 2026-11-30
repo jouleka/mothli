@@ -1,6 +1,6 @@
 {
  "slug": "limanora",
- "rank": 306,
+ "rank": 293,
  "built": "2026-11-30",
  "pg": 76533,
  "title": "Limanora : $b the Island of Progress",
@@ -11,7 +11,7 @@
  ],
  "minutes": 837,
  "short": "Limanora",
- "chapters": 45,
+ "chapters": 31,
  "cover": true,
  "authors": [
   {
@@ -35,113 +35,113 @@
  ],
  "cast": [
   {
-   "chapter": 8,
-   "label": "Chapter 6",
+   "chapter": 2,
+   "label": "Book I, Chapter II",
    "people": [
     {
      "name": "Deity",
      "also": [],
      "line": "It seemed as if the dome of the sanctuary would open and the Deity would reveal Himself to His rapt suppliants.",
-     "from": 8,
-     "from_label": "Chapter 6"
+     "from": 2,
+     "from_label": "Book I, Chapter II"
     }
    ]
   },
   {
-   "chapter": 11,
-   "label": "Chapter 9",
+   "chapter": 5,
+   "label": "Book I, Chapter V",
    "people": [
     {
      "name": "Thyriel",
      "also": [],
      "line": "So they sent with me Thyriel, who, I long afterwards found, had been selected by the sages as my spiritual twin as soon as they had tested my past history, my faculties, and my possibilities.",
-     "from": 11,
-     "from_label": "Chapter 9"
+     "from": 5,
+     "from_label": "Book I, Chapter V"
     }
    ]
   },
   {
-   "chapter": 20,
-   "label": "Chapter 18",
+   "chapter": 14,
+   "label": "Book I, Chapter XIV",
    "people": [
     {
      "name": "Lilamo",
      "also": [],
      "line": "We were handed over to one who belonged to the Lilamo, or families specially absorbed in this section of practical knowledge, and were told to choose our mode of ascent, car flight or wing flight, or either of the two instantaneous methods…",
-     "from": 19,
-     "from_label": "Chapter 17"
+     "from": 13,
+     "from_label": "Book I, Chapter XIII"
     },
     {
      "name": "Jock Drew",
      "also": [],
      "line": "It was my cabin-boy, Jock Drew, whom I had rescued from a life of degradation, if not ultimate infamy, in his native village.",
-     "from": 20,
-     "from_label": "Chapter 18"
+     "from": 14,
+     "from_label": "Book I, Chapter XIV"
     }
    ]
   },
   {
-   "chapter": 23,
-   "label": "Chapter 21",
+   "chapter": 17,
+   "label": "Book I, Chapter XVII",
    "people": [
     {
      "name": "Limanoran",
      "also": [],
      "line": "I thought that I had fallen back again into the darkness of Western civilisation, and yet that my Limanoran guardian was silently hovering round me, protecting me amid the horrors of the reality.",
-     "from": 8,
-     "from_label": "Chapter 6"
+     "from": 2,
+     "from_label": "Book I, Chapter II"
     }
    ]
   },
   {
-   "chapter": 29,
-   "label": "Chapter 27",
+   "chapter": 18,
+   "label": "Book II, Chapter I",
    "people": [
     {
      "name": "Ooaromo",
      "also": [],
      "line": "This line was indicated by discoveries of the Sidralmo or bio-chemical families, and the Ooaromo or psycho-physiological families.",
-     "from": 29,
-     "from_label": "Chapter 27"
+     "from": 18,
+     "from_label": "Book II, Chapter I"
     }
    ]
   },
   {
-   "chapter": 31,
-   "label": "Chapter 29",
+   "chapter": 20,
+   "label": "Book II, Chapter III",
    "people": [
     {
      "name": "Amiralno",
      "also": [],
      "line": "The aged Amiralno had seen so many centuries fleet past him that the passage of time with its triumphs had grown stale.",
-     "from": 31,
-     "from_label": "Chapter 29"
+     "from": 20,
+     "from_label": "Book II, Chapter III"
     }
    ]
   },
   {
-   "chapter": 32,
-   "label": "Chapter 30",
+   "chapter": 21,
+   "label": "Book II, Chapter IV",
    "people": [
     {
      "name": "Jove",
      "also": [],
      "line": "This power of moving great masses to whatever tune he pleased gave the orator a sense of omnipotence; after a stirring speech he felt like a Jove who held in his hand the destinies of the world.",
-     "from": 32,
-     "from_label": "Chapter 30"
+     "from": 21,
+     "from_label": "Book II, Chapter IV"
     }
    ]
   },
   {
-   "chapter": 39,
-   "label": "Chapter 37",
+   "chapter": 27,
+   "label": "Book II, Chapter X",
    "people": [
     {
      "name": "Loomiamo",
      "also": [],
      "line": "The Loomiamo were enacting the various stages in the evolution of the race which would connect its actual state with the possibility of artificial human propagation.",
-     "from": 35,
-     "from_label": "Chapter 33"
+     "from": 24,
+     "from_label": "Book II, Chapter VII"
     }
    ]
   }

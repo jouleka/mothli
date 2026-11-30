@@ -11,7 +11,7 @@
  ],
  "minutes": 179,
  "short": "A Study in Scarlet",
- "chapters": 15,
+ "chapters": 14,
  "cover": true,
  "authors": [
   {
@@ -38,8 +38,8 @@
  ],
  "cast": [
   {
-   "chapter": 2,
-   "label": "Chapter 1",
+   "chapter": 1,
+   "label": "Part I, Chapter I",
    "people": [
     {
      "name": "Sherlock Holmes",
@@ -48,28 +48,28 @@
       "Mr. Sherlock Holmes"
      ],
      "line": "“Holmes is a little too scientific for my tastes—it approaches to cold-bloodedness.",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     },
     {
      "name": "Stamford",
      "also": [],
      "line": "On the very day that I had come to this conclusion, I was standing at the Criterion Bar, when some one tapped me on the shoulder, and turning round I recognized young Stamford, who had been a dresser under me at Barts.",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     },
     {
      "name": "Dr. Watson",
      "also": [],
      "line": "“Dr. Watson, Mr. Sherlock Holmes,” said Stamford, introducing us.",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     }
    ]
   },
   {
-   "chapter": 3,
-   "label": "Chapter 2",
+   "chapter": 2,
+   "label": "Part I, Chapter II",
    "people": [
     {
      "name": "Mr. Lestrade",
@@ -77,14 +77,14 @@
       "Lestrade"
      ],
      "line": "Lestrade is a well-known detective.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 2,
+     "from_label": "Part I, Chapter II"
     }
    ]
   },
   {
-   "chapter": 4,
-   "label": "Chapter 3",
+   "chapter": 3,
+   "label": "Part I, Chapter III",
    "people": [
     {
      "name": "Mr. Gregson",
@@ -92,47 +92,47 @@
       "Gregson"
      ],
      "line": "“Gregson is the smartest of the Scotland Yarders,” my friend remarked; “he and Lestrade are the pick of a bad lot.",
-     "from": 4,
-     "from_label": "Chapter 3"
+     "from": 3,
+     "from_label": "Part I, Chapter III"
     },
     {
      "name": "Miss Rachel",
      "also": [],
      "line": "“One other thing, Lestrade,” he added, turning round at the door: “‘Rache,’ is the German for ‘revenge’; so don’t lose your time looking for Miss Rachel.”",
-     "from": 4,
-     "from_label": "Chapter 3"
+     "from": 3,
+     "from_label": "Part I, Chapter III"
     }
    ]
   },
   {
-   "chapter": 5,
-   "label": "Chapter 4",
+   "chapter": 4,
+   "label": "Part I, Chapter IV",
    "people": [
     {
      "name": "Rance",
      "also": [],
      "line": "We picked our way among groups of dirty children, and through lines of discoloured linen, until we came to Number 46, the door of which was decorated with a small slip of brass on which the name Rance was engraved.",
-     "from": 5,
-     "from_label": "Chapter 4"
+     "from": 4,
+     "from_label": "Part I, Chapter IV"
     }
    ]
   },
   {
-   "chapter": 6,
-   "label": "Chapter 5",
+   "chapter": 5,
+   "label": "Part I, Chapter V",
    "people": [
     {
      "name": "Mrs. Sawyer",
      "also": [],
      "line": "“Here is your ring, Mrs. Sawyer,” I interrupted, in obedience to a sign from my companion; “it clearly belongs to your daughter, and I am glad to be able to restore it to the rightful owner.”",
-     "from": 6,
-     "from_label": "Chapter 5"
+     "from": 5,
+     "from_label": "Part I, Chapter V"
     }
    ]
   },
   {
-   "chapter": 7,
-   "label": "Chapter 6",
+   "chapter": 6,
+   "label": "Part I, Chapter VI",
    "people": [
     {
      "name": "Mr. Drebber",
@@ -140,8 +140,8 @@
       "Drebber"
      ],
      "line": "Drebber, Cleveland, Ohio, U.S.A.",
-     "from": 4,
-     "from_label": "Chapter 3"
+     "from": 3,
+     "from_label": "Part I, Chapter III"
     },
     {
      "name": "Joseph Stangerson",
@@ -151,89 +151,89 @@
       "Stangerson"
      ],
      "line": "Pocket edition of Boccaccio’s Decameron , with name of Joseph Stangerson upon the fly-leaf.",
-     "from": 4,
-     "from_label": "Chapter 3"
+     "from": 3,
+     "from_label": "Part I, Chapter III"
     },
     {
      "name": "Alice",
      "also": [],
      "line": "Worst of all, he speedily assumed the same attitude towards my daughter, Alice, and spoke to her more than once in a way which, fortunately, she is too innocent to understand.",
-     "from": 7,
-     "from_label": "Chapter 6"
+     "from": 6,
+     "from_label": "Part I, Chapter VI"
     },
     {
      "name": "Madame Charpentier",
      "also": [],
      "line": "He had stayed at the boarding-house of Madame Charpentier, in Torquay Terrace, Camberwell.",
-     "from": 7,
-     "from_label": "Chapter 6"
+     "from": 6,
+     "from_label": "Part I, Chapter VI"
     },
     {
      "name": "Mrs. Charpentier",
      "also": [],
      "line": "“Mrs. Charpentier blushed at my pertinent question.",
-     "from": 7,
-     "from_label": "Chapter 6"
+     "from": 6,
+     "from_label": "Part I, Chapter VI"
     },
     {
      "name": "Arthur",
      "also": [],
      "line": "I screamed, and at that moment my son Arthur came into the room.",
-     "from": 7,
-     "from_label": "Chapter 6"
+     "from": 6,
+     "from_label": "Part I, Chapter VI"
     },
     {
      "name": "Doctor Watson",
      "also": [],
      "line": "Of course, Doctor Watson, this is strictly between ourselves.",
-     "from": 7,
-     "from_label": "Chapter 6"
+     "from": 6,
+     "from_label": "Part I, Chapter VI"
     },
     {
      "name": "Lieutenant Charpentier",
      "also": [],
      "line": "I found out where Lieutenant Charpentier was, took two officers with me, and arrested him.",
-     "from": 7,
-     "from_label": "Chapter 6"
+     "from": 6,
+     "from_label": "Part I, Chapter VI"
     }
    ]
   },
   {
-   "chapter": 8,
-   "label": "Chapter 7",
+   "chapter": 7,
+   "label": "Part I, Chapter VII",
    "people": [
     {
      "name": "Mr. Jefferson Hope",
      "also": [],
      "line": "“Gentlemen,” he cried, with flashing eyes, “let me introduce you to Mr. Jefferson Hope, the murderer of Enoch Drebber and of Joseph Stangerson.”",
-     "from": 8,
-     "from_label": "Chapter 7"
+     "from": 7,
+     "from_label": "Part I, Chapter VII"
     }
    ]
   },
   {
-   "chapter": 9,
-   "label": "Chapter 8",
+   "chapter": 8,
+   "label": "Part II, Chapter I",
    "people": [
     {
      "name": "Mr. Bender",
      "also": [],
      "line": "And Mr. Bender, he was the fust to go, and then Indian Pete, and then Mrs. McGregor, and then Johnny Hones, and then, dearie, your mother.”",
-     "from": 9,
-     "from_label": "Chapter 8"
+     "from": 8,
+     "from_label": "Part II, Chapter I"
     },
     {
      "name": "Mrs. McGregor",
      "also": [],
      "line": "And Mr. Bender, he was the fust to go, and then Indian Pete, and then Mrs. McGregor, and then Johnny Hones, and then, dearie, your mother.”",
-     "from": 9,
-     "from_label": "Chapter 8"
+     "from": 8,
+     "from_label": "Part II, Chapter I"
     }
    ]
   },
   {
-   "chapter": 10,
-   "label": "Chapter 9",
+   "chapter": 9,
+   "label": "Part II, Chapter II",
    "people": [
     {
      "name": "Lucy Ferrier",
@@ -241,55 +241,55 @@
       "Lucy"
      ],
      "line": "Little Lucy Ferrier was borne along pleasantly enough in Elder Stangerson’s waggon, a retreat which she shared with the Mormon’s three wives and with his son, a headstrong forward boy of twelve.",
-     "from": 10,
-     "from_label": "Chapter 9"
+     "from": 9,
+     "from_label": "Part II, Chapter II"
     },
     {
      "name": "Salt Lake City",
      "also": [],
      "line": "In three years he was better off than his neighbours, in six he was well-to-do, in nine he was rich, and in twelve there were not half a dozen men in the whole of Salt Lake City who could compare with him.",
-     "from": 10,
-     "from_label": "Chapter 9"
+     "from": 9,
+     "from_label": "Part II, Chapter II"
     }
    ]
   },
   {
-   "chapter": 11,
-   "label": "Chapter 10",
+   "chapter": 10,
+   "label": "Part II, Chapter III",
    "people": [
     {
      "name": "John Ferrier",
      "also": [],
      "line": "The two castaways, John Ferrier and the little girl who had shared his fortunes and had been adopted as his daughter, accompanied the Mormons to the end of their great pilgrimage.",
-     "from": 10,
-     "from_label": "Chapter 9"
+     "from": 9,
+     "from_label": "Part II, Chapter II"
     },
     {
      "name": "Brother Ferrier",
      "also": [],
      "line": "“Brother Ferrier,” he said, taking a seat, and eyeing the farmer keenly from under his light-coloured eyelashes, “the true believers have been good friends to you.",
-     "from": 11,
-     "from_label": "Chapter 10"
+     "from": 10,
+     "from_label": "Part II, Chapter III"
     }
    ]
   },
   {
-   "chapter": 13,
-   "label": "Chapter 12",
+   "chapter": 12,
+   "label": "Part II, Chapter V",
    "people": [
     {
      "name": "Mormon",
      "also": [],
      "line": "Little Lucy Ferrier was borne along pleasantly enough in Elder Stangerson’s waggon, a retreat which she shared with the Mormon’s three wives and with his son, a headstrong forward boy of twelve.",
-     "from": 10,
-     "from_label": "Chapter 9"
+     "from": 9,
+     "from_label": "Part II, Chapter II"
     },
     {
      "name": "Elder",
      "also": [],
      "line": "Lucy had been carried back by their terrible pursuers to fulfil her original destiny, by becoming one of the harem of the Elder’s son.",
-     "from": 13,
-     "from_label": "Chapter 12"
+     "from": 12,
+     "from_label": "Part II, Chapter V"
     }
    ]
   }

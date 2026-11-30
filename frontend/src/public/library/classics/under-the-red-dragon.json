@@ -1,6 +1,6 @@
 {
  "slug": "under-the-red-dragon",
- "rank": 241,
+ "rank": 233,
  "built": "2026-11-30",
  "pg": 53874,
  "title": "Under the Red Dragon: A Novel",
@@ -12,7 +12,7 @@
  ],
  "minutes": 597,
  "short": "Under the Red Dragon",
- "chapters": 62,
+ "chapters": 61,
  "cover": true,
  "authors": [
   {
@@ -1571,6 +1571,13 @@
      "from_label": "Chapter LVIII"
     },
     {
+     "name": "Herr Schneider",
+     "also": [],
+     "line": "At Köninghof, Herr Schneider was left in the rear, tied to a powder caisson; but he broke loose, came to the front at full gallop, and was recaptured under fire; the soldiers afterwards attached to his collar a copper medal, made from a…",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    },
+    {
      "name": "Lady Aberconway--not",
      "also": [],
      "line": "\"Only if you go, Lady Aberconway--not unless,\" replied the trooper, in a low tone; \"what or who else should take me there?",
@@ -1611,26 +1618,13 @@
      "line": "…on the terrace as they did on the day of Dora's fête, and she has long been Aunt Vaughan; for at Craigaderyn there are little ones now--a violet-eyed Winifred, who scampers through the park on a Welsh pony; a dark-haired Madoc, who can…",
      "from": 61,
      "from_label": "Chapter LXI"
-    }
-   ]
-  },
-  {
-   "chapter": 62,
-   "label": "Chapter 62",
-   "people": [
-    {
-     "name": "Herr Schneider",
-     "also": [],
-     "line": "At Köninghof, Herr Schneider was left in the rear, tied to a powder caisson; but he broke loose, came to the front at full gallop, and was recaptured under fire; the soldiers afterwards attached to his collar a copper medal, made from a…",
-     "from": 62,
-     "from_label": "Chapter 62"
     },
     {
      "name": "General Coronini",
      "also": [],
      "line": "…caisson; but he broke loose, came to the front at full gallop, and was recaptured under fire; the soldiers afterwards attached to his collar a copper medal, made from a pan found among the captured cooking utensils of General Coronini.",
-     "from": 62,
-     "from_label": "Chapter 62"
+     "from": 61,
+     "from_label": "Chapter LXI"
     }
    ]
   }

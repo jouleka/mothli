@@ -114,10 +114,10 @@ function CastNote({ book }: { book: Book }) {
   return (
     <>
       <p>
-        Open the last chapter you’ve finished. Under it are the people you have met by its end, each with a line from the book that names them. Nothing under a chapter comes from later in the book, so open only the chapters you’ve read.
+        Open the last {UNITS[units].one} you’ve finished. Under it are the people you have met by its end, each with a line from the book that names them. Nothing under a {UNITS[units].one} comes from later in the book, so open only the {UNITS[units].one}s you’ve read.
       </p>
       <p className="pp-quiet">
-        Names and lines are the book’s own, found in its text; a few minor names or places may slip in. Chapters are named as the book names them, or counted from its first chapter where its headings carry no number.
+        Names and lines are the book’s own, found in its text; a few minor names or places may slip in. The sections follow the book’s own divisions, named and numbered as the book does (Chapter XII, Letter 4, Stave Two), or counted from its first chapter where its headings carry no number.
       </p>
     </>
   );

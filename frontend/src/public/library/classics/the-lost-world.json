@@ -1,6 +1,6 @@
 {
  "slug": "the-lost-world",
- "rank": 179,
+ "rank": 174,
  "built": "2026-11-30",
  "pg": 139,
  "title": "The Lost World",
@@ -12,7 +12,7 @@
  ],
  "minutes": 301,
  "short": "The Lost World",
- "chapters": 17,
+ "chapters": 16,
  "cover": true,
  "authors": [
   {
@@ -302,8 +302,8 @@
    ]
   },
   {
-   "chapter": 17,
-   "label": "Chapter 17",
+   "chapter": 16,
+   "label": "Chapter XVI",
    "people": [
     {
      "name": "Gladys",
@@ -323,15 +323,15 @@
      "name": "Professor Sergius",
      "also": [],
      "line": "Sweden was also represented, in the person of Professor Sergius, the famous Zoologist of the University of Upsala.",
-     "from": 17,
-     "from_label": "Chapter 17"
+     "from": 16,
+     "from_label": "Chapter XVI"
     },
     {
      "name": "Inspector Scoble",
      "also": [],
      "line": "The general public, however, which most unreasonably entertained a grievance at having been excluded, stormed the doors at a quarter to eight, after a prolonged melee in which several people were injured, including Inspector Scoble of H.",
-     "from": 17,
-     "from_label": "Chapter 17"
+     "from": 16,
+     "from_label": "Chapter XVI"
     }
    ]
   }

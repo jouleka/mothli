@@ -88,6 +88,23 @@
 		# build time, the same for everyone, with no script; `/compare/x` is the file
 		# compare/x.html, `/library/x` is library/x.html, `/library/authors/x` is
 		# library/authors/x.html. Their covers are elsewhere (/book-covers/), so are served as they are.
+		# A book page that went, for another edition of the same work: its address sends readers on
+		# (backend/scripts/build_book_pages.py stops if a published page has no redirect here).
+		redir /library/a-christmas-carol-in-prose /library/a-christmas-carol 301
+		# Pages taken down because their editions can't be cut by their own divisions (build_book_pages.py, LEFT_OUT).
+		redir /library/the-bakhtyar-nama /library 301
+		redir /library/the-egyptian-book-of-the-dead /library 301
+		redir /library/the-ramayan-of-valmiki-translated-into-english-verse /library 301
+		redir /library/the-pirate /library 301
+		redir /library/the-younger-edda /library 301
+		redir /library/italian-popular-tales /library 301
+		redir /library/the-world-below /library 301
+		redir /library/the-story-of-beowulf-translated-from-anglo-saxon-into-modern-english-prose /library 301
+		redir /library/the-magic-of-jewels-and-charms /library 301
+		redir /library/at-the-mountains-of-madness /library 301
+		redir /library/white-nights-and-other-stories /library 301
+		redir /library/the-boy-with-wings /library 301
+		redir /library/russian-fairy-tales /library 301
 		@content path /guides /compare /library /guides/* /compare/* /library/*
 		rewrite @content {path}.html
 		encode zstd gzip

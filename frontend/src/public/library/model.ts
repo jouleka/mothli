@@ -69,12 +69,13 @@ export type Book = {
   units?: Units;
 };
 
-export type Units = "chapter" | "scene" | "act" | "play" | "book" | "part";
+export type Units = "chapter" | "stave" | "scene" | "act" | "play" | "book" | "part";
 
 /** How each grouping is said: in headings and descriptions ("act by act and scene by scene"), in
  * search titles ("by Act and Scene"), and for one of its sections ("scene"). */
 export const UNITS: Record<Units, { by: string; title: string; one: string | null }> = {
   chapter: { by: "chapter by chapter", title: " by Chapter", one: "chapter" },
+  stave: { by: "stave by stave", title: " by Stave", one: "stave" },
   scene: { by: "act by act and scene by scene", title: " by Act and Scene", one: "scene" },
   act: { by: "act by act", title: " by Act", one: "act" },
   book: { by: "book by book", title: " by Book", one: "book" },

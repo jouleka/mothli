@@ -1,6 +1,6 @@
 {
  "slug": "mr-standfast",
- "rank": 114,
+ "rank": 110,
  "built": "2026-11-30",
  "pg": 560,
  "title": "Mr. Standfast",
@@ -46,14 +46,14 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter I",
    "people": [
     {
      "name": "Peter",
      "also": [],
      "line": "Peter, you must know, had shaved his beard and joined the Royal Flying Corps the summer before when we got back from the Greenmantle affair.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Launcelot Wake",
@@ -63,14 +63,14 @@
      ],
      "line": "“My cousin Launcelot Wake—Mr Brand.”",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mr Brand",
      "also": [],
      "line": "“My cousin Launcelot Wake—Mr Brand.”",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mr Macgillivray",
@@ -79,7 +79,7 @@
      ],
      "line": "I had had the queerest interview with Bullivant and Macgillivray.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "General Hannay",
@@ -88,7 +88,7 @@
      ],
      "line": "You know both of us, Hannay, and you know we wouldn’t waste the time of a good man on folly.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Sir Walter Bullivant",
@@ -97,7 +97,7 @@
      ],
      "line": "Then suddenly I was ordered home to report to the War Office, and passed on by them to Bullivant and his merry men.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Miss Doria",
@@ -106,14 +106,14 @@
      ],
      "line": "Miss Doria Wymondham was tall and thin with a mass of nondescript pale hair confined by a black velvet fillet.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Miss Lamington",
      "also": [],
      "line": "Miss Lamington’s brows were slightly bent, as if in disapproval, and my own temper began to rise.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Miss Claire",
@@ -122,14 +122,14 @@
      ],
      "line": "Miss Claire Wymondham was shorter and plumper and had done her best by ill-applied cosmetics to make herself look like a foreign demi-mondaine .",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Lieutenant Blank",
      "also": [],
      "line": "If the reports had mentioned names he would have been a national hero, but he was only “Lieutenant Blank,” and the newspapers, which expatiated on his deeds, had to praise the Service and not the man.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
@@ -221,7 +221,7 @@
      "also": [],
      "line": "I thought of Sandy far off in Mesopotamia, and old Blenkiron groaning with dyspepsia somewhere in America, and I considered that they were the kind of fellows who did their jobs without complaining.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Gresson",
@@ -334,7 +334,7 @@
      "also": [],
      "line": "I can explain to you who don’t need the explanation, every step in the business of the Black Stone.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Stumm",
@@ -361,7 +361,7 @@
      "also": [],
      "line": "He had been a friend of mine in Rhodesia, and after the German South-West affair was over had come home to a Fusilier battalion, which was in my brigade at Arras.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mr Linklater",
@@ -493,28 +493,28 @@
   },
   {
    "chapter": 12,
-   "label": "Chapter 12",
+   "label": "Chapter XII",
    "people": [
     {
      "name": "Intelligence",
      "also": [],
      "line": "Intelligence, who knew I liked to follow what the Boche was saying.",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Chapter XII"
     },
     {
      "name": "Cameron",
      "also": [],
      "line": "He seemed a bit of a scholar and explained the Cameron business in a lot of long words.",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Chapter XII"
     },
     {
      "name": "Mr Gussiter",
      "also": [],
      "line": "This struck me as fishy, and I started to write a letter to Macgillivray pointing out what seemed to be a case of trading with the enemy, and advising him to get on to Mr Gussiter’s financial backing.",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Chapter XII"
     }
    ]
   },
@@ -625,7 +625,7 @@
      "also": [],
      "line": "Lensch was a mighty man of valour and a good sportsman after his fashion.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Chelius",
@@ -739,7 +739,7 @@
      "also": [],
      "line": "From that front we were hurried down to Cambrai in support, but came in only for the last backwash of that singular battle.",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Chapter XII"
     },
     {
      "name": "Army Commander",

@@ -1,6 +1,6 @@
 {
  "slug": "adam-bede",
- "rank": 322,
+ "rank": 309,
  "built": "2026-11-30",
  "pg": 507,
  "title": "Adam Bede",
@@ -12,7 +12,7 @@
  ],
  "minutes": 819,
  "short": "Adam Bede",
- "chapters": 56,
+ "chapters": 55,
  "cover": true,
  "authors": [
   {
@@ -44,7 +44,7 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter I",
    "people": [
     {
      "name": "Adam Bede",
@@ -53,14 +53,14 @@
      ],
      "line": "In his tall stalwartness Adam Bede was a Saxon, and justified his name; but the jet-black hair, made the more noticeable by its contrast with the light paper cap, and the keen glance of the dark eyes that shone from under strongly marked…",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Seth",
      "also": [],
      "line": "Seth’s broad shoulders have a slight stoop; his eyes are grey; his eyebrows have less prominence and more repose than his brother’s; and his glance, instead of being keen, is confiding and benign.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Wiry Ben",
@@ -69,35 +69,35 @@
      ],
      "line": "“Hoorray!” shouted a small lithe fellow called Wiry Ben, running forward and seizing the door.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Sandy Jim",
      "also": [],
      "line": "“Well done, Adam!” said Sandy Jim, who had paused from his planing to shift his planks while Adam was speaking; “that’s the best sarmunt I’ve heared this long while.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mr. Jonathan Burge",
      "also": [],
      "line": "With this drop of ink at the end of my pen, I will show you the roomy workshop of Mr. Jonathan Burge, carpenter and builder, in the village of Hayslope, as it appeared on the eighteenth of June, in the year of our Lord 1799.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mum Taft",
      "also": [],
      "line": "…left a screw half driven in, and thrown his screwdriver into his tool-basket; Mum Taft, who, true to his name, had kept silence throughout the previous conversation, had flung down his hammer as he was in the act of lifting it; and Seth…",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Miss Mary",
      "also": [],
      "line": "Miss Mary’s i’ th’ house, and Mester Burge ’ull be back anon; he’d be glad t’ ha’ ye to supper wi’m, I’ll be’s warrand.”",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
@@ -232,7 +232,7 @@
      "also": [],
      "line": "But no sooner did Adam put his ruler in his pocket, and begin to twist his apron round his waist, than Gyp ran forward and looked up in his master’s face with patient expectation.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Thias Bede",
@@ -254,7 +254,7 @@
      "also": [],
      "line": "I’m not a-going to turn Methodist any more nor you are—though it’s like enough you’ll turn to something worse.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Maskery",
@@ -557,35 +557,35 @@
   },
   {
    "chapter": 17,
-   "label": "Chapter 17",
+   "label": "Chapter XVII",
    "people": [
     {
      "name": "Mr. Ryde",
      "also": [],
      "line": "…thing for the soul than love, I must believe that Mr. Irwine’s influence in his parish was a more wholesome one than that of the zealous Mr. Ryde, who came there twenty years afterwards, when Mr. Irwine had been gathered to his fathers.",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Scripture",
      "also": [],
      "line": "There’s things go on in the soul, and times when feelings come into you like a rushing mighty wind, as the Scripture says, and part your life in two a’most, so you look back on yourself as if you was somebody else.",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Mrs. Green",
      "also": [],
      "line": "With your neighbour, Mrs. Green, who was really kind to you in your last illness, but has said several ill-natured things about you since your convalescence?",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Mr. Gedge",
      "also": [],
      "line": "For example, I have often heard Mr. Gedge, the landlord of the Royal Oak, who used to turn a bloodshot eye on his neighbours in the village of Shepperton, sum up his opinion of the people in his own parish—and they were all the people he…",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XVII"
     }
    ]
   },
@@ -707,7 +707,7 @@
   },
   {
    "chapter": 22,
-   "label": "Chapter 22",
+   "label": "Chapter XXII",
    "people": [
     {
      "name": "Broxton",
@@ -728,21 +728,21 @@
      "also": [],
      "line": "The house would have been nothing but a plain square mansion of Queen Anne’s time, but for the remnant of an old abbey to which it was united at one end, in much the same way as one may sometimes see a new farmhouse rising high and prim at…",
      "from": 22,
-     "from_label": "Chapter 22"
+     "from_label": "Chapter XXII"
     },
     {
      "name": "Queen Elizabeth",
      "also": [],
      "line": "…pictures had been banished for the last three generations—mouldy portraits of Queen Elizabeth and her ladies, General Monk with his eye knocked out, Daniel very much in the dark among the lions, and Julius Cæsar on horseback, with a high…",
      "from": 22,
-     "from_label": "Chapter 22"
+     "from_label": "Chapter XXII"
     },
     {
      "name": "General Monk",
      "also": [],
      "line": "…the last three generations—mouldy portraits of Queen Elizabeth and her ladies, General Monk with his eye knocked out, Daniel very much in the dark among the lions, and Julius Cæsar on horseback, with a high nose and laurel crown, holding…",
      "from": 22,
-     "from_label": "Chapter 22"
+     "from_label": "Chapter XXII"
     }
    ]
   },
@@ -850,7 +850,7 @@
      "also": [],
      "line": "For example, I have often heard Mr. Gedge, the landlord of the Royal Oak, who used to turn a bloodshot eye on his neighbours in the village of Shepperton, sum up his opinion of the people in his own parish—and they were all the people he…",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XVII"
     }
    ]
   },
@@ -863,7 +863,7 @@
      "also": [],
      "line": "With this drop of ink at the end of my pen, I will show you the roomy workshop of Mr. Jonathan Burge, carpenter and builder, in the village of Hayslope, as it appeared on the eighteenth of June, in the year of our Lord 1799.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
@@ -974,15 +974,15 @@
    ]
   },
   {
-   "chapter": 56,
-   "label": "Chapter 56",
+   "chapter": 55,
+   "label": "Chapter LV",
    "people": [
     {
      "name": "Colonel Donnithorne",
      "also": [],
      "line": "This was a standing subject of difference rarely alluded to, and Dinah, wishing to quit it at once, said, “Didst remember, Adam, to speak to Colonel Donnithorne the words my uncle and aunt entrusted to thee?”",
-     "from": 56,
-     "from_label": "Chapter 56"
+     "from": 55,
+     "from_label": "Chapter LV"
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
  "slug": "room-13",
- "rank": 319,
+ "rank": 306,
  "built": "2026-11-30",
  "pg": 76168,
  "title": "Room 13",
@@ -11,7 +11,7 @@
  ],
  "minutes": 246,
  "short": "Room 13",
- "chapters": 34,
+ "chapters": 33,
  "cover": true,
  "authors": [
   {
@@ -500,22 +500,22 @@
    ]
   },
   {
-   "chapter": 34,
-   "label": "Chapter 34",
+   "chapter": 33,
+   "label": "Chapter XXXIII",
    "people": [
     {
      "name": "Major Foyd",
      "also": [],
      "line": "Change “Marney is marrying Major Foyd , of Toronto, and I know” to Floyd .",
-     "from": 34,
-     "from_label": "Chapter 34"
+     "from": 33,
+     "from_label": "Chapter XXXIII"
     },
     {
      "name": "Mr. Jeffery Legge",
      "also": [],
      "line": "(“I can turn Mr. Jeffery Legge into Dartmoor Jail,”) to Jeffrey .",
-     "from": 34,
-     "from_label": "Chapter 34"
+     "from": 33,
+     "from_label": "Chapter XXXIII"
     }
    ]
   }

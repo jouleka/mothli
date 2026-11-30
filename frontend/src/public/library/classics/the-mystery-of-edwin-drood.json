@@ -1,6 +1,6 @@
 {
  "slug": "the-mystery-of-edwin-drood",
- "rank": 80,
+ "rank": 79,
  "built": "2026-11-30",
  "pg": 564,
  "title": "The Mystery of Edwin Drood",
@@ -12,7 +12,7 @@
  ],
  "minutes": 390,
  "short": "The Mystery of Edwin Drood",
- "chapters": 24,
+ "chapters": 23,
  "cover": true,
  "authors": [
   {
@@ -582,9 +582,32 @@
    "label": "Chapter XXIII",
    "people": [
     {
+     "name": "Kimber",
+     "also": [],
+     "line": "A somewhat popular member of the Eight Club, was a member by the name of Kimber.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Mr. Peartree",
+     "also": [
+      "Peartree"
+     ],
+     "line": "Mr. Peartree is not accountable to me for his opinions, and I say no more of them here than that he attends the poor gratis whenever they want him, and is not the parish doctor.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
      "name": "Princess Puffer",
      "also": [],
      "line": "Last of all comes Mr. Datchery into a stall, one of a choice empty collection very much at his service, and glancing about him for Her Royal Highness the Princess Puffer.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Dickens",
+     "also": [],
+     "line": "That chapter, being among the last things Dickens wrote, seems to contain so much of interest that it may be well to reprint it here.— ED.",
      "from": 23,
      "from_label": "Chapter XXIII"
     },
@@ -594,35 +617,6 @@
      "line": "Better far than all the Reverend Parsons put together know him.”",
      "from": 23,
      "from_label": "Chapter XXIII"
-    }
-   ]
-  },
-  {
-   "chapter": 24,
-   "label": "Chapter 24",
-   "people": [
-    {
-     "name": "Kimber",
-     "also": [],
-     "line": "A somewhat popular member of the Eight Club, was a member by the name of Kimber.",
-     "from": 24,
-     "from_label": "Chapter 24"
-    },
-    {
-     "name": "Mr. Peartree",
-     "also": [
-      "Peartree"
-     ],
-     "line": "Mr. Peartree is not accountable to me for his opinions, and I say no more of them here than that he attends the poor gratis whenever they want him, and is not the parish doctor.",
-     "from": 24,
-     "from_label": "Chapter 24"
-    },
-    {
-     "name": "Dickens",
-     "also": [],
-     "line": "That chapter, being among the last things Dickens wrote, seems to contain so much of interest that it may be well to reprint it here.— ED.",
-     "from": 24,
-     "from_label": "Chapter 24"
     }
    ]
   }

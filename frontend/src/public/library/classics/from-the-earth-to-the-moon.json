@@ -1,6 +1,6 @@
 {
  "slug": "from-the-earth-to-the-moon",
- "rank": 223,
+ "rank": 215,
  "built": "2026-11-30",
  "pg": 83,
  "title": "From the Earth to the Moon; And, Round the Moon",
@@ -12,7 +12,7 @@
  ],
  "minutes": 390,
  "short": "From the Earth to the Moon",
- "chapters": 52,
+ "chapters": 51,
  "cover": true,
  "authors": [
   {
@@ -43,67 +43,67 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter I",
    "people": [
     {
      "name": "Colonel Blomsberry",
      "also": [],
      "line": "“Nevertheless,” replied Colonel Blomsberry, “they are always struggling in Europe to maintain the principle of nationalities.”",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Bilsby",
      "also": [],
      "line": "“Those days are gone by,” said jolly Bilsby, trying to extend his missing arms.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Tom Hunter",
      "also": [],
      "line": "“No! is it possible?” replied Tom Hunter, his thoughts reverting involuntarily to a former invention of the Hon.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
   {
    "chapter": 2,
-   "label": "Chapter 2",
+   "label": "Chapter II",
    "people": [
     {
      "name": "Barbicane",
      "also": [],
      "line": "Barbicane had made a large fortune as a timber merchant.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     },
     {
      "name": "Sir John Herschel",
      "also": [],
      "line": "…1835 a small treatise, translated from the New York American , related how Sir John Herschel, having been despatched to the Cape of Good Hope for the purpose of making there some astronomical calculations, had, by means of a telescope…",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     }
    ]
   },
   {
    "chapter": 3,
-   "label": "Chapter 3",
+   "label": "Chapter III",
    "people": [
     {
      "name": "Maryland",
      "also": [],
      "line": "During the War of the Rebellion, a new and influential club was established in the city of Baltimore in the State of Maryland.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
   {
    "chapter": 7,
-   "label": "Chapter 7",
+   "label": "Chapter VII",
    "people": [
     {
      "name": "General Morgan",
@@ -112,7 +112,7 @@
      ],
      "line": "It was composed of four members of great technical knowledge, Barbicane (with a casting vote in case of equality), General Morgan, Major Elphinstone, and J.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     },
     {
      "name": "Major Elphinstone",
@@ -121,317 +121,317 @@
      ],
      "line": "It was composed of four members of great technical knowledge, Barbicane (with a casting vote in case of equality), General Morgan, Major Elphinstone, and J.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
    "chapter": 8,
-   "label": "Chapter 8",
+   "label": "Chapter VIII",
    "people": [
     {
      "name": "Maston",
      "also": [],
      "line": "Maston, scratching with his steel hook his gutta-percha cranium.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
   {
    "chapter": 10,
-   "label": "Chapter 10",
+   "label": "Chapter X",
    "people": [
     {
      "name": "Captain Nicholl",
      "also": [],
      "line": "His name was Captain Nicholl; he lived at Philadelphia.",
      "from": 10,
-     "from_label": "Chapter 10"
+     "from_label": "Chapter X"
     },
     {
      "name": "Union",
      "also": [],
      "line": "There was, however, one single individual alone in all the States of the Union who protested against the attempt of the Gun Club.",
      "from": 10,
-     "from_label": "Chapter 10"
+     "from_label": "Chapter X"
     }
    ]
   },
   {
    "chapter": 11,
-   "label": "Chapter 11",
+   "label": "Chapter XI",
    "people": [
     {
      "name": "Florida",
      "also": [],
      "line": "It was finally agreed, then, that the Columbiad must be cast on the soil of either Texas or Florida.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Chapter XI"
     },
     {
      "name": "Texas",
      "also": [],
      "line": "It was finally agreed, then, that the Columbiad must be cast on the soil of either Texas or Florida.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Chapter XI"
     },
     {
      "name": "Tribune",
      "also": [],
      "line": "The New York Herald and the Tribune supported Texas, while the Times and the American Review espoused the cause of the Floridan deputies.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Chapter XI"
     },
     {
      "name": "Times",
      "also": [],
      "line": "The New York Herald and the Tribune supported Texas, while the Times and the American Review espoused the cause of the Floridan deputies.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Chapter XI"
     },
     {
      "name": "Review",
      "also": [],
      "line": "The New York Herald and the Tribune supported Texas, while the Times and the American Review espoused the cause of the Floridan deputies.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Chapter XI"
     },
     {
      "name": "Texans",
      "also": [],
      "line": "They chartered a special train, forced the Texans into it whether they would or no; and they quitted the city with a speed of thirty miles an hour.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Chapter XI"
     }
    ]
   },
   {
    "chapter": 12,
-   "label": "Chapter 12",
+   "label": "Chapter XII",
    "people": [
     {
      "name": "M. Rothschild",
      "also": [],
      "line": "M. Rothschild and Son.",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Chapter XII"
     }
    ]
   },
   {
    "chapter": 13,
-   "label": "Chapter 13",
+   "label": "Chapter XIII",
    "people": [
     {
      "name": "Floridan",
      "also": [],
      "line": "On expressing his surprise at these preparations, he was speedily enlightened by a young Floridan, who quietly said:",
      "from": 13,
-     "from_label": "Chapter 13"
+     "from_label": "Chapter XIII"
     }
    ]
   },
   {
    "chapter": 14,
-   "label": "Chapter 14",
+   "label": "Chapter XIV",
    "people": [
     {
      "name": "Tampico",
      "also": [],
      "line": "There they immediately embarked on board the Tampico , a despatch-boat belonging to the Federal navy, which the government had placed at their disposal; and, getting up steam, the banks of Louisiana speedily disappeared from sight.",
      "from": 13,
-     "from_label": "Chapter 13"
+     "from_label": "Chapter XIII"
     }
    ]
   },
   {
    "chapter": 18,
-   "label": "Chapter 18",
+   "label": "Chapter XVIII",
    "people": [
     {
      "name": "Michel Ardan",
      "also": [],
      "line": "The contents of the dispatch, however, speedily became known; for the telegraphic officials possessed but little discretion, and Michel Ardan’s proposition ran at once throughout the several States of the Union.",
      "from": 18,
-     "from_label": "Chapter 18"
+     "from_label": "Chapter XVIII"
     }
    ]
   },
   {
    "chapter": 20,
-   "label": "Chapter 20",
+   "label": "Chapter XX",
    "people": [
     {
      "name": "M. Laussedat",
      "also": [],
      "line": "A skillful French astronomer, M. Laussedat, in watching the eclipse of July 18, 1860, probed that the horns of the lunar crescent were rounded and truncated.",
      "from": 20,
-     "from_label": "Chapter 20"
+     "from_label": "Chapter XX"
     }
    ]
   },
   {
    "chapter": 24,
-   "label": "Chapter 24",
+   "label": "Chapter XXIV",
    "people": [
     {
      "name": "Lord Rosse",
      "also": [],
      "line": "The second was raised in Ireland, in Parsonstown Park, and belongs to Lord Rosse.",
      "from": 24,
-     "from_label": "Chapter 24"
+     "from_label": "Chapter XXIV"
     },
     {
      "name": "Mr. Clark",
      "also": [],
      "line": "…to the utmost extent; the apparent diameter of a great number of stars was accurately measured; and Mr. Clark, of the Cambridge staff, resolved the Crab nebula in Taurus, which the reflector of Lord Rosse had never been able to decompose.",
      "from": 24,
-     "from_label": "Chapter 24"
+     "from_label": "Chapter XXIV"
     }
    ]
   },
   {
-   "chapter": 31,
-   "label": "Chapter 31",
+   "chapter": 30,
+   "label": "First Part, Chapter II",
    "people": [
     {
      "name": "M. Petit",
      "also": [],
      "line": "It was by noticing disturbances that a French astronomer, M. Petit, was able to determine the existence of this second satellite and calculate its elements.",
-     "from": 31,
-     "from_label": "Chapter 31"
+     "from": 30,
+     "from_label": "First Part, Chapter II"
     }
    ]
   },
   {
-   "chapter": 32,
-   "label": "Chapter 32",
+   "chapter": 31,
+   "label": "First Part, Chapter III",
    "people": [
     {
      "name": "Satellite",
      "also": [],
      "line": "During this time, Ardan, not being able to keep still, turned in his narrow prison like a wild beast in a cage, chatting with his friends, speaking to the dogs Diana and Satellite, to whom, as may be seen, he had given significant names.",
-     "from": 30,
-     "from_label": "Chapter 30"
+     "from": 29,
+     "from_label": "First Part, Chapter I"
     },
     {
      "name": "Diana",
      "also": [],
      "line": "During this time, Ardan, not being able to keep still, turned in his narrow prison like a wild beast in a cage, chatting with his friends, speaking to the dogs Diana and Satellite, to whom, as may be seen, he had given significant names.",
-     "from": 30,
-     "from_label": "Chapter 30"
+     "from": 29,
+     "from_label": "First Part, Chapter I"
     }
    ]
   },
   {
-   "chapter": 33,
-   "label": "Chapter 33",
+   "chapter": 32,
+   "label": "First Part, Chapter IV",
    "people": [
     {
      "name": "Cambridge Observatory",
      "also": [],
      "line": "The Director of the Cambridge Observatory to the President of the Gun Club at Baltimore.",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 34,
-   "label": "Chapter 34",
+   "chapter": 33,
+   "label": "First Part, Chapter V",
    "people": [
     {
      "name": "M. Pouillet",
      "also": [],
      "line": "“If I mistake not,” said Nicholl, “M. Pouillet, another savant, estimates the temperature of space at 250° Fahrenheit below zero.",
-     "from": 34,
-     "from_label": "Chapter 34"
+     "from": 33,
+     "from_label": "First Part, Chapter V"
     }
    ]
   },
   {
-   "chapter": 41,
-   "label": "Chapter 41",
+   "chapter": 40,
+   "label": "First Part, Chapter XII",
    "people": [
     {
      "name": "M. Warren",
      "also": [],
      "line": "Or are they nothing but immense forests, according to M. Warren de la Rue’s opinion, who gives the moon an atmosphere, though a very low and a very dense one?",
-     "from": 41,
-     "from_label": "Chapter 41"
+     "from": 40,
+     "from_label": "First Part, Chapter XII"
     }
    ]
   },
   {
-   "chapter": 43,
-   "label": "Chapter 43",
+   "chapter": 42,
+   "label": "First Part, Chapter XIV",
    "people": [
     {
      "name": "Selenites",
      "also": [],
      "line": "The Selenites, do they exist, will respond by a similar figure; and, a communication being thus once established, it will be easy to form an alphabet which shall enable us to converse with the inhabitants of the moon.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 48,
-   "label": "Chapter 48",
+   "chapter": 47,
+   "label": "First Part, Chapter XIX",
    "people": [
     {
      "name": "Frenchman",
      "also": [],
      "line": "In 1649 a Frenchman, one Jean Baudoin, published a ‘Journey performed from the Earth to the Moon by Domingo Gonzalez,’ a Spanish adventurer.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 49,
-   "label": "Chapter 49",
+   "chapter": 48,
+   "label": "First Part, Chapter XX",
    "people": [
     {
      "name": "Lieutenant Bronsfield",
      "also": [],
      "line": "I am sure of that, if you tell me so, my young friend,” said Lieutenant Bronsfield, smiling.",
-     "from": 49,
-     "from_label": "Chapter 49"
+     "from": 48,
+     "from_label": "First Part, Chapter XX"
     }
    ]
   },
   {
-   "chapter": 50,
-   "label": "Chapter 50",
+   "chapter": 49,
+   "label": "First Part, Chapter XXI",
    "people": [
     {
      "name": "Belfast",
      "also": [],
      "line": "The projectile discharged by the Columbiad at Stones Hill has been detected by Messrs. Belfast and J.",
      "from": 28,
-     "from_label": "Chapter 28"
+     "from_label": "Chapter XXVIII"
     },
     {
      "name": "Mr. Bronsfield",
      "also": [],
      "line": "“Well, Mr. Bronsfield,” replied the captain, “now, with your permission, we will have the line cut.”",
-     "from": 50,
-     "from_label": "Chapter 50"
+     "from": 49,
+     "from_label": "First Part, Chapter XXI"
     }
    ]
   },
   {
-   "chapter": 52,
-   "label": "Chapter 52",
+   "chapter": 51,
+   "label": "First Part, Chapter XXIII",
    "people": [
     {
      "name": "Colonel Nicholl",
      "also": [],
      "line": "The carriage was reserved for President Barbicane, Colonel Nicholl, and Michel Ardan.",
-     "from": 52,
-     "from_label": "Chapter 52"
+     "from": 51,
+     "from_label": "First Part, Chapter XXIII"
     }
    ]
   }

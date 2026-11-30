@@ -1,6 +1,6 @@
 {
  "slug": "hamlet",
- "rank": 164,
+ "rank": 159,
  "built": "2026-11-30",
  "pg": 1524,
  "title": "Hamlet",
@@ -98,6 +98,24 @@
      ],
      "role": "King of Denmark, Hamlet’s uncle",
      "line": "Though yet of Hamlet our dear brother’s death / The memory be green, and that it us befitted / To bear our hearts in grief, and our whole kingdom / To be contracted in one brow of woe; / Yet so far hath discretion fought with nature / That…",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Cornelius",
+     "also": [],
+     "role": "Courtier",
+     "line": "In that, and all things, will we show our duty",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Voltemand",
+     "also": [],
+     "role": "Courtier",
+     "line": "In that, and all things, will we show our duty",
      "spoken": true,
      "from": 2,
      "from_label": "Act I, Scene II"
@@ -205,15 +223,6 @@
      "also": [],
      "role": "Courtier",
      "line": "We both obey, / And here give up ourselves, in the full bent, / To lay our service freely at your feet / To be commanded",
-     "spoken": true,
-     "from": 7,
-     "from_label": "Act II, Scene II"
-    },
-    {
-     "name": "Voltemand",
-     "also": [],
-     "role": "Courtier",
-     "line": "Most fair return of greetings and desires. / Upon our first, he sent out to suppress / His nephew’s levies, which to him appear’d / To be a preparation ’gainst the Polack; / But better look’d into, he truly found / It was against your…",
      "spoken": true,
      "from": 7,
      "from_label": "Act II, Scene II"

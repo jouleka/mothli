@@ -42,7 +42,7 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Volume I, Chapter I",
    "people": [
     {
      "name": "Emma Woodhouse",
@@ -53,69 +53,69 @@
      ],
      "line": "Sixteen years had Miss Taylor been in Mr. Woodhouse’s family, less as a governess than a friend, very fond of both daughters, but particularly of Emma.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Volume I, Chapter I"
     },
     {
      "name": "Mr. Knightley",
      "also": [],
      "line": "Mr. Knightley, a sensible man about seven or eight-and-thirty, was not only a very old and intimate friend of the family, but particularly connected with it, as the elder brother of Isabella’s husband.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Volume I, Chapter I"
     },
     {
      "name": "Mrs. Weston",
      "also": [],
      "line": "…mile from them; but Emma was aware that great must be the difference between a Mrs. Weston, only half a mile from them, and a Miss Taylor in the house; and with all her advantages, natural and domestic, she was now in great danger of…",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Volume I, Chapter I"
     },
     {
      "name": "Mr. Elton",
      "also": [],
      "line": "You like Mr. Elton, papa,—I must look about for a wife for him.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Volume I, Chapter I"
     },
     {
      "name": "Mr. Weston",
      "also": [],
      "line": "Mr. Weston was a man of unexceptionable character, easy fortune, suitable age, and pleasant manners; and there was some satisfaction in considering with what self-denying, generous friendship she had always wished and promoted the match…",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Volume I, Chapter I"
     },
     {
      "name": "Highbury",
      "also": [],
      "line": "Highbury, the large and populous village, almost amounting to a town, to which Hartfield, in spite of its separate lawn, and shrubberies, and name, did really belong, afforded her no equals.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Volume I, Chapter I"
     },
     {
      "name": "Isabella",
      "also": [],
      "line": "Mr. Knightley, a sensible man about seven or eight-and-thirty, was not only a very old and intimate friend of the family, but particularly connected with it, as the elder brother of Isabella’s husband.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Volume I, Chapter I"
     },
     {
      "name": "Miss Taylor",
      "also": [],
      "line": "Sixteen years had Miss Taylor been in Mr. Woodhouse’s family, less as a governess than a friend, very fond of both daughters, but particularly of Emma.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Volume I, Chapter I"
     },
     {
      "name": "James",
      "also": [],
      "line": "And as for James, you may be very sure he will always like going to Randalls, because of his daughter’s being housemaid there.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Volume I, Chapter I"
     }
    ]
   },
   {
    "chapter": 2,
-   "label": "Chapter 2",
+   "label": "Volume I, Chapter II",
    "people": [
     {
      "name": "Mr. Frank Churchill",
@@ -126,68 +126,68 @@
      ],
      "line": "Miss Churchill, however, being of age, and with the full command of her fortune—though her fortune bore no proportion to the family-estate—was not to be dissuaded from the marriage, and it took place, to the infinite mortification of Mr.…",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Volume I, Chapter II"
     },
     {
      "name": "Miss Bates",
      "also": [],
      "line": "There was not a dissentient voice on the subject, either when Mrs. Perry drank tea with Mrs. and Miss Bates, or when Mrs. and Miss Bates returned the visit.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Volume I, Chapter II"
     },
     {
      "name": "Mr. Perry",
      "also": [],
      "line": "He had been at the pains of consulting Mr. Perry, the apothecary, on the subject.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Volume I, Chapter II"
     },
     {
      "name": "Mrs. Perry",
      "also": [],
      "line": "There was not a dissentient voice on the subject, either when Mrs. Perry drank tea with Mrs. and Miss Bates, or when Mrs. and Miss Bates returned the visit.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Volume I, Chapter II"
     },
     {
      "name": "Captain Weston",
      "also": [],
      "line": "Captain Weston was a general favourite; and when the chances of his military life had introduced him to Miss Churchill, of a great Yorkshire family, and Miss Churchill fell in love with him, nobody was surprized, except her brother and his…",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Volume I, Chapter II"
     }
    ]
   },
   {
    "chapter": 3,
-   "label": "Chapter 3",
+   "label": "Volume I, Chapter III",
    "people": [
     {
      "name": "Mrs. Goddard",
      "also": [],
      "line": "Mrs. Goddard was the mistress of a School—not of a seminary, or an establishment, or any thing which professed, in long sentences of refined nonsense, to combine liberal acquirements with elegant morality, upon new principles and new…",
      "from": 3,
-     "from_label": "Chapter 3"
+     "from_label": "Volume I, Chapter III"
     },
     {
      "name": "Miss Smith",
      "also": [],
      "line": "The happiness of Miss Smith was quite equal to her intentions.",
      "from": 3,
-     "from_label": "Chapter 3"
+     "from_label": "Volume I, Chapter III"
     }
    ]
   },
   {
    "chapter": 4,
-   "label": "Chapter 4",
+   "label": "Volume I, Chapter IV",
    "people": [
     {
      "name": "Harriet",
      "also": [],
      "line": "Harriet certainly was not clever, but she had a sweet, docile, grateful disposition, was totally free from conceit, and only desiring to be guided by any one she looked up to.",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Volume I, Chapter IV"
     },
     {
      "name": "Robert Martin",
@@ -199,121 +199,121 @@
      ],
      "line": "They were a family of the name of Martin, whom Emma well knew by character, as renting a large farm of Mr. Knightley, and residing in the parish of Donwell—very creditably, she believed—she knew Mr. Knightley thought highly of them—but…",
      "from": 3,
-     "from_label": "Chapter 3"
+     "from_label": "Volume I, Chapter III"
     },
     {
      "name": "Miss Nash",
      "also": [],
      "line": "Mrs. Goddard had dressed it on a Sunday, and asked all the three teachers, Miss Nash, and Miss Prince, and Miss Richardson, to sup with her.”",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Volume I, Chapter IV"
     },
     {
      "name": "Welch",
      "also": [],
      "line": "…her; and of their having eight cows, two of them Alderneys, and one a little Welch cow, a very pretty little Welch cow indeed; and of Mrs. Martin’s saying as she was so fond of it, it should be called her cow; and of their having a very…",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Volume I, Chapter IV"
     },
     {
      "name": "Miss Prince",
      "also": [],
      "line": "Mrs. Goddard had dressed it on a Sunday, and asked all the three teachers, Miss Nash, and Miss Prince, and Miss Richardson, to sup with her.”",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Volume I, Chapter IV"
     },
     {
      "name": "Miss Richardson",
      "also": [],
      "line": "Mrs. Goddard had dressed it on a Sunday, and asked all the three teachers, Miss Nash, and Miss Prince, and Miss Richardson, to sup with her.”",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Volume I, Chapter IV"
     }
    ]
   },
   {
    "chapter": 9,
-   "label": "Chapter 9",
+   "label": "Volume I, Chapter IX",
    "people": [
     {
      "name": "Mr. Cole",
      "also": [],
      "line": "He was arm-in-arm with Mr. Cole.”",
      "from": 9,
-     "from_label": "Chapter 9"
+     "from_label": "Volume I, Chapter IX"
     },
     {
      "name": "Henry",
      "also": [],
      "line": "Then, here come all my attempts at three of those four children;—there they are, Henry and John and Bella, from one end of the sheet to the other, and any one of them might do for any one of the rest.",
      "from": 6,
-     "from_label": "Chapter 6"
+     "from_label": "Volume I, Chapter VI"
     }
    ]
   },
   {
    "chapter": 11,
-   "label": "Chapter 11",
+   "label": "Volume I, Chapter XI",
    "people": [
     {
      "name": "Mr. Wingfield",
      "also": [],
      "line": "…she inherited also much of his constitution; was delicate in her own health, over-careful of that of her children, had many fears and many nerves, and was as fond of her own Mr. Wingfield in town as her father could be of Mr. Perry.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Volume I, Chapter XI"
     }
    ]
   },
   {
    "chapter": 12,
-   "label": "Chapter 12",
+   "label": "Volume I, Chapter XII",
    "people": [
     {
      "name": "Mrs. Campbell",
      "also": [],
      "line": "I always regret excessively on dear Emma’s account that she cannot be more at Highbury; but now their daughter is married, I suppose Colonel and Mrs. Campbell will not be able to part with her at all.",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Volume I, Chapter XII"
     },
     {
      "name": "Bella",
      "also": [],
      "line": "Then, here come all my attempts at three of those four children;—there they are, Henry and John and Bella, from one end of the sheet to the other, and any one of them might do for any one of the rest.",
      "from": 6,
-     "from_label": "Chapter 6"
+     "from_label": "Volume I, Chapter VI"
     },
     {
      "name": "George",
      "also": [],
      "line": "I am rather proud of little George.",
      "from": 6,
-     "from_label": "Chapter 6"
+     "from_label": "Volume I, Chapter VI"
     },
     {
      "name": "Mr. Graham",
      "also": [],
      "line": "“I did not thoroughly understand what you were telling your brother,” cried Emma, “about your friend Mr. Graham’s intending to have a bailiff from Scotland, to look after his new estate.",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Volume I, Chapter XII"
     }
    ]
   },
   {
    "chapter": 16,
-   "label": "Chapter 16",
+   "label": "Volume I, Chapter XVI",
    "people": [
     {
      "name": "Miss Somebody",
      "also": [],
      "line": "…wanted to aggrandise and enrich himself; and if Miss Woodhouse of Hartfield, the heiress of thirty thousand pounds, were not quite so easily obtained as he had fancied, he would soon try for Miss Somebody else with twenty, or with ten.",
      "from": 16,
-     "from_label": "Chapter 16"
+     "from_label": "Volume I, Chapter XVI"
     }
    ]
   },
   {
    "chapter": 19,
-   "label": "Chapter 19",
+   "label": "Volume II, Chapter I",
    "people": [
     {
      "name": "Jane Fairfax",
@@ -323,101 +323,101 @@
      ],
      "line": "Heaven forbid! at least, that I should ever bore people half so much about all the Knightleys together, as she does about Jane Fairfax.",
      "from": 10,
-     "from_label": "Chapter 10"
+     "from_label": "Volume I, Chapter X"
     },
     {
      "name": "Mrs. Cole",
      "also": [],
      "line": "Whenever she is with us, Mrs. Cole does not know how to shew her kindness enough; and I must say that Jane deserves it as much as any body can.",
      "from": 19,
-     "from_label": "Chapter 19"
+     "from_label": "Volume II, Chapter I"
     },
     {
      "name": "Colonel Campbell",
      "also": [],
      "line": "Yes, Friday or Saturday; she cannot say which, because Colonel Campbell will be wanting the carriage himself one of those days.",
      "from": 19,
-     "from_label": "Chapter 19"
+     "from_label": "Volume II, Chapter I"
     },
     {
      "name": "Mr. Dixon",
      "also": [],
      "line": "At this moment, an ingenious and animating suspicion entering Emma’s brain with regard to Jane Fairfax, this charming Mr. Dixon, and the not going to Ireland, she said, with the insidious design of farther discovery,",
      "from": 19,
-     "from_label": "Chapter 19"
+     "from_label": "Volume II, Chapter I"
     },
     {
      "name": "Mrs. Dixon",
      "also": [],
      "line": "Mrs. Dixon has persuaded her father and mother to come over and see her directly.",
      "from": 19,
-     "from_label": "Chapter 19"
+     "from_label": "Volume II, Chapter I"
     },
     {
      "name": "Miss Campbell",
      "also": [],
      "line": "…I do not at all blame them; of course she heard every thing he might be telling Miss Campbell about his own home in Ireland; and I think she wrote us word that he had shewn them some drawings of the place, views that he had taken himself.",
      "from": 19,
-     "from_label": "Chapter 19"
+     "from_label": "Volume II, Chapter I"
     }
    ]
   },
   {
    "chapter": 21,
-   "label": "Chapter 21",
+   "label": "Volume II, Chapter III",
    "people": [
     {
      "name": "Miss Hawkins",
      "also": [],
      "line": "A Miss Hawkins—that’s all I know.",
      "from": 21,
-     "from_label": "Chapter 21"
+     "from_label": "Volume II, Chapter III"
     }
    ]
   },
   {
    "chapter": 22,
-   "label": "Chapter 22",
+   "label": "Volume II, Chapter IV",
    "people": [
     {
      "name": "Bristol",
      "also": [],
      "line": "And all the grandeur of the connexion seemed dependent on the elder sister, who was very well married , to a gentleman in a great way , near Bristol, who kept two carriages!",
      "from": 22,
-     "from_label": "Chapter 22"
+     "from_label": "Volume II, Chapter IV"
     },
     {
      "name": "Mr. Green",
      "also": [],
      "line": "…glorious—the steps so quick, from the accidental rencontre, to the dinner at Mr. Green’s, and the party at Mrs. Brown’s—smiles and blushes rising in importance—with consciousness and agitation richly scattered—the lady had been so…",
      "from": 22,
-     "from_label": "Chapter 22"
+     "from_label": "Volume II, Chapter IV"
     },
     {
      "name": "Mrs. Brown",
      "also": [],
      "line": "…from the accidental rencontre, to the dinner at Mr. Green’s, and the party at Mrs. Brown’s—smiles and blushes rising in importance—with consciousness and agitation richly scattered—the lady had been so easily impressed—so sweetly…",
      "from": 22,
-     "from_label": "Chapter 22"
+     "from_label": "Volume II, Chapter IV"
     }
    ]
   },
   {
    "chapter": 26,
-   "label": "Chapter 26",
+   "label": "Volume II, Chapter VIII",
    "people": [
     {
      "name": "Mr. Cox",
      "also": [],
      "line": "The party was rather large, as it included one other family, a proper unobjectionable country family, whom the Coles had the advantage of naming among their acquaintance, and the male part of Mr. Cox’s family, the lawyer of Highbury.",
      "from": 26,
-     "from_label": "Chapter 26"
+     "from_label": "Volume II, Chapter VIII"
     }
    ]
   },
   {
    "chapter": 27,
-   "label": "Chapter 27",
+   "label": "Volume II, Chapter IX",
    "people": [
     {
      "name": "William Larkins",
@@ -426,148 +426,148 @@
      ],
      "line": "William Larkins let me keep a larger quantity than usual this year.",
      "from": 27,
-     "from_label": "Chapter 27"
+     "from_label": "Volume II, Chapter IX"
     },
     {
      "name": "Mrs. Ford",
      "also": [],
      "line": "“Should I send it to Mrs. Goddard’s, ma’am?” asked Mrs. Ford.—“Yes—no—yes, to Mrs. Goddard’s.",
      "from": 27,
-     "from_label": "Chapter 27"
+     "from_label": "Volume II, Chapter IX"
     },
     {
      "name": "Mrs. Hodges",
      "also": [],
      "line": "…did not seem to mind it himself, he was so pleased to think his master had sold so many; for William, you know, thinks more of his master’s profit than any thing; but Mrs. Hodges, he said, was quite displeased at their being all sent away.",
      "from": 27,
-     "from_label": "Chapter 27"
+     "from_label": "Volume II, Chapter IX"
     },
     {
      "name": "Mrs. Wallis",
      "also": [],
      "line": "Indeed they are very delightful apples, and Mrs. Wallis does them full justice—only we do not have them baked more than twice, and Mr. Woodhouse made us promise to have them done three times—but Miss Woodhouse will be so good as not to…",
      "from": 27,
-     "from_label": "Chapter 27"
+     "from_label": "Volume II, Chapter IX"
     }
    ]
   },
   {
    "chapter": 28,
-   "label": "Chapter 28",
+   "label": "Volume II, Chapter X",
    "people": [
     {
      "name": "Broadwood",
      "also": [],
      "line": "I dare say, Miss Fairfax, that he either gave his friend very minute directions, or wrote to Broadwood himself.",
      "from": 28,
-     "from_label": "Chapter 28"
+     "from_label": "Volume II, Chapter X"
     }
    ]
   },
   {
    "chapter": 29,
-   "label": "Chapter 29",
+   "label": "Volume II, Chapter XI",
    "people": [
     {
      "name": "Mrs. Stokes",
      "also": [],
      "line": "If I could be sure of the rooms being thoroughly aired—but is Mrs. Stokes to be trusted?",
      "from": 29,
-     "from_label": "Chapter 29"
+     "from_label": "Volume II, Chapter XI"
     },
     {
      "name": "Miss Gilbert",
      "also": [],
      "line": "Somebody said that Miss Gilbert was expected at her brother’s, and must be invited with the rest.",
      "from": 29,
-     "from_label": "Chapter 29"
+     "from_label": "Volume II, Chapter XI"
     }
    ]
   },
   {
    "chapter": 32,
-   "label": "Chapter 32",
+   "label": "Volume II, Chapter XIV",
    "people": [
     {
      "name": "Mr. Suckling",
      "also": [],
      "line": "The very first subject after being seated was Maple Grove, “My brother Mr. Suckling’s seat;”—a comparison of Hartfield to Maple Grove.",
      "from": 32,
-     "from_label": "Chapter 32"
+     "from_label": "Volume II, Chapter XIV"
     },
     {
      "name": "Surry",
      "also": [],
      "line": "Mr. and Mrs. John Knightley, from having been longer than usual absent from Surry, were exciting of course rather more than the usual interest.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Volume I, Chapter XI"
     },
     {
      "name": "Selina",
      "also": [],
      "line": "Many a time has Selina said, when she has been going to Bristol, ‘I really cannot get this girl to move from the house.",
      "from": 32,
-     "from_label": "Chapter 32"
+     "from_label": "Volume II, Chapter XIV"
     },
     {
      "name": "Mrs. Partridge",
      "also": [],
      "line": "…me would bring you a little host of acquaintance; and my particular friend, Mrs. Partridge, the lady I have always resided with when in Bath, would be most happy to shew you any attentions, and would be the very person for you to go…",
      "from": 32,
-     "from_label": "Chapter 32"
+     "from_label": "Volume II, Chapter XIV"
     },
     {
      "name": "Mrs. Jeffereys",
      "also": [],
      "line": "And the same may be said of Mrs. Jeffereys—Clara Partridge, that was—and of the two Milmans, now Mrs. Bird and Mrs. James Cooper; and of more than I can enumerate.",
      "from": 32,
-     "from_label": "Chapter 32"
+     "from_label": "Volume II, Chapter XIV"
     },
     {
      "name": "Mrs. Bird",
      "also": [],
      "line": "And the same may be said of Mrs. Jeffereys—Clara Partridge, that was—and of the two Milmans, now Mrs. Bird and Mrs. James Cooper; and of more than I can enumerate.",
      "from": 32,
-     "from_label": "Chapter 32"
+     "from_label": "Volume II, Chapter XIV"
     },
     {
      "name": "Mrs. James Cooper",
      "also": [],
      "line": "And the same may be said of Mrs. Jeffereys—Clara Partridge, that was—and of the two Milmans, now Mrs. Bird and Mrs. James Cooper; and of more than I can enumerate.",
      "from": 32,
-     "from_label": "Chapter 32"
+     "from_label": "Volume II, Chapter XIV"
     }
    ]
   },
   {
    "chapter": 35,
-   "label": "Chapter 35",
+   "label": "Volume II, Chapter XVII",
    "people": [
     {
      "name": "Mrs. Bragge",
      "also": [],
      "line": "A cousin of Mr. Suckling, Mrs. Bragge, had such an infinity of applications; every body was anxious to be in her family, for she moves in the first circle.",
      "from": 35,
-     "from_label": "Chapter 35"
+     "from_label": "Volume II, Chapter XVII"
     }
    ]
   },
   {
    "chapter": 36,
-   "label": "Chapter 36",
+   "label": "Volume II, Chapter XVIII",
    "people": [
     {
      "name": "Mr. Bragge",
      "also": [],
      "line": "You will hardly believe me—but twice in one week he and Mr. Bragge went to London and back again with four horses.”",
      "from": 36,
-     "from_label": "Chapter 36"
+     "from_label": "Volume II, Chapter XVIII"
     }
    ]
   },
   {
    "chapter": 38,
-   "label": "Chapter 38",
+   "label": "Volume III, Chapter II",
    "people": [
     {
      "name": "Mr. George Otway",
@@ -577,142 +577,142 @@
      ],
      "line": "‘Oh!’ said I, ‘I shall not forestall Jane; I left her dancing with Mr. George Otway; she will love to tell you all about it herself to-morrow: her first partner was Mr. Elton, I do not know who will ask her next, perhaps Mr. William Cox.",
      "from": 38,
-     "from_label": "Chapter 38"
+     "from_label": "Volume III, Chapter II"
     },
     {
      "name": "Mrs. Gilbert",
      "also": [],
      "line": "“If Mrs. Gilbert wishes to dance,” said he, “I shall have great pleasure, I am sure—for, though beginning to feel myself rather an old married man, and that my dancing days are over, it would give me very great pleasure at any time to…",
      "from": 38,
-     "from_label": "Chapter 38"
+     "from_label": "Volume III, Chapter II"
     },
     {
      "name": "Mrs. Hughes",
      "also": [],
      "line": "Must go and speak to Dr. and Mrs. Hughes for a moment.—How do you do?",
      "from": 38,
-     "from_label": "Chapter 38"
+     "from_label": "Volume III, Chapter II"
     },
     {
      "name": "Mr. Richard",
      "also": [],
      "line": "This is delightful, is not it?—Where’s dear Mr. Richard?—Oh! there he is.",
      "from": 38,
-     "from_label": "Chapter 38"
+     "from_label": "Volume III, Chapter II"
     },
     {
      "name": "Miss Otway",
      "also": [],
      "line": "How do you do, Mr. Richard?—I saw you the other day as you rode through the town—Mrs. Otway, I protest!—and good Mr. Otway, and Miss Otway and Miss Caroline.—Such a host of friends!—and Mr. George and Mr. Arthur!—How do you do?",
      "from": 38,
-     "from_label": "Chapter 38"
+     "from_label": "Volume III, Chapter II"
     },
     {
      "name": "Dr. Hughes",
      "also": [],
      "line": "Dr. Hughes I declare—and Mrs. Hughes.",
      "from": 38,
-     "from_label": "Chapter 38"
+     "from_label": "Volume III, Chapter II"
     },
     {
      "name": "Mrs. Otway",
      "also": [],
      "line": "How do you do, Mr. Richard?—I saw you the other day as you rode through the town—Mrs. Otway, I protest!—and good Mr. Otway, and Miss Otway and Miss Caroline.—Such a host of friends!—and Mr. George and Mr. Arthur!—How do you do?",
      "from": 38,
-     "from_label": "Chapter 38"
+     "from_label": "Volume III, Chapter II"
     },
     {
      "name": "Miss Caroline",
      "also": [],
      "line": "How do you do, Mr. Richard?—I saw you the other day as you rode through the town—Mrs. Otway, I protest!—and good Mr. Otway, and Miss Otway and Miss Caroline.—Such a host of friends!—and Mr. George and Mr. Arthur!—How do you do?",
      "from": 38,
-     "from_label": "Chapter 38"
+     "from_label": "Volume III, Chapter II"
     },
     {
      "name": "Mr. Arthur",
      "also": [],
      "line": "How do you do, Mr. Richard?—I saw you the other day as you rode through the town—Mrs. Otway, I protest!—and good Mr. Otway, and Miss Otway and Miss Caroline.—Such a host of friends!—and Mr. George and Mr. Arthur!—How do you do?",
      "from": 38,
-     "from_label": "Chapter 38"
+     "from_label": "Volume III, Chapter II"
     }
    ]
   },
   {
    "chapter": 39,
-   "label": "Chapter 39",
+   "label": "Volume III, Chapter III",
    "people": [
     {
      "name": "Miss Bickerton",
      "also": [],
      "line": "A child on the watch, came towards them to beg; and Miss Bickerton, excessively frightened, gave a great scream, and calling on Harriet to follow her, ran up a steep bank, cleared a slight hedge at the top, and made the best of her way by…",
      "from": 39,
-     "from_label": "Chapter 39"
+     "from_label": "Volume III, Chapter III"
     }
    ]
   },
   {
    "chapter": 42,
-   "label": "Chapter 42",
+   "label": "Volume III, Chapter VI",
    "people": [
     {
      "name": "Mrs. Suckling",
      "also": [],
      "line": "After being long fed with hopes of a speedy visit from Mr. and Mrs. Suckling, the Highbury world were obliged to endure the mortification of hearing that they could not possibly come till the autumn.",
      "from": 42,
-     "from_label": "Chapter 42"
+     "from_label": "Volume III, Chapter VI"
     },
     {
      "name": "Lady Patroness",
      "also": [],
      "line": "Only give me a carte-blanche.—I am Lady Patroness, you know.",
      "from": 42,
-     "from_label": "Chapter 42"
+     "from_label": "Volume III, Chapter VI"
     }
    ]
   },
   {
    "chapter": 44,
-   "label": "Chapter 44",
+   "label": "Volume III, Chapter VIII",
    "people": [
     {
      "name": "Mrs. Smallridge",
      "also": [],
      "line": "…any situation could be more replete with comfort; if we except, perhaps, Mrs. Suckling’s own family, and Mrs. Bragge’s; but Mrs. Smallridge is intimate with both, and in the very same neighbourhood:—lives only four miles from Maple Grove.",
      "from": 44,
-     "from_label": "Chapter 44"
+     "from_label": "Volume III, Chapter VIII"
     }
    ]
   },
   {
    "chapter": 50,
-   "label": "Chapter 50",
+   "label": "Volume III, Chapter XIV",
    "people": [
     {
      "name": "Mr. Smallridge",
      "also": [],
      "line": "…requested, that if I could not directly command hers, so as to send them to Highbury within a week, I would forward them after that period to her at—: in short, the full direction to Mr. Smallridge’s, near Bristol, stared me in the face.",
      "from": 50,
-     "from_label": "Chapter 50"
+     "from_label": "Volume III, Chapter XIV"
     }
    ]
   },
   {
    "chapter": 53,
-   "label": "Chapter 53",
+   "label": "Volume III, Chapter XVII",
    "people": [
     {
      "name": "Maple Grove",
      "also": [],
      "line": "The very first subject after being seated was Maple Grove, “My brother Mr. Suckling’s seat;”—a comparison of Hartfield to Maple Grove.",
      "from": 32,
-     "from_label": "Chapter 32"
+     "from_label": "Volume II, Chapter XIV"
     },
     {
      "name": "Miss Weston",
      "also": [],
      "line": "She had been decided in wishing for a Miss Weston.",
      "from": 53,
-     "from_label": "Chapter 53"
+     "from_label": "Volume III, Chapter XVII"
     }
    ]
   }
