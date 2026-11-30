@@ -10,6 +10,9 @@
 import type { KeyValueStore, Owner } from "./ports";
 
 const PREFIX = "mothli.keptQuestion:";
+/** Who the question is kept for when the signed-in reader cannot be read (storage blocked): the
+ * reader the web's `activeOfflineOwner` names when nothing is stored. */
+const NOBODY_SIGNED_IN = "local";
 /** As much as the boxes take. */
 const LONGEST = 500;
 
@@ -37,12 +40,25 @@ export function keptQuestionKey(owner: string, scope: KeptScope): string {
 
 export function createKeptQuestions({ store, owner }: { store: KeyValueStore; owner: Owner }): KeptQuestions {
   const memory = new Map<string, string | null>();
+  // Places whose last write storage refused (full, blocked): memory holds what was kept there.
+  const unsaved = new Set<string>();
   const listeners = new Set<() => void>();
   const tell = () => listeners.forEach((listener) => listener());
 
-  const keyOf = (scope: KeptScope) => keptQuestionKey(owner(), scope);
+  function keyOf(scope: KeptScope): string {
+    let who: string;
+    try {
+      who = owner();
+    } catch {
+      // Storage blocked: the reader cannot be read either. Keep for this visit all the same.
+      who = NOBODY_SIGNED_IN;
+    }
+    return keptQuestionKey(who, scope);
+  }
 
   function read(key: string): string | null {
+    // Storage refused the last write here: what this visit kept, not storage's older copy.
+    if (unsaved.has(key)) return memory.get(key) ?? null;
     let stored: unknown;
     try {
       stored = JSON.parse(store.getItem(key) ?? "null");
@@ -59,8 +75,10 @@ export function createKeptQuestions({ store, owner }: { store: KeyValueStore; ow
     try {
       if (question) store.setItem(key, JSON.stringify({ question }));
       else store.removeItem(key);
+      unsaved.delete(key);
     } catch {
       /* Kept for this visit only. */
+      unsaved.add(key);
     }
     tell();
   }

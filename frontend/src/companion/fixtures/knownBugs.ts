@@ -25,11 +25,11 @@ export const KNOWN_BUGS: Record<KnownBugId, {
     fixedIn: "Say when Mothli's reply failed its checks, rather than that no reply came",
   },
   B2: {
-    title: "known bug pinned at 1624976: the kept question's in-memory copy is unreachable",
+    title: "fixed bug B2: the kept question is kept for this visit when storage fails",
     pinnedAt: "1624976",
-    where: "keptQuestion.ts: read() trusts storage that answers null after a failed write; owner() is called outside the try",
-    before: "storage that refuses writes loses the question; storage that refuses reads makes keeping it throw",
-    now: "the question is kept in memory for this visit",
-    fixedIn: null,
+    where: "keptQuestion.ts: read() now prefers this visit's copy after a refused write; the reader's lookup is guarded",
+    before: "storage that refuses writes lost the question; storage that refuses reads made keeping it throw",
+    now: "the question is kept in memory for this visit; storage that works is still read each time",
+    fixedIn: "Keep a reader's question for the visit when the browser's storage is full or blocked",
   },
 };

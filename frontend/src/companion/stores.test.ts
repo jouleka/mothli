@@ -65,17 +65,36 @@ describe("kept question", () => {
     expect(store.data.size).toBe(0);
   });
 
-  test(`[${KNOWN_BUGS.B2.title}] storage that refuses writes: the question is lost`, () => {
+  test(`[${KNOWN_BUGS.B2.title}] storage full: this visit's copy, until storage takes a write again`, () => {
     const store = memoryStore();
-    store.setItem = () => { throw new Error("quota"); };
+    store.data.set("mothli.keptQuestion:local:home", JSON.stringify({ question: "Older one?" }));
+    const setItem = store.setItem;
+    store.setItem = () => { throw new Error("QuotaExceededError"); };
     const kept = createKeptQuestions({ store, owner: () => "local" });
     kept.keep("home", "Kept?");
-    expect(kept.get("home")).toBeNull(); // intended: "Kept?" from this visit's copy
+    expect(kept.get("home")).toBe("Kept?");
+    expect(kept.take("home")).toBe("Kept?");
+    expect(kept.get("home")).toBeNull(); // removed from storage too
+    store.setItem = setItem;
+    kept.keep("home", "Saved now?");
+    expect(store.data.get("mothli.keptQuestion:local:home")).toBe(JSON.stringify({ question: "Saved now?" }));
+    expect(kept.get("home")).toBe("Saved now?");
   });
 
-  test(`[${KNOWN_BUGS.B2.title}] the owner cannot be read: keeping throws`, () => {
-    const kept = createKeptQuestions({ store: memoryStore(), owner: () => { throw new Error("storage blocked"); } });
-    expect(() => kept.keep("home", "Kept?")).toThrow("storage blocked"); // intended: kept in memory
+  test(`[${KNOWN_BUGS.B2.title}] storage blocked, the reader unreadable: kept for this visit`, () => {
+    const kept = createKeptQuestions({ store: memoryStore(null, true), owner: () => { throw new Error("SecurityError"); } });
+    kept.keep({ book: "b" }, "Kept?");
+    expect(kept.get({ book: "b" })).toBe("Kept?");
+    expect(kept.take({ book: "b" })).toBe("Kept?");
+    expect(kept.take({ book: "b" })).toBeNull();
+  });
+
+  test("storage that works is read each time (another tab's change is seen)", () => {
+    const store = memoryStore();
+    const kept = createKeptQuestions({ store, owner: () => "local" });
+    kept.keep("home", "Mine?");
+    store.data.set("mothli.keptQuestion:local:home", JSON.stringify({ question: "From another tab?" }));
+    expect(kept.get("home")).toBe("From another tab?");
   });
 
   test("unreadable entries are nothing; without storage, this visit's copy", () => {

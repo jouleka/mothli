@@ -39,8 +39,8 @@ per app.
   and the standing and kept-question stores answer at once: a session reads its draft while it is
   created, and the panels read the stores while they draw. A write must be visible to the next
   read. Only the API calls and `PrepareReadContext` return promises.
-- **Storage may throw** (full, blocked); the core catches where the web always did. `Owner` should
-  not throw (see known bug B2).
+- **Storage may throw** (full, blocked); the core catches where the web always did, and the kept
+  question falls back to this visit's copy. `Owner` may throw only when storage is blocked.
 - **API calls**: `onSentence` is called in order, before the call resolves; the call rejects with an
   `ApiFailure` (`Error` with `status`, `code`) for a server answer, anything else for the rest; it
   stops the request when its signal aborts (the server then does not store the reply). A missing
@@ -109,8 +109,9 @@ describe the correct behaviour and the entry names the commit that fixed it.
 - **B1, fixed**: a reply that fails a check used to throw a plain `Error` whose line was never
   shown ("I couldn’t get a reply. Try again?" instead). It now throws `ReplyRejected`, and the
   reader sees its line: `UNCHECKED_REPLY`, or `UNCHECKED_PASSAGE` for a passage reply.
-- **B2, open**: the kept question's in-memory copy is unreachable: storage that refuses writes
-  loses the question, and an `Owner` that throws makes keeping it throw.
+- **B2, fixed**: the kept question's in-memory copy was unreachable: storage that refused writes
+  lost the question, and an `Owner` that threw made keeping it throw. Now a place whose write was
+  refused is read from this visit's copy, and an unreadable `Owner` keeps it under "local".
 
 ## Tests and fixtures
 
