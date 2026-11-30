@@ -29,6 +29,7 @@ import {
   SHORT_BREAK,
   TOO_LONG,
 } from "./lines";
+import { ReplyRejected } from "./checks";
 import type { IsApiFailure } from "./ports";
 import { MOTHLI_PLAN } from "./standing";
 
@@ -43,8 +44,9 @@ export type CompanionErrors = {
   needsPlan: (reason: unknown) => boolean;
   /** A line shown at the allowance: no "Retry" beside it, since asking again now cannot work. */
   isAllowanceLine: (line: string) => boolean;
-  /** The line under a question in the book that got no reply (never called for `needsPlan`).
-   * `passage`: the question was about a picked passage. */
+  /** The line under a question in the book that got no reply, or whose reply failed its checks
+   * (`ReplyRejected`: its own line). Never called for `needsPlan`. `passage`: the question was
+   * about a picked passage. */
   askErrorLine: (reason: unknown, passage: boolean) => string;
   /** Whether "Retry" stands beside an error line in the book's conversation. */
   retryOffered: (line: string) => boolean;
@@ -99,6 +101,8 @@ export function createCompanionErrors(isApiFailure: IsApiFailure): CompanionErro
         ? PASSAGE_HELP_ABSENT
         : isApiFailure(reason) && reason.code === "ask_timeout"
         ? TOO_LONG
+        : reason instanceof ReplyRejected
+        ? reason.message
         : NO_REPLY),
     // AskTheBook.tsx, the status line's "Retry"
     retryOffered: (line) =>

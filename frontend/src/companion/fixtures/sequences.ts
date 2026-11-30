@@ -3,7 +3,7 @@
  * recording fake (`fakePorts.ts`); a mobile suite replays the same rows. Plain data. */
 import type { AskAnswer } from "../wire";
 import type { BookScript } from "./fakePorts";
-import { KNOWN_BUGS, type KnownBugId } from "./knownBugs";
+import type { KnownBugId } from "./knownBugs";
 import { POINT } from "./replyChecks";
 
 const answer = (extra: Partial<AskAnswer> = {}): AskAnswer => ({
@@ -36,7 +36,8 @@ export type Sequence = {
   };
 };
 
-const B1 = KNOWN_BUGS.B1.shownToday;
+/** A reply that failed its checks says so (known bug B1, fixed). */
+const UNCHECKED = "I couldn’t check that reply against your read pages. Try again?";
 const F = JSON.stringify(POINT);
 const Q = "Who met at the forge?";
 
@@ -67,30 +68,27 @@ export const SEQUENCES: Sequence[] = [
   },
   {
     name: "rejected: speaks from a later chapter; the words go back in the box",
-    knownBug: "B1",
     ask: { bookmark: 2, hosted: true, barrier: true },
     send: { typed: Q },
     script: { prepare: POINT, stream: [{ answer: answer({ as_of_chapter: 3 }) }] },
     trace: ["prepareReadContext()", `api.askBookStream("b", "${Q}", 2, ${F})`],
-    after: { error: B1, box: Q, exchanges: [], streaming: "", busy: false, kept: null, offersShown: null },
+    after: { error: UNCHECKED, box: Q, exchanges: [], streaming: "", busy: false, kept: null, offersShown: null },
   },
   {
     name: "rejected: cites a later chapter",
-    knownBug: "B1",
     ask: { bookmark: 2, hosted: true, barrier: true },
     send: { typed: Q },
     script: { prepare: POINT, stream: [{ answer: answer({ citations: [{ id: 1, ordinal: 3, chapter_key: "c3", href: "c3.xhtml", title: "", excerpt: "" }] }) }] },
     trace: ["prepareReadContext()", `api.askBookStream("b", "${Q}", 2, ${F})`],
-    after: { error: B1, box: Q, exchanges: [], streaming: "", busy: false, kept: null, offersShown: null },
+    after: { error: UNCHECKED, box: Q, exchanges: [], streaming: "", busy: false, kept: null, offersShown: null },
   },
   {
     name: "rejected: answers from another read frontier",
-    knownBug: "B1",
     ask: { bookmark: 2, hosted: true, barrier: true },
     send: { typed: Q },
     script: { prepare: POINT, stream: [{ answer: answer({ read_frontier: { ...POINT, id: "0".repeat(64) } }) }] },
     trace: ["prepareReadContext()", `api.askBookStream("b", "${Q}", 2, ${F})`],
-    after: { error: B1, box: Q, exchanges: [], streaming: "", busy: false, kept: null, offersShown: null },
+    after: { error: UNCHECKED, box: Q, exchanges: [], streaming: "", busy: false, kept: null, offersShown: null },
   },
   {
     name: "hosted, the read map is off (no frontier): nothing is asked, a failed reply",

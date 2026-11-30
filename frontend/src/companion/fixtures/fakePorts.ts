@@ -1,6 +1,7 @@
 /** Recording fakes of the core's ports, for the core's own tests and a mobile suite's. Every call
  * that leaves the core is written to `calls`, in order, so a test asserts the exact sequence.
  * No DOM, no timers, no test framework: plain TypeScript. */
+import { ReplyRejected } from "../checks";
 import { createCompanionErrors } from "../errors";
 import { createKeptQuestions } from "../keptQuestion";
 import { type BookChatPorts, dropStoredConversations } from "../bookChat";
@@ -20,7 +21,9 @@ export const isFakeApiFailure = (reason: unknown): reason is ApiFailure => reaso
 export function errorOf(fixture: ErrorFixture): Error {
   return "api" in fixture
     ? new FakeApiFailure(fixture.api.message, fixture.api.status, fixture.api.code ?? null)
-    : new TypeError(fixture.other);
+    : "rejected" in fixture
+      ? new ReplyRejected(fixture.rejected)
+      : new TypeError(fixture.other);
 }
 
 export type Call = { port: string; args: unknown[] };

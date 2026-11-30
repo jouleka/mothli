@@ -20,11 +20,9 @@ export const CLEAR_FAILED = "I couldn’t clear our conversation just now, so it
 /** For a stored question with no stored reply: every sentence of that reply was held back, and
  * the server's copy does not say which fixed line the reader saw then. */
 export const NO_REPLY_KEPT = "I didn’t have an answer for that from what you’d read.";
-/** Thrown when a reply fails one of the checks (`checks.ts`). Known bug B1, pinned at 1624976
- * (`fixtures/knownBugs.ts`): never shown; the reader sees `NO_REPLY` instead. */
+/** A reply that failed one of the checks (`checks.ts`), shown in place of it. */
 export const UNCHECKED_REPLY = "I couldn’t check that reply against your read pages. Try again?";
-/** Thrown when a passage reply's source is not the passage picked. Known bug B1 as above: never
- * shown; the reader sees `NO_REPLY` instead. */
+/** A passage reply whose source is not the passage picked, shown in place of it. */
 export const UNCHECKED_PASSAGE = "I couldn’t check that passage. Please select it again.";
 export const SHORT_BREAK = "Mothli needs a short break. Try again shortly.";
 export const PASSAGE_UNVERIFIED = "I couldn’t verify that from the selected passage. Try selecting a little more context.";

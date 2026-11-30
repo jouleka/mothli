@@ -6,7 +6,7 @@
  * The conversation is the server's: it hides a turn once the text it was written from is no
  * longer read, so nothing kept here stands in for it. The only thing kept on the device is the
  * reader's unsent draft. */
-import { passageReplyOutOfBounds, replyOutOfBounds, requestBookmarkOf } from "./checks";
+import { passageReplyOutOfBounds, ReplyRejected, replyOutOfBounds, requestBookmarkOf } from "./checks";
 import type { CompanionErrors } from "./errors";
 import type { KeptQuestions } from "./keptQuestion";
 import { CLEAR_FAILED, NO_REPLY_KEPT, readableAnswer, UNCHECKED_PASSAGE, UNCHECKED_REPLY } from "./lines";
@@ -475,7 +475,7 @@ export async function sendQuestion(
         cost: selected.cost,
       };
       if (passageReplyOutOfBounds(selected.citation, scopeSelection.anchor))
-        throw new Error(UNCHECKED_PASSAGE);
+        throw new ReplyRejected(UNCHECKED_PASSAGE);
     } else {
       const readPoint = prepareReadContext ? await prepareReadContext() : null;
       if (!isCurrentRequest()) return;
@@ -520,7 +520,7 @@ export async function sendQuestion(
         ? await api.askBook(bookId, value, requestBookmark, earlier(), readPoint, request.signal)
         : await api.askBook(bookId, value, requestBookmark, earlier(), undefined, request.signal));
       if (replyOutOfBounds(result, requestBookmark, readPoint))
-        throw new Error(UNCHECKED_REPLY);
+        throw new ReplyRejected(UNCHECKED_REPLY);
     }
     if (!isCurrentRequest()) return;
     // An offer to count skipped chapters belongs to this sitting, not to the saved conversation.

@@ -1,25 +1,35 @@
-/** Known bugs pinned at 1624976. The fixture rows that carry `knownBug` reproduce today's
- * behaviour on purpose, so the web and the apps stay identical until the owner decides; they are
- * NOT the specification. To fix one: change `shownToday` to `intended` here, update the rows that
- * name it, and fix the code (a behaviour change, in its own pull request). */
+/** Bugs found when the companion core was extracted, pinned at 1624976. While a bug is open
+ * (`fixedIn: null`) the rows and tests that carry `knownBug` or its title reproduce the behaviour
+ * on purpose, and are NOT the specification. Once fixed, the rows describe the correct behaviour
+ * and this entry records what was wrong and which commit fixed it. */
 
 export type KnownBugId = "B1" | "B2";
 
 export const KNOWN_BUGS: Record<KnownBugId, {
-  title: string; pinnedAt: "1624976"; where: string; shownToday: string; intended: string;
+  title: string;
+  pinnedAt: "1624976";
+  where: string;
+  /** What the reader got while the bug stood. */
+  before: string;
+  /** The correct behaviour. */
+  now: string;
+  /** The commit (by subject) that fixed it, or null while it is open. */
+  fixedIn: string | null;
 }> = {
   B1: {
-    title: "known bug pinned at 1624976: a reply that fails a check shows the generic line",
+    title: "fixed bug B1: a reply that fails a check shows its own line",
     pinnedAt: "1624976",
-    where: "bookChat.ts sendQuestion (throws a plain Error) and errors.ts askErrorLine (reads only ApiError fields)",
-    shownToday: "I couldn’t get a reply. Try again?",
-    intended: "I couldn’t check that reply against your read pages. Try again?",
+    where: "bookChat.ts sendQuestion throws ReplyRejected; errors.ts askErrorLine shows its message",
+    before: "I couldn’t get a reply. Try again?",
+    now: "I couldn’t check that reply against your read pages. Try again?",
+    fixedIn: "Say when Mothli's reply failed its checks, rather than that no reply came",
   },
   B2: {
     title: "known bug pinned at 1624976: the kept question's in-memory copy is unreachable",
     pinnedAt: "1624976",
     where: "keptQuestion.ts: read() trusts storage that answers null after a failed write; owner() is called outside the try",
-    shownToday: "storage that refuses writes loses the question; storage that refuses reads makes keeping it throw",
-    intended: "the question is kept in memory for this visit",
+    before: "storage that refuses writes loses the question; storage that refuses reads makes keeping it throw",
+    now: "the question is kept in memory for this visit",
+    fixedIn: null,
   },
 };

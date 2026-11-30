@@ -73,7 +73,8 @@ per app.
   the typed words back in the box.
 - **Error to line** (`errors.ts`, strings in `lines.ts`): the plan (402 `mothli_plan`) shows the
   invitation and keeps the question, never a line; the allowance and busy pauses; 413; 429 cost
-  ceiling and other; 502 "cleared against…"; 409; timeout; everything else. "Retry" is not
+  ceiling and other; 502 "cleared against…"; 409; timeout; a reply refused by its checks (its own
+  line); everything else. "Retry" is not
   offered at the allowance, the book's usage limit, 413 or a failed clear. The home chat says its
   pauses in the shelf's words, and has its own 503 and generic lines.
 - **Stores**: Mothli standing (`standing.ts`), the kept question (`keptQuestion.ts`, one per book
@@ -99,16 +100,17 @@ UTC: `2024-05-01T12:00:00.123456+00:00`, or without the fraction when it is zero
 fraction is outside ECMAScript's date-time format (3 digits), so parsing it relies on the
 engine's implementation-defined fallback; V8 accepts it, Hermes is not yet verified.
 
-## Known bugs pinned at 1624976
+## Bugs found at 1624976
 
-Two behaviours are reproduced on purpose and are **not the specification**
-(`fixtures/knownBugs.ts`, the one place to change when they are fixed; rows and tests that pin
-them carry `knownBug` or the bug's title):
+`fixtures/knownBugs.ts` records them. While one is open, the rows and tests that carry `knownBug`
+or its title reproduce it on purpose and are **not the specification**; once fixed, the rows
+describe the correct behaviour and the entry names the commit that fixed it.
 
-- **B1**: a reply that fails a check throws a plain `Error` whose message (`UNCHECKED_REPLY`,
-  `UNCHECKED_PASSAGE`) is never shown; the reader sees "I couldn’t get a reply. Try again?".
-- **B2**: the kept question's in-memory copy is unreachable: storage that refuses writes loses the
-  question, and an `Owner` that throws makes keeping it throw.
+- **B1, fixed**: a reply that fails a check used to throw a plain `Error` whose line was never
+  shown ("I couldn’t get a reply. Try again?" instead). It now throws `ReplyRejected`, and the
+  reader sees its line: `UNCHECKED_REPLY`, or `UNCHECKED_PASSAGE` for a passage reply.
+- **B2, open**: the kept question's in-memory copy is unreachable: storage that refuses writes
+  loses the question, and an `Owner` that throws makes keeping it throw.
 
 ## Tests and fixtures
 

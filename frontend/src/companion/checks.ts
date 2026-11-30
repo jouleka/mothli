@@ -4,6 +4,11 @@
  * fails means nothing is shown (true = reject). */
 import type { AskAnswer, AskCitation, ReadFrontier } from "./wire";
 
+/** A reply the app refused to show because it failed one of these checks. Its message is the line
+ * the reader is shown (`UNCHECKED_REPLY`, `UNCHECKED_PASSAGE`), as distinct from a reply that never
+ * came (`NO_REPLY`). */
+export class ReplyRejected extends Error {}
+
 /** The chapter a question asks up to: the reader's chapter counter, or the read frontier's
  * chapter when that is further (AskTheBook.tsx `send`). */
 export function requestBookmarkOf(bookmark: number, readPoint: ReadFrontier | null): number {

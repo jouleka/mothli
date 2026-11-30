@@ -4,14 +4,16 @@
 
 export type ErrorFixture =
   | { api: { status: number; message: string; code?: string | null } }
-  | { other: string };
+  | { other: string }
+  /** A reply the app refused after its checks (`ReplyRejected`), with the line it carries. */
+  | { rejected: string };
 
 export const ALLOWANCE_DAY =
   "We’ve talked a lot today — let’s pick this up tomorrow. Your book and your place are right here.";
 export const ALLOWANCE_MONTH =
   "We’ve talked a lot this month — let’s pick this up next month. Your book and your place are right here.";
 
-import { KNOWN_BUGS, type KnownBugId } from "./knownBugs";
+import type { KnownBugId } from "./knownBugs";
 
 /** In the book: what `send` shows, whether "Retry" stands beside it, and whether it is the plan's
  * invitation instead (no line). `passage`: the question was about a picked passage. */
@@ -39,7 +41,9 @@ export const BOOK_ERROR_ROWS: {
   { name: "503", error: { api: { status: 503, message: "review unavailable" } }, line: "I couldn’t get a reply. Try again?", retry: true },
   { name: "500", error: { api: { status: 500, message: "boom" } }, line: "I couldn’t get a reply. Try again?", retry: true },
   { name: "offline", error: { other: "Failed to fetch" }, line: "I couldn’t get a reply. Try again?", retry: true },
-  { name: "a reply that failed a check", knownBug: "B1", error: { other: KNOWN_BUGS.B1.intended }, line: KNOWN_BUGS.B1.shownToday, retry: true },
+  { name: "a reply that failed its checks: its own line (B1, fixed)", error: { rejected: "I couldn’t check that reply against your read pages. Try again?" }, line: "I couldn’t check that reply against your read pages. Try again?", retry: true },
+  { name: "a passage reply that failed its check: its own line (B1, fixed)", error: { rejected: "I couldn’t check that passage. Please select it again." }, passage: true, line: "I couldn’t check that passage. Please select it again.", retry: true },
+  { name: "any other error with the same words is still no reply", error: { other: "I couldn’t check that reply against your read pages. Try again?" }, line: "I couldn’t get a reply. Try again?", retry: true },
 ];
 
 /** In the home chat: a calm pause, an error line, or the plan's invitation (no line). */
