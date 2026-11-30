@@ -1,0 +1,226 @@
+/** The free library's book pages as written out at build time (guides/render.tsx): each book a
+ * plain page of its own with its own title, description, absolute address and Book data; nothing
+ * that runs; a who's who that never shows a chapter's people before it is opened and never says
+ * anything from after the chapter it is listed under; and every page in the sitemap. */
+import { render } from "@testing-library/react";
+import { describe, expect, test } from "vitest";
+import { axeAA } from "../../test-a11y";
+import { GUIDES, guideFiles, libraryFiles, llmsText, sitemap } from "../guides/render";
+import { SECTION_PATHS } from "../guides/model";
+import { PAGE_PATHS } from "../pages";
+import { BookPage, LibraryPage, nextBooks } from "./BookPage";
+import { BOOKS, LIBRARY_PATH, bookDescription, bookPath, bookSearchTitle, checkBooks, readHref, type Book } from "./model";
+
+const SHELL = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="description" content="A quiet space for your books." />
+    <title>Mothli</title>
+    <script type="module" crossorigin src="/assets/index-abc.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-abc.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>`;
+
+/** A book made up for the tests: two sections, a person in each, no cover. */
+const BOOK: Book = {
+  slug: "the-test-of-time",
+  rank: 1,
+  built: "2026-11-30",
+  pg: 99999,
+  title: "The Test of Time; or, A Long Afternoon",
+  short: "The Test of Time",
+  author: "Ada Example, Bea Example",
+  blurb: "A summary that gives nothing away.",
+  genres: ["Romance"],
+  minutes: 300,
+  chapters: 10,
+  cover: false,
+  cast: [
+    { chapter: 1, label: "Chapter I", people: [
+      { name: "Mr. Hale", also: ["Hale"], line: "Mr. Hale came in from the rain.", from: 1, from_label: "Chapter I" },
+    ] },
+    { chapter: 4, label: "Chapter IV", people: [
+      { name: "Nora", also: [], line: "Nora, his sister, was waiting.", from: 3, from_label: "Chapter III" },
+    ] },
+  ],
+};
+
+const books = BOOKS.length ? BOOKS : [BOOK];
+const files = libraryFiles(SHELL, books);
+const KNOWN = new Set<string>([
+  "/", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
+  LIBRARY_PATH, ...books.map(bookPath),
+]);
+const head = (document: string, pattern: RegExp) => pattern.exec(document)?.[1];
+const structured = (document: string) =>
+  [...document.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(([, json]) => JSON.parse(json));
+
+describe("the book pages written out", () => {
+  test("there are book pages, and the data behind them keeps its rules", () => {
+    expect(BOOKS.length).toBeGreaterThan(0);
+    expect(() => checkBooks()).not.toThrow();
+  });
+
+  // Catches: a book not written, or written somewhere the proxy doesn't look (Caddyfile
+  // `rewrite @content {path}.html`).
+  test("every book and the index is a file at its own address", () => {
+    expect(Object.keys(files).sort()).toEqual([...books.map((book) => `library/${book.slug}.html`), "library.html"].sort());
+  });
+
+  test("no script runs on them, and they keep the app's look", () => {
+    for (const [name, document] of Object.entries(files)) {
+      expect(document, name).not.toMatch(/<script(?![^>]*application\/ld\+json)/);
+      expect(document, name).toContain('<link rel="stylesheet" crossorigin href="/assets/index-abc.css">');
+      expect(document, name).not.toContain('<div id="root"></div>');
+    }
+  });
+
+  // Catches: two pages competing for one search, a title or description too long to show, a
+  // relative canonical address.
+  test("each has its own title, description and absolute address", () => {
+    const titles = new Set<string>();
+    const descriptions = new Set<string>();
+    for (const [name, document] of Object.entries(files)) {
+      const path = `/${name.replace(/\.html$/, "")}`;
+      const title = head(document, /<title>([^<]+)<\/title>/)!;
+      const description = head(document, /<meta name="description" content="([^"]+)"/)!;
+      expect(title.replace(/&[a-z]+;/g, "x").length, name).toBeLessThanOrEqual(70);
+      expect(description.replace(/&[a-z]+;/g, "x").length, name).toBeLessThanOrEqual(160);
+      expect(titles.has(title), title).toBe(false);
+      expect(descriptions.has(description), description).toBe(false);
+      titles.add(title);
+      descriptions.add(description);
+      expect(document).toContain(`<link rel="canonical" href="https://mothli.com${path}" />`);
+      expect(document.match(/<h1>/g), name).toHaveLength(1);
+    }
+  });
+
+  test("each book page names the book, its author and the way to read it, for search engines too", () => {
+    for (const book of books) {
+      const document = files[`library/${book.slug}.html`];
+      const [data, crumbs] = structured(document);
+      expect(data["@type"]).toBe("Book");
+      expect(data.name).toBe(book.title);
+      expect(data.isAccessibleForFree).toBe(true);
+      expect(data.sameAs).toBe(`https://www.gutenberg.org/ebooks/${book.pg}`);
+      expect(data.potentialAction.target).toBe(`https://mothli.com${readHref(book)}`);
+      expect(data.image).toBe(book.cover ? `https://mothli.com/book-covers/${book.pg}.webp` : "https://mothli.com/mothli-card.png");
+      expect(crumbs["@type"]).toBe("BreadcrumbList");
+      expect(crumbs.itemListElement.map((item: { item: string }) => item.item)).toEqual(
+        ["https://mothli.com/", "https://mothli.com/library", `https://mothli.com${bookPath(book)}`]);
+      expect(document).toContain(`href="${readHref(book).replace(/&/g, "&amp;")}"`);
+      expect(document).toContain("Read free in Mothli");
+    }
+  });
+
+  test("every link inside the site leads to a page that exists, or into the free library", () => {
+    for (const [name, document] of Object.entries(files)) {
+      const body = document.split("<body>")[1];
+      for (const [, href] of body.matchAll(/href="([^"]+)"/g)) {
+        if (href.startsWith("#") || /^https?:\/\//.test(href)) continue;
+        if (href.startsWith("/?library=1&amp;q=")) continue;
+        expect(KNOWN.has(href), `${name} links to ${href}`).toBe(true);
+      }
+    }
+  });
+
+  test("the free-classics guide leads to the book pages", () => {
+    const guide = guideFiles(SHELL)["guides/free-classic-books-online.html"];
+    expect(guide).toContain(`href="${LIBRARY_PATH}"`);
+  });
+});
+
+describe("the who's who keeps to its chapters", () => {
+  // Catches: a person's names or line shown before the reader opens the chapter it belongs to.
+  test("each chapter is closed until opened, and its heading names no one", () => {
+    for (const book of books) {
+      const document = files[`library/${book.slug}.html`];
+      const sections = [...document.matchAll(/<details class="lb-chapter"([^>]*)>\s*<summary>([\s\S]*?)<\/summary>/g)];
+      expect(sections).toHaveLength(book.cast.length);
+      sections.forEach(([, attributes, summary], index) => {
+        expect(attributes, book.slug).not.toContain("open");
+        for (const person of book.cast[index].people) expect(summary).not.toContain(`>${person.name}<`);
+      });
+    }
+  });
+
+  // Catches: a line from later in the book under an earlier chapter, sections out of order, or a
+  // line that doesn't name the person it is about.
+  test("a book whose cast breaks the rule fails the build", () => {
+    const later = structuredClone(BOOK);
+    later.cast[0].people[0].from = 2;
+    expect(() => checkBooks([later])).toThrow(/from after Chapter I/);
+    const reversed = structuredClone(BOOK);
+    reversed.cast.reverse();
+    expect(() => checkBooks([reversed])).toThrow(/out of order/);
+    const unnamed = structuredClone(BOOK);
+    unnamed.cast[1].people[0].line = "Someone was waiting.";
+    expect(() => checkBooks([unnamed])).toThrow(/doesn't name them/);
+    expect(() => checkBooks([BOOK, { ...BOOK }])).toThrow(/two books/);
+    expect(() => checkBooks([{ ...BOOK, slug: "Bad Slug" }])).toThrow(/bad book address/);
+  });
+
+  test("a person's line says which chapter it is from", () => {
+    const { container, unmount } = render(<BookPage book={BOOK} books={[BOOK]} />);
+    const chapters = container.querySelectorAll("details.lb-chapter");
+    expect(chapters[1].querySelector("summary")!.textContent).toBe("By the end of Chapter IV1 new name");
+    expect(chapters[1].querySelector("blockquote footer")!.textContent).toBe("The Test of Time, Chapter III");
+    expect(chapters[0].querySelector(".lb-also")!.textContent).toBe("Also called Hale");
+    unmount();
+  });
+});
+
+describe("the book's words", () => {
+  test("descriptions and titles fit search results, however long the title", () => {
+    const long = { ...BOOK, short: "The Remarkable and Entirely Unabridged Adventures of Somebody Quite Important Indeed" };
+    for (const book of [BOOK, long]) {
+      expect(bookDescription(book).length).toBeLessThanOrEqual(160);
+      expect(bookSearchTitle(book).length).toBeLessThanOrEqual(60);
+    }
+    expect(bookSearchTitle(BOOK)).toBe("The Test of Time Characters: Who’s Who by Chapter");
+  });
+
+  test("the way in opens the free library on the book", () => {
+    expect(readHref(BOOK)).toBe("/?library=1&q=The+Test+of+Time");
+  });
+
+  test("a book with no cover gets a cloth one with its title", () => {
+    const { container, unmount } = render(<BookPage book={BOOK} books={[BOOK]} />);
+    expect(container.querySelector("img")).toBeNull();
+    expect(container.querySelector(".lb-cloth-title")!.textContent).toBe("The Test of Time");
+    unmount();
+  });
+
+  test("more to read: the same author first", () => {
+    const other = { ...BOOK, slug: "another", rank: 3, author: "Somebody Else" };
+    const sibling = { ...BOOK, slug: "sibling", rank: 2 };
+    expect(nextBooks(BOOK, [BOOK, other, sibling]).map((book) => book.slug)).toEqual(["sibling", "another"]);
+  });
+});
+
+describe("what crawlers and assistants read", () => {
+  test("the sitemap lists the index and every book, dated when its data last changed", () => {
+    const xml = sitemap("2026-12-01");
+    expect(xml).toContain("<loc>https://mothli.com/library</loc>");
+    for (const book of BOOKS) {
+      expect(xml).toContain(`<loc>https://mothli.com${bookPath(book)}</loc><lastmod>${book.built}</lastmod>`);
+    }
+  });
+
+  test("llms.txt points to the book pages", () => {
+    expect(llmsText()).toContain("(https://mothli.com/library)");
+  });
+});
+
+describe("as people read them", () => {
+  test("a book page and the index meet WCAG 2.1 AA", async () => {
+    const page = render(<BookPage book={books[0]} books={books} />);
+    expect(await axeAA(page.container)).toHaveNoViolations();
+    page.unmount();
+    const index = render(<LibraryPage books={books} />);
+    expect(await axeAA(index.container)).toHaveNoViolations();
+  });
+});

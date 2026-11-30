@@ -1,0 +1,124 @@
+/** The free library's book pages (`/library/<slug>`): one plain page for each of the most-read
+ * public-domain books, with how to read it free in Mothli and a who's who by chapter. Written out
+ * at build time with the guides (guides/render.tsx) and served as they are by the proxy
+ * (deploy/Caddyfile, `@content`). No JavaScript runs on them.
+ *
+ * Their data is in books/, one JSON file a book, made by backend/scripts/build_book_pages.py from
+ * the free library's catalogue and each book's own text: only books whose Project Gutenberg summary
+ * the owner judged spoiler-free (backend/app/classics_reviewed.tsv), and only public-domain books.
+ *
+ * The rule every cast section keeps, checked here at build time: **nothing in a chapter's section
+ * comes from after that chapter.** Each person's line is from their section's chapter or earlier,
+ * and the sections run in chapter order. */
+
+export type Person = {
+  /** The name they go by in the chapters so far. */
+  name: string;
+  /** Other names the text has used for them by then. */
+  also: string[];
+  /** A line from the book that names them, from this chapter or before it. */
+  line: string;
+  /** The chapter the line is from, by its place in the edition's text (1 is the first part). */
+  from: number;
+  from_label: string;
+};
+
+export type CastSection = {
+  /** The chapter by whose end these people have been met, by its place in the edition's text. */
+  chapter: number;
+  /** What the book calls it ("Chapter XII", "Letter 4"), or "Chapter 12" counted from its first chapter. */
+  label: string;
+  people: Person[];
+};
+
+export type Book = {
+  slug: string;
+  /** Its place by Project Gutenberg downloads among the pages (1 is the most read). */
+  rank: number;
+  /** When the data was last changed, YYYY-MM-DD. */
+  built: string;
+  /** Project Gutenberg's ebook number, also the free library's id for it. */
+  pg: number;
+  title: string;
+  /** The title without its subtitle: "Frankenstein". */
+  short: string;
+  author: string;
+  /** Project Gutenberg's summary, read by hand as spoiler-free. */
+  blurb: string;
+  genres: string[];
+  minutes: number | null;
+  chapters: number;
+  /** Whether a cover is at /book-covers/<pg>.webp. */
+  cover: boolean;
+  cast: CastSection[];
+};
+
+export const LIBRARY_PATH = "/library";
+export const LIBRARY_TITLE = "Characters of the classics, chapter by chapter";
+export const SLUG_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+
+const files = import.meta.glob<Book>("./books/*.json", { eager: true, import: "default" });
+
+/** Every book page, most read first. */
+export const BOOKS: Book[] = Object.values(files).sort((a, b) => a.rank - b.rank || a.slug.localeCompare(b.slug));
+
+export const bookPath = (book: Book) => `${LIBRARY_PATH}/${book.slug}`;
+export const coverPath = (book: Book) => `/book-covers/${book.pg}.webp`;
+
+/** The free library in the app, opened on this book: a visitor who isn't signed in signs in first
+ * and comes back to it (shelf/SignIn.tsx keeps the address). */
+export const readHref = (book: Book) =>
+  `/?${new URLSearchParams({ library: "1", q: book.short.split(/\s+/).slice(0, 8).join(" ") }).toString()}`;
+
+/** "Jane Austen" from "Jane Austen, Ann Radcliffe": the first author, for short lines. */
+export const firstAuthor = (book: Book) => book.author.split(",")[0].trim() || "an unknown author";
+
+/** The search result's description, kept under 160 characters: the characters first (what people
+ * search for), then reading it free. */
+export function bookDescription(book: Book): string {
+  for (const text of [
+    `${book.short} characters, chapter by chapter, with no spoilers: who’s who in ${firstAuthor(book)}’s book as far as you’ve read. Read it free in Mothli.`,
+    `${book.short} characters, chapter by chapter, with no spoilers: who’s who as far as you’ve read. Read it free in Mothli.`,
+    `${book.short} characters, chapter by chapter, with no spoilers. Read it free in Mothli.`,
+  ]) if (text.length <= 160) return text;
+  return `${book.short.slice(0, 80).replace(/\s+\S*$/, "")}…: characters chapter by chapter, no spoilers. Read it free in Mothli.`;
+}
+
+/** The title in search results (before " · Mothli"), within about 60 characters. */
+export function bookSearchTitle(book: Book): string {
+  for (const title of [
+    `${book.short} Characters: Who’s Who by Chapter (No Spoilers)`,
+    `${book.short} Characters: Who’s Who by Chapter`,
+    `${book.short} Characters by Chapter`,
+    `${book.short} Characters`,
+  ]) if (title.length <= 60) return title;
+  return book.short.length <= 60 ? book.short : `${book.short.slice(0, 57).replace(/\s+\S*$/, "")}…`;
+}
+
+/** The checks a bad book file fails at build time: a bad or repeated address, a section out of
+ * order, or a line from after the chapter it is shown under. */
+export function checkBooks(books: Book[] = BOOKS): void {
+  const seen = new Set<string>();
+  for (const book of books) {
+    if (!SLUG_PATTERN.test(book.slug)) throw new Error(`bad book address ${book.slug}`);
+    if (seen.has(book.slug)) throw new Error(`two books at ${book.slug}`);
+    seen.add(book.slug);
+    if (!Number.isInteger(book.pg) || book.pg < 1) throw new Error(`${book.slug}: bad catalogue number`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(book.built)) throw new Error(`${book.slug}: built is not YYYY-MM-DD`);
+    if (!book.title || !book.short || !book.blurb) throw new Error(`${book.slug}: no title or summary`);
+    let last = 0;
+    for (const section of book.cast) {
+      if (section.chapter <= last) throw new Error(`${book.slug}: sections out of order at ${section.label}`);
+      if (section.chapter > book.chapters) throw new Error(`${book.slug}: a section after the last chapter`);
+      last = section.chapter;
+      for (const person of section.people) {
+        if (person.from > section.chapter) {
+          throw new Error(`${book.slug}: ${person.name}'s line is from after ${section.label}`);
+        }
+        if (!person.line.includes(person.name) && !person.also.some((name) => person.line.includes(name))) {
+          throw new Error(`${book.slug}: ${person.name}'s line doesn't name them`);
+        }
+      }
+    }
+  }
+}

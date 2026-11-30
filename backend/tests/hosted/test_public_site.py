@@ -369,10 +369,39 @@ def test_the_proxy_serves_the_guides_as_plain_files_for_everyone() -> None:
     caddyfile = (ROOT / "deploy" / "Caddyfile").read_text(encoding="utf-8")
     matched = re.findall(r"^\t\t@content path (.+)$", caddyfile, flags=re.M)
     assert len(matched) == 1
-    assert set(matched[0].split()) == {"/guides", "/compare", "/guides/*", "/compare/*"}
+    assert {"/guides", "/compare", "/guides/*", "/compare/*"} <= set(matched[0].split())
     assert "\t\trewrite @content {path}.html\n" in caddyfile
     # In the static handler, after the public pages' own rewrite; never in the backend's part.
     static = caddyfile.split("\thandle {\n", 1)[1].split("\n\t}\n", 1)[0]
     assert "@content path" in static and "file_server" in static
     readable = caddyfile.split("\t@readable {\n", 1)[1].split("\n\t}\n", 1)[0]
     assert "/guides" not in readable and "/compare" not in readable
+
+
+def test_the_proxy_serves_the_library_book_pages_as_plain_files_for_everyone() -> None:
+    """The break it catches: the free library's book pages (frontend/src/public/library, written
+    out by ``npm run build`` as ``library.html`` and ``library/<slug>.html``) answered 404, sent to
+    the backend, or answered with the app's own page; a book's cover caught by the same rewrite
+    (``/library/x.webp.html``) and never shown; or a page whose cover file is missing."""
+    import json
+
+    caddyfile = (ROOT / "deploy" / "Caddyfile").read_text(encoding="utf-8")
+    matched = re.findall(r"^\t\t@content path (.+)$", caddyfile, flags=re.M)
+    assert len(matched) == 1
+    assert set(matched[0].split()) == {"/guides", "/compare", "/library", "/guides/*", "/compare/*", "/library/*"}
+    assert "\t\trewrite @content {path}.html\n" in caddyfile
+    static = caddyfile.split("\thandle {\n", 1)[1].split("\n\t}\n", 1)[0]
+    assert "@content path" in static and "file_server" in static
+    readable = caddyfile.split("\t@readable {\n", 1)[1].split("\n\t}\n", 1)[0]
+    assert "/library" not in readable
+    # The pages' covers are under /book-covers/, which nothing rewrites.
+    model = (ROOT / "frontend" / "src" / "public" / "library" / "model.ts").read_text(encoding="utf-8")
+    assert 'coverPath = (book: Book) => `/book-covers/${book.pg}.webp`' in model
+    assert not any(path.startswith("/book-covers") for path in matched[0].split())
+    covers = ROOT / "frontend" / "public" / "book-covers"
+    books = sorted((ROOT / "frontend" / "src" / "public" / "library" / "books").glob("*.json"))
+    for file in books:
+        book = json.loads(file.read_text(encoding="utf-8"))
+        assert file.stem == book["slug"] and re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", book["slug"])
+        if book["cover"]:
+            assert (covers / f"{book['pg']}.webp").is_file(), book["slug"]

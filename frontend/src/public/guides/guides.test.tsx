@@ -4,6 +4,7 @@
 import { render } from "@testing-library/react";
 import { describe, expect, test } from "vitest";
 import { axeAA } from "../../test-a11y";
+import { BOOKS, LIBRARY_PATH, bookPath } from "../library/model";
 import { PAGE_PATHS } from "../pages";
 import { GuidePage, SectionPage } from "./GuidePage";
 import { SECTION_PATHS, type Guide } from "./model";
@@ -24,7 +25,10 @@ const SHELL = `<!doctype html>
 </html>`;
 
 const files = guideFiles(SHELL);
-const KNOWN = new Set<string>(["/", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path)]);
+const KNOWN = new Set<string>([
+  "/", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
+  LIBRARY_PATH, ...BOOKS.map(bookPath),
+]);
 
 const head = (document: string, pattern: RegExp) => pattern.exec(document)?.[1];
 

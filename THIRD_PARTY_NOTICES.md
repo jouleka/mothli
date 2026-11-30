@@ -27,3 +27,8 @@ installed license files for applicable terms.
 The WebP files in `frontend/src/library/art` are thumbnails of the corresponding
 Project Gutenberg editions. Each filename is the Gutenberg ebook number. The
 source for number N is `https://gutenberg.pglaf.org/cache/epub/N/pgN.cover.medium.jpg`.
+
+The WebP files in `frontend/public/book-covers` (the free library's book pages, `/library/<slug>`)
+are thumbnails of the same covers, made by `backend/scripts/build_book_pages.py`. The lines quoted
+on those pages are from the books' Project Gutenberg editions, which are in the public domain in
+the United States.
