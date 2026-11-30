@@ -16,6 +16,27 @@
  "short": "Phaedo",
  "chapters": 3,
  "cover": true,
+ "authors": [
+  {
+   "name": "Plato",
+   "born": -428,
+   "died": -348,
+   "gutenberg": 93
+  }
+ ],
+ "subjects": [
+  "Classical literature",
+  "Immortality (Philosophy) -- Early works to 1800"
+ ],
+ "loc_class": [
+  "B",
+  "PA"
+ ],
+ "shelves": [
+  "Classics of Literature",
+  "Harvard Classics",
+  "Philosophy & Ethics"
+ ],
  "cast": [
   {
    "chapter": 1,

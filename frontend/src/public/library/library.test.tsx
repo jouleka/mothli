@@ -9,6 +9,7 @@ import { GUIDES, guideFiles, libraryFiles, llmsText, sitemap } from "../guides/r
 import { SECTION_PATHS } from "../guides/model";
 import { PAGE_PATHS } from "../pages";
 import { BookPage, LibraryPage, nextBooks } from "./BookPage";
+import { CollectionPage } from "./ShelfPages";
 import { BOOKS, LIBRARY_PATH, bookDescription, bookPath, bookSearchTitle, checkBooks, readHref, type Book } from "./model";
 import { AUTHORS_PATH, COLLECTIONS, COLLECTIONS_PATH, authorPath, authorsWithPages, collectionPath } from "./shelves";
 
@@ -279,6 +280,21 @@ describe("plays", () => {
   test("a play page meets WCAG 2.1 AA", async () => {
     const { container, unmount } = render(<BookPage book={PLAY} books={[PLAY]} />);
     expect(await axeAA(container)).toHaveNoViolations();
+    unmount();
+  });
+});
+
+describe("plays on the collection pages", () => {
+  // Catches: a play listed as "N chapters" with a "who's who by chapter" link, or a play missing
+  // from the plays list.
+  test("the plays list holds every play, each linked as a who's who by act and scene", () => {
+    const plays = COLLECTIONS.find((collection) => collection.slug === "classic-plays")!;
+    const expected = BOOKS.filter((book) => book.kind === "play");
+    expect(plays.books.map((book) => book.slug).sort()).toEqual(expected.map((book) => book.slug).sort());
+    const { container, unmount } = render(<CollectionPage collection={plays} />);
+    const hamlet = [...container.querySelectorAll("li.lb-entry")].find((entry) => entry.textContent!.includes("Hamlet"))!;
+    expect(hamlet.textContent).toContain("Who’s who by act and scene");
+    expect(hamlet.textContent).not.toContain("chapters");
     unmount();
   });
 });

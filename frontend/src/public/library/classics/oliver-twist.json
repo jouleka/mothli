@@ -13,6 +13,30 @@
  "short": "Oliver Twist",
  "chapters": 53,
  "cover": true,
+ "authors": [
+  {
+   "name": "Charles Dickens",
+   "born": 1812,
+   "died": 1870,
+   "gutenberg": 37
+  }
+ ],
+ "subjects": [
+  "Bildungsromans",
+  "Boys -- Fiction",
+  "Criminals -- Fiction",
+  "Kidnapping victims -- Fiction",
+  "London (England) -- Fiction",
+  "Orphans -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -13,6 +13,29 @@
  "short": "The Great Gatsby",
  "chapters": 9,
  "cover": true,
+ "authors": [
+  {
+   "name": "F. Scott Fitzgerald",
+   "born": 1896,
+   "died": 1940,
+   "gutenberg": 420
+  }
+ ],
+ "subjects": [
+  "First loves -- Fiction",
+  "Long Island (N.Y.) -- Fiction",
+  "Married women -- Fiction",
+  "Psychological fiction",
+  "Rich people -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

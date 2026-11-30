@@ -273,6 +273,15 @@ export const COLLECTION_RULES: Collection[] = [
     basis: "Books Project Gutenberg shelves under American literature.",
     test: (book) => has(book.shelves, /^American Literature$/),
   },
+  {
+    slug: "classic-plays",
+    title: "Classic plays, with who’s who by act and scene",
+    searchTitle: "Classic Plays: Characters by Act and Scene",
+    description: "{count} classic plays, free to read online: {authors}, each with its characters listed act by act and scene by scene.",
+    intro: "Shakespeare, Ibsen, Wilde, Shaw, Chekhov and the Greeks: plays to read rather than see, with a who’s who that only shows the people who have spoken so far.",
+    basis: "Plays whose speakers and acts or scenes Mothli can read from their own text: the names over each speech, the list of characters and the play’s own act and scene headings.",
+    test: (book) => book.kind === "play",
+  },
 ];
 
 export type BuiltCollection = Collection & { books: Book[] };

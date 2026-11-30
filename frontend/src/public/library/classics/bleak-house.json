@@ -13,6 +13,32 @@
  "short": "Bleak House",
  "chapters": 68,
  "cover": true,
+ "authors": [
+  {
+   "name": "Charles Dickens",
+   "born": 1812,
+   "died": 1870,
+   "gutenberg": 37
+  }
+ ],
+ "subjects": [
+  "Bildungsromans",
+  "Domestic fiction",
+  "Guardian and ward -- Fiction",
+  "Illegitimate children -- Fiction",
+  "Inheritance and succession -- Fiction",
+  "Legal stories",
+  "London (England) -- Fiction",
+  "Young women -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

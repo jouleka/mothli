@@ -13,6 +13,32 @@
  "short": "Nicholas Nickleby",
  "chapters": 65,
  "cover": true,
+ "authors": [
+  {
+   "name": "Charles Dickens",
+   "born": 1812,
+   "died": 1870,
+   "gutenberg": 37
+  }
+ ],
+ "subjects": [
+  "Bildungsromans",
+  "Boarding schools -- Fiction",
+  "England -- Fiction",
+  "England -- Social life and customs -- 19th century -- Fiction",
+  "Picaresque literature",
+  "Poor families -- Fiction",
+  "Theatrical companies -- Fiction",
+  "Young men -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

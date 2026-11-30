@@ -15,6 +15,28 @@
  "short": "The Importance of Being Earnest",
  "chapters": 3,
  "cover": true,
+ "authors": [
+  {
+   "name": "Oscar Wilde",
+   "born": 1854,
+   "died": 1900,
+   "gutenberg": 111
+  }
+ ],
+ "subjects": [
+  "Comedy plays",
+  "England -- Drama",
+  "Foundlings -- Drama",
+  "Identity (Psychology) -- Drama"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Plays",
+  "Plays/Films/Dramas"
+ ],
  "cast": [
   {
    "chapter": 1,

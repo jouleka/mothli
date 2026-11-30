@@ -15,6 +15,26 @@
  "short": "Hedda Gabler",
  "chapters": 4,
  "cover": true,
+ "authors": [
+  {
+   "name": "Henrik Ibsen",
+   "born": 1828,
+   "died": 1906,
+   "gutenberg": 861
+  }
+ ],
+ "subjects": [
+  "Identity (Psychology) -- Drama",
+  "Man-woman relationships -- Drama",
+  "Norwegian drama -- Translations into English",
+  "Women -- Social conditions -- Drama"
+ ],
+ "loc_class": [
+  "PT"
+ ],
+ "shelves": [
+  "Plays/Films/Dramas"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -13,6 +13,33 @@
  "short": "David Copperfield",
  "chapters": 64,
  "cover": true,
+ "authors": [
+  {
+   "name": "Charles Dickens",
+   "born": 1812,
+   "died": 1870,
+   "gutenberg": 37
+  }
+ ],
+ "subjects": [
+  "Autobiographical fiction",
+  "Bildungsromans",
+  "Boys -- Fiction",
+  "Child labor -- Fiction",
+  "England -- Fiction",
+  "Orphans -- Fiction",
+  "Stepfathers -- Fiction",
+  "Young men -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Harvard Classics",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

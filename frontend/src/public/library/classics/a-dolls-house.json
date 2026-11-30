@@ -16,6 +16,28 @@
  "short": "A Doll's House",
  "chapters": 4,
  "cover": true,
+ "authors": [
+  {
+   "name": "Henrik Ibsen",
+   "born": 1828,
+   "died": 1906,
+   "gutenberg": 861
+  }
+ ],
+ "subjects": [
+  "Man-woman relationships -- Drama",
+  "Marriage -- Drama",
+  "Norwegian drama -- Translations into English",
+  "Wives -- Drama"
+ ],
+ "loc_class": [
+  "PT"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "Classics of Literature",
+  "Plays/Films/Dramas"
+ ],
  "cast": [
   {
    "chapter": 1,

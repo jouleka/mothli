@@ -15,6 +15,29 @@
  "short": "Love and Freindship [sic]",
  "chapters": 40,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jane Austen",
+   "born": 1775,
+   "died": 1817,
+   "gutenberg": 68
+  }
+ ],
+ "subjects": [
+  "England -- Social life and customs -- 18th century -- Fiction",
+  "Epistolary fiction",
+  "Essays"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Essays, Letters & Speeches",
+  "Humour",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 6,

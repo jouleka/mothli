@@ -15,6 +15,31 @@
  "short": "Pygmalion",
  "chapters": 6,
  "cover": true,
+ "authors": [
+  {
+   "name": "Bernard Shaw",
+   "born": 1856,
+   "died": 1950,
+   "gutenberg": 467
+  }
+ ],
+ "subjects": [
+  "Comedy plays",
+  "Flower vending -- Drama",
+  "Linguistics teachers -- Drama",
+  "London (England) -- Drama",
+  "Social classes -- Drama",
+  "Speech and social status -- Drama"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Nobel Prizes in Literature",
+  "Plays",
+  "Plays/Films/Dramas"
+ ],
  "cast": [
   {
    "chapter": 1,

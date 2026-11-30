@@ -13,6 +13,33 @@
  "short": "Great Expectations",
  "chapters": 59,
  "cover": true,
+ "authors": [
+  {
+   "name": "Charles Dickens",
+   "born": 1812,
+   "died": 1870,
+   "gutenberg": 37
+  }
+ ],
+ "subjects": [
+  "Benefactors -- Fiction",
+  "Bildungsromans",
+  "England -- Fiction",
+  "Ex-convicts -- Fiction",
+  "Man-woman relationships -- Fiction",
+  "Orphans -- Fiction",
+  "Revenge -- Fiction",
+  "Young men -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

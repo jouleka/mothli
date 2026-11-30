@@ -13,6 +13,30 @@
  "short": "The Sun Also Rises",
  "chapters": 19,
  "cover": true,
+ "authors": [
+  {
+   "name": "Ernest Hemingway",
+   "born": 1899,
+   "died": 1961,
+   "gutenberg": 50533
+  }
+ ],
+ "subjects": [
+  "Americans -- France -- Fiction",
+  "Americans -- Spain -- Fiction",
+  "Ashley, Brett (Fictitious character) -- Fiction",
+  "Expatriation -- Fiction",
+  "Spain -- History -- Alfonso XIII, 1886-1931 -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Classics of Literature",
+  "Nobel Prizes in Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

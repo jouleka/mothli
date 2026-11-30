@@ -13,6 +13,31 @@
  "short": "The Awakening, and Selected Short Stories",
  "chapters": 50,
  "cover": true,
+ "authors": [
+  {
+   "name": "Kate Chopin",
+   "born": 1850,
+   "died": 1904,
+   "gutenberg": 100
+  }
+ ],
+ "subjects": [
+  "Adultery -- Fiction",
+  "Louisiana -- Social life and customs -- Fiction",
+  "New Orleans (La.) -- Fiction",
+  "Self-actualization (Psychology) -- Fiction",
+  "Women -- Louisiana -- New Orleans -- Social conditions -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Banned Books List from the American Library Association",
+  "Banned Books from Anne Haight's list",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -13,6 +13,31 @@
  "short": "Mrs. Dalloway",
  "chapters": 9,
  "cover": true,
+ "authors": [
+  {
+   "name": "Virginia Woolf",
+   "born": 1882,
+   "died": 1941,
+   "gutenberg": 89
+  }
+ ],
+ "subjects": [
+  "Domestic fiction",
+  "London (England) -- Fiction",
+  "Married women -- Fiction",
+  "Middle-aged women -- Fiction",
+  "Psychological fiction",
+  "Suicide victims -- Fiction",
+  "Triangles (Interpersonal relations) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 4,

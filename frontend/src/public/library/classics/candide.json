@@ -13,6 +13,28 @@
  "short": "Candide",
  "chapters": 22,
  "cover": true,
+ "authors": [
+  {
+   "name": "Voltaire",
+   "born": 1694,
+   "died": 1778,
+   "gutenberg": 913
+  }
+ ],
+ "subjects": [
+  "Optimism -- Fiction",
+  "Satire"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Banned Books from Anne Haight's list",
+  "Best Books Ever Listings",
+  "Classics of Literature",
+  "French Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -13,6 +13,29 @@
  "short": "A Portrait of the Artist as a Young Man",
  "chapters": 7,
  "cover": true,
+ "authors": [
+  {
+   "name": "James Joyce",
+   "born": 1882,
+   "died": 1941,
+   "gutenberg": 1039
+  }
+ ],
+ "subjects": [
+  "Artists -- Fiction",
+  "Autobiographical fiction",
+  "Bildungsromans",
+  "Dublin (Ireland) -- Fiction",
+  "Young men -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

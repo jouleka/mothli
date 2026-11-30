@@ -13,6 +13,26 @@
  "short": "All Quiet on the Western Front",
  "chapters": 12,
  "cover": true,
+ "authors": [
+  {
+   "name": "Erich Maria Remarque",
+   "born": 1898,
+   "died": 1970,
+   "gutenberg": 57773
+  }
+ ],
+ "subjects": [
+  "War stories",
+  "World War, 1914-1918 -- Fiction"
+ ],
+ "loc_class": [
+  "PT"
+ ],
+ "shelves": [
+  "German Literature",
+  "History - Warfare",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

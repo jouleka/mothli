@@ -19,6 +19,31 @@
  "short": "A Midsummer Night's Dream",
  "chapters": 10,
  "cover": true,
+ "authors": [
+  {
+   "name": "William Shakespeare",
+   "born": 1564,
+   "died": 1616,
+   "gutenberg": 65
+  }
+ ],
+ "subjects": [
+  "Athens (Greece) -- Drama",
+  "Comedy plays",
+  "Courtship -- Drama",
+  "Fairy plays"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Humour",
+  "Plays/Films/Dramas",
+  "Romance",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

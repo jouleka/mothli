@@ -16,6 +16,29 @@
  "short": "The Republic",
  "chapters": 18,
  "cover": true,
+ "authors": [
+  {
+   "name": "Plato",
+   "born": -428,
+   "died": -348,
+   "gutenberg": 93
+  }
+ ],
+ "subjects": [
+  "Classical literature",
+  "Justice -- Early works to 1800",
+  "Political science -- Early works to 1800",
+  "Utopias -- Early works to 1800"
+ ],
+ "loc_class": [
+  "JC",
+  "PA"
+ ],
+ "shelves": [
+  "Classics of Literature",
+  "Philosophy",
+  "Philosophy & Ethics"
+ ],
  "cast": [
   {
    "chapter": 9,

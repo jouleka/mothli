@@ -14,6 +14,26 @@
  "short": "Mosses from an Old Manse",
  "chapters": 25,
  "cover": true,
+ "authors": [
+  {
+   "name": "Nathaniel Hawthorne",
+   "born": 1804,
+   "died": 1864,
+   "gutenberg": 28
+  }
+ ],
+ "subjects": [
+  "New England -- Social life and customs -- Fiction",
+  "Short stories, American"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Essays, Letters & Speeches",
+  "Gothic Fiction"
+ ],
  "cast": [
   {
    "chapter": 1,

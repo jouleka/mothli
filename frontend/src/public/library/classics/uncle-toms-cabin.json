@@ -13,6 +13,37 @@
  "short": "Uncle Tom's Cabin",
  "chapters": 45,
  "cover": true,
+ "authors": [
+  {
+   "name": "Harriet Beecher Stowe",
+   "born": 1811,
+   "died": 1896,
+   "gutenberg": 115
+  }
+ ],
+ "subjects": [
+  "African Americans -- Fiction",
+  "Didactic fiction",
+  "Enslaved persons -- Fiction",
+  "Fugitive slaves -- Fiction",
+  "Master and servant -- Fiction",
+  "Plantation life -- Fiction",
+  "Political fiction",
+  "Slavery -- Fiction",
+  "Southern States -- Fiction",
+  "Uncle Tom (Fictitious character) -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Banned Books from Anne Haight's list",
+  "Classics of Literature",
+  "Novels",
+  "Slavery",
+  "US Civil War"
+ ],
  "cast": [
   {
    "chapter": 1,

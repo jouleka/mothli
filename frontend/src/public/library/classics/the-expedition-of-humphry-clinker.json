@@ -17,6 +17,32 @@
  "short": "The Expedition of Humphry Clinker",
  "chapters": 71,
  "cover": true,
+ "authors": [
+  {
+   "name": "T. Smollett",
+   "born": 1721,
+   "died": 1771,
+   "gutenberg": 838
+  }
+ ],
+ "subjects": [
+  "Epistolary fiction",
+  "Great Britain -- Fiction",
+  "Travelers -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Classics of Literature",
+  "Essays, Letters & Speeches",
+  "Historical Fiction",
+  "Humour",
+  "Novels",
+  "Travel Writing"
+ ],
  "cast": [
   {
    "chapter": 1,

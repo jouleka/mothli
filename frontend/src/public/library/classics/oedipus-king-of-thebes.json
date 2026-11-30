@@ -17,6 +17,26 @@
  "short": "Oedipus King of Thebes",
  "chapters": 4,
  "cover": true,
+ "authors": [
+  {
+   "name": "Sophocles",
+   "born": -496,
+   "died": -406,
+   "gutenberg": 26
+  }
+ ],
+ "subjects": [
+  "Oedipus (Greek mythological figure) -- Drama",
+  "Tragedies (Drama)"
+ ],
+ "loc_class": [
+  "PA"
+ ],
+ "shelves": [
+  "Classics of Literature",
+  "Mythology, Legends & Folklore",
+  "Plays/Films/Dramas"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -16,6 +16,29 @@
  "short": "The Tragical History of Doctor Faustus",
  "chapters": 5,
  "cover": true,
+ "authors": [
+  {
+   "name": "Christopher Marlowe",
+   "born": 1564,
+   "died": 1593,
+   "gutenberg": 410
+  }
+ ],
+ "subjects": [
+  "Faust, -approximately 1540 -- Drama",
+  "Germany -- Drama",
+  "Magicians -- Drama",
+  "Tragedies (Drama)"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Harvard Classics",
+  "Plays/Films/Dramas"
+ ],
  "cast": [
   {
    "chapter": 1,

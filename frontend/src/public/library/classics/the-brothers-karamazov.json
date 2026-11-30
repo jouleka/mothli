@@ -13,6 +13,29 @@
  "short": "The Brothers Karamazov",
  "chapters": 96,
  "cover": true,
+ "authors": [
+  {
+   "name": "Fyodor Dostoyevsky",
+   "born": 1821,
+   "died": 1881,
+   "gutenberg": 314
+  }
+ ],
+ "subjects": [
+  "Brothers -- Fiction",
+  "Didactic fiction",
+  "Fathers and sons -- Fiction",
+  "Russia -- Social life and customs -- 1533-1917 -- Fiction"
+ ],
+ "loc_class": [
+  "PG"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "Classics of Literature",
+  "Novels",
+  "Russian Literature"
+ ],
  "cast": [
   {
    "chapter": 1,

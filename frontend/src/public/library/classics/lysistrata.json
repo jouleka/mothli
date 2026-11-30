@@ -18,6 +18,34 @@
  "short": "Lysistrata",
  "chapters": 3,
  "cover": true,
+ "authors": [
+  {
+   "name": "Aristophanes",
+   "born": -450,
+   "died": -388,
+   "gutenberg": 965
+  }
+ ],
+ "subjects": [
+  "Aristophanes -- Translations into English",
+  "Comedy plays",
+  "Greece -- History -- Peloponnesian War, 431-404 B.C. -- Drama",
+  "Greek drama (Comedy) -- Translations into English",
+  "Lysistrata (Fictitious character) -- Drama",
+  "Peace movements -- Drama",
+  "Women and peace -- Drama"
+ ],
+ "loc_class": [
+  "PA"
+ ],
+ "shelves": [
+  "Banned Books from Anne Haight's list",
+  "Classical Antiquity",
+  "Classics of Literature",
+  "History - Ancient",
+  "Humour",
+  "Plays/Films/Dramas"
+ ],
  "cast": [
   {
    "chapter": 1,

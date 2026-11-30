@@ -13,6 +13,33 @@
  "short": "Siddhartha",
  "chapters": 11,
  "cover": true,
+ "authors": [
+  {
+   "name": "Hermann Hesse",
+   "born": 1877,
+   "died": 1962,
+   "gutenberg": 941
+  }
+ ],
+ "subjects": [
+  "Brahmans -- Fiction",
+  "Buddhism -- Fiction",
+  "Buddhist philosophy -- Fiction",
+  "Gautama Buddha -- Fiction",
+  "India -- Religion -- Fiction",
+  "India -- Social life and customs -- Fiction",
+  "Self-realization -- Fiction",
+  "Spiritual life -- Fiction"
+ ],
+ "loc_class": [
+  "PT"
+ ],
+ "shelves": [
+  "German Literature",
+  "Nobel Prizes in Literature",
+  "Novels",
+  "Philosophy & Ethics"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -13,6 +13,29 @@
  "short": "Don Quixote",
  "chapters": 136,
  "cover": true,
+ "authors": [
+  {
+   "name": "Miguel de Cervantes Saavedra",
+   "born": 1547,
+   "died": 1616,
+   "gutenberg": 505
+  }
+ ],
+ "subjects": [
+  "Knights and knighthood -- Spain -- Fiction",
+  "Picaresque literature",
+  "Romances",
+  "Spain -- Social life and customs -- 16th century -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "Classics of Literature",
+  "Harvard Classics",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 3,

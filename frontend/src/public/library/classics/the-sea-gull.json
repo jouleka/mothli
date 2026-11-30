@@ -15,6 +15,27 @@
  "short": "The Sea-gull",
  "chapters": 4,
  "cover": true,
+ "authors": [
+  {
+   "name": "Anton Pavlovich Chekhov",
+   "born": 1860,
+   "died": 1904,
+   "gutenberg": 708
+  }
+ ],
+ "subjects": [
+  "Authors, Russian -- 19th century -- Drama",
+  "Man-woman relationships -- Drama",
+  "Russia -- Social life and customs -- Drama",
+  "Russian drama -- Translations into English"
+ ],
+ "loc_class": [
+  "PG"
+ ],
+ "shelves": [
+  "Plays/Films/Dramas",
+  "Russian Literature"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -16,6 +16,28 @@
  "short": "Symposium",
  "chapters": 2,
  "cover": true,
+ "authors": [
+  {
+   "name": "Plato",
+   "born": -428,
+   "died": -348,
+   "gutenberg": 93
+  }
+ ],
+ "subjects": [
+  "Classical literature",
+  "Love -- Early works to 1800",
+  "Philosophy, Ancient",
+  "Socrates, 470 BC-399 BC"
+ ],
+ "loc_class": [
+  "B",
+  "PA"
+ ],
+ "shelves": [
+  "Classics of Literature",
+  "Philosophy & Ethics"
+ ],
  "cast": [
   {
    "chapter": 1,

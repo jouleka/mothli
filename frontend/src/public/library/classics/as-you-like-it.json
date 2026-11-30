@@ -16,6 +16,28 @@
  "short": "As You Like It",
  "chapters": 24,
  "cover": true,
+ "authors": [
+  {
+   "name": "William Shakespeare",
+   "born": 1564,
+   "died": 1616,
+   "gutenberg": 65
+  }
+ ],
+ "subjects": [
+  "Comedy plays",
+  "Exiles -- Drama",
+  "Fathers and daughters -- Drama",
+  "Pastoral drama"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Plays/Films/Dramas",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

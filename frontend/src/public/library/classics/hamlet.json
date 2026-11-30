@@ -16,6 +16,34 @@
  "short": "Hamlet",
  "chapters": 21,
  "cover": true,
+ "authors": [
+  {
+   "name": "William Shakespeare",
+   "born": 1564,
+   "died": 1616,
+   "gutenberg": 65
+  }
+ ],
+ "subjects": [
+  "Denmark -- Drama",
+  "Fathers -- Death -- Drama",
+  "Hamlet (Legendary character) -- Drama",
+  "Kings and rulers -- Succession -- Drama",
+  "Murder victims' families -- Drama",
+  "Princes -- Drama",
+  "Revenge -- Drama",
+  "Tragedies (Drama)"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Classics of Literature",
+  "Plays",
+  "Plays/Films/Dramas"
+ ],
  "cast": [
   {
    "chapter": 1,
