@@ -38,3 +38,9 @@ class Principal:
     # Set while the reader has asked to delete their account (ADR 0041 part 8): the moment it
     # will be erased. Such a session may only keep the account or sign out.
     erase_after: datetime | None = None
+    # ADR 0047: which client the session was issued to (``web`` for the browser cookie, ``ios`` or
+    # ``android`` for a native bearer token), the external identity that signed it in, and when
+    # that sign-in authenticated at the provider (None: not known, so never "recent").
+    client_kind: str = "web"
+    identity_id: uuid.UUID | None = None
+    authenticated_at: datetime | None = None

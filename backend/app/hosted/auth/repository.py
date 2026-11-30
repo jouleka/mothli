@@ -1,9 +1,13 @@
 """Narrow PostgreSQL repository for pre-owner authentication bootstrap.
 
 The configured login role must be non-superuser ``BYPASSRLS`` and have DML privileges on only the
-four authentication tables plus INSERT-only access to the content-free audit sink. Ordinary hosted
+authentication tables plus INSERT-only access to the content-free audit sink. Ordinary hosted
 repositories use the transaction-local owner policy; this deliberately separate role exists because
 session/identity lookup happens before an owner is known.
+
+Native clients (ADR 0047) use the same sessions table, marked by ``client_kind``; a session is
+only ever found for the kinds the caller names, so a browser cookie never authenticates a native
+token and a bearer header never authenticates a browser session.
 """
 
 from __future__ import annotations
@@ -11,7 +15,7 @@ from __future__ import annotations
 import uuid
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
-from typing import Protocol
+from typing import Protocol, TypedDict
 
 import psycopg
 
@@ -25,6 +29,37 @@ class AuthConfigurationError(RuntimeError):
 
 class InactiveUserError(RuntimeError):
     pass
+
+
+WEB = ("web",)
+NATIVE_KINDS = frozenset({"ios", "android"})
+
+# Native sign-in's privileges for the sign-in role (ADR 0047, migration 0045): its nonces and its
+# pending identities, nothing more (managing identities, and their notices, come with the code
+# that does it). Always permitted, and the deployment always grants them (scripts/hosted_roles.py,
+# whose ``verify`` requires them); the web process requires them at startup only once native
+# sign-in is configured, since without it nothing reads or writes them.
+NATIVE_SIGN_IN_PRIVILEGES = frozenset({
+    ("public.native_attempt_nonces", "SELECT"),
+    ("public.native_attempt_nonces", "INSERT"),
+    ("public.native_attempt_nonces", "DELETE"),
+    ("public.pending_identities", "SELECT"),
+    ("public.pending_identities", "INSERT"),
+    ("public.pending_identities", "DELETE"),
+})
+
+
+class PendingCreate(TypedDict):
+    """A verified identity waiting for "create a new account" (``pending_identities``)."""
+
+    issuer: str
+    subject: str
+    email: str | None
+    email_verified: bool
+    display_name: str
+    # The platform and install it was issued to; only they may use it.
+    platform: str | None
+    device_id: uuid.UUID | None
 
 
 class AuthRepository(Protocol):
@@ -62,10 +97,17 @@ class AuthRepository(Protocol):
     ) -> uuid.UUID: ...
 
     async def authenticate_session(
-        self, *, session_digest: bytes, now: datetime, idle_ttl: timedelta
+        self,
+        *,
+        session_digest: bytes,
+        now: datetime,
+        idle_ttl: timedelta,
+        client_kinds: tuple[str, ...] = WEB,
     ) -> Principal | None: ...
 
-    async def revoke_session(self, *, session_digest: bytes, now: datetime) -> bool: ...
+    async def revoke_session(
+        self, *, session_digest: bytes, now: datetime, client_kinds: tuple[str, ...] = WEB
+    ) -> bool: ...
 
     async def request_deletion(self, *, owner_id: uuid.UUID, now: datetime) -> datetime | None: ...
 
@@ -86,6 +128,9 @@ ERASE_AFTER_SQL = (
 @dataclass(slots=True)
 class PostgresAuthRepository:
     _dsn: str = field(repr=False)
+    # Whether native sign-in (OIDC_NATIVE_CLIENT_ID) is configured, so its tables' privileges
+    # are required at startup (``NATIVE_SIGN_IN_PRIVILEGES``).
+    native_sign_in: bool = False
 
     async def _connect(self) -> psycopg.AsyncConnection:
         return await psycopg.AsyncConnection.connect(self._dsn)
@@ -97,6 +142,8 @@ class PostgresAuthRepository:
             "public.sessions": "SELECT,INSERT,UPDATE",
             "public.oidc_login_attempts": "SELECT,INSERT,DELETE",
             "public.audit_events": "INSERT",
+            "public.native_attempt_nonces": "SELECT,INSERT,DELETE",
+            "public.pending_identities": "SELECT,INSERT,DELETE",
         }
         async with await self._connect() as conn:
             role = await (
@@ -116,6 +163,8 @@ class PostgresAuthRepository:
             missing = []
             for table, privileges in sorted(required.items()):
                 for privilege in privileges.split(","):
+                    if (table, privilege) in NATIVE_SIGN_IN_PRIVILEGES and not self.native_sign_in:
+                        continue
                     row = await (
                         await conn.execute(
                             "SELECT has_table_privilege(current_user, %s, %s)",
@@ -199,56 +248,90 @@ class PostgresAuthRepository:
         return LoginAttempt(*row) if row else None
 
     async def resolve_identity(self, claims: IdentityClaims, *, now: datetime) -> uuid.UUID:
-        candidate = uuid.uuid4()
         async with await self._connect() as conn:
+            owner_id, _identity_id = await self._resolve(conn, claims, now=now, create=True)
+        assert owner_id is not None
+        return owner_id
+
+    async def find_identity(
+        self, claims: IdentityClaims, *, now: datetime
+    ) -> tuple[uuid.UUID, uuid.UUID] | None:
+        """Native sign-in (ADR 0047): the owner and external identity of ``(issuer, subject)``,
+        with the profile updated exactly as the web sign-in updates it, or None for an identity
+        Mothli does not know; unlike ``resolve_identity`` this never creates an account."""
+        async with await self._connect() as conn:
+            owner_id, identity_id = await self._resolve(conn, claims, now=now, create=False)
+        if owner_id is None or identity_id is None:
+            return None
+        return owner_id, identity_id
+
+    async def create_identity_account(
+        self, claims: IdentityClaims, *, now: datetime
+    ) -> tuple[uuid.UUID, uuid.UUID]:
+        """"Create a new account" for a verified identity, exactly as the web's first sign-in
+        creates one; an identity that some other request created meanwhile resolves to it."""
+        async with await self._connect() as conn:
+            owner_id, identity_id = await self._resolve(conn, claims, now=now, create=True)
+        assert owner_id is not None and identity_id is not None
+        return owner_id, identity_id
+
+    async def _resolve(
+        self, conn: psycopg.AsyncConnection, claims: IdentityClaims, *, now: datetime,
+        create: bool,
+    ) -> tuple[uuid.UUID | None, uuid.UUID | None]:
+        candidate = uuid.uuid4()
+        row = await (
+            await conn.execute(
+                "SELECT owner_id FROM public.external_identities "
+                "WHERE issuer = %s AND subject = %s",
+                (claims.issuer, claims.subject),
+            )
+        ).fetchone()
+        if row:
+            owner_id = row[0]
+        elif not create:
+            return None, None
+        else:
+            await conn.execute(
+                "INSERT INTO public.users (id, display_name, email, created_at, updated_at) "
+                "VALUES (%s, %s, %s, %s, %s)",
+                (candidate, claims.display_name, claims.email, now, now),
+            )
             row = await (
                 await conn.execute(
-                    "SELECT owner_id FROM public.external_identities "
-                    "WHERE issuer = %s AND subject = %s",
-                    (claims.issuer, claims.subject),
+                    """
+                    INSERT INTO public.external_identities
+                      (owner_id, issuer, subject, email, email_verified, linked_at, last_login_at)
+                    VALUES (%s, %s, %s, %s, %s, %s, %s)
+                    ON CONFLICT (issuer, subject) DO UPDATE SET
+                      email = EXCLUDED.email,
+                      email_verified = EXCLUDED.email_verified,
+                      last_login_at = EXCLUDED.last_login_at
+                    RETURNING owner_id
+                    """,
+                    (
+                        candidate,
+                        claims.issuer,
+                        claims.subject,
+                        claims.email,
+                        claims.email_verified,
+                        now,
+                        now,
+                    ),
                 )
             ).fetchone()
-            if row:
-                owner_id = row[0]
-            else:
-                await conn.execute(
-                    "INSERT INTO public.users (id, display_name, email, created_at, updated_at) "
-                    "VALUES (%s, %s, %s, %s, %s)",
-                    (candidate, claims.display_name, claims.email, now, now),
-                )
-                row = await (
-                    await conn.execute(
-                        """
-                        INSERT INTO public.external_identities
-                          (owner_id, issuer, subject, email, email_verified, linked_at, last_login_at)
-                        VALUES (%s, %s, %s, %s, %s, %s, %s)
-                        ON CONFLICT (issuer, subject) DO UPDATE SET
-                          email = EXCLUDED.email,
-                          email_verified = EXCLUDED.email_verified,
-                          last_login_at = EXCLUDED.last_login_at
-                        RETURNING owner_id
-                        """,
-                        (
-                            candidate,
-                            claims.issuer,
-                            claims.subject,
-                            claims.email,
-                            claims.email_verified,
-                            now,
-                            now,
-                        ),
-                    )
-                ).fetchone()
-                assert row is not None
-                owner_id = row[0]
-                if owner_id != candidate:
-                    await conn.execute("DELETE FROM public.users WHERE id = %s", (candidate,))
+            assert row is not None
+            owner_id = row[0]
+            if owner_id != candidate:
+                await conn.execute("DELETE FROM public.users WHERE id = %s", (candidate,))
 
+        identity = await (
             await conn.execute(
                 """
                 UPDATE public.external_identities
                 SET email = %s, email_verified = %s, last_login_at = %s
                 WHERE owner_id = %s AND issuer = %s AND subject = %s
+                RETURNING id
                 """,
                 (
                     claims.email,
@@ -259,12 +342,13 @@ class PostgresAuthRepository:
                     claims.subject,
                 ),
             )
-            await conn.execute(
-                "UPDATE public.users SET display_name = %s, email = %s, updated_at = %s "
-                "WHERE id = %s",
-                (claims.display_name, claims.email, now, owner_id),
-            )
-        return owner_id
+        ).fetchone()
+        await conn.execute(
+            "UPDATE public.users SET display_name = %s, email = %s, updated_at = %s "
+            "WHERE id = %s",
+            (claims.display_name, claims.email, now, owner_id),
+        )
+        return owner_id, None if identity is None else identity[0]
 
     async def create_session(
         self,
@@ -276,22 +360,33 @@ class PostgresAuthRepository:
         old_session_digest: bytes | None,
         now: datetime,
         expires_at: datetime,
+        client_kind: str = "web",
+        device_id: uuid.UUID | None = None,
+        identity_id: uuid.UUID | None = None,
+        authenticated_at: datetime | None = None,
+        created: bool = False,
     ) -> uuid.UUID:
+        """A new session of ``client_kind``. The session presented with the sign-in, if any, is
+        revoked first, but only when it is of the same kind (a sign-in never ends a session of
+        another client)."""
+        if client_kind != "web" and client_kind not in NATIVE_KINDS:
+            raise ValueError("unknown session client kind")
         session_id = uuid.uuid4()
         async with await self._connect() as conn:
             if old_session_digest is not None:
                 await conn.execute(
                     "UPDATE public.sessions SET revoked_at = %s WHERE session_digest = %s "
-                    "AND revoked_at IS NULL",
-                    (now, old_session_digest),
+                    "AND revoked_at IS NULL AND client_kind = %s",
+                    (now, old_session_digest, client_kind),
                 )
             row = await (
                 await conn.execute(
                     """
                     INSERT INTO public.sessions
                       (owner_id, id, session_digest, csrf_digest, oidc_issuer,
-                       created_at, last_seen_at, expires_at)
-                    SELECT id, %s, %s, %s, %s, %s, %s, %s
+                       created_at, last_seen_at, expires_at,
+                       client_kind, device_id, identity_id, authenticated_at)
+                    SELECT id, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s
                     FROM public.users
                     WHERE id = %s AND status IN ('active', 'deleting') AND deleted_at IS NULL
                     RETURNING id
@@ -304,6 +399,10 @@ class PostgresAuthRepository:
                         now,
                         now,
                         expires_at,
+                        client_kind,
+                        device_id,
+                        identity_id,
+                        authenticated_at,
                         owner_id,
                     ),
                 )
@@ -318,24 +417,35 @@ class PostgresAuthRepository:
                 target_kind="session",
                 target_id=session_id,
                 result="succeeded",
+                # ADR 0047: a native sign-in names its platform, and whether it created the
+                # account ("ios_created"); the web's carries nothing.
+                reason_code=(None if client_kind == "web"
+                             else f"{client_kind}_created" if created else client_kind),
             )
         return session_id
 
     async def authenticate_session(
-        self, *, session_digest: bytes, now: datetime, idle_ttl: timedelta
+        self,
+        *,
+        session_digest: bytes,
+        now: datetime,
+        idle_ttl: timedelta,
+        client_kinds: tuple[str, ...] = WEB,
     ) -> Principal | None:
+        """The session whose digest this is, if it is of one of ``client_kinds`` (the browser
+        cookie asks for ``web`` only, a bearer token for its own platform only) and still good."""
         async with await self._connect() as conn:
             row = await (
                 await conn.execute(
                     """
                     SELECT s.owner_id, s.id, u.display_name, u.email, s.csrf_digest,
                            s.expires_at, s.last_seen_at, s.revoked_at, u.status, u.deleted_at,
-                           u.erase_after
+                           u.erase_after, s.client_kind, s.identity_id, s.authenticated_at
                     FROM public.sessions AS s
                     JOIN public.users AS u ON u.id = s.owner_id
-                    WHERE s.session_digest = %s
+                    WHERE s.session_digest = %s AND s.client_kind = ANY(%s)
                     """,
-                    (session_digest,),
+                    (session_digest, list(client_kinds)),
                 )
             ).fetchone()
             if row is None:
@@ -369,15 +479,20 @@ class PostgresAuthRepository:
             csrf_digest=bytes(row[4]),
             expires_at=row[5],
             erase_after=row[10] if row[8] == "deleting" else None,
+            client_kind=row[11],
+            identity_id=row[12],
+            authenticated_at=row[13],
         )
 
-    async def revoke_session(self, *, session_digest: bytes, now: datetime) -> bool:
+    async def revoke_session(
+        self, *, session_digest: bytes, now: datetime, client_kinds: tuple[str, ...] = WEB
+    ) -> bool:
         async with await self._connect() as conn:
             row = await (
                 await conn.execute(
                 "UPDATE public.sessions SET revoked_at = %s WHERE session_digest = %s "
-                "AND revoked_at IS NULL RETURNING owner_id,id",
-                (now, session_digest),
+                "AND revoked_at IS NULL AND client_kind = ANY(%s) RETURNING owner_id,id",
+                (now, session_digest, list(client_kinds)),
                 )
             ).fetchone()
             if row is not None:
@@ -391,6 +506,80 @@ class PostgresAuthRepository:
                     result="succeeded",
                 )
             return row is not None
+
+    async def record_native_nonce(
+        self, *, nonce_digest: bytes, expires_at: datetime, now: datetime
+    ) -> bool:
+        """Record a native attempt's nonce as used (ADR 0047). False when it was used before: a
+        replay. Called only after an ID token carrying the nonce has been verified, so rows exist
+        only for real sign-ins; expired rows go in the same transaction."""
+        async with await self._connect() as conn:
+            await conn.execute(
+                "DELETE FROM public.native_attempt_nonces WHERE expires_at <= %s", (now,)
+            )
+            row = await (
+                await conn.execute(
+                    "INSERT INTO public.native_attempt_nonces (nonce_digest, expires_at) "
+                    "VALUES (%s, %s) ON CONFLICT (nonce_digest) DO NOTHING RETURNING 1",
+                    (nonce_digest, expires_at),
+                )
+            ).fetchone()
+        return row is not None
+
+    async def create_pending_identity(
+        self, *, digest: bytes, claims: IdentityClaims, now: datetime, expires_at: datetime,
+        platform: str, device_id: uuid.UUID,
+    ) -> None:
+        """Hold a verified identity Mothli does not know for "create a new account" (kind
+        ``create``; ADR 0047), bound to the platform and install that signed in. Expired rows go
+        in the same transaction."""
+        async with await self._connect() as conn:
+            await conn.execute(
+                "DELETE FROM public.pending_identities WHERE expires_at <= %s", (now,)
+            )
+            await conn.execute(
+                """
+                INSERT INTO public.pending_identities
+                  (digest, kind, issuer, subject, email, email_verified, display_name,
+                   platform, device_id, created_at, expires_at)
+                VALUES (%s, 'create', %s, %s, %s, %s, %s, %s, %s, %s, %s)
+                """,
+                (
+                    digest,
+                    claims.issuer,
+                    claims.subject,
+                    claims.email,
+                    claims.email_verified,
+                    claims.display_name,
+                    platform,
+                    device_id,
+                    now,
+                    expires_at,
+                ),
+            )
+
+    async def consume_pending_create(
+        self, *, digest: bytes, issuer: str, now: datetime
+    ) -> PendingCreate | None:
+        """Take a ``create`` row once: one atomic DELETE, so a ticket is never used twice. The
+        caller compares the platform and install it returns with the request's."""
+        async with await self._connect() as conn:
+            row = await (
+                await conn.execute(
+                    """
+                    DELETE FROM public.pending_identities
+                    WHERE digest = %s AND kind = 'create' AND issuer = %s AND expires_at > %s
+                    RETURNING issuer, subject, email, email_verified, display_name, platform,
+                              device_id
+                    """,
+                    (digest, issuer, now),
+                )
+            ).fetchone()
+        if row is None:
+            return None
+        return PendingCreate(issuer=row[0], subject=row[1], email=row[2],
+                             email_verified=row[3], display_name=row[4], platform=row[5],
+                             device_id=row[6])
 
     async def request_deletion(self, *, owner_id: uuid.UUID, now: datetime) -> datetime | None:
         """Mark an active account to be erased and sign it out on every device, in one

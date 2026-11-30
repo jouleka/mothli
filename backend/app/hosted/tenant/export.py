@@ -64,6 +64,7 @@ LEFT_OUT = {
     "users": "you.json holds your name, email and when you joined; the rest is account state",
     "external_identities": "the sign-in service's ids for you: security records",
     "sessions": "sign-in sessions: security records",
+    "identity_notices": "notices that a way to sign in was added or removed: security records",
     "audit_events": "the security audit trail: internal records",
     "owner_limits": "limits the owner of Mothli sets; not shown anywhere in the app",
     "owner_request_windows": "a request counter, used to slow down floods",
