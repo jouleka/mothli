@@ -13,6 +13,28 @@
  "short": "The Roman Hat Mystery",
  "chapters": 29,
  "cover": true,
+ "authors": [
+  {
+   "name": "Ellery Queen",
+   "born": null,
+   "died": null,
+   "gutenberg": 58407
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "Fathers and sons -- Fiction",
+  "Novelists -- Fiction",
+  "Police -- New York (State) -- New York -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

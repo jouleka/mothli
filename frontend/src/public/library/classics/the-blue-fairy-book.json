@@ -15,6 +15,27 @@
  "short": "The Blue Fairy Book",
  "chapters": 41,
  "cover": true,
+ "authors": [
+  {
+   "name": "Andrew Lang",
+   "born": 1844,
+   "died": 1912,
+   "gutenberg": 79
+  }
+ ],
+ "subjects": [
+  "Fairy tales",
+  "Folklore"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "Adventure",
+  "Children & Young Adult Reading",
+  "Children's Literature",
+  "Mythology, Legends & Folklore"
+ ],
  "cast": [
   {
    "chapter": 4,

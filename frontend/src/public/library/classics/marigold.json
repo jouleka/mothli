@@ -13,6 +13,25 @@
  "short": "Marigold",
  "chapters": 38,
  "cover": true,
+ "authors": [
+  {
+   "name": "Edith Allonby",
+   "born": 1875,
+   "died": 1905,
+   "gutenberg": 52805
+  }
+ ],
+ "subjects": [
+  "Fantasy fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 2,

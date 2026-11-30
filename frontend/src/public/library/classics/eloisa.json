@@ -14,6 +14,31 @@
  "short": "Eloisa",
  "chapters": 173,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jean-Jacques Rousseau",
+   "born": 1712,
+   "died": 1778,
+   "gutenberg": 1286
+  }
+ ],
+ "subjects": [
+  "Alps Region -- History -- 18th century -- Fiction",
+  "Epistolary fiction",
+  "French fiction -- Translations into English",
+  "Man-woman relationships -- Fiction",
+  "Psychological fiction",
+  "Women -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Classics of Literature",
+  "French Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 10,

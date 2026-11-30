@@ -15,6 +15,35 @@
  "short": "Ivanhoe",
  "chapters": 55,
  "cover": true,
+ "authors": [
+  {
+   "name": "Walter Scott",
+   "born": 1771,
+   "died": 1832,
+   "gutenberg": 59
+  }
+ ],
+ "subjects": [
+  "Anglo-Saxons -- Fiction",
+  "Great Britain -- History -- Richard I, 1189-1199 -- Fiction",
+  "Historical fiction",
+  "Ivanhoe, Wilfred of, Sir (Fictitious character) -- Fiction",
+  "Jews -- England -- Fiction",
+  "Knights and knighthood -- Fiction",
+  "Love stories",
+  "Normans -- Great Britain -- Fiction",
+  "Triangles (Interpersonal relations) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Historical Fiction",
+  "Historical Novels",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

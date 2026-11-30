@@ -13,6 +13,25 @@
  "short": "Doctor Cupid",
  "chapters": 41,
  "cover": true,
+ "authors": [
+  {
+   "name": "Rhoda Broughton",
+   "born": 1840,
+   "died": 1920,
+   "gutenberg": 4306
+  }
+ ],
+ "subjects": [
+  "English fiction -- Welsh authors"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

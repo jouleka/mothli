@@ -15,6 +15,30 @@
  "short": "Forest Days",
  "chapters": 51,
  "cover": true,
+ "authors": [
+  {
+   "name": "G. P. R. James",
+   "born": null,
+   "died": 1860,
+   "gutenberg": 1301
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Great Britain -- History -- Richard I, 1189-1199 -- Fiction",
+  "Historical fiction",
+  "Outlaws -- Fiction",
+  "Robin Hood (Legendary character) -- Fiction",
+  "Sherwood Forest (England) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Historical Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 5,

@@ -14,6 +14,35 @@
  "short": "War and Peace",
  "chapters": 365,
  "cover": true,
+ "authors": [
+  {
+   "name": "Leo Tolstoy",
+   "born": 1828,
+   "died": 1910,
+   "gutenberg": 136
+  }
+ ],
+ "subjects": [
+  "Aristocracy (Social class) -- Russia -- Fiction",
+  "Historical fiction",
+  "Napoleonic Wars, 1800-1815 -- Campaigns -- Russia -- Fiction",
+  "Russia -- History -- Alexander I, 1801-1825 -- Fiction",
+  "War stories"
+ ],
+ "loc_class": [
+  "PG"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "Classics of Literature",
+  "Historical Fiction",
+  "Historical Novels",
+  "Movie Books",
+  "Napoleonic(Bookshelf)",
+  "Novels",
+  "Opera",
+  "Russian Literature"
+ ],
  "cast": [
   {
    "chapter": 1,

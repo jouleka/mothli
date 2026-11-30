@@ -13,6 +13,26 @@
  "short": "Three Millions!",
  "chapters": 40,
  "cover": true,
+ "authors": [
+  {
+   "name": "Oliver Optic",
+   "born": 1822,
+   "died": 1897,
+   "gutenberg": 260
+  }
+ ],
+ "subjects": [
+  "Inheritance and succession -- Juvenile fiction",
+  "Millionaires -- Juvenile fiction"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "American Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 5,

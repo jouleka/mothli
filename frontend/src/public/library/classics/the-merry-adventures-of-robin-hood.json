@@ -17,6 +17,30 @@
  "short": "The Merry Adventures of Robin Hood",
  "chapters": 23,
  "cover": true,
+ "authors": [
+  {
+   "name": "Howard Pyle",
+   "born": 1853,
+   "died": 1911,
+   "gutenberg": 491
+  }
+ ],
+ "subjects": [
+  "Folklore -- England",
+  "Robin Hood (Legendary character) -- Legends"
+ ],
+ "loc_class": [
+  "PR",
+  "PZ"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Classics of Literature",
+  "Fantasy",
+  "Historical Novels",
+  "Mythology, Legends & Folklore"
+ ],
  "cast": [
   {
    "chapter": 2,

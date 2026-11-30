@@ -14,6 +14,29 @@
  "short": "The Valley of Eyes Unseen",
  "chapters": 16,
  "cover": true,
+ "authors": [
+  {
+   "name": "Gilbert Collins",
+   "born": 1890,
+   "died": 1960,
+   "gutenberg": 58343
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "China -- Fiction",
+  "Science fiction",
+  "Tibet Autonomous Region (China) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

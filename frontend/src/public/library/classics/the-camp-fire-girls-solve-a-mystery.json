@@ -15,6 +15,32 @@
  "short": "The Camp Fire Girls Solve a Mystery",
  "chapters": 21,
  "cover": true,
+ "authors": [
+  {
+   "name": "Hildegard G. Frey",
+   "born": 1891,
+   "died": 1957,
+   "gutenberg": 2241
+  }
+ ],
+ "subjects": [
+  "Camp Fire Girls -- Juvenile fiction",
+  "Clubs -- Juvenile fiction",
+  "Family -- Juvenile fiction",
+  "Mystery and detective stories",
+  "Prudence -- Juvenile fiction",
+  "Thoughtfulness -- Juvenile fiction"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "Adventure",
+  "Children & Young Adult Reading",
+  "Christmas",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

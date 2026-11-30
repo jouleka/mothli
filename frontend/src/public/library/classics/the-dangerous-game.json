@@ -13,6 +13,23 @@
  "short": "The Dangerous Game",
  "chapters": 29,
  "cover": true,
+ "authors": [
+  {
+   "name": "William Le Queux",
+   "born": 1864,
+   "died": 1927,
+   "gutenberg": 3141
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "English fiction -- 19th century",
+  "Spy stories"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 1,

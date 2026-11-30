@@ -15,6 +15,35 @@
  "short": "The Prince and the Pauper",
  "chapters": 12,
  "cover": true,
+ "authors": [
+  {
+   "name": "Mark Twain",
+   "born": 1835,
+   "died": 1910,
+   "gutenberg": 53
+  }
+ ],
+ "subjects": [
+  "Boys -- Fiction",
+  "Edward VI, King of England, 1537-1553 -- Fiction",
+  "Historical fiction",
+  "Impostors and imposture -- Fiction",
+  "London (England) -- Fiction",
+  "Lookalikes -- Fiction",
+  "Poor children -- Fiction",
+  "Princes -- Fiction",
+  "Social classes -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "British Literature",
+  "Children & Young Adult Reading",
+  "Classics of Literature",
+  "Historical Fiction",
+  "Historical Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -13,6 +13,29 @@
  "short": "The Enchanted April",
  "chapters": 22,
  "cover": true,
+ "authors": [
+  {
+   "name": "Elizabeth Von Arnim",
+   "born": 1866,
+   "died": 1941,
+   "gutenberg": 603
+  }
+ ],
+ "subjects": [
+  "British -- Italy -- Fiction",
+  "Domestic fiction",
+  "Female friendship -- Fiction",
+  "Italy -- Fiction",
+  "Love stories"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Bestsellers, American, 1895-1923",
+  "British Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

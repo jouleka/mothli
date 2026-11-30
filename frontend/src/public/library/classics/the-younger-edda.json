@@ -13,6 +13,24 @@
  "short": "The Younger Edda",
  "chapters": 27,
  "cover": true,
+ "authors": [
+  {
+   "name": "Snorri Sturluson",
+   "born": null,
+   "died": 1241,
+   "gutenberg": 312
+  }
+ ],
+ "subjects": [
+  "Mythology, Norse",
+  "Scalds and scaldic poetry"
+ ],
+ "loc_class": [
+  "PT"
+ ],
+ "shelves": [
+  "Mythology, Legends & Folklore"
+ ],
  "cast": [
   {
    "chapter": 1,

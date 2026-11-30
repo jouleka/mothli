@@ -16,6 +16,30 @@
  "short": "Fairy Dreams",
  "chapters": 8,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jane G. Austin",
+   "born": 1831,
+   "died": 1894,
+   "gutenberg": 1544
+  }
+ ],
+ "subjects": [
+  "Children's stories, American",
+  "Courts and courtiers -- Juvenile fiction",
+  "Fairies -- Juvenile fiction",
+  "Magic -- Juvenile fiction"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "American Literature",
+  "Children & Young Adult Reading",
+  "Mythology, Legends & Folklore",
+  "Science-Fiction & Fantasy",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 4,

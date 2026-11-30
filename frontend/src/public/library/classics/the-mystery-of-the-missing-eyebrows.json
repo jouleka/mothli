@@ -14,6 +14,26 @@
  "short": "The Mystery of the Missing Eyebrows",
  "chapters": 33,
  "cover": true,
+ "authors": [
+  {
+   "name": "Stephen Rudd",
+   "born": null,
+   "died": null,
+   "gutenberg": 58664
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "Newspaper carriers -- Juvenile fiction"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "Children & Young Adult Reading",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 3,

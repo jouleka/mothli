@@ -15,6 +15,29 @@
  "short": "Carmilla",
  "chapters": 17,
  "cover": true,
+ "authors": [
+  {
+   "name": "Joseph Sheridan Le Fanu",
+   "born": 1814,
+   "died": 1873,
+   "gutenberg": 272
+  }
+ ],
+ "subjects": [
+  "Vampires -- Fiction",
+  "Young women -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Gothic Fiction",
+  "Horror",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

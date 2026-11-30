@@ -13,6 +13,30 @@
  "short": "The Big Four",
  "chapters": 18,
  "cover": true,
+ "authors": [
+  {
+   "name": "Agatha Christie",
+   "born": 1890,
+   "died": 1976,
+   "gutenberg": 451
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories, English",
+  "Murder -- Investigation -- Fiction",
+  "Mystery fiction",
+  "Poirot, Hercule (Fictitious character) -- Fiction",
+  "Private investigators -- England -- Fiction",
+  "Secret societies -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

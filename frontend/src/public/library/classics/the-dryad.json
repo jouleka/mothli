@@ -15,6 +15,28 @@
  "short": "The Dryad",
  "chapters": 29,
  "cover": true,
+ "authors": [
+  {
+   "name": "Justin H. McCarthy",
+   "born": 1860,
+   "died": 1936,
+   "gutenberg": 25862
+  }
+ ],
+ "subjects": [
+  "Dryads -- Fiction",
+  "Historical fiction",
+  "Mythological fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Novels",
+  "Romance",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

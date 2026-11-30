@@ -14,6 +14,24 @@
  "short": "Aesop's Fables",
  "chapters": 250,
  "cover": true,
+ "authors": [
+  {
+   "name": "Aesop",
+   "born": null,
+   "died": null,
+   "gutenberg": 18
+  }
+ ],
+ "subjects": [
+  "Fables, Greek -- Translations into English"
+ ],
+ "loc_class": [
+  "PA"
+ ],
+ "shelves": [
+  "Children & Young Adult Reading",
+  "Mythology, Legends & Folklore"
+ ],
  "cast": [
   {
    "chapter": 1,

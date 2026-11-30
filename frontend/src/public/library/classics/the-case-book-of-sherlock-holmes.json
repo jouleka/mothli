@@ -14,6 +14,27 @@
  "short": "The Case-book of Sherlock Holmes",
  "chapters": 13,
  "cover": true,
+ "authors": [
+  {
+   "name": "Arthur Conan Doyle",
+   "born": 1859,
+   "died": 1930,
+   "gutenberg": 69
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories, English",
+  "Holmes, Sherlock (Fictitious character) -- Fiction",
+  "Private investigators -- England -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

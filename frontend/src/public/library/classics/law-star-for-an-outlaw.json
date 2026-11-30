@@ -16,6 +16,29 @@
  "short": "Law-star for an Outlaw",
  "chapters": 8,
  "cover": true,
+ "authors": [
+  {
+   "name": "W. C. Tuttle",
+   "born": 1883,
+   "died": 1969,
+   "gutenberg": 52836
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Cowboys -- Fiction",
+  "Mystery fiction",
+  "Western stories"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Adventure",
+  "American Literature",
+  "Crime, Thrillers and Mystery",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

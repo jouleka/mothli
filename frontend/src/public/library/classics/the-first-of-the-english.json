@@ -15,6 +15,27 @@
  "short": "The First of the English",
  "chapters": 25,
  "cover": true,
+ "authors": [
+  {
+   "name": "Archibald Clavering Gunter",
+   "born": 1847,
+   "died": 1907,
+   "gutenberg": 36282
+  }
+ ],
+ "subjects": [
+  "Historical fiction",
+  "Netherlands -- History -- Eighty Years' War, 1568-1648 -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Historical Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 2,

@@ -14,6 +14,29 @@
  "short": "Poirot Investigates",
  "chapters": 11,
  "cover": true,
+ "authors": [
+  {
+   "name": "Agatha Christie",
+   "born": 1890,
+   "died": 1976,
+   "gutenberg": 451
+  }
+ ],
+ "subjects": [
+  "Belgians -- England -- Fiction",
+  "Detective and mystery stories, English",
+  "Poirot, Hercule (Fictitious character) -- Fiction",
+  "Private investigators -- England -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Detective Fiction",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -14,6 +14,30 @@
  "short": "The Adventures of Sherlock Holmes",
  "chapters": 12,
  "cover": true,
+ "authors": [
+  {
+   "name": "Arthur Conan Doyle",
+   "born": 1859,
+   "died": 1930,
+   "gutenberg": 69
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories, English",
+  "Holmes, Sherlock (Fictitious character) -- Fiction",
+  "Private investigators -- England -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Banned Books from Anne Haight's list",
+  "British Literature",
+  "Contemporary Reviews",
+  "Crime, Thrillers and Mystery",
+  "Detective Fiction",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

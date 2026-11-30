@@ -13,6 +13,29 @@
  "short": "Dr. Mabuse, Master of Mystery",
  "chapters": 24,
  "cover": true,
+ "authors": [
+  {
+   "name": "Norbert Jacques",
+   "born": 1880,
+   "died": 1954,
+   "gutenberg": 45794
+  }
+ ],
+ "subjects": [
+  "Criminals -- Fiction",
+  "Gamblers -- Fiction",
+  "Germany -- Fiction",
+  "Hypnotism and crime -- Fiction",
+  "Murderers -- Fiction"
+ ],
+ "loc_class": [
+  "PT"
+ ],
+ "shelves": [
+  "Crime, Thrillers and Mystery",
+  "German Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 4,

@@ -14,6 +14,33 @@
  "short": "Vanity Fair",
  "chapters": 67,
  "cover": true,
+ "authors": [
+  {
+   "name": "William Makepeace Thackeray",
+   "born": 1811,
+   "died": 1863,
+   "gutenberg": 313
+  }
+ ],
+ "subjects": [
+  "British -- Europe -- Fiction",
+  "England -- Fiction",
+  "Female friendship -- Fiction",
+  "Married women -- Fiction",
+  "Satire",
+  "Social classes -- Fiction",
+  "Waterloo, Battle of, Waterloo, Belgium, 1815 -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Harvard Classics",
+  "Historical Fiction",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

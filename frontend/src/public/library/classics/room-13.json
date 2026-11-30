@@ -13,6 +13,29 @@
  "short": "Room 13",
  "chapters": 34,
  "cover": true,
+ "authors": [
+  {
+   "name": "Edgar Wallace",
+   "born": 1875,
+   "died": 1932,
+   "gutenberg": 999
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "Detectives -- Fiction",
+  "England -- Fiction",
+  "Ex-convicts -- Fiction",
+  "Reeder, J. G. (Fictitious character) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

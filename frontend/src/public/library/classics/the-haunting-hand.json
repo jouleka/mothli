@@ -13,6 +13,26 @@
  "short": "The Haunting Hand",
  "chapters": 18,
  "cover": true,
+ "authors": [
+  {
+   "name": "Walter Adolphe Roberts",
+   "born": 1886,
+   "died": 1962,
+   "gutenberg": 59186
+  }
+ ],
+ "subjects": [
+  "Astoria (New York, N.Y.) -- Fiction",
+  "Detective and mystery stories",
+  "Man-woman relationships -- Fiction",
+  "Motion picture industry -- Fiction",
+  "Thrillers (Fiction)",
+  "Young women -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 1,

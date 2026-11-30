@@ -15,6 +15,26 @@
  "short": "The Adventures of Ferdinand Count Fathom",
  "chapters": 69,
  "cover": true,
+ "authors": [
+  {
+   "name": "T. Smollett",
+   "born": 1721,
+   "died": 1771,
+   "gutenberg": 838
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Gothic fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

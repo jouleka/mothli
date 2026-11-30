@@ -14,6 +14,27 @@
  "short": "The Rámáyan of Válmíki, Translated into English Verse",
  "chapters": 557,
  "cover": true,
+ "authors": [
+  {
+   "name": "Valmiki",
+   "born": null,
+   "died": null,
+   "gutenberg": 7984
+  }
+ ],
+ "subjects": [
+  "Epic poetry, Sanskrit -- Translations into English",
+  "Folklore -- India",
+  "Rama (Hindu deity) -- Poetry"
+ ],
+ "loc_class": [
+  "PK"
+ ],
+ "shelves": [
+  "India",
+  "Mythology, Legends & Folklore",
+  "Poetry"
+ ],
  "cast": [
   {
    "chapter": 2,

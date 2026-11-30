@@ -15,6 +15,29 @@
  "short": "The Odyssey",
  "chapters": 25,
  "cover": true,
+ "authors": [
+  {
+   "name": "Homer",
+   "born": -750,
+   "died": -650,
+   "gutenberg": 705
+  }
+ ],
+ "subjects": [
+  "Epic poetry, Greek -- Translations into English",
+  "Homer -- Translations into English",
+  "Odysseus, King of Ithaca (Mythological character)"
+ ],
+ "loc_class": [
+  "PA"
+ ],
+ "shelves": [
+  "Classical Antiquity",
+  "Classics of Literature",
+  "Harvard Classics",
+  "Mythology, Legends & Folklore",
+  "Poetry"
+ ],
  "cast": [
   {
    "chapter": 1,

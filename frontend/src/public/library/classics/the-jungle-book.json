@@ -15,6 +15,39 @@
  "short": "The Jungle Book",
  "chapters": 14,
  "cover": true,
+ "authors": [
+  {
+   "name": "Rudyard Kipling",
+   "born": 1865,
+   "died": 1936,
+   "gutenberg": 132
+  }
+ ],
+ "subjects": [
+  "Adventure stories, English",
+  "Animals -- Fiction",
+  "Feral children -- Fiction",
+  "India -- Fiction",
+  "India -- History -- 19th century -- Fiction",
+  "Jungle animals -- Fiction",
+  "Jungles -- Fiction",
+  "Mowgli (Fictitious character) -- Fiction",
+  "Short stories"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Children & Young Adult Reading",
+  "Children's Literature",
+  "Contemporary Reviews",
+  "Movie Books",
+  "Nobel Prizes in Literature",
+  "Scouts",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 2,

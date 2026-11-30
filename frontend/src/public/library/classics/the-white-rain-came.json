@@ -13,6 +13,25 @@
  "short": "The White Rain Came",
  "chapters": 8,
  "cover": true,
+ "authors": [
+  {
+   "name": "Sam Merwin, Jr.",
+   "born": 1910,
+   "died": 1996,
+   "gutenberg": 33758
+  }
+ ],
+ "subjects": [
+  "Callisto (Satellite) -- Fiction",
+  "Mars (Planet) -- Fiction",
+  "Science fiction",
+  "Spouses -- Fiction",
+  "Telepathy -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 2,

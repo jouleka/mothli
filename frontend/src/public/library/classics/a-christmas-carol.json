@@ -15,6 +15,33 @@
  "short": "A Christmas Carol",
  "chapters": 9,
  "cover": true,
+ "authors": [
+  {
+   "name": "Charles Dickens",
+   "born": 1812,
+   "died": 1870,
+   "gutenberg": 37
+  }
+ ],
+ "subjects": [
+  "Christmas stories",
+  "Ghost stories",
+  "London (England) -- Fiction",
+  "Misers -- Fiction",
+  "Poor families -- Fiction",
+  "Scrooge, Ebenezer (Fictitious character) -- Fiction",
+  "Sick children -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Children's Literature",
+  "Christmas",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

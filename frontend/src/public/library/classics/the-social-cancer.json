@@ -13,6 +13,24 @@
  "short": "The Social Cancer",
  "chapters": 71,
  "cover": true,
+ "authors": [
+  {
+   "name": "José Rizal",
+   "born": 1861,
+   "died": 1896,
+   "gutenberg": 2183
+  }
+ ],
+ "subjects": [
+  "Historical fiction",
+  "Philippines -- History -- 1812-1898 -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Historical Novels"
+ ],
  "cast": [
   {
    "chapter": 3,

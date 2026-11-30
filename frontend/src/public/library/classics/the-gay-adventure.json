@@ -14,6 +14,26 @@
  "short": "The Gay Adventure",
  "chapters": 24,
  "cover": true,
+ "authors": [
+  {
+   "name": "Richard Bird",
+   "born": 1881,
+   "died": 1965,
+   "gutenberg": 36665
+  }
+ ],
+ "subjects": [
+  "English fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Humour",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

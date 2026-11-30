@@ -51,6 +51,13 @@ export type Book = {
   /** Whether a cover is at /book-covers/<pg>.webp. */
   cover: boolean;
   cast: CastSection[];
+  /** From Project Gutenberg's catalogue record (absent when the book has none): its authors, not
+   * translators or editors, with their years; its subject headings, Library of Congress class
+   * letters and bookshelves. What the author and collection pages are built from (shelves.ts). */
+  authors?: { name: string; born: number | null; died: number | null; gutenberg: number | null }[];
+  subjects?: string[];
+  loc_class?: string[];
+  shelves?: string[];
 };
 
 export const LIBRARY_PATH = "/library";

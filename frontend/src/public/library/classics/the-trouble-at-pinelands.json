@@ -13,6 +13,24 @@
  "short": "The Trouble at Pinelands",
  "chapters": 34,
  "cover": true,
+ "authors": [
+  {
+   "name": "Ernest M. Poate",
+   "born": 1884,
+   "died": 1935,
+   "gutenberg": 59111
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "Distilling, Illicit -- Fiction",
+  "Murder -- Investigation -- Fiction",
+  "North Carolina -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 1,

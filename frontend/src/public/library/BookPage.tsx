@@ -6,6 +6,7 @@ import { Frame, Out } from "../guides/GuidePage";
 import {
   LIBRARY_PATH, LIBRARY_TITLE, bookPath, coverPath, firstAuthor, readHref, type Book, type CastSection,
 } from "./model";
+import { BookShelves, Byline, LibraryShelves } from "./ShelfPages";
 // Their styles (library.css) ship in the app's own stylesheet, imported by PublicPage.tsx, as the
 // guides' do.
 
@@ -19,7 +20,7 @@ export function crumbsOfBook(book: Book) {
   ];
 }
 
-function readingTime(minutes: number | null): string | null {
+export function readingTime(minutes: number | null): string | null {
   if (!minutes) return null;
   if (minutes < 50) return `about ${Math.max(5, Math.round(minutes / 5) * 5)} minutes`;
   const hours = Math.round(minutes / 30) / 2;
@@ -27,7 +28,7 @@ function readingTime(minutes: number | null): string | null {
 }
 
 /** The book's cover, or a plain cloth one with its title when Project Gutenberg has none. */
-function Cover({ book, eager = false, decorative = false }: { book: Book; eager?: boolean; decorative?: boolean }) {
+export function Cover({ book, eager = false, decorative = false }: { book: Book; eager?: boolean; decorative?: boolean }) {
   if (!book.cover) {
     return (
       <span className="lb-cloth" aria-hidden="true">
@@ -104,7 +105,7 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
           <Cover book={book} eager />
           <div className="lb-head-words">
             <h1>{book.short}: characters, chapter by chapter</h1>
-            <p className="lb-author">by {book.author || "an unknown author"}</p>
+            <Byline book={book} />
             {book.title !== book.short && <p className="pp-quiet lb-full-title">{book.title}</p>}
             <p className="pp-quiet">{facts}</p>
           </div>
@@ -152,6 +153,7 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
               <li key={other.slug}><a href={bookPath(other)}>{other.short}</a>, {firstAuthor(other)}</li>
             ))}
           </ul>
+          <BookShelves book={book} />
           <p><a href={LIBRARY_PATH}>All {books.length} free classics with a who’s who</a></p>
         </nav>
       </article>
@@ -171,6 +173,7 @@ export function LibraryPage({ books }: { books: Book[] }) {
           The whole library holds tens of thousands of books from Project Gutenberg; these are the ones readers reach for most. More on{" "}
           <a href="/guides/free-classic-books-online">reading free classics in Mothli</a>.
         </p>
+        <LibraryShelves />
         <ul className="lb-grid">
           {books.map((book) => (
             <li key={book.slug}>

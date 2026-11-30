@@ -13,6 +13,22 @@
  "short": "The Marvellous Land of Snergs",
  "chapters": 64,
  "cover": true,
+ "authors": [
+  {
+   "name": "E. A. Wyke-Smith",
+   "born": 1871,
+   "died": 1935,
+   "gutenberg": 59199
+  }
+ ],
+ "subjects": [
+  "Fantasy fiction",
+  "Imaginary places -- Juvenile fiction"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 2,

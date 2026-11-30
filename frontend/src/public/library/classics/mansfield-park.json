@@ -13,6 +13,32 @@
  "short": "Mansfield Park",
  "chapters": 48,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jane Austen",
+   "born": 1775,
+   "died": 1817,
+   "gutenberg": 68
+  }
+ ],
+ "subjects": [
+  "Adoptees -- Fiction",
+  "Children of the rich -- Fiction",
+  "Country homes -- Fiction",
+  "Cousins -- Fiction",
+  "Domestic fiction",
+  "England -- Fiction",
+  "Love stories",
+  "Uncles -- Fiction",
+  "Young women -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

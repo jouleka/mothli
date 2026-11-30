@@ -14,6 +14,28 @@
  "short": "The Thing in the Woods",
  "chapters": 18,
  "cover": true,
+ "authors": [
+  {
+   "name": "Harper Williams",
+   "born": null,
+   "died": null,
+   "gutenberg": 58322
+  }
+ ],
+ "subjects": [
+  "Horror tales",
+  "Pennsylvania -- Fiction",
+  "Physicians -- Fiction",
+  "Werewolves -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

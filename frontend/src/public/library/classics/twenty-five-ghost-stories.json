@@ -15,6 +15,19 @@
  "short": "Twenty-Five Ghost Stories",
  "chapters": 24,
  "cover": true,
+ "authors": [],
+ "subjects": [
+  "Fiction",
+  "Ghost stories"
+ ],
+ "loc_class": [
+  "PN"
+ ],
+ "shelves": [
+  "Crime, Thrillers and Mystery",
+  "Horror",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

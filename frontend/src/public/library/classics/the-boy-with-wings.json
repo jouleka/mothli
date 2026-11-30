@@ -15,6 +15,30 @@
  "short": "The Boy with Wings",
  "chapters": 36,
  "cover": true,
+ "authors": [
+  {
+   "name": "Berta Ruck",
+   "born": 1878,
+   "died": 1978,
+   "gutenberg": 38157
+  }
+ ],
+ "subjects": [
+  "Air pilots, Military -- Fiction",
+  "England -- Social life and customs -- 20th century -- Fiction",
+  "Love stories",
+  "World War, 1914-1918 -- England -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Historical Novels",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

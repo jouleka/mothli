@@ -13,6 +13,29 @@
  "short": "An Old-Fashioned Girl",
  "chapters": 19,
  "cover": true,
+ "authors": [
+  {
+   "name": "Louisa May Alcott",
+   "born": 1832,
+   "died": 1888,
+   "gutenberg": 102
+  }
+ ],
+ "subjects": [
+  "Boston (Mass.) -- History -- 19th century -- Fiction",
+  "City and town life -- Fiction",
+  "Friendship -- Juvenile fiction",
+  "New England -- Fiction"
+ ],
+ "loc_class": [
+  "PS",
+  "PZ"
+ ],
+ "shelves": [
+  "American Literature",
+  "Children's Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -14,6 +14,27 @@
  "short": "Changeling, and Other Stories",
  "chapters": 55,
  "cover": true,
+ "authors": [
+  {
+   "name": "Donn Byrne",
+   "born": 1889,
+   "died": 1928,
+   "gutenberg": 805
+  }
+ ],
+ "subjects": [
+  "Ireland -- Social life and customs -- Fiction",
+  "Short stories, Irish"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "American Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

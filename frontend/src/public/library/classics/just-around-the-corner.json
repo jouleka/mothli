@@ -14,6 +14,26 @@
  "short": "Just Around the Corner",
  "chapters": 9,
  "cover": true,
+ "authors": [
+  {
+   "name": "Fannie Hurst",
+   "born": 1889,
+   "died": 1968,
+   "gutenberg": 3177
+  }
+ ],
+ "subjects": [
+  "New York (N.Y.) -- Fiction",
+  "Short stories"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -14,6 +14,36 @@
  "short": "Sense and Sensibility",
  "chapters": 50,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jane Austen",
+   "born": 1775,
+   "died": 1817,
+   "gutenberg": 68
+  }
+ ],
+ "subjects": [
+  "Domestic fiction",
+  "England -- Fiction",
+  "England -- Social life and customs -- 19th century -- Fiction",
+  "Gentry -- England -- Fiction",
+  "Inheritance and succession -- Fiction",
+  "Love stories",
+  "Mate selection -- Fiction",
+  "Regency fiction",
+  "Sisters -- Fiction",
+  "Social classes -- Fiction",
+  "Young women -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -13,6 +13,24 @@
  "short": "The Old Lady Flies",
  "chapters": 7,
  "cover": true,
+ "authors": [
+  {
+   "name": "Raoul Whitfield",
+   "born": 1896,
+   "died": 1945,
+   "gutenberg": 57299
+  }
+ ],
+ "subjects": [
+  "Air pilots -- Fiction",
+  "Motion picture industry -- Fiction",
+  "Short stories",
+  "Stunt flying -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 1,

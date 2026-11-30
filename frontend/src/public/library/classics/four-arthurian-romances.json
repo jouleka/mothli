@@ -18,6 +18,33 @@
  "short": "Four Arthurian Romances",
  "chapters": 14,
  "cover": true,
+ "authors": [
+  {
+   "name": "Chrétien de Troyes",
+   "born": null,
+   "died": null,
+   "gutenberg": 435
+  }
+ ],
+ "subjects": [
+  "Arthurian romances",
+  "Chrétien, de Troyes, active 12th century",
+  "Romances -- Translations into English",
+  "Tales, Medieval"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Adventure",
+  "Arthurian Legends",
+  "Classics of Literature",
+  "Fantasy",
+  "French Literature",
+  "Historical Novels",
+  "Mythology, Legends & Folklore",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -13,6 +13,31 @@
  "short": "A Little Princess",
  "chapters": 15,
  "cover": true,
+ "authors": [
+  {
+   "name": "Frances Hodgson Burnett",
+   "born": 1849,
+   "died": 1924,
+   "gutenberg": 73
+  }
+ ],
+ "subjects": [
+  "Boarding schools -- Juvenile fiction",
+  "Girls -- Juvenile fiction",
+  "London (England) -- Juvenile fiction",
+  "Orphans -- Juvenile fiction",
+  "Schools -- Juvenile fiction"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "British Literature",
+  "Children & Young Adult Reading",
+  "Children's Literature",
+  "Novels",
+  "School Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

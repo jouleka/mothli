@@ -15,6 +15,31 @@
  "short": "At the Mountains of Madness",
  "chapters": 3,
  "cover": true,
+ "authors": [
+  {
+   "name": "H. P. Lovecraft",
+   "born": 1890,
+   "died": 1937,
+   "gutenberg": 34724
+  }
+ ],
+ "subjects": [
+  "Antarctica -- Fiction",
+  "Fantasy fiction",
+  "Fossils -- Collection and preservation -- Fiction",
+  "Horror tales",
+  "Scientific expeditions -- Fiction",
+  "Stone carving -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

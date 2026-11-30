@@ -15,6 +15,34 @@
  "short": "Middlemarch",
  "chapters": 87,
  "cover": true,
+ "authors": [
+  {
+   "name": "George Eliot",
+   "born": 1819,
+   "died": 1880,
+   "gutenberg": 90
+  }
+ ],
+ "subjects": [
+  "Bildungsromans",
+  "City and town life -- Fiction",
+  "Didactic fiction",
+  "Domestic fiction",
+  "England -- Fiction",
+  "Love stories",
+  "Married people -- Fiction",
+  "Young women -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Classics of Literature",
+  "Historical Fiction",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

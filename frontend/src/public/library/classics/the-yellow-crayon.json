@@ -13,6 +13,25 @@
  "short": "The Yellow Crayon",
  "chapters": 43,
  "cover": true,
+ "authors": [
+  {
+   "name": "E. Phillips Oppenheim",
+   "born": 1866,
+   "died": 1946,
+   "gutenberg": 594
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

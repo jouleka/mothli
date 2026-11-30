@@ -14,6 +14,25 @@
  "short": "Under the Red Dragon",
  "chapters": 62,
  "cover": true,
+ "authors": [
+  {
+   "name": "James Grant",
+   "born": 1822,
+   "died": 1887,
+   "gutenberg": 8949
+  }
+ ],
+ "subjects": [
+  "Crimean War, 1853-1856 -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Historical Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

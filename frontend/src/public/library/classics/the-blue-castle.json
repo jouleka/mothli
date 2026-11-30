@@ -13,6 +13,31 @@
  "short": "The Blue Castle",
  "chapters": 45,
  "cover": true,
+ "authors": [
+  {
+   "name": "L. M. Montgomery",
+   "born": 1874,
+   "died": 1942,
+   "gutenberg": 36
+  }
+ ],
+ "subjects": [
+  "Canada -- History -- 1914-1945 -- Fiction",
+  "Choice (Psychology) -- Fiction",
+  "Love -- Fiction",
+  "Romance fiction",
+  "Self-actualization (Psychology) -- Fiction",
+  "Single women -- Fiction",
+  "Young adult fiction"
+ ],
+ "loc_class": [
+  "PS",
+  "PZ"
+ ],
+ "shelves": [
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

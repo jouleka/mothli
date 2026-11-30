@@ -14,6 +14,28 @@
  "short": "Slighted Love",
  "chapters": 32,
  "cover": true,
+ "authors": [
+  {
+   "name": "Alex. McVeigh Miller",
+   "born": 1850,
+   "died": 1937,
+   "gutenberg": 35103
+  }
+ ],
+ "subjects": [
+  "American fiction",
+  "Dime novels",
+  "Romance fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

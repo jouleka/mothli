@@ -15,6 +15,35 @@
  "short": "Northanger Abbey",
  "chapters": 32,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jane Austen",
+   "born": 1775,
+   "died": 1817,
+   "gutenberg": 68
+  }
+ ],
+ "subjects": [
+  "Books and reading -- Fiction",
+  "England -- Fiction",
+  "England -- Social life and customs -- 19th century -- Fiction",
+  "Gentry -- England -- Fiction",
+  "Gothic fiction",
+  "Horror tales -- Appreciation -- Fiction",
+  "Love stories",
+  "Marriage -- Economic aspects -- Fiction",
+  "Satire",
+  "Young women -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Gothic Fiction",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

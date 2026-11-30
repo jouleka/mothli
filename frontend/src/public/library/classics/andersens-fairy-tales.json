@@ -16,6 +16,31 @@
  "short": "Andersen's Fairy Tales",
  "chapters": 11,
  "cover": true,
+ "authors": [
+  {
+   "name": "H. C. Andersen",
+   "born": 1805,
+   "died": 1875,
+   "gutenberg": 2298
+  }
+ ],
+ "subjects": [
+  "Children's stories, Danish -- Translations into English",
+  "Fairy tales",
+  "Fairy tales -- Denmark"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "Children & Young Adult Reading",
+  "Children's Myths, Fairy Tales, etc.",
+  "Classics of Literature",
+  "Harvard Classics",
+  "Mythology, Legends & Folklore",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

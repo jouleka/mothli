@@ -16,6 +16,33 @@
  "short": "Kidnapped",
  "chapters": 30,
  "cover": true,
+ "authors": [
+  {
+   "name": "Robert Louis Stevenson",
+   "born": 1850,
+   "died": 1894,
+   "gutenberg": 35
+  }
+ ],
+ "subjects": [
+  "Adventure and adventurers -- Fiction",
+  "Historical fiction",
+  "Kidnapping -- Fiction",
+  "Scotland -- History -- 18th century -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "Best Books Ever Listings",
+  "British Literature",
+  "Children's Literature",
+  "Historical Fiction",
+  "Historical Novels",
+  "Movie Books",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

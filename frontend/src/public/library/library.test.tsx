@@ -10,6 +10,7 @@ import { SECTION_PATHS } from "../guides/model";
 import { PAGE_PATHS } from "../pages";
 import { BookPage, LibraryPage, nextBooks } from "./BookPage";
 import { BOOKS, LIBRARY_PATH, bookDescription, bookPath, bookSearchTitle, checkBooks, readHref, type Book } from "./model";
+import { AUTHORS_PATH, COLLECTIONS, COLLECTIONS_PATH, authorPath, authorsWithPages, collectionPath } from "./shelves";
 
 const SHELL = `<!doctype html>
 <html lang="en">
@@ -52,7 +53,8 @@ const books = BOOKS.length ? BOOKS : [BOOK];
 const files = libraryFiles(SHELL, books);
 const KNOWN = new Set<string>([
   "/", ...Object.values(PAGE_PATHS), ...Object.values(SECTION_PATHS), ...GUIDES.map((guide) => guide.path),
-  LIBRARY_PATH, ...books.map(bookPath),
+  LIBRARY_PATH, ...books.map(bookPath), AUTHORS_PATH, ...authorsWithPages().map(authorPath), COLLECTIONS_PATH,
+  ...COLLECTIONS.map(collectionPath),
 ]);
 const head = (document: string, pattern: RegExp) => pattern.exec(document)?.[1];
 const structured = (document: string) =>
@@ -215,6 +217,10 @@ describe("what crawlers and assistants read", () => {
   });
 });
 
+// axe over a whole page with hundreds of links takes several seconds in jsdom, past vitest's
+// default 5 s on a slow CI runner.
+const AXE_TIMEOUT = 30_000;
+
 describe("as people read them", () => {
   test("a book page and the index meet WCAG 2.1 AA", async () => {
     const page = render(<BookPage book={books[0]} books={books} />);
@@ -222,5 +228,5 @@ describe("as people read them", () => {
     page.unmount();
     const index = render(<LibraryPage books={books} />);
     expect(await axeAA(index.container)).toHaveNoViolations();
-  });
+  }, AXE_TIMEOUT);
 });

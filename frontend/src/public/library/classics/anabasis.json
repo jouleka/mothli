@@ -14,6 +14,28 @@
  "short": "Anabasis",
  "chapters": 57,
  "cover": true,
+ "authors": [
+  {
+   "name": "Xenophon",
+   "born": -431,
+   "died": -355,
+   "gutenberg": 543
+  }
+ ],
+ "subjects": [
+  "Classical literature",
+  "Cyrus, the Younger, approximately 423 B.C.-401 B.C.",
+  "Greece -- History -- Expedition of Cyrus, 401 B.C.",
+  "Iran -- History -- To 640"
+ ],
+ "loc_class": [
+  "DF",
+  "PA"
+ ],
+ "shelves": [
+  "Adventure",
+  "History - Ancient"
+ ],
  "cast": [
   {
    "chapter": 1,

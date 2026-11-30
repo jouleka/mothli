@@ -13,6 +13,25 @@
  "short": "Bushy",
  "chapters": 42,
  "cover": true,
+ "authors": [
+  {
+   "name": "Cynthia May Westover Alden",
+   "born": 1862,
+   "died": 1931,
+   "gutenberg": 59169
+  }
+ ],
+ "subjects": [
+  "Fathers and daughters -- Fiction",
+  "Frontier and pioneer life -- Rocky Mountains -- Fiction",
+  "Girls -- Fiction",
+  "Historical fiction",
+  "Miners -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 1,

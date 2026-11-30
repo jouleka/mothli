@@ -16,6 +16,39 @@
  "short": "The Journals of Lewis and Clark, 1804-1806",
  "chapters": 1606,
  "cover": true,
+ "authors": [
+  {
+   "name": "Meriwether Lewis",
+   "born": 1774,
+   "died": 1809,
+   "gutenberg": 2733
+  },
+  {
+   "name": "William Clark",
+   "born": 1770,
+   "died": 1838,
+   "gutenberg": 6210
+  }
+ ],
+ "subjects": [
+  "Clark, William, 1770-1838",
+  "Columbia River -- Description and travel",
+  "F590.3",
+  "Lewis and Clark Expedition (1804-1806)",
+  "Lewis, Meriwether, 1774-1809",
+  "Missouri River -- Description and travel",
+  "West (U.S.) -- Description and travel",
+  "West (U.S.) -- History -- To 1848"
+ ],
+ "loc_class": [],
+ "shelves": [
+  "Adventure",
+  "Biographies",
+  "Children's History",
+  "History - American",
+  "Travel",
+  "Travel Writing"
+ ],
  "cast": [
   {
    "chapter": 2,

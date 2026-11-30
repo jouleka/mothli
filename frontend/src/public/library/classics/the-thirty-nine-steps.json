@@ -14,6 +14,31 @@
  "short": "The Thirty-Nine Steps",
  "chapters": 11,
  "cover": true,
+ "authors": [
+  {
+   "name": "John Buchan",
+   "born": 1875,
+   "died": 1940,
+   "gutenberg": 285
+  }
+ ],
+ "subjects": [
+  "Hannay, Richard (Fictitious character) -- Fiction",
+  "Intelligence service -- Great Britain -- Fiction",
+  "Spy stories",
+  "World War, 1914-1918 -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Movie Books",
+  "Mystery Fiction",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

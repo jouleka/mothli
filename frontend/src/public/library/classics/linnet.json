@@ -13,6 +13,27 @@
  "short": "Linnet",
  "chapters": 50,
  "cover": true,
+ "authors": [
+  {
+   "name": "Grant Allen",
+   "born": 1848,
+   "died": 1899,
+   "gutenberg": 1452
+  }
+ ],
+ "subjects": [
+  "Alps -- Fiction",
+  "London (England) -- Fiction",
+  "Tyrol (Austria) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

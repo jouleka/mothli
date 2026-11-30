@@ -13,6 +13,28 @@
  "short": "The Mystery of Angelina Frood",
  "chapters": 19,
  "cover": true,
+ "authors": [
+  {
+   "name": "R. Austin Freeman",
+   "born": 1862,
+   "died": 1943,
+   "gutenberg": 3551
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "England -- Fiction",
+  "Physicians -- Fiction",
+  "Thorndyke, Doctor (Fictitious character) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

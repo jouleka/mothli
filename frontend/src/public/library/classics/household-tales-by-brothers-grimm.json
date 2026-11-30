@@ -16,6 +16,33 @@
  "short": "Household Tales by Brothers Grimm",
  "chapters": 210,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jacob Grimm",
+   "born": 1785,
+   "died": 1863,
+   "gutenberg": 971
+  },
+  {
+   "name": "Wilhelm Grimm",
+   "born": 1786,
+   "died": 1859,
+   "gutenberg": 972
+  }
+ ],
+ "subjects": [
+  "Fairy tales -- Germany"
+ ],
+ "loc_class": [
+  "PT",
+  "PZ"
+ ],
+ "shelves": [
+  "German Literature",
+  "Harvard Classics",
+  "Mythology, Legends & Folklore",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 3,

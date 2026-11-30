@@ -13,6 +13,25 @@
  "short": "The Four Million",
  "chapters": 24,
  "cover": true,
+ "authors": [
+  {
+   "name": "O. Henry",
+   "born": 1862,
+   "died": 1910,
+   "gutenberg": 634
+  }
+ ],
+ "subjects": [
+  "New York (N.Y.) -- Social life and customs -- Fiction",
+  "Short stories, American"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

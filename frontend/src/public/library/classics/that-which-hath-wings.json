@@ -13,6 +13,25 @@
  "short": "That Which Hath Wings",
  "chapters": 24,
  "cover": true,
+ "authors": [
+  {
+   "name": "Richard Dehan",
+   "born": 1863,
+   "died": 1932,
+   "gutenberg": 33039
+  }
+ ],
+ "subjects": [
+  "World War, 1914-1918 -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

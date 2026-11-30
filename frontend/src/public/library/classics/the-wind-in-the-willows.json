@@ -16,6 +16,35 @@
  "short": "The Wind in the Willows",
  "chapters": 12,
  "cover": true,
+ "authors": [
+  {
+   "name": "Kenneth Grahame",
+   "born": 1859,
+   "died": 1932,
+   "gutenberg": 153
+  }
+ ],
+ "subjects": [
+  "Animals -- Fiction",
+  "Country life -- Fiction",
+  "England -- Fiction",
+  "Fantasy fiction",
+  "Friendship -- Fiction",
+  "Humorous stories",
+  "Pastoral fiction",
+  "River life -- Fiction"
+ ],
+ "loc_class": [
+  "PR",
+  "PZ"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Children & Young Adult Reading",
+  "Children's Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

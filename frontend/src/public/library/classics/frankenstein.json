@@ -15,6 +15,36 @@
  "short": "Frankenstein",
  "chapters": 28,
  "cover": true,
+ "authors": [
+  {
+   "name": "Mary Wollstonecraft Shelley",
+   "born": 1797,
+   "died": 1851,
+   "gutenberg": 61
+  }
+ ],
+ "subjects": [
+  "Frankenstein's monster (Fictitious character) -- Fiction",
+  "Frankenstein, Victor (Fictitious character) -- Fiction",
+  "Gothic fiction",
+  "Horror tales",
+  "Monsters -- Fiction",
+  "Science fiction",
+  "Scientists -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Gothic Fiction",
+  "Movie Books",
+  "Novels",
+  "Precursors of Science Fiction",
+  "Science Fiction by Women",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

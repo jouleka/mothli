@@ -15,6 +15,34 @@
  "short": "The Pirate",
  "chapters": 47,
  "cover": true,
+ "authors": [
+  {
+   "name": "Walter Scott",
+   "born": 1771,
+   "died": 1832,
+   "gutenberg": 59
+  }
+ ],
+ "subjects": [
+  "Domestic fiction",
+  "Historical fiction",
+  "Kidnapping -- Fiction",
+  "Landlord and tenant -- Fiction",
+  "Love stories",
+  "Orkney (Scotland) -- Fiction",
+  "Pirates -- Fiction",
+  "Shetland (Scotland) -- Fiction",
+  "Shipwreck survival -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Historical Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

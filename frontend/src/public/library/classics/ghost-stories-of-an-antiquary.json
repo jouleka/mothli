@@ -15,6 +15,28 @@
  "short": "Ghost Stories of an Antiquary",
  "chapters": 9,
  "cover": true,
+ "authors": [
+  {
+   "name": "M. R. James",
+   "born": 1862,
+   "died": 1936,
+   "gutenberg": 2768
+  }
+ ],
+ "subjects": [
+  "Ghost stories, English",
+  "Horror tales, English",
+  "Short stories, English"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Horror",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 2,

@@ -16,6 +16,33 @@
  "short": "Gulliver's Travels into Several Remote Regions of the World",
  "chapters": 44,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jonathan Swift",
+   "born": 1667,
+   "died": 1745,
+   "gutenberg": 326
+  }
+ ],
+ "subjects": [
+  "Fantasy fiction",
+  "Gulliver, Lemuel (Fictitious character) -- Fiction",
+  "Satire",
+  "Travelers -- Fiction",
+  "Voyages, Imaginary -- Early works to 1800"
+ ],
+ "loc_class": [
+  "PR",
+  "PZ"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Classics of Literature",
+  "Humour",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 23,

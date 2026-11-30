@@ -14,6 +14,28 @@
  "short": "The Adventures of Pinocchio",
  "chapters": 36,
  "cover": true,
+ "authors": [
+  {
+   "name": "Carlo Collodi",
+   "born": 1826,
+   "died": 1890,
+   "gutenberg": 268
+  }
+ ],
+ "subjects": [
+  "Fairy tales",
+  "Pinocchio (Fictitious character) -- Juvenile fiction",
+  "Puppets -- Juvenile fiction"
+ ],
+ "loc_class": [
+  "PQ",
+  "PZ"
+ ],
+ "shelves": [
+  "Children & Young Adult Reading",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

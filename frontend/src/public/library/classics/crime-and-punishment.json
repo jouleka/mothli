@@ -14,6 +14,33 @@
  "short": "Crime and Punishment",
  "chapters": 41,
  "cover": true,
+ "authors": [
+  {
+   "name": "Fyodor Dostoyevsky",
+   "born": 1821,
+   "died": 1881,
+   "gutenberg": 314
+  }
+ ],
+ "subjects": [
+  "Crime -- Psychological aspects -- Fiction",
+  "Detective and mystery stories",
+  "Murder -- Fiction",
+  "Psychological fiction",
+  "Saint Petersburg (Russia) -- Fiction"
+ ],
+ "loc_class": [
+  "PG"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "Classics of Literature",
+  "Crime Fiction",
+  "Crime, Thrillers and Mystery",
+  "Harvard Classics",
+  "Novels",
+  "Russian Literature"
+ ],
  "cast": [
   {
    "chapter": 2,

@@ -13,6 +13,25 @@
  "short": "Amusements in Mathematics",
  "chapters": 33,
  "cover": true,
+ "authors": [
+  {
+   "name": "Henry Ernest Dudeney",
+   "born": 1857,
+   "died": 1930,
+   "gutenberg": 6885
+  }
+ ],
+ "subjects": [
+  "Mathematical recreations",
+  "Puzzles"
+ ],
+ "loc_class": [
+  "QA"
+ ],
+ "shelves": [
+  "Humour",
+  "Mathematics"
+ ],
  "cast": [
   {
    "chapter": 1,

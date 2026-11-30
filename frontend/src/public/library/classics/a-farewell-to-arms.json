@@ -15,6 +15,36 @@
  "short": "A Farewell to Arms",
  "chapters": 41,
  "cover": true,
+ "authors": [
+  {
+   "name": "Ernest Hemingway",
+   "born": 1899,
+   "died": 1961,
+   "gutenberg": 50533
+  }
+ ],
+ "subjects": [
+  "Man-woman relationships -- Fiction",
+  "Military deserters -- Fiction",
+  "Military hospitals -- Fiction",
+  "Soldiers -- United States -- Fiction",
+  "War stories",
+  "War wounds -- Fiction",
+  "World War, 1914-1918 -- Campaigns -- Italy -- Fiction",
+  "World War, 1914-1918 -- Fiction",
+  "World War, 1914-1918 -- Medical care -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Classics of Literature",
+  "History - Warfare",
+  "Nobel Prizes in Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 3,

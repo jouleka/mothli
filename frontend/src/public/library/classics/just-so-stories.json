@@ -15,6 +15,32 @@
  "short": "Just So Stories",
  "chapters": 7,
  "cover": true,
+ "authors": [
+  {
+   "name": "Rudyard Kipling",
+   "born": 1865,
+   "died": 1936,
+   "gutenberg": 132
+  }
+ ],
+ "subjects": [
+  "Animals -- Fiction",
+  "Children's stories, English",
+  "Short stories"
+ ],
+ "loc_class": [
+  "PR",
+  "PZ"
+ ],
+ "shelves": [
+  "British Literature",
+  "Children & Young Adult Reading",
+  "Children's Literature",
+  "Mythology, Legends & Folklore",
+  "Nobel Prizes in Literature",
+  "Scouts",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

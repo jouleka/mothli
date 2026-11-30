@@ -15,6 +15,37 @@
  "short": "Wuthering Heights",
  "chapters": 34,
  "cover": true,
+ "authors": [
+  {
+   "name": "Emily Brontë",
+   "born": 1818,
+   "died": 1848,
+   "gutenberg": 405
+  }
+ ],
+ "subjects": [
+  "Domestic fiction",
+  "Foundlings -- Fiction",
+  "Heathcliff (Fictitious character : Brontë) -- Fiction",
+  "Love stories",
+  "Psychological fiction",
+  "Rejection (Psychology) -- Fiction",
+  "Revenge -- Fiction",
+  "Rural families -- Fiction",
+  "Triangles (Interpersonal relations) -- Fiction",
+  "Yorkshire (England) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Classics of Literature",
+  "Gothic Fiction",
+  "Movie Books",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

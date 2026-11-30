@@ -14,6 +14,27 @@
  "short": "The Man Who Mastered Time",
  "chapters": 18,
  "cover": true,
+ "authors": [
+  {
+   "name": "Ray Cummings",
+   "born": 1887,
+   "died": 1957,
+   "gutenberg": 8443
+  }
+ ],
+ "subjects": [
+  "Science fiction",
+  "Time travel -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Adventure",
+  "American Literature",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 2,

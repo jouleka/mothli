@@ -15,6 +15,31 @@
  "short": "The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar",
  "chapters": 9,
  "cover": true,
+ "authors": [
+  {
+   "name": "Maurice Leblanc",
+   "born": 1864,
+   "died": 1941,
+   "gutenberg": 1358
+  }
+ ],
+ "subjects": [
+  "Adventure stories, French -- Translations into English",
+  "Burglars -- Fiction",
+  "Lupin, Arsène (Fictitious character) -- Fiction",
+  "Mystery and detective stories",
+  "Short stories"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Adventure",
+  "Crime Fiction",
+  "Crime, Thrillers and Mystery",
+  "French Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

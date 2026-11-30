@@ -15,6 +15,27 @@
  "short": "One of the Six Hundred",
  "chapters": 21,
  "cover": true,
+ "authors": [
+  {
+   "name": "James Grant",
+   "born": 1822,
+   "died": 1887,
+   "gutenberg": 8949
+  }
+ ],
+ "subjects": [
+  "Crimean War, 1853-1856 -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Historical Novels",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

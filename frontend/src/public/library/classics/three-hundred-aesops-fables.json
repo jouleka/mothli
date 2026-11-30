@@ -14,6 +14,26 @@
  "short": "Three Hundred Aesop’s Fables",
  "chapters": 315,
  "cover": true,
+ "authors": [
+  {
+   "name": "Aesop",
+   "born": null,
+   "died": null,
+   "gutenberg": 18
+  }
+ ],
+ "subjects": [
+  "Aesop's fables -- Translations into English",
+  "Fables, Greek -- Translations into English"
+ ],
+ "loc_class": [
+  "PA",
+  "PZ"
+ ],
+ "shelves": [
+  "Classics of Literature",
+  "Mythology, Legends & Folklore"
+ ],
  "cast": [
   {
    "chapter": 1,

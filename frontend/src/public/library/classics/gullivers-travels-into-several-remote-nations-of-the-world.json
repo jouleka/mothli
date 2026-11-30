@@ -15,6 +15,33 @@
  "short": "Gulliver's Travels into Several Remote Nations of the World",
  "chapters": 41,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jonathan Swift",
+   "born": 1667,
+   "died": 1745,
+   "gutenberg": 326
+  }
+ ],
+ "subjects": [
+  "Fantasy fiction",
+  "Gulliver, Lemuel (Fictitious character) -- Fiction",
+  "Satire",
+  "Travelers -- Fiction",
+  "Voyages, Imaginary -- Early works to 1800"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "Banned Books from Anne Haight's list",
+  "Best Books Ever Listings",
+  "British Literature",
+  "Classics of Literature",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

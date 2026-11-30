@@ -15,6 +15,39 @@
  "short": "The Count of Monte Cristo",
  "chapters": 117,
  "cover": true,
+ "authors": [
+  {
+   "name": "Alexandre Dumas",
+   "born": 1802,
+   "died": 1870,
+   "gutenberg": 492
+  },
+  {
+   "name": "Auguste Maquet",
+   "born": 1813,
+   "died": 1888,
+   "gutenberg": 3930
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Dantès, Edmond (Fictitious character) -- Fiction",
+  "France -- History -- 19th century -- Fiction",
+  "Historical fiction",
+  "Pirates -- Fiction",
+  "Prisoners -- Fiction",
+  "Revenge -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Adventure",
+  "Classics of Literature",
+  "French Literature",
+  "Movie Books",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

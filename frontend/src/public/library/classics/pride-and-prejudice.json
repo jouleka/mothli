@@ -14,6 +14,34 @@
  "short": "Pride and Prejudice",
  "chapters": 61,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jane Austen",
+   "born": 1775,
+   "died": 1817,
+   "gutenberg": 68
+  }
+ ],
+ "subjects": [
+  "Courtship -- Fiction",
+  "Domestic fiction",
+  "England -- Fiction",
+  "Love stories",
+  "Sisters -- Fiction",
+  "Social classes -- Fiction",
+  "Young women -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Classics of Literature",
+  "Harvard Classics",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

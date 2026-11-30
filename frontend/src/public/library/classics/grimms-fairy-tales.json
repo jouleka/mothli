@@ -15,6 +15,32 @@
  "short": "Grimms' Fairy Tales",
  "chapters": 61,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jacob Grimm",
+   "born": 1785,
+   "died": 1863,
+   "gutenberg": 971
+  },
+  {
+   "name": "Wilhelm Grimm",
+   "born": 1786,
+   "died": 1859,
+   "gutenberg": 972
+  }
+ ],
+ "subjects": [
+  "Fairy tales -- Germany"
+ ],
+ "loc_class": [
+  "PT"
+ ],
+ "shelves": [
+  "Children & Young Adult Reading",
+  "German Literature",
+  "Mythology, Legends & Folklore",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 2,

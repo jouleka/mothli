@@ -13,6 +13,27 @@
  "short": "Flatland",
  "chapters": 26,
  "cover": true,
+ "authors": [
+  {
+   "name": "Edwin Abbott Abbott",
+   "born": 1838,
+   "died": 1926,
+   "gutenberg": 64
+  }
+ ],
+ "subjects": [
+  "Fourth dimension"
+ ],
+ "loc_class": [
+  "QA"
+ ],
+ "shelves": [
+  "British Literature",
+  "Mathematics",
+  "Novels",
+  "Science Fiction",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 6,

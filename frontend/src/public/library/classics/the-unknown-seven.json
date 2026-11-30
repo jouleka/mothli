@@ -13,6 +13,24 @@
  "short": "The Unknown Seven",
  "chapters": 28,
  "cover": true,
+ "authors": [
+  {
+   "name": "Herman Landon",
+   "born": 1882,
+   "died": 1960,
+   "gutenberg": 38872
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "New York (N.Y.) -- Fiction",
+  "Private investigators -- Fiction",
+  "Secret societies -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 1,

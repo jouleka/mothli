@@ -13,6 +13,27 @@
  "short": "Only Seven Were Hanged",
  "chapters": 11,
  "cover": true,
+ "authors": [
+  {
+   "name": "Stuart Martin",
+   "born": 1882,
+   "died": null,
+   "gutenberg": 25002
+  }
+ ],
+ "subjects": [
+  "Capital punishment -- Fiction",
+  "Criminals -- Fiction",
+  "Detective and mystery stories",
+  "Judges -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

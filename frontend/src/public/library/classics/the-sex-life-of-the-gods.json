@@ -15,6 +15,27 @@
  "short": "The Sex Life of the Gods",
  "chapters": 21,
  "cover": true,
+ "authors": [
+  {
+   "name": "M. E. Knerr",
+   "born": 1936,
+   "died": 1999,
+   "gutenberg": 40523
+  }
+ ],
+ "subjects": [
+  "Extraterrestrial beings -- Fiction",
+  "Science fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Crime, Thrillers and Mystery",
+  "Novels",
+  "Romance",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 2,

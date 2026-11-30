@@ -380,7 +380,8 @@ def test_the_proxy_serves_the_guides_as_plain_files_for_everyone() -> None:
 
 def test_the_proxy_serves_the_library_book_pages_as_plain_files_for_everyone() -> None:
     """The break it catches: the free library's book pages (frontend/src/public/library, written
-    out by ``npm run build`` as ``library.html`` and ``library/<slug>.html``) answered 404, sent to
+    out by ``npm run build`` as ``library.html`` and ``library/<slug>.html``, with the author and
+    collection pages under ``library/authors/`` and ``library/collections/``) answered 404, sent to
     the backend, or answered with the app's own page; a book's cover caught by the same rewrite
     (``/library/x.webp.html``) and never shown; or a page whose cover file is missing."""
     import json
@@ -394,6 +395,12 @@ def test_the_proxy_serves_the_library_book_pages_as_plain_files_for_everyone() -
     assert "@content path" in static and "file_server" in static
     readable = caddyfile.split("\t@readable {\n", 1)[1].split("\n\t}\n", 1)[0]
     assert "/library" not in readable
+    # The author and collection pages are two levels down (/library/authors/jane-austen): a
+    # prefix match ("/library/*", not a one-segment glob) is what takes them in.
+    assert "/library/*" in matched[0].split()
+    shelves = (ROOT / "frontend" / "src" / "public" / "library" / "shelves.ts").read_text(encoding="utf-8")
+    assert "export const AUTHORS_PATH = `${LIBRARY_PATH}/authors`;" in shelves
+    assert "export const COLLECTIONS_PATH = `${LIBRARY_PATH}/collections`;" in shelves
     # The pages' covers are under /book-covers/, which nothing rewrites.
     model = (ROOT / "frontend" / "src" / "public" / "library" / "model.ts").read_text(encoding="utf-8")
     assert 'coverPath = (book: Book) => `/book-covers/${book.pg}.webp`' in model

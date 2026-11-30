@@ -14,6 +14,29 @@
  "short": "The Vampyre",
  "chapters": 3,
  "cover": true,
+ "authors": [
+  {
+   "name": "John William Polidori",
+   "born": 1795,
+   "died": 1821,
+   "gutenberg": 1943
+  }
+ ],
+ "subjects": [
+  "Gothic fiction",
+  "Horror tales",
+  "Vampires -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Gothic Fiction",
+  "Horror",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

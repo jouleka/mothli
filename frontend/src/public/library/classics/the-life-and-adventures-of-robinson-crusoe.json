@@ -14,6 +14,31 @@
  "short": "The Life and Adventures of Robinson Crusoe",
  "chapters": 20,
  "cover": true,
+ "authors": [
+  {
+   "name": "Daniel Defoe",
+   "born": null,
+   "died": 1731,
+   "gutenberg": 204
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Atlantic Ocean -- Fiction",
+  "Castaways -- Fiction",
+  "Crusoe, Robinson (Fictitious character) -- Fiction",
+  "Islands -- Fiction",
+  "Shipwreck survival -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

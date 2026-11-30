@@ -15,6 +15,27 @@
  "short": "Karl Grier",
  "chapters": 27,
  "cover": true,
+ "authors": [
+  {
+   "name": "Louis Tracy",
+   "born": 1863,
+   "died": 1928,
+   "gutenberg": 1627
+  }
+ ],
+ "subjects": [
+  "Psychic ability -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 4,

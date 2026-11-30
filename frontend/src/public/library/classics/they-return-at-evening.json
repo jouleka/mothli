@@ -14,6 +14,25 @@
  "short": "They Return at Evening",
  "chapters": 25,
  "cover": true,
+ "authors": [
+  {
+   "name": "Herbert Russell Wakefield",
+   "born": 1888,
+   "died": 1964,
+   "gutenberg": 58413
+  }
+ ],
+ "subjects": [
+  "Ghost stories, English"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Science-Fiction & Fantasy",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 3,

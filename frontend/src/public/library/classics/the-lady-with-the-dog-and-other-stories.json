@@ -13,6 +13,25 @@
  "short": "The Lady with the Dog and Other Stories",
  "chapters": 41,
  "cover": true,
+ "authors": [
+  {
+   "name": "Anton Pavlovich Chekhov",
+   "born": 1860,
+   "died": 1904,
+   "gutenberg": 708
+  }
+ ],
+ "subjects": [
+  "Chekhov, Anton Pavlovich, 1860-1904 -- Translations into English",
+  "Russia -- Social life and customs -- Fiction"
+ ],
+ "loc_class": [
+  "PG"
+ ],
+ "shelves": [
+  "Russian Literature",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 2,

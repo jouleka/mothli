@@ -13,6 +13,25 @@
  "short": "Complete Original Short Stories of Guy De Maupassant",
  "chapters": 240,
  "cover": true,
+ "authors": [
+  {
+   "name": "Guy de Maupassant",
+   "born": 1850,
+   "died": 1893,
+   "gutenberg": 306
+  }
+ ],
+ "subjects": [
+  "French fiction -- Translations into English",
+  "Short stories, French -- Translations into English"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "French Literature",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 30,

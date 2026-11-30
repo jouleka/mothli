@@ -14,6 +14,30 @@
  "short": "Herland",
  "chapters": 12,
  "cover": true,
+ "authors": [
+  {
+   "name": "Charlotte Perkins Gilman",
+   "born": 1860,
+   "died": 1935,
+   "gutenberg": 27
+  }
+ ],
+ "subjects": [
+  "Black humor",
+  "Utopian fiction",
+  "Utopias -- Fiction",
+  "Women -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Best Books Ever Listings",
+  "Gender & Sexuality Studies",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

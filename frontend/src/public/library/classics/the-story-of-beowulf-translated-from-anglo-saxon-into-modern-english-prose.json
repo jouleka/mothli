@@ -14,6 +14,20 @@
  "short": "The Story of Beowulf, Translated from Anglo-Saxon into Modern English Prose",
  "chapters": 44,
  "cover": true,
+ "authors": [],
+ "subjects": [
+  "Beowulf -- Adaptations",
+  "Epic poetry, English (Old) -- Adaptations",
+  "Heroes -- Fiction",
+  "Monsters -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Classics of Literature",
+  "Mythology, Legends & Folklore"
+ ],
  "cast": [
   {
    "chapter": 3,

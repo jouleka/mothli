@@ -15,6 +15,31 @@
  "short": "The Last Dragon",
  "chapters": 23,
  "cover": true,
+ "authors": [
+  {
+   "name": "Dan Totheroh",
+   "born": 1894,
+   "died": 1976,
+   "gutenberg": 58436
+  }
+ ],
+ "subjects": [
+  "Adventure and adventurers -- Juvenile fiction",
+  "Children -- Juvenile fiction",
+  "Dragons -- Juvenile fiction",
+  "Fantasy fiction",
+  "Grandmothers -- Juvenile fiction"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "Adventure",
+  "American Literature",
+  "Children & Young Adult Reading",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 4,

@@ -16,6 +16,27 @@
  "short": "Plutarch",
  "chapters": 79,
  "cover": true,
+ "authors": [
+  {
+   "name": "Plutarch",
+   "born": 46,
+   "died": 119,
+   "gutenberg": 342
+  }
+ ],
+ "subjects": [
+  "Greece -- Biography -- Early works to 1800",
+  "Rome -- Biography -- Early works to 1800"
+ ],
+ "loc_class": [
+  "DE"
+ ],
+ "shelves": [
+  "Biographies",
+  "Harvard Classics",
+  "History - Ancient",
+  "Mythology, Legends & Folklore"
+ ],
  "cast": [
   {
    "chapter": 1,

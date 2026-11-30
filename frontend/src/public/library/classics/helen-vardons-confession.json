@@ -13,6 +13,28 @@
  "short": "Helen Vardon's Confession",
  "chapters": 31,
  "cover": true,
+ "authors": [
+  {
+   "name": "R. Austin Freeman",
+   "born": 1862,
+   "died": 1943,
+   "gutenberg": 3551
+  }
+ ],
+ "subjects": [
+  "Artists -- Fiction",
+  "Detective and mystery stories",
+  "England -- Fiction",
+  "Married women -- Fiction",
+  "Thorndyke, Doctor (Fictitious character) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery"
+ ],
  "cast": [
   {
    "chapter": 1,

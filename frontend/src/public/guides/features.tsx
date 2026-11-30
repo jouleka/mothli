@@ -2,6 +2,7 @@
  * sentence about Mothli is true of the hosted app as it is today. */
 import type { ReactNode } from "react";
 import { BOOKS, LIBRARY_PATH, bookPath } from "../library/model";
+import { AUTHORS_PATH, COLLECTIONS, collectionPath } from "../library/shelves";
 import { Out, Part } from "./GuidePage";
 import type { Guide } from "./model";
 
@@ -317,8 +318,19 @@ export const FEATURE_GUIDES: Guide[] = [
           <p>
             The books readers reach for most each have a page of their own: read it free, see what it’s about, and open a{" "}
             who’s who one chapter at a time, so you only meet the people you’ve already met in the book. Start with the{" "}
-            <a href={LIBRARY_PATH}>free classics and their who’s who</a>.
+            <a href={LIBRARY_PATH}>free classics and their who’s who</a>, or browse them by{" "}
+            <a href={AUTHORS_PATH}>author</a>.
           </p>
+          {COLLECTIONS.length > 0 && (
+            <>
+              <p>Or start from a list:</p>
+              <ul>
+                {COLLECTIONS.map((collection) => (
+                  <li key={collection.slug}><a href={collectionPath(collection)}>{collection.title}</a> ({collection.books.length} books)</li>
+                ))}
+              </ul>
+            </>
+          )}
         </Part>
         <Part title="Why read classics with Mothli">
           <p>

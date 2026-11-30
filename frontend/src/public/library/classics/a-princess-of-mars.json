@@ -15,6 +15,30 @@
  "short": "A Princess of Mars",
  "chapters": 28,
  "cover": true,
+ "authors": [
+  {
+   "name": "Edgar Rice Burroughs",
+   "born": 1875,
+   "died": 1950,
+   "gutenberg": 48
+  }
+ ],
+ "subjects": [
+  "Carter, John (Fictitious character) -- Fiction",
+  "Dejah Thoris (Fictitious character) -- Fiction",
+  "Mars (Planet) -- Fiction",
+  "Princesses -- Fiction",
+  "Science fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Adventure",
+  "Best Books Ever Listings",
+  "Science Fiction",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

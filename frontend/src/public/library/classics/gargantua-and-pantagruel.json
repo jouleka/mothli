@@ -14,6 +14,30 @@
  "short": "Gargantua and Pantagruel",
  "chapters": 280,
  "cover": true,
+ "authors": [
+  {
+   "name": "François Rabelais",
+   "born": null,
+   "died": null,
+   "gutenberg": 551
+  }
+ ],
+ "subjects": [
+  "Fantasy fiction, French -- Translations into English",
+  "Gargantua (Legendary character) -- Fiction",
+  "Giants -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Banned Books from Anne Haight's list",
+  "Best Books Ever Listings",
+  "Classics of Literature",
+  "French Literature",
+  "Humour",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

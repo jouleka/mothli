@@ -14,6 +14,30 @@
  "short": "The Amazing Adventures of Letitia Carberry",
  "chapters": 33,
  "cover": true,
+ "authors": [
+  {
+   "name": "Mary Roberts Rinehart",
+   "born": 1876,
+   "died": 1958,
+   "gutenberg": 183
+  }
+ ],
+ "subjects": [
+  "Carberry, Letitia (Tish, fictitious character) -- Fiction",
+  "Female friendship -- Fiction",
+  "Humorous stories, American",
+  "Middle-aged women -- Fiction",
+  "Single women -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Crime, Thrillers and Mystery",
+  "Humour",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

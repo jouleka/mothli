@@ -15,6 +15,29 @@
  "short": "The Nowadays Girls in the Adirondacks",
  "chapters": 35,
  "cover": true,
+ "authors": [
+  {
+   "name": "Gertrude Hall Brownell",
+   "born": 1863,
+   "died": 1961,
+   "gutenberg": 2737
+  }
+ ],
+ "subjects": [
+  "Adirondack Mountains (N.Y.) -- Juvenile fiction",
+  "Teenage girls -- Societies and clubs -- Juvenile fiction",
+  "Vacations -- Juvenile fiction"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "Adventure",
+  "American Literature",
+  "Children & Young Adult Reading",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,
