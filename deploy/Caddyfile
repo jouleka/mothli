@@ -83,6 +83,10 @@
 		# The public pages (ADR 0045 step 8) are the app's own page, at addresses of their own.
 		@pages path /terms /privacy /refunds /contact
 		rewrite @pages /index.html
+		# The guides and comparisons (frontend/src/public/guides): plain pages written out at build
+		# time, the same for everyone, with no script; `/compare/x` is the file compare/x.html.
+		@content path /guides /compare /guides/* /compare/*
+		rewrite @content {path}.html
 		encode zstd gzip
 		@hashed path /assets/*
 		header @hashed Cache-Control "public, max-age=31536000, immutable"

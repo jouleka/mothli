@@ -92,7 +92,7 @@ def test_the_front_page_says_what_mothli_is_what_it_costs_and_who_sells_it(tmp_p
             "$12.99 a month",
             "Payments are handled by Paddle, who sells Mothli on our behalf.",
             "Mothli is run by Example Reading Ltd.",
-            '<link rel="canonical" href="/" />',
+            '<link rel="canonical" href="https://mothli.com/" />',
             '<meta property="og:title" content="Mothli'):
         assert words in body, words
     for link in NAV:
@@ -118,7 +118,7 @@ def test_each_policy_page_is_there_in_full_with_who_runs_mothli(tmp_path, built)
         assert page.headers["cache-control"] == "no-cache", path
         for link in NAV:
             assert link in page.text, (path, link)
-        assert f'<link rel="canonical" href="{path}" />' in page.text
+        assert f'<link rel="canonical" href="https://mothli.com{path}" />' in page.text
         assert "@@" not in page.text and NOT_OPEN not in page.text, path
     terms = text(found["/terms"].text)
     assert "Mothli is run by Example Reading Ltd, based in Ireland" in terms
