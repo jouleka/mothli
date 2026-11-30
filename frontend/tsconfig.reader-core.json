@@ -1,0 +1,24 @@
+{
+  // The reader core (src/reader/core) as a host page without React sees it: ES2022 and the DOM
+  // (the engine works on ranges and documents), no JSX and no Node types. `vite-env.d.ts` is
+  // included for the `?url` font imports of readerPreferences.ts. Checked by
+  // src/reader/core/purity.test.ts in `npm test`.
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": [],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "allowJs": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["src/reader/core/**/*.ts", "src/vite-env.d.ts"],
+  "exclude": ["src/reader/core/web.ts", "src/reader/core/**/*.test.ts"]
+}

@@ -1,3 +1,8 @@
+/** Storage: the device keeps its writer id and sequence in a key-value store, this browser's
+ * `localStorage` unless a host passes its own (reader-webview.md 4.1, review R10). */
+import { browserStore } from "./browserStore";
+import type { KeyValueStore } from "./core/ports";
+
 const CLIENT_ID_KEY = "litlet.position.client-id";
 const CLIENT_SEQUENCE_KEY = "litlet.position.client-sequence";
 const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
@@ -16,12 +21,12 @@ function newClientId(): string {
   return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`;
 }
 
-export function positionClientId(): string {
+export function positionClientId(store: KeyValueStore = browserStore): string {
   try {
-    const stored = localStorage.getItem(CLIENT_ID_KEY);
+    const stored = store.getItem(CLIENT_ID_KEY);
     if (stored && UUID_PATTERN.test(stored)) return stored;
     const created = newClientId();
-    localStorage.setItem(CLIENT_ID_KEY, created);
+    store.setItem(CLIENT_ID_KEY, created);
     return created;
   } catch {
     memoryClientId ??= newClientId();
@@ -29,11 +34,11 @@ export function positionClientId(): string {
   }
 }
 
-export function nextPositionClientSequence(): number {
+export function nextPositionClientSequence(store: KeyValueStore = browserStore): number {
   try {
-    const stored = Number(localStorage.getItem(CLIENT_SEQUENCE_KEY) ?? 0);
+    const stored = Number(store.getItem(CLIENT_SEQUENCE_KEY) ?? 0);
     const next = Number.isSafeInteger(stored) && stored >= 0 ? stored + 1 : 1;
-    localStorage.setItem(CLIENT_SEQUENCE_KEY, String(next));
+    store.setItem(CLIENT_SEQUENCE_KEY, String(next));
     return next;
   } catch {
     memorySequence += 1;

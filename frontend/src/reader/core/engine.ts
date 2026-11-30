@@ -1,0 +1,632 @@
+/** The reader engine: everything that touches the book's DOM and foliate's `<foliate-view>`
+ * (reader-webview.md 4.2, 4.3), moved unchanged out of `ReaderPage.tsx` so it runs the same in the
+ * web page and, later, in the mobile apps' WebView host page. It opens and lays out the book,
+ * turns each relocation into the page's place and anchors (the decisions are `relocation.ts`'s),
+ * guards links and contents jumps, applies highlights and preferences, searches the chapters
+ * already read and marks the names Mothli knows. It reaches the screen only through `ReaderUi`
+ * and keeps nothing on the device but through the store it is given.
+ *
+ * DOM: yes (ranges, documents, the custom element). Network: none; the session (`session.ts`)
+ * owns every request. */
+import type { GraphNode, HighlightMark, Manifest, ReadAnchor, ReaderMark } from "../../api";
+import { chapterNumber } from "../chapterPlace";
+import { jumpsAhead } from "../guard";
+import { saveLastPassage } from "../lastPassage";
+import { buildNameMatcher, markNames, nameAtPoint, rectInTopWindow, type NameIndex, type NameMatcher } from "../nameTaps";
+import { buildSectionAtomMap, normalizeHref } from "../offset";
+import type { PagesRead } from "../pagesRead";
+import { atomAtRange, pageAnchor, type ReadFrontierReporter } from "../readFrontier";
+import { HIGHLIGHT_COLORS } from "../readerMarks";
+import {
+  mapReaderToc,
+  tocAtomForHref,
+  type EpubTocItem,
+  type ReaderSearchExcerpt,
+  type ReaderSearchResult,
+  type ReaderTocItem,
+} from "../readerNavigation";
+import { reportReaderPagePress } from "../readerPagePress";
+import { applyReaderPreferences, bindReaderMotion, type ReaderPreferences } from "../readerPreferences";
+import type { FoliateTTS } from "../tts";
+import type { KeyValueStore, OpeningStage, PendingJump, ReaderUi } from "./ports";
+import type { ResumeTarget } from "./placing";
+import { admitInto, pageReport, sharedPageAtom, type GuardState } from "./relocation";
+
+export type FoliateView = HTMLElement & {
+  open: (book: unknown) => Promise<void>;
+  goTo: (target: number | string) => Promise<void>;
+  select: (target: string) => Promise<void>;
+  getCFI: (index: number, range?: Range) => string;
+  addAnnotation: (annotation: {
+    value: string;
+    color: string;
+    note?: string;
+  }) => Promise<unknown>;
+  deleteAnnotation: (annotation: {
+    value: string;
+    color: string;
+    note?: string;
+  }) => Promise<unknown>;
+  deselect: () => void;
+  goToFraction: (f: number) => Promise<void>;
+  init: (opts: { lastLocation?: string }) => Promise<void>;
+  prev: () => Promise<void>;
+  next: () => Promise<void>;
+  initTTS: (
+    granularity?: "word" | "sentence",
+    highlight?: (range: Range) => void,
+  ) => Promise<void>;
+  tts: FoliateTTS | null;
+  search: (options: {
+    query: string;
+    index?: number;
+    draw?: () => SVGElement;
+  }) => AsyncGenerator<
+    | string
+    | {
+        cfi?: string;
+        excerpt?: ReaderSearchExcerpt;
+        progress?: number;
+        subitems?: { cfi: string; excerpt: ReaderSearchExcerpt }[];
+      }
+  >;
+  clearSearch: () => void;
+  getTOCItemOf: (target: string) => Promise<EpubTocItem | undefined>;
+  resolveNavigation: (target: string) => { index: number } | undefined;
+  history: {
+    back: () => void;
+    forward: () => void;
+    canGoBack: boolean;
+    canGoForward: boolean;
+    addEventListener: (name: "index-change", listener: () => void) => void;
+    removeEventListener: (name: "index-change", listener: () => void) => void;
+  };
+  renderer: {
+    pages?: number;
+    page?: number;
+    setStyles?: (styles: string) => void;
+    scrollToAnchor?: (range: Range, smooth?: boolean) => void;
+  } & HTMLElement;
+  book: { sections: { id: string; createDocument(): Promise<Document> }[]; toc?: EpubTocItem[] | null };
+};
+
+/** The engine's share of the reading state, which the session owns (`session.ts`). */
+export type EngineState = GuardState & {
+  /** The chapter counter as the server last said it: how many pieces of the book are finished. */
+  finished: number;
+  /** The reading pass (`position_epoch`) the page's anchors belong to. */
+  epoch: number;
+  /** A reading-pass change is being decided: old relocations are frozen. */
+  paused: boolean;
+  /** The marks on the page (highlights are drawn from these). */
+  marks: ReaderMark[];
+  /** The book's spine mapped to manifest atoms, once per open. */
+  sectionAtom: number[];
+};
+
+/** foliate's two modules the engine needs, loaded when a book opens. */
+export type FoliateModules = [
+  { makeBook: (file: Blob) => Promise<unknown> },
+  { Overlayer: { highlight: unknown } },
+];
+
+/** One open attempt's book and view, released together (what `ReaderPage` called `releaseBook`). */
+export class OpenedBook {
+  view: FoliateView | null = null;
+  book: { destroy?: () => void } | null = null;
+  /** The book's spine section ids, and each one's manifest atom (-1: none). */
+  sectionIds: string[] = [];
+  sectionAtom: number[] = [];
+  disposeHistory = () => {};
+  disposeMotion = () => {};
+  updateHistory = () => {};
+
+  release(): void {
+    this.disposeHistory();
+    this.disposeMotion();
+    // A partially initialized paginator has no current document yet. Its destroy method may
+    // reject that state; removal and EPUB object-URL cleanup must still happen.
+    try {
+      (this.view as { close?: () => void } | null)?.close?.();
+    } catch {
+      /* teardown only */
+    }
+    this.view?.remove();
+    this.view = null;
+    this.book?.destroy?.();
+    this.book = null;
+  }
+}
+
+/** What one open's relocations report into (the session's per-open reporters and its place). */
+export type PageReporting = {
+  bookId: string;
+  /** The manifest, with every atom's href a string. */
+  manifest: Manifest;
+  isDead(): boolean;
+  pagesRead: PagesRead;
+  readReporter: ReadFrontierReporter;
+  /** The page anchors of the last admitted relocation (the session's `AnchorSource`). */
+  setAnchors(anchors: ((edge: "start" | "end") => ReadAnchor | null) | null): void;
+  /** A position to report (dropped while a reading-pass change is decided). */
+  report(cfi: string, offset: number, completedChapter: number): void;
+  /** Who is signed in on this device. */
+  owner(): string;
+};
+
+/** The contents entry that opens exactly the piece at ``atom`` (0-based), if there is one. */
+export function findTocHref(items: ReaderTocItem[], atom: number): string | null {
+  for (const item of items) {
+    if (item.atom === atom && item.href) return item.href;
+    const child = findTocHref(item.children, atom);
+    if (child) return child;
+  }
+  return null;
+}
+
+export class ReaderEngine {
+  /** The view once a book is open and placed (null while opening, after closing, or never). */
+  view: FoliateView | null = null;
+  /** foliate's exact current viewport anchor, for read aloud. */
+  visibleRange: Range | null = null;
+  // Tap a name in the text: the cast known up to the reader's frontier, and where it appears on
+  // each loaded page. Kept outside the EPUB DOM so positions and highlights are untouched.
+  private cast: GraphNode[] = [];
+  private nameMatcher: NameMatcher = buildNameMatcher([]);
+  private readonly nameDocs = new Map<Document, NameIndex>();
+  private searchGeneration = 0;
+
+  constructor(
+    private readonly state: EngineState,
+    private readonly ui: ReaderUi,
+    private readonly store: KeyValueStore,
+    /** The element the book is laid out in. */
+    private readonly host: () => HTMLElement | null,
+  ) {}
+
+  /** A new open attempt's book and view, empty until `open`. */
+  begin(): OpenedBook {
+    return new OpenedBook();
+  }
+
+  /** foliate's view and overlayer modules, loaded with the book. */
+  loadFoliate(): Promise<FoliateModules> {
+    return Promise.all([
+      import("../../vendor/foliate-js/view.js"),
+      import("../../vendor/foliate-js/overlayer.js"),
+    ]) as unknown as Promise<FoliateModules>;
+  }
+
+  /** Unpack the book, lay out a view for it with every listener, open it, draw the highlights and
+   * apply the preferences. False when the open was given up on the way (`reporting.isDead()`). */
+  async open(
+    opened: OpenedBook,
+    file: Blob,
+    [{ makeBook }, { Overlayer }]: FoliateModules,
+    reporting: PageReporting,
+    preferences: ReaderPreferences,
+    onStage: (stage: OpeningStage) => void,
+  ): Promise<boolean> {
+    const { ui, state } = this;
+    const { bookId, manifest: m, pagesRead, readReporter } = reporting;
+    const dead = () => reporting.isDead();
+    const book = await makeBook(file);
+    opened.book = book as { destroy?: () => void };
+    if (dead()) return false;
+    const view = document.createElement("foliate-view") as FoliateView;
+    opened.view = view;
+    this.host()?.replaceChildren(view);
+
+    // one spine-wide mapping — per-relocate href guessing is how front matter could
+    // suffix-steal a late atom (see offset.ts)
+    const openedBook = book as {
+      sections: { id: string }[];
+      toc?: EpubTocItem[] | null;
+    };
+    const bookSections = openedBook.sections;
+    const sectionAtom = buildSectionAtomMap(
+      m.atoms,
+      bookSections.map((s) => s.id),
+    );
+    state.sectionAtom = sectionAtom;
+    opened.sectionIds = bookSections.map((s) => s.id);
+    opened.sectionAtom = sectionAtom;
+    ui.setToc(
+      mapReaderToc(
+        openedBook.toc ?? [],
+        bookSections.map((s) => s.id),
+        sectionAtom,
+        m.atoms,
+      ),
+    );
+    const sectionIndexOf = (href: string) => {
+      const clean = normalizeHref(href);
+      return bookSections.findIndex((s) => normalizeHref(s.id) === clean);
+    };
+    const annotationFor = (mark: HighlightMark) => ({
+      value: mark.anchor.cfi,
+      color: HIGHLIGHT_COLORS[mark.color],
+    });
+
+    view.addEventListener("draw-annotation", (event) => {
+      const detail = (
+        event as CustomEvent<{
+          draw: (renderer: unknown, options: { color: string }) => void;
+          annotation: { color: string };
+        }>
+      ).detail;
+      detail.draw(Overlayer.highlight, { color: detail.annotation.color });
+    });
+    view.addEventListener("create-overlay", () => {
+      for (const mark of state.marks) {
+        if (mark.kind === "highlight")
+          void view.addAnnotation(annotationFor(mark));
+      }
+    });
+    view.addEventListener("load", (event) => {
+      const { doc, index } = (
+        event as CustomEvent<{ doc: Document; index: number }>
+      ).detail;
+      doc.addEventListener("pointerdown", () => {
+        if (!dead()) reportReaderPagePress(view);
+      }, true);
+      const captureSelection = () => {
+        if (dead()) return;
+        const selected = doc.getSelection();
+        if (!selected || selected.rangeCount !== 1 || selected.isCollapsed) {
+          ui.setSelection(null);
+          return;
+        }
+        const atom = sectionAtom[index] ?? -1;
+        if (atom < 0) return;
+        const text = selected
+          .toString()
+          .replace(/\s+/g, " ")
+          .trim()
+          .slice(0, 2000);
+        if (!text) return;
+        const cfi = view.getCFI(index, selected.getRangeAt(0).cloneRange());
+        ui.setSelection({
+          anchor: {
+            cfi,
+            atom: atom + 1,
+            quote: { exact: text, prefix: "", suffix: "" },
+          },
+          text,
+        });
+      };
+      doc.addEventListener("pointerup", captureSelection);
+      doc.addEventListener("keyup", (event) => {
+        if (event.key === "Shift" || event.shiftKey) captureSelection();
+      });
+      doc.addEventListener("keydown", (event) => {
+        if (dead()) return;
+        if (event.key === "Escape") reportReaderPagePress(view);
+        ui.pageKey(event);
+      });
+      for (const known of [...this.nameDocs.keys()])
+        if (!known.defaultView) this.nameDocs.delete(known);
+      this.nameDocs.set(doc, markNames(doc, this.nameMatcher));
+      doc.addEventListener("click", (event) => {
+        if (dead()) return;
+        const selected = doc.getSelection();
+        if (selected && !selected.isCollapsed) return;
+        const names = this.nameDocs.get(doc);
+        if (!names) return;
+        const hit = nameAtPoint(doc, names, event.clientX, event.clientY);
+        const person = hit && this.cast.find((item) => item.entity_id === hit.entityId);
+        if (!hit || !person) return;
+        event.preventDefault();
+        const atom = atomAtRange(m.atoms, bookSections[index]?.id ?? "", hit.range, "start") ?? sectionAtom[index];
+        const before = atom == null || atom < 0 ? null
+          : pageAnchor(hit.range, atom, view.getCFI(index, hit.range), state.epoch);
+        ui.setSelection(null);
+        ui.setNameCard({ person, before, anchor: rectInTopWindow(hit.range), calledAs: hit.range.toString().replace(/\s+/g, " ").trim() });
+      });
+    });
+
+    let displayedCfi: string | undefined;
+    view.addEventListener("relocate", (e) => {
+      if (dead()) return;
+      pagesRead.leave(); // the page that was on screen is gone, however the reader left it
+      ui.setFinishCandidate(null);
+      const d = (e as CustomEvent).detail as {
+        cfi?: string;
+        range?: Range;
+        section?: { current: number };
+        time?: { section?: number };
+      };
+      // On touchend the paginator snaps to its current page and can announce the very
+      // same position again after the character card has opened.
+      if (d.cfi !== displayedCfi) ui.setNameCard(null);
+      displayedCfi = d.cfi;
+      const idx = d.section?.current;
+      if (d.cfi == null || idx == null) return;
+      const range = d.range;
+      let atom = range ? atomAtRange(m.atoms, bookSections[idx]?.id ?? "", range, "start")
+        ?? sectionAtom[idx] ?? -1 : sectionAtom[idx] ?? -1;
+      atom = sharedPageAtom(atom, state.finished,
+        range ? () => atomAtRange(m.atoms, bookSections[idx]?.id ?? "", range, "end") : null);
+      // Front/back matter, in a file of its own or ahead of chapter one in that chapter's file:
+      // report nothing, never guess. It is not a place in the book, so the reader's place,
+      // the page the book reopens on and "where you stopped" stay with the last chapter page.
+      if (atom < 0) return;
+      this.visibleRange = d.range?.cloneRange() ?? null;
+      if (!admitInto(atom, state)) return; // a far landing without explicit confirmation never reports
+      ui.setCurrentAtom(atom);
+      ui.setCurrentAnchor({ cfi: d.cfi, atom: atom + 1 });
+      ui.setMinutesLeft(typeof d.time?.section === "number" ? d.time.section : null);
+      if (d.range) saveLastPassage(reporting.owner(), bookId, d.range.toString(), undefined, this.store);
+      if (d.range) {
+        const readRange = d.range.cloneRange();
+        const cfi = d.cfi;
+        const anchors = (edge: "start" | "end") => {
+          if (state.paused || dead()) return null;
+          const exactAtom = atomAtRange(m.atoms, bookSections[idx]?.id ?? "", readRange, edge);
+          // A page of a piece in no chapter (a cover, Project Gutenberg's own page) reports
+          // nothing, like a page ahead of chapter one in that chapter's file (6ab).
+          return exactAtom === null || exactAtom < 0 || chapterNumber(m.atoms, exactAtom) === null ? null
+            : pageAnchor(readRange, exactAtom, cfi, state.epoch, edge);
+        };
+        reporting.setAnchors(anchors);
+        const anchor = anchors("start");
+        if (anchor) readReporter.schedule(anchor);
+        const { page: shownPage, pages: shownPages } = view.renderer;
+        pagesRead.show(anchor, anchors("end"),
+          readRange.toString().split(/\s+/u).filter(Boolean).length,
+          typeof shownPage === "number" && typeof shownPages === "number"
+            ? { section: idx, page: shownPage, pages: shownPages } : null);
+      }
+      const r = view.renderer;
+      const page = r.page ?? 1;
+      const pages = r.pages ?? 1;
+      const { finalOffset, offset } = pageReport(m.atoms, m.mode, atom, page, pages);
+      if (finalOffset !== null && !state.paused)
+        ui.setFinishCandidate({ cfi: d.cfi, offset: finalOffset });
+      if (offset != null) reporting.report(d.cfi, offset, atom);
+    });
+
+    // in-book links (the front-matter ToC links EVERY chapter): a leap past the next chapter
+    // must be a deliberate act, because the bookmark it would set cannot be lowered again
+    view.addEventListener("link", (e) => {
+      const le = e as CustomEvent<{ href: string }>;
+      const exact = m.atoms.findIndex((candidate) => candidate.href === le.detail.href);
+      const target = exact >= 0 ? exact : sectionAtom[sectionIndexOf(le.detail.href)] ?? -1;
+      if (jumpsAhead(target, state.lastAtom, state.maxAtom)) {
+        e.preventDefault();
+        ui.setPendingJump({ href: le.detail.href, chapter: target + 1 });
+      }
+    });
+
+    onStage("opening");
+    await view.open(book);
+    if (dead()) return false;
+    opened.disposeMotion = bindReaderMotion(view.renderer);
+    onStage("marks");
+    for (const mark of state.marks) {
+      if (mark.kind === "highlight")
+        await view.addAnnotation(annotationFor(mark));
+      if (dead()) return false;
+    }
+    const updateHistory = () =>
+      ui.setHistoryState({
+        back: view.history.canGoBack,
+        forward: view.history.canGoForward,
+      });
+    view.history.addEventListener("index-change", updateHistory);
+    opened.disposeHistory = () =>
+      view.history.removeEventListener("index-change", updateHistory);
+    opened.updateHistory = updateHistory;
+    // Set both iframe typography and paginator geometry before the first section is initialized,
+    // so remote preferences never cause a visible post-render reflow on resume.
+    applyReaderPreferences(view.renderer, preferences);
+    view.renderer.setAttribute("max-column-count", "2"); // a two-page spread whenever there is room
+    // The engine drops to one page whenever the book area is taller than wide, even on a big
+    // window. Spread by width instead: two pages once there is room for two readable columns.
+    const syncSpread = () => {
+      const width = this.host()?.clientWidth ?? 0;
+      view.renderer.setAttribute("max-column-count-portrait", width >= 900 ? "2" : "1");
+    };
+    syncSpread();
+    const spreadObserver = typeof ResizeObserver === "function" ? new ResizeObserver(syncSpread) : null;
+    const holder = this.host();
+    if (holder) spreadObserver?.observe(holder);
+    const disposeReaderMotion = opened.disposeMotion;
+    opened.disposeMotion = () => {
+      disposeReaderMotion();
+      spreadObserver?.disconnect();
+    };
+    return true;
+  }
+
+  /** Show the page the book opens on (`placing.ts`). */
+  async place(opened: OpenedBook, target: ResumeTarget): Promise<void> {
+    const view = opened.view!;
+    if ("exact" in target) await view.init({ lastLocation: target.exact });
+    else await view.goTo(target.goTo);
+  }
+
+  /** The book is open and placed: navigation and the reader's tools may drive it now. */
+  ready(opened: OpenedBook): void {
+    this.view = opened.view;
+  }
+
+  /** Closing one open: release it unless it is still initializing (its own `finally` releases it
+   * then), and never let the keyboard or page controls drive a dead book's view. */
+  close(opened: OpenedBook, initializing: boolean): void {
+    const closingView = opened.view;
+    if (!initializing) opened.release();
+    if (this.view === closingView) {
+      this.view = null; // the keyboard/page-nav handlers must never drive a dead book's view
+      this.visibleRange = null;
+    }
+  }
+
+  next() {
+    return this.view?.next();
+  }
+  prev() {
+    return this.view?.prev();
+  }
+  goTo(target: number | string) {
+    return this.view?.goTo(target);
+  }
+  select(target: string) {
+    return this.view?.select(target);
+  }
+  deselect() {
+    this.view?.deselect();
+  }
+  addHighlight(mark: HighlightMark) {
+    return this.view?.addAnnotation({
+      value: mark.anchor.cfi,
+      color: HIGHLIGHT_COLORS[mark.color],
+    });
+  }
+  deleteHighlight(mark: HighlightMark) {
+    return this.view?.deleteAnnotation({
+      value: mark.anchor.cfi,
+      color: HIGHLIGHT_COLORS[mark.color],
+    });
+  }
+
+  /** New type or layout on the open page. */
+  applyPreferences(preferences: ReaderPreferences): void {
+    if (this.view)
+    {
+      applyReaderPreferences(this.view.renderer, preferences);
+      this.view.renderer.setAttribute("max-column-count", "2"); // a two-page spread whenever there is room
+    }
+  }
+
+  /** A contents entry: followed, or held for the reader's word when it leaps past the next chapter. */
+  navigateToToc(item: ReaderTocItem): void {
+    if (!item.href || !this.view) return;
+    const target = item.atom ?? -1;
+    if (jumpsAhead(target, this.state.lastAtom, this.state.maxAtom)) {
+      this.ui.setPendingJump({ href: item.href, chapter: target + 1 });
+      return;
+    }
+    void this.view.goTo(item.href);
+  }
+
+  /** The reader confirmed a held jump. */
+  async followJump(pendingJump: PendingJump | null): Promise<void> {
+    if (!pendingJump || !this.view) return;
+    this.state.allowJump = true;
+    const { href } = pendingJump;
+    this.ui.setPendingJump(null);
+    try {
+      await this.view.goTo(href);
+    } finally {
+      // the landing relocate is dispatched inside the goTo promise chain; anything still unspent
+      // here is a leak (a failed goTo must not leave a token for an unrelated far drift)
+      this.state.allowJump = false;
+    }
+  }
+
+  /** Open the chapter the reader said they are at (the first-open question). */
+  async goToChapter(index: number, toc: ReaderTocItem[]): Promise<void> {
+    const view = this.view;
+    const tocHref = findTocHref(toc, index);
+    const section = this.state.sectionAtom.indexOf(index);
+    const target = tocHref ?? (section >= 0 ? section : null);
+    if (view && target != null) {
+      this.state.allowJump = true;
+      try {
+        await view.goTo(target);
+      } catch {
+        /* The chapters are counted; the reader can open the chapter from the contents. */
+      } finally {
+        this.state.allowJump = false;
+      }
+    }
+  }
+
+  /** Search the chapters already finished (`completed` of them); results past them are dropped,
+   * and a superseded search returns nothing. ADR 0033. */
+  async search(
+    query: string,
+    completed: number,
+    toc: ReaderTocItem[],
+    mode: string | undefined,
+  ): Promise<ReaderSearchResult[]> {
+    const view = this.view;
+    if (!view) return [];
+    const generation = ++this.searchGeneration;
+    const epoch = this.state.epoch;
+    const current = () =>
+      generation === this.searchGeneration &&
+      this.view === view &&
+      this.state.epoch === epoch;
+    const results: ReaderSearchResult[] = [];
+    const seen = new Set<string>();
+    const include = async (candidate: {
+      cfi: string;
+      excerpt: ReaderSearchExcerpt;
+    }) => {
+      const tocItem = await view.getTOCItemOf(candidate.cfi);
+      if (!current()) return;
+      const section = view.resolveNavigation(candidate.cfi)?.index ?? -1;
+      const tocAtom = tocAtomForHref(toc, tocItem?.href);
+      const atom =
+        tocAtom ??
+        (mode === "anchor-driven"
+          ? -1
+          : (this.state.sectionAtom[section] ?? -1));
+      if (
+        atom >= 0 &&
+        atom < completed &&
+        results.length < 100 &&
+        !seen.has(candidate.cfi)
+      ) {
+        seen.add(candidate.cfi);
+        results.push({ ...candidate, atom });
+      }
+    };
+    try {
+      // Do not download, parse, and scan the unread spine just to discard its results. Shared-file
+      // (anchor-driven) chapters still use the per-result frontier check below.
+      for (let index = 0; index < this.state.sectionAtom.length; index += 1) {
+        const atom = this.state.sectionAtom[index];
+        if (atom < 0 || atom >= completed) continue;
+        if (!current() || results.length >= 100) break;
+        for await (const result of view.search({
+          query,
+          index,
+          // The results list owns highlighting. Suppress raw engine annotations, including matches
+          // in an unread fragment of an otherwise eligible shared-file chapter.
+          draw: () =>
+            document.createElementNS("http://www.w3.org/2000/svg", "g"),
+        })) {
+          if (!current()) break;
+          if (typeof result === "string") continue;
+          if (result.cfi && result.excerpt)
+            await include(
+              result as {
+                cfi: string;
+                excerpt: ReaderSearchExcerpt;
+              },
+            );
+          for (const candidate of result.subitems ?? [])
+            await include(candidate);
+          if (results.length >= 100) break;
+        }
+      }
+    } finally {
+      // A superseded search must not clear the current request's engine bookkeeping.
+      if (generation === this.searchGeneration) view.clearSearch();
+    }
+    return current() ? results : [];
+  }
+
+  /** The cast Mothli may name, and whether names are tappable: re-marked on every loaded page. */
+  setNames(cast: GraphNode[], on: boolean): void {
+    this.cast = cast;
+    this.nameMatcher = buildNameMatcher(on ? cast : []);
+    for (const doc of [...this.nameDocs.keys()]) {
+      if (!doc.defaultView) this.nameDocs.delete(doc);
+      else this.nameDocs.set(doc, markNames(doc, this.nameMatcher));
+    }
+  }
+}

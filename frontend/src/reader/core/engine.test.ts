@@ -1,0 +1,260 @@
+/** The engine's guards, through its ports: what a relocation may report, anchor or offer, which
+ * links and contents jumps are held, how a confirmation token is spent, and what search may show.
+ * Each test here pins a spoiler- or position-relevant rule that a mutation survived elsewhere
+ * (reader-core-review.md S3) or a neighbouring guard of the same kind. foliate's view is a small
+ * fake custom element; the documents and ranges are real. */
+import { beforeEach, describe, expect, test } from "vitest";
+import type { Manifest, ReadAnchor } from "../../api";
+import { DEFAULT_READER_PREFERENCES } from "../readerPreferenceState";
+import type { ReaderTocItem } from "../readerNavigation";
+import { ReaderEngine, type EngineState, type FoliateModules, type PageReporting } from "./engine";
+import type { ReaderUi } from "./ports";
+
+const SECTIONS = ["cover.xhtml", "c1.xhtml", "c2.xhtml", "c3.xhtml"];
+const cfiOf = (section: number, page = 0) => `epubcfi(/6/${2 * (section + 1)}!/4/${2 * (page + 1)}/1:0)`;
+const sectionOf = (cfi: string) => Number(/^epubcfi\(\/6\/(\d+)/.exec(cfi)![1]) / 2 - 1;
+
+let calls: string[];
+let goToFails: boolean;
+class FakeView extends HTMLElement {
+  renderer = Object.assign(document.createElement("div"), { page: 1, pages: 5, setStyles: () => {} });
+  history = Object.assign(new EventTarget(), { canGoBack: false, canGoForward: false });
+  async open() {}
+  async addAnnotation() {}
+  async init() {}
+  async goTo(target: string | number) {
+    calls.push(`goTo ${target}`);
+    await Promise.resolve();
+    if (goToFails) throw new Error("the section did not load");
+  }
+  getCFI() { return cfiOf(1); }
+  async *search({ index }: { query: string; index: number }) {
+    calls.push(`search ${index}`);
+    yield { cfi: cfiOf(index), excerpt: { pre: "", match: "lantern", post: "" } };
+    yield "done";
+  }
+  clearSearch() { calls.push("clearSearch"); }
+  async getTOCItemOf(cfi: string) { return { href: SECTIONS[sectionOf(cfi)] }; }
+  resolveNavigation(cfi: string) { return { index: sectionOf(cfi) }; }
+}
+customElements.define("foliate-view", FakeView);
+
+function pageRange(text = "Oren read the harbour letters aloud to the sleeping house while the lantern burned.") {
+  const doc = document.implementation.createHTMLDocument("section");
+  doc.body.innerHTML = `<p>${text}</p>`;
+  const node = doc.querySelector("p")!.firstChild!;
+  const range = doc.createRange();
+  range.setStart(node, 0);
+  range.setEnd(node, text.length);
+  return range;
+}
+
+const atoms = (numbered = false) => ["c1.xhtml", "c2.xhtml", "c3.xhtml"].map((href, index) => ({
+  ordinal: index + 1, href, title: `Chapter ${index + 1}`, part_label: "", char_len: 1000,
+  // Numbered by the server: the second piece is in no chapter (an interlude, a Gutenberg page).
+  ...(numbered ? { content_number: index === 1 ? null : index + 1 } : {}),
+}));
+let state: EngineState;
+let ui: Record<string, unknown[]>;
+let anchors: ((edge: "start" | "end") => ReadAnchor | null) | null;
+let reported: unknown[];
+let shown: unknown[];
+let scheduled: unknown[];
+let engine: ReaderEngine;
+let view: FakeView;
+
+async function openEngine(mode = "file-driven", numbered = false) {
+  const recordingUi = new Proxy({} as ReaderUi, {
+    get: (_target, name: string) => (...args: unknown[]) => { (ui[name] ??= []).push(args[0]); },
+  });
+  engine = new ReaderEngine(state, recordingUi, { getItem: () => null, setItem: () => {}, removeItem: () => {} }, () => null);
+  const modules = [
+    { makeBook: async () => ({ sections: SECTIONS.map((id) => ({ id })), toc: SECTIONS.map((href) => ({ href })) }) },
+    { Overlayer: { highlight: null } },
+  ] as unknown as FoliateModules;
+  const reporting: PageReporting = {
+    bookId: "b",
+    manifest: { book_id: "b", mode, atoms: atoms(numbered) } as unknown as Manifest,
+    isDead: () => false,
+    pagesRead: { leave: () => {}, show: (start: unknown, end: unknown) => shown.push([start, end]) } as never,
+    readReporter: { schedule: (anchor: unknown) => scheduled.push(anchor) } as never,
+    setAnchors: (source) => { anchors = source; },
+    report: (cfi, offset, completed) => reported.push({ cfi, offset, completed }),
+    owner: () => "local",
+  };
+  const opened = engine.begin();
+  await engine.open(opened, new Blob(), modules, reporting, { ...DEFAULT_READER_PREFERENCES }, () => {});
+  engine.ready(opened);
+  view = opened.view as unknown as FakeView;
+}
+function relocate(section: number, { page = 1, pages = 5, range = pageRange() as Range | undefined } = {}) {
+  Object.assign(view.renderer, { page, pages });
+  view.dispatchEvent(new CustomEvent("relocate", { detail: { cfi: cfiOf(section, page), range, section: { current: section } } }));
+}
+
+beforeEach(() => {
+  calls = [];
+  goToFails = false;
+  // The reader is in chapter 1 (atom 0): chapter 2 is the next one, chapter 3 is a leap.
+  state = { lastAtom: 0, maxAtom: 0, allowJump: false, mapped: false, finished: 0, epoch: 0, paused: false, marks: [], sectionAtom: [] };
+  ui = {};
+  anchors = null;
+  reported = [];
+  shown = [];
+  scheduled = [];
+});
+
+describe("relocations", () => {
+  test("a page is anchored and reported as the chapter it is in", async () => {
+    await openEngine();
+    relocate(2);
+    expect(reported).toEqual([{ cfi: cfiOf(2, 1), offset: 1000, completed: 1 }]);
+    expect(anchors?.("end")).toMatchObject({ atom: 2, position_epoch: 0 });
+    expect(scheduled).toHaveLength(1);
+  });
+
+  // Review S3 (1): relocations kept producing anchors while Start over was being decided.
+  test("while a reading-pass change is decided, a page gives no anchors and offers no Finish book", async () => {
+    await openEngine();
+    state.lastAtom = state.maxAtom = 2;
+    state.paused = true;
+    relocate(3, { page: 3, pages: 5 }); // the book's last page
+    expect(anchors).not.toBeNull();
+    expect(anchors!("start")).toBeNull();
+    expect(anchors!("end")).toBeNull();
+    expect(scheduled).toEqual([]);
+    expect(shown).toEqual([[null, null]]);
+    expect((ui.setFinishCandidate ?? []).filter(Boolean)).toEqual([]);
+    state.paused = false;
+    expect(anchors!("end")).toMatchObject({ atom: 3 });
+  });
+
+  test("the book's last page offers Finish book once the pass is settled", async () => {
+    await openEngine();
+    state.lastAtom = state.maxAtom = 2;
+    relocate(3, { page: 3, pages: 5 });
+    expect(ui.setFinishCandidate).toContainEqual({ cfi: cfiOf(3, 3), offset: 3000 });
+  });
+
+  test("front matter is not a place in the book: nothing reported, anchored or remembered", async () => {
+    await openEngine();
+    relocate(0);
+    expect(reported).toEqual([]);
+    expect(anchors).toBeNull();
+    expect(engine.visibleRange).toBeNull();
+    expect(ui.setCurrentAtom).toBeUndefined();
+  });
+
+  test("a page of a piece in no chapter is reported as a place but gives no anchors", async () => {
+    await openEngine("file-driven", true);
+    relocate(2);
+    expect(reported).toHaveLength(1);
+    expect(anchors!("start")).toBeNull();
+    expect(scheduled).toEqual([]);
+  });
+
+  test("a far landing without the reader's word is neither reported nor anchored", async () => {
+    await openEngine();
+    relocate(3);
+    expect(reported).toEqual([]);
+    expect(anchors).toBeNull();
+    expect(state).toMatchObject({ lastAtom: 0, maxAtom: 0 });
+  });
+});
+
+describe("links and contents", () => {
+  test("a link past the next chapter is held for the reader's word; a near one is followed", async () => {
+    await openEngine();
+    const far = new CustomEvent("link", { detail: { href: "c3.xhtml" }, cancelable: true });
+    expect(view.dispatchEvent(far)).toBe(false);
+    expect(ui.setPendingJump).toEqual([{ href: "c3.xhtml", chapter: 3 }]);
+    const near = new CustomEvent("link", { detail: { href: "c2.xhtml" }, cancelable: true });
+    expect(view.dispatchEvent(near)).toBe(true);
+    expect(ui.setPendingJump).toHaveLength(1);
+  });
+
+  test("a contents entry past the next chapter is held; a near one is opened", async () => {
+    await openEngine();
+    engine.navigateToToc({ id: "toc-3", href: "c3.xhtml", atom: 2, children: [] });
+    expect(ui.setPendingJump).toEqual([{ href: "c3.xhtml", chapter: 3 }]);
+    expect(calls).toEqual([]);
+    engine.navigateToToc({ id: "toc-2", href: "c2.xhtml", atom: 1, children: [] });
+    expect(calls).toEqual(["goTo c2.xhtml"]);
+  });
+
+  // Review S3 (6): a confirmed jump whose goTo failed left the token for an unrelated far drift.
+  test("a confirmed jump that fails spends its token all the same", async () => {
+    await openEngine();
+    goToFails = true;
+    await expect(engine.followJump({ href: "c3.xhtml", chapter: 3 })).rejects.toThrow();
+    expect(state.allowJump).toBe(false);
+    relocate(3);
+    expect(reported).toEqual([]);
+  });
+
+  test("the chapter picked at the first-open question spends its token, even when it fails to open", async () => {
+    await openEngine();
+    goToFails = true;
+    await engine.goToChapter(2, [] as ReaderTocItem[]);
+    expect(calls).toEqual(["goTo 3"]);
+    expect(state.allowJump).toBe(false);
+  });
+});
+
+describe("search over the chapters already read (ADR 0033)", () => {
+  const toc: ReaderTocItem[] = SECTIONS.map((href, index) => ({ id: `toc-${index}`, href, atom: index - 1, children: [] }));
+
+  // Review S3 (5): the per-result check admitted the chapter the reader is in.
+  test("only finished chapters are scanned or shown, never the one being read", async () => {
+    await openEngine();
+    state.sectionAtom = [-1, 0, 1, 2];
+    const results = await engine.search("lantern", 1, toc, "file-driven");
+    expect(results.map((result) => result.atom)).toEqual([0]);
+    expect(calls.filter((call) => call.startsWith("search"))).toEqual(["search 1"]);
+  });
+
+  test("the per-result check holds even where the unread file is scanned (shared files)", async () => {
+    await openEngine();
+    state.sectionAtom = [-1, 0, 0, 0]; // the scan cannot tell the chapters apart; the contents can
+    const results = await engine.search("lantern", 1, toc, "file-driven");
+    expect(calls.filter((call) => call.startsWith("search"))).toEqual(["search 1", "search 2", "search 3"]);
+    expect(results.map((result) => result.atom)).toEqual([0]);
+  });
+
+  test("an anchor-driven match no contents entry places fails closed", async () => {
+    await openEngine("anchor-driven");
+    state.sectionAtom = [-1, 0, 1, 2];
+    expect(await engine.search("lantern", 3, [], "anchor-driven")).toEqual([]);
+  });
+
+  test("a search superseded by another, or by a new reading pass, shows nothing", async () => {
+    await openEngine();
+    state.sectionAtom = [-1, 0, 1, 2];
+    const first = engine.search("lantern", 3, toc, "file-driven");
+    const second = engine.search("harbour", 3, toc, "file-driven");
+    expect(await first).toEqual([]);
+    expect((await second).length).toBe(3);
+    const third = engine.search("lantern", 3, toc, "file-driven");
+    state.epoch = 1;
+    expect(await third).toEqual([]);
+  });
+});
+
+describe("selection", () => {
+  test("text picked on a page of no chapter is not offered for marks", async () => {
+    await openEngine();
+    const pick = (index: number) => {
+      const frame = document.createElement("iframe");
+      document.body.append(frame);
+      const doc = frame.contentDocument!;
+      doc.body.innerHTML = "<p>The harbour letters, read aloud to the sleeping house.</p>";
+      view.dispatchEvent(new CustomEvent("load", { detail: { doc, index } }));
+      doc.getSelection()!.selectAllChildren(doc.body);
+      doc.dispatchEvent(new Event("pointerup"));
+    };
+    pick(0); // the cover
+    expect((ui.setSelection ?? []).filter(Boolean)).toEqual([]);
+    pick(1); // chapter one: offered, as the chapter it is in
+    expect((ui.setSelection ?? []).filter(Boolean)).toMatchObject([{ anchor: { atom: 1 } }]);
+  });
+});
