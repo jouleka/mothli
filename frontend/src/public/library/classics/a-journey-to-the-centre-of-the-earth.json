@@ -15,6 +15,32 @@
  "short": "A Journey to the Centre of the Earth",
  "chapters": 39,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jules Verne",
+   "born": 1828,
+   "died": 1905,
+   "gutenberg": 60
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Earth (Planet) -- Core -- Fiction",
+  "Science fiction",
+  "Voyages, Imaginary -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Adventure",
+  "Classics of Literature",
+  "French Literature",
+  "Movie Books",
+  "Novels",
+  "Science Fiction",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

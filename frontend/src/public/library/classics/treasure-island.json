@@ -16,6 +16,34 @@
  "short": "Treasure Island",
  "chapters": 35,
  "cover": true,
+ "authors": [
+  {
+   "name": "Robert Louis Stevenson",
+   "born": 1850,
+   "died": 1894,
+   "gutenberg": 35
+  }
+ ],
+ "subjects": [
+  "Pirates -- Fiction",
+  "Sea stories",
+  "Treasure Island (Imaginary place) -- Fiction",
+  "Treasure troves -- Fiction"
+ ],
+ "loc_class": [
+  "PR",
+  "PZ"
+ ],
+ "shelves": [
+  "Adventure",
+  "Best Books Ever Listings",
+  "British Literature",
+  "Children's Literature",
+  "Classics of Literature",
+  "Historical Fiction",
+  "Novels",
+  "Pirates, Buccaneers, Corsairs, etc."
+ ],
  "cast": [
   {
    "chapter": 3,

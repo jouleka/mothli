@@ -15,6 +15,30 @@
  "short": "The Metamorphoses of Ovid, Books I-VII",
  "chapters": 16,
  "cover": true,
+ "authors": [
+  {
+   "name": "Ovid",
+   "born": -43,
+   "died": 17,
+   "gutenberg": 2868
+  }
+ ],
+ "subjects": [
+  "Classical literature",
+  "Fables, Latin -- Translations into English",
+  "Latin poetry -- Translations into English",
+  "Metamorphosis -- Mythology -- Poetry",
+  "Mythology, Classical -- Poetry"
+ ],
+ "loc_class": [
+  "PA"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "Classics of Literature",
+  "Mythology, Legends & Folklore",
+  "Poetry"
+ ],
  "cast": [
   {
    "chapter": 2,

@@ -13,6 +13,28 @@
  "short": "The Murder on the Links",
  "chapters": 29,
  "cover": true,
+ "authors": [
+  {
+   "name": "Agatha Christie",
+   "born": 1890,
+   "died": 1976,
+   "gutenberg": 451
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "Poirot, Hercule (Fictitious character) -- Fiction",
+  "Private investigators -- England -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Detective Fiction",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

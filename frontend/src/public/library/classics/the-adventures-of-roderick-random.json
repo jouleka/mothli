@@ -15,6 +15,33 @@
  "short": "The Adventures of Roderick Random",
  "chapters": 71,
  "cover": true,
+ "authors": [
+  {
+   "name": "T. Smollett",
+   "born": 1721,
+   "died": 1771,
+   "gutenberg": 838
+  }
+ ],
+ "subjects": [
+  "England -- Fiction",
+  "Impressment -- Fiction",
+  "Picaresque literature",
+  "Rogues and vagabonds -- Fiction",
+  "Sailors -- Fiction",
+  "Scots -- England -- Fiction",
+  "Sea stories",
+  "Warships -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Historical Fiction",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

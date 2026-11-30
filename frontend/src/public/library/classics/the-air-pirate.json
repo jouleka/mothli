@@ -15,6 +15,29 @@
  "short": "The Air Pirate",
  "chapters": 21,
  "cover": true,
+ "authors": [
+  {
+   "name": "Guy Thorne",
+   "born": 1875,
+   "died": 1923,
+   "gutenberg": 38288
+  }
+ ],
+ "subjects": [
+  "Aeronautics -- Fiction",
+  "England -- Fiction",
+  "Pirates -- Fiction",
+  "Science fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

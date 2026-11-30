@@ -16,6 +16,30 @@
  "short": "South",
  "chapters": 23,
  "cover": true,
+ "authors": [
+  {
+   "name": "Ernest Henry Shackleton",
+   "born": 1874,
+   "died": 1922,
+   "gutenberg": 1734
+  }
+ ],
+ "subjects": [
+  "Antarctica -- Discovery and exploration -- British",
+  "Endurance (Ship)",
+  "Imperial Trans-Antarctic Expedition (1914-1917)",
+  "Shackleton, Ernest Henry, Sir, 1874-1922 -- Travel -- Antarctica"
+ ],
+ "loc_class": [
+  "G"
+ ],
+ "shelves": [
+  "Adventure",
+  "Biographies",
+  "History - Modern (1750+)",
+  "History - Other",
+  "Travel Writing"
+ ],
  "cast": [
   {
    "chapter": 1,

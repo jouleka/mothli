@@ -15,6 +15,31 @@
  "short": "Through the Looking-Glass",
  "chapters": 13,
  "cover": true,
+ "authors": [
+  {
+   "name": "Lewis Carroll",
+   "born": 1832,
+   "died": 1898,
+   "gutenberg": 7
+  }
+ ],
+ "subjects": [
+  "Alice (Fictitious character from Carroll) -- Juvenile fiction",
+  "Children's stories",
+  "Fantasy fiction",
+  "Imaginary places -- Juvenile fiction"
+ ],
+ "loc_class": [
+  "PR",
+  "PZ"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Children & Young Adult Reading",
+  "Children's Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

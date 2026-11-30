@@ -14,6 +14,29 @@
  "short": "Around the World in Eighty Days",
  "chapters": 37,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jules Verne",
+   "born": 1828,
+   "died": 1905,
+   "gutenberg": 60
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Voyages around the world -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Adventure",
+  "Best Books Ever Listings",
+  "Classics of Literature",
+  "French Literature",
+  "Movie Books",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

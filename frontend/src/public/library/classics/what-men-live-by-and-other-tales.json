@@ -13,6 +13,25 @@
  "short": "What Men Live By, and Other Tales",
  "chapters": 25,
  "cover": true,
+ "authors": [
+  {
+   "name": "Leo Tolstoy",
+   "born": 1828,
+   "died": 1910,
+   "gutenberg": 136
+  }
+ ],
+ "subjects": [
+  "Peasants -- Russia -- Fiction",
+  "Russia -- Fiction"
+ ],
+ "loc_class": [
+  "PG"
+ ],
+ "shelves": [
+  "Russian Literature",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 2,

@@ -15,6 +15,29 @@
  "short": "Catriona",
  "chapters": 32,
  "cover": true,
+ "authors": [
+  {
+   "name": "Robert Louis Stevenson",
+   "born": 1850,
+   "died": 1894,
+   "gutenberg": 35
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Scotland -- History -- 18th century -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Historical Fiction",
+  "Historical Novels",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 3,

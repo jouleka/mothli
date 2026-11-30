@@ -13,6 +13,28 @@
  "short": "Ann Veronica",
  "chapters": 123,
  "cover": true,
+ "authors": [
+  {
+   "name": "H. G. Wells",
+   "born": 1866,
+   "died": 1946,
+   "gutenberg": 30
+  }
+ ],
+ "subjects": [
+  "Feminism -- Fiction",
+  "Great Britain -- Social conditions -- Fiction",
+  "Love stories",
+  "Sex role -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 2,

@@ -13,6 +13,32 @@
  "short": "The Age of Innocence",
  "chapters": 37,
  "cover": true,
+ "authors": [
+  {
+   "name": "Edith Wharton",
+   "born": 1862,
+   "died": 1937,
+   "gutenberg": 104
+  }
+ ],
+ "subjects": [
+  "Domestic fiction",
+  "Love stories",
+  "Married people -- Fiction",
+  "New York (N.Y.) -- Fiction",
+  "Separated people -- Fiction",
+  "Triangles (Interpersonal relations) -- Fiction",
+  "Upper class -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Bestsellers, American, 1895-1923",
+  "Movie Books",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 4,

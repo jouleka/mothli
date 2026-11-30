@@ -15,6 +15,27 @@
  "short": "Fairy Tales of Hans Christian Andersen",
  "chapters": 197,
  "cover": true,
+ "authors": [
+  {
+   "name": "H. C. Andersen",
+   "born": 1805,
+   "died": 1875,
+   "gutenberg": 2298
+  }
+ ],
+ "subjects": [
+  "Children's stories, Danish -- Translations into English",
+  "Fairy tales",
+  "Fairy tales -- Denmark",
+  "Short stories"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "Children & Young Adult Reading",
+  "Mythology, Legends & Folklore"
+ ],
  "cast": [
   {
    "chapter": 4,

@@ -13,6 +13,25 @@
  "short": "One Woman",
  "chapters": 41,
  "cover": true,
+ "authors": [
+  {
+   "name": "Alfred Ollivant",
+   "born": 1874,
+   "died": 1927,
+   "gutenberg": 1027
+  }
+ ],
+ "subjects": [
+  "Sussex (England) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -13,6 +13,26 @@
  "short": "Dubliners",
  "chapters": 15,
  "cover": true,
+ "authors": [
+  {
+   "name": "James Joyce",
+   "born": 1882,
+   "died": 1941,
+   "gutenberg": 1039
+  }
+ ],
+ "subjects": [
+  "Dublin (Ireland) -- Fiction",
+  "Short stories"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Banned Books from Anne Haight's list",
+  "British Literature",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

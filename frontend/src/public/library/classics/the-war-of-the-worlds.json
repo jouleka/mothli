@@ -14,6 +14,34 @@
  "short": "The War of the Worlds",
  "chapters": 27,
  "cover": true,
+ "authors": [
+  {
+   "name": "H. G. Wells",
+   "born": 1866,
+   "died": 1946,
+   "gutenberg": 30
+  }
+ ],
+ "subjects": [
+  "Imaginary wars and battles -- Fiction",
+  "Life on other planets -- Fiction",
+  "Mars (Planet) -- Fiction",
+  "Martians -- Fiction",
+  "Science fiction",
+  "Space warfare -- Fiction",
+  "War stories"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Movie Books",
+  "Novels",
+  "Science Fiction",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

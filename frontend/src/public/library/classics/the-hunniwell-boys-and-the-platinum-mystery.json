@@ -15,6 +15,28 @@
  "short": "The Hunniwell Boys and the Platinum Mystery",
  "chapters": 12,
  "cover": true,
+ "authors": [
+  {
+   "name": "L. P. Wyman",
+   "born": 1873,
+   "died": 1950,
+   "gutenberg": 42061
+  }
+ ],
+ "subjects": [
+  "Aeronautics -- Juvenile fiction",
+  "Brothers -- Juvenile fiction",
+  "Mystery fiction"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "Adventure",
+  "American Literature",
+  "Children & Young Adult Reading",
+  "Crime, Thrillers and Mystery"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -16,6 +16,37 @@
  "short": "Dracula",
  "chapters": 28,
  "cover": true,
+ "authors": [
+  {
+   "name": "Bram Stoker",
+   "born": 1847,
+   "died": 1912,
+   "gutenberg": 190
+  }
+ ],
+ "subjects": [
+  "Dracula, Count (Fictitious character) -- Fiction",
+  "Epistolary fiction",
+  "Gothic fiction",
+  "Horror tales",
+  "Transylvania (Romania) -- Fiction",
+  "Vampires -- Fiction",
+  "Whitby (England) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Crime, Thrillers and Mystery",
+  "Gothic Fiction",
+  "Horror",
+  "Movie Books",
+  "Mystery Fiction",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 2,

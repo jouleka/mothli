@@ -14,6 +14,32 @@
  "short": "The Last of the Mohicans",
  "chapters": 33,
  "cover": true,
+ "authors": [
+  {
+   "name": "James Fenimore Cooper",
+   "born": 1789,
+   "died": 1851,
+   "gutenberg": 483
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Bumppo, Natty (Fictitious character) -- Fiction",
+  "Frontier and pioneer life -- Fiction",
+  "Historical fiction",
+  "Mohegan Indians -- Fiction",
+  "United States -- History -- French and Indian War, 1754-1763 -- Fiction",
+  "War stories"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Adventure",
+  "American Literature",
+  "Historical Fiction",
+  "Historical Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -14,6 +14,30 @@
  "short": "Roughing It",
  "chapters": 82,
  "cover": true,
+ "authors": [
+  {
+   "name": "Mark Twain",
+   "born": 1835,
+   "died": 1910,
+   "gutenberg": 53
+  }
+ ],
+ "subjects": [
+  "Authors, American -- Homes and haunts -- West (U.S.)",
+  "Hawaii -- Description and travel",
+  "Twain, Mark, 1835-1910 -- Travel -- West (U.S.)",
+  "West (U.S.) -- Description and travel",
+  "West (U.S.) -- Intellectual life -- 19th century"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Humour",
+  "Travel",
+  "Travel Writing"
+ ],
  "cast": [
   {
    "chapter": 2,

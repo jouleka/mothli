@@ -14,6 +14,31 @@
  "short": "The Man in the Brown Suit",
  "chapters": 37,
  "cover": true,
+ "authors": [
+  {
+   "name": "Agatha Christie",
+   "born": 1890,
+   "died": 1976,
+   "gutenberg": 451
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "London (England) -- Fiction",
+  "Murder -- Investigation -- Fiction",
+  "South Africa -- Fiction",
+  "Women adventurers -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Detective Fiction",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

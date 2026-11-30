@@ -13,6 +13,26 @@
  "short": "Kate Plus 10",
  "chapters": 21,
  "cover": true,
+ "authors": [
+  {
+   "name": "Edgar Wallace",
+   "born": 1875,
+   "died": 1932,
+   "gutenberg": 999
+  }
+ ],
+ "subjects": [
+  "Crime -- England -- Fiction",
+  "Detective and mystery stories"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -14,6 +14,36 @@
  "short": "The Scarlet Letter",
  "chapters": 29,
  "cover": true,
+ "authors": [
+  {
+   "name": "Nathaniel Hawthorne",
+   "born": 1804,
+   "died": 1864,
+   "gutenberg": 28
+  }
+ ],
+ "subjects": [
+  "Adultery -- Fiction",
+  "Boston (Mass.) -- History -- Colonial period, ca. 1600-1775 -- Fiction",
+  "Clergy -- Fiction",
+  "Historical fiction",
+  "Illegitimate children -- Fiction",
+  "Married women -- Fiction",
+  "Psychological fiction",
+  "Puritans -- Fiction",
+  "Revenge -- Fiction",
+  "Triangles (Interpersonal relations) -- Fiction",
+  "Women immigrants -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Banned Books from Anne Haight's list",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 4,

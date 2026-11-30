@@ -16,6 +16,30 @@
  "short": "She Who Sleeps",
  "chapters": 34,
  "cover": true,
+ "authors": [
+  {
+   "name": "Sax Rohmer",
+   "born": 1883,
+   "died": 1959,
+   "gutenberg": 110
+  }
+ ],
+ "subjects": [
+  "Egyptologists -- Fiction",
+  "Excavations (Archaeology) -- Egypt -- Fiction",
+  "Love stories",
+  "New York (N.Y.) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 2,

@@ -15,6 +15,35 @@
  "short": "The Woman in White",
  "chapters": 61,
  "cover": true,
+ "authors": [
+  {
+   "name": "Wilkie Collins",
+   "born": 1824,
+   "died": 1889,
+   "gutenberg": 98
+  }
+ ],
+ "subjects": [
+  "Art teachers -- Fiction",
+  "Country homes -- Fiction",
+  "Deception -- Fiction",
+  "England -- Fiction",
+  "Gothic fiction",
+  "Inheritance and succession -- Fiction",
+  "Love stories",
+  "Nobility -- Fiction",
+  "Psychiatric hospital patients -- Fiction",
+  "Psychological fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Mystery Fiction",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

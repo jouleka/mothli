@@ -13,6 +13,29 @@
  "short": "The Murder of Roger Ackroyd",
  "chapters": 29,
  "cover": true,
+ "authors": [
+  {
+   "name": "Agatha Christie",
+   "born": 1890,
+   "died": 1976,
+   "gutenberg": 451
+  }
+ ],
+ "subjects": [
+  "Belgians -- England -- Fiction",
+  "Detective and mystery stories",
+  "Murder -- Investigation -- Fiction",
+  "Poirot, Hercule (Fictitious character) -- Fiction",
+  "Private investigators -- England -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 3,

@@ -13,6 +13,30 @@
  "short": "The Two Magics",
  "chapters": 32,
  "cover": true,
+ "authors": [
+  {
+   "name": "Henry James",
+   "born": 1843,
+   "died": 1916,
+   "gutenberg": 113
+  }
+ ],
+ "subjects": [
+  "Children -- Fiction",
+  "Country homes -- Fiction",
+  "Courtship -- Fiction",
+  "England -- Fiction",
+  "Governesses -- Fiction",
+  "Mortgages -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

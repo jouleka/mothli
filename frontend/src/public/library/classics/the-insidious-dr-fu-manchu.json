@@ -13,6 +13,28 @@
  "short": "The Insidious Dr. Fu Manchu",
  "chapters": 30,
  "cover": true,
+ "authors": [
+  {
+   "name": "Sax Rohmer",
+   "born": 1883,
+   "died": 1959,
+   "gutenberg": 110
+  }
+ ],
+ "subjects": [
+  "Criminals -- Fiction",
+  "Detective and mystery stories",
+  "Fu Manchu, Doctor (Fictitious character) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime Fiction",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

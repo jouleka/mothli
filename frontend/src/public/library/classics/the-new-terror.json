@@ -13,6 +13,29 @@
  "short": "The New Terror",
  "chapters": 20,
  "cover": true,
+ "authors": [
+  {
+   "name": "Gaston Leroux",
+   "born": 1868,
+   "died": 1927,
+   "gutenberg": 112
+  }
+ ],
+ "subjects": [
+  "French fiction -- Translations into English",
+  "Newlyweds -- Fiction",
+  "Psychic ability -- Fiction",
+  "Short stories, French -- Translations into English",
+  "Suspense fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Crime, Thrillers and Mystery",
+  "French Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

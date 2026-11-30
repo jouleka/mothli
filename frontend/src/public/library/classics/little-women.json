@@ -14,6 +14,35 @@
  "short": "Little Women",
  "chapters": 47,
  "cover": true,
+ "authors": [
+  {
+   "name": "Louisa May Alcott",
+   "born": 1832,
+   "died": 1888,
+   "gutenberg": 102
+  }
+ ],
+ "subjects": [
+  "Autobiographical fiction",
+  "Bildungsromans",
+  "Domestic fiction",
+  "Family life -- New England -- Fiction",
+  "March family (Fictitious characters) -- Fiction",
+  "Mothers and daughters -- Fiction",
+  "New England -- Fiction",
+  "Sisters -- Fiction",
+  "Young women -- Fiction"
+ ],
+ "loc_class": [
+  "PS",
+  "PZ"
+ ],
+ "shelves": [
+  "American Literature",
+  "Children & Young Adult Reading",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

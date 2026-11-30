@@ -14,6 +14,26 @@
  "short": "The World Below",
  "chapters": 38,
  "cover": true,
+ "authors": [
+  {
+   "name": "S. Fowler Wright",
+   "born": 1874,
+   "died": 1965,
+   "gutenberg": 58411
+  }
+ ],
+ "subjects": [
+  "Science fiction, English"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 17,

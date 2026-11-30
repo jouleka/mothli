@@ -13,6 +13,19 @@
  "short": "Russian Fairy Tales",
  "chapters": 57,
  "cover": true,
+ "authors": [],
+ "subjects": [
+  "Folklore -- Russia"
+ ],
+ "loc_class": [
+  "GR"
+ ],
+ "shelves": [
+  "Children's Myths, Fairy Tales, etc.",
+  "Folklore",
+  "Mythology, Legends & Folklore",
+  "Russian Literature"
+ ],
  "cast": [
   {
    "chapter": 1,

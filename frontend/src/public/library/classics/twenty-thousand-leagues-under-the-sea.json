@@ -15,6 +15,31 @@
  "short": "Twenty Thousand Leagues Under the Sea",
  "chapters": 46,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jules Verne",
+   "born": 1828,
+   "died": 1905,
+   "gutenberg": 60
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Science fiction",
+  "Sea stories",
+  "Submarines (Ships) -- Fiction",
+  "Underwater exploration -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Adventure",
+  "Classics of Literature",
+  "French Literature",
+  "Science Fiction",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

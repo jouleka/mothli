@@ -13,6 +13,27 @@
  "short": "Arsène Lupin Intervenes",
  "chapters": 11,
  "cover": true,
+ "authors": [
+  {
+   "name": "Maurice Leblanc",
+   "born": 1864,
+   "died": 1941,
+   "gutenberg": 1358
+  }
+ ],
+ "subjects": [
+  "Burglars -- Fiction",
+  "Lupin, Arsène (Fictitious character) -- Fiction",
+  "Mystery and detective stories",
+  "Short stories, French -- Translations into English"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

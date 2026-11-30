@@ -13,6 +13,26 @@
  "short": "Limanora",
  "chapters": 45,
  "cover": true,
+ "authors": [
+  {
+   "name": "Godfrey Sweven",
+   "born": 1845,
+   "died": 1935,
+   "gutenberg": 54138
+  }
+ ],
+ "subjects": [
+  "Islands of the Pacific -- Fiction",
+  "Science fiction",
+  "Utopias -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 8,

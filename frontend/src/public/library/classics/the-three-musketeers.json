@@ -15,6 +15,38 @@
  "short": "The Three Musketeers",
  "chapters": 68,
  "cover": true,
+ "authors": [
+  {
+   "name": "Alexandre Dumas",
+   "born": 1802,
+   "died": 1870,
+   "gutenberg": 492
+  },
+  {
+   "name": "Auguste Maquet",
+   "born": 1813,
+   "died": 1888,
+   "gutenberg": 3930
+  }
+ ],
+ "subjects": [
+  "Adventure and adventurers -- Fiction",
+  "France -- History -- Louis XIII, 1610-1643 -- Fiction",
+  "Historical fiction",
+  "Swordsmen -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Adventure",
+  "Best Books Ever Listings",
+  "Classics of Literature",
+  "French Literature",
+  "Historical Fiction",
+  "Movie Books",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

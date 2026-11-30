@@ -13,6 +13,27 @@
  "short": "I Am a Woman",
  "chapters": 20,
  "cover": true,
+ "authors": [
+  {
+   "name": "Ann Bannon",
+   "born": 1932,
+   "died": null,
+   "gutenberg": 58323
+  }
+ ],
+ "subjects": [
+  "Lesbians -- Fiction",
+  "Love stories",
+  "New York (N.Y.) -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 3,

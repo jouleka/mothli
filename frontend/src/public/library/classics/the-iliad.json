@@ -15,6 +15,29 @@
  "short": "The Iliad",
  "chapters": 29,
  "cover": true,
+ "authors": [
+  {
+   "name": "Homer",
+   "born": -750,
+   "died": -650,
+   "gutenberg": 705
+  }
+ ],
+ "subjects": [
+  "Achilles (Mythological character) -- Poetry",
+  "Classical literature",
+  "Epic poetry, Greek -- Translations into English",
+  "Trojan War -- Poetry"
+ ],
+ "loc_class": [
+  "PA"
+ ],
+ "shelves": [
+  "Classical Antiquity",
+  "Classics of Literature",
+  "Mythology, Legends & Folklore",
+  "Poetry"
+ ],
  "cast": [
   {
    "chapter": 1,

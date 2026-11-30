@@ -14,6 +14,28 @@
  "short": "The Castle of Otranto",
  "chapters": 6,
  "cover": true,
+ "authors": [
+  {
+   "name": "Horace Walpole",
+   "born": 1717,
+   "died": 1797,
+   "gutenberg": 358
+  }
+ ],
+ "subjects": [
+  "Gothic fiction",
+  "Horror tales",
+  "Inheritance and succession -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Gothic Fiction",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

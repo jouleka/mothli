@@ -14,6 +14,32 @@
  "short": "The Island of Doctor Moreau",
  "chapters": 22,
  "cover": true,
+ "authors": [
+  {
+   "name": "H. G. Wells",
+   "born": 1866,
+   "died": 1946,
+   "gutenberg": 30
+  }
+ ],
+ "subjects": [
+  "Animal experimentation -- Fiction",
+  "Islands -- Fiction",
+  "Science -- Ethics -- Fiction",
+  "Science fiction",
+  "Shipwreck survival -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Movie Books",
+  "Novels",
+  "Science Fiction",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

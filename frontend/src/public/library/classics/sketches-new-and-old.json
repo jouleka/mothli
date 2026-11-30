@@ -14,6 +14,26 @@
  "short": "Sketches New and Old",
  "chapters": 97,
  "cover": true,
+ "authors": [
+  {
+   "name": "Mark Twain",
+   "born": 1835,
+   "died": 1910,
+   "gutenberg": 53
+  }
+ ],
+ "subjects": [
+  "Humorous stories, American",
+  "United States -- Social life and customs -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Humour",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 6,

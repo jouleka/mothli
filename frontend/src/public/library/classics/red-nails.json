@@ -14,6 +14,26 @@
  "short": "Red Nails",
  "chapters": 7,
  "cover": true,
+ "authors": [
+  {
+   "name": "Robert E. Howard",
+   "born": 1906,
+   "died": 1936,
+   "gutenberg": 36031
+  }
+ ],
+ "subjects": [
+  "Conan (Fictitious character) -- Fiction",
+  "Fantasy fiction, American"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Adventure",
+  "Science Fiction",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

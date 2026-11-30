@@ -13,6 +13,29 @@
  "short": "Whose Body? A Lord Peter Wimsey Novel",
  "chapters": 17,
  "cover": true,
+ "authors": [
+  {
+   "name": "Dorothy L. Sayers",
+   "born": 1893,
+   "died": 1957,
+   "gutenberg": 45867
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "Murder -- Investigation -- Fiction",
+  "Private investigators -- England -- Fiction",
+  "Wimsey, Peter, Lord (Fictitious character), 1890- -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Detective Fiction",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

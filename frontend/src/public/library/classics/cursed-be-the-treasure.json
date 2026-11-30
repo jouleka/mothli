@@ -15,6 +15,30 @@
  "short": "Cursed Be the Treasure",
  "chapters": 32,
  "cover": true,
+ "authors": [
+  {
+   "name": "H. B. Drake",
+   "born": 1894,
+   "died": 1963,
+   "gutenberg": 58145
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "England -- Fiction",
+  "Love stories",
+  "Mystery fiction",
+  "Treasure troves -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 3,

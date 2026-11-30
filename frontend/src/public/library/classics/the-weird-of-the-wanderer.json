@@ -13,6 +13,28 @@
  "short": "The Weird of the Wanderer",
  "chapters": 41,
  "cover": true,
+ "authors": [
+  {
+   "name": "Frederick Rolfe",
+   "born": 1860,
+   "died": 1913,
+   "gutenberg": 54232
+  },
+  {
+   "name": "C. H. C. Pirie-Gordon",
+   "born": 1883,
+   "died": 1969,
+   "gutenberg": 59202
+  }
+ ],
+ "subjects": [
+  "Fantasy fiction",
+  "Time travel -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 3,

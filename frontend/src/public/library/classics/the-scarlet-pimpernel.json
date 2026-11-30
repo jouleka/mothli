@@ -15,6 +15,32 @@
  "short": "The Scarlet Pimpernel",
  "chapters": 31,
  "cover": true,
+ "authors": [
+  {
+   "name": "Emmuska Orczy Orczy",
+   "born": 1865,
+   "died": 1947,
+   "gutenberg": 45
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Blakeney, Percy, Sir (Fictitious character) -- Fiction",
+  "British -- France -- Fiction",
+  "France -- History -- Revolution, 1789-1799 -- Fiction",
+  "Historical fiction",
+  "Nobility -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "Best Books Ever Listings",
+  "British Literature",
+  "Historical Novels",
+  "Movie Books"
+ ],
  "cast": [
   {
    "chapter": 1,

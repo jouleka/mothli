@@ -15,6 +15,27 @@
  "short": "The Countess of Pembroke's Arcadia",
  "chapters": 25,
  "cover": true,
+ "authors": [
+  {
+   "name": "Philip Sidney",
+   "born": 1554,
+   "died": 1586,
+   "gutenberg": 764
+  }
+ ],
+ "subjects": [
+  "Pastoral literature, English"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Classics of Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -15,6 +15,36 @@
  "short": "A Connecticut Yankee in King Arthur's Court",
  "chapters": 46,
  "cover": true,
+ "authors": [
+  {
+   "name": "Mark Twain",
+   "born": 1835,
+   "died": 1910,
+   "gutenberg": 53
+  }
+ ],
+ "subjects": [
+  "Americans -- Great Britain -- Fiction",
+  "Arthurian romances -- Adaptations",
+  "Britons -- Fiction",
+  "Fantasy fiction",
+  "Kings and rulers -- Fiction",
+  "Knights and knighthood -- Fiction",
+  "Satire",
+  "Time travel -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Arthurian Legends",
+  "Classics of Literature",
+  "Humour",
+  "Novels",
+  "Precursors of Science Fiction",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

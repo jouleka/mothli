@@ -13,6 +13,31 @@
  "short": "The Iron Heel",
  "chapters": 27,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jack London",
+   "born": 1876,
+   "died": 1916,
+   "gutenberg": 120
+  }
+ ],
+ "subjects": [
+  "Dystopias -- Fiction",
+  "Oligarchy -- Fiction",
+  "Political fiction",
+  "Revolutionaries -- Fiction",
+  "Revolutions -- Fiction",
+  "Science fiction",
+  "Socialism -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 3,

@@ -13,6 +13,24 @@
  "short": "The Red Seal",
  "chapters": 21,
  "cover": true,
+ "authors": [
+  {
+   "name": "Natalie Sumner Lincoln",
+   "born": 1881,
+   "died": 1935,
+   "gutenberg": 711
+  }
+ ],
+ "subjects": [
+  "Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

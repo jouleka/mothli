@@ -14,6 +14,34 @@
  "short": "The Picture of Dorian Gray",
  "chapters": 21,
  "cover": true,
+ "authors": [
+  {
+   "name": "Oscar Wilde",
+   "born": 1854,
+   "died": 1900,
+   "gutenberg": 111
+  }
+ ],
+ "subjects": [
+  "Appearance (Philosophy) -- Fiction",
+  "Conduct of life -- Fiction",
+  "Didactic fiction",
+  "Great Britain -- History -- Victoria, 1837-1901 -- Fiction",
+  "London (England) -- History -- 1800-1950 -- Fiction",
+  "Paranormal fiction",
+  "Portraits -- Fiction",
+  "Supernatural -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Gothic Fiction",
+  "Movie Books",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

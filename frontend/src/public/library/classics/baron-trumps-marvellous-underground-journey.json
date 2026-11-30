@@ -15,6 +15,37 @@
  "short": "Baron Trump's Marvellous Underground Journey",
  "chapters": 35,
  "cover": true,
+ "authors": [
+  {
+   "name": "Ingersoll Lockwood",
+   "born": 1841,
+   "died": 1918,
+   "gutenberg": 9462
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Conduct of life -- Juvenile fiction",
+  "Courtship -- Juvenile fiction",
+  "Dogs -- Juvenile fiction",
+  "Fantasy fiction",
+  "Kings and rulers -- Juvenile fiction",
+  "Queens -- Juvenile fiction",
+  "Voyages and travels -- Juvenile fiction",
+  "Voyages, Imaginary -- Juvenile fiction",
+  "Wit and humor, Juvenile",
+  "Youth -- Conduct of life -- Juvenile fiction",
+  "Youth and death -- Juvenile fiction"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "Adventure",
+  "Children & Young Adult Reading",
+  "Novels",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

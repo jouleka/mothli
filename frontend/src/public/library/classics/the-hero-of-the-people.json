@@ -14,6 +14,27 @@
  "short": "The Hero of the People",
  "chapters": 29,
  "cover": true,
+ "authors": [
+  {
+   "name": "Alexandre Dumas",
+   "born": 1802,
+   "died": 1870,
+   "gutenberg": 492
+  }
+ ],
+ "subjects": [
+  "France -- History -- Revolution, 1789-1799 -- Fiction",
+  "Historical fiction",
+  "Marie Antoinette, Queen, consort of Louis XVI, King of France, 1755-1793 -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "French Literature",
+  "Historical Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

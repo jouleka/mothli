@@ -13,6 +13,23 @@
  "short": "Kate Mulhall",
  "chapters": 8,
  "cover": true,
+ "authors": [
+  {
+   "name": "Ezra Meeker",
+   "born": 1830,
+   "died": 1928,
+   "gutenberg": 33975
+  }
+ ],
+ "subjects": [
+  "Oregon National Historic Trail -- Fiction",
+  "Western stories",
+  "Women pioneers -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 1,

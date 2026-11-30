@@ -13,6 +13,29 @@
  "short": "The Black Abbot",
  "chapters": 66,
  "cover": true,
+ "authors": [
+  {
+   "name": "Edgar Wallace",
+   "born": 1875,
+   "died": 1932,
+   "gutenberg": 999
+  }
+ ],
+ "subjects": [
+  "Abbeys -- Fiction",
+  "Detective and mystery stories",
+  "Sussex (England) -- Fiction",
+  "Thrillers (Fiction)",
+  "Treasure troves -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

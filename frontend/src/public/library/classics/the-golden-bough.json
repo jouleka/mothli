@@ -13,6 +13,31 @@
  "short": "The Golden Bough",
  "chapters": 205,
  "cover": true,
+ "authors": [
+  {
+   "name": "James George Frazer",
+   "born": 1854,
+   "died": 1941,
+   "gutenberg": 1241
+  }
+ ],
+ "subjects": [
+  "Magic",
+  "Mythology",
+  "Religion",
+  "Superstition"
+ ],
+ "loc_class": [
+  "BL"
+ ],
+ "shelves": [
+  "Anthropology",
+  "Archaeology & Anthropology",
+  "Mythology",
+  "Mythology, Legends & Folklore",
+  "Paganism",
+  "Religion/Spirituality"
+ ],
  "cast": [
   {
    "chapter": 34,

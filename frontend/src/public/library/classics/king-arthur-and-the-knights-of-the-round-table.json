@@ -16,6 +16,28 @@
  "short": "King Arthur and the Knights of the Round Table",
  "chapters": 15,
  "cover": true,
+ "authors": [
+  {
+   "name": "Thomas Malory",
+   "born": null,
+   "died": 1471,
+   "gutenberg": 573
+  }
+ ],
+ "subjects": [
+  "Arthurian romances"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "Arthurian Legends",
+  "British Literature",
+  "Classics of Literature",
+  "Mythology, Legends & Folklore",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

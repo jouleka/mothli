@@ -14,7 +14,9 @@ into chapters by Mothli's own splitter (``chapter_texts``), and the who's who by
 book's own text (``app.book_cast``: no model, nothing from after the chapter it is listed under;
 chapters named by the book's own headings). A book is kept when at least ``MIN_PEOPLE`` people are found over at least two chapters. Its cover
 is written as a small WebP to ``frontend/public/book-covers/<number>.webp`` (Project Gutenberg's
-cover, the same one the free library shows).
+cover, the same one the free library shows). Its catalogue record (``pg<number>.rdf``, also cached)
+adds what the author and collection pages are built from: each author with their birth and death
+years, and the book's subject headings and Project Gutenberg bookshelves.
 
 Writes one JSON file a book to ``frontend/src/public/library/classics/`` and removes the files of books
 no longer kept (only on a run without ``--limit``). Run by hand when the catalogue or the cast rules
@@ -29,6 +31,7 @@ import re
 import sys
 import time
 import unicodedata
+import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime
 from pathlib import Path
@@ -40,6 +43,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from app.book_cast import cast_by_chapter  # noqa: E402
 from app.classics import GENRES, _rows, title_key  # noqa: E402
 from app.ingest.extraction.chapter_text import chapter_texts  # noqa: E402
+from scripts.build_classics_catalog import NS, squash, year_of  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 REVIEWED = ROOT / "backend" / "app" / "classics_reviewed.tsv"
@@ -47,6 +51,7 @@ OUT = ROOT / "frontend" / "src" / "public" / "library" / "classics"
 COVERS = ROOT / "frontend" / "public" / "book-covers"
 EPUB_URL = "https://gutenberg.pglaf.org/cache/epub/{pg}/pg{pg}.epub"
 COVER_URL = "https://gutenberg.pglaf.org/cache/epub/{pg}/pg{pg}.cover.medium.jpg"
+RECORD_URL = "https://gutenberg.pglaf.org/cache/epub/{pg}/pg{pg}.rdf"
 USER_AGENT = "Mothli book pages (one-off catalogue build)"
 MAX_EPUB_BYTES = 40 * 1024 * 1024
 MIN_PEOPLE = 5
@@ -166,6 +171,76 @@ def fetch(client: httpx.Client | None, cache: Path, pg: int) -> tuple[bytes | No
     return found[0], found[1]
 
 
+# What Project Gutenberg's catalogue writes after a name that is not part of the name a reader
+# knows: a rank ("Tolstoy, Leo, graf"), a form of address ("Mrs."), or when they were active.
+# Suffixes that tell people apart ("fils", "Jr.") are kept.
+NAME_TITLES = frozenset("graf count countess baron baroness sir lady lord viscount marquis earl mrs. mr. miss".split())
+NOT_NAME = re.compile(r"(?i)^(active|fl\.|approximately|ca\.|\d)")
+# Not a person: a book with no named author has no author page.
+NO_AUTHOR = frozenset({"anonymous", "unknown", "various"})
+# Library of Congress class letters, kept beside the subjects: PR English, PS American, PG Slavic...
+LOC_CLASS = re.compile(r"[A-Z]{1,2}")
+
+
+def fetch_record(client: httpx.Client | None, cache: Path, pg: int) -> bytes | None:
+    """The book's catalogue record (Project Gutenberg's RDF), from the cache or the mirror."""
+    path = cache / f"pg{pg}.rdf"
+    missing = cache / f"pg{pg}.rdf.missing"
+    if path.exists():
+        return path.read_bytes()
+    if missing.exists() or client is None:
+        return None
+    try:
+        blob = _get(client, RECORD_URL.format(pg=pg), 4_000_000)
+    except Missing:
+        missing.touch()
+        return None
+    if blob is not None:
+        path.write_bytes(blob)
+    return blob
+
+
+def author_name(raw: str) -> str:
+    """"Tolstoy, Leo, graf" -> "Leo Tolstoy"; "Dumas, Alexandre, fils" -> "Alexandre Dumas, fils";
+    "Chrétien, de Troyes, active 12th century" -> "Chrétien de Troyes"."""
+    parts = [part.strip() for part in squash(re.sub(r"\([^)]*\)", "", raw or "")).split(",")]
+    parts = [part for part in parts if part and part.lower() not in NAME_TITLES and not NOT_NAME.match(part)]
+    if len(parts) <= 1:
+        return parts[0] if parts else ""
+    last, rest, *suffix = parts
+    # A name that goes on with a particle ("de Troyes") is said in the catalogue's order.
+    full = f"{last} {rest}" if rest[:1].islower() else f"{rest} {last}"
+    return ", ".join([full, *suffix])
+
+
+def record_facts(blob: bytes | None) -> dict:
+    """From the catalogue record: the authors (not translators or editors) with their years and
+    Project Gutenberg's number for them, the subject headings, the class letters and the bookshelves.
+    Nothing when there is no record, so a page never claims what the catalogue doesn't say."""
+    if not blob:
+        return {}
+    try:
+        ebook = ET.fromstring(blob).find("pgterms:ebook", NS)
+    except ET.ParseError:
+        return {}
+    if ebook is None:
+        return {}
+    authors = []
+    for agent in ebook.findall("dcterms:creator/pgterms:agent", NS):
+        name = author_name(agent.findtext("pgterms:name", "", NS))
+        number = re.search(r"agents/(\d+)$", agent.get(f"{{{NS['rdf']}}}about", ""))
+        if name and name.lower() not in NO_AUTHOR and all(author["name"] != name for author in authors):
+            authors.append({"name": name, "born": year_of(agent.findtext("pgterms:birthdate", "", NS)),
+                            "died": year_of(agent.findtext("pgterms:deathdate", "", NS)),
+                            "gutenberg": int(number.group(1)) if number else None})
+    headings = [squash(node.text or "") for node in ebook.findall("dcterms:subject//rdf:value", NS)]
+    shelves = [squash(node.text or "").removeprefix("Category: ") for node in ebook.findall("pgterms:bookshelf//rdf:value", NS)]
+    return {"authors": authors,
+            "subjects": sorted({heading for heading in headings if heading and not LOC_CLASS.fullmatch(heading)}),
+            "loc_class": sorted({heading for heading in headings if LOC_CLASS.fullmatch(heading)}),
+            "shelves": sorted({shelf for shelf in shelves if shelf})}
+
+
 def write_cover(pg: int, blob: bytes | None) -> bool:
     target = COVERS / f"{pg}.webp"
     if target.exists():
@@ -202,7 +277,7 @@ def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
         print(f"  {book['pg']}: {people} people over {len(cast)} chapters, left out", flush=True)
         return None
     return {**book, "title": display_title(book["title"]), "short": display_title(short_title(book["title"])), "chapters": len(chapters),
-            "cover": write_cover(book["pg"], cover), "cast": cast}
+            "cover": write_cover(book["pg"], cover), **record_facts(fetch_record(client, cache, book["pg"])), "cast": cast}
 
 
 def main() -> None:

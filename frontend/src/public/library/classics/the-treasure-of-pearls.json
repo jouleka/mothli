@@ -16,6 +16,26 @@
  "short": "The Treasure of Pearls",
  "chapters": 28,
  "cover": true,
+ "authors": [
+  {
+   "name": "Gustave Aimard",
+   "born": 1818,
+   "died": 1883,
+   "gutenberg": 5146
+  }
+ ],
+ "subjects": [
+  "California -- Fiction",
+  "Western stories"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Adventure",
+  "Historical Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

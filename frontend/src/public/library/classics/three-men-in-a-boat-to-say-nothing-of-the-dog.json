@@ -14,6 +14,32 @@
  "short": "Three Men in a Boat (to Say Nothing of the Dog)",
  "chapters": 20,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jerome K. Jerome",
+   "born": 1859,
+   "died": 1927,
+   "gutenberg": 173
+  }
+ ],
+ "subjects": [
+  "Boats and boating -- England -- Thames River -- Fiction",
+  "Dogs -- Fiction",
+  "Humorous stories, English",
+  "Male friendship -- Fiction",
+  "Thames River (England) -- Fiction",
+  "Young men -- Travel -- England -- Thames River -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Humor",
+  "Humour",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

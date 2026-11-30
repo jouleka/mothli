@@ -13,6 +13,14 @@
  "short": "Fawn in the Wood",
  "chapters": 2,
  "cover": true,
+ "authors": [],
+ "subjects": [
+  "Fairy tales"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 1,

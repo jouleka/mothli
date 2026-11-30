@@ -14,6 +14,27 @@
  "short": "The Passionate Elopement",
  "chapters": 40,
  "cover": true,
+ "authors": [
+  {
+   "name": "Compton MacKenzie",
+   "born": 1883,
+   "died": 1972,
+   "gutenberg": 5658
+  }
+ ],
+ "subjects": [
+  "England -- Social life and customs -- 18th century -- Fiction",
+  "Health resorts -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Humour",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

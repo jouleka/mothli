@@ -15,6 +15,28 @@
  "short": "Japanese Fairy Tales",
  "chapters": 23,
  "cover": true,
+ "authors": [
+  {
+   "name": "Yei Theodora Ozaki",
+   "born": null,
+   "died": null,
+   "gutenberg": 1360
+  }
+ ],
+ "subjects": [
+  "Fairy tales",
+  "Fairy tales -- Japan",
+  "Folklore -- Japan"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "Children's Myths, Fairy Tales, etc.",
+  "Folklore",
+  "Mythology, Legends & Folklore",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 2,

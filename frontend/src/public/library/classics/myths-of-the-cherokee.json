@@ -14,6 +14,28 @@
  "short": "Myths of the Cherokee",
  "chapters": 167,
  "cover": true,
+ "authors": [
+  {
+   "name": "James Mooney",
+   "born": 1861,
+   "died": 1921,
+   "gutenberg": 26733
+  }
+ ],
+ "subjects": [
+  "Cherokee Indians -- Folklore",
+  "Cherokee Indians -- History",
+  "Cherokee mythology",
+  "E011",
+  "Legends -- Southern States",
+  "Tales -- Southern States"
+ ],
+ "loc_class": [],
+ "shelves": [
+  "Archaeology & Anthropology",
+  "History - American",
+  "Mythology, Legends & Folklore"
+ ],
  "cast": [
   {
    "chapter": 2,

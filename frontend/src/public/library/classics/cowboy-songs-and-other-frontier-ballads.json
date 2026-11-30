@@ -14,6 +14,22 @@
  "short": "Cowboy Songs, and Other Frontier Ballads",
  "chapters": 18,
  "cover": true,
+ "authors": [],
+ "subjects": [
+  "Ballads, English -- West (U.S.)",
+  "Cowboys -- Songs and music",
+  "Folk songs, English -- West (U.S.)"
+ ],
+ "loc_class": [
+  "M",
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Music",
+  "Mythology, Legends & Folklore",
+  "Poetry"
+ ],
  "cast": [
   {
    "chapter": 1,

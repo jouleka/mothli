@@ -13,6 +13,29 @@
  "short": "A Study in Scarlet",
  "chapters": 15,
  "cover": true,
+ "authors": [
+  {
+   "name": "Arthur Conan Doyle",
+   "born": 1859,
+   "died": 1930,
+   "gutenberg": 69
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "England -- Fiction",
+  "Holmes, Sherlock (Fictitious character) -- Fiction",
+  "Private investigators -- England -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Detective Fiction",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

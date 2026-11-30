@@ -14,6 +14,28 @@
  "short": "The Blue Scarab",
  "chapters": 7,
  "cover": true,
+ "authors": [
+  {
+   "name": "R. Austin Freeman",
+   "born": 1862,
+   "died": 1943,
+   "gutenberg": 3551
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories, English",
+  "London (England) -- Fiction",
+  "Physicians -- Fiction",
+  "Thorndyke, Doctor (Fictitious character) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

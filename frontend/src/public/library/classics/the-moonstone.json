@@ -13,6 +13,32 @@
  "short": "The Moonstone",
  "chapters": 63,
  "cover": true,
+ "authors": [
+  {
+   "name": "Wilkie Collins",
+   "born": 1824,
+   "died": 1889,
+   "gutenberg": 98
+  }
+ ],
+ "subjects": [
+  "Country homes -- Fiction",
+  "East Indians -- England -- Fiction",
+  "England -- Fiction",
+  "Jewelry theft -- Fiction",
+  "Mystery fiction",
+  "Police -- England -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Detective Fiction",
+  "Mystery Fiction",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

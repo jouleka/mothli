@@ -13,6 +13,25 @@
  "short": "The Woman of Andros",
  "chapters": 5,
  "cover": true,
+ "authors": [
+  {
+   "name": "Thornton Wilder",
+   "born": 1897,
+   "died": 1975,
+   "gutenberg": 54602
+  }
+ ],
+ "subjects": [
+  "Courtesans -- Fiction",
+  "Greece -- Social life and customs -- Fiction",
+  "Historical fiction",
+  "Man-woman relationships -- Fiction",
+  "Shepherds -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 4,

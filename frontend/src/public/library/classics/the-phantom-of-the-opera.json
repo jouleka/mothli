@@ -14,6 +14,34 @@
  "short": "The Phantom of the Opera",
  "chapters": 29,
  "cover": true,
+ "authors": [
+  {
+   "name": "Gaston Leroux",
+   "born": 1868,
+   "died": 1927,
+   "gutenberg": 112
+  }
+ ],
+ "subjects": [
+  "Composers -- Fiction",
+  "French fiction -- Translations into English",
+  "Horror tales",
+  "Musical fiction",
+  "Opera -- Fiction",
+  "Paris (France) -- Fiction",
+  "Phantom of the Opera (Fictitious character) -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Crime, Thrillers and Mystery",
+  "French Literature",
+  "Gothic Fiction",
+  "Movie Books",
+  "Novels",
+  "Opera"
+ ],
  "cast": [
   {
    "chapter": 1,

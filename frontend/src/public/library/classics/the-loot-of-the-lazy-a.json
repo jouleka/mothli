@@ -13,6 +13,23 @@
  "short": "The Loot of the Lazy A",
  "chapters": 3,
  "cover": true,
+ "authors": [
+  {
+   "name": "W. C. Tuttle",
+   "born": 1883,
+   "died": 1969,
+   "gutenberg": 52836
+  }
+ ],
+ "subjects": [
+  "Ranches -- Fiction",
+  "Vendetta -- Fiction",
+  "Western stories"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 1,

@@ -14,6 +14,31 @@
  "short": "Emma",
  "chapters": 55,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jane Austen",
+   "born": 1775,
+   "died": 1817,
+   "gutenberg": 68
+  }
+ ],
+ "subjects": [
+  "Bildungsromans",
+  "England -- Fiction",
+  "Fathers and daughters -- Fiction",
+  "Female friendship -- Fiction",
+  "Humorous stories",
+  "Love stories",
+  "Mate selection -- Fiction",
+  "Young women -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

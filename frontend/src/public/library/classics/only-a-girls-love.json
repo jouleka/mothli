@@ -13,6 +13,28 @@
  "short": "Only a Girl's Love",
  "chapters": 48,
  "cover": true,
+ "authors": [
+  {
+   "name": "Charles Garvice",
+   "born": 1850,
+   "died": 1920,
+   "gutenberg": 3498
+  }
+ ],
+ "subjects": [
+  "Dime novels",
+  "English fiction",
+  "Love stories"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Novels",
+  "Romance",
+  "Romantic Fiction"
+ ],
  "cast": [
   {
    "chapter": 1,

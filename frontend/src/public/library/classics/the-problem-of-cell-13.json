@@ -13,6 +13,27 @@
  "short": "The Problem of Cell 13",
  "chapters": 11,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jacques Futrelle",
+   "born": 1875,
+   "died": 1912,
+   "gutenberg": 3763
+  }
+ ],
+ "subjects": [
+  "Boston (Mass.) -- Fiction",
+  "College teachers -- Fiction",
+  "Detective and mystery stories",
+  "Van Dusen, Augustus S. F. X. (Fictitious character) -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

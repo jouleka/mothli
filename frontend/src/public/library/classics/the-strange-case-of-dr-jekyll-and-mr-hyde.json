@@ -16,6 +16,35 @@
  "short": "The Strange Case of Dr. Jekyll and Mr. Hyde",
  "chapters": 9,
  "cover": true,
+ "authors": [
+  {
+   "name": "Robert Louis Stevenson",
+   "born": 1850,
+   "died": 1894,
+   "gutenberg": 35
+  }
+ ],
+ "subjects": [
+  "Horror tales",
+  "London (England) -- Fiction",
+  "Multiple personality -- Fiction",
+  "Physicians -- Fiction",
+  "Psychological fiction",
+  "Science fiction",
+  "Self-experimentation in medicine -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Crime, Thrillers and Mystery",
+  "Horror",
+  "Movie Books",
+  "Novels",
+  "Precursors of Science Fiction"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -13,6 +13,28 @@
  "short": "The Mystery of the Yellow Room",
  "chapters": 32,
  "cover": true,
+ "authors": [
+  {
+   "name": "Gaston Leroux",
+   "born": 1868,
+   "died": 1927,
+   "gutenberg": 112
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "Reporters and reporting -- Fiction",
+  "Rouletabille, Joseph (Fictitious character) -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Crime, Thrillers and Mystery",
+  "Detective Fiction",
+  "French Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

@@ -14,6 +14,36 @@
  "short": "Jane Eyre",
  "chapters": 39,
  "cover": true,
+ "authors": [
+  {
+   "name": "Charlotte Brontë",
+   "born": 1816,
+   "died": 1855,
+   "gutenberg": 408
+  }
+ ],
+ "subjects": [
+  "Bildungsromans",
+  "Charity-schools -- Fiction",
+  "Country homes -- Fiction",
+  "England -- Fiction",
+  "Fathers and daughters -- Fiction",
+  "Governesses -- Fiction",
+  "Love stories",
+  "Married people -- Fiction",
+  "Mentally ill women -- Fiction",
+  "Orphans -- Fiction",
+  "Young women -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 2,

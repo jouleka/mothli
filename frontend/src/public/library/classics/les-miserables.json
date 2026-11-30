@@ -14,6 +14,32 @@
  "short": "Les Misérables",
  "chapters": 377,
  "cover": true,
+ "authors": [
+  {
+   "name": "Victor Hugo",
+   "born": 1802,
+   "died": 1885,
+   "gutenberg": 85
+  }
+ ],
+ "subjects": [
+  "Epic literature",
+  "Ex-convicts -- Fiction",
+  "Historical fiction",
+  "Orphans -- Fiction",
+  "Paris (France) -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Banned Books from Anne Haight's list",
+  "Classics of Literature",
+  "French Literature",
+  "Historical Fiction",
+  "Historical Novels",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 3,

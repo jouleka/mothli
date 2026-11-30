@@ -13,6 +13,26 @@
  "short": "The Double Dagger",
  "chapters": 25,
  "cover": true,
+ "authors": [
+  {
+   "name": "Nat Ridley",
+   "born": null,
+   "died": null,
+   "gutenberg": 58211
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "Dime novels",
+  "Mexico -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

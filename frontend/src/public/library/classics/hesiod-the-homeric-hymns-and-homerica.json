@@ -15,6 +15,30 @@
  "short": "Hesiod, the Homeric Hymns, and Homerica",
  "chapters": 78,
  "cover": true,
+ "authors": [
+  {
+   "name": "Hesiod",
+   "born": null,
+   "died": null,
+   "gutenberg": 191
+  }
+ ],
+ "subjects": [
+  "Epic poetry, Greek",
+  "Epic poetry, Greek -- Translations into English",
+  "Gods, Greek -- Poetry",
+  "Hesiod -- Translations into English",
+  "Hymns, Greek (Classical) -- Translations into English"
+ ],
+ "loc_class": [
+  "PA"
+ ],
+ "shelves": [
+  "Classical Antiquity",
+  "Classics of Literature",
+  "Mythology, Legends & Folklore",
+  "Poetry"
+ ],
  "cast": [
   {
    "chapter": 1,

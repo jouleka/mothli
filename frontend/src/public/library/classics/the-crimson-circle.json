@@ -13,6 +13,28 @@
  "short": "The Crimson Circle",
  "chapters": 45,
  "cover": true,
+ "authors": [
+  {
+   "name": "Edgar Wallace",
+   "born": 1875,
+   "died": 1932,
+   "gutenberg": 999
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "England -- Fiction",
+  "Extortion -- Fiction",
+  "Gangs -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

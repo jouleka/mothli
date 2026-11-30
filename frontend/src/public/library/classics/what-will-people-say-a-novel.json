@@ -13,6 +13,27 @@
  "short": "What Will People Say? A Novel",
  "chapters": 75,
  "cover": true,
+ "authors": [
+  {
+   "name": "Rupert Hughes",
+   "born": 1872,
+   "died": 1956,
+   "gutenberg": 2334
+  }
+ ],
+ "subjects": [
+  "Man-woman relationships -- Fiction",
+  "New York (N.Y.) -- Social life and customs -- 20th century -- Fiction",
+  "Triangles (Interpersonal relations) -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

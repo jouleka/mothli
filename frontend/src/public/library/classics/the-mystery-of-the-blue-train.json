@@ -13,6 +13,31 @@
  "short": "The Mystery of the Blue Train",
  "chapters": 36,
  "cover": true,
+ "authors": [
+  {
+   "name": "Agatha Christie",
+   "born": 1890,
+   "died": 1976,
+   "gutenberg": 451
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories",
+  "Jewelry theft -- Fiction",
+  "Married women -- Crimes against -- Fiction",
+  "Poirot, Hercule (Fictitious character) -- Fiction",
+  "Private investigators -- England -- Fiction",
+  "Railroad travel -- France -- Fiction",
+  "Rich people -- Crimes against -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

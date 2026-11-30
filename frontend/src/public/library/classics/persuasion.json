@@ -13,6 +13,33 @@
  "short": "Persuasion",
  "chapters": 24,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jane Austen",
+   "born": 1775,
+   "died": 1817,
+   "gutenberg": 68
+  }
+ ],
+ "subjects": [
+  "Dysfunctional families -- Fiction",
+  "England -- Social life and customs -- 19th century -- Fiction",
+  "First loves -- Fiction",
+  "Love stories",
+  "Motherless families -- Fiction",
+  "Psychological fiction",
+  "Regency fiction",
+  "Rejection (Psychology) -- Fiction",
+  "Ship captains -- Fiction",
+  "Young women -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

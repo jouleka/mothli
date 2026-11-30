@@ -15,6 +15,34 @@
  "short": "Peter Pan",
  "chapters": 17,
  "cover": true,
+ "authors": [
+  {
+   "name": "J. M. Barrie",
+   "born": 1860,
+   "died": 1937,
+   "gutenberg": 10
+  }
+ ],
+ "subjects": [
+  "Fairies -- Fiction",
+  "Fantasy literature",
+  "Never-Never Land (Imaginary place) -- Fiction",
+  "Peter Pan (Fictitious character) -- Fiction",
+  "Pirates -- Fiction"
+ ],
+ "loc_class": [
+  "PR",
+  "PZ"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Children & Young Adult Reading",
+  "Children's Literature",
+  "Classics of Literature",
+  "Movie Books",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

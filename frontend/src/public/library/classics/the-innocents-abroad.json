@@ -14,6 +14,27 @@
  "short": "The Innocents Abroad",
  "chapters": 69,
  "cover": true,
+ "authors": [
+  {
+   "name": "Mark Twain",
+   "born": 1835,
+   "died": 1910,
+   "gutenberg": 53
+  }
+ ],
+ "subjects": [
+  "Europe -- Description and travel",
+  "Middle East -- Description and travel",
+  "Voyages and travels"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Humour",
+  "Travel Writing"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -13,6 +13,25 @@
  "short": "Myths and Legends of Ancient Greece and Rome",
  "chapters": 126,
  "cover": true,
+ "authors": [
+  {
+   "name": "E. M. Berens",
+   "born": null,
+   "died": null,
+   "gutenberg": 25300
+  }
+ ],
+ "subjects": [
+  "Mythology, Classical"
+ ],
+ "loc_class": [
+  "BL"
+ ],
+ "shelves": [
+  "Greece",
+  "Mythology",
+  "Mythology, Legends & Folklore"
+ ],
  "cast": [
   {
    "chapter": 7,

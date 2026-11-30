@@ -15,6 +15,29 @@
  "short": "Space Station 1",
  "chapters": 22,
  "cover": true,
+ "authors": [
+  {
+   "name": "Frank Belknap Long",
+   "born": 1903,
+   "died": 1994,
+   "gutenberg": 25911
+  }
+ ],
+ "subjects": [
+  "Impostors and imposture -- Fiction",
+  "Love stories",
+  "Science fiction",
+  "Space stations -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Crime, Thrillers and Mystery",
+  "Novels",
+  "Science Fiction",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

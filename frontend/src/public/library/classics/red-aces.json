@@ -14,6 +14,26 @@
  "short": "Red Aces",
  "chapters": 27,
  "cover": true,
+ "authors": [
+  {
+   "name": "Edgar Wallace",
+   "born": 1875,
+   "died": 1932,
+   "gutenberg": 999
+  }
+ ],
+ "subjects": [
+  "Detective and mystery stories, English",
+  "Reeder, J. G. (Fictitious character) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

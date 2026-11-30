@@ -13,6 +13,25 @@
  "short": "On the Cross",
  "chapters": 82,
  "cover": true,
+ "authors": [
+  {
+   "name": "Wilhelmine von Hillern",
+   "born": 1836,
+   "died": 1916,
+   "gutenberg": 24819
+  }
+ ],
+ "subjects": [
+  "Oberammergau (Germany) -- Fiction",
+  "Oberammergauer Passionsspiel -- Fiction"
+ ],
+ "loc_class": [
+  "PT"
+ ],
+ "shelves": [
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 43,

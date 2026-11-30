@@ -15,6 +15,29 @@
  "short": "Fighting for Fortune",
  "chapters": 44,
  "cover": true,
+ "authors": [
+  {
+   "name": "Roy Franklin",
+   "born": null,
+   "died": null,
+   "gutenberg": 58619
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Dime novels",
+  "Teenage boys -- Juvenile fiction",
+  "Youth -- Conduct of life -- Juvenile fiction"
+ ],
+ "loc_class": [
+  "PZ"
+ ],
+ "shelves": [
+  "Adventure",
+  "American Literature",
+  "Children & Young Adult Reading",
+  "Crime, Thrillers and Mystery"
+ ],
  "cast": [
   {
    "chapter": 2,

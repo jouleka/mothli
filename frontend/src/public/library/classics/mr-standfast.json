@@ -15,6 +15,34 @@
  "short": "Mr. Standfast",
  "chapters": 22,
  "cover": true,
+ "authors": [
+  {
+   "name": "John Buchan",
+   "born": 1875,
+   "died": 1940,
+   "gutenberg": 285
+  }
+ ],
+ "subjects": [
+  "Hannay, Richard (Fictitious character) -- Fiction",
+  "Intelligence service -- Great Britain -- Fiction",
+  "Spy stories",
+  "War stories",
+  "World War, 1914-1918 -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Contemporary Reviews",
+  "Crime, Thrillers and Mystery",
+  "Historical Novels",
+  "Movie Books",
+  "Novels",
+  "World War I"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -14,6 +14,29 @@
  "short": "Confessions of an English Opium-Eater",
  "chapters": 4,
  "cover": true,
+ "authors": [
+  {
+   "name": "Thomas De Quincey",
+   "born": 1785,
+   "died": 1859,
+   "gutenberg": 797
+  }
+ ],
+ "subjects": [
+  "Authors, English -- 19th century -- Biography",
+  "De Quincey, Thomas, 1785-1859",
+  "Drug addicts -- Great Britain -- Biography",
+  "Opium abuse -- England"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Biographies",
+  "British Literature",
+  "Drugs/Alcohol/Pharmacology",
+  "Gothic Fiction"
+ ],
  "cast": [
   {
    "chapter": 1,

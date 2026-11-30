@@ -15,6 +15,27 @@
  "short": "Tales of Terror",
  "chapters": 22,
  "cover": true,
+ "authors": [
+  {
+   "name": "Dick Donovan",
+   "born": 1843,
+   "died": 1934,
+   "gutenberg": 54615
+  }
+ ],
+ "subjects": [
+  "Horror tales, English",
+  "Short stories, English"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Science-Fiction & Fantasy",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 5,

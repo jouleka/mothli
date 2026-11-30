@@ -14,6 +14,27 @@
  "short": "The Magic of Jewels and Charms",
  "chapters": 32,
  "cover": true,
+ "authors": [
+  {
+   "name": "George Frederick Kunz",
+   "born": 1856,
+   "died": 1932,
+   "gutenberg": 6451
+  }
+ ],
+ "subjects": [
+  "Amulets -- Folklore",
+  "Charms -- Folklore",
+  "Gems -- Folklore"
+ ],
+ "loc_class": [
+  "GR"
+ ],
+ "shelves": [
+  "Archaeology & Anthropology",
+  "History - Other",
+  "Mythology, Legends & Folklore"
+ ],
  "cast": [
   {
    "chapter": 1,

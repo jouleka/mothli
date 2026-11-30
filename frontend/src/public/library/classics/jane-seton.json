@@ -14,6 +14,26 @@
  "short": "Jane Seton",
  "chapters": 61,
  "cover": true,
+ "authors": [
+  {
+   "name": "James Grant",
+   "born": 1822,
+   "died": 1887,
+   "gutenberg": 8949
+  }
+ ],
+ "subjects": [
+  "Scotland -- History -- James V, 1513-1542 -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Historical Novels",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

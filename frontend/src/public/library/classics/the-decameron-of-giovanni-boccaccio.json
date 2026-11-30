@@ -14,6 +14,28 @@
  "short": "The Decameron of Giovanni Boccaccio",
  "chapters": 102,
  "cover": true,
+ "authors": [
+  {
+   "name": "Giovanni Boccaccio",
+   "born": 1313,
+   "died": 1375,
+   "gutenberg": 1279
+  }
+ ],
+ "subjects": [
+  "Allegories",
+  "Frame stories",
+  "Plague -- Europe -- History -- Fiction",
+  "Storytelling -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "Classics of Literature",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

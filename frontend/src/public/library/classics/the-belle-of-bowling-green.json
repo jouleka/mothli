@@ -14,6 +14,27 @@
  "short": "The Belle of Bowling Green",
  "chapters": 12,
  "cover": true,
+ "authors": [
+  {
+   "name": "Amelia E. Barr",
+   "born": 1831,
+   "died": 1919,
+   "gutenberg": 2199
+  }
+ ],
+ "subjects": [
+  "New York (N.Y.) -- Social life and customs -- 19th century -- Fiction",
+  "United States -- History -- War of 1812 -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Historical Novels",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 2,

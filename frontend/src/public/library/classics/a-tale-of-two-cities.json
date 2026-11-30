@@ -14,6 +14,34 @@
  "short": "A Tale of Two Cities",
  "chapters": 45,
  "cover": true,
+ "authors": [
+  {
+   "name": "Charles Dickens",
+   "born": 1812,
+   "died": 1870,
+   "gutenberg": 37
+  }
+ ],
+ "subjects": [
+  "British -- France -- Paris -- Fiction",
+  "Executions and executioners -- Fiction",
+  "France -- History -- Revolution, 1789-1799 -- Fiction",
+  "French -- England -- London -- Fiction",
+  "Historical fiction",
+  "London (England) -- History -- 18th century -- Fiction",
+  "Lookalikes -- Fiction",
+  "Paris (France) -- History -- 1789-1799 -- Fiction",
+  "War stories"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Historical Fiction",
+  "Historical Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

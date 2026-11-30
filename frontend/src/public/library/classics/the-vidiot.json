@@ -14,6 +14,25 @@
  "short": "The Vidiot",
  "chapters": 2,
  "cover": true,
+ "authors": [
+  {
+   "name": "Ib Melchior",
+   "born": 1917,
+   "died": 2015,
+   "gutenberg": 59174
+  }
+ ],
+ "subjects": [
+  "Cameras -- Fiction",
+  "Inventions -- Fiction",
+  "Science fiction",
+  "Short stories",
+  "Television programs -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [],
  "cast": [
   {
    "chapter": 1,

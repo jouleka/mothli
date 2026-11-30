@@ -16,6 +16,29 @@
  "short": "The King in Yellow",
  "chapters": 38,
  "cover": true,
+ "authors": [
+  {
+   "name": "Robert W. Chambers",
+   "born": 1865,
+   "died": 1933,
+   "gutenberg": 38191
+  }
+ ],
+ "subjects": [
+  "Horror tales, American",
+  "Short stories, American",
+  "United States -- Social life and customs -- 19th century -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Crime, Thrillers and Mystery",
+  "Horror",
+  "Science-Fiction & Fantasy",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -14,6 +14,29 @@
  "short": "The Lost Continent",
  "chapters": 9,
  "cover": true,
+ "authors": [
+  {
+   "name": "Edgar Rice Burroughs",
+   "born": 1875,
+   "died": 1950,
+   "gutenberg": 48
+  }
+ ],
+ "subjects": [
+  "England -- Fiction",
+  "Fantasy fiction",
+  "Science fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Adventure",
+  "American Literature",
+  "Novels",
+  "Science Fiction",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

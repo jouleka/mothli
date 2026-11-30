@@ -14,6 +14,34 @@
  "short": "The Mystery of Edwin Drood",
  "chapters": 24,
  "cover": true,
+ "authors": [
+  {
+   "name": "Charles Dickens",
+   "born": 1812,
+   "died": 1870,
+   "gutenberg": 37
+  }
+ ],
+ "subjects": [
+  "Cathedrals -- Fiction",
+  "Choral conductors -- Fiction",
+  "England -- Fiction",
+  "Missing persons -- Fiction",
+  "Mystery fiction",
+  "Psychological fiction",
+  "Separation (Psychology) -- Fiction",
+  "Triangles (Interpersonal relations) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Crime, Thrillers and Mystery",
+  "Mystery Fiction",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

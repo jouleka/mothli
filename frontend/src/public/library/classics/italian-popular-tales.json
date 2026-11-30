@@ -13,6 +13,23 @@
  "short": "Italian Popular Tales",
  "chapters": 131,
  "cover": true,
+ "authors": [
+  {
+   "name": "Thomas Frederick Crane",
+   "born": 1844,
+   "died": 1927,
+   "gutenberg": 25954
+  }
+ ],
+ "subjects": [
+  "Tales -- Italy"
+ ],
+ "loc_class": [
+  "GR"
+ ],
+ "shelves": [
+  "Mythology, Legends & Folklore"
+ ],
  "cast": [
   {
    "chapter": 1,

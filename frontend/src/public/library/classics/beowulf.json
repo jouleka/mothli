@@ -15,6 +15,21 @@
  "short": "Beowulf",
  "chapters": 44,
  "cover": true,
+ "authors": [],
+ "subjects": [
+  "Dragons -- Poetry",
+  "Epic poetry, English (Old)",
+  "Monsters -- Poetry"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Mythology, Legends & Folklore",
+  "Poetry"
+ ],
  "cast": [
   {
    "chapter": 2,

@@ -14,6 +14,32 @@
  "short": "Anthem",
  "chapters": 12,
  "cover": true,
+ "authors": [
+  {
+   "name": "Ayn Rand",
+   "born": 1905,
+   "died": 1982,
+   "gutenberg": 572
+  }
+ ],
+ "subjects": [
+  "Individuality -- Fiction",
+  "Love stories",
+  "Men -- Psychology -- Fiction",
+  "Psychological fiction",
+  "Science fiction",
+  "Time travel -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Novels",
+  "Science Fiction",
+  "Science Fiction by Women",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

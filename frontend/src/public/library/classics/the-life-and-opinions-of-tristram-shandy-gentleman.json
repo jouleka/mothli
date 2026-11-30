@@ -14,6 +14,31 @@
  "short": "The Life and Opinions of Tristram Shandy, Gentleman",
  "chapters": 315,
  "cover": true,
+ "authors": [
+  {
+   "name": "Laurence Sterne",
+   "born": 1713,
+   "died": 1768,
+   "gutenberg": 419
+  }
+ ],
+ "subjects": [
+  "Experimental fiction",
+  "Fetus -- Fiction",
+  "Fiction -- Authorship -- Fiction",
+  "Infants -- Fiction",
+  "Stream of consciousness fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Classics of Literature",
+  "Humour",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 2,

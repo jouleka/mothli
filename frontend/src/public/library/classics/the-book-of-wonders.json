@@ -14,6 +14,26 @@
  "short": "The Book of Wonders",
  "chapters": 577,
  "cover": true,
+ "authors": [],
+ "subjects": [
+  "Curiosities and wonders",
+  "Encyclopedias and dictionaries",
+  "Questions and answers",
+  "Science -- Miscellanea",
+  "Technology -- Miscellanea"
+ ],
+ "loc_class": [
+  "AG"
+ ],
+ "shelves": [
+  "Children & Young Adult Reading",
+  "Encyclopedias/Dictionaries/Reference",
+  "Engineering & Technology",
+  "Language & Communication",
+  "Science - Biology",
+  "Science - Chemistry/Biochemistry",
+  "Science - Physics"
+ ],
  "cast": [
   {
    "chapter": 2,

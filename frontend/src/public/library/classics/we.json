@@ -13,6 +13,28 @@
  "short": "We",
  "chapters": 39,
  "cover": true,
+ "authors": [
+  {
+   "name": "Evgenii Ivanovich Zamiatin",
+   "born": 1884,
+   "died": 1937,
+   "gutenberg": 51700
+  }
+ ],
+ "subjects": [
+  "Dystopias -- Fiction",
+  "Russian fiction -- Translations into English",
+  "Science fiction",
+  "Totalitarianism -- Fiction"
+ ],
+ "loc_class": [
+  "PG"
+ ],
+ "shelves": [
+  "Novels",
+  "Russian Literature",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 3,

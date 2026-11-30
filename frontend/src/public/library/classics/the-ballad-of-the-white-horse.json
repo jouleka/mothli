@@ -14,6 +14,30 @@
  "short": "The Ballad of the White Horse",
  "chapters": 8,
  "cover": true,
+ "authors": [
+  {
+   "name": "G. K. Chesterton",
+   "born": 1874,
+   "died": 1936,
+   "gutenberg": 80
+  }
+ ],
+ "subjects": [
+  "Alfred, King of England, 849-899 -- Poetry",
+  "Christian poetry",
+  "Epic poetry",
+  "Great Britain -- History -- Alfred, 871-899 -- Poetry",
+  "Historical poetry",
+  "White Horse, Vale of (England) -- Poetry"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Mythology, Legends & Folklore",
+  "Poetry"
+ ],
  "cast": [
   {
    "chapter": 1,

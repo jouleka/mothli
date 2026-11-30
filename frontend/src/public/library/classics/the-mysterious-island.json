@@ -14,6 +14,30 @@
  "short": "The Mysterious Island",
  "chapters": 66,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jules Verne",
+   "born": 1828,
+   "died": 1905,
+   "gutenberg": 60
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Castaways -- Fiction",
+  "Islands of the Pacific -- Fiction",
+  "Science fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Adventure",
+  "French Literature",
+  "Novels",
+  "Science Fiction",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 4,

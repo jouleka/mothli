@@ -13,6 +13,25 @@
  "short": "Flower, Fruit, and Thorn Pieces",
  "chapters": 70,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jean Paul",
+   "born": 1763,
+   "died": 1825,
+   "gutenberg": 32901
+  }
+ ],
+ "subjects": [
+  "German fiction -- Translations into English"
+ ],
+ "loc_class": [
+  "PT"
+ ],
+ "shelves": [
+  "German Literature",
+  "Humour",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

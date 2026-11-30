@@ -15,6 +15,37 @@
  "short": "The Adventures of Tom Sawyer",
  "chapters": 35,
  "cover": true,
+ "authors": [
+  {
+   "name": "Mark Twain",
+   "born": 1835,
+   "died": 1910,
+   "gutenberg": 53
+  }
+ ],
+ "subjects": [
+  "Adventure stories",
+  "Bildungsromans",
+  "Boys -- Fiction",
+  "Child witnesses -- Fiction",
+  "Humorous stories",
+  "Male friendship -- Fiction",
+  "Mississippi River Valley -- Fiction",
+  "Missouri -- Fiction",
+  "Runaway children -- Fiction",
+  "Sawyer, Tom (Fictitious character) -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Adventure",
+  "American Literature",
+  "Banned Books List from the American Library Association",
+  "Banned Books from Anne Haight's list",
+  "Classics of Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

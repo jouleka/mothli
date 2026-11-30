@@ -15,6 +15,31 @@
  "short": "Rip Van Winkle",
  "chapters": 20,
  "cover": true,
+ "authors": [
+  {
+   "name": "Washington Irving",
+   "born": 1783,
+   "died": 1859,
+   "gutenberg": 34
+  }
+ ],
+ "subjects": [
+  "Catskill Mountains Region (N.Y.) -- History -- 18th century -- Fiction",
+  "Fantasy fiction",
+  "Hudson River (N.Y. and N.J.) -- Fiction",
+  "New York (State) -- History -- 1775-1865 -- Fiction",
+  "Van Winkle, Rip (Fictitious character) -- Fiction"
+ ],
+ "loc_class": [
+  "PS",
+  "PZ"
+ ],
+ "shelves": [
+  "American Literature",
+  "Mythology, Legends & Folklore",
+  "Science-Fiction & Fantasy",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 5,

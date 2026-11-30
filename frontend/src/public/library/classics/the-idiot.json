@@ -14,6 +14,26 @@
  "short": "The Idiot",
  "chapters": 50,
  "cover": true,
+ "authors": [
+  {
+   "name": "Fyodor Dostoyevsky",
+   "born": 1821,
+   "died": 1881,
+   "gutenberg": 314
+  }
+ ],
+ "subjects": [
+  "Historical fiction",
+  "Russia -- Social conditions -- 1801-1917 -- Fiction"
+ ],
+ "loc_class": [
+  "PG"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "Novels",
+  "Russian Literature"
+ ],
  "cast": [
   {
    "chapter": 1,

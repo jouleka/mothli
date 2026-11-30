@@ -13,6 +13,31 @@
  "short": "Quo Vadis",
  "chapters": 74,
  "cover": true,
+ "authors": [
+  {
+   "name": "Henryk Sienkiewicz",
+   "born": 1846,
+   "died": 1916,
+   "gutenberg": 1052
+  }
+ ],
+ "subjects": [
+  "Christian fiction",
+  "Church history -- Primitive and early church, ca. 30-600 -- Fiction",
+  "Historical fiction",
+  "Rome -- History -- Nero, 54-68 -- Fiction"
+ ],
+ "loc_class": [
+  "PG"
+ ],
+ "shelves": [
+  "Bestsellers, American, 1895-1923",
+  "Historical Fiction",
+  "Historical Novels",
+  "Movie Books",
+  "Nobel Prizes in Literature",
+  "Novels"
+ ],
  "cast": [
   {
    "chapter": 1,

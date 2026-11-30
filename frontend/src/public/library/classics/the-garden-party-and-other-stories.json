@@ -13,6 +13,26 @@
  "short": "The Garden Party, and Other Stories",
  "chapters": 36,
  "cover": true,
+ "authors": [
+  {
+   "name": "Katherine Mansfield",
+   "born": 1888,
+   "died": 1923,
+   "gutenberg": 631
+  }
+ ],
+ "subjects": [
+  "New Zealand -- Social life and customs -- Fiction",
+  "Short stories, New Zealand"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "New Zealand",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

@@ -13,6 +13,29 @@
  "short": "A Pair of Blue Eyes",
  "chapters": 43,
  "cover": true,
+ "authors": [
+  {
+   "name": "Thomas Hardy",
+   "born": 1840,
+   "died": 1928,
+   "gutenberg": 23
+  }
+ ],
+ "subjects": [
+  "Didactic fiction",
+  "Elopement -- Fiction",
+  "Separation (Psychology) -- Fiction",
+  "Triangles (Interpersonal relations) -- Fiction",
+  "Wessex (England) -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 3,

@@ -16,6 +16,28 @@
  "short": "The Lady of the Lake",
  "chapters": 16,
  "cover": true,
+ "authors": [
+  {
+   "name": "Walter Scott",
+   "born": 1771,
+   "died": 1832,
+   "gutenberg": 59
+  }
+ ],
+ "subjects": [
+  "Arthurian romances",
+  "Lady of the Lake (Legendary character) -- Romances"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Historical Novels",
+  "Poetry",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

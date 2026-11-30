@@ -14,6 +14,25 @@
  "short": "Cameron of Lochiel",
  "chapters": 18,
  "cover": true,
+ "authors": [
+  {
+   "name": "Philippe Aubert de Gaspé",
+   "born": 1786,
+   "died": 1871,
+   "gutenberg": 41531
+  }
+ ],
+ "subjects": [
+  "Canada -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "French Literature",
+  "Historical Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

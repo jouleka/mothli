@@ -13,6 +13,24 @@
  "short": "1000 Mythological Characters Briefly Described",
  "chapters": 6,
  "cover": true,
+ "authors": [
+  {
+   "name": "Edward Sylvester Ellis",
+   "born": 1840,
+   "died": 1916,
+   "gutenberg": 2569
+  }
+ ],
+ "subjects": [
+  "Mythology -- Dictionaries"
+ ],
+ "loc_class": [
+  "BL"
+ ],
+ "shelves": [
+  "Encyclopedias/Dictionaries/Reference",
+  "Mythology, Legends & Folklore"
+ ],
  "cast": [
   {
    "chapter": 1,

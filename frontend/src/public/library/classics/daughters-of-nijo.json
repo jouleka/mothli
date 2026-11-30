@@ -14,6 +14,25 @@
  "short": "Daughters of Nijo",
  "chapters": 29,
  "cover": true,
+ "authors": [
+  {
+   "name": "Onoto Watanna",
+   "born": 1875,
+   "died": 1954,
+   "gutenberg": 49587
+  }
+ ],
+ "subjects": [
+  "Japan -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Historical Novels",
+  "Novels",
+  "Romance"
+ ],
  "cast": [
   {
    "chapter": 1,

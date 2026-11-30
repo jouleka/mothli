@@ -14,6 +14,32 @@
  "short": "From the Earth to the Moon",
  "chapters": 52,
  "cover": true,
+ "authors": [
+  {
+   "name": "Jules Verne",
+   "born": 1828,
+   "died": 1905,
+   "gutenberg": 60
+  }
+ ],
+ "subjects": [
+  "Manned space flight -- Fiction",
+  "Moon -- Fiction",
+  "Science fiction",
+  "Space flight to the moon -- Fiction",
+  "Space ships -- Fiction"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Classics of Literature",
+  "French Literature",
+  "Movie Books",
+  "Novels",
+  "Science Fiction",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

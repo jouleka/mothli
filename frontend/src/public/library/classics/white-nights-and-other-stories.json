@@ -13,6 +13,25 @@
  "short": "White Nights, and Other Stories",
  "chapters": 9,
  "cover": true,
+ "authors": [
+  {
+   "name": "Fyodor Dostoyevsky",
+   "born": 1821,
+   "died": 1881,
+   "gutenberg": 314
+  }
+ ],
+ "subjects": [
+  "Dostoyevsky, Fyodor, 1821-1881 -- Translations into English",
+  "Russian fiction -- Translations into English"
+ ],
+ "loc_class": [
+  "PG"
+ ],
+ "shelves": [
+  "Russian Literature",
+  "Short Stories"
+ ],
  "cast": [
   {
    "chapter": 1,

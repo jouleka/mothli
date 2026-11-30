@@ -14,6 +14,31 @@
  "short": "The Lost World",
  "chapters": 17,
  "cover": true,
+ "authors": [
+  {
+   "name": "Arthur Conan Doyle",
+   "born": 1859,
+   "died": 1930,
+   "gutenberg": 69
+  }
+ ],
+ "subjects": [
+  "Challenger, Professor (Fictitious character) -- Fiction",
+  "Dinosaurs -- Fiction",
+  "Fantasy fiction",
+  "Prehistoric peoples -- Fiction",
+  "South America -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "British Literature",
+  "Novels",
+  "Science Fiction",
+  "Science-Fiction & Fantasy"
+ ],
  "cast": [
   {
    "chapter": 1,

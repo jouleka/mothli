@@ -15,6 +15,33 @@
  "short": "The Turn of the Screw",
  "chapters": 25,
  "cover": true,
+ "authors": [
+  {
+   "name": "Henry James",
+   "born": 1843,
+   "died": 1916,
+   "gutenberg": 113
+  }
+ ],
+ "subjects": [
+  "Children -- Fiction",
+  "England -- Fiction",
+  "Ghost stories",
+  "Governesses -- Fiction",
+  "Psychological fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Gothic Fiction",
+  "Horror",
+  "Novels",
+  "Opera"
+ ],
  "cast": [
   {
    "chapter": 1,

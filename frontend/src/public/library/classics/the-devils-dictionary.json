@@ -13,6 +13,29 @@
  "short": "The Devil's Dictionary",
  "chapters": 25,
  "cover": true,
+ "authors": [
+  {
+   "name": "Ambrose Bierce",
+   "born": 1842,
+   "died": 1913,
+   "gutenberg": 206
+  }
+ ],
+ "subjects": [
+  "English language -- Dictionaries -- Humor",
+  "English language -- Semantics -- Humor",
+  "Vocabulary -- Humor"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Encyclopedias/Dictionaries/Reference",
+  "Humor",
+  "Humour",
+  "Reference"
+ ],
  "cast": [
   {
    "chapter": 1,
