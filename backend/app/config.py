@@ -172,6 +172,20 @@ class Settings(BaseSettings):
     # How long after authenticating at the provider a native session counts as recent, for the
     # steps that need it (deleting the account from the app).
     recent_auth_seconds: int = Field(default=600, ge=60, le=3600)
+    # Old app builds (ADR 0047): a request carrying X-Mothli-Client with a build below its
+    # platform's minimum, or an Expo update id listed here (comma separated), is answered 426
+    # client_update_required. 0 and empty refuse nothing. The web sends no such header.
+    mobile_min_build_ios: int = Field(default=0, ge=0, le=2**31 - 1)
+    mobile_min_build_android: int = Field(default=0, ge=0, le=2**31 - 1)
+    mobile_blocked_updates: str = ""
+    # What GET /api/client/config tells the apps about the newest build and where to get it.
+    mobile_latest_build_ios: int = Field(default=0, ge=0, le=2**31 - 1)
+    mobile_latest_build_android: int = Field(default=0, ge=0, le=2**31 - 1)
+    mobile_store_url_ios: str = ""
+    mobile_store_url_android: str = ""
+    # The largest request body the edge in front of the server lets through (Cloudflare's free
+    # and pro plans: 100 MB), so the apps refuse a bigger EPUB before uploading it.
+    edge_max_upload_bytes: int = Field(default=100_000_000, ge=1024 * 1024, lt=2**63)
     hosted_runtime_cache_max_entries: int = Field(default=256, ge=1, le=100_000)
     hosted_runtime_lock_max_entries: int = Field(default=256, ge=1, le=100_000)
     hosted_runtime_shutdown_timeout_seconds: float = Field(default=5.0, gt=0, le=30)
@@ -564,6 +578,17 @@ class Settings(BaseSettings):
         if self.native_session_idle_ttl_seconds > self.native_session_absolute_ttl_seconds:
             raise ValueError("NATIVE_SESSION_IDLE_TTL_SECONDS may not exceed "
                              "NATIVE_SESSION_ABSOLUTE_TTL_SECONDS")
+        for label, url in (("MOBILE_STORE_URL_IOS", self.mobile_store_url_ios),
+                           ("MOBILE_STORE_URL_ANDROID", self.mobile_store_url_android)):
+            if url:
+                parsed = urlsplit(url)
+                if (parsed.scheme != "https" or not parsed.hostname or parsed.username
+                        or parsed.password or len(url) > 2048
+                        or any(ch.isspace() or ord(ch) < 32 for ch in url)):
+                    raise ValueError(f"{label} must be an https:// address")
+        if any(not re.fullmatch(r"[A-Za-z0-9-]{1,64}", item)
+               for item in self.mobile_blocked_update_values()):
+            raise ValueError("MOBILE_BLOCKED_UPDATES must be update ids separated by commas")
         if self.oidc_native_client_id is None:
             return
         if (len(self.oidc_native_client_id) > 255
@@ -591,6 +616,9 @@ class Settings(BaseSettings):
     def native_sign_in(self) -> bool:
         """Whether the native apps may sign in here (ADR 0047)."""
         return self.deployment_mode == "hosted" and self.oidc_native_client_id is not None
+
+    def mobile_blocked_update_values(self) -> frozenset[str]:
+        return frozenset(_items(self.mobile_blocked_updates))
 
     def companion_chat(self) -> bool:
         """Whether readers can talk with Mothli on this server: the streamed, checked chat inside a

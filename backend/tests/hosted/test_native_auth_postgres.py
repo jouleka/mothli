@@ -745,3 +745,27 @@ def test_a_create_ticket_works_only_from_the_install_that_signed_in(
                            json={"create_ticket": fresh, "device_id": app.device},
                            headers={"X-Mothli-Client": IOS}).status_code == 200
 
+
+# ---- an old build can still delete (S4) -------------------------------------------------------
+
+
+def test_an_old_build_can_sign_in_again_and_delete_but_nothing_else(
+        database: str, roles, tmp_path) -> None:
+    """App Store 5.1.1(v): a build below the minimum is told to update everywhere but where it
+    signs in, signs out, deletes, keeps or copies the account."""
+    hosted = App(database, roles, tmp_path, mobile_min_build_ios=10)
+    with hosted.client():
+        web = hosted.web("google-oauth2|made-up-old")
+        owner = uuid.UUID(web.get("/api/auth/session").json()["user"]["id"])
+        old = Native(hosted, header="platform=ios; version=0.9.0; build=9")
+        assert old.sign_in("google-oauth2|made-up-old", auth_time=None).status_code == 200
+        assert old.request("GET", "/api/books").status_code == 426
+        assert old.request("GET", "/api/auth/session").status_code == 200
+        assert old.request("POST", "/api/account/delete").json() == {
+            "detail": {"code": "reauth_required"}}
+        assert old.sign_in("google-oauth2|made-up-old", step_up=True).status_code == 200
+        assert old.request("POST", "/api/account/delete").status_code == 200
+        assert _user_status(hosted, owner) == "deleting"
+        # Creating an account is not something an old build may do.
+        assert old.client.post("/api/auth/native/create", json={},
+                               headers={"X-Mothli-Client": old.header}).status_code == 426

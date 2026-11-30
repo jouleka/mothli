@@ -716,7 +716,7 @@ else changes in it, and the browser's security policy is the same as before.
 ## 4e. The iOS and Android apps (ADR 0047)
 
 Off until you switch it on: with no `OIDC_NATIVE_CLIENT_ID` in `deploy/app.env`, the server has no
-`/api/auth/native/`, and reads no request as an app's. The browser
+`/api/auth/native/` and no `/api/client/config`, and reads no request as an app's. The browser
 works exactly as before either way. Switch it on on a staging server first, then here.
 
 **Once, at the sign-in service (Auth0):**
@@ -760,6 +760,13 @@ docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
 
 The web and the app rows must name the same `owner_id`. If they do not, stop: the apps must not
 go live (the design's Plan B, an Auth0 Action claim, is the fix).
+
+**Old builds.** When a build must no longer be used, set `MOBILE_MIN_BUILD_IOS` or
+`MOBILE_MIN_BUILD_ANDROID` to the oldest build number still allowed; to stop one over-the-air
+update, add its id to `MOBILE_BLOCKED_UPDATES`. Restart the web process. Those builds are answered
+`426 client_update_required` and the app asks the reader to update; they can still sign in, sign
+out, keep or delete the account, and take their copy. Set `MOBILE_LATEST_BUILD_*` and `MOBILE_STORE_URL_*`
+when a build ships. Requests from browsers are never refused this way.
 
 **Switching it off again.** Comment out `OIDC_NATIVE_CLIENT_ID` and restart: the apps can no
 longer sign in or use their sessions. To end every app session at once as well:
@@ -1118,7 +1125,7 @@ To compare, run it for the same number of days before the change and again after
   (`MOTHLI_DB_BILLING_PASSWORD` in `deploy/.env`).
 - The phone apps (step 4e): the Auth0 Native application and its client id
   (`OIDC_NATIVE_CLIENT_ID`), the attempt key (`NATIVE_ATTEMPT_KEY`), Apple's and Google's app ids
-  in its Device Settings, and the staging test.
+  in its Device Settings, the staging test, and the oldest builds still allowed.
 - Who runs Mothli, for the public pages (step 4d): `OPERATOR_LEGAL_NAME`, `OPERATOR_COUNTRY` and
   `OPERATOR_CONTACT_EMAIL` in `deploy/app.env`, and a lawyer's reading of the terms and the
   privacy notice before going live.

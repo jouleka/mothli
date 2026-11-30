@@ -67,6 +67,7 @@ POLICY: dict[tuple[str, str], str] = {
     ("POST", "/api/auth/native/start"): PUBLIC,
     ("POST", "/api/auth/native/session"): PUBLIC,
     ("POST", "/api/auth/native/create"): PUBLIC,
+    ("GET", "/api/client/config"): PUBLIC,
     ("GET", "/api/site"): PUBLIC,
     ("GET", "/api/billing/payment-link"): PUBLIC,
     ("POST", "/api/billing/paddle"): PUBLIC,          # Paddle's signature, no session
