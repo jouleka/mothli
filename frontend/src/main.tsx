@@ -26,6 +26,7 @@ import "./shelf/shelf-redesign.css";
 import "./public/public.css";
 import "./public/guides/guides.css";
 import "./public/library/library.css";
+import "./public/library/shelves.css";
 import "./public/landing/landing.css";
 import "./history/reading-history.css";
 import { routedPublicPage } from "./public/pages";
