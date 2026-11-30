@@ -31,20 +31,25 @@
 
 **What the pages deliberately don't claim.** The reading-history import (Goodreads, StoryGraph, Kindle clippings…) is not offered on mothli.com yet (`main.tsx`: hosted mode has no history import), so no page mentions it. Add `/guides/import-goodreads` and similar pages when it ships; the research says that cluster has high search interest. The comparisons also say where Mothli costs more and has no trial (BookPal is $9.99/$59.99 with a 7-day trial).
 
-## B. Things only you can do (sign-ins)
+## B. Off-site setup
 
-In order of value. Each item says what I can do once you're signed in, in Claude's browser pane or the `cf` CLI.
+**Done on 30 November 2026.** The verification records are in Cloudflare DNS, each with a comment saying what it is for. Don't remove them, or the site loses its verification.
 
-1. **Deploy this branch.** Nothing above is live until the images are rebuilt and deployed.
-2. **Google Search Console** (https://search.google.com/search-console). Add a *Domain* property for `mothli.com`. It asks for a DNS TXT record: sign in to Cloudflare (`cf` CLI) and I can add it. Then submit `https://mothli.com/sitemap.xml` and request indexing of the front page and the two indexes.
-3. **Bing Webmaster Tools** (https://www.bing.com/webmasters). Import the site from Search Console. Bing's index feeds ChatGPT search, Copilot and DuckDuckGo, so this matters for AI answers as much as for Bing. It also gives an IndexNow key, which can be wired into the build later.
-4. **Cloudflare** (the `cf` CLI, signed in):
-   - Add `www.mothli.com` (it doesn't resolve today) and redirect it to `https://mothli.com` with a 301.
-   - Under AI Crawl Control, check that AI crawlers are not blocked. Cloudflare's managed robots.txt currently adds only comments; decide the content signals (I'd suggest `search=yes, ai-input=yes`; `ai-train` is your call).
-5. **Product Hunt.** BookPal, Fantasy Read and Book Discussion all launched there. The Product Hunt connector in this session can draft the launch once your account is connected; you submit.
-6. **Free directory listings:** AlternativeTo (list Mothli as an alternative to Kindle, Readwise Reader, BookPal and Goodreads), SaaSHub, Indie Hackers. Paid but cheap: There's An AI For That (about $49 one-time). Skip Futurepedia ($497) for now. Each one creates an account, so you sign up and I fill in the listing for you to submit.
-7. **Ahrefs (or Similarweb) via `/mcp`.** The keyword volumes in the research are estimates from search results, not measured data. With Ahrefs connected I can measure them and re-rank the pages.
-8. **Social profiles** (X, Instagram, TikTok for BookTok, Bluesky, Reddit). Once they exist, add them as `sameAs` on the `Organization` in `frontend/src/public/seo.ts`.
+- **Google Search Console:** `mothli.com` is verified as a Domain property (TXT `google-site-verification=…`).
+- **Bing Webmaster Tools:** `https://mothli.com/` is added and verified (CNAME `889979b9351ec103049e2fe234e06d08` → `verify.bing.com`, not proxied). Bing's index feeds ChatGPT search, Copilot and DuckDuckGo.
+- **Ahrefs Webmaster Tools:** the "Mothli" project is verified (TXT `ahrefs-site-verification_…`), with a weekly site audit on Mondays. Web Analytics was skipped, because Mothli loads no outside scripts. Keywords Explorer needs a paid plan, so volumes were measured in Bing's Keyword Research instead (section F).
+- **Cloudflare:** `www.mothli.com` is a proxied record with a 301 redirect rule to `https://mothli.com`; path and query are kept. Bot settings were checked: AI crawler blocking, AI training blocking and crawler protection are all off, and the managed robots.txt is off, so nothing blocks search or AI crawlers.
+
+**Still to do:**
+
+1. **Deploy** (runbook, section 3: `git pull`, then `docker compose -f deploy/compose.yaml up -d --build --wait`). Nothing in section A is live until then.
+2. **After deploying:**
+   - Submit `https://mothli.com/sitemap.xml` in Search Console and in Bing.
+   - Request indexing of `/`, `/guides` and `/compare`.
+3. **Product Hunt.** BookPal, Fantasy Read and Book Discussion all launched there. The Product Hunt connector can draft the launch once the owner's account is connected; the owner submits.
+4. **Free directory listings:** AlternativeTo (as an alternative to Kindle, Readwise Reader, BookPal and Goodreads), SaaSHub, Indie Hackers. Paid but cheap: There's An AI For That (about $49 one-time). Skip Futurepedia ($497) for now. The owner creates each account and submits each listing.
+5. **Social profiles** (X, Instagram, TikTok for BookTok, Bluesky, Reddit). Once they exist, add them as `sameAs` on the `Organization` in `frontend/src/public/seo.ts`.
+6. **Content signals:** search and AI answers aren't restricted today. Whether to state `ai-train=no` is the owner's call.
 
 ## C. Product changes that would help ranking and sign-ups (your call)
 
@@ -86,3 +91,50 @@ In order of value. Each item says what I can do once you're signed in, in Claude
 ## E. Measuring it
 
 After deploying, Search Console's Pages report should show all 18 sitemap addresses indexed within a few weeks. Check the Performance report for impressions on the target searches above. Link previews can be checked with https://www.opengraph.xyz/ or by pasting a URL into Slack or iMessage. Structured data can be checked with https://search.google.com/test/rich-results.
+
+## F. Measured search volumes (Bing, 30 November 2026)
+
+These are from Bing Webmaster Tools' Keyword Research, US, English. The figures are exact-match impressions on Bing, totalled over the data Bing had: 6 June – 28 November 2026, about 25 weeks. Bing is a small share of search, so Google's figures are usually several times higher, but the proportions tend to hold.
+
+| Search | Impressions | Trend | Page |
+|---|---|---|---|
+| project gutenberg | 56,209 | Rising | `/guides/free-classic-books-online`; per-book pages (in progress) |
+| pride and prejudice | 29,283 | Rising | Per-book pages |
+| gutenberg project | 16,804 | Rising | As "project gutenberg" |
+| epub reader | 11,173 | Steady | `/guides/read-epub-online` |
+| pride and prejudice jane austen | 3,423 | Rising strongly | Per-book pages |
+| project gutenberg ebooks | 2,408 | Rising | Free classics |
+| ebook reader | 1,892 | Flat to rising | EPUB reader |
+| epub reader online | 1,295 | Slight decline | EPUB reader |
+| pride and prejudice characters | 1,117 | Rising | Per-book character pages |
+| open epub file | 1,015 | Flat | EPUB reader |
+| readwise reader | 774 | Slight decline | `/compare/readwise-reader` |
+| read epub online | 297 | Flat | EPUB reader |
+| character list | 164 | Flat; mostly games | — |
+| goodreads alternative | 90 | Flat | Future import guide |
+| story so far | 41 (broad 2,233) | Broad rising | Recaps |
+
+These searches had **no data on Bing**:
+- spoiler free book summary
+- remind me what happened in book
+- ai reading companion
+- ai reading assistant
+- ai book app
+- chat with a book
+- chatgpt book summary
+- kindle x-ray
+- x-ray for epub
+- read classic books free online
+- free classic books
+- read pride and prejudice online
+- how to get back into a book
+- bookpal app
+
+**What it means:**
+
+- **Traffic will come from two places.** One is the EPUB reader searches; the guide is now titled "A free online EPUB reader" to match them. The other is the classics: "project gutenberg", the titles themselves, and "[title] characters", which the per-book pages target.
+- **The AI-companion searches are a new category with little search demand yet.** Those pages are still worth having:
+  - they turn visitors into readers;
+  - AI assistants cite them when asked to recommend apps (Bing's index feeds ChatGPT search and Copilot);
+  - they rank early, before competitors arrive.
+- **Recheck in Search Console four to eight weeks after deploying.** Google's own impressions for these pages are the real measure.

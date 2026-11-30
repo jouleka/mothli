@@ -210,12 +210,12 @@ export const FEATURE_GUIDES: Guide[] = [
   {
     path: "/guides/read-epub-online",
     section: "guides",
-    title: "Read EPUB books online, in your browser",
-    searchTitle: "Read EPUB Online: A Free EPUB Reader in Your Browser",
+    title: "A free online EPUB reader, in your browser",
+    searchTitle: "Free Online EPUB Reader: Read EPUB Files in Your Browser",
     description:
-      "Open and read your own EPUB books in any browser, on phone, tablet or computer, with your place, highlights and notes synced. Free, nothing to install.",
+      "A free online EPUB reader: open EPUB files in any browser on phone, tablet or computer, with your place, highlights and notes synced. Nothing to install.",
     lede:
-      "Mothli is an EPUB reader that runs in your browser. Upload a DRM-free EPUB and read it on your phone, tablet or computer, with your place, highlights and notes kept in sync. Reading is free.",
+      "Mothli is a free online EPUB reader. Open a DRM-free EPUB file in your browser and read it on your phone, tablet or computer, with your place, highlights and notes kept in sync. Nothing to install, and reading is free.",
     updated: UPDATED,
     body: () => (
       <>
@@ -250,6 +250,11 @@ export const FEATURE_GUIDES: Guide[] = [
       </>
     ),
     faq: [
+      {
+        question: "What is the best free EPUB reader online?",
+        answer:
+          "Look for one that opens your own DRM-free files, keeps your place and highlights across devices, and needs nothing installed. Mothli does all three in any modern browser, and adds an optional spoiler-free AI companion.",
+      },
       {
         question: "How can I read an EPUB file online for free?",
         answer:
