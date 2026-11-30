@@ -1,0 +1,88 @@
+{
+ "slug": "gorgias",
+ "rank": 191,
+ "built": "2026-11-30",
+ "pg": 1672,
+ "title": "Gorgias",
+ "author": "Plato",
+ "blurb": "\"Gorgias\" by Plato is a Socratic dialogue written around 380 BC. Through probing questions at a dinner gathering, Socrates challenges self-proclaimed teachers of rhetoric about the true nature of their craft. Is rhetoric an art or merely flattery? Can persuasive speech be moral without philosophy?",
+ "genres": [
+  "Classics",
+  "Philosophy"
+ ],
+ "minutes": 237,
+ "kind": "dialogue",
+ "units": "part",
+ "short": "Gorgias",
+ "chapters": 5,
+ "cover": true,
+ "authors": [
+  {
+   "name": "Plato",
+   "born": -428,
+   "died": -348,
+   "gutenberg": 93
+  }
+ ],
+ "subjects": [
+  "Classical literature",
+  "Ethics -- Early works to 1800",
+  "Political science -- Early works to 1800"
+ ],
+ "loc_class": [
+  "B",
+  "PA"
+ ],
+ "shelves": [
+  "Classics of Literature",
+  "Philosophy & Ethics"
+ ],
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Part 1",
+   "people": [
+    {
+     "name": "Callicles",
+     "also": [],
+     "role": "",
+     "line": "SOCRATES: It is not my fault, Callicles; our friend Chaerephon is to blame; for he would keep us loitering in the Agora.",
+     "from": 2,
+     "from_label": "Part 1"
+    },
+    {
+     "name": "Socrates",
+     "also": [],
+     "role": "",
+     "line": "CHAEREPHON: Never mind, Socrates; the misfortune of which I have been the cause I will also repair; for Gorgias is a friend of mine, and I will make him give the exhibition again either now, or, if you prefer, at some other time.",
+     "from": 2,
+     "from_label": "Part 1"
+    },
+    {
+     "name": "Chaerephon",
+     "also": [],
+     "role": "",
+     "line": "SOCRATES: It is not my fault, Callicles; our friend Chaerephon is to blame; for he would keep us loitering in the Agora.",
+     "from": 2,
+     "from_label": "Part 1"
+    },
+    {
+     "name": "Gorgias",
+     "also": [],
+     "role": "",
+     "line": "CALLICLES: Yes, and a delightful feast; for Gorgias has just been exhibiting to us many fine things.",
+     "from": 2,
+     "from_label": "Part 1"
+    },
+    {
+     "name": "Polus",
+     "also": [],
+     "role": "",
+     "line": "CHAEREPHON: And do you, Polus, think that you can answer better than Gorgias?",
+     "from": 2,
+     "from_label": "Part 1"
+    }
+   ]
+  }
+ ]
+}

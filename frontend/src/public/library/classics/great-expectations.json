@@ -1,0 +1,741 @@
+{
+ "slug": "great-expectations",
+ "rank": 27,
+ "built": "2026-11-30",
+ "pg": 1400,
+ "title": "Great Expectations",
+ "author": "Charles Dickens",
+ "blurb": "\"Great Expectations\" by Charles Dickens is a novel first published serially from 1860 to 1861. The story follows Pip, a young orphan living with his sister and her blacksmith husband on England's coastal marshes.",
+ "genres": [
+  "Classics"
+ ],
+ "minutes": 705,
+ "short": "Great Expectations",
+ "chapters": 59,
+ "cover": true,
+ "authors": [
+  {
+   "name": "Charles Dickens",
+   "born": 1812,
+   "died": 1870,
+   "gutenberg": 37
+  }
+ ],
+ "subjects": [
+  "Benefactors -- Fiction",
+  "Bildungsromans",
+  "England -- Fiction",
+  "Ex-convicts -- Fiction",
+  "Man-woman relationships -- Fiction",
+  "Orphans -- Fiction",
+  "Revenge -- Fiction",
+  "Young men -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Classics of Literature",
+  "Novels"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Joe Gargery",
+     "also": [
+      "Mrs. Joe Gargery"
+     ],
+     "line": "I give Pirrip as my father’s family name, on the authority of his tombstone and my sister,—Mrs. Joe Gargery, who married the blacksmith.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Wopsle",
+     "also": [],
+     "line": "Mr. Wopsle, the clerk at church, was to dine with us; and Mr. Hubble the wheelwright and Mrs. Hubble; and Uncle Pumblechook (Joe’s uncle, but Mrs. Joe appropriated him), who was a well-to-do cornchandler in the nearest town, and drove his…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Pumblechook",
+     "also": [],
+     "line": "“Especially,” said Mr. Pumblechook, “be grateful, boy, to them which brought you up by hand.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Uncle Pumblechook",
+     "also": [],
+     "line": "…clerk at church, was to dine with us; and Mr. Hubble the wheelwright and Mrs. Hubble; and Uncle Pumblechook (Joe’s uncle, but Mrs. Joe appropriated him), who was a well-to-do cornchandler in the nearest town, and drove his own chaise-cart.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Hubble",
+     "also": [],
+     "line": "…the clerk at church, was to dine with us; and Mr. Hubble the wheelwright and Mrs. Hubble; and Uncle Pumblechook (Joe’s uncle, but Mrs. Joe appropriated him), who was a well-to-do cornchandler in the nearest town, and drove his own…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Hubble",
+     "also": [],
+     "line": "Mr. Wopsle, the clerk at church, was to dine with us; and Mr. Hubble the wheelwright and Mrs. Hubble; and Uncle Pumblechook (Joe’s uncle, but Mrs. Joe appropriated him), who was a well-to-do cornchandler in the nearest town, and drove his…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Miss Havisham",
+     "also": [],
+     "line": "“Is there any Miss Havisham down town?” returned my sister.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Estella",
+     "also": [],
+     "line": "To stand in the dark in a mysterious passage of an unknown house, bawling Estella to a scornful young lady neither visible nor responsive, and feeling it a dreadful liberty so to roar out her name, was almost as bad as playing to order.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Biddy",
+     "also": [],
+     "line": "Biddy was Mr. Wopsle’s great-aunt’s granddaughter; I confess myself quite unequal to the working out of the problem, what relation she was to Mr. Wopsle.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Sarah Pocket",
+     "also": [
+      "Miss Sarah Pocket",
+      "Sarah"
+     ],
+     "line": "“Sarah Pocket,” returned Cousin Raymond, “if a man is not his own neighbour, who is?”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Miss Pocket",
+     "also": [],
+     "line": "Miss Pocket laughed, and Camilla laughed and said (checking a yawn), “The idea!",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Cousin Raymond",
+     "also": [],
+     "line": "“Cousin Raymond,” observed another lady, “we are to love our neighbour.”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Camilla",
+     "also": [],
+     "line": "The Raymond referred to, I understood to be the gentleman present, and him I understood to be Mr. Camilla.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Camilla",
+     "also": [],
+     "line": "Mr. Camilla interposing, as Mrs. Camilla laid her hand upon her heaving bosom, that lady assumed an unnatural fortitude of manner which I supposed to be expressive of an intention to drop and choke when out of view, and kissing her hand to…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Pip",
+     "also": [],
+     "line": "M y father’s family name being Pirrip, and my Christian name Philip, my infant tongue could make of both names nothing longer or more explicit than Pip.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Fair",
+     "also": [],
+     "line": "That, they were all in excellent spirits on the road home, and sang, O Lady Fair!",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Mr. Orlick",
+     "also": [
+      "Orlick"
+     ],
+     "line": "Now, Joe kept a journeyman at weekly wages whose name was Orlick.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Miss Est",
+     "also": [],
+     "line": "“Yes, Joe; but what I wanted to say, was, that as we are rather slack just now, if you would give me a half-holiday to-morrow, I think I would go uptown and make a call on Miss Est—Havisham.”",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Mr. Jaggers",
+     "also": [],
+     "line": "I thought Mr. Jaggers glanced at Joe, as if he considered him a fool for his disinterestedness.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Matthew",
+     "also": [],
+     "line": "When this same Matthew was mentioned, Miss Havisham stopped me and herself, and stood looking at the speaker.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Matthew Pocket",
+     "also": [],
+     "line": "Correcting myself, I said that I was much obliged to him for his mention of Mr. Matthew Pocket—",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Mr. Trabb",
+     "also": [
+      "Trabb"
+     ],
+     "line": "…as early as I could hope to find the shops open, and presented myself before Mr. Trabb, the tailor, who was having his breakfast in the parlour behind his shop, and who did not think it worth his while to come out to me, but called me…",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Mr. Pocket",
+     "also": [],
+     "line": "I was to go to “Barnard’s Inn,” to young Mr. Pocket’s rooms, where a bed had been sent in for my accommodation; I was to remain with young Mr. Pocket until Monday; on Monday I was to go with him to his father’s house on a visit, that I…",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Mike",
+     "also": [],
+     "line": "“Well, Mas’r Jaggers,” returned Mike, in the voice of a sufferer from a constitutional cold; “arter a deal o’ trouble, I’ve found one, sir, as might do.”",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Jew",
+     "also": [],
+     "line": "No one remained now but the excitable Jew, who had already raised the skirts of Mr. Jaggers’s coat to his lips several times.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Lord Chief Justice",
+     "also": [],
+     "line": "…give me a front place for half a crown, whence I should command a full view of the Lord Chief Justice in his wig and robes,—mentioning that awful personage like waxwork, and presently offering him at the reduced price of eighteen-pence.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Mr. Wemmick",
+     "also": [],
+     "line": "C asting my eyes on Mr. Wemmick as we went along, to see what he was like in the light of day, I found him to be a dry man, rather short in stature, with a square wooden face, whose expression seemed to have been imperfectly chipped out…",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr. Barnard",
+     "also": [],
+     "line": "My depression was not alleviated by the announcement, for, I had supposed that establishment to be an hotel kept by Mr. Barnard, to which the Blue Boar in our town was a mere public-house.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Herbert Pocket",
+     "also": [
+      "Mr. Herbert Pocket",
+      "Herbert"
+     ],
+     "line": "I derived from this speech that Mr. Herbert Pocket (for Herbert was the pale young gentleman’s name) still rather confounded his intention with his execution.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Mrs. Pocket",
+     "also": [],
+     "line": "And unless I deceive myself on a point where my interests or prepossessions are certainly not concerned, I saw that Mr. and Mrs. Pocket’s children were not growing up or being brought up, but were tumbling up.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Handel",
+     "also": [],
+     "line": "There’s a charming piece of music by Handel, called the Harmonious Blacksmith.”",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Flopson",
+     "also": [],
+     "line": "Upon which Mrs. Pocket laughed and said, “Thank you, Flopson,” and settling herself in one chair only, resumed her book.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Millers",
+     "also": [],
+     "line": "Millers, who was the other nurse, retired into the house, and by degrees the child’s wailing was hushed and stopped, as if it were a young ventriloquist with something in its mouth.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Miss Jane",
+     "also": [],
+     "line": "“Master Alick and Miss Jane,” cried one of the nurses to two of the children, “if you go a bouncing up against them bushes you’ll fall over into the river and be drownded, and what’ll your pa say then?”",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "It was a nice little dinner,—seemed to me then a very Lord Mayor’s Feast,—and it acquired additional relish from being eaten under those independent circumstances, with no old people by, and with London all around us.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Mr. Havisham",
+     "also": [],
+     "line": "Mr. Havisham was very rich and very proud.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Master Alick",
+     "also": [],
+     "line": "“Master Alick and Miss Jane,” cried one of the nurses to two of the children, “if you go a bouncing up against them bushes you’ll fall over into the river and be drownded, and what’ll your pa say then?”",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Mr. Drummle",
+     "also": [],
+     "line": "“Mr. Drummle,” said Mrs. Pocket, “will you ring for Flopson?",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Mrs. Coiler",
+     "also": [],
+     "line": "This lady’s name was Mrs. Coiler, and I had the honour of taking her down to dinner on the day of my installation.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Lord Chancellor",
+     "also": [],
+     "line": "…forget whose, if I ever knew,—the Sovereign’s, the Prime Minister’s, the Lord Chancellor’s, the Archbishop of Canterbury’s, anybody’s,—and had tacked himself on to the nobles of the earth in right of this quite supposititious fact.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Georgiana",
+     "also": [],
+     "line": "Sarah Pocket and Georgiana contended who should remain last; but Sarah was too knowing to be outdone, and ambled round Georgiana with that artful slipperiness that the latter was obliged to take precedence.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Avenger",
+     "also": [],
+     "line": "…Sir,” said Joe, “which I hope as you and Pip”—here his eye fell on the Avenger, who was putting some toast on table, and so plainly denoted an intention to make that young gentleman one of the family, that I frowned it down and…",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Knight",
+     "also": [],
+     "line": "…that Mrs. Pocket was the only daughter of a certain quite accidental deceased Knight, who had invented for himself a conviction that his deceased father would have been made a Baronet but for somebody’s determined opposition arising out…",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Mr. Waldengarver",
+     "also": [],
+     "line": "Meanwhile, Mr. Waldengarver, in a frightful perspiration, was trying to get himself out of his princely sables.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Captain Tom",
+     "also": [
+      "Tom"
+     ],
+     "line": "Would anyone believe that when Tom’s wife died, he actually could not be induced to see the importance of the children’s having the deepest of trimmings to their mourning?",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Aged",
+     "also": [],
+     "line": "It brushes the Newgate cobwebs away, and pleases the Aged.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Miss Skiffins",
+     "also": [],
+     "line": "The Aged was so delighted to work the drawbridge, that I made no offer to assist him, but stood quiet until Wemmick had come across, and had presented me to Miss Skiffins; a lady by whom he was accompanied.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Finch",
+     "also": [],
+     "line": "But here I anticipate a little, for I was not a Finch, and could not be, according to the sacred laws of the society, until I came of age.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Mrs. Brandley",
+     "also": [],
+     "line": "Mrs. Brandley had been a friend of Miss Havisham’s before the time of her seclusion.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mrs. Blandley",
+     "also": [],
+     "line": "I took the next opportunity; which was when she was waiting for Mrs. Blandley to take her home, and was sitting apart among some flowers, ready to go.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [
+    {
+     "name": "Convict",
+     "also": [],
+     "line": "“Could I make a guess, I wonder,” said the Convict, “at your income since you come of age!",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    },
+    {
+     "name": "Mr. Provis",
+     "also": [],
+     "line": "…lodging-house in Essex Street, the back of which looked into the Temple, and was almost within hail of my windows, I first of all repaired to that house, and was so fortunate as to secure the second floor for my uncle, Mr. Provis.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [
+    {
+     "name": "Compeyson",
+     "also": [],
+     "line": "His right name was Compeyson; and that’s the man, dear boy, what you see me a pounding in the ditch, according to what you truly told your comrade arter I was gone last night.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Arthur",
+     "also": [],
+     "line": "So, Arthur was a dying, and a dying poor and with the horrors on him, and Compeyson’s wife (which Compeyson kicked mostly) was a having pity on him when she could, and Compeyson was a having pity on nothing and nobody.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [
+    {
+     "name": "Mistress Camilla",
+     "also": [],
+     "line": "“They made themselves my friends,” said I, “when they supposed me to have superseded them; and when Sarah Pocket, Miss Georgiana, and Mistress Camilla were not my friends, I think.”",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [
+    {
+     "name": "Clara",
+     "also": [],
+     "line": "“I have never seen him, for he has always kept his room overhead, since I have known Clara.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mrs. Whimple",
+     "also": [],
+     "line": "Selecting from the few queer houses upon Mill Pond Bank a house with a wooden front and three stories of bow-window (not bay-window, which is another thing), I looked at the plate upon the door, and read there, Mrs. Whimple.",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "Mr. Barley",
+     "also": [],
+     "line": "This is Mr. Barley’s breakfast for to-morrow, served out to be cooked.",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "Mr. Campbell",
+     "also": [],
+     "line": "He replied, certainly not, and that the lodger was Mr. Campbell.",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "Captain Cook",
+     "also": [],
+     "line": "…the chimney-piece, and the coloured engravings on the wall, representing the death of Captain Cook, a ship-launch, and his Majesty King George the Third in a state coachman’s wig, leather-breeches, and top-boots, on the terrace at Windsor.",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "King George",
+     "also": [],
+     "line": "…the chimney-piece, and the coloured engravings on the wall, representing the death of Captain Cook, a ship-launch, and his Majesty King George the Third in a state coachman’s wig, leather-breeches, and top-boots, on the terrace at Windsor.",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "Miss Clara Barley",
+     "also": [],
+     "line": "…had told me on former occasions, and now reminded me, that he first knew Miss Clara Barley when she was completing her education at an establishment at Hammersmith, and that on her being recalled home to nurse her father, he and she…",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [
+    {
+     "name": "Mrs. Bentley Drummle",
+     "also": [],
+     "line": "I asked him if he had ever seen Miss Havisham’s adopted daughter, Mrs. Bentley Drummle.",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [
+    {
+     "name": "Uncle Provis",
+     "also": [],
+     "line": "I should certainly not have gone, but for the reference to my Uncle Provis.",
+     "from": 52,
+     "from_label": "Chapter LII"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter LIII",
+   "people": [
+    {
+     "name": "Startop",
+     "also": [],
+     "line": "He then knocked at the doors of two other similar rooms, and introduced me to their occupants, by name Drummle and Startop.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter LIV",
+   "people": [
+    {
+     "name": "Jack",
+     "also": [],
+     "line": "“I am my own engineer, and my own carpenter, and my own plumber, and my own gardener, and my own Jack of all Trades,” said Wemmick, in acknowledging my compliments.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Pool",
+     "also": [],
+     "line": "…house with the bow-window,” said Wemmick, “being by the river-side, down the Pool there between Limehouse and Greenwich, and being kept, it seems, by a very respectable widow who has a furnished upper floor to let, Mr. Herbert put it to…",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter LV",
+   "people": [
+    {
+     "name": "Mrs. Wemmick",
+     "also": [],
+     "line": "It was pleasant to observe that Mrs. Wemmick no longer unwound Wemmick’s arm when it adapted itself to her figure, but sat in a high-backed chair against the wall, like a violoncello in its case, and submitted to be embraced as that…",
+     "from": 55,
+     "from_label": "Chapter LV"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LVII",
+   "people": [
+    {
+     "name": "Mrs. Camels",
+     "also": [],
+     "line": "“Mrs. Camels,” by which I presently understood he meant Camilla, “she have five pound fur to buy rushlights to put her in spirits when she wake up in the night.”",
+     "from": 57,
+     "from_label": "Chapter LVII"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter LVIII",
+   "people": [
+    {
+     "name": "William",
+     "also": [],
+     "line": "“William,” said Mr. Pumblechook to the waiter, “put a muffin on table.",
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    }
+   ]
+  }
+ ]
+}

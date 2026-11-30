@@ -1,0 +1,295 @@
+{
+ "slug": "a-midsummer-nights-dream",
+ "rank": 119,
+ "built": "2026-11-30",
+ "pg": 1514,
+ "title": "A Midsummer Night's Dream",
+ "author": "William Shakespeare",
+ "blurb": "\"A Midsummer Night's Dream\" by William Shakespeare is a comedy play written in about 1595 or 1596. Set in ancient Athens, the story weaves together multiple plots surrounding the wedding of Duke Theseus and Amazon Queen Hippolyta.",
+ "genres": [
+  "Classics",
+  "Romance",
+  "Science fiction & fantasy",
+  "Humour",
+  "Plays"
+ ],
+ "minutes": 81,
+ "kind": "play",
+ "units": "scene",
+ "short": "A Midsummer Night's Dream",
+ "chapters": 10,
+ "cover": true,
+ "authors": [
+  {
+   "name": "William Shakespeare",
+   "born": 1564,
+   "died": 1616,
+   "gutenberg": 65
+  }
+ ],
+ "subjects": [
+  "Athens (Greece) -- Drama",
+  "Comedy plays",
+  "Courtship -- Drama",
+  "Fairy plays"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Humour",
+  "Plays/Films/Dramas",
+  "Romance",
+  "Science-Fiction & Fantasy"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Act I, Scene I",
+   "people": [
+    {
+     "name": "Theseus",
+     "also": [],
+     "role": "Duke of Athens",
+     "line": "Now, fair Hippolyta, our nuptial hour / Draws on apace; four happy days bring in / Another moon; but oh, methinks, how slow / This old moon wanes!",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Hippolyta",
+     "also": [],
+     "role": "Queen of the Amazons, bethrothed to Theseus",
+     "line": "Four days will quickly steep themselves in night; / Four nights will quickly dream away the time; / And then the moon, like to a silver bow / New bent in heaven, shall behold the night / Of our solemnities",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Egeus",
+     "also": [],
+     "role": "Father to Hermia",
+     "line": "Happy be Theseus, our renownèd Duke!",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Hermia",
+     "also": [],
+     "role": "Daughter to Egeus, in love with Lysander",
+     "line": "So is Lysander",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Demetrius",
+     "also": [],
+     "role": "In love with Hermia",
+     "line": "Relent, sweet Hermia; and, Lysander, yield / Thy crazèd title to my certain right",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Lysander",
+     "also": [],
+     "role": "In love with Hermia",
+     "line": "You have her father’s love, Demetrius. / Let me have Hermia’s.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Helena",
+     "also": [],
+     "role": "In love with Demetrius",
+     "line": "Call you me fair?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Act I, Scene II",
+   "people": [
+    {
+     "name": "Quince",
+     "also": [],
+     "role": "The Carpenter",
+     "line": "Is all our company here?",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Bottom",
+     "also": [],
+     "role": "The Weaver",
+     "line": "You were best to call them generally, man by man, according to the scrip",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Flute",
+     "also": [],
+     "role": "The Bellows-mender",
+     "line": "Here, Peter Quince",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Starveling",
+     "also": [],
+     "role": "The Tailor",
+     "line": "Here, Peter Quince",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Snout",
+     "also": [],
+     "role": "The Tinker",
+     "line": "Here, Peter Quince",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Snug",
+     "also": [],
+     "role": "The Joiner",
+     "line": "Have you the lion’s part written?",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Act II, Scene I",
+   "people": [
+    {
+     "name": "Puck",
+     "also": [],
+     "role": "",
+     "line": "How now, spirit!",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act II, Scene I"
+    },
+    {
+     "name": "Fairy",
+     "also": [],
+     "role": "",
+     "line": "Over hill, over dale, / Thorough bush, thorough brier, / Over park, over pale, / Thorough flood, thorough fire, / I do wander everywhere, / Swifter than the moon’s sphere; / And I serve the Fairy Queen, / To dew her orbs upon the green. /…",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act II, Scene I"
+    },
+    {
+     "name": "Oberon",
+     "also": [],
+     "role": "King of the Fairies",
+     "line": "Ill met by moonlight, proud Titania",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act II, Scene I"
+    },
+    {
+     "name": "Titania",
+     "also": [],
+     "role": "Queen of the Fairies",
+     "line": "What, jealous Oberon!",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act II, Scene I"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Act III, Scene I",
+   "people": [
+    {
+     "name": "Pyramus",
+     "also": [],
+     "role": "",
+     "line": "Thisbe, the flowers of odious savours sweet",
+     "spoken": true,
+     "from": 5,
+     "from_label": "Act III, Scene I"
+    },
+    {
+     "name": "Thisbe",
+     "also": [],
+     "role": "",
+     "line": "Must I speak now?",
+     "spoken": true,
+     "from": 5,
+     "from_label": "Act III, Scene I"
+    },
+    {
+     "name": "Peaseblossom",
+     "also": [],
+     "role": "Fairy",
+     "line": "Ready",
+     "spoken": true,
+     "from": 5,
+     "from_label": "Act III, Scene I"
+    },
+    {
+     "name": "Cobweb",
+     "also": [],
+     "role": "Fairy",
+     "line": "And I",
+     "spoken": true,
+     "from": 5,
+     "from_label": "Act III, Scene I"
+    },
+    {
+     "name": "Moth",
+     "also": [],
+     "role": "Fairy",
+     "line": "And I",
+     "spoken": true,
+     "from": 5,
+     "from_label": "Act III, Scene I"
+    },
+    {
+     "name": "Mustardseed",
+     "also": [],
+     "role": "Fairy",
+     "line": "And I",
+     "spoken": true,
+     "from": 5,
+     "from_label": "Act III, Scene I"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Act V, Scene I",
+   "people": [
+    {
+     "name": "Philostrate",
+     "also": [],
+     "role": "Master of the Revels to Theseus",
+     "line": "Here, mighty Theseus",
+     "spoken": true,
+     "from": 9,
+     "from_label": "Act V, Scene I"
+    }
+   ]
+  }
+ ]
+}

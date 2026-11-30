@@ -1,0 +1,1245 @@
+{
+ "slug": "the-brothers-karamazov",
+ "rank": 36,
+ "built": "2026-11-30",
+ "pg": 28054,
+ "title": "The Brothers Karamazov",
+ "author": "Fyodor Dostoyevsky",
+ "blurb": "\"The Brothers Karamazov\" by Fyodor Dostoevsky is a novel published between 1879 and 1880. Set in 19th-century Russia, this passionate philosophical work explores profound questions of God, free will, and morality.",
+ "genres": [
+  "Classics"
+ ],
+ "minutes": 1359,
+ "short": "The Brothers Karamazov",
+ "chapters": 96,
+ "cover": true,
+ "authors": [
+  {
+   "name": "Fyodor Dostoyevsky",
+   "born": 1821,
+   "died": 1881,
+   "gutenberg": 314
+  }
+ ],
+ "subjects": [
+  "Brothers -- Fiction",
+  "Didactic fiction",
+  "Fathers and sons -- Fiction",
+  "Russia -- Social life and customs -- 1533-1917 -- Fiction"
+ ],
+ "loc_class": [
+  "PG"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "Classics of Literature",
+  "Novels",
+  "Russian Literature"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Fyodor Pavlovitch",
+     "also": [],
+     "line": "Fyodor Pavlovitch’s first wife, Adelaïda Ivanovna, belonged to a fairly rich and distinguished noble family, also landowners in our district, the Miüsovs.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Adelaïda Ivanovna",
+     "also": [],
+     "line": "Fyodor Pavlovitch’s first wife, Adelaïda Ivanovna, belonged to a fairly rich and distinguished noble family, also landowners in our district, the Miüsovs.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mitya",
+     "also": [],
+     "line": "Finally, she left the house and ran away from Fyodor Pavlovitch with a destitute divinity student, leaving Mitya, a child of three years old, in her husband’s hands.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Ivan Fyodorovitch",
+     "also": [
+      "Ivan"
+     ],
+     "line": "He was married twice, and had three sons, the eldest, Dmitri, by his first wife, and two, Ivan and Alexey, by his second.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Yefim Petrovitch",
+     "also": [],
+     "line": "And to Yefim Petrovitch, a man of a generosity and humanity rarely to be met with, the young people were more indebted for their education and bringing up than to any one.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Alyosha",
+     "also": [],
+     "line": "And Alyosha remembered his mother’s face at that minute.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Grigory",
+     "also": [],
+     "line": "To show what a pass things had come to, I may mention that Grigory, the gloomy, stupid, obstinate, argumentative servant, who had always hated his first mistress, Adelaïda Ivanovna, took the side of his new mistress.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Zossima",
+     "also": [],
+     "line": "The old man knew that the elder Zossima, who was living in the monastery hermitage, had made a special impression upon his “gentle boy.”",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Pyotr Alexandrovitch Miüsov",
+     "also": [
+      "Miüsov"
+     ],
+     "line": "In later years Pyotr Alexandrovitch Miüsov, a man very sensitive on the score of money and bourgeois honesty, pronounced the following judgment, after getting to know Alyosha:",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Madame Hohlakov",
+     "also": [],
+     "line": "There is a Harkov lady, Madame Hohlakov, waiting there now with her sick daughter.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Father Superior",
+     "also": [
+      "Superior"
+     ],
+     "line": "As his lawsuit with the monastery still dragged on, he made it the pretext for seeing the Superior, in order to attempt to settle it amicably.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Pyotr Alexandrovitch",
+     "also": [],
+     "line": "Pyotr Alexandrovitch carried the business through vigorously, and was appointed, with Fyodor Pavlovitch, joint guardian of the child, who had a small property, a house and land, left him by his mother.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Father Païssy",
+     "also": [],
+     "line": "There were already in the cell, awaiting the elder, two monks of the hermitage, one the Father Librarian, and the other Father Païssy, a very learned man, so they said, in delicate health, though not old.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Kalganov",
+     "also": [],
+     "line": "Ivan bowed with great dignity and courtesy, but he too kept his hands at his sides, while Kalganov was so confused that he did not bow at all.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Father Librarian",
+     "also": [],
+     "line": "There were already in the cell, awaiting the elder, two monks of the hermitage, one the Father Librarian, and the other Father Païssy, a very learned man, so they said, in delicate health, though not old.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Ispravnik",
+     "also": [],
+     "line": "I went straight up to him, and with the ease of a man of the world, you know, ‘Mr. Ispravnik,’ said I, ‘be our Napravnik.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Napravnik",
+     "also": [],
+     "line": "‘I wanted to make a joke,’ said I, ‘for the general diversion, as Mr. Napravnik is our well‐known Russian orchestra conductor and what we need for the harmony of our undertaking is some one of that sort.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Princess Dashkov",
+     "also": [],
+     "line": "Princess Dashkov was his godmother, and Potyomkin his godfather.”",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Nikita",
+     "also": [],
+     "line": "I say to Nikita, my husband, ‘Let me go on a pilgrimage, master.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Lise",
+     "also": [],
+     "line": "You have healed my Lise, healed her completely, merely by praying over her last Thursday and laying your hands upon her.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Doctor Herzenstube",
+     "also": [],
+     "line": "I’ve called in Doctor Herzenstube.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Rakitin",
+     "also": [],
+     "line": "Alyosha did not dare to look at Rakitin, the divinity student, whom he knew almost intimately.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Father Iosif",
+     "also": [],
+     "line": "“We are discussing this gentleman’s most interesting article,” said Father Iosif, the librarian, addressing the elder, and indicating Ivan.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Reverend Father",
+     "also": [],
+     "line": "“Reverend Father, kindly do me a favor.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Grushenka",
+     "also": [],
+     "line": "Contempt’s no help here, brother, even if he did despise Grushenka.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Katerina Ivanovna",
+     "also": [],
+     "line": "Yes, ready to marry her! to abandon his betrothed, a rare beauty, Katerina Ivanovna, who’s rich, and the daughter of a colonel, and to marry Grushenka, who has been the mistress of a dissolute old merchant, Samsonov, a coarse, uneducated…",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "General Pahatov",
+     "also": [],
+     "line": "There’s not been such a banquet since the Superior entertained the Bishop and General Pahatov, do you remember?",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Father Isidor",
+     "also": [],
+     "line": "And look, Father Isidor’s shouting out something after them from the steps.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Maximov",
+     "also": [],
+     "line": "Lifting his hat, he introduced himself with a honeyed lisp as Maximov, a landowner of Tula.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sohn",
+     "also": [],
+     "line": "“He’s like von Sohn,” Fyodor Pavlovitch said suddenly.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Marfa Ignatyevna",
+     "also": [
+      "Marfa"
+     ],
+     "line": "And in the lodge there were only three servants: old Grigory, and his old wife Marfa, and a young man called Smerdyakov.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Father Isaac",
+     "also": [],
+     "line": "…had somehow got hold of a copy of the sayings and sermons of “the God‐fearing Father Isaac the Syrian,” which he read persistently for years together, understanding very little of it, but perhaps prizing and loving it the more for that.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Trifonov",
+     "also": [],
+     "line": "He used to lend it to a trustworthy person, a merchant of our town called Trifonov, an old widower, with a big beard and gold‐rimmed spectacles.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Dr. Kravchenko",
+     "also": [],
+     "line": "Dr. Kravchenko declared that he really was ill.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Smerdyakov",
+     "also": [],
+     "line": "“Be so generous as to forgive me for having kept you waiting so long, but Smerdyakov, the valet sent me by my father, in reply to my inquiries, told me twice over that the appointment was for one.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Jesuit",
+     "also": [],
+     "line": "Oh, you stinking Jesuit, who taught you?",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Dmitri Fyodorovitch",
+     "also": [],
+     "line": "In the first place, this Mitya, or rather Dmitri Fyodorovitch, was the only one of Fyodor Pavlovitch’s three sons who grew up in the belief that he had property, and that he would be independent on coming of age.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Agafya Ivanovna",
+     "also": [
+      "Agafya"
+     ],
+     "line": "I met Agafya Ivanovna, with whom I’d always kept up a friendship, and said, ‘Do you know there’s a deficit of 4,500 roubles of government money in your father’s accounts?’",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Katya",
+     "also": [],
+     "line": "For I know as a fact that Mitya only last week, when he was with some gypsy girls drunk in a tavern, cried out aloud that he was unworthy of his betrothed, Katya, but that his brother Ivan, he was the man who deserved her.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Father Ferapont",
+     "also": [
+      "Ferapont"
+     ],
+     "line": "The evening before he had visited Father Ferapont in his cell apart, behind the apiary, and had been greatly impressed and overawed by the visit.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Obdorsk",
+     "also": [],
+     "line": "He announced that he had come from the far north, from Obdorsk, from Saint Sylvester, and was a member of a poor monastery, consisting of only ten monks.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Vassya",
+     "also": [],
+     "line": "But that was not all; in the letter written on the road from Ekaterinenburg, Vassya informed his mother that he was returning to Russia with an official, and that three weeks after her receiving the letter he hoped “to embrace his mother.”",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Father Iona",
+     "also": [],
+     "line": "…decaying wooden cell which had been built long ago for another great ascetic, Father Iona, who had lived to be a hundred and five, and of whose saintly doings many curious stories were still extant in the monastery and the neighborhood.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Alexey Fyodorovitch",
+     "also": [],
+     "line": "“You have quite forgotten us, Alexey Fyodorovitch,” she said; “you never come to see us.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Smurov",
+     "also": [],
+     "line": "But Smurov, the left-handed boy, needed no telling, and at once revenged himself; he threw a stone, but it missed the boy and hit the ground.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Ilusha",
+     "also": [],
+     "line": "That I’d take my Ilusha and thrash him before you for your satisfaction?",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Varvara",
+     "also": [],
+     "line": "“Wait a little, Varvara!” cried her father, speaking peremptorily but looking at her quite approvingly.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Captain Snegiryov",
+     "also": [],
+     "line": "“I am Captain Snegiryov, sir, but I am still desirous to know precisely what has led you—”",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Arina Petrovna",
+     "also": [],
+     "line": "But now let me present you to my wife, Arina Petrovna.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Mr. Tchernomazov",
+     "also": [],
+     "line": "Sit down, Mr. Tchernomazov,” she said.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Nina",
+     "also": [],
+     "line": "“Besides its being honestly acquired from a ‘sister,’ so highly respected and revered, do you know that now I can look after mamma and Nina, my hunchback angel daughter?",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Marya Kondratyevna",
+     "also": [],
+     "line": "“I don’t want to be a hussar, Marya Kondratyevna, and, what’s more, I should like to abolish all soldiers.”",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Richard",
+     "also": [],
+     "line": "This Richard was an illegitimate child who was given as a child of six by his parents to some shepherds on the Swiss mountains.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Thou",
+     "also": [],
+     "line": "“Thou didst give us life, O Lord,” they say, “and scarcely had we looked upon it when Thou didst take it back again.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Grand Inquisitor",
+     "also": [
+      "Inquisitor"
+     ],
+     "line": "“My poem is called ‘The Grand Inquisitor’; it’s a ridiculous thing, but I want to tell it to you.”",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Judge Thyself",
+     "also": [],
+     "line": "“ ‘Judge Thyself who was right—Thou or he who questioned Thee then?",
+     "from": 36,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Agrafena Alexandrovna",
+     "also": [],
+     "line": "Agrafena Alexandrovna, my angel!” she cried suddenly to some one, peeping into the next room, “come in to us.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Lizaveta",
+     "also": [],
+     "line": "“May the Lord bless you both, you and your babe Lizaveta!",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Job",
+     "also": [],
+     "line": "And Job rent his mantle and fell down upon the ground and cried aloud, “Naked came I out of my mother’s womb, and naked shall I return into the earth; the Lord gave and the Lord has taken away.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Alexey Fyodorovitch Karamazov",
+     "also": [],
+     "line": "Alexey Fyodorovitch Karamazov was the third son of Fyodor Pavlovitch Karamazov, a land owner well known in our district in his own day, and still remembered among us owing to his gloomy and tragic death, which happened thirteen years ago…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Father Anfim",
+     "also": [],
+     "line": "The fourth, Father Anfim, was a very old and humble little monk of the poorest peasant class.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Markel",
+     "also": [],
+     "line": "There were two of us, my elder brother Markel and I.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Joseph",
+     "also": [],
+     "line": "Let him read, especially to the children, how the brothers sold Joseph, the tender boy, the dreamer and prophet, into bondage, and told their father that a wild beast had devoured him, and showed him his blood- stained clothes.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Father Mihaïl",
+     "also": [],
+     "line": "There were four of them: Father Iosif and Father Païssy, Father Mihaïl, the warden of the hermitage, a man not very old and far from being learned.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "Father Superintendent",
+     "also": [],
+     "line": "…all day and night over his dead friend, but for the present he, as well as the Father Superintendent of the Hermitage, was very busy and occupied, for something extraordinary, an unheard-of, even “unseemly” excitement and impatient…",
+     "from": 42,
+     "from_label": "Chapter 42"
+    },
+    {
+     "name": "Father Varsonofy",
+     "also": [],
+     "line": "Another memory cherished in the monastery was that of the famous Father Varsonofy, who was only recently dead and had preceded Father Zossima in the eldership.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Samsonov",
+     "also": [],
+     "line": "…her! to abandon his betrothed, a rare beauty, Katerina Ivanovna, who’s rich, and the daughter of a colonel, and to marry Grushenka, who has been the mistress of a dissolute old merchant, Samsonov, a coarse, uneducated, provincial mayor.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Kuzma Kuzmitch",
+     "also": [],
+     "line": "I told him that I was going to spend the evening with my old man, Kuzma Kuzmitch, and should be there till late counting up his money.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Porfiry",
+     "also": [],
+     "line": "In the cell he found the novice Porfiry and Father Païssy, who came every hour to inquire after Father Zossima.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Fyodor Pavlovitch Karamazov",
+     "also": [],
+     "line": "Alexey Fyodorovitch Karamazov was the third son of Fyodor Pavlovitch Karamazov, a land owner well known in our district in his own day, and still remembered among us owing to his gloomy and tragic death, which happened thirteen years ago…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Ilyinskoe",
+     "also": [],
+     "line": "The priest at Ilyinskoe wrote to me last Thursday that a merchant called Gorstkin, a man I know, had turned up.",
+     "from": 38,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Dmitri Karamazov",
+     "also": [
+      "Lieutenant Dmitri Karamazov"
+     ],
+     "line": "I’m Lieutenant Dmitri Karamazov, the son of the old Karamazov whose copse you are buying.”",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Father Pavel",
+     "also": [],
+     "line": "Father Pavel of Ilyinskoe brought me here.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Fenya",
+     "also": [],
+     "line": "Fenya, Fenya, run out to the gate, open it and look about whether the captain is to be seen!",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Madame Belmesov",
+     "also": [],
+     "line": "You have most likely heard of my cousin, Madame Belmesov.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [
+    {
+     "name": "Pyotr Ilyitch",
+     "also": [],
+     "line": "It was by now half-past eight, and Pyotr Ilyitch had finished his evening tea, and had just put his coat on again to go to the “Metropolis” to play billiards.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Andrey",
+     "also": [],
+     "line": "By the time Mitya and Pyotr Ilyitch reached the shop, they found a cart with three horses harnessed abreast with bells, and with Andrey, the driver, ready waiting for Mitya at the entrance.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Yorick",
+     "also": [],
+     "line": "Alas, poor Yorick!",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "Timofey",
+     "also": [],
+     "line": "Last time I drove with Timofey, but Timofey now has gone on before me with the witch.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "Mokroe",
+     "also": [],
+     "line": "I drove with Grushenka to Mokroe, a place twenty‐five versts from here.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Pole",
+     "also": [],
+     "line": "He served in the customs in Siberia, somewhere on the Chinese frontier, some puny little beggar of a Pole, I expect.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Trifon Borissovitch",
+     "also": [],
+     "line": "Trifon Borissovitch was a thick-set, healthy peasant, of middle height, with a rather fat face.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Pan Vrublevsky",
+     "also": [],
+     "line": "Pan Vrublevsky came up to the table, swaying as he walked.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Gogol",
+     "also": [],
+     "line": "Only fancy, he claims (he was arguing about it all the way yesterday) that Gogol wrote Dead Souls about him.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Podvysotsky",
+     "also": [],
+     "line": "Podvysotsky comes, sees a thousand gold pieces, stakes against the bank.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Mihail Makarovitch",
+     "also": [],
+     "line": "That tall, stout old man in the overcoat and forage-cap with a cockade—was the police captain, Mihail Makarovitch.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Pyotr Ilyitch Perhotin",
+     "also": [
+      "Perhotin"
+     ],
+     "line": "Just ten minutes later Dmitri went in to Pyotr Ilyitch Perhotin, the young official with whom he had pawned his pistols.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [
+    {
+     "name": "Nikolay Parfenovitch",
+     "also": [],
+     "line": "Facing him on the other side of the table sat Nikolay Parfenovitch, the investigating lawyer.",
+     "from": 56,
+     "from_label": "Chapter 56"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [
+    {
+     "name": "Ippolit Kirillovitch",
+     "also": [],
+     "line": "Ippolit Kirillovitch, the prosecutor (he was really the deputy prosecutor, but we always called him the prosecutor), was rather a peculiar man, of about five and thirty, inclined to be consumptive, and married to a fat and childless woman.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [
+    {
+     "name": "Mr. Prosecutor",
+     "also": [],
+     "line": "I see through you, Mr. Prosecutor.",
+     "from": 58,
+     "from_label": "Chapter 58"
+    },
+    {
+     "name": "Mr. Karamazov",
+     "also": [],
+     "line": "“You must understand, Mr. Karamazov, that it is of vital importance for us to know,” said Nikolay Parfenovitch, softly and suavely.",
+     "from": 58,
+     "from_label": "Chapter 58"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [
+    {
+     "name": "Mavriky Mavrikyevitch",
+     "also": [],
+     "line": "And this man—the inspector of police, Mavriky Mavrikyevitch, a man he knew well.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "Kolya",
+     "also": [],
+     "line": "When Kolya began going to school, the mother devoted herself to studying all the sciences with him so as to help him, and go through his lessons with him.",
+     "from": 63,
+     "from_label": "Chapter 63"
+    },
+    {
+     "name": "Madame Krassotkin",
+     "also": [],
+     "line": "It belonged to Madame Krassotkin, the widow of a former provincial secretary, who had been dead for fourteen years.",
+     "from": 63,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Perezvon",
+     "also": [],
+     "line": "Kolya was not afraid of taking care of the house, besides he had Perezvon, who had been told to lie flat, without moving, under the bench in the hall.",
+     "from": 64,
+     "from_label": "Chapter 64"
+    },
+    {
+     "name": "Nastya",
+     "also": [],
+     "line": "Nastya, the elder, a girl of eight, could read, and Kostya, the boy, aged seven, was very fond of being read to by her.",
+     "from": 64,
+     "from_label": "Chapter 64"
+    },
+    {
+     "name": "Kostya",
+     "also": [],
+     "line": "Nastya, the elder, a girl of eight, could read, and Kostya, the boy, aged seven, was very fond of being read to by her.",
+     "from": 64,
+     "from_label": "Chapter 64"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [
+    {
+     "name": "Sabaneyev",
+     "also": [],
+     "line": "“Well then you can go to the devil,” said Kolya, cutting short the conversation; and turning sharply to the right he strode quickly on his way as though he disdained further conversation with a dolt who did not even know Sabaneyev.",
+     "from": 65,
+     "from_label": "Chapter 65"
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [
+    {
+     "name": "Mr. Krassotkin",
+     "also": [],
+     "line": "“Ilusha, Mr. Krassotkin has come to see you!”",
+     "from": 67,
+     "from_label": "Chapter 67"
+    },
+    {
+     "name": "Madame Snegiryov",
+     "also": [],
+     "line": "He suddenly addressed Madame Snegiryov, with inexplicable excitement in his manner.",
+     "from": 67,
+     "from_label": "Chapter 67"
+    },
+    {
+     "name": "Mr. Snegiryov",
+     "also": [],
+     "line": "“Mr. Snegiryov—is that you?”",
+     "from": 67,
+     "from_label": "Chapter 67"
+    }
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [
+    {
+     "name": "Pushkin",
+     "also": [],
+     "line": "Pushkin, the poet of women’s feet, sung of their feet in his verse.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Byelinsky",
+     "also": [],
+     "line": "It has so chanced that I have often talked to Mr. Rakitin, of course, but ... old Byelinsky said that, too, so they say.”",
+     "from": 68,
+     "from_label": "Chapter 68"
+    },
+    {
+     "name": "Napoleon",
+     "also": [],
+     "line": "In 1812 there was a great invasion of Russia by Napoleon, first Emperor of the French, father of the present one, and it would have been a good thing if they had conquered us.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [
+    {
+     "name": "Moscow",
+     "also": [],
+     "line": "…pass into this cousin’s keeping, but as the latter had no family of his own, and after securing the revenues of his estates was in haste to return at once to Paris, he left the boy in charge of one of his cousins, a lady living in Moscow.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [
+    {
+     "name": "Jew",
+     "also": [],
+     "line": "He took this second wife, Sofya Ivanovna, also a very young girl, from another province, where he had gone upon some small piece of business in company with a Jew.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [
+    {
+     "name": "Bernard",
+     "also": [],
+     "line": "Rakitin will get on anywhere; he is another Bernard.",
+     "from": 73,
+     "from_label": "Chapter 73"
+    }
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 75",
+   "people": [
+    {
+     "name": "Mr. Varvinsky",
+     "also": [],
+     "line": "And the doctor here, Mr. Varvinsky, maintained to all of them that it was just the thought of it brought it on, the apprehension that I might fall.",
+     "from": 75,
+     "from_label": "Chapter 75"
+    }
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 78",
+   "people": [
+    {
+     "name": "Petersburg",
+     "also": [],
+     "line": "And just at that time his wife’s family received the news of her death in Petersburg.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Jonah",
+     "also": [],
+     "line": "Take the soul of an enlightened Russian atheist and mix it with the soul of the prophet Jonah, who sulked for three days and nights in the belly of the whale, and you get the character of that thinker who lay across the road.”",
+     "from": 78,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Count Mattei",
+     "also": [],
+     "line": "In despair I wrote to Count Mattei in Milan.",
+     "from": 78,
+     "from_label": "Chapter 78"
+    }
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [
+    {
+     "name": "President",
+     "also": [],
+     "line": "There were stories, too, about our prosecutor and about the President of the Court.",
+     "from": 80,
+     "from_label": "Chapter 80"
+    }
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 81",
+   "people": [
+    {
+     "name": "Fetyukovitch",
+     "also": [],
+     "line": "The counsel Fetyukovitch would have charged more, but the case has become known all over Russia; it’s talked of in all the papers and journals.",
+     "from": 70,
+     "from_label": "Chapter 70"
+    },
+    {
+     "name": "Madame Svyetlov",
+     "also": [],
+     "line": "You stated just now that you were very intimately acquainted with Madame Svyetlov.",
+     "from": 81,
+     "from_label": "Chapter 81"
+    }
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 82",
+   "people": [
+    {
+     "name": "Doctor Varvinsky",
+     "also": [],
+     "line": "But the unexpected pronouncement of Doctor Varvinsky gave the last touch of comedy to the difference of opinion between the experts.",
+     "from": 82,
+     "from_label": "Chapter 82"
+    }
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 84",
+   "people": [
+    {
+     "name": "Mr. Superintendent",
+     "also": [],
+     "line": "Mr. Superintendent, take them.”",
+     "from": 84,
+     "from_label": "Chapter 84"
+    }
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 95",
+   "people": [
+    {
+     "name": "Grusha",
+     "also": [],
+     "line": "“Grusha, my life, my blood, my holy one!",
+     "from": 56,
+     "from_label": "Chapter 56"
+    }
+   ]
+  },
+  {
+   "chapter": 96,
+   "label": "Chapter 96",
+   "people": [
+    {
+     "name": "Troy",
+     "also": [],
+     "line": "But the boys remained convinced that Dardanelov did not know who founded Troy.",
+     "from": 63,
+     "from_label": "Chapter 63"
+    }
+   ]
+  }
+ ]
+}

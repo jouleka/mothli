@@ -1,0 +1,504 @@
+{
+ "slug": "candide",
+ "rank": 127,
+ "built": "2026-11-30",
+ "pg": 19942,
+ "title": "Candide",
+ "author": "Voltaire",
+ "blurb": "\"Candide\" by Voltaire is a French satire first published in 1759. A young man named Candide lives a sheltered life in paradise, learning from his mentor that everything happens \"for the best in the best of all possible worlds.\" This illusion shatters as Candide experiences devastating hardships and…",
+ "genres": [
+  "Classics"
+ ],
+ "minutes": 153,
+ "short": "Candide",
+ "chapters": 22,
+ "cover": true,
+ "authors": [
+  {
+   "name": "Voltaire",
+   "born": 1694,
+   "died": 1778,
+   "gutenberg": 913
+  }
+ ],
+ "subjects": [
+  "Optimism -- Fiction",
+  "Satire"
+ ],
+ "loc_class": [
+  "PQ"
+ ],
+ "shelves": [
+  "Banned Books from Anne Haight's list",
+  "Best Books Ever Listings",
+  "Classics of Literature",
+  "French Literature",
+  "Novels"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Cunegonde",
+     "also": [],
+     "line": "He drew his rapier, despite his gentleness, and laid the Israelite stone dead upon the cushions at Cunegonde's feet.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Grey Friar",
+     "also": [],
+     "line": "\"Alas!\" said the old woman, \"I have a shrewd suspicion of a reverend Grey Friar, who stayed last night in the same inn with us at Badajos.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Palestrina",
+     "also": [],
+     "line": "I am the daughter of Pope Urban X, [10] and of the Princess of Palestrina.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Pope",
+     "also": [],
+     "line": "I waxed old in misery and disgrace, having only one-half of my posteriors, and always remembering I was a Pope's daughter.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Janissaries",
+     "also": [],
+     "line": "At length I became the property of an Aga of the Janissaries, who was soon ordered away to the defence of Azof, then besieged by the Russians.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Governor",
+     "also": [],
+     "line": "Cunegonde, Captain Candide, and the old woman, waited on the Governor, Don Fernando d'Ibaraa, y Figueora, y Mascarenes, y Lampourdos, y Souza.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Captain Candide",
+     "also": [],
+     "line": "Cunegonde, Captain Candide, and the old woman, waited on the Governor, Don Fernando d'Ibaraa, y Figueora, y Mascarenes, y Lampourdos, y Souza.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Cacambo",
+     "also": [],
+     "line": "His name was Cacambo, and he loved his master, because his master was a very good man.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Jesuit",
+     "also": [],
+     "line": "He was a very handsome young man, with a full face, white skin but high in colour; he had an arched eyebrow, a lively eye, red ears, vermilion lips, a bold air, but such a boldness as neither belonged to a Spaniard nor a Jesuit.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Father Commandant",
+     "also": [
+      "Commandant"
+     ],
+     "line": "As soon as they reached the first barrier, Cacambo told the advanced guard that a captain wanted to speak with my lord the Commandant.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Father Provincial",
+     "also": [],
+     "line": "A sergeant told them they must wait, that the Commandant could not speak to them, and that the reverend Father Provincial does not suffer any Spaniard to open his mouth but in his presence, or to stay above three hours in the province.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Paraguayans",
+     "also": [],
+     "line": "The Commandant sent away the negro slaves and the Paraguayans, who served them with liquors in goblets of rock-crystal.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Master Pangloss",
+     "also": [],
+     "line": "…the world signify nothing; I rescued your sister from the arms of a Jew and of an Inquisitor; she has great obligations to me, she wishes to marry me; Master Pangloss always told me that all men are equal, and certainly I will marry her.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Father Didrie",
+     "also": [],
+     "line": "…my dear Candide, I was very pretty; but I grew much prettier, and the reverend Father Didrie, [16] Superior of that House, conceived the tenderest friendship for me; he gave me the habit of the order, some years after I was sent to Rome.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Reverend Father",
+     "also": [],
+     "line": "Candide, petrified at this speech, made answer: \"Reverend Father, all the quarterings in the world signify nothing; I rescued your sister from the arms of a Jew and of an Inquisitor; she has great obligations to me, she wishes to marry me…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Father Colonel",
+     "also": [],
+     "line": "He flew as he spoke these words, crying out aloud in Spanish: \"Make way, make way, for the reverend Father Colonel.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Oreillons",
+     "also": [],
+     "line": "On awaking they felt that they could not move; for during the night the Oreillons, who inhabited that country, and to whom the ladies had denounced them, had bound them with cords made of the bark of trees.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Sir Walter Raleigh",
+     "also": [],
+     "line": "…this country, and have called it El Dorado ; and an Englishman, whose name was Sir Walter Raleigh, came very near it about a hundred years ago; but being surrounded by inaccessible rocks and precipices, we have hitherto been sheltered…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Surinam",
+     "also": [],
+     "line": "Looking at the negro, he shed tears, and weeping, he entered Surinam.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Jews",
+     "also": [],
+     "line": "Where find Inquisitors or Jews who will give me more?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mynheer Vanderdendur",
+     "also": [],
+     "line": "\"I am waiting for my master, Mynheer Vanderdendur, the famous merchant,\" answered the negro.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Mr. Martin",
+     "also": [
+      "Martin"
+     ],
+     "line": "The old philosopher, whose name was Martin, embarked then with Candide for Bordeaux.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Perigordian Abbé",
+     "also": [
+      "Abbé"
+     ],
+     "line": "Among those who did him the honours of the town was a little Abbé of Perigord, one of those busybodies who are ever alert, officious, forward, fawning, and complaisant; who watch for strangers in their passage through the capital, tell…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Marchioness",
+     "also": [],
+     "line": "The lady insisted upon being called the Marchioness of Parolignac.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Miss Clairon",
+     "also": [],
+     "line": "The Abbé was not the man to approach Miss Clairon, who saw only good company.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Queen Elizabeth",
+     "also": [],
+     "line": "Candide was very pleased with an actress who played Queen Elizabeth in a somewhat insipid tragedy [23] sometimes acted.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Miss Monime",
+     "also": [],
+     "line": "I was in Paris when Miss Monime passed, as the saying is, from this life to the other.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Paquette",
+     "also": [],
+     "line": "Mr. Candide does not know Paquette again.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Friar Giroflée",
+     "also": [],
+     "line": "Friar Giroflée stayed in the dining-room, and drank a glass or two of wine while he was waiting for dinner.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Candide",
+     "also": [],
+     "line": "Mr. Candide does not know Paquette again.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Doctor Pangloss",
+     "also": [],
+     "line": "\"Alas!\" said he, \"my poor child, it is you who reduced Doctor Pangloss to the beautiful condition in which I saw him?",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Lord Pococurante",
+     "also": [],
+     "line": "Candide immediately sent to ask the Lord Pococurante permission to wait upon him the next day.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Senator",
+     "also": [],
+     "line": "\"They are good enough creatures,\" said the Senator.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Sciences",
+     "also": [],
+     "line": "…only vexed at parting with his sheep, which he left to the Bordeaux Academy of Sciences, who set as a subject for that year's prize, \"to find why this sheep's wool was red;\" and the prize was awarded to a learned man of the North, who…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Signor Pococurante",
+     "also": [],
+     "line": "Candide and Martin went in a gondola on the Brenta, and arrived at the palace of the noble Signor Pococurante.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "King Latinus",
+     "also": [],
+     "line": "…his Æneid are excellent, but as for his pious Æneas, his strong Cloanthus, his friend Achates, his little Ascanius, his silly King Latinus, his bourgeois Amata, his insipid Lavinia, I think there can be nothing more flat and disagreeable.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "King Charles Edward",
+     "also": [],
+     "line": "…hereditary dominions; my father underwent the same vicissitudes; I resign myself to Providence in the same manner as Sultan Achmet, the Emperor Ivan, and King Charles Edward, whom God long preserve; and I am come to the Carnival at Venice.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "King Theodore",
+     "also": [],
+     "line": "Each of them gave twenty sequins to King Theodore to buy him clothes and linen; and Candide made him a present of a diamond worth two thousand sequins.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Levantine",
+     "also": [],
+     "line": "Among the crew there were two slaves who rowed very badly, and to whose bare shoulders the Levantine captain would now and then apply blows from a bull's pizzle.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Monsieur Pangloss",
+     "also": [],
+     "line": "\"Ah! captain,\" said Candide, \"what ransom will you take for Monsieur de Thunder-ten-Tronckh, one of the first barons of the empire, and for Monsieur Pangloss, the profoundest metaphysician in Germany?",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Iman",
+     "also": [],
+     "line": "The Iman applied the same balsam to us, as he does to children after circumcision; and we all nearly died.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Malta",
+     "also": [],
+     "line": "The barber found me a place as lackey to a knight of Malta who was going to Venice, but finding that my master had no money to pay me my wages I entered the service of a Venetian merchant, and went with him to Constantinople.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Venetian",
+     "also": [],
+     "line": "The barber found me a place as lackey to a knight of Malta who was going to Venice, but finding that my master had no money to pay me my wages I entered the service of a Venetian merchant, and went with him to Constantinople.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Ichoglan",
+     "also": [],
+     "line": "I had not been eight days in this employment when one evening I met with a young Ichoglan, who was a very handsome fellow.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Dervish",
+     "also": [],
+     "line": "In the neighbourhood there lived a very famous Dervish who was esteemed the best philosopher in all Turkey, and they went to consult him.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Incas",
+     "also": [],
+     "line": "The kingdom we now inhabit is the ancient country of the Incas, who quitted it very imprudently to conquer another part of the world, and were at length destroyed by the Spaniards.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Cadis",
+     "also": [],
+     "line": "They often saw passing under the windows of their farm boats full of Effendis, Pashas, and Cadis, who were going into banishment to Lemnos, Mitylene, or Erzeroum.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "General Father",
+     "also": [],
+     "line": "…was for throwing the Baron into the sea; Cacambo decided that it would be better to deliver him up again to the captain of the galley, after which they thought to send him back to the General Father of the Order at Rome by the first ship.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "King Nadab",
+     "also": [],
+     "line": "…by Ehud; Absalom was hung by his hair, and pierced with three darts; King Nadab, the son of Jeroboam, was killed by Baasa; King Ela by Zimri; Ahaziah by Jehu; Athaliah by Jehoiada; the Kings Jehoiakim, Jeconiah, and Zedekiah…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "King Ela",
+     "also": [],
+     "line": "…was hung by his hair, and pierced with three darts; King Nadab, the son of Jeroboam, was killed by Baasa; King Ela by Zimri; Ahaziah by Jehu; Athaliah by Jehoiada; the Kings Jehoiakim, Jeconiah, and Zedekiah, were led into captivity.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  }
+ ]
+}

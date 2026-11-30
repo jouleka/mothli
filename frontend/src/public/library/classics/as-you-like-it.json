@@ -1,0 +1,312 @@
+{
+ "slug": "as-you-like-it",
+ "rank": 133,
+ "built": "2026-11-30",
+ "pg": 1523,
+ "title": "As You Like It",
+ "author": "William Shakespeare",
+ "blurb": "\"As You Like It\" by William Shakespeare is a pastoral comedy written in 1599. When Rosalind flees her uncle's court seeking safety, she ventures into the Forest of Arden with her cousin Celia.",
+ "genres": [
+  "Romance",
+  "Plays"
+ ],
+ "minutes": 102,
+ "kind": "play",
+ "units": "scene",
+ "short": "As You Like It",
+ "chapters": 24,
+ "cover": true,
+ "authors": [
+  {
+   "name": "William Shakespeare",
+   "born": 1564,
+   "died": 1616,
+   "gutenberg": 65
+  }
+ ],
+ "subjects": [
+  "Comedy plays",
+  "Exiles -- Drama",
+  "Fathers and daughters -- Drama",
+  "Pastoral drama"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Plays/Films/Dramas",
+  "Romance"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Act I, Scene I",
+   "people": [
+    {
+     "name": "Orlando",
+     "also": [],
+     "role": "Youngest son of Sir Rowland de Boys",
+     "line": "As I remember, Adam, it was upon this fashion bequeathed me by will but poor a thousand crowns, and, as thou sayst, charged my brother, on his blessing, to breed me well; and there begins my sadness.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Adam",
+     "also": [],
+     "role": "Servant to Oliver",
+     "line": "Yonder comes my master, your brother",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Oliver",
+     "also": [],
+     "role": "Eldest son of Sir Rowland de Boys",
+     "line": "Now, sir, what make you here?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Dennis",
+     "also": [],
+     "role": "Servant to Oliver",
+     "line": "Calls your worship?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Charles",
+     "also": [],
+     "role": "His Wrestler",
+     "line": "Good morrow to your worship",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Act I, Scene II",
+   "people": [
+    {
+     "name": "Celia",
+     "also": [],
+     "role": "Daughter of Duke Frederick",
+     "line": "I pray thee, Rosalind, sweet my coz, be merry",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Rosalind",
+     "also": [],
+     "role": "Daughter of Duke Senior",
+     "line": "Dear Celia, I show more mirth than I am mistress of, and would you yet I were merrier?",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Touchstone",
+     "also": [],
+     "role": "A Clown",
+     "line": "Mistress, you must come away to your father",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Le Beau",
+     "also": [],
+     "role": "A Courtier attending upon Frederick",
+     "line": "Fair princess, you have lost much good sport",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Duke Frederick",
+     "also": [],
+     "role": "Brother to the Duke, and Usurper of his Dominions",
+     "line": "Come on. Since the youth will not be entreated, his own peril on his / forwardness",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Act II, Scene I",
+   "people": [
+    {
+     "name": "Duke Senior",
+     "also": [],
+     "role": "Ferdinand), living in exile",
+     "line": "Now, my co-mates and brothers in exile, / Hath not old custom made this life more sweet / Than that of painted pomp?",
+     "spoken": true,
+     "from": 4,
+     "from_label": "Act II, Scene I"
+    },
+    {
+     "name": "Amiens",
+     "also": [],
+     "role": "Lord attending on the Duke Senior",
+     "line": "I would not change it.",
+     "spoken": true,
+     "from": 4,
+     "from_label": "Act II, Scene I"
+    },
+    {
+     "name": "First Lord",
+     "also": [],
+     "role": "",
+     "line": "Indeed, my lord, / The melancholy Jaques grieves at that, / And in that kind swears you do more usurp / Than doth your brother that hath banished you. / Today my lord of Amiens and myself / Did steal behind him as he lay along / Under an…",
+     "spoken": true,
+     "from": 4,
+     "from_label": "Act II, Scene I"
+    },
+    {
+     "name": "Second Lord",
+     "also": [],
+     "role": "",
+     "line": "We did, my lord, weeping and commenting / Upon the sobbing deer",
+     "spoken": true,
+     "from": 4,
+     "from_label": "Act II, Scene I"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Act II, Scene IV",
+   "people": [
+    {
+     "name": "Corin",
+     "also": [],
+     "role": "Shepherd",
+     "line": "That is the way to make her scorn you still",
+     "spoken": true,
+     "from": 7,
+     "from_label": "Act II, Scene IV"
+    },
+    {
+     "name": "Silvius",
+     "also": [],
+     "role": "Shepherd",
+     "line": "O Corin, that thou knew’st how I do love her!",
+     "spoken": true,
+     "from": 7,
+     "from_label": "Act II, Scene IV"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Act II, Scene V",
+   "people": [
+    {
+     "name": "Jaques",
+     "also": [],
+     "role": "Lord attending on the Duke Senior",
+     "line": "More, more, I prithee, more",
+     "spoken": true,
+     "from": 8,
+     "from_label": "Act II, Scene V"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Act III, Scene III",
+   "people": [
+    {
+     "name": "Audrey",
+     "also": [],
+     "role": "A Country Wench",
+     "line": "Your features, Lord warrant us!",
+     "spoken": true,
+     "from": 13,
+     "from_label": "Act III, Scene III"
+    },
+    {
+     "name": "Sir Oliver Martext",
+     "also": [
+      "Martext"
+     ],
+     "role": "A Vicar",
+     "line": "Is there none here to give the woman?",
+     "spoken": true,
+     "from": 13,
+     "from_label": "Act III, Scene III"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Act III, Scene V",
+   "people": [
+    {
+     "name": "Phoebe",
+     "also": [],
+     "role": "A Shepherdess",
+     "line": "I would not be thy executioner; / I fly thee, for I would not injure thee. / Thou tell’st me there is murder in mine eye. / ’Tis pretty, sure, and very probable / That eyes, that are the frail’st and softest things, / Who shut their coward…",
+     "spoken": true,
+     "from": 15,
+     "from_label": "Act III, Scene V"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Act V, Scene I",
+   "people": [
+    {
+     "name": "William",
+     "also": [],
+     "role": "A Country Fellow, in love with Audrey",
+     "line": "Good ev’n, Audrey",
+     "spoken": true,
+     "from": 19,
+     "from_label": "Act V, Scene I"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Act V, Scene III",
+   "people": [
+    {
+     "name": "First Page",
+     "also": [],
+     "role": "",
+     "line": "Well met, honest gentleman",
+     "spoken": true,
+     "from": 21,
+     "from_label": "Act V, Scene III"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Act V, Scene IV",
+   "people": [
+    {
+     "name": "Jaques de Boys",
+     "also": [],
+     "role": "Second son of Sir Rowland de Boys",
+     "line": "Let me have audience for a word or two. / I am the second son of old Sir Rowland, / That bring these tidings to this fair assembly. / Duke Frederick, hearing how that every day / Men of great worth resorted to this forest, / Addressed a…",
+     "spoken": true,
+     "from": 22,
+     "from_label": "Act V, Scene IV"
+    }
+   ]
+  }
+ ]
+}

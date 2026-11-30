@@ -1,0 +1,995 @@
+{
+ "slug": "uncle-toms-cabin",
+ "rank": 136,
+ "built": "2026-11-30",
+ "pg": 203,
+ "title": "Uncle Tom's Cabin",
+ "author": "Harriet Beecher Stowe",
+ "blurb": "\"Uncle Tom's Cabin\" by Harriet Beecher Stowe is a novel written in the mid-19th century that explores the moral complexities surrounding slavery in America.",
+ "genres": [
+  "Classics"
+ ],
+ "minutes": 720,
+ "short": "Uncle Tom's Cabin",
+ "chapters": 45,
+ "cover": true,
+ "authors": [
+  {
+   "name": "Harriet Beecher Stowe",
+   "born": 1811,
+   "died": 1896,
+   "gutenberg": 115
+  }
+ ],
+ "subjects": [
+  "African Americans -- Fiction",
+  "Didactic fiction",
+  "Enslaved persons -- Fiction",
+  "Fugitive slaves -- Fiction",
+  "Master and servant -- Fiction",
+  "Plantation life -- Fiction",
+  "Political fiction",
+  "Slavery -- Fiction",
+  "Southern States -- Fiction",
+  "Uncle Tom (Fictitious character) -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Banned Books from Anne Haight's list",
+  "Classics of Literature",
+  "Novels",
+  "Slavery",
+  "US Civil War"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mrs. Shelby",
+     "also": [
+      "Mr. Shelby",
+      "Shelby"
+     ],
+     "line": "His companion, Mr. Shelby, had the appearance of a gentleman; and the arrangements of the house, and the general air of the housekeeping, indicated easy, and even opulent circumstances.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Haley",
+     "also": [
+      "Haley"
+     ],
+     "line": "“Why, the fact is, Haley, Tom is an uncommon fellow; he is certainly worth that sum anywhere,—steady, honest, capable, manages my whole farm like a clock.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Eliza",
+     "also": [],
+     "line": "Now, it had so happened that, in approaching the door, Eliza had caught enough of the conversation to know that a trader was making offers to her master for somebody.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Uncle Cudjoe",
+     "also": [],
+     "line": "“Now, Jim, walk like old Uncle Cudjoe, when he has the rheumatism,” said his master.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Harry",
+     "also": [],
+     "line": "Why, you silly child, who do you think would want to buy your Harry?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Harris",
+     "also": [],
+     "line": "The manufacturer, true to his word, visited Mr. Harris a week or two after George had been taken away, when, as he hoped, the heat of the occasion had passed away, and tried every possible inducement to lead him to restore him to his…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Stowe",
+     "also": [],
+     "line": "[Mrs. Stowe’s note.]",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mr. Symmes",
+     "also": [],
+     "line": "Mas’r took it into his head to send me right by here, with a note to Mr. Symmes, that lives a mile past.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Tom Loker",
+     "also": [
+      "Tom",
+      "Uncle Tom"
+     ],
+     "line": "“Why, the fact is, Haley, Tom is an uncommon fellow; he is certainly worth that sum anywhere,—steady, honest, capable, manages my whole farm like a clock.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mas’r George",
+     "also": [
+      "Mas’r"
+     ],
+     "line": "Mas’r and Tom pelted the poor drowning creature with stones.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Aunt Chloe",
+     "also": [],
+     "line": "Here, also, in summer, various brilliant annuals, such as marigolds, petunias, four-o’clocks, found an indulgent corner in which to unfold their splendors, and were the delight and pride of Aunt Chloe’s heart.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mose",
+     "also": [],
+     "line": "“Mose done, Mas’r George,” said Aunt Chloe, lifting the lid and peeping in,—“browning beautiful—a real lovely brown.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Pete",
+     "also": [],
+     "line": "…began alternately filling its mouth and her own, and distributing to Mose and Pete, who seemed rather to prefer eating theirs as they rolled about on the floor under the table, tickling each other, and occasionally pulling the baby’s…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Jinny",
+     "also": [],
+     "line": "“Tom Lincon says,” said George, speaking with his mouth full, “that their Jinny is a better cook than you.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Master George",
+     "also": [],
+     "line": "“How easy white folks al’us does things!” said Aunt Chloe, pausing while she was greasing a griddle with a scrap of bacon on her fork, and regarding young Master George with pride.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Uncle Peter",
+     "also": [],
+     "line": "“Old Uncle Peter sung both de legs out of dat oldest cheer, last week,” suggested Mose.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "General Washington",
+     "also": [],
+     "line": "…over the fireplace was adorned with some very brilliant scriptural prints, and a portrait of General Washington, drawn and colored in a manner which would certainly have astonished that hero, if ever he had happened to meet with its like.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Mary",
+     "also": [],
+     "line": "Now, I went over thar when Miss Mary was gwine to be married, and Jinny she jest showed me de weddin’ pies.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "General Knox",
+     "also": [],
+     "line": "Yer mind dat ar great chicken pie I made when we guv de dinner to General Knox?",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Aunt Sally",
+     "also": [],
+     "line": "A little harmless gossip ensued on various themes, such as where old Aunt Sally got her new red headkerchief, and how “Missis was a going to give Lizzy that spotted muslin gown, when she’d got her new berage made up;” and how Mas’r Shelby…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Missis",
+     "also": [],
+     "line": "Missis let Sally try to make some cake, t’other day, jes to larn her, she said.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Sam",
+     "also": [],
+     "line": "Now, why shouldn’t Sam?—dat’s what I want to know.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Andy",
+     "also": [],
+     "line": "“Andy,” said his mistress, “step to Eliza’s door, and tell her I have rung for her three times.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Jerry",
+     "also": [],
+     "line": "Mas’r wants you to cotch Bill and Jerry,” said Andy, cutting short Sam’s soliloquy.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mandy",
+     "also": [],
+     "line": "And Mandy, who had never in her life thought of the meaning of a word she had heard, more than a black cat, now took airs of superior wisdom, and strutted about, forgetting to state that, though actually coiled up among the jugs at the…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Jake",
+     "also": [],
+     "line": "“He’ll go to torment, and no mistake,” said little Jake.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Newfoundland",
+     "also": [],
+     "line": "Old Bruno, a great Newfoundland, who slept at the end of the porch, rose, with a low growl, as she came near.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Marks",
+     "also": [],
+     "line": "“You’ve got a friend here?” said Haley, looking doubtfully at Marks; “partner, perhaps?”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Twickem",
+     "also": [],
+     "line": "One day, I’m Mr. Twickem, from New Orleans; ’nother day, I’m just come from my plantation on Pearl River, where I works seven hundred niggers; then, again, I come out a distant relation of Henry Clay, or some old cock in Kentuck.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Granny Belcher",
+     "also": [],
+     "line": "“If I find the young un, I’ll bring him on to Cincinnati, and leave him at Granny Belcher’s, on the landing,” said Loker.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Aunt Dinah",
+     "also": [
+      "Dinah"
+     ],
+     "line": "His wife, and their only colored domestic, old Aunt Dinah, were busily engaged in restorative measures; while old Cudjoe had got the boy on his knee, and was busy pulling off his shoes and stockings, and chafing his little cold feet.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "John Bunyan",
+     "also": [
+      "John"
+     ],
+     "line": "Tom received the compliment with becoming modesty, and began to look as affable as was consistent, as John Bunyan says, “with his doggish nature.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mrs. Bird",
+     "also": [],
+     "line": "Mrs. Bird cast a glance at a camphor-bottle, which stood in the half-open closet, and appeared to meditate an approach to it, but her husband interposed.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Henry",
+     "also": [],
+     "line": "“Mary, I don’t know how you’d feel about it, but there’s that drawer full of things—of—of—poor little Henry’s.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Bird",
+     "also": [],
+     "line": "Mr. Bird, therefore, opened his eyes in surprise, and said,",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Master Bill",
+     "also": [],
+     "line": "“I’ll tell you what,” Master Bill used to say, “I was scared that time.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Kentuckian",
+     "also": [],
+     "line": "So spoke this poor, heathenish Kentuckian, who had not been instructed in his constitutional relations, and consequently was betrayed into acting in a sort of Christianized manner, which, if he had been better situated and more…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Wilson",
+     "also": [],
+     "line": "“I think you’re altogether right, friend,” said Mr. Wilson; “and this boy described here is a fine fellow—no mistake about that.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Jim",
+     "also": [],
+     "line": "“Now, Jim, walk like old Uncle Cudjoe, when he has the rheumatism,” said his master.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sarai",
+     "also": [],
+     "line": "The angel bade the pregnant Hagar return to her mistress Sarai, even though Sarai had dealt harshly with her.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Butler",
+     "also": [],
+     "line": "I see you remember me,—Mr. Butler, of Oaklands, Shelby County.”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Aunt Hagar",
+     "also": [],
+     "line": "“Don’t be feard, Aunt Hagar,” said the oldest of the men, “I spoke to Mas’r Thomas ’bout it, and he thought he might manage to sell you in a lot both together.”",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Dr. Joel Parker",
+     "also": [],
+     "line": "[2] Dr. Joel Parker of Philadelphia.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Rachel Halliday",
+     "also": [
+      "Rachel"
+     ],
+     "line": "If any want to get up an inspiration under this head, we refer them to our good friend Rachel Halliday, just as she sits there in her little rocking-chair.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Simeon",
+     "also": [],
+     "line": "“Thank thee, Rachel; will see, tomorrow; but, here comes Simeon.”",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Ruth",
+     "also": [],
+     "line": "“Ruth, this friend is Eliza Harris; and this is the little boy I told thee of.”",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Miss Eva",
+     "also": [
+      "Eva"
+     ],
+     "line": "“Evangeline St. Clare,” said the little one, “though papa and everybody else call me Eva.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "New Orleans",
+     "also": [],
+     "line": "Among the passengers on the boat was a young gentleman of fortune and family, resident in New Orleans, who bore the name of St. Clare.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Clare",
+     "also": [],
+     "line": "Among the passengers on the boat was a young gentleman of fortune and family, resident in New Orleans, who bore the name of St. Clare.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Miss Ophelia",
+     "also": [],
+     "line": "He had taken her with him on a tour to Vermont, and had persuaded his cousin, Miss Ophelia St. Clare, to return with him to his southern residence; and they are now returning on this boat, where we have introduced them to our readers.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Marie",
+     "also": [],
+     "line": "St. Clare was good-natured and self-indulgent, and sought to buy off with presents and flatteries; and when Marie became mother to a beautiful daughter, he really felt awakened, for a time, to something like tenderness.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Adolph",
+     "also": [
+      "Adolph"
+     ],
+     "line": "“Ah, Adolph, is it you?” said his master, offering his hand to him; “how are you, boy?” while Adolph poured forth, with great fluency, an extemporary speech, which he had been preparing, with great care, for a fortnight before.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Miss Vermont",
+     "also": [],
+     "line": "“My dear Miss Vermont, positively you mustn’t come the Green Mountains over us that way.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Miss Peabody",
+     "also": [],
+     "line": "It was known at the minister’s and at the doctor’s, and at Miss Peabody’s milliner shop, that Ophelia St. Clare was “talking about” going away down to Orleans with her cousin; and of course the whole village could do no less than help this…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Miss Moseley",
+     "also": [],
+     "line": "Miss Moseley, who came into the house to help to do the dress-making, acquired daily accessions of importance from the developments with regard to Miss Ophelia’s wardrobe which she had been enabled to make.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Squire Sinclare",
+     "also": [],
+     "line": "It was credibly ascertained that Squire Sinclare, as his name was commonly contracted in the neighborhood, had counted out fifty dollars, and given them to Miss Ophelia, and told her to buy any clothes she thought best; and that two new…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Cousin Vermont",
+     "also": [],
+     "line": "“Well, Cousin Vermont, I suppose you are all ready.”",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Mammy",
+     "also": [],
+     "line": "“O, there’s Mammy!” said Eva, as she flew across the room; and, throwing herself into her arms, she kissed her repeatedly.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Cousin Ophelia",
+     "also": [],
+     "line": "“You see,” she continued, in a faint and lady-like voice, like the last dying breath of an Arabian jessamine, or something equally ethereal, “you see, Cousin Ophelia, I don’t often speak of myself.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Dr. Watts",
+     "also": [],
+     "line": "…a yard and a quarter of stocking, which she kept as a specific against what Dr. Watts asserts to be a personal habit of Satan when people have idle hands, she proceeded to knit most energetically, shutting her lips together in a way…",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Dr. Botherem",
+     "also": [],
+     "line": "I’m inclined to think that laziness is what your old Dr. Botherem, up in Vermont, used to call the ‘essence of moral evil.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Phineas",
+     "also": [],
+     "line": "Phineas was tall and lathy, red-haired, with an expression of great acuteness and shrewdness in his face.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Emily",
+     "also": [],
+     "line": "“Well, Emily,” said her husband, “so I have always felt and said; but the fact is that my business lies so that I cannot get on without.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Quakeress",
+     "also": [],
+     "line": "A burst of joy from the little Quakeress interrupted the speech.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Augustine",
+     "also": [],
+     "line": "The mother of Augustine was a Huguenot French lady, whose family had emigrated to Louisiana during the days of its early settlement.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Miss Rosa",
+     "also": [
+      "Rosa"
+     ],
+     "line": "“What is it?” said Rosa, a bright, piquant little quadroon who came skipping down stairs at this moment.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Miss Jane",
+     "also": [
+      "Jane"
+     ],
+     "line": "“And serves you right,” said Jane, the pert chambermaid, “if you will take their money to get drunk on.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Miss Benoir",
+     "also": [],
+     "line": "“I’m certainly of your opinion, Miss Benoir,” said Adolph.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Miss Phelia",
+     "also": [],
+     "line": "Miss Phelia; dat ar an’t no way for ladies to do.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Alfred",
+     "also": [],
+     "line": "From the cradle, Alfred was an aristocrat; and as he grew up, instinctively, all his sympathies and all his reasonings were in that line, and all mother’s exhortations went to the winds.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Prue",
+     "also": [],
+     "line": "As Miss Ophelia was in the kitchen in the latter part of the afternoon, some of the sable children called out, “La, sakes! thar’s Prue a coming, grunting along like she allers does.”",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Quashy",
+     "also": [],
+     "line": "Why, because my brother Quashy is ignorant and weak, and I am intelligent and strong,—because I know how, and can do it,—therefore, I may steal all he has, keep it, and give him only such and so much as suits my fancy.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Alf",
+     "also": [],
+     "line": "Well, of course, there was an end of plantation discipline; and Alf and I came to about the same point that I and my respected father did, years before.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Squire Sinclair",
+     "also": [],
+     "line": "You know very well how impossible it is to persuade some of the folks in your village that Squire Sinclair does not feel above them.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Topsy",
+     "also": [],
+     "line": "“Topsy, this is your new mistress.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Miss Feely",
+     "also": [],
+     "line": "“Laws! why, that ar’s Miss Feely’s ribbon, an’t it?",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Miss Feeley",
+     "also": [],
+     "line": "Miss Feeley must have left it on the bed, and it got caught in the clothes, and so got in my sleeve.”",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Aunt Sue",
+     "also": [],
+     "line": "Old Aunt Sue used to take car on us.”",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Uncle Tom’ll",
+     "also": [],
+     "line": "“To be sure,” said George; “Uncle Tom’ll be right glad to hear from us.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Dodo",
+     "also": [],
+     "line": "“What’s this, Dodo, you little lazy dog! you haven’t rubbed my horse down, this morning.”",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Henrique",
+     "also": [],
+     "line": "Henrique, the eldest son of Alfred, was a noble, dark-eyed, princely boy, full of vivacity and spirit; and, from the first moment of introduction, seemed to be perfectly fascinated by the spirituelle graces of his cousin Evangeline.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Evangeline",
+     "also": [],
+     "line": "There stood the fair Evangeline, a little paler than the day before, but otherwise exhibiting no traces of the accident which had befallen her.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Noah",
+     "also": [],
+     "line": "[1] Gen. 9:25. his is what Noah says when he wakes out of drunkenness and realizes that his youngest son, Ham, father of Canaan, has seen him naked.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Doctor Posey",
+     "also": [],
+     "line": "“I say, Augustine,” said Marie after dozing a while, “I must send to the city after my old Doctor Posey; I’m sure I’ve got the complaint of the heart.”",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Mrs. General Derbennon",
+     "also": [],
+     "line": "“Laws, Missis,” said Jane, volubly, “Mrs. General Derbennon wore just this very thing, after the General died, last summer; it makes up lovely!”",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Emmeline",
+     "also": [],
+     "line": "These two, whom we shall call Susan and Emmeline, had been the personal attendants of an amiable and pious lady of New Orleans, by whom they had been carefully and piously instructed and trained.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Sambo",
+     "also": [],
+     "line": "Sambo was a full black, of great size, very lively, voluble, and full of trick and grimace.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "New York",
+     "also": [],
+     "line": "…to whom they belong, and to whom the money for their sale is to be transmitted, is a member of a Christian church in New York, who will receive the money, and go thereafter to the sacrament of his Lord and theirs, and think no more of it.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Susan",
+     "also": [],
+     "line": "These two, whom we shall call Susan and Emmeline, had been the personal attendants of an amiable and pious lady of New Orleans, by whom they had been carefully and piously instructed and trained.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mr. Skeggs",
+     "also": [],
+     "line": "…between Marie and Miss Ophelia, that Tom, Adolph, and about half a dozen others of the St. Clare estate, were turned over to the loving kindness of Mr. Skeggs, the keeper of a depot on —— street, to await the auction, next day.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mr. Legree",
+     "also": [],
+     "line": "Her master is Mr. Legree, who owns a cotton plantation on the Red River.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Simon",
+     "also": [],
+     "line": "This little affair being over, Simon sauntered up again to his property.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Mr. Ellis",
+     "also": [],
+     "line": "“Well, my Mas’r was Mr. Ellis,—lived on Levee-street.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Quimbo",
+     "also": [],
+     "line": "“I say, Sambo, you go to spilin’ the hands, I’ll tell Mas’r o’ you,” said Quimbo, who was busy at the mill, from which he had viciously driven two or three tired women, who were waiting to grind their corn.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Cassy",
+     "also": [],
+     "line": "The woman Cassy—for it was she,—set down her lantern, and, pouring water from a bottle, raised his head, and gave him drink.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Scripture",
+     "also": [],
+     "line": "“It’s the only thing ye ever was persistent in, Lord knows!” muttered Aunt Chloe, who was getting rather restive; the merriment of the evening being to her somewhat after the Scripture comparison,—like “vinegar upon nitre.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Captain Stuart",
+     "also": [],
+     "line": "Captain Stuart was very kind to me; he had a splendid plantation, and took me to it.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Lord Almighty",
+     "also": [],
+     "line": "“The Lord Almighty,” said Tom.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Mrs. Smyth",
+     "also": [],
+     "line": "But, it’s almost time for the carriage;—I wonder if Mrs. Smyth has got Harry rigged?”",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Aunt Dorcas",
+     "also": [
+      "Dorcas"
+     ],
+     "line": "Tom Loker we left groaning and touzling in a most immaculately clean Quaker bed, under the motherly supervision of Aunt Dorcas, who found him to the full as tractable a patient as a sick bison.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [
+    {
+     "name": "De Thoux",
+     "also": [],
+     "line": "The next state-room to Cassy’s was occupied by a French lady, named De Thoux, who was accompanied by a fine little daughter, a child of some twelve summers.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [
+    {
+     "name": "Quaker",
+     "also": [],
+     "line": "The snowy lisse crape cap, made after the strait Quaker pattern,—the plain white muslin handkerchief, lying in placid folds across her bosom,—the drab shawl and dress,—showed at once the community to which she belonged.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Nathan",
+     "also": [],
+     "line": "An interview was forthwith procured, and Nathan was asked by his young master whether he had ever had any reason to complain of his treatment, in any respect.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Professor Stowe",
+     "also": [],
+     "line": "Professor Stowe says, “With all these, except G——, I have been, for some years, personally acquainted, and make my statements from my own knowledge.”",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    }
+   ]
+  }
+ ]
+}

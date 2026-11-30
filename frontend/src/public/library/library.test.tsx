@@ -9,6 +9,7 @@ import { GUIDES, guideFiles, libraryFiles, llmsText, sitemap } from "../guides/r
 import { SECTION_PATHS } from "../guides/model";
 import { PAGE_PATHS } from "../pages";
 import { BookPage, LibraryPage, nextBooks } from "./BookPage";
+import { CollectionPage } from "./ShelfPages";
 import { BOOKS, LIBRARY_PATH, bookDescription, bookPath, bookSearchTitle, checkBooks, readHref, type Book } from "./model";
 import { AUTHORS_PATH, COLLECTIONS, COLLECTIONS_PATH, authorPath, authorsWithPages, collectionPath } from "./shelves";
 
@@ -45,6 +46,24 @@ const BOOK: Book = {
     ] },
     { chapter: 4, label: "Chapter IV", people: [
       { name: "Nora", also: [], line: "Nora, his sister, was waiting.", from: 3, from_label: "Chapter III" },
+    ] },
+  ],
+};
+
+/** A play made up for the tests: grouped by act and scene, with a cast-list description and first words. */
+const PLAY: Book = {
+  ...BOOK,
+  slug: "the-test-play",
+  kind: "play",
+  units: "scene",
+  short: "Ruritania",
+  title: "Ruritania",
+  cast: [
+    { chapter: 2, label: "Act I, Scene I", people: [
+      { name: "Claudio", also: [], role: "King of Ruritania", line: "Good morrow, niece", spoken: true, from: 2, from_label: "Act I, Scene I" },
+    ] },
+    { chapter: 4, label: "Act II, Scene I", people: [
+      { name: "A Messenger", also: [], role: "", line: "My lord!", spoken: true, from: 4, from_label: "Act II, Scene I" },
     ] },
   ],
 };
@@ -212,8 +231,9 @@ describe("what crawlers and assistants read", () => {
     }
   });
 
-  test("llms.txt points to the book pages", () => {
+  test("llms.txt points to the book pages, and names every play and dialogue", () => {
     expect(llmsText()).toContain("(https://mothli.com/library)");
+    for (const book of BOOKS.filter((found) => found.kind)) expect(llmsText()).toContain(`(https://mothli.com${bookPath(book)})`);
   });
 });
 
@@ -229,4 +249,52 @@ describe("as people read them", () => {
     const index = render(<LibraryPage books={books} />);
     expect(await axeAA(index.container)).toHaveNoViolations();
   }, AXE_TIMEOUT);
+});
+
+describe("plays", () => {
+  test("a play's page says act and scene, shows the cast list's description and the first words", () => {
+    expect(bookSearchTitle(PLAY)).toBe("Ruritania Characters: Who’s Who by Act and Scene");
+    expect(bookDescription(PLAY)).toContain("Ruritania characters, act by act and scene by scene, with no spoilers");
+    const { container, unmount } = render(<BookPage book={PLAY} books={[PLAY]} />);
+    expect(container.querySelector("h1")!.textContent).toBe("Ruritania: characters, act by act and scene by scene");
+    const first = container.querySelector("details.lb-chapter")!;
+    expect(first.querySelector("summary")!.textContent).toBe("By the end of Act I, Scene I1 new name");
+    expect(first.querySelector(".lb-also")!.textContent).toBe("King of Ruritania");
+    expect(first.querySelector("blockquote footer")!.textContent).toBe("Ruritania, first words, Act I, Scene I");
+    expect(container.textContent).not.toContain("chapters ·");
+    unmount();
+  });
+
+  // Catches: a play's first words taken from another scene than the one the person is listed under
+  // (a later one fails as any line from later does).
+  test("first words from another scene fail the build", () => {
+    expect(() => checkBooks([PLAY])).not.toThrow();
+    const earlier = structuredClone(PLAY);
+    earlier.cast[1].people[0].from = 2;
+    expect(() => checkBooks([earlier])).toThrow(/first words aren't from Act II, Scene I/);
+    const later = structuredClone(PLAY);
+    later.cast[0].people[0].from = 3;
+    expect(() => checkBooks([later])).toThrow(/from after Act I, Scene I/);
+  });
+
+  test("a play page meets WCAG 2.1 AA", async () => {
+    const { container, unmount } = render(<BookPage book={PLAY} books={[PLAY]} />);
+    expect(await axeAA(container)).toHaveNoViolations();
+    unmount();
+  });
+});
+
+describe("plays on the collection pages", () => {
+  // Catches: a play listed as "N chapters" with a "who's who by chapter" link, or a play missing
+  // from the plays list.
+  test("the plays list holds every play, each linked as a who's who by act and scene", () => {
+    const plays = COLLECTIONS.find((collection) => collection.slug === "classic-plays")!;
+    const expected = BOOKS.filter((book) => book.kind === "play");
+    expect(plays.books.map((book) => book.slug).sort()).toEqual(expected.map((book) => book.slug).sort());
+    const { container, unmount } = render(<CollectionPage collection={plays} />);
+    const hamlet = [...container.querySelectorAll("li.lb-entry")].find((entry) => entry.textContent!.includes("Hamlet"))!;
+    expect(hamlet.textContent).toContain("Who’s who by act and scene");
+    expect(hamlet.textContent).not.toContain("chapters");
+    unmount();
+  });
 });

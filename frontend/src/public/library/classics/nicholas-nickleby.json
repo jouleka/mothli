@@ -1,0 +1,1602 @@
+{
+ "slug": "nicholas-nickleby",
+ "rank": 256,
+ "built": "2026-11-30",
+ "pg": 967,
+ "title": "Nicholas Nickleby",
+ "author": "Charles Dickens",
+ "blurb": "\"Nicholas Nickleby\" by Charles Dickens is a novel originally published as a serial from 1838 to 1839. After his father's death, young Nicholas must support his mother and sister, seeking help from their wealthy but cold-hearted uncle Ralph.",
+ "genres": [
+  "Classics"
+ ],
+ "minutes": 1300,
+ "short": "Nicholas Nickleby",
+ "chapters": 65,
+ "cover": true,
+ "authors": [
+  {
+   "name": "Charles Dickens",
+   "born": 1812,
+   "died": 1870,
+   "gutenberg": 37
+  }
+ ],
+ "subjects": [
+  "Bildungsromans",
+  "Boarding schools -- Fiction",
+  "England -- Fiction",
+  "England -- Social life and customs -- 19th century -- Fiction",
+  "Picaresque literature",
+  "Poor families -- Fiction",
+  "Theatrical companies -- Fiction",
+  "Young men -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Novels"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Nicholas",
+     "also": [],
+     "line": "As for Nicholas, he lived a single man on the patrimonial estate until he grew tired of living alone, and then he took to wife the daughter of a neighbouring gentleman with a dower of one thousand pounds.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Ralph Nickleby",
+     "also": [
+      "Ralph",
+      "Master Ralph Nickleby",
+      "Mr. Ralph Nickleby"
+     ],
+     "line": "…the great world and attach himself to the quiet routine of a country life, Ralph, the elder, deduced from the often-repeated tale the two great morals that riches are the only true source of happiness and power, and that it is lawful…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Nickleby",
+     "also": [],
+     "line": "At length, after five years, when Mrs. Nickleby had presented her husband with a couple of sons, and that embarrassed gentleman, impressed with the necessity of making some provision for his family, was seriously revolving in his mind a…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Nickleby",
+     "also": [],
+     "line": "Mr. Nickleby looked, and looked, till his eyes became sore as his heart, but no friend appeared; and when, growing tired of the search, he turned his eyes homeward, he saw very little there to relieve his weary vision.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Godfrey Nickleby",
+     "also": [],
+     "line": "There once lived, in a sequestered part of the county of Devonshire, one Mr. Godfrey Nickleby: a worthy gentleman, who, taking it into his head rather late in life that he must get married, and not being young enough or rich enough to…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Newman Noggs",
+     "also": [
+      "Noggs",
+      "Mr Noggs"
+     ],
+     "line": "‘Was that half-past twelve, Noggs?’ said Mr. Nickleby, in a sharp and grating voice.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Matthew Pupker",
+     "also": [],
+     "line": "Sir Matthew Pupker takes the chair, and three members of Parliament are positively coming.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Bonney",
+     "also": [],
+     "line": "…went to the door, whence he presently returned, ushering in, by the name of Mr. Bonney, a pale gentleman in a violent hurry, who, with his hair standing up in great disorder all over his head, and a very narrow white cravat tied…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Punch",
+     "also": [],
+     "line": "…out various smart and tingling blows with their truncheons, after the manner of that ingenious actor, Mr. Punch: whose brilliant example, both in the fashion of his weapons and their use, this branch of the executive occasionally follows.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Kate",
+     "also": [],
+     "line": "‘But the salary is so small, and it is such a long way off, uncle!’ faltered Kate.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss La Creevy",
+     "also": [
+      "Mrs. La"
+     ],
+     "line": "Miss La Creevy was a mincing young lady of fifty, and Miss La Creevy’s apartment was the gilt frame downstairs on a larger scale and something dirtier.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Nickleby",
+     "also": [],
+     "line": "…in disliking him at first sight; and Mrs. Nickleby being at some pains to inform her daughter that she was sure he was a much more kindly disposed person than he seemed; which, Miss Nickleby dutifully remarked, he might very easily be.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mr. Snawley",
+     "also": [],
+     "line": "‘Pounds for two, I think, Mr. Squeers,’ said Mr. Snawley, solemnly.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Master Belling",
+     "also": [],
+     "line": "Master Belling, my dear, always remember that; do you hear?’",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Doctor Johnson",
+     "also": [],
+     "line": "Porson was an odd-looking man, and so was Doctor Johnson; all these bookworms are.’",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Alice",
+     "also": [],
+     "line": "…he had advanced many paces; and raising his eyes higher than was his humble wont, he descried, at no great distance, the five sisters seated on the grass, with Alice in the centre: all busily plying their customary task of embroidering.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Von Koeldwethout",
+     "also": [
+      "Baron Von Koeldwethout"
+     ],
+     "line": "‘The Baron Von Koeldwethout, of Grogzwig in Germany, was as likely a young baron as you would wish to see.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Lincoln",
+     "also": [],
+     "line": "He was a fine swarthy fellow, with dark hair and large moustachios, who rode a-hunting in clothes of Lincoln green, with russet boots on his feet, and a bugle slung over his shoulder like the guard of a long stage.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Baron Von Swillenhausen",
+     "also": [],
+     "line": "‘“The fair daughter of the Baron Von Swillenhausen,” said Koeldwethout, condescending to explain.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Baroness Von Koeldwethout",
+     "also": [],
+     "line": "…Von Swillenhausen was nervously sensitive for the well-being of her child the Baroness Von Koeldwethout; and although it was not found that the good lady ever did anything material towards contributing to her child’s recovery, still she…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Baroness Von Swillenhausen",
+     "also": [],
+     "line": "Upon every one of these anniversaries, the venerable Baroness Von Swillenhausen was nervously sensitive for the well-being of her child the Baroness Von Koeldwethout; and although it was not found that the good lady ever did anything…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "King Henry",
+     "also": [],
+     "line": "‘A great many years ago—for the fifteenth century was scarce two years old at the time, and King Henry the Fourth sat upon the throne of England—there dwelt, in the ancient city of York, five maiden sisters, the subjects of my tale.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Smike",
+     "also": [],
+     "line": "…Mr. Squeers’s trip and the people who had paid, and the people who had made default in payment, a young servant girl brought in a Yorkshire pie and some cold beef, which being set upon the table, the boy Smike appeared with a jug of ale.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Knuckleboy",
+     "also": [],
+     "line": "‘What do you say, Mr. Knuckleboy?’ inquired Mrs. Squeers.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Graymarsh",
+     "also": [],
+     "line": "‘There’s Jennings, little Bolder, Graymarsh, and what’s his name.’",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Bolder",
+     "also": [],
+     "line": "‘I have had disappointments to contend against,’ said Squeers, looking very grim; ‘Bolder’s father was two pound ten short.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Cobbey",
+     "also": [],
+     "line": "‘Oh!’ said Squeers: ‘Cobbey’s grandmother is dead, and his uncle John has took to drinking, which is all the news his sister sends, except eighteenpence, which will just pay for that broken square of glass.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Squeer",
+     "also": [],
+     "line": "It was Mr. Squeer’s custom to call the boys together, and make a sort of report, after every half-yearly visit to the metropolis, regarding the relations and friends he had seen, the news he had heard, the letters he had brought down, the…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "John Browdie",
+     "also": [
+      "John",
+      "Mr. John Browdie",
+      "Mr. Browdie"
+     ],
+     "line": "‘Oh!’ said Squeers: ‘Cobbey’s grandmother is dead, and his uncle John has took to drinking, which is all the news his sister sends, except eighteenpence, which will just pay for that broken square of glass.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Price",
+     "also": [
+      "Miss Matilda Price",
+      "Miss Matilda"
+     ],
+     "line": "‘Well, John,’ said Miss Matilda Price (which, by-the-bye, was the name of the miller’s daughter).",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Wackford",
+     "also": [],
+     "line": "‘Am I to take care of the school when I grow up a man, father?’ said Wackford junior, suspending, in the excess of his delight, a vicious kick which he was administering to his sister.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Yorkshireman",
+     "also": [],
+     "line": "The Yorkshireman assented—apparently quite overwhelmed by the new usher’s impudence—and Miss Squeers darted a spiteful look at her friend, and giggled convulsively.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Madame Mantalini",
+     "also": [],
+     "line": "…as if he had deserved them all, and they arrived without any further conversation at the dressmaker’s door, which displayed a very large plate, with Madame Mantalini’s name and occupation, and was approached by a handsome flight of steps.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Miss Knag",
+     "also": [],
+     "line": "‘If you’re ready to come,’ said Madame Mantalini, ‘you had better begin on Monday morning at nine exactly, and Miss Knag the forewoman shall then have directions to try you with some easy work at first.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Mr. Mantalini",
+     "also": [],
+     "line": "‘My life,’ said Mr. Mantalini, ‘what a demd devil of a time you have been!’",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Miss Fanny Squeer",
+     "also": [],
+     "line": "CHAPTER 12 W hereby the Reader will be enabled to trace the further course of Miss Fanny Squeer’s Love, and to ascertain whether it ran smooth or otherwise.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mister Jackanapes",
+     "also": [],
+     "line": "‘Yes; and indeed and indeed again, Mister Jackanapes,’ said the excited lady; ‘and I wouldn’t keep such as you in the house another hour, if I had my way.’",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Puppy",
+     "also": [],
+     "line": "‘I’ll have it out of somebody, I tell you,’ said Squeers, his usual harsh crafty manner changed to open bullying ‘None of your whining vapourings here, Mr. Puppy, but be off to your kennel, for it’s past your bedtime!",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Mrs. Kenwigs",
+     "also": [
+      "Miss Morleena Kenwigs"
+     ],
+     "line": "Mrs. Kenwigs, too, was quite a lady in her manners, and of a very genteel family, having an uncle who collected a water-rate; besides which distinction, the two eldest of her little girls went twice a week to a dancing school in the…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Lillyvick",
+     "also": [],
+     "line": "‘Mr. Lillyvick,’ said Kenwigs, addressing the collector, ‘some friends here, sir, are very anxious for the honour of—thank you—Mr. and Mrs. Cutler, Mr. Lillyvick.’",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Kenwigs",
+     "also": [],
+     "line": "…the designation of ‘the Kenwigses,’ were the wife and olive branches of one Mr. Kenwigs, a turner in ivory, who was looked upon as a person of some consideration on the premises, inasmuch as he occupied the whole of the first floor…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Miss Petowker",
+     "also": [],
+     "line": "Mr. Lillyvick—Miss Petowker of the Theatre Royal, Drury Lane.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Crowl",
+     "also": [
+      "Crowl"
+     ],
+     "line": "‘It doesn’t take much to wet you and me through, Mr. Crowl,’ said Newman, laying his hand upon the lappel of his threadbare coat.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Cutler",
+     "also": [],
+     "line": "‘Proud to know you, sir,’ said Mr. Cutler; ‘I’ve heerd of you very often.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mrs. Cutler",
+     "also": [],
+     "line": "‘Mr. Lillyvick,’ said Kenwigs, addressing the collector, ‘some friends here, sir, are very anxious for the honour of—thank you—Mr. and Mrs. Cutler, Mr. Lillyvick.’",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Snewkes",
+     "also": [],
+     "line": "Mr. Snewkes—Mr. Lillyvick.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Miss Green",
+     "also": [],
+     "line": "Miss Green—Mr Lillyvick.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Mr. Gregsbury",
+     "also": [],
+     "line": "Mr. Gregsbury, the great member of parliament, of Manchester Buildings, Westminster, wanted a young man, to keep his papers and correspondence in order; and Nicholas was exactly the sort of young man that Mr. Gregsbury wanted.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Johnson",
+     "also": [],
+     "line": "‘How do you do, Mr. Johnson?’ said Mrs. Kenwigs.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Tom",
+     "also": [],
+     "line": "It’s enough to make a Tom cat talk French grammar, only to see how she tosses her head,’ replied the handmaid.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Pugstyles",
+     "also": [
+      "Pugstyles"
+     ],
+     "line": "‘Pugstyles, my dear friend, I am very sorry to see you here.’",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr Gallanbile",
+     "also": [],
+     "line": "‘Here’s another,’ remarked Tom, turning over the leaves. ‘“Family of Mr Gallanbile, MP.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mrs. Marker",
+     "also": [],
+     "line": "‘“Mrs. Marker,”’ said Tom, reading, ‘“Russell Place, Russell Square; offers eighteen guineas; tea and sugar found.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mrs. Wrymug",
+     "also": [],
+     "line": "‘“Mrs. Wrymug,”’ said Tom, ‘“Pleasant Place, Finsbury.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mrs. Gallanbile",
+     "also": [],
+     "line": "No victuals whatever cooked on the Lord’s Day, with the exception of dinner for Mr. and Mrs. Gallanbile, which, being a work of piety and necessity, is exempted.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mrs. Clark",
+     "also": [],
+     "line": "‘Mrs. Clark’s,’ replied Tom.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mrs. Gregsbury",
+     "also": [],
+     "line": "…you would support your colleague on every occasion; and whether you did not, the night before last, desert him and vote upon the other side, because the wife of a leader on that other side had invited Mrs. Gregsbury to an evening party?’",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Miss Simmonds",
+     "also": [],
+     "line": "‘For what relation, Miss Simmonds?’ asked Miss Knag, in an audible voice.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mrs. Mantalini",
+     "also": [],
+     "line": "There was, however, the sound of voices in conversation in the next room; and as the conversation was loud and the partition thin, Kate could not help discovering that they belonged to Mr and Mrs. Mantalini.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Miss Browndock",
+     "also": [],
+     "line": "I forget, by-the-bye, whether that Miss Browndock was the same lady that got the ten thousand pounds prize in the lottery, but I think she was; indeed, now I come to think of it, I am sure she was.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Doctor Nickleby",
+     "also": [],
+     "line": "“Mantalini and Nickleby”, how well it would sound!—and if Nicholas has any good fortune, you might have Doctor Nickleby, the head-master of Westminster School, living in the same street.’",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Mr. Knag",
+     "also": [
+      "Mr. Mortimer Knag"
+     ],
+     "line": "…very impressive in the ghostly air with which all this was done; and as Mr. Knag was a tall lank gentleman of solemn features, wearing spectacles, and garnished with much less hair than a gentleman bordering on forty, or…",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mr. Watkins",
+     "also": [],
+     "line": "‘Why, that Mr. Watkins, my dear,’ said Mrs. Nickleby slowly, as if she were making a tremendous effort to recollect something of paramount importance; ‘that Mr. Watkins—he wasn’t any relation, Miss Knag will understand, to the Watkins who…",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mrs. Blockson",
+     "also": [],
+     "line": "…very glad to find that you don’t call yourself out of your name, sir,’ said Mrs. Blockson; ‘and as I had two twin children the day before yesterday was only seven weeks, and my little Charley fell down a airy and put his elber out…",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Sir Mulberry",
+     "also": [
+      "Sir Mulberry Hawk"
+     ],
+     "line": "‘Nor me, Nickleby,’ cried a gentleman with a flushed face and a flash air, from the elbow of Sir Mulberry Hawk.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mr. Pluck",
+     "also": [
+      "Pluck"
+     ],
+     "line": "‘Designed to surprise you, Lord Frederick,’ said Mr. Pluck.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mr. Pyke",
+     "also": [
+      "Pyke"
+     ],
+     "line": "‘Mr. Pyke,’ said Ralph.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Lord Frederick",
+     "also": [
+      "Lord Frederick Verisopht",
+      "Verisopht"
+     ],
+     "line": "‘Lord Frederick Verisopht, my niece, Miss Nickleby.’ 0271m Original The group dispersed, as if in great surprise, and the gentleman addressed, turning round, exhibited a suit of clothes of the most superlative cut, a pair of whiskers of…",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mr. Snobb",
+     "also": [],
+     "line": "Then wheeling about again, towards a gentleman with the neck of a stork and the legs of no animal in particular, Ralph introduced him as the Honourable Mr. Snobb; and a white-headed person at the table as Colonel Chowser.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Colonel Chowser",
+     "also": [],
+     "line": "Then wheeling about again, towards a gentleman with the neck of a stork and the legs of no animal in particular, Ralph introduced him as the Honourable Mr. Snobb; and a white-headed person at the table as Colonel Chowser.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Mrs. Wititterly",
+     "also": [],
+     "line": "So, the name and address were obtained without loss of time, and Miss Nickleby and her mama went off in quest of Mrs. Wititterly, of Cadogan Place, Sloane Street, that same forenoon.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mr. Wititterly",
+     "also": [],
+     "line": "Here Mr. Wititterly, who, in the ardour of his description, had flourished his right hand to within something less than an inch of Mrs. Nickleby’s bonnet, drew it hastily back again, and blew his nose as fiercely as if it had been done by…",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mr. Scaley",
+     "also": [
+      "Scaley"
+     ],
+     "line": "‘Good plate this here, Tix,’ said Mr. Scaley to his friend.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Sir Tumley Snuffim",
+     "also": [],
+     "line": "“My dear doctor,” said I to Sir Tumley Snuffim, in this very room, the very last time he came.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mr. Tix",
+     "also": [
+      "Mr. Tom Tix"
+     ],
+     "line": "‘Ah!’ rejoined Mr. Tix, placing the marks of his four fingers, and a duplicate impression of his thumb, on a piece of sky-blue silk; ‘and this here article warn’t made for nothing, mind you.’",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Venus",
+     "also": [],
+     "line": "‘All in its joy at having gained such a lovely creature, such a little Venus, such a demd, enchanting, bewitching, engrossing, captivating little Venus,’ said Mantalini.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mister Muntlehiney",
+     "also": [],
+     "line": "‘Mister Muntlehiney,’ said the man.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Mr. Crummles",
+     "also": [],
+     "line": "The two combatants went to work afresh, and chopped away until the swords emitted a shower of sparks: to the great satisfaction of Mr. Crummles, who appeared to consider this a very great point indeed.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mr. Vincent Crummles",
+     "also": [],
+     "line": "0314m Original ‘Mr. Vincent Crummles,’ said the landlord with an air of great deference.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Miss Snevellicci",
+     "also": [],
+     "line": "There was Miss Snevellicci—who could do anything, from a medley dance to Lady Macbeth, and also always played some part in blue silk knee-smalls at her benefit—glancing, from the depths of her coal-scuttle straw bonnet, at Nicholas, and…",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mrs Crummles",
+     "also": [],
+     "line": "‘They are going through the Indian Savage and the Maiden,’ said Mrs Crummles.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mr. Folair",
+     "also": [],
+     "line": "‘Mr. Folair,’ said the manager, presenting him to Nicholas.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mr. Lenville",
+     "also": [],
+     "line": "‘This is Mr. Lenville, who does our first tragedy, Mr. Johnson,’ said the pantomimist.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Miss Ledrook",
+     "also": [],
+     "line": "…the depths of her coal-scuttle straw bonnet, at Nicholas, and affecting to be absorbed in the recital of a diverting story to her friend Miss Ledrook, who had brought her work, and was making up a ruff in the most natural manner possible.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mrs. Grudden",
+     "also": [],
+     "line": "‘Everybody at ten,’ repeated Mrs. Grudden, looking about her.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Miss Bravassa",
+     "also": [],
+     "line": "…Mr. Crummles in stately tragedy—twisting up the ringlets of the beautiful Miss Bravassa, who had once had her likeness taken ‘in character’ by an engraver’s apprentice, whereof impressions were hung up for sale in the pastry-cook’s…",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Master Crummles",
+     "also": [],
+     "line": "However, Mr. Vincent Crummles kept him up pretty well, by jerking the rein, and plying the whip; and when these means failed, and the animal came to a stand, the elder Master Crummles got out and kicked him.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mrs. Vincent Crummles",
+     "also": [],
+     "line": "They passed a great many bills, pasted against the walls and displayed in windows, wherein the names of Mr. Vincent Crummles, Mrs. Vincent Crummles, Master Crummles, Master P.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Tommy",
+     "also": [],
+     "line": "‘Well, Tommy,’ said this gentleman, making a thrust at his friend, who parried it dexterously with his slipper, ‘what’s the news?’",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Miss Crummles",
+     "also": [],
+     "line": "‘Talent there, sir!’ said the savage, nodding towards Miss Crummles.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Miss Belvawney",
+     "also": [],
+     "line": "There was Miss Belvawney—who seldom aspired to speaking parts, and usually went on as a page in white silk hose, to stand with one leg bent, and contemplate the audience, or to go in and out after Mr. Crummles in stately tragedy—twisting…",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mrs. Lenville",
+     "also": [],
+     "line": "There was Mrs. Lenville, in a very limp bonnet and veil, decidedly in that way in which she would wish to be if she truly loved Mr. Lenville; there was Miss Gazingi, with an imitation ermine boa tied in a loose knot round her neck…",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Miss Ninetta Crummles",
+     "also": [],
+     "line": "‘This, sir,’ said Mr. Vincent Crummles, bringing the maiden forward, ‘this is the infant phenomenon—Miss Ninetta Crummles.’",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mr. Bulph",
+     "also": [],
+     "line": "The slave who attended upon Mr. Bulph’s lodgers, disappeared, and after a short interval reappeared with the festive banquet.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Lady Macbeth",
+     "also": [],
+     "line": "There was Miss Snevellicci—who could do anything, from a medley dance to Lady Macbeth, and also always played some part in blue silk knee-smalls at her benefit—glancing, from the depths of her coal-scuttle straw bonnet, at Nicholas, and…",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Mr. Curdle",
+     "also": [],
+     "line": "Miss Snevellicci made a graceful obeisance, and hoped Mrs. Curdle was well, as also Mr. Curdle, who at the same time appeared.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mrs. Curdle",
+     "also": [],
+     "line": "Miss Snevellicci’s modest double-knock was answered by a foot-boy, who, in reply to her inquiry whether Mrs. Curdle was at home, opened his eyes very wide, grinned very much, and said he didn’t know, but he’d inquire.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Led",
+     "also": [],
+     "line": "‘But really,’ said Miss Snevellicci, ‘my darling Led, who lives with me here, was taken so very ill in the night that I thought she would have expired in my arms.’",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mrs Borum",
+     "also": [],
+     "line": "‘I am sure, where you ever learnt to act as you do,’ said good-natured Mrs Borum, turning again to Miss Snevellicci, ‘I cannot understand (Emma, don’t stare so); laughing in one piece, and crying in the next, and so natural in all—oh…",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mr. Borum",
+     "also": [],
+     "line": "‘I shall certainly persuade Mr. Borum to take a private box,’ said the lady of the house, after a most gracious reception.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Miss Borum",
+     "also": [],
+     "line": "…and this entreaty was rendered necessary by the abrupt behaviour of the youngest Miss Borum, who, having filched the phenomenon’s little green parasol, was now carrying it bodily off, while the distracted infant looked helplessly on.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Mrs. Lillyvick",
+     "also": [],
+     "line": "‘No, sir, not to make her Mrs. Lillyvick,’ replied the collector.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Master Percy Crummles",
+     "also": [],
+     "line": "Almost immediately afterwards, Master Percy Crummles entered with a letter, which had arrived by the General Post, and was directed to his gracious mother; at sight of the superscription whereof, Mrs. Crummles exclaimed, ‘From Henrietta…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Miss So-and-so",
+     "also": [],
+     "line": "‘Miss So-and-so, of the Theatre Royal, Drury Lane?’",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "General Post",
+     "also": [],
+     "line": "…Master Percy Crummles entered with a letter, which had arrived by the General Post, and was directed to his gracious mother; at sight of the superscription whereof, Mrs. Crummles exclaimed, ‘From Henrietta Petowker, I do…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Miss Dowdles",
+     "also": [],
+     "line": "…young ladies, fifty guineas a year without the et-ceteras, both the Miss Dowdles the most accomplished, elegant, fascinating creatures—Oh dear me!’ said Mrs. Nickleby, ‘I never shall forget what pleasure she used to give me and…",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Lady Mulberry Hawk",
+     "also": [],
+     "line": "Lady Mulberry Hawk!—On Tuesday last, at St George’s, Hanover Square, by the Right Reverend the Bishop of Llandaff, Sir Mulberry Hawk, of Mulberry Castle, North Wales, to Catherine, only daughter of the late Nicholas Nickleby, Esquire, of…",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Sir Dingleby Dabber",
+     "also": [],
+     "line": "Perhaps some one annual, of more comprehensive design than its fellows, might even contain a portrait of the mother of Lady Mulberry Hawk, with lines by the father of Sir Dingleby Dabber.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Mrs. Nicholas Nickleby",
+     "also": [],
+     "line": "‘Upon my word!’ cried Mrs. Nicholas Nickleby, ‘it sounds very well.’",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Lady Flabella",
+     "also": [],
+     "line": "‘“ Mercie —thank you,” said the Lady Flabella, as the lively but devoted Cherizette plentifully besprinkled with the fragrant compound the Lady Flabella’s MOUCHOIR of finest cambric, edged with richest lace, and emblazoned at the four…",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Julia",
+     "also": [],
+     "line": "Julia, my dear, you must not allow yourself to be too much excited, you must not.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Colonel Befillaire",
+     "also": [],
+     "line": "…the half-playful half-angry altercation between herself and the youthful Colonel Befillaire, in the Duke of Mincefenille’s Salon De Danse on the previous night. “ Cherizette, Ma Chere, Donnez-Moi De L’eau-De-Cologne, S’il Vous…",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Mr. Snevellicci",
+     "also": [],
+     "line": "‘He is,’ said Mr. Snevellicci, ‘but he isn’t in Westminster Abbey, more’s the shame.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Mrs. Snevellicci",
+     "also": [],
+     "line": "These reminiscences appeared to awaken no very torturing pangs in the breast of Mrs. Snevellicci, who was sufficiently occupied in descanting to Nicholas upon the manifold accomplishments and merits of her daughter.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Mr. Digby",
+     "also": [],
+     "line": "‘What a dear that Mr. Digby is!’ said Miss Snevellicci, as the tailor went off on the opposite side, at the end of the piece, with great applause.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Mr. Glavormelly",
+     "also": [],
+     "line": "…said that he was delighted to make the acquaintance of a gentleman so highly talented; and furthermore remarked, that there hadn’t been such a hit made—no, not since the first appearance of his friend Mr. Glavormelly, at the Coburg.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Mr. Canning",
+     "also": [],
+     "line": "‘I should have spoilt his features yesterday afternoon if I could have afforded it,’ said Newman, moving restlessly about, and shaking his fist at a portrait of Mr. Canning over the mantelpiece.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Miss Cropley",
+     "also": [],
+     "line": "…are very good places to be got about the court, I know; for a friend of ours (Miss Cropley, at Exeter, my dear Kate, you recollect), he had one, and I know that it was the chief part of his duty to wear silk stockings, and a bag wig like…",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Tim Linkinwater",
+     "also": [
+      "Tim"
+     ],
+     "line": "‘Is my brother in his room, Tim?’ said Mr. Cheeryble, with no less kindness of manner than he had shown to Nicholas.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Mr. Cheeryble",
+     "also": [],
+     "line": "‘Is my brother in his room, Tim?’ said Mr. Cheeryble, with no less kindness of manner than he had shown to Nicholas.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Mr. Linkinwater",
+     "also": [],
+     "line": "Now, my dear sir—cheque from Mr. Linkinwater, Tim.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Brother Charles",
+     "also": [
+      "Mr. Charles"
+     ],
+     "line": "‘Brother Charles, my dear fellow,’ replied a voice from the inside, so like in its tones to that which had just spoken, that Nicholas started, and almost thought it was the same, ‘don’t ask me such a question, but come in directly.’",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Brother Ned",
+     "also": [],
+     "line": "‘Brother Ned,’ said Mr. Cheeryble, tapping with his knuckles, and stooping to listen, ‘are you busy, my dear brother, or can you spare time for a word or two with me?’",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Mr. Timothy Linkinwater",
+     "also": [],
+     "line": "It is sufficient to state, in brief, that Mr. Timothy Linkinwater arrived, punctual to his appointment; that, oddity as he was, and jealous, as he was bound to be, of the proper exercise of his employers’ most comprehensive liberality, he…",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Mr. Trimmers",
+     "also": [],
+     "line": "‘Yes, he is, sir,’ replied the fat clerk, turning his spectacle-glasses towards his principal, and his eyes towards Nicholas, ‘but Mr. Trimmers is with him.’",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Sir Thomas Grimble",
+     "also": [],
+     "line": "‘A very proud man, Sir Thomas Grimble, with six grown-up and most lovely daughters, and the finest park in the county.’",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Mr. Slammons",
+     "also": [],
+     "line": "…a forgetfulness of Smike’s real name, and an irresistible tendency to call him Mr. Slammons; which circumstance she attributed to the remarkable similarity of the two names in point of sound both beginning with an S, and moreover being…",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Mr. Edwin",
+     "also": [],
+     "line": "‘That’s what I’ve got to say, Mr. Edwin and Mr. Charles,’ said Tim, squaring his shoulders again.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Morleena",
+     "also": [],
+     "line": "‘Morleena, my dear, run down and let your uncle in, and kiss him directly you get the door open.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Lumbey",
+     "also": [],
+     "line": "‘It’s a fine boy, Mr. Kenwigs,’ said Mr. Lumbey, the doctor.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Dr Lumbey",
+     "also": [],
+     "line": "In the midst of this general hubbub, Dr Lumbey sat in the first-floor front, as before related, nursing the deposed baby, and talking to Mr Kenwigs.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Charles",
+     "also": [],
+     "line": "‘Stop, stop, stop!’ said brother Charles, taking the other aside.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "David",
+     "also": [],
+     "line": "…Ned, first examining the cork and afterwards filling his glass, while the old butler looked complacently and amiably on, as if it were all his own property, but the company were quite welcome to make free with it, ‘this looks well, David.’",
+     "from": 37,
+     "from_label": "Chapter 37"
+    },
+    {
+     "name": "Dick",
+     "also": [],
+     "line": "‘All right behind there, Dick?’ cried the coachman.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Prince Regent",
+     "also": [],
+     "line": "The Prince Regent was proud of his legs, and so was Daniel Lambert, who was also a fat man; he was proud of his legs.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    },
+    {
+     "name": "Miss Biffin",
+     "also": [],
+     "line": "So was Miss Biffin: she was—no,’ added Mrs. Nickleby, correcting, herself, ‘I think she had only toes, but the principle is the same.’",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Mrs. Snawley",
+     "also": [],
+     "line": "‘Well it may, sir,’ said Mrs. Snawley.",
+     "from": 38,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Friend",
+     "also": [],
+     "line": "Smike unexpectedly encounters a very old Friend, who invites him to his House, and will take no Denial Quite unconscious of the demonstrations of their amorous neighbour, or their effects upon the susceptible bosom of her mama, Kate…",
+     "from": 38,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "‘Ecod, if thot’s on’y a Poast Office, I’d loike to see where the Lord Mayor o’ Lunnun lives.’",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Miss Cecilia Bobster",
+     "also": [
+      "Miss Bobster"
+     ],
+     "line": "‘Miss Cecilia Bobster.’",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Mr. Bobster",
+     "also": [],
+     "line": "…prayers of the girl, and the tremendous knocking above, which had never ceased, Nicholas allowed himself to be hurried off; and, precisely as Mr. Bobster made his entrance by the street-door, he and Noggs made their exit by the area-gate.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Commons",
+     "also": [],
+     "line": "‘Question number one.—Whether, sir, you did not give a voluntary pledge previous to your election, that in event of your being returned, you would immediately put down the practice of coughing and groaning in the House of Commons.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Lord Chancellor",
+     "also": [],
+     "line": "If you bless me with your hand and heart, you can apply to the Lord Chancellor or call out the military if necessary—sending my toothpick to the commander-in-chief will be sufficient—and so clear the house of them before the ceremony is…",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Mrs. Bevan",
+     "also": [],
+     "line": "I recollect dining once at Mrs. Bevan’s, in that broad street round the corner by the coachmaker’s, where the tipsy man fell through the cellar-flap of an empty house nearly a week before the quarter-day, and wasn’t found till the new…",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "Fanny",
+     "also": [],
+     "line": "‘Why, and here’s Fanny in tears now!’ exclaimed Miss Price, as if in fresh amazement.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Mr. Frank",
+     "also": [
+      "Mr. Frank Cheeryble"
+     ],
+     "line": "‘I don’t usually call myself the nephew of the firm,’ returned Mr. Frank, good-humouredly; ‘but of the two excellent individuals who compose it, I am proud to say I am the nephew.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    },
+    {
+     "name": "Cheeryble Brothers",
+     "also": [],
+     "line": "But if there were not many matters immediately without the doors of Cheeryble Brothers, to engage the attention or distract the thoughts of the young clerk, there were not a few within, to interest and amuse him.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    },
+    {
+     "name": "Mr. Francis",
+     "also": [],
+     "line": "‘Don’t know about it, Mr. Francis!’ interrupted Tim, with an obstinate air.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Mr. Brooker",
+     "also": [
+      "Brooker"
+     ],
+     "line": "‘Why then, harkye, Mr. Brooker,’ said Ralph, in his harshest accents, ‘and don’t expect to draw another speech from me.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Master Snawley",
+     "also": [],
+     "line": "Is Master Snawley to come along with us?’",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Madeline",
+     "also": [],
+     "line": "‘Madeline, who is this?",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Frank",
+     "also": [],
+     "line": "‘We may consider ourselves, brother Ned,’ said Charles, after he had patted Tim Linkinwater approvingly on the back, ‘very fortunate in having two such young men about us as our nephew Frank and Mr. Nickleby.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    },
+    {
+     "name": "Mr. Bray",
+     "also": [],
+     "line": "‘Here!’ said Mr. Bray, putting out his hand, and opening and shutting his bony fingers with irritable impatience.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Miss Bray",
+     "also": [],
+     "line": "…down the kitchen stairs and was heard to scream, as in some remote cellar, for Miss Bray’s servant, who, presently appearing and requesting him to follow her, caused him to evince greater symptoms of nervousness and disorder than so…",
+     "from": 46,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Arthur Gride",
+     "also": [
+      "Mrs. Arthur Gride",
+      "Mr. Arthur Gride",
+      "Arthur",
+      "Gride"
+     ],
+     "line": "Such was old Arthur Gride, as he sat in a low chair looking up into the face of Ralph Nickleby, who, lounging upon the tall office stool, with his arms upon his knees, looked down into his; a match for him on whatever errand he had come.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Mr. Snittle Timberry",
+     "also": [
+      "Mr Timberry"
+     ],
+     "line": "Mr. Snittle Timberry now appeared, arm-in-arm with the African Swallower, and, being introduced to Nicholas, raised his hat half a foot, and said he was proud to know him.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    },
+    {
+     "name": "Swallower",
+     "also": [],
+     "line": "Mr. Snittle Timberry now appeared, arm-in-arm with the African Swallower, and, being introduced to Nicholas, raised his hat half a foot, and said he was proud to know him.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    },
+    {
+     "name": "Knife-swallower",
+     "also": [],
+     "line": "…one; a third line was devoted to the re-engagement of the unrivalled African Knife-swallower, who had kindly suffered himself to be prevailed upon to forego his country engagements for one week longer; a fourth line announced that Mr.…",
+     "from": 48,
+     "from_label": "Chapter 48"
+    },
+    {
+     "name": "Mr. Chairman",
+     "also": [],
+     "line": "…did not even hesitate to strike the table with their knuckles, and plainly intimate their expectations, by uttering such encouragements as ‘Now, Tim,’ ‘Wake up, Mr. Chairman,’ ‘All charged, sir, and waiting for a toast,’ and so forth.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Tutbury",
+     "also": [],
+     "line": "I forget, without looking back to some old letters I have upstairs, whether it was my great-grandfather who went to school with the Cock-lane Ghost, or the Thirsty Woman of Tutbury who went to school with my grandmother.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    },
+    {
+     "name": "Mrs. Rowland",
+     "also": [],
+     "line": "No. In Mrs. Rowland, who every morning bathes in Kalydor for nothing?",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [
+    {
+     "name": "Mr. Westwood",
+     "also": [
+      "Westwood"
+     ],
+     "line": "‘This is an awkward affair, Adams,’ said Mr. Westwood, drawing himself up.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Captain Adams",
+     "also": [],
+     "line": "Captain Adams—only pausing to convince himself, beyond all question, of the fatal result—sped off in the same direction, to concert measures with his servant for removing the body, and securing his own safety likewise.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "Peg Sliderskew",
+     "also": [
+      "Peg",
+      "Mrs Sliderskew"
+     ],
+     "line": "‘Me, Peg, me,’ said Arthur Gride, tapping himself on the breast to render the reply more intelligible.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Lord Mallowford",
+     "also": [],
+     "line": "The very day I put it on first, old Lord Mallowford was burnt to death in his bed, and all the post-obits fell in.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Miss Magdalen",
+     "also": [],
+     "line": "Why is such a great fuss made because this Miss Magdalen is going to marry somebody who is older than herself?",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [
+    {
+     "name": "Mr. Ned",
+     "also": [],
+     "line": "‘You shall see,’ said Tim, getting off his stool with great agility, ‘you shall see, not only Mr. Charles, but Mr. Ned likewise.’",
+     "from": 59,
+     "from_label": "Chapter 59"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "Mr. Cherryble",
+     "also": [],
+     "line": "…I have not done wrong, even now; and today I will, without reserve or equivocation, disclose my real reasons to Mr. Cherryble, and implore him to take immediate measures for removing this young lady to the shelter of some other roof.’",
+     "from": 61,
+     "from_label": "Chapter 61"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "Nick",
+     "also": [],
+     "line": "My dear boy, my dear Nick, I give you joy—health, happiness, every blessing!",
+     "from": 63,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Tilly",
+     "also": [],
+     "line": "‘Tilly!’ said John to his lady, who was reclining half awake and half asleep upon a sofa.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [
+    {
+     "name": "Mrs Frank Cheeryble",
+     "also": [],
+     "line": "CHAPTER 65 C onclusion When her term of mourning had expired, Madeline gave her hand and fortune to Nicholas; and, on the same day and at the same time, Kate became Mrs Frank Cheeryble.",
+     "from": 65,
+     "from_label": "Chapter 65"
+    }
+   ]
+  }
+ ]
+}

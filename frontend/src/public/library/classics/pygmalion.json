@@ -1,0 +1,153 @@
+{
+ "slug": "pygmalion",
+ "rank": 161,
+ "built": "2026-11-30",
+ "pg": 3825,
+ "title": "Pygmalion",
+ "author": "Bernard Shaw",
+ "blurb": "\"Pygmalion\" by Bernard Shaw is a play written in 1912. When phonetics professor Henry Higgins boasts he can transform a Cockney flower girl into a duchess simply by teaching her proper speech, Colonel Pickering takes the bet.",
+ "genres": [
+  "Plays"
+ ],
+ "minutes": 143,
+ "kind": "play",
+ "units": "act",
+ "short": "Pygmalion",
+ "chapters": 6,
+ "cover": true,
+ "authors": [
+  {
+   "name": "Bernard Shaw",
+   "born": 1856,
+   "died": 1950,
+   "gutenberg": 467
+  }
+ ],
+ "subjects": [
+  "Comedy plays",
+  "Flower vending -- Drama",
+  "Linguistics teachers -- Drama",
+  "London (England) -- Drama",
+  "Social classes -- Drama",
+  "Speech and social status -- Drama"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Nobel Prizes in Literature",
+  "Plays",
+  "Plays/Films/Dramas"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Act I",
+   "people": [
+    {
+     "name": "Freddy",
+     "also": [],
+     "role": "",
+     "line": "There’s not one to be had for love or money",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Pickering",
+     "also": [],
+     "role": "",
+     "line": "I came from India to meet you",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Higgins",
+     "also": [],
+     "role": "",
+     "line": "I was going to India to meet you",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Act II",
+   "people": [
+    {
+     "name": "Mrs. Pearce",
+     "also": [],
+     "role": "",
+     "line": "A young woman wants to / see you, sir",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act II"
+    },
+    {
+     "name": "Liza",
+     "also": [],
+     "role": "",
+     "line": "Don’t mind if I do",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act II"
+    },
+    {
+     "name": "Doolittle",
+     "also": [],
+     "role": "",
+     "line": "Professor Higgins?",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Act III",
+   "people": [
+    {
+     "name": "Mrs. Higgins",
+     "also": [],
+     "role": "",
+     "line": "Henry ! What are you doing here / to-day?",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act III"
+    },
+    {
+     "name": "Mrs. Eynsford Hill",
+     "also": [],
+     "role": "",
+     "line": "How do you do?",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act III"
+    },
+    {
+     "name": "Miss Eynsford Hill",
+     "also": [],
+     "role": "",
+     "line": "How d’you do?",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act III"
+    },
+    {
+     "name": "Clara",
+     "also": [],
+     "role": "",
+     "line": "How do you do?",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act III"
+    }
+   ]
+  }
+ ]
+}

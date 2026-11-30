@@ -1,0 +1,467 @@
+{
+ "slug": "a-portrait-of-the-artist-as-a-young-man",
+ "rank": 145,
+ "built": "2026-11-30",
+ "pg": 4217,
+ "title": "A Portrait of the Artist as a Young Man",
+ "author": "James Joyce",
+ "blurb": "\"A Portrait of the Artist as a Young Man\" by James Joyce is a novel published in 1916. Written in a modernist style, it follows young Stephen Dedalus through his religious and intellectual awakening as he questions and rebels against Catholic and Irish conventions.",
+ "genres": [
+  "Classics"
+ ],
+ "minutes": 331,
+ "short": "A Portrait of the Artist as a Young Man",
+ "chapters": 7,
+ "cover": true,
+ "authors": [
+  {
+   "name": "James Joyce",
+   "born": 1882,
+   "died": 1941,
+   "gutenberg": 1039
+  }
+ ],
+ "subjects": [
+  "Artists -- Fiction",
+  "Autobiographical fiction",
+  "Bildungsromans",
+  "Dublin (Ireland) -- Fiction",
+  "Young men -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Novels"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Stephen",
+     "also": [],
+     "line": "And when Stephen had not been able to answer Nasty Roche had asked:",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr Dedalus",
+     "also": [
+      "Mrs Dedalus"
+     ],
+     "line": "Mr Casey tapped the gland of his neck and smiled at Stephen with sleepy eyes: and Mr Dedalus said to him:",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr Casey",
+     "also": [],
+     "line": "All were waiting: uncle Charles, who sat far away in the shadow of the window, Dante and Mr Casey, who sat in the easychairs at either side of the hearth, Stephen, seated on a chair between them, his feet resting on the toasted boss.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dante",
+     "also": [],
+     "line": "They were older than his father and mother but uncle Charles was older than Dante.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Uncle Charles",
+     "also": [
+      "Charles"
+     ],
+     "line": "They were older than his father and mother but uncle Charles was older than Dante.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Father Arnall",
+     "also": [],
+     "line": "Father Arnall knew more than Dante because he was a priest but both his father and uncle Charles said that Dante was a clever woman and a wellread woman.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Fleming",
+     "also": [],
+     "line": "Fleming was very decent to ask him.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Father Dolan",
+     "also": [],
+     "line": "Father Dolan will be in to see you every day.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Brother Michael",
+     "also": [],
+     "line": "—We must pack off to Brother Michael because we have the collywobbles!",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Wells",
+     "also": [],
+     "line": "That was mean of Wells to shoulder him into the square ditch because he would not swop his little snuffbox for Wells’s seasoned hacking chestnut, the conqueror of forty.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Athy",
+     "also": [],
+     "line": "Athy is the town in the county Kildare and a thigh is the other thigh.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr Gleeson",
+     "also": [],
+     "line": "He had rolled up his sleeves to show how Mr Gleeson would roll up his sleeves.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Cecil Thunder",
+     "also": [],
+     "line": "—I won’t come back, see if I do, Cecil Thunder said.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs Riordan",
+     "also": [],
+     "line": "—Simon, said Mrs Dedalus, you haven’t given Mrs Riordan any sauce.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Eileen",
+     "also": [],
+     "line": "And she did not like him to play with Eileen because Eileen was a protestant and when she was young she knew children that used to play with protestants and the protestants used to make fun of the litany of the Blessed Virgin.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Corrigan",
+     "also": [],
+     "line": "—All are taking expulsion except Corrigan, Athy answered.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Heron",
+     "also": [],
+     "line": "—Here I am, said Stephen, halting and glancing from Heron to his friend.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Nash",
+     "also": [],
+     "line": "Boland, his friend, marched beside him, a large grin on his face, while Nash came on a few steps behind, blowing from the pace and wagging his great red head.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Wallis",
+     "also": [],
+     "line": "—I was just telling my friend Wallis what a lark it would be tonight if you took off the rector in the part of the schoolmaster.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mercedes",
+     "also": [],
+     "line": "When he had broken up this scenery, weary of its tinsel, there would come to his mind the bright picture of Marseilles, of sunny trellises and of Mercedes.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr Tate",
+     "also": [],
+     "line": "Mr Tate, the English master, pointed his finger at him and said bluntly:",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lord Tennyson",
+     "also": [],
+     "line": "—Lord Tennyson, of course, answered Heron.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lord Byron",
+     "also": [],
+     "line": "He knew it was right to begin so for he had seen similar titles in the collected poems of Lord Byron.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs Tallon",
+     "also": [],
+     "line": "—Is this a beautiful young lady or a doll that you have here, Mrs Tallon?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Captain Marryat",
+     "also": [],
+     "line": "In fact after some talk about their favourite writers Nash declared for Captain Marryat who, he said, was the greatest writer.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "The glories of Mary held his soul captive: spikenard and myrrh and frankincense, symbolising her royal lineage, her emblems, the late-flowering plant and late-blossoming tree, symbolising the agelong gradual growth of her cultus among men.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Adam",
+     "also": [],
+     "line": "The soul of every human being that has ever existed, the souls of all those who shall yet be born, all the sons and daughters of Adam, all are assembled on that supreme day.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Blessed Virgin",
+     "also": [],
+     "line": "And she did not like him to play with Eileen because Eileen was a protestant and when she was young she knew children that used to play with protestants and the protestants used to make fun of the litany of the Blessed Virgin.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Ennis",
+     "also": [],
+     "line": "Ennis, who had gone to the yard, came back, saying:",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Bonaventure",
+     "also": [],
+     "line": "The director had begun to speak of the Dominican and Franciscan orders and of the friendship between saint Thomas and saint Bonaventure.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lord Macaulay",
+     "also": [],
+     "line": "—I believe that Lord Macaulay was a man who probably never committed a mortal sin in his life, that is to say, a deliberate mortal sin.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Brother Hickey",
+     "also": [],
+     "line": "—Brother Hickey.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Brother Quaid",
+     "also": [],
+     "line": "Brother Quaid.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Brother MacArdle",
+     "also": [],
+     "line": "Brother MacArdle.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Brother Keogh",
+     "also": [],
+     "line": "Brother Keogh.—",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mr Cranly",
+     "also": [
+      "Cranly"
+     ],
+     "line": "Why was it that when he thought of Cranly he could never raise before his mind the entire image of his body but only the image of the head and face?",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Davin",
+     "also": [],
+     "line": "It was a Firbolg in the borrowed cloak of a Milesian; and he thought of his friend Davin, the peasant student.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "MacCann",
+     "also": [],
+     "line": "He laughed as he heard it for it made him think of MacCann; and he saw him a squat figure in a shooting jacket and breeches and with a fair goatee, standing in the wind at Hopkins’ corner, and heard him say:",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Moynihan",
+     "also": [],
+     "line": "Stephen glanced up quickly but Moynihan’s snoutish face, outlined on the grey light, was impassive.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Father Moran",
+     "also": [],
+     "line": "Is it on account of that certain young lady and Father Moran?",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lord Almighty",
+     "also": [],
+     "line": "Lord Almighty!",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr Moonan",
+     "also": [],
+     "line": "Take Mr Moonan.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr Hackett",
+     "also": [],
+     "line": "—Not a doubt of it, Mr Hackett!",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Temple",
+     "also": [],
+     "line": "—Go on, Temple, said a stout ruddy student near him.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lynch",
+     "also": [],
+     "line": "Lynch, for answer, straightened himself and thrust forward his chest.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Dixon",
+     "also": [],
+     "line": "—We had better go, Dixon, said Stephen in warning.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Aquinas",
+     "also": [],
+     "line": "His mind when wearied of its search for the essence of beauty amid the spectral words of Aristotle or Aquinas turned often for its pleasure to the dainty songs of the Elizabethans.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "O’Keeffe",
+     "also": [],
+     "line": "—Tell us, Temple, O’Keeffe said, how many quarts of porter have you in you?",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Goggins",
+     "also": [],
+     "line": "I was out last night on a yellow drunk with Horan and Goggins.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Patrick Dun",
+     "also": [],
+     "line": "A long dray laden with old iron came round the corner of Sir Patrick Dun’s hospital covering the end of Stephen’s speech with the harsh roar of jangled and rattling metal.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Philip Crampton",
+     "also": [],
+     "line": "Is the bust of Sir Philip Crampton lyrical, epical or dramatic.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Glynn",
+     "also": [],
+     "line": "What have you there? he asked, tapping the portfolio under Glynn’s arm.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Father Dwyer",
+     "also": [],
+     "line": "Pays his dues regularly but not plentifully to Father Dwyer of Larras.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "M. Handicapped",
+     "also": [],
+     "line": "Subject: B.V.M. Handicapped by my sex and youth.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  }
+ ]
+}

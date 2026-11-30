@@ -41,6 +41,7 @@ import httpx
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from app.book_cast import cast_by_chapter  # noqa: E402
+from app.play_cast import dialogue_cast, play_cast  # noqa: E402
 from app.classics import GENRES, _rows, title_key  # noqa: E402
 from app.ingest.extraction.chapter_text import chapter_texts  # noqa: E402
 from scripts.build_classics_catalog import NS, squash, year_of  # noqa: E402
@@ -56,13 +57,23 @@ USER_AGENT = "Mothli book pages (one-off catalogue build)"
 MAX_EPUB_BYTES = 40 * 1024 * 1024
 MIN_PEOPLE = 5
 MAX_TEXT_KB = 4500
-# Kinds of book that have a cast to follow ("classics" alone does not say).
+# Kinds of book that have a cast to follow, read as novels and stories.
 STORIES = frozenset("adventure romance mystery scifi horror historical humour children stories myths western".split())
-# Plays have no "said Romeo" to find a cast by, and old ones are in old spelling; books of ideas have
-# no cast at all. Left out until the cast can be read from a list of persons.
-LEFT_OUT_GENRES = frozenset("plays philosophy essays".split())
-# Catalogued as a story, but not one: no cast of characters to list.
-NOT_STORIES = frozenset({63469})  # Washington Confidential (1951), an exposé
+# Books whose only genre is "classics" are novels too (Great Expectations, Ulysses, Don Quixote), but
+# for these two, which are not.
+NOT_STORIES = frozenset({
+    63469,  # Washington Confidential (1951), an exposé
+    10,     # the King James Bible
+    3600,   # Montaigne's Essays
+})
+# Novels catalogued only under another heading.
+NOVELS = frozenset({2500, 75011})  # Siddhartha (philosophy), All Quiet on the Western Front (history)
+# Plays: read by their own speaker labels and act and scene headings (app.play_cast).
+PLAYS = frozenset({"plays"})
+# Books of ideas: only a dialogue with its own list of persons has a cast (Plato's); the rest are left out.
+IDEAS = frozenset("philosophy essays".split())
+# A book of several plays: each should have its own page, not one for all of them.
+SEVERAL_PLAYS = re.compile(r"(?i)^plays\b|\bplays (of|by)\b|\bsecond series\b")
 COLLECTED = re.compile(r"(?i)\b(complete|collected) (works|plays|poems|novels|stories)\b|\bworks of\b")
 _SMALL = frozenset("a an and as at but by for from in into nor of on or the to with".split())
 
@@ -99,22 +110,47 @@ def slug_of(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", plain).strip("-")[:80].rstrip("-")
 
 
+def kind_of(row) -> str | None:
+    """How a book's cast is read: "novel", "play", "ideas" (only as a dialogue with its own list of
+    persons: headings such as "PROOF" or "COROLLARY" must never pass for speakers), or None."""
+    genres = set(row.genres)
+    if row.pg in NOT_STORIES:
+        return None
+    if genres & PLAYS:
+        return "play"
+    # A book of ideas is a story only with a plain story genre: "myths" or "romance" beside
+    # "philosophy" is the Bhagavad Gita or a book of letters, not a novel.
+    stories = genres & STORIES - ({"myths", "romance"} if genres & (IDEAS | {"biography"}) else set())
+    if stories or row.pg in NOVELS or (genres and genres <= {"classics"}):
+        return "novel"
+    if genres & IDEAS:
+        return "ideas"  # a dialogue with its own list of persons, or left out
+    return None
+
+
+def published_numbers() -> set[int]:
+    """The books that already have a page: kept whatever the rules now say, so no address stops working."""
+    return {json.loads(file.read_text(encoding="utf-8"))["pg"] for file in OUT.glob("*.json")}
+
+
 def candidates(limit: int | None) -> list[dict]:
     """The books to try, most read first: English, judged clean, one edition a work."""
     clean = clean_numbers()
+    published = published_numbers()
     seen, out = set(), []
     for row in _rows():
         if row.pg not in clean or row.language != "en":
             continue
-        if not set(row.genres) & STORIES or set(row.genres) & LEFT_OUT_GENRES or row.pg in NOT_STORIES:
-            continue  # philosophy, history, essays: no cast of characters to follow
-        if COLLECTED.search(row.title) or row.kb > MAX_TEXT_KB:
+        kind = kind_of(row) or ("novel" if row.pg in published else None)
+        if kind is None:
+            continue  # history, science, poetry, letters: no cast of characters to follow
+        if COLLECTED.search(row.title) or SEVERAL_PLAYS.search(row.title) or row.kb > MAX_TEXT_KB:
             continue  # a whole shelf in one file: no one cast to list
         work = (title_key(row.title), (row.author or "").lower())
         if work in seen:
             continue
         seen.add(work)
-        out.append({"pg": row.pg, "title": row.title, "author": row.author or "", "blurb": row.blurb,
+        out.append({"pg": row.pg, "kind": kind, "title": row.title, "author": row.author or "", "blurb": row.blurb,
                     "genres": [label for genre, label in GENRES.items() if genre in row.genres],
                     "minutes": round(row.kb * 1024 / 6 / 250) if row.kb else None})
         if limit and len(out) >= limit:
@@ -271,13 +307,23 @@ def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
         print(f"  {book['pg']}: could not be read ({type(exc).__name__})", flush=True)
         return None
     chapters = [chapter for chapter in chapters if chapter.get("text")]
-    cast = cast_by_chapter(chapters) if len(chapters) >= 2 else []
-    people = sum(len(section["people"]) for section in cast)
-    if people < MIN_PEOPLE or len(cast) < 2:
-        print(f"  {book['pg']}: {people} people over {len(cast)} chapters, left out", flush=True)
-        return None
-    return {**book, "title": display_title(book["title"]), "short": display_title(short_title(book["title"])), "chapters": len(chapters),
-            "cover": write_cover(book["pg"], cover), **record_facts(fetch_record(client, cache, book["pg"])), "cast": cast}
+    kind, extra = book.pop("kind"), {}
+    if kind in ("play", "ideas"):
+        found = dialogue_cast(chapters) or (play_cast(chapters) if kind == "play" else None)
+        if not found:
+            print(f"  {book['pg']}: no speakers or persons to list, left out", flush=True)
+            return None
+        cast, units = found
+        extra = {"kind": "dialogue" if units in ("book", "part") else "play", "units": units}
+    else:
+        cast = cast_by_chapter(chapters) if len(chapters) >= 2 else []
+        people = sum(len(section["people"]) for section in cast)
+        if people < MIN_PEOPLE or len(cast) < 2:
+            print(f"  {book['pg']}: {people} people over {len(cast)} chapters, left out", flush=True)
+            return None
+    return {**book, **extra, "title": display_title(book["title"]), "short": display_title(short_title(book["title"])),
+            "chapters": len(chapters), "cover": write_cover(book["pg"], cover),
+            **record_facts(fetch_record(client, cache, book["pg"])), "cast": cast}
 
 
 def main() -> None:
@@ -299,22 +345,34 @@ def main() -> None:
         built = [page for page in pool.map(lambda book: build(book, client, args.cache), books) if page]
     if client is not None:
         client.close()
-    slugs: dict[str, dict] = {}
-    for page in built:  # most read first, so the best-known work keeps the plain address
+    # A page already published keeps its address, whatever is added before it.
+    published = {}
+    for file in OUT.glob("*.json"):
+        published[json.loads(file.read_text(encoding="utf-8"))["pg"]] = file.stem
+    taken = set(published.values())
+    addressed = {}
+    for page in built:  # most read first, so the best-known new work gets the plain address
+        if page["pg"] in published:
+            addressed[page["pg"]] = published[page["pg"]]
+            continue
         slug = slug_of(page["short"]) or f"book-{page['pg']}"
-        if slug in slugs:
+        if slug in taken:
             slug = slug_of(f"{page['short']} {page['author'].split(',')[0].split()[-1] if page['author'] else page['pg']}")
-        if slug in slugs:
+        if slug in taken:
             slug = f"{slug}-{page['pg']}"
-        slugs[slug] = page
+        taken.add(slug)
+        addressed[page["pg"]] = slug
+    slugs: dict[str, dict] = {}
+    for page in built:
+        slugs[addressed[page["pg"]]] = page
     written = set()
     stamp = datetime.now(UTC).strftime("%Y-%m-%d")
     for rank, (slug, page) in enumerate(slugs.items(), start=1):
         record = {"slug": slug, "rank": rank, "built": stamp, **page}
         target = OUT / f"{slug}.json"
-        if target.exists():  # unchanged but for the date: keep the date it was last changed
+        if target.exists():  # unchanged but for the date and its place: keep the date it last changed
             before = json.loads(target.read_text(encoding="utf-8"))
-            if {**before, "built": stamp} == record:
+            if {**before, "built": stamp, "rank": rank} == record:
                 record["built"] = before["built"]
         target.write_text(json.dumps(record, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         written.add(f"{slug}.json")

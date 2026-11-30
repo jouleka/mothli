@@ -1,0 +1,146 @@
+{
+ "slug": "the-sea-gull",
+ "rank": 251,
+ "built": "2026-11-30",
+ "pg": 1754,
+ "title": "The Sea-gull",
+ "author": "Anton Pavlovich Chekhov",
+ "blurb": "\"The Sea-Gull\" by Anton Pavlovich Chekhov is a play written in 1895. Four characters clash over art and love at a country estate: a fading actress, her aspiring playwright son, a famous writer, and a young woman who dreams of the stage.",
+ "genres": [
+  "Plays"
+ ],
+ "minutes": 83,
+ "kind": "play",
+ "units": "act",
+ "short": "The Sea-gull",
+ "chapters": 4,
+ "cover": true,
+ "authors": [
+  {
+   "name": "Anton Pavlovich Chekhov",
+   "born": 1860,
+   "died": 1904,
+   "gutenberg": 708
+  }
+ ],
+ "subjects": [
+  "Authors, Russian -- 19th century -- Drama",
+  "Man-woman relationships -- Drama",
+  "Russia -- Social life and customs -- Drama",
+  "Russian drama -- Translations into English"
+ ],
+ "loc_class": [
+  "PG"
+ ],
+ "shelves": [
+  "Plays/Films/Dramas",
+  "Russian Literature"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Act I",
+   "people": [
+    {
+     "name": "Medviedenko",
+     "also": [],
+     "role": "",
+     "line": "Why do you always wear mourning?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Masha",
+     "also": [],
+     "role": "",
+     "line": "I dress in black to match my life.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Sorin",
+     "also": [],
+     "role": "",
+     "line": "For some reason, my boy, country life doesn’t suit me, and I am / sure I shall never get used to it.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Treplieff",
+     "also": [],
+     "role": "",
+     "line": "There is no doubt that you should live in town.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Jacob",
+     "also": [],
+     "role": "",
+     "line": "We are going to take a swim, Mr. Constantine",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Nina",
+     "also": [],
+     "role": "",
+     "line": "It can’t be that I am late?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Paulina",
+     "also": [],
+     "role": "",
+     "line": "It is getting damp.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Dorn",
+     "also": [],
+     "role": "",
+     "line": "I am quite warm",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Shamraeff",
+     "also": [],
+     "role": "",
+     "line": "She acted most beautifully at the Poltava Fair in 1873; she / was really magnificent.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Arkadina",
+     "also": [],
+     "role": "",
+     "line": "Don’t ask me where all those antediluvians are!",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    },
+    {
+     "name": "Trigorin",
+     "also": [],
+     "role": "",
+     "line": "Everybody must write as he feels, and as best he may",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I"
+    }
+   ]
+  }
+ ]
+}

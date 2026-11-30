@@ -427,7 +427,7 @@ def cast_by_chapter(chapters: list[dict]) -> list[dict]:
             continue
         best = max(lines, key=lambda line: (max(_score(line[2], form) for form in forms if form in line[2])
                                             if any(form in line[2] for form in forms) else -9, -line[1]))
-        form = next((form for form in sorted(forms, key=len, reverse=True) if form in best[2]), main.shown)
+        form = next((form for form in sorted(forms, key=lambda form: (-len(form), form)) if form in best[2]), main.shown)
         also = sorted(forms - {main.shown}, key=lambda shown: (shown != form, -len(shown), shown))[:MAX_OTHER_NAMES]
         by_chapter[listed].append({
             "name": main.shown,

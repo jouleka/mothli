@@ -1,0 +1,230 @@
+{
+ "slug": "loves-labours-lost",
+ "rank": 135,
+ "built": "2026-11-30",
+ "pg": 1510,
+ "title": "Love's Labour's Lost",
+ "author": "William Shakespeare",
+ "blurb": "\"Love's Labour's Lost\" by William Shakespeare is a comedy written in the mid-1590s. The King of Navarre and three companions vow to avoid women for three years to pursue study and fasting. Their oath crumbles when the Princess of France and her ladies arrive, sparking romantic entanglements.",
+ "genres": [
+  "Classics",
+  "Romance",
+  "Humour",
+  "Plays"
+ ],
+ "minutes": 102,
+ "kind": "play",
+ "units": "scene",
+ "short": "Love's Labour's Lost",
+ "chapters": 10,
+ "cover": true,
+ "authors": [
+  {
+   "name": "William Shakespeare",
+   "born": 1564,
+   "died": 1616,
+   "gutenberg": 65
+  }
+ ],
+ "subjects": [
+  "Comedy plays",
+  "Courts and courtiers -- Drama",
+  "Navarre (Kingdom) -- Drama",
+  "Princesses -- Drama"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "British Literature",
+  "Classics of Literature",
+  "Humour",
+  "Plays/Films/Dramas",
+  "Romance"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Act I, Scene I",
+   "people": [
+    {
+     "name": "King",
+     "also": [],
+     "role": "",
+     "line": "Let fame, that all hunt after in their lives, / Live registered upon our brazen tombs, / And then grace us in the disgrace of death; / When, spite of cormorant devouring time, / Th’ endeavour of this present breath may buy / That honour…",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Longaville",
+     "also": [],
+     "role": "",
+     "line": "I am resolved. ’Tis but a three years’ fast. / The mind shall banquet, though the body pine. / Fat paunches have lean pates, and dainty bits / Make rich the ribs, but bankrupt quite the wits",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Dumaine",
+     "also": [],
+     "role": "",
+     "line": "My loving lord, Dumaine is mortified. / The grosser manner of these world’s delights / He throws upon the gross world’s baser slaves. / To love, to wealth, to pomp, I pine and die, / With all these living in philosophy",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Berowne",
+     "also": [],
+     "role": "",
+     "line": "I can but say their protestation over. / So much, dear liege, I have already sworn, / That is, to live and study here three years. / But there are other strict observances: / As not to see a woman in that term, / Which I hope well is not…",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Dull",
+     "also": [],
+     "role": "",
+     "line": "Which is the Duke’s own person?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    },
+    {
+     "name": "Costard",
+     "also": [],
+     "role": "",
+     "line": "Sir, the contempts thereof are as touching me",
+     "spoken": true,
+     "from": 1,
+     "from_label": "Act I, Scene I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Act I, Scene II",
+   "people": [
+    {
+     "name": "Armado",
+     "also": [],
+     "role": "",
+     "line": "Boy, what sign is it when a man of great spirit grows melancholy?",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Moth",
+     "also": [],
+     "role": "",
+     "line": "A great sign, sir, that he will look sad",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    },
+    {
+     "name": "Jaquenetta",
+     "also": [],
+     "role": "",
+     "line": "Man",
+     "spoken": true,
+     "from": 2,
+     "from_label": "Act I, Scene II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Act II, Scene I",
+   "people": [
+    {
+     "name": "Boyet",
+     "also": [],
+     "role": "",
+     "line": "Now, madam, summon up your dearest spirits. / Consider who the King your father sends, / To whom he sends, and what’s his embassy. / Yourself, held precious in the world’s esteem, / To parley with the sole inheritor / Of all perfections…",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act II, Scene I"
+    },
+    {
+     "name": "Princess",
+     "also": [],
+     "role": "",
+     "line": "Good Lord Boyet, my beauty, though but mean, / Needs not the painted flourish of your praise. / Beauty is bought by judgement of the eye, / Not uttered by base sale of chapmen’s tongues. / I am less proud to hear you tell my worth / Than…",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act II, Scene I"
+    },
+    {
+     "name": "Maria",
+     "also": [],
+     "role": "",
+     "line": "I know him, madam.",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act II, Scene I"
+    },
+    {
+     "name": "Katharine",
+     "also": [],
+     "role": "",
+     "line": "The young Dumaine, a well-accomplished youth, / Of all that virtue love for virtue loved; / Most power to do most harm, least knowing ill, / For he hath wit to make an ill shape good, / And shape to win grace though he had no wit. / I saw…",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act II, Scene I"
+    },
+    {
+     "name": "Rosaline",
+     "also": [],
+     "role": "",
+     "line": "Another of these students at that time / Was there with him, if I have heard a truth. / Berowne they call him, but a merrier man, / Within the limit of becoming mirth, / I never spent an hour’s talk withal. / His eye begets occasion for…",
+     "spoken": true,
+     "from": 3,
+     "from_label": "Act II, Scene I"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Act IV, Scene I",
+   "people": [
+    {
+     "name": "Forester",
+     "also": [],
+     "role": "",
+     "line": "Hereby, upon the edge of yonder coppice, / A stand where you may make “the fairest shoot”",
+     "spoken": true,
+     "from": 5,
+     "from_label": "Act IV, Scene I"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Act IV, Scene II",
+   "people": [
+    {
+     "name": "Nathaniel",
+     "also": [],
+     "role": "",
+     "line": "Very reverend sport, truly, and done in the testimony of a good conscience",
+     "spoken": true,
+     "from": 6,
+     "from_label": "Act IV, Scene II"
+    },
+    {
+     "name": "Holofernes",
+     "also": [],
+     "role": "",
+     "line": "The deer was, as you know, sanguis , in blood, ripe as the pomewater, who / now hangeth like a jewel in the ear of caelo , the sky, the welkin, the / heaven, and anon falleth like a crab on the face of terra , the soil, the / land, the…",
+     "spoken": true,
+     "from": 6,
+     "from_label": "Act IV, Scene II"
+    }
+   ]
+  }
+ ]
+}

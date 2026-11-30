@@ -1,0 +1,1537 @@
+{
+ "slug": "the-expedition-of-humphry-clinker",
+ "rank": 21,
+ "built": "2026-11-30",
+ "pg": 2160,
+ "title": "The Expedition of Humphry Clinker",
+ "author": "T. Smollett",
+ "blurb": "\"The Expedition of Humphry Clinker\" by Tobias Smollett is an epistolary novel published in 1771. Six correspondents—including a gouty Welsh squire, his husband-hunting sister, and their servants—chronicle a journey through England and Scotland's fashionable spa towns and resorts.",
+ "genres": [
+  "Classics",
+  "Historical fiction",
+  "Humour",
+  "Travel",
+  "Essays & letters"
+ ],
+ "minutes": 592,
+ "short": "The Expedition of Humphry Clinker",
+ "chapters": 71,
+ "cover": true,
+ "authors": [
+  {
+   "name": "T. Smollett",
+   "born": 1721,
+   "died": 1771,
+   "gutenberg": 838
+  }
+ ],
+ "subjects": [
+  "Epistolary fiction",
+  "Great Britain -- Fiction",
+  "Travelers -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Best Books Ever Listings",
+  "British Literature",
+  "Classics of Literature",
+  "Essays, Letters & Speeches",
+  "Historical Fiction",
+  "Humour",
+  "Novels",
+  "Travel Writing"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr Wilson",
+     "also": [
+      "Wilson"
+     ],
+     "line": "…we arrived at Gloucester, Liddy came to stay at lodgings with her aunt, and Wilson bribed the maid to deliver a letter into her own hands; but it seems Jery had already acquired so much credit with the maid (by what means he best…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr Morley",
+     "also": [],
+     "line": "I heard nothing at all of the affair, till Mr Morley came to my bed-side in the morning, and told me he was afraid my nephew was going to fight, as he had been overheard talking very loud and vehement with Wilson at the young man’s…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr Rigge",
+     "also": [],
+     "line": "It was not till yesterday that Dr Rigge declared her out of danger.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Miss Liddy",
+     "also": [],
+     "line": "Dear Miss Liddy! for Heaven’s sake, contrive, if possible, some means of letting me speak to you before you leave Gloucester; otherwise, I know not what will—But I begin to rave again.—I will endeavour to bear this trial with…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Melford",
+     "also": [],
+     "line": "Miss Willis has pronounced my doom—you are going away, dear Miss Melford!—you are going to be removed, I know not whither! what shall I do? which way shall I turn for consolation?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Willis",
+     "also": [],
+     "line": "Miss Willis has pronounced my doom—you are going away, dear Miss Melford!—you are going to be removed, I know not whither! what shall I do? which way shall I turn for consolation?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mansel",
+     "also": [],
+     "line": "I give Mansel credit for his invention, in propagating the report that I had a quarrel with a mountebank’s merry Andrew at Gloucester: but I have too much respect for every appendage of wit, to quarrel even with the lowest buffoonery; and…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Ponto",
+     "also": [],
+     "line": "I cannot, however, approve of his drowning my poor dog Ponto, on purpose to convert Ovid’s pleonasm into a punning epitaph,—deerant quoque Littora Ponto: for, that he threw him into the Isis, when it was so high and impetuous, with no…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Liddy",
+     "also": [],
+     "line": "When we arrived at Gloucester, Liddy came to stay at lodgings with her aunt, and Wilson bribed the maid to deliver a letter into her own hands; but it seems Jery had already acquired so much credit with the maid (by what means he best…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Higgins",
+     "also": [],
+     "line": "…I wonder that Barns should think me capable of such oppression—As for Higgins, the fellow is a notorious poacher, to be sure; and an impudent rascal to set his snares in my own paddock; but, I suppose, he thought he had some…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Win",
+     "also": [],
+     "line": "Then I told Win who he was, and sent her after him to the Pump-room; where she spoke to him, and begged him in my name to withdraw from the place, that he might not incur the suspicion of my uncle or my brother, if he did not want to see…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Mrs Tabitha",
+     "also": [],
+     "line": "This intimation was by no means agreeable to Mrs Tabitha, whose ears were not quite so delicate as those of her brother—She said it would be great folly to move from such agreeable lodgings, the moment they were comfortably settled.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr Bramble",
+     "also": [],
+     "line": "Mr Bramble had not time to make his remarks upon the agreeable nature of this serenade, before his ears were saluted with another concert that interested him more nearly.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Sir Ulic Mackilligut",
+     "also": [
+      "Sir Ulic"
+     ],
+     "line": "…a great notion that our aunt, who is now declining into the most desperate state of celibacy, had formed some design upon the heart of Sir Ulic Mackilligut, which she feared might be frustrated by our abrupt departure from these lodgings.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Tabitha",
+     "also": [],
+     "line": "…send his servant with some money to silence those noisy intruders; and they were immediately dismissed, though not without some opposition on the part of Tabitha, who thought it but reasonable that he should have more music for his money.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Rigworm",
+     "also": [],
+     "line": "…great insolence; bidding him carry his compliments to their master, colonel Rigworm, who would give him a proper answer, and a good drubbing into the bargain; in the mean time they continued their noise, and even endeavoured to make it…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr Bullock",
+     "also": [],
+     "line": "…to ring so loud, that we could not hear one another speak; and this peal, as we afterwards learned, was for the honour of Mr Bullock, an eminent cowkeeper of Tottenham, who had just arrived at Bath, to drink the waters for indigestion.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Sir Thomas",
+     "also": [],
+     "line": "If my friend Sir Thomas was a single man, I would not trust such a handsome wench in his family; but as I have recommended her, in a particular manner, to the protection of lady G—, who is one of the best women in the world, she may go…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Mr Gill",
+     "also": [],
+     "line": "From the bookseller’s shop, we make a tour through the milliners and toymen; and commonly stop at Mr Gill’s, the pastry-cook, to take a jelly, a tart, or a small bason of vermicelli.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Mrs Drab",
+     "also": [],
+     "line": "…the player-men, he is meat for their masters; and she has gi’en me her yallow trollopea; which Mrs Drab, the mantymaker, says will look very well when it is scowred and smoaked with silfur—You knows as how, yallow fitts my fizzogmony.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Mrs Gwyllim",
+     "also": [],
+     "line": "…that I had got the heddick; but mistress said, if I didn’t go I should take a dose of bumtaffy; and so remembering how it worked Mrs Gwyllim a pennorth, I chose rather to go again with her into the Bath, and then I met with an axident.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Sir Yury Micligut",
+     "also": [],
+     "line": "…we got home; but she knows as I know what’s what Ah Laud help you!—There is Sir Yury Micligut, of Balnaclinch, in the cunty of Kalloway—I took down the name from his gentleman, Mr 0 Frizzle, and he has got an estate of fifteen hundred…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Baron Knight",
+     "also": [],
+     "line": "…her portion a brass varthing—And, indeed, what’s poor ten thousand pounds to a Baron Knight of his fortune? and, truly, I told Mr 0 Frizzle that was all she had trust to—As for John Thomas, he’s a morass fellor—I vow, I thought he would a…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Mrs Patcher",
+     "also": [],
+     "line": "…once a-day upon the Downs, in a post-chaise—I have already made very creditable connexions in this here place; where, to be sure, we have the very squintasense of satiety—Mrs Patcher, my lady Kilmacullock’s woman, and I are sworn sisters.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Dr Lewis",
+     "also": [
+      "Lewis"
+     ],
+     "line": "I am astonished that Dr Lewis should take upon him to give away Alderney, without my privity and concurrants—What signifies my brother’s order?",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mrs Tabby",
+     "also": [],
+     "line": "This good-humoured sally turned the conversation into a less disagreeable channel—But, lest you should think my scribble as tedious as Mrs Tabby’s clack, I shall not add another word, but that I am as usual",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr Quin",
+     "also": [
+      "Quin",
+      "Mr James Quin"
+     ],
+     "line": "So far as I am able to judge, Quin’s character is rather more respectable than it has been generally represented.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr Gwynn",
+     "also": [],
+     "line": "I wonder how you could teach him to crow so exact, in the very nick of time; but, I suppose, he’s game—An’t he game, Mr Gwynn?",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mrs Helen Gwynn",
+     "also": [],
+     "line": "…name, of true old British extraction—I thought the gentleman had been come of Mrs Helen Gwynn, who was of his own profession; and if so be that were the case, he might be of king Charles’s breed, and have royal blood in his veins.’—‘No…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "General Advertiser",
+     "also": [],
+     "line": "…Rooms or the coffeehouse, where they take a hand at whist, or descant upon the General Advertiser; and their evenings they murder in private parties, among peevish invalids, and insipid old women—This is the case with a good number of…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Baronet",
+     "also": [],
+     "line": "…without any other companion than her dog, in expectation of meeting with the Baronet, who had agreed to dance with her in the evening—Chowder no sooner made his appearance in the Room, than the Master of the Ceremonies, incensed at his…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Derrick",
+     "also": [],
+     "line": "She was not so inaccessible to Derrick, who came to demand satisfaction for the insult she had offered to him, even in the verge of his own court.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mrs Blackerby",
+     "also": [],
+     "line": "So then Mrs Blackerby’s affair has proved a false alarm, and I have saved my money?",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Doctor Ch",
+     "also": [
+      "Ch"
+     ],
+     "line": "I no sooner got home, than I sent for Doctor Ch—, who assured me I needed not be alarmed, for my swooning was entirely occasioned by an accidental impression of fetid effluvia upon nerves of uncommon sensibility.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Sister Tabby",
+     "also": [],
+     "line": "…however, and found myself in an easy chair, supported by my own people—Sister Tabby, in her great tenderness, had put me to the torture, squeezing my hand under her arm, and stuffing my nose with spirit of hartshorn, till the…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Mr Serle",
+     "also": [],
+     "line": "…for such entertainments,’ answered the other, without taking his eyes off the paper—‘Mr Serle (resumed my uncle) I beg pardon for interrupting you; but I can’t resist the curiosity I have to know if you received a card on this occasion?’",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mr Paunceford",
+     "also": [],
+     "line": "Mr Paunceford lives in a palace, feeds upon dainties, is arrayed in sumptuous apparel, appears in all the pomp of equipage, and passes his time among the nobles of the land.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Mr Prankley",
+     "also": [
+      "Prankley"
+     ],
+     "line": "He had been very assiduous to pin himself upon George Prankley, who was a gentleman-commoner of Christchurch, knowing the said Prankley was heir to a considerable estate, and would have the advowson of a good living, the incumbent of which…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Eastgate",
+     "also": [],
+     "line": "Eastgate followed him hither; but he should not have quitted him for a moment, at his first emerging into life.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Tom",
+     "also": [],
+     "line": "Tom met with a cold reception from his old friend; and was, moreover, informed, that he had promised the living to another man, who had a vote in the county, where he proposed to offer himself a candidate at the next general election.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Mrs Norton",
+     "also": [],
+     "line": "I shall to-morrow set out for London, where I have bespoke lodgings, at Mrs Norton’s in Golden-square.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mr Fitzowen",
+     "also": [],
+     "line": "Two days ago, I was favoured with a visit by Mr Fitzowen; who, with great formality, solicited my vote and interest at the general election.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Matt",
+     "also": [],
+     "line": "Matt, my old fellow cruizer, still afloat!",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Humphry Clinker",
+     "also": [
+      "Clinker",
+      "Humphry"
+     ],
+     "line": "…in the loose parcels; and, at length, displayed the individual countenance of Humphry Clinker, who had metamorphosed himself in this manner, by relieving from pawn part of his own clothes, with the money he had received from Mr Bramble.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Chowder",
+     "also": [],
+     "line": "Mrs Tabitha’s favourite dog Chowder, having paid his compliments to a female turnspit of his own species, in the kitchen, involved himself in a quarrel with no fewer than five rivals, who set upon him at once, and drove him up stairs to…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs Winifred Jenkins",
+     "also": [],
+     "line": "Mrs Winifred Jenkins confirmed the assertion, with respect to his nakedness, observing, at the same time, that he had a skin as fair as alabaster.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "John Thomas",
+     "also": [],
+     "line": "I asked John Thomas, the footman who attended her, what was the matter? and he did nothing but grin.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Wiltshire",
+     "also": [],
+     "line": "…sharpers, and taken one of the nymphs of Avon-street into keeping; but, finding all these channels insufficient to drain him of his current cash, his counsellor has engaged him to give a general tea-drinking to-morrow at Wiltshire’s room.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mrs Notion",
+     "also": [],
+     "line": "We lodge in Goldensquare, at the house of one Mrs Notion, a decent sort of a woman, who takes great pains to make us all easy.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Mr Barton",
+     "also": [],
+     "line": "…for, besides the waterman, there was my brother Jery, and a friend of his, one Mr Barton, a country gentleman, of a good fortune, who had dined at our house—The pleasure of this little excursion was, however, damped, by my being sadly…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Jery",
+     "also": [],
+     "line": "…she has got a languishing eye, and reads romances.—Then there’s her brother, ‘squire Jery, a pert jackanapes, full of college-petulance and self-conceit; proud as a German count, and as hot and hasty as a Welch mountaineer.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Letty",
+     "also": [],
+     "line": "Dear Letty! you see how Fortune takes pleasure in persecuting your poor friend.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Lady Griskin",
+     "also": [],
+     "line": "Lady Griskin is a person of fashion, to whom we have the honour to be related.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mrs Brentford",
+     "also": [],
+     "line": "…I received from yours of the 25th, which was last night put into my hands by Mrs Brentford, the milliner, from Gloucester—I rejoice to hear that my worthy governess is in good health, and, still more, that she no longer retains any…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Miss Vaughn",
+     "also": [],
+     "line": "I am sorry you have lost the society of the agreeable Miss Vaughn; but, I hope you won’t have cause much longer to regret the departure of your school companions, as I make no doubt but your parents will, in a little time, bring you into…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mrs Cornelys",
+     "also": [],
+     "line": "Besides Ranelagh and Vauxhall, I have been at Mrs Cornelys’ assembly, which, for the rooms, the company, the dresses, and decorations, surpasses all description; but as I have no great turn for card playing, I have not yet entered…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Phillips",
+     "also": [],
+     "line": "You are in the right, dear Phillips; I don’t expect regular answers to every letter—I know a college-life is too circumscribed to afford materials for such quick returns of communication.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Mr Blackberry",
+     "also": [],
+     "line": "Though I have lost the power, I retain the inclination—Your very humble servant, good Mr Blackberry’—So saying, he shoved to another corner of the room.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Sir Timothy Griskin",
+     "also": [],
+     "line": "Her ladyship is the widow of Sir Timothy Griskin, a distant relation of our family.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Welsh",
+     "also": [],
+     "line": "These sums she has more than doubled, by living free of all expence, in her brother’s house; and dealing in cheese and Welsh flannel, the produce of his flocks and dairy.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr Klinker",
+     "also": [],
+     "line": "As for Mr Klinker, he is qualified to be a clerk to a parish—But I’ll say no more—Remember me to Saul—poor sole! it goes to my hart to think she don’t yet know her letters—But all in God’s good time—It shall go hard, but I will bring her…",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Mr Crumb",
+     "also": [],
+     "line": "Lady Griskin’s botler, Mr Crumb, having got ‘squire Barton to frank me a kiver, I would not neglect to let you know how it is with me, and the rest of the family.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Dick Ivy",
+     "also": [
+      "Dick"
+     ],
+     "line": "Such, O Dick! is the fragrant aether we breathe in the polite assemblies of Bath—Such is the atmosphere I have exchanged for the pure, elastic, animating air of the Welsh mountains—O Rus, quando te aspiciam!—-I wonder what the devil…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Turk",
+     "also": [],
+     "line": "Then, turning to us, ‘This poor Turk (said he) notwithstanding his grey beard, is a green-horn—He has been several years resident in London, and still is ignorant of our political revolutions.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Sir Francis",
+     "also": [],
+     "line": "…had uttered this rhapsody, with his usual precipitation, Mr Barton gave him to understand, that I was neither Sir Francis, nor St Francis, but simply Mr Melford, nephew to Mr Bramble; who, stepping forward, made his bow at the same time.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Mr Melford",
+     "also": [],
+     "line": "…had uttered this rhapsody, with his usual precipitation, Mr Barton gave him to understand, that I was neither Sir Francis, nor St Francis, but simply Mr Melford, nephew to Mr Bramble; who, stepping forward, made his bow at the same time.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Mr Milfordhaven",
+     "also": [],
+     "line": "‘My dear Mr Brambleberry! you do me infinite honour—I shall always rejoice to see you and your hopeful nephew, Mr Milfordhaven—My credit, such as it is, you may command—I wish we had more friends of your kidney.’",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Mr Brambleberry",
+     "also": [],
+     "line": "‘My dear Mr Brambleberry! you do me infinite honour—I shall always rejoice to see you and your hopeful nephew, Mr Milfordhaven—My credit, such as it is, you may command—I wish we had more friends of your kidney.’",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Horace",
+     "also": [],
+     "line": "…as well as the most fetid odour, as appears in Van Vloudel’s translation of Horace, in that beautiful ode, Quis multa gracilis, &c.—The words fiquidis perfusus odoribus, he translates van civet & moschata gestinken: that individuals…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Scotchman",
+     "also": [],
+     "line": "When he was delivered from this annoyance by the Scotchman, who had been bred to surgery, he looked about him wildly, exclaiming, ‘Sure, the fellow won’t be such a rogue as to run clear away with my boots!",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Tim Cropdale",
+     "also": [
+      "Cropdale",
+      "Mr Cropdale"
+     ],
+     "line": "The bookseller, who valued himself upon his mettle, was persuaded to accept the challenge, and he forthwith resigned his boots to Cropdale, who, when he had put them on, was no bad representation of captain Pistol in the play.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Mr Birkin",
+     "also": [
+      "Birkin"
+     ],
+     "line": "…by fresh recruits of the same clan, who came to make an afternoon’s visit; and, among others, a spruce bookseller, called Birkin, who rode his own gelding, and made his appearance in a pair of new jemmy boots, with massy spurs of plate.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Grubstreet",
+     "also": [],
+     "line": "…he scruples not to deal out praise, even lavishly, to the lowest reptile in Grubstreet who will either flatter him in private, or mount the public rostrum as his panegyrist, he damns all the other writers of the age, with the utmost…",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Lord Potatoe",
+     "also": [],
+     "line": "The Irishman is a political writer, and goes by the name of my Lord Potatoe.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Mrs Jenkins",
+     "also": [],
+     "line": "Some of our family have had very uncommon accessions, particularly my aunt and Mrs Jenkins, who sometimes speak as if they were really inspired; so that I am not like to want for either exhortation or example, to purify my thoughts, and…",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Mrs Brentwood",
+     "also": [],
+     "line": "…I should not venture to communicate by the post, but having the opportunity of Mrs Brentwood’s return, I seize it eagerly, to disburthen my poor heart, which is oppressed with fear and vexation.—O Letty! what a miserable situation it is…",
+     "from": 32,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Mr Martin",
+     "also": [
+      "Martin"
+     ],
+     "line": "The thief-takers grinned at one another; and Mr Justice Buzzard replied with great emotion, ‘Mr Martin, I desire you will mind your own business; I shall convince you one of these days that I understand mine.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Mr Justice Buzzard",
+     "also": [
+      "Mr Buzzard",
+      "Buzzard"
+     ],
+     "line": "The thief-takers grinned at one another; and Mr Justice Buzzard replied with great emotion, ‘Mr Martin, I desire you will mind your own business; I shall convince you one of these days that I understand mine.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Mr Mead",
+     "also": [],
+     "line": "I protest, the scene became so pathetic, that I was fain to force myself away, and returned to my uncle, who sent me in the afternoon with a compliment to one Mr Mead, the person who had been robbed on Black-heath.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Londoners",
+     "also": [],
+     "line": "We have had fair weather these ten days, to the astonishment of the Londoners, who think it portentous.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Sir William Strollop",
+     "also": [],
+     "line": "My nephew, who is to ride his own saddle-horse, has taken, upon trial, a servant just come from abroad with his former master, Sir William Strollop, who vouches for his honesty.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Villiams",
+     "also": [],
+     "line": "You will do well to keep a watchful eye over the hind Villiams, who is one of his amissories, and, I believe, no better than he should be at bottom.",
+     "from": 38,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Mr Dutton",
+     "also": [
+      "Dutton"
+     ],
+     "line": "…gelding bought for his use; myself a-horseback, attended by my new valet, Mr Dutton, an exceeding coxcomb, fresh from his travels, whom I have taken upon trial—The fellow wears a solitaire, uses paint, and takes rappee with all the…",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Mr Micklewhimmen",
+     "also": [
+      "Micklewhimmen"
+     ],
+     "line": "I cursed Micklewhimmen for not considering that my organs were formed on this side of the Tweed; but being ashamed to recoil upon the threshold, I submitted to the process.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Melville",
+     "also": [],
+     "line": "I was much pleased with the count de Melville, who is sensible, easy, and polite; and the countess is the most amiable woman I ever beheld.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Mr Burdock",
+     "also": [
+      "Burdock"
+     ],
+     "line": "Two days ago we went across the country to visit ‘squire Burdock, who married a first cousin of my father, an heiress, who brought him an estate of a thousand a-year.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Mr Grieve",
+     "also": [],
+     "line": "If Mr Grieve had been as solicitious about getting money, as he has been in performing all the duties of a primitive Christian, he would not have hung so long upon his hands.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Dr Shaw",
+     "also": [],
+     "line": "…gun.—It is generally supposed to be strongly impregnated with sulphur; and Dr Shaw, in his book upon mineral water, says, he has seen flakes of sulphur floating in the well—Pace tanti viri; I, for my part, have never observed any…",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Mrs Grieve",
+     "also": [],
+     "line": "Mrs Grieve, then seizing the countess by the hand, exclaimed with great agitation, ‘O madam!",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Mr Pimpernel",
+     "also": [],
+     "line": "In hope of riding it down before it could take fast hold on my constitution, I resolved to visit another relation, one Mr Pimpernel, who lived about a dozen miles from the place where we lodged.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Northumberland",
+     "also": [],
+     "line": "…by a multitude of feet; and this was also the case with the lame person from Northumberland, whom Micklewhimmen had in his passage overthrown, though not with impunity, for the cripple, in falling, gave him such a good pelt on the head…",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Mr Lismahago",
+     "also": [
+      "Lismahago",
+      "Lieutenant Obadiah Lismahago"
+     ],
+     "line": "He observed that Obadiah was an adventitious appellation, derived from his great-grandfather, who had been one of the original covenanters; but Lismahago was the family surname, taken from a place in Scotland so called.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Scots",
+     "also": [],
+     "line": "…to laughter, they had more rationality than their neighbours: I said, such an inference would be an injury to the Scots, who were by no means defective in rationality, though generally supposed little subject to the impressions of humour.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "Indeed H— was the only Englishman I ever knew, who had resolution enough to live in his own way, in the midst of foreigners; for, neither in dress, diet, customs, or conversation, did he deviate one tittle from the manner in which he had…",
+     "from": 42,
+     "from_label": "Chapter 42"
+    },
+    {
+     "name": "Murphy",
+     "also": [],
+     "line": "The Indians themselves allowed that Murphy died with great heroism, singing, as his death song, the Drimmendoo, in concert with Mr Lismahago, who was present at the solemnity.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "North-Briton",
+     "also": [],
+     "line": "This genealogical anecdote seemed to make some impression upon the North-Briton, who bowed very low to the descendant of Llewellyn, and observed that he himself had the honour of a scriptural nomination.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Miamis",
+     "also": [],
+     "line": "…Murphy had made their escape from the French hospital at Montreal, and taken to the woods, in hope of reaching some English settlement; but mistaking their route, they fell in with a party of Miamis, who carried them away in captivity.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Squinkinacoosta",
+     "also": [],
+     "line": "…time to time offered her snuff, of which he himself took great quantities, and even made her a present of a purse of silk grass, woven by the hands of the amiable Squinkinacoosta, who had used it as a shot-pouch in her hunting expeditions.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Mr Addison",
+     "also": [],
+     "line": "…and foremost, he has in his favour that laudable partiality, which, Mr Addison says, never fails to cleave to the heart of an Englishman; secondly, he has more powerful connexions, and a greater share of parliamentary interest…",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Irishman",
+     "also": [],
+     "line": "The Irishman is a political writer, and goes by the name of my Lord Potatoe.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Hibernian",
+     "also": [],
+     "line": "…who had given her guardians the slip, and put herself under the tuition of a tall Hibernian, who had conducted her thus far in quest of a clergyman to unite them in marriage, without the formalities required by the law of England.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Mr Mitchelson",
+     "also": [],
+     "line": "…to recur—Recollecting, however, that he had a letter of recommendation to one Mr Mitchelson, a lawyer, he sent it by his servant, with a compliment, importing that we would wait upon him next day in person; but that gentleman visited us…",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Master Macloughlin",
+     "also": [],
+     "line": "…should be hanged tomorrow.’—When I asked him who he was, ‘My name (said he) is Master Macloughlin but it should be Leighlin Oneale, for I am come from Tir-Owen the Great; and so I am as good a gentleman as any in Ireland; and that rogue…",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Mr Coshgrave",
+     "also": [],
+     "line": "…pope—I’m a man of fortune, and have spent all I had; and so being in distress, Mr Coshgrave, the fashioner in Shuffolk-street, tuck me out, and made me his own private shecretary: by the same token, I was the last he bailed; for his…",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Miss Skinner",
+     "also": [],
+     "line": "…at that rate, must have died bankrupt very soon and so I made my addresses to Miss Skinner, a young lady of five thousand pounds fortune, who agreed to take me for better nor worse; and, to be sure, this day would have put me in…",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Mr Oneale",
+     "also": [],
+     "line": "…the noise, came in, and being informed of this adventure, began to comfort Mr Oneale for the lady’s elopement; observing that he seemed to have had a lucky escape, that it was better she should elope before, than after marriage—The…",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Mr Cosgrave",
+     "also": [],
+     "line": "I advised him to return to his friend, Mr Cosgrave, and take his passage from Newcastle by sea, towards which I made him a small present, and he retired, seemingly resigned to his evil fortune.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Mrs Humphreys",
+     "also": [],
+     "line": "The fellow is old and withered; but he has been recommended to me for his fidelity, by Mrs Humphreys, a very good sort of a woman, who keeps the inn at Tweedmouth, and is much respected by all the travellers on this road.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Lord Elibank",
+     "also": [],
+     "line": "I intended to pay my respects to Lord Elibank, whom I had the honour to know at London many years ago.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Mr Cardonel",
+     "also": [],
+     "line": "…Musselburgh, however, I had the good-fortune to drink tea with my old friend Mr Cardonel; and at his house I met with Dr C—, the parson of the parish, whose humour and conversation inflamed me with a desire of being better acquainted…",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Mr Fraser",
+     "also": [
+      "Fraser"
+     ],
+     "line": "…you the banquet was both elegant and plentiful, and seasoned with a thousand sallies, that promoted a general spirit of mirth and good humour.—After the desert, Mr Fraser proposed the following toasts, which I don’t pretend to explain.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    },
+    {
+     "name": "Mr Moffat",
+     "also": [],
+     "line": "…conventicles, where they both received much edification; and she has had the good fortune to come acquainted with a pious Christian, called Mr Moffat, who is very powerful in prayer, and often assists her in private exercises of devotion.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    },
+    {
+     "name": "Mr M’Corkindale",
+     "also": [],
+     "line": "…I would accompany Mr Moffat and her to hear a sermon of the reverend Mr M’Corkindale.—Clinker often exhorts me, with a groan, to take care of my precious health; and even Archy M’Alpine, when he happens to be overtaken (which is…",
+     "from": 49,
+     "from_label": "Chapter 49"
+    },
+    {
+     "name": "Mrs Mitchelson",
+     "also": [],
+     "line": "In one of these our whole family embarked three days ago, excepting my sister, who, being exceedingly fearful of the water, was left to the care of Mrs Mitchelson.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [
+    {
+     "name": "Edinburgh",
+     "also": [],
+     "line": "…to ingratiate myself with this North-Briton, who is really a curiosity; but he has been very shy of my conversation ever since I laughed at his asserting that the English tongue was spoke with more propriety at Edinburgh than at London.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Mr Smollett",
+     "also": [],
+     "line": "Mr Smollett, one of the judges of the commissary court, which is now sitting, has very kindly insisted upon our lodging at his country-house, on the banks of Lough-Lomond, about fourteen miles beyond Glasgow.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Mr Gordon",
+     "also": [],
+     "line": "…was, it seems, strongly affected at the ball by the sudden appearance of one Mr Gordon, who strongly resembles the said Wilson; but I am rather suspicious that she caught cold by being overheated with dancing.—I have consulted Dr…",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Dr Carlyle",
+     "also": [],
+     "line": "These acquaintances I owe to the friendship of Dr Carlyle, who wants nothing but inclination to figure with the rest upon paper.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Mr Phillip Miller",
+     "also": [],
+     "line": "…think their gardens and parks are not comparable to those of England; a circumstance the more remarkable, as I was told by the ingenious Mr Phillip Miller of Chelsea, that almost all the gardeners of South-Britain were natives of Scotland.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Dr Gregory",
+     "also": [],
+     "line": "…that she caught cold by being overheated with dancing.—I have consulted Dr Gregory, an eminent physician of an amiable character, who advises the highland air, and the use of goat-milk whey, which, surely, cannot have a bad effect…",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "Argyle",
+     "also": [],
+     "line": "Inverary is but a poor town, though it stands immediately under the protection of the duke of Argyle, who is a mighty prince in this part of Scotland.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Highlanders",
+     "also": [],
+     "line": "…a plate of the same metal at bottom, with the landlord’s cypher engraved.—The Highlanders, on the contrary, despise this liquor, and regale themselves with whisky; a malt spirit, as strong as geneva, which they swallow in great…",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Mr Moore",
+     "also": [],
+     "line": "There we had the good fortune to be received into the house of Mr Moore, an eminent surgeon, to whom we were recommended by one of our friends at Edinburgh; and, truly, he could not have done us more essential service—Mr Moore is a merry…",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Sir George Colquhoun",
+     "also": [],
+     "line": "The hunters consisted of Sir George Colquhoun and me, as strangers (my uncle not chusing to be of the party), of the laird in person, the laird’s brother, the laird’s brother’s son, the laird’s sister’s son, the laird’s father’s brother’s…",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Briton",
+     "also": [],
+     "line": "…distinguished (like the Welch) by patronimics; and as I have known an antient Briton called Madoc ap-Morgan ap-Jenkin, ap-Jones, our Highland chief designs himself Dou’l Mac-amish mac-’oul ichian, signifying Dougal, the son of James, the…",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Mr Campbell",
+     "also": [],
+     "line": "Mr Campbell himself, who performs very well on the violin, has an invincible antipathy to the sound of the Highland bagpipe, which sings in the nose with a most alarming twang, and, indeed, is quite intolerable to ears of common…",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Mr Maclellan",
+     "also": [],
+     "line": "…her attractions as usual, and actually believed she had entangled one Mr Maclellan, a rich inkle-manufacturer, in her snares; but when matters came to an explanation, it appeared that his attachment was altogether spiritual…",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Mr John Wesley",
+     "also": [],
+     "line": "…spiritual, founded upon an intercourse of devotion, at the meeting of Mr John Wesley; who, in the course of his evangelical mission, had come hither in person—At length, we set out for the banks of Lough-Lomond, passing through…",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Mrs Campbell",
+     "also": [],
+     "line": "We had a fine chace over the mountains, after a roebuck, which we killed, and I got home time enough to drink tea with Mrs Campbell and our ‘squire.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "Murray",
+     "also": [],
+     "line": "…Carse of Gowrie, in Perthshire, equal in fertility to any part of England, and some tracts in Aberdeenshire and Murray, where I am told the harvest is more early than in Northumberland, although they lie above two degrees farther north.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Mr Cochran",
+     "also": [],
+     "line": "Here I became acquainted with Mr Cochran, who may be stiled one of the sages of this kingdom.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Dr Smollett",
+     "also": [],
+     "line": "Inclosed I send you the copy of a little ode to this river, by Dr Smollett, who was born on the banks of it, within two miles of the place where I am now writing.—It is at least picturesque and accurately descriptive, if it has no other…",
+     "from": 52,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Mr Anson",
+     "also": [],
+     "line": "A captain of a man of war, who had made the circuit of the globe with Mr Anson, being conducted to this glen, exclaimed, ‘Juan Fernandez, by God!’",
+     "from": 53,
+     "from_label": "Chapter 53"
+    },
+    {
+     "name": "Mr Smollet",
+     "also": [],
+     "line": "Mr Smollet calls him the admiral, because he insists upon steering his pleasure-boat upon the lake; and he spends most of his time in ranging through the woods, which he declares he enjoys as much as if they were still his own property—I…",
+     "from": 53,
+     "from_label": "Chapter 53"
+    },
+    {
+     "name": "Mr Cameron",
+     "also": [],
+     "line": "…was deprived of his estate, they robbed and plundered for his subsistence.—Mr Cameron of Lochiel, the chief of that clan, whose father was attainted for having been concerned in the last rebellion, returning from France in obedience…",
+     "from": 53,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Mr Macrocodile",
+     "also": [],
+     "line": "…she was soon put in a better frame by the private exaltations of the reverend Mr Macrocodile.—We afterwards churned to Starling and Grascow, which are a kiple of handsome towns; and then we went to a gentleman’s house at Loff-Loming…",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [
+    {
+     "name": "William",
+     "also": [],
+     "line": "At that instant a young man, thrusting out his head and neck between two iron bars in the prison-window, exclaimed, ‘Father! father! if my brother William is in life, that’s he!",
+     "from": 56,
+     "from_label": "Chapter 56"
+    },
+    {
+     "name": "Willy",
+     "also": [],
+     "line": "‘I am!—I am!—(cried the stranger, clasping the old man in his arms, and shedding a flood of tears)—I am your son Willy, sure enough!",
+     "from": 56,
+     "from_label": "Chapter 56"
+    },
+    {
+     "name": "Lord Clive",
+     "also": [],
+     "line": "…of duty, he had the good fortune to attract the notice and approbation of Lord Clive, who preferred him from one step to another, till he attained the rank of captain and pay-master to the regiment, in which capacities he had…",
+     "from": 56,
+     "from_label": "Chapter 56"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [
+    {
+     "name": "Lord Oxmington",
+     "also": [],
+     "line": "Lord Oxmington was so confounded at this unexpected message, that he could not, for some time, make any articulate reply; but stood staring at the lieutenant with manifest marks of perturbation.",
+     "from": 60,
+     "from_label": "Chapter 60"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "Mr Baynard",
+     "also": [],
+     "line": "…was engrossed by receiving and returning visits in the neighbourhood; and, in this intercourse it was discovered that sir John Chickwell had a house-steward and one footman in livery more than the complement of Mr Baynard’s household.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    },
+    {
+     "name": "Mrs Baynard",
+     "also": [],
+     "line": "Mrs Baynard ate no supper that evening; but was seized with a violent fit, which completed her triumph over the spirit of her consort.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    },
+    {
+     "name": "Sir Thomas Bullford",
+     "also": [],
+     "line": "You have heard me mention Sir Thomas Bullford, whom I knew in Italy.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    },
+    {
+     "name": "Harry",
+     "also": [],
+     "line": "…the chimney, called for chocolate—Then, withdrawing, he returned with a compliment from his wife, and, in the mean time, presented his son Harry, a shambling, blear-eyed boy, in the habit of a hussar; very rude, forward, and impertinent.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    },
+    {
+     "name": "Sir Charles Chickwell",
+     "also": [],
+     "line": "They vied in grandeur, that is, in ostentation, with the wife of Sir Charles Chickwell, who had four times their fortune; and she again piqued herself upon making an equal figure with a neighbouring peeress, whose revenue trebled her own.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    },
+    {
+     "name": "Mr Milksan",
+     "also": [],
+     "line": "Mr Milksan, being of a timorous disposition, truckled to the insolence of a termagant.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    },
+    {
+     "name": "Mr Sowerby",
+     "also": [],
+     "line": "Mr Sowerby, who was of a temper neither to be moved by fits, nor driven by menaces, had the fortune to be fitted with a helpmate, who assailed him with the weapons of irony and satire; sometimes sneering in the way of compliment; sometimes…",
+     "from": 61,
+     "from_label": "Chapter 61"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [
+    {
+     "name": "Mr Frogmore",
+     "also": [
+      "Mr Justice Frogmore"
+     ],
+     "line": "This transaction was like to give a grave cast to the conversation, when my uncle took notice that Mr Justice Frogmore had not made his appearance either at the night-alarm, or now at the general rendezvous.",
+     "from": 62,
+     "from_label": "Chapter 62"
+    },
+    {
+     "name": "Mr Justice",
+     "also": [],
+     "line": "In a few minutes, Mr Justice was led into the parlour in his nightcap and loose morning-gown, rolling his head from side to side, and groaning piteously all the way.—‘Jesu! neighbour Frogmore (exclaimed the baronet), what is the…",
+     "from": 62,
+     "from_label": "Chapter 62"
+    },
+    {
+     "name": "Lady Bullford",
+     "also": [],
+     "line": "Lady Bullford was thunder-struck at this phaenomenon, and the rest of the company gazed in silent astonishment, while the servants hastened to assist their master, who suffered himself to be carried back into the parlour without speaking a…",
+     "from": 62,
+     "from_label": "Chapter 62"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "Madam Baynar",
+     "also": [],
+     "line": "…no want of places; and if it wan’t for wan thing, I would—but, no matter Madam Baynar’s woman has twenty good pounds a-year and parquisites; and dresses like a parson of distinkson—I dined with her and the valley de shambles, with…",
+     "from": 63,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [
+    {
+     "name": "Mr Dennison",
+     "also": [],
+     "line": "When Mr Dennison answered, ‘Yes,’ with some marks of surprise—‘Look at me then (said our squire) and let us see if you can recollect the features of an old friend, whom you have not seen these forty years.’—The gentleman, taking him by the…",
+     "from": 66,
+     "from_label": "Chapter 66"
+    },
+    {
+     "name": "Matthew Loyd",
+     "also": [
+      "Loyd"
+     ],
+     "line": "‘Well remembered, my dear friend, Charles Dennison (exclaimed my uncle, pressing him to his breast), I am that very identical Matthew Loyd of Glamorgan.",
+     "from": 66,
+     "from_label": "Chapter 66"
+    },
+    {
+     "name": "Glamorganshire",
+     "also": [],
+     "line": "…an old friend, whom you have not seen these forty years.’—The gentleman, taking him by the hand, and gazing at him earnestly,—‘I protest (cried he), I do think I recall the idea of Matthew Loyd of Glamorganshire, who was student of Jesus.",
+     "from": 66,
+     "from_label": "Chapter 66"
+    },
+    {
+     "name": "Archy Macalpine",
+     "also": [],
+     "line": "…a horseback for his lordship’s house, attended, at his own request, by my man Archy Macalpine, who had been used to military service; and truly, if Macalpine had been mounted upon an ass, this couple might have passed for the knight of…",
+     "from": 60,
+     "from_label": "Chapter 60"
+    },
+    {
+     "name": "Father Thames",
+     "also": [],
+     "line": "She was supported by the captain, distilling drops from his uncurled periwig, so lank and so dank, that he looked like Father Thames without his sedges, embracing Isis, while she cascaded in his urn.",
+     "from": 66,
+     "from_label": "Chapter 66"
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [
+    {
+     "name": "Charles Dennison",
+     "also": [],
+     "line": "‘Well remembered, my dear friend, Charles Dennison (exclaimed my uncle, pressing him to his breast), I am that very identical Matthew Loyd of Glamorgan.",
+     "from": 66,
+     "from_label": "Chapter 66"
+    }
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [
+    {
+     "name": "Bland",
+     "also": [],
+     "line": "…but quitted the sea in some disgust, and married the only daughter of farmer Bland, who lives in this parish, and has acquired a good fortune in the way of husbandry.—Wilson is one of the best natured men I ever knew; brave, frank…",
+     "from": 68,
+     "from_label": "Chapter 68"
+    },
+    {
+     "name": "Mrs Dennison",
+     "also": [],
+     "line": "Mrs Dennison interposing said, ‘Compose yourselves, my dear children.—Your mutual happiness shall be our peculiar care.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [
+    {
+     "name": "George Dennison",
+     "also": [],
+     "line": "George Dennison is, without all question, one of the most accomplished young fellows in England.",
+     "from": 69,
+     "from_label": "Chapter 69"
+    },
+    {
+     "name": "Captain Gibbet",
+     "also": [],
+     "line": "We are resolved to convert the great hall into a theatre, and get up the Beaux Stratagem without delay—I think I shall make no contemptible figure in the character of Scrub; and Lismahago will be very great in Captain Gibbet.",
+     "from": 69,
+     "from_label": "Chapter 69"
+    }
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 71",
+   "people": [
+    {
+     "name": "Mrs Jermyn",
+     "also": [],
+     "line": "…on this subject, and I now beg leave to reinforce her sollicitations.—My dear Mrs Jermyn! my ever honoured governess! let me conjure you by that fondness which once distinguished your favourite Lydia! by that benevolence of heart, which…",
+     "from": 71,
+     "from_label": "Chapter 71"
+    }
+   ]
+  }
+ ]
+}

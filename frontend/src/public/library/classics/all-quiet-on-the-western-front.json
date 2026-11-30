@@ -1,0 +1,242 @@
+{
+ "slug": "all-quiet-on-the-western-front",
+ "rank": 264,
+ "built": "2026-11-30",
+ "pg": 75011,
+ "title": "All Quiet on the Western Front",
+ "author": "Erich Maria Remarque",
+ "blurb": "\"All Quiet on the Western Front\" by Erich Maria Remarque is a semi-autobiographical novel first published in 1928. The book follows Paul Bäumer, a young German soldier fighting on the Western Front during World War I.",
+ "genres": [
+  "History"
+ ],
+ "minutes": 246,
+ "short": "All Quiet on the Western Front",
+ "chapters": 12,
+ "cover": true,
+ "authors": [
+  {
+   "name": "Erich Maria Remarque",
+   "born": 1898,
+   "died": 1970,
+   "gutenberg": 57773
+  }
+ ],
+ "subjects": [
+  "War stories",
+  "World War, 1914-1918 -- Fiction"
+ ],
+ "loc_class": [
+  "PT"
+ ],
+ "shelves": [
+  "German Literature",
+  "History - Warfare",
+  "Novels"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Albert Kropp",
+     "also": [
+      "Kropp"
+     ],
+     "line": "At the head of the queue of course were the hungriest—little Albert Kropp, the clearest thinker among us and therefore the first to be lance-corporal; Müller, who still carries his school textbooks with him, dreams of examinations, and…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Müller",
+     "also": [],
+     "line": "…the clearest thinker among us and therefore the first to be lance-corporal; Müller, who still carries his school textbooks with him, dreams of examinations, and during a bombardment mutters propositions in physics; Leer, who wears a…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Kemmerich",
+     "also": [],
+     "line": "Before going over to see Kemmerich we pack up his things: he will need them on the way back.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Katczinsky",
+     "also": [],
+     "line": "I have exchanged my chewing tobacco with Katczinsky for his cigarettes, which means I have forty altogether.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Kat",
+     "also": [],
+     "line": "And what Kat said, he had thought about.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Kantorek",
+     "also": [],
+     "line": "Kantorek had been our schoolmaster, an active little man in a grey tail-coat, with a face like a shrew-mouse.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Leer",
+     "also": [],
+     "line": "…Müller, who still carries his school textbooks with him, dreams of examinations, and during a bombardment mutters propositions in physics; Leer, who wears a full beard and has a preference for the girls from officers' brothels.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Haie",
+     "also": [],
+     "line": "But Haie is rather the executive arm operating under Kat's orders when things come to blows.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Detering",
+     "also": [],
+     "line": "…hold a ration-loaf in his hand and say: Guess what I've got in my fist; then Detering, a peasant, who thinks of nothing but his farm-yard and his wife; and finally Stanislaus Katczinsky, the leader of our group, shrewd, cunning, and…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Death",
+     "also": [],
+     "line": "It wipes out the sensibilities, I merely crawl still deeper into the coffin, it should protect me, and especially as Death himself lies in it too.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Aunt Sally",
+     "also": [],
+     "line": "\"You be thankful if you get so much as a coffin,\" grins Tjaden, \"they'll slip you a water-proof sheet for your old Aunt Sally of a carcase.\"",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mittelstaedt",
+     "also": [],
+     "line": "It occurs to me that I must go and see Kemmerich's mother;—I might visit Mittelstaedt too, he should be at the barracks.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Herr Major",
+     "also": [],
+     "line": "I click my heels and say: \"I did not see you, Herr Major.\"",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Tjaden",
+     "also": [],
+     "line": "Tjaden and Müller have produced two wash-basins and had them filled up to the brim as a reserve.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sergeant Oellrich",
+     "also": [],
+     "line": "Sergeant Oellrich turns round proudly and scores his point.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Franz",
+     "also": [],
+     "line": "Then she caught sight of me and took hold of my arm again and again, and implored me to look after Franz out there.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lewandowski",
+     "also": [],
+     "line": "Lewandowski has lost his appetite, he even gives away red cabbage and sausage after he has had a couple of mouthfuls.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Josef",
+     "also": [],
+     "line": "Josef shrugs his shoulders.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Peter",
+     "also": [],
+     "line": "Peter, a curly black-haired fellow, has the worst injury;—a severe lung wound.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Sister Libertine",
+     "also": [],
+     "line": "There is no one who would not do anything for Sister Libertine, this marvellous sister, who spreads good cheer through the whole wing even when she can only be seen in the distance.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Herr Doctor",
+     "also": [],
+     "line": "\"Pardon me, Herr Doctor, I will keep still, but do not chloroform me.\"",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Berger",
+     "also": [],
+     "line": "It is set up in a crater alongside us; Berger has fetched it, and now the counter-attack comes over from behind; we are set free and make contact with the rear.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  }
+ ]
+}

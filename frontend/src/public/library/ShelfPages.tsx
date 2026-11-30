@@ -4,7 +4,7 @@
  * into plain HTML (guides/render.tsx); nothing here runs in the browser. */
 import { Frame, Out } from "../guides/GuidePage";
 import { Cover, readingTime } from "./BookPage";
-import { LIBRARY_PATH, bookPath, readHref, type Book } from "./model";
+import { LIBRARY_PATH, UNITS, bookPath, readHref, unitsOf, type Book } from "./model";
 import {
   AUTHORS, AUTHORS_PATH, AUTHORS_TITLE, COLLECTIONS, COLLECTIONS_PATH, COLLECTIONS_TITLE, authorPath, authorsOfBook,
   authorsWithPages, collectionPath, collectionsOfBook, countWords, joinAnd, lifeYears, summaryLine, surname,
@@ -117,7 +117,7 @@ function BookEntry({ book, authors, whole = false, showAuthor = true }: {
   book: Book; authors: Author[]; whole?: boolean; showAuthor?: boolean;
 }) {
   const time = readingTime(book.minutes);
-  const facts = [time && `${time} to read`, `${book.chapters} chapters`].filter(Boolean).join(" · ");
+  const facts = [time && `${time} to read`, !book.kind && `${book.chapters} chapters`].filter(Boolean).join(" · ");
   return (
     <li className="lb-entry">
       <span className="lb-entry-cover"><Cover book={book} decorative /></span>
@@ -127,7 +127,7 @@ function BookEntry({ book, authors, whole = false, showAuthor = true }: {
         <p className="pp-quiet">{facts}</p>
         <p>{whole ? book.blurb : summaryLine(book)}</p>
         <p className="lb-entry-links">
-          <a href={bookPath(book)}>Who’s who by chapter</a>
+          <a href={bookPath(book)}>Who’s who{UNITS[unitsOf(book)].title.toLowerCase()}</a>
           <a href={readHref(book)}>Read it free<span className="gd-sr"> ({book.short})</span></a>
         </p>
       </div>
@@ -231,7 +231,7 @@ export function AuthorsPage({ authors = AUTHORS }: { authors?: Author[] }) {
       <article className="pp-article gd-article lb-shelf">
         <h1>{AUTHORS_TITLE}</h1>
         <p className="pp-lede">
-          The writers of the most-read public-domain books in Mothli’s free library, A to Z, each book free to read in your browser with a who’s who by chapter.
+          The writers of the most-read public-domain books in Mothli’s free library, A to Z, each book free to read in your browser with a who’s who by chapter (by act and scene for plays).
         </p>
         <p>
           The {withPages} with more than one book here have a page of their own; for the rest, the link goes straight to their book. Years are as Project Gutenberg’s catalogue records them.
@@ -306,7 +306,7 @@ export function CollectionsPage({ collections = COLLECTIONS }: { collections?: B
       <article className="pp-article gd-article lb-shelf">
         <h1>{COLLECTIONS_TITLE}</h1>
         <p className="pp-lede">
-          Lists of public-domain classics to read free in Mothli, each book with a who’s who by chapter. Every list is chosen from Project Gutenberg’s own catalogue: its subject headings, its bookshelves and the length of each book.
+          Lists of public-domain classics to read free in Mothli, each book with a who’s who by chapter (by act and scene for plays). Every list is chosen from Project Gutenberg’s own catalogue: its subject headings, its bookshelves and the length of each book.
         </p>
         <ul className="lb-collections">
           {collections.map((collection) => (

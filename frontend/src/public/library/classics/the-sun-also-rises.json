@@ -1,0 +1,391 @@
+{
+ "slug": "the-sun-also-rises",
+ "rank": 296,
+ "built": "2026-11-30",
+ "pg": 67138,
+ "title": "The Sun Also Rises",
+ "author": "Ernest Hemingway",
+ "blurb": "\"The Sun Also Rises\" by Ernest Hemingway is a novel published in 1926. It follows American and British expatriates who travel from Paris to Pamplona, Spain, for the Festival of San Fermín to watch bullfights and the running of the bulls.",
+ "genres": [
+  "Classics"
+ ],
+ "minutes": 276,
+ "short": "The Sun Also Rises",
+ "chapters": 19,
+ "cover": true,
+ "authors": [
+  {
+   "name": "Ernest Hemingway",
+   "born": 1899,
+   "died": 1961,
+   "gutenberg": 50533
+  }
+ ],
+ "subjects": [
+  "Americans -- France -- Fiction",
+  "Americans -- Spain -- Fiction",
+  "Ashley, Brett (Fictitious character) -- Fiction",
+  "Expatriation -- Fiction",
+  "Spain -- History -- Alfonso XIII, 1886-1931 -- Fiction"
+ ],
+ "loc_class": [
+  "PS"
+ ],
+ "shelves": [
+  "American Literature",
+  "Classics of Literature",
+  "Nobel Prizes in Literature",
+  "Novels"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Robert Cohn",
+     "also": [
+      "Robert",
+      "Cohn"
+     ],
+     "line": "CHAPTER 1 Robert Cohn was once middleweight boxing champion of Princeton.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Strasbourg",
+     "also": [],
+     "line": "I suggested we fly to Strasbourg and walk up to Saint Odile, or somewhere or other in Alsace.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Brett",
+     "also": [],
+     "line": "With them was Brett.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Frances Clyne",
+     "also": [
+      "Frances"
+     ],
+     "line": "The lady who had him, her name was Frances, found toward the end of the second year that her looks were going, and her attitude toward Robert changed from one of careless possession and exploitation to the absolute determination that he…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Georgette",
+     "also": [],
+     "line": "We got out and Georgette did not like the looks of the place.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Barnes",
+     "also": [],
+     "line": "“But Mr. Barnes introduced you as Mademoiselle Georgette Leblanc.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mademoiselle Georgette Leblanc",
+     "also": [
+      "Mademoiselle Leblanc"
+     ],
+     "line": "“I wish to present my fiancée, Mademoiselle Georgette Leblanc,” I said.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mademoiselle Hobin",
+     "also": [],
+     "line": "Mademoiselle Hobin, I’ve known her for a very long time.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Madame Lavigne",
+     "also": [],
+     "line": "We went into the restaurant, passed Madame Lavigne at the desk and into a little room.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lady Brett",
+     "also": [],
+     "line": "The music started and Robert Cohn said: “Will you dance this with me, Lady Brett?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Zizi",
+     "also": [],
+     "line": "“I want you to meet a friend,” Zizi said.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Monsieur Barnes",
+     "also": [],
+     "line": "“Is that you, Monsieur Barnes?” the concierge called.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Count Mippipopolous",
+     "also": [],
+     "line": "“Well, does your Ladyship have a good time here in Paris?” asked Count Mippipopolous, who wore an elk’s tooth on his watch-chain.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Braddock",
+     "also": [],
+     "line": "“He went home with Frances,” Mrs. Braddock put in.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Aloysius Kirby",
+     "also": [],
+     "line": "Mr. and Mrs. Aloysius Kirby announce the marriage of their daughter Katherine—I knew neither the girl nor the man she was marrying.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Krum",
+     "also": [],
+     "line": "I shared a taxi back from the Quai d’Orsay with Woolsey and Krum.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Woolsey",
+     "also": [],
+     "line": "I shared a taxi back from the Quai d’Orsay with Woolsey and Krum.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Harvey Stone",
+     "also": [
+      "Harvey"
+     ],
+     "line": "There were a few people inside at the bar, and outside, alone, sat Harvey Stone.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Madame Duzinell",
+     "also": [],
+     "line": "One of my friends, an extremely underfed-looking painter, who was obviously to Madame Duzinell neither well brought up, of good family, nor a sportsman, wrote me a letter asking if I could get him a pass to get by the concierge so he could…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Bill Gorton",
+     "also": [
+      "Mister Gorton",
+      "Bill"
+     ],
+     "line": "The wire was a cable from Bill Gorton, saying he was arriving on the France .",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mike",
+     "also": [],
+     "line": "“Heard from Mike?",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Michael",
+     "also": [],
+     "line": "Michael’s trying to get his mother to put up for it.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Campbell",
+     "also": [],
+     "line": "Mr. Campbell is an undischarged bankrupt.”",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Madame Lecomte",
+     "also": [],
+     "line": "We ate dinner at Madame Lecomte’s restaurant on the far side of the island.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Jake",
+     "also": [],
+     "line": "“Good-night, Jake,” he said, and started back to the café.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Hubert",
+     "also": [],
+     "line": "At Tours we got off and bought another bottle of wine, and when we got back in the compartment the gentleman from Montana and his wife and his son, Hubert, were sitting comfortably.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Basque",
+     "also": [],
+     "line": "In the Basque country the land all looks very rich and green and the houses and villages look well-off and clean.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Mencken",
+     "also": [],
+     "line": "So many young men get their likes and dislikes from Mencken.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "General Grant",
+     "also": [],
+     "line": "He was in love with General Grant.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Montoya",
+     "also": [],
+     "line": "Montoya was glad to see us, and shook hands and gave us good rooms looking out on the square, and then we washed and cleaned up and went down-stairs in the dining-room for lunch.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Harris",
+     "also": [],
+     "line": "In the evenings we played three-handed bridge with an Englishman named Harris, who had walked over from Saint Jean Pied de Port and was stopping at the inn for the fishing.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Pedro Romero",
+     "also": [
+      "Romero"
+     ],
+     "line": "Pedro Romero nodded, seeming very far away and dignified when we shook hands.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Edna",
+     "also": [],
+     "line": "Edna was the girl’s name.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Belmonte",
+     "also": [],
+     "line": "Romero was in the centre, Belmonte on his left, Marcial on his right.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Lord Ashley",
+     "also": [],
+     "line": "“Maybe he thought that would make him Lord Ashley.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  }
+ ]
+}

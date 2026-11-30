@@ -1,0 +1,102 @@
+{
+ "slug": "oedipus-king-of-thebes",
+ "rank": 147,
+ "built": "2026-11-30",
+ "pg": 27673,
+ "title": "Oedipus King of Thebes: Translated into English Rhyming Verse with Explanatory Notes",
+ "author": "Sophocles",
+ "blurb": "\"Oedipus King of Thebes\" by Sophocles is an Athenian tragedy written around 429 BC. When a plague ravages Thebes, King Oedipus vows to find and punish the murderer of the previous king, Laius. As he investigates, the blind prophet Tiresias warns him to abandon his search.",
+ "genres": [
+  "Classics",
+  "Plays",
+  "Myths & folklore"
+ ],
+ "minutes": 88,
+ "kind": "play",
+ "units": "play",
+ "short": "Oedipus King of Thebes",
+ "chapters": 4,
+ "cover": true,
+ "authors": [
+  {
+   "name": "Sophocles",
+   "born": -496,
+   "died": -406,
+   "gutenberg": 26
+  }
+ ],
+ "subjects": [
+  "Oedipus (Greek mythological figure) -- Drama",
+  "Tragedies (Drama)"
+ ],
+ "loc_class": [
+  "PA"
+ ],
+ "shelves": [
+  "Classics of Literature",
+  "Mythology, Legends & Folklore",
+  "Plays/Films/Dramas"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "the play",
+   "people": [
+    {
+     "name": "Oedipus",
+     "also": [],
+     "role": "",
+     "line": "My poor, poor children!",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Creon",
+     "also": [],
+     "role": "",
+     "line": "Shall I speak now, with all these pressing close, / Or pass within?—To me both ways are fair",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Leader",
+     "also": [],
+     "role": "",
+     "line": "O King, even while thy curse yet hovers o'er / My head, I answer thee.",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Tiresias",
+     "also": [],
+     "role": "",
+     "line": "Let me go back!",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Jocasta",
+     "also": [],
+     "role": "",
+     "line": "Vain men, what would ye with this angry swell / Of words heart-blinded?",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    },
+    {
+     "name": "Messenger",
+     "also": [],
+     "role": "",
+     "line": "O ye above this land in honour old / Exalted, what a tale shall ye be told, / What sights shall see, and tears of horror shed, / If still your hearts be true to them that led / Your sires!",
+     "spoken": true,
+     "from": 1,
+     "from_label": "the play"
+    }
+   ]
+  }
+ ]
+}

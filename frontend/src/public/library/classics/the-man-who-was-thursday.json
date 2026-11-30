@@ -1,0 +1,366 @@
+{
+ "slug": "the-man-who-was-thursday",
+ "rank": 52,
+ "built": "2026-11-30",
+ "pg": 1695,
+ "title": "The Man Who Was Thursday: A Nightmare",
+ "author": "G. K. Chesterton",
+ "blurb": "\"The Man Who Was Thursday: A Nightmare\" by G. K. Chesterton is a philosophical novel with elements of adventure and satire, written in the late 19th century.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Mystery & crime",
+  "Science fiction & fantasy",
+  "Philosophy"
+ ],
+ "minutes": 237,
+ "short": "The Man Who Was Thursday",
+ "chapters": 17,
+ "cover": true,
+ "authors": [
+  {
+   "name": "G. K. Chesterton",
+   "born": 1874,
+   "died": 1936,
+   "gutenberg": 80
+  }
+ ],
+ "subjects": [
+  "Allegories",
+  "Anarchists -- Fiction",
+  "Detective and mystery stories",
+  "Fantasy fiction",
+  "London (England) -- Fiction",
+  "Police -- Fiction"
+ ],
+ "loc_class": [
+  "PR"
+ ],
+ "shelves": [
+  "Adventure",
+  "Best Books Ever Listings",
+  "British Literature",
+  "Crime, Thrillers and Mystery",
+  "Novels",
+  "Philosophy & Ethics"
+ ],
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Father Brown",
+     "also": [],
+     "line": "It is possible to say that it is a gripping adventure story of murderous criminals and brilliant policemen; but it was to be expected that the author of the Father Brown stories should tell a detective story like no-one else.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Syme",
+     "also": [],
+     "line": "“Mr. Syme,” she said, “do the people who talk like you and my brother often mean what they say?",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Lucian Gregory",
+     "also": [],
+     "line": "And Mr. Lucian Gregory, the red-haired poet, was really (in some sense) a man worth listening to, even if one only laughed at the end of it.",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Bradshaw",
+     "also": [],
+     "line": "Take your Byron, who commemorates the defeats of man; give me Bradshaw, who commemorates his victories.",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Queen Anne",
+     "also": [],
+     "line": "It had been the outburst of a speculative builder, faintly tinged with art, who called its architecture sometimes Elizabethan and sometimes Queen Anne, apparently under the impression that the two sovereigns were identical.",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Gregory",
+     "also": [],
+     "line": "“My dear Miss Gregory,” said Syme gently, “there are many kinds of sincerity and insincerity.",
+     "from": 3,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Joseph Chamberlain",
+     "also": [
+      "Mr. Chamberlain"
+     ],
+     "line": "You cannot pass it without submitting to the humiliation of calling yourself Mr. Chamberlain.",
+     "from": 4,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Central Anarchist Council",
+     "also": [],
+     "line": "At last I went in despair to the President of the Central Anarchist Council, who is the greatest man in Europe.”",
+     "from": 4,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mr. Witherspoon",
+     "also": [
+      "Witherspoon"
+     ],
+     "line": "“No, no!” called out Mr. Witherspoon with the velvet jacket.",
+     "from": 5,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Gabriel Syme",
+     "also": [],
+     "line": "The roar rose like the sea, the hands rose like a forest, and three minutes afterwards Mr. Gabriel Syme, of the Secret Police Service, was elected to the post of Thursday on the General Council of the Anarchists of Europe.",
+     "from": 5,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Buttons",
+     "also": [],
+     "line": "“The amendment will, as usual, be put first,” said Mr. Buttons, the chairman, with mechanical rapidity.",
+     "from": 5,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Tim Healy",
+     "also": [],
+     "line": "…entered the room heavily, with a slouching and somewhat weary gait; but one little man, with a black beard and glasses—a man somewhat of the type of Mr. Tim Healy—detached himself, and bustled forward with some papers in his hand.",
+     "from": 5,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Chairman",
+     "also": [],
+     "line": "“Yes, Mr. Chairman, I oppose.”",
+     "from": 5,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Wilks",
+     "also": [],
+     "line": "We were only just in time to prevent the assassination at Hartlepool, and that was entirely due to the fact that our Mr. Wilks (a smart young fellow) thoroughly understood a triolet.”",
+     "from": 6,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "President",
+     "also": [],
+     "line": "At last I went in despair to the President of the Central Anarchist Council, who is the greatest man in Europe.”",
+     "from": 4,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Brother Gogol",
+     "also": [
+      "Gogol"
+     ],
+     "line": "The man’s name, it seemed, was Gogol; he was a Pole, and in this circle of days he was called Tuesday.",
+     "from": 7,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Byron",
+     "also": [],
+     "line": "Take your Byron, who commemorates the defeats of man; give me Bradshaw, who commemorates his victories.",
+     "from": 3,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Dr. Bull",
+     "also": [
+      "Bull"
+     ],
+     "line": "He was a short, square man with a dark, square face clean-shaven, a medical practitioner going by the name of Bull.",
+     "from": 7,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Marquis",
+     "also": [],
+     "line": "Even the instrument was chosen; the black-bearded Marquis, it appeared, was to carry the bomb.",
+     "from": 8,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Secretary",
+     "also": [],
+     "line": "Then the grave Secretary gave his unnatural smile, and Syme knew that this boisterous breakfast party was the secret conclave of the European Dynamiters.",
+     "from": 7,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Pole",
+     "also": [],
+     "line": "The man’s name, it seemed, was Gogol; he was a Pole, and in this circle of days he was called Tuesday.",
+     "from": 7,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Professor de Worms",
+     "also": [],
+     "line": "Then came Syme, and next a very old man, Professor de Worms, who still kept the chair of Friday, though every day it was expected that his death would leave it empty.",
+     "from": 7,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "Perhaps the new Thursday was always chased along Cheapside, as the new Lord Mayor is always escorted along it.",
+     "from": 10,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Comrade Syme",
+     "also": [],
+     "line": "“I move, as an amendment, that Comrade Syme be appointed to the post.”",
+     "from": 5,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Colonel Ducroix",
+     "also": [],
+     "line": "The member of the Legion of Honour, whose name it seemed was Colonel Ducroix, approached the Professor and Dr. Bull with great politeness, and suggested that the play should terminate with the first considerable hurt.",
+     "from": 12,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Inspector Ratcliffe",
+     "also": [],
+     "line": "“I am Inspector Ratcliffe,” he said, with a sort of haste that verged on harshness.",
+     "from": 12,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Captain Bellegarde",
+     "also": [],
+     "line": "“There is, I think, one case on record (Captain Bellegarde and the Baron Zumpt) in which the weapons were changed in the middle of the encounter at the request of one of the combatants.",
+     "from": 12,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Baron Zumpt",
+     "also": [],
+     "line": "“There is, I think, one case on record (Captain Bellegarde and the Baron Zumpt) in which the weapons were changed in the middle of the encounter at the request of one of the combatants.",
+     "from": 12,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Dr. Renard",
+     "also": [],
+     "line": "Dr. Renard was a beaming, brown-bearded man, a good example of that silent but very busy professional class which France has preserved even more perfectly than England.",
+     "from": 14,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Doctor Renard",
+     "also": [],
+     "line": "“Doctor Renard’s house is only three minutes off,” said the Colonel.",
+     "from": 14,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Queen Victoria",
+     "also": [],
+     "line": "If you knew Renard as I do—it’s like calling Queen Victoria a dynamiter.",
+     "from": 14,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. Ratcliffe",
+     "also": [],
+     "line": "Mr. Ratcliffe kept a stony silence; then at last he said quietly—",
+     "from": 14,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Law",
+     "also": [],
+     "line": "I often said, ‘Let the weak perish; it is the Law.",
+     "from": 4,
+     "from_label": "Chapter II"
+    }
+   ]
+  }
+ ]
+}
