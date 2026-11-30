@@ -109,6 +109,19 @@
    ]
   },
   {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Miss Melvil",
+     "also": [],
+     "line": "Miss Melvil reprimanded her sharply for her unmannerly zeal; and Ferdinand eyeing her with a look of disdain, “Madam,” said he, “I approve of your proposal; but, before I undergo such mortification, I would advise Mademoiselle to subject…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
    "chapter": 12,
    "label": "Chapter 12",
    "people": [
@@ -127,10 +140,21 @@
    "people": [
     {
      "name": "Mademoiselle Wilhelmina",
-     "also": [
-      "Wilhelmina"
-     ],
+     "also": [],
      "line": "…degree of her lover; and in that belief resolved to play the same game with Mademoiselle Wilhelmina, whose complexion was very much akin to that of her stepmother; indeed they resembled each other too much to live upon any terms of…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Wilhelmina",
+     "also": [],
+     "line": "…consoled our gallant for the mishap of which he complained, representing Wilhelmina (that was the daughter’s name) as a pert, illiterate, envious baggage, of whose disgust he ought to make no consideration; then she recounted many…",
      "from": 13,
      "from_label": "Chapter 13"
     }
@@ -146,6 +170,13 @@
      "line": "…having moralised upon the subject with great sagacity, and sharply inveighed against the Tyrolese, for the unfair advantage he had taken, retired to his closet, and wrote the following billet, which was immediately sent to his ally:—",
      "from": 12,
      "from_label": "Chapter 12"
+    },
+    {
+     "name": "Count de Melvil",
+     "also": [],
+     "line": "…of all his ready money, and obtained from him an obligation for two hundred florins, which he could not possibly pay without having recourse to his relation the Count de Melvil, who would have just cause to be incensed at his extravagance.",
+     "from": 16,
+     "from_label": "Chapter 16"
     },
     {
      "name": "Dulcinea",
@@ -166,6 +197,19 @@
      "line": "…they found a serjeant’s party, from which, at their request, they were transmitted to the officer of the grand guard, and by him next morning introduced to Count Coigny, who very politely received them as volunteers in the army of France.",
      "from": 20,
      "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Mademoiselle Melvil",
+     "also": [],
+     "line": "…the repository, and, O reader! what were his reflections, when, in lieu of Mademoiselle Melvil’s ear-rings and necklace, the German’s golden chain, divers jewels of considerable value, the spoils of sundry dupes, and about two hundred…",
+     "from": 21,
+     "from_label": "Chapter 21"
     }
    ]
   },
@@ -421,9 +465,7 @@
    "people": [
     {
      "name": "Mrs. Trapwell",
-     "also": [
-      "Trapwell"
-     ],
+     "also": [],
      "line": "The pupil, whose name was Mrs. Trapwell, though low in stature, was finely shaped, her countenance engaging, though her complexion was brown, her hair in colour rivalled the raven’s back, and her eyes emulated the lustre of the diamond.",
      "from": 37,
      "from_label": "Chapter 37"
@@ -528,6 +570,13 @@
      "line": "Be that as it will, my mother has again given her hand in wedlock to Count Trebasi; by whom I have the mortification to be informed that I am totally excluded from my father’s succession; and I learn from other quarters, that my sister is…",
      "from": 44,
      "from_label": "Chapter 44"
+    },
+    {
+     "name": "Trapwell",
+     "also": [],
+     "line": "At first Trapwell breathed nothing but implacable revenge, but, by the persuasion of his friends, after he had sent home his wife in a chair, he was prevailed upon to hear the proposals of the delinquent, who having assured him, by way of…",
+     "from": 37,
+     "from_label": "Chapter 37"
     }
    ]
   },
@@ -625,9 +674,14 @@
    "people": [
     {
      "name": "Miss Biddy",
-     "also": [
-      "Biddy"
-     ],
+     "also": [],
+     "line": "Instead of complying with this proposal, he seated himself in a chair, with his back to our adventurer, and, while he examined Miss Biddy’s pulse, gave him to understand, that he should not consult with him about the matter.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    },
+    {
+     "name": "Biddy",
+     "also": [],
      "line": "…replied the mother, a little confounded at being thus taken by surprise, “Biddy has been taken dangerously ill, and lain seven or eight hours in a severe fit, from which I am confident she would never have recovered without the help…",
      "from": 53,
      "from_label": "Chapter 53"

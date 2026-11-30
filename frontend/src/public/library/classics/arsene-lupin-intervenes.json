@@ -54,9 +54,7 @@
    "people": [
     {
      "name": "Jim Barnett",
-     "also": [
-      "Barnett"
-     ],
+     "also": [],
      "line": "Just as really good wine differs from that modern depravity, the cocktail, so does the finished artistry of Jim Barnett compare with the outrages of bobbed-hair bandits and cat-burglars.",
      "from": 1,
      "from_label": "Chapter 1"
@@ -123,6 +121,13 @@
      "from_label": "Chapter III"
     },
     {
+     "name": "Mr. Barnett",
+     "also": [],
+     "line": "“How do you do, Mr. Barnett,” he said.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
      "name": "Miss Lovendale",
      "also": [
       "Miss Elizabeth Lovendale"
@@ -153,10 +158,7 @@
    "people": [
     {
      "name": "Paul Erstein",
-     "also": [
-      "Monsieur Erstein",
-      "Erstein"
-     ],
+     "also": [],
      "line": "Paul Erstein, an enthusiastic and regular player, held the bank.”",
      "from": 4,
      "from_label": "Chapter IV"
@@ -164,8 +166,6 @@
     {
      "name": "Maxime Tuillier",
      "also": [
-      "Monsieur Tuillier",
-      "Tuillier",
       "Maxime"
      ],
      "line": "The fourth, Maxime Tuillier, was a younger, unmarried man in the same set.",
@@ -196,9 +196,23 @@
      "from_label": "Chapter IV"
     },
     {
+     "name": "Monsieur Erstein",
+     "also": [],
+     "line": "“ ‘Monsieur Erstein is still there, Joseph.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
      "name": "Madam Fougeraie",
      "also": [],
      "line": "During Béchoux’s reconstruction of what had happened, Madam Fougeraie had got up and come over to where the two men stood.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Monsieur Tuillier",
+     "also": [],
+     "line": "“Am I right, Monsieur Tuillier?",
      "from": 4,
      "from_label": "Chapter IV"
     }
@@ -209,11 +223,8 @@
    "label": "Chapter V",
    "people": [
     {
-     "name": "Alexandre Vernisson",
-     "also": [
-      "Monsieur Vernisson",
-      "Madame Vernisson"
-     ],
+     "name": "Monsieur Vernisson",
+     "also": [],
      "line": "Two minutes later Monsieur Vernisson was ushered in.",
      "from": 5,
      "from_label": "Chapter V"
@@ -226,18 +237,37 @@
      "from_label": "Chapter V"
     },
     {
-     "name": "Mademoiselle Angélique",
-     "also": [
-      "Angélique"
-     ],
+     "name": "Baron de Gravières",
+     "also": [],
+     "line": "Luckily, the only person who heard my shouting was my neighbor, Baron de Gravières.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Angélique",
+     "also": [],
      "line": "“Eighteen years ago Alexandre Vernisson, who was then already a traveller in pins, met here, in Vaneuil, a girl called Angélique, the little dressmaker of the village.",
      "from": 5,
      "from_label": "Chapter V"
     },
     {
-     "name": "Baron de Gravières",
+     "name": "Madame Vernisson",
      "also": [],
-     "line": "Luckily, the only person who heard my shouting was my neighbor, Baron de Gravières.",
+     "line": "The innocent Vernisson would be in jail and Madame Vernisson would know all about her unfortunate husband’s backsliding.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Alexandre Vernisson",
+     "also": [],
+     "line": "“Eighteen years ago Alexandre Vernisson, who was then already a traveller in pins, met here, in Vaneuil, a girl called Angélique, the little dressmaker of the village.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mademoiselle Angélique",
+     "also": [],
+     "line": "He courted Mademoiselle Angélique, and they eloped.",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -264,8 +294,8 @@
     {
      "name": "Monsieur Gassire",
      "also": [
-      "Gassire",
-      "Monsieur Nicolas Gassire"
+      "Monsieur Nicolas Gassire",
+      "Gassire"
      ],
      "line": "Gassire’s economy led him to do without a servant.",
      "from": 6,
@@ -309,6 +339,13 @@
      "from_label": "Chapter VI"
     },
     {
+     "name": "Uncle Barnett",
+     "also": [],
+     "line": "Tell your Uncle Barnett!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
      "name": "Monsieur Béchoux",
      "also": [],
      "line": "Why don’t you ask him, Monsieur Béchoux, what his game’s been up here all this week, questioning the two of us and poking his nose everywhere?",
@@ -322,17 +359,6 @@
    "label": "Chapter VII",
    "people": [
     {
-     "name": "Thérèse Saint-Prix",
-     "also": [
-      "Professor Saint-Prix",
-      "Mademoiselle Saint-Prix",
-      "Thérèse"
-     ],
-     "line": "He rang up on Monday morning to say there was going to be an inquest at Beauvray—Professor Saint-Prix, the scientist, had been killed by falling into the stream at the bottom of his garden.”",
-     "from": 7,
-     "from_label": "Chapter VII"
-    },
-    {
      "name": "Madame Lenormand",
      "also": [],
      "line": "“Almost as soon as they had got Madame Lenormand to bed, and were breaking the news of her father’s death to Thérèse Saint-Prix, Louis Lenormand arrived in his car, driving like a fury.",
@@ -341,8 +367,26 @@
     },
     {
      "name": "Monsieur Lenormand",
+     "also": [
+      "Lenormand"
+     ],
+     "line": "Now all Saturday afternoon Lenormand spent at his mother’s bedside.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Professor Saint-Prix",
      "also": [],
-     "line": "And what the maid heard was Monsieur Lenormand switching off his light when he really went to bed at last.",
+     "line": "He rang up on Monday morning to say there was going to be an inquest at Beauvray—Professor Saint-Prix, the scientist, had been killed by falling into the stream at the bottom of his garden.”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Thérèse Saint-Prix",
+     "also": [
+      "Thérèse"
+     ],
+     "line": "The professor had a little house where he lived with his daughter, Thérèse Saint-Prix.",
      "from": 7,
      "from_label": "Chapter VII"
     },
@@ -357,6 +401,13 @@
      "name": "Doctor Desportes",
      "also": [],
      "line": "They were met outside the house by Doctor Desportes, who announced:",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mademoiselle Saint-Prix",
+     "also": [],
+     "line": "Then he clambered up again, somewhat apoplectic of countenance. [ 146 ] “Now,” he said briskly, “suppose we visit Mademoiselle Saint-Prix and inspect both the properties prior to consuming beef and wine at the village inn.”",
      "from": 7,
      "from_label": "Chapter VII"
     }
@@ -421,8 +472,7 @@
     {
      "name": "Olga Vaubant",
      "also": [
-      "Madame Olga",
-      "Olga"
+      "Madame Olga"
      ],
      "line": "Olga Vaubant is a superb artiste.",
      "from": 9,
@@ -479,20 +529,30 @@
    "label": "Chapter X",
    "people": [
     {
-     "name": "Madame Veraldy",
-     "also": [
-      "Veraldy"
-     ],
-     "line": "Nor did there seem any possible doubt that the man who had been observed talking with Madame Veraldy in the Bois was indeed Desroques.",
+     "name": "General Desroques",
+     "also": [],
+     "line": "He took a deep breath, and launched forth: “On the fourth floor of that house is a furnished flat where for [ 228 ] the last month old General Desroques, Jean Desroques’ father, has been living.",
      "from": 10,
      "from_label": "Chapter X"
     },
     {
      "name": "Constable Rimbourg",
-     "also": [
-      "Monsieur Rimbourg"
-     ],
+     "also": [],
      "line": "Two days later, Sylvestre, the general’s rotund man-servant, gravely ushered Béchoux and Constable Rimbourg into the drawing-room.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Madame Veraldy",
+     "also": [],
+     "line": "Nor did there seem any possible doubt that the man who had been observed talking with Madame Veraldy in the Bois was indeed Desroques.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Veraldy",
+     "also": [],
+     "line": "I have friends who are in the know, and they tell me Veraldy has offered a fabulous reward to anyone who will solve the mystery of his wife’s death.",
      "from": 10,
      "from_label": "Chapter X"
     },
@@ -507,6 +567,20 @@
      "name": "Sister Anne",
      "also": [],
      "line": "Now, while Béchoux crouched, like Sister Anne, at his window, and kept watch on the square, the general would come in and sit near him.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Monsieur Rimbourg",
+     "also": [],
+     "line": "“Sylvestre, give Monsieur Rimbourg a drink before he goes.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Monsieur Barnett",
+     "also": [],
+     "line": "Now that you, Monsieur Barnett, have succeeded in effecting this revelation.…”",
      "from": 10,
      "from_label": "Chapter X"
     }

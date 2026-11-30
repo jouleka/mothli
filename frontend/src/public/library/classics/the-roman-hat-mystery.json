@@ -71,18 +71,16 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Mr. Pusak",
-     "also": [
-      "Pusak"
-     ],
-     "line": "“There’s a guy dead, and Mr.”—he bent a ferocious glance upon the shrinking little man—“Pusak, W-William Pusak,” he stammered—“this Mr. Pusak,” continued Doyle, “says he heard him whisper he’d been croaked.”",
+     "name": "Dr. Stuttgard",
+     "also": [],
+     "line": "“Except, of course, for a Dr. Stuttgard.",
      "from": 1,
      "from_label": "Chapter I"
     },
     {
-     "name": "Dr. Stuttgard",
+     "name": "Mr. Pusak",
      "also": [],
-     "line": "“Except, of course, for a Dr. Stuttgard.",
+     "line": "“There’s a guy dead, and Mr.”—he bent a ferocious glance upon the shrinking little man—“Pusak, W-William Pusak,” he stammered—“this Mr. Pusak,” continued Doyle, “says he heard him whisper he’d been croaked.”",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -189,15 +187,6 @@
      "from_label": "Chapter III"
     },
     {
-     "name": "Miss O’Connell",
-     "also": [
-      "O’Connell"
-     ],
-     "line": "“Do you remember ushering this man to his seat to-night, Miss O’Connell?”",
-     "from": 3,
-     "from_label": "Chapter III"
-    },
-    {
      "name": "Mr. Peale",
      "also": [
       "Peale"
@@ -212,6 +201,13 @@
      "line": "“Well, I wanted to take the stand right away, sir, but Elinor and me—we got to talking there—and Elinor said why not stay in the alley till the next intermission....",
      "from": 3,
      "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss O’Connell",
+     "also": [],
+     "line": "“Do you remember ushering this man to his seat to-night, Miss O’Connell?”",
+     "from": 3,
+     "from_label": "Chapter III"
     }
    ]
   },
@@ -222,7 +218,6 @@
     {
      "name": "Benjamin Morgan",
      "also": [
-      "Mr. Morgan",
       "Morgan"
      ],
      "line": "Benjamin Morgan was Monte Field’s law-partner until two years ago!”",
@@ -275,7 +270,9 @@
     },
     {
      "name": "Miss Ives-Pope",
-     "also": [],
+     "also": [
+      "Miss Frances Ives-Pope"
+     ],
      "line": "“Well, Miss Ives-Pope,” he chuckled, “I suppose it is mysterious to a layman.",
      "from": 5,
      "from_label": "Chapter V"
@@ -293,13 +290,6 @@
      "name": "Mr. Cop",
      "also": [],
      "line": "“I ain’t telling everything, Mr. Cop,” she answered pertly.",
-     "from": 5,
-     "from_label": "Chapter V"
-    },
-    {
-     "name": "Miss Frances Ives-Pope",
-     "also": [],
-     "line": "“Now, Miss Frances Ives-Pope,” he said clearly, “this is all the business I have to transact with you....",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -323,15 +313,6 @@
    "chapter": 6,
    "label": "Chapter VI",
    "people": [
-    {
-     "name": "District Attorney Sampson",
-     "also": [
-      "Sampson"
-     ],
-     "line": "I want you to know, sir—I want you to know!—that unless you permit my party to leave at once, I shall get in touch with my very good friend District Attorney Sampson and lodge a personal complaint against you!”",
-     "from": 2,
-     "from_label": "Chapter II"
-    },
     {
      "name": "Henry",
      "also": [],
@@ -373,6 +354,13 @@
    "chapter": 7,
    "label": "Chapter VII",
    "people": [
+    {
+     "name": "William Pusak",
+     "also": [],
+     "line": "He is discovered by a man named William Pusak, a clerk of an inferior type of intelligence, who is sitting five seats away in the same row.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
     {
      "name": "Mayor",
      "also": [],
@@ -480,6 +468,13 @@
      "line": "From what Sampson told me about Cronin—if there’s anything incriminating in these records and files, he’ll ferret it out.—Hesse, take Mr. Stoates outside and introduce him to Lewin.—That’s the office-manager, Stoates.",
      "from": 10,
      "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Sampson",
+     "also": [],
+     "line": "I expect one of Mr. Sampson’s men soon, and undoubtedly he will need your help.",
+     "from": 10,
+     "from_label": "Chapter X"
     }
    ]
   },
@@ -517,14 +512,25 @@
    "label": "Chapter XII",
    "people": [
     {
+     "name": "District Attorney Sampson",
+     "also": [],
+     "line": "I want you to know, sir—I want you to know!—that unless you permit my party to leave at once, I shall get in touch with my very good friend District Attorney Sampson and lodge a personal complaint against you!”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
      "name": "Tim Cronin",
-     "also": [
-      "Cronin",
-      "Mr. Cronin"
-     ],
-     "line": "Cronin, an assistant D.A. at the time, couldn’t get a thing on him.",
-     "from": 6,
-     "from_label": "Chapter VI"
+     "also": [],
+     "line": "“Well, I’m not as familiar with Field’s career as I might be, naturally, but I’m pinch-hitting for Tim Cronin, who’s tied up this morning on something else.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Cronin",
+     "also": [],
+     "line": "“I want to put Mr. Cronin on the wire.”",
+     "from": 12,
+     "from_label": "Chapter XII"
     },
     {
      "name": "Dr. Vincent Cornish",
@@ -542,13 +548,18 @@
     {
      "name": "Dr. Jones",
      "also": [
-      "Professor Jones",
-      "Dr. Thaddeus Jones",
-      "Jones"
+      "Dr. Thaddeus Jones"
      ],
-     "line": "“And if I’m not mistaken, here’s Professor Jones himself!",
+     "line": "Dr. Thaddeus Jones cleared his throat forbiddingly.",
      "from": 13,
      "from_label": "Chapter XIII"
+    },
+    {
+     "name": "O’Connell",
+     "also": [],
+     "line": "However, even this possibility was eliminated by the statement of the O’Connell girl, whom I hunted up after she was questioned by dad.”",
+     "from": 7,
+     "from_label": "Chapter VII"
     },
     {
      "name": "Medical Examiner",
@@ -556,6 +567,13 @@
      "line": "He glanced at the back of the Medical Examiner, who was busy over the dead man; then looked away with repugnance.",
      "from": 3,
      "from_label": "Chapter III"
+    },
+    {
+     "name": "Professor Jones",
+     "also": [],
+     "line": "“And if I’m not mistaken, here’s Professor Jones himself!",
+     "from": 13,
+     "from_label": "Chapter XIII"
     }
    ]
   },

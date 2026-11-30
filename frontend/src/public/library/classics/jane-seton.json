@@ -349,17 +349,9 @@
     {
      "name": "Nichol Birrel",
      "also": [
-      "Birrel",
       "Nichol"
      ],
      "line": "This worthy was Nichol Birrel, the brodder or witch-pricker of the newly-established high court of justiciary, one of the most unscrupulous and atrocious ruffians that ever occupied this important, and, in after years, lucrative situation.",
-     "from": 5,
-     "from_label": "Chapter V"
-    },
-    {
-     "name": "Lady Seton",
-     "also": [],
-     "line": "…him in the gloaming by Leith Loan or the Burghmuir; for they were pure cloth-of-gold, and champit with pearls, so that I marvel not the Lady Seton smiled so brightly; for, if love maketh a woman's eye bright, gold will make it brighter.\"",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -605,6 +597,13 @@
      "from_label": "Chapter II"
     },
     {
+     "name": "Lord Lindesay",
+     "also": [],
+     "line": "\"My lord the Bishop of Limoges,\" announced the young Lord Lindesay, the cardinal's favourite page, ushering in that reverend prelate.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
      "name": "Sir David",
      "also": [],
      "line": "His large scarlet hat lay upon a side table, near the two-handed sword of his grandfather, old Sir David of Pitmilly.",
@@ -759,6 +758,13 @@
      "from_label": "Chapter XIV"
     },
     {
+     "name": "Sir Archibald Douglas",
+     "also": [],
+     "line": "\"Daredst thou have said so much to my father, Sir Archibald Douglas, of Kilspindie?\"",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
      "name": "King Lot",
      "also": [],
      "line": "…reached the account of that dreadful battle fought by Arthur against Nero and King Lot of Orkney, who was so foully deceived by the wicked enchanter Merlin, and drawn into that strife around the castle Terrible, where Sir Kaye the…",
@@ -868,13 +874,11 @@
    "label": "Chapter XXI",
    "people": [
     {
-     "name": "de Brissac",
-     "also": [
-      "Mademoiselle Brissac"
-     ],
-     "line": "Among this group were Madame de Montreuil, Mademoiselle de Brissac, and several noble Frenchwomen, who had known Vipont in France, and greeted with a smile of welcome.",
-     "from": 8,
-     "from_label": "Chapter VIII"
+     "name": "Mademoiselle Brissac",
+     "also": [],
+     "line": "\"In the ante-chamber I have heard how poorly her majesty is, and Mademoiselle Brissac has just been imploring my prayers, poor child!",
+     "from": 21,
+     "from_label": "Chapter XXI"
     }
    ]
   },
@@ -964,6 +968,19 @@
      "line": "…example of a similar edifice now in Scotland, is the fortified grange of Sir John Seton of Barns, which crowns a height southward of Haddington, where its ruined towers resemble the remains of an ancient city, from their strength…",
      "from": 26,
      "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Master Birrel",
+     "also": [],
+     "line": "Master Birrel certainly was about to hang himself, but not by the neck.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
     }
    ]
   },
@@ -1336,6 +1353,13 @@
      "from_label": "Chapter VIII"
     },
     {
+     "name": "de Brissac",
+     "also": [],
+     "line": "Among this group were Madame de Montreuil, Mademoiselle de Brissac, and several noble Frenchwomen, who had known Vipont in France, and greeted with a smile of welcome.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
      "name": "Lady Cranstoun-Riddel",
      "also": [],
      "line": "I know my Lady Cranstoun-Riddel's little tire-woman,\" said Leslie, winking, and clanking his gold spurs.",
@@ -1392,6 +1416,15 @@
      "name": "Sir Robert",
      "also": [],
      "line": "\"By my soul, I thought it was the Lord Howard with the fleet of my uncle Henry; and that he had come to blows with stout Sir Robert.\"",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Sir Oliver Sinclair",
+     "also": [
+      "Sir Oliver"
+     ],
+     "line": "\"Sir Oliver Sinclair of Ravensheugh is a brave serviteur of the crown, and he may be my lieutenant-general.\"",
      "from": 51,
      "from_label": "Chapter LI"
     },

@@ -45,9 +45,9 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Leibgeber",
+     "name": "Siebenkæs",
      "also": [],
-     "line": "It was his friend Leibgeber who was standing there, having many years ago vowed to travel any distance to his marriage, solely that he might laugh at him for twelve hours’ time.",
+     "line": "All that Siebenkæs did during his long wait was to depose on oath (more than once) that it was the devil who invented seeking , and his grandmother who devised waiting .",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -76,11 +76,9 @@
      "from_label": "Chapter II"
     },
     {
-     "name": "Mr. Siebenkæs",
-     "also": [
-      "Mr. Firmian Stanislaus Siebenkæs"
-     ],
-     "line": "At the same time, Mr. Siebenkæs, as, in my capacity of a private individual, I am more disposed to admit the validity of your claim than you perhaps suppose, you being a lawyer, know quite as well as I that my individual conviction carries…",
+     "name": "Mr. Leibgeber",
+     "also": [],
+     "line": "“Oh, of course,” said Blasius, “something, certainly, but not everything; for there were several false Neros, and three or four sham Sebastians in Portugal; suppose, now, you should be my cousin yourself, Mr. Leibgeber!”",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -485,6 +483,13 @@
      "from_label": "Chapter II"
     },
     {
+     "name": "Heinrich",
+     "also": [],
+     "line": "He went up on to the scaffold of blood and sorrow where his friend, Heinrich, had taken his farewell.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
      "name": "Lady Craven",
      "also": [],
      "line": "…full of romantic, enthusiastic admiration for the British, and for intellectual people in general (consequently for me), and lives with an aristocratic English lady, a sort of companion to Lady Craven and the Margrave at Fantaisie yonder.",
@@ -636,15 +641,6 @@
      "from_label": "Chapter XX"
     },
     {
-     "name": "Dr. Œlhafen",
-     "also": [
-      "Doctor Œlhafen"
-     ],
-     "line": "Well, Dr. Œlhafen (of the Supreme Board of Health) marched straight up to the sick man (shooting past the one who was not sick, with angry rudeness), and instantly swooped upon life’s seconds’-hand, the medical divining-rod, the pulse.",
-     "from": 20,
-     "from_label": "Chapter XX"
-    },
-    {
      "name": "Forests",
      "also": [],
      "line": "And this has been in some measure attended to by careful Commissioners of Woods and Forests, who have cleared away the forests as much as they could, they being full of late winter.",
@@ -652,9 +648,23 @@
      "from_label": "Chapter XX"
     },
     {
+     "name": "Dr. Œlhafen",
+     "also": [],
+     "line": "Well, Dr. Œlhafen (of the Supreme Board of Health) marched straight up to the sick man (shooting past the one who was not sick, with angry rudeness), and instantly swooped upon life’s seconds’-hand, the medical divining-rod, the pulse.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
      "name": "Revel",
      "also": [],
      "line": "Revel answered (vacillating between a major mode and a minor), “A servant of the Lord bides his time, keeps diligent watch, and does the duty of his sacred calling, striving to save souls—from atheism, as well as from other sin.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Doctor Œlhafen",
+     "also": [],
+     "line": "Leibgeber kneaded his odd visage into a new form, and said, “There seems nothing, Doctor Œlhafen (my colleague and protomedicus ), to prevent our holding our concilium , or consilium , or collegium medicum , here where we stand.",
      "from": 20,
      "from_label": "Chapter XX"
     },
@@ -703,6 +713,15 @@
      "name": "Lavater",
      "also": [],
      "line": "…picket after picket, came to see the dead man and speak well of him—for it is not until they make their exit that we applaud men and actors, and we think people are morally beautified by death as Lavater thought they were physically.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Herr Protomedicus Œlhafen",
+     "also": [
+      "Mr. Protomedicus"
+     ],
+     "line": "“According to the latest bulletins,” said Henry, “he is not getting on at all—he has got on; in a word, Herr Protomedicus Œlhafen, he is gone.",
      "from": 21,
      "from_label": "Chapter XXI"
     }

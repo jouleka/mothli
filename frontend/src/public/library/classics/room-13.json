@@ -53,7 +53,6 @@
     {
      "name": "Peter Kane",
      "also": [
-      "Mr. Kane",
       "Peter"
      ],
      "line": "Him and Peter Kane smashed the strong-room of the Orsonic and got away with a million dollars.",
@@ -122,8 +121,8 @@
     {
      "name": "Emanuel Legge",
      "also": [
-      "Emanuel",
-      "Mr. Emanuel Legge"
+      "Mr. Emanuel Legge",
+      "Emanuel"
      ],
      "line": "It was dead easy getting away, but Emanuel started boasting what a clever fellow he was; and he drank a bit.",
      "from": 2,
@@ -184,13 +183,6 @@
      "from_label": "Chapter V"
     },
     {
-     "name": "Miss Kane",
-     "also": [],
-     "line": "“And very much in love with Miss Kane.",
-     "from": 5,
-     "from_label": "Chapter V"
-    },
-    {
      "name": "Miss Lila Sain",
      "also": [],
      "line": "“I’m getting at you, Miss Lila Sain,” he said, “and if you attempt to get away from me, I’ll throttle you!”",
@@ -234,7 +226,6 @@
      "name": "Jeffrey Legge",
      "also": [
       "Mrs. Jeffrey Legge",
-      "Mr. Jeffrey Legge",
       "Jeffrey"
      ],
      "line": "Jeffrey Legge’s cold hand gripped his.",
@@ -262,19 +253,6 @@
      "line": "“Thanks,” said Johnny, “that was I!” and the hitherto reticent Mr. Lawford became almost conversational in his apologies.",
      "from": 8,
      "from_label": "Chapter VIII"
-    }
-   ]
-  },
-  {
-   "chapter": 9,
-   "label": "Chapter IX",
-   "people": [
-    {
-     "name": "Mrs. Legge",
-     "also": [],
-     "line": "You’re Mrs. Legge, and I lowered myself to marry the daughter of such a squealing old hound!",
-     "from": 9,
-     "from_label": "Chapter IX"
     }
    ]
   },

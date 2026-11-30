@@ -49,6 +49,20 @@
    "label": "Chapter I",
    "people": [
     {
+     "name": "Meg",
+     "also": [],
+     "line": "Nobody spoke for a minute; then Meg said in an altered tone,— \"You know the reason mother proposed not having any presents this Christmas was because it is going to be a hard winter for every one; and she thinks we ought not to spend money…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Amy",
+     "also": [],
+     "line": "\"I don't believe any of you suffer as I do,\" cried Amy; \"for you don't have to go to school with impertinent girls, who plague you if you don't know your lessons, and laugh at your dresses, and label your father if he isn't rich, and…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Beth",
      "also": [],
      "line": "\"We've got father and mother and each other,\" said Beth contentedly, from her corner.",
@@ -273,15 +287,6 @@
    "label": "Chapter IX",
    "people": [
     {
-     "name": "Miss Belle",
-     "also": [
-      "Belle"
-     ],
-     "line": "…about it, but Sallie offered to dress her hair, and Annie to tie her sash, and Belle, the engaged sister, praised her white arms; but in their kindness Meg saw only pity for her poverty, and her heart felt very heavy as she stood by…",
-     "from": 9,
-     "from_label": "Chapter IX"
-    },
-    {
      "name": "Mrs. Moffat",
      "also": [],
      "line": "Mr. Moffat was a fat, jolly old gentleman, who knew her father; and Mrs. Moffat, a fat, jolly old lady, who took as great a fancy to Meg as her daughter had done.",
@@ -292,6 +297,20 @@
      "name": "Annie",
      "also": [],
      "line": "No one said a word about it, but Sallie offered to dress her hair, and Annie to tie her sash, and Belle, the engaged sister, praised her white arms; but in their kindness Meg saw only pity for her poverty, and her heart felt very heavy as…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Belle",
+     "also": [],
+     "line": "…about it, but Sallie offered to dress her hair, and Annie to tie her sash, and Belle, the engaged sister, praised her white arms; but in their kindness Meg saw only pity for her poverty, and her heart felt very heavy as she stood by…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Miss Belle",
+     "also": [],
+     "line": "All this surprised and flattered her, though she did not understand it till Miss Belle looked up from her writing, and said, with a sentimental air,— \"Daisy, dear, I've sent an invitation to your friend, Mr. Laurence, for Thursday.",
      "from": 9,
      "from_label": "Chapter IX"
     },
@@ -470,10 +489,8 @@
     },
     {
      "name": "Miss Kate",
-     "also": [
-      "Kate"
-     ],
-     "line": "Kate is older than you, Fred and Frank (twins) about my age, and a little girl (Grace), who is nine or ten.",
+     "also": [],
+     "line": "Meg was grateful to see that Miss Kate, though twenty, was dressed with a simplicity which American girls would do well to imitate; and she was much flattered by Mr. Ned's assurances that he came especially to see her.",
      "from": 12,
      "from_label": "Chapter XII"
     },
@@ -494,6 +511,13 @@
      "from_label": "Chapter XII"
     },
     {
+     "name": "Kate",
+     "also": [],
+     "line": "Kate is older than you, Fred and Frank (twins) about my age, and a little girl (Grace), who is nine or ten.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
      "name": "Friend",
      "also": [],
      "line": "You say nothing about your trials, failures, or successes, and think, perhaps, that no one sees them but the Friend whose help you daily ask, if I may trust the well-worn cover of your guide-book.",
@@ -504,6 +528,13 @@
      "name": "Miss Meg",
      "also": [],
      "line": "\"Miss Meg March, one letter and a glove,\" continued Beth, delivering the articles to her sister, who sat near her mother, stitching wristbands.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Sallie",
+     "also": [],
+     "line": "Now, Miss Sallie, you shall have a chance without waiting to draw.",
      "from": 12,
      "from_label": "Chapter XII"
     },
@@ -525,6 +556,13 @@
      "name": "Sir What's-his-name",
      "also": [],
      "line": "\"Instantly Sir What's-his-name recovered himself, pitched the tyrant out of the window, and turned to join the lady, victorious, but with a bump on his brow; found the door locked, tore up the curtains, made a rope ladder, got half-way…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Margaret",
+     "also": [],
+     "line": "There's no place like America for us workers, Miss Margaret;\" and Mr. Brooke looked so contented and cheerful, that Meg was ashamed to lament her hard lot.",
      "from": 12,
      "from_label": "Chapter XII"
     }
@@ -585,6 +623,13 @@
      "name": "Mr. Greatheart",
      "also": [],
      "line": "Laurie and his grandfather came over to see her off, and Mr. Brooke looked so strong and sensible and kind that the girls christened him \"Mr. Greatheart\" on the spot.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "General Laurence",
+     "also": [],
+     "line": "…commissary department well conducted, the Home Guard under Colonel Teddy always on duty, Commander-in-chief General Laurence reviews the army daily, Quartermaster Mullett keeps order in camp, and Major Lion does picket duty at night.",
      "from": 16,
      "from_label": "Chapter XVI"
     },
@@ -993,12 +1038,9 @@
    "label": "Chapter XXXIII",
    "people": [
     {
-     "name": "Friedrich Bhaer",
-     "also": [
-      "Professor Bhaer",
-      "Mr. Bhaer"
-     ],
-     "line": "Professor Bhaer was there; and while he arranged his books, I took a good look at him.",
+     "name": "Mr. Bhaer",
+     "also": [],
+     "line": "The little thing has lost her heart to Mr. Bhaer, and follows him about the house like a dog whenever he is at home, which delights him, as he is very fond of children, though a 'bacheldore.",
      "from": 33,
      "from_label": "Chapter XXXIII"
     },
@@ -1006,6 +1048,13 @@
      "name": "Tina",
      "also": [],
      "line": "It seems that Tina is the child of the Frenchwoman who does the fine ironing in the laundry here.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Professor Bhaer",
+     "also": [],
+     "line": "Professor Bhaer was there; and while he arranged his books, I took a good look at him.",
      "from": 33,
      "from_label": "Chapter XXXIII"
     },
@@ -1027,6 +1076,13 @@
      "name": "Minnie",
      "also": [],
      "line": "She wasn't there, but Minnie, who is a little old woman, introduced me very prettily: 'This is mamma's friend, Miss March.' \"'Yes; and she's jolly and we like her lots,' added Kitty, who is an enfant terrible .",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Friedrich Bhaer",
+     "also": [],
+     "line": "I admire both, and feel rich in my new 'friend Friedrich Bhaer.",
      "from": 33,
      "from_label": "Chapter XXXIII"
     },
@@ -1180,6 +1236,13 @@
      "line": "…that can part mother and son, should rob you of yours, you will be sure to find a tender welcome and maternal cherishing from some Aunt Priscilla, who has kept the warmest corner of her lonely old heart for \"the best nevvy in the world.",
      "from": 43,
      "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Father Laurence",
+     "also": [],
+     "line": "Amy, who was handed about like refreshments, returned to the parlor on Father Laurence's arm; the others paired off as before, and this arrangement left Jo companionless.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
     }
    ]
   },
@@ -1213,13 +1276,26 @@
      "line": "Aunt Amy was as yet only a name to them, Aunt Beth soon faded into a pleasantly vague memory, but Aunt Dodo was a living reality, and they made the most of her, for which compliment she was deeply grateful.",
      "from": 45,
      "from_label": "Chapter XLV"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLVII",
+   "people": [
+    {
+     "name": "Mrs. Bhaer",
+     "also": [],
+     "line": "If all the pupils are little ragamuffins, I'm afraid your crop won't be profitable in a worldly sense, Mrs. Bhaer.",
+     "from": 47,
+     "from_label": "Chapter XLVII"
     },
     {
-     "name": "Aunt Amy",
+     "name": "Father Bhaer",
      "also": [],
-     "line": "Aunt Amy was as yet only a name to them, Aunt Beth soon faded into a pleasantly vague memory, but Aunt Dodo was a living reality, and they made the most of her, for which compliment she was deeply grateful.",
-     "from": 45,
-     "from_label": "Chapter XLV"
+     "line": "…most tantalizing little ragamuffin gave her patience, skill, and, in time, success; for no mortal boy could hold out long with Father Bhaer shining on him as benevolently as the sun, and Mother Bhaer forgiving him seventy times seven.",
+     "from": 47,
+     "from_label": "Chapter XLVII"
     }
    ]
   }

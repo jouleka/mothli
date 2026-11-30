@@ -44,19 +44,18 @@
    "label": "Chapter I",
    "people": [
     {
-     "name": "Captain Talham",
-     "also": [
-      "Captain Ted Talham",
-      "Talham"
-     ],
-     "line": "Captain Talham held out the palm of his hand and the other impressed upon it the tiny Chinese character which stood for his name.",
+     "name": "De Costa",
+     "also": [],
+     "line": "Young change-counting, bill-checking, tipless De Costa, who had given her two thousand pounds in the innocence of his heart.",
      "from": 1,
      "from_label": "Chapter I"
     },
     {
-     "name": "De Costa",
-     "also": [],
-     "line": "Young change-counting, bill-checking, tipless De Costa, who had given her two thousand pounds in the innocence of his heart.",
+     "name": "Captain Talham",
+     "also": [
+      "Captain Ted Talham"
+     ],
+     "line": "Captain Talham held out the palm of his hand and the other impressed upon it the tiny Chinese character which stood for his name.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -144,6 +143,13 @@
    "label": "Chapter IV",
    "people": [
     {
+     "name": "Mrs. Yale",
+     "also": [],
+     "line": "“I can twist Mrs. Yale round that.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
      "name": "Gregory",
      "also": [],
      "line": "“Gregory,” he said after a while, “have you seen the papers this morning?”",
@@ -223,6 +229,13 @@
    "chapter": 11,
    "label": "Chapter XI",
    "people": [
+    {
+     "name": "Mr. Talham",
+     "also": [],
+     "line": "“I may recall to you, Mr. Talham”—there was an offensive little pause before the name—“that I am engaged in the shipping trade.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
     {
      "name": "Mr. William Dixon",
      "also": [],

@@ -43,8 +43,8 @@
     {
      "name": "Sherlock Holmes",
      "also": [
-      "Mr. Holmes",
       "Mr. Sherlock Holmes",
+      "Mr. Holmes",
       "Holmes"
      ],
      "line": "Sir James begs to say that the matter upon which he desires to consult Mr. Holmes is very delicate, and also very important.",
@@ -100,16 +100,6 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Sir James Damery",
-     "also": [
-      "Colonel Damery",
-      "Colonel James Damery"
-     ],
-     "line": "Colonel Damery threw up his kid-gloved hands with a laugh.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Dr. Hill Barton",
      "also": [],
      "line": "On the same evening, with the precious saucer in my hand and the card of Dr. Hill Barton in my pocket, I set off on my own adventure.",
@@ -127,6 +117,13 @@
      "name": "Sir Leslie Oakshott",
      "also": [],
      "line": "I found Sir Leslie Oakshott, the famous surgeon in the hall and his brougham waiting at the kerb.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir James Damery",
+     "also": [],
+     "line": "\"Sir James Damery presents his compliments to Mr. Sherlock Holmes, and will call upon him at 4.30 to-morrow.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -152,16 +149,16 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Reverend Abbess",
+     "name": "Colonel Damery",
      "also": [],
-     "line": "Miss Winter's advent rather amazed her, I think, but she waved us into our respective chairs like a Reverend Abbess receiving two rather leprous mendicants.",
+     "line": "Colonel Damery threw up his kid-gloved hands with a laugh.",
      "from": 1,
      "from_label": "Chapter I"
     },
     {
-     "name": "Lord Harry",
+     "name": "Reverend Abbess",
      "also": [],
-     "line": "By the Lord Harry, he won't!",
+     "line": "Miss Winter's advent rather amazed her, I think, but she waved us into our respective chairs like a Reverend Abbess receiving two rather leprous mendicants.",
      "from": 1,
      "from_label": "Chapter I"
     }
@@ -265,10 +262,7 @@
     },
     {
      "name": "Sam Merton",
-     "also": [
-      "Mr. Merton",
-      "Merton"
-     ],
+     "also": [],
      "line": "The other is Sam Merton, the boxer.",
      "from": 3,
      "from_label": "Chapter III"
@@ -291,6 +285,13 @@
      "name": "Straubenzee",
      "also": [],
      "line": "He is as good at waxworks as your friend Straubenzee is at air-guns.\"",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Merton",
+     "also": [],
+     "line": "Good day, Mr. Merton.",
      "from": 3,
      "from_label": "Chapter III"
     },
@@ -519,13 +520,6 @@
      "line": "He did not accompany us himself, but we had the address of Sergeant Coventry, of the local police, who had first examined into the affair.",
      "from": 7,
      "from_label": "Chapter VII"
-    },
-    {
-     "name": "Mr. James Phillimore",
-     "also": [],
-     "line": "Among these unfinished tales is that of Mr. James Phillimore, who, stepping back into his own house to get his umbrella, was never more seen in this world.",
-     "from": 7,
-     "from_label": "Chapter VII"
     }
    ]
   },
@@ -589,9 +583,9 @@
     {
      "name": "Ian Murdoch",
      "also": [
-      "Murdoch",
       "Mr. Ian Murdoch",
-      "Mr. Murdoch"
+      "Mr. Murdoch",
+      "Murdoch"
      ],
      "line": "Murdoch was the mathematical coach at the establishment, a tall, dark, thin man, so taciturn and aloof that none can be said to have been his friend.",
      "from": 9,
@@ -697,8 +691,20 @@
    "people": [
     {
      "name": "Sir Robert",
-     "also": [],
-     "line": "\"First of all, Mr. Holmes, I think that my employer, Sir Robert, has gone mad.\"",
+     "also": [
+      "Sir Robert Norberton"
+     ],
+     "line": "\"Sir Robert Norberton's wife, I presume!\"",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "John Mason",
+     "also": [
+      "Mr. John Mason",
+      "Mr. Mason"
+     ],
+     "line": "Mr. John Mason had many of both under his sway, and he looked equal to the task.",
      "from": 11,
      "from_label": "Chapter XI"
     },
@@ -715,13 +721,6 @@
      "name": "Stephens",
      "also": [],
      "line": "So Stephens, the butler, told me.",
-     "from": 11,
-     "from_label": "Chapter XI"
-    },
-    {
-     "name": "Sir Robert Norberton",
-     "also": [],
-     "line": "\"Sir Robert Norberton's wife, I presume!\"",
      "from": 11,
      "from_label": "Chapter XI"
     },
@@ -762,9 +761,10 @@
     {
      "name": "Mr. Josiah Amberley",
      "also": [
-      "Mr. Amberley"
+      "Mr. Amberley",
+      "Amberley"
      ],
-     "line": "\"The Haven is the name of Mr. Josiah Amberley's house,\" I explained.",
+     "line": "He says he was junior partner of Brickfall and Amberley, who are manufacturers of artistic materials.",
      "from": 12,
      "from_label": "Chapter XII"
     },

@@ -205,6 +205,15 @@
    "label": "Chapter IX",
    "people": [
     {
+     "name": "Mr. Willoughby",
+     "also": [
+      "Willoughby"
+     ],
+     "line": "His name, he replied, was Willoughby, and his present home was at Allenham, from whence he hoped she would allow him the honour of calling tomorrow to enquire after Miss Dashwood.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
      "name": "Miss Dashwood",
      "also": [],
      "line": "His name, he replied, was Willoughby, and his present home was at Allenham, from whence he hoped she would allow him the honour of calling tomorrow to enquire after Miss Dashwood.",
@@ -212,9 +221,9 @@
      "from_label": "Chapter IX"
     },
     {
-     "name": "Mr. Willoughby",
+     "name": "Miss Marianne",
      "also": [],
-     "line": "“I do not believe,” said Mrs. Dashwood, with a good humoured smile, “that Mr. Willoughby will be incommoded by the attempts of either of my daughters towards what you call catching him .",
+     "line": "Miss Marianne must not expect to have all the men to herself.",
      "from": 9,
      "from_label": "Chapter IX"
     }
@@ -238,10 +247,8 @@
    "label": "Chapter XII",
    "people": [
     {
-     "name": "Miss Margaret",
-     "also": [
-      "Margaret"
-     ],
+     "name": "Margaret",
+     "also": [],
      "line": "Margaret, the other sister, was a good-humored, well-disposed girl; but as she had already imbibed a good deal of Marianne’s romance, without having much of her sense, she did not, at thirteen, bid fair to equal her sisters at a more…",
      "from": 1,
      "from_label": "Chapter I"
@@ -250,6 +257,13 @@
      "name": "Queen Mab",
      "also": [],
      "line": "When you leave Barton to form your own establishment in a more lasting home, Queen Mab shall receive you.”",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Margaret",
+     "also": [],
+     "line": "“Oh! pray, Miss Margaret, let us know all about it,” said Mrs. Jennings.",
      "from": 12,
      "from_label": "Chapter XII"
     }
@@ -362,11 +376,9 @@
     {
      "name": "Lucy Steele",
      "also": [
-      "Lucy",
-      "Miss Steele",
       "Miss Lucy"
      ],
-     "line": "Lucy is monstrous pretty, and so good humoured and agreeable!",
+     "line": "She did her best when thus called on, by speaking of Lady Middleton with more warmth than she felt, though with far less than Miss Lucy.",
      "from": 21,
      "from_label": "Chapter XXI"
     },
@@ -559,6 +571,13 @@
      "from_label": "Chapter XXXVI"
     },
     {
+     "name": "Sir Robert",
+     "also": [],
+     "line": "Why would you be persuaded by my uncle, Sir Robert, against your own judgment, to place Edward under private tuition, at the most critical time of his life?",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
      "name": "Lord Courtland",
      "also": [],
      "line": "My friend Lord Courtland came to me the other day on purpose to ask my advice, and laid before me three different plans of Bonomi’s.",
@@ -630,6 +649,13 @@
      "name": "Miss Godby",
      "also": [],
      "line": "But it was said, I know, very well, and by more than one; for Miss Godby told Miss Sparks, that nobody in their senses could expect Mr. Ferrars to give up a woman like Miss Morton, with thirty thousand pounds to her fortune, for Lucy…",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mr. Steele",
+     "also": [],
+     "line": "…that will end:—they will wait a twelvemonth, and finding no good comes of it, will set down upon a curacy of fifty pounds a-year, with the interest of his two thousand pounds, and what little matter Mr. Steele and Mr. Pratt can give her.",
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }

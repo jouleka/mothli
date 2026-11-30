@@ -91,25 +91,18 @@
    "label": "Chapter II",
    "people": [
     {
-     "name": "Bessie",
-     "also": [],
-     "line": "…to me was the coming home in the raw twilight, with nipped fingers and toes, and a heart saddened by the chidings of Bessie, the nurse, and humbled by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed.",
+     "name": "Jane Eyre",
+     "also": [
+      "Jane"
+     ],
+     "line": "“Jane, I don’t like cavillers or questioners; besides, there is something truly forbidding in a child taking up her elders in that manner.",
      "from": 1,
      "from_label": "Chapter I"
     },
     {
-     "name": "Miss Eyre",
+     "name": "Bessie",
      "also": [],
-     "line": "“What shocking conduct, Miss Eyre, to strike a young gentleman, your benefactress’s son!",
-     "from": 2,
-     "from_label": "Chapter II"
-    },
-    {
-     "name": "Miss Abbot",
-     "also": [
-      "Abbot"
-     ],
-     "line": "Aid was near him: Eliza and Georgiana had run for Mrs. Reed, who was gone upstairs: she now came upon the scene, followed by Bessie and her maid Abbot.",
+     "line": "…to me was the coming home in the raw twilight, with nipped fingers and toes, and a heart saddened by the chidings of Bessie, the nurse, and humbled by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -135,6 +128,20 @@
      "from_label": "Chapter II"
     },
     {
+     "name": "Abbot",
+     "also": [],
+     "line": "Aid was near him: Eliza and Georgiana had run for Mrs. Reed, who was gone upstairs: she now came upon the scene, followed by Bessie and her maid Abbot.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Abbot",
+     "also": [],
+     "line": "I resisted all the way: a new thing for me, and a circumstance which greatly strengthened the bad opinion Bessie and Miss Abbot were disposed to entertain of me.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
      "name": "Mr. Reed",
      "also": [],
      "line": "Mr. Reed had been dead nine years: it was in this chamber he breathed his last; here he lay in state; hence his coffin was borne by the undertaker’s men; and, since that day, a sense of dreary consecration had guarded it from frequent…",
@@ -148,19 +155,23 @@
    "label": "Chapter III",
    "people": [
     {
-     "name": "Jane Eyre",
-     "also": [
-      "Jane",
-      "Miss Jane Eyre"
-     ],
-     "line": "“Jane, I don’t like cavillers or questioners; besides, there is something truly forbidding in a child taking up her elders in that manner.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Mr. Lloyd",
      "also": [],
      "line": "…for instance, would have been), I scrutinised the face of the gentleman: I knew him; it was Mr. Lloyd, an apothecary, sometimes called in by Mrs. Reed when the servants were ailing: for herself and the children she employed a physician.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Aunt Reed",
+     "also": [],
+     "line": "“I don’t know: I asked Aunt Reed once, and she said possibly I might have some poor, low relations called Eyre, but she knew nothing about them.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Georgiana",
+     "also": [],
+     "line": "“Not a great deal, to be sure,” agreed Bessie: “at any rate, a beauty like Miss Georgiana would be more moving in the same condition.”",
      "from": 3,
      "from_label": "Chapter III"
     }
@@ -321,6 +332,13 @@
      "from_label": "Chapter X"
     },
     {
+     "name": "Miss Reed",
+     "also": [],
+     "line": "“I dare say they’ve not kept you too well at school: Miss Reed is the head and shoulders taller than you are; and Miss Georgiana would make two of you in breadth.”",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
      "name": "Mr. John",
      "also": [],
      "line": "“Missis looks stout and well enough in the face, but I think she’s not quite easy in her mind: Mr. John’s conduct does not please her—he spends a deal of money.”",
@@ -424,6 +442,13 @@
      "from_label": "Chapter XI"
     },
     {
+     "name": "Miss Adèle",
+     "also": [],
+     "line": "“Yes, and Miss Adèle; they are in the dining-room, and John is gone for a surgeon; for master has had an accident; his horse fell and his ankle is sprained.”",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
      "name": "Mr. Carter",
      "also": [],
      "line": "…it; she entered, followed by Mrs. Fairfax, who repeated the news; adding that Mr. Carter the surgeon was come, and was now with Mr. Rochester: then she hurried out to give orders about tea, and I went upstairs to take off my things.",
@@ -458,13 +483,6 @@
      "line": "…angry, and made her sit still, she continued to talk incessantly of her “ami, Monsieur Edouard Fairfax de Rochester,” as she dubbed him (I had not before heard his prenomens), and to conjecture what presents he had brought her: for it…",
      "from": 13,
      "from_label": "Chapter XIII"
-    },
-    {
-     "name": "Mademoiselle Eyre",
-     "also": [],
-     "line": "“N’est-ce pas, monsieur, qu’il y a un cadeau pour Mademoiselle Eyre dans votre petit coffre?”",
-     "from": 13,
-     "from_label": "Chapter XIII"
     }
    ]
   },
@@ -493,12 +511,9 @@
    "label": "Chapter XVI",
    "people": [
     {
-     "name": "Mary Ingram",
-     "also": [
-      "Lord Ingram",
-      "Miss Ingram"
-     ],
-     "line": "…Eshton and her three daughters—very elegant young ladies indeed; and there are the Honourable Blanche and Mary Ingram, most beautiful women, I suppose: indeed I have seen Blanche, six or seven years since, when she was a girl of eighteen.",
+     "name": "Miss Ingram",
+     "also": [],
+     "line": "I should think there were fifty ladies and gentlemen present—all of the first county families; and Miss Ingram was considered the belle of the evening.”",
      "from": 16,
      "from_label": "Chapter XVI"
     },
@@ -510,18 +525,30 @@
      "from_label": "Chapter XVI"
     },
     {
-     "name": "Mr. Eshton",
-     "also": [
-      "Mrs. Eshton"
-     ],
-     "line": "“There are Mrs. Eshton and her three daughters—very elegant young ladies indeed; and there are the Honourable Blanche and Mary Ingram, most beautiful women, I suppose: indeed I have seen Blanche, six or seven years since, when she was a…",
+     "name": "Mrs. Poole",
+     "also": [],
+     "line": "“Mrs. Poole,” said she, addressing Grace, “the servants’ dinner will soon be ready: will you come down?”",
      "from": 16,
      "from_label": "Chapter XVI"
     },
     {
-     "name": "Mrs. Poole",
+     "name": "Lord Ingram",
      "also": [],
-     "line": "“Mrs. Poole,” said she, addressing Grace, “the servants’ dinner will soon be ready: will you come down?”",
+     "line": "Old Lord Ingram’s estates were chiefly entailed, and the eldest son came in for everything almost.”",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. Eshton",
+     "also": [],
+     "line": "He is gone to the Leas, Mr. Eshton’s place, ten miles on the other side Millcote.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mrs. Eshton",
+     "also": [],
+     "line": "“There are Mrs. Eshton and her three daughters—very elegant young ladies indeed; and there are the Honourable Blanche and Mary Ingram, most beautiful women, I suppose: indeed I have seen Blanche, six or seven years since, when she was a…",
      "from": 16,
      "from_label": "Chapter XVI"
     },
@@ -539,6 +566,24 @@
    "label": "Chapter XVII",
    "people": [
     {
+     "name": "Mary Ingram",
+     "also": [
+      "Mary"
+     ],
+     "line": "But the three most distinguished—partly, perhaps, because the tallest figures of the band—were the Dowager Lady Ingram and her daughters, Blanche and Mary.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mrs. Dent",
+     "also": [
+      "Mrs. Colonel Dent"
+     ],
+     "line": "Mrs. Colonel Dent was less showy; but, I thought, more lady-like.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
      "name": "Blanche",
      "also": [],
      "line": "…dazzling arm be visible, and the delicate hand; omit neither diamond ring nor gold bracelet; portray faithfully the attire, aërial lace and glistening satin, graceful scarf and golden rose; call it ‘Blanche, an accomplished lady of rank.’",
@@ -553,12 +598,25 @@
      "from_label": "Chapter XVII"
     },
     {
+     "name": "Lady Ingram",
+     "also": [],
+     "line": "But the three most distinguished—partly, perhaps, because the tallest figures of the band—were the Dowager Lady Ingram and her daughters, Blanche and Mary.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Lady Lynn",
+     "also": [],
+     "line": "Lady Lynn was a large and stout personage of about forty, very erect, very haughty-looking, richly dressed in a satin robe of changeful sheen: her dark hair shone glossily under the shade of an azure plume, and within the circlet of a band…",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
      "name": "Frederick Lynn",
      "also": [
-      "Lady Lynn",
       "Mr. Frederick Lynn"
      ],
-     "line": "Lady Lynn was a large and stout personage of about forty, very erect, very haughty-looking, richly dressed in a satin robe of changeful sheen: her dark hair shone glossily under the shade of an azure plume, and within the circlet of a band…",
+     "line": "Henry and Frederick Lynn are very dashing sparks indeed; and Colonel Dent is a fine soldierly man.",
      "from": 17,
      "from_label": "Chapter XVII"
     },
@@ -603,6 +661,13 @@
      "line": "“We did; and, Tedo, you know, I helped you in prosecuting (or persecuting) your tutor, whey-faced Mr. Vining—the parson in the pip, as we used to call him.",
      "from": 17,
      "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Baroness Ingram",
+     "also": [],
+     "line": "Am I right, Baroness Ingram, of Ingram Park?”",
+     "from": 17,
+     "from_label": "Chapter XVII"
     }
    ]
   },
@@ -625,6 +690,13 @@
      "from_label": "Chapter XVIII"
     },
     {
+     "name": "Misses Eshton",
+     "also": [],
+     "line": "“Miss Ingram is mine, of course,” said he: afterwards he named the two Misses Eshton, and Mrs. Dent.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
      "name": "Monsieur Rochester",
      "also": [],
      "line": "“Voilà Monsieur Rochester, qui revient!”",
@@ -635,6 +707,13 @@
      "name": "Mr. Henry Lynn",
      "also": [],
      "line": "And then, to my great relief, Mr. Henry Lynn summoned them to the other side of the room, to settle some point about the deferred excursion to Hay Common.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mrs. Lynn",
+     "also": [],
+     "line": "“My dear boys, what are you thinking about?” exclaimed Mrs. Lynn.",
      "from": 18,
      "from_label": "Chapter XVIII"
     }
@@ -659,6 +738,13 @@
      "from_label": "Chapter XXI"
     },
     {
+     "name": "Madam Reed",
+     "also": [],
+     "line": "“And old Madam Reed, or the Misses, her daughters, will be solicited by you to seek a place, I suppose?”",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
      "name": "Lord Edwin Vere",
      "also": [],
      "line": "…me: I have had a specimen of it before in the trick you played me about Lord Edwin Vere: you could not bear me to be raised above you, to have a title, to be received into circles where you dare not show your face, and so you acted…",
@@ -671,6 +757,13 @@
    "chapter": 22,
    "label": "Chapter XXII",
    "people": [
+    {
+     "name": "Mrs. Rochester",
+     "also": [],
+     "line": "“You must see the carriage, Jane, and tell me if you don’t think it will suit Mrs. Rochester exactly; and whether she won’t look like Queen Boadicea, leaning back against those purple cushions.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
     {
      "name": "Queen Boadicea",
      "also": [],
@@ -782,11 +875,16 @@
      "from_label": "Chapter XXVIII"
     },
     {
-     "name": "John Rivers",
-     "also": [
-      "Mr. Rivers"
-     ],
+     "name": "Mr. Rivers",
+     "also": [],
      "line": "Old Mr. Rivers, she said, was a plain man enough, but a gentleman, and of as ancient a family as could be found.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Rev. Robert Brocklehurst",
+     "also": [],
+     "line": "I will even tell you the name of the establishment, where I passed six years as a pupil, and two as a teacher—Lowood Orphan Asylum, ——shire: you will have heard of it, Mr. Rivers?—the Rev. Robert Brocklehurst is the treasurer.”",
      "from": 29,
      "from_label": "Chapter XXIX"
     },
@@ -826,9 +924,29 @@
    ]
   },
   {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Rosamond",
+     "also": [],
+     "line": "“Indeed,” cried Rosamond, “she is clever enough to be a governess in a high family, papa.”",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
    "chapter": 33,
    "label": "Chapter XXXIII",
    "people": [
+    {
+     "name": "John Rivers",
+     "also": [],
+     "line": "What did St. John Rivers think of this earthly angel?",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
     {
      "name": "John Eyre",
      "also": [],
@@ -852,9 +970,15 @@
     {
      "name": "Sir Frederic Granby",
      "also": [
-      "Sir Frederic",
-      "Mr. Granby"
+      "Sir Frederic"
      ],
+     "line": "“Rosamond Oliver,” said he, “is about to be married to Mr. Granby, one of the best connected and most estimable residents in S——, grandson and heir to Sir Frederic Granby: I had the intelligence from her father yesterday.”",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Mr. Granby",
+     "also": [],
      "line": "“Rosamond Oliver,” said he, “is about to be married to Mr. Granby, one of the best connected and most estimable residents in S——, grandson and heir to Sir Frederic Granby: I had the intelligence from her father yesterday.”",
      "from": 34,
      "from_label": "Chapter XXXIV"

@@ -263,6 +263,19 @@
    ]
   },
   {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Munro",
+     "also": [],
+     "line": "The news had been brought, toward the decline of a day in midsummer, by an Indian runner, who also bore an urgent request from Munro, the commander of a work on the shore of the “holy lake,” for a speedy and powerful reinforcement.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
    "chapter": 14,
    "label": "Chapter XIV",
    "people": [
@@ -308,13 +321,6 @@
    "chapter": 16,
    "label": "Chapter XVI",
    "people": [
-    {
-     "name": "Colonel Munro",
-     "also": [],
-     "line": "“You are not now to learn my opinion of your daughters, Colonel Munro.”",
-     "from": 16,
-     "from_label": "Chapter XVI"
-    },
     {
      "name": "Monsieur Vauban",
      "also": [],

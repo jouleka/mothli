@@ -55,7 +55,6 @@
     {
      "name": "Margaret Belman",
      "also": [
-      "Miss Belman",
       "Margaret"
      ],
      "line": "There were two subjects which irritated the mind of Margaret Belman as the Southern Express carried her towards Selford Junction and the branch-line train which crawled from the junction to Siltbury.",
@@ -131,11 +130,8 @@
    "label": "Chapter III",
    "people": [
     {
-     "name": "John Flack",
-     "also": [
-      "Mr. Flack",
-      "Flack"
-     ],
+     "name": "Mr. Flack",
+     "also": [],
      "line": "Mr. Flack was the kind of person one so frequently reads about in the pages of the sensational novelist—who has not too keen a regard for the probabilities and facts of life.",
      "from": 3,
      "from_label": "Chapter III"
@@ -367,6 +363,19 @@
    ]
   },
   {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Mrs. Flack",
+     "also": [],
+     "line": "“I want to speak to Mrs. Flack—you call her Mrs. Burton, but Mrs. Flack is good enough for me.”",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
    "chapter": 19,
    "label": "Chapter XIX",
    "people": [
@@ -390,6 +399,19 @@
      "line": "“Excuse me, sir,” he said, “but Captain Merriman thinks we ought to abandon this house.",
      "from": 19,
      "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "John Flack",
+     "also": [],
+     "line": "A week later, after Margaret Belman had gone, with some misgivings, to take up her new appointment, all Mr. Reeder’s doubts as to the location of John Flack were dissipated.",
+     "from": 3,
+     "from_label": "Chapter III"
     }
    ]
   }

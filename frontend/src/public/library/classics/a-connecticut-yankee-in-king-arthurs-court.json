@@ -603,10 +603,8 @@
    "label": "Chapter XXXIII",
    "people": [
     {
-     "name": "Mrs. Marco",
-     "also": [
-      "Marco"
-     ],
+     "name": "Marco",
+     "also": [],
      "line": "I dropped in there while Marco, the son of Marco, was haggling with a shopkeeper over a quarter of a pound of salt, and asked for change for a twenty-dollar gold piece.",
      "from": 31,
      "from_label": "Chapter XXXI"
@@ -617,6 +615,13 @@
      "line": "…only for a moment; then he grew thoughtful, then sad; and when he heard me tell Dowley I should have Dickon, the boss mason, and Smug, the boss wheelwright, out there, too, the coal-dust on his face turned to chalk, and he lost his grip.",
      "from": 31,
      "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Mrs. Marco",
+     "also": [],
+     "line": "Mrs. Marco cleared the table, placed the beer keg handy, and went away to eat her dinner of leavings in humble privacy, and the rest of us soon drifted into matters near and dear to the hearts of our sort—business and wages, of course.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
     },
     {
      "name": "King Bagdemagus",

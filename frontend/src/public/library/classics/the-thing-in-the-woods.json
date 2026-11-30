@@ -42,16 +42,6 @@
    "label": "Chapter V",
    "people": [
     {
-     "name": "Miss Lessing",
-     "also": [
-      "Lessing",
-      "Mr. Lessing"
-     ],
-     "line": "When I reached the bungalow I found Lessing himself on the porch.",
-     "from": 1,
-     "from_label": "Chapter V"
-    },
-    {
      "name": "Doctor Lennox",
      "also": [
       "Lennox"
@@ -75,6 +65,20 @@
      "from_label": "Chapter V"
     },
     {
+     "name": "Miss Lessing",
+     "also": [],
+     "line": "I fancied that Miss Lessing glanced hesitatingly at her brother before she seconded his invitation.",
+     "from": 1,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Lessing",
+     "also": [],
+     "line": "\"I want you to take a prescription over to Mr. Lessing,\" I said.",
+     "from": 1,
+     "from_label": "Chapter V"
+    },
+    {
      "name": "Mr. Johnson",
      "also": [],
      "line": "\"Well, give me some stamps, Mr. Johnson.",
@@ -88,6 +92,13 @@
    "label": "Chapter VI",
    "people": [
     {
+     "name": "Mrs. Lessing",
+     "also": [],
+     "line": "Mrs. Lessing was in evidence this time, in a soft black gown that accentuated the pallor of her face.",
+     "from": 2,
+     "from_label": "Chapter VI"
+    },
+    {
      "name": "Doctor Haverhill",
      "also": [],
      "line": "I don't know if my sister has explained to you, Doctor Haverhill, that we are a boycotted household?",
@@ -100,6 +111,15 @@
    "chapter": 4,
    "label": "Chapter VIII",
    "people": [
+    {
+     "name": "Mary Lessing",
+     "also": [
+      "Mary"
+     ],
+     "line": "Dinner was laid on a small round table near the window, and Mary Lessing came in from the kitchen with uprolled sleeves and a big apron tied about her.",
+     "from": 2,
+     "from_label": "Chapter VI"
+    },
     {
      "name": "Doctor Herrick",
      "also": [],
@@ -128,10 +148,12 @@
    "people": [
     {
      "name": "Mister Menning",
-     "also": [],
-     "line": "\"'S Mister Menning's.\"",
-     "from": 6,
-     "from_label": "Chapter X"
+     "also": [
+      "Menning"
+     ],
+     "line": "Whatever ill blood ran in the Menning family, it was certainly not confined to the deceased Jakey.",
+     "from": 5,
+     "from_label": "Chapter IX"
     },
     {
      "name": "Mrs. Nevill",
@@ -147,6 +169,15 @@
    "label": "Chapter XI",
    "people": [
     {
+     "name": "Mr. Sliefer",
+     "also": [
+      "Sliefer"
+     ],
+     "line": "Rebecca's sweetheart had meantime arrived, and being a strong-minded young man had at once induced Mr. Sliefer to set out with him, armed with a stout cudgel and the farmer's shotgun, to investigate.",
+     "from": 7,
+     "from_label": "Chapter XI"
+    },
+    {
      "name": "Rebecca",
      "also": [],
      "line": "Yesterday, as I have said, was rainy, and Rebecca had expected her sweetheart at the house.",
@@ -157,13 +188,6 @@
      "name": "Mrs. Sliefer",
      "also": [],
      "line": "I pulled Bess up, and by the time the woman came pantingly abreast of us I recognized her for Mrs. Sliefer, who lived in the first farm-house beyond the Bend, past the cross roads.",
-     "from": 7,
-     "from_label": "Chapter XI"
-    },
-    {
-     "name": "Mr. Sliefer",
-     "also": [],
-     "line": "Rebecca's sweetheart had meantime arrived, and being a strong-minded young man had at once induced Mr. Sliefer to set out with him, armed with a stout cudgel and the farmer's shotgun, to investigate.",
      "from": 7,
      "from_label": "Chapter XI"
     }

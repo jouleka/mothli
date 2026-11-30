@@ -147,8 +147,8 @@
     {
      "name": "Captain Juan Pardo",
      "also": [
-      "Pardo",
-      "Captain Pardo"
+      "Captain Pardo",
+      "Pardo"
      ],
      "line": "…the invitation of the chief, they built a small fort and awaited the coming of Pardo, who was expected to follow with a larger force from Santa Elena, as he did in the summer of 1567, being met on his arrival with every show of…",
      "from": 4,
@@ -315,16 +315,6 @@
      "from_label": "Chapter 2"
     },
     {
-     "name": "James Wafford",
-     "also": [
-      "Colonel Wafford",
-      "Wafford"
-     ],
-     "line": "…his uncle being a chief in Echota. 266 According to personal information of James Wafford, who knew him well, being his second cousin, Sequoya was probably born about the year 1760, and lived as a boy with his mother at Tuskegee town…",
-     "from": 6,
-     "from_label": "Chapter 5"
-    },
-    {
      "name": "Sequoya",
      "also": [],
      "line": "…from Ireland; the Rosses, Vanns, and McIntoshes, like the McGillivrays and Graysons among the Creeks, were of Scottish origin; the Waffords and others were Americans from Carolina or Georgia, and the father of Sequoya was a (Pennsylvania?",
@@ -429,6 +419,15 @@
      "line": "…a party sent out to obtain satisfaction for the murder of four Cherokee by the Tennesseeans had come back with fifteen white scalps, and sent word to Sevier that they wanted peace, but if the whites wanted war they would get it. 150 With…",
      "from": 6,
      "from_label": "Chapter 5"
+    },
+    {
+     "name": "General Jackson",
+     "also": [
+      "General Andrew Jackson"
+     ],
+     "line": "General Jackson protested strongly against this line, on the ground that all the territory south of Tennessee river and west of the Coosa belonged to the Creeks and was a part of their cession.",
+     "from": 6,
+     "from_label": "Chapter 5"
     }
    ]
   },
@@ -440,13 +439,6 @@
      "name": "Boudinot",
      "also": [],
      "line": "…and shot close to the Arkansas line, his son was taken from bed and cut to pieces with hatchets, while Boudinot was treacherously killed at his home at Park Hill, Indian territory, all three being killed upon the same day, June 22, 1839.",
-     "from": 7,
-     "from_label": "Chapter 6"
-    },
-    {
-     "name": "General Scott",
-     "also": [],
-     "line": "By command of General Scott, Charley, his brother, and the two elder sons were shot near the mouth of Tuckasegee, a detachment of Cherokee prisoners being compelled to do the shooting in order to impress upon the Indians the fact of their…",
      "from": 7,
      "from_label": "Chapter 6"
     }
@@ -813,6 +805,13 @@
       "Uncle Remus Traced"
      ],
      "line": "…argument see Harris, Nights with Uncle Remus, introduction, 1883; and Uncle Remus, His Songs and His Sayings, introduction, 1886; Gerber, Uncle Remus Traced to the Old World, in Journal of American Folklore, VI , p. 23, October, 1893.",
+     "from": 13,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr Wafford",
+     "also": [],
+     "line": "His name is appended, as witness for the state of Georgia, to the treaty of Holston, in 1794. 7 On his mother’s side Mr Wafford was of mixed Cherokee, Natchez, and white blood, she being a cousin of Sequoya.",
      "from": 13,
      "from_label": "Chapter 12"
     },
@@ -1278,6 +1277,13 @@
      "from_label": "Chapter 117"
     },
     {
+     "name": "James Wafford",
+     "also": [],
+     "line": "…his uncle being a chief in Echota. 266 According to personal information of James Wafford, who knew him well, being his second cousin, Sequoya was probably born about the year 1760, and lived as a boy with his mother at Tuskegee town…",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
      "name": "Brian Ward",
      "also": [],
      "line": "She was probably related to Brian Ward, an oldtime trader among the Cherokee, mentioned elsewhere in connection with the battle of Tali′wă.",
@@ -1665,6 +1671,13 @@
      "name": "M McCarthy",
      "also": [],
      "line": "M McCarthy, W.",
+     "from": 154,
+     "from_label": "Chapter 153"
+    },
+    {
+     "name": "Mrs. Brown",
+     "also": [],
+     "line": "…, endeavor to form Indian confederacy by 72 McGillviray , Gen. Alexander , life of 209 – 210 McGillviray , Gen. Alexander , ransom of Mrs. Brown by 65 McGillviray , Gen. Alexander , remonstrance against Creek raids to 67 MacGowan , Dr D.",
      "from": 154,
      "from_label": "Chapter 153"
     },

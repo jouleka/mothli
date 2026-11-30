@@ -53,6 +53,13 @@
    "label": "Chapter I",
    "people": [
     {
+     "name": "D’Artagnan",
+     "also": [],
+     "line": "And this feeling had been more painfully perceived by young D’Artagnan—for so was the Don Quixote of this second Rosinante named—from his not being able to conceal from himself the ridiculous appearance that such a steed gave him, good…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Milady",
      "also": [],
      "line": "“It is not necessary for Milady* to be seen by this fellow,” continued the stranger.",
@@ -354,10 +361,8 @@
    "people": [
     {
      "name": "Monsieur Bonacieux",
-     "also": [
-      "Bonacieux"
-     ],
-     "line": "“You call yourself Bonacieux?” interrupted D’Artagnan.",
+     "also": [],
+     "line": "You are rich then, my dear Monsieur Bonacieux?”",
      "from": 8,
      "from_label": "Chapter VIII"
     },
@@ -375,6 +380,20 @@
    "label": "Chapter IX",
    "people": [
     {
+     "name": "Madame Bonacieux",
+     "also": [],
+     "line": "“You grow a little too warm, in my opinion, about the fate of Madame Bonacieux.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "M. Bonacieux",
+     "also": [],
+     "line": "“May I not drink to your health, and you to mine?” said D’Artagnan, filling two glasses with the Beaugency wine which he had obtained from the liberality of M. Bonacieux.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
      "name": "Monsieur Putange",
      "also": [],
      "line": "“As well as you do, gentlemen; for I was among those who seized him in the garden at Amiens, into which Monsieur Putange, the queen’s equerry, introduced me.",
@@ -387,6 +406,19 @@
      "line": "“Monsieur Boisrenard.”",
      "from": 9,
      "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mme. Bonacieux",
+     "also": [],
+     "line": "On being left alone with Mme. Bonacieux, D’Artagnan turned toward her; the poor woman reclined where she had been left, half-fainting upon an armchair.",
+     "from": 10,
+     "from_label": "Chapter X"
     }
    ]
   },
@@ -550,6 +582,21 @@
      "line": "“Eh, eh!” said Bonacieux, slapping a plump, round bag, which returned a sound of money; “what do you think of this, Madame Preacher?”",
      "from": 17,
      "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Constance Bonacieux",
+     "also": [
+      "Constance"
+     ],
+     "line": "“By my soul, you had made me forget all that, dear Constance!",
+     "from": 18,
+     "from_label": "Chapter XVIII"
     }
    ]
   },
@@ -1077,18 +1124,16 @@
      "from_label": "Chapter XLVIII"
     },
     {
-     "name": "Mlle. Michon",
-     "also": [
-      "Michon"
-     ],
+     "name": "Michon",
+     "also": [],
      "line": "“Good God!” cried he, laughing, “I quite despair of my poor Michon; she will never write like Monsieur de Voiture.”",
      "from": 48,
      "from_label": "Chapter XLVIII"
     },
     {
-     "name": "Lord D’Artagnan",
+     "name": "Mlle. Michon",
      "also": [],
-     "line": "I request, then, that Planchet may be chosen, more particularly as he has already been to London with me, and knows how to speak correctly: London, sir, if you please, and my master, Lord D’Artagnan .",
+     "line": "“ To Mlle. Michon, seamstress, Tours .”",
      "from": 48,
      "from_label": "Chapter XLVIII"
     }
@@ -1102,6 +1147,13 @@
      "name": "Mr. Felton",
      "also": [],
      "line": "“All is well, I thank you; now leave us alone, Mr. Felton.”",
+     "from": 49,
+     "from_label": "Chapter XLIX"
+    },
+    {
+     "name": "Lady Clarik",
+     "also": [],
+     "line": "“But I am not a foreigner, sir,” said she, with an accent as pure as ever was heard between Portsmouth and Manchester; “my name is Lady Clarik, and this measure—”",
      "from": 49,
      "from_label": "Chapter XLIX"
     }

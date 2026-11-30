@@ -44,8 +44,8 @@
     {
      "name": "Sherlock Holmes",
      "also": [
-      "Holmes",
-      "Mr. Sherlock Holmes"
+      "Mr. Sherlock Holmes",
+      "Holmes"
      ],
      "line": "“Holmes is a little too scientific for my tastes—it approaches to cold-bloodedness.",
      "from": 1,
@@ -135,24 +135,21 @@
    "label": "Part I, Chapter VI",
    "people": [
     {
-     "name": "Mr. Drebber",
-     "also": [
-      "Drebber"
-     ],
-     "line": "Drebber, Cleveland, Ohio, U.S.A.",
-     "from": 3,
-     "from_label": "Part I, Chapter III"
-    },
-    {
      "name": "Joseph Stangerson",
      "also": [
       "Mr. Joseph Stangerson",
-      "Mr. Stangerson",
-      "Stangerson"
+      "Mr. Stangerson"
      ],
      "line": "Pocket edition of Boccaccio’s Decameron , with name of Joseph Stangerson upon the fly-leaf.",
      "from": 3,
      "from_label": "Part I, Chapter III"
+    },
+    {
+     "name": "Mr. Drebber",
+     "also": [],
+     "line": "Nothing more is known of them until Mr. Drebber’s body was, as recorded, discovered in an empty house in the Brixton Road, many miles from Euston.",
+     "from": 6,
+     "from_label": "Part I, Chapter VI"
     },
     {
      "name": "Alice",
@@ -216,6 +213,13 @@
    "label": "Part II, Chapter I",
    "people": [
     {
+     "name": "Brother Stangerson",
+     "also": [],
+     "line": "“Take him, Brother Stangerson,” he said, “give him food and drink, and the child likewise.",
+     "from": 8,
+     "from_label": "Part II, Chapter I"
+    },
+    {
      "name": "Mr. Bender",
      "also": [],
      "line": "And Mr. Bender, he was the fust to go, and then Indian Pete, and then Mrs. McGregor, and then Johnny Hones, and then, dearie, your mother.”",
@@ -270,6 +274,19 @@
      "line": "“Brother Ferrier,” he said, taking a seat, and eyeing the farmer keenly from under his light-coloured eyelashes, “the true believers have been good friends to you.",
      "from": 10,
      "from_label": "Part II, Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Part II, Chapter IV",
+   "people": [
+    {
+     "name": "Brother Drebber",
+     "also": [],
+     "line": "As I have but four wives and Brother Drebber here has seven, it appears to me that my claim is the stronger one.”",
+     "from": 11,
+     "from_label": "Part II, Chapter IV"
     }
    ]
   },

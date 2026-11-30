@@ -85,16 +85,6 @@
    "label": "Chapter III",
    "people": [
     {
-     "name": "Dan Steele",
-     "also": [
-      "Steele",
-      "Dan"
-     ],
-     "line": "\"You don't mean to tell me Steele has been killed?",
-     "from": 2,
-     "from_label": "Chapter II"
-    },
-    {
      "name": "Baldy Stoler",
      "also": [
       "Baldy"
@@ -102,6 +92,15 @@
      "line": "\"But I never,\" declared Nat, telling of the matter later to his two assistants, Berry Todd and Baldy Stoler, \"saw a man in such a state of fear as Lemberg was.\"",
      "from": 3,
      "from_label": "Chapter III"
+    },
+    {
+     "name": "Dan Steele",
+     "also": [
+      "Dan"
+     ],
+     "line": "\"Dan Steele was murdered in Paloma in the same way my brother and uncle had been killed—with a dagger thrust in his heart, and this card pinned on his breast.",
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "Professor Watson",
@@ -123,6 +122,13 @@
    "chapter": 4,
    "label": "Chapter IV",
    "people": [
+    {
+     "name": "Mr. Ridley",
+     "also": [],
+     "line": "\"No, Mr. Ridley, I haven't,\" was the answer.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
     {
      "name": "Lieutenant Kelly",
      "also": [
@@ -152,6 +158,20 @@
    "chapter": 5,
    "label": "Chapter V",
    "people": [
+    {
+     "name": "Mrs. Lemberg",
+     "also": [],
+     "line": "Mrs. Lemberg lived in the Bronx, and Nat found with her Anna Lemberg, the sister of the dead detective.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Steele",
+     "also": [],
+     "line": "And then Mr. Steele went, and they killed him.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
     {
      "name": "Miss Anna",
      "also": [],
@@ -237,7 +257,6 @@
     {
      "name": "Cora Ardell",
      "also": [
-      "Miss Ardell",
       "Cora"
      ],
      "line": "He also saw the name Cora Ardell.",

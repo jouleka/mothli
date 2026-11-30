@@ -10,7 +10,7 @@ import { SECTION_PATHS } from "../guides/model";
 import { PAGE_PATHS } from "../pages";
 import { BookPage, LibraryPage, nextBooks } from "./BookPage";
 import { CollectionPage } from "./ShelfPages";
-import { BOOKS, LIBRARY_PATH, bookDescription, bookPath, bookSearchTitle, checkBooks, readHref, type Book } from "./model";
+import { BOOKS, LIBRARY_PATH, bookDescription, bookPath, bookSearchTitle, checkBooks, conflictingNames, readHref, type Book } from "./model";
 import { AUTHORS_PATH, COLLECTIONS, COLLECTIONS_PATH, authorPath, authorsWithPages, collectionPath } from "./shelves";
 
 const SHELL = `<!doctype html>
@@ -296,5 +296,20 @@ describe("plays on the collection pages", () => {
     expect(hamlet.textContent).toContain("Who’s who by act and scene");
     expect(hamlet.textContent).not.toContain("chapters");
     unmount();
+  });
+});
+
+describe("one person's names", () => {
+  // Catches: Bob Cratchit "also called Mrs. Cratchit", Madame Defarge "also called Monsieur Defarge".
+  test("names that belong to two people fail the build", () => {
+    expect(conflictingNames(["Bob Cratchit", "Mrs. Cratchit", "Bob"])).not.toBe("");
+    expect(conflictingNames(["Madame Defarge", "Monsieur Defarge"])).not.toBe("");
+    expect(conflictingNames(["Mr. Micawber", "Mrs. Micawber", "Miss Micawber"])).not.toBe("");
+    expect(conflictingNames(["Esther Summerson", "Miss Summerson", "Miss Esther Summerson"])).toBe("");
+    expect(conflictingNames(["Rachel Lynde", "Mrs. Rachel Lynde"])).toBe("");
+    expect(conflictingNames(["Miss Josephine Barry", "Aunt Josephine"])).toBe("");
+    const merged = structuredClone(BOOK);
+    merged.cast[0].people[0].also = ["Hale", "Mrs. Hale"];
+    expect(() => checkBooks([merged])).toThrow(/another person's name/);
   });
 });

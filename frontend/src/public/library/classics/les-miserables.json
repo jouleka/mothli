@@ -569,6 +569,13 @@
      "line": "O Fantine, maid worthy of being called Marguerite or Pearl, you are a woman from the beauteous Orient.",
      "from": 36,
      "from_label": "Chapter 34"
+    },
+    {
+     "name": "Miss Dahlia",
+     "also": [],
+     "line": "Miss Dahlia, were I in your place, I would call myself Rosa.",
+     "from": 36,
+     "from_label": "Chapter 34"
     }
    ]
   },
@@ -596,6 +603,13 @@
    "chapter": 39,
    "label": "Chapter 37",
    "people": [
+    {
+     "name": "Thénardier",
+     "also": [],
+     "line": "This cook-shop was kept by some people named Thénardier, husband and wife.",
+     "from": 39,
+     "from_label": "Chapter 37"
+    },
     {
      "name": "Madame Thénardier",
      "also": [],
@@ -714,13 +728,6 @@
    "chapter": 49,
    "label": "Chapter 47",
    "people": [
-    {
-     "name": "Monsieur Thénardier",
-     "also": [],
-     "line": "They managed to obtain the address: Monsieur, Monsieur Thénardier, inn-keeper at Montfermeil .",
-     "from": 49,
-     "from_label": "Chapter 47"
-    },
     {
      "name": "Madame Victurnien",
      "also": [],
@@ -1934,19 +1941,6 @@
    ]
   },
   {
-   "chapter": 171,
-   "label": "Chapter 169",
-   "people": [
-    {
-     "name": "M. Luc-Esprit Gillenormand",
-     "also": [],
-     "line": "Such was M. Luc-Esprit Gillenormand, who had not lost his hair,—which was gray rather than white,—and which was always dressed in “dog’s ears.",
-     "from": 171,
-     "from_label": "Chapter 169"
-    }
-   ]
-  },
-  {
    "chapter": 172,
    "label": "Chapter 170",
    "people": [
@@ -1991,18 +1985,18 @@
      "from_label": "Chapter 172"
     },
     {
+     "name": "Aunt Gillenormand",
+     "also": [],
+     "line": "…up in this fashion, the colonel slipped away every two or three months, came to Paris on the sly, like a criminal breaking his ban, and went and posted himself at Saint-Sulpice, at the hour when Aunt Gillenormand led Marius to the mass.",
+     "from": 174,
+     "from_label": "Chapter 172"
+    },
+    {
      "name": "Saint-Sulpice",
      "also": [],
      "line": "She lived in a poor street near Saint-Sulpice, in the Rue du Gindre.",
      "from": 22,
      "from_label": "Chapter 20"
-    },
-    {
-     "name": "Colonel Pontmercy",
-     "also": [],
-     "line": "One day, having gone to Vernon to see his brother, he had encountered Colonel Pontmercy on the bridge, and had recognized the man of Saint-Sulpice.",
-     "from": 174,
-     "from_label": "Chapter 172"
     },
     {
      "name": "Madame Pontmercy",
@@ -2113,13 +2107,6 @@
      "line": "There he had for servants, in addition to the porter, that chambermaid, Nicolette, who had succeeded to Magnon, and that short-breathed and pursy Basque, who have been mentioned above.",
      "from": 176,
      "from_label": "Chapter 174"
-    },
-    {
-     "name": "M. Pontmercy",
-     "also": [],
-     "line": "He asked the first person whom he met for “M. Pontmercy’s house.",
-     "from": 176,
-     "from_label": "Chapter 174"
     }
    ]
   },
@@ -2146,19 +2133,15 @@
      "line": "We think we have said that Théodule was the favorite of Aunt Gillenormand, who preferred him because she did not see him.",
      "from": 179,
      "from_label": "Chapter 177"
-    }
-   ]
-  },
-  {
-   "chapter": 180,
-   "label": "Chapter 178",
-   "people": [
+    },
     {
-     "name": "Monsieur Gillenormand",
-     "also": [],
-     "line": "Marius was convinced that “Monsieur Gillenormand”—from that day forth he never alluded to him otherwise—had flung “his father’s testament” in the fire.",
-     "from": 180,
-     "from_label": "Chapter 178"
+     "name": "Lieutenant Théodule",
+     "also": [
+      "Lieutenant Théodule Gillenormand"
+     ],
+     "line": "Lieutenant Théodule Gillenormand fulfilled all the conditions required to make what is called a fine officer.",
+     "from": 179,
+     "from_label": "Chapter 177"
     }
    ]
   },
@@ -2236,13 +2219,6 @@
      "line": "They belong, in a certain measure, to history: Enjolras, Combeferre, Jean Prouvaire, Feuilly, Courfeyrac, Bahorel, Lesgle or Laigle, Joly, Grantaire.",
      "from": 181,
      "from_label": "Chapter 179"
-    },
-    {
-     "name": "Monsieur Pontmercy",
-     "also": [],
-     "line": "It is to you that I am indebted for it, Monsieur Pontmercy.",
-     "from": 182,
-     "from_label": "Chapter 180"
     }
    ]
   },
@@ -2690,6 +2666,19 @@
    ]
   },
   {
+   "chapter": 233,
+   "label": "Chapter 231",
+   "people": [
+    {
+     "name": "M. Philippe",
+     "also": [],
+     "line": "“M. Philippe.”",
+     "from": 233,
+     "from_label": "Chapter 231"
+    }
+   ]
+  },
+  {
    "chapter": 234,
    "label": "Chapter 232",
    "people": [
@@ -2960,13 +2949,6 @@
      "from_label": "Chapter 267"
     },
     {
-     "name": "Lieutenant Gillenormand",
-     "also": [],
-     "line": "And then, Lieutenant Gillenormand sometimes came in his uniform, with the tricolored cockade.",
-     "from": 269,
-     "from_label": "Chapter 267"
-    },
-    {
      "name": "Mademoiselle Fauchelevent",
      "also": [],
      "line": "“Mademoiselle Fauchelevent.”",
@@ -3127,10 +3109,8 @@
    "label": "Chapter 282",
    "people": [
     {
-     "name": "Mame Hucheloup",
-     "also": [
-      "Father Hucheloup"
-     ],
+     "name": "Father Hucheloup",
+     "also": [],
      "line": "The last proprietor of the dynasty, Father Hucheloup, no longer acquainted even with the tradition, had the post painted blue.",
      "from": 284,
      "from_label": "Chapter 282"
@@ -3156,6 +3136,13 @@
      "from_label": "Chapter 15"
     },
     {
+     "name": "Madame Hucheloup",
+     "also": [],
+     "line": "Let every one be a member of the French Academy and have the right to embrace Madame Hucheloup.",
+     "from": 285,
+     "from_label": "Chapter 283"
+    },
+    {
      "name": "Monsieur Bossuet",
      "also": [],
      "line": "“Are you Monsieur Bossuet?”",
@@ -3168,6 +3155,19 @@
      "line": "There you will find M. Bossuet.",
      "from": 285,
      "from_label": "Chapter 283"
+    }
+   ]
+  },
+  {
+   "chapter": 286,
+   "label": "Chapter 284",
+   "people": [
+    {
+     "name": "Mame Hucheloup",
+     "also": [],
+     "line": "Mame Hucheloup, a good likeness, went and came from morning till night before this quatrain with the most perfect tranquillity.",
+     "from": 284,
+     "from_label": "Chapter 282"
     }
    ]
   },
@@ -3588,13 +3588,6 @@
    "chapter": 364,
    "label": "Chapter 362",
    "people": [
-    {
-     "name": "Baron Pontmercy",
-     "also": [],
-     "line": "Monsieur le Baron Pontmercy, I am a peasant of Faverolles.",
-     "from": 364,
-     "from_label": "Chapter 362"
-    },
     {
      "name": "Captain Cook",
      "also": [],

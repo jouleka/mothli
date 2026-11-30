@@ -394,6 +394,15 @@
    "label": "First Part, Chapter XX",
    "people": [
     {
+     "name": "Captain Blomsberry",
+     "also": [
+      "Captain Jonathan Blomsberry"
+     ],
+     "line": "Captain Jonathan Blomsberry (cousin-german of Colonel Blomsberry, one of the most ardent supporters of the Gun Club, who had married an aunt of the captain and daughter of an honorable Kentucky merchant)—Captain Blomsberry could not have…",
+     "from": 48,
+     "from_label": "First Part, Chapter XX"
+    },
+    {
      "name": "Lieutenant Bronsfield",
      "also": [],
      "line": "I am sure of that, if you tell me so, my young friend,” said Lieutenant Bronsfield, smiling.",

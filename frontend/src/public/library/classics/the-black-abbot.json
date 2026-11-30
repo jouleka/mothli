@@ -181,13 +181,6 @@
      "line": "Gilder nodded and Arthur Gwyn turned over the papers idly.",
      "from": 6,
      "from_label": "Chapter VI"
-    },
-    {
-     "name": "Mr. Gwyn",
-     "also": [],
-     "line": "His head clerk, a gray-haired man of fifty, who was generally supposed by Mr. Gwyn’s brother solicitors to be the brains of the business, prepared most of the briefs, interviewed the majority of clients, leaving to his employer the most…",
-     "from": 6,
-     "from_label": "Chapter VI"
     }
    ]
   },
@@ -196,16 +189,24 @@
    "label": "Chapter VII",
    "people": [
     {
-     "name": "Miss Gwyn",
-     "also": [],
-     "line": "Miss Gwyn came to tea yesterday with his lordship and Mr. Alford, and afterward Miss Gwyn and his lordship went for a walk in the home park.",
-     "from": 7,
-     "from_label": "Chapter VII"
-    },
-    {
      "name": "Mr. Leonard",
      "also": [],
      "line": "His lordship’s brother, Mr. Alford, has sold Red Farm to Mr. Leonard for £3,500 [here Mr. Gilder smiled].",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mary Wenner",
+     "also": [
+      "Mary"
+     ],
+     "line": "A few minutes later Mary Wenner came into the room and greeted him with a familiar nod.",
      "from": 7,
      "from_label": "Chapter VII"
     }

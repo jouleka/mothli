@@ -58,3 +58,57 @@ def test_a_name_ends_at_a_possessive():
                 {"ordinal": 2, "title": "2", "part_label": "", "text": "Nothing happened."}]
     names = [person["name"] for section in cast_by_chapter(chapters) for person in section["people"]]
     assert "Dr. Seward" in names and not any("Diary" in name for name in names)
+
+
+def _names(chapters):
+    return {person["name"]: (section["label"], person["also"]) for section in cast_by_chapter(chapters)
+            for person in section["people"]}
+
+
+def test_people_who_share_a_surname_stay_apart():
+    """The break it catches: A Christmas Carol's Bob Cratchit "also called Mrs. Cratchit, Bob",
+    David Copperfield's Mr. Micawber "also called Mrs. Micawber, Miss Micawber"."""
+    chapters = [
+        {"ordinal": 1, "title": "I", "part_label": "", "text": (
+            "It was late when Bob Cratchit came in from the cold. “Merry Christmas,” said Bob Cratchit. The clerk, "
+            "Bob Cratchit, who was poor, smiled at his master. “Bob,” said Scrooge, “you’ll want all day tomorrow.” "
+            "Then poor Bob went home to his wife and children.")},
+        {"ordinal": 2, "title": "II", "part_label": "", "text": (
+            "Then up rose Mrs. Cratchit, dressed out but poorly. “What has ever got your precious father?” "
+            "said Mrs. Cratchit. Mrs. Cratchit, who was brave, laughed. Mr. Micawber bowed. “My dear,” said "
+            "Mrs. Micawber, who sat by Mr. Micawber. Mr. Micawber, who was hopeful, smiled at Mrs. Micawber.")},
+    ]
+    names = _names(chapters)
+    assert names["Bob Cratchit"][0] == "Chapter I" and "Mrs. Cratchit" not in names["Bob Cratchit"][1]
+    assert names["Mrs. Cratchit"] == ("Chapter II", [])  # her own entry, where she is first named
+    assert names["Mr. Micawber"][1] == [] and names["Mrs. Micawber"][1] == []
+
+
+def test_one_person_s_names_still_join_when_title_and_given_name_agree():
+    """Esther Summerson is Miss Summerson and Miss Esther Summerson; Aunt Josephine is Miss Josephine Barry."""
+    chapters = [
+        {"ordinal": 1, "title": "I", "part_label": "", "text": (
+            "Miss Esther Summerson came in. “Good morning,” said Esther Summerson. Esther Summerson, who was "
+            "kind, smiled. “Miss Summerson,” said the lawyer. Miss Summerson laughed. Then poor Esther Summerson sat. "
+            "Miss Josephine Barry arrived. “Child,” said Miss Josephine Barry. “Aunt Josephine!” cried Diana. "
+            "Aunt Josephine, who was rich, sat down. Miss Josephine Barry smiled.")},
+        {"ordinal": 2, "title": "II", "part_label": "", "text": "Nothing more."},
+    ]
+    names = _names(chapters)
+    esther = next(value for name, value in names.items() if "Summerson" in name)
+    assert set(esther[1]) | {next(name for name in names if "Summerson" in name)} >= {"Miss Summerson", "Esther Summerson"}
+    barry = next(name for name in names if "Josephine" in name)
+    assert {barry, *names[barry][1]} >= {"Aunt Josephine", "Miss Josephine Barry"}
+
+
+def test_names_of_two_people_are_caught():
+    from app.book_cast import conflicting
+
+    assert conflicting(["Bob Cratchit", "Mrs. Cratchit", "Bob"])
+    assert conflicting(["Madame Defarge", "Monsieur Defarge"])
+    assert conflicting(["Mr. Micawber", "Miss Micawber"])
+    assert conflicting(["Sherlock Holmes", "Mycroft Holmes"])
+    assert not conflicting(["Esther Summerson", "Miss Summerson", "Miss Esther Summerson"])
+    assert not conflicting(["Rachel Lynde", "Mrs. Rachel Lynde", "Mrs. Lynde"])
+    assert not conflicting(["Miss Josephine Barry", "Aunt Josephine"])
+    assert not conflicting(["Sherlock Holmes", "Mr. Sherlock Holmes", "Mr. Holmes", "Holmes"])

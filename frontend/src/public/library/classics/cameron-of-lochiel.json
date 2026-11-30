@@ -171,9 +171,18 @@
    "label": "Chapter IV",
    "people": [
     {
-     "name": "Captain Marcheterre",
+     "name": "Dumais",
      "also": [],
-     "line": "Captain Marcheterre, an old sailor of powerful frame, was returning to the village toward dusk at a brisk pace, when he heard out on the river a noise like some heavy body falling into the water, and immediately afterward the groans and…",
+     "line": "It was a rash habitant named Dumais, who, thinking the ice yet sufficiently firm, had ventured upon it with his team, about a dozen rods southwest of the town.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Captain Marcheterre",
+     "also": [
+      "Marcheterre"
+     ],
+     "line": "Marcheterre, who knew the dangerous condition of the ice, which was split in many places, shouted to him not to stir, and that he was going to bring him help.",
      "from": 4,
      "from_label": "Chapter IV"
     },
@@ -181,6 +190,13 @@
      "name": "Father Almighty",
      "also": [],
      "line": "…he cried: \"Blessed soul, we dismiss you from the body in the name of God the Father Almighty who created you, in the name of Jesus Christ who suffered for you, in the name of the Holy Ghost in whom you were regenerate and born again, in…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Master Archie",
+     "also": [],
+     "line": "But, hold on, there's the captain hauling in on the rope with all his might, and you may be sure Master Archie is on the other end of it and lively as ever.\"",
      "from": 4,
      "from_label": "Chapter IV"
     }
@@ -276,7 +292,8 @@
     {
      "name": "Uncle Raoul",
      "also": [
-      "Lieutenant Raoul D'Haberville"
+      "Lieutenant Raoul D'Haberville",
+      "Lieutenant D'Haberville"
      ],
      "line": "Lieutenant Raoul D'Haberville, or rather the Chevalier D'Haberville, whom everybody called Uncle Raoul, was a younger brother of the captain by two years.",
      "from": 6,
@@ -332,13 +349,6 @@
      "from_label": "Chapter VI"
     },
     {
-     "name": "Lieutenant D'Haberville",
-     "also": [],
-     "line": "For all that, Lieutenant D'Haberville was everybody's uncle.",
-     "from": 6,
-     "from_label": "Chapter VI"
-    },
-    {
      "name": "Captain Besse",
      "also": [],
      "line": "Anne were going to present to Captain Besse.",
@@ -357,13 +367,6 @@
      "line": "When points were attacked which he durst not yield he was wont to call in the aid of Blanche, whom her uncle idolized.",
      "from": 6,
      "from_label": "Chapter VI"
-    },
-    {
-     "name": "M. D'Haberville",
-     "also": [],
-     "line": "As every pleasure comes to an end, M. D'Haberville seized a moment when the firing appeared to slacken a little to invite the crowd in to breakfast.",
-     "from": 7,
-     "from_label": "Chapter VII"
     },
     {
      "name": "De Beaumont",
@@ -389,13 +392,6 @@
      "name": "Marie",
      "also": [],
      "line": "The dwelling of old Marie by no means resembled that of the Cumæan sybil, or of any other sorceress, ancient or modern.",
-     "from": 8,
-     "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Mademoiselle D'Haberville",
-     "also": [],
-     "line": "They surrounded the chevalier's carriage, the chain reunited, and they began dancing round and round, crying to Mademoiselle D'Haberville, \"Descend, fair shepherdess.",
      "from": 8,
      "from_label": "Chapter VIII"
     }
@@ -725,13 +721,6 @@
      "from_label": "Chapter XVII"
     },
     {
-     "name": "Sergeant Dumais",
-     "also": [],
-     "line": "\"This is the house of Sergeant Dumais, I believe,\" said Archie.",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
-    {
      "name": "Madame Dumais",
      "also": [],
      "line": "Lochiel continued to chat with Madame Dumais till the latter heard her husband's voice at the barn.",
@@ -784,6 +773,13 @@
      "name": "Mr. Bull",
      "also": [],
      "line": "Mr. Bull, as usual, fits his pictures to the text as hand to glove, and the ensemble becomes a book as near perfection as it is possible to attain.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Miss MacGowan",
+     "also": [],
+     "line": "A new romance, undoubtedly the best work yet done by Miss MacGowan and Mrs. Cooke.",
      "from": 17,
      "from_label": "Chapter XVII"
     }

@@ -129,13 +129,6 @@
      "from_label": "Chapter II"
     },
     {
-     "name": "Poyser",
-     "also": [],
-     "line": "She’s own niece to Poyser’s wife, an’ they’ll be fine an’ vexed at her for making a fool of herself i’ that way.",
-     "from": 2,
-     "from_label": "Chapter II"
-    },
-    {
      "name": "Mr. Casson",
      "also": [],
      "line": "Mr. Casson, the landlord, had been for some time standing at the door with his hands in his pockets, balancing himself on his heels and toes and looking towards a piece of unenclosed ground, with a maple in the middle of it, which he knew…",
@@ -250,11 +243,25 @@
    "label": "Chapter V",
    "people": [
     {
+     "name": "Mr. Poyser",
+     "also": [],
+     "line": "She’s Mr. Poyser’s own niece, an’ I donna wish to say what’s anyways disrespectful o’ th’ family at th’ Hall Farm, as I’ve measured for shoes, little an’ big, welly iver sin’ I’ve been a shoemaker.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
      "name": "Methodist",
      "also": [],
      "line": "I’m not a-going to turn Methodist any more nor you are—though it’s like enough you’ll turn to something worse.",
      "from": 1,
      "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Irwine",
+     "also": [],
+     "line": "…when he comes to church, he sits an’ shakes his head, an’ looks as sour an’ as coxy when we’re a-singin’ as I should like to fetch him a rap across the jowl—God forgi’e me—an’ Mrs. Irwine, an’ Your Reverence too, for speakin’ so afore you.",
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Maskery",
@@ -278,6 +285,13 @@
      "from_label": "Chapter V"
     },
     {
+     "name": "Miss Irwine",
+     "also": [],
+     "line": "I hope I see you an’ Mrs. Irwine well, an’ Miss Irwine—an’ Miss Anne, I hope’s as well as usual.”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
      "name": "Miss Kate",
      "also": [],
      "line": "…a woman’s voice, and he entered a room so darkened by blinds and curtains that Miss Kate, the thin middle-aged lady standing by the bedside, would not have had light enough for any other sort of work than the knitting which lay on the…",
@@ -295,6 +309,13 @@
      "name": "Lady Dacey",
      "also": [],
      "line": "…her old-fashioned dignity made her a graceful subject for conversation in turn with the King’s health, the sweet new patterns in cotton dresses, the news from Egypt, and Lord Dacey’s lawsuit, which was fretting poor Lady Dacey to death.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Rev. Adolphus Irwine",
+     "also": [],
+     "line": "Let me take you into that dining-room and show you the Rev. Adolphus Irwine, Rector of Broxton, Vicar of Hayslope, and Vicar of Blythe, a pluralist at whom the severest Church reformer would have found it difficult to look sour.",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -325,6 +346,13 @@
    "chapter": 6,
    "label": "Chapter VI",
    "people": [
+    {
+     "name": "Mrs. Poyser",
+     "also": [],
+     "line": "…of life there, though this is the drowsiest time of the year, just before hay-harvest; and it is the drowsiest time of the day too, for it is close upon three by the sun, and it is half-past three by Mrs. Poyser’s handsome eight-day clock.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
     {
      "name": "Totty",
      "also": [],
@@ -376,8 +404,7 @@
     {
      "name": "Hetty Sorrel",
      "also": [
-      "Miss Hetty",
-      "Hetty"
+      "Miss Hetty"
      ],
      "line": "If it wasn’t for that clear showing of the Lord’s will, I should be loath to go, for my heart yearns over my aunt and her little ones, and that poor wandering lamb Hetty Sorrel.",
      "from": 3,
@@ -403,6 +430,13 @@
    "chapter": 8,
    "label": "Chapter VIII",
    "people": [
+    {
+     "name": "Aunt Poyser",
+     "also": [],
+     "line": "…away seven years ago, and I have no other kindred that I know of, besides my Aunt Poyser, who is very good to me, and would have me come and live in this country, which to be sure is a good land, wherein they eat bread without…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
     {
      "name": "Mrs. Fletcher",
      "also": [],
@@ -430,6 +464,16 @@
    "chapter": 9,
    "label": "Chapter IX",
    "people": [
+    {
+     "name": "Arthur Donnithorne",
+     "also": [
+      "Mr. Arthur Donnithorne",
+      "Arthur"
+     ],
+     "line": "You should have come in a little sooner, Arthur, to hear Joshua’s denunciation of his neighbour Will Maskery.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
     {
      "name": "Mr. Craig",
      "also": [],
@@ -463,13 +507,6 @@
      "line": "But leave me alone, Mother, and let me get on with the work.”",
      "from": 4,
      "from_label": "Chapter IV"
-    },
-    {
-     "name": "Mr. Burge",
-     "also": [],
-     "line": "…not being fond of female neighbours generally; and her favourite Dolly, the old housekeeper at Mr. Burge’s, who had come to condole with her in the morning as soon as she heard of Thias’s death, was too dim-sighted to be of much use.",
-     "from": 10,
-     "from_label": "Chapter X"
     }
    ]
   },
@@ -492,13 +529,6 @@
      "from_label": "Chapter XII"
     },
     {
-     "name": "Miss Donnithorne",
-     "also": [],
-     "line": "I’m rather late to-day, because my aunt couldn’t spare me; but the regular time is four, because that gives us time before Miss Donnithorne’s bell rings.”",
-     "from": 12,
-     "from_label": "Chapter XII"
-    },
-    {
      "name": "Dr. Moore",
      "also": [],
      "line": "However, it was just the sort of day for lolling in the Hermitage, and he would go and finish Dr. Moore’s Zeluco there before dinner.",
@@ -511,6 +541,15 @@
    "chapter": 14,
    "label": "Chapter XIV",
    "people": [
+    {
+     "name": "Martin Poyser",
+     "also": [
+      "Martin"
+     ],
+     "line": "Martin Poyser was not a frequenter of public houses, but he liked a friendly chat over his own home-brewed; and though it was pleasant to lay down the law to a stupid neighbour who had no notion how to make the best of his farm, it was…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
     {
      "name": "Mrs. Bede",
      "also": [],
@@ -676,6 +715,13 @@
    "label": "Chapter XXI",
    "people": [
     {
+     "name": "Mr. Massey",
+     "also": [],
+     "line": "At last the pupils had all taken their hats and said their “Good-nights,” and Adam, knowing his old master’s habits, rose and said, “Shall I put the candles out, Mr. Massey?”",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
      "name": "Vixen",
      "also": [],
      "line": "Vixen could not even see her master look at them without painful excitement: she got into the hamper and got out again the next moment, and behaved with true feminine folly, though looking all the while as wise as a dwarf with a large…",
@@ -717,18 +763,20 @@
      "from_label": "Chapter IV"
     },
     {
+     "name": "Queen Anne",
+     "also": [
+      "Anne"
+     ],
+     "line": "…or habit, you will not wonder when I tell you that this identical objection had been made, and had received the same kind of answer, many hundred times in the course of the fifteen years that Mr. Irwine’s sister Anne had been an invalid.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
      "name": "Feyther Taft",
      "also": [],
      "line": "Yet no one had retired, except the children and “old Feyther Taft,” who being too deaf to catch many words, had some time ago gone back to his inglenook.",
      "from": 2,
      "from_label": "Chapter II"
-    },
-    {
-     "name": "Queen Anne",
-     "also": [],
-     "line": "The house would have been nothing but a plain square mansion of Queen Anne’s time, but for the remnant of an old abbey to which it was united at one end, in much the same way as one may sometimes see a new farmhouse rising high and prim at…",
-     "from": 22,
-     "from_label": "Chapter XXII"
     },
     {
      "name": "Queen Elizabeth",
@@ -803,6 +851,26 @@
      "line": "Mrs. Poyser had taken the two boys away into the dining-room to give them some cake before they went home in the cart with Grandfather and Molly was to follow as fast as possible.",
      "from": 26,
      "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Mrs. Britton",
+     "also": [],
+     "line": "In order to balance the honours given to the two parishes, Miss Irwine danced with Luke Britton, the largest Broxton farmer, and Mr. Gawaine led out Mrs. Britton.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Mr. Britton",
+     "also": [],
+     "line": "…sweetness of her life—the new frock ready for Treddleston Fair, the party at Mr. Britton’s at Broxton wake, the beaux that she would say “No” to for a long while, and the prospect of the wedding that was to come at last when she would…",
+     "from": 31,
+     "from_label": "Chapter XXXI"
     }
    ]
   },
@@ -816,6 +884,13 @@
       "Thurle"
      ],
      "line": "“You’re likely to find Mr. Thurle an excellent neighbour, I assure you—such a one as you will feel glad to have accommodated by the little plan I’m going to mention, especially as I hope you will find it as much to your own advantage as…",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Mrs. Satchell",
+     "also": [],
+     "line": "I don’t expect that Mrs. Satchell’s cream and butter will bear comparison with yours.”",
      "from": 32,
      "from_label": "Chapter XXXII"
     },

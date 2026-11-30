@@ -94,30 +94,11 @@
    "label": "Chapter III",
    "people": [
     {
-     "name": "Andrew Stuart",
-     "also": [
-      "Mr. Stuart",
-      "Stuart"
-     ],
-     "line": "They were Mr. Fogg’s usual partners at whist: Andrew Stuart, an engineer; John Sullivan and Samuel Fallentin, bankers; Thomas Flanagan, a brewer; and Gauthier Ralph, one of the Directors of the Bank of England—all rich and highly…",
-     "from": 3,
-     "from_label": "Chapter III"
-    },
-    {
      "name": "Gauthier Ralph",
      "also": [
       "Ralph"
      ],
      "line": "…John Sullivan and Samuel Fallentin, bankers; Thomas Flanagan, a brewer; and Gauthier Ralph, one of the Directors of the Bank of England—all rich and highly respectable personages, even in a club which comprises the princes of English…",
-     "from": 3,
-     "from_label": "Chapter III"
-    },
-    {
-     "name": "Samuel Fallentin",
-     "also": [
-      "Fallentin"
-     ],
-     "line": "Stuart and Flanagan played together, while Phileas Fogg had Fallentin for his partner.",
      "from": 3,
      "from_label": "Chapter III"
     },
@@ -141,6 +122,13 @@
      "name": "Daily Telegraph",
      "also": [],
      "line": "There were real grounds for supposing, as the Daily Telegraph said, that the thief did not belong to a professional band.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Stuart",
+     "also": [],
+     "line": "“Be so good as to play, Mr. Stuart,” said Phileas Fogg.",
      "from": 3,
      "from_label": "Chapter III"
     }
@@ -522,13 +510,31 @@
    "label": "Chapter XXXII",
    "people": [
     {
-     "name": "Andrew Speedy",
-     "also": [
-      "Captain Speedy"
-     ],
+     "name": "Captain Speedy",
+     "also": [],
      "line": "Captain Speedy began to scratch his head.",
      "from": 32,
      "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Andrew Speedy",
+     "also": [],
+     "line": "And Andrew Speedy, seizing the banknotes, counted them and consigned them to his pocket.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Captain Fogg",
+     "also": [],
+     "line": "“Captain Fogg, you’ve got something of the Yankee about you.”",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
     }
    ]
   },
@@ -542,6 +548,33 @@
      "line": "Mr. Fogg asked him if it was not too late to notify the Reverend Samuel Wilson, of Marylebone parish, that evening.",
      "from": 35,
      "from_label": "Chapter XXXV"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Andrew Stuart",
+     "also": [],
+     "line": "John Sullivan and Samuel Fallentin, the bankers, Andrew Stuart, the engineer, Gauthier Ralph, the director of the Bank of England, and Thomas Flanagan, the brewer, one and all waited anxiously.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Samuel Fallentin",
+     "also": [],
+     "line": "John Sullivan and Samuel Fallentin, the bankers, Andrew Stuart, the engineer, Gauthier Ralph, the director of the Bank of England, and Thomas Flanagan, the brewer, one and all waited anxiously.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Mr. Fallentin",
+     "also": [],
+     "line": "Their anxiety was becoming intense; but, not wishing to betray it, they readily assented to Mr. Fallentin’s proposal of a rubber.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
     }
    ]
   }

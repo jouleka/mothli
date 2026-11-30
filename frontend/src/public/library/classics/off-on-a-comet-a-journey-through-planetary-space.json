@@ -152,18 +152,16 @@
      "from_label": "Book I, Chapter XIII"
     },
     {
-     "name": "Major John Temple",
-     "also": [
-      "Sir John"
-     ],
-     "line": "“This is all very peculiar, Sir John,” observed the colonel.",
+     "name": "Pim",
+     "also": [],
+     "line": "The request having been granted, Pim, with the nine soldiers, all punctiliously wearing the regimental tunic of scarlet and trousers of invisible green, presented themselves at the door of the colonel’s room, where he and his…",
      "from": 13,
      "from_label": "Book I, Chapter XIII"
     },
     {
-     "name": "Pim",
+     "name": "Sir John",
      "also": [],
-     "line": "The request having been granted, Pim, with the nine soldiers, all punctiliously wearing the regimental tunic of scarlet and trousers of invisible green, presented themselves at the door of the colonel’s room, where he and his…",
+     "line": "“This is all very peculiar, Sir John,” observed the colonel.",
      "from": 13,
      "from_label": "Book I, Chapter XIII"
     }
@@ -258,11 +256,16 @@
     {
      "name": "Professor Rosette",
      "also": [
-      "Professor Palmyrin Rosette",
-      "Mr. Rosette",
-      "Rosette"
+      "Professor Palmyrin Rosette"
      ],
      "line": "…that time of life which, with a certain show of justice, has been termed the age of ingratitude; for, in point of fact, the astronomer was none other than Professor Palmyrin Rosette, Servadac’s old science-master at the Lycee Charlemagne.",
+     "from": 25,
+     "from_label": "Book II, Chapter I"
+    },
+    {
+     "name": "Mr. Rosette",
+     "also": [],
+     "line": "“Here is my old tutor, Mr. Rosette, in very flesh and blood.”",
      "from": 25,
      "from_label": "Book II, Chapter I"
     }

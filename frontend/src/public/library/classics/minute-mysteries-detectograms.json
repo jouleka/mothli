@@ -605,11 +605,16 @@
    "label": "Chapter 57",
    "people": [
     {
-     "name": "Mrs. Stone",
-     "also": [
-      "Stone"
-     ],
+     "name": "Stone",
+     "also": [],
      "line": "I had information that Jack Carroll was infatuated with Stone’s wife.",
+     "from": 57,
+     "from_label": "Chapter 57"
+    },
+    {
+     "name": "Mrs. Stone",
+     "also": [],
+     "line": "‘Mrs. Stone, when questioned, said she and her husband had not been on particularly friendly terms recently and that the last she saw of him was when he left for White Plains to see about the position.",
      "from": 57,
      "from_label": "Chapter 57"
     },
@@ -640,11 +645,9 @@
    "label": "Chapter 59",
    "people": [
     {
-     "name": "John Morgan",
-     "also": [
-      "Mr. Morgan"
-     ],
-     "line": "‘As the Île de France slipped from her berth, Europe-bound, John Morgan, the brother of New York’s largest theatrical producer, waved good-bye to his family on the dock,’ said Professor Fordney.",
+     "name": "Mr. Morgan",
+     "also": [],
+     "line": "He afterward remarked how worried Mr. Morgan appeared at the time.",
      "from": 59,
      "from_label": "Chapter 59"
     }
@@ -741,6 +744,19 @@
      "line": "Lord Lytton.",
      "from": 119,
      "from_label": "Chapter 119"
+    }
+   ]
+  },
+  {
+   "chapter": 130,
+   "label": "Chapter 130",
+   "people": [
+    {
+     "name": "John Morgan",
+     "also": [],
+     "line": "‘As the Île de France slipped from her berth, Europe-bound, John Morgan, the brother of New York’s largest theatrical producer, waved good-bye to his family on the dock,’ said Professor Fordney.",
+     "from": 59,
+     "from_label": "Chapter 59"
     }
    ]
   }

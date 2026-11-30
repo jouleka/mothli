@@ -47,8 +47,6 @@
     {
      "name": "Emma Woodhouse",
      "also": [
-      "Mr. Woodhouse",
-      "Miss Woodhouse",
       "Emma"
      ],
      "line": "Sixteen years had Miss Taylor been in Mr. Woodhouse’s family, less as a governess than a friend, very fond of both daughters, but particularly of Emma.",
@@ -77,9 +75,23 @@
      "from_label": "Volume I, Chapter I"
     },
     {
+     "name": "Miss Woodhouse",
+     "also": [],
+     "line": "“Poor Mr. and Miss Woodhouse, if you please; but I cannot possibly say ‘poor Miss Taylor.",
+     "from": 1,
+     "from_label": "Volume I, Chapter I"
+    },
+    {
      "name": "Mr. Weston",
      "also": [],
      "line": "Mr. Weston was a man of unexceptionable character, easy fortune, suitable age, and pleasant manners; and there was some satisfaction in considering with what self-denying, generous friendship she had always wished and promoted the match…",
+     "from": 1,
+     "from_label": "Volume I, Chapter I"
+    },
+    {
+     "name": "Mr. Woodhouse",
+     "also": [],
+     "line": "Sixteen years had Miss Taylor been in Mr. Woodhouse’s family, less as a governess than a friend, very fond of both daughters, but particularly of Emma.",
      "from": 1,
      "from_label": "Volume I, Chapter I"
     },
@@ -118,20 +130,25 @@
    "label": "Volume I, Chapter II",
    "people": [
     {
-     "name": "Mr. Frank Churchill",
-     "also": [
-      "Miss Churchill",
-      "Mrs. Churchill",
-      "Frank"
-     ],
-     "line": "Miss Churchill, however, being of age, and with the full command of her fortune—though her fortune bore no proportion to the family-estate—was not to be dissuaded from the marriage, and it took place, to the infinite mortification of Mr.…",
+     "name": "Miss Bates",
+     "also": [],
+     "line": "There was not a dissentient voice on the subject, either when Mrs. Perry drank tea with Mrs. and Miss Bates, or when Mrs. and Miss Bates returned the visit.",
      "from": 2,
      "from_label": "Volume I, Chapter II"
     },
     {
-     "name": "Miss Bates",
+     "name": "Mr. Frank Churchill",
+     "also": [
+      "Frank"
+     ],
+     "line": "He had only himself to please in his choice: his fortune was his own; for as to Frank, it was more than being tacitly brought up as his uncle’s heir, it had become so avowed an adoption as to have him assume the name of Churchill on coming…",
+     "from": 2,
+     "from_label": "Volume I, Chapter II"
+    },
+    {
+     "name": "Mrs. Churchill",
      "also": [],
-     "line": "There was not a dissentient voice on the subject, either when Mrs. Perry drank tea with Mrs. and Miss Bates, or when Mrs. and Miss Bates returned the visit.",
+     "line": "…command of her fortune—though her fortune bore no proportion to the family-estate—was not to be dissuaded from the marriage, and it took place, to the infinite mortification of Mr. and Mrs. Churchill, who threw her off with due decorum.",
      "from": 2,
      "from_label": "Volume I, Chapter II"
     },
@@ -146,6 +163,13 @@
      "name": "Mrs. Perry",
      "also": [],
      "line": "There was not a dissentient voice on the subject, either when Mrs. Perry drank tea with Mrs. and Miss Bates, or when Mrs. and Miss Bates returned the visit.",
+     "from": 2,
+     "from_label": "Volume I, Chapter II"
+    },
+    {
+     "name": "Miss Churchill",
+     "also": [],
+     "line": "They lived beyond their income, but still it was nothing in comparison of Enscombe: she did not cease to love her husband, but she wanted at once to be the wife of Captain Weston, and Miss Churchill of Enscombe.",
      "from": 2,
      "from_label": "Volume I, Chapter II"
     },
@@ -175,6 +199,13 @@
      "line": "The happiness of Miss Smith was quite equal to her intentions.",
      "from": 3,
      "from_label": "Volume I, Chapter III"
+    },
+    {
+     "name": "Mrs. Bates",
+     "also": [],
+     "line": "Mrs. Bates, the widow of a former vicar of Highbury, was a very old lady, almost past every thing but tea and quadrille.",
+     "from": 3,
+     "from_label": "Volume I, Chapter III"
     }
    ]
   },
@@ -192,10 +223,9 @@
     {
      "name": "Robert Martin",
      "also": [
-      "Martin",
       "Mr. Robert Martin",
-      "Mrs. Martin",
-      "Mr. Martin"
+      "Mr. Martin",
+      "Martin"
      ],
      "line": "They were a family of the name of Martin, whom Emma well knew by character, as renting a large farm of Mr. Knightley, and residing in the parish of Donwell—very creditably, she believed—she knew Mr. Knightley thought highly of them—but…",
      "from": 3,
@@ -237,8 +267,10 @@
    "people": [
     {
      "name": "Mr. Cole",
-     "also": [],
-     "line": "He was arm-in-arm with Mr. Cole.”",
+     "also": [
+      "Cole"
+     ],
+     "line": "If he were, every thing else must give way; but otherwise his friend Cole had been saying so much about his dining with him—had made such a point of it, that he had promised him conditionally to come.",
      "from": 9,
      "from_label": "Volume I, Chapter IX"
     },
@@ -318,7 +350,6 @@
     {
      "name": "Jane Fairfax",
      "also": [
-      "Miss Fairfax",
       "Jane"
      ],
      "line": "Heaven forbid! at least, that I should ever bore people half so much about all the Knightleys together, as she does about Jane Fairfax.",
@@ -380,6 +411,13 @@
    "label": "Volume II, Chapter IV",
    "people": [
     {
+     "name": "Mrs. Elton",
+     "also": [],
+     "line": "A Mrs. Elton would be an excuse for any change of intercourse; former intimacy might sink without remark.",
+     "from": 22,
+     "from_label": "Volume II, Chapter IV"
+    },
+    {
      "name": "Bristol",
      "also": [],
      "line": "And all the grandeur of the connexion seemed dependent on the elder sister, who was very well married , to a gentleman in a great way , near Bristol, who kept two carriages!",
@@ -399,6 +437,26 @@
      "line": "…from the accidental rencontre, to the dinner at Mr. Green’s, and the party at Mrs. Brown’s—smiles and blushes rising in importance—with consciousness and agitation richly scattered—the lady had been so easily impressed—so sweetly…",
      "from": 22,
      "from_label": "Volume II, Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Volume II, Chapter V",
+   "people": [
+    {
+     "name": "Rev. Philip Elton",
+     "also": [],
+     "line": "…had led her to the very spot where, at that moment, a trunk, directed to The Rev. Philip Elton, White-Hart, Bath , was to be seen under the operation of being lifted into the butcher’s cart, which was to convey it to where the coaches…",
+     "from": 23,
+     "from_label": "Volume II, Chapter V"
+    },
+    {
+     "name": "Miss Martin",
+     "also": [],
+     "line": "She came solitarily down the gravel walk—a Miss Martin just appearing at the door, and parting with her seemingly with ceremonious civility.",
+     "from": 23,
+     "from_label": "Volume II, Chapter V"
     }
    ]
   },
@@ -560,6 +618,13 @@
      "name": "Mr. Bragge",
      "also": [],
      "line": "You will hardly believe me—but twice in one week he and Mr. Bragge went to London and back again with four horses.”",
+     "from": 36,
+     "from_label": "Volume II, Chapter XVIII"
+    },
+    {
+     "name": "Uncle Knightley",
+     "also": [],
+     "line": "…Emma has not time for them, I do not think they would fare much better with Uncle Knightley, who is absent from home about five hours where she is absent one—and who, when he is at home, is either reading to himself or settling his…",
      "from": 36,
      "from_label": "Volume II, Chapter XVIII"
     }

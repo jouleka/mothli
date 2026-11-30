@@ -340,6 +340,15 @@
      "from_label": "Canto Fifth"
     },
     {
+     "name": "King James",
+     "also": [
+      "Sir James Grant"
+     ],
+     "line": "Sir James Grant of Grant is in possession of a letter of apology from Cameron of Lochiel, whose men had committed some depredation upon a farm called Moines, occupied by one of the Grants.",
+     "from": 5,
+     "from_label": "Canto Fifth"
+    },
+    {
      "name": "Lockhart",
      "also": [],
      "line": "According to Lockhart, the MS. reads: \"The deep-toned anguish of despair Flushed, in fierce jealousy, to air;\"",
@@ -427,13 +436,6 @@
      "name": "Captain Fairfoul",
      "also": [],
      "line": "There is adjacent to Callander a sweet villa, the residence of Captain Fairfoul, entitled the Roman Camp.\"",
-     "from": 5,
-     "from_label": "Canto Fifth"
-    },
-    {
-     "name": "Captain Grose",
-     "also": [],
-     "line": "…the civil war of 1745 most of the front rank of the clans were thus armed; and Captain Grose (Military Antiquities, vol. i. p. 164) informs us that in 1747 the privates of the 42d regiment, then in Flanders, were for the most part…",
      "from": 5,
      "from_label": "Canto Fifth"
     }

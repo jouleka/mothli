@@ -66,9 +66,9 @@
      "from_label": "Chapter II"
     },
     {
-     "name": "Mr. Beardmore",
+     "name": "Jack Beardmore",
      "also": [],
-     "line": "Have you any news, Mr. Beardmore?”",
+     "line": "Derrick Yale’s visit had been an unmixed pleasure to Jack Beardmore.",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -88,9 +88,9 @@
     {
      "name": "Harvey Froyant",
      "also": [
-      "Froyant",
       "Mr. Harvey Froyant",
-      "Mr. Froyant"
+      "Mr. Froyant",
+      "Froyant"
      ],
      "line": "Froyant is in terror of his life that he will be marked down.",
      "from": 2,
@@ -194,21 +194,6 @@
    ]
   },
   {
-   "chapter": 12,
-   "label": "Chapter XII",
-   "people": [
-    {
-     "name": "Jack Beardmore",
-     "also": [
-      "Mr. Jack Beardmore"
-     ],
-     "line": "Derrick Yale’s visit had been an unmixed pleasure to Jack Beardmore.",
-     "from": 2,
-     "from_label": "Chapter II"
-    }
-   ]
-  },
-  {
    "chapter": 13,
    "label": "Chapter XIII",
    "people": [
@@ -235,9 +220,8 @@
     {
      "name": "Milly Macroy",
      "also": [
-      "Milly",
-      "Miss Macroy",
-      "Macroy"
+      "Macroy",
+      "Milly"
      ],
      "line": "“It is Milly,” said “Flush,” inwardly cursing the excellent memory of the police inspector.",
      "from": 11,
@@ -257,19 +241,6 @@
      "line": "Barnet looked sharply from one to the other, then back again at Milly Macroy.",
      "from": 15,
      "from_label": "Chapter XV"
-    }
-   ]
-  },
-  {
-   "chapter": 16,
-   "label": "Chapter XVI",
-   "people": [
-    {
-     "name": "Mr. Marl Goes Out",
-     "also": [],
-     "line": "Mr. Marl Goes Out “ So you’ve come, eh?” said Mr. Marl, rising to greet the girl.",
-     "from": 16,
-     "from_label": "Chapter XVI"
     }
    ]
   },

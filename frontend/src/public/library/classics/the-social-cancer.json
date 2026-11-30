@@ -1029,13 +1029,6 @@
      "from_label": "Chapter 2"
     },
     {
-     "name": "Dr. Espadaña",
-     "also": [],
-     "line": "“Do you know Dr. Espadaña?” the foster-sister of Maria Clara asks Victoria curiously.",
-     "from": 49,
-     "from_label": "Chapter 47"
-    },
-    {
      "name": "Dr. Guevara",
      "also": [],
      "line": "Look at Dr. Guevara; after performing a bungling operation that cost the life of both mother and child, he charged the widower fifty pesos.",
@@ -1208,9 +1201,7 @@
    "people": [
     {
      "name": "Don Primitivo",
-     "also": [
-      "Cousin Primitivo"
-     ],
+     "also": [],
      "line": "This was their cousin, Don Primitivo, who had memorized the “Amat,” a man of some forty years, plump, big-paunched, and elegantly dressed.",
      "from": 66,
      "from_label": "Chapter 64"
@@ -1235,6 +1226,13 @@
       "General Jovellar"
      ],
      "line": "It fell to the lot of General Jovellar, a kindly old man, much more soldier than administrator, to attempt the introduction of certain salutary reforms tending toward progress, hence his disfavor with the holy fathers.",
+     "from": 66,
+     "from_label": "Chapter 64"
+    },
+    {
+     "name": "Cousin Primitivo",
+     "also": [],
+     "line": "Cousin Primitivo was right: the righteous suffer for the sinners.",
      "from": 66,
      "from_label": "Chapter 64"
     }

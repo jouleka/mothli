@@ -103,8 +103,7 @@
     {
      "name": "Christine Daae",
      "also": [
-      "Christine",
-      "Daae"
+      "Christine"
      ],
      "line": "But the real triumph was reserved for Christine Daae, who had begun by singing a few passages from Romeo and Juliet.",
      "from": 2,
@@ -224,6 +223,13 @@
    "label": "Chapter IV",
    "people": [
     {
+     "name": "Mme. Giry",
+     "also": [],
+     "line": "He looked at Mme. Giry, in her faded shawl, her worn shoes, her old taffeta dress and dingy bonnet.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
      "name": "M. Richard",
      "also": [],
      "line": "M. Moncharmin could not help smiling as he looked at M. Richard; but M. Richard did not smile.",
@@ -290,18 +296,16 @@
    "label": "Chapter V",
    "people": [
     {
-     "name": "Mamma Valerius",
-     "also": [
-      "Professor Valerius"
-     ],
-     "line": "At the aunt's request, seconded by Professor Valerius, Daae consented to give the young viscount some violin lessons.",
+     "name": "M. Mifroid",
+     "also": [],
+     "line": "A few weeks later, when the tragedy at the Opera compelled the intervention of the public prosecutor, M. Mifroid, the commissary of police, examined the Vicomte de Chagny touching the events of the night at Perros.",
      "from": 5,
      "from_label": "Chapter V"
     },
     {
-     "name": "M. Mifroid",
+     "name": "Professor Valerius",
      "also": [],
-     "line": "A few weeks later, when the tragedy at the Opera compelled the intervention of the public prosecutor, M. Mifroid, the commissary of police, examined the Vicomte de Chagny touching the events of the night at Perros.",
+     "line": "At the aunt's request, seconded by Professor Valerius, Daae consented to give the young viscount some violin lessons.",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -316,6 +320,13 @@
      "name": "Lotte",
      "also": [],
      "line": "While the old man told this story, Raoul looked at Christine's blue eyes and golden hair; and Christine thought that Lotte was very lucky to hear the Angel of Music when she went to sleep.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "M. Daae",
+     "also": [],
+     "line": "But it had never been executed with such divine art, even by M. Daae.",
      "from": 5,
      "from_label": "Chapter V"
     }
@@ -380,6 +391,13 @@
    "label": "Chapter VIII",
    "people": [
     {
+     "name": "Mme. Valerius",
+     "also": [],
+     "line": "And he hurriedly took leave of Mme. Valerius, who asked herself if the young nobleman was not a little off his head.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
      "name": "M. Raoul",
      "also": [],
      "line": "I am very fond of you, M. Raoul, you know.",
@@ -396,6 +414,13 @@
      "name": "Vicomte de Chagny",
      "also": [],
      "line": "The Vicomte de Chagny hurriedly consulted a railway guide, dressed as quickly as he could, wrote a few lines for his valet to take to his brother and jumped into a cab which brought him to the Gare Montparnasse just in time to miss the…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mamma Valerius",
+     "also": [],
+     "line": "And then he induced Mamma Valerius to indulge a queer whim of his.",
      "from": 5,
      "from_label": "Chapter V"
     }
@@ -553,6 +578,19 @@
    ]
   },
   {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Mlle. Sorelli",
+     "also": [],
+     "line": "\"They were the carriages of Mlle. Sorelli, which could not find room in the Cour de l'Administration; of Carlotta; and of your brother, M. le Comte de Chagny...\"",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
    "chapter": 19,
    "label": "Chapter XIX",
    "people": [
@@ -588,6 +626,13 @@
      "line": "\"If only Darius has come!\" said the Persian.",
      "from": 19,
      "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Madame Giry",
+     "also": [],
+     "line": "Richard and Moncharmin, by little Meg herself (the worthy Madame Giry, I am sorry to say, is no more) and by Sorelli, who is now living in retirement at Louveciennes: all the documents relating to the existence of the ghost, which I…",
+     "from": 26,
+     "from_label": "Chapter XXVI"
     },
     {
      "name": "M. Dujardin-Beaumetz",

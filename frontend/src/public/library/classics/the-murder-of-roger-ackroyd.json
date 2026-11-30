@@ -42,6 +42,13 @@
    "label": "Chapter I",
    "people": [
     {
+     "name": "Caroline",
+     "also": [],
+     "line": "From the dining-room on my left there came the rattle of tea-cups and the short, dry cough of my sister Caroline.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Mrs. Ferrars",
      "also": [],
      "line": "Mrs. Ferrars’ husband died just over a year ago, and Caroline has constantly asserted, without the least foundation for the assertion, that his wife poisoned him.",
@@ -76,12 +83,9 @@
    "label": "Chapter II",
    "people": [
     {
-     "name": "Roger Ackroyd",
-     "also": [
-      "Mrs. Roger Ackroyd",
-      "Mr. Ackroyd"
-     ],
-     "line": "Now when Roger Ackroyd was a lad of twenty-one, he fell in love with, and married, a beautiful woman some five or six years his senior.",
+     "name": "Mr. Ackroyd",
+     "also": [],
+     "line": "They were saying too that Mr. Ackroyd had found out about it, and had broken off the engagement—because there was an engagement.",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -110,6 +114,15 @@
      "name": "Miss Ganett",
      "also": [],
      "line": "Miss Ganett has all the characteristics of my sister Caroline, but she lacks that unerring aim in jumping to conclusions which lends a touch of greatness to Caroline’s maneuvers.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Roger Ackroyd",
+     "also": [
+      "Mrs. Roger Ackroyd"
+     ],
+     "line": "Now when Roger Ackroyd was a lad of twenty-one, he fell in love with, and married, a beautiful woman some five or six years his senior.",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -218,19 +231,11 @@
     {
      "name": "Geoffrey Raymond",
      "also": [
-      "Raymond",
-      "Mr. Raymond"
+      "Raymond"
      ],
      "line": "Just then Ackroyd’s secretary, a pleasant young fellow by the name of Raymond, passed through the hall on his way to Ackroyd’s study, his hands full of papers.",
      "from": 4,
      "from_label": "Chapter IV"
-    },
-    {
-     "name": "Miss Ackroyd",
-     "also": [],
-     "line": "I can return here after I’ve heard what Miss Ackroyd has to tell me.",
-     "from": 5,
-     "from_label": "Chapter V"
     }
    ]
   },
@@ -261,23 +266,18 @@
    "label": "Chapter VII",
    "people": [
     {
-     "name": "M. Poirot",
+     "name": "Hercule Poirot",
      "also": [],
-     "line": "Dr. Sheppard, let us go at once to this M. Poirot.",
+     "line": "“Why, he’s Hercule Poirot!",
      "from": 7,
      "from_label": "Chapter VII"
     },
     {
      "name": "Inspector Raglan",
-     "also": [],
+     "also": [
+      "Raglan"
+     ],
      "line": "A man from Cranchester turned up this morning—Inspector Raglan, a horrid, weaselly little man.",
-     "from": 7,
-     "from_label": "Chapter VII"
-    },
-    {
-     "name": "Mr. Poirot",
-     "also": [],
-     "line": "“I see you don’t let the grass grow under your feet, Mr. Poirot.",
      "from": 7,
      "from_label": "Chapter VII"
     },
@@ -329,11 +329,9 @@
    "label": "Chapter IX",
    "people": [
     {
-     "name": "Hercule Poirot",
-     "also": [
-      "M. Hercule Poirot"
-     ],
-     "line": "But it is not easy to hide things from Hercule Poirot.",
+     "name": "M. Ackroyd",
+     "also": [],
+     "line": "“When did you last see M. Ackroyd alive?”",
      "from": 9,
      "from_label": "Chapter IX"
     }
@@ -508,19 +506,6 @@
    ]
   },
   {
-   "chapter": 20,
-   "label": "Chapter XX",
-   "people": [
-    {
-     "name": "Monsieur Poirot",
-     "also": [],
-     "line": "I don’t know whether you’ve realized it, Monsieur Poirot?”",
-     "from": 20,
-     "from_label": "Chapter XX"
-    }
-   ]
-  },
-  {
    "chapter": 22,
    "label": "Chapter XXII",
    "people": [
@@ -528,6 +513,13 @@
      "name": "Ursula",
      "also": [],
      "line": "“And then to find that you knew,” continued Ursula.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Captain Folliott",
+     "also": [],
+     "line": "Ursula’s eldest sister was married to Captain Folliott.",
      "from": 22,
      "from_label": "Chapter XXII"
     }

@@ -46,12 +46,11 @@
     {
      "name": "Sherlock Holmes",
      "also": [
-      "Holmes",
       "Mister Sherlock Holmes",
       "Mr. Sherlock Holmes",
       "Mr. Holmes"
      ],
-     "line": "…of his own establishment, were sufficient to absorb all my attention, while Holmes, who loathed every form of society with his whole Bohemian soul, remained in our lodgings in Baker Street, buried among his old books, and alternating…",
+     "line": "The house was just such as I had pictured it from Sherlock Holmes’ succinct description, but the locality appeared to be less private than I expected.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -241,18 +240,19 @@
      "from_label": "Chapter IV"
     },
     {
-     "name": "Mr. McCarthy",
-     "also": [],
-     "line": "The game-keeper adds that within a few minutes of his seeing Mr. McCarthy pass he had seen his son, Mr. James McCarthy, going the same way with a gun under his arm.",
+     "name": "Mr. Turner",
+     "also": [
+      "Mr. John Turner",
+      "Turner"
+     ],
+     "line": "The largest landed proprietor in that part is a Mr. John Turner, who made his money in Australia and returned some years ago to the old country.",
      "from": 4,
      "from_label": "Chapter IV"
     },
     {
-     "name": "Mr. Turner",
-     "also": [
-      "Mr. John Turner"
-     ],
-     "line": "The largest landed proprietor in that part is a Mr. John Turner, who made his money in Australia and returned some years ago to the old country.",
+     "name": "Mr. McCarthy",
+     "also": [],
+     "line": "The game-keeper adds that within a few minutes of his seeing Mr. McCarthy pass he had seen his son, Mr. James McCarthy, going the same way with a gun under his arm.",
      "from": 4,
      "from_label": "Chapter IV"
     },
@@ -306,10 +306,8 @@
    "people": [
     {
      "name": "John Openshaw",
-     "also": [
-      "Colonel Openshaw"
-     ],
-     "line": "These, we presume, indicated the nature of the papers which had been destroyed by Colonel Openshaw.",
+     "also": [],
+     "line": "“My name,” said he, “is John Openshaw, but my own affairs have, as far as I can understand, little to do with this awful business.",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -324,6 +322,13 @@
      "name": "Elias",
      "also": [],
      "line": "“You must know that my grandfather had two sons—my uncle Elias and my father Joseph.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Colonel Openshaw",
+     "also": [],
+     "line": "These, we presume, indicated the nature of the papers which had been destroyed by Colonel Openshaw.",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -489,8 +494,7 @@
     {
      "name": "Dr. Roylott",
      "also": [
-      "Dr. Grimesby Roylott",
-      "Miss Roylott"
+      "Dr. Grimesby Roylott"
      ],
      "line": "“When Dr. Roylott was in India he married my mother, Mrs. Stoner, the young widow of Major-General Stoner, of the Bengal Artillery.",
      "from": 8,
@@ -499,10 +503,9 @@
     {
      "name": "Miss Stoner",
      "also": [
-      "Mrs. Stoner",
       "Miss Helen Stoner"
      ],
-     "line": "“When Dr. Roylott was in India he married my mother, Mrs. Stoner, the young widow of Major-General Stoner, of the Bengal Artillery.",
+     "line": "I know that Miss Stoner has been here.",
      "from": 8,
      "from_label": "Chapter VIII"
     },
@@ -521,6 +524,13 @@
      "from_label": "Chapter VIII"
     },
     {
+     "name": "Mrs. Stoner",
+     "also": [],
+     "line": "“When Dr. Roylott was in India he married my mother, Mrs. Stoner, the young widow of Major-General Stoner, of the Bengal Artillery.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
      "name": "Miss Honoria Westphail",
      "also": [],
      "line": "We had, however, an aunt, my mother’s maiden sister, Miss Honoria Westphail, who lives near Harrow, and we were occasionally allowed to pay short visits at this lady’s house.",
@@ -533,6 +543,13 @@
      "line": "His name is Armitage—Percy Armitage—the second son of Mr. Armitage, of Crane Water, near Reading.",
      "from": 8,
      "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Roylott",
+     "also": [],
+     "line": "“Miss Roylott, you have not.",
+     "from": 8,
+     "from_label": "Chapter VIII"
     }
    ]
   },
@@ -543,8 +560,8 @@
     {
      "name": "Mr. Hatherley",
      "also": [
-      "Hatherley",
-      "Mr. Victor Hatherley"
+      "Mr. Victor Hatherley",
+      "Hatherley"
      ],
      "line": "One of the farms which he held, that of Hatherley, was let to Mr. Charles McCarthy, who was also an ex-Australian.",
      "from": 4,
@@ -693,6 +710,13 @@
      "from_label": "Chapter X"
     },
     {
+     "name": "Master Holmes",
+     "also": [],
+     "line": "“There is a little nut for you to crack, Master Holmes.”",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
      "name": "Mr. Moulton",
      "also": [],
      "line": "“It is always a joy to meet an American, Mr. Moulton, for I am one of those who believe that the folly of a monarch and the blundering of a minister in far-gone years will not prevent our children from being some day citizens of the same…",
@@ -768,11 +792,7 @@
     },
     {
      "name": "Mrs. Rucastle",
-     "also": [
-      "Miss Alice Rucastle",
-      "Miss Rucastle",
-      "Miss Alice"
-     ],
+     "also": [],
      "line": "Mrs. Rucastle is not mad.",
      "from": 12,
      "from_label": "Chapter XII"
@@ -788,6 +808,16 @@
      "name": "Mrs. Toller",
      "also": [],
      "line": "There only remains Mrs. Toller, who might give the alarm.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Alice",
+     "also": [
+      "Miss Alice Rucastle",
+      "Miss Rucastle"
+     ],
+     "line": "As to who this prisoner is, I have no doubt that it is the daughter, Miss Alice Rucastle, if I remember right, who was said to have gone to America.",
      "from": 12,
      "from_label": "Chapter XII"
     },

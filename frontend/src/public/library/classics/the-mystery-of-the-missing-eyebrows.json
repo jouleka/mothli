@@ -117,19 +117,23 @@
      "from_label": "Chapter III"
     },
     {
-     "name": "George Bruce",
-     "also": [
-      "Mr. Bruce",
-      "Bruce"
-     ],
+     "name": "Andy",
+     "also": [],
+     "line": "Now get good ears, listen to what Andy tells you tonight and I tell you later.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Bruce",
+     "also": [],
      "line": "But now he was in Mr. Bruce’s office and looking directly at that man, who was dictating a letter to Miss Newell, his stenographer.",
      "from": 3,
      "from_label": "Chapter III"
     },
     {
-     "name": "Andy",
+     "name": "George Bruce",
      "also": [],
-     "line": "Now get good ears, listen to what Andy tells you tonight and I tell you later.",
+     "line": "Pride alone kept George Bruce from stopping that route.",
      "from": 3,
      "from_label": "Chapter III"
     }
@@ -167,6 +171,13 @@
      "from_label": "Chapter II"
     },
     {
+     "name": "Mrs. Wier",
+     "also": [],
+     "line": "Mrs. Wier muttered something to the rest about being sure something was wrong with Helen, rushed upstairs to her room and then had begun the search.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
      "name": "Miss Turpin",
      "also": [],
      "line": "Miss Turpin, the English teacher, allowed the members of her classes to discuss the affair.",
@@ -177,6 +188,21 @@
      "name": "Mr. Chief",
      "also": [],
      "line": "“All right, Mr. Chief,” he thought to himself, “I’ll work on my own clue.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Helen Wier",
+     "also": [
+      "Helen"
+     ],
+     "line": "Helen Wier, the judge’s twelve year old daughter had been studying in the little east library, as was her custom when the family and two guests went into the back of the house for coffee and a late lunch.",
      "from": 6,
      "from_label": "Chapter VI"
     }

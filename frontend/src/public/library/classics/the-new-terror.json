@@ -166,22 +166,18 @@
    "label": "Chapter XIX",
    "people": [
     {
-     "name": "Madame Beauvisage",
-     "also": [
-      "Captain Gérard Beauvisage",
-      "Captain Beauvisage",
-      "Captain Gérard"
-     ],
-     "line": "“‘Have I the honor of speaking to Madame Beauvisage, the wife of Captain Gérard Beauvisage?",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
      "name": "Captain Michel",
      "also": [
       "Captain Michel Alban"
      ],
      "line": "Captain Michel alone never indulged in any reminiscences.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Madame Beauvisage",
+     "also": [],
+     "line": "“‘Have I the honor of speaking to Madame Beauvisage, the wife of Captain Gérard Beauvisage?",
      "from": 19,
      "from_label": "Chapter XIX"
     },
@@ -196,6 +192,16 @@
      "name": "Michel",
      "also": [],
      "line": "Do you know, my dear Michel, you haven’t altered much....’",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Captain Beauvisage",
+     "also": [
+      "Captain Gérard Beauvisage",
+      "Captain Gérard"
+     ],
+     "line": "“‘Have I the honor of speaking to Madame Beauvisage, the wife of Captain Gérard Beauvisage?",
      "from": 19,
      "from_label": "Chapter XIX"
     },

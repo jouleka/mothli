@@ -48,16 +48,6 @@
    "label": "Chapter II",
    "people": [
     {
-     "name": "Mr. Crisparkle",
-     "also": [
-      "Reverend Septimus Crisparkle",
-      "Reverend Septimus"
-     ],
-     "line": "“And when and how has Mr. Jasper been taken—for, as Mr. Crisparkle has remarked, it is better to say taken—taken—” repeats the Dean; “when and how has Mr. Jasper been Taken—”",
-     "from": 2,
-     "from_label": "Chapter II"
-    },
-    {
      "name": "Mr. Jasper",
      "also": [
       "Jasper"
@@ -67,9 +57,15 @@
      "from_label": "Chapter II"
     },
     {
+     "name": "Mr. Crisparkle",
+     "also": [],
+     "line": "“And when and how has Mr. Jasper been taken—for, as Mr. Crisparkle has remarked, it is better to say taken—taken—” repeats the Dean; “when and how has Mr. Jasper been Taken—”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
      "name": "Edwin Drood",
      "also": [
-      "Master Edwin",
       "Mrs. Edwin Drood",
       "Edwin"
      ],
@@ -81,6 +77,15 @@
      "name": "Jack",
      "also": [],
      "line": "“Now I am right, and now I’ll take my corner, Jack.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Dean",
+     "also": [
+      "Dean"
+     ],
+     "line": "“Say ‘taken,’ Tope—to the Dean,” the younger rook interposes in a low tone with this touch of correction, as who should say: “You may offer bad grammar to the laity, or the humbler clergy, not to the Dean.”",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -113,16 +118,18 @@
      "from_label": "Chapter II"
     },
     {
-     "name": "Verger",
-     "also": [],
-     "line": "“Never you mind me, Master Edwin,” retorts the Verger’s wife; “I can take care of myself.”",
+     "name": "Reverend Septimus",
+     "also": [
+      "Reverend Septimus Crisparkle"
+     ],
+     "line": "Melodiously good Minor Canon the Reverend Septimus Crisparkle thus delivers himself, in musical rhythm, as he withdraws his amiable face from the doorway and conveys it down-stairs.",
      "from": 2,
      "from_label": "Chapter II"
     },
     {
-     "name": "Mr. Dean",
+     "name": "Verger",
      "also": [],
-     "line": "“Yes, Mr. Dean.”",
+     "line": "“Never you mind me, Master Edwin,” retorts the Verger’s wife; “I can take care of myself.”",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -184,8 +191,8 @@
     {
      "name": "Miss Rosa",
      "also": [
-      "Miss Bud",
-      "Miss Rosa Bud"
+      "Miss Rosa Bud",
+      "Miss Bud"
      ],
      "line": "An awkward interest (awkward because romantic) attaches to Miss Bud in the minds of the young ladies, on account of its being known to them that a husband has been chosen for her by will and bequest, and that her guardian is bound down to…",
      "from": 3,
@@ -321,6 +328,13 @@
      "from_label": "Chapter VI"
     },
     {
+     "name": "Mrs. Crisparkle",
+     "also": [],
+     "line": "It was scarcely breakfast-time yet, for Mrs. Crisparkle—mother, not wife of the Reverend Septimus—was only just down, and waiting for the urn.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
      "name": "Septimus",
      "also": [],
      "line": "The Reverend Septimus Crisparkle (Septimus, because six little brother Crisparkles before him went out, one by one, as they were born, like six weak little rushlights, as they were lighted), having broken the thin morning ice near…",
@@ -348,9 +362,9 @@
      "from_label": "Chapter VI"
     },
     {
-     "name": "Miss Landless",
+     "name": "Miss Rosebud",
      "also": [],
-     "line": "Jasper brought down his hands, looked over his shoulder, and begged to thank Miss Landless for her vindication of his character.",
+     "line": "Mr. Jasper was seated at the piano as they came into his drawing-room, and was accompanying Miss Rosebud while she sang.",
      "from": 7,
      "from_label": "Chapter VII"
     }
@@ -428,6 +442,13 @@
      "line": "…of dried rose-leaves, and into the other great bowl of dried lavender, and then would go out, as confident in the sweetening powers of Cloisterham Weir and a wholesome mind, as Lady Macbeth was hopeless of those of all the seas that roll.",
      "from": 10,
      "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss Pussy",
+     "also": [],
+     "line": "Love to Miss Pussy at the next music-lesson.”",
+     "from": 10,
+     "from_label": "Chapter X"
     }
    ]
   },
@@ -470,6 +491,13 @@
      "name": "Mister Jarsper",
      "also": [],
      "line": "“He can take care of himself, can Mister Jarsper.”",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Sir Thomas Sapsea",
+     "also": [],
+     "line": "Rise, Sir Thomas Sapsea!",
      "from": 12,
      "from_label": "Chapter XII"
     },
@@ -554,10 +582,15 @@
    "people": [
     {
      "name": "Mrs. Billickin",
-     "also": [
-      "Billickin"
-     ],
+     "also": [],
      "line": "Personal faintness, and an overpowering personal candour, were the distinguishing features of Mrs. Billickin’s organisation.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Billickin",
+     "also": [],
+     "line": "So long as this ’ouse is known indefinite as Billickin’s, and so long as it is a doubt with the riff-raff where Billickin may be hidin’, near the street-door or down the airy, and what his weight and size, so long I feel safe.",
      "from": 22,
      "from_label": "Chapter XXII"
     },

@@ -177,13 +177,6 @@
      "from_label": "Chapter V"
     },
     {
-     "name": "Blawket",
-     "also": [],
-     "line": "This accusation was brought by my good yeoman, Blawket, who vows he saw that man with you when I sent him to meet you and others here but a few days ago.--Sir, you seem agitated, and I know that such a charge must necessarily affect any…",
-     "from": 5,
-     "from_label": "Chapter V"
-    },
-    {
      "name": "Richard Keen",
      "also": [],
      "line": "Blawket may have been deceived, too; but that I should say may soon be proved, for he declares that the leopards of Henry of Winchester will be found upon the breast of your servant, Richard Keen.",
@@ -222,8 +215,8 @@
     {
      "name": "Robin Hood",
      "also": [
-      "Robin",
-      "Master Robin"
+      "Master Robin",
+      "Robin"
      ],
      "line": "\"They will find oats enough in the hut, Robin,\" replied the other; \"but I will do your bidding however, though I be a refractory cur.",
      "from": 6,
@@ -240,6 +233,13 @@
      "name": "Master Forester",
      "also": [],
      "line": "\"The same, Master Forester,\" replied the yeoman.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Master Blawket",
+     "also": [],
+     "line": "Away with you, Master Blawket, without more words!",
      "from": 6,
      "from_label": "Chapter VI"
     }
@@ -473,13 +473,6 @@
      "line": "What were we saying, Sir Adam de Newfort!--oh, about bringing the troops from Chester;\" and he entered again upon the subject which they had before been discussing, seeming to dismiss from his mind the escape of the Prince, as if it had…",
      "from": 18,
      "from_label": "Chapter XVIII"
-    },
-    {
-     "name": "Lord Thomas",
-     "also": [],
-     "line": "\"Lord Thomas left the castle an hour ago,\" replied the page, \"and his servants are all gone likewise.",
-     "from": 18,
-     "from_label": "Chapter XVIII"
     }
    ]
   },
@@ -611,6 +604,13 @@
      "from_label": "Chapter XXV"
     },
     {
+     "name": "Tom Blawket",
+     "also": [],
+     "line": "…under the hedge, was observed both by the young lord and the persons immediately behind him, but in the dimness of the shade they could not discover what it was. \"'Tis a dog,\" said Tom Blawket, who was in the first rank behind his leader.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
      "name": "Sir Andrew Geary",
      "also": [
       "Sir Andrew"
@@ -705,6 +705,13 @@
      "name": "King John",
      "also": [],
      "line": "…entered; but the moment the weak and tyrannical Sovereign's eyes fell upon him, an angry scowl came upon his countenance, which brought King John strongly back to the minds of those who remembered that feeble and cold-blooded Prince.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Master Roger",
+     "also": [],
+     "line": "Away, good Blawket--away!--Should any one stop you, and ask you where you are going, say for Master Roger More, a clerk well skilled in the laws, and lose no time.",
      "from": 28,
      "from_label": "Chapter XXVIII"
     }

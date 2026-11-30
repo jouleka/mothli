@@ -43,19 +43,6 @@
  ],
  "cast": [
   {
-   "chapter": 1,
-   "label": "Part I, Chapter I",
-   "people": [
-    {
-     "name": "Raskolnikov",
-     "also": [],
-     "line": "“Raskolnikov, a student, I came here a month ago,” the young man made haste to mutter, with a half bow, remembering that he ought to be more polite.",
-     "from": 1,
-     "from_label": "Part I, Chapter I"
-    }
-   ]
-  },
-  {
    "chapter": 2,
    "label": "Part I, Chapter II",
    "people": [
@@ -318,6 +305,26 @@
    ]
   },
   {
+   "chapter": 12,
+   "label": "Part II, Chapter V",
+   "people": [
+    {
+     "name": "Andrey Semyonovitch Lebeziatnikov",
+     "also": [],
+     "line": "“Yes, Andrey Semyonovitch Lebeziatnikov, a clerk in the Ministry.",
+     "from": 12,
+     "from_label": "Part II, Chapter V"
+    },
+    {
+     "name": "Madame Lippevechsel",
+     "also": [],
+     "line": "And meanwhile I am myself cramped for room in a lodging with my friend Andrey Semyonovitch Lebeziatnikov, in the flat of Madame Lippevechsel; it was he who told me of Bakaleyev’s house, too...”",
+     "from": 12,
+     "from_label": "Part II, Chapter V"
+    }
+   ]
+  },
+  {
    "chapter": 14,
    "label": "Part II, Chapter VII",
    "people": [
@@ -421,6 +428,13 @@
      "line": "I am staying close here at Madame Resslich’s.",
      "from": 18,
      "from_label": "Part III, Chapter IV"
+    },
+    {
+     "name": "Mr. Raskolnikov",
+     "also": [],
+     "line": "And now I came... and as I had learnt your name, I asked to-day, ‘Where does Mr. Raskolnikov live?",
+     "from": 18,
+     "from_label": "Part III, Chapter IV"
     }
    ]
   },
@@ -436,6 +450,13 @@
      "line": "Porfiry Petrovitch, the head of the Investigation Department here...",
      "from": 11,
      "from_label": "Part II, Chapter IV"
+    },
+    {
+     "name": "Rodion Romanovitch Raskolnikov",
+     "also": [],
+     "line": "It’s clear that Rodion Romanovitch Raskolnikov is the central figure in the business, and no one else.",
+     "from": 4,
+     "from_label": "Part I, Chapter IV"
     },
     {
      "name": "Napoleons",

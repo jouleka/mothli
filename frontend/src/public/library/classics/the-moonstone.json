@@ -79,9 +79,7 @@
    "people": [
     {
      "name": "John Herncastle",
-     "also": [
-      "Herncastle"
-     ],
+     "also": [],
      "line": "My object is to explain the motive which has induced me to refuse the right hand of friendship to my cousin, John Herncastle.",
      "from": 1,
      "from_label": "Chapter I"
@@ -96,7 +94,6 @@
      "name": "Mr. Franklin",
      "also": [
       "Mr. Franklin Blake",
-      "Master Franklin",
       "Mr. Blake"
      ],
      "line": "Only this morning (May twenty-first, eighteen hundred and fifty), came my lady’s nephew, Mr. Franklin Blake, and held a short conversation with me, as follows:—",
@@ -106,10 +103,9 @@
     {
      "name": "Rachel Verinder",
      "also": [
-      "Miss Rachel",
-      "Rachel"
+      "Miss Rachel"
      ],
-     "line": "Shortly afterwards Sir John died, and my lady was left with her little girl, Miss Rachel, and no other child.",
+     "line": "Miss Rachel, who was present, and to whom I made that remark, observed, in return, that she remembered him as the most atrocious tyrant that ever tortured a doll, and the hardest driver of an exhausted little girl in string harness that…",
      "from": 4,
      "from_label": "Chapter IV"
     },
@@ -121,21 +117,10 @@
      "from_label": "Chapter II"
     },
     {
-     "name": "Gabriel Betteredge",
-     "also": [
-      "Betteredge",
-      "Mrs. Betteredge",
-      "Mr. Betteredge"
-     ],
-     "line": "“Betteredge,” says Mr. Franklin, “I have been to the lawyer’s about some family matters; and, among other things, we have been talking of the loss of the Indian Diamond, in my aunt’s house in Yorkshire, two years since.",
-     "from": 4,
-     "from_label": "Chapter IV"
-    },
-    {
      "name": "Mr. Godfrey",
      "also": [
-      "Mr. Ablewhite",
-      "Mr. Godfrey Ablewhite"
+      "Mr. Godfrey Ablewhite",
+      "Mr. Ablewhite"
      ],
      "line": "There was terrible work in the family when the Honourable Caroline insisted on marrying plain Mr. Ablewhite, the banker at Frizinghall.",
      "from": 4,
@@ -205,6 +190,13 @@
      "name": "Lady Verinder",
      "also": [],
      "line": "Bear in mind how Lady Verinder treated her brother from the time when he returned to England, to the time when he told you he should remember his niece’s birthday.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Betteredge",
+     "also": [],
+     "line": "“About the years that are gone, Mr. Betteredge,” says Rosanna quietly.",
      "from": 4,
      "from_label": "Chapter IV"
     },

@@ -116,8 +116,10 @@
     },
     {
      "name": "Dr. Gilbert",
-     "also": [],
-     "line": "She called Dr. Gilbert.",
+     "also": [
+      "Dr. Honore Gilbert"
+     ],
+     "line": "This was the royal honorary physician, Dr. Honore Gilbert.",
      "from": 3,
      "from_label": "Chapter III"
     },
@@ -178,13 +180,6 @@
      "from_label": "Chapter III"
     },
     {
-     "name": "Dr. Honore Gilbert",
-     "also": [],
-     "line": "This was the royal honorary physician, Dr. Honore Gilbert.",
-     "from": 3,
-     "from_label": "Chapter III"
-    },
-    {
      "name": "Count George Charny",
      "also": [],
      "line": "Yes, the baron’s daughter had married the Queen’s favorite, thought by some to be her paramour, Count George Charny, very rich, very brave and altogether fit to create her a power in the realm.",
@@ -219,13 +214,6 @@
      "line": "But, restored to life by his friend, the Baron Balsamo, otherwise Cagliostro the Magician he accompanied him to America.",
      "from": 3,
      "from_label": "Chapter III"
-    },
-    {
-     "name": "Count Charny",
-     "also": [],
-     "line": "Andrea Taverney, become Countess Charny, which she deserves, to save the Queen’s reputation, compromised by the King coming upon her and Count Charny by surprise.",
-     "from": 4,
-     "from_label": "Chapter IV"
     },
     {
      "name": "Countess Charny",
@@ -303,28 +291,19 @@
    "label": "Chapter VI",
    "people": [
     {
-     "name": "Pitou",
-     "also": [],
-     "line": "Besides Pitou had kept a helmet and a sabre picked up on the battlefield where he had shown himself more brave than he had expected.",
-     "from": 6,
-     "from_label": "Chapter VI"
-    },
-    {
      "name": "Sebastian Gilbert",
      "also": [
-      "Sebastian",
-      "Master Sebastian Gilbert"
+      "Master Sebastian Gilbert",
+      "Sebastian"
      ],
      "line": "“Well, you came to have your son Sebastian educated in a boarding school not far from Paris in quiet, and to settle business affairs with your farmer, an honest fellow whom you are now retaining in town against his wishes.",
      "from": 4,
      "from_label": "Chapter IV"
     },
     {
-     "name": "Abbé Fortier",
-     "also": [
-      "Father Fortier"
-     ],
-     "line": "After giving the doctor’s letter and money for the schooling to Abbé Fortier’s sister, the priest being out for a walk with the pupils, Pitou left the house, cocking his helmet quite dashingly on the side of his head.",
+     "name": "Father Fortier",
+     "also": [],
+     "line": "The two visitors were reported to have gone to the back door of Father Fortier’s academy for young gentlemen where Pitou had been educated with Sebastian, and where the latter was to resume his studies.",
      "from": 6,
      "from_label": "Chapter VI"
     },
@@ -366,9 +345,7 @@
     },
     {
      "name": "Mother Billet",
-     "also": [
-      "Master Billet"
-     ],
+     "also": [],
      "line": "Through the dininghall window pane Mother Billet saw the military visitor.",
      "from": 7,
      "from_label": "Chapter VII"
@@ -395,6 +372,13 @@
      "from_label": "Chapter VII"
     },
     {
+     "name": "Master Billet",
+     "also": [],
+     "line": "But Master Billet sent me down here to help on the farm.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
      "name": "Mistress Billet",
      "also": [],
      "line": "As he looked round him, seeking someone, Mistress Billet smiled, divining who he was after.",
@@ -407,6 +391,13 @@
       "Lord Berthier"
      ],
      "line": "“Lord Berthier Sauvigny, for instance, who gave you those gold earrings you wore on the day you danced with Master Isidore.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Master Pitou",
+     "also": [],
+     "line": "“Nay,” said Catherine, “that would be an idle errand and father would not have set it for Master Pitou while he would not have accepted it.",
      "from": 7,
      "from_label": "Chapter VII"
     },
@@ -458,6 +449,15 @@
    "label": "Chapter IX",
    "people": [
     {
+     "name": "Captain Pitou",
+     "also": [
+      "Captain Ange Pitou"
+     ],
+     "line": "Two days subsequently, a mounted express messenger dashed into Haramont and asked for Captain Ange Pitou.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
      "name": "Sergeant Claude",
      "also": [],
      "line": "“Who will sting if trodden on,” retorted Sergeant Claude, joining in.",
@@ -483,6 +483,13 @@
      "line": "What would he say if he heard that, instead of looking after the working people, his daughter goes to keep appointments with the aristocrat, Lord Charny?",
      "from": 10,
      "from_label": "Chapter X"
+    },
+    {
+     "name": "Father Billet",
+     "also": [],
+     "line": "What would Father Billet say if he knew how his friends are thus cast off, and his business neglected?",
+     "from": 10,
+     "from_label": "Chapter X"
     }
    ]
   },
@@ -498,6 +505,13 @@
      "from_label": "Chapter X"
     },
     {
+     "name": "Abbé Fortier",
+     "also": [],
+     "line": "After giving the doctor’s letter and money for the schooling to Abbé Fortier’s sister, the priest being out for a walk with the pupils, Pitou left the house, cocking his helmet quite dashingly on the side of his head.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
      "name": "Lord Valence Charny",
      "also": [],
      "line": "It appears, my dear Pitou, that the people stormed Versailles and killed a great many royalists, among them Lord Valence Charny.",
@@ -510,6 +524,19 @@
      "line": "“My Lord Viscount,” said the lackey to his master, “do you not recognize that youth?",
      "from": 11,
      "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Lord Isidore Charny",
+     "also": [],
+     "line": "…been perplexed about the road: and then I should not have been recognized by Lord Isidore Charny, who offered his help and conducted me to the Tuileries——“ Her eyes re-opened, her heart expanded and her glance thanked heaven: for it…",
+     "from": 12,
+     "from_label": "Chapter XII"
     }
    ]
   },
@@ -777,8 +804,8 @@
     {
      "name": "Count Louis Bouille",
      "also": [
-      "Bouille",
-      "Count Bouille"
+      "Count Bouille",
+      "Bouille"
      ],
      "line": "The address ran: “To Lord François Claude Amour, Marquis of Bouille, General Commander at Metz.",
      "from": 18,

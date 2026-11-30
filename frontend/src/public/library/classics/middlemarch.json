@@ -57,7 +57,9 @@
     },
     {
      "name": "Mr. Brooke",
-     "also": [],
+     "also": [
+      "Brooke"
+     ],
      "line": "Mr. Brooke’s conclusions were as difficult to predict as the weather: it was only safe to say that he would act with benevolent intentions, and that he would spend as little money as possible in carrying them out.",
      "from": 1,
      "from_label": "Chapter I"
@@ -117,6 +119,13 @@
    "chapter": 2,
    "label": "Chapter II",
    "people": [
+    {
+     "name": "Mr. Casaubon",
+     "also": [],
+     "line": "She wondered how a man like Mr. Casaubon would support such triviality.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
     {
      "name": "Monsieur Liret",
      "also": [],
@@ -247,10 +256,8 @@
    "people": [
     {
      "name": "Mr. Ladislaw",
-     "also": [
-      "Ladislaw"
-     ],
-     "line": "Young Ladislaw did not feel it necessary to smile, as if he were charmed with this introduction to his future second cousin and her relatives; but wore rather a pouting air of discontent.",
+     "also": [],
+     "line": "“Dorothea, let me introduce to you my cousin, Mr. Ladislaw.",
      "from": 9,
      "from_label": "Chapter IX"
     },
@@ -278,6 +285,13 @@
      "name": "Mr. Lydgate",
      "also": [],
      "line": "“James,” said Lady Chettam when her son came near, “bring Mr. Lydgate and introduce him to me.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mrs. Casaubon",
+     "also": [],
+     "line": "Not long after that dinner-party she had become Mrs. Casaubon, and was on her way to Rome.",
      "from": 10,
      "from_label": "Chapter X"
     },
@@ -322,6 +336,13 @@
      "line": "I assure you I found poor Hicks’s judgment unfailing; I never knew him wrong.",
      "from": 10,
      "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss Celia",
+     "also": [],
+     "line": "Between ourselves, the mayor’s daughter is more to my taste than Miss Brooke or Miss Celia either.",
+     "from": 10,
+     "from_label": "Chapter X"
     }
    ]
   },
@@ -332,19 +353,9 @@
     {
      "name": "Rosamond Vincy",
      "also": [
-      "Miss Rosamond",
-      "Rosamond"
+      "Miss Rosamond"
      ],
      "line": "But Rosamond Vincy seemed to have the true melodic charm; and when a man has seen the woman whom he would have chosen if he had intended to marry speedily, his remaining a bachelor will usually depend on her resolution rather than on his.",
-     "from": 11,
-     "from_label": "Chapter XI"
-    },
-    {
-     "name": "Mr. Fred",
-     "also": [
-      "Fred"
-     ],
-     "line": "“Knock at Mr. Fred’s door again, Pritchard, and tell him it has struck half-past ten.”",
      "from": 11,
      "from_label": "Chapter XI"
     },
@@ -359,15 +370,6 @@
      "name": "Mr. Featherstone",
      "also": [],
      "line": "…too there was a cheering sense of money; for Mrs. Vincy’s sister had been second wife to rich old Mr. Featherstone, and had died childless years ago, so that her nephews and nieces might be supposed to touch the affections of the widower.",
-     "from": 11,
-     "from_label": "Chapter XI"
-    },
-    {
-     "name": "Miss Rosy",
-     "also": [
-      "Rosy"
-     ],
-     "line": "“What must Rosy know, mother?” said Mr. Fred, who had slid in unobserved through the half-open door while the ladies were bending over their work, and now going up to the fire stood with his back towards it, warming the soles of his…",
      "from": 11,
      "from_label": "Chapter XI"
     },
@@ -396,6 +398,13 @@
      "name": "Miss Morgan",
      "also": [],
      "line": "…table often remained covered with the relics of the family breakfast long after Mr. Vincy had gone with his second son to the warehouse, and when Miss Morgan was already far on in morning lessons with the younger girls in the schoolroom.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Miss Rosy",
+     "also": [],
+     "line": "“Aha, Miss Rosy, you don’t know Homer from slang.",
      "from": 11,
      "from_label": "Chapter XI"
     }
@@ -622,6 +631,13 @@
      "line": "You remember Trawley who shared your apartment at Paris for some time?",
      "from": 17,
      "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Rev. Camden Farebrother",
+     "also": [],
+     "line": "The Rev. Camden Farebrother, whom Lydgate went to see the next evening, lived in an old parsonage, built of stone, venerable enough to match the church which it looked out upon.",
+     "from": 17,
+     "from_label": "Chapter XVII"
     }
    ]
   },
@@ -653,6 +669,15 @@
      "from_label": "Chapter XVIII"
     },
     {
+     "name": "Mr. Plymdale",
+     "also": [
+      "Plymdale"
+     ],
+     "line": "“It may be for the glory of God, but it is not for the glory of the Middlemarch trade, that Plymdale’s house uses those blue and green dyes it gets from the Brassing manufactory; they rot the silk, that’s all I know about it.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
      "name": "Mr. Hackbutt",
      "also": [],
      "line": "…opponents have not asked any one to vote against his conscience, I believe,” said Mr. Hackbutt, a rich tanner of fluent speech, whose glittering spectacles and erect hair were turned with some severity towards innocent Mr. Powderell.",
@@ -661,9 +686,7 @@
     },
     {
      "name": "Mr. Thesiger",
-     "also": [
-      "Reverend Edward Thesiger"
-     ],
+     "also": [],
      "line": "Mr. Thesiger, a moderate evangelical, wished for the appointment of his friend Mr. Tyke, a zealous able man, who, officiating at a chapel of ease, had not a cure of souls too extensive to leave him ample time for the new duty.",
      "from": 18,
      "from_label": "Chapter XVIII"
@@ -672,13 +695,6 @@
      "name": "Mr. Powderell",
      "also": [],
      "line": "Doctor,” said old Mr. Powderell, a retired iron-monger of some standing—his interjection being something between a laugh and a Parliamentary disapproval; “we must let you have your say.",
-     "from": 18,
-     "from_label": "Chapter XVIII"
-    },
-    {
-     "name": "Mr. Plymdale",
-     "also": [],
-     "line": "“I think it would be as well for gentlemen not to give their remarks a personal bearing,” said Mr. Plymdale.",
      "from": 18,
      "from_label": "Chapter XVIII"
     },
@@ -707,6 +723,20 @@
      "name": "Mrs. Wimple",
      "also": [],
      "line": "…sure that man was not a mere machine or a fortuitous conjunction of atoms; if Mrs. Wimple insisted on a particular providence in relation to her stomach complaint, Dr. Minchin for his part liked to keep the mental windows open and…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Reverend Edward Thesiger",
+     "also": [],
+     "line": "These were the Reverend Edward Thesiger, Rector of St. Peter’s, Mr. Bulstrode, and our friend Mr. Brooke of Tipton, who had lately allowed himself to be put on the board of directors in his turn, but had never before attended, his…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Rev. Walter Tyke",
+     "also": [],
+     "line": "So the Rev. Walter Tyke became chaplain to the Infirmary, and Lydgate continued to work with Mr. Bulstrode.",
      "from": 18,
      "from_label": "Chapter XVIII"
     }
@@ -971,18 +1001,23 @@
      "from_label": "Chapter XXXII"
     },
     {
-     "name": "Mrs. Cranch",
-     "also": [
-      "Cranch"
-     ],
-     "line": "…this one pair of eyes with comparative ease, but unfortunately there was young Cranch, who, having come all the way from the Chalky Flats to represent his mother and watch his uncle Jonah, also felt it his duty to stay and to sit chiefly…",
+     "name": "Jonah",
+     "also": [],
+     "line": "Jonah was the wit among the Featherstones, and joked with the maid-servants when they came about the hearth, but seemed to consider Miss Garth a suspicious character, and followed her with cold eyes.",
      "from": 32,
      "from_label": "Chapter XXXII"
     },
     {
-     "name": "Jonah",
+     "name": "Mrs. Cranch",
      "also": [],
-     "line": "Jonah was the wit among the Featherstones, and joked with the maid-servants when they came about the hearth, but seemed to consider Miss Garth a suspicious character, and followed her with cold eyes.",
+     "line": "Sister Martha, otherwise Mrs. Cranch, living with some wheeziness in the Chalky Flats, could not undertake the journey; but her son, as being poor Peter’s own nephew, could represent her advantageously, and watch lest his uncle Jonah…",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Cranch",
+     "also": [],
+     "line": "…this one pair of eyes with comparative ease, but unfortunately there was young Cranch, who, having come all the way from the Chalky Flats to represent his mother and watch his uncle Jonah, also felt it his duty to stay and to sit chiefly…",
      "from": 32,
      "from_label": "Chapter XXXII"
     },
@@ -1057,6 +1092,15 @@
    "label": "Chapter XXXVI",
    "people": [
     {
+     "name": "Sir Godwin",
+     "also": [
+      "Sir Godwin Lydgate"
+     ],
+     "line": "She was thinking of her evening dresses for the visit to Sir Godwin Lydgate’s, which she had long been secretly hoping for as a delightful employment of at least one quarter of the honeymoon, even if she deferred her introduction to the…",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
      "name": "Mrs. Bretton",
      "also": [],
      "line": "Mrs. Bretton’s is very large, though: I should love you to have such a house; but it will take a great deal of furniture—carpeting and everything, besides plate and glass.",
@@ -1116,6 +1160,13 @@
      "line": "Lying in bed all day and playing at dominoes, like poor Lord Plessy, would be more private and bearable.”",
      "from": 38,
      "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Master Ladislaw",
+     "also": [],
+     "line": "After a month or two Brooke and this Master Ladislaw will get tired of each other; Ladislaw will take wing; Brooke will sell the ‘Pioneer,’ and everything will settle down again as usual.”",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
     }
    ]
   },
@@ -1123,6 +1174,15 @@
    "chapter": 39,
    "label": "Chapter XXXIX",
    "people": [
+    {
+     "name": "Mr. Dagley",
+     "also": [
+      "Dagley"
+     ],
+     "line": "These interrogatives were addressed to the footman who had come in to say that the keeper had found one of Dagley’s boys with a leveret in his hand just killed.",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    },
     {
      "name": "Monk",
      "also": [],
@@ -1143,13 +1203,6 @@
      "line": "Mary was in her usual corner, laughing over Mrs. Piozzi’s recollections of Johnson, and looked up with the fun still in her face.",
      "from": 25,
      "from_label": "Chapter XXV"
-    },
-    {
-     "name": "Mr. Dagley",
-     "also": [],
-     "line": "Mr. Dagley himself made a figure in the landscape, carrying a pitchfork and wearing his milking-hat—a very old beaver flattened in front.",
-     "from": 39,
-     "from_label": "Chapter XXXIX"
     },
     {
      "name": "Mrs. Dagley",
@@ -1241,6 +1294,13 @@
    "label": "Chapter XLV",
    "people": [
     {
+     "name": "Rosy",
+     "also": [],
+     "line": "“What must Rosy know, mother?” said Mr. Fred, who had slid in unobserved through the half-open door while the ladies were bending over their work, and now going up to the fire stood with his back towards it, warming the soles of his…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
      "name": "Mr. Mawmsey",
      "also": [],
      "line": "Mr. Mawmsey was not only an overseer (it was about a question of outdoor pay that he was having an interview with Lydgate), he was also asthmatic and had an increasing family: thus, from a medical point of view, as well as from his own, he…",
@@ -1276,9 +1336,23 @@
      "from_label": "Chapter XLV"
     },
     {
+     "name": "Doctor Lydgate",
+     "also": [],
+     "line": "…whether its long-standing medical man, “Doctor Gambit,” should not be cashiered in favor of “this Doctor Lydgate,” who was capable of performing the most astonishing cures, and rescuing people altogether given up by other practitioners.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
      "name": "Doctor Gambit",
      "also": [],
      "line": "…had some months before put to the vote whether its long-standing medical man, “Doctor Gambit,” should not be cashiered in favor of “this Doctor Lydgate,” who was capable of performing the most astonishing cures, and rescuing people…",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Dr. Lydgate",
+     "also": [],
+     "line": "Mrs. Dollop became more and more convinced by her own asseveration, that Dr. Lydgate meant to let the people die in the Hospital, if not to poison them, for the sake of cutting them up without saying by your leave or with your leave; for…",
      "from": 45,
      "from_label": "Chapter XLV"
     },
@@ -1381,19 +1455,6 @@
      "line": "No manner could have been less like that of Punch triumphant than Caleb’s, but his talents did not lie in finding phrases, though he was very particular about his letter-writing, and regarded his wife as a treasury of correct language.",
      "from": 40,
      "from_label": "Chapter XL"
-    }
-   ]
-  },
-  {
-   "chapter": 52,
-   "label": "Chapter LII",
-   "people": [
-    {
-     "name": "Miss Farebrother",
-     "also": [],
-     "line": "I saw Mrs. Garth last night, and she said that Mary was staying at Lowick Rectory with Miss Farebrother.”",
-     "from": 52,
-     "from_label": "Chapter LII"
     }
    ]
   },
@@ -1549,6 +1610,13 @@
       "Dover"
      ],
      "line": "But at this crisis Lydgate’s imagination could not help dwelling on the possibility of letting the amethysts take their place again among Mr. Dover’s stock, though he shrank from the idea of proposing this to Rosamond.",
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    },
+    {
+     "name": "Captain Lydgate",
+     "also": [],
+     "line": "What led her particularly to desire horse-exercise was a visit from Captain Lydgate, the baronet’s third son, who, I am sorry to say, was detested by our Tertius of that name as a vapid fop “parting his hair from brow to nape in a…",
      "from": 58,
      "from_label": "Chapter LVIII"
     },
@@ -1849,6 +1917,13 @@
      "line": "“But he was never fond of him in his heart—that every one knows,” said Mrs. Tom Toller.",
      "from": 74,
      "from_label": "Chapter LXXIV"
+    },
+    {
+     "name": "Mrs. Thesiger",
+     "also": [],
+     "line": "She called on Mrs. Thesiger, who was not at home, and then drove to Mrs. Hackbutt’s on the other side of the churchyard.",
+     "from": 74,
+     "from_label": "Chapter LXXIV"
     }
    ]
   },
@@ -1856,6 +1931,13 @@
    "chapter": 80,
    "label": "Chapter LXXX",
    "people": [
+    {
+     "name": "Henrietta Noble",
+     "also": [],
+     "line": "…creature, though he had always thought her rather uninteresting—a little too much the pattern-card of the finishing-school; and his mother could not forgive Rosamond because she never seemed to see that Henrietta Noble was in the room.",
+     "from": 63,
+     "from_label": "Chapter LXIII"
+    },
     {
      "name": "Master Bunney",
      "also": [],

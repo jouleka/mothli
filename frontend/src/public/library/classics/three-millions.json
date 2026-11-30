@@ -48,13 +48,6 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Mrs. Hungerford",
-     "also": [],
-     "line": "Mrs. Hungerford was a prudent and skilful woman, and she contrived to live very comfortably with her little family on the income of the stock, still occupying the small cottage which her husband had left.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Tom Lynch",
      "also": [],
      "line": "…of wealth, as before hinted, was not a bad nor a hard-hearted man, and though Tom Lynch, his wife’s son, was not the most promising youth in the world, John Hungerford derived a solid pleasure from his company, and favors which the…",
@@ -102,13 +95,6 @@
       "Mr. Buckstone"
      ],
      "line": "Mr. Eliot Buckstone, marine painter from the city of New York, sat on a rock at the extremity of Poppleton Point.",
-     "from": 2,
-     "from_label": "Chapter II"
-    },
-    {
-     "name": "Mr. Hungerford",
-     "also": [],
-     "line": "“It is Mr. Hungerford,” continued Miss Kingman, when the sail boat had come within hailing distance; and there was a smile of pleasure on her countenance which did not escape the keen observation of the artist.",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -198,9 +184,7 @@
     },
     {
      "name": "Mis’r Hung’ford",
-     "also": [
-      "Mr. Hung’ford"
-     ],
+     "also": [],
      "line": "“How d’ do, Mis’r Hung’ford,” said Captain Kingman, in very loud and bluff tones, as he staggered up to Eugene and extended his hand.",
      "from": 5,
      "from_label": "Chapter V"
@@ -209,6 +193,13 @@
      "name": "Mrs. Kinsman",
      "also": [],
      "line": "“Dinner’s all ready, Mr. Hungerford,” interposed Mrs. Kinsman, coming out of the kitchen on the other side of the entry.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Hung’ford",
+     "also": [],
+     "line": "“Mr. Hung’ford, you go to——.”",
      "from": 5,
      "from_label": "Chapter V"
     }
@@ -246,13 +237,6 @@
    "chapter": 9,
    "label": "Chapter IX",
    "people": [
-    {
-     "name": "Dr. Lynch",
-     "also": [],
-     "line": "I did not deem them of importance enough to send to you; but in one of them Mr. Lester says this Dr. Lynch is a miserable reprobate, and has about run through the legacy your uncle left him.”",
-     "from": 9,
-     "from_label": "Chapter IX"
-    },
     {
      "name": "Mr. Lester",
      "also": [],
@@ -376,16 +360,18 @@
      "from_label": "Chapter XVII"
     },
     {
-     "name": "Irishman",
-     "also": [],
-     "line": "The dwelling, which was one of the meanest in the Settlement, was occupied by one Sandy McGuire, an Irishman, who had married an American woman at least ten years his senior.",
+     "name": "Mistress McGuire",
+     "also": [
+      "McGuire"
+     ],
+     "line": "“Don’t say the firsht woord about it, Mistress McGuire,” interposed her husband, solemnly.",
      "from": 17,
      "from_label": "Chapter XVII"
     },
     {
-     "name": "Mistress McGuire",
+     "name": "Irishman",
      "also": [],
-     "line": "“Don’t say the firsht woord about it, Mistress McGuire,” interposed her husband, solemnly.",
+     "line": "The dwelling, which was one of the meanest in the Settlement, was occupied by one Sandy McGuire, an Irishman, who had married an American woman at least ten years his senior.",
      "from": 17,
      "from_label": "Chapter XVII"
     }
@@ -408,15 +394,6 @@
      "line": "“Hubbard, they say you were on the beach here the night of the murder,” began the lawyer.",
      "from": 18,
      "from_label": "Chapter XVIII"
-    },
-    {
-     "name": "Richard Birch",
-     "also": [
-      "Mr. Richard Birch"
-     ],
-     "line": "The prosecution expected to establish it from the confession of the prisoner to Dr. Bilks, and by Richard Birch, who was generally believed to be the person who had accompanied the murdered man to The Great Bell.",
-     "from": 15,
-     "from_label": "Chapter XV"
     }
    ]
   },

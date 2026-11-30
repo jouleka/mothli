@@ -101,15 +101,6 @@
      "from_label": "Chapter 1"
     },
     {
-     "name": "Miss Ada Jorkins",
-     "also": [
-      "Mrs. Jorkins"
-     ],
-     "line": "Miss Ada Jorkins, the eldest, had an objection to state her age to the census man, but she admitted that she was just seven times older than little Johnnie, the youngest of all.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
      "name": "Mr. Packhurst",
      "also": [],
      "line": "Mr. Stubbs got up from his chair to reach the matches, Mr. Packhurst proceeded to wind up his watch, and Mr. Waterson took up the poker to attend to the fire.",
@@ -124,6 +115,13 @@
      "from_label": "Chapter 1"
     },
     {
+     "name": "Miss Ada Jorkins",
+     "also": [],
+     "line": "Miss Ada Jorkins, the eldest, had an objection to state her age to the census man, but she admitted that she was just seven times older than little Johnnie, the youngest of all.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
      "name": "Lagrange",
      "also": [],
      "line": "We here assume, as in the case of Lagrange's horses, that all the men are exactly equally capable of work.",
@@ -134,6 +132,13 @@
      "name": "Mr. Smiley",
      "also": [],
      "line": "To this Mr. Smiley added the final staggerer: \"Yes, and now the combined ages of the three girls are exactly equal to twice the combined ages of the two boys.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Jorkins",
+     "also": [],
+     "line": "Mr. and Mrs. Jorkins have fifteen children, all born at intervals of one year and a half.",
      "from": 1,
      "from_label": "Chapter 1"
     },
@@ -726,17 +731,6 @@
    "label": "Chapter 14",
    "people": [
     {
-     "name": "Willie Allgood",
-     "also": [
-      "Mr. Allgood",
-      "Mrs. Allgood",
-      "Willie"
-     ],
-     "line": "\"It is a wonderful age!\" said Mr. Allgood, and everybody at the table turned towards him and assumed an attitude of expectancy.",
-     "from": 14,
-     "from_label": "Chapter 14"
-    },
-    {
      "name": "George",
      "also": [],
      "line": "At a celebration of the national festival of St. George's Day I was contemplating the familiar banner of the patron saint of our country.",
@@ -747,6 +741,29 @@
      "name": "Mr. Filkins",
      "also": [],
      "line": "\"I think I can make it clear,\" said Mr. Filkins, who had dropped in for the evening.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mrs. Allgood",
+     "also": [],
+     "line": "\"That would appeal to me,\" said Mrs. Allgood, \"for I cannot endure a room with a north aspect.\"",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Allgood",
+     "also": [],
+     "line": "\"It is a wonderful age!\" said Mr. Allgood, and everybody at the table turned towards him and assumed an attitude of expectancy.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Willie Allgood",
+     "also": [
+      "Willie"
+     ],
+     "line": "\"But, Mr. Filkins,\" said little Willie Allgood, \"why could not the millionth man have, say, ten thousand hairs and a half?\"",
      "from": 14,
      "from_label": "Chapter 14"
     },
@@ -765,13 +782,11 @@
      "from_label": "Chapter 14"
     },
     {
-     "name": "Miss Mildred",
-     "also": [
-      "Mildred"
-     ],
-     "line": "His eldest daughter, Miss Mildred, was the only person who happened to have a pencil at hand.",
-     "from": 14,
-     "from_label": "Chapter 14"
+     "name": "Mildred",
+     "also": [],
+     "line": "Mildred's young man asked her brother.",
+     "from": 1,
+     "from_label": "Chapter 1"
     },
     {
      "name": "Mr. Smoothly",
@@ -805,6 +820,13 @@
      "name": "M. Trémaux",
      "also": [],
      "line": "Here is a method for solving any maze, due to M. Trémaux, but it necessitates carefully marking in some way your entrances and exits where the galleries fork.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Miss Mildred",
+     "also": [],
+     "line": "His eldest daughter, Miss Mildred, was the only person who happened to have a pencil at hand.",
      "from": 14,
      "from_label": "Chapter 14"
     }

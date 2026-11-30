@@ -44,6 +44,13 @@
    "label": "Part One, Chapter I",
    "people": [
     {
+     "name": "Tish",
+     "also": [],
+     "line": "Besides, Tish was a member of the Ladies’ Committee, and felt responsible.",
+     "from": 1,
+     "from_label": "Part One, Chapter I"
+    },
+    {
      "name": "Aggie",
      "also": [],
      "line": "Tish told us the rest of the story the next morning, sitting propped up in bed with Aggie on one side and me on the other.",
@@ -67,10 +74,17 @@
     {
      "name": "Linda Smith",
      "also": [
-      "Miss Smith",
-      "Miss Linda Smith"
+      "Miss Linda Smith",
+      "Miss Smith"
      ],
      "line": "Miss Smith came quickly along the hall, her arms full of bundles.",
+     "from": 1,
+     "from_label": "Part One, Chapter I"
+    },
+    {
+     "name": "Lizzie",
+     "also": [],
+     "line": "Didn’t both Lizzie and I protest with tears against the motor-boat, and you’ll carry that scar till your dying day.",
      "from": 1,
      "from_label": "Part One, Chapter I"
     },
@@ -132,16 +146,23 @@
      "from_label": "Part One, Chapter I"
     },
     {
-     "name": "Aunt Tish",
+     "name": "Miss Lizzie",
      "also": [],
-     "line": "The trouble is, Aunt Tish and Honorary Aunts Lizzie and Aggie,” he said, addressing us each in turn, “the trouble is that in a hospital medicine is a drug on the market.",
+     "line": "“Morning, Miss Aggie, morning, Miss Lizzie.",
      "from": 2,
      "from_label": "Part One, Chapter II"
     },
     {
-     "name": "Miss Lizzie",
+     "name": "Miss Aggie",
      "also": [],
      "line": "“Morning, Miss Aggie, morning, Miss Lizzie.",
+     "from": 2,
+     "from_label": "Part One, Chapter II"
+    },
+    {
+     "name": "Lewis",
+     "also": [],
+     "line": "Suppose it had been Lewis, who stood there, crying into a starched apron and saying she couldn’t leave—don’t, don’t ask her?”",
      "from": 2,
      "from_label": "Part One, Chapter II"
     },
@@ -199,13 +220,6 @@
      "line": "“Doctor Andrews been here this afternoon?",
      "from": 5,
      "from_label": "Part One, Chapter V"
-    },
-    {
-     "name": "Aunt Lizzie",
-     "also": [],
-     "line": "If it gets out among the nurses— please , dear, good Aunt Lizzie!”",
-     "from": 5,
-     "from_label": "Part One, Chapter V"
     }
    ]
   },
@@ -248,6 +262,15 @@
    "chapter": 10,
    "label": "Part One, Chapter X",
    "people": [
+    {
+     "name": "Charlie Sands",
+     "also": [
+      "Charlie"
+     ],
+     "line": "Well, I thought it likely enough myself, and Tish called up Charlie Sands, who is on a newspaper and is another of Tish’s nephews.",
+     "from": 10,
+     "from_label": "Part One, Chapter X"
+    },
     {
      "name": "Doctor Willson",
      "also": [],
@@ -337,13 +360,6 @@
    "label": "Part Two, Chapter I",
    "people": [
     {
-     "name": "Mr. Lewis",
-     "also": [],
-     "line": "Just then the sunlight caught the thing she held in her hand, and I knew in a moment what it was—it was Mr. Lewis’ silver cigarette case.",
-     "from": 20,
-     "from_label": "Part Two, Chapter I"
-    },
-    {
      "name": "Mr. Carpenter",
      "also": [
       "Carpenter"
@@ -400,10 +416,15 @@
    "label": "Part Two, Chapter III",
    "people": [
     {
+     "name": "Anne",
+     "also": [],
+     "line": "Mr. Lewis following Anne in his car",
+     "from": 22,
+     "from_label": "Part Two, Chapter III"
+    },
+    {
      "name": "Miss Anne",
-     "also": [
-      "Anne"
-     ],
+     "also": [],
      "line": "But Miss Anne was powdering her nose and we all saw her turn it up.",
      "from": 22,
      "from_label": "Part Two, Chapter III"

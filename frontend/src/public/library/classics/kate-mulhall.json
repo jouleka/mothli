@@ -59,15 +59,6 @@
      "from_label": "Chapter II"
     },
     {
-     "name": "Mrs. Whitman",
-     "also": [
-      "Dr. Whitman"
-     ],
-     "line": "It will be recalled how Dr. Whitman swam the Platte where it was a mile wide, and re-crossed with the cattle until nearly exhausted, while Mrs. Whitman and",
-     "from": 1,
-     "from_label": "Chapter II"
-    },
-    {
      "name": "Catherine",
      "also": [],
      "line": "Now for once in his life he had something to keep from Catherine, who had told him what she had surmised—and in fact knew—Kate's secret, although only through her motherly instinct to read signs often plainer than words.",
@@ -78,6 +69,20 @@
      "name": "Squire Mulhall",
      "also": [],
      "line": "Squire Mulhall could see the humor of the incident, but realized a very serious side to it, as illustrating how little they knew about outfitting for the great journey.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Whitman",
+     "also": [],
+     "line": "It will be recalled how Dr. Whitman swam the Platte where it was a mile wide, and re-crossed with the cattle until nearly exhausted, while Mrs. Whitman and",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Dr. Whitman",
+     "also": [],
+     "line": "It will be recalled how Dr. Whitman swam the Platte where it was a mile wide, and re-crossed with the cattle until nearly exhausted, while Mrs. Whitman and",
      "from": 1,
      "from_label": "Chapter II"
     },
@@ -171,15 +176,6 @@
      "from_label": "Chapter IV"
     },
     {
-     "name": "Mrs. Steicca",
-     "also": [
-      "Steicca"
-     ],
-     "line": "Steicca was a person of note among his people, and had gained the confidence of the men at the fort.",
-     "from": 3,
-     "from_label": "Chapter IV"
-    },
-    {
      "name": "Quaker",
      "also": [],
      "line": "That evening an elderly Quaker with his wife and daughter came to Mulhall's camp.",
@@ -194,6 +190,13 @@
      "from_label": "Chapter IV"
     },
     {
+     "name": "Steicca",
+     "also": [],
+     "line": "Steicca was a person of note among his people, and had gained the confidence of the men at the fort.",
+     "from": 3,
+     "from_label": "Chapter IV"
+    },
+    {
      "name": "Mr. Smith",
      "also": [],
      "line": "So a \"Mr. Smith\" one might meet in the new community may have been Mr. Jones before leaving his former place of residence.",
@@ -204,6 +207,13 @@
      "name": "Mr. Jones",
      "also": [],
      "line": "So a \"Mr. Smith\" one might meet in the new community may have been Mr. Jones before leaving his former place of residence.",
+     "from": 3,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Steicca",
+     "also": [],
+     "line": "…Kate and Isaac were settled comfortably side by side in the capacious canoe, Mrs. Steicca—\"Sally\" let us call her, instead of klootchman , sat at the post of honor as both captain and pilot, with paddle in hand ready for the start…",
      "from": 3,
      "from_label": "Chapter IV"
     }
@@ -262,6 +272,22 @@
    "label": "Chapter VI",
    "people": [
     {
+     "name": "Father Shaeffer",
+     "also": [
+      "Shaeffer"
+     ],
+     "line": "But mother Shaeffer had detected more than mere friendship between Ben and Linda; and under the circumstances developments were not likely to be long delayed.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Hardy",
+     "also": [],
+     "line": "A part of the cloth was to be woven on mother Shaeffer's loom by Mrs. Hardy.",
+     "from": 5,
+     "from_label": "Chapter VI"
+    },
+    {
      "name": "Mrs. Shaeffer",
      "also": [],
      "line": "Mothers who have had similar experiences of impending separation from beloved and loving daughters will sympathize with Mrs. Shaeffer; such is life and the story of each generation!",
@@ -272,13 +298,6 @@
      "name": "Captain Lewis",
      "also": [],
      "line": "[ 1 ] A similar instance is recorded in the case of York, the slave of Captain Lewis of the Lewis & Clark Expedition, upon whom the Indians looked with superstitious awe mingled with terror.",
-     "from": 5,
-     "from_label": "Chapter VI"
-    },
-    {
-     "name": "Father Shaeffer",
-     "also": [],
-     "line": "Father Shaeffer's farm was better equipped for assembling an outfit than his mother's; besides the",
      "from": 5,
      "from_label": "Chapter VI"
     }

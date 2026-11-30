@@ -44,21 +44,20 @@
    "label": "Part 1, Chapter 2",
    "people": [
     {
-     "name": "Cyrus Harding",
-     "also": [
-      "Captain Cyrus Harding",
-      "Captain Harding",
-      "Harding",
-      "Cyrus"
-     ],
-     "line": "One of the most distinguished was Captain Cyrus Harding.",
+     "name": "Herbert",
+     "also": [],
+     "line": "…the navigation of a ship, Pencroft would not have hesitated to set out, of course taking his young friend Herbert with him; for, accustomed to brave the fiercest tempests of the ocean, he was not to be hindered on account of the hurricane.",
      "from": 2,
      "from_label": "Part 1, Chapter 2"
     },
     {
-     "name": "Herbert",
-     "also": [],
-     "line": "…the navigation of a ship, Pencroft would not have hesitated to set out, of course taking his young friend Herbert with him; for, accustomed to brave the fiercest tempests of the ocean, he was not to be hindered on account of the hurricane.",
+     "name": "Cyrus Harding",
+     "also": [
+      "Captain Cyrus Harding",
+      "Captain Harding",
+      "Cyrus"
+     ],
+     "line": "One of the most distinguished was Captain Cyrus Harding.",
      "from": 2,
      "from_label": "Part 1, Chapter 2"
     },
@@ -71,9 +70,7 @@
     },
     {
      "name": "Gideon Spilett",
-     "also": [
-      "Spilett"
-     ],
+     "also": [],
      "line": "This was no other than Gideon Spilett, a reporter for the New York Herald, who had been ordered to follow the changes of the war in the midst of the Northern armies.",
      "from": 2,
      "from_label": "Part 1, Chapter 2"
@@ -87,7 +84,9 @@
     },
     {
      "name": "General Grant",
-     "also": [],
+     "also": [
+      "General Ulysses Grant"
+     ],
      "line": "…year, in the month of February, 1865, in one of the coups de main by which General Grant attempted, though in vain, to possess himself of Richmond, several of his officers fell into the power of the enemy and were detained in the town.",
      "from": 2,
      "from_label": "Part 1, Chapter 2"
@@ -105,13 +104,6 @@
      "line": "A balloon was manufactured and placed at the disposal of Forster, who was to be accompanied by five other persons.",
      "from": 2,
      "from_label": "Part 1, Chapter 2"
-    },
-    {
-     "name": "General Ulysses Grant",
-     "also": [],
-     "line": "…having, on the 20th of March, escaped from Richmond, besieged by the troops of General Ulysses Grant, they found themselves seven thousand miles from the capital of Virginia, which was the principal stronghold of the South, during the…",
-     "from": 2,
-     "from_label": "Part 1, Chapter 2"
     }
    ]
   },
@@ -119,6 +111,13 @@
    "chapter": 5,
    "label": "Part 1, Chapter 5",
    "people": [
+    {
+     "name": "Mr. Spilett",
+     "also": [],
+     "line": "“Captain Harding or Mr. Spilett will not be without them.”",
+     "from": 5,
+     "from_label": "Part 1, Chapter 5"
+    },
     {
      "name": "Negro",
      "also": [],
@@ -305,6 +304,19 @@
    ]
   },
   {
+   "chapter": 53,
+   "label": "Part 3, Chapter 11",
+   "people": [
+    {
+     "name": "Dr. Spilett",
+     "also": [],
+     "line": "From this time his recovery, while still requiring care,—and Dr. Spilett was very strict,—made rapid progress.",
+     "from": 53,
+     "from_label": "Part 3, Chapter 11"
+    }
+   ]
+  },
+  {
    "chapter": 57,
    "label": "Part 3, Chapter 15",
    "people": [
@@ -341,6 +353,19 @@
      "line": "Lord Glenarvan, his wife, the two children, the major, the Frenchman, Captain Mangles, and a few sailors composed the little band under the command of Ayrton, while the ‘Duncan,’ under charge of the mate, Tom Austin, proceeded to…",
      "from": 39,
      "from_label": "Part 2, Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Part 3, Chapter 17",
+   "people": [
+    {
+     "name": "Mr. Harding",
+     "also": [],
+     "line": "“To-morrow, after my death, Mr. Harding,” continued the captain, “yourself and companions will leave the ‘Nautilus,’ for all the treasures it contains must perish with me.",
+     "from": 59,
+     "from_label": "Part 3, Chapter 17"
     }
    ]
   },

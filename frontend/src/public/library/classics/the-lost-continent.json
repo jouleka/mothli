@@ -43,17 +43,6 @@
    "label": "Chapter I",
    "people": [
     {
-     "name": "Porfirio Johnson",
-     "also": [
-      "Lieutenant Johnson",
-      "Mr. Johnson",
-      "Johnson"
-     ],
-     "line": "My second officer, Porfirio Johnson, was also often on the bridge.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Lieutenant Alvarez",
      "also": [
       "Alvarez"
@@ -68,6 +57,20 @@
       "Lieutenant Jefferson Turck"
      ],
      "line": "“When Lieutenant Turck crosses thirty,” he said, “we shall all cross with him, and God help the officer or the man who reproaches him!”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Johnson",
+     "also": [],
+     "line": "“You may go below, Mr. Johnson,” I said, “and attend to the work of unpacking the extra instruments and having them properly set upon the bridge.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lieutenant Johnson",
+     "also": [],
+     "line": "Only that morning, Lieutenant Johnson had told me that he feared that it would be impossible to repair the generators.",
      "from": 1,
      "from_label": "Chapter I"
     }
@@ -211,6 +214,19 @@
      "line": "Just the reverse is true in Colonel Belikl’s land.",
      "from": 8,
      "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Porfirio Johnson",
+     "also": [],
+     "line": "My second officer, Porfirio Johnson, was also often on the bridge.",
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   }

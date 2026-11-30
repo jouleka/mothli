@@ -41,8 +41,10 @@
    "people": [
     {
      "name": "Mr. Reeder",
-     "also": [],
-     "line": "In the middle of the dinner the subject of Mr. Reeder arose again.",
+     "also": [
+      "Reeder"
+     ],
+     "line": "He added abruptly: “Do you know a man named Reeder—J.G.",
      "from": 1,
      "from_label": "Chapter 1"
     },
@@ -479,12 +481,16 @@
      "from_label": "Chapter 17"
     },
     {
-     "name": "Joe Attymar",
-     "also": [
-      "Captain Attymar",
-      "Mr. Attymar"
-     ],
-     "line": "Joe Attymar’s house did not properly stand in the lane at all, and Shadwick Lane was only remotely interested in the barge-master, for the curious reason that he could reach his house and yard by Shadwick Passage, a tortuous alley that…",
+     "name": "Captain Attymar",
+     "also": [],
+     "line": "Why don’t Captain Attymar——”",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Attymar",
+     "also": [],
+     "line": "There are gaming houses which harass the police, queer little clubs, and other establishments less easy to write about in a reputable magazine, but Mr. Attymar was not associated with one of these.",
      "from": 17,
      "from_label": "Chapter 17"
     }
@@ -502,15 +508,17 @@
      "from_label": "Chapter 17"
     },
     {
-     "name": "Mr. Southers",
+     "name": "Joe Attymar",
      "also": [],
-     "line": "Mr. Southers did not seem disposed at the moment to offer a fuller explanation.",
-     "from": 18,
-     "from_label": "Chapter 18"
+     "line": "Joe Attymar’s house did not properly stand in the lane at all, and Shadwick Lane was only remotely interested in the barge-master, for the curious reason that he could reach his house and yard by Shadwick Passage, a tortuous alley that…",
+     "from": 17,
+     "from_label": "Chapter 17"
     },
     {
-     "name": "Mr. John Southers",
-     "also": [],
+     "name": "Mr. Southers",
+     "also": [
+      "Mr. John Southers"
+     ],
      "line": "It was then that Mr. Reeder saw that one of the contestants was Mr. John Southers.",
      "from": 18,
      "from_label": "Chapter 18"
@@ -524,7 +532,6 @@
     {
      "name": "Anna Welford",
      "also": [
-      "Miss Welford",
       "Anna"
      ],
      "line": "Anna Welford lived in the house opposite, so that it may be said that the scene was set, for the curious tragedy of Joe Attymar, on a very small stage.",

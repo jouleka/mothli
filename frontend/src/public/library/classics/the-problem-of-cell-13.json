@@ -40,12 +40,9 @@
    "label": "Chapter 1",
    "people": [
     {
-     "name": "Hutchinson Hatch",
-     "also": [
-      "Mr. Hatch",
-      "Hatch"
-     ],
-     "line": "Hutchinson Hatch, the reporter, took in the scene with greedy eyes.",
+     "name": "Mr. Hatch",
+     "also": [],
+     "line": "I had carefully instructed Mr. Hatch what to do in case the note reached him.",
      "from": 1,
      "from_label": "Chapter 1"
     },
@@ -95,8 +92,8 @@
     {
      "name": "Mr. Henley",
      "also": [
-      "Henley",
-      "Mr. Weldon Henley"
+      "Mr. Weldon Henley",
+      "Henley"
      ],
      "line": "Henley has never denied or affirmed this rumor, although he has been asked about it often.",
      "from": 2,
@@ -112,16 +109,6 @@
      "from_label": "Chapter 2"
     },
     {
-     "name": "Detective Mallory",
-     "also": [
-      "Mr. Mallory",
-      "Mallory"
-     ],
-     "line": "Detective Mallory, whom both knew, was moving about in the apartment where the girl had been found dead.",
-     "from": 2,
-     "from_label": "Chapter 2"
-    },
-    {
      "name": "Miss Regnier",
      "also": [],
      "line": "\"Superficially, the death of Miss Regnier, the maid, looks to be suicide.",
@@ -132,6 +119,13 @@
      "name": "Miss Austin",
      "also": [],
      "line": "\"The valet gave up the suite to Miss Austin entirely, and until Mr. Cabell returned occupied a room in the quarters we have for our own employees.\"",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Mallory",
+     "also": [],
+     "line": "\"What was it, Mr. Mallory?\" asked the scientist.",
      "from": 2,
      "from_label": "Chapter 2"
     },
@@ -171,6 +165,13 @@
    "chapter": 3,
    "label": "Chapter 3",
    "people": [
+    {
+     "name": "Detective Mallory",
+     "also": [],
+     "line": "Detective Mallory, whom both knew, was moving about in the apartment where the girl had been found dead.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
     {
      "name": "Jean",
      "also": [],
@@ -237,24 +238,6 @@
    "label": "Chapter 5",
    "people": [
     {
-     "name": "Jack Curtis",
-     "also": [
-      "Curtis"
-     ],
-     "line": "Jack Curtis laughed.",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Charles Reid",
-     "also": [
-      "Reid"
-     ],
-     "line": "He tied on his own mask with its bleary goggles, while Reid did the same.",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
      "name": "Miss Melrose",
      "also": [
       "Miss Marguerite Melrose"
@@ -276,6 +259,13 @@
      "name": "Dr. Leonard",
      "also": [],
      "line": "Dr. Leonard appeared.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Charles Reid",
+     "also": [],
+     "line": "…by her great beauty and had afterwards, by her art, achieved a distinct place; Jack Curtis, a friend since childhood, when both lived in San Francisco and attended the same school, and Charles Reid, his chum, son of a mine owner at Denver.",
      "from": 5,
      "from_label": "Chapter 5"
     },
@@ -306,6 +296,41 @@
    "chapter": 6,
    "label": "Chapter 6",
    "people": [
+    {
+     "name": "Mr. Curtis",
+     "also": [],
+     "line": "\"And now, Mr. Curtis,\" said The Thinking Machine, \"if you will tell us _all_ you know about the murder of Miss Melrose----\"",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. Reid",
+     "also": [],
+     "line": "\"Mr. Curtis,\" and he turned to him gravely, \"Mr. Reid is here.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Hutchinson Hatch",
+     "also": [],
+     "line": "Hutchinson Hatch, the reporter, took in the scene with greedy eyes.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Jack Curtis",
+     "also": [],
+     "line": "…by her great beauty and had afterwards, by her art, achieved a distinct place; Jack Curtis, a friend since childhood, when both lived in San Francisco and attended the same school, and Charles Reid, his chum, son of a mine owner at Denver.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Dow",
+     "also": [],
+     "line": "Mrs. Dow, her mother, told me not to talk to anyone.\"",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
     {
      "name": "Dr. Francis",
      "also": [],
@@ -427,12 +452,9 @@
      "from_label": "Chapter 9"
     },
     {
-     "name": "President Fraser",
-     "also": [
-      "Mr. Fraser",
-      "Fraser"
-     ],
-     "line": "West was disposing of the last bundle when Miss Clarke--Louise Clarke--private secretary to President Fraser, came out of his office with a long envelope in her hand.",
+     "name": "Mr. Fraser",
+     "also": [],
+     "line": "\"Please, Mr. West,\" she said to the cashier, \"Mr. Fraser told me before he went to put these papers in the safe.",
      "from": 9,
      "from_label": "Chapter 9"
     },
@@ -447,6 +469,13 @@
      "name": "Miss Willis",
      "also": [],
      "line": "It was Miss Willis, one of the outside stenographers; Miss Clarke and the other woman were pale, but neither had spoken.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "President Fraser",
+     "also": [],
+     "line": "West was disposing of the last bundle when Miss Clarke--Louise Clarke--private secretary to President Fraser, came out of his office with a long envelope in her hand.",
      "from": 9,
      "from_label": "Chapter 9"
     },
@@ -485,6 +514,13 @@
      "from_label": "Chapter 10"
     },
     {
+     "name": "Mr. Willis",
+     "also": [],
+     "line": "\"How long have you known Mr. Willis?\" asked Hatch.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
      "name": "Mr. Meyer",
      "also": [],
      "line": "\"It may enlighten at least one of you in this room,\" he said, \"to tell you that these two men are Frank Seranno and Gustave Meyer, Mr. Meyer being a pupil and former associate of the notorious bank burglar, William Dineen.",
@@ -497,6 +533,13 @@
    "chapter": 11,
    "label": "Chapter 11",
    "people": [
+    {
+     "name": "Victor Willis",
+     "also": [],
+     "line": "First he saw the bank clerk, Victor Willis, who Miss Stanford had said loved Grace Field, and whom Hatch suspected Miss Stanford loved.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
     {
      "name": "Miss Field's--and",
      "also": [],

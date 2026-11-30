@@ -40,7 +40,7 @@ import httpx
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from app.book_cast import _label_by_files, cast_by_chapter  # noqa: E402
+from app.book_cast import _label_by_files, cast_by_chapter, conflicting  # noqa: E402
 from app.book_sections import divisions, files_spanning, spanning  # noqa: E402
 from app.play_cast import dialogue_cast, play_cast  # noqa: E402
 from app.classics import GENRES, _rows, title_key  # noqa: E402
@@ -353,6 +353,9 @@ def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
             return None
         cast, units = found
         extra = {"kind": "dialogue" if units in ("book", "part") else "play", "units": units}
+        problems = names_check(cast, None)
+        if problems:
+            return {"pg": book["pg"], "problems": problems}
         if extra["kind"] == "dialogue":
             parts = [{**chapter, "label": f"part {chapter['ordinal']}"} for chapter in chapters]
             problems = spanning(parts)
@@ -374,6 +377,9 @@ def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
         if people < MIN_PEOPLE or len(cast) < 2:
             print(f"  {book['pg']}: {people} people over {len(cast)} chapters, left out", flush=True)
             return None
+        problems = names_check(cast, sections)
+        if problems:
+            return {"pg": book["pg"], "problems": problems}
         extra = {"_cut": "headings" if sections is not chapters else "files"}
         if sections is not chapters and all(section["label"].startswith("Stave ") for section in sections):
             extra["units"] = "stave"  # A Christmas Carol: "stave by stave"
@@ -381,6 +387,34 @@ def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
     return {**book, **extra, "title": display_title(book["title"]), "short": display_title(short_title(book["title"])),
             "chapters": len(chapters), "cover": write_cover(book["pg"], cover),
             **record_facts(fetch_record(client, cache, book["pg"])), "cast": cast}
+
+
+def names_check(cast: list[dict], sections: list[dict] | None) -> list[str]:
+    """The names given for each person: never two people's (``conflicting``: "Bob Cratchit" with
+    "Mrs. Cratchit"), and, with the book's ``sections``, every one of them in the text by the end of
+    the section the person is listed under: a married name or a revealed identity first used later
+    must not show early."""
+    problems = []
+    first_seen: dict[str, int] = {}
+    if sections is not None:
+        texts = [(section["ordinal"], section.get("text", "")) for section in sections]
+    for section in cast:
+        for person in section["people"]:
+            forms = [person["name"], *person["also"]]
+            why = conflicting(forms)
+            if why:
+                problems.append(f"{section['label']}: {person['name']}: {why}")
+            if sections is None:
+                continue
+            for form in forms:
+                if form not in first_seen:
+                    spaced = r"\s+".join(re.escape(word) for word in form.split())  # a name may break across lines
+                    pattern = re.compile(rf"(?<!\w){spaced}(?!\w)")
+                    first_seen[form] = next((ordinal for ordinal, text in texts if pattern.search(text)), 10**9)
+                if first_seen[form] > section["chapter"]:
+                    problems.append(f"{section['label']}: {person['name']} is also called {form}, "
+                                    f"which the book first uses later")
+    return problems
 
 
 def one_edition_a_work(built: list[dict]) -> list[dict]:

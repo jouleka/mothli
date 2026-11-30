@@ -200,11 +200,17 @@
    "label": "Chapter 15",
    "people": [
     {
+     "name": "Mrs. Hussey",
+     "also": [],
+     "line": "And so it turned out; Mr. Hosea Hussey being from home, but leaving Mrs. Hussey entirely competent to attend to all his affairs.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
      "name": "Hosea Hussey",
      "also": [
-      "Cousin Hosea",
       "Mr. Hosea Hussey",
-      "Mrs. Hussey"
+      "Cousin Hosea"
      ],
      "line": "…us to his cousin Hosea Hussey of the Try Pots, whom he asserted to be the proprietor of one of the best kept hotels in all Nantucket, and moreover he had assured us that Cousin Hosea, as he called him, was famous for his chowders.",
      "from": 15,
@@ -313,13 +319,6 @@
    "chapter": 31,
    "label": "Chapter 31",
    "people": [
-    {
-     "name": "Queen Mab",
-     "also": [],
-     "line": "Queen Mab.",
-     "from": 31,
-     "from_label": "Chapter 31"
-    },
     {
      "name": "Mr. Humpback",
      "also": [],
@@ -905,6 +904,13 @@
      "name": "King Porus",
      "also": [],
      "line": "…martial columns in which they had been hitherto rapidly and steadily swimming, were now broken up in one measureless rout; and like King Porus’ elephants in the Indian battle with Alexander, they seemed going mad with consternation.",
+     "from": 87,
+     "from_label": "Chapter 87"
+    },
+    {
+     "name": "Madame Leviathan",
+     "also": [],
+     "line": "…he floats up again, and shows the slackened curling line buoyantly rising and spiralling towards the air; so now, Starbuck saw long coils of the umbilical cord of Madame Leviathan, by which the young cub seemed still tethered to its dam.",
      "from": 87,
      "from_label": "Chapter 87"
     }

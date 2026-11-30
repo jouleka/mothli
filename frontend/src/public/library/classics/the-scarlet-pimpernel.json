@@ -101,6 +101,13 @@
      "from_label": "Chapter II"
     },
     {
+     "name": "Sally",
+     "also": [],
+     "line": "In the kitchen Sally was extremely busy—saucepans and frying-pans were standing in rows on the gigantic hearth, the huge stock-pot stood in a corner, and the jack turned with slow deliberation, and presented alternately to the glow every…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
      "name": "Mr. Hempseed",
      "also": [],
      "line": "“Lud! did you ever see such a wet September, Mr. Jellyband?” asked Mr. Hempseed.",
@@ -248,6 +255,15 @@
    "chapter": 5,
    "label": "Chapter V",
    "people": [
+    {
+     "name": "Marguerite Blakeney",
+     "also": [
+      "Marguerite"
+     ],
+     "line": "“There was that woman, Marguerite St. Just, for instance.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
     {
      "name": "la Comtesse",
      "also": [],
@@ -445,13 +461,6 @@
      "line": "Jelly!",
      "from": 6,
      "from_label": "Chapter VI"
-    },
-    {
-     "name": "Mistress Sally",
-     "also": [],
-     "line": "“Don’t sit up, honest Jellyband,” continued Marguerite, kindly, “nor you either, Mistress Sally.",
-     "from": 21,
-     "from_label": "Chapter XXI"
     }
    ]
   },

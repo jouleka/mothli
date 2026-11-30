@@ -268,15 +268,6 @@
      "from_label": "Chapter VI"
     },
     {
-     "name": "Stanley Bessemere",
-     "also": [
-      "Mr. Bessemere"
-     ],
-     "line": "Mrs. Lewknor was already there; and young Stanley Bessemere, the Conservative candidate for Beachbourne East.",
-     "from": 6,
-     "from_label": "Chapter VI"
-    },
-    {
      "name": "Miss Trupp",
      "also": [],
      "line": "\"Lend me your bird-glasses, Miss Trupp,\" said her companion eagerly.",
@@ -289,6 +280,13 @@
      "line": "\"And what's your name, little Miss Hide-away?\" he asked, delighted.",
      "from": 6,
      "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Bessemere",
+     "also": [],
+     "line": "\"You're from the North yourself, Mr. Bessemere,\" Mrs. Trupp reminded him.",
+     "from": 6,
+     "from_label": "Chapter VI"
     }
    ]
   },
@@ -297,20 +295,16 @@
    "label": "Chapter VII",
    "people": [
     {
-     "name": "Joe Burt",
-     "also": [
-      "Mr. Burt",
-      "Burt",
-      "Joe"
-     ],
-     "line": "Mr. Geddes introduced his friend—Mr. Burt, who'd come down recently from Mather and Platt's in the North to act as foreman fitter at Hewson and Clarke's in the East-end.",
+     "name": "Mr. Chislehurst",
+     "also": [],
+     "line": "\"Mr. Chislehurst brought him along—the new curate in Old Town.",
      "from": 7,
      "from_label": "Chapter VII"
     },
     {
-     "name": "Mr. Chislehurst",
+     "name": "Mr. Burt",
      "also": [],
-     "line": "\"Mr. Chislehurst brought him along—the new curate in Old Town.",
+     "line": "Mr. Geddes introduced his friend—Mr. Burt, who'd come down recently from Mather and Platt's in the North to act as foreman fitter at Hewson and Clarke's in the East-end.",
      "from": 7,
      "from_label": "Chapter VII"
     }
@@ -320,6 +314,15 @@
    "chapter": 8,
    "label": "Chapter VIII",
    "people": [
+    {
+     "name": "Joe Burt",
+     "also": [
+      "Joe"
+     ],
+     "line": "\"Books are better'n beer, Ernie,\" said Joe Burt, a thought maliciously; and added with the little touch of priggishness that is rarely absent from those who have acquired knowledge comparatively late in life—\"They're the bread of life and…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
     {
      "name": "Bobby",
      "also": [],
@@ -357,8 +360,8 @@
     {
      "name": "Alfred Caspar",
      "also": [
-      "Alfred",
-      "Mr. Alfred Caspar"
+      "Mr. Alfred Caspar",
+      "Alfred"
      ],
      "line": "\"Alfred, who drives for dad.\"",
      "from": 8,
@@ -370,6 +373,13 @@
    "chapter": 10,
    "label": "Chapter X",
    "people": [
+    {
+     "name": "Stanley Bessemere",
+     "also": [],
+     "line": "Mrs. Lewknor was already there; and young Stanley Bessemere, the Conservative candidate for Beachbourne East.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
     {
      "name": "Field-Marshal",
      "also": [],
@@ -488,13 +498,6 @@
      "name": "Mrs. Trubb",
      "also": [],
      "line": "Mrs. Trubb happened on Ernie's mother next day in Church Street.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Mrs. Edward Caspar",
-     "also": [],
-     "line": "The surgeon's wife, whenever she met Mrs. Edward Caspar, acted always deliberately on the assumption, which she knew to be unfounded, that relations between Ruth and her mother-in-law were normal.",
      "from": 19,
      "from_label": "Chapter XIX"
     }

@@ -91,6 +91,13 @@
    "label": "Chapter IV",
    "people": [
     {
+     "name": "Carmilla",
+     "also": [],
+     "line": "First—Her name was Carmilla.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
      "name": "Monsieur Buffon",
      "also": [],
      "line": "So says Monsieur Buffon, in his big book, in the next room.”",
@@ -117,10 +124,8 @@
    "label": "Chapter IX",
    "people": [
     {
-     "name": "Miss Laura",
-     "also": [
-      "Laura"
-     ],
+     "name": "Laura",
+     "also": [],
      "line": "“I wish my poor Laura was looking more like herself”; and he sighed.",
      "from": 8,
      "from_label": "Chapter VIII"
@@ -129,6 +134,13 @@
      "name": "Doctor Spielsberg",
      "also": [],
      "line": "Laura, come here, dear; now attend to Doctor Spielsberg, and recollect yourself.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Miss Laura",
+     "also": [],
+     "line": "It won’t be of any great consequence, I hope; but it will be necessary that some steps be taken, which I will explain by-and-by; but in the meantime, Madame, you will be so good as not to let Miss Laura be alone for one moment.",
      "from": 9,
      "from_label": "Chapter IX"
     }
@@ -210,13 +222,6 @@
      "name": "Baron Vordenburg",
      "also": [],
      "line": "My father related to the Baron Vordenburg, who remained with us for two or three weeks after the expulsion of Carmilla, the story about the Moravian nobleman and the vampire at Karnstein churchyard, and then he asked the Baron how he had…",
-     "from": 16,
-     "from_label": "Chapter XVI"
-    },
-    {
-     "name": "Uncle Silas Checkmate Carmilla",
-     "also": [],
-     "line": "The Cock and Anchor Torlogh O’Brien The House by the Churchyard Uncle Silas Checkmate Carmilla The Wyvern Mystery Guy Deverell Ghost Stories and Tales of Mystery The Chronicles of Golden Friars In a Glass Darkly The Purcell Papers The…",
      "from": 16,
      "from_label": "Chapter XVI"
     },

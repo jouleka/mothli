@@ -56,10 +56,9 @@
     {
      "name": "Edmond Dantès",
      "also": [
-      "Dantès",
       "Edmond"
      ],
-     "line": "“Ah, is it you, Dantès?” cried the man in the skiff.",
+     "line": "[Illustration: Edmond Dantès]",
      "from": 1,
      "from_label": "Chapter 1"
     },
@@ -87,6 +86,19 @@
    ]
   },
   {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "M. Dantès",
+     "also": [],
+     "line": "“Most assuredly; although I might easily have accepted it, for it was I who put into his hands the first silver he ever earned; but now M. Dantès has no longer any occasion for assistance—he is about to become a captain.”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
    "chapter": 3,
    "label": "Chapter 3",
    "people": [
@@ -110,6 +122,26 @@
      "line": "“Well, every time I have seen Mercédès come into the city she has been accompanied by a tall, strapping, black-eyed Catalan, with a red complexion, brown skin, and fierce air, whom she calls cousin.”",
      "from": 2,
      "from_label": "Chapter 2"
+    },
+    {
+     "name": "Madame Dantès",
+     "also": [],
+     "line": "“How do you do, Madame Dantès?”",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mademoiselle Mercédès",
+     "also": [],
+     "line": "I am not in love with Mademoiselle Mercédès; but for you—in the words of the gospel, seek, and you shall find.”",
+     "from": 4,
+     "from_label": "Chapter 4"
     }
    ]
   },
@@ -155,7 +187,9 @@
     },
     {
      "name": "M. Villefort",
-     "also": [],
+     "also": [
+      "Count Noirtier"
+     ],
      "line": "M. Villefort, I beg to remind you my mother speaks to you.”",
      "from": 6,
      "from_label": "Chapter 6"
@@ -164,13 +198,6 @@
      "name": "Marquise de Saint-Méran",
      "also": [],
      "line": "“Ah,” said the Marquise de Saint-Méran, a woman with a stern, forbidding eye, though still noble and distinguished in appearance, despite her fifty years—“ah, these revolutionists, who have driven us from those very possessions they…",
-     "from": 6,
-     "from_label": "Chapter 6"
-    },
-    {
-     "name": "Count Noirtier",
-     "also": [],
-     "line": "…remark, that while my family remained among the staunchest adherents of the exiled princes, your father lost no time in joining the new government; and that while the Citizen Noirtier was a Girondin, the Count Noirtier became a senator.”",
      "from": 6,
      "from_label": "Chapter 6"
     }
@@ -203,7 +230,7 @@
     {
      "name": "Marseilles",
      "also": [],
-     "line": "Marseilles—The Arrival",
+     "line": "“Asked me questions about the vessel, the time she left Marseilles, the course she had taken, and what was her cargo.",
      "from": 1,
      "from_label": "Chapter 1"
     },
@@ -644,7 +671,6 @@
     {
      "name": "Luigi Vampa",
      "also": [
-      "Signor Vampa",
       "Luigi",
       "Vampa"
      ],
@@ -883,15 +909,6 @@
      "from_label": "Chapter 18"
     },
     {
-     "name": "Baron de Château-Renaud",
-     "also": [
-      "Château-Renaud"
-     ],
-     "line": "“Do not say that, Debray,” returned Beauchamp, laughing, “for here is Château-Renaud, who, to cure you of your mania for paradoxes, will pass the sword of Renaud de Montauban, his ancestor, through your body.”",
-     "from": 40,
-     "from_label": "Chapter 40"
-    },
-    {
      "name": "Mademoiselle Eugénie Danglars",
      "also": [
       "Mlle. Eugénie Danglars"
@@ -1111,13 +1128,6 @@
      "line": "My child, my darling Edward; speak to your mother—open your dear eyes and look on me once again!",
      "from": 47,
      "from_label": "Chapter 47"
-    },
-    {
-     "name": "Madame Héloïse de Villefort",
-     "also": [],
-     "line": "“And I am Madame Héloïse de Villefort.”",
-     "from": 47,
-     "from_label": "Chapter 47"
     }
    ]
   },
@@ -1182,9 +1192,7 @@
    "people": [
     {
      "name": "Abbé Adelmonte",
-     "also": [
-      "Doctor Adelmonte"
-     ],
+     "also": [],
      "line": "Thus, for instance, the excellent Abbé Adelmonte, of whom I spoke just now, made in this way some marvellous experiments.”",
      "from": 52,
      "from_label": "Chapter 52"
@@ -1225,6 +1233,13 @@
      "from_label": "Chapter 52"
     },
     {
+     "name": "Doctor Adelmonte",
+     "also": [],
+     "line": "“As for me, so nervous, and so subject to fainting fits, I should require a Doctor Adelmonte to invent for me some means of breathing freely and tranquillizing my mind, in the fear I have of dying some fine day of suffocation.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
      "name": "Monsieur Planche",
      "also": [],
      "line": "…thing is difficult to find in France, and your abbé is not probably disposed to make a journey to Paris on my account, I must continue to use Monsieur Planche’s anti-spasmodics; and mint and Hoffman’s drops are among my favorite remedies.",
@@ -1238,18 +1253,23 @@
    "label": "Chapter 53",
    "people": [
     {
-     "name": "Mademoiselle Louise",
-     "also": [
-      "Louise"
-     ],
-     "line": "Still, though not actually received at the Hôtel Danglars in the light of an acknowledged friend, Louise was treated with far more kindness and consideration than is usually bestowed on a governess.",
+     "name": "Comte de Morcerf",
+     "also": [],
+     "line": "…box was placed at the disposal of Lucien Debray, who offered it to the Comte de Morcerf, who again, upon his rejection of it by Mercédès, sent it to Danglars, with an intimation that he should probably do himself the honor of…",
      "from": 53,
      "from_label": "Chapter 53"
     },
     {
-     "name": "Comte de Morcerf",
+     "name": "Mademoiselle Louise",
      "also": [],
-     "line": "…box was placed at the disposal of Lucien Debray, who offered it to the Comte de Morcerf, who again, upon his rejection of it by Mercédès, sent it to Danglars, with an intimation that he should probably do himself the honor of…",
+     "line": "…upon this principle, the banker’s daughter, though perfectly willing to allow Mademoiselle Louise d’Armilly (that was the name of the young virtuosa) to practice with her through the day, took especial care not to be seen in her company.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    },
+    {
+     "name": "Baron de Château-Renaud",
+     "also": [],
+     "line": "Allow me to introduce my friend, Baron de Château-Renaud, one of the few true gentlemen now to be found in France, and from whom I have just learned that you were a spectator of the races in the Champ-de-Mars, yesterday.”",
      "from": 53,
      "from_label": "Chapter 53"
     },
@@ -1275,37 +1295,12 @@
    "people": [
     {
      "name": "Major Cavalcanti",
-     "also": [],
+     "also": [
+      "Major Bartolomeo Cavalcanti"
+     ],
      "line": "This Major Cavalcanti is an old friend of yours, then?”",
      "from": 54,
      "from_label": "Chapter 54"
-    },
-    {
-     "name": "Major Bartolomeo Cavalcanti",
-     "also": [],
-     "line": "“Then to admit no one except Major Bartolomeo Cavalcanti and his son.”",
-     "from": 54,
-     "from_label": "Chapter 54"
-    }
-   ]
-  },
-  {
-   "chapter": 55,
-   "label": "Chapter 55",
-   "people": [
-    {
-     "name": "M. Cavalcanti",
-     "also": [],
-     "line": "“And you want money; that is a matter of course, my dear M. Cavalcanti.",
-     "from": 55,
-     "from_label": "Chapter 55"
-    },
-    {
-     "name": "Monsieur Cavalcanti",
-     "also": [],
-     "line": "Now, you understand, my dear Monsieur Cavalcanti, that it is useless for you to tell people in France that you have been separated from your son for fifteen years.",
-     "from": 55,
-     "from_label": "Chapter 55"
     }
    ]
   },
@@ -1439,6 +1434,13 @@
      "line": "Could you comprehend how the Romans stuffed their pheasants with assafœtida, and the Chinese eat swallows’ nests?",
      "from": 31,
      "from_label": "Chapter 31"
+    },
+    {
+     "name": "M. Château-Renaud",
+     "also": [],
+     "line": "“M. Château-Renaud, who has lived in Russia, will tell you the name of one, and Major Cavalcanti, who is an Italian, will tell you the name of the other.”",
+     "from": 63,
+     "from_label": "Chapter 63"
     }
    ]
   },
@@ -1528,13 +1530,6 @@
    "label": "Chapter 68",
    "people": [
     {
-     "name": "Count Cavalcanti",
-     "also": [],
-     "line": "“Yes, with Count Cavalcanti, the marquis his father, Madame Danglars, M. and Madame de Villefort,—charming people,—M. Debray, Maximilian Morrel, and M. de Château-Renaud.”",
-     "from": 68,
-     "from_label": "Chapter 68"
-    },
-    {
      "name": "Queen Mab",
      "also": [],
      "line": "…to have stayed with his mother for four days at Tréport, it would have been a condescension or a martyrdom, while I return, more contented, more peaceful—shall I say more poetic!—than if I had taken Queen Mab or Titania as my companion.”",
@@ -1607,13 +1602,6 @@
      "line": "“‘To be given, after my death, to General Durand, who shall bequeath the packet to his son, with an injunction to preserve it as containing an important document.’",
      "from": 75,
      "from_label": "Chapter 75"
-    },
-    {
-     "name": "General Flavien de Quesnel",
-     "also": [],
-     "line": "…Elba, recommending to the kindness and the confidence of the Bonapartist Club, General Flavien de Quesnel, who having served the emperor from 1804 to 1814 was supposed to be devoted to the interests of the Napoleon dynasty…",
-     "from": 75,
-     "from_label": "Chapter 75"
     }
    ]
   },
@@ -1621,13 +1609,6 @@
    "chapter": 76,
    "label": "Chapter 76",
    "people": [
-    {
-     "name": "Prince Cavalcanti",
-     "also": [],
-     "line": "Then, turning to Monte Cristo, he said, “Prince Cavalcanti is a charming young man, is he not?",
-     "from": 76,
-     "from_label": "Chapter 76"
-    },
     {
      "name": "Catalane",
      "also": [],
@@ -1892,6 +1873,13 @@
    "chapter": 97,
    "label": "Chapter 97",
    "people": [
+    {
+     "name": "Louise",
+     "also": [],
+     "line": "Still, though not actually received at the Hôtel Danglars in the light of an acknowledged friend, Louise was treated with far more kindness and consideration than is usually bestowed on a governess.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    },
     {
      "name": "M. Léon",
      "also": [],

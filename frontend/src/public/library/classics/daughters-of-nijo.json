@@ -131,8 +131,7 @@
     {
      "name": "Kamura Junzo",
      "also": [
-      "Kamura",
-      "Junzo"
+      "Kamura"
      ],
      "line": "THE following morning an early messenger brought a letter to the Kamura residence.",
      "from": 5,
@@ -329,6 +328,19 @@
      "line": "Again the old man paused to glance in a half-appealing way at his son Okido, the next in age to Junzo, who sat at his left side.",
      "from": 17,
      "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Sir Junzo",
+     "also": [],
+     "line": "Well, trust your eyes to-night, Sir Junzo!”",
+     "from": 20,
+     "from_label": "Chapter XIX"
     }
    ]
   },

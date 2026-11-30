@@ -49,11 +49,16 @@
    "label": "Chapter 1",
    "people": [
     {
+     "name": "Tabby",
+     "also": [],
+     "line": "I an’t married to Tabby, thank Heaven! nor did I beget the other two: let them choose another guardian: for my part I an’t in a condition to take care of myself; much less to superintend the conduct of giddy-headed boys and girls.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
      "name": "Mr Wilson",
-     "also": [
-      "Wilson"
-     ],
-     "line": "…we arrived at Gloucester, Liddy came to stay at lodgings with her aunt, and Wilson bribed the maid to deliver a letter into her own hands; but it seems Jery had already acquired so much credit with the maid (by what means he best…",
+     "also": [],
+     "line": "…much pleased with Jery’s behaviour on this occasion: he said, that rather than Mr Wilson should be treated in such an ignominious manner, he would give his word and honour to prosecute the affair no further while they remained at…",
      "from": 1,
      "from_label": "Chapter 1"
     },
@@ -79,14 +84,9 @@
    "people": [
     {
      "name": "Miss Liddy",
-     "also": [],
-     "line": "Dear Miss Liddy! for Heaven’s sake, contrive, if possible, some means of letting me speak to you before you leave Gloucester; otherwise, I know not what will—But I begin to rave again.—I will endeavour to bear this trial with…",
-     "from": 2,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Miss Melford",
-     "also": [],
+     "also": [
+      "Miss Melford"
+     ],
      "line": "Miss Willis has pronounced my doom—you are going away, dear Miss Melford!—you are going to be removed, I know not whither! what shall I do? which way shall I turn for consolation?",
      "from": 2,
      "from_label": "Chapter 2"
@@ -221,6 +221,13 @@
    "label": "Chapter 9",
    "people": [
     {
+     "name": "Willis",
+     "also": [],
+     "line": "To make this place a perfect paradise to me, nothing is wanting but an agreeable companion and sincere friend; such as my dear miss Willis hath been, and I hope still will be, to her ever faithful.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
      "name": "Mr Gill",
      "also": [],
      "line": "From the bookseller’s shop, we make a tour through the milliners and toymen; and commonly stop at Mr Gill’s, the pastry-cook, to take a jelly, a tart, or a small bason of vermicelli.",
@@ -299,8 +306,8 @@
     {
      "name": "Mr Quin",
      "also": [
-      "Quin",
-      "Mr James Quin"
+      "Mr James Quin",
+      "Quin"
      ],
      "line": "So far as I am able to judge, Quin’s character is rather more respectable than it has been generally represented.",
      "from": 13,
@@ -372,13 +379,6 @@
       "Ch"
      ],
      "line": "I no sooner got home, than I sent for Doctor Ch—, who assured me I needed not be alarmed, for my swooning was entirely occasioned by an accidental impression of fetid effluvia upon nerves of uncommon sensibility.",
-     "from": 17,
-     "from_label": "Chapter 17"
-    },
-    {
-     "name": "Sister Tabby",
-     "also": [],
-     "line": "…however, and found myself in an easy chair, supported by my own people—Sister Tabby, in her great tenderness, had put me to the torture, squeezing my hand under her arm, and stuffing my nose with spirit of hartshorn, till the…",
      "from": 17,
      "from_label": "Chapter 17"
     }
@@ -701,21 +701,18 @@
      "from_label": "Chapter 31"
     },
     {
-     "name": "Tim Cropdale",
-     "also": [
-      "Cropdale",
-      "Mr Cropdale"
-     ],
-     "line": "The bookseller, who valued himself upon his mettle, was persuaded to accept the challenge, and he forthwith resigned his boots to Cropdale, who, when he had put them on, was no bad representation of captain Pistol in the play.",
-     "from": 31,
-     "from_label": "Chapter 31"
-    },
-    {
      "name": "Mr Birkin",
      "also": [
       "Birkin"
      ],
      "line": "…by fresh recruits of the same clan, who came to make an afternoon’s visit; and, among others, a spruce bookseller, called Birkin, who rode his own gelding, and made his appearance in a pair of new jemmy boots, with massy spurs of plate.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Tim Cropdale",
+     "also": [],
+     "line": "…except in term-time, with a tipstaff for his companion; and as for little Tim Cropdale, the most facetious member of the whole society, he had happily wound up the catastrophe of a virgin tragedy, from the exhibition of which he…",
      "from": 31,
      "from_label": "Chapter 31"
     },
@@ -732,6 +729,13 @@
      "line": "The Irishman is a political writer, and goes by the name of my Lord Potatoe.",
      "from": 31,
      "from_label": "Chapter 31"
+    },
+    {
+     "name": "Mr Cropdale",
+     "also": [],
+     "line": "Birkin declared he loved a joke as well as another; but asked if any of the company could tell where Mr Cropdale lodged, that he might send him a proposal about restitution, before the boots should be made away with.",
+     "from": 31,
+     "from_label": "Chapter 31"
     }
    ]
   },
@@ -739,13 +743,6 @@
    "chapter": 32,
    "label": "Chapter 32",
    "people": [
-    {
-     "name": "Mrs Jenkins",
-     "also": [],
-     "line": "Some of our family have had very uncommon accessions, particularly my aunt and Mrs Jenkins, who sometimes speak as if they were really inspired; so that I am not like to want for either exhortation or example, to purify my thoughts, and…",
-     "from": 32,
-     "from_label": "Chapter 32"
-    },
     {
      "name": "Mrs Brentwood",
      "also": [],
@@ -840,6 +837,15 @@
    "label": "Chapter 40",
    "people": [
     {
+     "name": "Mr Grieve",
+     "also": [
+      "Grieve"
+     ],
+     "line": "A country apothecary, called Grieve, who lived in a neighbouring village, having been called to his assistance, had let him blood, and applied a poultice to his head, declaring, that he had no fever, nor any other bad symptom but the loss…",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
      "name": "Mr Micklewhimmen",
      "also": [
       "Micklewhimmen"
@@ -861,13 +867,6 @@
       "Burdock"
      ],
      "line": "Two days ago we went across the country to visit ‘squire Burdock, who married a first cousin of my father, an heiress, who brought him an estate of a thousand a-year.",
-     "from": 40,
-     "from_label": "Chapter 40"
-    },
-    {
-     "name": "Mr Grieve",
-     "also": [],
-     "line": "If Mr Grieve had been as solicitious about getting money, as he has been in performing all the duties of a primitive Christian, he would not have hung so long upon his hands.",
      "from": 40,
      "from_label": "Chapter 40"
     },
@@ -912,16 +911,6 @@
    "label": "Chapter 44",
    "people": [
     {
-     "name": "Mr Lismahago",
-     "also": [
-      "Lismahago",
-      "Lieutenant Obadiah Lismahago"
-     ],
-     "line": "He observed that Obadiah was an adventitious appellation, derived from his great-grandfather, who had been one of the original covenanters; but Lismahago was the family surname, taken from a place in Scotland so called.",
-     "from": 44,
-     "from_label": "Chapter 44"
-    },
-    {
      "name": "Scots",
      "also": [],
      "line": "…to laughter, they had more rationality than their neighbours: I said, such an inference would be an injury to the Scots, who were by no means defective in rationality, though generally supposed little subject to the impressions of humour.",
@@ -934,6 +923,13 @@
      "line": "Indeed H— was the only Englishman I ever knew, who had resolution enough to live in his own way, in the midst of foreigners; for, neither in dress, diet, customs, or conversation, did he deviate one tittle from the manner in which he had…",
      "from": 42,
      "from_label": "Chapter 42"
+    },
+    {
+     "name": "Mr Lismahago",
+     "also": [],
+     "line": "The Indians themselves allowed that Murphy died with great heroism, singing, as his death song, the Drimmendoo, in concert with Mr Lismahago, who was present at the solemnity.",
+     "from": 44,
+     "from_label": "Chapter 44"
     },
     {
      "name": "Murphy",
@@ -960,6 +956,13 @@
      "name": "Squinkinacoosta",
      "also": [],
      "line": "…time to time offered her snuff, of which he himself took great quantities, and even made her a present of a purse of silk grass, woven by the hands of the amiable Squinkinacoosta, who had used it as a shot-pouch in her hunting expeditions.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Lieutenant Obadiah Lismahago",
+     "also": [],
+     "line": "…lady expressing a desire of knowing his address, he said, he designed himself Lieutenant Obadiah Lismahago; and in order to assist her memory, he presented her with a slip of paper inscribed with these three words, which she repeated…",
      "from": 44,
      "from_label": "Chapter 44"
     }
@@ -1239,6 +1242,13 @@
      "from_label": "Chapter 52"
     },
     {
+     "name": "Dr John Gordon",
+     "also": [],
+     "line": "I was also introduced to Dr John Gordon, a patriot of a truly Roman spirit, who is the father of the linen manufacture in this place, and was the great promoter of the city workhouse, infirmary, and other works of public utility.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
      "name": "Dr Smollett",
      "also": [],
      "line": "Inclosed I send you the copy of a little ode to this river, by Dr Smollett, who was born on the banks of it, within two miles of the place where I am now writing.—It is at least picturesque and accurately descriptive, if it has no other…",
@@ -1333,8 +1343,10 @@
    "people": [
     {
      "name": "Mr Baynard",
-     "also": [],
-     "line": "…was engrossed by receiving and returning visits in the neighbourhood; and, in this intercourse it was discovered that sir John Chickwell had a house-steward and one footman in livery more than the complement of Mr Baynard’s household.",
+     "also": [
+      "Baynard"
+     ],
+     "line": "Baynard had flattered himself, that it would be no difficult matter to mould such a subject after his own fashion, and that she would chearfully enter into his views, which were wholly turned to domestic happiness.",
      "from": 61,
      "from_label": "Chapter 61"
     },
@@ -1436,15 +1448,6 @@
      "from_label": "Chapter 66"
     },
     {
-     "name": "Matthew Loyd",
-     "also": [
-      "Loyd"
-     ],
-     "line": "‘Well remembered, my dear friend, Charles Dennison (exclaimed my uncle, pressing him to his breast), I am that very identical Matthew Loyd of Glamorgan.",
-     "from": 66,
-     "from_label": "Chapter 66"
-    },
-    {
      "name": "Glamorganshire",
      "also": [],
      "line": "…an old friend, whom you have not seen these forty years.’—The gentleman, taking him by the hand, and gazing at him earnestly,—‘I protest (cried he), I do think I recall the idea of Matthew Loyd of Glamorganshire, who was student of Jesus.",
@@ -1485,6 +1488,13 @@
    "label": "Chapter 68",
    "people": [
     {
+     "name": "Matthew Loyd",
+     "also": [],
+     "line": "‘Well remembered, my dear friend, Charles Dennison (exclaimed my uncle, pressing him to his breast), I am that very identical Matthew Loyd of Glamorgan.",
+     "from": 66,
+     "from_label": "Chapter 66"
+    },
+    {
      "name": "Bland",
      "also": [],
      "line": "…but quitted the sea in some disgust, and married the only daughter of farmer Bland, who lives in this parish, and has acquired a good fortune in the way of husbandry.—Wilson is one of the best natured men I ever knew; brave, frank…",
@@ -1495,6 +1505,20 @@
      "name": "Mrs Dennison",
      "also": [],
      "line": "Mrs Dennison interposing said, ‘Compose yourselves, my dear children.—Your mutual happiness shall be our peculiar care.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    },
+    {
+     "name": "Jack Wilson",
+     "also": [],
+     "line": "…much affected to get rid of their embarrassment for one day; but the scene was much enlivened by the arrival of Jack Wilson, who brought, as usual, some game of his own killing—His honest countenance was a good letter of recommendation.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    },
+    {
+     "name": "Mr Loyd",
+     "also": [],
+     "line": "…make any enquiry about the strangers, brought him up stairs to be presented to Mr Loyd and his family—The first person he saw when he entered the room, was Liddy, who, notwithstanding all her preparation, stood trembling in the utmost…",
      "from": 68,
      "from_label": "Chapter 68"
     }
@@ -1517,6 +1541,19 @@
      "line": "We are resolved to convert the great hall into a theatre, and get up the Beaux Stratagem without delay—I think I shall make no contemptible figure in the character of Scrub; and Lismahago will be very great in Captain Gibbet.",
      "from": 69,
      "from_label": "Chapter 69"
+    }
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [
+    {
+     "name": "Lydia Melford",
+     "also": [],
+     "line": "…in three weeks or a month, if no unforeseen accident intervenes, your friend Lydia Melford, will have changed her name and condition—I say, if no accident intervenes, because such a torrent of success makes me tremble!—I wish there may…",
+     "from": 70,
+     "from_label": "Chapter 70"
     }
    ]
   },

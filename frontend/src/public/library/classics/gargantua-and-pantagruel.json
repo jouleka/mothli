@@ -1652,9 +1652,7 @@
    "people": [
     {
      "name": "Hans Carvel",
-     "also": [
-      "Master Carvel"
-     ],
+     "also": [],
      "line": "For Hans Carvel, the king of Melinda’s jeweller, esteemed them at the rate of threescore nine millions, eight hundred ninety-four thousand, and eighteen French crowns of Berry, and at so much did the Foucres of Augsburg prize them.",
      "from": 18,
      "from_label": "Chapter 18"
@@ -1663,6 +1661,20 @@
      "name": "King Pantagruel",
      "also": [],
      "line": "…I doubt most, and have greatest reason to dread and suspect is, that through some long absence of our King Pantagruel (to whom I must needs bear company should he go to all the devils of Barathrum), my future wife shall make me a cuckold.",
+     "from": 136,
+     "from_label": "Chapter 136"
+    },
+    {
+     "name": "Sir Thomas Urquhart",
+     "also": [],
+     "line": "(In his anxiety to swell his catalogue as much as possible, Sir Thomas Urquhart has set down this word twice.",
+     "from": 136,
+     "from_label": "Chapter 136"
+    },
+    {
+     "name": "Master Carvel",
+     "also": [],
+     "line": "Hereupon it fell out, after the expiring of a scantling of weeks, that Master Carvel became as jealous as a tiger, and entered into a very profound suspicion that his new-married gixy did keep a-buttock-stirring with others.",
      "from": 136,
      "from_label": "Chapter 136"
     }
@@ -2791,19 +2803,25 @@
    "label": "Chapter 240",
    "people": [
     {
-     "name": "Sir Grandpaw",
-     "also": [
-      "Mr. Steed",
-      "Sir Grandpaw Steed"
-     ],
-     "line": "I’ troth, sir, I can but love you and thank you, returned the ass; I’ll wait on you, good Mr. Steed.",
+     "name": "Roger",
+     "also": [],
+     "line": "Roger, who was a wag, had a dish of chat with her, and after some ifs, ands, and buts, hems and heighs on her side, got her in the mind to get up behind him, to go and see his stable, and there take a bit by the bye in a civil way.",
      "from": 240,
      "from_label": "Chapter 240"
     },
     {
-     "name": "Roger",
+     "name": "Sir Grandpaw",
+     "also": [
+      "Sir Grandpaw Steed"
+     ],
+     "line": "Methinks, gaffer ass, you might as well have said Sir Grandpaw Steed.",
+     "from": 240,
+     "from_label": "Chapter 240"
+    },
+    {
+     "name": "Mr. Steed",
      "also": [],
-     "line": "Roger, who was a wag, had a dish of chat with her, and after some ifs, ands, and buts, hems and heighs on her side, got her in the mind to get up behind him, to go and see his stable, and there take a bit by the bye in a civil way.",
+     "line": "I’ troth, sir, I can but love you and thank you, returned the ass; I’ll wait on you, good Mr. Steed.",
      "from": 240,
      "from_label": "Chapter 240"
     }

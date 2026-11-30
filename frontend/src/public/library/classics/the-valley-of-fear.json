@@ -43,7 +43,6 @@
     {
      "name": "Sherlock Holmes",
      "also": [
-      "Mr. Holmes",
       "Holmes"
      ],
      "line": "“I should do so,” Sherlock Holmes remarked impatiently.",
@@ -111,10 +110,16 @@
     {
      "name": "Cecil Barker",
      "also": [
-      "Mr. Barker",
       "Barker"
      ],
      "line": "Cecil Barker’s tall, loose-jointed figure was a familiar one in the main street of Birlstone village; for he was a frequent and welcome visitor at the Manor House.",
+     "from": 3,
+     "from_label": "Part I, Chapter III"
+    },
+    {
+     "name": "Mrs. Douglas",
+     "also": [],
+     "line": "…commented upon by a few observant people that there were signs sometimes of some nerve-strain upon the part of Mrs. Douglas, and that she would display acute uneasiness if her absent husband should ever be particularly late in his return.",
      "from": 3,
      "from_label": "Part I, Chapter III"
     },
@@ -233,36 +238,37 @@
     {
      "name": "Boss McGinty",
      "also": [
-      "McGinty",
-      "Mr. McGinty",
       "Boss"
      ],
-     "line": "McGinty was the name—Bodymaster McGinty.",
-     "from": 5,
-     "from_label": "Part I, Chapter V"
-    },
-    {
-     "name": "Ted Baldwin",
-     "also": [
-      "Brother Baldwin",
-      "Mr. Baldwin",
-      "Baldwin"
-     ],
-     "line": "Anyhow, he got both barrels in the face, and there I was, staring down at all that was left of Ted Baldwin.",
-     "from": 7,
-     "from_label": "Part I, Chapter VII"
-    },
-    {
-     "name": "Brother McMurdo",
-     "also": [],
-     "line": "You’ll have to be affiliated to Lodge 341, Brother McMurdo.",
-     "from": 9,
-     "from_label": "Part II, Chapter II"
+     "line": "But, say, there’s one bit of advice I’ll give you before we part: If you’re in trouble in Vermissa, go straight to the Union House and see Boss McGinty.",
+     "from": 8,
+     "from_label": "Part II, Chapter I"
     },
     {
      "name": "Mr. McMurdo",
      "also": [],
      "line": "“Oh, hush, Mr. McMurdo, don’t speak so!” said the girl.",
+     "from": 9,
+     "from_label": "Part II, Chapter II"
+    },
+    {
+     "name": "Mr. Baldwin",
+     "also": [],
+     "line": "“It’s a friend of mine, Mr. Baldwin, a new boarder here.",
+     "from": 9,
+     "from_label": "Part II, Chapter II"
+    },
+    {
+     "name": "Brother Baldwin",
+     "also": [],
+     "line": "You come under lodge discipline if it goes further, and that’s a heavy hand in these parts, as Brother Baldwin knows—and as you will damn soon find out, Brother McMurdo, if you ask for trouble!”",
+     "from": 9,
+     "from_label": "Part II, Chapter II"
+    },
+    {
+     "name": "Mr. McGinty",
+     "also": [],
+     "line": "“I’m new here, Mr. McGinty.”",
      "from": 9,
      "from_label": "Part II, Chapter II"
     },
@@ -296,9 +302,9 @@
     {
      "name": "Bodymaster",
      "also": [],
-     "line": "He is the Bodymaster of Vermissa Lodge, and nothing can happen in these parts unless Black Jack McGinty wants it.",
-     "from": 8,
-     "from_label": "Part II, Chapter I"
+     "line": "“This is a strange welcome,” McMurdo answered with some dignity, “for the Bodymaster of a lodge of Freemen to give to a stranger brother.”",
+     "from": 9,
+     "from_label": "Part II, Chapter II"
     },
     {
      "name": "Brother Morris",
@@ -313,6 +319,13 @@
      "line": "“We’d do better without you, Captain Marvin,” said McGinty coldly; “for we have our own police of the township, and no need for any imported goods.",
      "from": 10,
      "from_label": "Part II, Chapter III"
+    },
+    {
+     "name": "Ted Baldwin",
+     "also": [],
+     "line": "Anyhow, he got both barrels in the face, and there I was, staring down at all that was left of Ted Baldwin.",
+     "from": 7,
+     "from_label": "Part I, Chapter VII"
     },
     {
      "name": "Jack McMurdo",
@@ -373,13 +386,6 @@
      "name": "Mr. Morris",
      "also": [],
      "line": "It is not for me to open my mouth, Mr. Morris, and if you think well to say anything to me I am here to hear it.”",
-     "from": 11,
-     "from_label": "Part II, Chapter IV"
-    },
-    {
-     "name": "Mr. Crooked McMurdo",
-     "also": [],
-     "line": "“I thought you’d be getting into trouble, Mr. Crooked McMurdo of Chicago,” said he.",
      "from": 11,
      "from_label": "Part II, Chapter IV"
     }

@@ -54,10 +54,8 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Miss Nora",
-     "also": [
-      "Nora"
-     ],
+     "name": "Nora",
+     "also": [],
      "line": "I can't think where Nora is.",
      "from": 1,
      "from_label": "Chapter I"
@@ -82,6 +80,13 @@
       "Harrison"
      ],
      "line": "“You'll find some cigarettes on that table, Mr. Harrison.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Nora",
+     "also": [],
+     "line": "“Military regulations must be obeyed, Miss Nora,” Captain Griffiths ventured thoughtfully.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -144,8 +149,7 @@
     {
      "name": "Bertram Maderstrom",
      "also": [
-      "Baron Maderstrom",
-      "Maderstrom"
+      "Baron Maderstrom"
      ],
      "line": "I have had a very rough time here, but by the grace of Providence I stumbled up against an old friend the other day, Bertram Maderstrom, whom you must have heard me speak of in my college days.",
      "from": 3,
@@ -379,6 +383,13 @@
      "line": "“A few weeks ago,” Captain Griffith continued, “we received information that this neighbourhood would probably be visited by some person connected with the Secret Service of Germany.",
      "from": 21,
      "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr. Maderstrom",
+     "also": [],
+     "line": "“I am very much obliged to you,” Philippa retorted, “but I have never met or heard of this Mr. Maderstrom—”",
+     "from": 21,
+     "from_label": "Chapter XXI"
     }
    ]
   },
@@ -392,6 +403,19 @@
      "line": "Through the open door they caught a vision of two other soldiers and Inspector Fisher.",
      "from": 23,
      "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Miss Helen",
+     "also": [],
+     "line": "“Sir Henry is, I believe, on the beach, your ladyship,” the man answered, “and Miss Helen and Miss Nora are with him.”",
+     "from": 25,
+     "from_label": "Chapter XXV"
     }
    ]
   },

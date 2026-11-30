@@ -913,18 +913,23 @@
      "from_label": "Chapter 116"
     },
     {
-     "name": "Miss Glove",
-     "also": [
-      "Glove"
-     ],
-     "line": "\"'O Glove, my own dear, Though it cost thee a tear, Thou must be mine, For Holger Danske has sworn it!",
+     "name": "Mr. Pipe-head",
+     "also": [],
+     "line": "The last word was spoken by Mr. Pipe-head; and now it's Mr. Waistcoat's turn:",
      "from": 116,
      "from_label": "Chapter 116"
     },
     {
-     "name": "Mr. Pipe-head",
+     "name": "Miss Glove",
      "also": [],
-     "line": "The last word was spoken by Mr. Pipe-head; and now it's Mr. Waistcoat's turn:",
+     "line": "Just look at little Miss Glove, how she's pointing her fingers!",
+     "from": 116,
+     "from_label": "Chapter 116"
+    },
+    {
+     "name": "Glove",
+     "also": [],
+     "line": "\"'O Glove, my own dear, Though it cost thee a tear, Thou must be mine, For Holger Danske has sworn it!",
      "from": 116,
      "from_label": "Chapter 116"
     }
@@ -1068,16 +1073,6 @@
    "label": "Chapter 135",
    "people": [
     {
-     "name": "Agent Fabs",
-     "also": [
-      "Herr Fabs",
-      "Mr. Fabs"
-     ],
-     "line": "She was an honorable matron; but Agent Fabs, whom she used to call \"Flabs,\" declared that our aunt was stage-struck.",
-     "from": 135,
-     "from_label": "Chapter 135"
-    },
-    {
      "name": "Herr Sivertsen",
      "also": [],
      "line": "In earlier times, by which name our aunt used to designate thirty years ago, she and the before-mentioned Herr Sivertsen had been younger.",
@@ -1085,9 +1080,30 @@
      "from_label": "Chapter 135"
     },
     {
+     "name": "Agent Fabs",
+     "also": [],
+     "line": "She was an honorable matron; but Agent Fabs, whom she used to call \"Flabs,\" declared that our aunt was stage-struck.",
+     "from": 135,
+     "from_label": "Chapter 135"
+    },
+    {
      "name": "Mr. Sivertsen",
      "also": [],
      "line": "\"But I was there seven-and-thirty times,\" said our aunt, \"and I shall always remember Mr. Sivertsen for that.\"",
+     "from": 135,
+     "from_label": "Chapter 135"
+    },
+    {
+     "name": "Herr Fabs",
+     "also": [],
+     "line": "Let Herr Fabs see how he would get in himself; but what he said of the performers, tragedians and comedians, singers and dancers, that was the most rascally of all.",
+     "from": 135,
+     "from_label": "Chapter 135"
+    },
+    {
+     "name": "Mr. Fabs",
+     "also": [],
+     "line": "Mr. Fabs, indeed!—Flabs!",
      "from": 135,
      "from_label": "Chapter 135"
     }
@@ -1144,10 +1160,8 @@
    "label": "Chapter 142",
    "people": [
     {
-     "name": "Miss Emily",
-     "also": [
-      "Emily"
-     ],
+     "name": "Emily",
+     "also": [],
      "line": "In the courtyard was a grass-plot, on which grew a blooming acacia tree (when it was in bloom), and under this tree sat occasionally the finely-dressed nurse, with the still more finely-dressed child of the General—little Emily.",
      "from": 142,
      "from_label": "Chapter 142"
@@ -1156,6 +1170,13 @@
      "name": "Mr. George",
      "also": [],
      "line": "Mr. George talked and told of his travels; and he could talk well, and was the life and soul of the table, though the old Count could have been it too.",
+     "from": 142,
+     "from_label": "Chapter 142"
+    },
+    {
+     "name": "Miss Emily",
+     "also": [],
+     "line": "But of all that George heard and saw up there, little Miss Emily remained most clear in his thoughts.",
      "from": 142,
      "from_label": "Chapter 142"
     },
@@ -1189,12 +1210,10 @@
     {
      "name": "Marie Grubbe",
      "also": [
-      "Grubbe",
-      "Madame Grubbe",
-      "Lady Grubbe",
-      "Lord Grubbe"
+      "Dame Marie",
+      "Marie"
      ],
-     "line": "…cupboard, and an arm-chair, and even a chest of drawers; and on these drawers a polished metal plate had been placed, whereon was engraved the word \"Grubbe,\" and this was the name of the noble family that had lived in the house of old.",
+     "line": "Her husband preferred riding out to shoot wolves and boars; and his little daughter Marie always went with him part of the way.",
      "from": 143,
      "from_label": "Chapter 143"
     },
@@ -1216,6 +1235,13 @@
      "name": "Norrebak",
      "also": [],
      "line": "More than once she met the noble Sir Palle Dyre, of Norrebak, who was also wandering about with his gun and his dogs.",
+     "from": 143,
+     "from_label": "Chapter 143"
+    },
+    {
+     "name": "Lady Grubbe",
+     "also": [],
+     "line": "Lady Grubbe, who now came up, parted her little daughter's hair from the child's brow, and looked at her affectionately; but Marie did not understand why.",
      "from": 143,
      "from_label": "Chapter 143"
     },
@@ -1259,6 +1285,13 @@
      "from_label": "Chapter 143"
     },
     {
+     "name": "Lord Grubbe",
+     "also": [],
+     "line": "They stopped at Lord Grubbe's stone mansion in Aarhuus.",
+     "from": 143,
+     "from_label": "Chapter 143"
+    },
+    {
      "name": "Sir Palle Dyre",
      "also": [],
      "line": "More than once she met the noble Sir Palle Dyre, of Norrebak, who was also wandering about with his gun and his dogs.",
@@ -1269,6 +1302,13 @@
      "name": "Mr. Brockenhuus",
      "also": [],
      "line": "He could have measured himself against the deceased Mr. Brockenhuus, of Egeskov, of whom the people still talked.",
+     "from": 143,
+     "from_label": "Chapter 143"
+    },
+    {
+     "name": "Madame Grubbe",
+     "also": [],
+     "line": "Madame Grubbe had not been put ashore, so she sailed away with it.",
      "from": 143,
      "from_label": "Chapter 143"
     },
@@ -1360,20 +1400,18 @@
      "from_label": "Chapter 152"
     },
     {
-     "name": "Miss Clara",
-     "also": [
-      "Clara"
-     ],
-     "line": "When the mother and daughter heard who Jurgen was, and how innocently he had suffered, they looked at him in a still more friendly way; and pretty Clara's eyes had a look of especial interest as she listened to his story.",
-     "from": 152,
-     "from_label": "Chapter 152"
-    },
-    {
      "name": "Dame Bronne",
      "also": [
       "Bronne"
      ],
      "line": "\"Let everything be buried and forgotten,\" said Bronne, the merchant.",
+     "from": 152,
+     "from_label": "Chapter 152"
+    },
+    {
+     "name": "Clara",
+     "also": [],
+     "line": "When the mother and daughter heard who Jurgen was, and how innocently he had suffered, they looked at him in a still more friendly way; and pretty Clara's eyes had a look of especial interest as she listened to his story.",
      "from": 152,
      "from_label": "Chapter 152"
     },
@@ -1388,6 +1426,13 @@
      "name": "Sir Bugge",
      "also": [],
      "line": "Was not the knight Sir Bugge murdered by wicked people?",
+     "from": 152,
+     "from_label": "Chapter 152"
+    },
+    {
+     "name": "Miss Clara",
+     "also": [],
+     "line": "Jurgen's heart was still soft—it was young, and therefore it was a good thing that Miss Clara was going in three weeks' time to Christiansand in Norway, in her father's ship, to visit an aunt and to stay there the whole winter.",
      "from": 152,
      "from_label": "Chapter 152"
     },

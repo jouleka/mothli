@@ -66,7 +66,9 @@
    "people": [
     {
      "name": "Mr. Bumble",
-     "also": [],
+     "also": [
+      "Bumble"
+     ],
      "line": "…sound thrashing, had been locked up for atrociously presuming to be hungry, when Mrs. Mann, the good lady of the house, was unexpectedly startled by the apparition of Mr. Bumble, the beadle, striving to undo the wicket of the garden-gate.",
      "from": 2,
      "from_label": "Chapter II"
@@ -129,8 +131,8 @@
     {
      "name": "Noah Claypole",
      "also": [
-      "Mr. Claypole",
       "Mister Noah Claypole",
+      "Mr. Claypole",
       "Mister Noah",
       "Noah"
      ],
@@ -257,10 +259,8 @@
    "label": "Chapter XIII",
    "people": [
     {
-     "name": "Miss Nancy",
-     "also": [
-      "Nancy"
-     ],
+     "name": "Nancy",
+     "also": [],
      "line": "“Nancy, my dear,” said the Jew in a soothing manner, “what do you say?”",
      "from": 13,
      "from_label": "Chapter XIII"
@@ -279,6 +279,13 @@
       "Bill"
      ],
      "line": "“Well, well, then—Bill Sikes,” said the Jew, with abject humility.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Miss Nancy",
+     "also": [],
+     "line": "Accordingly, with a clean white apron tied over her gown, and her curl-papers tucked up under a straw bonnet,—both articles of dress being provided from the Jew’s inexhaustible stock,—Miss Nancy prepared to issue forth on her errand.",
      "from": 13,
      "from_label": "Chapter XIII"
     },
@@ -331,16 +338,16 @@
    "label": "Chapter XVI",
    "people": [
     {
-     "name": "Miss Betsy",
+     "name": "Master Charles Bates",
      "also": [],
-     "line": "The noise of Charley’s laughter, and the voice of Miss Betsy, who opportunely arrived to throw water over her friend, and perform other feminine offices for the promotion of her recovery, might have kept many people awake under more happy…",
+     "line": "“Oh, my wig, my wig!” cried Master Charles Bates, from whose lungs the laughter had proceeded: “here he is! oh, cry, here he is!",
      "from": 16,
      "from_label": "Chapter XVI"
     },
     {
-     "name": "Mr. John Dawkins",
+     "name": "Miss Betsy",
      "also": [],
-     "line": "The receding footsteps of the speaker were heard; and, in another minute, the form of Mr. John Dawkins, otherwise the Artful Dodger, appeared.",
+     "line": "The noise of Charley’s laughter, and the voice of Miss Betsy, who opportunely arrived to throw water over her friend, and perform other feminine offices for the promotion of her recovery, might have kept many people awake under more happy…",
      "from": 16,
      "from_label": "Chapter XVI"
     }
@@ -351,11 +358,16 @@
    "label": "Chapter XVIII",
    "people": [
     {
-     "name": "Tom Chitling",
-     "also": [
-      "Mr. Chitling"
-     ],
+     "name": "Mr. Chitling",
+     "also": [],
      "line": "Mr. Chitling added, with strong marks of irritation, that the new way of fumigating clothes up yonder was infernal unconstitutional, for it burnt holes in them, and there was no remedy against the county.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Tom Chitling",
+     "also": [],
+     "line": "…accompanied by Miss Betsy, and a gentleman whom Oliver had never seen before, but who was accosted by the Dodger as Tom Chitling; and who, having lingered on the stairs to exchange a few gallantries with the lady, now made his appearance.",
      "from": 18,
      "from_label": "Chapter XVIII"
     }
@@ -466,10 +478,8 @@
    "people": [
     {
      "name": "Miss Rose",
-     "also": [
-      "Rose"
-     ],
-     "line": "“Oh! very much so, indeed,” said Rose, interrupting him; “but there is a poor creature upstairs, whom aunt wishes you to see.”",
+     "also": [],
+     "line": "“And you, Miss Rose,” said the doctor, turning to the young lady, “I—”",
      "from": 29,
      "from_label": "Chapter XXIX"
     },
@@ -521,8 +531,8 @@
     {
      "name": "Mr. Chickweed",
      "also": [
-      "Chickweed",
-      "Mr. Conkey Chickweed"
+      "Mr. Conkey Chickweed",
+      "Chickweed"
      ],
      "line": "‘I see him, Spyers,’ said Chickweed, ‘pass my house yesterday morning,’ ‘Why didn’t you up, and collar him!’ says Spyers.",
      "from": 31,
@@ -620,10 +630,16 @@
     {
      "name": "Mr. Bolter",
      "also": [
-      "Mr. Morris Bolter",
-      "Mrs. Bolter"
+      "Mr. Morris Bolter"
      ],
      "line": "“Mr. Bolter,” replied Noah, who had prepared himself for such emergency.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Mrs. Bolter",
+     "also": [],
+     "line": "“Mrs. Bolter’s humble servant,” said Fagin, bowing with grotesque politeness.",
      "from": 42,
      "from_label": "Chapter XLII"
     }

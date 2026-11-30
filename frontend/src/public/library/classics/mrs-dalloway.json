@@ -62,11 +62,12 @@
      "from_label": "Chapter 1"
     },
     {
-     "name": "Mrs. Richard Dalloway",
+     "name": "Mrs. Dalloway",
      "also": [
+      "Mrs. Richard Dalloway",
       "Richard"
      ],
-     "line": "For in marriage a little licence, a little independence there must be between people living together day in day out in the same house; which Richard gave her, and she him.",
+     "line": "Mrs. Dalloway said she would buy the flowers herself.",
      "from": 4,
      "from_label": "Chapter 1"
     },
@@ -117,13 +118,6 @@
      "from_label": "Chapter 1"
     },
     {
-     "name": "Mrs. Dalloway",
-     "also": [],
-     "line": "…being no more marrying, no more having of children now, but only this astonishing and rather solemn progress with the rest of them, up Bond Street, this being Mrs. Dalloway; not even Clarissa any more; this being Mrs. Richard Dalloway.",
-     "from": 4,
-     "from_label": "Chapter 1"
-    },
-    {
      "name": "Mr. Dalloway",
      "also": [],
      "line": "Clarissa read on the telephone pad, “Lady Bruton wishes to know if Mr. Dalloway will lunch with her to-day.”",
@@ -162,6 +156,13 @@
      "name": "Miss Pym",
      "also": [],
      "line": "She advanced, light, tall, very upright, to be greeted at once by button-faced Miss Pym, whose hands were always bright red, as if they had been stood in cold water with the flowers.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Bowley",
+     "also": [],
+     "line": "Little Mr. Bowley, who had rooms in the Albany and was sealed with wax over the deeper sources of life but could be unsealed suddenly, inappropriately, sentimentally, by this sort of thing—poor women waiting to see the Queen go past—poor…",
      "from": 4,
      "from_label": "Chapter 1"
     }
@@ -241,15 +242,6 @@
      "from_label": "Chapter 3"
     },
     {
-     "name": "Milly Brush",
-     "also": [
-      "Miss Brush"
-     ],
-     "line": "Miss Brush resented this familiarity intensely.",
-     "from": 6,
-     "from_label": "Chapter 3"
-    },
-    {
      "name": "Daisy",
      "also": [],
      "line": "…by second it seemed to him that the wife of the Major in the Indian Army (his Daisy) and her two small children became more and more lovely as Clarissa looked at them; as if he had set light to a grey pellet on a plate and there had…",
@@ -264,9 +256,32 @@
      "from_label": "Chapter 3"
     },
     {
+     "name": "Miss Brush",
+     "also": [],
+     "line": "Miss Brush resented this familiarity intensely.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
      "name": "Gods",
      "also": [],
      "line": "Those ruffians, the Gods, shan’t have it all their own way,—her notion being that the Gods, who never lost a chance of hurting, thwarting and spoiling human lives were seriously put out if, all the same, you behaved like a lady.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Warren Smith",
+     "also": [
+      "Mr. Smith"
+     ],
+     "line": "Mr. Smith was talking aloud to himself, Agnes the servant girl cried to Mrs. Filmer in the kitchen.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Milly Brush",
+     "also": [],
+     "line": "And Mr. Dalloway was genuinely glad, Milly Brush thought; and Mr. Whitbread thought only of his chicken.",
      "from": 6,
      "from_label": "Chapter 3"
     },
@@ -288,29 +303,6 @@
      "name": "Mrs. Smith",
      "also": [],
      "line": "Really he had to give that charming little lady, Mrs. Smith, a friendly push before he could get past her into her husband’s bedroom.",
-     "from": 6,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr. Smith",
-     "also": [],
-     "line": "Mr. Smith was talking aloud to himself, Agnes the servant girl cried to Mrs. Filmer in the kitchen.",
-     "from": 6,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr. Warren Smith",
-     "also": [],
-     "line": "He was quite certain that when Mr. Warren Smith was well he was the last man in the world to frighten his wife.",
-     "from": 6,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "General Talbot Moore",
-     "also": [
-      "Sir Talbot"
-     ],
-     "line": "Sir Roderick, Sir Miles, Sir Talbot—that was it.",
      "from": 6,
      "from_label": "Chapter 3"
     },
@@ -348,6 +340,13 @@
      "line": "Sir Roderick, Sir Miles, Sir Talbot—that was it.",
      "from": 6,
      "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir Talbot",
+     "also": [],
+     "line": "Sir Roderick, Sir Miles, Sir Talbot—that was it.",
+     "from": 6,
+     "from_label": "Chapter 3"
     }
    ]
   },
@@ -363,6 +362,13 @@
      "from_label": "Chapter 1"
     },
     {
+     "name": "Mr. Whittaker",
+     "also": [],
+     "line": "She thought of Mr. Whittaker.",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
      "name": "Mrs. Marsham",
      "also": [],
      "line": "Now Mrs. Marsham wrote “she had told Ellie Henderson she would ask Clarissa—Ellie so much wanted to come.”",
@@ -373,6 +379,13 @@
      "name": "Mrs. Hilbery",
      "also": [],
      "line": "Was it that some Mongol had been wrecked on the coast of Norfolk (as Mrs. Hilbery said), had mixed with the Dalloway ladies, perhaps, a hundred years ago?",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Doris Kilman",
+     "also": [],
+     "line": "And there was Elizabeth closeted all this time with Doris Kilman.",
      "from": 7,
      "from_label": "Chapter 4"
     },
@@ -408,6 +421,13 @@
      "name": "Mr. Fletcher",
      "also": [],
      "line": "Mr. Fletcher, retired, of the Treasury, Mrs. Gorham, widow of the famous K.C., approached Him simply, and having done their praying, leant back, enjoyed the music (the organ pealed sweetly), and saw Miss Kilman at the end of the row…",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Whitbread",
+     "also": [],
+     "line": "It appeared that this Dubonnet had the measurements of Mrs. Whitbread’s neck, or, more strangely still, knew her views upon Spanish jewellery and the extent of her possessions in that line (which Hugh could not remember).",
      "from": 7,
      "from_label": "Chapter 4"
     },
@@ -497,6 +517,13 @@
      "from_label": "Chapter 5"
     },
     {
+     "name": "Mr. Walsh",
+     "also": [],
+     "line": "…or friends of the same name; with their furtive glances, odd silences, and sudden withdrawals into family jocularity and isolation; there they sat eating dinner when Mr. Walsh came in and took his seat at a little table by the curtain.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
      "name": "Lord Lexham",
      "also": [],
      "line": "Oh dear, it was going to be a failure; a complete failure, Clarissa felt it in her bones as dear old Lord Lexham stood there apologising for his wife who had caught cold at the Buckingham Palace garden party.",
@@ -532,16 +559,9 @@
      "from_label": "Chapter 5"
     },
     {
-     "name": "Miss Alice",
+     "name": "Miss Elizabeth",
      "also": [],
-     "line": "And Miss Alice didn’t need rouge, said Mrs. Barnet, looking at her fondly.",
-     "from": 8,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Miss Lovejoy",
-     "also": [],
-     "line": "“Lady and Miss Lovejoy,” she said to Mr. Wilkins (hired for parties).",
+     "line": "Over her shoulder Lucy reported how Miss Elizabeth looked quite lovely; she couldn’t take her eyes off her; in her pink dress, wearing the necklace Mr. Dalloway had given her.",
      "from": 8,
      "from_label": "Chapter 5"
     }

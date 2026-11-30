@@ -116,9 +116,7 @@
    "people": [
     {
      "name": "Miss Cathy",
-     "also": [
-      "Cathy"
-     ],
+     "also": [],
      "line": "Miss Cathy’s riven th’ back off “Th’ Helmet o’ Salvation,” un’ Heathcliff’s pawsed his fit into t’ first part o’ “T’ Brooad Way to Destruction!",
      "from": 3,
      "from_label": "Chapter III"
@@ -150,6 +148,13 @@
    "chapter": 4,
    "label": "Chapter IV",
    "people": [
+    {
+     "name": "Cathy",
+     "also": [],
+     "line": "…had told Joseph what was to be done during the day, he turned to Hindley, and Cathy, and me—for I sat eating my porridge with them—and he said, speaking to his son, “Now, my bonny man, I’m going to Liverpool to-day, what shall I bring…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
     {
      "name": "Mrs. Linton",
      "also": [],
@@ -284,9 +289,29 @@
    ]
   },
   {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Miss Nelly",
+     "also": [],
+     "line": "Never a day ut yah’re off, but yon cat o’ Linton comes sneaking hither; and Miss Nelly, shoo’s a fine lass! shoo sits watching for ye i’ t’ kitchen; and as yah’re in at one door, he’s out at t’other; and, then, wer grand lady goes…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
    "chapter": 10,
    "label": "Chapter X",
    "people": [
+    {
+     "name": "Isabella",
+     "also": [],
+     "line": "The cowardly children crept nearer also, Isabella lisping—‘Frightful thing!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
     {
      "name": "Miss Linton",
      "also": [],
@@ -298,13 +323,6 @@
      "name": "Miss Isabella",
      "also": [],
      "line": "Set two tables here, Ellen: one for your master and Miss Isabella, being gentry; the other for Heathcliff and myself, being of the lower orders.",
-     "from": 10,
-     "from_label": "Chapter X"
-    },
-    {
-     "name": "Dame Catherine",
-     "also": [],
-     "line": "I’ course, he tells Dame Catherine how her fathur’s goold runs into his pocket, and her fathur’s son gallops down t’ broad road, while he flees afore to oppen t’ pikes!",
      "from": 10,
      "from_label": "Chapter X"
     }
@@ -359,19 +377,6 @@
      "line": "Ellen, help Miss Catherine off with her things—Stay, dear, you will disarrange your curls—let me untie your hat.”",
      "from": 7,
      "from_label": "Chapter VII"
-    }
-   ]
-  },
-  {
-   "chapter": 19,
-   "label": "Chapter XIX",
-   "people": [
-    {
-     "name": "Aunt Isabella",
-     "also": [],
-     "line": "Aunt Isabella sent papa a beautiful lock of his hair; it was lighter than mine—more flaxen, and quite as fine.",
-     "from": 19,
-     "from_label": "Chapter XIX"
     }
    ]
   },
@@ -431,6 +436,13 @@
      "line": "I obeyed; and hemmed, and called the villain Juno, who deigned, at this second interview, to move the extreme tip of her tail, in token of owning my acquaintance.",
      "from": 2,
      "from_label": "Chapter II"
+    },
+    {
+     "name": "Mistress Dean",
+     "also": [],
+     "line": "“Mistress Dean?",
+     "from": 32,
+     "from_label": "Chapter XXXII"
     }
    ]
   }

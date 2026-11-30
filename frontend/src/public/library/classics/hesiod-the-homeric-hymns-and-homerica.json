@@ -140,15 +140,6 @@
    "label": "Chapter 13",
    "people": [
     {
-     "name": "Olympian Zeus",
-     "also": [
-      "Zeus"
-     ],
-     "line": "Cronos knowing that he is destined to be overcome by one of his children, swallows each one of them as they are born, until Zeus, saved by Rhea, grows up and overcomes Cronos in some struggle which is not described.",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
      "name": "Cronos",
      "also": [],
      "line": "The Titans, oppressed by their father, revolt at the instigation of Earth, under the leadership of Cronos, and as a result Heaven and Earth are separated, and Cronos reigns over the universe.",
@@ -280,6 +271,13 @@
      "from_label": "Chapter 19"
     },
     {
+     "name": "Olympian Zeus",
+     "also": [],
+     "line": "…deeds, and the son of Cronos lays great trouble upon the people, famine and plague together, so that the men perish away, and their women do not bear children, and their houses become few, through the contriving of Olympian Zeus.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
      "name": "Cottus",
      "also": [],
      "line": "(ll. 147-163) And again, three other sons were born of Earth and Heaven, great and doughty beyond telling, Cottus and Briareos and Gyes, presumptuous children.",
@@ -292,13 +290,6 @@
      "line": "(ll. 820-868) But when Zeus had driven the Titans from heaven, huge Earth bare her youngest child Typhoeus of the love of Tartarus, by the aid of golden Aphrodite.",
      "from": 19,
      "from_label": "Chapter 19"
-    },
-    {
-     "name": "Hesperides",
-     "also": [],
-     "line": "And again the goddess murky Night, though she lay with none, bare Blame and painful Woe, and the Hesperides who guard the rich, golden apples and the trees bearing fruit beyond glorious Ocean.",
-     "from": 19,
-     "from_label": "Chapter 19"
     }
    ]
   },
@@ -309,8 +300,8 @@
     {
      "name": "Phoebus Apollo",
      "also": [
-      "Apollo",
-      "Phoebus"
+      "Phoebus",
+      "Apollo"
      ],
      "line": "Finally the contest, in which the two poets contended with hymns to Apollo 1104 , was transferred to Delos.",
      "from": 1,
@@ -513,6 +504,13 @@
      "name": "Mopsus",
      "also": [],
      "line": "But happening to find near Clarus a seer greater than himself, Mopsus, the son of Manto, Teiresias’ daughter, he died of vexation.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Father Zeus",
+     "also": [],
+     "line": "‘Father Zeus, would that you had given me a shorter span of life to be mine and wisdom of heart like that of mortal men!",
      "from": 24,
      "from_label": "Chapter 24"
     }

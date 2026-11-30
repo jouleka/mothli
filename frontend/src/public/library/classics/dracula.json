@@ -81,18 +81,14 @@
    "people": [
     {
      "name": "Peter Hawkins",
-     "also": [
-      "Mr. Hawkins"
-     ],
+     "also": [],
      "line": "You come to me not alone as agent of my friend Peter Hawkins, of Exeter, to tell me all about my new estate in London.",
      "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Jonathan Harker",
-     "also": [
-      "Mr. Harker"
-     ],
+     "also": [],
      "line": "When I go there I shall be all alone, and my friend Harker Jonathan—nay, pardon me, I fall into my country’s habit of putting your patronymic first—my friend Jonathan Harker will not be by my side to correct and aid me.",
      "from": 2,
      "from_label": "Chapter II"
@@ -177,10 +173,8 @@
     },
     {
      "name": "Miss Lucy",
-     "also": [
-      "Miss Lucy Westenra"
-     ],
-     "line": "Letter from Miss Mina Murray to Miss Lucy Westenra.",
+     "also": [],
+     "line": "“‘Miss Lucy, I know I ain’t good enough to regulate the fixin’s of your little shoes, but I guess if you wait till you find a man that is you will go join them seven young women with the lamps when you quit.",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -188,13 +182,6 @@
      "name": "Mr. Holmwood",
      "also": [],
      "line": "Mr. Holmwood introduced him to me, and he called here to see us, and often comes now.",
-     "from": 5,
-     "from_label": "Chapter V"
-    },
-    {
-     "name": "Miss Mina Murray",
-     "also": [],
-     "line": "Letter from Miss Mina Murray to Miss Lucy Westenra.",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -222,6 +209,13 @@
      "name": "Lord Godalming",
      "also": [],
      "line": "Arthur Holmwood, only son of Lord Godalming—is coming up here very shortly—as soon as he can leave town, for his father is not very well, and I think dear Lucy is counting the moments till he comes.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mrs. Westenra",
+     "also": [],
+     "line": "Mrs. Westenra has got an idea that sleep-walkers always go out on roofs of houses and along the edges of cliffs and then get suddenly wakened and fall over with a despairing cry that echoes all over the place.",
      "from": 6,
      "from_label": "Chapter VI"
     },
@@ -398,6 +392,33 @@
    ]
   },
   {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Madam Mina",
+     "also": [],
+     "line": "“Oh, Madam Mina, I knew that the friend of that poor lily girl must be good, but I had yet to learn——” He finished his speech with a courtly bow.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mrs. Harker",
+     "also": [],
+     "line": "Letter, Van Helsing to Mrs. Harker.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Miss Mina Murray",
+     "also": [],
+     "line": "“That was Miss Mina Murray?",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
    "chapter": 15,
    "label": "Chapter XV",
    "people": [
@@ -464,8 +485,8 @@
     {
      "name": "Mr. Joseph Smollet",
      "also": [
-      "Smollet",
-      "Mr. Smollet"
+      "Mr. Smollet",
+      "Smollet"
      ],
      "line": "I learned, however, from his wife, who seemed a decent, poor soul, that he was only the assistant to Smollet, who of the two mates was the responsible person.",
      "from": 20,

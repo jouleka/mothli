@@ -125,9 +125,7 @@
    "people": [
     {
      "name": "Pyotr Alexandrovitch Miüsov",
-     "also": [
-      "Miüsov"
-     ],
+     "also": [],
      "line": "In later years Pyotr Alexandrovitch Miüsov, a man very sensitive on the score of money and bourgeois honesty, pronounced the following judgment, after getting to know Alyosha:",
      "from": 4,
      "from_label": "Chapter 4"
@@ -825,6 +823,13 @@
      "line": "Last time I drove with Timofey, but Timofey now has gone on before me with the witch.",
      "from": 50,
      "from_label": "Chapter 50"
+    },
+    {
+     "name": "Mr. Miüsov",
+     "also": [],
+     "line": "One’s quite a young gentleman, a relative of Mr. Miüsov, he must be, but I’ve forgotten his name ... and I expect you know the other, too, a gentleman called Maximov.",
+     "from": 51,
+     "from_label": "Chapter 51"
     }
    ]
   },
@@ -890,21 +895,6 @@
    ]
   },
   {
-   "chapter": 54,
-   "label": "Chapter 54",
-   "people": [
-    {
-     "name": "Pyotr Ilyitch Perhotin",
-     "also": [
-      "Perhotin"
-     ],
-     "line": "Just ten minutes later Dmitri went in to Pyotr Ilyitch Perhotin, the young official with whom he had pawned his pistols.",
-     "from": 50,
-     "from_label": "Chapter 50"
-    }
-   ]
-  },
-  {
    "chapter": 56,
    "label": "Chapter 56",
    "people": [
@@ -927,6 +917,13 @@
      "line": "Ippolit Kirillovitch, the prosecutor (he was really the deputy prosecutor, but we always called him the prosecutor), was rather a peculiar man, of about five and thirty, inclined to be consumptive, and married to a fat and childless woman.",
      "from": 55,
      "from_label": "Chapter 55"
+    },
+    {
+     "name": "Pyotr Ilyitch Perhotin",
+     "also": [],
+     "line": "Pyotr Ilyitch Perhotin, whom we left knocking at the strong locked gates of the widow Morozov’s house, ended, of course, by making himself heard.",
+     "from": 54,
+     "from_label": "Chapter 54"
     }
    ]
   },
@@ -938,6 +935,13 @@
      "name": "Mr. Prosecutor",
      "also": [],
      "line": "I see through you, Mr. Prosecutor.",
+     "from": 58,
+     "from_label": "Chapter 58"
+    },
+    {
+     "name": "Mr. Perhotin",
+     "also": [],
+     "line": "“Mr. Perhotin informed us that when you came to him, you held in your hands ... your blood-stained hands ... your money ... a lot of money ... a bundle of hundred-rouble notes, and that his servant-boy saw it too.”",
      "from": 58,
      "from_label": "Chapter 58"
     },
@@ -988,6 +992,13 @@
    "label": "Chapter 64",
    "people": [
     {
+     "name": "Krassotkin",
+     "also": [],
+     "line": "“He is a beast, he stabbed Krassotkin in class the other day with a penknife.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
      "name": "Perezvon",
      "also": [],
      "line": "Kolya was not afraid of taking care of the house, besides he had Perezvon, who had been told to lie flat, without moving, under the bench in the hall.",
@@ -1027,13 +1038,6 @@
    "chapter": 67,
    "label": "Chapter 67",
    "people": [
-    {
-     "name": "Mr. Krassotkin",
-     "also": [],
-     "line": "“Ilusha, Mr. Krassotkin has come to see you!”",
-     "from": 67,
-     "from_label": "Chapter 67"
-    },
     {
      "name": "Madame Snegiryov",
      "also": [],

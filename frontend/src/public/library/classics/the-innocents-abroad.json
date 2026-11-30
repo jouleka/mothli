@@ -41,15 +41,6 @@
    "label": "Chapter I",
    "people": [
     {
-     "name": "Lieutenant General Sherman",
-     "also": [
-      "General Sherman"
-     ],
-     "line": "Lieutenant General Sherman was to have been of the party also, but the Indian war compelled his presence on the plains.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Captain Marryatt",
      "also": [],
      "line": "Captain Marryatt writes: “I do not know a spot on the globe which so much astonishes and delights upon first arrival as Madeira.",
@@ -60,6 +51,20 @@
      "name": "Reverend Henry Ward Beecher",
      "also": [],
      "line": "Reverend Henry Ward Beecher was to have accompanied the expedition, but urgent duties obliged him to give up the idea.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lieutenant General Sherman",
+     "also": [],
+     "line": "Lieutenant General Sherman was to have been of the party also, but the Indian war compelled his presence on the plains.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "General Sherman",
+     "also": [],
+     "line": "…and the document furnished by the Secretary of the Navy, which was to make “General Sherman and party” welcome guests in the courts and camps of the old world, was still left to us, though both document and battery, I think, were shorn…",
      "from": 1,
      "from_label": "Chapter I"
     }

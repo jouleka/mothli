@@ -52,10 +52,9 @@
     {
      "name": "Jim Hawkins",
      "also": [
-      "Mrs. Hawkins",
       "Jim"
      ],
-     "line": "Now, Mrs. Hawkins, just you run upstairs to your husband and tell him, if possible, nothing about it.",
+     "line": "“Jim,” says he, “rum”; and as he spoke, he reeled a little, and caught himself with one hand against the wall.",
      "from": 1,
      "from_label": "Part One"
     },
@@ -125,18 +124,30 @@
      "from_label": "Part One"
     },
     {
+     "name": "Mrs. Crossley",
+     "also": [],
+     "line": "And I’ll thank you for that bag, Mrs. Crossley, to bring back our lawful money in.”",
+     "from": 1,
+     "from_label": "Part One"
+    },
+    {
+     "name": "Mrs. Hawkins",
+     "also": [],
+     "line": "Now, Mrs. Hawkins, just you run upstairs to your husband and tell him, if possible, nothing about it.",
+     "from": 1,
+     "from_label": "Part One"
+    },
+    {
      "name": "Master Billy Bones",
-     "also": [
-      "Mr. Bones"
-     ],
+     "also": [],
      "line": "“And now, Master Billy Bones, if that be your name, we’ll have a look at the colour of your blood.",
      "from": 1,
      "from_label": "Part One"
     },
     {
-     "name": "Mrs. Crossley",
+     "name": "Mr. Bones",
      "also": [],
-     "line": "And I’ll thank you for that bag, Mrs. Crossley, to bring back our lawful money in.”",
+     "line": "Now, Mr. Bones—”",
      "from": 1,
      "from_label": "Part One"
     }
@@ -300,18 +311,31 @@
      "from_label": "Part Two"
     },
     {
-     "name": "Captain Silver",
-     "also": [],
-     "line": "“And there’s an end to Captain Silver!”",
-     "from": 5,
-     "from_label": "Part Five"
-    },
-    {
      "name": "Captain Kidd",
      "also": [],
      "line": "I remembered that the most easterly of the rivers which drain into Captain Kidd’s anchorage ran from the two-peaked hill upon my left, and I bent my course in that direction that I might pass the stream while it was small.",
      "from": 5,
      "from_label": "Part Five"
+    },
+    {
+     "name": "Captain Silver",
+     "also": [],
+     "line": "“And there’s an end to Captain Silver!”",
+     "from": 5,
+     "from_label": "Part Five"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Part Six",
+   "people": [
+    {
+     "name": "Mr. Hawkins",
+     "also": [],
+     "line": "You needn’t stand up for Mr. Hawkins; he’ll excuse you, you may lay to that.",
+     "from": 6,
+     "from_label": "Part Six"
     }
    ]
   }

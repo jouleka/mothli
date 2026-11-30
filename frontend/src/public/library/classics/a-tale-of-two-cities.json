@@ -125,11 +125,15 @@
    "people": [
     {
      "name": "Madame Defarge",
-     "also": [
-      "Monsieur Defarge",
-      "Defarge"
-     ],
+     "also": [],
      "line": "Madame Defarge, his wife, sat in the shop behind the counter as he came in.",
+     "from": 5,
+     "from_label": "Book the First, Chapter V"
+    },
+    {
+     "name": "Monsieur Defarge",
+     "also": [],
+     "line": "“What the devil do you do in that galley there?” said Monsieur Defarge to himself; “I don’t know you.”",
      "from": 5,
      "from_label": "Book the First, Chapter V"
     }
@@ -143,6 +147,13 @@
      "name": "Mr. Cruncher",
      "also": [],
      "line": "The scene was Mr. Cruncher’s private lodging in Hanging-sword-alley, Whitefriars: the time, half-past seven of the clock on a windy March morning, Anno Domini seventeen hundred and eighty.",
+     "from": 7,
+     "from_label": "Book the Second, Chapter I"
+    },
+    {
+     "name": "Mrs. Cruncher",
+     "also": [],
+     "line": "He resented Mrs. Cruncher’s saying grace with particular animosity.",
      "from": 7,
      "from_label": "Book the Second, Chapter I"
     },
@@ -187,15 +198,6 @@
    "label": "Book the Second, Chapter III",
    "people": [
     {
-     "name": "Mr. Carton",
-     "also": [
-      "Carton"
-     ],
-     "line": "Mr. Carton, who had so long sat looking at the ceiling of the court, changed neither his place nor his attitude, even in this excitement.",
-     "from": 9,
-     "from_label": "Book the Second, Chapter III"
-    },
-    {
      "name": "Doctor Manette",
      "also": [],
      "line": "Mr. Attorney-General now signified to my Lord, that he deemed it necessary, as a matter of precaution and form, to call the young lady’s father, Doctor Manette.",
@@ -204,9 +206,7 @@
     },
     {
      "name": "Charles Darnay",
-     "also": [
-      "Mr. Darnay"
-     ],
+     "also": [],
      "line": "…circuitously at the understanding that the aforesaid, and over and over again aforesaid, Charles Darnay, stood there before him upon his trial; that the jury were swearing in; and that Mr. Attorney-General was making ready to speak.",
      "from": 8,
      "from_label": "Book the Second, Chapter II"
@@ -215,6 +215,13 @@
      "name": "Mr. Stryver",
      "also": [],
      "line": "My Lord inquired of Mr. Stryver (the prisoner’s counsel), whether they were next to try Mr. Carton (name of my learned friend) for treason?",
+     "from": 9,
+     "from_label": "Book the Second, Chapter III"
+    },
+    {
+     "name": "Mr. Carton",
+     "also": [],
+     "line": "Mr. Carton, who had so long sat looking at the ceiling of the court, changed neither his place nor his attitude, even in this excitement.",
      "from": 9,
      "from_label": "Book the Second, Chapter III"
     },
@@ -233,12 +240,25 @@
    "people": [
     {
      "name": "Miss Lucie",
-     "also": [
-      "Lucie"
-     ],
-     "line": "“My father,” said Lucie, softly laying her hand on his.",
+     "also": [],
+     "line": "Miss Lucie looks ill, Mr. Darnay has had a terrible day, we are worn out.”",
      "from": 10,
      "from_label": "Book the Second, Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Book the Second, Chapter V",
+   "people": [
+    {
+     "name": "Sydney Carton",
+     "also": [
+      "Sydney"
+     ],
+     "line": "The more business he got, the greater his power seemed to grow of getting at its pith and marrow; and however late at night he sat carousing with Sydney Carton, he always had his points at his fingers’ ends in the morning.",
+     "from": 11,
+     "from_label": "Book the Second, Chapter V"
     }
    ]
   },
@@ -252,6 +272,13 @@
      "line": "It proceeded from Miss Pross, the wild red woman, strong of hand, whose acquaintance he had first made at the Royal George Hotel at Dover, and had since improved.",
      "from": 12,
      "from_label": "Book the Second, Chapter VI"
+    },
+    {
+     "name": "Lucie",
+     "also": [],
+     "line": "“My father,” said Lucie, softly laying her hand on his.",
+     "from": 10,
+     "from_label": "Book the Second, Chapter IV"
     },
     {
      "name": "Solomon",
@@ -365,6 +392,19 @@
    ]
   },
   {
+   "chapter": 24,
+   "label": "Book the Second, Chapter XVIII",
+   "people": [
+    {
+     "name": "Mrs. Lorry",
+     "also": [],
+     "line": "To think that there might have been a Mrs. Lorry, any time these fifty years almost!”",
+     "from": 24,
+     "from_label": "Book the Second, Chapter XVIII"
+    }
+   ]
+  },
+  {
    "chapter": 26,
    "label": "Book the Second, Chapter XX",
    "people": [
@@ -389,16 +429,16 @@
      "from_label": "Book the First, Chapter V"
     },
     {
-     "name": "People",
-     "also": [],
-     "line": "People understood that Tellson’s, in a stately way, tolerated the odd-job-man.",
-     "from": 7,
-     "from_label": "Book the Second, Chapter I"
-    },
-    {
      "name": "Mrs. Stryver",
      "also": [],
      "line": "He was also in the habit of declaiming to Mrs. Stryver, over his full-bodied wine, on the arts Mrs. Darnay had once put in practice to “catch” him, and on the diamond-cut-diamond arts in himself, madam, which had rendered him “not to be…",
+     "from": 27,
+     "from_label": "Book the Second, Chapter XXI"
+    },
+    {
+     "name": "Mrs. Darnay",
+     "also": [],
+     "line": "…also in the habit of declaiming to Mrs. Stryver, over his full-bodied wine, on the arts Mrs. Darnay had once put in practice to “catch” him, and on the diamond-cut-diamond arts in himself, madam, which had rendered him “not to be caught.",
      "from": 27,
      "from_label": "Book the Second, Chapter XXI"
     }
@@ -440,6 +480,13 @@
      "line": "To Monsieur heretofore the Marquis St. Evrémonde, of France.",
      "from": 30,
      "from_label": "Book the Second, Chapter XXIV"
+    },
+    {
+     "name": "People",
+     "also": [],
+     "line": "People understood that Tellson’s, in a stately way, tolerated the odd-job-man.",
+     "from": 7,
+     "from_label": "Book the Second, Chapter I"
     }
    ]
   },
@@ -480,6 +527,13 @@
      "line": "T he dread tribunal of five Judges, Public Prosecutor, and determined Jury, sat every day.",
      "from": 36,
      "from_label": "Book the Third, Chapter VI"
+    },
+    {
+     "name": "Pross",
+     "also": [],
+     "line": "“You had better, Lucie,” said Mr. Lorry, doing all he could to propitiate, by tone and manner, “have the dear child here, and our good Pross.",
+     "from": 33,
+     "from_label": "Book the Third, Chapter III"
     }
    ]
   },
@@ -513,6 +567,19 @@
      "line": "Sheep was a cant word of the time for a spy, under the gaolers.",
      "from": 38,
      "from_label": "Book the Third, Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Book the Third, Chapter X",
+   "people": [
+    {
+     "name": "Ernest Defarge",
+     "also": [],
+     "line": "“That night, the last night of the year, towards nine o’clock, a man in a black dress rang at my gate, demanded to see me, and softly followed my servant, Ernest Defarge, a youth, up-stairs.",
+     "from": 40,
+     "from_label": "Book the Third, Chapter X"
     }
    ]
   },

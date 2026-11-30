@@ -59,9 +59,7 @@
     },
     {
      "name": "Avis Everhard",
-     "also": [
-      "Mr. Everhard"
-     ],
+     "also": [],
      "line": "[5] John Cunningham, Avis Everhard’s father, was a professor at the State University at Berkeley, California.",
      "from": 1,
      "from_label": "Chapter I"
@@ -84,6 +82,13 @@
      "name": "Era",
      "also": [],
      "line": "[8] Friederich Nietzsche, the mad philosopher of the nineteenth century of the Christian Era, who caught wild glimpses of truth, but who, before he was done, reasoned himself around the great circle of human thought and off into madness.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Everhard",
+     "also": [],
+     "line": "“There is no God but Fact, and Mr. Everhard is its prophet,” Dr. Ballingford paraphrased.",
      "from": 1,
      "from_label": "Chapter I"
     },

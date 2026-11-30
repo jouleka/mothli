@@ -205,20 +205,16 @@
      "from_label": "Chapter IV"
     },
     {
-     "name": "Dick Fenton",
-     "also": [
-      "Fenton",
-      "Mrs. Fenton",
-      "Mr. Fenton"
-     ],
-     "line": "Unfortunately, my good friend Fenton died poor, and was only enabled to leave three thousand pounds, for which he had insured his life, for his son’s education.",
+     "name": "Mrs. Hetherington",
+     "also": [],
+     "line": "This request was quickly and gladly complied with, and Mrs. Hetherington and her children started on their journey.",
      "from": 4,
      "from_label": "Chapter IV"
     },
     {
-     "name": "Mrs. Hetherington",
+     "name": "Dick Fenton",
      "also": [],
-     "line": "This request was quickly and gladly complied with, and Mrs. Hetherington and her children started on their journey.",
+     "line": "The shock of her father’s death threw Lily into a dangerous illness, and for some time her life was threatened; but there was one who never lost an opportunity of cheering her with his love, and that was Dick Fenton.",
      "from": 4,
      "from_label": "Chapter IV"
     },
@@ -240,6 +236,20 @@
      "name": "Miss Curious",
      "also": [],
      "line": "‘Well, well, you are a little Miss Curious,’ Mr. Hetherington laughed heartily as he blew a cloud of blue smoke from his cigar into the stagnant air.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Fenton",
+     "also": [],
+     "line": "‘Well, please God that nothing happens between now and the morning, Miss Hetherington will certainly become Mrs. Fenton.’",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Fenton",
+     "also": [],
+     "line": "‘Mr. Fenton, I think, for I saw him sitting on the rail a few minutes before,’ said Cornell.",
      "from": 4,
      "from_label": "Chapter IV"
     }
@@ -323,9 +333,7 @@
     },
     {
      "name": "Sir John Mark Stainsby",
-     "also": [
-      "Mr. Stainsby"
-     ],
+     "also": [],
      "line": "It was generally said of my father—who was a son of the late Sir John Mark Stainsby—that he was somewhat of an oddity.",
      "from": 7,
      "from_label": "Chapter VII"
@@ -334,6 +342,13 @@
      "name": "Queen Victoriey",
      "also": [],
      "line": "I wouldn’t sleep in that room, miss, not if Queen Victoriey was to give me her golden crown.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Stainsby",
+     "also": [],
+     "line": "‘Mr. Stainsby,’ he began, with an attempt at a smile, ‘I am not quite the same man I was when I came here last Christmas.",
      "from": 7,
      "from_label": "Chapter VII"
     }
@@ -453,11 +468,16 @@
    "label": "Chapter XI",
    "people": [
     {
-     "name": "Dick Dirckman",
-     "also": [
-      "Mrs. Dirckman"
-     ],
+     "name": "Mrs. Dirckman",
+     "also": [],
      "line": "Hastily changing my clothes, I made my way to the dining-room, where Mrs. Dirckman emphasised the welcome her husband had already given me.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Dick Dirckman",
+     "also": [],
+     "line": "A quarter of a century had passed since that period, and Bleak Hill Castle had gone through many vicissitudes until it fell into the hands of my friend Dick Dirckman.",
      "from": 11,
      "from_label": "Chapter XI"
     },
@@ -496,18 +516,23 @@
      "from_label": "Chapter XII"
     },
     {
+     "name": "Doge",
+     "also": [],
+     "line": "Nothing, therefore, remained but application to the Doge, who was instantly addressed on the subject, and implored to consummate the felicity of the young couple.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
      "name": "Madame Di Venoni",
-     "also": [
-      "Lady Di Venoni"
-     ],
+     "also": [],
      "line": "Madame Di Venoni, having listened to the wild and weird story of the servant, summoned her major domo, and bade him bring the stranger to her.",
      "from": 12,
      "from_label": "Chapter XII"
     },
     {
-     "name": "Doge",
+     "name": "Lady Di Venoni",
      "also": [],
-     "line": "Nothing, therefore, remained but application to the Doge, who was instantly addressed on the subject, and implored to consummate the felicity of the young couple.",
+     "line": "He is the son of my sister there, the Lady Di Venoni.’",
      "from": 12,
      "from_label": "Chapter XII"
     }

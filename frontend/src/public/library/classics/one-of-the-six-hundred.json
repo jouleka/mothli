@@ -76,9 +76,7 @@
     },
     {
      "name": "Miss Wilford",
-     "also": [
-      "Wilford"
-     ],
+     "also": [],
      "line": "Nice girl, Miss Wilford, from York—cousin of Wilford of ours—a doocid good style of girl; but have no intentions in that quarter—can't afford to chuck myself away, as I once heard my groom observe.",
      "from": 1,
      "from_label": "Chapter III"
@@ -310,16 +308,6 @@
      "from_label": "Chapter IX"
     },
     {
-     "name": "Dame Grizel",
-     "also": [
-      "Lady Grizel Kirkaldie",
-      "Lady Grizel"
-     ],
-     "line": "If Symon of Seafield was rancorous in his animosity, his wife, the Lady Grizel Kirkaldie of Abden, was doubly so.",
-     "from": 7,
-     "from_label": "Chapter IX"
-    },
-    {
      "name": "William Calderwood",
      "also": [],
      "line": "The latter, fiery and determined youths, had but one object or idea—to single out and slay without mercy William Calderwood, on the first field where swords were crossed.",
@@ -330,6 +318,22 @@
      "name": "Philip",
      "also": [],
      "line": "Unsheathing his sword, he rushed upon Calderwood, and would have slain him, notwithstanding the sanctity of the place, but for the interference of his youngest son, Philip, who accompanied him, and parried the threatening sword.",
+     "from": 7,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Lady Grizel",
+     "also": [
+      "Lady Grizel Kirkaldie"
+     ],
+     "line": "If Symon of Seafield was rancorous in his animosity, his wife, the Lady Grizel Kirkaldie of Abden, was doubly so.",
+     "from": 7,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Dame Grizel",
+     "also": [],
+     "line": "She was frequently discovered in tears by Dame Grizel; and then sharp, indeed, was the rebuke that fell upon her.",
      "from": 7,
      "from_label": "Chapter IX"
     },
@@ -395,6 +399,15 @@
      "line": "\"Here is the old house, and here we are at last, Newton,\" said my uncle, as an abrupt turn of the private path through the woodlands brought us suddenly in front of the ancient mansion, in which, after the early death of my father, I had…",
      "from": 1,
      "from_label": "Chapter III"
+    },
+    {
+     "name": "Fred Wilford",
+     "also": [
+      "Wilford"
+     ],
+     "line": "Nice girl, Miss Wilford, from York—cousin of Wilford of ours—a doocid good style of girl; but have no intentions in that quarter—can't afford to chuck myself away, as I once heard my groom observe.",
+     "from": 1,
+     "from_label": "Chapter III"
     }
    ]
   },
@@ -417,12 +430,10 @@
    "people": [
     {
      "name": "Agnes Auriol",
-     "also": [
-      "Miss Auriol"
-     ],
-     "line": "Ha! thought I, if they knew about Miss Auriol, his unfortunate mistress!",
-     "from": 12,
-     "from_label": "Chapter XIV"
+     "also": [],
+     "line": "It was open, and the signature, \" Agnes Auriol ,\" caught my eye.",
+     "from": 5,
+     "from_label": "Chapter VII"
     },
     {
      "name": "Colonel Beverley",
@@ -492,19 +503,16 @@
    "label": "Chapter XVII",
    "people": [
     {
-     "name": "Frank Jocelyn",
-     "also": [
-      "Mr. Jocelyn",
-      "Jocelyn"
-     ],
+     "name": "Sir Harry Scarlett",
+     "also": [],
      "line": "My lieutenant, Frank Jocelyn, and the cornet, Sir Harry Scarlett, were both pleasant and gentlemanly young men, and would have been a most welcome addition to my residence in Canterbury, but for the hopes, the fears, and plans which…",
      "from": 15,
      "from_label": "Chapter XVII"
     },
     {
-     "name": "Sir Harry Scarlett",
+     "name": "Mr. Jocelyn",
      "also": [],
-     "line": "My lieutenant, Frank Jocelyn, and the cornet, Sir Harry Scarlett, were both pleasant and gentlemanly young men, and would have been a most welcome addition to my residence in Canterbury, but for the hopes, the fears, and plans which…",
+     "line": "\"To-morrow forenoon, sir, under Mr. Jocelyn.",
      "from": 15,
      "from_label": "Chapter XVII"
     }
@@ -669,6 +677,13 @@
      "from_label": "Chapter XXV"
     },
     {
+     "name": "Frank Jocelyn",
+     "also": [],
+     "line": "My lieutenant, Frank Jocelyn, and the cornet, Sir Harry Scarlett, were both pleasant and gentlemanly young men, and would have been a most welcome addition to my residence in Canterbury, but for the hopes, the fears, and plans which…",
+     "from": 15,
+     "from_label": "Chapter XVII"
+    },
+    {
      "name": "Gillespie",
      "also": [],
      "line": "…sale, with his saddle and housings still spotted with the blood of the gallant Gillespie, who was so greatly beloved by the brave Irish fellows of the 8th that they resolved to keep his horse as a memorial of him; but, unfortunately, the…",
@@ -790,29 +805,11 @@
    "label": "Chapter XXIX",
    "people": [
     {
-     "name": "Mademoiselle Sophie",
-     "also": [
-      "Sophie"
-     ],
-     "line": "The first time I saw Sophie she was simply maintaining a flirtation with one of the corps, to whom she gave a mouthful of brandy from her barrel, as he stood on sentry under my window, and their banter rather interfered with the…",
-     "from": 27,
-     "from_label": "Chapter XXIX"
-    },
-    {
      "name": "Englishman",
      "also": [],
      "line": "…think changes more euphonious at times; but I suppose your father, honest man, could have pronounced it with ease,\" said I, quietly, for Berkeley's, or Barclay's affectation of being an Englishman was to me always a source of amusement.",
      "from": 1,
      "from_label": "Chapter III"
-    },
-    {
-     "name": "Monsieur Jolicoeur",
-     "also": [
-      "Jules"
-     ],
-     "line": "\"Ah, Mademoiselle Sophie,\" said the Zouave, in his most dulcet tone, \"you— mon Dieu —you look so lovely that——\" \"That what—what—Jules?",
-     "from": 27,
-     "from_label": "Chapter XXIX"
     },
     {
      "name": "Magdhalini",
@@ -836,6 +833,13 @@
      "from_label": "Chapter XXIX"
     },
     {
+     "name": "Mademoiselle Sophie",
+     "also": [],
+     "line": "\"Ah, Mademoiselle Sophie,\" said the Zouave, in his most dulcet tone, \"you— mon Dieu —you look so lovely that——\" \"That what—what—Jules?",
+     "from": 27,
+     "from_label": "Chapter XXIX"
+    },
+    {
      "name": "Bishop",
      "also": [],
      "line": "In compliance with the wish of her sorrowing father, and the indignant old Bishop of Gallipoli, she was brought before the vaivode of the district.",
@@ -853,6 +857,13 @@
      "name": "Hadjee",
      "also": [],
      "line": "In this instance the Hadjee Mehmet (so named because he had performed the pilgrimage to Mecca, and kissed the Holy Kaaba) had begun life as a tiruaktzy, or nail-bearer, in the household of Chosrew Mehmet Pasha, who was the seraskier, or…",
+     "from": 27,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Monsieur Jolicoeur",
+     "also": [],
+     "line": "\"Well, so lovely this morning that I am quite afraid——\" \"To kiss me—is it not so, Monsieur Jolicoeur?",
      "from": 27,
      "from_label": "Chapter XXIX"
     },
@@ -899,6 +910,15 @@
    "label": "Chapter XXXI",
    "people": [
     {
+     "name": "Jules Jolicoeur",
+     "also": [
+      "Jules"
+     ],
+     "line": "\"Ah, Mademoiselle Sophie,\" said the Zouave, in his most dulcet tone, \"you— mon Dieu —you look so lovely that——\" \"That what—what—Jules?",
+     "from": 27,
+     "from_label": "Chapter XXIX"
+    },
+    {
      "name": "Abd-el-Rasig",
      "also": [],
      "line": "…Turkish and Egyptian armies should believe in the magic powers of the hakim Abd-el-Rasig, who, by the medium of another human soul, could show them whether their friends, their fathers, and mothers, at Gaza, at Cairo, or on the banks…",
@@ -906,18 +926,30 @@
      "from_label": "Chapter XXXI"
     },
     {
-     "name": "Captain Baudeuf",
-     "also": [
-      "Baudeuf"
-     ],
-     "line": "\"And where the devil is monsieur le Comte ?\" asked Baudeuf, with a grimace.",
+     "name": "Punch",
+     "also": [],
+     "line": "They were all smoking cigarettes, chatting, laughing, playing chess or dominoes, and reading the Moniteur or Charivari , which last caricatured the Russians as unmercifully as our good friend Punch ever did.",
      "from": 29,
      "from_label": "Chapter XXXI"
     },
     {
-     "name": "Punch",
+     "name": "Sophie",
      "also": [],
-     "line": "They were all smoking cigarettes, chatting, laughing, playing chess or dominoes, and reading the Moniteur or Charivari , which last caricatured the Russians as unmercifully as our good friend Punch ever did.",
+     "line": "The first time I saw Sophie she was simply maintaining a flirtation with one of the corps, to whom she gave a mouthful of brandy from her barrel, as he stood on sentry under my window, and their banter rather interfered with the…",
+     "from": 27,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Captain Baudeuf",
+     "also": [],
+     "line": "It is positively miraculous,\" he added, turning to Captain Baudeuf, who was twirling his moustache and smiling with obstinate incredulity.",
+     "from": 29,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Lieutenant Jolicoeur",
+     "also": [],
+     "line": "…we all quitted the restaurant together for the residence of the magician; and Lieutenant Jolicoeur, who seemed disposed to fraternize with us, informed me that this personage, who was making so much noise in Varna, was a native of Al…",
      "from": 29,
      "from_label": "Chapter XXXI"
     },
@@ -1015,15 +1047,6 @@
      "from_label": "Chapter XXXIII"
     },
     {
-     "name": "M. Marie Anatole Chaverondier",
-     "also": [
-      "Captain Chaverondier"
-     ],
-     "line": "He wrote a severe and sarcastic letter to the maire of Beaujeu, warning him of his most severe displeasure, if the correspondence between his daughter and 'Monsieur my son, the Captain Chaverondier,' was not at once and for ever ended.",
-     "from": 31,
-     "from_label": "Chapter XXXIII"
-    },
-    {
      "name": "Colonel François-Certain de Canrobert",
      "also": [
       "Colonel Canrobert"
@@ -1043,6 +1066,20 @@
      "name": "Herr Frickel",
      "also": [],
      "line": "The man is only a trickster, like Houdin or Herr Frickel.",
+     "from": 31,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "M. Marie Anatole Chaverondier",
+     "also": [],
+     "line": "…white hands folded on her knees, she told me the following story:—\"My father, M. Marie Anatole Chaverondier, resided in a little antique château among the mountains of Beaujolais, where we had a property which, though small, is fertile…",
+     "from": 31,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Captain Chaverondier",
+     "also": [],
+     "line": "He wrote a severe and sarcastic letter to the maire of Beaujeu, warning him of his most severe displeasure, if the correspondence between his daughter and 'Monsieur my son, the Captain Chaverondier,' was not at once and for ever ended.",
      "from": 31,
      "from_label": "Chapter XXXIII"
     }
@@ -1103,8 +1140,8 @@
     {
      "name": "General Baur",
      "also": [
-      "Baur",
-      "General Carlovitch Baur"
+      "General Carlovitch Baur",
+      "Baur"
      ],
      "line": "After this, the wily and savage Muscovites found their opportunity gone, and the gallant Baur was rather nonplussed.",
      "from": 33,
@@ -1167,6 +1204,13 @@
      "from_label": "Chapter XXXV"
     },
     {
+     "name": "M. Jolicoeur",
+     "also": [],
+     "line": "But I am not a staff officer,\" he added, to the stranger, in whom I now recognized M. Jolicoeur, of the 2nd Zouaves.",
+     "from": 33,
+     "from_label": "Chapter XXXV"
+    },
+    {
      "name": "Duke Karl Peter",
      "also": [],
      "line": "I became a hussar under Duke Karl Peter of Gottorp, and have risen to be what thou seest—general of cavalry under our father the Emperor!",
@@ -1184,6 +1228,13 @@
      "name": "Lord Aberdour",
      "also": [],
      "line": "…Scots 17th Light Dragoons, raised at Edinburgh in the winter of 1759, during the alarm of the projected invasion under the Marechal Duc d'Aiguillon, by Sholto, Lord Aberdour, afterwards sixteenth Earl Morton, who died in Sicily in 1774.",
+     "from": 33,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Count Bruce",
+     "also": [],
+     "line": "…it here, just as Beverley told it in our bivouac—especially as it is only to be found in the old Utrecht Gazette , or the scarcer memoirs of a Scottish soldier of fortune, Count Bruce, neither of which may be within the reader's reach.",
      "from": 33,
      "from_label": "Chapter XXXV"
     },
@@ -1487,6 +1538,13 @@
      "line": "Escorted by Corporal Pugacheff and his poodle, I was conducted to the humble apartment used by the males of the family.",
      "from": 42,
      "from_label": "Chapter XLIV"
+    },
+    {
+     "name": "General Canrobert",
+     "also": [],
+     "line": "By the troops of General Canrobert, some men had been discovered who had been lost by the French on their fatal retreat from Moscow in 1813, and who had, from youth to age, been slaves in the Tartar fortresses or the Siberian mines.",
+     "from": 42,
+     "from_label": "Chapter XLIV"
     }
    ]
   },
@@ -1514,6 +1572,13 @@
    "chapter": 44,
    "label": "Chapter XLVI",
    "people": [
+    {
+     "name": "M. Baudeuf",
+     "also": [],
+     "line": "Heaven knows how M. Baudeuf came by it, but the pâté, with his biscuit, he divided very liberally with me, and with the three wounded Russians, who shared with us the soft comforts of the kabitka , and whose glances of hungry appeal there…",
+     "from": 44,
+     "from_label": "Chapter XLVI"
+    },
     {
      "name": "Mr. Rarey",
      "also": [],
@@ -1638,6 +1703,13 @@
    "chapter": 49,
    "label": "Chapter LI",
    "people": [
+    {
+     "name": "Lionel Beverley",
+     "also": [],
+     "line": "As yet Lionel Beverley, our lieutenant-colonel, who wore his Cross of the Bath, was the only decorated man among us (save a few Indian medals); but a rich crop of such tributes was to be reaped in the land to which we were going.",
+     "from": 22,
+     "from_label": "Chapter XXIV"
+    },
     {
      "name": "Dr. Hartshorn",
      "also": [

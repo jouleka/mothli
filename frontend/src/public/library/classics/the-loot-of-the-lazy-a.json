@@ -36,19 +36,18 @@
    "label": "Chapter 1",
    "people": [
     {
-     "name": "Idaho Breen",
-     "also": [
-      "Breen",
-      "Idaho"
-     ],
-     "line": "Idaho Breen had just heard the commotion, and had come from the stable.",
+     "name": "Cultus",
+     "also": [],
+     "line": "Cultus smiled grimly, but shook his head.",
      "from": 1,
      "from_label": "Chapter 1"
     },
     {
-     "name": "Cultus",
-     "also": [],
-     "line": "Cultus smiled grimly, but shook his head.",
+     "name": "Idaho Breen",
+     "also": [
+      "Idaho"
+     ],
+     "line": "Idaho Breen had just heard the commotion, and had come from the stable.",
      "from": 1,
      "from_label": "Chapter 1"
     },
@@ -176,6 +175,13 @@
      "from_label": "Chapter 2"
     },
     {
+     "name": "Mr. Breen",
+     "also": [],
+     "line": "“Mr. Jones, this is Mr. Breen, foreman of the Lazy A.”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
      "name": "Judge Mears",
      "also": [],
      "line": "Idaho laughed, but dropped the subject, because the sheriff and old Judge Mears, the district judge, were coming in.",
@@ -189,20 +195,25 @@
    "label": "Chapter 3",
    "people": [
     {
-     "name": "Mrs. Keene",
-     "also": [
-      "Keene"
-     ],
-     "line": "He rode back to Oreana City, and found the sheriff talking to Mrs. Keene in front of his office.",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
      "name": "Hop",
      "also": [],
      "line": "Hop served her meals to her in the living-room, keeping her away from the dining-room and from any contact with the men.",
      "from": 2,
      "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. Keene",
+     "also": [],
+     "line": "He rode back to Oreana City, and found the sheriff talking to Mrs. Keene in front of his office.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Keene",
+     "also": [],
+     "line": "Jack Keene was the man who was sending the woman to pose as the niece of Jud Ault, and it was very evident to Cultus that Keene, or Loring, as he was known in San Francisco, was in some plot to loot the Lazy A.",
+     "from": 3,
+     "from_label": "Chapter 3"
     }
    ]
   }

@@ -38,8 +38,7 @@
     {
      "name": "Seton Darville",
      "also": [
-      "Darville",
-      "Mr. Darville"
+      "Darville"
      ],
      "line": "Darville accepted the invitation, and for an hour the trio strolled along the sea road, with its wonderful profusion of palms, aloes, oranges, wild geraniums and other flowers in full blossom, even though it was winter.",
      "from": 1,
@@ -48,11 +47,15 @@
     {
      "name": "Joan Caborn",
      "also": [
-      "Mrs. Caborn",
-      "Monsieur Caborn",
-      "Mr. Caborn",
       "Joan"
      ],
+     "line": "He was puzzled by Joan Caborn, whom he had first met at winter sports at Wengen, in Switzerland, the previous winter.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Caborn",
+     "also": [],
      "line": "In such a mood, he was that morning killing time by chatting with little Mrs. Caborn, who, dressed ready to go out, was awaiting her husband.",
      "from": 1,
      "from_label": "Chapter I"
@@ -65,9 +68,23 @@
      "from_label": "Chapter I"
     },
     {
+     "name": "Mr. Caborn",
+     "also": [],
+     "line": "…they sat over their coffee in the lounge, without seeming unduly inquisitive, he obtained from her some facts concerning Mr. Caborn’s travels which rather puzzled him, and especially in reference to his hurried departure from the island.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Madame Texardis",
      "also": [],
      "line": "The Anglo-Greek seemed to neglect his wife in favor of a stout, flashily-dressed widow named Madame Texardis, hence he and Joan Caborn had been thrown much together, and frequently went for walks alone.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Monsieur Caborn",
+     "also": [],
+     "line": "Monsieur Caborn’s name is not among them.”",
      "from": 1,
      "from_label": "Chapter I"
     }
@@ -112,6 +129,13 @@
      "from_label": "Chapter III"
     },
     {
+     "name": "Madame Caborn",
+     "also": [],
+     "line": "“Madame Caborn left by the north-bound mail-boat at half-past four this afternoon, monsieur.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
      "name": "Captain Merton",
      "also": [],
      "line": "A few minutes later he mounted the bridge where Captain Merton, a well-known English yacht skipper, a smart sailor-like man with iron-gray hair, stood on duty.",
@@ -125,6 +149,15 @@
    "label": "Chapter IV",
    "people": [
     {
+     "name": "Mr. Alexander Paton",
+     "also": [
+      "Paton"
+     ],
+     "line": "“Yes, sir,” replied Mr. Alexander Paton seating himself, while Drew got out cigars and cigarettes.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
      "name": "Madame Pastore",
      "also": [],
      "line": "She seemed greatly agitated and traveling alone, so I took her to a friend of mine, a Madame Pastore, who lives in the Via Farneto, No. 168.”",
@@ -135,13 +168,6 @@
      "name": "Frenchman",
      "also": [],
      "line": "On arrival there he was met by a smartly dressed, middle-aged Frenchman who, gesticulating in his excitement, said:",
-     "from": 4,
-     "from_label": "Chapter IV"
-    },
-    {
-     "name": "Mr. Alexander Paton",
-     "also": [],
-     "line": "“Yes, sir,” replied Mr. Alexander Paton seating himself, while Drew got out cigars and cigarettes.",
      "from": 4,
      "from_label": "Chapter IV"
     }

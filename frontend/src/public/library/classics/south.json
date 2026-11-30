@@ -346,8 +346,8 @@
     {
      "name": "Captain Mackintosh",
      "also": [
-      "Mackintosh",
-      "Captain Æneas Mackintosh"
+      "Captain Æneas Mackintosh",
+      "Mackintosh"
      ],
      "line": "It is more than regrettable that after having gone through those many months of hardship and toil, Mackintosh and Hayward should have been lost.",
      "from": 13,
@@ -399,6 +399,13 @@
      "name": "Smith",
      "also": [],
      "line": "Smith scraped round this with his ice-axe and presently discovered one of the motor-sledges Captain Scott used.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Sir Douglas Mawson",
+     "also": [],
+     "line": "The wireless station erected by Sir Douglas Mawson’s Australian Antarctic Expedition could be seen on a hill to the north-west with the Expedition’s hut at the base of the hill.",
      "from": 13,
      "from_label": "Chapter XIII"
     },
@@ -527,6 +534,13 @@
       "Dr. McNab"
      ],
      "line": "I had interviews also with the Minister for Marine, the late Dr. Robert McNab, a kindly and sympathetic Scotsman who took a deep personal interest in the Expedition.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Dr. Mawson",
+     "also": [],
+     "line": "…of my first Antarctic Expedition in 1907–1909, and who subsequently commanded Dr. Mawson’s ship in the Australian Antarctic Expedition, had been placed in command of the Aurora by the Governments, and he had engaged officers, engineers…",
      "from": 17,
      "from_label": "Chapter XVII"
     }

@@ -93,7 +93,7 @@
       "Mr. Brown",
       "Henry"
      ],
-     "line": "THE HISTORY OF HENRY BROWN Mr. Henry Brown was a man of forty, an age that is supposed to be the prime of life, though most of us would prefer to be ten years younger.",
+     "line": "Mr. Henry Brown was a man of forty, an age that is supposed to be the prime of life, though most of us would prefer to be ten years younger.",
      "from": 3,
      "from_label": "Chapter VI"
     }
@@ -106,11 +106,23 @@
     {
      "name": "Robert Hedderwick",
      "also": [
-      "Mrs. Hedderwick",
-      "Mr. Hedderwick",
       "Robert"
      ],
      "line": "HEDDERWICK'S FIRST ADVENTURE \"Alicia, my dear,\" said Robert Hedderwick to his wife, as he was smoking after dinner, \"shall we talk about our annual holiday?",
+     "from": 4,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Hedderwick",
+     "also": [],
+     "line": "The wool was placed over them, and then, after strict injunctions not to stir, or get tangled, or drop an end, or breathe too audibly, Mrs. Hedderwick began to wind it into a ball.",
+     "from": 4,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Hedderwick",
+     "also": [],
+     "line": "At that moment Mr. Hedderwick had one of the strongest temptations of a blameless life.",
      "from": 4,
      "from_label": "Chapter VII"
     },
@@ -152,9 +164,22 @@
      "also": [
       "Tony"
      ],
-     "line": "ENTER TONY WILD Tony Wild, whose address was The Albany, and who enjoyed an unearned income of two thousand a year, stood on the steps of the Tivoli Music-Hall at half past ten, smoking.",
+     "line": "Tony Wild, whose address was The Albany, and who enjoyed an unearned income of two thousand a year, stood on the steps of the Tivoli Music-Hall at half past ten, smoking.",
      "from": 6,
      "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mr. Wild",
+     "also": [],
+     "line": "\"Mr. Wild, you were simply splendid!\" he said in awestruck tones.",
+     "from": 7,
+     "from_label": "Chapter X"
     }
    ]
   },

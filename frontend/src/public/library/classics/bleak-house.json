@@ -137,9 +137,9 @@
     {
      "name": "Esther Summerson",
      "also": [
-      "Esther",
       "Miss Esther Summerson",
-      "Miss Summerson"
+      "Miss Summerson",
+      "Esther"
      ],
      "line": "…once approached this subject of my thoughts with Mrs. Rachael, our only servant, who took my light away when I was in bed (another very good woman, but austere to me), and she had only said, “Esther, good night!” and gone away and left me.",
      "from": 3,
@@ -164,8 +164,8 @@
     {
      "name": "Miss Clare",
      "also": [
-      "Miss Ada",
-      "Miss Ada Clare"
+      "Miss Ada Clare",
+      "Miss Ada"
      ],
      "line": "“Miss Ada,” said Mr. Kenge, “this is Miss Summerson.",
      "from": 3,
@@ -199,18 +199,20 @@
    "label": "Chapter IV",
    "people": [
     {
+     "name": "Mr. Guppy",
+     "also": [
+      "Guppy"
+     ],
+     "line": "Mr. Guppy said yes, they had been sent round, and a coach was waiting to take us round too as soon as we pleased.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
      "name": "Ada",
      "also": [],
      "line": "As Ada was a little frightened, I said, to humour the poor old lady, that we were much obliged to her.",
      "from": 3,
      "from_label": "Chapter III"
-    },
-    {
-     "name": "Mr. Guppy",
-     "also": [],
-     "line": "Mr. Guppy said yes, they had been sent round, and a coach was waiting to take us round too as soon as we pleased.",
-     "from": 4,
-     "from_label": "Chapter IV"
     },
     {
      "name": "Caddy",
@@ -292,8 +294,6 @@
     {
      "name": "Harold Skimpole",
      "also": [
-      "Mr. Skimpole",
-      "Mrs. Skimpole",
       "Skimpole"
      ],
      "line": "When we went downstairs, we were presented to Mr. Skimpole, who was standing before the fire telling Richard how fond he used to be, in his school-time, of football.",
@@ -303,8 +303,8 @@
     {
      "name": "John Jarndyce",
      "also": [
-      "John",
-      "Cousin John"
+      "Cousin John",
+      "John"
      ],
      "line": "I had come down at nine o’clock as I always did to read the Bible to her, and was reading from St. John how our Saviour stooped down, writing with his finger in the dust, when they brought the sinful woman to him.",
      "from": 3,
@@ -314,6 +314,13 @@
      "name": "Rick",
      "also": [],
      "line": "Rick, if I had a hand to spare at present, I would give it you!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mrs. Skimpole",
+     "also": [],
+     "line": "I verily believe that the announcement in the newspapers when his mother was confined was ‘On Tuesday last, at her residence in Botheration Buildings, Mrs. Skimpole of a son in difficulties.",
      "from": 6,
      "from_label": "Chapter VI"
     },
@@ -459,8 +466,8 @@
     {
      "name": "Mr. Boythorn",
      "also": [
-      "Boythorn",
-      "Mr. Lawrence Boythorn"
+      "Mr. Lawrence Boythorn",
+      "Boythorn"
      ],
      "line": "We were going on in this way, when one morning at breakfast Mr. Jarndyce received a letter, and looking at the superscription, said, “From Boythorn?",
      "from": 9,
@@ -529,18 +536,14 @@
    "people": [
     {
      "name": "Miss Flite",
-     "also": [
-      "Flite"
-     ],
-     "line": "Call for Miss Flite up the stairs, sir.",
+     "also": [],
+     "line": "The surgeon leans against the corner of the chimney-piece; Miss Flite peeps and trembles just within the door.",
      "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Mrs. Perkins",
-     "also": [
-      "Perkins"
-     ],
+     "also": [],
      "line": "Mrs. Perkins, who has not been for some weeks on speaking terms with Mrs. Piper in consequence for an unpleasantness originating in young Perkins’ having “fetched” young Piper “a crack,” renews her friendly intercourse on this auspicious…",
      "from": 11,
      "from_label": "Chapter XI"
@@ -703,8 +706,7 @@
     {
      "name": "Mr. Turveydrop",
      "also": [
-      "Mr. Prince Turveydrop",
-      "Prince Turveydrop"
+      "Mr. Prince Turveydrop"
      ],
      "line": "My Mr. Turveydrop is the son, of course.",
      "from": 14,
@@ -721,6 +723,13 @@
      "name": "Prince Regent",
      "also": [],
      "line": "Old Mr. Turveydrop had him christened Prince in remembrance of the Prince Regent.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Prince Turveydrop",
+     "also": [],
+     "line": "Prince Turveydrop then tinkled the strings of his kit with his fingers, and the young ladies stood up to dance.",
      "from": 14,
      "from_label": "Chapter XIV"
     }
@@ -786,6 +795,13 @@
    "chapter": 17,
    "label": "Chapter XVII",
    "people": [
+    {
+     "name": "Mrs. Woodcourt",
+     "also": [],
+     "line": "Mrs. Woodcourt, after expatiating to us on the fame of her great kinsman, said that no doubt wherever her son Allan went he would remember his pedigree and would on no account form an alliance below it.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
     {
      "name": "Mother Hubbard",
      "also": [],
@@ -857,10 +873,8 @@
    "people": [
     {
      "name": "Mr. Smallweed",
-     "also": [
-      "Smallweed"
-     ],
-     "line": "His satisfaction communicates itself to a third saunterer through the long vacation in Kenge and Carboy’s office, to wit, Young Smallweed.",
+     "also": [],
+     "line": "Mr. Smallweed has been twice dispatched for effervescent drinks, and has twice mixed them in the two official tumblers and stirred them up with the ruler.",
      "from": 20,
      "from_label": "Chapter XX"
     },
@@ -879,6 +893,13 @@
      "line": "Taking advantage of this auspicious moment, Mr. Guppy presents his friend under the impromptu name of Mr. Weevle and states the object of their visit.",
      "from": 20,
      "from_label": "Chapter XX"
+    },
+    {
+     "name": "Flite",
+     "also": [],
+     "line": "Call out for Flite, will you?” says Krook, with his lean hands spread out above the body like a vampire’s wings.",
+     "from": 11,
+     "from_label": "Chapter XI"
     }
    ]
   },
@@ -908,6 +929,20 @@
      "from_label": "Chapter XXI"
     },
     {
+     "name": "Grandfather Smallweed",
+     "also": [],
+     "line": "Grandfather Smallweed inquires of Judy, Bart’s twin sister.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mrs. Smallweed",
+     "also": [],
+     "line": "The four old faces then hover over teacups like a company of ghastly cherubim, Mrs. Smallweed perpetually twitching her head and chattering at the trivets and Mr. Smallweed requiring to be repeatedly shaken up like a large black draught.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
      "name": "Bart",
      "also": [],
      "line": "Grandfather Smallweed inquires of Judy, Bart’s twin sister.",
@@ -918,6 +953,13 @@
      "name": "Captain Hawdon",
      "also": [],
      "line": "You advertised that Mr. Hawdon (Captain Hawdon, if you hold to the saying ‘Once a captain, always a captain’) was to hear of something to his advantage.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Miss Smallweed",
+     "also": [],
+     "line": "“Don’t say yes,” returns Miss Smallweed, “for I know what you girls are.",
      "from": 21,
      "from_label": "Chapter XXI"
     },
@@ -1023,13 +1065,18 @@
    "label": "Chapter XXVII",
    "people": [
     {
+     "name": "Mrs. Bagnet",
+     "also": [],
+     "line": "I know I am, Mrs. Bagnet.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
      "name": "Matthew Bagnet",
      "also": [
-      "Mrs. Bagnet",
-      "Mr. Bagnet",
       "Bagnet"
      ],
-     "line": "“I never,” she says, “George, consider Matthew Bagnet safe a minute when you’re near him.",
+     "line": "Mr. Bagnet is an ex-artilleryman, tall and upright, with shaggy eyebrows and whiskers like the fibres of a coco-nut, not a hair upon his head, and a torrid complexion.",
      "from": 27,
      "from_label": "Chapter XXVII"
     },
@@ -1054,11 +1101,16 @@
    "label": "Chapter XXVIII",
    "people": [
     {
+     "name": "Volumnia",
+     "also": [],
+     "line": "“I occasionally meet on my staircase here,” drawls Volumnia, whose thoughts perhaps are already hopping up it to bed, after a long evening of very desultory talk, “one of the prettiest girls, I think, that I ever saw in my life.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
      "name": "Miss Volumnia",
-     "also": [
-      "Volumnia"
-     ],
-     "line": "In any country in a wholesome state, Volumnia would be a clear case for the pension list.",
+     "also": [],
+     "line": "Miss Volumnia, displaying in early life a pretty talent for cutting ornaments out of coloured paper, and also for singing to the guitar in the Spanish tongue, and propounding French conundrums in country houses, passed the twenty years of…",
      "from": 28,
      "from_label": "Chapter XXVIII"
     },
@@ -1134,6 +1186,13 @@
      "line": "Beholding him in which glow of contentment, Mr. Guppy says, “You are a man again, Tony!",
      "from": 20,
      "from_label": "Chapter XX"
+    },
+    {
+     "name": "Perkins",
+     "also": [],
+     "line": "Mrs. Perkins, who has not been for some weeks on speaking terms with Mrs. Piper in consequence for an unpleasantness originating in young Perkins’ having “fetched” young Piper “a crack,” renews her friendly intercourse on this auspicious…",
+     "from": 11,
+     "from_label": "Chapter XI"
     }
    ]
   },
@@ -1246,6 +1305,13 @@
      "name": "Mr. Anybody",
      "also": [],
      "line": "I am not accountable to Mr. Jarndyce or Mr. Anybody.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Sir Somebody Dedlock",
+     "also": [],
+     "line": "There was a Sir Somebody Dedlock, with a battle, a sprung-mine, volumes of smoke, flashes of lightning, a town on fire, and a stormed fort, all in full action between his horse’s two hind legs, showing, he supposed, how little a Dedlock…",
      "from": 37,
      "from_label": "Chapter XXXVII"
     }
@@ -1448,6 +1514,13 @@
      "line": "…and along the passages, and through the rooms, which are very brilliant in the season and very dismal out of it—fairy-land to visit, but a desert to live in—the old gentleman is conducted by a Mercury in powder to my Lady’s presence.",
      "from": 2,
      "from_label": "Chapter II"
+    },
+    {
+     "name": "Lord Doodle",
+     "also": [],
+     "line": "…ceremony in person; strictly speaking, there are only three other human followers, that is to say, Lord Doodle, William Buffy, and the debilitated cousin (thrown in as a make-weight), but the amount of inconsolable carriages is immense.",
+     "from": 53,
+     "from_label": "Chapter LIII"
     }
    ]
   },
@@ -1486,6 +1559,13 @@
      "name": "Mr. Jones",
      "also": [],
      "line": "Keep those two or three in your eye, Mr. Jones, and you have the flock.",
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    },
+    {
+     "name": "Mr. Stables",
+     "also": [],
+     "line": "By half-past five, post meridian, Horse Guards’ time, it has even elicited a new remark from the Honourable Mr. Stables, which bids fair to outshine the old one, on which he has so long rested his colloquial reputation.",
      "from": 58,
      "from_label": "Chapter LVIII"
     }

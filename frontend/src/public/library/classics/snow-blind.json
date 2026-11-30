@@ -50,6 +50,15 @@
      "from_label": "Chapter I"
     },
     {
+     "name": "Sergeant Buck Tearl",
+     "also": [
+      "Sergeant Tearl"
+     ],
+     "line": "I have a letter for Sergeant Buck Tearl at Port-o’-Prayer in North Saskatchewan.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Dad",
      "also": [],
      "line": "Dad thought grandfather was a stupendous man, and Jerry worshiped Dad, and you adore Jerry, and here am I, the last, with nothing to do but to be simply foolish about you.",
@@ -62,20 +71,6 @@
       "Inspector Bill Tearl"
      ],
      "line": "The story of Inspector Bill Tearl was left a grim, unwritten chapter in the territorial records.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
-     "name": "Sergeant Buck Tearl",
-     "also": [],
-     "line": "I have a letter for Sergeant Buck Tearl at Port-o’-Prayer in North Saskatchewan.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
-     "name": "Sergeant Tearl",
-     "also": [],
-     "line": "Of course the broadcaster could not know whether Sergeant Tearl had a radio receiver or was tuned-in that night on the wavelength of WBZ.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -215,9 +210,8 @@
     {
      "name": "Diane Durand",
      "also": [
-      "Diane",
-      "Miss Durand",
-      "Durand"
+      "Durand",
+      "Diane"
      ],
      "line": "“I don’t know whether I pronounce the Esquimaux names correctly,” ended the announcer, “but anyhow, that’s the letter, and it’s signed—Diane.",
      "from": 1,
@@ -373,19 +367,6 @@
      "line": "And if he dies there’s nobody to look after Mayauk and Uttaktuak, and they’d both die.",
      "from": 14,
      "from_label": "Chapter XIV"
-    }
-   ]
-  },
-  {
-   "chapter": 23,
-   "label": "Chapter XXIII",
-   "people": [
-    {
-     "name": "Mrs. William Tearl",
-     "also": [],
-     "line": "The slips were all made out in the name of Mrs. William Tearl, New York City.",
-     "from": 23,
-     "from_label": "Chapter XXIII"
     }
    ]
   },

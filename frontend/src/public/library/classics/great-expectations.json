@@ -124,6 +124,19 @@
    ]
   },
   {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Miss Estella",
+     "also": [],
+     "line": "“And Miss Estella—that’s her niece, I think—handed her in cake and wine at the coach-window, on a gold plate.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
    "chapter": 10,
    "label": "Chapter X",
    "people": [
@@ -133,6 +146,13 @@
      "line": "Biddy was Mr. Wopsle’s great-aunt’s granddaughter; I confess myself quite unequal to the working out of the problem, what relation she was to Mr. Wopsle.",
      "from": 7,
      "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Gargery",
+     "also": [],
+     "line": "“Stop half a moment, Mr. Gargery,” said the strange man.",
+     "from": 10,
+     "from_label": "Chapter X"
     }
    ]
   },
@@ -144,16 +164,10 @@
      "name": "Sarah Pocket",
      "also": [
       "Miss Sarah Pocket",
+      "Miss Pocket",
       "Sarah"
      ],
      "line": "“Sarah Pocket,” returned Cousin Raymond, “if a man is not his own neighbour, who is?”",
-     "from": 11,
-     "from_label": "Chapter XI"
-    },
-    {
-     "name": "Miss Pocket",
-     "also": [],
-     "line": "Miss Pocket laughed, and Camilla laughed and said (checking a yawn), “The idea!",
      "from": 11,
      "from_label": "Chapter XI"
     },
@@ -304,10 +318,12 @@
    "people": [
     {
      "name": "Mr. Wemmick",
-     "also": [],
-     "line": "C asting my eyes on Mr. Wemmick as we went along, to see what he was like in the light of day, I found him to be a dry man, rather short in stature, with a square wooden face, whose expression seemed to have been imperfectly chipped out…",
-     "from": 21,
-     "from_label": "Chapter XXI"
+     "also": [
+      "Wemmick"
+     ],
+     "line": "Say another word—one single word—and Wemmick shall give you your money back.”",
+     "from": 20,
+     "from_label": "Chapter XX"
     },
     {
      "name": "Mr. Barnard",
@@ -405,6 +421,13 @@
      "name": "Mrs. Coiler",
      "also": [],
      "line": "This lady’s name was Mrs. Coiler, and I had the honour of taking her down to dinner on the day of my installation.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Jane",
+     "also": [],
+     "line": "At length little Jane, perceiving its young brains to be imperilled, softly left her place, and with many small artifices coaxed the dangerous weapon away.",
      "from": 23,
      "from_label": "Chapter XXIII"
     },
@@ -575,6 +598,13 @@
    "chapter": 44,
    "label": "Chapter XLIV",
    "people": [
+    {
+     "name": "Miss Georgiana",
+     "also": [],
+     "line": "“They made themselves my friends,” said I, “when they supposed me to have superseded them; and when Sarah Pocket, Miss Georgiana, and Mistress Camilla were not my friends, I think.”",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    },
     {
      "name": "Mistress Camilla",
      "also": [],

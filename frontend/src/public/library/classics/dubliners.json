@@ -69,19 +69,30 @@
      "from_label": "Chapter 1"
     },
     {
+     "name": "Nannie",
+     "also": [],
+     "line": "Nannie received us in the hall; and, as it would have been unseemly to have shouted at her, my aunt shook hands with her for all.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Father Flynn",
+     "also": [],
+     "line": "“Father Flynn.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
      "name": "Rev. James Flynn",
-     "also": [
-      "Father Flynn",
-      "Miss Flynn"
-     ],
+     "also": [],
      "line": "July 1st, 1895 The Rev. James Flynn (formerly of S.",
      "from": 1,
      "from_label": "Chapter 1"
     },
     {
-     "name": "Nannie",
+     "name": "Miss Flynn",
      "also": [],
-     "line": "Nannie received us in the hall; and, as it would have been unseemly to have shouted at her, my aunt shook hands with her for all.",
+     "line": "“Well, Miss Flynn, at any rate it must be a great comfort for you to know that you did all you could for him.",
      "from": 1,
      "from_label": "Chapter 1"
     }
@@ -106,15 +117,6 @@
      "from_label": "Chapter 2"
     },
     {
-     "name": "Joe Dillon",
-     "also": [
-      "Mrs Dillon"
-     ],
-     "line": "It was Joe Dillon who introduced the Wild West to us.",
-     "from": 2,
-     "from_label": "Chapter 2"
-    },
-    {
      "name": "Lord Lytton",
      "also": [],
      "line": "He asked us whether we had read the poetry of Thomas Moore or the works of Sir Walter Scott and Lord Lytton.",
@@ -122,9 +124,23 @@
      "from_label": "Chapter 2"
     },
     {
+     "name": "Joe Dillon",
+     "also": [],
+     "line": "It was Joe Dillon who introduced the Wild West to us.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
      "name": "Sir Walter Scott",
      "also": [],
      "line": "He asked us whether we had read the poetry of Thomas Moore or the works of Sir Walter Scott and Lord Lytton.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs Dillon",
+     "also": [],
+     "line": "His parents went to eight-o’clock mass every morning in Gardiner Street and the peaceful odour of Mrs Dillon was prevalent in the hall of the house.",
      "from": 2,
      "from_label": "Chapter 2"
     },
@@ -442,7 +458,9 @@
     },
     {
      "name": "Mrs Sinico",
-     "also": [],
+     "also": [
+      "Mrs Emily Sinico"
+     ],
      "line": "The end of these discourses was that one night during which she had shown every sign of unusual excitement, Mrs Sinico caught up his hand passionately and pressed it to her cheek.",
      "from": 11,
      "from_label": "Chapter 11"
@@ -456,13 +474,6 @@
     },
     {
      "name": "Mr Leverett",
-     "also": [],
-     "line": "Today at the City of Dublin Hospital the Deputy Coroner (in the absence of Mr Leverett) held an inquest on the body of Mrs Emily Sinico, aged forty-three years, who was killed at Sydney Parade Station yesterday evening.",
-     "from": 11,
-     "from_label": "Chapter 11"
-    },
-    {
-     "name": "Mrs Emily Sinico",
      "also": [],
      "line": "Today at the City of Dublin Hospital the Deputy Coroner (in the absence of Mr Leverett) held an inquest on the body of Mrs Emily Sinico, aged forty-three years, who was killed at Sydney Parade Station yesterday evening.",
      "from": 11,
@@ -603,9 +614,7 @@
    "people": [
     {
      "name": "Mrs Kearney",
-     "also": [
-      "Miss Kathleen Kearney"
-     ],
+     "also": [],
      "line": "He walked up and down constantly, stood by the hour at street corners arguing the point and made notes; but in the end it was Mrs Kearney who arranged everything.",
      "from": 13,
      "from_label": "Chapter 13"
@@ -684,6 +693,13 @@
      "name": "Mr Hendrick",
      "also": [],
      "line": "“Thank you very much, Mr Hendrick,” said Mr Holohan, “you’ll see it in, I know.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Miss Kathleen Kearney",
+     "also": [],
+     "line": "Soon the name of Miss Kathleen Kearney began to be heard often on people’s lips.",
      "from": 13,
      "from_label": "Chapter 13"
     },
@@ -778,15 +794,6 @@
      "from_label": "Chapter 14"
     },
     {
-     "name": "Father Tom Burke",
-     "also": [
-      "Father Tom"
-     ],
-     "line": "“O, Father Tom Burke,” said Mr Cunningham, “that was a born orator.",
-     "from": 14,
-     "from_label": "Chapter 14"
-    },
-    {
      "name": "John MacHale",
      "also": [],
      "line": "On the very moment John MacHale, who had been arguing and arguing against it, stood up and shouted out with the voice of a lion: ‘ Credo! ’”",
@@ -820,6 +827,13 @@
      "line": "He was not straight-laced, but he could not forget that Mr M’Coy had recently made a crusade in search of valises and portmanteaus to enable Mrs M’Coy to fulfil imaginary engagements in the country.",
      "from": 14,
      "from_label": "Chapter 14"
+    },
+    {
+     "name": "Sir John Gray",
+     "also": [],
+     "line": "“It was at the unveiling of Sir John Gray’s statue.",
+     "from": 14,
+     "from_label": "Chapter 14"
     }
    ]
   },
@@ -844,9 +858,9 @@
     {
      "name": "Aunt Julia",
      "also": [
-      "Miss Julia",
       "Miss Julia Morkan",
-      "Miss Morkan"
+      "Miss Morkan",
+      "Miss Julia"
      ],
      "line": "But Miss Kate and Miss Julia had thought of that and had converted the bathroom upstairs into a ladies’ dressing-room.",
      "from": 15,
@@ -867,15 +881,6 @@
      "from_label": "Chapter 15"
     },
     {
-     "name": "Freddy Malins",
-     "also": [
-      "Mrs Malins"
-     ],
-     "line": "Besides they were dreadfully afraid that Freddy Malins might turn up screwed.",
-     "from": 15,
-     "from_label": "Chapter 15"
-    },
-    {
      "name": "Mr Bartell D’Arcy",
      "also": [
       "Mr D’Arcy"
@@ -888,6 +893,13 @@
      "name": "Miss Ivors",
      "also": [],
      "line": "Gabriel found himself partnered with Miss Ivors.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Freddy Malins",
+     "also": [],
+     "line": "Besides they were dreadfully afraid that Freddy Malins might turn up screwed.",
      "from": 15,
      "from_label": "Chapter 15"
     },
@@ -920,6 +932,13 @@
      "from_label": "Chapter 15"
     },
     {
+     "name": "Mrs Malins",
+     "also": [],
+     "line": "She looked at him for a moment, then turned to Mrs Malins and said:",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
      "name": "Miss Daly",
      "also": [],
      "line": "Julia, there’s Miss Daly and Miss Power will take some refreshment.",
@@ -937,13 +956,6 @@
      "name": "Miss Furlong",
      "also": [],
      "line": "Miss Furlong, who was one of Mary Jane’s pupils, asked Miss Daly what was the name of the pretty waltz she had played; and Mr Browne, seeing that he was ignored, turned promptly to the two young men who were more appreciative.",
-     "from": 15,
-     "from_label": "Chapter 15"
-    },
-    {
-     "name": "Michael Furey",
-     "also": [],
-     "line": "“It was a young boy I used to know,” she answered, “named Michael Furey.",
      "from": 15,
      "from_label": "Chapter 15"
     }

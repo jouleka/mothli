@@ -125,12 +125,15 @@
    "people": [
     {
      "name": "Miss Thorpe",
-     "also": [
-      "Thorpe",
-      "Mrs. Thorpe",
-      "John"
-     ],
-     "line": "This question answered, as it readily was, the stranger pronounced hers to be Thorpe; and Mrs. Allen immediately recognized the features of a former schoolfellow and intimate, whom she had seen only once since their respective marriages…",
+     "also": [],
+     "line": "Catherine was delighted with this extension of her Bath acquaintance, and almost forgot Mr. Tilney while she talked to Miss Thorpe.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Thorpe",
+     "also": [],
+     "line": "For a moment Catherine was surprised; but Mrs. Thorpe and her daughters had scarcely begun the history of their acquaintance with Mr. James Morland, before she remembered that her eldest brother had lately formed an intimacy with a young…",
      "from": 4,
      "from_label": "Chapter 4"
     },
@@ -189,6 +192,22 @@
      "from_label": "Chapter 7"
     },
     {
+     "name": "John Thorpe",
+     "also": [
+      "John"
+     ],
+     "line": "John Thorpe, who in the meantime had been giving orders about the horses, soon joined them, and from him she directly received the amends which were her due; for while he slightly and carelessly touched the hand of Isabella, on her he…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Thorpe",
+     "also": [],
+     "line": "…to that of a self-assured man, especially where the beauty of her own sex is concerned, ventured at length to vary the subject by a question which had been long uppermost in her thoughts; it was, “Have you ever read Udolpho, Mr. Thorpe?”",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
      "name": "Mrs. Radcliffe",
      "also": [],
      "line": "No, if I read any, it shall be Mrs. Radcliffe’s; her novels are amusing enough; they are worth reading; some fun and nature in them .”",
@@ -229,6 +248,13 @@
    "label": "Chapter 9",
    "people": [
     {
+     "name": "Mrs. Tilney",
+     "also": [],
+     "line": "Mrs. Tilney was a Miss Drummond, and she and Mrs. Hughes were schoolfellows; and Miss Drummond had a very large fortune; and, when she married, her father gave her twenty thousand pounds, and five hundred to buy wedding-clothes.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
      "name": "Miss Drummond",
      "also": [],
      "line": "Mrs. Tilney was a Miss Drummond, and she and Mrs. Hughes were schoolfellows; and Miss Drummond had a very large fortune; and, when she married, her father gave her twenty thousand pounds, and five hundred to buy wedding-clothes.",
@@ -265,19 +291,6 @@
    ]
   },
   {
-   "chapter": 12,
-   "label": "Chapter 12",
-   "people": [
-    {
-     "name": "Mr. Henry Tilney",
-     "also": [],
-     "line": "On the beginning of the fifth, however, the sudden view of Mr. Henry Tilney and his father, joining a party in the opposite box, recalled her to anxiety and distress.",
-     "from": 12,
-     "from_label": "Chapter 12"
-    }
-   ]
-  },
-  {
    "chapter": 14,
    "label": "Chapter 14",
    "people": [
@@ -292,15 +305,6 @@
      "name": "Eleanor",
      "also": [],
      "line": "“My dear Eleanor, the riot is only in your own brain.",
-     "from": 14,
-     "from_label": "Chapter 14"
-    },
-    {
-     "name": "Miss Anne",
-     "also": [
-      "Anne"
-     ],
-     "line": "“They set off at eight this morning,” said Miss Anne, “and I am sure I do not envy them their drive.",
      "from": 14,
      "from_label": "Chapter 14"
     },
@@ -324,6 +328,20 @@
      "line": "If a speech be well drawn up, I read it with pleasure, by whomsoever it may be made—and probably with much greater, if the production of Mr. Hume or Mr. Robertson, than if the genuine words of Caractacus, Agricola, or Alfred the Great.”",
      "from": 14,
      "from_label": "Chapter 14"
+    },
+    {
+     "name": "Captain Frederick Tilney",
+     "also": [],
+     "line": "…Dragoons (the hopes of the nation) called up from Northampton to quell the insurgents, and the gallant Captain Frederick Tilney, in the moment of charging at the head of his troop, knocked off his horse by a brickbat from an upper window.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Miss Anne",
+     "also": [],
+     "line": "“They set off at eight this morning,” said Miss Anne, “and I am sure I do not envy them their drive.",
+     "from": 14,
+     "from_label": "Chapter 14"
     }
    ]
   },
@@ -332,24 +350,18 @@
    "label": "Chapter 15",
    "people": [
     {
+     "name": "Anne",
+     "also": [],
+     "line": "Maria’s intelligence concluded with a tender effusion of pity for her sister Anne, whom she represented as insupportably cross, from being excluded the party.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
      "name": "Maria",
      "also": [],
      "line": "Belle went with your brother, and John drove Maria.”",
      "from": 14,
      "from_label": "Chapter 14"
-    }
-   ]
-  },
-  {
-   "chapter": 16,
-   "label": "Chapter 16",
-   "people": [
-    {
-     "name": "Captain Tilney",
-     "also": [],
-     "line": "At the end of the first dance, Captain Tilney came towards them again, and, much to Catherine’s dissatisfaction, pulled his brother away.",
-     "from": 16,
-     "from_label": "Chapter 16"
     }
    ]
   },

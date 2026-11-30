@@ -161,15 +161,17 @@
     },
     {
      "name": "Dr. Mark Johnson",
-     "also": [],
+     "also": [
+      "Dr. Johnson"
+     ],
      "line": "There is a Dr. Mark Johnson who practices some few miles away, to whom I had a note of recommendation from Professor Saunderson.",
      "from": 3,
      "from_label": "Chapter 3"
     },
     {
-     "name": "Dr. Johnson",
+     "name": "Professor Saunderson",
      "also": [],
-     "line": "After all, now that I am cooler, I can afford to admit that I have been no more sympathetic to Armitage than Dr. Johnson has been to me.",
+     "line": "There is a Dr. Mark Johnson who practices some few miles away, to whom I had a note of recommendation from Professor Saunderson.",
      "from": 3,
      "from_label": "Chapter 3"
     },
@@ -201,16 +203,18 @@
      "from_label": "Chapter 4"
     },
     {
-     "name": "Summers",
-     "also": [],
-     "line": "It was not a very welcome permission to me, for I feared that it would be the signal for an inrush of creditors; but it was Summers, my lawyer, who first took advantage of it.",
+     "name": "Mr. Everard",
+     "also": [
+      "Everard"
+     ],
+     "line": "The nearest of these was Everard King, my father's nephew and my own first cousin, who had spent an adventurous life in Brazil, and had now returned to this country to settle down on his fortune.",
      "from": 4,
      "from_label": "Chapter 4"
     },
     {
-     "name": "Mr. Everard",
+     "name": "Summers",
      "also": [],
-     "line": "Mr. Everard King, my unknown cousin, was standing in person upon the steps of his house, for he had seen us in the distance, and guessed that it was I.",
+     "line": "It was not a very welcome permission to me, for I feared that it would be the signal for an inrush of creditors; but it was Summers, my lawyer, who first took advantage of it.",
      "from": 4,
      "from_label": "Chapter 4"
     },
@@ -258,21 +262,20 @@
      "from_label": "Chapter 5"
     },
     {
-     "name": "James McPherson",
-     "also": [
-      "Mrs. McPherson",
-      "McPherson"
-     ],
-     "line": "This was nothing less than the receipt by Mrs. McPherson of a letter from her husband, James McPherson, who had been the guard on the missing train.",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
      "name": "Mr. Bland",
      "also": [
       "Mr. James Bland"
      ],
      "line": "On the 3rd of June, 1890, a gentleman, who gave his name as Monsieur Louis Caratal, desired an interview with Mr. James Bland, the superintendent of the London and West Coast Central Station in Liverpool.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "James McPherson",
+     "also": [
+      "McPherson"
+     ],
+     "line": "This was nothing less than the receipt by Mrs. McPherson of a letter from her husband, James McPherson, who had been the guard on the missing train.",
      "from": 5,
      "from_label": "Chapter 5"
     },
@@ -298,6 +301,13 @@
      "name": "Inspector Collins",
      "also": [],
      "line": "Mr. Bland, accompanied by Inspector Collins, the senior detective officer in the service of the company, went down to Kenyon Junction the same evening, and their research lasted throughout the following day, but was attended with purely…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. McPherson",
+     "also": [],
+     "line": "This was nothing less than the receipt by Mrs. McPherson of a letter from her husband, James McPherson, who had been the guard on the missing train.",
      "from": 5,
      "from_label": "Chapter 5"
     }
@@ -459,8 +469,7 @@
     {
      "name": "Dr. Lana",
      "also": [
-      "Dr. Aloysius Lana",
-      "Doctor Lana"
+      "Dr. Aloysius Lana"
      ],
      "line": "…had been in the hands of Edward Rowe, the son of Sir William Rowe, the Liverpool consultant, but he had not inherited the talents of his father, and Dr. Lana, with his advantages of presence and of manner, soon beat him out of the field.",
      "from": 9,
@@ -468,7 +477,9 @@
     },
     {
      "name": "Miss Morton",
-     "also": [],
+     "also": [
+      "Miss Frances Morton"
+     ],
      "line": "Miss Morton was a young lady who was well known upon the country-side, her father, James Haldane Morton, having been the Squire of Bishop's Crossing.",
      "from": 9,
      "from_label": "Chapter 9"
@@ -504,9 +515,9 @@
      "from_label": "Chapter 9"
     },
     {
-     "name": "Miss Frances Morton",
+     "name": "Doctor Lana",
      "also": [],
-     "line": "Considerable sensation was caused in the crowded court when the first witness called for the defence proved to be Miss Frances Morton, the sister of the prisoner.",
+     "line": "Mr. Humphrey: Do you know that your brother is not guilty of the death of Doctor Lana?",
      "from": 9,
      "from_label": "Chapter 9"
     },
@@ -554,9 +565,9 @@
     {
      "name": "Ward Mortimer",
      "also": [
-      "Mortimer",
       "Mr. Ward Mortimer",
-      "Mr. Mortimer"
+      "Mr. Mortimer",
+      "Mortimer"
      ],
      "line": "He and his daughter left the comfortable suite of rooms which had formed his official residence in connection with the museum, and my friend, Mortimer, who was a bachelor, took up his quarters there.",
      "from": 10,
@@ -564,10 +575,7 @@
     },
     {
      "name": "Professor Andreas",
-     "also": [
-      "Rev. David Andreas",
-      "Miss Andreas"
-     ],
+     "also": [],
      "line": "Professor Andreas was a profound scholar and a man of European reputation.",
      "from": 10,
      "from_label": "Chapter 10"
@@ -589,9 +597,23 @@
      "from_label": "Chapter 10"
     },
     {
+     "name": "Miss Andreas",
+     "also": [],
+     "line": "\"You look a little tired yourself, Miss Andreas,\" said my friend.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
      "name": "Mr. Purvis",
      "also": [],
      "line": "…his directions, but I found when I arrived that he had already returned with a police inspector, and another elderly gentleman, who proved to be Mr. Purvis, one of the partners of Morson and Company, the well-known diamond merchants.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Rev. David Andreas",
+     "also": [],
+     "line": "\"Yes, he is with his brother, the Rev. David Andreas, 1, Arran Villas, Ardrossan.\"",
      "from": 10,
      "from_label": "Chapter 10"
     }

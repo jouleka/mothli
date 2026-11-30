@@ -281,15 +281,6 @@
      "from_label": "Chapter 4"
     },
     {
-     "name": "Mr Philip Beaufoy",
-     "also": [
-      "Mr Beaufoy"
-     ],
-     "line": "Written by Mr Philip Beaufoy, Playgoers’ Club, London.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
      "name": "Mr Leopold Bloom",
      "also": [],
      "line": "[ 4 ] Mr Leopold Bloom ate with relish the inner organs of beasts and fowls.",
@@ -300,6 +291,13 @@
      "name": "Mr O’Rourke",
      "also": [],
      "line": "What’s that, Mr O’Rourke?",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr Philip Beaufoy",
+     "also": [],
+     "line": "Written by Mr Philip Beaufoy, Playgoers’ Club, London.",
      "from": 4,
      "from_label": "Chapter 4"
     },
@@ -335,6 +333,13 @@
      "name": "M. Fifteen",
      "also": [],
      "line": "M. Fifteen yesterday.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr Beaufoy",
+     "also": [],
+     "line": "He glanced back through what he had read and, while feeling his water flow quietly, he envied kindly Mr Beaufoy who had written it and received payment of three pounds, thirteen and six.",
      "from": 4,
      "from_label": "Chapter 4"
     }
@@ -645,9 +650,21 @@
    "label": "Chapter 27",
    "people": [
     {
+     "name": "Mr Crawford",
+     "also": [],
+     "line": "—Just a moment, Mr Crawford, he said.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
      "name": "Myles Crawford",
      "also": [
-      "Mr Crawford",
       "Myles"
      ],
      "line": "Myles Crawford began on the Independent.",
@@ -839,19 +856,8 @@
    "people": [
     {
      "name": "Nosey Flynn",
-     "also": [
-      "Mr Flynn"
-     ],
+     "also": [],
      "line": "—Ay, now I remember, Nosey Flynn said, putting his hand in his pocket to scratch his groin.",
-     "from": 70,
-     "from_label": "Chapter 70"
-    },
-    {
-     "name": "Davy Byrne",
-     "also": [
-      "Mr Byrne"
-     ],
-     "line": "Davy Byrne came forward from the hindbar in tuckstitched shirtsleeves, cleaning his lips with two wipes of his napkin.",
      "from": 70,
      "from_label": "Chapter 70"
     },
@@ -868,6 +874,13 @@
       "Goodwin"
      ],
      "line": "Old Goodwin’s tall hat done up with some sticky stuff.",
+     "from": 70,
+     "from_label": "Chapter 70"
+    },
+    {
+     "name": "Davy Byrne",
+     "also": [],
+     "line": "Davy Byrne came forward from the hindbar in tuckstitched shirtsleeves, cleaning his lips with two wipes of his napkin.",
      "from": 70,
      "from_label": "Chapter 70"
     },
@@ -896,6 +909,13 @@
      "name": "Mrs Miriam Dandrade",
      "also": [],
      "line": "Mrs Miriam Dandrade that sold me her old wraps and black underclothes in the Shelbourne hotel.",
+     "from": 70,
+     "from_label": "Chapter 70"
+    },
+    {
+     "name": "Mr Byrne",
+     "also": [],
+     "line": "—Would I trouble you for a glass of fresh water, Mr Byrne? he said.",
      "from": 70,
      "from_label": "Chapter 70"
     },
@@ -935,23 +955,16 @@
      "from_label": "Chapter 70"
     },
     {
+     "name": "Mr Flynn",
+     "also": [],
+     "line": "—I’m off that, Mr Flynn, Davy Byrne answered.",
+     "from": 70,
+     "from_label": "Chapter 70"
+    },
+    {
      "name": "Sir Thomas Deane",
      "also": [],
      "line": "Sir Thomas Deane was the Greek architecture.",
-     "from": 70,
-     "from_label": "Chapter 70"
-    },
-    {
-     "name": "Dr John Alexander Dowie",
-     "also": [],
-     "line": "Dr John Alexander Dowie restorer of the church in Zion is coming.",
-     "from": 70,
-     "from_label": "Chapter 70"
-    },
-    {
-     "name": "Dr Horne",
-     "also": [],
-     "line": "Dr Horne got her in.",
      "from": 70,
      "from_label": "Chapter 70"
     }
@@ -963,9 +976,7 @@
    "people": [
     {
      "name": "John Eglinton",
-     "also": [
-      "Judge Eglinton"
-     ],
+     "also": [],
      "line": "—Have you found those six brave medicals, John Eglinton asked with elder’s gall, to write Paradise Lost at your dictation?",
      "from": 71,
      "from_label": "Chapter 71"
@@ -1088,31 +1099,12 @@
     {
      "name": "Father Conmee",
      "also": [
-      "Conmee",
-      "Father John Conmee"
+      "Father John Conmee",
+      "Conmee"
      ],
      "line": "A child Conmee saved from pandies.",
      "from": 71,
      "from_label": "Chapter 71"
-    },
-    {
-     "name": "Gerty MacDowell",
-     "also": [
-      "Mrs MacDowell",
-      "Gerty"
-     ],
-     "line": "It was too blooming dull sitting in the parlour with Mrs Stoer and Mrs Quigley and Mrs MacDowell and the blind down and they all at their sniffles and sipping sups of the superior tawny sherry uncle Barney brought from Tunney’s.",
-     "from": 72,
-     "from_label": "Chapter 72"
-    },
-    {
-     "name": "Ben Dollard",
-     "also": [
-      "Dollard"
-     ],
-     "line": "Wait till you hear him, Simon, on Ben Dollard’s singing of The Croppy Boy .",
-     "from": 6,
-     "from_label": "Chapter 6"
     },
     {
      "name": "Father Cowley",
@@ -1122,9 +1114,15 @@
      "from_label": "Chapter 72"
     },
     {
+     "name": "Ben Dollard",
+     "also": [],
+     "line": "Wait till you hear him, Simon, on Ben Dollard’s singing of The Croppy Boy .",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
      "name": "Blazes Boylan",
      "also": [
-      "Mr Boylan",
       "Blazes"
      ],
      "line": "Thanks: new tam: Mr Coghlan: lough Owel picnic: young student: Blazes Boylan’s seaside girls.",
@@ -1174,6 +1172,15 @@
      "from_label": "Chapter 70"
     },
     {
+     "name": "Master Dignam",
+     "also": [
+      "Master Patrick Aloysius Dignam"
+     ],
+     "line": "Master Patrick Aloysius Dignam came out of Mangan’s, late Fehrenbach’s, carrying a pound and a half of porksteaks.",
+     "from": 72,
+     "from_label": "Chapter 72"
+    },
+    {
      "name": "Tom Rochford",
      "also": [],
      "line": "Tom Rochford followed frowning, a plaining hand on his claret waistcoat.",
@@ -1218,12 +1225,16 @@
    "label": "Chapter 73",
    "people": [
     {
+     "name": "Douce",
+     "also": [],
+     "line": "Bronze by gold, miss Douce’s head by miss Kennedy’s head, over the crossblind of the Ormond bar heard the viceregal hoofs go by, ringing steel.",
+     "from": 73,
+     "from_label": "Chapter 73"
+    },
+    {
      "name": "George Lidwell",
-     "also": [
-      "Mr Lidwell",
-      "Lidwell"
-     ],
-     "line": "— O, Idolores, queen of the eastern seas! —Was Mr Lidwell in today?",
+     "also": [],
+     "line": "Miss Douce, engaging, Lydia Douce, bowed to suave solicitor, George Lidwell, gentleman, entering.",
      "from": 73,
      "from_label": "Chapter 73"
     },
@@ -1235,11 +1246,25 @@
      "from_label": "Chapter 73"
     },
     {
+     "name": "Mr Dollard",
+     "also": [],
+     "line": "—How do you do, Mr Dollard?",
+     "from": 73,
+     "from_label": "Chapter 73"
+    },
+    {
      "name": "Peake",
      "also": [],
      "line": "Mr Bloom’s glance travelled down the edge of the paper, scanning the deaths: Callan, Coleman, Dignam, Fawcett, Lowry, Naumann, Peake, what Peake is that? is it the chap was in Crosbie and Alleyne’s? no, Sexton, Urbright.",
      "from": 6,
      "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr Lidwell",
+     "also": [],
+     "line": "— O, Idolores, queen of the eastern seas! —Was Mr Lidwell in today?",
+     "from": 73,
+     "from_label": "Chapter 73"
     },
     {
      "name": "Lionel",
@@ -1259,13 +1284,6 @@
      "name": "Miss Kenn",
      "also": [],
      "line": "Miss Kenn out of earshot.",
-     "from": 73,
-     "from_label": "Chapter 73"
-    },
-    {
-     "name": "Miss Mina",
-     "also": [],
-     "line": "Encore, enclap, said, cried, clapped all, Ben Dollard, Lydia Douce, George Lidwell, Pat, Mina Kennedy, two gentlemen with two tankards, Cowley, first gent with tank and bronze Miss Douce and gold Miss Mina.",
      "from": 73,
      "from_label": "Chapter 73"
     },
@@ -1295,6 +1313,13 @@
      "line": "I didn’t know what was up and Alf kept making signs out of the door.",
      "from": 74,
      "from_label": "Chapter 74"
+    },
+    {
+     "name": "Jack Power",
+     "also": [],
+     "line": "Jack Power could a tale unfold: father a G man.",
+     "from": 70,
+     "from_label": "Chapter 70"
     },
     {
      "name": "Jacob",
@@ -1355,15 +1380,6 @@
      "from_label": "Chapter 43"
     },
     {
-     "name": "Mrs Liana Forrest",
-     "also": [
-      "Dr Forrest"
-     ],
-     "line": "Wright and Flint, Vincent and Gillett to Rotha Marion daughter of Rosa and the late George Alfred Gillett, 179 Clapham road, Stockwell, Playwood and Ridsdale at Saint Jude’s, Kensington by the very reverend Dr Forrest, dean of Worcester.",
-     "from": 74,
-     "from_label": "Chapter 74"
-    },
-    {
      "name": "Mr Cowe Conacre",
      "also": [],
      "line": "Mr Cowe Conacre: Has the right honourable gentleman’s famous Mitchelstown telegram inspired the policy of gentlemen on the Treasury bench?",
@@ -1405,10 +1421,18 @@
    "label": "Chapter 75",
    "people": [
     {
+     "name": "Gerty MacDowell",
+     "also": [
+      "Gerty"
+     ],
+     "line": "Passing by Roger Greene’s office and Dollard’s big red printinghouse Gerty MacDowell, carrying the Catesby’s cork lino letters for her father who was laid up, knew by the style it was the lord and lady lieutenant but she couldn’t see what…",
+     "from": 72,
+     "from_label": "Chapter 72"
+    },
+    {
      "name": "Cissy Caffrey",
      "also": [
-      "Miss Cissy",
-      "Cissy"
+      "Miss Cissy"
      ],
      "line": "Cissy Caffrey bent over to him to tease his fat little plucks and the dainty dimple in his chin.",
      "from": 75,
@@ -1417,8 +1441,8 @@
     {
      "name": "Tommy Caffrey",
      "also": [
-      "Tommy",
-      "Master Tommy"
+      "Master Tommy",
+      "Tommy"
      ],
      "line": "I hardly hear the purlieu cry Or a Tommy talk as I pass one by Before my thoughts begin to run On F.",
      "from": 71,
@@ -1427,21 +1451,11 @@
     {
      "name": "Edy Boardman",
      "also": [
-      "Master Boardman",
       "Edy"
      ],
      "line": "And Edy Boardman laughed too at the quaint language of little brother.",
      "from": 75,
      "from_label": "Chapter 75"
-    },
-    {
-     "name": "Father Hughes",
-     "also": [
-      "Harry"
-     ],
-     "line": "—And Harry of six wives’ daughter.",
-     "from": 71,
-     "from_label": "Chapter 71"
     },
     {
      "name": "Jacky Caffrey",
@@ -1525,9 +1539,9 @@
      "from_label": "Chapter 75"
     },
     {
-     "name": "Mr Reggy",
+     "name": "Father Hughes",
      "also": [],
-     "line": "As for Mr Reggy with his swank and his bit of money she could just chuck him aside as if he was so much filth and never again would she cast as much as a second thought on him and tear his silly postcard into a dozen pieces.",
+     "line": "…wet with contrition but for all that bright with hope for the reverend father Father Hughes had told them what the great saint Bernard said in his famous prayer of Mary, the most pious Virgin’s intercessory power that it was not recorded…",
      "from": 75,
      "from_label": "Chapter 75"
     }
@@ -1538,15 +1552,13 @@
    "label": "Chapter 76",
    "people": [
     {
-     "name": "Mr Dixon",
+     "name": "Lord Harry",
      "also": [
-      "Dixon",
-      "Mr Dainty Dixon",
-      "Master Dixon"
+      "Harry"
      ],
-     "line": "Still I got to know that young Dixon who dressed that sting for me in the Mater and now he’s in Holles street where Mrs Purefoy.",
-     "from": 70,
-     "from_label": "Chapter 70"
+     "line": "—And Harry of six wives’ daughter.",
+     "from": 71,
+     "from_label": "Chapter 71"
     },
     {
      "name": "Kitty",
@@ -1572,13 +1584,11 @@
      "from_label": "Chapter 74"
     },
     {
-     "name": "Mr Candidate Lynch",
+     "name": "Mr Dixon",
      "also": [
-      "Master Lynch",
-      "Monsieur Lynch",
-      "Mr Lynch"
+      "Mr Dainty Dixon"
      ],
-     "line": "And Master Lynch bade him have a care to flout and witwanton as the god self was angered for his hellprate and paganry.",
+     "line": "So were they all in their blind fancy, Mr Cavil and Mr Sometimes Godly, Mr Ape Swillale, Mr False Franklin, Mr Dainty Dixon, Young Boasthard and Mr Cautious Calmer.",
      "from": 76,
      "from_label": "Chapter 76"
     },
@@ -1599,6 +1609,16 @@
      "from_label": "Chapter 76"
     },
     {
+     "name": "Mr Candidate Lynch",
+     "also": [
+      "Monsieur Lynch",
+      "Mr Lynch"
+     ],
+     "line": "A livre! cries Monsieur Lynch.",
+     "from": 76,
+     "from_label": "Chapter 76"
+    },
+    {
      "name": "Miss Callan",
      "also": [],
      "line": "Malign such an one, the amiable Miss Callan, who is the lustre of her own sex and the astonishment of ours?",
@@ -1606,16 +1626,16 @@
      "from_label": "Chapter 76"
     },
     {
-     "name": "Master Lenehan",
+     "name": "Master Dixon",
      "also": [],
-     "line": "Then did some mock and some jeer and Punch Costello fell hard again to his yale which Master Lenehan vowed he would do after and he was indeed but a word and a blow on any the least colour.",
+     "line": "Well met they were, said Master Dixon, joyed, but, harkee, young sir, better were they named Beau Mount and Lecher for, by my troth, of such a mingling much might come.",
      "from": 76,
      "from_label": "Chapter 76"
     },
     {
-     "name": "Master Bloom",
+     "name": "Master Lenehan",
      "also": [],
-     "line": "…godly certain whiles, knocked him on his ribs upon that crack of doom and Master Bloom, at the braggart’s side, spoke to him calming words to slumber his great fear, advertising how it was no other thing but a hubbub noise that he…",
+     "line": "Then did some mock and some jeer and Punch Costello fell hard again to his yale which Master Lenehan vowed he would do after and he was indeed but a word and a blow on any the least colour.",
      "from": 76,
      "from_label": "Chapter 76"
     },
@@ -1653,13 +1673,6 @@
      "line": "Sir Leopold heard on the upfloor cry on high and he wondered what cry that it was whether of child or woman and I marvel, said he, that it be not come or now.",
      "from": 76,
      "from_label": "Chapter 76"
-    },
-    {
-     "name": "Master John Fletcher",
-     "also": [],
-     "line": "He gave them then a much admirable hymen minim by those delicate poets Master John Fletcher and Master Francis Beaumont that is in their Maid’s Tragedy that was writ for a like twining of lovers: To bed, to bed was the burden of it to be…",
-     "from": 76,
-     "from_label": "Chapter 76"
     }
    ]
   },
@@ -1683,9 +1696,7 @@
     },
     {
      "name": "Henry Flower",
-     "also": [
-      "Mr Flower"
-     ],
+     "also": [],
      "line": "In Lionel Marks’s antique saleshop window haughty Henry Lionel Leopold dear Henry Flower earnestly Mr Leopold Bloom envisaged battered candlesticks melodeon oozing maggoty blowbags.",
      "from": 73,
      "from_label": "Chapter 73"
@@ -1827,13 +1838,6 @@
      "from_label": "Chapter 72"
     },
     {
-     "name": "Dr Mulligan",
-     "also": [],
-     "line": "—No, Mr Bloom repeated again, I wouldn’t personally repose much trust in that boon companion of yours who contributes the humorous element, Dr Mulligan, as a guide, philosopher and friend if I were in your shoes.",
-     "from": 78,
-     "from_label": "Chapter 78"
-    },
-    {
      "name": "Captain Dalton",
      "also": [],
      "line": "I was in Stockholm and the Black Sea, the Dardanelles under Captain Dalton, the best bloody man that ever scuttled a ship.",
@@ -1902,6 +1906,13 @@
      "line": "So similarly he had a very shrewd suspicion that Mr Johnny Lever got rid of some £. s. d. in the course of his perambulations round the docks in the congenial atmosphere of the Old Ireland tavern, come back to Erin and so on.",
      "from": 78,
      "from_label": "Chapter 78"
+    },
+    {
+     "name": "Mrs Grundy",
+     "also": [],
+     "line": "…before under their veneer in a way scarcely intended by nature, a thing good Mrs Grundy, as the law stands, was terribly down on though not for the reason they thought they were probably whatever it was except women chiefly who were…",
+     "from": 78,
+     "from_label": "Chapter 78"
     }
    ]
   },
@@ -1936,6 +1947,15 @@
      "line": "Am I going to aunt Sara’s or not?",
      "from": 3,
      "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Marion Tweedy",
+     "also": [
+      "Miss Marion"
+     ],
+     "line": "In 1888 frequently with major Brian Tweedy and his daughter Miss Marion Tweedy, together and separately on the lounge in Matthew Dillon’s house in Roundtown.",
+     "from": 79,
+     "from_label": "Chapter 79"
     },
     {
      "name": "Queen Victoria",
@@ -1983,13 +2003,6 @@
      "name": "Mr Ignatius Rice",
      "also": [],
      "line": "…gallons per night by a reading of their meter on the affirmation of the law agent of the corporation, Mr Ignatius Rice, solicitor, thereby acting to the detriment of another section of the public, selfsupporting taxpayers, solvent, sound.",
-     "from": 79,
-     "from_label": "Chapter 79"
-    },
-    {
-     "name": "Miss Marion",
-     "also": [],
-     "line": "What acrostic upon the abbreviation of his first name had he (kinetic poet) sent to Miss Marion (Molly) Tweedy on the 14 February 1888?",
      "from": 79,
      "from_label": "Chapter 79"
     },

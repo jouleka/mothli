@@ -51,16 +51,16 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Miss Bartlett",
+     "name": "Mr. Beebe",
      "also": [],
-     "line": "“The Signora had no business to do it,” said Miss Bartlett, “no business at all.",
+     "line": "Why, it’s Mr. Beebe!",
      "from": 1,
      "from_label": "Chapter I"
     },
     {
-     "name": "Mr. Beebe",
+     "name": "Miss Bartlett",
      "also": [],
-     "line": "Why, it’s Mr. Beebe!",
+     "line": "“The Signora had no business to do it,” said Miss Bartlett, “no business at all.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -104,6 +104,13 @@
      "line": "“This is my son,” said the old man; “his name’s George.",
      "from": 1,
      "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Eager",
+     "also": [],
+     "line": "It’s that Mr. Eager.",
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "Sir Harry Otway",
@@ -375,9 +382,9 @@
     {
      "name": "Bertolini",
      "also": [],
-     "line": "A very wet afternoon at the Bertolini permitted her to do the thing she really liked, and after lunch she opened the little draped piano.",
-     "from": 3,
-     "from_label": "Chapter III"
+     "line": "“There was an old man at the Bertolini whom he said had murdered his wife.”",
+     "from": 9,
+     "from_label": "Chapter IX"
     },
     {
      "name": "Mrs. Flack",

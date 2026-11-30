@@ -135,16 +135,18 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Aunt Mildred",
-     "also": [],
-     "line": "Oppressively competent, Aunt Mildred would talk endlessly of her husband and her odious prodigies of babies to Valancy, because Valancy would be the only one she could find to put up with it.",
+     "name": "Mrs. Stirling",
+     "also": [
+      "Mrs. Frederick Stirling"
+     ],
+     "line": "Mrs. Stirling would sulk for days if offended, with the airs of an insulted duchess.",
      "from": 1,
      "from_label": "Chapter I"
     },
     {
-     "name": "Mrs. Stirling",
+     "name": "Aunt Mildred",
      "also": [],
-     "line": "Mrs. Stirling would sulk for days if offended, with the airs of an insulted duchess.",
+     "line": "Oppressively competent, Aunt Mildred would talk endlessly of her husband and her odious prodigies of babies to Valancy, because Valancy would be the only one she could find to put up with it.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -498,13 +500,6 @@
    "label": "Chapter XIX",
    "people": [
     {
-     "name": "Mister Stirling",
-     "also": [],
-     "line": "“Were you by any chance referring to me , Mister Stirling?” demanded Roaring Abel, suddenly appearing in the doorway of the back verandah where he had been smoking a peaceful pipe and listening to “old Jim Stirling’s” tirade with huge…",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
      "name": "Miss Gay",
      "also": [],
      "line": "“—this place and return to your home, Mr. James Stirling will himself pay for a good nurse to come here and wait on Miss Gay.”",
@@ -537,13 +532,6 @@
    "chapter": 21,
    "label": "Chapter XXI",
    "people": [
-    {
-     "name": "Mr. Stirling",
-     "also": [],
-     "line": "“Mr. Stirling, I asked you if you could let me have some gas.",
-     "from": 21,
-     "from_label": "Chapter XXI"
-    },
     {
      "name": "Cousin Herbert",
      "also": [],
@@ -583,19 +571,6 @@
      "line": "Valancy heard Lady Jane Grey far back in the woods.",
      "from": 25,
      "from_label": "Chapter XXV"
-    }
-   ]
-  },
-  {
-   "chapter": 26,
-   "label": "Chapter XXVI",
-   "people": [
-    {
-     "name": "Mrs. Snaith",
-     "also": [],
-     "line": "“Mrs. Snaith, I hope you will be very happy,” Mr. Towers was saying.",
-     "from": 26,
-     "from_label": "Chapter XXVI"
     }
    ]
   },
@@ -696,11 +671,9 @@
      "from_label": "Chapter XXXVIII"
     },
     {
-     "name": "Doc Redfern",
-     "also": [
-      "Mr. Redfern"
-     ],
-     "line": "But old Doc Redfern can yell with the best of them yet, and ain’t above doing it.",
+     "name": "Mr. Redfern",
+     "also": [],
+     "line": "“Can you tell me, Miss, if that house yonder belongs to a Mr. Redfern?",
      "from": 38,
      "from_label": "Chapter XXXVIII"
     },
@@ -730,6 +703,13 @@
    "chapter": 42,
    "label": "Chapter XLII",
    "people": [
+    {
+     "name": "Doc Redfern",
+     "also": [],
+     "line": "But a lifetime with old Doc Redfern’s son is a different thing.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
     {
      "name": "Ethel",
      "also": [],

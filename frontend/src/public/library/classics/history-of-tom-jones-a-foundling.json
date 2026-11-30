@@ -82,8 +82,10 @@
     },
     {
      "name": "Miss Bridget",
-     "also": [],
-     "line": "Great surprizes, as hath been observed, are apt to be silent; and so was Miss Bridget, till her brother began, and told her the whole story, which, as the reader knows it already, we shall not repeat.",
+     "also": [
+      "Miss Bridget Allworthy"
+     ],
+     "line": "Chapter ii. — A short description of squire Allworthy, and a fuller account of Miss Bridget Allworthy, his sister.",
      "from": 1,
      "from_label": "Book I"
     },
@@ -103,17 +105,8 @@
     },
     {
      "name": "Captain Blifil",
-     "also": [
-      "Dr Blifil"
-     ],
-     "line": "Among others of this kind was Dr Blifil, a gentleman who had the misfortune of losing the advantage of great talents by the obstinacy of a father, who would breed him to a profession he disliked.",
-     "from": 1,
-     "from_label": "Book I"
-    },
-    {
-     "name": "Miss Bridget Allworthy",
      "also": [],
-     "line": "Chapter ii. — A short description of squire Allworthy, and a fuller account of Miss Bridget Allworthy, his sister.",
+     "line": "Captain Blifil took not the least notice of this, at that time; but he afterwards made a very notable use of it.",
      "from": 1,
      "from_label": "Book I"
     },
@@ -137,6 +130,13 @@
      "line": "…Homer would have you conceive came from Venus, when he calls her the laughter-loving goddess; nor was it one of those smiles which Lady Seraphina shoots from the stage-box, and which Venus would quit her immortality to be able to equal.",
      "from": 1,
      "from_label": "Book I"
+    },
+    {
+     "name": "Dr Blifil",
+     "also": [],
+     "line": "Among others of this kind was Dr Blifil, a gentleman who had the misfortune of losing the advantage of great talents by the obstinacy of a father, who would breed him to a profession he disliked.",
+     "from": 1,
+     "from_label": "Book I"
     }
    ]
   },
@@ -146,7 +146,9 @@
    "people": [
     {
      "name": "Mr Partridge",
-     "also": [],
+     "also": [
+      "Partridge"
+     ],
      "line": "Nay, she had been treated with uncommon kindness, and her mistress had permitted Mr Partridge to give her those instructions which have been before commemorated.",
      "from": 2,
      "from_label": "Book II"
@@ -209,6 +211,15 @@
      "from_label": "Book III"
     },
     {
+     "name": "Mr Thwackum",
+     "also": [
+      "Thwackum"
+     ],
+     "line": "In the morning, when Tom attended the reverend Mr Thwackum, the person to whom Mr Allworthy had committed the instruction of the two boys, he had the same questions put to him by that gentleman which he had been asked the evening before…",
+     "from": 3,
+     "from_label": "Book III"
+    },
+    {
      "name": "Black George",
      "also": [
       "George"
@@ -221,13 +232,6 @@
      "name": "Master Blifil",
      "also": [],
      "line": "…by the disadvantageous light in which they appeared when opposed to the virtues of Master Blifil, his companion; a youth of so different a cast from little Jones, that not only the family but all the neighbourhood resounded his praises.",
-     "from": 3,
-     "from_label": "Book III"
-    },
-    {
-     "name": "Mr Thwackum",
-     "also": [],
-     "line": "In the morning, when Tom attended the reverend Mr Thwackum, the person to whom Mr Allworthy had committed the instruction of the two boys, he had the same questions put to him by that gentleman which he had been asked the evening before…",
      "from": 3,
      "from_label": "Book III"
     },
@@ -251,6 +255,13 @@
    "chapter": 4,
    "label": "Book IV",
    "people": [
+    {
+     "name": "Sophia",
+     "also": [],
+     "line": "Yet is it possible, my friend, that thou mayest have seen all these without being able to form an exact idea of Sophia; for she did not exactly resemble any of them.",
+     "from": 4,
+     "from_label": "Book IV"
+    },
     {
      "name": "Mr Jones",
      "also": [],
@@ -353,13 +364,6 @@
      "name": "Dr Donne",
      "also": [],
      "line": "Then one might indeed cry out with the celebrated Dr Donne: —Her pure and eloquent blood Spoke in her cheeks, and so distinctly wrought That one might almost say her body thought.",
-     "from": 4,
-     "from_label": "Book IV"
-    },
-    {
-     "name": "Master Jones",
-     "also": [],
-     "line": "…would have done it; nay, if I had known what would have happened to the bird itself: for when Master Jones, who climbed up that tree after it, fell into the water, the bird took a second flight, and presently a nasty hawk carried it away.”",
      "from": 4,
      "from_label": "Book IV"
     }
@@ -473,19 +477,16 @@
    "label": "Book VII",
    "people": [
     {
-     "name": "Ensign Northerton",
-     "also": [
-      "Mr Northerton",
-      "Northerton"
-     ],
-     "line": "“Don't pretend to more ignorance than you have, Mr Northerton,” said the worthy lieutenant.",
+     "name": "Quaker",
+     "also": [],
+     "line": "…my honest friend might have thought himself at one of his silent meetings, the Quaker began to be moved by some spirit or other, probably that of curiosity, and said, “Friend, I perceive some sad disaster hath befallen thee; but pray be…",
      "from": 7,
      "from_label": "Book VII"
     },
     {
-     "name": "Quaker",
+     "name": "Mr Northerton",
      "also": [],
-     "line": "…my honest friend might have thought himself at one of his silent meetings, the Quaker began to be moved by some spirit or other, probably that of curiosity, and said, “Friend, I perceive some sad disaster hath befallen thee; but pray be…",
+     "line": "To say the truth, having seen but little of this kind of wit, he did not readily understand it, and for a long time imagined Mr Northerton had really mistaken his charmer for some other.",
      "from": 7,
      "from_label": "Book VII"
     },
@@ -709,6 +710,13 @@
      "from_label": "Book VII"
     },
     {
+     "name": "Ensign Northerton",
+     "also": [],
+     "line": "Ensign Northerton declared he would not drink her health in the same round with his own toast, unless somebody would vouch for her.",
+     "from": 7,
+     "from_label": "Book VII"
+    },
+    {
      "name": "Orpheus",
      "also": [],
      "line": "However, he had better fortune than what attended poor Orpheus, for he brought his companion, or rather follower, safe into the famous town of Upton.",
@@ -751,8 +759,10 @@
     },
     {
      "name": "Mr Fitzpatrick",
-     "also": [],
-     "line": "In these censures my landlady did Mr Fitzpatrick great injustice; for he was really born a gentleman, though not worth a groat; and though, perhaps, he had some few blemishes in his heart as well as in his head, yet being a sneaking or a…",
+     "also": [
+      "Fitzpatrick"
+     ],
+     "line": "…first added some shock to the decency of the lady, it made her presently amends by considerably abating her fears; for no sooner had the calabalaro entered the room than he cried out, “Mr Fitzpatrick, what the devil is the maning of this?",
      "from": 10,
      "from_label": "Book X"
     },
@@ -771,18 +781,23 @@
      "from_label": "Book VII"
     },
     {
-     "name": "Mrs Abigail",
-     "also": [
-      "Abigail"
-     ],
-     "line": "While the supper was preparing, Mrs Abigail began to lament she had not ordered a fire in the parlour; but, she said, that was now too late.",
+     "name": "Mr Maclachlan",
+     "also": [],
+     "line": "The coachman, having but two passengers, and hearing Mr Maclachlan was going to Bath, offered to carry him thither at a very moderate price.",
      "from": 10,
      "from_label": "Book X"
     },
     {
-     "name": "Mr Maclachlan",
+     "name": "Abigail",
      "also": [],
-     "line": "The coachman, having but two passengers, and hearing Mr Maclachlan was going to Bath, offered to carry him thither at a very moderate price.",
+     "line": "Abigail now made haste to finish the remainder of her meal, and then repaired back to her mistress, when the conversation passed which may be read in the next chapter.",
+     "from": 10,
+     "from_label": "Book X"
+    },
+    {
+     "name": "Mrs Abigail",
+     "also": [],
+     "line": "While the supper was preparing, Mrs Abigail began to lament she had not ordered a fire in the parlour; but, she said, that was now too late.",
      "from": 10,
      "from_label": "Book X"
     },
@@ -849,11 +864,9 @@
      "from_label": "Book XI"
     },
     {
-     "name": "Miss Graveairs",
-     "also": [
-      "Graveairs"
-     ],
-     "line": "Alas! why are Miss Graveairs and Miss Giddy no more?",
+     "name": "Graveairs",
+     "also": [],
+     "line": "But I despise, my dear Graveairs, I despise all such slander.",
      "from": 11,
      "from_label": "Book XI"
     },
@@ -861,6 +874,13 @@
      "name": "Madam Jenny Cameron",
      "also": [],
      "line": "This news determined the opinion of the wise man, and he resolved to make his court to the young lady when she arose; for he had now (he said) discovered that she was no other than Madam Jenny Cameron herself.",
+     "from": 11,
+     "from_label": "Book XI"
+    },
+    {
+     "name": "Miss Graveairs",
+     "also": [],
+     "line": "Alas! why are Miss Graveairs and Miss Giddy no more?",
      "from": 11,
      "from_label": "Book XI"
     },
@@ -983,16 +1003,16 @@
    "people": [
     {
      "name": "Mrs Miller",
-     "also": [
-      "Miss Nancy"
-     ],
-     "line": "…vanquished gentleman had recovered breath enough to thank Mr Jones for his seasonable assistance; he received likewise the hearty thanks of the young woman present, who was indeed no other than Miss Nancy, the eldest daughter of the house.",
+     "also": [],
+     "line": "Mrs Miller (for so the mistress of the house was called) greatly approved these sentiments; but when the young gentleman appealed to Miss Nancy, she answered only, “That she believed the gentleman who had spoke the least was capable of…",
      "from": 13,
      "from_label": "Book XIII"
     },
     {
      "name": "Mr Nightingale",
-     "also": [],
+     "also": [
+      "Nightingale"
+     ],
      "line": "But when Mr Nightingale was asked, he delivered a very different opinion.",
      "from": 13,
      "from_label": "Book XIII"
@@ -1001,6 +1021,13 @@
      "name": "Nancy",
      "also": [],
      "line": "Of these two daughters, Nancy, the elder, was now arrived at the age of seventeen, and Betty, the younger, at that of ten.",
+     "from": 13,
+     "from_label": "Book XIII"
+    },
+    {
+     "name": "Miss Nancy",
+     "also": [],
+     "line": "…vanquished gentleman had recovered breath enough to thank Mr Jones for his seasonable assistance; he received likewise the hearty thanks of the young woman present, who was indeed no other than Miss Nancy, the eldest daughter of the house.",
      "from": 13,
      "from_label": "Book XIII"
     },
@@ -1191,6 +1218,13 @@
      "line": "…two-handed a wench (according to the phrase) as any in the country, and would, I believe, have beat the famed Thalestris herself, or any of her subject Amazons; for her form was robust and man-like, and every way made for such encounters.",
      "from": 9,
      "from_label": "Book IX"
+    },
+    {
+     "name": "Madam Miller",
+     "also": [],
+     "line": "…“I know it is only a play: and besides, if there was anything in all this, Madam Miller would not laugh so; for as to you, sir, you would not be afraid, I believe, if the devil was here in person.—There, there—Ay, no wonder you are in…",
+     "from": 16,
+     "from_label": "Book XVI"
     },
     {
      "name": "Captain Egglane",

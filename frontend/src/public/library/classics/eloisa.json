@@ -119,6 +119,19 @@
    ]
   },
   {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Mr. Orbe",
+     "also": [],
+     "line": "Mr. Orbe (who is invited you may be sure) has had notice given him to prepare a dissertation on the nature of the king of Naples’s future homage; this will give us three an opportunity of going into my cousin’s apartment.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
    "chapter": 45,
    "label": "Chapter 45",
    "people": [
@@ -152,6 +165,19 @@
    ]
   },
   {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [
+    {
+     "name": "M. Orbe",
+     "also": [],
+     "line": "My cousin has been made privy to the conversation you had with her father, about M. Orbe, and seems to think herself as much indebted to you, as if we had never been obliged to her in our lives.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ]
+  },
+  {
    "chapter": 52,
    "label": "Chapter 52",
    "people": [
@@ -174,6 +200,19 @@
      "line": "Hans is not yet come.",
      "from": 34,
      "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [
+    {
+     "name": "Mrs. Orbe",
+     "also": [],
+     "line": "Lord B—— to Mrs. Orbe.",
+     "from": 73,
+     "from_label": "Chapter 73"
     }
    ]
   },
@@ -527,6 +566,13 @@
      "line": "This application however of the maxims of Christianity is very ill calculated to satisfy our judgment.",
      "from": 124,
      "from_label": "Chapter 124"
+    },
+    {
+     "name": "Miss Harriot",
+     "also": [],
+     "line": "While I was writing this letter, Miss Harriot truly must give herself the air of writing to her mamma too.",
+     "from": 159,
+     "from_label": "Chapter 159"
     }
    ]
   },
@@ -618,6 +664,13 @@
      "name": "M. D’Alembert",
      "also": [],
      "line": "…and shew that we are acquainted with the mode of the day. [53] In my Letter to M. D’Alembert, concerning the theatres, I have transcribed the following passage and some others; but as I was then preparing this edition, I thought it better…",
+     "from": 173,
+     "from_label": "Chapter 173"
+    },
+    {
+     "name": "Lord Anson",
+     "also": [],
+     "line": "…their gold at a dear rate! [55] Desert islands in the South sea, celebrated in Lord Anson’s voyage. [56] The mice, owls, hawks, and above all, children. [57] They were therefore like those fashionable little woods, so ridiculously…",
      "from": 173,
      "from_label": "Chapter 173"
     },

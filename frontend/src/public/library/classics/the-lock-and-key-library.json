@@ -80,7 +80,6 @@
     {
      "name": "Sherlock Holmes",
      "also": [
-      "Mr. Holmes",
       "Holmes"
      ],
      "line": "A Case of Identity \"My dear fellow,\" said Sherlock Holmes, as we sat on either side of the fire in his lodgings at Baker Street, \"life is infinitely stranger than anything which the mind of man can invent.",
@@ -371,8 +370,10 @@
    "people": [
     {
      "name": "Mr. Cassilis",
-     "also": [],
-     "line": "\"Mr. Cassilis!\" she cried; \"Mr. Cassilis!",
+     "also": [
+      "Cassilis"
+     ],
+     "line": "My name is Cassilis—Frank Cassilis.",
      "from": 17,
      "from_label": "Chapter 17"
     }
@@ -384,7 +385,9 @@
    "people": [
     {
      "name": "Mr. Huddlestone",
-     "also": [],
+     "also": [
+      "Huddlestone"
+     ],
      "line": "It was strange to myself that, while I read these details, I continued rather to sympathize with Mr. Huddlestone than with his victims; so complete already was the empire of my love for my wife.",
      "from": 18,
      "from_label": "Chapter 18"
@@ -483,10 +486,15 @@
    "label": "Chapter 30",
    "people": [
     {
+     "name": "Chance",
+     "also": [],
+     "line": "My aunt Chance had never been out of Scotland until she came to keep house with my mother after her husband's death.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
      "name": "Mrs. Chance",
-     "also": [
-      "Chance"
-     ],
+     "also": [],
      "line": "The time was the close of day, and there were three of us at the table, namely, my mother, myself, and my mother's sister, Mrs. Chance.",
      "from": 30,
      "from_label": "Chapter 30"
@@ -579,8 +587,8 @@
     {
      "name": "Ivor Dacre",
      "also": [
-      "Mr. Dacre",
       "Mr. Ivor Dacre",
+      "Mr. Dacre",
       "Ivor"
      ],
      "line": "Mr. Dacre looked the Duke of Datchet up and down in that languid way he has.",
@@ -692,15 +700,6 @@
      "from_label": "Chapter 55"
     },
     {
-     "name": "Mr. Acton",
-     "also": [
-      "Sir Thomas Acton"
-     ],
-     "line": "I had never seen the stone itself when I began to write about it, and it was not till one evening last spring, while staying with my nephew, Sir Thomas Acton, that I came within measurable distance of it.",
-     "from": 55,
-     "from_label": "Chapter 55"
-    },
-    {
      "name": "Miss Panton",
      "also": [],
      "line": "A dinner party was impending, and, at my instigation, the Bishop of Northchurch and Miss Panton, his daughter and heiress, were among the invited guests.",
@@ -711,6 +710,20 @@
      "name": "Uncle Paul",
      "also": [],
      "line": "\"Are you going to wear your sapphire, Uncle Paul!\" she cried in a tone of dismay.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Mr. Acton",
+     "also": [],
+     "line": "They had imitation there of every celebrated stone; but I never expected anything made by man could delude Mr. Acton, never!",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Sir Thomas Acton",
+     "also": [],
+     "line": "I had never seen the stone itself when I began to write about it, and it was not till one evening last spring, while staying with my nephew, Sir Thomas Acton, that I came within measurable distance of it.",
      "from": 55,
      "from_label": "Chapter 55"
     },

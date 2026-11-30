@@ -42,7 +42,7 @@
      "name": "Michael Pretherston",
      "also": [
       "Inspector Michael Pretherston",
-      "Mr. Pretherston",
+      "Inspector Pretherston",
       "Michael"
      ],
      "line": "Michael Pretherston was a bad match from every point of view, though his invalid cousin was a peer of the realm and Michael would one day be Pretherston of Pretherston.",
@@ -87,6 +87,13 @@
      "from_label": "Chapter I"
     },
     {
+     "name": "Mr. Pretherston",
+     "also": [],
+     "line": "“It is perfectly true, Lord Flanborough,” she said quietly, “Mr. Pretherston knows me.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Lady Moya",
      "also": [],
      "line": "She was dressed neatly in black, and her prettiness was of a different type to that of her employer (for Lady Moya indulged in the luxury of a secretary).",
@@ -116,17 +123,8 @@
     },
     {
      "name": "Baron Felton",
-     "also": [
-      "Mr. George Felton"
-     ],
-     "line": "For George Percy Allington Felton, Earl of Flanborough, Baron Felton and Baron Sedgely of Waybrook, was only remotely related to the illustrious line of Feltons and had inherited the title and the heavily mortgaged estates of his…",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
-     "name": "Inspector Pretherston",
      "also": [],
-     "line": "“ ‘Sending Inspector Pretherston’—by Jove!”",
+     "line": "For George Percy Allington Felton, Earl of Flanborough, Baron Felton and Baron Sedgely of Waybrook, was only remotely related to the illustrious line of Feltons and had inherited the title and the heavily mortgaged estates of his…",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -134,6 +132,13 @@
      "name": "Baron Sedgely",
      "also": [],
      "line": "For George Percy Allington Felton, Earl of Flanborough, Baron Felton and Baron Sedgely of Waybrook, was only remotely related to the illustrious line of Feltons and had inherited the title and the heavily mortgaged estates of his…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. George Felton",
+     "also": [],
+     "line": "Lord Flanborough had been Mr. George Felton of Felton, Heinrich and Somes, a firm which controlled extensive mining properties in various parts of the world, and the one bright spot in his succession to the peerage lay in the fact that he…",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -146,13 +151,6 @@
     },
     {
      "name": "Sir George Felixburn",
-     "also": [],
-     "line": "I danced with quiet, respectable people—Sir Ralph Sapson, Sir George Felixburn, Lord Fethington, Major Aitkens, and that awfully nice boy of Machinstones.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
-     "name": "Lord Fethington",
      "also": [],
      "line": "I danced with quiet, respectable people—Sir Ralph Sapson, Sir George Felixburn, Lord Fethington, Major Aitkens, and that awfully nice boy of Machinstones.",
      "from": 1,
@@ -285,10 +283,9 @@
     {
      "name": "Vera Flemming",
      "also": [
-      "Miss Flemming",
       "Vera"
      ],
-     "line": "“If you were an hour late or five hours late or a day late,” said the young man with gentle ecstasy, “I should be content to wait, Miss Flemming.”",
+     "line": "…in the generous large-hearted way of chorus girls had introduced her friend, Vera Flemming, a new-comer to the ranks of the chorus, and they had all supped together and Vera had been very charming to Mr. Reggie Boltover and he had asked…",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -363,6 +360,13 @@
      "name": "Lady Moya Melton",
      "also": [],
      "line": "“I know you,” he said, breaking off in the midst of a sardonic dissertation on art, “you are Lady Moya Melton or Pelton.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Lord Pretherston",
+     "also": [],
+     "line": "“He’s a weird bird,” said Sir Ralph; “he is a policeman, Michael Pretherston, Lord Pretherston’s brother.",
      "from": 8,
      "from_label": "Chapter VIII"
     }
@@ -473,6 +477,19 @@
      "line": "At Maidmore, Stanborn, Quexley Paddocks and Catford Bridge, on the outskirts of London, the train was reported and timed.",
      "from": 13,
      "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Doctor Garon",
+     "also": [],
+     "line": "Behind him peered the saturnine, malignant face of his captor, Doctor Garon.",
+     "from": 16,
+     "from_label": "Chapter XVI"
     }
    ]
   },

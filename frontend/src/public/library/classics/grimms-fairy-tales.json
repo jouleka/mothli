@@ -528,10 +528,15 @@
    "label": "Chapter 61",
    "people": [
     {
+     "name": "Cat-skin",
+     "also": [],
+     "line": "Then they showed her a little corner under the staircase, where no light of day ever peeped in, and said, ‘Cat-skin, you may lie and sleep there.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    },
+    {
      "name": "Miss Cat-skin",
-     "also": [
-      "Cat-skin"
-     ],
+     "also": [],
      "line": "Then they said, ‘Yes, Miss Cat-skin, you will do for the kitchen; you can sweep up the ashes, and do things of that sort.",
      "from": 61,
      "from_label": "Chapter 61"

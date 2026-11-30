@@ -42,6 +42,15 @@
    "label": "Chapter I",
    "people": [
     {
+     "name": "Dr. Watson",
+     "also": [
+      "Watson"
+     ],
+     "line": "I am afraid, Watson, that I shall have to go,” said Holmes, as we sat down together to our breakfast one morning.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Mr. Holmes",
      "also": [],
      "line": "“I am delighted that you have come down, Mr. Holmes,” said the Colonel.",
@@ -52,7 +61,6 @@
      "name": "John Straker",
      "also": [
       "Mr. John Straker",
-      "Mrs. Straker",
       "Straker"
      ],
      "line": "From hour to hour yesterday I expected to hear that he had been found, and that his abductor was the murderer of John Straker.",
@@ -83,28 +91,16 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Dr. Watson",
+     "name": "Mrs. Straker",
      "also": [],
-     "line": "“My friend Dr. Watson made that suggestion to me as we came down.",
+     "line": "“Mrs. Straker awoke at seven in the morning, to find that her husband had not yet returned.",
      "from": 1,
      "from_label": "Chapter I"
     },
     {
-     "name": "Madam Derbyshire",
-     "also": [
-      "Derbyshire"
-     ],
+     "name": "Derbyshire",
+     "also": [],
      "line": "Mrs. Straker tells us that Derbyshire was a friend of her husband’s and that occasionally his letters were addressed here.”",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
-     "name": "Mr. Silas Brown",
-     "also": [
-      "Master Silas Brown",
-      "Mr. Brown"
-     ],
-     "line": "“Should I be too early to see your master, Mr. Silas Brown, if I were to call at five o’clock to-morrow morning?”",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -116,9 +112,32 @@
      "from_label": "Chapter I"
     },
     {
+     "name": "Mr. Silas Brown",
+     "also": [
+      "Mr. Brown"
+     ],
+     "line": "“Should I be too early to see your master, Mr. Silas Brown, if I were to call at five o’clock to-morrow morning?”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Madame Lesurier",
      "also": [],
      "line": "This other is a milliner’s account for thirty-seven pounds fifteen made out by Madame Lesurier, of Bond Street, to William Derbyshire.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Madam Derbyshire",
+     "also": [],
+     "line": "“Madam Derbyshire had somewhat expensive tastes,” remarked Holmes, glancing down the account.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Master Silas Brown",
+     "also": [],
+     "line": "“A more perfect compound of the bully, coward, and sneak than Master Silas Brown I have seldom met with,” remarked Holmes as we trudged along together.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -390,19 +409,23 @@
    "label": "Chapter VI",
    "people": [
     {
-     "name": "Mr. Musgrave",
-     "also": [
-      "Musgrave",
-      "Sir Ralph Musgrave"
-     ],
-     "line": "It is a sort of ceremony peculiar to our family, which each Musgrave for centuries past has gone through on his coming of age—a thing of private interest, and perhaps of some little importance to the archaeologist, like our own blazonings…",
+     "name": "Ritual",
+     "also": [],
+     "line": "One condition mentioned in the Ritual would then be fulfilled.",
      "from": 6,
      "from_label": "Chapter VI"
     },
     {
-     "name": "Ritual",
+     "name": "Mr. Musgrave",
      "also": [],
-     "line": "One condition mentioned in the Ritual would then be fulfilled.",
+     "line": "“‘“Mr. Musgrave, sir,” he cried, in a voice which was hoarse with emotion, “I can’t bear disgrace, sir.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Sir Ralph Musgrave",
+     "also": [],
+     "line": "“‘My ancestor, Sir Ralph Musgrave, was a prominent Cavalier and the right-hand man of Charles the Second in his wanderings,’ said my friend.",
      "from": 6,
      "from_label": "Chapter VI"
     }
@@ -415,10 +438,10 @@
     {
      "name": "Alec Cunningham",
      "also": [
-      "Cunningham",
       "Mr. Alec Cunningham",
       "Mr. Cunningham",
-      "Master Alec"
+      "Cunningham",
+      "Mr. Alec"
      ],
      "line": "“It’s a baddish business,” he added when the butler had gone; “he’s our leading man about here, is old Cunningham, and a very decent fellow too.",
      "from": 7,
@@ -476,13 +499,20 @@
    "people": [
     {
      "name": "Mrs. Barclay",
+     "also": [],
+     "line": "They appear, however, to have quickly adapted themselves, and Mrs. Barclay has always, I understand, been as popular with the ladies of the regiment as her husband was with his brother officers.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Colonel Barclay",
      "also": [
       "Sergeant James Barclay",
       "Colonel James Barclay",
       "Sergeant Barclay",
-      "Colonel Barclay"
+      "Barclay"
      ],
-     "line": "They appear, however, to have quickly adapted themselves, and Mrs. Barclay has always, I understand, been as popular with the ladies of the regiment as her husband was with his brother officers.",
+     "line": "“Colonel Barclay had married at the time when he was a sergeant, and his wife, whose maiden name was Miss Nancy Devoy, was the daughter of a former colour-sergeant in the same corps.",
      "from": 8,
      "from_label": "Chapter VIII"
     },
@@ -576,8 +606,8 @@
     {
      "name": "Mycroft Holmes",
      "also": [
-      "Mycroft",
-      "Mr. Mycroft Holmes"
+      "Mr. Mycroft Holmes",
+      "Mycroft"
      ],
      "line": "“Because my brother Mycroft possesses it in a larger degree than I do.”",
      "from": 10,
@@ -591,10 +621,8 @@
      "from_label": "Chapter X"
     },
     {
-     "name": "Harold Latimer",
-     "also": [
-      "Mr. Latimer"
-     ],
+     "name": "Mr. Latimer",
+     "also": [],
      "line": "I was not surprised, therefore, on Monday night when a Mr. Latimer, a very fashionably dressed young man, came up to my rooms and asked me to accompany him in a cab which was waiting at the door.",
      "from": 10,
      "from_label": "Chapter X"
@@ -603,6 +631,13 @@
      "name": "Athens",
      "also": [],
      "line": "“‘Anybody supplying any information to the whereabouts of a Greek gentleman named Paul Kratides, from Athens, who is unable to speak English, will be rewarded.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Harold Latimer",
+     "also": [],
+     "line": "While there she had met a young man named Harold Latimer, who had acquired an ascendancy over her and had eventually persuaded her to fly with him.",
      "from": 10,
      "from_label": "Chapter X"
     },
@@ -663,8 +698,7 @@
     {
      "name": "Mr. Joseph Harrison",
      "also": [
-      "Mr. Harrison",
-      "Master Joseph"
+      "Mr. Harrison"
      ],
      "line": "I was anxious to hurry my work, for I knew that Joseph—the Mr. Harrison whom you saw just now—was in town, and that he would travel down to Woking by the eleven o’clock train, and I wanted if possible to catch it.",
      "from": 11,
@@ -699,9 +733,23 @@
      "from_label": "Chapter XI"
     },
     {
+     "name": "Mrs. Hudson",
+     "also": [],
+     "line": "The table was all laid, and just as I was about to ring Mrs. Hudson entered with the tea and coffee.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
      "name": "Monsieur Dubuque",
      "also": [],
      "line": "…report of the interview in which he demonstrated the true facts of the case to Monsieur Dubuque of the Paris police, and Fritz von Waldbaum, the well-known specialist of Dantzig, both of whom had wasted their energies upon what proved to…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Master Joseph",
+     "also": [],
+     "line": "“Well, he has rather more viciousness than I gave him credit for, has Master Joseph.",
      "from": 11,
      "from_label": "Chapter XI"
     }
@@ -713,12 +761,8 @@
    "people": [
     {
      "name": "Professor Moriarty",
-     "also": [
-      "Colonel James Moriarty",
-      "Mr. Moriarty",
-      "Moriarty"
-     ],
-     "line": "My hand has been forced, however, by the recent letters in which Colonel James Moriarty defends the memory of his brother, and I have no choice but to lay the facts before the public exactly as they occurred.",
+     "also": [],
+     "line": "It lies with me to tell for the first time what really took place between Professor Moriarty and Mr. Sherlock Holmes.",
      "from": 12,
      "from_label": "Chapter XII"
     },
@@ -728,6 +772,20 @@
      "line": "A few minutes later we were joined by a short, stout man whose olive face and coal-black hair proclaimed his Southern origin, though his speech was that of an educated Englishman.",
      "from": 10,
      "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Moriarty",
+     "also": [],
+     "line": "“My dear Watson,” he said, “I write these few lines through the courtesy of Mr. Moriarty, who awaits my convenience for the final discussion of those questions which lie between us.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Colonel James Moriarty",
+     "also": [],
+     "line": "My hand has been forced, however, by the recent letters in which Colonel James Moriarty defends the memory of his brother, and I have no choice but to lay the facts before the public exactly as they occurred.",
+     "from": 12,
+     "from_label": "Chapter XII"
     },
     {
      "name": "Inspector Patterson",

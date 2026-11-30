@@ -212,9 +212,7 @@
     },
     {
      "name": "Lord Pottersleigh",
-     "also": [
-      "Viscount"
-     ],
+     "also": [],
      "line": "\"And she has actually promised to have one round dance with Lord Pottersleigh,\" said Winny, laughing heartily.",
      "from": 4,
      "from_label": "Chapter IV"
@@ -401,13 +399,6 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Miss Dora",
-     "also": [],
-     "line": "\"Granted,\" said he, coldly; \"all are beautiful, even to Miss Dora, who looks so innocent.",
-     "from": 9,
-     "from_label": "Chapter IX"
-    },
-    {
      "name": "Queen Victoria",
      "also": [],
      "line": "'County people' in the days of Howel Dha; 'county ditto' in the days of Queen Victoria, and likely to remain so till the next flood forms a second great epoch in the family history.",
@@ -421,6 +412,15 @@
    "label": "Chapter X",
    "people": [
     {
+     "name": "Viscount Pottersleigh",
+     "also": [
+      "Viscount"
+     ],
+     "line": "…responded Winifred, determined, perhaps, if I had the bad taste to speak so much of Estelle, to say unpleasant things; \"and the favoured parti at present is Viscount Pottersleigh, who comes here to-morrow, as his letter informed her.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
      "name": "Duke Philip",
      "also": [],
      "line": "Even red hair is thought lovely by some; and did not Duke Philip the Good institute the order of the Golden Fleece of Burgundy in honour of a damsel whose hair was as yellow as saffron; and now, Harry Hardinge, what is your idea?",
@@ -433,13 +433,6 @@
    "chapter": 11,
    "label": "Chapter XI",
    "people": [
-    {
-     "name": "Captain Hardinge",
-     "also": [],
-     "line": "\"Ah, how do you do, Mr. Hardinge--or shall I have the pleasure of saying Captain Hardinge?\" said he.",
-     "from": 11,
-     "from_label": "Chapter XI"
-    },
     {
      "name": "Merlin",
      "also": [],
@@ -476,9 +469,7 @@
    "people": [
     {
      "name": "Mr. Clavell",
-     "also": [
-      "Tom"
-     ],
+     "also": [],
      "line": "I left them on the verge of the cliffs; returning to look for the bracelet you gave me, I met my partner, Mr. Clavell of the 19th; we began dancing again, and I forgot all about them.",
      "from": 13,
      "from_label": "Chapter XIII"
@@ -498,9 +489,7 @@
    "people": [
     {
      "name": "Mrs. Evan Rhuddlan",
-     "also": [
-      "Rhuddlan"
-     ],
+     "also": [],
      "line": "Even the misshapen garments of Mrs. Evan Rhuddlan could not quite disfigure her.",
      "from": 16,
      "from_label": "Chapter XVI"
@@ -515,6 +504,13 @@
      "name": "Pliny",
      "also": [],
      "line": "'He begins his life,' as Pliny says, 'in punishment, and only for being born.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Lady Pottersleigh",
+     "also": [],
+     "line": "…vanity, that I verily believe, had he seen such, he would there and then have relinquished all his expectations--for he undoubtedly had them--of making Estelle Lady Pottersleigh, and the partner of his higher honours that were to come.",
      "from": 17,
      "from_label": "Chapter XVII"
     },
@@ -601,6 +597,13 @@
    "label": "Chapter XXI",
    "people": [
     {
+     "name": "Mrs. Guilfoyle",
+     "also": [],
+     "line": "…but to a very different person from old Lord Pottersleigh,\" said I, twirling the ends of my moustache with undisguised satisfaction, if not with a little superciliousness; \"your husband, however, seems a man of means, Mrs. Guilfoyle.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
      "name": "Mr. Guilfoyle--had",
      "also": [],
      "line": "…\"I saw her portrait in the Royal Academy, and heard a gentleman who stood near me say to another, that it was so rumoured; that he--Mr. Guilfoyle--had come with her from the Continent, and that he was going after her down to North Wales.",
@@ -616,9 +619,7 @@
     {
      "name": "Georgette Franklin",
      "also": [
-      "Georgette",
-      "Miss Franklin",
-      "Mr. Franklin"
+      "Georgette"
      ],
      "line": "I now remembered the letter I had picked up and returned to him; his confusion about it, and the horse he alleged to have lost by at a race that had not come off; his irritation, the postal marks, and the name of Georgette .",
      "from": 21,
@@ -630,6 +631,20 @@
      "line": "Guilfoyle, from H.S.H. the Princess of Catzenelnbogen.",
      "from": 7,
      "from_label": "Chapter VII"
+    },
+    {
+     "name": "Miss Franklin",
+     "also": [],
+     "line": "\"Miss Franklin, I presume?",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Mr. Franklin",
+     "also": [],
+     "line": "Mr. Franklin was idly lingering over a book and sipping a glass of some dark and full-bodied old port--almost the last bottle that remained in his now but ill-replenished cellar.",
+     "from": 22,
+     "from_label": "Chapter XXII"
     },
     {
      "name": "Dame Juliana Berners",
@@ -644,19 +659,6 @@
      "line": "\"Old moth--Mrs. Wynne can do all that; at least, until we return,\" said he, almost impatiently.",
      "from": 22,
      "from_label": "Chapter XXII"
-    }
-   ]
-  },
-  {
-   "chapter": 23,
-   "label": "Chapter XXIII",
-   "people": [
-    {
-     "name": "Mr. Henry Hardinge",
-     "also": [],
-     "line": "\"Aha! the moral Mr. Henry Hardinge with his petite femme entretenue , as the French so happily term it.",
-     "from": 23,
-     "from_label": "Chapter XXIII"
     }
    ]
   },
@@ -732,13 +734,13 @@
    "label": "Chapter XXV",
    "people": [
     {
-     "name": "Raymond Mostyn",
+     "name": "Tom Clavell",
      "also": [
-      "Mostyn"
+      "Tom"
      ],
-     "line": "\"Nor the married ones either,\" added Mostyn, a tall showy officer in a braided green patrol jacket; \"for when you were in North Wales, Hardinge, our friend Price got into a precious mess with a selfish old sposo, who thought he should keep…",
-     "from": 25,
-     "from_label": "Chapter XXV"
+     "line": "Coventry next, where of course we laughed as we thought of \"peeping Tom\" and Earl Leofric's pretty countess, when we saw its beautiful and tapering spires rise over the dark and narrow streets below.",
+     "from": 3,
+     "from_label": "Chapter III"
     }
    ]
   },
@@ -774,10 +776,15 @@
      "from_label": "Chapter XXIX"
     },
     {
+     "name": "Lord Herbert",
+     "also": [],
+     "line": "…in 1689, from thirteen companies of soldiers, raised specially in Wales, under Lord Herbert, of Cherbury, whose cousin, Colonel Charles Herbert, M.P. for Montgomery, was killed, at the head of the Fusileers, in his buff coat and cuirass…",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
      "name": "Colonel Charles Herbert",
-     "also": [
-      "Lord Herbert"
-     ],
+     "also": [],
      "line": "…raised specially in Wales, under Lord Herbert, of Cherbury, whose cousin, Colonel Charles Herbert, M.P. for Montgomery, was killed, at the head of the Fusileers, in his buff coat and cuirass, at the battle of Aughrim, after having…",
      "from": 29,
      "from_label": "Chapter XXIX"
@@ -839,6 +846,13 @@
    "label": "Chapter XXXI",
    "people": [
     {
+     "name": "Raymond Mostyn",
+     "also": [],
+     "line": "Vainly did Price, little Tom Clavell (the 19th depôt had come in), Raymond Mostyn of the Rifles, and other friends say, when noticing my preoccupation, \"Come, old fellow, rouse yourself; don't mope.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
      "name": "Prince Menschikoff",
      "also": [],
      "line": "…taken from the six line-of-battle ships which, by a desperate resolve of Prince Menschikoff's, were ultimately sunk across the harbour-mouth, where we could see the sea-birds, scared by the adverse cannonade, perching at times on…",
@@ -866,6 +880,13 @@
       "Dicky"
      ],
      "line": "Dicky Roll, who, poor little fellow, had been fraternally sharing his breakfast and blanket with the goat, and did not seem happy in his mind at our increasing proximity to \"them Roosian hogres,\" as he called them, beat a vigorous chamade…",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Sergeant Rhuddlan",
+     "also": [],
+     "line": "\"Potted, by Jove!\" exclaimed Hugh, as he restored the rifle to Sergeant Rhuddlan, and quietly resumed his cigar.",
      "from": 32,
      "from_label": "Chapter XXXII"
     },
@@ -921,6 +942,13 @@
      "name": "Gwylliad Cochion",
      "also": [],
      "line": "…for she had a strange dream about the ghost of Jorwerth Du--you remember that absurd old story?--but the ghost was you , and the red-haired daughter of the Gwylliad Cochion, who spirited you away, was--whom think you?--but Lady Estelle!",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Mr. Mostyn",
+     "also": [],
+     "line": "The address is almost obliterated, as you see, so the 88th officers were tossing-up for it, when Mr. Mostyn--\" \"Pshaw! give me the letter,\" said I, impatiently.",
      "from": 35,
      "from_label": "Chapter XXXV"
     }
@@ -1313,13 +1341,6 @@
      "from_label": "Chapter LII"
     },
     {
-     "name": "Mrs. Henry Hardinge",
-     "also": [],
-     "line": "\"Then what, as Mrs. Henry Hardinge, she might become, if all this author (whose book I have been reading) says of the Russian ladies be true.",
-     "from": 52,
-     "from_label": "Chapter LII"
-    },
-    {
      "name": "General Tolstoff",
      "also": [],
      "line": "…officers, who were at one time alleged to have given the Russians plans of their own batteries; that Menschikoff was dead from a wound, and also Yermiloff the admiral; that General Tolstoff was now in command of the left towards Inkermann.",
@@ -1466,6 +1487,13 @@
      "name": "Mademoiselle Auréle",
      "also": [],
      "line": "…fatuous, he wildly and oddly mingled with his orisons the name of a certain Mademoiselle Auréle, a fleuriste , with whom he imagined himself in the second gallery of the Théâtre Français, or supping at the Barrière de l'Etoile; anon he…",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Dr. Jones",
+     "also": [],
+     "line": "So while Dr. Jones, whom the haggard eyes of the man, whose limb was doomed, watched with a terrible expression of anxiety, applied himself to the task of amputation, the younger doctor, a hand fresh from London, came to me .",
      "from": 56,
      "from_label": "Chapter LVI"
     }

@@ -47,7 +47,6 @@
     {
      "name": "Johnny McCune",
      "also": [
-      "Mr. McCune",
       "Johnny",
       "McCune"
      ],
@@ -149,6 +148,13 @@
    "chapter": 4,
    "label": "Chapter V",
    "people": [
+    {
+     "name": "Mrs. Briggs",
+     "also": [],
+     "line": "“Mrs. Briggs is standing it well,” said the minister.",
+     "from": 4,
+     "from_label": "Chapter V"
+    },
     {
      "name": "M. Inside",
      "also": [],

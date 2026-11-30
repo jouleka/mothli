@@ -49,15 +49,6 @@
    "label": "Stave One",
    "people": [
     {
-     "name": "Mr. Scrooge",
-     "also": [
-      "Scrooge"
-     ],
-     "line": "And Scrooge's name was good upon 'Change for anything he chose to put his hand to.",
-     "from": 1,
-     "from_label": "Stave One"
-    },
-    {
      "name": "Ghost",
      "also": [],
      "line": "But the Ghost sat down on the opposite side of the fireplace, as if he were quite used to it.",
@@ -65,11 +56,16 @@
      "from_label": "Stave One"
     },
     {
-     "name": "Jacob Marley",
-     "also": [
-      "Mr. Marley"
-     ],
-     "line": "'In life I was your partner, Jacob Marley.",
+     "name": "Mr. Scrooge",
+     "also": [],
+     "line": "'Have I the pleasure of addressing Mr. Scrooge, or Mr. Marley?",
+     "from": 1,
+     "from_label": "Stave One"
+    },
+    {
+     "name": "Mr. Marley",
+     "also": [],
+     "line": "'Have I the pleasure of addressing Mr. Scrooge, or Mr. Marley?",
      "from": 1,
      "from_label": "Stave One"
     },
@@ -94,11 +90,23 @@
      "from_label": "Stave Two"
     },
     {
-     "name": "Mrs. Fezziwig",
-     "also": [
-      "Fezziwig"
-     ],
+     "name": "Fezziwig",
+     "also": [],
      "line": "At sight of an old gentleman in a Welsh wig, sitting behind such a high desk, that if he had been two inches taller, he must have knocked his head against the ceiling, Scrooge cried in great excitement — 'Why, it's old Fezziwig!",
+     "from": 2,
+     "from_label": "Stave Two"
+    },
+    {
+     "name": "Mrs. Fezziwig",
+     "also": [],
+     "line": "In came Mrs. Fezziwig, one vast substantial smile.",
+     "from": 2,
+     "from_label": "Stave Two"
+    },
+    {
+     "name": "Master Scrooge",
+     "also": [],
+     "line": "Master Scrooge's trunk being by this time tied on to the top of the chaise, the children bade the schoolmaster good-bye right willingly; and, getting into it, drove gaily down the garden sweep; the quick wheels dashing the hoar-frost and…",
      "from": 2,
      "from_label": "Stave Two"
     },
@@ -125,7 +133,6 @@
     {
      "name": "Bob Cratchit",
      "also": [
-      "Mrs. Cratchit",
       "Bob"
      ],
      "line": "Bob Cratchit went down a slide on Cornhill, at the end of a lane of boys, twenty times, in honour of its being Christmas Eve The clerk observed that it was only once a year.",
@@ -138,6 +145,13 @@
       "Tim"
      ],
      "line": "…hid herself, and in came little Bob, the father, with at least three feet of comforter, exclusive of the fringe, hanging down before him, and his threadbare clothes darned up and brushed to look seasonable, and Tiny Tim upon his shoulder.",
+     "from": 3,
+     "from_label": "Stave Three"
+    },
+    {
+     "name": "Mrs. Cratchit",
+     "also": [],
+     "line": "'What has ever got your precious father, then?' said Mrs. Cratchit.",
      "from": 3,
      "from_label": "Stave Three"
     },
@@ -163,6 +177,13 @@
      "from_label": "Stave Three"
     },
     {
+     "name": "Jacob Marley",
+     "also": [],
+     "line": "'In life I was your partner, Jacob Marley.",
+     "from": 1,
+     "from_label": "Stave One"
+    },
+    {
      "name": "Master Peter",
      "also": [
       "Master Peter Cratchit"
@@ -175,6 +196,13 @@
      "name": "Topper",
      "also": [],
      "line": "…family, and knew what they were about when they sung a Glee or Catch, I can assure you: especially Topper, who could growl away in the bass like a good one, and never swell the large veins in his forehead, or get red in the face over it.",
+     "from": 3,
+     "from_label": "Stave Three"
+    },
+    {
+     "name": "Uncle Scrooge",
+     "also": [],
+     "line": "He may rail at Christmas till he dies, but he can't help thinking better of it—I defy him—if he finds me going there, in good temper, year after year, and saying, \"Uncle Scrooge, how are you?",
      "from": 3,
      "from_label": "Stave Three"
     },
