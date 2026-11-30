@@ -158,6 +158,16 @@ git pull
 docker compose -f deploy/compose.yaml up -d --build --wait
 ```
 
+If the update adds or changes public pages (guides, comparisons, library pages), tell search
+engines once it is up. It reads the live sitemap and sends every address through IndexNow (Bing,
+Yandex, Seznam, Naver); it sends nothing about readers:
+
+```
+deploy/indexnow.sh
+```
+
+Google doesn't use IndexNow: it rereads `sitemap.xml` on its own, or resubmit it in Search Console.
+
 The `migrate` step runs first on every start: it updates the database and resets every
 database permission to exactly what the code expects. If it fails, the new web process does not
 start; see "When something is wrong".

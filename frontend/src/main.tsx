@@ -9,16 +9,37 @@ import "@fontsource-variable/literata/index.css";
 import "@fontsource-variable/literata/wght-italic.css";
 import "./styles.css";
 
-import React, { useEffect, useState } from "react";
+import React, { Suspense, lazy, useEffect, useState } from "react";
 import ReactDOM from "react-dom/client";
 import { initializeOfflineSupport, offersChat, type OfflineSession } from "./pwa/offline";
-import { ReadingHistory } from "./history/ReadingHistory";
-import { FreeLibrary } from "./library/FreeLibrary";
+// The signed-in views' styles stay here, where their modules used to be imported, though their code
+// now loads later (below): the cascade must keep exactly the order it had, so the theme files at
+// the end still win over them. A test checks that every stylesheet those views import is listed.
+import "./ui/errand.css";
+import "./ui/Moth.css";
+import "./ui/MothliMark.css";
+import "./library/free-library.css";
+import "./shelf/home-chat.css";
+import "./shelf/account.css";
+import "./ui/mothli-plan.css";
+import "./shelf/shelf-redesign.css";
+import "./public/public.css";
+import "./public/guides/guides.css";
+import "./public/library/library.css";
+import "./public/landing/landing.css";
+import "./history/reading-history.css";
 import { routedPublicPage } from "./public/pages";
 import { PublicPage, preloadSite } from "./public/PublicPage";
 import { arrival } from "./public/landing/arrival";
-import { ReaderPage } from "./reader/ReaderPage";
-import { Shelf } from "./shelf/Shelf";
+import "./reader/mothli-conversation.css";
+import "./reader/companion.css";
+import "./reader/moth-corner.css";
+import "./reader/reader.css";
+import "./reader/panels.css";
+import "./reader/simple-reader.css";
+import "./reader/reading-tools-redesign.css";
+import "./reader/notebook.css";
+import "./reader/name-card.css";
 import { SignInGate } from "./shelf/SignIn";
 import { Icon } from "./ui/Icon";
 import { Button } from "./ui/Button";
@@ -34,6 +55,28 @@ try {
   document.documentElement.dataset.theme = savedTheme === "dark" ? "dark" : "light";
 } catch {
   document.documentElement.dataset.theme = "light";
+}
+
+// The signed-in views load on their own, after the page: someone reading the front page or a public
+// page never downloads the reader, the shelf, the free library or the history. A signed-in reader
+// gets them before the first draw (below), so nothing flashes for them either.
+const loadReader = () => import("./reader/ReaderPage");
+const loadShelf = () => import("./shelf/Shelf");
+const loadLibrary = () => import("./library/FreeLibrary");
+const loadHistory = () => import("./history/ReadingHistory");
+const ReaderPage = lazy(() => loadReader().then((module) => ({ default: module.ReaderPage })));
+const Shelf = lazy(() => loadShelf().then((module) => ({ default: module.Shelf })));
+const FreeLibrary = lazy(() => loadLibrary().then((module) => ({ default: module.FreeLibrary })));
+const ReadingHistory = lazy(() => loadHistory().then((module) => ({ default: module.ReadingHistory })));
+
+/** The views a signed-in reader (or the local app) will draw first: the shelf, or the book or
+ * library the address names. Fetched before the first draw, so they arrive with the page. */
+function preloadSignedIn(session: OfflineSession | null | undefined): Promise<unknown> {
+  if (session === null) return Promise.resolve();
+  const search = new URLSearchParams(window.location.search);
+  const first = search.get("book") ? loadReader() : search.has("library") ? loadLibrary()
+    : search.has("history") ? loadHistory() : loadShelf();
+  return first.catch(() => undefined);
 }
 
 // Router-less view switch for the shelf, the free library and the reader.
@@ -79,7 +122,7 @@ function App({ session }: { session?: OfflineSession | null }) {
   const withHistory = session === undefined;
   // key: a book->book transition must fully unmount the old reader (its view/reporter must never
   // route a stale offset into ANOTHER book's permanent bookmark ratchet — pass-2 F4)
-  return bookId ? (
+  const view = bookId ? (
     <ReaderPage key={bookId} bookId={bookId} onBack={back} hosted={session !== undefined}
       chat={offersChat(session)} />
   ) : recalling && withHistory ? (
@@ -88,6 +131,21 @@ function App({ session }: { session?: OfflineSession | null }) {
     <FreeLibrary onBack={back} onOpen={open} />
   ) : (
     <Shelf onOpen={open} onBrowse={browse} onHistory={recall} session={session} />
+  );
+  return <Suspense fallback={<Opening />}>{view}</Suspense>;
+}
+
+/** What shows while a view's code is still on its way: the same as the boot screen. */
+function Opening() {
+  return (
+    <main className="app-boot" aria-busy="true">
+      <Icon name="book" size={34} />
+      <header>
+        <p className="smallcaps">Mothli</p>
+        <h1>Your next chapter.</h1>
+      </header>
+      <p className="quiet" role="status">Opening your reading space…</p>
+    </main>
   );
 }
 
@@ -99,6 +157,7 @@ async function initialize(): Promise<OfflineSession | null | undefined> {
   const session = await initializeOfflineSupport();
   // Where the reader stands with Mothli; every chat, the cast and "Story so far" follow it.
   setMothliStanding(session?.mothli ?? null, session?.user?.email ?? null);
+  await preloadSignedIn(session);
   return session;
 }
 
