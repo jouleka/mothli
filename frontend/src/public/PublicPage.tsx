@@ -14,6 +14,7 @@ import "../shelf/shelf-redesign.css";
 import "./public.css";
 import "./guides/guides.css";
 import "./library/library.css";
+import "./library/shelves.css";
 
 export const NOT_OPEN =
   "Mothli isn’t open for sign-ups here yet. Who runs it and how to reach them aren’t published on this server, so its terms aren’t either. Please come back later.";

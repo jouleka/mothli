@@ -83,10 +83,11 @@
 		# The public pages (ADR 0045 step 8) are the app's own page, at addresses of their own.
 		@pages path /terms /privacy /refunds /contact
 		rewrite @pages /index.html
-		# The guides and comparisons (frontend/src/public/guides) and the free library's book pages
-		# (frontend/src/public/library): plain pages written out at build time, the same for
-		# everyone, with no script; `/compare/x` is the file compare/x.html, `/library/x` is
-		# library/x.html. Their covers are elsewhere (/book-covers/), so are served as they are.
+		# The guides and comparisons (frontend/src/public/guides) and the free library's book,
+		# author and collection pages (frontend/src/public/library): plain pages written out at
+		# build time, the same for everyone, with no script; `/compare/x` is the file
+		# compare/x.html, `/library/x` is library/x.html, `/library/authors/x` is
+		# library/authors/x.html. Their covers are elsewhere (/book-covers/), so are served as they are.
 		@content path /guides /compare /library /guides/* /compare/* /library/*
 		rewrite @content {path}.html
 		encode zstd gzip

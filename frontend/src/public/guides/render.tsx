@@ -6,6 +6,8 @@
  *   index.html's head and stylesheet, without the app's script, so nothing runs on them;
  * - the free library's book pages and their index (library/model.ts), the same way: `/library/x`
  *   is `library/x.html`;
+ * - its author and collection pages and their indexes (library/shelves.ts), under /library too:
+ *   `/library/authors/x` is `library/authors/x.html`;
  * - sitemap.xml: every public address;
  * - robots.txt: everything public may be read, the API not, and where the sitemap is;
  * - llms.txt: what Mothli is and where to read more, for AI assistants (llmstxt.org). */
@@ -21,6 +23,15 @@ import {
   BOOKS, LIBRARY_PATH, LIBRARY_TITLE, bookDescription, bookPath, bookSearchTitle, checkBooks, coverPath, firstAuthor,
   readHref, type Book,
 } from "../library/model";
+import {
+  AUTHORS_CRUMBS, AuthorPage, AuthorsPage, COLLECTIONS_CRUMBS, CollectionPage, CollectionsPage, crumbsOfAuthor,
+  crumbsOfCollection,
+} from "../library/ShelfPages";
+import {
+  AUTHORS, AUTHORS_DESCRIPTION, AUTHORS_PATH, AUTHORS_SEARCH_TITLE, AUTHORS_TITLE, COLLECTIONS, COLLECTIONS_DESCRIPTION,
+  COLLECTIONS_PATH, COLLECTIONS_SEARCH_TITLE, COLLECTIONS_TITLE, authorDescription, authorPath, authorSearchTitle,
+  authorsWithPages, checkShelves, collectionDescription, collectionPath, lifeYears, type Author, type BuiltCollection,
+} from "../library/shelves";
 import { COMPARISONS } from "./compare";
 import { FEATURE_GUIDES } from "./features";
 import { GuidePage, SectionPage, crumbsOf } from "./GuidePage";
@@ -169,7 +180,126 @@ export function libraryFiles(shell: string, books: Book[] = BOOKS): Record<strin
   return files;
 }
 
+/** A list of books for search engines: each one's page, in the order shown. */
+function bookList(name: string, books: Book[]): unknown {
+  return {
+    "@type": "ItemList",
+    name,
+    numberOfItems: books.length,
+    itemListElement: books.map((book, index) => ({
+      "@type": "ListItem", position: index + 1, url: absolute(bookPath(book)), name: book.short,
+    })),
+  };
+}
+
+/** An author page's structured data: the person (with their years and Project Gutenberg's page for
+ * them), their books here, and where the page sits. */
+export function authorStructuredData(author: Author): unknown[] {
+  const path = authorPath(author);
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": `${absolute(path)}#person`,
+      name: author.name,
+      url: absolute(path),
+      ...(author.born !== null && author.born > 0 ? { birthDate: String(author.born) } : {}),
+      ...(author.died !== null && author.died > 0 ? { deathDate: String(author.died) } : {}),
+      ...(author.gutenberg ? { sameAs: `https://www.gutenberg.org/ebooks/author/${author.gutenberg}` } : {}),
+    },
+    {
+      "@context": "https://schema.org",
+      ...(bookList(`Books by ${author.name}`, author.books) as object),
+      url: absolute(path),
+    },
+    breadcrumbData(crumbsOfAuthor(author)),
+  ];
+}
+
+function collectionData(path: string, name: string, description: string, list: unknown): unknown {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name,
+    url: absolute(path),
+    description,
+    inLanguage: "en",
+    isPartOf: { "@type": "WebSite", name: "Mothli", url: absolute("/") },
+    mainEntity: list,
+  };
+}
+
+/** The author pages, the collections and their two indexes, by their file under dist/. */
+export function shelfFiles(shell: string, authors: Author[] = AUTHORS, collections: BuiltCollection[] = COLLECTIONS): Record<string, string> {
+  checkShelves(authors, collections);
+  const files: Record<string, string> = {};
+  for (const author of authorsWithPages(authors)) {
+    const path = authorPath(author);
+    files[`${path.slice(1)}.html`] = staticDocument(shell, {
+      path,
+      title: `${authorSearchTitle(author)} · Mothli`,
+      description: authorDescription(author),
+      type: "website",
+      markup: renderToStaticMarkup(<AuthorPage author={author} authors={authors} collections={collections} />),
+      structured: authorStructuredData(author),
+    });
+  }
+  files[`${AUTHORS_PATH.slice(1)}.html`] = staticDocument(shell, {
+    path: AUTHORS_PATH,
+    title: `${AUTHORS_SEARCH_TITLE} · Mothli`,
+    description: AUTHORS_DESCRIPTION,
+    type: "website",
+    markup: renderToStaticMarkup(<AuthorsPage authors={authors} />),
+    structured: [
+      breadcrumbData(AUTHORS_CRUMBS),
+      collectionData(AUTHORS_PATH, AUTHORS_TITLE, AUTHORS_DESCRIPTION, {
+        "@type": "ItemList",
+        numberOfItems: authorsWithPages(authors).length,
+        itemListElement: authorsWithPages(authors).map((author, index) => ({
+          "@type": "ListItem", position: index + 1, url: absolute(authorPath(author)), name: author.name,
+        })),
+      }),
+    ],
+  });
+  for (const collection of collections) {
+    const path = collectionPath(collection);
+    const description = collectionDescription(collection);
+    files[`${path.slice(1)}.html`] = staticDocument(shell, {
+      path,
+      title: `${collection.searchTitle} · Mothli`,
+      description,
+      type: "website",
+      markup: renderToStaticMarkup(<CollectionPage collection={collection} authors={authors} collections={collections} />),
+      structured: [
+        breadcrumbData(crumbsOfCollection(collection)),
+        collectionData(path, collection.title, description, bookList(collection.title, collection.books)),
+      ],
+    });
+  }
+  files[`${COLLECTIONS_PATH.slice(1)}.html`] = staticDocument(shell, {
+    path: COLLECTIONS_PATH,
+    title: `${COLLECTIONS_SEARCH_TITLE} · Mothli`,
+    description: COLLECTIONS_DESCRIPTION,
+    type: "website",
+    markup: renderToStaticMarkup(<CollectionsPage collections={collections} />),
+    structured: [
+      breadcrumbData(COLLECTIONS_CRUMBS),
+      collectionData(COLLECTIONS_PATH, COLLECTIONS_TITLE, COLLECTIONS_DESCRIPTION, {
+        "@type": "ItemList",
+        numberOfItems: collections.length,
+        itemListElement: collections.map((collection, index) => ({
+          "@type": "ListItem", position: index + 1, url: absolute(collectionPath(collection)), name: collection.title,
+        })),
+      }),
+    ],
+  });
+  return files;
+}
+
 const xml = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+/** The day the newest of these books' data last changed. */
+const latest = (books: Book[]) => books.map((book) => book.built).sort().at(-1)!;
 
 /** Every public address: the front page, the guides and their indexes, the free library's book
  * pages, and the small print. */
@@ -180,6 +310,10 @@ export function sitemap(built: string): string {
     ...GUIDES.map((guide) => ({ path: guide.path, modified: guide.updated, priority: "0.7" })),
     { path: LIBRARY_PATH, modified: built, priority: "0.7" },
     ...BOOKS.map((book) => ({ path: bookPath(book), modified: book.built, priority: "0.6" })),
+    { path: AUTHORS_PATH, modified: built, priority: "0.6" },
+    ...authorsWithPages().map((author) => ({ path: authorPath(author), modified: latest(author.books), priority: "0.6" })),
+    { path: COLLECTIONS_PATH, modified: built, priority: "0.6" },
+    ...COLLECTIONS.map((collection) => ({ path: collectionPath(collection), modified: latest(collection.books), priority: "0.6" })),
     ...Object.values(PAGE_PATHS).map((path) => ({ path, modified: built, priority: "0.3" })),
   ];
   const urls = entries.map(({ path, modified, priority }) =>
@@ -225,6 +359,18 @@ ${list(GUIDES.filter((guide) => guide.section === "compare"))}
 Free-library book pages: each public-domain book free to read in Mothli, with a spoiler-free who's who by chapter. All of them: [${LIBRARY_TITLE}](${absolute(LIBRARY_PATH)}). The most read:
 
 ${BOOKS.slice(0, LLMS_BOOKS).map((book) => `- [${book.short}, ${firstAuthor(book)}](${absolute(bookPath(book))})`).join("\n")}
+
+## Free classics by author
+
+Authors with more than one book here, each with a page listing their books: all of them A to Z at [${AUTHORS_TITLE}](${absolute(AUTHORS_PATH)}).
+
+${authorsWithPages().map((author) => `- [${author.name}](${absolute(authorPath(author))})${lifeYears(author) ? ` (${lifeYears(author)})` : ""}: ${author.books.length} books`).join("\n")}
+
+## Collections of free classics
+
+Lists chosen from Project Gutenberg's subject headings, bookshelves and book lengths ([all collections](${absolute(COLLECTIONS_PATH)})):
+
+${COLLECTIONS.map((collection) => `- [${collection.title}](${absolute(collectionPath(collection))}): ${collectionDescription(collection)}`).join("\n")}
 
 ## Small print
 

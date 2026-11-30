@@ -1,0 +1,66 @@
+/* The free library's author and collection pages (library/shelves.ts): the book pages' article
+ * (library.css), with books listed one under another beside their covers, an A-to-Z of authors,
+ * and the lists as a row of links on the library's index. Colours and type from theme/mothli.css. */
+
+.lb-years { margin: -4px 0 16px; font: 500 19px/1.3 var(--m-display); color: var(--m-soft); }
+
+.pp-article .lb-entries { margin: 24px 0; padding: 0; list-style: none; }
+.lb-entry {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--m-line-strong);
+}
+.lb-entry:first-child { border-top: 1px solid var(--m-line-strong); }
+.lb-entry-cover .lb-cloth { padding: 8px 7px; font-size: 13px; }
+.lb-entry-cover .lb-cloth-author { font-size: 11px; }
+.lb-entry h2 { margin: 0 0 4px; font: 600 23px/1.25 var(--m-display); }
+.pp-article .lb-entry h2 a { color: var(--m-ink); text-decoration: none; }
+.pp-article .lb-entry h2 a:hover { color: var(--m-accent); text-decoration: underline; }
+.lb-entry p { margin: 0 0 6px; }
+.lb-entry-by { font: 500 17px/1.35 var(--m-display); color: var(--m-ink); }
+.lb-entry-links { display: flex; flex-wrap: wrap; gap: 4px 20px; font: 500 15px/1.6 var(--m-ui); }
+
+.pp-article .lb-chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 0; padding: 0; list-style: none; }
+.lb-chips li {
+  margin: 0;
+  padding: 6px 12px;
+  border: 1px solid var(--m-line-strong);
+  border-radius: 999px;
+  font: 500 15px/1.4 var(--m-ui);
+}
+.lb-chips .pp-quiet { font-size: 13px; }
+.pp-article .lb-chips a { text-decoration: none; }
+.pp-article .lb-chips a:hover { text-decoration: underline; }
+.lb-grid-heading { margin-top: 36px; }
+
+.pp-article .lb-letters { display: flex; flex-wrap: wrap; gap: 6px; margin: 20px 0 8px; padding: 0; list-style: none; }
+.lb-letters a {
+  display: inline-grid;
+  place-items: center;
+  min-width: 36px;
+  min-height: 36px;
+  border: 1px solid var(--m-line-strong);
+  border-radius: 6px;
+  font: 600 15px/1 var(--m-ui);
+  text-decoration: none;
+}
+.lb-letter h2 { margin: 28px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--m-line-strong); }
+.pp-article .lb-authors { margin: 0; padding: 0; list-style: none; }
+.lb-authors li { margin: 0; padding: 5px 0; }
+.lb-authors-name { font: 600 18px/1.35 var(--m-display); color: var(--m-ink); }
+
+.pp-article .lb-collections { margin: 24px 0 0; padding: 0; list-style: none; }
+.lb-collections li { padding: 16px 0; border-bottom: 1px solid var(--m-line-strong); }
+.lb-collections h2 { margin: 0 0 6px; font-size: 24px; }
+.pp-article .lb-collections h2 a { color: var(--m-ink); text-decoration: none; }
+.pp-article .lb-collections h2 a:hover { color: var(--m-accent); text-decoration: underline; }
+.lb-collections p { margin: 0 0 4px; }
+
+@media (max-width: 560px) {
+  .lb-entry { grid-template-columns: 64px minmax(0, 1fr); gap: 14px; }
+  .lb-entry h2 { font-size: 20px; }
+  .lb-entry-cover .lb-cloth { font-size: 10px; padding: 5px; }
+  .lb-entry-cover .lb-cloth-author { display: none; }
+}
