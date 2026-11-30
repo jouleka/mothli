@@ -1,0 +1,463 @@
+{
+ "slug": "a-farewell-to-arms",
+ "rank": 80,
+ "built": "2026-11-30",
+ "pg": 75201,
+ "title": "A Farewell to Arms",
+ "author": "Ernest Hemingway",
+ "blurb": "\"A farewell to arms\" by Ernest Hemingway is a novel first published in 1929. Set during World War I's Italian campaign, it follows American lieutenant Frederic Henry, who serves in the Italian ambulance corps.",
+ "genres": [
+  "Classics",
+  "Romance",
+  "History"
+ ],
+ "minutes": 350,
+ "short": "A Farewell to Arms",
+ "chapters": 41,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Rinaldi",
+     "also": [],
+     "line": "The room I shared with the lieutenant Rinaldi looked out on the courtyard.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Barkley",
+     "also": [],
+     "line": "Do you think I would do right to marry Miss Barkley—after the war of course?",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Miss Ferguson",
+     "also": [
+      "Ferguson"
+     ],
+     "line": "We went over toward Rinaldi and Miss Ferguson.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Signor Tenente",
+     "also": [],
+     "line": "“No, Signor Tenente.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mr. Henry",
+     "also": [],
+     "line": "“Good-night, Mr. Henry.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Catherine",
+     "also": [],
+     "line": "Good-night, Catherine.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "States",
+     "also": [],
+     "line": "It was a long time since I had written to the States and I knew I should write but I had let it go so long that it was almost impossible to write now.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Rocca",
+     "also": [],
+     "line": "Rocca ignored this and went on to explain the joke to me.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Bassi",
+     "also": [],
+     "line": "I should drink cup for cup and glass for glass with Bassi, Fillipo Vincenza.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Passini",
+     "also": [],
+     "line": "Passini asked.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Manera",
+     "also": [],
+     "line": "Manera said he hoped it would come before the bombardment started.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Gordini",
+     "also": [],
+     "line": "Gordini stood up and went outside with me.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Gavuzzi",
+     "also": [],
+     "line": "Gavuzzi asked.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "The Englishman broke into voluble and perfect Italian.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Austria",
+     "also": [],
+     "line": "The States had declared war on Germany but not on Austria.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Signor Maggiore",
+     "also": [],
+     "line": "Why don’t you raise a beard, Signor Maggiore?",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. Cunningham",
+     "also": [],
+     "line": "Mr. Cunningham at the bank does it.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Miss Gage",
+     "also": [],
+     "line": "The nurse called Miss Gage giggled.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Miss Van Campen",
+     "also": [],
+     "line": "I ate some lunch and in the afternoon Miss Van Campen, the superintendent, came up to see me.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mrs. Walker",
+     "also": [],
+     "line": "“Mrs. Walker.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Dr. Valentini",
+     "also": [],
+     "line": "Two hours later Dr. Valentini came into the room.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Dr. Varella",
+     "also": [],
+     "line": "But I would take Dr. Varella’s opinion myself.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "George",
+     "also": [],
+     "line": "The waiters came in and out and there were people going by and candles with shades on the tablecloths and after we decided that we liked the Gran Italia best, George, the head-waiter, saved us a table.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Ettore",
+     "also": [],
+     "line": "“I’ll bet they throw the benches at you,” Ettore said.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Simmons",
+     "also": [],
+     "line": "“I’ll sing at the Scala,” Simmons said.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Mrs. Meyers",
+     "also": [],
+     "line": "“I’m coming up to the hospital to see you,” Mrs. Meyers said.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Edgar Saunders",
+     "also": [
+      "Saunders"
+     ],
+     "line": "This tenor’s name was Edgar Saunders, and he sang under the name of Edouardo Giovanni.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Mac",
+     "also": [],
+     "line": "Oh, boy, how much does a captain get, Mac?",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "San Francisco",
+     "also": [],
+     "line": "He had been brought up by an uncle in San Francisco and was visiting his father and mother in Torino when war was declared.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Italians",
+     "also": [],
+     "line": "But the Italians had crossed and spread out a little way on the far side to hold about a mile and a half on the Austrian side of the river.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Crowell",
+     "also": [],
+     "line": "The girls dressed to go after lunch while Crowell and I sat on the bed in his room and read the past performances of the horses and the predictions in the racing paper.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Mr. Meyers",
+     "also": [],
+     "line": "Mr. Meyers was standing near the pari-mutual.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Signor Capitano",
+     "also": [],
+     "line": "“Sit down, Signor Capitano,” I said.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Piani",
+     "also": [],
+     "line": "“I’m so —— sleepy I went to sleep three times coming here from Plava,” Piani said.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Bonello",
+     "also": [],
+     "line": "“They call her the Mother Superior,” Bonello said.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Aymo",
+     "also": [],
+     "line": "Aymo had a fire in the stove and a kettle of water on.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Gino",
+     "also": [],
+     "line": "You stay here to-night and go out to-morrow with the little car and send Gino back.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Bartolomeo",
+     "also": [],
+     "line": "Do you want a drink, Bartolomeo?",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Sir Lieutenant",
+     "also": [],
+     "line": "“With the Sir Lieutenant’s permission.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Mestre",
+     "also": [],
+     "line": "We were sidetracked for a long time this side of Mestre and children came and peeked in.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Count Greffi",
+     "also": [],
+     "line": "Count Greffi was ninety-four years old.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Mr. Britling Sees Through",
+     "also": [
+      "Mr. Britling"
+     ],
+     "line": "There is ‘Mr. Britling Sees Through It.’ ” “No, he doesn’t.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Mrs. Guttingen",
+     "also": [],
+     "line": "Mrs. Guttingen came into the room early in the morning to shut the windows and started a fire in the tall porcelain stove.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mr. Guttingen",
+     "also": [],
+     "line": "Mr. Guttingen served the lunch.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Cat",
+     "also": [],
+     "line": "“How do you feel, Cat?",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Madame Henry",
+     "also": [],
+     "line": "“Where is Madame Henry?",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Mrs. Henry",
+     "also": [],
+     "line": "Mrs. Henry is already losing much of her strength.",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "slug": "the-call-of-the-wild",
+ "rank": 88,
+ "built": "2026-11-30",
+ "pg": 215,
+ "title": "The Call of the Wild",
+ "author": "Jack London",
+ "blurb": "\"The Call of the Wild\" by Jack London is an adventure novel published in 1903. Buck, a powerful dog living comfortably in California, is stolen and sold into service as a sled dog during the Klondike Gold Rush.",
+ "genres": [
+  "Classics",
+  "Adventure"
+ ],
+ "minutes": 133,
+ "short": "The Call of the Wild",
+ "chapters": 7,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Manuel",
+     "also": [],
+     "line": "But Buck did not read the newspapers, and he did not know that Manuel, one of the gardener’s helpers, was an undesirable acquaintance.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Judge Miller",
+     "also": [],
+     "line": "Then there was the pumping plant for the artesian well, and the big cement tank where Judge Miller’s boys took their morning plunge and kept cool in the hot afternoon.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Queen Charlotte Sound",
+     "also": [],
+     "line": "“Dave” he was called, and he ate and slept, or yawned between times, and took interest in nothing, not even when the Narwhal crossed Queen Charlotte Sound and rolled and pitched and bucked like a thing possessed.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Perrault",
+     "also": [],
+     "line": "“And seem’ it’s government money, you ain’t got no kick coming, eh, Perrault?”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dave",
+     "also": [],
+     "line": "François was stern, demanding instant obedience, and by virtue of his whip receiving instant obedience; while Dave, who was an experienced wheeler, nipped Buck’s hind quarters whenever he was in error.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Buck",
+     "also": [],
+     "line": "Buck did not read the newspapers, or he would have known that trouble was brewing, not alone for himself, but for every tide-water dog, strong of muscle and with warm, long hair, from Puget Sound to San Diego.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "François",
+     "also": [],
+     "line": "Perrault was a French-Canadian, and swarthy; but François was a French-Canadian half-breed, and twice as swarthy.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Pike",
+     "also": [],
+     "line": "Pike, the malingerer, leaped upon the crippled animal, breaking its neck with a quick flash of teeth and a jerk, Buck got a frothing adversary by the throat, and was sprayed with blood when his teeth sank through the jugular.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Dolly",
+     "also": [],
+     "line": "Dub was badly injured in a hind leg; Dolly, the last husky added to the team at Dyea, had a badly torn throat; Joe had lost an eye; while Billee, the good-natured, with an ear chewed and rent to ribbons, cried and whimpered throughout the…",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Sol-leks",
+     "also": [],
+     "line": "He was called Sol-leks, which means the Angry One.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Billee",
+     "also": [],
+     "line": "“Billee” and “Joe” he called them, two brothers, and true huskies both.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "John Thornton",
+     "also": [
+      "Thornton"
+     ],
+     "line": "With the dogs falling, Mercedes weeping and riding, Hal swearing innocuously, and Charles’s eyes wistfully watering, they staggered into John Thornton’s camp at the mouth of White River.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Hal",
+     "also": [],
+     "line": "Hal was a youngster of nineteen or twenty, with a big Colt’s revolver and a hunting-knife strapped about him on a belt that fairly bristled with cartridges.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Charles",
+     "also": [],
+     "line": "Charles was a middle-aged, lightish-colored man, with weak and watery eyes and a mustache that twisted fiercely and vigorously up, giving the lie to the limply drooping lip it concealed.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mercedes",
+     "also": [],
+     "line": "Mercedes continually fluttered in the way of her men and kept up an unbroken chattering of remonstrance and advice.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Teek",
+     "also": [],
+     "line": "At the Rink Rapids two native huskies, Teek and Koona, were added; and the celerity with which Buck broke them in took away François’s breath.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Pete",
+     "also": [],
+     "line": "A thoughtless whim seized Thornton, and he drew the attention of Hans and Pete to the experiment he had in mind.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Matthewson",
+     "also": [],
+     "line": "“And break it out? and walk off with it for a hundred yards?” demanded Matthewson, a Bonanza King, he of the seven hundred vaunt.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Nig",
+     "also": [],
+     "line": "Unlike Skeet, who was wont to shove her nose under Thornton’s hand and nudge and nudge till petted, or Nig, who would stalk up and rest his great head on Thornton’s knee, Buck was content to adore at a distance.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  }
+ ]
+}

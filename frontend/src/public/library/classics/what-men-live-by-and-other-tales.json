@@ -1,0 +1,117 @@
+{
+ "slug": "what-men-live-by-and-other-tales",
+ "rank": 250,
+ "built": "2026-11-30",
+ "pg": 6157,
+ "title": "What Men Live By, and Other Tales",
+ "author": "Leo Tolstoy, graf",
+ "blurb": "\"What Men Live By, and Other Tales\" by Leo Tolstoy is a collection of short stories published in 1885. The title story follows Simon, a poor shoemaker who encounters a mysterious naked stranger near a chapel.",
+ "genres": [
+  "Short stories"
+ ],
+ "minutes": 81,
+ "short": "What Men Live By, and Other Tales",
+ "chapters": 25,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Simon",
+     "also": [],
+     "line": "Simon approached the stranger, looked at him, and saw that he was a young man, fit, with no bruises on his body, only evidently freezing and frightened, and he sat there leaning back without looking up at Simon, as if too faint to lift his…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Matryona",
+     "also": [],
+     "line": "So Matryona put away the bread, and sat down at the table to patch her husband’s shirt.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Michael",
+     "also": [],
+     "line": "Michael watched him, put some yarn round his own thumb in the same way, caught the knack, and twisted the yarn also.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Chinaman",
+     "also": [],
+     "line": "Every one argued and shouted, except a Chinaman, a student of Confucius, who sat quietly in one corner of the coffee-house, not joining in the dispute.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Confucius",
+     "also": [],
+     "line": "Every one argued and shouted, except a Chinaman, a student of Confucius, who sat quietly in one corner of the coffee-house, not joining in the dispute.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Surat",
+     "also": [],
+     "line": "Then a Turk, an office-holder in the custom-house at Surat, who was sitting in the coffee-house smoking a pipe, turned with an air of superiority to both the Christians.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Deva",
+     "also": [],
+     "line": "The sun is not a ball of fire at all, it is the Deity named Deva, who rides for ever in a chariot round the golden mountain, Meru.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Pahom",
+     "also": [],
+     "line": "Pahom, the master of the house, was lying on the top of the oven, and he listened to the women’s chatter.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Chief",
+     "also": [],
+     "line": "Pahom asked what they were disputing about, and the interpreter told him that some of them thought they ought to ask their Chief about the land and not act in his absence, while others thought there was no need to wait for his return.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  }
+ ]
+}

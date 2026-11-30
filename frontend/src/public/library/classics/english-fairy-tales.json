@@ -1,0 +1,933 @@
+{
+ "slug": "english-fairy-tales",
+ "rank": 209,
+ "built": "2026-11-30",
+ "pg": 7439,
+ "title": "English Fairy Tales",
+ "author": "",
+ "blurb": "\"English Fairy Tales\" by Joseph Jacobs is a collection of folk tales and stories compiled in the late 19th century. The book features a variety of traditional English tales, many of which delve into themes of magic, morality, and humor, showcasing characters such as cunning animals, foolish humans…",
+ "genres": [
+  "Children’s",
+  "Myths & folklore"
+ ],
+ "minutes": 237,
+ "short": "English Fairy Tales",
+ "chapters": 88,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mr. Vinegar",
+     "also": [],
+     "line": "Now, one day, when Mr. Vinegar was from home, Mrs. Vinegar, who was a very good housewife, was busily sweeping her house, when an unlucky thump of the broom brought the whole house clitter-clatter, clitter-clatter, about her ears.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Vinegar",
+     "also": [],
+     "line": "Now, one day, when Mr. Vinegar was from home, Mrs. Vinegar, who was a very good housewife, was busily sweeping her house, when an unlucky thump of the broom brought the whole house clitter-clatter, clitter-clatter, about her ears.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Nix Nought Nothing",
+     "also": [],
+     "line": "She told him that she had not given the child any name, but just Nix Nought Nothing, until he should come home again himself.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Jack Hannaford",
+     "also": [],
+     "line": "Jack Hannaford, the old soldier, came and rapped at the door.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Sir William",
+     "also": [],
+     "line": "So she hated her sister for taking away Sir William's love, and day by day her hate grew upon her, and she plotted and she planned how to get rid of her.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Cap",
+     "also": [],
+     "line": "Cap o' Rushes said she was too tired to go, so she stayed at home.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Mr. Smith",
+     "also": [],
+     "line": "“Oh, in Mr. Smith's Home-field, and if you will be ready tomorrow morning I will call for you, and we will go together, and get some for dinner.”",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Beelzebub",
+     "also": [],
+     "line": "It was the demon Beelzebub, whom he had called up to serve him.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Tatty Mouse",
+     "also": [
+      "Tatty"
+     ],
+     "line": "Titty Mouse and Tatty Mouse both lived in a house,",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Woman",
+     "also": [],
+     "line": "And while they were walking, a little old Woman came to the house.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Bears",
+     "also": [],
+     "line": "Once upon a time there were Three Bears, who lived together in a house of their own, in a wood.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "King Arthur",
+     "also": [],
+     "line": "When good King Arthur reigned, there lived near the Land's End of England, in the county of Cornwall, a farmer who had one only son called Jack.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Lucifer",
+     "also": [],
+     "line": "When she entered the place of the Old One, she gave the handkerchief to old Lucifer, who laid it upon a shelf, whence Jack took it and brought it to his master, who showed it to the lady next day, and so saved his life.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Cocky-locky",
+     "also": [],
+     "line": "So she went along and she went along and she went along till she met Cocky-locky.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Ducky-daddles",
+     "also": [],
+     "line": "They went along, and they went along, and they went along, till they met Ducky-daddles.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Henny-penny",
+     "also": [],
+     "line": "One day Henny-penny was picking up corn in the cornyard when—whack!—something hit her upon the head.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Goosey-poosey",
+     "also": [],
+     "line": "So Henny-penny, Cocky-locky, Ducky-daddles and Goosey-poosey went to tell the king the sky was a-falling.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Turkey-lurkey",
+     "also": [],
+     "line": "So they went along, and they went along, and they went along, till they met Turkey-lurkey.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Foxy-woxy",
+     "also": [],
+     "line": "And Henny-penny, Cocky-locky, Ducky-daddles, Goosey-poosey, and Turkey-lurkey said to Foxy-woxy: “We're going to tell the king the sky's a-falling.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Childe Rowland",
+     "also": [],
+     "line": "And when they had waited and waited a good long time, Childe Rowland, the youngest of Burd Ellen's brothers, wished to go, and went to his mother, the good queen, to ask her to let him go.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Burd Ellen",
+     "also": [],
+     "line": "Childe Rowland and his brothers twain Were playing at the ball, And there was their sister Burd Ellen In the midst, among them all.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Warlock Merlin",
+     "also": [],
+     "line": "So at last her eldest brother went to the Warlock Merlin and told him all the case, and asked him if he knew where Burd Ellen was.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Molly",
+     "also": [],
+     "line": "Molly thought it time she and her sisters were out of that, so she wakened them and told them to be quiet, and they slipped out of the house.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Red Ettin",
+     "also": [],
+     "line": "…he was tired with a long journey; and the wife said he might, but it was not a good place for him to be in, as it belonged to the Red Ettin, who was a very terrible beast, with three heads, that spared no living man it could get hold of.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "King Malcolm",
+     "also": [],
+     "line": "“The Red Ettin of Ireland Once lived in Ballygan, And stole King Malcolm's daughter The king of fair Scotland.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Mr. Fox",
+     "also": [],
+     "line": "But of them all, the bravest and most gallant, was a Mr. Fox, whom she met when she was down at her father's country-house.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Tom",
+     "also": [],
+     "line": "Tom never grew any larger than his father's thumb, which was only of ordinary size; but as he got older he became very cunning and full of tricks.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Lady Mary",
+     "also": [],
+     "line": "Lady Mary was young, and Lady Mary was fair.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Tommy",
+     "also": [],
+     "line": "“Where are you, Tommy, my dear Tommy?” said his mother.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Prince Arthur",
+     "also": [],
+     "line": "In the days of the great Prince Arthur, there lived a mighty magician, called Merlin, the most learned and skilful enchanter the world has ever seen.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Sir Thomas",
+     "also": [],
+     "line": "The queen was so enraged at the honours conferred on Sir Thomas that she resolved to ruin him, and told the king that the little knight had been saucy to her.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Lazy Jack",
+     "also": [],
+     "line": "On Friday, Lazy Jack again went out, and hired himself to a baker, who would give him nothing for his work but a large tom-cat.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Johnny-cake",
+     "also": [],
+     "line": "“You watch the Johnny-cake while your father and I go out to work in the garden.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Prince Florentine",
+     "also": [
+      "Florentine"
+     ],
+     "line": "But as each son was born Prince Florentine carried the little thing away on his back over the sea to where the queen his mother lived and left the little one with her.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Earl Mar",
+     "also": [],
+     "line": "One fine summer's day Earl Mar's daughter went into the castle garden, dancing and tripping along.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Coo-my-dove",
+     "also": [],
+     "line": "She looked up and said: “Coo-my-dove, my dear, come down to me and I will give you a golden cage.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Mr. Miacca",
+     "also": [],
+     "line": "Now his mother used to say to him: “Tommy, Tommy, be a good boy, and don't go out of the street, or else Mr. Miacca will take you.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Mrs. Miacca",
+     "also": [],
+     "line": "So Mrs. Miacca came out of another room and said: “What d'ye want, my dear?”",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Dick",
+     "also": [],
+     "line": "As poor Dick was not old enough to work, he was very badly off; he got but little for his dinner, and sometimes nothing at all for his breakfast; for the people who lived in the village were very poor indeed, and could not spare him much…",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Mr. Fitzwarren",
+     "also": [],
+     "line": "After this he found himself as badly off as before; and being almost starved again, he laid himself down at the door of Mr. Fitzwarren, a rich merchant.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Mr. Whittington",
+     "also": [
+      "Whittington",
+      "Sir Richard Whittington",
+      "Sir Richard"
+     ],
+     "line": "The captain jumped for joy; he remembered poor Whittington and his cat, and told the king he had a creature on board the ship that would despatch all these vermin immediately.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "“Turn again, Whittington, Thrice Lord Mayor of London.”",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Miss Alice",
+     "also": [],
+     "line": "All the company laughed at Dick's odd venture; and Miss Alice, who felt pity for him, gave him some money to buy another cat.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Miss Puss",
+     "also": [],
+     "line": "We must now follow Miss Puss to the coast of Africa.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Mrs. Puss",
+     "also": [],
+     "line": "The king, having seen the exploits of Mrs. Puss, and being informed that her kittens would stock the whole country, and keep it free from rats, bargained with the captain for the whole ship's cargo, and then gave him ten times as much for…",
+     "from": 32,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Childe Wynd",
+     "also": [],
+     "line": "And this was her spell: I weird ye to be a Laidly Worm, And borrowed shall ye never be, Until Childe Wynd, the King's own son Come to the Heugh and thrice kiss thee; Until the world comes to an end, Borrowed shall ye never be.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Princess Margaret",
+     "also": [],
+     "line": "Princess Margaret was not very glad to hear of her mother's place being taken, but she did not repine but did her father's bidding.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Lady Margaret",
+     "also": [],
+     "line": "So Lady Margaret went to bed a beauteous maiden, and rose up a Laidly Worm.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Kate",
+     "also": [],
+     "line": "The king had a daughter, Anne, and the queen had one named Kate, but Anne was far bonnier than the queen's daughter, though they loved one another like real sisters.",
+     "from": 38,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Brownie",
+     "also": [],
+     "line": "Of course a Brownie is a funny little thing, half man, half goblin, with pointed ears and hairy hide.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Dame Goody",
+     "also": [],
+     "line": "Dame Goody was a nurse that looked after sick people, and minded babies.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Colchester",
+     "also": [],
+     "line": "This king finding that she was the King of Colchester's daughter, ordered some chariots to be got ready, that he might pay the king, his father-in-law, a visit.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Mr. Andrew Lang",
+     "also": [],
+     "line": "The “name-guessing wager” is also found in “Peerifool”, printed by Mr. Andrew Lang in Longman's Magazine , July 1889, also Folk-Lore , September, 1890.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Mr. Clodd",
+     "also": [],
+     "line": "It is clearly the same as Grimm's “Rumpelstiltskin” (No. 14); for other Continental parallels see Mr. Clodd's article, and Cosquin, Contes pop. de Lorraine , i. 269 seq .",
+     "from": 46,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Mr. Clouston",
+     "also": [],
+     "line": "Mr. Clouston devotes the seventh chapter of his Book of Noodles to the Quest of the Three Noodles.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Prof. Stephens",
+     "also": [],
+     "line": "Parallels .—Prof. Stephens gave a variant from his own memory in Folk-Lore Record , iii. 155, as told in Essex at the beginning of the century.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Mr. Jones Gives",
+     "also": [],
+     "line": "Mr. Jones Gives part of it in Folk Tales of the Magyars , 418-20, and another version occurs in 4 Notes and Queries , vi. 496.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Miss Burne",
+     "also": [],
+     "line": "Miss Burne, Shropshire Folk-Lore , 529; also No. xxxiv. infra (“Cat and Mouse”).",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "M. Cosquin",
+     "also": [],
+     "line": "Other variants are given by M. Cosquin, Contes pop. de Lorraine , i. 241.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Prof. Child",
+     "also": [],
+     "line": "For numerous variants in Ballads and Folk Tales, see Prof. Child's English and Scotch Ballads (ed. 1886), i. 125, 493; iii. 499.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Mr. Allingham",
+     "also": [],
+     "line": "I have used the longer version in Roberts's Legendary Ballads , with one or two touches from Mr. Allingham's shorter and more powerful variant in The Ballad Book .",
+     "from": 54,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [
+    {
+     "name": "King Lear",
+     "also": [],
+     "line": "Parallels .—The beginning recalls “King Lear.",
+     "from": 56,
+     "from_label": "Chapter 56"
+    },
+    {
+     "name": "Mr. Burchell",
+     "also": [],
+     "line": "“Catskin” was told by Mr. Burchell to the young Primroses in “The Vicar of Wakefield,'” and has been elaborately studied by the late H.",
+     "from": 56,
+     "from_label": "Chapter 56"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [
+    {
+     "name": "Mr. Batten",
+     "also": [],
+     "line": "The rhymes on the open book have been supplied by Mr. Batten, in whose family, if I understand him rightly, they have been long used for raising the——; something similar occurs in Halliwell, p. 243, as a riddle rhyme.",
+     "from": 60,
+     "from_label": "Chapter 60"
+    },
+    {
+     "name": "Master Virgil",
+     "also": [],
+     "line": "Tunison, Master Virgil , Cincinnati, 1888, p. 30).",
+     "from": 60,
+     "from_label": "Chapter 60"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "Prof. Müller",
+     "also": [],
+     "line": "No one is likely to contend with Prof. Müller and Sir George Cox, that we have here the detritus of archaic Aryan mythology, a parody of a sun-myth.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    },
+    {
+     "name": "Sir George Cox",
+     "also": [],
+     "line": "No one is likely to contend with Prof. Müller and Sir George Cox, that we have here the detritus of archaic Aryan mythology, a parody of a sun-myth.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    },
+    {
+     "name": "Dr. Tylor",
+     "also": [],
+     "line": "There is little that is savage and archaic to attract the school of Dr. Tylor, beyond the speaking powers of animals and inanimates.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "Mrs. Valentine",
+     "also": [],
+     "line": "Mrs. Valentine!).",
+     "from": 63,
+     "from_label": "Chapter 63"
+    },
+    {
+     "name": "Prof. Dowden",
+     "also": [],
+     "line": "After all, as Prof. Dowden remarks, Southey's memory is kept alive more by “The Three Bears” than anything else, and the text of such a nursery classic should be retained in all its purity.",
+     "from": 63,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Sir Henry Cole",
+     "also": [],
+     "line": "I have taken some hints from “Felix Summerly's” (Sir Henry Cole's) version, 1845.",
+     "from": 64,
+     "from_label": "Chapter 64"
+    }
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [
+    {
+     "name": "Mr. MacRitchie",
+     "also": [],
+     "line": "By the kindness of Mr. MacRitchie, I am enabled to give the reader illustrations of one of the most interesting of these, the Maes-How of Orkney.",
+     "from": 66,
+     "from_label": "Chapter 66"
+    },
+    {
+     "name": "Queen Guinevere",
+     "also": [],
+     "line": "I should add that, on the strength of the reference to Merlin, Jamieson calls Childe Rowland's mother, Queen Guinevere, and introduces references to King Arthur and his Court.",
+     "from": 66,
+     "from_label": "Chapter 66"
+    },
+    {
+     "name": "Prince Prigio",
+     "also": [],
+     "line": "The formula “youngest best,” in which the youngest of three brothers succeeds after the others have failed, is one of the most familiar in folk-tales amusingly parodied by Mr. Lang in his Prince Prigio .",
+     "from": 66,
+     "from_label": "Chapter 66"
+    },
+    {
+     "name": "Mr. Wegg",
+     "also": [],
+     "line": "This begins with verse, then turns to prose, and throughout drops again at intervals into poetry in a friendly way like Mr. Wegg.",
+     "from": 66,
+     "from_label": "Chapter 66"
+    },
+    {
+     "name": "Mr. Gomme",
+     "also": [],
+     "line": "By Mr. Gomme's kindness I am enabled to give an illustration of this.",
+     "from": 66,
+     "from_label": "Chapter 66"
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [
+    {
+     "name": "Rev. Walter Gregor",
+     "also": [],
+     "line": "Source .— Folk-Lore Journal , ii. p. 68, forwarded by Rev. Walter Gregor.",
+     "from": 67,
+     "from_label": "Chapter 67"
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [
+    {
+     "name": "Mrs. Hunt",
+     "also": [],
+     "line": "Parallels .—The first fragment at the end of Grimm (ii. 467, of Mrs. Hunt's translation), tells of an innkeeper's wife who had used the liver of a man hanging on the gallows, whose ghost comes to her and tells her what has become of his…",
+     "from": 69,
+     "from_label": "Chapter 69"
+    },
+    {
+     "name": "Mr. Burne-Jones",
+     "also": [],
+     "line": "Mr. Burne-Jones remembers hearing it in his youth in Warwickshire.",
+     "from": 69,
+     "from_label": "Chapter 69"
+    }
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [
+    {
+     "name": "Mr. Hartland",
+     "also": [],
+     "line": "Source .—From the chap-book contained in Halliwell, p. 199, and Mr. Hartland's English Folk and Fairy Tales .",
+     "from": 70,
+     "from_label": "Chapter 70"
+    },
+    {
+     "name": "M. Gaston",
+     "also": [],
+     "line": "M. Gaston Paris has a monograph on “Tom Thumb.”",
+     "from": 70,
+     "from_label": "Chapter 70"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [
+    {
+     "name": "Uncle Remus",
+     "also": [],
+     "line": "“The Fate of Mr. Jack Sparrow” in Uncle Remus is similar to that of Johnny-Cake.",
+     "from": 73,
+     "from_label": "Chapter 73"
+    },
+    {
+     "name": "Mr. Jack Sparrow",
+     "also": [],
+     "line": "“The Fate of Mr. Jack Sparrow” in Uncle Remus is similar to that of Johnny-Cake.",
+     "from": 73,
+     "from_label": "Chapter 73"
+    }
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 75",
+   "people": [
+    {
+     "name": "Mrs. Abrahams",
+     "also": [],
+     "line": "Mrs. Abrahams remembers one occasion well when she nearly caught sight of Mr. Miacca, just after he had left her a gift; she saw his shadow in the shape of a bright light passing down the garden.",
+     "from": 75,
+     "from_label": "Chapter 75"
+    }
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [
+    {
+     "name": "Mr. Baring-Gould",
+     "also": [],
+     "line": "Mr. Baring-Gould, who was one of the pioneers of the study of folk-tales in this country, has given a large number of instances of “the pre-ordained marriage” in folk-tales in Henderson, l.c.",
+     "from": 80,
+     "from_label": "Chapter 80"
+    },
+    {
+     "name": "Prof. Köhler",
+     "also": [],
+     "line": "“Letters to kill bearer” have been traced from Homer downwards by Prof. Köhler on Gonzenbach, ii. 220, and “the substituted letter” by the same authority in Occ. u.",
+     "from": 80,
+     "from_label": "Chapter 80"
+    }
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 81",
+   "people": [
+    {
+     "name": "Mr. Swainson",
+     "also": [],
+     "line": "….—English popular tradition is curiously at variance about the magpie's nidificatory powers, for another legend given by Mr. Swainson represents her as refusing to be instructed by the birds and that is why she does not make a good nest.",
+     "from": 81,
+     "from_label": "Chapter 81"
+    }
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 85",
+   "people": [
+    {
+     "name": "Mrs. Bray",
+     "also": [],
+     "line": "Source .—Mrs. Bray, The Tamar and the Tavy , i. 174 (letters to Southey), as quoted by Mr. Hartland in Folk-Lore , i. 207-8.",
+     "from": 85,
+     "from_label": "Chapter 85"
+    },
+    {
+     "name": "M. Sebillot",
+     "also": [],
+     "line": "…in Folk-Lore , i. 209, seq. ; the most interesting of these is from Gervase of Tilbury (xiii. cent.), Otia Imper. , iii. 85, and three Breton tales given by M. Sebillot ( Contes , ii. 42; Litt. orale , 23; Trad. et Superst. , i. 109).",
+     "from": 85,
+     "from_label": "Chapter 85"
+    }
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [
+    {
+     "name": "Frau Holle",
+     "also": [],
+     "line": "The contrasted fates of two step-sisters, is the Frau Holle (Grimm, No. 24) type of Folk-tale studied by Cosquin, i. 250, seq.",
+     "from": 88,
+     "from_label": "Chapter 88"
+    }
+   ]
+  }
+ ]
+}

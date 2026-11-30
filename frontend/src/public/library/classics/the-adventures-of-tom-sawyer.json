@@ -1,0 +1,396 @@
+{
+ "slug": "the-adventures-of-tom-sawyer",
+ "rank": 21,
+ "built": "2026-11-30",
+ "pg": 74,
+ "title": "The Adventures of Tom Sawyer, Complete",
+ "author": "Mark Twain",
+ "blurb": "\"The Adventures of Tom Sawyer, Complete\" by Mark Twain is a novel published in 1876 about a mischievous boy growing up along the Mississippi River in the 1830s-1840s.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Humour"
+ ],
+ "minutes": 289,
+ "short": "The Adventures of Tom Sawyer",
+ "chapters": 35,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Tom",
+     "also": [],
+     "line": "No Tom.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Aunt Polly",
+     "also": [],
+     "line": "While Tom was eating his supper, and stealing sugar as opportunity offered, Aunt Polly asked him questions that were full of guile, and very deep—for she wanted to trap him into damaging revealments.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Ben Rogers",
+     "also": [
+      "Ben"
+     ],
+     "line": "Ben Rogers hove in sight presently—the very boy, of all boys, whose ridicule he had been dreading.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Jim",
+     "also": [],
+     "line": "He got back home barely in season to help Jim, the small colored boy, saw next-day’s wood and split the kindlings before supper—at least he was there in time to tell his adventures to Jim while Jim did three-fourths of the work.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "Mary took his book to hear him recite, and he tried to find his way through the fog:",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Judge Thatcher",
+     "also": [],
+     "line": "This was the great Judge Thatcher, brother of their own lawyer.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Walters",
+     "also": [],
+     "line": "Mr. Walters was very earnest of mien, and very sincere and honest at heart; and he held sacred things and places in such reverence, and so separated them from worldly matters, that unconsciously to himself his Sunday-school voice had…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Scripture",
+     "also": [],
+     "line": "Well-a-well, man that is born of woman is of few days and full of trouble, as the Scripture says, and I reckon it’s so.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mrs. Ward",
+     "also": [],
+     "line": "…festivities that St. Petersburg could boast; the bent and venerable Major and Mrs. Ward; lawyer Riverson, the new notable from a distance; next the belle of the village, followed by a troop of lawn-clad and ribbon-decked young…",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Sid",
+     "also": [],
+     "line": "Tom’s younger brother (or rather half-brother) Sid was already through with his part of the work (picking up chips), for he was a quiet boy, and had no adventurous, trouble-some ways.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Huckleberry",
+     "also": [],
+     "line": "Huckleberry was cordially hated and dreaded by all the mothers of the town, because he was idle and lawless and vulgar and bad—and because all their children admired him so, and delighted in his forbidden society, and wished they dared to…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Robin Hood",
+     "also": [],
+     "line": "“Well, say, Joe, you can be Friar Tuck or Much the miller’s son, and lam me with a quarter-staff; or I’ll be the Sheriff of Nottingham and you be Robin Hood a little while and kill me.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Injun Joe",
+     "also": [],
+     "line": "Potter and Injun Joe were carrying a handbarrow with a rope and a couple of shovels on it.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Potter",
+     "also": [],
+     "line": "Potter and Injun Joe were carrying a handbarrow with a rope and a couple of shovels on it.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Doctor Robinson",
+     "also": [],
+     "line": "“Here it is,” said the third voice; and the owner of it held the lantern up and revealed the face of young Doctor Robinson.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mister Williams",
+     "also": [],
+     "line": "“I wish I’d said Mister Williams.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mr. Harbison",
+     "also": [],
+     "line": "[* If Mr. Harbison owned a slave named Bull, Tom would have spoken of him as “Harbison’s Bull,” but a son or a dog of that name was “Bull Harbison.”]",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Huck",
+     "also": [],
+     "line": "“Lemme see him, Huck.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Main",
+     "also": [],
+     "line": "The Black Avenger of the Spanish Main said it would never do to start without some fire.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Joe Harper",
+     "also": [],
+     "line": "Tom was General of one of these armies, Joe Harper (a bosom friend) General of the other.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Harper",
+     "also": [],
+     "line": "And Mrs. Harper sobbed as if her heart would break.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Becky",
+     "also": [],
+     "line": "Then they sat together, with a slate before them, and Tom gave Becky the pencil and held her hand in his, guiding it, and so created another surprising house.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Alfred",
+     "also": [],
+     "line": "Alfred dropped alongside and was going to try to comfort her, but she said:",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Miss Harper",
+     "also": [],
+     "line": "“And then there was a whole lot of talk ’bout dragging the river for us, and ’bout having the funeral Sunday, and then you and old Miss Harper hugged and cried, and she went.”",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Miss Peters",
+     "also": [],
+     "line": "“I was in Miss Peters’ class, where I always go.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Mr. Dobbins",
+     "also": [],
+     "line": "The master, Mr. Dobbins, had reached middle age with an unsatisfied ambition.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Mr. Thomas Sawyer",
+     "also": [],
+     "line": "“I’ll thank you to keep yourself to yourself, Mr. Thomas Sawyer.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Miss Smarty",
+     "also": [],
+     "line": "Tom was so stunned that he had not even presence of mind enough to say “Who cares, Miss Smarty?” until the right time to say it had gone by.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Professor Somebody",
+     "also": [],
+     "line": "The titlepage—Professor Somebody’s Anatomy —carried no information to her mind; so she began to turn the leaves.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Judge Frazer",
+     "also": [],
+     "line": "…up—gave it up before he had worn his shackles over forty-eight hours—and fixed his hopes upon old Judge Frazer, justice of the peace, who was apparently on his deathbed and would have a big public funeral, since he was so high an official.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Mr. Benton",
+     "also": [],
+     "line": "…in consequence, and the greatest man in the world (as Tom supposed), Mr. Benton, an actual United States Senator, proved an overwhelming disappointment—for he was not twenty-five feet high, nor even anywhere in the neighborhood…",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Uncle Jake",
+     "also": [],
+     "line": "He lets me, and so does his pap’s nigger man, Uncle Jake.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Mrs. Thatcher",
+     "also": [],
+     "line": "The last thing Mrs. Thatcher said to Becky, was:",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Susy Harper",
+     "also": [],
+     "line": "“And me, too?” said Susy Harper.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Welshman",
+     "also": [],
+     "line": "They passed by the old Welshman’s house, halfway up the hill, without hesitating, and still climbed upward.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Mr. Jones",
+     "also": [],
+     "line": "Mr. Jones left the wagon near the door and followed.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Mrs. Douglas",
+     "also": [],
+     "line": "This question was not entirely answered in Huck’s slow mind before he found himself pushed, along with Tom, into Mrs. Douglas’ drawing-room.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Mr. Siddy",
+     "also": [],
+     "line": "“Now, Mr. Siddy, you jist ’tend to your own business.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  }
+ ]
+}

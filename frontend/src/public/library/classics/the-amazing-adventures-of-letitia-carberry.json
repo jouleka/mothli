@@ -1,0 +1,512 @@
+{
+ "slug": "the-amazing-adventures-of-letitia-carberry",
+ "rank": 261,
+ "built": "2026-11-30",
+ "pg": 75922,
+ "title": "The Amazing Adventures of Letitia Carberry",
+ "author": "Mary Roberts Rinehart",
+ "blurb": "\"The Amazing Adventures of Letitia Carberry\" by Mary Roberts Rinehart is a novel written in the early 20th century. This story centers on Letitia \"Tish\" Carberry and her close friends Aggie and Lizzie, who become embroiled in an unexpected mystery set in a hospital.",
+ "genres": [
+  "Mystery & crime",
+  "Humour"
+ ],
+ "minutes": 216,
+ "short": "The Amazing Adventures of Letitia Carberry",
+ "chapters": 33,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "the opening pages",
+   "people": [
+    {
+     "name": "Miss Blake",
+     "also": [],
+     "line": "Miss Blake was carrying a candle",
+     "from": 1,
+     "from_label": "the opening pages"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Aggie",
+     "also": [],
+     "line": "Tish told us the rest of the story the next morning, sitting propped up in bed with Aggie on one side and me on the other.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Lewis",
+     "also": [],
+     "line": "(Miss Lewis was Tish’s nurse, a splendid woman, but a heavy sleeper.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Linda Smith",
+     "also": [
+      "Miss Smith",
+      "Miss Linda Smith"
+     ],
+     "line": "Miss Smith came quickly along the hall, her arms full of bundles.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Carberry",
+     "also": [],
+     "line": "“Twenty minutes after one, Miss Carberry,” she said.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Harrison",
+     "also": [],
+     "line": "“Doctor Grimm and Doctor Sands are in the operating room—a night case, and the medical internes had a row with Mr. Harrison and left last night.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Doctor Grimm",
+     "also": [],
+     "line": "“Doctor Grimm and Doctor Sands are in the operating room—a night case, and the medical internes had a row with Mr. Harrison and left last night.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Pilkington",
+     "also": [],
+     "line": "Miss Lewis, will you let Miss Pilkington sniff that alcohol for a moment?”",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Doctor Sands",
+     "also": [],
+     "line": "“Doctor Grimm and Doctor Sands are in the operating room—a night case, and the medical internes had a row with Mr. Harrison and left last night.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Tommy",
+     "also": [],
+     "line": "Tommy is Tish’s doctor, the son of her cousin, Eliza Peabody Andrews, a nice enough boy, but frivolous.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Johnson",
+     "also": [
+      "Johnson"
+     ],
+     "line": "“You—remember when—when the orderlies carried up poor old—Johnson.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Aunt Tish",
+     "also": [],
+     "line": "The trouble is, Aunt Tish and Honorary Aunts Lizzie and Aggie,” he said, addressing us each in turn, “the trouble is that in a hospital medicine is a drug on the market.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Lizzie",
+     "also": [],
+     "line": "“Morning, Miss Aggie, morning, Miss Lizzie.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Aunt Letitia",
+     "also": [],
+     "line": "“Why should she leave when she has you , dear Aunt Letitia?” asked Tommy, and Tish reached for the clock again.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Wiggins",
+     "also": [],
+     "line": "Shall I ever forget that the third night after Mr. Wiggins died—” Aggie was once engaged to a roofer, who ‘passed over’ by falling off a roof—“can I ever forget that a light like a flame of a candle rose in one corner of the bedroom…",
+     "from": 4,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Miss Durand",
+     "also": [],
+     "line": "“Miss Durand.”",
+     "from": 5,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mr. Conan Doyle",
+     "also": [
+      "Mr. Doyle"
+     ],
+     "line": "It’s easy enough to read Mr. Conan Doyle’s stories, knowing that no matter how puzzling the different clues seem to be, Mr. Doyle knows exactly what made them, and at the right time he’ll let you into his secret, and you’ll wonder why you…",
+     "from": 6,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Doctor Andrews",
+     "also": [],
+     "line": "“Doctor Andrews been here this afternoon?",
+     "from": 7,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Aunt Lizzie",
+     "also": [],
+     "line": "If it gets out among the nurses— please , dear, good Aunt Lizzie!”",
+     "from": 7,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Jacobs",
+     "also": [],
+     "line": "And then it was, I believe, that heavy steps were heard on the staircase, and it proved to be Jacobs, the night watchman.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Mr. Briggs",
+     "also": [
+      "Briggs"
+     ],
+     "line": "The night orderlies, Briggs and Marshall, took the body to the mortuary and waited with it until Miss Blake and I arrived.”",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Bates",
+     "also": [],
+     "line": "But Bates was shrewd if unshaven, as we found out.",
+     "from": 11,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Doctor Willson",
+     "also": [],
+     "line": "“Miss—Miss Blake doesn’t—she has asked for Doctor Willson instead.”",
+     "from": 12,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Hicks",
+     "also": [],
+     "line": "I put Hicks, the ambulance man, there instead.",
+     "from": 14,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Miss Grimes",
+     "also": [],
+     "line": "Miss Lewis was sent to take Miss Grimes’ place, but she insisted on having her night supper first.",
+     "from": 14,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Mrs. Jenkins",
+     "also": [],
+     "line": "“I wanted to ask you for the key to the mortuary linen closet, Mrs. Jenkins,” said Tish.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Wesley Barker",
+     "also": [],
+     "line": "Hero, the biggest ape in captivity, pining for his keeper, Wesley Barker, who has been away, committed suicide in his cage last night by hanging himself with a roller towel.",
+     "from": 12,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Police",
+     "also": [],
+     "line": "She told us the whole thing that night sitting up in bed, with the Chief of Police and the hospital superintendent on one side of the bed, and Miss Lewis and I on the other.",
+     "from": 20,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mr. Chief",
+     "also": [
+      "Chief"
+     ],
+     "line": "She told us the whole thing that night sitting up in bed, with the Chief of Police and the hospital superintendent on one side of the bed, and Miss Lewis and I on the other.",
+     "from": 20,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "Beyond him, in the end bed, lay a delirious patient named Wesley Barker, an Englishman, who had been sent in from the Zoological Garden, badly injured by the great ape, Hero, since dead.",
+     "from": 21,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Mr. Lewis",
+     "also": [],
+     "line": "Just then the sunlight caught the thing she held in her hand, and I knew in a moment what it was—it was Mr. Lewis’ silver cigarette case.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Mr. Carpenter",
+     "also": [
+      "Carpenter"
+     ],
+     "line": "IT was three o’clock in the morning when we got back to the lake, and it was twenty minutes before Carpenter heard us and started the ferry across.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Mrs. Ostermaier",
+     "also": [],
+     "line": "I could only make out a sleeve of Mrs. Ostermaier’s kimono.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Mr. Ostermaier",
+     "also": [],
+     "line": "And then we heard Mr. Ostermaier’s voice from the upper window next door, and we knew it was all right.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Miss Tish",
+     "also": [],
+     "line": "“What’ll I do, Miss Tish?” he asked, beginning to jerk again, but with an eye on the wrench.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Cousin Maggie",
+     "also": [],
+     "line": "‘All the world loves a lover,’ and Cousin Maggie has been reading Ella Wheeler Wilcox diligently all morning.”",
+     "from": 22,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Maria Lee",
+     "also": [],
+     "line": "…Heaven that at that moment her Willie fell off the dock, and although the child was not drowned, still, as Tish wrote to Maria Lee, her niece, “he had swallowed enough water to wash the initials off the tablets of his mother’s memory.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Miss Anne",
+     "also": [
+      "Anne"
+     ],
+     "line": "But Miss Anne was powdering her nose and we all saw her turn it up.",
+     "from": 24,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Pomeranian",
+     "also": [],
+     "line": "That is where the man and the girl and the little Pomeranian dog enter the story.",
+     "from": 23,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Mrs. Bailey",
+     "also": [],
+     "line": "You remember, at the Woman’s Suffrage Convention, how Mrs. Bailey pinned a badge to Aggie, and how there was a slow hissing immediately, and Aggie caved in before our very eyes?",
+     "from": 25,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mr. Gibbs",
+     "also": [],
+     "line": "“Coming, Mr. Gibbs,” bawled Aggie, still with her eyes shut, and she began to fumble around on the floor for her slippers.",
+     "from": 25,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Mr. Robertson",
+     "also": [],
+     "line": "Well, we passed Mr. Robertson at the corner of the next street, and the girl shrank back and covered her face.",
+     "from": 27,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mr. Morning Star",
+     "also": [],
+     "line": "When the two men in the next room went out Mr. Morning Star turned to us with a chuckle.",
+     "from": 27,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Mr. Carleton",
+     "also": [
+      "Carleton"
+     ],
+     "line": "“You see, it was like this,” the young man was saying, “Carleton, one of our fellows, was out in his motor canoe last night, and it upset.",
+     "from": 28,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Mr. Mansfield",
+     "also": [],
+     "line": "Mr. Mansfield saw it too, and changed the course of the launch, so we stopped at a smaller landing, half a mile or so down the beach, and tied up there.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Shawl Man",
+     "also": [],
+     "line": "The first thing Tish said was that, man or no man, her shoes were going to come off, and while Aggie was wringing alternately her hands and her petticoats, I happened to notice the Shawl Man.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Cousin James",
+     "also": [],
+     "line": "…for the floor to separate and drop me into sixty feet of water and mud and crawly things with the family burial lot full, provided my body was ever found, unless they moved Cousin James beside his first wife, where he ought to be anyhow.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Major Lovell",
+     "also": [],
+     "line": "The only way Major Lovell could recognize this boat in the dark would be by the sound of the engine, and if he heard this racket he’ll take us for a battle in a moving picture show.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Mr. Carletonth",
+     "also": [],
+     "line": "“Mr. Carletonth a large man.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Mister Wigginth",
+     "also": [],
+     "line": "“Mister Wigginth usthed to talk exactly that way!” she said softly.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    }
+   ]
+  }
+ ]
+}

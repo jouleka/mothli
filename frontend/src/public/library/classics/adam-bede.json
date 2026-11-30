@@ -1,0 +1,963 @@
+{
+ "slug": "adam-bede",
+ "rank": 285,
+ "built": "2026-11-30",
+ "pg": 507,
+ "title": "Adam Bede",
+ "author": "George Eliot",
+ "blurb": "\"Adam Bede\" by George Eliot is a novel first published in 1859. Set in the rural community of Hayslope in 1799, it follows a love entanglement among four characters: the virtuous carpenter Adam Bede, the beautiful but vain Hetty Sorrel, the charming young squire Arthur Donnithorne, and the devout…",
+ "genres": [
+  "Romance",
+  "Historical fiction"
+ ],
+ "minutes": 819,
+ "short": "Adam Bede",
+ "chapters": 56,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Adam Bede",
+     "also": [
+      "Adam"
+     ],
+     "line": "In his tall stalwartness Adam Bede was a Saxon, and justified his name; but the jet-black hair, made the more noticeable by its contrast with the light paper cap, and the keen glance of the dark eyes that shone from under strongly marked…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Seth",
+     "also": [],
+     "line": "Seth’s broad shoulders have a slight stoop; his eyes are grey; his eyebrows have less prominence and more repose than his brother’s; and his glance, instead of being keen, is confiding and benign.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Wiry Ben",
+     "also": [
+      "Ben"
+     ],
+     "line": "“Hoorray!” shouted a small lithe fellow called Wiry Ben, running forward and seizing the door.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sandy Jim",
+     "also": [],
+     "line": "“Well done, Adam!” said Sandy Jim, who had paused from his planing to shift his planks while Adam was speaking; “that’s the best sarmunt I’ve heared this long while.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Jonathan Burge",
+     "also": [],
+     "line": "With this drop of ink at the end of my pen, I will show you the roomy workshop of Mr. Jonathan Burge, carpenter and builder, in the village of Hayslope, as it appeared on the eighteenth of June, in the year of our Lord 1799.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mum Taft",
+     "also": [],
+     "line": "…left a screw half driven in, and thrown his screwdriver into his tool-basket; Mum Taft, who, true to his name, had kept silence throughout the previous conversation, had flung down his hammer as he was in the act of lifting it; and Seth…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Mary",
+     "also": [],
+     "line": "Miss Mary’s i’ th’ house, and Mester Burge ’ull be back anon; he’d be glad t’ ha’ ye to supper wi’m, I’ll be’s warrand.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Dinah Morris",
+     "also": [
+      "Dinah"
+     ],
+     "line": "Poyser’s wife may turn her nose up an’ forget bygones, but this Dinah Morris, they tell me, ’s as poor as iver she was—works at a mill, an’s much ado to keep hersen.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Irwine",
+     "also": [],
+     "line": "…as Sally Rann could, she had often been tittering when she “curcheyed” to Mr. Irwine; and these religious deficiencies were accompanied by a corresponding slackness in the minor morals, for Bessy belonged unquestionably to that…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Captain Donnithorne",
+     "also": [],
+     "line": "It’s Captain Donnithorne as is th’ heir, sir—Squire Donnithorne’s grandson.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Poyser",
+     "also": [],
+     "line": "She’s own niece to Poyser’s wife, an’ they’ll be fine an’ vexed at her for making a fool of herself i’ that way.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Casson",
+     "also": [],
+     "line": "Mr. Casson, the landlord, had been for some time standing at the door with his hands in his pockets, balancing himself on his heels and toes and looking towards a piece of unenclosed ground, with a maple in the middle of it, which he knew…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Joshua Rann",
+     "also": [
+      "Mr. Joshua Rann",
+      "Mr. Rann"
+     ],
+     "line": "But both styles of wit were treated with equal contempt by Mr. Joshua Rann.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Squire Donnithorne",
+     "also": [],
+     "line": "It’s Captain Donnithorne as is th’ heir, sir—Squire Donnithorne’s grandson.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Saviour",
+     "also": [],
+     "line": "To be sure, we can’t help knowing something about God, even if we’ve never heard the Gospel, the good news that our Saviour brought us.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Chad Cranage",
+     "also": [],
+     "line": "…door was by no means a close one, and formed no screen in front of Chad Cranage, the blacksmith himself, who stood with his black brawny arms folded, leaning against the door-post, and occasionally sending forth a bellowing…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Wesley",
+     "also": [],
+     "line": "Was he only a good man—a very good man, and no more—like our dear Mr. Wesley, who has been taken from us?...",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Snowfield",
+     "also": [],
+     "line": "…only be on a very clear showing that I could leave the brethren and sisters at Snowfield, who are favoured with very little of this world’s good; where the trees are few, so that a child might count them, and there’s very hard living for…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Quaker",
+     "also": [],
+     "line": "The hair was drawn straight back behind the ears, and covered, except for an inch or two above the brow, by a net Quaker cap.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Paul",
+     "also": [],
+     "line": "…you think a husband ’ud be taking up too much o’ your thoughts, because St. Paul says, ‘She that’s married careth for the things of the world how she may please her husband’; and may happen you’ll think me overbold to speak to you…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Sister Allen",
+     "also": [],
+     "line": "It was borne in upon my mind while I was meditating on Sunday night, as Sister Allen, who’s in a decline, is in need of me.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Lisbeth",
+     "also": [],
+     "line": "For Lisbeth is tall, and in other points too there is a strong likeness between her and her son Adam.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Gyp",
+     "also": [],
+     "line": "But no sooner did Adam put his ruler in his pocket, and begin to twist his apron round his waist, than Gyp ran forward and looked up in his master’s face with patient expectation.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Thias Bede",
+     "also": [
+      "Thias"
+     ],
+     "line": "“Aye, sir, that’s Adam Bede, that is, I’ll be bound—Thias Bede’s son everybody knows him hereabout.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Methodist",
+     "also": [],
+     "line": "I’m not a-going to turn Methodist any more nor you are—though it’s like enough you’ll turn to something worse.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Maskery",
+     "also": [],
+     "line": "That’s where our people gets it from, though there’s only two men of ’em in all Hayslope: that’s Will Maskery, the wheelwright, and Seth Bede, a young man as works at the carpenterin’.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Carroll",
+     "also": [],
+     "line": "His shoes will be dirty, but see that he wipes them Carroll.”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Anne",
+     "also": [],
+     "line": "Tell Bridget to say I’ll go up and see Miss Anne presently.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Kate",
+     "also": [],
+     "line": "…a woman’s voice, and he entered a room so darkened by blinds and curtains that Miss Kate, the thin middle-aged lady standing by the bedside, would not have had light enough for any other sort of work than the knitting which lay on the…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Pug",
+     "also": [],
+     "line": "…door with very deferential bows, which, however, were far from conciliating Pug, who gave a sharp bark and ran across the room to reconnoitre the stranger’s legs; while the two puppies, regarding Mr. Rann’s prominent calf and ribbed…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lady Dacey",
+     "also": [],
+     "line": "…her old-fashioned dignity made her a graceful subject for conversation in turn with the King’s health, the sweet new patterns in cotton dresses, the news from Egypt, and Lord Dacey’s lawsuit, which was fretting poor Lady Dacey to death.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lord Dacey",
+     "also": [],
+     "line": "…her old-fashioned dignity made her a graceful subject for conversation in turn with the King’s health, the sweet new patterns in cotton dresses, the news from Egypt, and Lord Dacey’s lawsuit, which was fretting poor Lady Dacey to death.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Roe",
+     "also": [],
+     "line": "Mr. Roe, the “travelling preacher” stationed at Treddleston, had included Mr. Irwine in a general statement concerning the Church clergy in the surrounding district, whom he described as men given up to the lusts of the flesh and the pride…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Blick",
+     "also": [],
+     "line": "…it man and boy sixty year come St. Thomas, and collected th’ Easter dues for Mr. Blick before Your Reverence come into the parish, and been at the ringin’ o’ every bell, and the diggin’ o’ every grave, and sung i’ the choir long afore…",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Totty",
+     "also": [],
+     "line": "“I tould ’ike a bit o’ pum-take,” rejoined Totty, who seemed to be provided with several relays of requests; at the same time, taking the opportunity of her momentary leisure to put her fingers into a bowl of starch, and drag it down so as…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Molly",
+     "also": [],
+     "line": "The raw bacon which clumsy Molly spares from her own scanty store that she may carry it to her neighbour’s child to “stop the fits,” may be a piteously inefficacious remedy; but the generous stirring of neighbourly kindness that prompted…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Aunt Judith",
+     "also": [],
+     "line": "And then you might get married to some decent man, and there’d be plenty ready to have you, if you’d only leave off that preaching, as is ten times worse than anything your Aunt Judith ever did.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Aunt Rachel",
+     "also": [],
+     "line": "When she had that bad illness, and I was only eleven years old, she used to say, ‘You’ll have a friend on earth in your Aunt Rachel, if I’m taken from you, for she has a kind heart,’ and I’m sure I’ve found it so.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Ottley",
+     "also": [],
+     "line": "It’s fine talking o’ what you did at Mr. Ottley’s.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Goby",
+     "also": [],
+     "line": "For the great barn-doors are thrown wide open, and men are busy there mending the harness, under the superintendence of Mr. Goby, the “whittaw,” otherwise saddler, who entertains them with the latest Treddleston gossip.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Hetty Sorrel",
+     "also": [
+      "Miss Hetty",
+      "Hetty"
+     ],
+     "line": "If it wasn’t for that clear showing of the Lord’s will, I should be loath to go, for my heart yearns over my aunt and her little ones, and that poor wandering lamb Hetty Sorrel.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Best",
+     "also": [],
+     "line": "“And don’t you ever go to see Mrs. Best, the housekeeper?",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Pomfret",
+     "also": [],
+     "line": "“It isn’t Mrs. Best, it’s Mrs. Pomfret, the lady’s maid, as I go to see.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mrs. Fletcher",
+     "also": [],
+     "line": "Mrs. Fletcher, as you may have heard about, was the first woman to preach in the Society, I believe, before she was married, when she was Miss Bosanquet; and Mr. Wesley approved of her undertaking the work.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Marlowe",
+     "also": [],
+     "line": "“It was one Sunday I walked with brother Marlowe, who was an aged man, one of the local preachers, all the way to Hetton-Deeps—that’s a village where the people get their living by working in the lead-mines, and where there’s no church nor…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Bosanquet",
+     "also": [],
+     "line": "Mrs. Fletcher, as you may have heard about, was the first woman to preach in the Society, I believe, before she was married, when she was Miss Bosanquet; and Mr. Wesley approved of her undertaking the work.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Mr. Craig",
+     "also": [],
+     "line": "She was aware, too, that Mr. Craig, the gardener at the Chase, was over head and ears in love with her, and had lately made unmistakable avowals in luscious strawberries and hyperbolical peas.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Luke Britton",
+     "also": [],
+     "line": "Not at all like that slouching Luke Britton, who, when she once walked with him all the way from Broxton to Hayslope, had only broken silence to remark that the grey goose had begun to lay.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Miss Lydia Donnithorne",
+     "also": [],
+     "line": "…fashion; to have Nottingham lace round the top of her gown, and something to make her handkerchief smell nice, like Miss Lydia Donnithorne’s when she drew it out at church; and not to be obliged to get up early or be scolded by anybody.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mother",
+     "also": [],
+     "line": "But leave me alone, Mother, and let me get on with the work.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Burge",
+     "also": [],
+     "line": "…not being fond of female neighbours generally; and her favourite Dolly, the old housekeeper at Mr. Burge’s, who had come to condole with her in the morning as soon as she heard of Thias’s death, was too dim-sighted to be of much use.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "John",
+     "also": [],
+     "line": "John considered a young master as the natural enemy of an old servant, and young people in general as a poor contrivance for carrying on the world.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Dalton",
+     "also": [],
+     "line": "“Why, th’ lad took her too close to Dalton’s hosses, an’ one on ’em flung out at her, an’ she’s got her shank bruised o’ the near foreleg.”",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Donnithorne",
+     "also": [],
+     "line": "I’m rather late to-day, because my aunt couldn’t spare me; but the regular time is four, because that gives us time before Miss Donnithorne’s bell rings.”",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Dr. Moore",
+     "also": [],
+     "line": "However, it was just the sort of day for lolling in the Hermitage, and he would go and finish Dr. Moore’s Zeluco there before dinner.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mrs. Bede",
+     "also": [],
+     "line": "“No, thank you, Uncle,” said Dinah; “I ate a good meal before I came away, for Mrs. Bede would make a kettle-cake for me.”",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Miss Bacon",
+     "also": [],
+     "line": "…about Hayslope—prettier than any of the ladies she had ever seen visiting at the Chase—indeed it seemed fine ladies were rather old and ugly—and prettier than Miss Bacon, the miller’s daughter, who was called the beauty of Treddleston.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. James",
+     "also": [],
+     "line": "Marry her quite secretly, as Mr. James, the doctor’s assistant, married the doctor’s niece, and nobody ever found it out for a long while after, and then it was of no use to be angry.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Bartle Massey",
+     "also": [
+      "Bartle"
+     ],
+     "line": "Bartle Massey says—and he knows the South—as the northern men are a finer breed than the southern, harder-headed and stronger-bodied, and a deal taller.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Mr. Ryde",
+     "also": [],
+     "line": "…thing for the soul than love, I must believe that Mr. Irwine’s influence in his parish was a more wholesome one than that of the zealous Mr. Ryde, who came there twenty years afterwards, when Mr. Irwine had been gathered to his fathers.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Scripture",
+     "also": [],
+     "line": "There’s things go on in the soul, and times when feelings come into you like a rushing mighty wind, as the Scripture says, and part your life in two a’most, so you look back on yourself as if you was somebody else.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mrs. Green",
+     "also": [],
+     "line": "With your neighbour, Mrs. Green, who was really kind to you in your last illness, but has said several ill-natured things about you since your convalescence?",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Gedge",
+     "also": [],
+     "line": "For example, I have often heard Mr. Gedge, the landlord of the Royal Oak, who used to turn a bloodshot eye on his neighbours in the village of Shepperton, sum up his opinion of the people in his own parish—and they were all the people he…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Tommy",
+     "also": [],
+     "line": "And as for those tiresome children, Marty and Tommy and Totty, they had been the very nuisance of her life—as bad as buzzing insects that will come teasing you on a hot day when you want to be quiet.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Marty",
+     "also": [],
+     "line": "Marty, the eldest, was a baby when she first came to the farm, for the children born before him had died, and so Hetty had had them all three, one after the other, toddling by her side in the meadow, or playing about her on wet days in the…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Satchell",
+     "also": [],
+     "line": "…but now they had got upon the nearer subject of their own grievances against Satchell, the Squire’s bailiff, who played the part of steward so far as it was not performed by old Mr. Donnithorne himself, for that gentleman had the…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Nature",
+     "also": [],
+     "line": "Nature, that great tragic dramatist, knits us together by bone and muscle, and divides us by the subtler web of our brains; blends yearning and repulsion; and ties us by our heart-strings to the beings that jar us at every movement.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Chowne",
+     "also": [],
+     "line": "“What’s it sinnify what Chowne’s wife likes?",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Dingall",
+     "also": [],
+     "line": "…nowadays to be trusted any further than you could see her—about the bad price Mr. Dingall, the Treddleston grocer, was giving for butter, and the reasonable doubts that might be held as to his solvency, notwithstanding that Mrs. Dingall…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mrs. Dingall",
+     "also": [],
+     "line": "…Dingall, the Treddleston grocer, was giving for butter, and the reasonable doubts that might be held as to his solvency, notwithstanding that Mrs. Dingall was a sensible woman, and they were all sorry for her , for she had very good kin.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "General Confession",
+     "also": [],
+     "line": "It was dreadfully long before the General Confession began, so that she could kneel down.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mistress Bede",
+     "also": [],
+     "line": "How do ye do, Mistress Bede?",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Mr. Bede",
+     "also": [],
+     "line": "I’ll be much obliged to you, Mr. Bede, if you’ll go and send her in; an’ there’s the York and Lankester roses beautiful in the garden now—you’ll like to see ’em.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Vixen",
+     "also": [],
+     "line": "Vixen could not even see her master look at them without painful excitement: she got into the hamper and got out again the next moment, and behaved with true feminine folly, though looking all the while as wise as a dwarf with a large…",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Jacob",
+     "also": [],
+     "line": "It’s a deep mystery—the way the heart of man turns to one woman out of all the rest he’s seen i’ the world, and makes it easier for him to work seven year for her , like Jacob did for Rachel, sooner than have any other woman for th’ asking.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Lyddy",
+     "also": [],
+     "line": "I’d made a frame for a screen for Miss Lyddy—she’s allays making something with her worsted-work, you know—and she’d given me particular orders about this screen, and there was as much talking and measuring as if we’d been planning a house.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Sam Phillips",
+     "also": [],
+     "line": "…was prospering in the world and had got an overlooker’s place; secondly, that Sam Phillips, who sawed with him, had learned to read when he was turned twenty, and what could be done by a little fellow like Sam Phillips, Bill considered…",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Broxton",
+     "also": [],
+     "line": "He was quite sure everybody knew Thias Bede—didn’t he make the wonderful pigeon-house at Broxton parsonage?",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Feyther Taft",
+     "also": [],
+     "line": "Yet no one had retired, except the children and “old Feyther Taft,” who being too deaf to catch many words, had some time ago gone back to his inglenook.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Queen Anne",
+     "also": [],
+     "line": "The house would have been nothing but a plain square mansion of Queen Anne’s time, but for the remnant of an old abbey to which it was united at one end, in much the same way as one may sometimes see a new farmhouse rising high and prim at…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Queen Elizabeth",
+     "also": [],
+     "line": "…pictures had been banished for the last three generations—mouldy portraits of Queen Elizabeth and her ladies, General Monk with his eye knocked out, Daniel very much in the dark among the lions, and Julius Cæsar on horseback, with a high…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "General Monk",
+     "also": [],
+     "line": "…the last three generations—mouldy portraits of Queen Elizabeth and her ladies, General Monk with his eye knocked out, Daniel very much in the dark among the lions, and Julius Cæsar on horseback, with a high nose and laurel crown, holding…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Mr. Mills",
+     "also": [],
+     "line": "But Mr. Mills, the butler, assured him that Captain Donnithorne had given particular orders about it, and would be very angry if Adam was not there.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Rosseter",
+     "also": [],
+     "line": "“It was Mr. Irwine, the clergyman, told me, and my aunt was grieved for your mother when she heard it, and wanted me to come; and so is my uncle, I’m sure, now he’s heard it, but he was gone out to Rosseter all yesterday.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Bessy",
+     "also": [],
+     "line": "Poor Bessy’s wide-open black eyes began to fill with tears, her great red cheeks and lips became quite pale, and her face was distorted like a little child’s before a burst of crying.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Bess",
+     "also": [],
+     "line": "Her father, Chad, frightened lest he should be “laid hold on” too, this impression on the rebellious Bess striking him as nothing less than a miracle, walked hastily away and began to work at his anvil by way of reassuring himself.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Gawaine",
+     "also": [],
+     "line": "No other friend of the family, besides Mr. Gawaine, was invited to-day; there was to be a grand dinner for the neighbouring gentry on the morrow, but to-day all the forces were required for the entertainment of the tenants.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Grandfather",
+     "also": [],
+     "line": "Mrs. Poyser had taken the two boys away into the dining-room to give them some cake before they went home in the cart with Grandfather and Molly was to follow as fast as possible.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Mr. Thurle",
+     "also": [
+      "Thurle"
+     ],
+     "line": "“You’re likely to find Mr. Thurle an excellent neighbour, I assure you—such a one as you will feel glad to have accommodated by the little plan I’m going to mention, especially as I hope you will find it as much to your own advantage as…",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "King George",
+     "also": [],
+     "line": "…as fur as flesh and blood ’ull bear it; but I’ll not make a martyr o’ myself, and wear myself to skin and bone, and worret myself as if I was a churn wi’ butter a-coming in’t, for no landlord in England, not if he was King George himself.”",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Lady Day",
+     "also": [],
+     "line": "But if he should give them notice at Lady Day, Arthur and I must move heaven and earth to mollify him.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Royal Oak",
+     "also": [],
+     "line": "For example, I have often heard Mr. Gedge, the landlord of the Royal Oak, who used to turn a bloodshot eye on his neighbours in the village of Shepperton, sum up his opinion of the people in his own parish—and they were all the people he…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [
+    {
+     "name": "Hayslope",
+     "also": [],
+     "line": "With this drop of ink at the end of my pen, I will show you the roomy workshop of Mr. Jonathan Burge, carpenter and builder, in the village of Hayslope, as it appeared on the eighteenth of June, in the year of our Lord 1799.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [
+    {
+     "name": "Mr. Bygate",
+     "also": [],
+     "line": "But now Mr. Bygate, the lawyer, who had been in the house ever since the death, came forward to give deferential greetings and answer all questions, and Arthur walked with him towards the library, where his Aunt Lydia was expecting him.",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [
+    {
+     "name": "Colonel Townley",
+     "also": [],
+     "line": "My name is Colonel Townley: if I can help you in anything, ask the jailer for my address and come to me.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [
+    {
+     "name": "Tradgett",
+     "also": [],
+     "line": "If I die, my cousin Tradgett will have the estate and take my name.",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [
+    {
+     "name": "Madame Guyon",
+     "also": [],
+     "line": "…wavy, brown hair and blue dreamy eyes, as often as not looking vaguely out of the window instead of at his book, although it was a newly bought book—Wesley’s abridgment of Madame Guyon’s life, which was full of wonder and interest for him.",
+     "from": 50,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "Colonel Bath",
+     "also": [],
+     "line": "…housework,” that he might save his mother from too great weariness; on which ground I hope you will not think him unmanly, any more than you can have thought the gallant Colonel Bath unmanly when he made the gruel for his invalid sister.",
+     "from": 50,
+     "from_label": "Chapter L"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [
+    {
+     "name": "Alick",
+     "also": [],
+     "line": "It is certainly rather an unfortunate day that Alick, the shepherd, has chosen for having the whittaws, since the morning turned out so wet; and Mrs. Poyser has spoken her mind pretty strongly as to the dirt which the extra number of men’s…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter LIII",
+   "people": [
+    {
+     "name": "Loamshire",
+     "also": [],
+     "line": "…passes between two tall stones, which performed the office of a stile in Loamshire, and Dinah paused as she turned towards Seth and said, in her tender but calm treble notes, “Seth Bede, I thank you for your love towards me, and if…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Nancy",
+     "also": [],
+     "line": "…her nose in great glee; but, divining that there was nothing more to be got by staying, she jumped off the shelf and ran away to jingle her pocket in the hearing of Nancy, while her mother called after her, “Oh for shame, you naughty gell!",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Tim",
+     "also": [],
+     "line": "…servant-girls and a waggoner may be a formidable audience, and as the squire rode away on his black pony, even the gift of short-sightedness did not prevent him from being aware that Molly and Nancy and Tim were grinning not far from him.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Tom",
+     "also": [],
+     "line": "He turned towards Mrs. Poyser to see if she too had been observant of Tom, and the eyes of husband and wife met in a glance of good-natured amusement.",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [
+    {
+     "name": "Colonel Donnithorne",
+     "also": [],
+     "line": "This was a standing subject of difference rarely alluded to, and Dinah, wishing to quit it at once, said, “Didst remember, Adam, to speak to Colonel Donnithorne the words my uncle and aunt entrusted to thee?”",
+     "from": 56,
+     "from_label": "Chapter 56"
+    }
+   ]
+  }
+ ]
+}

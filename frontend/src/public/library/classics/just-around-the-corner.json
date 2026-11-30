@@ -1,0 +1,644 @@
+{
+ "slug": "just-around-the-corner",
+ "rank": 230,
+ "built": "2026-11-30",
+ "pg": 33118,
+ "title": "Just Around the Corner: Romance En Casserole",
+ "author": "Fannie Hurst",
+ "blurb": "\"Just Around the Corner: Romance en casserole\" by Fannie Hurst is a novel written in the early 20th century. The story revolves around the lives of characters intertwined in the bustling atmosphere of urban life, focusing particularly on themes of romance and personal aspirations.",
+ "genres": [
+  "Romance",
+  "Short stories"
+ ],
+ "minutes": 342,
+ "short": "Just Around the Corner",
+ "chapters": 9,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Abie",
+     "also": [],
+     "line": "It ain't you, is it, Abie?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Ginsburg",
+     "also": [],
+     "line": "…on an exact level with the elevated trains that tore past the kitchen windows like speed monsters annihilating distance, Mrs. Ginsburg poised a pie-pan aloft on the tips of five fingers and waltzed a knife round the rim of the tin.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Ruby",
+     "also": [
+      "Miss Ruby Cohn",
+      "Miss Cohn"
+     ],
+     "line": "Never have I known such heat as I had it in the store to-day—and with Miss Ruby gone it was bad enough, I can tell you.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Ginsburg",
+     "also": [],
+     "line": "Mr. Ginsburg placed a heavy hand on each of his mother's shoulders and kissed her while the words were unfinished and smoking on her lips.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Ruby",
+     "also": [],
+     "line": "Can't you have a lady friend—a friend like Miss Washeim, who comes in for shoes three times—\" \"Ruby, can I help it when she comes in here?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Abe",
+     "also": [],
+     "line": "Then Mrs. Ginsburg smiled until a too perfect row of badly executed teeth showed their pink rubber gums, leaned over the delicate lid of the pie, and with a three-pronged fork pricked out the doughy inscription— Abe .",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Leavitt",
+     "also": [],
+     "line": "Mr. Leavitt was crazy about them, too; but, say, what your mother thinks of these satin slippers I'd hate to tell you.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Ruby-la",
+     "also": [],
+     "line": "If mamma should know I forget to lock the store she'd think I've gone crazy with being in love—you little Ruby-la!",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Abrahams",
+     "also": [],
+     "line": "Mrs. Abrahams called across the hallway just now that she was in for a pair; but you was so busy with a customer she couldn't wait—that little pink-haired clerk, with her extravagant ways, had to go off and leave you in the heat!",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Washeim",
+     "also": [],
+     "line": "Can't you have a lady friend—a friend like Miss Washeim, who comes in for shoes three times—\" \"Ruby, can I help it when she comes in here?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Eddie",
+     "also": [],
+     "line": "Yet when Eddie regarded Goldie there was that in his eyes which transported him far above the safe-and-sane strata to the only communal ground that men and socialists admit—the Arcadia of lovers.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Addie",
+     "also": [],
+     "line": "There ain't a girl could be a better friend to Addie than me.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Trimp",
+     "also": [],
+     "line": "At one o'clock the next to the youngest Polini infant lifted its voice to the skylight, and Mr. Trimp's night-key waltzed round the front-door lock, scratch-scratching for its hole.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Gregory",
+     "also": [],
+     "line": "Miss Gregory's were twenty years older and dulled like glass when you breathed on it.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Flint",
+     "also": [
+      "Miss Goldie Flint"
+     ],
+     "line": "Miss Flint ripped the final sheet of her second act from the roll of her machine, reached out a dim arm that was noisy with bracelets, and clicked on the lights.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Goldie-eyes",
+     "also": [],
+     "line": "\"Hello, my little Goldie-eyes!",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. Trimp",
+     "also": [],
+     "line": "In the dim-lit first-floor front Mrs. Trimp started from her light doze like a deer in a park, which vibrates to the fall of a lady's feather fan.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. McCasky",
+     "also": [],
+     "line": "In Mrs. McCasky's boarding-house the onward march of night was as regular as a Swiss watch with an American movement.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. McCasky",
+     "also": [],
+     "line": "At nine o'clock Mr. McCasky's tin bucket grated along the hall wall, down two flights of banisters, across the street, and through the knee-high swinging-doors of Joe's place.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Greg-or-ee",
+     "also": [],
+     "line": "\"Aw, Miss Greg-or-ee!",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Eddie Bopp",
+     "also": [],
+     "line": "Simultaneously across the hall the ground-glass door of the Underwriters' Realty Company swung open with a gust, and Mr. Eddie Bopp, clerk, celibate, and aspirant for the beyond of each state, bowed himself directly in Goldie's path.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Major Florida",
+     "also": [],
+     "line": "At ten o'clock the Polinis, on the third-floor back, let down their folding-bed and shivered the chandelier in Major Florida's second-floor back.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Marcus Gump",
+     "also": [
+      "Mrs. Gump",
+      "Mr. Gump",
+      "Marcus"
+     ],
+     "line": "I wonder what Marcus Gump would say if he knew how you treat your things?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Birdie",
+     "also": [
+      "Birdie"
+     ],
+     "line": "Birdie pulled the comforter up closer about her ears, and the head on the rumpled pillow burrowed deeper.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Katzenstein",
+     "also": [],
+     "line": "On the first Tuesday of each month Mrs. Katzenstein entertained at whist—an antediluvian survival of a bridgeless era.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Katzenstein",
+     "also": [],
+     "line": "But Mr. Katzenstein always said the new store was too big.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Aunt Batta",
+     "also": [
+      "Batta"
+     ],
+     "line": "Aunt Batta said she heard for sure Loeb Brothers are going to make him manager of their new factory—think once, manager and three thousand a year!—just double his salary!",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Silverman",
+     "also": [],
+     "line": "Mrs. Silverman deposited a large and elaborate muff on the table and unbuttoned her full-length fur coat.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Mince",
+     "also": [],
+     "line": "That's right, Mrs. Mince—you and Mrs. Kronfeldt play opposites, and Mrs. Ginsburg and Aunt Batta.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Kronfeldt",
+     "also": [],
+     "line": "\"I wish you could see my husband's partner's daughter!\" quoth Mrs. Kronfeldt.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Ray",
+     "also": [],
+     "line": "Look at your sister Ray—she was a smart and sensible girl.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Adler",
+     "also": [],
+     "line": "\"That's the dressmaker on Lenox Avenue I was telling you about, Mrs. Adler,\" replied Mrs. Katzenstein, answering for her daughter.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Meena",
+     "also": [],
+     "line": "Meena's the stylish one of our family—when it so much as sprinkles that girl has to have a cab.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Loeb",
+     "also": [],
+     "line": "But, to look at her in that plain black dress, you wouldn't think that she had a son that might be made manager of the Loeb factory, would you?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Aaron",
+     "also": [],
+     "line": "But with me it's like Aaron says—I keep him busy filling up my glass at the table.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Weissenheimer",
+     "also": [],
+     "line": "Here, Mrs. Weissenheimer, you sit here between Mrs. Gump and mamma.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Cohen",
+     "also": [],
+     "line": "For why should I make Mrs. Cohen feel bad that we don't buy at their delicatessen?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Doctor Lippman",
+     "also": [],
+     "line": "Doctor Lippman spoke so beautiful, and there was coffee in the Sunday-school rooms after.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Cottie",
+     "also": [],
+     "line": "\"Listen, Cottie, listen!\" \"'Sh-h-h-h, darlin'.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lily",
+     "also": [],
+     "line": "\"He knew if we'd 'a' had the money to light out and do like Lily he wouldn't 'a' stood a show of bein' your husband, though.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Fallows",
+     "also": [
+      "Fallows"
+     ],
+     "line": "I don't know what I'd 'a' done if Mrs. Fallows hadn't brought you up.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Myers",
+     "also": [],
+     "line": "\"Ain't it funny, Mr. Myers, my runnin' into you right off.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Ysobel Du Prez",
+     "also": [],
+     "line": "…on the wings of the morning and a pair of white-topped, French-heeled shoes Miss Ysobel Du Prez, late of the third road company of the Broadway success, \"Oh, Oh, Marietta!\" and with a history in pony ballets that entitled her to a…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Du Prez",
+     "also": [],
+     "line": "Me and my little sister used to sing in—\" Miss Du Prez glanced up over Della's shoulder and, by proxy of the mirror, their eyes met.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Asterbilt",
+     "also": [],
+     "line": "…you into a 'slightly used,' classy place where you could buy a gown that Mrs. Asterbilt wore once to a reception at the Sultan of Sulu's or the Prince of Pilsen's or any of that crowd; who steered you in a place where you could buy…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Julius",
+     "also": [],
+     "line": "Your children, Julius, think that for me you do anything what I ask you; but I don't see it.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Binswanger",
+     "also": [
+      "Miss Pearl Binswanger",
+      "Miss Binswanger"
+     ],
+     "line": "Mrs. Binswanger observed it across the family table one Saturday, and paused in the epic rite of ladling soup out of a tureen, a slight pucker on her large, soft-fleshed face.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Binswanger",
+     "also": [
+      "Mr. Isadore Binswanger"
+     ],
+     "line": "Mr. Binswanger glanced up from his soup and regarded his wife above the bulging bib of his napkin.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Del",
+     "also": [],
+     "line": "\"Warm house to-night, Del.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Izzy",
+     "also": [],
+     "line": "Once a week Izzy comes out to supper, and like a funeral it is.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Pearlie",
+     "also": [],
+     "line": "And for me to come out every Saturday night to take Pearlie to the theater ain't such a cinch, neither.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Gibbs",
+     "also": [],
+     "line": "Old man Gibbs said we should send for him right away if—\" \"No, no, Jimmie; I'm all right now.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. Teitlebaum",
+     "also": [],
+     "line": "Mr. Teitlebaum hesitated at the threshold, the flavor of his amorous spirit tasty on his lips and curving them into a smile.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Dr. Ellenburg",
+     "also": [],
+     "line": "\"Last time when all you had was the neuralgia, and you came home from the store like you was dying, Dr. Ellenburg told me hisself right here on this porch that never did he know a man so nervous of dying like you.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Jimmie",
+     "also": [],
+     "line": "You remember when we was studying shorthand at night school how we used to send Jimmie over to White's lunch-room for chickenette broth and a slab of milk chocolate?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Joe",
+     "also": [],
+     "line": "At nine o'clock Mr. McCasky's tin bucket grated along the hall wall, down two flights of banisters, across the street, and through the knee-high swinging-doors of Joe's place.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Essie Birdsong",
+     "also": [
+      "Essie",
+      "Miss Essie Birdsong",
+      "Miss Birdsong"
+     ],
+     "line": "Geewhillikins, ma, if you'd burn half a dime's worth of gas till me and Essie get home from work nights we'd save it in wear and tear on our shins.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Peaches",
+     "also": [],
+     "line": "You gotta let me do it my way, Peaches and Cream.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Miss Pope",
+     "also": [],
+     "line": "Miss Pope adjusted a too-small hat with a too-long pheasant's wing cocked at a too-rakish angle on her brass-colored hair, and powdered at her powdered cheek-bones.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Miss Maisie",
+     "also": [],
+     "line": "Miss Maisie was up from the store to-day in her noon-hour and seen it standing here next to my bed; and she thought it was such a pretty-lookin' dynamo, with its copper wires and all.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Joe Ullman",
+     "also": [],
+     "line": "They emerged into the white shower from a score of arc-lights; and Mr. Joe Ullman, an apotheosis of a classy-clothes tailor's dearest dream, in his brown suit, brown-bordered silk handkerchief nicely apparent, brown derby hat and tan-top…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Smarty",
+     "also": [],
+     "line": "\"Satisfied now, Mr. Smarty?\" she said, smiling at eight reflections of herself and swaying to the rippling flute notes and violin phrases that wandered out to meet them.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Miss Angie",
+     "also": [
+      "Angie"
+     ],
+     "line": "I'll tell Angie you're writin' pink notes to Box 25, Evenin' News —Mr. Box 25!",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Lux",
+     "also": [],
+     "line": "\"Poor Angie!\" said Mame. \"'In the midst of life we are in death,'\" said Mr. Lux.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mame",
+     "also": [],
+     "line": "Mame placed the backs of her hands on her hips, breathed inward like a soprano testing her diaphragm, and leaned against a wooden spool-case.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Tillie",
+     "also": [],
+     "line": "When a girl's going to have company in the evening she should rest up—me and Tillie can do this little work.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Prokes",
+     "also": [
+      "Miss Tillie Prokes"
+     ],
+     "line": "Miss Tillie Prokes glanced up at the patch of daylight over the silk-counters—a light rain was driving against the window.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Box",
+     "also": [],
+     "line": "I'll tell Angie you're writin' pink notes to Box 25, Evenin' News —Mr. Box 25!",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Mamie",
+     "also": [],
+     "line": "Miss Mamie woke reluctantly, crammed the clock beneath the pillow of her strange bed, and burrowed a precious moment longer in the tangled bedclothes.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Loo",
+     "also": [],
+     "line": "Say, Loo, you oughtta see what I found up here in Box E!",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lilly",
+     "also": [],
+     "line": "Lilly banged the little oven door shut with the toe of her shoe and, holding her brown-checked apron against her hand for protection, drained hot water from off a pan of jacketed potatoes—a billow of steam mounted to the ceiling…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Polly",
+     "also": [],
+     "line": "Mr. Polly, in the laces, is comin' to take me to the Shippin' Clerks' dance up at the One Hundred and Fifteenth Street Hall—and you're coming right along with us.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Sippy",
+     "also": [
+      "Mr. George Sippy"
+     ],
+     "line": "Miss Tracy and Miss Harkins, this is my friend, Mr. George Sippy.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Miss Tracy",
+     "also": [
+      "Miss Lulu Tracy"
+     ],
+     "line": "Miss Lulu Tracy opened her arms wide—like Juliet greeting the lark—and yawned.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Lulu",
+     "also": [],
+     "line": "Lulu piled her hair into an impressive coiffure.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Miss Harkins",
+     "also": [],
+     "line": "Her friend sprang into the breach like a life-saver off a pier. \" Miss Harkins ain't the kind of a girl to sponge on nobody.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Evans",
+     "also": [],
+     "line": "\"That time you told Mr. Evans you was goin' to school?",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  }
+ ]
+}

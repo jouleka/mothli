@@ -1,0 +1,504 @@
+{
+ "slug": "she-who-sleeps",
+ "rank": 161,
+ "built": "2026-11-30",
+ "pg": 77092,
+ "title": "She Who Sleeps : $b A Romance of New York and the Nile",
+ "author": "Sax Rohmer",
+ "blurb": "\"She who sleeps : A romance of New York and the Nile\" by Sax Rohmer is a novel written in the early 20th century. It blends New York society intrigue with Egyptian archaeology and a hint of the supernatural.",
+ "genres": [
+  "Adventure",
+  "Romance",
+  "Mystery & crime",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 287,
+ "short": "She Who Sleeps",
+ "chapters": 34,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Barry Cumberland",
+     "also": [
+      "Barry",
+      "Mr. Barry Cumberland"
+     ],
+     "line": "Through a gap in the trees which had closely beset the path for some distance now, Barry looked down into the valley along which his route lay to the highroad and New York.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Aunt Micky",
+     "also": [],
+     "line": "In his idea that he lay in this unfamiliar white room, no doubt he was wrong, also; although the red roses were suspiciously like the handiwork of his Aunt Micky.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Cumberland",
+     "also": [],
+     "line": "“Good-morning, Mr. Cumberland,” said the cheery man in a cheery voice.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Dr. Barton",
+     "also": [
+      "Barton"
+     ],
+     "line": "“It is contrary to Dr. Barton’s orders for me to allow you to talk.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Dr. Perry",
+     "also": [],
+     "line": "Dr. Perry was in charge and admitted you.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "John Cumberland",
+     "also": [],
+     "line": "A young man endowed with good looks, charm of manner, and John Cumberland for a father is not dropped socially merely because nature has designed him for a poet in a material age.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Jim Sakers",
+     "also": [
+      "Jim"
+     ],
+     "line": "Jim Sakers, his pilot on the outward run, now was many miles behind, probably dancing; happily unconscious of the fact that his friend, bareheaded, in dinner kit, was racing for New York, a victim of moods, pursued by the storm.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "New York",
+     "also": [],
+     "line": "Jim Sakers, his pilot on the outward run, now was many miles behind, probably dancing; happily unconscious of the fact that his friend, bareheaded, in dinner kit, was racing for New York, a victim of moods, pursued by the storm.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Count Colonna",
+     "also": [],
+     "line": "Whereas the loss of his wife had occasioned a wound to John Cumberland’s heart that only time had healed, the loss by his sister of the dissolute Count Colonna had left her a grateful if somewhat embittered woman.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Brown",
+     "also": [],
+     "line": "“And at what address can I write to Mr. Brown?” he asked.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Jack Lorrimer",
+     "also": [
+      "Jack"
+     ],
+     "line": "Jack was Barry’s cousin.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Hemingway",
+     "also": [],
+     "line": "Barry asked, as Hemingway held open the door of the car.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mrs. Brown",
+     "also": [],
+     "line": "“Then, in private life, the—the lady—must be a Miss or a Mrs. Brown.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Countess Colonna",
+     "also": [],
+     "line": "Countess Colonna was a woman of medium height, sturdily built, and deep-chested, as were all the Cumberlands.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Brown",
+     "also": [],
+     "line": "And, for your enlightenment, there is no Mrs. Brown and no Miss Brown.”",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Danbazzar",
+     "also": [],
+     "line": "I should like you to meet Mr. Danbazzar.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Sir Danbazzar",
+     "also": [],
+     "line": "I am Danbazzar; neither Danbazzar Esquire, Sir Danbazzar, nor Lord Danbazzar; merely Danbazzar.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lord Danbazzar",
+     "also": [],
+     "line": "I am Danbazzar; neither Danbazzar Esquire, Sir Danbazzar, nor Lord Danbazzar; merely Danbazzar.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Princess Zalithea",
+     "also": [],
+     "line": "The last, or the last to be preserved, states as the others state, and is attested by three witnesses, priests of the temple, that at this time the Princess Zalithea was still living! ”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Seti",
+     "also": [],
+     "line": "One day, perhaps very soon, you will see the mummy of Seti himself in the Cairo Museum.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Professor Blackwell",
+     "also": [],
+     "line": "He and Professor Blackwell succeeded in keeping the party in a state of continuous laughter; for Professor Blackwell, tall, gaunt, and saturnine, had a fund of wit, as Barry knew, which seemed to be inexhaustible.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Dr. Rittenburg",
+     "also": [],
+     "line": "Dad has invited him to join us at the University Club with Dr. Rittenburg of the Smithsonian, Horace Pain, the big Oriental man, and Dad’s old friend, Dr. Blackwell of Yale.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Dad",
+     "also": [],
+     "line": "“I mean, Dad,” Barry explained excitedly, “that she must have seen me.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Pain",
+     "also": [],
+     "line": "I have given you, Dr. Rittenburg, and you, Mr. Pain, an opportunity of examining and testing this piece of writing.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Dr. Blackwell",
+     "also": [],
+     "line": "Dad has invited him to join us at the University Club with Dr. Rittenburg of the Smithsonian, Horace Pain, the big Oriental man, and Dad’s old friend, Dr. Blackwell of Yale.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Professor Rittenburg",
+     "also": [],
+     "line": "“I know Professor Rittenburg’s opinion,” he said, “and he knows mine.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Queen Nefertari",
+     "also": [],
+     "line": "The nearest place ordinary tourists ever visit is the tomb of Queen Nefertari and that of Seth Ra, the wife of Seti the First.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Hassan",
+     "also": [],
+     "line": "This agent, Hassan es-Sugra by name, had met him there four days earlier and was returning with him to Cairo.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Baldwin",
+     "also": [],
+     "line": "Its palatial suites which later in the season would echo Wall Street quotations, its public rooms where, anon, much talk would be heard about the situation in the English coalfields and the cheery optimism of Mr. Baldwin, these were empty.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Luxor",
+     "also": [],
+     "line": "To-night, Danbazzar was expected back from Luxor, where he had been to select a base of operations and to check the information furnished by his agent.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mr. Tawwab",
+     "also": [
+      "Mr. Ahmed Tawwab"
+     ],
+     "line": "This is Mr. Ahmed Tawwab, secretary to the Governor of Luxor.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mudîr",
+     "also": [],
+     "line": "I had an interview yesterday with the secretary of Mudîr of Luxor.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Egyptian",
+     "also": [],
+     "line": "In one respect, of course, he must have been wrong: In regard to the Egyptian temple.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mahmoud",
+     "also": [],
+     "line": "The glistening, smiling face of Mahmoud, the cook, showed in the reflected light.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. Rockefeller",
+     "also": [],
+     "line": "In other words, if we stayed for three months we’d need to send an SOS to Mr. Rockefeller!",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Lady Godiva",
+     "also": [],
+     "line": "In a manner reminiscent of that adopted (by request) during the historic ride of Lady Godiva, not a soul was visible about the camp on these occasions.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Mr. Howard Carter",
+     "also": [],
+     "line": "The tomb, stripped of its contents, had been reclosed so that even Mr. Howard Carter could not have found it.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Mrs. Uffington",
+     "also": [
+      "Mrs. Dudley Uffington"
+     ],
+     "line": "Indeed, it was the famous Mrs. Uffington, most intrepid of lion hunters: according to Jim Sakers, “The pride of Pierre’s and uncrowned Pope of Park Avenue.”",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Captain Quick",
+     "also": [],
+     "line": "Captain Quick burst at once into a shouted conversation.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Mr. Sakers",
+     "also": [],
+     "line": "“Zalithea,” said John Cumberland, beckoning to Jack, “I want you to know Jack Lorrimer, my niece, and”—he drew Jim forward—“Mr. Sakers.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Dr. Davidson",
+     "also": [],
+     "line": "Because Dr. Davidson has just come back from a journey through Zalithea’s home country, among the Senussi Arabs!",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Oriental",
+     "also": [],
+     "line": "Dad has invited him to join us at the University Club with Dr. Rittenburg of the Smithsonian, Horace Pain, the big Oriental man, and Dad’s old friend, Dr. Blackwell of Yale.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Lady Zalithea",
+     "also": [],
+     "line": "Danbazzar supplied a brief and strictly untruthful biography of “The Lady Zalithea el-Aziza ed-Dhahir (daughter of the Sheik Mohammed Abd el-Ghuri, of the direct line of the last of the Khalifs and a descendant of the Prophet) entitled by…",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Mr. Pickwick",
+     "also": [],
+     "line": "As is the way of the human brain, an idea suddenly presented itself to Barry now, in this hour of intense anxiety—that Dr. Rittenburg was a reincarnation of Mr. Pickwick.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Miss Marguerite Devina",
+     "also": [
+      "Miss Devina"
+     ],
+     "line": "Because Miss Marguerite Devina is Princess Zalithea.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Robert Sakers",
+     "also": [],
+     "line": "“This thing has knocked Barry sideways,” he told Robert Sakers.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Ahmes",
+     "also": [],
+     "line": "When Ahmes heard that John Cumberland had secured it, he wrote to him, and without mentioning my mother’s name told him all the circumstances.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Marguerite",
+     "also": [],
+     "line": "I could both love and respect the Marguerite who wrote that brave letter.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,420 @@
+{
+ "slug": "the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar",
+ "rank": 133,
+ "built": "2026-11-30",
+ "pg": 6133,
+ "title": "The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar",
+ "author": "Maurice Leblanc",
+ "blurb": "\"The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar\" by Maurice Leblanc is a collection of stories published in 1907. This debut collection introduces the charming and cunning Arsène Lupin, a master thief who outsmarts police and high society alike.",
+ "genres": [
+  "Adventure",
+  "Mystery & crime",
+  "Short stories"
+ ],
+ "minutes": 229,
+ "short": "The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar",
+ "chapters": 9,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Arsène Lupin",
+     "also": [
+      "Lupin"
+     ],
+     "line": "Of the name under which Arsène Lupin was concealing himself, we knew only the initial.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Nelly",
+     "also": [
+      "Miss Nelly Underdown"
+     ],
+     "line": "I should have been delighted had I possessed any information that would interest Miss Nelly.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Monsieur Rozaine",
+     "also": [
+      "Rozaine"
+     ],
+     "line": "That day, at the dinner table, the seats to the right and left of Rozaine remained vacant; and, during the evening, it was rumored that the captain had placed him under arrest, which information produced a feeling of safety and relief.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Jerland",
+     "also": [],
+     "line": "Lady Jerland, Miss Nelly’s friend, came running towards us in a state of great excitement, exclaiming:",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Major Rawson",
+     "also": [],
+     "line": "The Marquis de Raverdan, Major Rawson, the Italian Rivolta, and many others had already left the vessel before Rozaine appeared.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Baron Schormann",
+     "also": [],
+     "line": "…only in the châteaux and salons, and who, one night, entered the residence of Baron Schormann, but emerged empty-handed, leaving, however, his card on which he had scribbled these words: “Arsène Lupin, gentleman-burglar, will return when…",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Ganimard",
+     "also": [],
+     "line": "…exploits had been narrated in all the newspapers during the past few months! the mysterious individual with whom Ganimard, our shrewdest detective, had been engaged in an implacable conflict amidst interesting and picturesque surroundings.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Baron Cahorn",
+     "also": [
+      "Baron Nathan Cahorn"
+     ],
+     "line": "In that ancient habitation of heroes and brigands, the Baron Nathan Cahorn now lived; or Baron Satan as he was formerly called on the Bourse, where he had acquired a fortune with incredible rapidity.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mon",
+     "also": [],
+     "line": "It announced that Mon.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Inspector Dieuzy",
+     "also": [
+      "Dieuzy"
+     ],
+     "line": "One was Inspector Dieuzy; the other was Inspector Folenfant.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Sûreté",
+     "also": [],
+     "line": "Dudouis, chief of the Sûreté, sent the best sleuths of the iron brigade.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Baudru Désiré",
+     "also": [],
+     "line": "The following facts were at once established by an examination of the prison records: Eight weeks before a man named Baudru Désiré had slept at the Dépôt.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Doctor Altier",
+     "also": [],
+     "line": "…that the Russian student who, six years ago, attended the laboratory of Doctor Altier at the Saint Louis Hospital, and who often astonished the doctor by the ingenuity of his hypotheses on subjects of bacteriology and the boldness…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Inspector Folenfant",
+     "also": [],
+     "line": "One was Inspector Dieuzy; the other was Inspector Folenfant.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Madame Renaud",
+     "also": [],
+     "line": "“Arsène Lupin.... he attacked us.... he stole my jewels....I am Madame Renaud.... my husband is a director of the penitentiary service....Ah! here is my brother, Georges Ardelle, director of the Crédit Rouennais.... you must know....”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Gaston Delivet",
+     "also": [
+      "Delivet"
+     ],
+     "line": "He accompanied me to the automobile, and introduced two of his men, Honoré Massol and Gaston Delivet, who were assigned to assist me.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Monsieur Berlat",
+     "also": [],
+     "line": "“Believe me, Monsieur Berlat, I shall be delighted to see you succeed.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Madame Delbois",
+     "also": [],
+     "line": "Pierre Onfrey, he who had cut the throats of Madame Delbois and her two daughters.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Henriette",
+     "also": [],
+     "line": "“I was thinking of Henriette.”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Floriani",
+     "also": [],
+     "line": "…present, including his two nieces and his cousin, and the following gentlemen: the president of Essaville, the deputy Bochas, the chevalier Floriani, whom the count had known in Sicily, and General Marquis de Rouzières, an old club friend.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Raoul",
+     "also": [],
+     "line": "They went to her apartment; she was sewing, whilst her son Raoul, about six years old, was sitting beside her, reading.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Cardinal",
+     "also": [],
+     "line": "Later, he sold the mounting to Gaston de Dreux-Soubise, nephew and heir of the Cardinal, who re-purchased the few diamonds that remained in the possession of the English jeweler, Jeffreys; supplemented them with other stones of the same…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lady Billingstone",
+     "also": [],
+     "line": "Two or three times each year, on occasions of unusual importance, such as the balls at the Austrian Embassy or the soirées of Lady Billingstone, the Countess de Dreux-Soubise wore upon her white shoulders “The Queen’s Necklace.”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Madame Du Barry",
+     "also": [],
+     "line": "…the legendary necklace that Bohmer and Bassenge, court jewelers, had made for Madame Du Barry; the veritable necklace that the Cardinal de Rohan-Soubise intended to give to Marie-Antoinette, Queen of France; and the same that the…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "General Marquis de Rouzières",
+     "also": [],
+     "line": "…present, including his two nieces and his cousin, and the following gentlemen: the president of Essaville, the deputy Bochas, the chevalier Floriani, whom the count had known in Sicily, and General Marquis de Rouzières, an old club friend.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Varin",
+     "also": [],
+     "line": "At number 24 rue de Provence, where the Varin brothers had lived six years before, no one knew what had become of them.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Jean Daspry",
+     "also": [
+      "Daspry"
+     ],
+     "line": "But Daspry, who took an interest in such matters, came to see me, made a study of the affair, but reached no conclusion.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Madame Andermatt",
+     "also": [],
+     "line": "His social affairs were very select, and Madame Andermatt was noted for her grace and beauty.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Monsieur Andermatt",
+     "also": [],
+     "line": "“Monsieur Andermatt, are those letters worth ten thousand francs to you?”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Monsieur Durand",
+     "also": [],
+     "line": "“Ah! did you imagine that a Monsieur Durand or Dupont could manage an affair like this?",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Madame Imbert",
+     "also": [
+      "Madame Gervaise Imbert"
+     ],
+     "line": "Madame Gervaise Imbert was a short plump woman, and very talkative.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Danègre",
+     "also": [],
+     "line": "At seven o’clock in the morning, Danègre went to the tobacco-shop on the Boulevard de Courcelles; the concierge and the shop-keeper both affirm this fact.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Victor",
+     "also": [],
+     "line": "The new-comer took a card from his pocket and handed it to Victor, who read on it: “Grimaudan, ex-inspector of the detective force.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Zalti",
+     "also": [],
+     "line": "Who did not know—from having met her in the Bois—the fair Léotine Zalti, the once-famous cantatrice, wife and widow of the Count d’Andillot; the Zalti, whose luxury dazzled all Paris some twenty years ago; the Zalti who acquired an…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Grimaudan",
+     "also": [],
+     "line": "The new-comer took a card from his pocket and handed it to Victor, who read on it: “Grimaudan, ex-inspector of the detective force.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Doctor Harel",
+     "also": [],
+     "line": "Again, the concierge related how she had opened the door for a person who had inquired for Doctor Harel.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mlle. De Sinclèves",
+     "also": [],
+     "line": "In the first place, a young woman, Mlle. De Sinclèves, the cousin and sole heiress of the countess, declared that the countess, a month before her death, had written a letter to her and in it described the manner in which the black pearl…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Horace Velmont",
+     "also": [
+      "Velmont",
+      "Monsieur Velmont"
+     ],
+     "line": "…dining-hall of the Château de Thibermesnil contained on this occasion, besides Velmont, the following guests: Father Gélis, the parish priest, and a dozen officers whose regiments were quartered in the vicinity and who had accepted the…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Monsieur Devanne",
+     "also": [
+      "Devanne",
+      "Monsieur Georges Devanne"
+     ],
+     "line": "“It is so striking,” persisted Devanne, “that if you had not been recommended to me by my cousin d’Estevan, and if you were not the celebrated artist whose beautiful marine views I so admire, I have no doubt I should have warned the police…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Sherlock Holmes",
+     "also": [
+      "Holmes"
+     ],
+     "line": "“To-morrow afternoon at four o’clock, Sherlock Holmes, the famous English detective, for whom such a thing as mystery does not exist; Sherlock Holmes, the most remarkable solver of enigmas the world has ever known, that marvelous man who…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "Devanne understood, and conducted the Englishman to the salon.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Father Gélis",
+     "also": [],
+     "line": "…contained on this occasion, besides Velmont, the following guests: Father Gélis, the parish priest, and a dozen officers whose regiments were quartered in the vicinity and who had accepted the invitation of the banker Georges…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Duke Rollo",
+     "also": [],
+     "line": "“There used to be a book there—a book of the sixteenth century entitled ‘Chronique de Thibermesnil,’ which contained the history of the castle since its construction by Duke Rollo on the site of a former feudal fortress.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Sully",
+     "also": [],
+     "line": "Afterward, the king confided the secret to his minister Sully, who, in turn, relates the story in his book, “Royales Economies d’Etat,” without making any comment upon it, but linking with it this incomprehensible sentence: ‘Turn one eye…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Duke Edgard",
+     "also": [],
+     "line": "At eleven o’clock in the evening, Louise de Tancarville, the prettiest woman in Normandy, was brought into the castle through the subterranean passage by Duke Edgard, who, at the same time, informed the king of the secret passage.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Col. Beauvel",
+     "also": [],
+     "line": "Signed: Col. Beauvel.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  }
+ ]
+}

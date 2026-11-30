@@ -1,0 +1,1618 @@
+{
+ "slug": "that-which-hath-wings",
+ "rank": 199,
+ "built": "2026-11-30",
+ "pg": 51428,
+ "title": "That Which Hath Wings: A Novel of the Day",
+ "author": "Richard Dehan",
+ "blurb": "\"That Which Hath Wings: A Novel of the Day\" by Richard Dehan is a novel written in the early 20th century. The story centers around the lives of Francis, Viscount Norwater, and his wife Margot, who navigate the trials and tribulations of their newlywed life just before the onset of World War I.",
+ "genres": [
+  "Romance"
+ ],
+ "minutes": 765,
+ "short": "That Which Hath Wings",
+ "chapters": 24,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Franky",
+     "also": [],
+     "line": "Franky's sternly-clamped upper-lip relaxed.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Margot",
+     "also": [],
+     "line": "In the direction of the bigger Lake, by one of the narrower avenues, or if Margot preferred a look-in at the Polo Club, another avenue, intersecting the Allée de Longchamps and skirting the enclosure of the Gun Club, would take them there…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Raymond",
+     "also": [],
+     "line": "Thus coerced, Franky produced his card, Margot dimpled into smiles, the polite officer saluted again, introduced himself as Raymond, Capitaine-Commandant pilot of the —th escadrille , wheeled and walked away.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Queen City",
+     "also": [],
+     "line": "…looking east, the glory and shame and magnificence and squalor of the Queen City of Cities might have lain a hundred leagues away, so ringed-in by delicate austere brown of serried tree-trunks, rising above rich clumps of…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Uncle Alan",
+     "also": [],
+     "line": "My name's Sherbrand—I'm your Uncle Alan's son.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Lady Beauvayse",
+     "also": [],
+     "line": "Lessie, Lady Beauvayse, the widder called herself on the posters and programmes.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Saxham",
+     "also": [],
+     "line": "\"Who's the German next me—big beggar Lady Beau and Miss Saxham are gushing over?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lady Wathe",
+     "also": [],
+     "line": "She had never borne her second husband's name, and when he died, leaving her sole mistress of his millions, Lady Wathe resumed her place in Society, thenceforwards to sparkle as never before.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Kaiser",
+     "also": [],
+     "line": "\"Do tell what the Kaiser said when he heard of the accident!\" came in the voice of Lady Beauvayse, pitched now in a high, nasal tone that was a danger-signal to those who knew her, like the mischievous twinkle in her beautiful eyes.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Courtley",
+     "also": [],
+     "line": "Franky presently telegraphed to Courtley behind the charming American's accommodating back.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Thomas Brayham",
+     "also": [
+      "Sir Brayham",
+      "Brayham"
+     ],
+     "line": "She had already dispatched a billet of excuses to Sir Brayham, with whom Miladi and Milord were engaged to dine downstairs that evening, explaining that a headache prevented her from accompanying Milord.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lord Norwater",
+     "also": [],
+     "line": "To perpetuate the race\"—he continued speaking to Lord Norwater, who had flushed and moved restlessly—\"that is the high and noble obligation Duty imposes upon the German Superman.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lady Beau",
+     "also": [],
+     "line": "With Lady Beau and the Saxham girl, there would be a party of seven, counting the man unknown....",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Jobling",
+     "also": [],
+     "line": "Why hadn't Jobling answered his master's bell?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lord Beauvayse",
+     "also": [],
+     "line": "Must see red when she happened to spy the present Lord Beauvayse's pretty peeress in the stalls or boxes....",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Yankee",
+     "also": [],
+     "line": "Sculpin of New York, sole child and heiress of a Yankee who had made millions out of Chewing Gum, chose to forget her position as the wife of a British Peer, and mother of his children, by Jove! and scream at such nastiness, it was her…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mademoiselle Nou-Nou",
+     "also": [],
+     "line": "Mademoiselle Nou-Nou, a Paris celebrity, belonging to the most ancient if not the most venerable of professions, had promenaded under the chestnuts at Longchamps that morning, attired, as to the upper portion of her body, in a sheath of…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Madame Paillette",
+     "also": [
+      "Paillette"
+     ],
+     "line": "…was designed to represent Eve, not before nor after, but behind the fall\"; and Paillette, who was there, working up her \"Modes\" letter for Le Style , had answered—— Everybody at table was leaning forward and listening, as the Goblin…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Sadie Sculpin",
+     "also": [
+      "Mrs. Sculpin"
+     ],
+     "line": "Look in on us after the interment, when Mrs. Sculpin has had time to get accustomed to her mourning.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "M. Spitz",
+     "also": [],
+     "line": "…to the now crowded restaurant, and a party of men, ceremoniously ushered by M. Spitz in person, passed up the central gangway between the rows of glittering tables, shielded by glass-panelled screens framed in oxidised silver, and…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Ludwig",
+     "also": [],
+     "line": "As for Mademoiselle Nou-Nou, I do not myself admire her, but my brother Ludwig, when he was alive, paid intermittent tribute to her charms.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Patrine Saxham",
+     "also": [
+      "Patrine"
+     ],
+     "line": "Wonder why the P.P. made such a pal of Patrine Saxham?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Uncle Owen",
+     "also": [],
+     "line": "Betray Uncle Owen....",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Goblin",
+     "also": [],
+     "line": "Franky whispered back too loudly, drawing upon himself the Goblin's equivoque : \"The sun or the daughter, did you say, Lord Norwater?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. Saxham",
+     "also": [],
+     "line": "For teaching Patrine and Irma about God and Heaven and all that, was sufficiently interfering, said Mrs. Saxham, but when it came to Popery, rank Popery , it was time the woman went.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Count Tido",
+     "also": [
+      "Tido"
+     ],
+     "line": "\"Tell us how you hate us, Tido! ...",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Englishmen",
+     "also": [],
+     "line": "He had spoken with perfect gravity, and the Englishmen who heard him stared before they grinned.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "M. Prud'homme",
+     "also": [
+      "M. Jacques Prud'homme"
+     ],
+     "line": "M. Prud'homme punctured France in the rich vine-growing district of Epernay.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Captain Saxham",
+     "also": [],
+     "line": "Captain Saxham, who had sold out of the Army when Patrine and Irma were respectively seven and six years old, never knew what he had lost in the esteem of his elder daughter.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Franz Ferdinand",
+     "also": [],
+     "line": "His bosom friend, you say—the big Franz Ferdinand?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Jammes",
+     "also": [],
+     "line": "Something of the yearning anguish of Jammes, who sees Religion as a dusty collection of ancient myths and folk-tales; to whom Faith is mere superstition, but who would give his all to be able to pray once more as in childhood, had given…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Madame Perdroux",
+     "also": [],
+     "line": "Like—aha!—many other highly-strung women, Madame Perdroux had had recourse to the revolver as the ultima ratio .",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Turk",
+     "also": [],
+     "line": "There is Nou-Nou in that box with some smart women and the Turk who wears our Prussian Order of the Red Eagle with the Star and Crescent of the Medjidie.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Solomon",
+     "also": [],
+     "line": "…France's Queen of Sheba treading the lapis-lazuli and sardonyx pavements of King Solomon's palace in her jewelled sandals of gilded serpent-skin, darting fiery provocations from under the shadow of her painted lashes towards the Wise…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Davis",
+     "also": [],
+     "line": "So I bucked the tiger over the Channel with Davis—to find that an officer and mechanic of the S.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Hendon",
+     "also": [],
+     "line": "He sent a French flying officer to look me up at Hendon, who got me in touch with the Inventions Bureau of their Service Aëronautique ....",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mildred",
+     "also": [],
+     "line": "The handsome, genial, ex-officer of cavalry was his daughter's god, until Mildred tore away the veil of Deity, broke the shrine and cast down the idol, one day when Patrine was fourteen years old.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "David",
+     "also": [],
+     "line": "Captain Saxham was always gloomy on the deceased David's birthday.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Owen",
+     "also": [],
+     "line": "Had she not for his sake jilted his younger brother, Owen!",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Irma",
+     "also": [],
+     "line": "But she was devoted to Irma, her own image bodily and mentally.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Wiggs",
+     "also": [],
+     "line": "I've got what Mrs. Wiggs of the Cabbage Patch called 'cold clams walking up my backbone.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "M. Forces",
+     "also": [],
+     "line": "…Saxham, late Temporary Captain, R.A.M.C., attached Headquarters Staff, H.I.M. Forces, Gueldersdorp, had taken over the lease and bought his practice from the fashionable physician who had been ruined by the war slump in South African…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Lady Castleclare",
+     "also": [],
+     "line": "I saw her yesterday at Lord's—sitting under the awning on the sunny side, with the Duchess of Broads and Lady Castleclare.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Captain Dyneham",
+     "also": [],
+     "line": "My kind regards to Captain Dyneham.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Bawne",
+     "also": [],
+     "line": "Ah! to have had a clean, unspotted life to share with Bawne's fair mother.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Flying Man",
+     "also": [
+      "Man"
+     ],
+     "line": "You mean Mr. Sherbrand—your Flying Man who's in the Hospital?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Chief Scout",
+     "also": [
+      "Scout"
+     ],
+     "line": "Saxham's left hand squeezed the arm most distant from him, where a familiar device was displayed upon the sleeve, midway, between the shoulder and elbow, below the six-inch length of colours distinctive of this Scout's Patrol.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Sherbrand",
+     "also": [],
+     "line": "You mean Mr. Sherbrand—your Flying Man who's in the Hospital?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mother",
+     "also": [],
+     "line": "And about the downy temples of the Child shone a slender ring of mystic brightness, and another, more faint, haloed the chastely beautiful head of the Mother bending above.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lady Norwater",
+     "also": [],
+     "line": "\"Ask yourself, Lady Norwater, and do not forget to ask your husband: Will a healthy or a degenerate type of man or woman be eventually reared from an infant in whom the springs of Life have been deliberately poisoned with henbane and…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Dr. Saxham",
+     "also": [],
+     "line": "No doubt Dr. Saxham was in sympathy with the pioneers of the New Crusade against Unnecessary Pain....",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Cousin Pat",
+     "also": [],
+     "line": "The boy considered a moment before he looked up to answer: \"Cousin Pat, because she can keep a secret so tightly.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Opera",
+     "also": [],
+     "line": "There were confirmed invalids who were really healthy men and women, and certain others who came in smilingly to talk about the weather and the newest Russian Opera, who bore upon their faces the unmistakable stamp of mortal disease.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "General Scout Badge",
+     "also": [],
+     "line": "That's my General Scout Badge.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Cynthia Charterhouse",
+     "also": [
+      "Mrs. Charterhouse",
+      "Cynthia"
+     ],
+     "line": "…realised that he detested the Saxham girl, one of Margot's chosen Club intimates, more fervently than even Tota Stannus or Joan Delabrand; more thoroughly than Rhona Helvellyn; only little less heartily than he hated Cynthia Charterhouse.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Trixie Wastwood",
+     "also": [
+      "Lady Wastwood",
+      "Trixie"
+     ],
+     "line": "Lady Wastwood, who sat near, answered, balancing her long, slim, fragile personality on the fender-stool before the hearth that was filled with tall ferns and flowering plants in pots: \"We were saying—what a wretched pity the process of…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Uncle Derek",
+     "also": [],
+     "line": "Besides, Uncle Derek is a vegetarian—and there wouldn't be anything but tomato soup, and pea-flour cutlets, and Lepidoptera for lunch!",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Cambridge",
+     "also": [],
+     "line": "People were having a cigarette and a gossip before going on to Lord's to see the tennis-singles between Oxford and Cambridge; or the Inter-Regimental Polo Finals at Hurlingham.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Prince Henry",
+     "also": [],
+     "line": "Warn Prince Henry and von Moltke not to risk bringing the Secret Plans personally.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "General Manoeuvres",
+     "also": [],
+     "line": "Precautionary measures mean concentration of troops on both frontiers, and General Manoeuvres on the biggest scale.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "General All-Round Scrap",
+     "also": [],
+     "line": "Franky left off mopping and said, looking at her squarely: \"If Austria's Note to Serbia is—what the Kaiser would like it to be—you may take it we're on the giddy verge of a General All-Round Scrap.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Herr Maxi Zuchs",
+     "also": [],
+     "line": "…Oriental Operas of the Russian Rimsky-Korsakov and the delicate rhapsodies of Delius, and the sylvan nymphs and fauns of Russian Ballet shared their plaudits with Señora Panchita and Herr Maxi Zuchs, the celebrated exponents of the Tango.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Baroness Something von Wolfensbragen-Hirschenbuttel",
+     "also": [],
+     "line": "That German flying-chap is booked to marry a cousin; a Baroness Something von Wolfensbragen-Hirschenbuttel.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Doctor Fell",
+     "also": [],
+     "line": "\"It's a case of Doctor Fell,\" said his pretty friend.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Lord Clanronald",
+     "also": [],
+     "line": "If the Secret Service agent who has managed to get into Lord Clanronald's service as under-librarian at Gwyll Castle can secure complete copies—or better still, the originals—of the old Lord's plans for construction of the secret…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Aunt Lynette",
+     "also": [
+      "Lynette"
+     ],
+     "line": "His wife loved her, and in her strange, wild way Patrine returned some measure of Lynette's tenderness.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Sir Roland",
+     "also": [],
+     "line": "It's Sir Roland—how is it I didn't recognise him?",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Enemy",
+     "also": [],
+     "line": "Instinctively Bawne knew that the Enemy, who had stamped that dreadful look of frozen misery on the face of his beloved, white as ivory or old snow in its strange setting of flaming tresses—was of his own sex.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Pauline",
+     "also": [],
+     "line": "And he went back to the Spitz through the boulevards that were surging with the afternoon life of Paris, and heard from Pauline that Miladi had retired to bed.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Kitty",
+     "also": [],
+     "line": "Three months each, and poor little Kitty dying of lung-trouble.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Herr Hauptmann",
+     "also": [],
+     "line": "Looking past Patrine, he saluted in military fashion and spoke to von Herrnung in German, of which language Patrine possessed a smattering: \"Will the Herr Hauptmann speak to the Herrschaft ?",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "Land of Hope and Glory!—when I get up and ask the Archbishop of Canterbury to plump for Female Suffrage!—or shall it be the Lord Mayor? ...",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Uncle Gustavus",
+     "also": [],
+     "line": "Won't my Uncle Gustavus burst the buttons off his episcopal waistcoat.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Mr. Macrombie",
+     "also": [
+      "Macrombie"
+     ],
+     "line": "As Fate would have it, Macrombie, ex-Petty Officer Telegraphist of the R.N.—from whose sleeve the golden Crown and thunderbolt had been reft by reason of his anti-teetotal habits, had received a visit that morning from a friend who had…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Whitehall",
+     "also": [],
+     "line": "And the dud-heads at Whitehall had shown the door to him and his invention.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Eve",
+     "also": [],
+     "line": "Farther on, Eve after the Fall lifted the infant Cain to receive the kiss of Adam, homing to his shack of green branches at the end of the labouring day.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "A stout, swarthy Frenchman, a Southerner evidently, whose full brown face streamed with little rills of perspiration, stepped nimbly into her vacated place.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Hohenzollern",
+     "also": [],
+     "line": "As the Hohenzollern were noble robber-knights, so also were von Herrnung's ancestors.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "General Staff",
+     "also": [],
+     "line": "…doesn't explain the presence on Fanshaw's Flying Ground of Lieutenant-General Count Helmuth von Moltke, Chief of the German Great General Staff, and—Grand Admiral Prince Henry of Prussia, brother of the Kaiser—in a F.I.A.T. touring-car!\"",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "M. Jourdain",
+     "also": [],
+     "line": "I hope M. Jourdain's report to his Government will induce them to buy the patent.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mrs. Dunlett",
+     "also": [],
+     "line": "I live here—have quarters over Mrs. Dunlett's restaurant—you could communicate with me practically at any time.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Count Helmuth von Moltke",
+     "also": [],
+     "line": "…doesn't explain the presence on Fanshaw's Flying Ground of Lieutenant-General Count Helmuth von Moltke, Chief of the German Great General Staff, and—Grand Admiral Prince Henry of Prussia, brother of the Kaiser—in a F.I.A.T. touring-car!\"",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Mr. Fanshaw",
+     "also": [],
+     "line": "Mr. Fanshaw's not expecting any particularly important communication that I know of.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Count Theodor von Herrnung",
+     "also": [],
+     "line": "You read and speak my language badly, so I will translate for you—'Squadron-Captain-Pilot Count Theodor von Herrnung, Imperial Field Flying Service, Flight Station XXX., Taubefeld, near Diebrich, West Hessen, Germany.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Commander",
+     "also": [],
+     "line": "The Commander of the Central School of Military Aviation was a brick—I'll say that for him.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lieutenant Commander Luttha",
+     "also": [
+      "Luttha"
+     ],
+     "line": "Thus Lieutenant Commander Luttha of Undersea-boat No. 18.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Herr Gott",
+     "also": [],
+     "line": "It is the satchel that was strapped about the boy's middle I am asking for—the Emperor's— Herr Gott! —I shall go mad!",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Herr Count",
+     "also": [],
+     "line": "But to make game of those who command me is not the purpose for which I am commissioned, Herr Count.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Lord Mulgrave",
+     "also": [],
+     "line": "It was offered by Foulis, then Earl of Clanronald, in 1812, to the British Government, and it frightened people like the drunken Regent and the Duke of York and Lord Mulgrave into refusing it.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Queen Constance",
+     "also": [],
+     "line": "She might have quoted Queen Constance, who I think was also a galumpher, meaning a woman of big build and sweeping gestures, and an imperious temper withal.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Herr Rassing",
+     "also": [],
+     "line": "\"It discovered the zealous Herr Rassing to be missing, and a corresponding hiatus in the treasures of the Muniment Chamber.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Mrs. Durrant",
+     "also": [],
+     "line": "The big nickel urns were cold and empty, but Mrs. Durrant, the stout and smiling proprietress of the restaurant, produced hot coffee and milk in a twinkling, bread and butter, the cold ham, and a cold pigeon-pie.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Somebody",
+     "also": [],
+     "line": "Ordered a volume of 'Thus Spake Zara Somebody.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Durrant",
+     "also": [],
+     "line": "Mrs. Durrant had none of her own, worse luck! but here, just coming with the salad and some fried potatoes, was Mr. Durrant's married niece, Ellen Agnes, and nobody knew better what it was to lose a darling child.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Mrs. Keyse",
+     "also": [
+      "Keyse"
+     ],
+     "line": "Thus Mrs. Keyse, now for years housekeeper at Harley Street, a little light-haired woman, common of speech and innocent of grammar, but a pearl of price in the Doctor's estimation and her mistress's right hand.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Dop",
+     "also": [],
+     "line": "The Dop Doctor standing in the open doorway, watched the gaily-accoutred, middle-aged figure in the peg-top skirt and bouffante tunic of green taffeta patterned with a violet grape-vine, moving down the white-panelled corridor.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Pat",
+     "also": [],
+     "line": "\"Miss Pat, my dear!",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Flying Officer",
+     "also": [],
+     "line": "What in the way of guerdon might not be lavished by a gratified All Highest upon the danger-braving and to-duty-fearlessly-devoted Flying Officer who should accomplish the Secret Mission, and lay the brown satchel at the Imperial feet.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Command",
+     "also": [],
+     "line": "…Owner took his place at the head of the Ward-room mess-table, his Second in Command on the fore-bridge got a speaking-tube message from the Navigating Lieutenant on the upper-bridge, to say that the drone of an aëroplane, flying at…",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Miss Helvellyn",
+     "also": [],
+     "line": "Your incautiousness has rendered Miss Helvellyn a service.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Burgin",
+     "also": [],
+     "line": "Sherbrand and myself and Mr. Burgin here are good for hours yet.\"",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Prince Lichnowsky",
+     "also": [],
+     "line": "\"Austria was going to take some step,\" as Prince Lichnowsky had nervously stated to Britain's Foreign Secretary, adding that he regarded the situation as very uncomfortable.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Baron Giesel",
+     "also": [],
+     "line": "…to offer Serbia a pill which she could not swallow, in the Note demanding the removal of all officers and functionaries guilty of propaganda against the Dual Monarchy, presented by Baron Giesel at Belgrade, on the 24th of July.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Lil",
+     "also": [],
+     "line": "Hence first blood in the Great War scores to Lil, belonging to the most ancient of all professions—who had accepted the invitation proffered by a Teutonic stranger to join the familiar crowd on the Empire Promenade.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Minister",
+     "also": [],
+     "line": "The clever, sharp-tongued, penniless niece of a famous Minister for Foreign Affairs, she had made a love-match at twenty with Lord Watho Wathe, a handsome and equally impecunious subaltern in a famous Highland regiment, who was killed upon…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Dad",
+     "also": [],
+     "line": "You had to love a person who could keep secrets as faithfully as Dad or Mother, and play tennis and hockey better than a great many grown-up fellows.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Sir John Rushworth Jellicoe",
+     "also": [],
+     "line": "The jackasses were lustily cheering the portrait of Admiral Sir John Rushworth Jellicoe, Commander-in-Chief of the Grand Fleet—now flung upon the screen.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "General Botha",
+     "also": [],
+     "line": "…share in the Defence of Gueldersdorp would always be remembered, etc., etc., even now that the frank, manly, and courageous policy of General Botha had established permanent and solid ties of friendship between the Briton and the Boer.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Miss Araminta",
+     "also": [],
+     "line": "Miss Araminta's Diary; 'FOUND AFTER FORTY YEARS!' or 'HOW I BROKE MY ENGAGEMENT WITH THE CURATE!",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Lord Gaynor",
+     "also": [],
+     "line": "He has been, as perhaps you know, cruising with two ancient cronies, Lord Gaynor and Colonel Kaye, in his steam-yacht Helga , along the Danish West Coast of Jutland.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Colonel Kaye",
+     "also": [],
+     "line": "He has been, as perhaps you know, cruising with two ancient cronies, Lord Gaynor and Colonel Kaye, in his steam-yacht Helga , along the Danish West Coast of Jutland.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Lord Commissioner",
+     "also": [],
+     "line": "…twelve o'clock brought that keenly-desired opportunity of examining the cut lock-strap and the empty, knife-scored satchel in the official sanctum of the First Lord Commissioner for the Admiralty, and in the presence of that functionary.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Kittums",
+     "also": [],
+     "line": "…what you've got to face?\" he asked her, and added, in a tone and with a look that she had once before encountered from him: \"When you go to Berlin in October, Kittums, I go with you; take that as straight from Headquarters, old child!",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Fits",
+     "also": [],
+     "line": "Then he proceeded carefully to choose a cigarette from the silver box of Sobranies, lighted it up, bundled Fits out of her master's corner of the sofa, and dropped into it with a sigh of relief.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Otto Busch",
+     "also": [
+      "Mr. Busch"
+     ],
+     "line": "By cheque made payable to the British Agent of Professors Krauss and Wolfenbuchel, Mr. Otto Busch, 000, Cornhill, London, E.C.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Herr Lieutenant",
+     "also": [],
+     "line": "Then a heavy hand gripped him roughly by the collar, and the voice belonging to the grip shouted: \"At the Herr Lieutenant's orders!",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Uncle Sherbrand",
+     "also": [],
+     "line": "Hilton of Ours showed me an advertisement in the B.M.D. column of The Banner this afternoon briefly announcin' my Uncle Sherbrand's death.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Uncle Noel",
+     "also": [],
+     "line": "\"My Uncle Noel has been the Family Skeleton, poor old chap! since that affair in 1900.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Cousin Sherbrand",
+     "also": [],
+     "line": "\"Then—unless the child\"—his tone grew gentle—\"our kiddy that's coming, happens to be a boy—my Cousin Sherbrand steps into my billet.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "War",
+     "also": [],
+     "line": "…a handsome and equally impecunious subaltern in a famous Highland regiment, who was killed upon Active Service twenty years later, while travelling upon a special mission to the Front Headquarters during the South African War of 1900.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Saint",
+     "also": [],
+     "line": "…his mother, or whether he has inherited any twist of brain, any degenerate and wretched weakness from the father whom your pure hand saved and led back, my guardian Saint, my heart's beloved!—from the very threshold of the gates of Hell.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Alf",
+     "also": [],
+     "line": "And neither Alf, who subsequently took five Huns prisoner by the single hand, shepherding them back to the British lines with dunts of the gun-butt and sarcasms more pointed, nor Ted, who threw himself down over the exploding bomb, dying…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Ted",
+     "also": [],
+     "line": "…to the British lines with dunts of the gun-butt and sarcasms more pointed, nor Ted, who threw himself down over the exploding bomb, dying that his comrades in the trench might live, dreamed what kind of chick would pip Fate's egg for him…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mrs. Mallison",
+     "also": [],
+     "line": "\"Were any of the temptations like Mrs. Mallison?",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Monsieur Dowd",
+     "also": [],
+     "line": "Even Pauline, ordinarily scornful, referred to him as \"Monsieur Dowd\" instead of \" zat man Dow! \" Once in Sloane Street, the War rushed at you.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "General Room",
+     "also": [],
+     "line": "Wondering, she made her way into the big General Room on the ground-floor.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mademoiselle Mariette",
+     "also": [],
+     "line": "Had not her Swiss doctor written a warning instead of a prescription the white and golden Cynthia, Mademoiselle Mariette and Chin-Chin, would at this moment have been languishing on rye bread and bean coffee in a Teutonic jail.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Baroness Kriemhilde von Wolfensbragen-Hirschenbuttel",
+     "also": [],
+     "line": "Baroness Kriemhilde von Wolfensbragen-Hirschenbuttel.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Aunt Jeannette",
+     "also": [],
+     "line": "Please remember me to my—Aunt Jeannette.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Lord Mitchelborough",
+     "also": [],
+     "line": "My mother has already received a telegram from Lord Mitchelborough conveying a message to the same effect.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Sir Roger Sherbrand",
+     "also": [],
+     "line": "And—by the Great Brass Hat!—now I come to think of it—the livin' image of old Sir Roger Sherbrand—his and my great-grandfather—goin' by the portrait in the gallery at Whins.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Wyvenhoe",
+     "also": [],
+     "line": "…the side of the taxicab, pretending to look after wretched little decadent Wyvenhoe and the unquenchable Mrs. Mallison—feigning sudden absorption in the Piccadilly shop-windows, to escape those clear undoubting eyes that pierced one…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Prince Cheraowski",
+     "also": [],
+     "line": "Prince Cheraowski, Representative of Germany, having had his passports handed him, shrugged the shrug of a disgruntled man, lighted a cigarette, and took a farewell constitutional through St. James's Park.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Count Lensdorff",
+     "also": [],
+     "line": "And, on the Declaration of War with Austria-Hungary a few days later, Count Lensdorff received his walking-ticket, and gracefully vanished from the scene.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mrs. Wallop",
+     "also": [],
+     "line": "Still enough had been secured to relieve the mind of Mrs. Wallop, and scare the wolf from the threshold of 00, Cadogan Place.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Rhona",
+     "also": [],
+     "line": "The weary voice was so unlike Patrine's that she wondered why Rhona did not jump and stare at her.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Morocco",
+     "also": [],
+     "line": "…in 1905, when the German Kaiser's feelings were so upset by John Bull's carryings-on with the pretty lady in the tricolour petticoat and Cap of Liberty, that he called on the Sultan of Morocco at Tangier to ask his Sublimity to interfere.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Briton",
+     "also": [],
+     "line": "He embraced the Briton, heartily congratulating him.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Fleet Surgeon",
+     "also": [],
+     "line": "Do you see the dour drunkard standing up, under the eye of the smart young inspecting Fleet Surgeon, naked save for the leather bootlace that held a battered silver locket round his harsh and swarthy scrag.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Field Marshal",
+     "also": [],
+     "line": "What says your great Field Marshal, who has bent his neck to the collar-work of Administration—who has conjured an Army of trained soldiers out of your shops and counting-houses, and playing-fields,—and will make another and another when…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "M. Sherbrand",
+     "also": [],
+     "line": "True, M. Sherbrand had been the victim of their unscrupulosity.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Ford",
+     "also": [],
+     "line": "Patrine began, with a sense of hatred towards the well-used little Ford runabout standing in much grander company by the kerb outside the Club: \"do stay and lunch and smoke and tell us things about the War, won't you?",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "M. Fanshaw",
+     "also": [],
+     "line": "In the spring, at the Hendon Flying Grounds of M. Fanshaw, he, Raymond, had been interested to meet the friend of Mademoiselle.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mademoiselle Saxham",
+     "also": [],
+     "line": "Tell the story to Mademoiselle Saxham.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Death",
+     "also": [],
+     "line": "…with a certain tightening of the muscles of the throat, recalled the wan, red-eyed spectre that had haunted the landing outside the guarded bedroom where Lynette lay, white and strengthless, while her husband fought for her with Death.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Brenda",
+     "also": [],
+     "line": "You see, Brenda was due home for the Autumn holidays from the Convent of the Dames de l'Annonciation at Huin on the Sambre, when the War broke out.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Sisters",
+     "also": [],
+     "line": "Just got in, with three of the Sisters, and a baker's dozen of English pupils and a herd of other miserables, evacuated from Charleroi and Huin.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Arctic",
+     "also": [],
+     "line": "They looked like the Eskimo hunter and his little boy in the \"Book of The Arctic\"—a volume specially beloved of Saxham's small son.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Lady Eliason",
+     "also": [],
+     "line": "Lady Eliason positively promises that Sir Solomon shall interest himself in this.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Commandant",
+     "also": [],
+     "line": "And the French Commandant said to the Maitresse Générale : 'It will be rasé over your heads if you remain, Madame.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Sir Solomon",
+     "also": [],
+     "line": "Sir Solomon is a Tower of Strength!",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Green Hackle",
+     "also": [],
+     "line": "With her scarlet head surmounting the shiny waterproof, Brenda rather reminded one of a Green Hackle, the likeness to the splendid gauze-winged fly being increased by the brightness of her eyes.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mademoiselle Helvellyn",
+     "also": [],
+     "line": "\"Mademoiselle Helvellyn devised the tableau, certainly, but who arranged the entr'acte ?",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Crucifix",
+     "also": [],
+     "line": "Her husband knew why her head was bent and her white fingers sought a little Crucifix she wore.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Sister Superintendent",
+     "also": [
+      "Superintendent"
+     ],
+     "line": "The bigwigs at Whitehall simply referred me to the Superintendent of the Royal Aircraft Factory at Frayborough, and as I'd tried him twice already, I knew what he'd got to say.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Adjutant",
+     "also": [],
+     "line": "But his Adjutant —in the car behind them—is wounded in the neck.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Maxim",
+     "also": [],
+     "line": "But the entertainment at the 'Rocroy' is really chic —the dancing is as good—everyone says—as they have it at Maxim's.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Voice",
+     "also": [],
+     "line": "And the text went something like this: \" A Voice in Rama was heard, of lamentation and mourning: Rachel bewailing her children: and would not be comforted because they are not. \" The haggard, beautiful, tearless Rachel of the picture…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Pussy",
+     "also": [],
+     "line": "There was a rustling sound, and the light descent of a furry body on padded feet; Pussy had jumped in where the window had been, alighting not far from Franky.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "General Headquarters",
+     "also": [],
+     "line": "Three days previously, an order from General Headquarters had moved his battalion on the little village town.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mrs. Petrell",
+     "also": [],
+     "line": "\"Mrs. Petrell in the chair, and the Clash and Fanny Higgins.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Sir Kenneth",
+     "also": [],
+     "line": "And 'wireless' the news of the scrimmage to the Divisional Commander at Baix and Marwics thirty miles south of us, and get a message through to Sir Kenneth\"—he named the General Officer Commanding the A.C. to which the Brigade belonged.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "General Officer Commanding",
+     "also": [],
+     "line": "And 'wireless' the news of the scrimmage to the Divisional Commander at Baix and Marwics thirty miles south of us, and get a message through to Sir Kenneth\"—he named the General Officer Commanding the A.C. to which the Brigade belonged.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Lieutenant Rossberg",
+     "also": [],
+     "line": "Lieutenant Rossberg had a little girl butchered like a pigling, and pounded the feet of some lame English soldiers we found hiding, to teach the swine how to dance.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mrs. Carrie Clash",
+     "also": [],
+     "line": "My wife upon the same platform with Mrs. Carrie Clash and Fanny Leaven!",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Emperor",
+     "also": [],
+     "line": "…killed in the charge by a fall with his horse in the Autumn Manoeuvres of last year, while the Emperor was being entertained by command at a shooting-party upon a forest property of my father's that is about fifty kilometres from Berlin.\"",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Thou",
+     "also": [],
+     "line": "Thou wilt pay the rogue who has dared to stickle for higher terms ten thousand pounds in English banknotes on account of the sum of twelve million marks he presumptuously demands of us.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Fortune",
+     "also": [],
+     "line": "But Fortune, who knew? might be kinder in the near future.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Word",
+     "also": [],
+     "line": "…proud one. \" His Spirit hath adorned the heavens ... and seeing we have heard scarce a little drop of His Word, who shall be able to withstand the thunder of His greatness? \" It was like a Voice speaking—a Voice of inconceivable magnitude.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Advance-guard",
+     "also": [],
+     "line": "What's to hinder your getting away now and pushing South to meet the British Advance-guard?",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Ironside",
+     "also": [],
+     "line": "We'll take the worst cases straight away——\" \"But, my God, sir! most of these men are beyond Surgery,\" groaned Ironside, cracking his finger-joints.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Lord Roberts",
+     "also": [],
+     "line": "…heart shook the thin young frame—\"the Germans haven't beaten England—and sunk our Navy, and wiped out our Army—and killed the King, and Lord Roberts, and the Chief Scout, and Lord Kitchener, and—and my father and mother and everyone?",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Mr. Whitchett",
+     "also": [],
+     "line": "Mr. Whitchett and Mr. Pridd to act as Assistant Surgeons.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Mr. Pridd",
+     "also": [],
+     "line": "Mr. Whitchett and Mr. Pridd to act as Assistant Surgeons.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Sir Duncan",
+     "also": [],
+     "line": "Anything specially interesting, Sir Duncan?",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Lord Kitchener",
+     "also": [],
+     "line": "…heart shook the thin young frame—\"the Germans haven't beaten England—and sunk our Navy, and wiped out our Army—and killed the King, and Lord Roberts, and the Chief Scout, and Lord Kitchener, and—and my father and mother and everyone?",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Sir Edward Grey",
+     "also": [],
+     "line": "The German Army was going to walk over the miserable little British Army—and then would be expiated the sins of the British Government and the diabolical plottings of Sir Edward Grey.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Herr Squadron-Captain Pilot",
+     "also": [],
+     "line": "Hadn't he insulted the Herr Squadron-Captain Pilot who had succeeded and challenged him, and got his cartel back again?",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Herr Supernumerary Officer",
+     "also": [],
+     "line": "\"Not a man among us has ever been degraded, therefore, Herr Supernumerary Officer, you stand alone.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Guards",
+     "also": [],
+     "line": "Franky vanished upstairs to peel, plunge into his Guards' uniform, and whirl away, borne by a taxi, into the dim conjectural regions known as Headquarters.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Sir Lancelot",
+     "also": [],
+     "line": "And if the girl who chaffed the boy of old worships him to-day as St. George, Sir Lancelot, Sir Galahad, and Le Bon Sieur de Bayard rolled into one, who shall blame her?",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Sir Galahad",
+     "also": [],
+     "line": "And if the girl who chaffed the boy of old worships him to-day as St. George, Sir Lancelot, Sir Galahad, and Le Bon Sieur de Bayard rolled into one, who shall blame her?",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Capt. Rt",
+     "also": [],
+     "line": "On the metal rim of the larger lense was engraved the style and title of the owner: \"Capt. Rt.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Sir Rothesay Craig",
+     "also": [],
+     "line": "Your Commander-in-Chief is our prisoner, Sir Rothesay Craig has been killed, also General Callonby and General Jones-Torrian.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "General Callonby",
+     "also": [],
+     "line": "Your Commander-in-Chief is our prisoner, Sir Rothesay Craig has been killed, also General Callonby and General Jones-Torrian.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "General Jones-Torrian",
+     "also": [],
+     "line": "Your Commander-in-Chief is our prisoner, Sir Rothesay Craig has been killed, also General Callonby and General Jones-Torrian.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Belgian",
+     "also": [],
+     "line": "As Saxham sat there with Fate's trident rankling in him, those lights he had spoken of were burning behind closely-curtained windows at the Admiralty and at the Foreign Office, and at the Belgian and German Embassies.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Father Walsh",
+     "also": [],
+     "line": "…in the clear obscurity, leaned anxiously over from the opposite seat. \"'Tis Father Walsh—may Those Above reward him for an ould, bould gentleman!—that kem crawlin' out on his four bones to the Advanced threnches at a place they did be…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Father Anybody",
+     "also": [],
+     "line": "It isn't the Surgeon-Major—or Father Anybody!",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Monseigneur",
+     "also": [],
+     "line": "Madame la Superieure had arranged for Monseigneur to take déjeuner with M. l'Aumonier.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "…Cynthia the batteries of his superb blue eyes. \" Es mag wohl sein —it may possibly be because the Englishman is a human machine—a cold and formal, if intelligent being; while the German is a child of Nature, whatever his calling may be.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Red Tab",
+     "also": [],
+     "line": "Besides, have heart, there's a Red Tab here to meet her.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Boches",
+     "also": [],
+     "line": "It is merely a whiff of schrapnel —a love-gift from Messieurs les Boches .",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Chaplain",
+     "also": [],
+     "line": "It was the Chaplain, waiting in readiness to be called to administer Holy Unction and Viaticum to some Catholic soul about to depart.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Aumonier",
+     "also": [],
+     "line": "\"For him, Monseigneur,\" answered the Aumonier, to whom the question had been addressed. \" Dieu veuille avoir son âme! \" The left sleeve of Monseigneur's decidedly rusty serge soutane bore the well-known brassard.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Angel",
+     "also": [],
+     "line": "Only Our Lord and Our Lady and his guardian Angel had seen him funky, and for this Bawne was grateful.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Englishwoman",
+     "also": [],
+     "line": "I am at a Hendon Flying School,—chatting with a handsome Englishwoman who has taken me for her lover—as I am waiting to get an inkling of the sort of invention the French War Ministry think worth buying for use in their Service…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Pyers",
+     "also": [],
+     "line": "Pyers says he felt like the Angel with the Flaming Sword—when he didn't feel like an Indian jeweller with a blowpipe—frizzling a column of white ants marching over the floor.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Sister Catherine",
+     "also": [],
+     "line": "Sister Catherine offered the explanation.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Captain Smyth-Howell",
+     "also": [],
+     "line": "But you, Captain Smyth-Howell?",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Sister Portress",
+     "also": [],
+     "line": "A little Sister Portress in a close guimpe and flowing black veil, with a blue-checked apron tied over her habit, swung back the heavy door, holding her lantern high.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Pagan",
+     "also": [],
+     "line": "But whatever else she be, she is not Pagan nor Agnostic.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Number Twenty",
+     "also": [],
+     "line": "We pitied him—poor Number Twenty!",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  }
+ ]
+}

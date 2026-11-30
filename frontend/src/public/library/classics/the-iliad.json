@@ -1,0 +1,760 @@
+{
+ "slug": "the-iliad",
+ "rank": 106,
+ "built": "2026-11-30",
+ "pg": 6130,
+ "title": "The Iliad",
+ "author": "Homer",
+ "blurb": "\"The Iliad\" by Homer is an ancient Greek epic poem composed around the late 8th or early 7th century BC. Set during the final weeks of the ten-year Trojan War, it follows the devastating anger of Achilles, the greatest Greek warrior, sparked by a bitter quarrel with King Agamemnon.",
+ "genres": [
+  "Classics",
+  "Poetry",
+  "Myths & folklore"
+ ],
+ "minutes": 774,
+ "short": "The Iliad",
+ "chapters": 29,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Homer",
+     "also": [],
+     "line": "It is to the strength of this amazing invention we are to attribute that unequalled fire and rapture which is so forcible in Homer, that no man of a true poetical spirit is master of himself while he reads him.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Virgil",
+     "also": [],
+     "line": "The praise of judgment Virgil has justly contested with him, and others may have their pretensions as to particular excellences; but his invention remains yet unrivalled.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Madame Dacier",
+     "also": [],
+     "line": "It must be a strange partiality to antiquity, to think with Madame Dacier, [38] “that those times and manners are so much the more excellent, as they are more contrary to ours.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Dryden",
+     "also": [],
+     "line": "It is a great loss to the poetical world that Mr. Dryden did not live to translate the Iliad.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Addison",
+     "also": [],
+     "line": "Mr. Addison was the first whose advice determined me to undertake this task; who was pleased to write to me upon that occasion in such terms as I cannot repeat without vanity.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Richard Steele",
+     "also": [],
+     "line": "I was obliged to Sir Richard Steele for a very early recommendation of my undertaking to the public.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Swift",
+     "also": [],
+     "line": "Dr. Swift promoted my interest with that warmth with which he always serves his friend.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Samuel Garth",
+     "also": [],
+     "line": "The humanity and frankness of Sir Samuel Garth are what I never knew wanting on any occasion.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Congreve",
+     "also": [],
+     "line": "I must also acknowledge, with infinite pleasure, the many friendly offices, as well as sincere criticisms, of Mr. Congreve, who had led me the way in translating some parts of Homer.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Rowe",
+     "also": [],
+     "line": "I must add the names of Mr. Rowe, and Dr. Parnell, though I shall take a further opportunity of doing justice to the last, whose good nature (to give it a great panegyric), is no less extensive than his learning.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Parnell",
+     "also": [],
+     "line": "I must add the names of Mr. Rowe, and Dr. Parnell, though I shall take a further opportunity of doing justice to the last, whose good nature (to give it a great panegyric), is no less extensive than his learning.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lord Bolingbroke",
+     "also": [],
+     "line": "…arts is more owing to his generosity or his example: that such a genius as my Lord Bolingbroke, not more distinguished in the great scenes of business, than in all the useful and entertaining parts of learning, has not refused to be the…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Stanhope",
+     "also": [],
+     "line": "Mr. Stanhope, the present secretary of state, will pardon my desire of having it known that he was pleased to promote this affair.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Harcourt",
+     "also": [],
+     "line": "The particular zeal of Mr. Harcourt (the son of the late Lord Chancellor) gave me a proof how much I am honoured in a share of his friendship.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lord Chancellor",
+     "also": [],
+     "line": "The particular zeal of Mr. Harcourt (the son of the late Lord Chancellor) gave me a proof how much I am honoured in a share of his friendship.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Jove",
+     "also": [],
+     "line": "May Jove restore you when your toils are o’er Safe to the pleasures of your native shore.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Briseïs",
+     "also": [],
+     "line": "In the war of Troy, the Greeks having sacked some of the neighbouring towns, and taken from thence two beautiful captives, Chryseïs and Briseïs, allotted the first to Agamemnon, and the last to Achilles.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Latona",
+     "also": [],
+     "line": "…in what ill-fated hour [43] Sprung the fierce strife, from what offended power Latona’s son a dire contagion spread, [44] And heap’d the camp with mountains of the dead; The king of men his reverent priest defied, [45] And for the king’s…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Greeks",
+     "also": [],
+     "line": "…that they were in the nature of surnames, and repeated as such; for the Greeks having no names derived from their fathers, were obliged to add some other distinction of each person; either naming his parents expressly, or his place…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Ulysses",
+     "also": [],
+     "line": "Of this sort is the main story of an epic poem, “The return of Ulysses, the settlement of the Trojans in Italy,” or the like.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Nestor",
+     "also": [],
+     "line": "For example: the main characters of Ulysses and Nestor consist in wisdom; and they are distinct in this, that the wisdom of one is artificial and various, of the other natural, open, and regular.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Chalcas",
+     "also": [],
+     "line": "Achilles calls a council, and encourages Chalcas to declare the cause of it; who attributes it to the refusal of Chryseïs.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Nireus",
+     "also": [],
+     "line": "Three ships with Nireus sought the Trojan shore, Nireus, whom Agäle to Charopus bore, Nireus, in faultless shape and blooming grace, The loveliest youth of all the Grecian race; [104] Pelides only match’d his early charms; But few his…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Pteleon",
+     "also": [],
+     "line": "To these the youth of Phylacè succeed, Itona, famous for her fleecy breed, And grassy Pteleon deck’d with cheerful greens, The bowers of Ceres, and the sylvan scenes.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Priam",
+     "also": [],
+     "line": "“And is it thus, divine Laertes’ son, Thus fly the Greeks (the martial maid begun), Thus to their country bear their own disgrace, And fame eternal leave to Priam’s race?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Atrides",
+     "also": [],
+     "line": "…reign The souls of mighty chiefs untimely slain; Whose limbs unburied on the naked shore, Devouring dogs and hungry vultures tore. [41] Since great Achilles and Atrides strove, Such was the sovereign doom, and such the will of Jove! [42]",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Menelaus",
+     "also": [],
+     "line": "These, o’er the bending ocean, Helen’s cause, In sixty ships with Menelaus draws: Eager and loud from man to man he flies, Revenge and fury flaming in his eyes; While vainly fond, in fancy oft he hears The fair one’s grief, and sees her…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Simoisius",
+     "also": [],
+     "line": "In blooming youth fair Simoisius fell, Sent by great Ajax to the shades of hell; Fair Simoisius, whom his mother bore Amid the flocks on silver Simois’ shore: The nymph descending from the hills of Ide, To seek her parents on his flowery…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Tydides",
+     "also": [],
+     "line": "These by the brave Euryalus were led, Great Sthenelus, and greater Diomed; But chief Tydides bore the sovereign sway: In fourscore barks they plough the watery way.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mars",
+     "also": [],
+     "line": "On this bright sceptre now the king reclined, And artful thus pronounced the speech design’d: “Ye sons of Mars, partake your leader’s care, Heroes of Greece, and brothers of the war!",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Diomed",
+     "also": [],
+     "line": "No words the godlike Diomed return’d, But heard respectful, and in secret burn’d: Not so fierce Capaneus’ undaunted son; Stern as his sire, the boaster thus begun:",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Thunderer",
+     "also": [],
+     "line": "The chariot mounts, where deep in ambient skies, Confused, Olympus’ hundred heads arise; Where far apart the Thunderer fills his throne, O’er all the gods superior and alone.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Lycaon",
+     "also": [],
+     "line": "Amidst the ranks Lycaon’s son she found, The warlike Pandarus, for strength renown’d; Whose squadrons, led from black Æsepus’ flood, [130] With flaming shields in martial circle stood.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Hector",
+     "also": [],
+     "line": "…advice, and subject to command; that of Ajax is heavy and self-confiding; of Hector, active and vigilant: the courage of Agamemnon is inspirited by love of empire and ambition; that of Menelaus mixed with softness and tenderness for his…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Ilion",
+     "also": [],
+     "line": "O might a parent’s careful wish prevail, Far, far from Ilion should thy vessels sail, And thou, from camps remote, the danger shun Which now, alas! too nearly threats my son.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Andromache",
+     "also": [],
+     "line": "Hector, having performed the orders of Helenus, prevails upon Paris to return to the battle, and, taking a tender leave of his wife Andromache, hastens again to the field.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Teucer",
+     "also": [],
+     "line": "The acts of Teucer, who is at length wounded by Hector, and carried off.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Saturn",
+     "also": [],
+     "line": "Now while my brightest arms my limbs invest, To Saturn’s son be all your vows address’d: But pray in secret, lest the foes should hear, And deem your prayers the mean effect of fear.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Achilles",
+     "also": [],
+     "line": "If Achilles be absent from the army on the score of a quarrel through half the poem, Rinaldo must absent himself just as long on the like account.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Ithacus",
+     "also": [],
+     "line": "Haste, generous Ithacus! prevent the shame, Recall your armies, and your chiefs reclaim.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Œneus",
+     "also": [],
+     "line": "He led the warriors from the Ætolian shore, For now the sons of Œneus were no more!",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Dolon",
+     "also": [],
+     "line": "In their passage they surprise Dolon, whom Hector had sent on a like design to the camp of the Grecians.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Thracians",
+     "also": [],
+     "line": "From him they are informed of the situation of the Trojan and auxiliary forces, and particularly of Rhesus, and the Thracians who were lately arrived.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Peleus",
+     "also": [],
+     "line": "When Peleus in his aged arms embraced His parting son, these accents were his last:",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Socus",
+     "also": [],
+     "line": "Charops, the son of Hippasus, was near; Ulysses reach’d him with the fatal spear; But to his aid his brother Socus flies, Socus the brave, the generous, and the wise.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Theano",
+     "also": [],
+     "line": "Scarce did the down his rosy cheeks invest, And early honour warm his generous breast, When the kind sire consign’d his daughter’s charms (Theano’s sister) to his youthful arms.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "King Augias",
+     "also": [],
+     "line": "The first who fell, beneath my javelin bled; King Augias’ son, and spouse of Agamede: (She that all simples’ healing virtues knew, And every herb that drinks the morning dew:) I seized his car, the van of battle led; The Epeians saw, they…",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Trojans",
+     "also": [],
+     "line": "Achilles in discontent withdraws himself and his forces from the rest of the Greeks; and complaining to Thetis, she supplicates Jupiter to render them sensible of the wrong done to her son, by giving victory to the Trojans.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sarpedon",
+     "also": [],
+     "line": "The forces last in fair array succeed, Which blameless Glaucus and Sarpedon lead The warlike bands that distant Lycia yields, Where gulfy Xanthus foams along the fields.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Antenor",
+     "also": [],
+     "line": "…chiefs prepare To join his milk-white coursers to the car; He mounts the seat, Antenor at his side; The gentle steeds through Scæa’s gates they guide: [120] Next from the car descending on the plain, Amid the Grecian host and Trojan…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Troy",
+     "also": [],
+     "line": "In the war of Troy, the Greeks having sacked some of the neighbouring towns, and taken from thence two beautiful captives, Chryseïs and Briseïs, allotted the first to Agamemnon, and the last to Achilles.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Thy",
+     "also": [],
+     "line": "Haste, launch thy vessels, fly with speed away; Rule thy own realms with arbitrary sway; I heed thee not, but prize at equal rate Thy short-lived friendship, and thy groundless hate.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Idomen",
+     "also": [],
+     "line": "…tide of Greeks, the passage freed; The Atridae first, the Ajaces next succeed: Meriones, like Mars in arms renown’d, And godlike Idomen, now passed the mound; Evaemon’s son next issues to the foe, And last young Teucer with his bended bow.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Andræmon",
+     "also": [],
+     "line": "Thoas came next, Andræmon’s valiant son, From Pleuron’s walls, and chalky Calydon, And rough Pylene, and the Olenian steep, And Chalcis, beaten by the rolling deep.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Helenus",
+     "also": [],
+     "line": "Next brave Deipyrus in dust was laid: King Helenus waved high the Thracian blade, And smote his temples with an arm so strong, The helm fell off, and roll’d amid the throng: There for some luckier Greek it rests a prize; For dark in death…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Juno",
+     "also": [],
+     "line": "But ere the tenth revolving day was run, Inspired by Juno, Thetis’ godlike son Convened to council all the Grecian train; For much the goddess mourn’d her heroes slain. [52] The assembly seated, rising o’er the rest, Achilles thus the king…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Phœbus",
+     "also": [],
+     "line": "But, oh! relieve a wretched parent’s pain, And give Chryseïs to these arms again; If mercy fail, yet let my presents move, And dread avenging Phœbus, son of Jove.”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Saturnia",
+     "also": [],
+     "line": "When Jove, disposed to tempt Saturnia’s spleen, Thus waked the fury of his partial queen, “Two powers divine the son of Atreus aid, Imperial Juno, and the martial maid; [125] But high in heaven they sit, and gaze from far, The tame…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Aëtion",
+     "also": [],
+     "line": "His blameless wife, Aëtion’s wealthy heir (Cilician Thebe great Aëtion sway’d, And Hippoplacus’ wide extended shade): The nurse stood near, in whose embraces press’d, His only hope hung smiling at her breast, Whom each soft charm and early…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Euphorbus",
+     "also": [],
+     "line": "Had twenty mortals, each thy match in might, Opposed me fairly, they had sunk in fight: By fate and Phœbus was I first o’erthrown, Euphorbus next; the third mean part thy own.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Panope",
+     "also": [],
+     "line": "…which hissing on, Stretch’d in the dust the great Iphytus’ son, Schedius the brave, of all the Phocian kind The boldest warrior and the noblest mind: In little Panope, for strength renown’d, He held his seat, and ruled the realms around.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Thetis",
+     "also": [],
+     "line": "Achilles in discontent withdraws himself and his forces from the rest of the Greeks; and complaining to Thetis, she supplicates Jupiter to render them sensible of the wrong done to her son, by giving victory to the Trojans.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sthenelus",
+     "also": [],
+     "line": "The wounded chief, behind his car retired, The helping hand of Sthenelus required; Swift from his seat he leap’d upon the ground, And tugg’d the weapon from the gushing wound; When thus the king his guardian power address’d, The purple…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Agenor",
+     "also": [],
+     "line": "…There wise Polydamas and Hector stood; Æneas, honour’d as a guardian god; Bold Polybus, Agenor the divine; The brother-warriors of Antenor’s line: With youthful Acamas, whose beauteous face And fair proportion match’d the ethereal race.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Pallas",
+     "also": [],
+     "line": "’Twas thus the general voice the hero praised, Who, rising, high the imperial sceptre raised: The blue-eyed Pallas, his celestial friend, (In form a herald,) bade the crowds attend.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Axius",
+     "also": [],
+     "line": "Meanwhile the hero springs in arms, to dare The great Asteropeus to mortal war; The son of Pelagon, whose lofty line Flows from the source of Axius, stream divine!",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Jason",
+     "also": [],
+     "line": "…his sounding steel Lopp’d the green arms to spoke a chariot wheel) To Lemnos’ isle he sold the royal slave, Where Jason’s son the price demanded gave; But kind Eetion, touching on the shore, The ransom’d prince to fair Arisbe bore.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Eumelus",
+     "also": [],
+     "line": "…the neighbouring waters fall, Or proud Iölcus lifts her airy wall, In ten black ships embark’d for Ilion’s shore, With bold Eumelus, whom Alcestè bore: All Pelias’ race Alcestè far outshined, The grace and glory of the beauteous kind,",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Actor",
+     "also": [],
+     "line": "Three days were past, when Elis rose to war, With many a courser, and with many a car; The sons of Actor at their army’s head (Young as they were) the vengeful squadrons led.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Small",
+     "also": [],
+     "line": "Small aid to Troy thy feeble force can be; But wert thou greater, thou must yield to me.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Eunaeus",
+     "also": [],
+     "line": "(Eunaeus, whom Hypsipyle of yore To Jason, shepherd of his people, bore,) The rest they purchased at their proper cost, And well the plenteous freight supplied the host: Each, in exchange, proportion’d treasures gave; [188] Some, brass or…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Ægialé",
+     "also": [],
+     "line": "Diomed, after the fall of Troy, was expelled his own country, and scarce escaped with his life from his adulterous wife Ægialé; but at last was received by Daunus in Apulia, and shared his kingdom; it is uncertain how he died.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Dardanus",
+     "also": [],
+     "line": "…to learn my birth (A tale resounded through the spacious earth) Hear how the glorious origin we prove From ancient Dardanus, the first from Jove: Dardania’s walls he raised; for Ilion, then, (The city since of many-languaged men,) Was not.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Heeren",
+     "also": [],
+     "line": "“The voice,” observes Heeren, “was always accompanied by some instrument.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Podaleirius",
+     "also": [],
+     "line": "[132] Podaleirius and Machäon are the leeches of the Grecian army, highly prized and consulted by all the wounded chiefs.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Doris",
+     "also": [],
+     "line": "[61] His mother, Thetis, the daughter of Nereus and Doris, who was courted by Neptune and Jupiter.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Mr. Justice Talfourd",
+     "also": [],
+     "line": "I omit quoting any of the dull epigrams ascribed to Homer for, as Mr. Justice Talfourd rightly observes, “The authenticity of these fragments depends upon that of the pseudo Herodotean Life of Homer, from which they are taken.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Mr. Mackenzie",
+     "also": [],
+     "line": "Mr. Mackenzie has given three brief but elaborate papers on the different writers on the subject, which deserve to be consulted.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Dr. Clarke",
+     "also": [],
+     "line": "Dr. Clarke successfully combats the opinion of those who make the Scamander to have arisen from the springs of Bounabarshy, and traces the source of the river to the highest mountain in the chain of Ida, now Kusdaghy; receives the Simois…",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Jupiter",
+     "also": [],
+     "line": "Achilles in discontent withdraws himself and his forces from the rest of the Greeks; and complaining to Thetis, she supplicates Jupiter to render them sensible of the wrong done to her son, by giving victory to the Trojans.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Phœnix",
+     "also": [],
+     "line": "Ulysses and Ajax are made choice of, who are accompanied by old Phœnix.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Amphitryon",
+     "also": [],
+     "line": "Great Juno’s self has borne her weight of pain, The imperial partner of the heavenly reign; Amphitryon’s son infix’d the deadly dart, [150] And fill’d with anguish her immortal heart.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Atlas",
+     "also": [],
+     "line": "But it is not necessary to construe these epithets so literally, nor to draw any such inference from his description of Atlas, who holds the lofty pillars which keep earth and heaven asunder.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Dorus",
+     "also": [],
+     "line": "…by later writers, he is likewise the adopted son of Asterius, as descendant of Dorus, the son of Helen, and is thus connected with a colony said to have been led into Creta by Tentamus, or Tectamus, son of Dorus, who is related either to…",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Mr. Dyce",
+     "also": [],
+     "line": "A few extracts from Mr. Dyce’s version (Select Translations, p. 104, seq.) may here be introduced.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Plato",
+     "also": [],
+     "line": "So Plato calls the parties conversing δαιτύμονες, or ἐστιάτορες, Tim. i. p. 522 A.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  }
+ ]
+}

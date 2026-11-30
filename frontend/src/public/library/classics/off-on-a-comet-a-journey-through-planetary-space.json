@@ -1,0 +1,356 @@
+{
+ "slug": "off-on-a-comet-a-journey-through-planetary-space",
+ "rank": 220,
+ "built": "2026-11-30",
+ "pg": 1353,
+ "title": "Off on a Comet! a Journey Through Planetary Space",
+ "author": "Jules Verne",
+ "blurb": "\"Off on a Comet! a Journey through Planetary Space\" by Jules Verne is a science fiction novel published in 1877. When a comet strikes Earth near Gibraltar, 36 people from various nations are carried away into space on fragments of the planet.",
+ "genres": [
+  "Adventure",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 422,
+ "short": "Off on a Comet! a Journey Through Planetary Space",
+ "chapters": 46,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Hector Servadac",
+     "also": [
+      "Captain Hector Servadac",
+      "Captain Servadac",
+      "Servadac"
+     ],
+     "line": "On one of the cards was inscribed: Captain Hector Servadac, Staff Officer, Mostaganem.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Count Timascheff",
+     "also": [
+      "Count Wassili Timascheff",
+      "Timascheff"
+     ],
+     "line": "On the other was the title: Count Wassili Timascheff, On board the Schooner “Dobryna.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Uncle Tom",
+     "also": [],
+     "line": "…draughtsman, an excellent rider—having thoroughly mastered the successor to the famous “Uncle Tom” at the riding-school of St. Cyr—and in the records of his military service his name had several times been included in the order of the day.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Ben Zoof",
+     "also": [],
+     "line": "During his residence in the gourbi, Hector Servadac’s sole companion was his orderly, Ben Zoof.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Venus",
+     "also": [],
+     "line": "The orbit of this planet was assuredly interior to the orbit of the earth, because it accompanied the sun in its apparent motion; yet it was neither Mercury nor Venus, because neither one nor the other of these has any satellite at all.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Observatory",
+     "also": [],
+     "line": "Are there not people living in the Observatory who could explain all this?”",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Lieutenant Procope",
+     "also": [
+      "Procope"
+     ],
+     "line": "Count Timascheff was himself no sailor, but had the greatest confidence in leaving the command of his yacht in the hands of Lieutenant Procope, a man of about thirty years of age, and an excellent seaman.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "M. Arago",
+     "also": [],
+     "line": "M. Arago has fixed twenty-five or twenty-six feet as the maximum elevation ever attained by the highest waves, and his astonishment would have been very great to see them rising fifty or even sixty feet.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Major Oliphant",
+     "also": [],
+     "line": "But although the transformation had been so marvelous, it cannot be said that either Colonel Murphy or Major Oliphant had made much demonstration of astonishment.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Colonel Murphy",
+     "also": [
+      "Colonel Heneage Finch Murphy"
+     ],
+     "line": "The men who were thus beguiling their leisure were two officers in the British army—Colonel Heneage Finch Murphy and Major Sir John Temple Oliphant.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Major John Temple",
+     "also": [
+      "Sir John"
+     ],
+     "line": "“This is all very peculiar, Sir John,” observed the colonel.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Pim",
+     "also": [],
+     "line": "The request having been granted, Pim, with the nine soldiers, all punctiliously wearing the regimental tunic of scarlet and trousers of invisible green, presented themselves at the door of the colonel’s room, where he and his…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Captain Parry",
+     "also": [],
+     "line": "When Captain Parry was on Melville Island, he knew the thermometer to fall to 56 degrees,” said Procope.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Nina",
+     "also": [],
+     "line": "“Nina!” was the child’s reply.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Spaniards",
+     "also": [],
+     "line": "…many of their fellow-creatures, had entirely disappeared; but the most projecting rock of Ceuta had been undisturbed by the general catastrophe, and half a score of Spaniards, who had happened to be upon it, had escaped with their lives.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Isaac Hakkabut",
+     "also": [
+      "Hakkabut",
+      "Isaac"
+     ],
+     "line": "Without wife or children, and having no settled home, Isaac Hakkabut lived almost entirely on board the Hansa , as he had named his tartan; and engaging a mate, with a crew of three men, as being adequate to work so light a craft, he…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Negrete",
+     "also": [],
+     "line": "Negrete and his companions had meanwhile received a visit from two English officers from Gibraltar.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Jew",
+     "also": [],
+     "line": "Breathless and half exhausted as was the Jew, he rushed with an effort towards Servadac, and exclaimed in French, marked by a strong Teutonic accent, “Oh, my lord governor, help me, help!",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Gallian",
+     "also": [],
+     "line": "Servadac and the count were at once apprised of the fact, and had little difficulty in recognizing the substance that had revealed itself as the very same which composed the shores as well as the subsoil of the Gallian sea.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Professor Rosette",
+     "also": [
+      "Professor Palmyrin Rosette",
+      "Mr. Rosette",
+      "Rosette"
+     ],
+     "line": "…that time of life which, with a certain show of justice, has been termed the age of ingratitude; for, in point of fact, the astronomer was none other than Professor Palmyrin Rosette, Servadac’s old science-master at the Lycee Charlemagne.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Joseph",
+     "also": [],
+     "line": "They had none of them long to wait, for within a few minutes Rosette’s peevish voice was heard calling, “Joseph!",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Mr. Professor",
+     "also": [],
+     "line": "“Although I am not precisely a voluntary resident on your comet, Mr. Professor, I beg to acknowledge your courteous reception,” gravely responded Timascheff.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Gallia",
+     "also": [],
+     "line": "“If a new little planet has been formed, as I imagine, by disintegration from the old, I should conjecture that Gallia is the name assigned to it by the writer of this paper.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Pablo",
+     "also": [],
+     "line": "Young Pablo made his first acquaintance with little Nina, and the child seemed highly delighted to find a companion so nearly of her own age.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Jupiter",
+     "also": [],
+     "line": "And the captain drew his servant’s attention to a bright speck, apparently about the size of one of Jupiter’s satellites seen through a moderate telescope, that was clearly visible just within the focus of his glass.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Sir William Herschel",
+     "also": [],
+     "line": "To an observer at the equator, this ring, which has been estimated by Sir William Herschel as scarcely 100 miles in thickness, must have the appearance of a narrow band of light passing through the zenith 12,000 miles above his head.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Englishmen",
+     "also": [],
+     "line": "Their island was mined with subterranean stores, more than ample for thirteen men—nay, for thirteen Englishmen—for the next five years at least.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "The faculty of colonization seems to be indigenous to the native character; once let an Englishman plant his national standard on the surface of the moon, and it would not be long before a colony was established round it.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Nature",
+     "also": [],
+     "line": "But the means of preservation which human ingenuity had failed to secure were at hand from the felicitous provision of Nature herself.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  }
+ ]
+}

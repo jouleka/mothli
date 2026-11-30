@@ -1,0 +1,352 @@
+{
+ "slug": "andersens-fairy-tales",
+ "rank": 129,
+ "built": "2026-11-30",
+ "pg": 1597,
+ "title": "Andersen's Fairy Tales",
+ "author": "H. C. Andersen",
+ "blurb": "\"Andersen's Fairy Tales\" by Hans Christian Andersen is a collection of enchanting stories written in the early to mid-19th century.",
+ "genres": [
+  "Classics",
+  "Children’s",
+  "Short stories",
+  "Myths & folklore"
+ ],
+ "minutes": 219,
+ "short": "Andersen's Fairy Tales",
+ "chapters": 11,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Councillor",
+     "also": [],
+     "line": "The Councillor boldly declared the time of King Hans to be the noblest and the most happy period.*",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Danish",
+     "also": [],
+     "line": "The Councillor thought she did not understand Danish, and therefore repeated his wish in German.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Canary",
+     "also": [],
+     "line": "Everything else that he said was as unintelligible to everybody as the chirping of the Canary, except to the clerk, who was now a bird too: he understood his companion perfectly.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Parrot",
+     "also": [],
+     "line": "The only human sounds that the Parrot could bawl out were, “Come, let us be men!",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Hans",
+     "also": [],
+     "line": "The Councillor boldly declared the time of King Hans to be the noblest and the most happy period.*",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Care",
+     "also": [],
+     "line": "Two fairies were they; the younger, it is true, was not Dame Fortune herself, but one of the waiting-maids of her handmaidens who carry about the lesser good things that she distributes; the other looked extremely gloomy—it was Care.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Polly",
+     "also": [
+      "Polly"
+     ],
+     "line": "Mr. Polly uttered not a syllable in reply, but swung to and fro with dignified condescension; while a pretty canary, as yellow as gold, that had lately been brought from his sunny fragrant home, began to sing aloud.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Denmark",
+     "also": [],
+     "line": "But little Denmark must take care what it is about, and not run counter to the moon; that great realm, that might in an ill-humor bestir itself, and dash down a hail-storm in our faces, or force the Baltic to overflow the sides of its…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Hostess",
+     "also": [],
+     "line": "“By your leave!” said the Councillor to the Hostess, who came bustling towards him.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Thou",
+     "also": [],
+     "line": "Have pity, Thou, who all man's wants dost see.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Divine",
+     "also": [],
+     "line": "It was his neighbor, a young Divine, who lived on the same floor.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dame Fortune",
+     "also": [],
+     "line": "Two fairies were they; the younger, it is true, was not Dame Fortune herself, but one of the waiting-maids of her handmaidens who carry about the lesser good things that she distributes; the other looked extremely gloomy—it was Care.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Iffven",
+     "also": [],
+     "line": "The King likes the history of Sir Iffven and Sir Gaudian particularly, which treats of King Arthur, and his Knights of the Round Table; he has more than once joked about it with his high vassals.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Gaudian",
+     "also": [],
+     "line": "The King likes the history of Sir Iffven and Sir Gaudian particularly, which treats of King Arthur, and his Knights of the Round Table; he has more than once joked about it with his high vassals.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Arthur",
+     "also": [],
+     "line": "The King likes the history of Sir Iffven and Sir Gaudian particularly, which treats of King Arthur, and his Knights of the Round Table; he has more than once joked about it with his high vassals.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Madler",
+     "also": [],
+     "line": "He found himself on one of the many circumjacent mountain-ridges with which we are acquainted by means of Dr. Madler's “Map of the Moon.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Fir Tree",
+     "also": [
+      "Fir",
+      "Tree"
+     ],
+     "line": "But the little Fir wanted so very much to be a grown-up tree.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mice",
+     "also": [],
+     "line": "And then he told all about his youth; and the little Mice had never heard the like before; and they listened and said,",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Humpy-Dumpy",
+     "also": [],
+     "line": "Now which will you have; that about Ivedy-Avedy, or about Humpy-Dumpy, who tumbled downstairs, and yet after all came to the throne and married the princess?”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Rats",
+     "also": [],
+     "line": "Next night two more Mice came, and on Sunday two Rats even; but they said the stories were not interesting, which vexed the little Mice; and they, too, now began to think them not so very amusing either.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Stork",
+     "also": [],
+     "line": "“That would take a long time to explain,” said the Stork, and with these words off he went.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mouse",
+     "also": [],
+     "line": "Squeak!” said a little Mouse, at the same moment, peeping out of his hole.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Gerda",
+     "also": [],
+     "line": "His name was Kay, hers was Gerda.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Kay",
+     "also": [],
+     "line": "“It is the white bees that are swarming,” said Kay's old grandmother.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Raven",
+     "also": [],
+     "line": "Gerda was obliged to rest herself again, when, exactly opposite to her, a large Raven came hopping over the white snow.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Snow",
+     "also": [],
+     "line": "The Snow Queen kissed Kay once more, and then he forgot little Gerda, grandmother, and all whom he had left at his home.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Reindeer",
+     "also": [],
+     "line": "Only ask the Reindeer, who is tethered there.”",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Finland",
+     "also": [],
+     "line": "You have more than a hundred miles to go before you get to Finland; there the Snow Queen has her country-house, and burns blue lights every evening.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lapland",
+     "also": [],
+     "line": "…robber maiden went to the Reindeer, and said, “I should very much like to give you still many a tickling with the sharp knife, for then you are so amusing; however, I will untether you, and help you out, so that you may go back to Lapland.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Ranunculus",
+     "also": [],
+     "line": "And the Ranunculus shone brightly, and looked again at Gerda.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Wood-pigeons",
+     "also": [],
+     "line": "And Gerda related all, from the very beginning: the Wood-pigeons cooed above in their cage, and the others slept.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Convolvulus",
+     "also": [],
+     "line": "What did the Convolvulus say?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Leap-frog",
+     "also": [],
+     "line": "The Leap-frog said nothing; but people gave it as their opinion, that he therefore thought the more; and when the housedog snuffed at him with his nose, he confessed the Leap-frog was of good family.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Flea",
+     "also": [],
+     "line": "A Flea, a Grasshopper, and a Leap-frog once wanted to see which could jump highest; and they invited the whole world, and everybody else besides who chose to come to see the festival.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Nanny",
+     "also": [],
+     "line": "And old Nanny nodded in the bush, and shouted 'hurrah!' with the rest.”",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "…and mother were just as pious; and then the door was opened, and little sister Mary, who is not two years old yet, and who always dances when she hears music or singing, of whatever kind it may be, was put into the room—though she ought…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Mother Snail",
+     "also": [
+      "Dame Mother Snail",
+      "Father Snail",
+      "Dame Snail",
+      "Miss Snail"
+     ],
+     "line": "…would not grow, for he was of a common family; but the old ones, especially Dame Mother Snail, thought they could observe how he increased in size, and she begged father, if he could not see it, that he would at least feel the little…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Death",
+     "also": [],
+     "line": "Death is an electric shock which our heart receives; the freed soul soars upwards on the wings of electricity.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Night",
+     "also": [],
+     "line": "Then the mother wrung her hands, sang and wept, and there were many songs, but yet many more tears; and then Night said, “Go to the right, into the dark pine forest; thither I saw Death take his way with thy little child!”",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  }
+ ]
+}

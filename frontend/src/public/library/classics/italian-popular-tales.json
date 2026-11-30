@@ -1,0 +1,1247 @@
+{
+ "slug": "italian-popular-tales",
+ "rank": 228,
+ "built": "2026-11-30",
+ "pg": 23634,
+ "title": "Italian Popular Tales",
+ "author": "Thomas Frederick Crane",
+ "blurb": "\"Italian Popular Tales\" by Thomas Frederick Crane is a collection of folk tales written in the late 19th century. The book aims to present a selection of traditional stories from Italy, primarily gathered from oral sources, and translated for English readers.",
+ "genres": [
+  "Myths & folklore"
+ ],
+ "minutes": 616,
+ "short": "Italian Popular Tales",
+ "chapters": 131,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Uncle Capriano",
+     "also": [],
+     "line": "(Venetian, Bernoni, Fiabe , No. 11, El Mato ) 302 CV. * Uncle Capriano.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Brother Giovannone",
+     "also": [],
+     "line": "(Sicilian, Pitrè, No. 124, Accaciùni ) 215 LXIV. * Brother Giovannone.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "John",
+     "also": [],
+     "line": "I. p. 6, El Giusto ) 226 LXVIII. * Of a Godfather and a Godmother of St. John who made love.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Fiorante",
+     "also": [],
+     "line": "Sir Fiorante, Magician.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Bean",
+     "also": [],
+     "line": "(Tuscan, Nerucci, No. 1, Zelinda e il Mostro ) 7 III. * King Bean.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Attentive",
+     "also": [],
+     "line": "(Sicilian, Pitrè, No. 128, Saddaedda ) 238 LXXIV. * Mr. Attentive.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Prof. Dott",
+     "also": [],
+     "line": "Morosi, Prof. Dott.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Prof. Gherardo",
+     "also": [],
+     "line": "Nerucci, Prof. Gherardo.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Giovan Francesco Straparola",
+     "also": [],
+     "line": "Piacevoli Notti di M. Giovan Francesco Straparola da Caravaggio, Nelle quali si contengono le Favole con i loro Enimmi da dieci donne, et da duo giovani raccontate. 2 vols.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Gio",
+     "also": [],
+     "line": "Le Tredici Piacevolissime Notte di M. Gio: Francesco Straparola da Caravaggio.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Rosella",
+     "also": [],
+     "line": "Her sisters, however, persuaded her, and when the bird returned and became a man, Rosella put on a downcast air.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Zelinda",
+     "also": [],
+     "line": "(Tuscan, Nerucci, No. 1, Zelinda e il Mostro ) 7 III. * King Bean.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Monster",
+     "also": [],
+     "line": "Zelinda and the Monster.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Marietta",
+     "also": [],
+     "line": "Rosina wished a dress, Marietta asked him for a shawl, but Zelinda was satisfied with a handsome rose.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Dancing Water",
+     "also": [],
+     "line": "(Venetian, Bernoni, Fiabe , No. 17, El Re de Fava ) 12 IV. * The Dancing Water, the Singing Apple and the Speaking Bird.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Angiola",
+     "also": [],
+     "line": "When Angiola was six years old, her mother sent her to school to learn to sew and knit.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Salvatore",
+     "also": [],
+     "line": "Then he said to his brother: \"Salvatore, would you like to descend into this cistern, for there is a treasure in it?",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Cinderella",
+     "also": [],
+     "line": "And thus they killed their brother and afterwards were killed themselves. [15] The feminine counterpart of \"Boots,\" or the successful youngest brother, is Cinderella, the youngest of three sisters who despise and ill-treat her.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Diana",
+     "also": [],
+     "line": "Now you must know that Diana expected soon to become a mother, and this afforded the queen-mother a pretext to write to her son that his wife had died in giving birth to a child.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Bianchinetta",
+     "also": [],
+     "line": "There was once a lady who had two children: the boy was called Oraggio, the girl, Bianchinetta.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Oraggio",
+     "also": [],
+     "line": "There was once a lady who had two children: the boy was called Oraggio, the girl, Bianchinetta.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Fiorita",
+     "also": [],
+     "line": "I will wander about the world, and will not rest until I have a kiss from the lips of the fair Fiorita.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Bierde",
+     "also": [],
+     "line": "(Basilicata, Comparetti, No. 20, La Bella Fiorita ) 61 XIV. * Bierde.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Snow-white-fire-red",
+     "also": [],
+     "line": "I can do nothing to you, for you are the king's son; but I can bestow upon you an imprecation: May you be unable to marry until you find Snow-white-fire-red!",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Maruzza",
+     "also": [],
+     "line": "Maruzza, of course, throws her husband, as soon as possible, into this magic sleep, restores the prince, flies with him, and marries him.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Miss Frere",
+     "also": [],
+     "line": "…beautiful and touching of all fairy tales is the one known to the readers of Grimm's collection by the title of \"Faithful John,\" and which has such a charming parallel in the story of \"Rama and Luxman,\" in Miss Frere's \"Old Deccan Days.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Buccia",
+     "also": [],
+     "line": "Contains: Mila e Buccia, novellina veneziana , p. 26; La Novellina del Papagallo, novellina toscana , p. 52.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Thirteenth",
+     "also": [],
+     "line": "There was once a father who had thirteen sons, the youngest of whom was named Thirteenth.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Madonna",
+     "also": [],
+     "line": "The Madonna went away, and the good girl put the house in order, gave the child his broth, swept the house; and while she was sweeping, instead of finding dirt, she found coral and other beautiful things.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Parmesan",
+     "also": [],
+     "line": "There was a person selling cheese, who cried out: \"Eat the little Parmesan!",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Catherine",
+     "also": [],
+     "line": "This merchant had an only daughter, whose name was Catherine, and who was fairer than the sun.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Fate",
+     "also": [],
+     "line": "With these words, her Fate ran to all the cupboards, dragged out the linen and clothes of Catherine's mistress, and tore everything into a thousand pieces.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "King Thrush-Beard",
+     "also": [],
+     "line": "This is the case in the Grimm story \"King Thrush-Beard,\" or rather the king gives his proud daughter to the first beggar who comes to the palace gate.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Stella",
+     "also": [],
+     "line": "There was once a king who had a daughter whose name was Stella.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Orlanda",
+     "also": [],
+     "line": "Go to such and such a place, where there is a fairy, who is called the fairy Orlanda.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Peter Fullone",
+     "also": [
+      "Peter"
+     ],
+     "line": "(Otranto, Morosi, p. 75) 354 L. * The Lord, St. Peter, and the Apostles.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Don Joseph",
+     "also": [
+      "Joseph"
+     ],
+     "line": "The fox said: \"Don't shoot me, Don Joseph; for I will have you called Don Joseph Pear, and will make you marry the king's daughter.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Sultan",
+     "also": [],
+     "line": "\"My father, I bring you a handsome ring, I bring it for your reward; It cost me neither city nor castle, But the most beautiful woman you have ever seen: The daughter of the Sultan, who is in Turkey, Her I bring for my first cargo!",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Fair Brow",
+     "also": [],
+     "line": "One day his wife, who was in the tower, hearing his fine songs,—Fair Brow had a voice which surpassed all instruments,—said: \"Who is playing, who is singing so beautifully?",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Lionbruno",
+     "also": [],
+     "line": "(Basilicata, Comparetti, No. 41, Lionbruno ) 136 XXXVII. * The Peasant and the Master.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Enemy",
+     "also": [],
+     "line": "Then the mariner understood that this was the Enemy, and said to himself: \"My wife has had no children for some years.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Colina",
+     "also": [],
+     "line": "…magnificent palace, and the next day he changed himself into the thirteen-year-old Lionbruno and revealed himself to his parents, telling them how the fairy Colina had liberated him from the Enemy, brought him up, and made him her husband.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Sirocco",
+     "also": [],
+     "line": "And so one after the other all the winds entered, and the last to enter was Sirocco, for you must know that Sirocco is the youngest of Borea's sons.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Borea",
+     "also": [],
+     "line": "And I, you do not recognize me; I, my son, am Borea, the mother of all the winds.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Prince Ahmed",
+     "also": [],
+     "line": "…is found in Pitrè (No. 282) under the title of \"The Curious Wife,\" and is also in Straparola. [11] The beautiful story of \"Prince Ahmed and the fairy Peribanu\" is found in Nerucci, No. 40, \"The Three Presents, or the Story of the Carpets.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Firrazzanu",
+     "also": [],
+     "line": "One of these persons is Firrazzanu, the practical joker and knave, who is cunning enough to make others bear the penalty of his own boldness.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "Pope",
+     "also": [],
+     "line": "The youth answered: \"They are rejoicing with the new Pope, who is to be one of us.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Cianedda",
+     "also": [],
+     "line": "The story then continues:] The mason's son (here called for the first time Ninu) could not rest, and went to Cianedda.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Turk",
+     "also": [],
+     "line": "The daughter saw a fine radish, and began to pull it up, when suddenly a Turk appeared, and said: \"Why have you opened my master's door?",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [
+    {
+     "name": "Pilate",
+     "also": [],
+     "line": "(Tyrolese, Schneller, p. 6, St. Petrus und seine Schwestern ) 193 LV. * Pilate.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Master Francis",
+     "also": [],
+     "line": "Master Francis, who was of incomparable courage, went up to him and said: \"Who are you?",
+     "from": 57,
+     "from_label": "Chapter 57"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [
+    {
+     "name": "Judas",
+     "also": [],
+     "line": "(Sicilian, Pitrè, No. 119, Pilatu ) 194 LVI. * The Story of Judas.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Wandering Jew",
+     "also": [
+      "Jew"
+     ],
+     "line": "It was the work of a converted Spanish Jew, Petrus Alphonsi, and was composed before 1106, the date of the baptism of the author, the time and place of whose death are not known.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [
+    {
+     "name": "Crivòliu",
+     "also": [],
+     "line": "Then he burnt into his shoulders a cross, with these words: \"Crivòliu, who is baptized; son of a brother and sister.",
+     "from": 62,
+     "from_label": "Chapter 62"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "Galicia",
+     "also": [],
+     "line": "Of greater interest is a legend of St. James the Elder, the patron-saint of Spain, a pilgrimage to whose shrine at Santiago in Galicia was so popular during the Middle Ages.",
+     "from": 62,
+     "from_label": "Chapter 62"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Vincenzo",
+     "also": [],
+     "line": "Then he said to his apprentice: \"Vincenzo, the horse will come to-morrow and I will give him the bread, but you must follow him and see where he goes.",
+     "from": 64,
+     "from_label": "Chapter 64"
+    },
+    {
+     "name": "Master Thief",
+     "also": [],
+     "line": "The latter class is generally connected with the cycle of our Lord's journeys upon earth, and is represented by \"The Master Thief\" and \"Brother Lustig\" in Germany, and \"Beppo Pipetta\" from Venice.",
+     "from": 64,
+     "from_label": "Chapter 64"
+    },
+    {
+     "name": "Brother Lustig",
+     "also": [],
+     "line": "The latter class is generally connected with the cycle of our Lord's journeys upon earth, and is represented by \"The Master Thief\" and \"Brother Lustig\" in Germany, and \"Beppo Pipetta\" from Venice.",
+     "from": 64,
+     "from_label": "Chapter 64"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [
+    {
+     "name": "Occasion",
+     "also": [],
+     "line": "Time passed and the innkeeper and his wife died and left all their property to the young man, who, when he saw himself in possession of it, made known: \"That whoever should come to Occasion's inn could have food for nothing.",
+     "from": 65,
+     "from_label": "Chapter 65"
+    },
+    {
+     "name": "Thomas",
+     "also": [],
+     "line": "Now the Master and his apostles happened once to pass that way, and when St. Thomas read this announcement he said: \"Unless I see and touch with my hands I shall not believe it.",
+     "from": 65,
+     "from_label": "Chapter 65"
+    }
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [
+    {
+     "name": "Death",
+     "also": [],
+     "line": "One day Death went to fetch him, for Occasion was now very old.",
+     "from": 65,
+     "from_label": "Chapter 65"
+    },
+    {
+     "name": "Miss Busk",
+     "also": [],
+     "line": "Then the Lord said: \"When one once enters the house of Jesus, he does not leave it again.\" [20] These stories have close parallels in two Roman legends collected by Miss Busk.",
+     "from": 66,
+     "from_label": "Chapter 66"
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [
+    {
+     "name": "Godfather Misery",
+     "also": [],
+     "line": "Godfather Misery was old,—God knows how old!",
+     "from": 67,
+     "from_label": "Chapter 67"
+    }
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [
+    {
+     "name": "Beppo",
+     "also": [],
+     "line": "The king was in disguise, and Beppo did not know who he was until he was summoned to the palace to be rewarded.",
+     "from": 67,
+     "from_label": "Chapter 67"
+    }
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [
+    {
+     "name": "Venice",
+     "also": [],
+     "line": "Venice, Per Comin da Trino di Monferrato, 1562. 8 o .",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [
+    {
+     "name": "Bernoni",
+     "also": [],
+     "line": "(Venetian, Bernoni, Fiabe , No. 17, El Re de Fava ) 12 IV. * The Dancing Water, the Singing Apple and the Speaking Bird.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Count Robert",
+     "also": [],
+     "line": "The servants went to see who it was, and beheld a great ghost, who said to them: \"Tell Count Robert that I am the one he invited this morning to his banquet.",
+     "from": 73,
+     "from_label": "Chapter 73"
+    }
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter 74",
+   "people": [
+    {
+     "name": "Saddaedda",
+     "also": [],
+     "line": "Once upon a time there was a girl called Saddaedda, who was crazy.",
+     "from": 74,
+     "from_label": "Chapter 74"
+    }
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 78",
+   "people": [
+    {
+     "name": "Don Firriulieddu",
+     "also": [],
+     "line": "A year after, he had a son whom they called \" Don Firriulieddu .",
+     "from": 78,
+     "from_label": "Chapter 78"
+    }
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 79",
+   "people": [
+    {
+     "name": "Cecino",
+     "also": [],
+     "line": "The child answered: \"Cecino.",
+     "from": 79,
+     "from_label": "Chapter 79"
+    }
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 83",
+   "people": [
+    {
+     "name": "Godmother Fox",
+     "also": [],
+     "line": "(Principato Ulteriore, Imbriani, Pomiglianesi , p. 239, 'O Gallo e 'o Sorece ) 252 LXXXI. * Godmother Fox.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Godfather Mouse",
+     "also": [],
+     "line": "The goat ran away and the old woman went in with Godfather Mouse, whom she married, and they both lived there together.",
+     "from": 83,
+     "from_label": "Chapter 83"
+    }
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 84",
+   "people": [
+    {
+     "name": "Vezzino",
+     "also": [],
+     "line": "Vezzino is the dim. of vezzo , delight, pastime.",
+     "from": 84,
+     "from_label": "Chapter 84"
+    },
+    {
+     "name": "Lady Sausage",
+     "also": [],
+     "line": "In the version from Leghorn (Papanti, p. 19) called \"Vezzino and Lady Sausage,\" [A] the actors are Lady Sausage and her son Vezzino, who falls into the pot on the fire while his mother is at mass.",
+     "from": 84,
+     "from_label": "Chapter 84"
+    }
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 85",
+   "people": [
+    {
+     "name": "Tony",
+     "also": [],
+     "line": "…boatman took it into his head to buy a fowl, which he carried home and said: \"See here, wife, to-day is a feast day; I want a good dinner; cook it well, for my friend Tony is coming to dine with us and has said that he would bring a tart.",
+     "from": 85,
+     "from_label": "Chapter 85"
+    }
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 87",
+   "people": [
+    {
+     "name": "Buchettino",
+     "also": [],
+     "line": "Once upon a time there was a child whose name was Buchettino.",
+     "from": 87,
+     "from_label": "Chapter 87"
+    },
+    {
+     "name": "Put",
+     "also": [],
+     "line": "Put me in your bosom!",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 90",
+   "people": [
+    {
+     "name": "Mr. Cock",
+     "also": [],
+     "line": "The hen met him, and asked: \"Mr. Cock, where are you going?",
+     "from": 90,
+     "from_label": "Chapter 90"
+    },
+    {
+     "name": "Mrs. Hen",
+     "also": [],
+     "line": "Then he invited his friends, and they ate with great glee Mr. Cock and Mrs. Hen.",
+     "from": 90,
+     "from_label": "Chapter 90"
+    },
+    {
+     "name": "Mrs. Cat",
+     "also": [],
+     "line": "After a while they met a weasel, who asked: \"Where are you going, Mr. Cock, Mrs. Hen, and Mrs. Cat?",
+     "from": 90,
+     "from_label": "Chapter 90"
+    }
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 93",
+   "people": [
+    {
+     "name": "Sir Abbot",
+     "also": [],
+     "line": "Then the king said: \"Well, then, Sir Abbot, since you have nothing to do, do me the favor to count all the stars in the sky, and this within three days and three nights; otherwise you will surely be beheaded.",
+     "from": 93,
+     "from_label": "Chapter 93"
+    }
+   ]
+  },
+  {
+   "chapter": 100,
+   "label": "Chapter 100",
+   "people": [
+    {
+     "name": "Giufà",
+     "also": [],
+     "line": "(Sicilian, Pitrè, No. 156, La Mugghieri di Firrazzanu e la Riggina ) 288 XCIX. * Giufà and the Plaster Statue.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 106,
+   "label": "Chapter 106",
+   "people": [
+    {
+     "name": "Nero",
+     "also": [],
+     "line": "Nero, a wicked king, goes about in disguise to hear what the people say of him.",
+     "from": 106,
+     "from_label": "Chapter 106"
+    }
+   ]
+  },
+  {
+   "chapter": 108,
+   "label": "Chapter 108",
+   "people": [
+    {
+     "name": "Doctor Knowall",
+     "also": [],
+     "line": "The next story is the Italian version of the tale familiar to the readers of Grimm by the title of \"Doctor Knowall.",
+     "from": 108,
+     "from_label": "Chapter 108"
+    }
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Chapter 109",
+   "people": [
+    {
+     "name": "Boccaccio",
+     "also": [],
+     "line": "It did not pass into any of the Occidental versions, although it was known to Boccaccio, who based on it the fifth novel of the first day of the Decameron.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Crab",
+     "also": [],
+     "line": "A poor peasant by the name of Crab heard of the proclamation.",
+     "from": 109,
+     "from_label": "Chapter 109"
+    },
+    {
+     "name": "Mr. Astrologer",
+     "also": [],
+     "line": "They made him endless bows and never opened their mouths without calling him \"Mr. Astrologer.",
+     "from": 109,
+     "from_label": "Chapter 109"
+    },
+    {
+     "name": "Mlle. Lhéritier",
+     "also": [],
+     "line": "The notes to Liebrecht's translation are to be supplemented by the same author's additional notes in his translation of Dunlop, p. 515. [8] This story is usually printed with Perrault's tales, but its author was really Mlle. Lhéritier.",
+     "from": 109,
+     "from_label": "Chapter 109"
+    }
+   ]
+  },
+  {
+   "chapter": 112,
+   "label": "Chapter 112",
+   "people": [
+    {
+     "name": "Ermellina",
+     "also": [],
+     "line": "Let us leave the witch who is arranging all this deception, and return to Ermellina (for so the young girl was named).",
+     "from": 112,
+     "from_label": "Chapter 112"
+    }
+   ]
+  },
+  {
+   "chapter": 113,
+   "label": "Chapter 113",
+   "people": [
+    {
+     "name": "King Lear",
+     "also": [],
+     "line": "The class resembles in some respects the story of King Lear.",
+     "from": 113,
+     "from_label": "Chapter 113"
+    }
+   ]
+  },
+  {
+   "chapter": 115,
+   "label": "Chapter 115",
+   "people": [
+    {
+     "name": "Moor",
+     "also": [],
+     "line": "One of the queen's maids eats the peel and both give birth to sons; the maid's being called the Little Moor from resembling the dark red color of the apple peel.",
+     "from": 115,
+     "from_label": "Chapter 115"
+    },
+    {
+     "name": "Tailor",
+     "also": [],
+     "line": "…and Grimm, Nos. 20 (\"The Valiant Little Taylor\"), and 183 (\"The Giant and the Tailor\") Some of the episodes mentioned in the text may be found in a Corsican story in Ortoli, p. 204, where, however, instead of a giant, a priest is…",
+     "from": 115,
+     "from_label": "Chapter 115"
+    },
+    {
+     "name": "Queen Bee",
+     "also": [],
+     "line": "…Pitrè, Nos. 95, 96; Gonz., No. 68; and Grimm, No. 133; \"The Shoes which were danced to Pieces;\" princess recognized among others dressed alike, or all veiled; Nov. fior. p. 411 (Milan); Grimm, No. 62, \"The Queen Bee,\" Ralston, R.",
+     "from": 115,
+     "from_label": "Chapter 115"
+    }
+   ]
+  },
+  {
+   "chapter": 116,
+   "label": "Chapter 116",
+   "people": [
+    {
+     "name": "King Thrushbeard",
+     "also": [],
+     "line": "Other European versions are: Grimm No. 52, \"King Thrushbeard;\" Norwegian, Asbj. & Moe, No. 45, and Grundtwig, III. [1]; French, Romania , No. 32, p. 552 ( Contes pop. lorrains , No. 45); and Greek, Hahn, No. 113.",
+     "from": 116,
+     "from_label": "Chapter 116"
+    }
+   ]
+  },
+  {
+   "chapter": 117,
+   "label": "Chapter 117",
+   "people": [
+    {
+     "name": "Constantine",
+     "also": [],
+     "line": "Soriana dies and leaves three sons: Dusolino, Tesifone, and Constantine the Lucky, who, by virtue of a cat, acquires a powerful kingdom.",
+     "from": 117,
+     "from_label": "Chapter 117"
+    },
+    {
+     "name": "Lucky",
+     "also": [],
+     "line": "Soriana dies and leaves three sons: Dusolino, Tesifone, and Constantine the Lucky, who, by virtue of a cat, acquires a powerful kingdom.",
+     "from": 117,
+     "from_label": "Chapter 117"
+    },
+    {
+     "name": "Elisetta",
+     "also": [],
+     "line": "…hearing this, ordered that he should be well cared for; and seeing that he was handsome, and knowing him to be wealthy, he concluded to give him Elisetta, his daughter, for a wife, endowing her with jewels and most beautiful garments.",
+     "from": 117,
+     "from_label": "Chapter 117"
+    },
+    {
+     "name": "Signor Valentino",
+     "also": [],
+     "line": "Now the castellan of that place was Signor Valentino, a brave soldier, who, a short time before, had left the castle to bring home the wife he had lately married; and to his misfortune, before he reached the place where his wife was he was…",
+     "from": 117,
+     "from_label": "Chapter 117"
+    }
+   ]
+  },
+  {
+   "chapter": 118,
+   "label": "Chapter 118",
+   "people": [
+    {
+     "name": "Professor Bartoli",
+     "also": [],
+     "line": "Professor Bartoli in his I Precursori del Boccaccio e alcune delle sue Fonti , Florence, 1876, endeavors to show that Boccaccio may have taken the above mentioned novels from sources common to them and the French fabliaux .",
+     "from": 118,
+     "from_label": "Chapter 118"
+    }
+   ]
+  },
+  {
+   "chapter": 119,
+   "label": "Chapter 119",
+   "people": [
+    {
+     "name": "Nedui",
+     "also": [],
+     "line": "On one occasion the king's officers brought warm bread and honey, which the tailor and his apprentices ate without waiting for Nedui, who happened to be absent.",
+     "from": 119,
+     "from_label": "Chapter 119"
+    },
+    {
+     "name": "M. Galland",
+     "also": [],
+     "line": "Coote on \"Folk-Lore, the source of some of M. Galland's Tales,\" will be found in the Folk-Lore Record , vol.",
+     "from": 119,
+     "from_label": "Chapter 119"
+    },
+    {
+     "name": "Professor Brockhaus",
+     "also": [],
+     "line": "Professor Brockhaus made this discovery known in a brief pamphlet entitled: Die Sieben Weisen Meister von Nachschabî , Leipzig, 1843, of which only twelve copies were printed.",
+     "from": 119,
+     "from_label": "Chapter 119"
+    },
+    {
+     "name": "Uncle Truth",
+     "also": [],
+     "line": "…are called Donna Viulanti (Palermo) and Lu Frati e lu Soru (Salaparuta). [36] See Chapter I. note 7. [37] The Italian versions are: Pitrè, No. 78, \" Lu Zu Viritati \" (\"Uncle Truth\"); Gonz., No. 8, \" Bauer Wahrhaft \" (\"Farmer Truth\"); XII.",
+     "from": 119,
+     "from_label": "Chapter 119"
+    }
+   ]
+  },
+  {
+   "chapter": 120,
+   "label": "Chapter 120",
+   "people": [
+    {
+     "name": "Köhler",
+     "also": [],
+     "line": "The episode in which the birth of the child is hindered recalls the myths of Latona and Alcmene, see Köhler's notes to Gonz., No. 12 (II. p. 210).",
+     "from": 111,
+     "from_label": "Chapter 111"
+    },
+    {
+     "name": "Eloi",
+     "also": [],
+     "line": "Eloi consented, and was very much surprised to see the stranger break off the horse's leg at the shoulder, carry it into the smithy and shoe it.",
+     "from": 120,
+     "from_label": "Chapter 120"
+    },
+    {
+     "name": "Buddha",
+     "also": [],
+     "line": "I. p. 497, where the same story (without the coarseness of the Italian version) is related of Buddha, who tells the hospitable woman that \"what she begins shall not end until sunset.",
+     "from": 120,
+     "from_label": "Chapter 120"
+    },
+    {
+     "name": "Sir Baron",
+     "also": [],
+     "line": "Come in Sir Baron, your servant, what an honor!",
+     "from": 120,
+     "from_label": "Chapter 120"
+    }
+   ]
+  },
+  {
+   "chapter": 126,
+   "label": "Chapter 126",
+   "people": [
+    {
+     "name": "Pepper-Corn",
+     "also": [],
+     "line": "…of the chick-peas into children has a parallel in the Greek story of \"Pepper-Corn\" shortly to be mentioned. [5] The discussion of this point may best be found in the following works: Halliwell's Nursery Rhymes of England ( Percy…",
+     "from": 124,
+     "from_label": "Chapter 124"
+    }
+   ]
+  },
+  {
+   "chapter": 127,
+   "label": "Chapter 127",
+   "people": [
+    {
+     "name": "Signor Donato",
+     "also": [],
+     "line": "…her house and you will see her. [17] Other Italian versions are: Pitrè, No. 136, \" Li Vecchi \" (\"The Old Folks\"); and Nov. fior. p. 567, \"The Story of Signor Donato.\" [18] There are two versions of this story in Pitrè, No. 139, and notes.",
+     "from": 127,
+     "from_label": "Chapter 127"
+    }
+   ]
+  },
+  {
+   "chapter": 129,
+   "label": "Chapter 129",
+   "people": [
+    {
+     "name": "Pitrè",
+     "also": [],
+     "line": "Of the forty-four stories in this work thirty-four are translated from Pitrè's Fiabe, six from Comparetti's Nov. pop. ital., and three from Imbriani's XII.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dante",
+     "also": [],
+     "line": "It is interesting to note that this story is told of no less a person than Dante, about whom cluster more popular traditions than many are aware of.",
+     "from": 103,
+     "from_label": "Chapter 103"
+    },
+    {
+     "name": "Doctor Cricket",
+     "also": [],
+     "line": "Doctor Cricket becomes so popular that the other doctors starve, and finally ask the king to kill him.",
+     "from": 129,
+     "from_label": "Chapter 129"
+    }
+   ]
+  },
+  {
+   "chapter": 130,
+   "label": "Chapter 130",
+   "people": [
+    {
+     "name": "Rev. Wentworth Webster",
+     "also": [],
+     "line": "Basque Legends: collected, chiefly in the Labourd, by the Rev. Wentworth Webster.",
+     "from": 130,
+     "from_label": "Chapter 130"
+    },
+    {
+     "name": "M. Jean-François Bladé",
+     "also": [],
+     "line": "Bladé: Contes populaires recueillis en Agenais par M. Jean-François Bladé suivis de notes comparatives par M. Reinhold Köhler.",
+     "from": 130,
+     "from_label": "Chapter 130"
+    },
+    {
+     "name": "M. Hunt",
+     "also": [],
+     "line": "With the Author's Notes translated from the German and edited by M. Hunt.",
+     "from": 130,
+     "from_label": "Chapter 130"
+    },
+    {
+     "name": "M. Luzel",
+     "also": [],
+     "line": "M. Luzel.",
+     "from": 130,
+     "from_label": "Chapter 130"
+    },
+    {
+     "name": "M. Frere",
+     "also": [],
+     "line": "Collected by M. Frere.",
+     "from": 130,
+     "from_label": "Chapter 130"
+    },
+    {
+     "name": "M. Robert",
+     "also": [],
+     "line": "M. Robert. 2 vols.",
+     "from": 130,
+     "from_label": "Chapter 130"
+    },
+    {
+     "name": "M. Habicht",
+     "also": [],
+     "line": "Deutsch von M. Habicht, von der Hagen und C.",
+     "from": 130,
+     "from_label": "Chapter 130"
+    }
+   ]
+  }
+ ]
+}

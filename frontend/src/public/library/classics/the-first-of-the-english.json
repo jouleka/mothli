@@ -1,0 +1,1016 @@
+{
+ "slug": "the-first-of-the-english",
+ "rank": 151,
+ "built": "2026-11-30",
+ "pg": 67804,
+ "title": "The First of the English: A Novel",
+ "author": "Archibald Clavering Gunter",
+ "blurb": "\"The First of the English: A Novel\" by Archibald Clavering Gunter is a historical novel written in the late 19th century. The book appears to unfold in the tumultuous backdrop of the late 16th century during the Spanish control of the Netherlands.",
+ "genres": [
+  "Adventure",
+  "Romance",
+  "Historical fiction"
+ ],
+ "minutes": 386,
+ "short": "The First of the English",
+ "chapters": 25,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Captain Guy Stanhope Chester",
+     "also": [
+      "Guy"
+     ],
+     "line": "He has the best nose on board this ship,” shouts Captain Guy Stanhope Chester.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "Tell me all about it,” breaks in the Englishman, who has bright, flashing steel blue eyes and dancing, gallant, wavy chestnut hair, in strong contrast to the Hollander, who has a quiet, sleepy, soft countenance, embellished with a…",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lieutenant Dalton",
+     "also": [
+      "Dalton"
+     ],
+     "line": "“No,” growls Dalton, “these Spanish lubbers are fair weather sailors.”",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Queen Elizabeth",
+     "also": [],
+     "line": "…and fifty tons burden, rigged in [ 7 ] a fashion peculiar to the times of Queen Elizabeth of England, with three masts, the main and the fore square-rigged, and the mizzen felucca-like, with a long lateen yard, from which would be…",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dirk Duyvel",
+     "also": [
+      "Duyvel"
+     ],
+     "line": "“Dirk Duyvel and his band of Sea Beggars; and Dirk’s thunderin’ mad and swears he is being badly treated.”",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Chester",
+     "also": [],
+     "line": "It’s Captain Chester, the First of the English !”",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Queen Bess",
+     "also": [],
+     "line": "“I’d do both for my bonny Queen Bess, whose hand I kissed before leaving England,” whispers the young man.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Guy",
+     "also": [],
+     "line": "A moment later Captain Guy remarking carelessly: “Duyvel, you had better lie by us in your boat till morning, or you will never outlive this storm,” steps on deck, and taking his first officer aside, says shortly: “You will take command of…",
+     "from": 2,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Alva",
+     "also": [],
+     "line": "…had been undergoing the tortures and burnings and flayings of Philip II. and Alva, his viceroy, for five long years; a night when the long-continued northwest gale blowing in from the German Ocean upon the unprotected dykes of Holland…",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Viceroy",
+     "also": [],
+     "line": "…from him, that the boat he has been piloting all this night is evidently a State galley, whose fittings and awnings are decorated in exquisite [ 27 ] art and ornamented with Spanish stamped leather bearing the arms of the Viceroy himself.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Hollander",
+     "also": [],
+     "line": "…blue eyes and dancing, gallant, wavy chestnut hair, in strong contrast to the Hollander, who has a quiet, sleepy, soft countenance, embellished with a contented grin—one Dirk Duyvel never changed, whether saying his prayers, looting a…",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Guido",
+     "also": [],
+     "line": "“Call me Captain Guido,” murmurs Chester in his tenderest voice.",
+     "from": 3,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Spaniard",
+     "also": [],
+     "line": "There was an Italian, Spaniard or something, but Duyvel and his band when they captured the boat tied a rope round him, threw him overboard and towed him, and I guess he’s drowned by this time.”",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "De Busaco",
+     "also": [],
+     "line": "“Here I must leave you,” says De Busaco, after they have passed the drawbridge and the last line of sentries; “What inn will you lodge at? the Red Lion?",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Captain Guido Amati",
+     "also": [],
+     "line": "And this ruins Captain Guido Amati in the estimation of Wiarda Schwartz, maid in waiting to the ex-burgomaster’s daughter.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Vasco de Guerra",
+     "also": [
+      "Captain Vasco"
+     ],
+     "line": "“ Par Dios! ” remarks Vasco de Guerra, who is tall and has big, opaque, fishy eyes, and a long drooping mustache which has in it that single lock of grey which is generally considered proof of extreme dissipation, “I see our adversary…",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Monsieur Oliver",
+     "also": [],
+     "line": "“Then I hope you won’t ask Monsieur Oliver for my share of pigeon pie,” babbles the child.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Niklaas Bodé Volcker",
+     "also": [],
+     "line": "“Oh, every one knows that; he is our ex-Burgomaster, the merchant prince, Niklaas Bodé Volcker, who lives on the Place de Meir.”",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Wiarda Schwartz",
+     "also": [
+      "Mademoiselle Schwartz"
+     ],
+     "line": "And this ruins Captain Guido Amati in the estimation of Wiarda Schwartz, maid in waiting to the ex-burgomaster’s daughter.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Countess Mansfeld",
+     "also": [],
+     "line": "Remembering the Countess Mansfeld’s lackey’s slurring remarks about the daughter of an ex-burgomaster dancing in his highest priced silks for the entertainment of the company, it is difficult for Chester to fight down a chuckle.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mendez",
+     "also": [],
+     "line": "While this is being brought Mendez exclaims: “ Caramba! there are no more pigeons in this pie,” withdrawing a knife with which he has been exploring the open pasty before him, and licking his fingers regretfully in the absence of a napkin.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Monsieur Jacques Touraine",
+     "also": [],
+     "line": "…of struggling through close alleys and they stop at a long pole painted in alternate stripes of red, blue and white, that distinguishes the house of Monsieur Jacques Touraine, the little French leecher, surgeon, blood-letter and barber.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Monsieur Antony",
+     "also": [],
+     "line": "You came to visit Monsieur Antony six months ago.”",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Captain Guy Chester",
+     "also": [],
+     "line": "…(and most carefully of all that which he deems the most valuable—the miniature of the lady whose name he does not know, but whom he now knows he loves heart and soul), Captain Guy Chester looks carefully to his arms, then goes to bed.",
+     "from": 4,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Lord Burleigh",
+     "also": [],
+     "line": "Elizabeth of England and her prime minister, Sir William [ 56 ] Cecil, now Lord Burleigh, sent for me.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Ridolfi",
+     "also": [],
+     "line": "“These are two letters, written by Chiapin Vitelli, [ 53 ] Alva’s confidential officer, and evidently given to his secretary—such is their value—to deliver in person to one Ridolfi, an Italian, who is a banker in London.”",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "He has my son Achille as his student—my youngest is the little Maredie, the one who likes pigeon pie,” babbles the Frenchman, who has apparently been relieved from fear of the flood and pleased by Guy’s douceur to his child.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Dick",
+     "also": [],
+     "line": "Seven years ago Dick and I, full of youth and ardor, sailed with Captain Ned Lovell to the Spanish Main, and traded there with the Dons of Hispaniola, and as we were Catholics, lived quite comfortably in the town of Haytien, accumulating…",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Captain Ned Lovell",
+     "also": [],
+     "line": "Seven years ago Dick and I, full of youth and ardor, sailed with Captain Ned Lovell to the Spanish Main, and traded there with the Dons of Hispaniola, and as we were Catholics, lived quite comfortably in the town of Haytien, accumulating…",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Sir William",
+     "also": [],
+     "line": "Elizabeth of England and her prime minister, Sir William [ 56 ] Cecil, now Lord Burleigh, sent for me.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Brussels",
+     "also": [],
+     "line": "The great painter, the Raphael of the Netherlands, Frans Floris, has accepted the wager of the ‘Six Drunkards of Brussels’ that he will drink them all under the table at one sitting.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Guido",
+     "also": [],
+     "line": "Remember that, my Guido, who are in love with the tiger’s cub!”",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Achille",
+     "also": [],
+     "line": "Achille is an active boy, if I had given him the money he would have been back in half an hour.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Marvedie",
+     "also": [],
+     "line": "“Only what I heard last evening from little Marvedie, son of Touraine the barber.”",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "General Niorcarmesis",
+     "also": [],
+     "line": "Then he horrifies Guy, for he says: “You have powerful rivals; General Niorcarmesis looked upon not altogether unfavorably by the lady’s father, in whose confidence that officer stands very high.”",
+     "from": 6,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Bodé Volcker",
+     "also": [
+      "Mademoiselle Bodé Volcker"
+     ],
+     "line": "Remembering his unsuccessful inquiries at the Bodé Volcker mansion, the Englishman has concluded that he will see if he can obtain further information from the French blood-letter and barber about the arrival of his lodger.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "De Guerra",
+     "also": [],
+     "line": "“That was all I shot with my cross-bow,” answers De Guerra.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Ensign de Busaco",
+     "also": [],
+     "line": "Among these military gallants none swagger more proudly than Ensign de Busaco.",
+     "from": 7,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Tomasito",
+     "also": [],
+     "line": "Is it insulting?” cries Tomasito, the one-eyed, a little Spaniard of diabolical disposition, famous as well for his cruelty on the battle-field as for his dissipation in the banquet hall. [ 47 ] “No,” says Mendez, laughing, “only he has…",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "De Vriendt",
+     "also": [],
+     "line": "…boy’s voice is drowned by the buzz that greets the entrance of the painter; as De Vriendt comes striding in, his pale Flemish face and mild blue eyes lighted with a convivial smile, while tossing his hat on high he cries: “Welcome…",
+     "from": 7,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Andalusian",
+     "also": [],
+     "line": "Before these, upon a strong Andalusian charger, rides a man of spare but very tall stature, in complete, glistening, gold-embossed Milan armor.",
+     "from": 7,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "General Vargas",
+     "also": [],
+     "line": "…to Bacchus stands a melange of the masculine society of the town, from Spanish General Vargas to little Ensign de Busaco; from the fat merchant prince to the brawny representative of the Butchers’ Guild—even to little Achille Touraine…",
+     "from": 7,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mademoiselle Wilhelmina Bodé Volcker",
+     "also": [],
+     "line": "“Give it to him with the compliments and good wishes of Mademoiselle Wilhelmina Bodé Volcker.",
+     "from": 7,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Flemish",
+     "also": [],
+     "line": "I shall contrive to get into the hall to see her prance; the Flemish wench has very [ 31 ] pretty ankles, and the airs of a countess,” guffaws the fellow.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Major Guido Amati de Medina",
+     "also": [],
+     "line": "You are Major Guido Amati de Medina, son of Hernandez de Medina, once Viceroy of Hispaniola, and have sworn never to assume your exalted family name until you are a general, which you soon must be.”",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Captain Amati",
+     "also": [],
+     "line": "“Captain Amati is known to the Doña Hermoine, and as the Duke’s secretary—”",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Avila",
+     "also": [],
+     "line": "Neither did I tell Sancho d’Avila, who is colonel of your regiment in the absence of Romero in Spain.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Captain General",
+     "also": [],
+     "line": "And every time you say to me, ‘I am the daughter of Alva,’ or ‘Beware the Captain General of the Netherlands!’ your lips that do the deed shall pay the price, two for each word.”",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Miss Brunette",
+     "also": [],
+     "line": "Taking advantage of the young lady’s position, for she has extended a hand toward him in happy, gracious gesture, he imprints one kiss of obligation upon it and two more of rapturous love, and Miss Brunette’s lilies become roses.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mina Bodé Volcker",
+     "also": [
+      "Mina"
+     ],
+     "line": "He is a drunken fortune hunter; he seeks the hand of Mina Bodé Volcker, who loves me.",
+     "from": 6,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Gueux",
+     "also": [],
+     "line": "…I joined and became one of you, for the purposes of the one who—who sent me here,” he hesitates a little over his words, “I have acted to you as a brother Gueux , and abided by the principles of the Beggars of the Sea—if they have any.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Orange",
+     "also": [],
+     "line": "In it are men high in the councils of the Prince of Orange, who has attempted to regulate them by granting commissions, one of which I have the honor to hold, and the medal accompanying it I wear,” and he exhibits his badge of the Gueux to…",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Van Tresslong",
+     "also": [],
+     "line": "Van Tresslong, and their admiral, De la Mark, are in London to ask assistance.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Cecil",
+     "also": [],
+     "line": "Elizabeth of England and her prime minister, Sir William [ 56 ] Cecil, now Lord Burleigh, sent for me.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Master Chester",
+     "also": [],
+     "line": "And you, Master Chester, my robber of the sea, have you discovered another eight hundred thousand crowns of Alva’s money within my jurisdiction and government?”",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "John Hawkins",
+     "also": [],
+     "line": "There’s old John Hawkins, who’ll steal blackamoors on the coast of Africa to sell them to the Dons and cut their throats while trading with them—all for the glory of England!",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Scots",
+     "also": [],
+     "line": "…and the kingdom given to her legitimate successor to the throne, Mary Queen of Scots, who was a prisoner in Elizabeth’s hands; one ambitious noble of Catholic faith, the Duke of Norfolk, being not only anxious to liberate the beautiful…",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Guy",
+     "also": [],
+     "line": "…the royal ear, and who has always stood his friend, Chester is shown into his Lordship’s private cabinet one afternoon late in March, to find that nobleman in a brown study. [ 117 ] “You’re just the man I wish to see, Sir Guy,” he remarks.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Prince Consort",
+     "also": [],
+     "line": "…was a prisoner in Elizabeth’s hands; one ambitious noble of Catholic faith, the Duke of Norfolk, being not only anxious to liberate the beautiful Mary and put her on the throne of England, but also to marry her and reign as Prince Consort.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Miss Minx",
+     "also": [],
+     "line": "“This is a story as romantic as the troubadours tell of Amadis de Gaul saving maidens from giants, as you did Miss Minx of Alva from the Sea Beggars.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Lord Stanhope",
+     "also": [],
+     "line": "“Your Majesty,” says Cecil, bowing, “on his mother’s side he has the blood of Lord Stanhope of Harrington.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Dover Lass",
+     "also": [],
+     "line": "“Forward, sir, seeing the best bower cleared,” returns Harry Dalton, the ranking lieutenant of the Dover Lass .",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Netherlands",
+     "also": [],
+     "line": "For the chances of this visit to the great city of the Netherlands, which Alva holds in his grasp, mean to him the chances of not merely success nor failure, but the chances of life and death.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Paciotto",
+     "also": [],
+     "line": "Situated immediately in the rear of the bastion of Paciotto, the distance to this is quite short, and Guy has little chance of conversation with his companion, being compelled to speed by the storm, which is still cold and biting, and…",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Captain De Ryk",
+     "also": [],
+     "line": "In the course of half an hour the Dover Lass comes alongside the vessels that are commanded by Captain De Ryk of Amsterdam.",
+     "from": 11,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Beggars",
+     "also": [],
+     "line": "…I joined and became one of you, for the purposes of the one who—who sent me here,” he hesitates a little over his words, “I have acted to you as a brother Gueux , and abided by the principles of the Beggars of the Sea—if they have any.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Olins",
+     "also": [],
+     "line": "…three Spanish war galleys and great activity, and being boarded by a Spanish patrol boat he shows his charter papers and consignment to the firm of Jacobszoon & Olins, who do business on Wool street just off the English quay, Antwerp.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Captain Andrea Blanco",
+     "also": [
+      "Captain Blanco"
+     ],
+     "line": "You escaped those plundering Gueux , my worthy Captain Blanco,” cries the senior partner Jacobszoon, a florid, paunchy individual.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Jacobszoon",
+     "also": [],
+     "line": "You escaped those plundering Gueux , my worthy Captain Blanco,” cries the senior partner Jacobszoon, a florid, paunchy individual.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Martin Corker",
+     "also": [],
+     "line": "Half a minute later Martin Corker, the boatswain, comes staggering aft over the ship’s slippery deck and hoarsely whispers: “Boats ahead!”",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mademoiselle Hermoine",
+     "also": [],
+     "line": "Mademoiselle Hermoine?” [ 138 ] “She is here—in Antwerp?” cries Guy excitedly, his heart beating wildly and a lover’s joy in his eye.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "General Noircarmes",
+     "also": [],
+     "line": "Besides, she has an ardent admirer in General Noircarmes—”",
+     "from": 12,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Fleming",
+     "also": [],
+     "line": "This he does hastily, while Guy passes the time examining a number of studies in charcoal upon canvas and panels, apparently the work of the young Fleming.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Jakob",
+     "also": [],
+     "line": "Here the family of Bodé Volcker, consisting of himself, Jakob, a boy of sixteen, who has just left school for the counting room, and the daughter, Wilhelmina, whose soft blonde curls and merry blue eyes have induced Oliver not only to put…",
+     "from": 8,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Major Guido",
+     "also": [],
+     "line": "“Yer know me—y’know me—I’m—I’m Major Guido A—Amati, o —er—Romero’s foot,” hiccoughs the pseudo Spanish roisterer.",
+     "from": 13,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Major Amati de Medina",
+     "also": [],
+     "line": "“Major— Major Amati de Medina—don’t you forget th’ De Medina.",
+     "from": 13,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Holland",
+     "also": [],
+     "line": "Perhaps he will honor me—perhaps he will come to see the greatest drinking bout that has ever taken place in Flanders, Brabant or Holland!",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Dutchman",
+     "also": [],
+     "line": "…or two and a swinging lamp hanging from the skylight transom that give a subdued and melancholy glow to the scene, though the darkness of the night has been so intense that both the Dutchman and Englishman blink their eyes as they enter.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Wybout Ripperda",
+     "also": [
+      "Captain Ripperda",
+      "Ripperda"
+     ],
+     "line": "…by burgher guard armed with arquebuses and cross bows, Chester is conducted to Captain Wybout Ripperda, commander of the city, and giving his name and business, he finds that the “First of the English” is very well known by reputation in…",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Nassau",
+     "also": [],
+     "line": "Brabant is slow also now since we smashed Louis of Nassau up at Jemmingen.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Pieter Kies",
+     "also": [],
+     "line": "So very shortly thereafter Guy is permitted to conduct Juffrouw Bodé Volcker to her relatives, the family of her uncle, one Pieter Kies, who has made a fortune by his bleaching fields.",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Francis Drake",
+     "also": [],
+     "line": "There is our Francis Drake, who thinks no more of despoiling a Spaniard and turning in ten per cent. of his booty than he does of eating and drinking.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Amsterdam",
+     "also": [],
+     "line": "Her voice is as sweet as the softest stop in the grand organ at Amsterdam, the one they call the ‘angel’s voice.’ ”",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Hoen",
+     "also": [],
+     "line": "He first looks about for pilot knowing the inland waters in which he is to sail his ship, and quickly engages a harum-scarum Friesland freebooter called ’t Hoen ( Anglice the Chicken).",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "John Haring",
+     "also": [
+      "Haring"
+     ],
+     "line": "Struggling to the entrenchment, he finds it deserted; all the men who should defend it having fled to near-by boats—save one, John Haring, from the town of Horn.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Diemer",
+     "also": [],
+     "line": "Some fifty yards from shore is a small shallop that, belonging to the Spanish patrol surprised at the place, has been cut from its moorings during the fight; it is the only boat on the Diemer side.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Hasselaer",
+     "also": [],
+     "line": "There’s the widow Kenau [ 196 ] Hasselaer, the Spaniards fly from her faster than they would from any man in the garrison.”",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Captain Oliver",
+     "also": [],
+     "line": "The Dutch captain bending down inspects this, then mutters suddenly to Guy: “This head is placarded ‘Captain Oliver, of Mons.’ ”",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Doña Hermoine",
+     "also": [],
+     "line": "“You may call me Doña Hermoine,” answers the fair one in a tone that indicates that she is sufficiently well known to be recognizable without any further description or attachment.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Colonel Amati",
+     "also": [],
+     "line": "“Colonel Amati, thy arm!” murmurs Hermoine, and putting a white hand within his, the two go in together [ 218 ] to a meal served in a luxury Guy has never seen before, even at the court of Elizabeth; for there are strangely curious…",
+     "from": 19,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Lady Abbess",
+     "also": [],
+     "line": "There was a great house in Valladolid —that I was to be the Lady Abbess of—I was to dower it so grandly—”",
+     "from": 19,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Miss Happiness",
+     "also": [],
+     "line": "Don’t I look austere?” prattles Miss Happiness.",
+     "from": 19,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Señora Sebastian",
+     "also": [],
+     "line": "While they are finding executioner for him, Paciotto rapidly whispers in Guy’s ear: “The entrance to the passage is from a house now occupied by an old deaf and dumb woman, Señora Sebastian.",
+     "from": 11,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss Hermoine",
+     "also": [],
+     "line": "So it is with a light heart that Chester once more sails down the Schelde for the landing-place at Sandvliet, cogitating: “Now I’ve handled the daughter’s dower, I’m ready for Miss Hermoine herself!”",
+     "from": 20,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Lieutenant Karloo",
+     "also": [],
+     "line": "Lieutenant Karloo, at the main port, is a friend of mine.",
+     "from": 20,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Countess de Pariza",
+     "also": [],
+     "line": "The smell of powder always makes the Countess de Pariza faint.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Alida",
+     "also": [],
+     "line": "This is instantly opened by Alida, who is apparently waiting.",
+     "from": 21,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Miss Spitfire",
+     "also": [],
+     "line": "At this scene Duenna de Pariza glares astounded, and mutters to herself: “God be praised, Miss Spitfire has at last found her master!",
+     "from": 21,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Sergeant Gomez",
+     "also": [],
+     "line": "Young De Busaco, a lieutenant here on sick leave, and Sergeant Gomez.”",
+     "from": 22,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Father Anastasius",
+     "also": [],
+     "line": "Ask any Beggar of the Sea whether Father Anastasius ever faltered before them, and there is only one of them who has ever treated Catholic priests as if they were men of God.",
+     "from": 23,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Virgin",
+     "also": [],
+     "line": "Each day I pray to the Virgin to make my father’s heart more merciful.",
+     "from": 14,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Lady Chester",
+     "also": [],
+     "line": "“In truth,” answers Cecil, who has seen and wondered at Hermoine’s loveliness, “Lady Chester is the most beautiful woman on earth—saving Your Majesty.”",
+     "from": 24,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Lord Howard",
+     "also": [],
+     "line": "…smallest of which is the old Dover Lass , which Dalton commands now, he takes his station in the channel, under my Lord Howard of Effingham, to battle against the great Armada Philip of Spain has sent against the liberties of his country.",
+     "from": 24,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Lord Lytton",
+     "also": [],
+     "line": "Being a New Edition of Lord Lytton’s Novels.",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Captain Marryat",
+     "also": [],
+     "line": "By Captain Marryat .",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Captain Pennell-Elmhirst",
+     "also": [],
+     "line": "By Captain Pennell-Elmhirst .",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Prof. Hoffmann",
+     "also": [],
+     "line": "Edited by Prof. Hoffmann .",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Professor Hoffmann",
+     "also": [],
+     "line": "Edited by Professor Hoffmann .",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Capt. Mayne Reid",
+     "also": [
+      "Captain Mayne"
+     ],
+     "line": "By Capt. Mayne Reid .",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Sir Walter Scott",
+     "also": [
+      "Sir Walter"
+     ],
+     "line": "By Sir Walter Scott .",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Sir Arthur Sullivan",
+     "also": [],
+     "line": "Music by Sir Arthur Sullivan .",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "M. Jones",
+     "also": [],
+     "line": "Adapted for the Young by M. Jones .",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "M. Manley",
+     "also": [],
+     "line": "M. Manley .",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Lord Hermitage",
+     "also": [],
+     "line": "123 The Lord Hermitage",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Monsieur Violet",
+     "also": [],
+     "line": "181 Monsieur Violet",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Sir Charles Grandison",
+     "also": [],
+     "line": "209 Sir Charles Grandison",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Count Robert",
+     "also": [],
+     "line": "235 Count Robert of Paris",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mr. Potter",
+     "also": [],
+     "line": "Mr. Potter of Texas.",
+     "from": 25,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Miss Nobody",
+     "also": [],
+     "line": "Miss Nobody of Nowhere.",
+     "from": 25,
+     "from_label": "Chapter 24"
+    }
+   ]
+  }
+ ]
+}

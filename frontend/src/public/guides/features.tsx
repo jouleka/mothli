@@ -1,7 +1,15 @@
 /** The reading guides (model.ts): what Mothli does, in the words people search for it. Every
  * sentence about Mothli is true of the hosted app as it is today. */
+import type { ReactNode } from "react";
+import { BOOKS, LIBRARY_PATH, bookPath } from "../library/model";
 import { Out, Part } from "./GuidePage";
 import type { Guide } from "./model";
+
+/** A book's title, linked to its free-library page when it has one (library/model.ts). */
+function BookLink({ pg, children }: { pg: number; children: ReactNode }) {
+  const book = BOOKS.find((found) => found.pg === pg);
+  return book ? <a href={bookPath(book)}><em>{children}</em></a> : <em>{children}</em>;
+}
 
 const UPDATED = "2026-11-30";
 
@@ -295,15 +303,22 @@ export const FEATURE_GUIDES: Guide[] = [
           </p>
           <p>A few to start with:</p>
           <ul>
-            <li><em>Pride and Prejudice</em> and <em>Emma</em>, Jane Austen</li>
-            <li><em>Jane Eyre</em>, Charlotte Brontë, and <em>Wuthering Heights</em>, Emily Brontë</li>
-            <li><em>Frankenstein</em>, Mary Shelley</li>
-            <li><em>Moby-Dick</em>, Herman Melville</li>
-            <li><em>Middlemarch</em>, George Eliot</li>
-            <li><em>Great Expectations</em> and <em>Bleak House</em>, Charles Dickens</li>
-            <li><em>Anna Karenina</em> and <em>War and Peace</em>, Leo Tolstoy (in English translation)</li>
-            <li><em>The Count of Monte Cristo</em>, Alexandre Dumas</li>
+            <li><BookLink pg={1342}>Pride and Prejudice</BookLink> and <BookLink pg={158}>Emma</BookLink>, Jane Austen</li>
+            <li><BookLink pg={1260}>Jane Eyre</BookLink>, Charlotte Brontë, and <BookLink pg={768}>Wuthering Heights</BookLink>, Emily Brontë</li>
+            <li><BookLink pg={84}>Frankenstein</BookLink>, Mary Shelley</li>
+            <li><BookLink pg={2701}>Moby-Dick</BookLink>, Herman Melville</li>
+            <li><BookLink pg={145}>Middlemarch</BookLink>, George Eliot</li>
+            <li><BookLink pg={1400}>Great Expectations</BookLink> and <BookLink pg={1023}>Bleak House</BookLink>, Charles Dickens</li>
+            <li><BookLink pg={1399}>Anna Karenina</BookLink> and <BookLink pg={2600}>War and Peace</BookLink>, Leo Tolstoy (in English translation)</li>
+            <li><BookLink pg={1184}>The Count of Monte Cristo</BookLink>, Alexandre Dumas</li>
           </ul>
+        </Part>
+        <Part title="Who’s who for the most-read classics">
+          <p>
+            The books readers reach for most each have a page of their own: read it free, see what it’s about, and open a{" "}
+            who’s who one chapter at a time, so you only meet the people you’ve already met in the book. Start with the{" "}
+            <a href={LIBRARY_PATH}>free classics and their who’s who</a>.
+          </p>
         </Part>
         <Part title="Why read classics with Mothli">
           <p>

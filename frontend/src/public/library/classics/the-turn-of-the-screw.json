@@ -1,0 +1,114 @@
+{
+ "slug": "the-turn-of-the-screw",
+ "rank": 38,
+ "built": "2026-11-30",
+ "pg": 209,
+ "title": "The Turn of the Screw",
+ "author": "Henry James",
+ "blurb": "\"The Turn of the Screw\" by Henry James is a gothic horror novella published in 1898. A young governess arrives at a remote country estate to care for two children, only to become convinced that supernatural forces haunt the grounds.",
+ "genres": [
+  "Classics",
+  "Mystery & crime",
+  "Horror & gothic"
+ ],
+ "minutes": 173,
+ "short": "The Turn of the Screw",
+ "chapters": 25,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mrs. Grose",
+     "also": [],
+     "line": "…of Bly, which was healthy and secure, and had placed at the head of their little establishment—but below stairs only—an excellent woman, Mrs. Grose, whom he was sure his visitor would like and who had formerly been maid to his mother.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Douglas",
+     "also": [],
+     "line": "It was this observation that drew from Douglas—not immediately, but later in the evening—a reply that had the interesting consequence to which I call attention.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Griffin",
+     "also": [],
+     "line": "Mrs. Griffin, however, expressed the need for a little more light.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Flora",
+     "also": [],
+     "line": "Mrs. Grose, since then, in the way of manners and things, had done as she could for Flora; and there were, further, a cook, a housemaid, a dairywoman, an old pony, an old groom, and an old gardener, all likewise thoroughly respectable.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Master Miles",
+     "also": [
+      "Miles"
+     ],
+     "line": "She had done for them quite beautifully—she was a most respectable person—till her death, the great awkwardness of which had, precisely, left no alternative but the school for little Miles.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mr. Quint",
+     "also": [],
+     "line": "Mr. Quint is dead.”",
+     "from": 6,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Miss Jessel",
+     "also": [],
+     "line": "“Miss Jessel?”",
+     "from": 8,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mrs. Marcet",
+     "also": [],
+     "line": "She absolutely declined to be puzzled; she turned her eyes to the flame of the candle as if the question were as irrelevant, or at any rate as impersonal, as Mrs. Marcet or nine-times-nine.",
+     "from": 11,
+     "from_label": "Chapter X"
+    }
+   ]
+  }
+ ]
+}

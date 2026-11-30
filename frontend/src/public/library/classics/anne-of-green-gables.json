@@ -1,0 +1,706 @@
+{
+ "slug": "anne-of-green-gables",
+ "rank": 34,
+ "built": "2026-11-30",
+ "pg": 45,
+ "title": "Anne of Green Gables",
+ "author": "L. M. Montgomery",
+ "blurb": "\"Anne of Green Gables\" by L. M. Montgomery is a novel published in 1908. When eleven-year-old orphan Anne Shirley arrives at Green Gables farm by mistake, the Cuthbert siblings had requested a boy to help with farmwork.",
+ "genres": [
+  "Classics",
+  "Children’s"
+ ],
+ "minutes": 404,
+ "short": "Anne of Green Gables",
+ "chapters": 38,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Marilla",
+     "also": [],
+     "line": "“I’ll just step over to Green Gables after tea and find out from Marilla where he’s gone and why,” the worthy woman finally concluded.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Matthew Cuthbert",
+     "also": [
+      "Matthew"
+     ],
+     "line": "…meek little man whom Avonlea people called “Rachel Lynde’s husband”—was sowing his late turnip seed on the hill field beyond the barn; and Matthew Cuthbert ought to have been sowing his on the big red brook field away over by Green Gables.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Rachel",
+     "also": [],
+     "line": "…a little triangular peninsula jutting out into the Gulf of St. Lawrence, with water on two sides of it, anybody who went out of it or into it had to pass over that hill road and so run the unseen gauntlet of Mrs. Rachel’s all-seeing eye.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Spencer",
+     "also": [
+      "Mrs. Alexander Spencer"
+     ],
+     "line": "Her cousin lives there and Mrs. Spencer has visited her and knows all about it.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Rachel Lynde",
+     "also": [
+      "Mrs. Rachel Lynde",
+      "Rachel"
+     ],
+     "line": "Thomas Lynde—a meek little man whom Avonlea people called “Rachel Lynde’s husband”—was sowing his late turnip seed on the hill field beyond the barn; and Matthew Cuthbert ought to have been sowing his on the big red brook field away over…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Rachel Lynde Is",
+     "also": [],
+     "line": "Mrs. Rachel Lynde Is Surprised",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Barry",
+     "also": [
+      "Diana"
+     ],
+     "line": "“I reckon because Mr. Barry lives up there in that house.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mrs. Thomas",
+     "also": [],
+     "line": "Mrs. Thomas said I was the homeliest baby she ever saw, I was so scrawny and tiny and nothing but eyes, but that mother thought I was perfectly beautiful.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mrs. Hammond",
+     "also": [],
+     "line": "Then Mrs. Hammond from up the river came down and said she’d take me, seeing I was handy with children, and I went up the river to live with her in a little clearing among the stumps.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Thomas",
+     "also": [],
+     "line": "Then Mr. Thomas was killed falling under a train and his mother offered to take Mrs. Thomas and the children, but she didn’t want me.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Hammond",
+     "also": [],
+     "line": "Mr. Hammond worked a little sawmill up there, and Mrs. Hammond had eight children.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Kirke",
+     "also": [],
+     "line": "Mr. Kirke runs it, but the season hasn’t begun yet.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mrs. Blewett",
+     "also": [
+      "Mrs. Peter",
+      "Mrs. Peter Blewett"
+     ],
+     "line": "Mrs. Peter has a large family, you know, and she finds it hard to get help.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Cuthbert",
+     "also": [],
+     "line": "“She certainly did, Miss Cuthbert,” corroborated Flora Jane earnestly.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Robert",
+     "also": [],
+     "line": "We told your brother Robert to tell you we wanted a boy ten or eleven years old.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mrs. Barry",
+     "also": [],
+     "line": "Mrs. Barry is a very particular woman.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Lady Cordelia Fitzgerald",
+     "also": [
+      "Lady Cordelia"
+     ],
+     "line": "My name is the Lady Cordelia Fitzgerald.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Aunt Marilla",
+     "also": [],
+     "line": "“I’d love to call you Aunt Marilla,” said Anne wistfully.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Bell",
+     "also": [],
+     "line": "I got a quarterly from Mr. Bell for you and you’ll go to Sunday-school tomorrow,” said Marilla, disappearing downstairs in high dudgeon.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Miss Rogerson",
+     "also": [],
+     "line": "Miss Rogerson was a middle-aged lady who had taught a Sunday-school class for twenty years.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Mr. William Bell",
+     "also": [],
+     "line": "Diana and I are going to build a playhouse in Mr. William Bell’s birch grove tomorrow.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mr. Harmon Andrews",
+     "also": [],
+     "line": "“Oh, Marilla,” she exclaimed breathlessly, “there’s going to be a Sunday-school picnic next week—in Mr. Harmon Andrews’s field, right near the lake of Shining Waters.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mrs. Superintendent Bell",
+     "also": [],
+     "line": "And Mrs. Superintendent Bell and Mrs. Rachel Lynde are going to make ice cream—think of it, Marilla— ice cream!",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mr. Andrews",
+     "also": [],
+     "line": "She was leaning out to pick water lilies and if Mr. Andrews hadn’t caught her by her sash just in the nick of time she’d fallen in and prob’ly been drowned.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Ruby Gillis",
+     "also": [
+      "Ruby"
+     ],
+     "line": "She had a good chance to do so, for the said Gilbert Blythe was absorbed in stealthily pinning the long yellow braid of Ruby Gillis, who sat in front of him, to the back of her seat.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Phillips",
+     "also": [],
+     "line": "Mr. Phillips said my spelling was disgraceful and he held up my slate so that everybody could see it, all marked over.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Andrew Bell",
+     "also": [],
+     "line": "Beyond Willowmere came Violet Vale—a little green dimple in the shadow of Mr. Andrew Bell’s big woods.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Wright",
+     "also": [],
+     "line": "When they saw Mr. Phillips emerging therefrom they ran for the schoolhouse; but the distance being about three times longer than Mr. Wright’s lane they were very apt to arrive there, breathless and gasping, some three minutes too late.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Mrs. Chester Ross",
+     "also": [],
+     "line": "Well, Mr. and Mrs. Chester Ross from Spencervale came here that morning.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Jane Andrews",
+     "also": [
+      "Jane"
+     ],
+     "line": "I’d ruther Jane or Mary or some sensible name like that.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Anne Shirley",
+     "also": [],
+     "line": "“Anne Shirley,” faltered the shrinking child, not daring to make any stipulations regarding the spelling thereof, “and I’m eleven years old.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Prissy Andrews",
+     "also": [],
+     "line": "He’s all the time curling his mustache and making eyes at Prissy Andrews.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mary Joe",
+     "also": [],
+     "line": "…Gertie Pye and she hated it; Gertie squeaked her pencil all the time and it just made her—Diana’s—blood run cold; Ruby Gillis had charmed all her warts away, true’s you live, with a magic pebble that old Mary Joe from the Creek gave her.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Dr. Blair",
+     "also": [],
+     "line": "“I know that Dr. Blair went to town and I guess Dr. Spencer would go too.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Miss Barry",
+     "also": [],
+     "line": "Old Miss Barry was in a terrible temper when she got up this morning—and Josephine Barry’s temper is no joke, I can tell you that.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Aunt Josephine",
+     "also": [
+      "Miss Josephine Barry"
+     ],
+     "line": "“It was Aunt Josephine,” said Diana, gasping with laughter.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Mother",
+     "also": [],
+     "line": "Young Mary Joe says—and Father and Mother are away to town and there’s nobody to go for the doctor.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Charlie Sloane",
+     "also": [],
+     "line": "And I hate Charlie Sloane, I can’t bear a boy with goggle eyes.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Silas Sloane",
+     "also": [],
+     "line": "Away up in the barrens, behind Mr. Silas Sloane’s place, the Mayflowers blossomed out, pink and white stars of sweetness under their brown leaves.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Mrs. Allan",
+     "also": [
+      "Mrs. Allan Anne"
+     ],
+     "line": "With Mrs. Allan Anne fell promptly and wholeheartedly in love.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr. Allan",
+     "also": [],
+     "line": "Mrs. Lynde says ministers are dyspeptic, but I don’t think Mr. Allan has been a minister long enough for it to have had a bad effect on him.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr. Bentley",
+     "also": [],
+     "line": "Old Mr. Bentley, the minister whom Anne had found lacking in imagination, had been pastor of Avonlea for eighteen years.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr. Smith",
+     "also": [],
+     "line": "“I don’t think Mr. Smith would have done, Matthew” was Anne’s final summing up.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr. Terry",
+     "also": [],
+     "line": "And Mr. Terry had too much; he let it run away with him just as I did mine in the matter of the Haunted Wood.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr. Gresham",
+     "also": [],
+     "line": "Mr. Gresham was a very good man and a very religious man, but he told too many funny stories and made the people laugh in church; he was undignified, and you must have some dignity about a minister, mustn’t you, Matthew?",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr. Marshall",
+     "also": [],
+     "line": "I thought Mr. Marshall was decidedly attractive; but Mrs. Lynde says he isn’t married, or even engaged, because she made special inquiries about him, and she says it would never do to have a young unmarried minister in Avonlea, because he…",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr. Superintendent Bell",
+     "also": [],
+     "line": "I wouldn’t want to be one like Mr. Superintendent Bell.”",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Miss Muriel Stacy",
+     "also": [],
+     "line": "Her name is Miss Muriel Stacy.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Josie Pye",
+     "also": [
+      "Josie"
+     ],
+     "line": "Josie Pye was head and, mind you, she peeped in her book.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Carrie Sloane",
+     "also": [],
+     "line": "Everybody in school over nine years of age expected to go, except Carrie Sloane, whose father shared Marilla’s opinions about small girls going out to night concerts.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Marysville",
+     "also": [],
+     "line": "But this shore is nicer than the Marysville shore.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Miss Harris",
+     "also": [
+      "Miss Lucilla Harris"
+     ],
+     "line": "Miss Lucilla Harris inquired, briskly and ingratiatingly, tapping the counter with both hands.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mrs. Sloane",
+     "also": [],
+     "line": "“I saw old Mrs. Sloane wiping away tears when I sat down.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Moody Spurgeon",
+     "also": [],
+     "line": "Finally, Charlie Sloane fought Moody Spurgeon MacPherson, because Moody Spurgeon had said that Anne Shirley put on airs about her recitations, and Moody Spurgeon was “licked”; consequently Moody Spurgeon’s sister, Ella May, would not…",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Geraldine",
+     "also": [],
+     "line": "Geraldine was a queenly blonde with hair like spun gold and velvety purple eyes.”",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Bertram",
+     "also": [],
+     "line": "I made it very flowery and poetical and Bertram went on his knees, although Ruby Gillis says it isn’t done nowadays.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Emma White",
+     "also": [],
+     "line": "Ruby Gillis and Emma White, who had quarreled over a point of precedence in their platform seats, no longer sat at the same desk, and a promising friendship of three years was broken up.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Susan",
+     "also": [],
+     "line": "Ruby told me she was hid in the hall pantry when Malcolm Andres proposed to her sister Susan.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Miss Anne",
+     "also": [],
+     "line": "“I’ll settle Miss Anne when she comes home,” said Marilla grimly, as she shaved up kindlings with a carving knife and with more vim than was strictly necessary.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Gilbert Blythe",
+     "also": [
+      "Gilbert"
+     ],
+     "line": "“I guess Gilbert Blythe will be in school today,” said Diana.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "King Arthur",
+     "also": [],
+     "line": "…there was any meaning at all left in it for them, but at least the fair lily maid and Lancelot and Guinevere and King Arthur had become very real people to them, and Anne was devoured by secret regret that she had not been born in Camelot.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Madame Selitsky",
+     "also": [],
+     "line": "Madame Selitsky was perfectly beautiful, and wore white satin and diamonds.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Billy",
+     "also": [],
+     "line": "Anne and Diana were to drive over with Jane Andrews and her brother Billy in their double-seated buggy; and several other Avonlea girls and boys were going too.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Mrs. Evans",
+     "also": [],
+     "line": "It couldn’t be better than Mrs. Evans’s, you know, for she is a professional, and I’m only a schoolgirl, with a little knack of reciting.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Green Gables",
+     "also": [],
+     "line": "…meek little man whom Avonlea people called “Rachel Lynde’s husband”—was sowing his late turnip seed on the hill field beyond the barn; and Matthew Cuthbert ought to have been sowing his on the big red brook field away over by Green Gables.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Frank Stockley",
+     "also": [],
+     "line": "Frank Stockley told me—his uncle is one of the board of governors, you know.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Professor Tremaine",
+     "also": [],
+     "line": "Anne, Frank Stockley says that Professor Tremaine said Gilbert Blythe was sure to get the medal and that Emily Clay would likely win the Avery scholarship.”",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Miss Ames",
+     "also": [],
+     "line": "I expect he’ll get the school here if Miss Ames decides to leave.”",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Mr. Russell",
+     "also": [],
+     "line": "But Mr. Russell told him yesterday that the bank was all right.”",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Avonlea",
+     "also": [],
+     "line": "Rachel Lynde lived just where the Avonlea main road dipped down into a little hollow, fringed with alders and ladies’ eardrops and traversed by a brook that had its source away back in the woods of the old Cuthbert place; it was reputed to…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Sadler",
+     "also": [],
+     "line": "“What did Mr. Sadler want, Marilla?”",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    }
+   ]
+  }
+ ]
+}

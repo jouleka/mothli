@@ -1,0 +1,195 @@
+{
+ "slug": "the-lost-continent",
+ "rank": 206,
+ "built": "2026-11-30",
+ "pg": 149,
+ "title": "The Lost Continent",
+ "author": "Edgar Rice Burroughs",
+ "blurb": "\"The Lost Continent\" by Edgar Rice Burroughs is a novel likely written in the early 20th century. The story is set in a post-apocalyptic future where the Eastern Hemisphere has been cut off from the West for over 200 years following a devastating war.",
+ "genres": [
+  "Adventure",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 157,
+ "short": "The Lost Continent",
+ "chapters": 9,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Porfirio Johnson",
+     "also": [
+      "Lieutenant Johnson",
+      "Mr. Johnson",
+      "Johnson"
+     ],
+     "line": "My second officer, Porfirio Johnson, was also often on the bridge.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lieutenant Alvarez",
+     "also": [
+      "Alvarez"
+     ],
+     "line": "Alvarez never left my side, though I all but ordered him below for much-needed rest.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lieutenant Turck",
+     "also": [
+      "Lieutenant Jefferson Turck"
+     ],
+     "line": "“When Lieutenant Turck crosses thirty,” he said, “we shall all cross with him, and God help the officer or the man who reproaches him!”",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Delcarte",
+     "also": [],
+     "line": "Taylor and Delcarte seized the spirit of my mood but Snider, I think, was a trifle sceptical.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Taylor",
+     "also": [],
+     "line": "“You are going to try to make Europe, sir?” asked Taylor, the young man who had last spoken.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Snider",
+     "also": [],
+     "line": "“Bring her about, Snider,” I directed, “and hold her due east.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Wight",
+     "also": [],
+     "line": "Here was a lifelong inhabitant of the Isle of Wight who never had heard of either Germany or England!",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Grubittens",
+     "also": [],
+     "line": "But he assured me that until we came he had thought that there were no other peoples in the world other than the Grubittens, who consist of the Eastenders and the Westenders of the ancient Isle of Wight.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Professor Cortoranl",
+     "also": [],
+     "line": "Personally, I do not place much stock in Professor Cortoranl’s theory, though I admit that I am prejudiced.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Professor Cortoran",
+     "also": [],
+     "line": "Professor Cortoran, since my return to Pan-America, has suggested another theory which is not entirely without claim to serious consideration.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Victory",
+     "also": [],
+     "line": "“Oh, so she is Victory, and you are her sister!",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Victoryl",
+     "also": [],
+     "line": "“I am Victoryl’s sister.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Sir Phillip",
+     "also": [],
+     "line": "I tried to persuade Sir Phillip to urge the people to remain.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Thirty-six",
+     "also": [],
+     "line": "Thirty-six, finally assured that we did not intend slaying him, was as keen to accompany us as was Victory.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Menelek",
+     "also": [],
+     "line": "Menelek busied himself with the building of a great fleet, though his people were not a maritime race.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Colonel Belik",
+     "also": [],
+     "line": "He was a colonel in the cavalry of Abyssinia, a country of which I do not remember ever hearing, but which Colonel Belik assured me is the oldest civilized country in the world.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Abyssinian",
+     "also": [],
+     "line": "As his body servant, I accompanied him mounted upon a fiery little Abyssinian pony.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Colonel Belikl",
+     "also": [],
+     "line": "Just the reverse is true in Colonel Belikl’s land.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  }
+ ]
+}

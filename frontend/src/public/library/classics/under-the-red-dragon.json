@@ -1,0 +1,1619 @@
+{
+ "slug": "under-the-red-dragon",
+ "rank": 210,
+ "built": "2026-11-30",
+ "pg": 53874,
+ "title": "Under the Red Dragon: A Novel",
+ "author": "James Grant",
+ "blurb": "\"Under the Red Dragon\" by James Grant is a historical novel written in the late 19th century. Set against the backdrop of military life during a time of conflict, the story centers on Lieutenant Harry Hardinge, who navigates his feelings for Lady Estelle Cressingham while juggling his duties as a…",
+ "genres": [
+  "Romance",
+  "Historical fiction"
+ ],
+ "minutes": 597,
+ "short": "Under the Red Dragon",
+ "chapters": 62,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Sir Madoc",
+     "also": [
+      "Sir Madoc Lloyd"
+     ],
+     "line": "Lady--\" \"Sir Madoc,\" said I hastily, \"is an old friend of my family, and having known me from infancy, he almost views me as a son.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dora",
+     "also": [],
+     "line": "While I write, little Dora is drawing up a programme of the dances, and marking off, she says, those which she means to have with you .",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Charley Gwynne",
+     "also": [
+      "Charley",
+      "Gwynne"
+     ],
+     "line": "…their brandy-and-water, each with a lighted cheroot between his fingers, their shell-jackets open, and their feet unceremoniously planted on a hard wooden chair, while they lounged back upon another, were Phil Caradoc and Charley Gwynne.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Lloyd",
+     "also": [],
+     "line": "Don't mistake me,\" I added, reddening with positive annoyance at the hearty laugh my admission elicited; \"Miss Lloyd and I are old friends too, and know each other a deuced deal too well to tempt the perils of matrimony together.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Estelle Cressingham",
+     "also": [],
+     "line": "…for the writer was a friend of us all, I read on coolly, and with an air of as much unconsciousness as I could assume: \"Lady Estelle Cressingham is with us--by the way, she seems to know you, and would, I think, like to see more of you.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Hawkesby Guilfoyle",
+     "also": [
+      "Mr. Hawkesby Guilfoyle",
+      "Guilfoyle"
+     ],
+     "line": "We have also a fellow here, though I don't quite know how he got introduced--Hawkesby Guilfoyle, who met her abroad at Ems, or Baden-Baden, or one of those places where one meets everybody, and he seems uncommonly attentive--so much so…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "The first a good specimen of a handsome, curly-haired, and heedless young Englishman, who shot, fished, hunted, pulled a steady oar, and could keep his wicket against any man, while shining without effort in almost every manly sport, was…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Ogilvie",
+     "also": [],
+     "line": "…will venture in when it daurna weel be seen,\" I could neither be hanged nor reduced to the ranks for my presumption, like the luckless Captain Ogilvie; who, according to the Scottish ballad, loved the Duke of Gordon's bonnie daughter Jean.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir Hugh Cressingham",
+     "also": [],
+     "line": "…would seem as yesterday to the fair Estelle, who boasted of an ancestor, one Sir Hugh Cressingham, who, as history tells us, was defeated and flayed by the Scots after the battle of Stirling; while old Sir Madoc Lloyd, who doubtless…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lord Cressingham",
+     "also": [],
+     "line": "If he--to use his own phraseology--was daring enough to enter stakes for such a prize as Lord Cressingham's daughter, why should not I?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Baron Cressingham",
+     "also": [],
+     "line": "…Hanover-square, I might yet become the son-in-law of the late Earl of Naseby, Baron Cressingham of Cotteswold, in the county of Northampton, and of Walcot Park in Hants, Lord-lieutenant, custos rotulorum , and so forth, as I had…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir Bernard Burke",
+     "also": [],
+     "line": "…, and so forth, as I had frequently and secretly read in the mess-room copy of Sir Bernard Burke's thick royal octavo; \"the Englishman's Bible\" according to Thackeray, and, as I greatly feared, the somewhat exclusive libro d'oro of Mamma…",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Winifred Lloyd",
+     "also": [
+      "Winifred"
+     ],
+     "line": "In lieu of the goat which your regiment lost in Barbadoes, Winifred has a beautiful pet one, a magnificent animal, which she means to present to the Welsh Fusileers.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Phil Caradoc",
+     "also": [
+      "Phil"
+     ],
+     "line": "Ah, never will she learn to love me as I love her!\" thought I, as I turned over my old friend's letter, not venturing, however, to give utterance to this aloud, as the quizzical eyes of Phil Caradoc were upon me.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Hardinge",
+     "also": [],
+     "line": "\"Papa, you are quite making Mr. Hardinge blush!\" said Dora, laughing.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Caradoc",
+     "also": [],
+     "line": "\"Glad to see you, Harry, and you too, Mr. Caradoc,\" resumed Sir Madoc, who was fond of remembering that which Phil--more a man of the world--was apt to forget or to set little store on--that he was descended from Sir Matthew Caradoc, who…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Sir Jorwerth Goch",
+     "also": [],
+     "line": "On its summit are the ruins of an ancient British fort, wherein Sir Jorwerth Goch ( i. e .",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Sir Matthew Caradoc",
+     "also": [],
+     "line": "…world--was apt to forget or to set little store on--that he was descended from Sir Matthew Caradoc, who in the days of Perkin Warbeck (an epoch but as yesterday in Sir Madoc's estimation) was chancellor of Glamorgan and steward of Gower…",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Lady Naseby",
+     "also": [
+      "Naseby"
+     ],
+     "line": "Could his attentions be tolerated by such a stately and watchful dowager as the Countess of Naseby?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Winny",
+     "also": [],
+     "line": "And now, for yourself, I will take no refusal, and Winny and Dora will take none either; so pack your traps, and come off so soon as you can get leave.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Pottersleigh",
+     "also": [
+      "Viscount"
+     ],
+     "line": "\"And she has actually promised to have one round dance with Lord Pottersleigh,\" said Winny, laughing heartily.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Gwerfyl",
+     "also": [],
+     "line": "Gwerfyl crossed herself, and rushed to the window.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Britons",
+     "also": [],
+     "line": "…the opera a place of silence and cobwebs; and the irresistible desire to go somewhere and be doing something, no matter what, which inspires all young Britons about this time, renders Sir Madoc's invitation most tempting and acceptable.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Jorwerth Lloyd",
+     "also": [],
+     "line": "Louder they seemed to come, and to be more emphatic and sharp; and, as he heard them, a violent trembling and cold perspiration came over all the form of Sir Jorwerth Lloyd.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Bob Spurrit--a",
+     "also": [],
+     "line": "…and the stable-court, where hoofs rang and stall-collars jangled, and where Mr. Bob Spurrit--a long-bodied, short-and-crooked legged specimen of the Welsh groom--reigned supreme, and watered and corned his nags by the notes of an…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lord Lyttelton",
+     "also": [],
+     "line": "The old Court and its surroundings were such as to make one agree with what Lord Lyttelton wrote of another Welsh valley, where \"the mountains seemed placed to guard the charming retreat from invasions; and where, with the woman one loves…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir Jorwerth",
+     "also": [],
+     "line": "One wretched mother, a red-haired Celt, begged hard and piteously to have her youngest son spared; but Sir Jorwerth was relentless, so the young robber perished with the rest.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Harry Hardinge",
+     "also": [
+      "Harry"
+     ],
+     "line": "What hope could I, Harry Hardinge, a mere subaltern, with little more than seven-and-sixpence per diem, have of obtaining such a wife as Lady Estelle Cressingham, and, more than all, of winning the good wishes of her over-awing mamma?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lord Aberdeen",
+     "also": [],
+     "line": "…to our admirals, the inane weakness and pitiful vacillation, if not worse, of Lord Aberdeen's government, our total want of all preparation in the ambulance and commissariat services, even to the lack of sufficient shot, shell, and…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Dr. Fell",
+     "also": [],
+     "line": "It was somewhat of the impulse that led Tom Brown of old to dislike Dr. Fell, yet, in my instance, it was not exactly without knowing \"why.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Prince Esterhazy",
+     "also": [],
+     "line": "\"Well, as Prince Esterhazy said, when he did me the honour to present me with this ring,\" he began, playing the while with a splendid brilliant, which sparkled on one of his fingers.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Hardinge--an",
+     "also": [],
+     "line": "On my enquiring who that lady in the very low dress with the somewhat dishevelled hair was, I had for answer, \"A great favourite of Charles II., Mr. Hardinge--an ancestress of ours.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Sylvanus Urban",
+     "also": [],
+     "line": "…to the heir of Craigaderyn is chronicled in the fashion of the Georgian era, by gossipping Mr. Sylvanus Urban, as that of 'Mistress Betty Temple, an agreeable and modest young lady with 50,000 l . fortune, from the eastward of Temple Bar.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mistress Betty Temple",
+     "also": [],
+     "line": "…to the heir of Craigaderyn is chronicled in the fashion of the Georgian era, by gossipping Mr. Sylvanus Urban, as that of 'Mistress Betty Temple, an agreeable and modest young lady with 50,000 l . fortune, from the eastward of Temple Bar.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Count Mosvina",
+     "also": [],
+     "line": "…I had the good fortune to reside for a few weeks with my kind friend Ladislaus Count Mosvina, Grand Huntsman to the Emperor of Austria, and captain of the German Guard of Arzieres, and who takes his title from that wine-growing district…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lady Cressingham--and",
+     "also": [],
+     "line": "We men are so constituted that we are apt to decline admiration where it is loftily courted or seemingly expected--as I fear it is in the case of Lady Cressingham--and to bestow it on the gentle and retiring.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Owen Gwyllim",
+     "also": [],
+     "line": "Finding that his daughter lingered ere she began, and half suspecting the cause, Sir Madoc threatened to send for Owen Gwyllim, the butler, with his harp.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Sharpus",
+     "also": [],
+     "line": "Mamma is somewhat particular, as you know; and our family solicitor, Mr. Sharpus, who is his legal friend also, speaks most warmly of him.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mademoiselle Babette",
+     "also": [
+      "Mademoiselle Babette Pompon"
+     ],
+     "line": "Lady Naseby did not appear, her French soubrette, Mademoiselle Babette Pompon, announcing that she was indisposed.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Sir Jorwerth Du",
+     "also": [],
+     "line": "…thirty yards from the entrance-hall, under the very oak where the spectre of Sir Jorwerth Du was alleged to vanish, the oak of Owen Glendower; and where that doughty Cymbrian had perhaps sought to summon spirits from the vasty deep, we…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "King James",
+     "also": [],
+     "line": "…and now the spiders were busy spinning their cobwebs over the rusted helmet through which this old Welsh knight had seen King James's host defile by the silver Till, and that of his fated granddaughter by the banks of the beautiful Esk.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Price",
+     "also": [],
+     "line": "Price of ours will take my guards for me.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Dora",
+     "also": [],
+     "line": "\"Granted,\" said he, coldly; \"all are beautiful, even to Miss Dora, who looks so innocent.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Queen Victoria",
+     "also": [],
+     "line": "'County people' in the days of Howel Dha; 'county ditto' in the days of Queen Victoria, and likely to remain so till the next flood forms a second great epoch in the family history.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Duke Philip",
+     "also": [],
+     "line": "Even red hair is thought lovely by some; and did not Duke Philip the Good institute the order of the Golden Fleece of Burgundy in honour of a damsel whose hair was as yellow as saffron; and now, Harry Hardinge, what is your idea?",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Captain Hardinge",
+     "also": [],
+     "line": "\"Ah, how do you do, Mr. Hardinge--or shall I have the pleasure of saying Captain Hardinge?\" said he.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Merlin",
+     "also": [],
+     "line": "…stout active hunter; but Dora preferred to scamper about on a beautiful Welsh pony, the small head, high withers, flat legs, and round hoofs of which it no doubt inherited, as Sir Madoc would have said, from the celebrated horse Merlin.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Guilfoyle--who",
+     "also": [],
+     "line": "…or defended according to the politics or the views of those present; and Guilfoyle--who, on the strength of having been attaché at the petty German court of Catzenelnbogen, affected a great knowledge of continental affairs--indulged…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Count Tolstoff",
+     "also": [],
+     "line": "…at the court of Catzenelnbogen, I once visited a wealthy Russian landowner, a Count Tolstoff, who lived near Riga, at a time when he was about to receive the sum of eighty thousand silver roubles from the imperial treasury, for hemp…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Hardinge--or",
+     "also": [],
+     "line": "\"Ah, how do you do, Mr. Hardinge--or shall I have the pleasure of saying Captain Hardinge?\" said he.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mr. Clavell",
+     "also": [
+      "Tom"
+     ],
+     "line": "I left them on the verge of the cliffs; returning to look for the bracelet you gave me, I met my partner, Mr. Clavell of the 19th; we began dancing again, and I forgot all about them.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Miss Lloyd--Winifred--dearest Winifred--I",
+     "also": [],
+     "line": "\"Miss Lloyd--Winifred--dearest Winifred--I love you, love you with all my heart and soul!",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Mrs. Evan Rhuddlan",
+     "also": [
+      "Rhuddlan"
+     ],
+     "line": "Even the misshapen garments of Mrs. Evan Rhuddlan could not quite disfigure her.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Pliny",
+     "also": [],
+     "line": "'He begins his life,' as Pliny says, 'in punishment, and only for being born.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Miss Lloyd--Winifred--what",
+     "also": [],
+     "line": "She was restless, absent, listlessly indifferent, and occasionally preoccupied in manner; and in vain did I say to her more than once, \"Miss Lloyd--Winifred--what troubles you? what has vexed you?",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Dick Cypher",
+     "also": [],
+     "line": "\"I don't know who your friend Dick Cypher may be,\" replied Sir Madoc, quietly, though evidently greatly ruffled, \"but Burke and Debrett record as ancient, names we deem but those of yesterday, and when compared with ours are as the stunted…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mrs. John Smith",
+     "also": [],
+     "line": "\"Heavens, papa! when I change my name of Lloyd, I hope it won't be for that of Mrs. John Smith or Robinson?\" said Dora, merrily, as she heard that Sir Madoc's tone was sharp.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "King Rhodric",
+     "also": [],
+     "line": "…Abergeleu who founded the eighth noble tribe; the Vaughans, who come from that King Rhodric who married the daughter of Meuric ap Dyfnwall ap Arthur ap Sitsylt, though that was only in the year 800; and we have the Lloyds----\" \"O, papa,\"…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Mrs. Davis",
+     "also": [
+      "Mrs. Gwenny Davis"
+     ],
+     "line": "…little hands (for in doing this for me she would trust neither the butler nor Mrs. Gwenny Davis the housekeeper), and then she held up her bright face to be kissed; but inspired by I know not what emotion of doubt or dread, I only…",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Mrs. Private Jones",
+     "also": [],
+     "line": "…garrison town can furnish; or a court-martial, or one of inquiry, concerning Mrs. Private Jones resenting-- vi et armis --that the canteen-keeper should cut her bacon and tobacco, butter and bread, with the same knife; or to give some…",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Sir Madoc--the",
+     "also": [],
+     "line": "So the month of August drew to a close, and a box of partridges duly came from Sir Madoc--the spoil of his gun on the slopes of Mynedd Hiraethrog, perhaps; with a letter which acquainted me that Lady Naseby and her daughter had been for…",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Sir Madoc--a",
+     "also": [],
+     "line": "On the evening of the fifth day after I had written to Sir Madoc--a pleasant evening in the first days of September--I was again riding leisurely among the deep green lanes that border on Walcot Park, and which lay between dark green…",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Mr. Guilfoyle--had",
+     "also": [],
+     "line": "…\"I saw her portrait in the Royal Academy, and heard a gentleman who stood near me say to another, that it was so rumoured; that he--Mr. Guilfoyle--had come with her from the Continent, and that he was going after her down to North Wales.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Georgette Franklin",
+     "also": [
+      "Georgette",
+      "Miss Franklin",
+      "Mr. Franklin"
+     ],
+     "line": "I now remembered the letter I had picked up and returned to him; his confusion about it, and the horse he alleged to have lost by at a race that had not come off; his irritation, the postal marks, and the name of Georgette .",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Catzenelnbogen",
+     "also": [],
+     "line": "Guilfoyle, from H.S.H. the Princess of Catzenelnbogen.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Dame Juliana Berners",
+     "also": [],
+     "line": "…communing pleasantly with his ancient favourites--with Geoffrey Chaucer, the knightly pages of Froissart, Dame Juliana Berners on hunting and hawking, and works, rare as manuscripts, that came from the antique press of Caxton and De Worde.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Mrs. Wynne",
+     "also": [],
+     "line": "\"Old moth--Mrs. Wynne can do all that; at least, until we return,\" said he, almost impatiently.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Mr. Henry Hardinge",
+     "also": [],
+     "line": "\"Aha! the moral Mr. Henry Hardinge with his petite femme entretenue , as the French so happily term it.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Count Volhonski",
+     "also": [
+      "Volhonski"
+     ],
+     "line": "I was seated in an arbour with a young Russian officer named Paulovitch Count Volhonski, who was travelling like myself, and whom I had met at the table-d'hôte of the Rolandsburg, in the Breitestrasse.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Captain Ludwig Schwartz",
+     "also": [
+      "Captain Schwartz",
+      "Schwartz"
+     ],
+     "line": "…a richly-inlaid card-case; then taking from it an enamelled card, with a bow that was marked and formal, yet haughty, he presented it to Captain Ludwig Schwartz, who deliberately tore it in two, and said, in a low fierce voice, \"Bah!",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Herr Captain",
+     "also": [],
+     "line": "\"To-morrow at daybreak\" \"Agreed; till then adieu, Herr Captain;\" and touching their caps to each other in salute, they separated.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Herr Graf",
+     "also": [],
+     "line": "But know this, Herr Graf: that though I ever avoid quarrelling, I instantly crush or repel the slightest appearance of insult, and you have insulted me.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Captain Döpke",
+     "also": [],
+     "line": "\"Mein Herren,\" said Captain Döpke, who seemed to think no more of the affair than if it had been a pigeon match, \"when I give the signal by throwing up my glove and uttering the word you may fire at discretion, or as soon as you have your…",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Welshman",
+     "also": [],
+     "line": "\"I mean, sir,\" persisted Evans, \"a flunky who eyed me very superciliously, and seemed to think a private soldier as low and pitiful as himself,\" added the Welshman, whom the pompous bearing of the knight of the shoulder-knot had ruffled.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "General Dumourier",
+     "also": [],
+     "line": "…the house, an edifice of quaint aspect, occupied successively in years past by General Dumourier and gossiping old Bourienne, were open, and lights and music, the din of many voices--Germans are always loud and noisy--and the odour of…",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Herr Englander",
+     "also": [],
+     "line": "Herr Englander, your turn will come next,\" thundered Schwartz, as we gave them other pistols and proceeded deliberately to reload the first brace, yet warm after being discharged.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Raymond Mostyn",
+     "also": [
+      "Mostyn"
+     ],
+     "line": "\"Nor the married ones either,\" added Mostyn, a tall showy officer in a braided green patrol jacket; \"for when you were in North Wales, Hardinge, our friend Price got into a precious mess with a selfish old sposo, who thought he should keep…",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Royal Welsh",
+     "also": [],
+     "line": "'I envy the Royal Welsh their acquisition, and regret that we have lost him'--these were the colonel's very words.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Cardwell",
+     "also": [],
+     "line": "…time in using the necessary influence, and--though not exactly a cadet after Mr. Cardwell's heart--this commission was decidedly one without purchase; and on the strength of having been once in the boasted constitutional force, \"Henry…",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Toby Purcell",
+     "also": [],
+     "line": "His successor, the valiant Toby Purcell, who had been major of the regiment, greatly distinguished himself at the battle of the Boyne, and the huge spurs, worn by him on that memorable occasion, are still preserved in the corps, being…",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Colonel Charles Herbert",
+     "also": [
+      "Lord Herbert"
+     ],
+     "line": "…raised specially in Wales, under Lord Herbert, of Cherbury, whose cousin, Colonel Charles Herbert, M.P. for Montgomery, was killed, at the head of the Fusileers, in his buff coat and cuirass, at the battle of Aughrim, after having…",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Mrs. Adams",
+     "also": [],
+     "line": "…seem to be corroborated by the fact that only five grenadiers escaped; while Mrs. Adams, in a letter to her husband, the future President of the United States, says of that battle, \"our enemies were cut down like grass; and but one…",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Lord Raglan",
+     "also": [
+      "Raglan"
+     ],
+     "line": "News had just come in that four days ago a battle had been fought by Lord Raglan and Marshal St. Arnaud at a place called the Alma in Crim Tartary; that the allied troops after terrible slaughter were victorious, and the Russians were in…",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Guards",
+     "also": [],
+     "line": "O, I shall never forget that morning in London when the poor Guards marched!",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Colonel Chesters",
+     "also": [],
+     "line": "We heard how Colonel Chesters of ours, and eight of his officers, fell dead at the same moment, and that Charley Gwynne, Phil Caradoc, and many more were wounded.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Major Bell",
+     "also": [],
+     "line": "The heights were taken by a rush, and the first gun captured from the Russians was by Major Bell of ours, who brought it out of the field.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Sir George Brown",
+     "also": [],
+     "line": "…Radcliffe, and many more, all fell sword in hand; how the regiment had fought like tigers, and that Sir George Brown, after his horse was shot under him, led them on foot, with his hat in his hand, crying, \"Hurrah for the Royal Welsh!",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Prince Menschikoff",
+     "also": [],
+     "line": "…taken from the six line-of-battle ships which, by a desperate resolve of Prince Menschikoff's, were ultimately sunk across the harbour-mouth, where we could see the sea-birds, scared by the adverse cannonade, perching at times on…",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Sir De Lacy Evans",
+     "also": [
+      "Evans"
+     ],
+     "line": "…cigar-boxes, and a few pairs of boots ostentatiously displayed in a row by Evans, making up its entire garniture, and by very contrast in its meagreness compelling me to smile sadly at myself for the ambitious ideas the letter of my…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dicky Roll",
+     "also": [
+      "Dicky"
+     ],
+     "line": "Dicky Roll, who, poor little fellow, had been fraternally sharing his breakfast and blanket with the goat, and did not seem happy in his mind at our increasing proximity to \"them Roosian hogres,\" as he called them, beat a vigorous chamade…",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Major MacG",
+     "also": [],
+     "line": "\"The capture of Major MacG--, of the 93rd, who was carried off by a kind of sortie the other night, and who is supposed to have been afterwards killed in cold blood.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Pulkovnick Ochterlony",
+     "also": [],
+     "line": "But the Pulkovnick Ochterlony, who keeps the list of prisoners, will be the best person to afford you information on the matter.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Pilgarlick",
+     "also": [],
+     "line": "\"And so Pilgarlick is serving his ungrateful country,\" he added, with the mocking laugh that I remembered of old.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Sir Watkins",
+     "also": [
+      "Sir Watkins Vaughan"
+     ],
+     "line": "Why did Winny refuse so excellent an offer as that of Sir Watkins, whom I knew to be a wealthy and good-looking young baronet?",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Gwylliad Cochion",
+     "also": [],
+     "line": "…for she had a strange dream about the ghost of Jorwerth Du--you remember that absurd old story?--but the ghost was you , and the red-haired daughter of the Gwylliad Cochion, who spirited you away, was--whom think you?--but Lady Estelle!",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Russians",
+     "also": [],
+     "line": "\"Long before that time, Sir Madoc, I hope we shall be making havoc among the Russians,\" replied Phil, still glancing covertly at Miss Lloyd.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Osten-Sacken",
+     "also": [],
+     "line": "In this quarter were but twelve thousand British, to oppose the mighty force of Osten-Sacken.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Sir George Cathcart",
+     "also": [],
+     "line": "…through the dense masses, and leaving at least one thousand Muscovites dead behind them, rejoined their comrades, whom Sir George Cathcart was leading to the advance, when a ball whistled through his heart, and he fell to rise no more.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "General Canrobert",
+     "also": [],
+     "line": "But not till General Canrobert, with three regiments of fiery little Zouaves, five of other infantry, and a strong force of artillery, made a furious attack on the Russian flank, with all his drums beating the pas de charge .",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Highlanders",
+     "also": [],
+     "line": "The Russians, however, fell back; it might have been only a reconnoitring party; but, anyhow, they have levanted with the major of the 93rd Highlanders.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Coldstreamers",
+     "also": [],
+     "line": "Driven from that fatal redoubt at last by the Guards under the Duke of Cambridge, it was held by a few hundred Coldstreamers against at least six thousand of the enemy.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [
+    {
+     "name": "Lord Aberconway",
+     "also": [],
+     "line": "\"Lord Aberconway, with his ribbon of the Garter, wore the peculiar uniform of the Pottersleigh Yeomanry.",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [
+    {
+     "name": "Cossacks",
+     "also": [],
+     "line": "But to take action in the matter soon proved impossible, as he was taken prisoner the next day by some Cossacks who were scouting near the Baidar Valley, and who instantly carried him off.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Lieutenant Maxse",
+     "also": [],
+     "line": "All may have heard of the famous solitary ride of Lieutenant Maxse of the Royal Navy, to open a communication between headquarters and Balaclava; and it was my chance to have a similar solitary ride to perform, but, unfortunately, to fail…",
+     "from": 40,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Lord Raglan--he",
+     "also": [],
+     "line": "…pleasure, that I found myself before our old and amiable leader, the one-armed Lord Raglan--he whose kindly nature, charity, urbanity, and queer signature as Fitzroy Somerset , when military secretary, had been so long known in our army…",
+     "from": 40,
+     "from_label": "Chapter XL"
+    },
+    {
+     "name": "Major André",
+     "also": [],
+     "line": "…the Uhlans of Prussia--from deeming me a spy and treating me as such, if they found me there; for was not Major André executed most ignominiously by the Americans on that very charge, though taken in the uniform of the Cameronian regiment?",
+     "from": 40,
+     "from_label": "Chapter XL"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Stamboul Hadji",
+     "also": [
+      "Hadji"
+     ],
+     "line": "…gaily and laughing merrily at the somewhat broad and coarse jokes of a Stamboul Hadji, a pretended holy mendicant, whose person was as unwashed and whose attire was as meagre and tattered as that of any wandering Faquir I had ever…",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Djemila",
+     "also": [],
+     "line": "…and despair, Mahmoud Jel-al-adeen, who feared his wife as he had never feared the Russians, against whom he had fought valiantly at Silistria, failed to perceive the malignant light that glittered in the beautiful black eyes of Djemila.",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Pasha",
+     "also": [],
+     "line": "Not contented with this, she resolved still farther to be revenged upon her husband the Pasha when he returned to dinner.",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Circassian",
+     "also": [],
+     "line": "…and secluded in a pretty little kiosk near the waterside at Pera a beautiful Circassian, whom he was wont to visit during pretended absences on military duty, she found means to have the girl carried off, and ordered the Capi Aga, or…",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Mahmoud",
+     "also": [],
+     "line": "She laughed mockingly, and Mahmoud shivered, for this laugh was often the precursor of taunts that could never be recalled or forgotten, and of having his beard rent, his turban knocked off, and his lips--the same lips at whose utterance…",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Munadjim Bashee",
+     "also": [],
+     "line": "…and having discovered by the aid of her royal papa's chief astrologer, the Munadjim Bashee, that her husband had purchased and secluded in a pretty little kiosk near the waterside at Pera a beautiful Circassian, whom he was wont to…",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Capi Aga",
+     "also": [],
+     "line": "…turned towards Mecca, and there was an end of it with him; but not so with the Capi Aga, whom the Sultan, for being guilty of obeying Djemila's order to execute the odalisque, subjected to an old Turkish punishment now, and long before…",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [
+    {
+     "name": "Miss Lloyd--no",
+     "also": [],
+     "line": "…on this most pleasant of civilised institutions,\" said Sir Watkins, merrily, as he flicked away a cobweb here and there with his silver-mounted tandem whip; \"have you nothing to say on the subject, Miss Lloyd--no apt quotation?",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Mr. Clavell--and",
+     "also": [],
+     "line": "…the girls, laughing together; while Dora added, with something like a mock sigh, as she held up a crape rose, \"When last I wore this rose in my hair, I danced with little Mr. Clavell--and he is spending his Christmas before Sebastopol!",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Miss Lloyd--my",
+     "also": [],
+     "line": "\"Ah, Miss Lloyd--my earnest and loving proposal to you.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [
+    {
+     "name": "Tartar",
+     "also": [],
+     "line": "…over his left shoulder, like a pilgrim at La Scala Santa; while Price had actually secured a lump of cheese from the wife of a Tartar, a fair one, with whom the universal lover had found favour when foraging in the lovely Baidar Valley.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Madame Tolstoff",
+     "also": [],
+     "line": "\"Madame Tolstoff's son is serving in Sebastopol; my brother serves there also; and the kind Prince has merely given us the use of this mansion, as he has done the more regal one at Alupka to other ladies similarly situated; and now that…",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    },
+    {
+     "name": "Emperor",
+     "also": [],
+     "line": "\"On Tolstoff threatening to complain to the Emperor, the Pulkovnich most unwillingly handed over the entire sum, which was delivered in great state by a praperchich, or ensign, and six soldiers; and there we thought the matter would end.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Prince Woronzow",
+     "also": [],
+     "line": "\"May I ask if I have the honour of addressing any of the family of Prince Woronzow!",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [
+    {
+     "name": "Sir Charles Napier",
+     "also": [
+      "Napier"
+     ],
+     "line": "Napier had bombarded and destroyed the forts upon the Aland Isles in the Baltic; and we on board the Urgent, with many other successive drafts departing eastward, from every British port south of Aberdeen, were full of ardour and of hope…",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Golovine",
+     "also": [],
+     "line": "…in her blood, asked me rather imperiously some questions in Russian--that language which Golovine so rightly says \"is altogether inaccessible to foreigners;\" but the other added, in softer French, \"Who are you, and from whence do you come?",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    },
+    {
+     "name": "Prince Gortchakoff",
+     "also": [],
+     "line": "\"Prince Gortchakoff, then?",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [
+    {
+     "name": "Valerie",
+     "also": [],
+     "line": "…of the elder lady, Madame Tolstoff, might yet work me some mischief; though I knew not in what relation she could stand to Volhonski, who, at Hamburg, had distinctly said that his sister Valerie was the only one he had in the world.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Madame Tolstoff--or",
+     "also": [],
+     "line": "\"This stupid soldier is afraid that, if left in idleness, you will fall in love with Madame Tolstoff--or me,\" said Valerie; \"he is thinking of the Spanish proverb, no doubt-- Puerto abierto al santo tiento .",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "General Buraguay",
+     "also": [],
+     "line": "…was close at hand now; and that there was a rumour to the effect that General Buraguay d'Hilliers--one of the veterans of the retreat from Moscow--had landed at Eupatoria, and given battle to General Alexander Nicolaevitch von…",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "General Alexander Nicolaevitch von Luders",
+     "also": [],
+     "line": "…of the retreat from Moscow--had landed at Eupatoria, and given battle to General Alexander Nicolaevitch von Luders, and defeated him with the 5th Infantry Corps of the Russian Army; a most improbable story, as D'Hilliers was at that…",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLVII",
+   "people": [
+    {
+     "name": "Duchess Olga",
+     "also": [],
+     "line": "…where a déjeûner was served for him and his staff, while the band of the Grand Duchess Olga's Hussars were stationed in the marble vestibule, and played the grand national anthem of Russia and Luloff's famous composition, Borshoe zara…",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [
+    {
+     "name": "Colonel Tolstoff",
+     "also": [],
+     "line": "It was not without emotions of undefined anxiety that on the following day I heard from Ivan Yourivitch that Colonel Tolstoff had arrived, and would meet me at dinner.",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    },
+    {
+     "name": "Paulovitch",
+     "also": [],
+     "line": "I was seated in an arbour with a young Russian officer named Paulovitch Count Volhonski, who was travelling like myself, and whom I had met at the table-d'hôte of the Rolandsburg, in the Breitestrasse.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter XLIX",
+   "people": [
+    {
+     "name": "Odessa",
+     "also": [],
+     "line": "Tiger, when he fell into the hands of the Russians at Odessa in the preceding May, and whose adventures made such a noise.",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [
+    {
+     "name": "Ivan Yourivitch",
+     "also": [],
+     "line": "…my brother arrives--we expect him ere long--we shall be compelled to confide you to his care; meantime you are safe, and here are refreshments, of which you seem sorely in need; and for greater secrecy, Ivan Yourivitch will serve you here.",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    },
+    {
+     "name": "Sir Taffy",
+     "also": [],
+     "line": "…a prisoner, I am afraid that your chances of early seeing our dear mutual friends in Taffyland--by the way, how is old Sir Taffy?--are very slender, if once you are sent towards the Ukraine,\" he went on mockingly, as he lit a papirosse.",
+     "from": 50,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "Colonel Nicolaevitch",
+     "also": [],
+     "line": "…\"and you two would seem to have known each other and been friends of old, that is, if you are the same Count Tolstoff whom he saved from the machinations of a certain Colonel Nicolaevitch, then commanding the Marine Infantry at Riga.",
+     "from": 50,
+     "from_label": "Chapter L"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter LI",
+   "people": [
+    {
+     "name": "Prince Woronzow--stood",
+     "also": [],
+     "line": "…park, and at the risk of being seen by some of the household crossed it with all the speed I could exert in the direction that led to where I knew that the well--a structure erected by Prince Woronzow--stood on a lonely part of the shore.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Lieutenant Jekyll",
+     "also": [],
+     "line": "\"Lieutenant Jekyll, sir,\" said the seaman, saluting now, when he saw me fully in the moonlight.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [
+    {
+     "name": "Mrs. Ellis",
+     "also": [],
+     "line": "…as all those wives and daughters of England, who figure in the volumes of Mrs. Ellis; and in saying this I am genuine, for I feel that I am praising some other fellow's bride--not mine, God help me!\" he added, with much of real…",
+     "from": 52,
+     "from_label": "Chapter LII"
+    },
+    {
+     "name": "Mrs. Henry Hardinge",
+     "also": [],
+     "line": "\"Then what, as Mrs. Henry Hardinge, she might become, if all this author (whose book I have been reading) says of the Russian ladies be true.",
+     "from": 52,
+     "from_label": "Chapter LII"
+    },
+    {
+     "name": "General Tolstoff",
+     "also": [],
+     "line": "…officers, who were at one time alleged to have given the Russians plans of their own batteries; that Menschikoff was dead from a wound, and also Yermiloff the admiral; that General Tolstoff was now in command of the left towards Inkermann.",
+     "from": 52,
+     "from_label": "Chapter LII"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter LIII",
+   "people": [
+    {
+     "name": "Nicholas",
+     "also": [],
+     "line": "The recruit bemoans the loss of his beard, and carefully preserves it that it may be buried with him, as an offering to St. Nicholas, who would not admit him into heaven without it.",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Sir Watkins--Winny",
+     "also": [],
+     "line": "…of which I skipped; ditto about the close of the hunting-season, which he and Sir Watkins--Winny's admirer--had shared together; and how the rain had deluged Salop, throwing the scent breast-high, so that in many a run the fox and the…",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Prince Dolgorouki",
+     "also": [],
+     "line": "…and brave though these men undoubtedly were, I felt something of pity and contempt for them; nor was I mistaken, though Prince Dolgorouki maintains, in La Vérité sur la Russie , that a Muscovite alone can write on a Russian subject.",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter LIV",
+   "people": [
+    {
+     "name": "Colonel Windham",
+     "also": [],
+     "line": "The rest of Colonel Windham's brigade was in reserve.",
+     "from": 54,
+     "from_label": "Chapter LIV"
+    },
+    {
+     "name": "Dyneley",
+     "also": [],
+     "line": "\"In our present toggery we may meet the Russians,\" said Dyneley, our adjutant; \"but I should scarcely like to figure in them before the girls at Winchester, in 'the Row,' or at the windows of 'the Rag.",
+     "from": 54,
+     "from_label": "Chapter LIV"
+    },
+    {
+     "name": "Welsford",
+     "also": [],
+     "line": "\"Ladders, to the front! eight men per ladder!\" said Welsford, of the 97th.",
+     "from": 54,
+     "from_label": "Chapter LIV"
+    },
+    {
+     "name": "Captain Lewes",
+     "also": [],
+     "line": "Our covering party consisted of 200 of the Buffs and Rifles under Captain Lewes; but alas for the weakness of our force, as compared with thousands of men to oppose.",
+     "from": 54,
+     "from_label": "Chapter LIV"
+    },
+    {
+     "name": "Colonel Unett",
+     "also": [],
+     "line": "Prior, however, to his coming, Colonel Windham and Colonel Unett of the 29th were deciding which of them should take precedence in leading the attack.",
+     "from": 54,
+     "from_label": "Chapter LIV"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter LV",
+   "people": [
+    {
+     "name": "Muscovite",
+     "also": [],
+     "line": "My sword arm was nearly well now; but still I should have made but a poor affair of it, if compelled to resort to inside and outside cuts, to point and parry, with a burly Muscovite.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Fusileer",
+     "also": [],
+     "line": "I passed an arm under him, and raised his head, removing at the same time his heavy Fusileer cap.",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Colonel Handcock",
+     "also": [],
+     "line": "The Honourable Colonel Handcock, who led three hundred men of the 97th and of the Perthshire Volunteers, fell mortally by a ball in the head.",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Colonel Lysons",
+     "also": [],
+     "line": "Colonel Lysons of ours (who served in the Canadian affair of St. Denis), though wounded in the thigh and unable to stand, remained on the ground, and with brandished sword cheered on the stormers.",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Count Tilly",
+     "also": [],
+     "line": "…to receive cavalry, and all the rear ranks, which were three or four deep, firing over each other's heads, exactly as we are told the Scottish brigades of the \"Lion of the North\" did at Leipzig, to the annihilation of those of Count Tilly.",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Lord Clyde",
+     "also": [],
+     "line": "…was to be renewed at five in the morning by the Guards and Highlanders, under Lord Clyde of gallant memory, then Sir Colin Campbell; but on their approaching, it was found that the Russians had spiked their guns, and bolted by the bridge…",
+     "from": 55,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Sir Colin Campbell",
+     "also": [],
+     "line": "…by the Guards and Highlanders, under Lord Clyde of gallant memory, then Sir Colin Campbell; but on their approaching, it was found that the Russians had spiked their guns, and bolted by the bridge of boats, leaving Sebastopol one…",
+     "from": 55,
+     "from_label": "Chapter LV"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LVI",
+   "people": [
+    {
+     "name": "Zouave",
+     "also": [],
+     "line": "A Zouave, a brown, brawny, and soldier-like fellow, who seemed out of his senses also, was very talkative and noisy.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Mademoiselle Auréle",
+     "also": [],
+     "line": "…fatuous, he wildly and oddly mingled with his orisons the name of a certain Mademoiselle Auréle, a fleuriste , with whom he imagined himself in the second gallery of the Théâtre Français, or supping at the Barrière de l'Etoile; anon he…",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LVII",
+   "people": [
+    {
+     "name": "Plunger",
+     "also": [],
+     "line": "But Winny won't listen to him, and I think he is turning his attention to Dora, though whether or not the girl--who has another adorer, in the shape of a long-legged Plunger with parted hair and a lisp--only laughs at him, I can't make out.",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Corporal Mulligan",
+     "also": [],
+     "line": "Corporal Mulligan, a basin and sponge, and desire Dr.----\" (I did not catch the name) \"to step this way.",
+     "from": 56,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Linesmen",
+     "also": [],
+     "line": "…cap, had given place to convalescents of all corps, Guardsmen, Riflemen, Dragoons, and Linesmen, who cooked and smoked, laughed and sang, patched their clothes and pipe-clayed their belts, where whilom mass was said and vespers chanted.",
+     "from": 57,
+     "from_label": "Chapter LVII"
+    },
+    {
+     "name": "Father Thames",
+     "also": [],
+     "line": "…fourteen days after leaving the former we were cleaving the muddy bosom of Father Thames; and that night saw me in my old room at \"the Rag,\" with the dull roar of mighty London in my ears; and after the rapid travelling I went to…",
+     "from": 57,
+     "from_label": "Chapter LVII"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter LVIII",
+   "people": [
+    {
+     "name": "Sir John Moore",
+     "also": [],
+     "line": "…the way matters had been conducted by our generals and those of the war under Sir John Moore, Lynedoch, Hill, and \"the Iron Duke;\" and to me it seemed that the old fellows were right, and that after forty years of peace we had learned…",
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    },
+    {
+     "name": "Mrs. Hemans",
+     "also": [],
+     "line": "…and a glow of happiness came over me; for all around the land looked so peaceful and so lovely, the gray smoke curling up from copse and dingle to mark where stood those \"free fair homes of England,\" of which Mrs. Hemans sang so sweetly.",
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    },
+    {
+     "name": "Miss Vaughan",
+     "also": [],
+     "line": "\"Gone for a ride so far as Llandudno, with Miss Vaughan.",
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter LIX",
+   "people": [
+    {
+     "name": "Lady Aberconway",
+     "also": [],
+     "line": "\"I thank Heaven,\" he added, \"you didn't get that slippery eel, my Lady Aberconway!",
+     "from": 59,
+     "from_label": "Chapter LIX"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter LXI",
+   "people": [
+    {
+     "name": "Rifles",
+     "also": [],
+     "line": "Some of the Rifles, in lieu of dark green, were fain to wear smocks made by themselves from old blankets, and leggings made of the same material or old sacking, and many linesmen, who were less fortunate, had to content them with the rags…",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Madoc",
+     "also": [],
+     "line": "Good old Sir Madoc (or, as he loved to call himself, Madoc ap Meredyth Lloyd) had in his youth been an unsuccessful lover of my mother, then the pretty Mary Vassal, a belle in her second season; and now, though she had long since passed…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Guardsman",
+     "also": [],
+     "line": "\"And why would not my little friend Dora have her Guardsman?",
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    },
+    {
+     "name": "Lady Aberconway--not",
+     "also": [],
+     "line": "\"Only if you go, Lady Aberconway--not unless,\" replied the trooper, in a low tone; \"what or who else should take me there?",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    },
+    {
+     "name": "Lieutenant John Knox",
+     "also": [],
+     "line": "…who were to receive the cross (and twelve of whom belonged to the navy) were all, irrespective of rank, marshalled according to the number of their regiment under Lieutenant John Knox, of the Rifles, who, like myself, had an empty sleeve.",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    },
+    {
+     "name": "Prince Consort",
+     "also": [],
+     "line": "I then passed on, giving place to a lame private of the 34th Foot, the Prince Consort saluting each recipient as they passed him--many slowly, painfully, and with difficulty; for some poor maimed and haggard-faced fellows were hobbling on…",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    },
+    {
+     "name": "Sir Thomas Trowbridge",
+     "also": [],
+     "line": "…and with difficulty; for some poor maimed and haggard-faced fellows were hobbling on sticks and crutches, and some, like the gallant Sir Thomas Trowbridge, who had lost both legs, were wheeled to the very feet of the Queen in Bath-chairs.",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    },
+    {
+     "name": "Sir Madoc--too",
+     "also": [],
+     "line": "Old Sir Madoc--too old now to back even his most favourite hunter--is sitting yonder in the sunshine, looking dreamily down the far-stretched vista of the chase to where the bright sea is rippling in the distance.",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    },
+    {
+     "name": "Aunt Vaughan",
+     "also": [],
+     "line": "…on the terrace as they did on the day of Dora's fête, and she has long been Aunt Vaughan; for at Craigaderyn there are little ones now--a violet-eyed Winifred, who scampers through the park on a Welsh pony; a dark-haired Madoc, who can…",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [
+    {
+     "name": "Herr Schneider",
+     "also": [],
+     "line": "At Köninghof, Herr Schneider was left in the rear, tied to a powder caisson; but he broke loose, came to the front at full gallop, and was recaptured under fire; the soldiers afterwards attached to his collar a copper medal, made from a…",
+     "from": 62,
+     "from_label": "Chapter 62"
+    },
+    {
+     "name": "General Coronini",
+     "also": [],
+     "line": "…caisson; but he broke loose, came to the front at full gallop, and was recaptured under fire; the soldiers afterwards attached to his collar a copper medal, made from a pan found among the captured cooking utensils of General Coronini.",
+     "from": 62,
+     "from_label": "Chapter 62"
+    }
+   ]
+  }
+ ]
+}

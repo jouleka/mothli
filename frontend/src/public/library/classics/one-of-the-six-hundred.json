@@ -1,0 +1,1496 @@
+{
+ "slug": "one-of-the-six-hundred",
+ "rank": 204,
+ "built": "2026-11-30",
+ "pg": 55179,
+ "title": "One of the Six Hundred: A Novel",
+ "author": "James Grant",
+ "blurb": "\"One of the Six Hundred: A Novel\" by James Grant is a historical fiction written in the late 19th century. The narrative follows a young British cavalry officer, Lieutenant Newton Norcliff, who provides a glimpse into his life as he embarks on a journey home after serving in various military…",
+ "genres": [
+  "Adventure",
+  "Romance",
+  "Historical fiction"
+ ],
+ "minutes": 656,
+ "short": "One of the Six Hundred",
+ "chapters": 21,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr. Berkeley",
+     "also": [
+      "Mr. De Warr Berkeley",
+      "Berkeley"
+     ],
+     "line": "Mr. De Warr Berkeley never was a favourite of mine, though we had both joined the lancers on the same day, and it was with very ill-concealed annoyance I found myself compelled, with some apparent cordiality, to greet him as a brother…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Cora",
+     "also": [],
+     "line": "\"Many happy ones be yours, Cora,\" said I, kissing her cheek.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Louisa Loftus",
+     "also": [
+      "Lady Louisa",
+      "Lady Louisa Loftus",
+      "Lady Loftus"
+     ],
+     "line": "…exquisite taste in dress and jewellery; a very alluring voice; a power of investing even trifles with interest, and of conversing fluently and gracefully on any subject—whether she was mistress of it or not mattered little to Lady Louisa.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Nigel",
+     "also": [],
+     "line": "So my uncle, Sir Nigel, met you at—where was it?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Wilford",
+     "also": [
+      "Wilford"
+     ],
+     "line": "Nice girl, Miss Wilford, from York—cousin of Wilford of ours—a doocid good style of girl; but have no intentions in that quarter—can't afford to chuck myself away, as I once heard my groom observe.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lady Chillingham",
+     "also": [],
+     "line": "But now my Lady Chillingham, who evidently did not share her daughter's enthusiasm for field sports, exchanged an expressive glance with Cora, who, of course, occupied the head of the table, with the parish minister in the post of honour…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Binns",
+     "also": [
+      "Binns"
+     ],
+     "line": "To prepare this potent draught was the yearly task of old Mr. Binns, the butler, and my cousin Cora.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Glen",
+     "also": [],
+     "line": "…when the soldiers of Desse d'Epainvilliers blew up a portion of it by gunpowder—an act terribly revenged by Sir John Calderwood of the Glen, who had been chamberlain of Fife and captain of the castle of St. Andrew's for Cardinal Beaton.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Norcliff",
+     "also": [],
+     "line": "\"I have had the pleasure of meeting Mr. Norcliff before.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "General Rammerscales",
+     "also": [],
+     "line": "Come, Cora; we have barely half an hour, and old General Rammerscales is so impatient—he studies 'military time,' and with a 'military appetite.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Thackeray",
+     "also": [],
+     "line": "…me anything but a satisfactory companion, and her simple remarks concerning the coming war, our chances of going abroad, the latest novelty in music or literature—Bulwer, Dickens, Thackeray, and so forth—fell on a dull or inattentive ear.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Calderwood",
+     "also": [],
+     "line": "\"The meet was at the base of the Mid Lomond; the morning was everything that could be desired; the field was very small, but select; Sir Nigel, the general, Mr. Spittal, Lady Louisa, Miss Calderwood, Miss Wilford, and—haw—a few others.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Spittal",
+     "also": [],
+     "line": "\"The meet was at the base of the Mid Lomond; the morning was everything that could be desired; the field was very small, but select; Sir Nigel, the general, Mr. Spittal, Lady Louisa, Miss Calderwood, Miss Wilford, and—haw—a few others.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "General Assembly",
+     "also": [],
+     "line": "…and synods, the moderation of calls, elders, deacons, and overtures to the General Assembly, anent sundry ecclesiastical matters, particularly the adoption of organs, and other innovations that savoured of prelacy, making up a jargon…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir John Calderwood",
+     "also": [],
+     "line": "…when the soldiers of Desse d'Epainvilliers blew up a portion of it by gunpowder—an act terribly revenged by Sir John Calderwood of the Glen, who had been chamberlain of Fife and captain of the castle of St. Andrew's for Cardinal Beaton.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir William Bruce",
+     "also": [],
+     "line": "The latest additions had been made under the eye of Sir William Bruce of Kinross, the architect of Holyrood—the Scottish Inigo Jones—about a hundred and ninety years before the present period, and thus were somewhat florid and Palladian in…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Willie Pitblado",
+     "also": [
+      "Pitblado",
+      "Willie"
+     ],
+     "line": "He tried some old coal mines, and then some field drains; but they had been carefully stopped by old Pitblado, the keeper.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lord Slubber",
+     "also": [
+      "Lord Slubber de Gullion"
+     ],
+     "line": "I have already heard her hint that Lord Slubber has made proposals, with offers of a brilliant settlement; but the man is older than I, and could no more hunt a country or march up a snow-covered brae, as we do now, than fly through the…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lord Chillingham",
+     "also": [],
+     "line": "They are a cold, calculating, and ambitious family, Lord Chillingham's, and will fly their hawk at higher game than mere landed gentry.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lord Lucan",
+     "also": [],
+     "line": "\"Lady Chillingham,\" said he, resolved at once to launch into conversation, \"have you heard the rumour that our friend, Lord Lucan, is to command a brigade in the Army of the East?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "King James",
+     "also": [],
+     "line": "We reached the gamekeeper's cottage, which was situated amid a dense copsewood, beside a wimpling burn, and near King James's Well.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lord George Paget",
+     "also": [],
+     "line": "\"I have heard that he is to command a division, Mr. Berkeley, but Lord George Paget is to have a brigade,\" replied the Countess, coldly and precisely.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Queen Victorina",
+     "also": [],
+     "line": "Queen Victorina, aged, rather, six stone four pounds,\" and so on.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Annora",
+     "also": [],
+     "line": "…poor lovers were separated; their engagement deemed broken by the parents of Annora, who were dark, gloomy, and stern religionists—true old Whigs of Fife; but on the day before William Calderwood departed to join the great Marquis, who…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Symon",
+     "also": [],
+     "line": "…in twain between the armies of the Covenant and of the Cavaliers—William Calderwood of Piteadie was the lover of Annora Moultray,[*] daughter of Symon, the Laird of Seafield; a tower which stands upon the seashore, not far from Kinghorn.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Reverend Elijah Howler",
+     "also": [
+      "Mr. Elijah Howler",
+      "Reverend Elijah"
+     ],
+     "line": "…Grizel was to leave nothing undone to urge on the marriage of Annora with the Reverend Elijah Howler, a sour-visaged saint, in Geneva cloak and starched bands, with the lappets of a calotte cap covering his grizzled hair and cadaverous…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Marquis",
+     "also": [],
+     "line": "…of Fife; but on the day before William Calderwood departed to join the great Marquis, who was advancing from the north at the head of his victorious Highlanders, he contrived to have a farewell interview with his mistress at the little…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dame Grizel",
+     "also": [
+      "Lady Grizel Kirkaldie",
+      "Lady Grizel"
+     ],
+     "line": "If Symon of Seafield was rancorous in his animosity, his wife, the Lady Grizel Kirkaldie of Abden, was doubly so.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "William Calderwood",
+     "also": [],
+     "line": "The latter, fiery and determined youths, had but one object or idea—to single out and slay without mercy William Calderwood, on the first field where swords were crossed.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Philip",
+     "also": [],
+     "line": "Unsheathing his sword, he rushed upon Calderwood, and would have slain him, notwithstanding the sanctity of the place, but for the interference of his youngest son, Philip, who accompanied him, and parried the threatening sword.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Charles",
+     "also": [],
+     "line": "During the time of King Charles I. and the wars of the great Marquis of Montrose, his captain-general in Scotland—that terrible period when the civil war was waged in England, and Scotland was rent in twain between the armies of the…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lady Slubber",
+     "also": [],
+     "line": "…applied to a well-known broker in town to give him five thousand pounds on my Lady Slubber's jewels. \"'Number the brilliants,' said he, 'and put false stones in their places; she will never know the difference.' \"'You are mosh too late…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lady Slubbersh",
+     "also": [],
+     "line": "What the devil do you mean, Abraham?' \"'My Lady Slubbersh shold the diamonds to me three years ago, and these stones are all falsh!",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir John Thomson",
+     "also": [],
+     "line": "…it is founded on the basement of a more ancient structure, for in 1530, during the reign of James V., John Wallanche, Laird of Piteadie, was slain near it, in a feudal quarrel, by Sir John Thomson and John Melville of the House of Raith.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lord Sinclair",
+     "also": [],
+     "line": "…decorations and the furniture; while a great fire of wood and coal from \"my Lord Sinclair's heughs\" blazed day and night on the stone hearth, making the hall to seem in some places all red and quivering in red light, or sunk in sable…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lord Glencairn",
+     "also": [],
+     "line": "I came home to wed you, lassie, and to join my Lord Glencairn in the north, and to fight against this accursed Cromwell and his Puritans, but it maunna be,\" he added, sadly, in a hollow tone.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Newton",
+     "also": [],
+     "line": "\"Here is the old house, and here we are at last, Newton,\" said my uncle, as an abrupt turn of the private path through the woodlands brought us suddenly in front of the ancient mansion, in which, after the early death of my father, I had…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dundreary",
+     "also": [],
+     "line": "He may be a snob, like his English brother Dundreary; but he has something rough and service-like in his bearing that is suggestive of climbing rocks, fishing, hunting, and shooting.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Cousin Newton",
+     "also": [
+      "Mr. Newton"
+     ],
+     "line": "The grave old butler, Binns, looked at his watch, and said— \"Mr. Newton, you know the route we go by.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "General Napier",
+     "also": [],
+     "line": "It was; and, at times, I felt inclined to utter a malison on that which General Napier so truly and happily termed, \"the cold shade of aristocracy;\" for that it was which chilled and baffled me.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Colonel Beverley",
+     "also": [
+      "Beverley"
+     ],
+     "line": "At last, finding suspense intolerable, one evening—I remember that it was the last of March—Beverley gave me leave from parades for two days.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Agnes Auriol",
+     "also": [
+      "Miss Auriol"
+     ],
+     "line": "Ha! thought I, if they knew about Miss Auriol, his unfortunate mistress!",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Captain Norcliff",
+     "also": [],
+     "line": "I am Captain Norcliff, of the —th Lancers; do please say if I can be of service?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lord Advocate",
+     "also": [],
+     "line": "…duties, when he can't get upon a committee that pays, and takes especial good care never to be in the House when Scottish interests are on the tapis, unless whipped in when the Lord Advocate has some party or private end in view.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "King Ethelbert",
+     "also": [],
+     "line": "…the signboard of which, I may mention by the way, actually bears the head of King Ethelbert, whose spirit seems somehow to hover still about his Anglo-Saxon ham of the Reculvers, I drew up on pretence of obtaining a light for my cigar…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Byron",
+     "also": [],
+     "line": "…had parted with such a frigid salute as that which Sir Charles Grandison gave Miss Byron at the end of their dreary seven years' courtship, loved me; and yet, blinded by my absorbing passion for the brilliant Louisa Loftus, I had neither…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lieutenant James",
+     "also": [],
+     "line": "Lieutenant James's famous horse-blister had been applied without effect to his favourite hunter, Dunearn, and my old friend Splinterbar had gone dead lame—£300 gone to the dogs!",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Frank Jocelyn",
+     "also": [
+      "Mr. Jocelyn",
+      "Jocelyn"
+     ],
+     "line": "My lieutenant, Frank Jocelyn, and the cornet, Sir Harry Scarlett, were both pleasant and gentlemanly young men, and would have been a most welcome addition to my residence in Canterbury, but for the hopes, the fears, and plans which…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mrs. Goldsworthy",
+     "also": [],
+     "line": "…at the gate, I rang the bell, and the door was promptly opened by the old woman (whose face expressed such evident disappointment that I saw some one else had been expected), and whom I may as well introduce by name as Mrs. Goldsworthy.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Harry Scarlett",
+     "also": [],
+     "line": "My lieutenant, Frank Jocelyn, and the cornet, Sir Harry Scarlett, were both pleasant and gentlemanly young men, and would have been a most welcome addition to my residence in Canterbury, but for the hopes, the fears, and plans which…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Saxon",
+     "also": [],
+     "line": "…me that, where now the ocean rolled, there stood in other times a goodly Saxon town, with something about a king named Ethelbert, whose palace was close by the Reculvers; and so, chatting away pleasantly in a tone of voice that was…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Hossifer",
+     "also": [],
+     "line": "She hurried away, and returning almost immediately, invited me to enter, saying— \"My young missus will see you, Mr. Hossifer.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Jack Studhome",
+     "also": [
+      "Studhome",
+      "Jack"
+     ],
+     "line": "…to talk thus; indeed, it was a common mess-room joke with Wilford, Scriven, Studhome, and others of ours, to bring the peerage on the tapis , at a certain hour of the evening, and \"trot him out;\" but on hearing him speak thus of his…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Captain Bailey",
+     "also": [],
+     "line": "\"Will you and Miss Calderwood accompany me this evening to the cottage near the Reculvers, and I shall have the pleasure of showing you how our modern Captain Bailey solaces himself in 'country quarters.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Goldrick",
+     "also": [],
+     "line": "…was preparing, after making a most careful toilet at the barracks, that I might keep my cherished appointment at the park, I stuffed Mr. Goldrick's remittance into my porte-monnaie, and set out in mufti for the cottage near the Reculvers.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Dr. Fell",
+     "also": [],
+     "line": "It was the old adage of Dr. Fell, and I had a conviction that he was predestined to work me mischief in some way, or in some fashion, and now the time had come.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Captain Scriven",
+     "also": [
+      "Scriven"
+     ],
+     "line": "…Berkeley's to talk thus; indeed, it was a common mess-room joke with Wilford, Scriven, Studhome, and others of ours, to bring the peerage on the tapis , at a certain hour of the evening, and \"trot him out;\" but on hearing him speak thus…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lord Aberdeen",
+     "also": [],
+     "line": "…who, as the countess informed me in a whisper, was about to be created a marquis for his zealous support of Lord Aberdeen's administration, and was to be decorated with the Garter, of which the Emperor Nicholas had just been deprived.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Captain Calderwood Norcliff",
+     "also": [],
+     "line": "\"Captain Calderwood Norcliff—my Lord Slubber,\" said the earl, as he led me forward to an old gentleman, who was stooping over the chair of the countess, with whom he was smiling and conversing in a polite monotone.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Lord Raglan",
+     "also": [],
+     "line": "The noblest army that ever left the shores of the British Isles was, undoubtedly, that which departed under Lord Raglan's orders for the East.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Travers",
+     "also": [],
+     "line": "\"In a squad of light infantry in arms, no doubt,\" replied Travers, a handsome fellow, with a clear blue eye and long fair moustache.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Lanty O'Regan",
+     "also": [
+      "Lanty"
+     ],
+     "line": "…and had many a day taken it to graze in Falkland Park, and on the green slopes of the Mid Lomond, flatly refused to shoot it when I ordered him to do so, but gave his loaded carbine to Lanty O'Regan, who had fewer scruples on the subject.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Captain Binnacle",
+     "also": [
+      "Captain Robert Binnacle"
+     ],
+     "line": "…posted sentinels, armed with the sword, at the breaks of the poop and forecastle, to maintain order, and, when the weather permitted, we had an hour of carbine and sword exercise, to the great edification of Captain Binnacle and his crew.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sergeant Dashwood",
+     "also": [],
+     "line": "…we were to march, and, by a singular coincidence, the little thing's cradle and coffin were brought into barracks together next morning, but poor Sergeant Dashwood had to mount and leave his weeping wife and unburied little one behind him.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Colin",
+     "also": [],
+     "line": "…a library, and so forth, to raise the moral tone of the lancers, their wives and families; hence some of the contributions of our privates to the newspapers were fully equal to any that emanated from Sir Colin's famous Highland Brigade.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Henry Scarlett",
+     "also": [],
+     "line": "Already the advanced guard had been detailed and thrown out, under young Sir Henry Scarlett.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Urbain Gautier",
+     "also": [
+      "Urbain"
+     ],
+     "line": "…our new hand was so far recovered as to be able to tell us that he was by name Urbain Gautier, a French Canadian, and that he had been a seaman on board the Russian whaler; that he had resented some ill-usage, been flogged, and thrown…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Bob Jenner",
+     "also": [
+      "Bob",
+      "Jenner"
+     ],
+     "line": "They were in despair at the prospect of losing their pet horse; but no such passengers ever went round the Cape, so they had to part with Bob at last.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Willy Ormiston",
+     "also": [
+      "Willy"
+     ],
+     "line": "…romances—made him run from home and ship for North America, where we picked him up; and often, in the watches of the night, poor Willy confided to me his remorse and repentance, and wept for his mother, whose heart he feared he had broken.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Captain Benson",
+     "also": [],
+     "line": "\"Captain Benson, who, worn out by toil, had been snatching a few minutes' repose under the hood of the companionway, now sprang on deck, to find the brig totally lost, and that for us there was no resource, if we would save our lives, but…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Tom Dacres",
+     "also": [],
+     "line": "Every man put on his warmest clothing, and Tom Dacres lent a cosy Petersham jacket to the Canadian, Gautier.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Gillespie",
+     "also": [],
+     "line": "…sale, with his saddle and housings still spotted with the blood of the gallant Gillespie, who was so greatly beloved by the brave Irish fellows of the 8th that they resolved to keep his horse as a memorial of him; but, unfortunately, the…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Dr. Ore",
+     "also": [],
+     "line": "By Dr. Ore.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Lieutenant Buchan",
+     "also": [],
+     "line": "[*] It was a tradition, when the author was there, that in 1810 an exploring party, under Lieutenant Buchan, R.N., was sent to cultivate friendship with the Red Indians, and left with them, as hostages, two marines.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Mademoiselle Sophie",
+     "also": [
+      "Sophie"
+     ],
+     "line": "The first time I saw Sophie she was simply maintaining a flirtation with one of the corps, to whom she gave a mouthful of brandy from her barrel, as he stood on sentry under my window, and their banter rather interfered with the…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "…think changes more euphonious at times; but I suppose your father, honest man, could have pronounced it with ease,\" said I, quietly, for Berkeley's, or Barclay's affectation of being an Englishman was to me always a source of amusement.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Slubber",
+     "also": [],
+     "line": "Slubber is the only old fellow I ever knew who kept pace with the times.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Monsieur Jolicoeur",
+     "also": [
+      "Jules"
+     ],
+     "line": "\"Ah, Mademoiselle Sophie,\" said the Zouave, in his most dulcet tone, \"you— mon Dieu —you look so lovely that——\" \"That what—what—Jules?",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Magdhalini",
+     "also": [],
+     "line": "All were, indeed, plain even to ugliness, save in one instance—pretty little Magdhalini, the daughter of the miller, Steriopoli.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Zouave",
+     "also": [],
+     "line": "She wore a pretty blue Zouave jacket, braided with red, over a pretty chemisette, and had her black hair smoothly braided under a scarlet kepi, which bore the regimental number.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Steriopoli",
+     "also": [],
+     "line": "All were, indeed, plain even to ugliness, save in one instance—pretty little Magdhalini, the daughter of the miller, Steriopoli.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Captain Bolton",
+     "also": [],
+     "line": "Should you look us up, ask for Captain Bolton, of the 1st Dragoon Guards.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Hadjee",
+     "also": [],
+     "line": "In this instance the Hadjee Mehmet (so named because he had performed the pilgrimage to Mecca, and kissed the Holy Kaaba) had begun life as a tiruaktzy, or nail-bearer, in the household of Chosrew Mehmet Pasha, who was the seraskier, or…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir John Franklin",
+     "also": [],
+     "line": "[*] A character not unlike Urbain Gautier figures in the account of the first or second expedition of Sir John Franklin.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Bernard Burke",
+     "also": [],
+     "line": "Old Slubber is to be made a marquis, it seems, so the countess talks nothing but 'peerage'—Douglas and Debrett, Lodge, and Sir Bernard Burke.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Colonel Hadjee Mehmet",
+     "also": [],
+     "line": "…and there, greatly to our host's annoyance, we were joined at times by the Colonel Hadjee Mehmet, who commanded a battalion of the Turkish line at Gallipoli—an individual with whom Studhome had become acquainted through some…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "M. Dessin",
+     "also": [],
+     "line": "…circumstances I should most probably have been awaiting him at the hotel of M. Dessin, at Calais, for the purpose of giving him a morning airing on the beach, with the chance of myself being carried back on a shutter, perhaps, to that…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Hubert",
+     "also": [],
+     "line": "Sir Hubert himself was but a sham when compared to him, and he was sure to figure some day in the columns of Bell's Life .",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Madame Fortune",
+     "also": [],
+     "line": "\"The old girl at the wheel, Madame Fortune, proved false to me.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Sergeant Stapylton",
+     "also": [
+      "Stapylton"
+     ],
+     "line": "It chanced luckily, however, that Sergeant Stapylton, of ours, with a mounted party of ten lancers, was returning along the Silistria road—where he had been sent in search of forage—and to him the soldier's wife appealed, and detailed what…",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Abd-el-Rasig",
+     "also": [],
+     "line": "…Turkish and Egyptian armies should believe in the magic powers of the hakim Abd-el-Rasig, who, by the medium of another human soul, could show them whether their friends, their fathers, and mothers, at Gaza, at Cairo, or on the banks…",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Captain Baudeuf",
+     "also": [
+      "Baudeuf"
+     ],
+     "line": "\"And where the devil is monsieur le Comte ?\" asked Baudeuf, with a grimace.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Punch",
+     "also": [],
+     "line": "They were all smoking cigarettes, chatting, laughing, playing chess or dominoes, and reading the Moniteur or Charivari , which last caricatured the Russians as unmercifully as our good friend Punch ever did.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Bishop",
+     "also": [],
+     "line": "In compliance with the wish of her sorrowing father, and the indignant old Bishop of Gallipoli, she was brought before the vaivode of the district.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mrs. John Smith",
+     "also": [],
+     "line": "Now, Mrs. John Smith, of the 28th Foot, was greatly surprised on hearing this humble and gentle request made in the language of her native England, by one who seemed to all intents and purposes a Bulgarian.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Russians",
+     "also": [],
+     "line": "\"By that time, uncle, in these swift days of steam, I may be sabreing or potting the Russians.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sister Archange",
+     "also": [
+      "Archange"
+     ],
+     "line": "Sister Archange was seated in her usual place upon the low divan, but looking pale and exceedingly fatigued.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Abdallah Ebn Said",
+     "also": [],
+     "line": "The onbashi wished to know if his mother, Ayesha, widow of Abdallah Ebn Said, who dwelt at Adramyt, was well, and gave the hakim his fee—ten piastres—a large sum, no doubt, for the poor Osmanli warrior, who gazed about with considerable…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Signor Dottore",
+     "also": [],
+     "line": "\"Oh, Signor Dottore,\" said I, \"whence come those dreadful spasms?",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Signor Capitano",
+     "also": [],
+     "line": "…replied, with professional nonchalance; \"but, if I were to venture an opinion, I should say that the convulsioni arise from distended vessels, in the neighbourhood of the spine, on the origin of the nerves—you understand, Signor Capitano?",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Father Vincent de Paul",
+     "also": [],
+     "line": "\"Good I may be thought, monsieur; but I shall never be a saint, like Father Vincent de Paul—I am too wicked for that,\" she added, laughing merrily; \"but I try to be as good as I can.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Monsieur Estoodome",
+     "also": [],
+     "line": "Monsieur Estoodome— monsieur l'adjudant he is, I think, of your regiment—and monsieur le colonel , too, will ride over here to-morrow to see you.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Herr Frickel",
+     "also": [],
+     "line": "The man is only a trickster, like Houdin or Herr Frickel.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Claude",
+     "also": [],
+     "line": "…there in seclusion with his family, which consisted of myself, my brother Claude, and three or four servants; and, save our tutor, who was the old curé of the neighbouring village, or monsieur le maire of Beaujeu, we had few or no…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Cecile Montallé",
+     "also": [
+      "Cecile"
+     ],
+     "line": "…wrath; but that did not prevent us from being great friends with Lucrece and Cecile, whom we had been in the habit of meeting so regularly at mass, and with whom we worked in common to decorate the altar of monsieur le curé on holidays.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Lucrece",
+     "also": [],
+     "line": "…gentle, and Claude, I knew, loved her, and sighed for her, even as a boy; but Lucrece, the elder, I also knew, loved him in her secret heart, for she had frequently told me so after his departure for St. Cyr, and more than once I had…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Beaujeu",
+     "also": [],
+     "line": "…ancient, for it had anciently been a hunting-seat of the illustrious family of Beaujeu, who gave their name to all that district; and thus we have rooms that many a time were honoured by the presence of the Great Constable and the Dukes…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Lord Cardigan",
+     "also": [],
+     "line": "The 11th Hussars and 13th Light Dragoons, under Lord Cardigan, formed an advanced guard; and in their rear marched a detachment of rifles, in extended or skirmishing order.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Sir George Brown",
+     "also": [],
+     "line": "The other divisions, under Sir George Brown, Sir De Lacy Evans, Sir Richard England, and Sir George Cathcart, were composed of our splendid infantry of the line—as I have elsewhere said—the noble and carefully developed army of forty years…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "M. Marie Anatole Chaverondier",
+     "also": [
+      "Captain Chaverondier"
+     ],
+     "line": "He wrote a severe and sarcastic letter to the maire of Beaujeu, warning him of his most severe displeasure, if the correspondence between his daughter and 'Monsieur my son, the Captain Chaverondier,' was not at once and for ever ended.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Colonel François-Certain de Canrobert",
+     "also": [
+      "Colonel Canrobert"
+     ],
+     "line": "\"There he soon received the commission of sous-lieutenant in the 3rd Light Infantry of the line, then commanded by Colonel François-Certain de Canrobert, now marshal of our army in the East.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mademoiselle Chaverondier",
+     "also": [],
+     "line": "…I saw a sister of charity kneeling beside the sick or dying, and rode on to learn whether she might prove to be Mademoiselle Chaverondier, or, as I preferred to call her, my dear sister Archange, but on both occasions I was disappointed.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Sir George Cathcart",
+     "also": [],
+     "line": "…divisions, under Sir George Brown, Sir De Lacy Evans, Sir Richard England, and Sir George Cathcart, were composed of our splendid infantry of the line—as I have elsewhere said—the noble and carefully developed army of forty years of…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Sir De Lacy Evans",
+     "also": [],
+     "line": "The other divisions, under Sir George Brown, Sir De Lacy Evans, Sir Richard England, and Sir George Cathcart, were composed of our splendid infantry of the line—as I have elsewhere said—the noble and carefully developed army of forty years…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Sir Richard",
+     "also": [],
+     "line": "The other divisions, under Sir George Brown, Sir De Lacy Evans, Sir Richard England, and Sir George Cathcart, were composed of our splendid infantry of the line—as I have elsewhere said—the noble and carefully developed army of forty years…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Count Tilly",
+     "also": [],
+     "line": "Already the bullion of our large epaulettes was crushed and torn, our gorgeous lace defaced and frayed; but our horses were all in high condition, and our arms and appointments bright enough to have satisfied even Count Tilly himself.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "General Baur",
+     "also": [
+      "Baur",
+      "General Carlovitch Baur"
+     ],
+     "line": "After this, the wily and savage Muscovites found their opportunity gone, and the gallant Baur was rather nonplussed.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "M'Goldrick",
+     "also": [],
+     "line": "On arriving at the barracks, my first task was to despatch Pitblado by the night train to head-quarters, with a note to M'Goldrick, the paymaster, for at least fifty pounds, saying I wanted the money, and must have it by noon to-morrow.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Michel",
+     "also": [],
+     "line": "Then Michel, who scarcely ventured to raise his eyes from the order, with the cross batons and crown of St. Andrew of Russia, which sparkled on the general's breast, told him that he was the eldest son of his father, who had been a miller…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "It was impossible not to be pleased with the gaity and winning manner of this young Frenchman.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Karl",
+     "also": [],
+     "line": "I am Karl Baur, son of old Karl, the miller of Husum.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Rakeleigh",
+     "also": [],
+     "line": "We found poor Rakeleigh quite dead, almost stripped already, and hideously mutilated about the body.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "General Airey",
+     "also": [],
+     "line": "…to charge the Earl of Cardigan's slender force; thus it became necessary to draw it off without further delay, and to express his desire to that officer, despatched General Airey, whose movements we watched with irrepressible excitement.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Gottorp",
+     "also": [],
+     "line": "…occupied Husum, a small seaport at the mouth of the Hever, while he, with his staff, lived in the old palace of the Duke Karl Peter of Gottorp, who became Emperor of Russia, and lorded it over the people with somewhat of a high hand.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Gretchen",
+     "also": [],
+     "line": "This is my brother Michel, and Gretchen, his wife!",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "General Bosquet",
+     "also": [],
+     "line": "…sick friend; but, at all risks, not to be ten minutes' march behind the rear guard, as General Bosquet's division was already advancing rapidly on our right flank, and the French sister might be more properly handed over to her own people.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Duke Karl Peter",
+     "also": [],
+     "line": "I became a hussar under Duke Karl Peter of Gottorp, and have risen to be what thou seest—general of cavalry under our father the Emperor!",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Prince Albert",
+     "also": [],
+     "line": "…of the passing troops; for already our advanced guard, under Lord Cardigan—\"Prince Albert's Own,\" with their blue jackets and scarlet pelisses covered with glittering lace, and the 13th Light Dragoons—were once more splashing through…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Colonel John Hale",
+     "also": [],
+     "line": "…ringing cheer, for our lancers had been raised as light dragoons in 1759, by Colonel John Hale, the officer who came to London with the news of Wolfe's fall and victory at Quebec; and in that year it was ordered by his Majesty George…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Lord Aberdour",
+     "also": [],
+     "line": "…Scots 17th Light Dragoons, raised at Edinburgh in the winter of 1759, during the alarm of the projected invasion under the Marechal Duc d'Aiguillon, by Sholto, Lord Aberdour, afterwards sixteenth Earl Morton, who died in Sicily in 1774.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "General Bauer",
+     "also": [],
+     "line": "…the army marched from Schleswig to return no more; but the general—the same General Bauer who served under Suwarrow in the famous campaigns of Italy—made a plentiful provision for his poor relatives, and sent the miller's only son, his…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Colonel Trochier",
+     "also": [],
+     "line": "Marshal St. Arnaud, attended by Colonel Trochier, of the imperial army, rode up there to concert the plan of an attack to-morrow.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Sutherland Highlanders",
+     "also": [
+      "Highlanders"
+     ],
+     "line": "It was proclaimed at the market cross by the Rothesay, Albany, and Islay heralds, attended by the Kintyre, Unicorn, and Ormond pursuivants, all in their tabards, and a strong guard of Highlanders, with bayonets fixed, and colours flying.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Brassy Wheedleton",
+     "also": [],
+     "line": "To add to her annoyances, she had a new admirer in young Mr. Brassy Wheedleton—a newly-fledged legal prig—who had in his hands a dispute concerning a bond over a portion of the Calderwood property, and whom, as Sir Nigel patronized him…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Splinterbar",
+     "also": [],
+     "line": "Lieutenant James's famous horse-blister had been applied without effect to his favourite hunter, Dunearn, and my old friend Splinterbar had gone dead lame—£300 gone to the dogs!",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Scot",
+     "also": [],
+     "line": "At Giurgevo, a city on the left bank of the Danube, on the 7th of July, a mere handful of Turks, chiefly led by a gallant Scot, styled Behram Pasha,[*] defeated a large force of Russians, after a desperate conflict.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Lickspittal",
+     "also": [],
+     "line": "A daughter of the liberal M.P., Spittal, of Lickspittal, fell to my lot—a pretty piece of muslin and insipidity; but luckily we were seated not far from Lady Loftus.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Osmanli",
+     "also": [],
+     "line": "For when I saw so much self-devotion, poverty, and charity united with peace and goodwill to all mankind—to Christian and Osmanli, to friend and foe alike—it seemed to me truly that of such as she was the kingdom of God.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Kinglake",
+     "also": [],
+     "line": "When men toil in organized masses, they owe what well-being they have to wise and firm commanders.\"—Kinglake's \"Invasion of the Crimea,\" vol. ii.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Nigel",
+     "also": [],
+     "line": "Thoughts of his two dead sons—Nigel, who fell at Goojerat, of his pet boy Archie, and also of his nephew, his favourite sister's only son, exposed to all the perils of disease and war in Turkey—recurred to him again and again, as he…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mrs. Wheedleton",
+     "also": [],
+     "line": "…became a source of speculation—shall we call it friendly?—among such sharp-witted visitors as the Mesdames Spittal and Rammerscales, the wife of the parish minister, or the slavishly suave Mrs. Wheedleton, the rib of the village lawyer.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Lord Slobbyr de Gulyone",
+     "also": [],
+     "line": "…the Plantagenets, when that chivalrous monarch hung the Scottish Countess of Buchan outside the walls of Berwick for four years in an iron cage, and when 'ye potente and valyant Lord Slobbyr de Gulyone was captain yairof with CCC archeris.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Sir Norman Calderwood",
+     "also": [],
+     "line": "…thought of how the old estates, and the title first granted by King Charles to Sir Norman Calderwood, Primus Baronettorum Scotiæ , would go after his death, an event which he knew must happen some day; for, though hale and hearty yet, he…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Prince Alexander Menschikoff",
+     "also": [],
+     "line": "…thirty-nine thousand Russians and one hundred and six pieces of cannon, led by Prince Alexander Menschikoff, one of the Emperor's most distinguished generals, who had entered the world as the son of a poor pastrycook, but who now held the…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Colonel Chester",
+     "also": [],
+     "line": "By the same fire the 23rd are decimated, and Colonel Chester falls at their head, shouting, \"On, lads, on!",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Death",
+     "also": [],
+     "line": "These items may seem trivial; but a day came when his instructions and precautions proved of inestimable value, and that was when we— the Six Hundred —made our ever-memorable charge into the Valley of Death!",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Hussars",
+     "also": [],
+     "line": "[*] There was another pet of the 8th Hussars, which met with a different fate.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Captain Eddington",
+     "also": [],
+     "line": "Captain Eddington, of the 95th, was murdered in this fashion by a Russian rifleman, in sight of the whole regiment, and of his brother, a lieutenant, who rushed in advance to avenge him and fell riddled with bullets.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mademoiselle Theresa",
+     "also": [],
+     "line": "…to flirt so terribly with Rigolboche, and pay such frightful sums for a fauteuil every night she danced, till Mademoiselle Theresa took her place at the cafés chantants —well, he, too, and two hundred of our rank and file, are lying there.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Madame Cottin",
+     "also": [],
+     "line": "…dig copper in the mines of Siberia?—a place of which she had rather vague ideas, and of which, with its capital, Tobolsk, she had read such thrilling accounts, when at school, in Madame Cottin's celebrated \"Elizabeth, or the Exiles,\" &c.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "King Jamie",
+     "also": [],
+     "line": "Cora often visited the cottage of old Willie, in the copse near King Jamie's Well (though the rows of half-decayed hawks, wild cats, and weasels, with which its eaves were garlanded, made the atmosphere thereabout redolent of anything but…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Dr. Thompson",
+     "also": [],
+     "line": "…were attended to; and to that high-spirited hero and Christian gentleman, Dr. Thompson, of the 44th—still remembered in his native Scottish village as \"the surgeon of the Alma\"—was committed the care of seven hundred and fifty…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Justice Muggins",
+     "also": [],
+     "line": "And while Englishmen may bow with respect to the decision of Mr. Justice Muggins, to our ears an interlocutor sounds better when delivered by my Lord Calderwood, Pitcaple, or so forth.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Lord Calderwood",
+     "also": [],
+     "line": "And while Englishmen may bow with respect to the decision of Mr. Justice Muggins, to our ears an interlocutor sounds better when delivered by my Lord Calderwood, Pitcaple, or so forth.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Lieutenant Maxe",
+     "also": [],
+     "line": "\"Is it true,\" said I, \"that Lieutenant Maxe, of the navy, has opened a communication with our fleet at Balaclava?",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Tartar",
+     "also": [],
+     "line": "In all we obtained three hundred and fifty waggons, with their teams and Tartar drivers.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Cossack",
+     "also": [],
+     "line": "On we marched, on and on, and the sufferers were left to the Cossack lances, or a more lingering death, while the wolves from the groves of the Alma, and the Alpine vulture and kite from the rocks of Kamishlu, hung on our skirts, and…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Lieutenant Adrian Trebitski",
+     "also": [
+      "Trebitski"
+     ],
+     "line": "\"I repeat, my friend, don't think of it, for Trebitski, who will command, does not stand on trifles; and yet,\" he added, with a smile, \"there are two persons who seldom fail in what they attempt—a prisoner and a lover.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Captain Anitchoff",
+     "also": [
+      "Anitchoff"
+     ],
+     "line": "He then placed me in charge of his aide-de-camp, Captain Anitchoff, a fashionable-looking young Muscovite, who wore the light blue and yellow-laced uniform of a hussar corps (the Princess Maria Paulowna's), and who has since that time…",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Muscovite",
+     "also": [],
+     "line": "\"Nay, she who—if Allah and the Muscovite dogs spare you—is to be your wife, your hanoum .",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Vladimir Dahl",
+     "also": [],
+     "line": "Vladimir Dahl was the son of the farrier-sergeant who thus predicted the downfall of the enemies of Russia; and he was more proud of his father than if he had been, like the best of the Muscovite nobles, descended from Ruric the Norman.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Corporal Pugacheff",
+     "also": [],
+     "line": "Escorted by Corporal Pugacheff and his poodle, I was conducted to the humble apartment used by the males of the family.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Princess Maria Paulowna",
+     "also": [],
+     "line": "These recruits were escorted by a squadron of the hussars of the Princess Maria Paulowna (sister of the Emperor).",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "General Kiriakoff",
+     "also": [],
+     "line": "…and plenty of champagne, which had been found in the broken-down carriage of General Kiriakoff, whose crest and initials were painted on the lid of his canteen, which contained a tiny dinner service for four, but all of Dresden china.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Mr. Rarey",
+     "also": [],
+     "line": "Cowed, calmed, and terrified by the recent catastrophe, the horse was as docile as if Mr. Rarey had been whispering his magic in its ear.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Colonel Jean Louis Giomar",
+     "also": [],
+     "line": "These troops proved to be the 77th Regiment of the Infanterie de la Ligne, under Colonel Jean Louis Giomar, Commander of the Legion of Honour, on their march towards Sebastopol.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mr. Burchell",
+     "also": [],
+     "line": "In this manner we all sat ruminating upon schemes of vengeance, when our little boy came running in to tell us that Mr. Burchell was approaching at the other end of the field.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Sir John",
+     "also": [],
+     "line": "You have the two Dundases, Charley Napier, Sir George Cathcart, two Campbells—Sir John and Sir Colin—Jamie Simpson, and Sir George Browne.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Sir George Browne",
+     "also": [],
+     "line": "You have the two Dundases, Charley Napier, Sir George Cathcart, two Campbells—Sir John and Sir Colin—Jamie Simpson, and Sir George Browne.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Turks",
+     "also": [],
+     "line": "\"If you mean that you disapprove of the intended war, my good friend,\" said he, \"I—haw—quite agree with you, Why the deuce should I fight for the 'sick man' at Constantinople; or for the Turks or the Tartars of the Crimea?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Regiment",
+     "also": [],
+     "line": "Fawcett, C.B., of the 55th Regiment, and Lieutenant and Adjutant Alexander T.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Captain Nolan",
+     "also": [
+      "Nolan"
+     ],
+     "line": "At half-past one the British infantry advanced into action; like lightning the order flew along the line, for it was borne by Nolan, the impetuous and the gallant.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Scots Greys",
+     "also": [],
+     "line": "…feared that the red coats will not be popular in France; and then there are the Scots Greys, who are literally covered with trophies of Waterloo;[*] they especially would prove a very unpalatable spectacle to the men of the Second Empire.\"",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Scotsmen",
+     "also": [],
+     "line": "Pausing for a moment on the crest of a ridge, they looked with wonder—it might be scorn—upon the thin red line of Scotsmen, whom, as Campbell said, in his quaint way, he \"did not think it worth while to form four deep or in square.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Sir Walter Scott",
+     "also": [],
+     "line": "\"I think Sir Walter Scott did well to call the world 'an admirable compound of folly and knavery.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Lord Clyde",
+     "also": [],
+     "line": "Sir Colin Campbell—Lord Clyde, of glorious memory—had been appointed governor; and to him and his Highland Brigade had this most valuable post been intrusted by the allied generals.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "General Scarlett",
+     "also": [],
+     "line": "…1st Royal, 4th and 5th Dragoon Guards, forming the Heavy Brigade, under General Scarlett; and the 4th and 13th Light Dragoons, the 8th and 11th Hussars, with the 17th Lancers and ours, forming the Light Brigade, under the Earl of…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Colonel Hadjie Mehmet",
+     "also": [],
+     "line": "The last redoubt was speedily abandoned by the brutal Colonel Hadjie Mehmet, who, bareheaded and without his sabre, was seen galloping ignominiously over his own men, as they rushed like a flock of sheep towards the steady line of the 93rd…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Dr. Hartshorn",
+     "also": [
+      "Hartshorn"
+     ],
+     "line": "…my jacket open at the neck, and that I was propped against my dead horse by Dr. Hartshorn, who was binding up my cuts and scars, while Lanty O'Regan attended, with a short black dudeen in his mouth, which had been enlarged by a sword…",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Jones",
+     "also": [],
+     "line": "\"There are eighty-one of ours, sir, to be buried in yonder pit,\" said a trumpeter named Jones, as he came to my tent next morning.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Queen Victoria",
+     "also": [],
+     "line": "…battered hulks; and then whispers were passed along the wards that the Queen—Queen Victoria herself—was coming to visit the poor fellows who had carried her colours in triumph up the slopes of Alma, through the valley of Inkermann, and…",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mrs. Siddons",
+     "also": [],
+     "line": "\"Now, in her memoirs, Mrs. Siddons asserts that 'no woman can ever reach perfection until the age of nine and twenty or thirty,' and I require a few years to reach that mature time,\" she replied.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  }
+ ]
+}

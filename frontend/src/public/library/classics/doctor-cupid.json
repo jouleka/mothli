@@ -1,0 +1,438 @@
+{
+ "slug": "doctor-cupid",
+ "rank": 182,
+ "built": "2026-11-30",
+ "pg": 35548,
+ "title": "Doctor Cupid: A Novel",
+ "author": "Rhoda Broughton",
+ "blurb": "\"Doctor Cupid: A Novel\" by Rhoda Broughton is a work of fiction likely written in the late 19th century. This novel introduces readers to the lives of the Lambton sisters, especially focusing on Peggy and Prue, who navigate their experiences and interactions while living in a small residence in the…",
+ "genres": [
+  "Romance"
+ ],
+ "minutes": 480,
+ "short": "Doctor Cupid",
+ "chapters": 41,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Prue",
+     "also": [],
+     "line": "Under which head, profit or loss'—glancing with a not more than semi-amused smile at her sister—'am I to enter it, eh, Prue?",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Margaret",
+     "also": [],
+     "line": "'I have left out an item, I see,' says Margaret, running her eye once again over her work; 'an unlimited quantity of the society of Freddy Ducane, when nothing better turns up for him!",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Betty",
+     "also": [],
+     "line": "It had three people inside it—Lady Betty, Mr. Harborough, and some third person.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Evans",
+     "also": [],
+     "line": "'I heard Mrs. Evans telling you that she \"stuck at nothing.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Harborough",
+     "also": [],
+     "line": "'Mr. Harborough was very fond of him, too,' says Prue reflectively.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "John Talbot",
+     "also": [
+      "John",
+      "Mr. Talbot",
+      "Talbot"
+     ],
+     "line": "'Betty may have got her John, but I am sure I do not know who Peggy and Prue will have, unless Freddy can split himself up into several young gentlemen at once.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Freddy Ducane",
+     "also": [
+      "Freddy"
+     ],
+     "line": "'I have left out an item, I see,' says Margaret, running her eye once again over her work; 'an unlimited quantity of the society of Freddy Ducane, when nothing better turns up for him!",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Roupell",
+     "also": [],
+     "line": "…more the folding-doors roll wide, to admit this time, at last, the hostess, Lady Roupell, and her nephew, Freddy Ducane, who—both chronically late for everything—arrive simultaneously; the one still fastening his sleeve-link, and the…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Evans",
+     "also": [],
+     "line": "It is nobody very exciting, however; only Mr. Evans, the clergyman of the parish, whom they see every day, and that household angel of his, upon whose testimony lies the weight of Lady Betty Harborough's conversational laxities.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Harborough",
+     "also": [],
+     "line": "Mr. Talbot complies; and, having recaptured Miss Harborough—a feat of some difficulty, as, unlike her brother, she enjoys her déshabillé , and announces a loud intention of kissing everybody—departs in the same order in which he arrived…",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Peggy",
+     "also": [],
+     "line": "'I looked very plain, I believe,' replies Peggy sedately.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Lambton",
+     "also": [],
+     "line": "Miss Lambton, I am sure you will come; you look as if you were fond of children.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Lord Durham",
+     "also": [],
+     "line": "Are they any relation to Lord Durham?",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Queen Elizabeth",
+     "also": [],
+     "line": "…to whom no laws, either God's straight or man's crooked ones, bind him, simply opening his nostrils to the pungent perfume of the hot bracken, and his eyes to the sight of the gentle doves watching him from under Queen Elizabeth's oak.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Betty",
+     "also": [],
+     "line": "'Betty may have got her John, but I am sure I do not know who Peggy and Prue will have, unless Freddy can split himself up into several young gentlemen at once.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dame Partlet",
+     "also": [],
+     "line": "But even as he speaks Dame Partlet, to give him the lie, has struggled to her legs, and lustily screeching, makes off with her longest stride and fluttered wings.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mink",
+     "also": [],
+     "line": "…make an unsuccessful lunge at her as she passes; and if it had not been for Mink, who adroitly pinned her by the wing—a feat for which he was afterwards much blamed, though they profited by his discourtesy—they would probably still…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Miss Lily",
+     "also": [],
+     "line": "On inquiry, it appears that the enemy of man having again entered into Miss Lily, she has cut the string of her necklace, strewed the beads all over the floor, and then told a barefaced lie, and entirely denied it.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Queen Victoria",
+     "also": [],
+     "line": "…wines, she washes her hands of them; and having enjoyed her own champagne and venison, sits down to her Patience-table, which is set out for her every night of her life, and would be were Queen Victoria to honour her with a visit.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Lady Clanranald",
+     "also": [],
+     "line": "Lady Clanranald, who is the most straitlaced woman in London, takes her girls there; one must march with one's age.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Bishop",
+     "also": [],
+     "line": "The Bishop, who is fond of music, approaches the instrument.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Peg",
+     "also": [],
+     "line": "'Thank you, I can see them quite well here.' '\"My pretty Peg, my pretty Peg, Ah, never look so shy!\"' cries he, breaking into a laugh, which she does not echo.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Jones",
+     "also": [],
+     "line": "'Let me introduce you to my cousin, Miss Jones; she has been staying in the neighbourhood of the Harboroughs; she saw Prue.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Sarah",
+     "also": [],
+     "line": "If she need further confirmation of her worst fears it comes in the voice of Sarah, who looks in, duster in hand, through the half-open door.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Vicar",
+     "also": [],
+     "line": "The Vicar is nowhere to be seen; a fact which does not surprise Peggy, as she knows that any signs of conviviality on the part of his children are apt to make him disappear.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "M. Received",
+     "also": [],
+     "line": "'Sent out at 11.10 A.M. Received at 11.35.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Sir Andrew Clark",
+     "also": [],
+     "line": "Sir Andrew Clark and Dr. Ridge Jones came down yesterday to see him, and he was hardly expected to live through the night.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Jacob",
+     "also": [],
+     "line": "But at that Prue leaps to her feet; and having, in the twinkling of an eye, twitched the hose out of Jacob's hand, she points it at her sister.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Miss Hartley",
+     "also": [],
+     "line": "…to eat, she chatters through their simple repast about the beauty of Freddy's renunciation; his thoughtfulness for others; the irreparable loss that Commemoration will sustain by his absence; the bitter disappointment of Miss Hartley.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mrs. Bates",
+     "also": [],
+     "line": "I was saying so just now to Mrs. Bates at the Roupell Arms.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Minky",
+     "also": [],
+     "line": "He has grown so uppish now that sometimes I have to remind him of his origin—have not I, Minky?",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Allnutt",
+     "also": [],
+     "line": "Mr. Allnutt wants to speak to me?",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Nanny",
+     "also": [],
+     "line": "'Oh, Miss Lambton, do let me say my prayers to you! it would be so pleasant!—No, Franky,' with a disposition to hustle her little brother, who is putting in a like claim; 'you are too little; you can say yours to Nanny!",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Mrs. Hartley",
+     "also": [],
+     "line": "'We shall not be at home on the night of the 15th of September,' says Peggy, laughing, and passing her arm fondly round her sister, who, unable to keep away from the magnet of Mrs. Hartley's invitation, has followed it to the fireplace.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Mr. Hartley",
+     "also": [],
+     "line": "Why does she say \" Hartley's \" instead of \"Mr. Hartley's\"?",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Mr. Richards",
+     "also": [],
+     "line": "She always talks of Mr. Richards, the butcher!",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Miss Snevellici",
+     "also": [],
+     "line": "…and more good-natured, if not quite so acute pleasure, of wondering with Miss Snevellici's patroness, 'How they ever learnt to act as they do, laughing in one piece, and crying in the next, and so natural in both,' there is, in the…",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Mrs. Mason",
+     "also": [],
+     "line": "The county expects to see it on great occasions, and so she puts it on; but if Mrs. Mason were to dispose it behind before, the circumstance would disturb but very slightly her lady's equanimity.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Mrs. Siddons",
+     "also": [],
+     "line": "…of the fact that among their audience are a number of dancing feet, whose owners not even the acting of Rachel or Mrs. Siddons would indemnify, in their own opinion, for having the fair proportions of their dancing hours thrown away.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Lady Manson",
+     "also": [],
+     "line": "Is it Lady Manson, or Lady Chester?",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Lady Chester",
+     "also": [],
+     "line": "Is it Lady Manson, or Lady Chester?",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Dr. Acton",
+     "also": [],
+     "line": "'And at all events, you have Dr. Acton.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    }
+   ]
+  }
+ ]
+}

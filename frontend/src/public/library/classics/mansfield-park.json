@@ -1,0 +1,741 @@
+{
+ "slug": "mansfield-park",
+ "rank": 159,
+ "built": "2026-11-30",
+ "pg": 141,
+ "title": "Mansfield Park",
+ "author": "Jane Austen",
+ "blurb": "\"Mansfield Park\" by Jane Austen is a novel first published in 1814. Ten-year-old Fanny Price is sent from her impoverished home to live with her wealthy aunt and uncle at Mansfield Park, where she endures years of mistreatment.",
+ "genres": [
+  "Romance"
+ ],
+ "minutes": 619,
+ "short": "Mansfield Park",
+ "chapters": 48,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Sir Thomas",
+     "also": [
+      "Sir Thomas Bertram"
+     ],
+     "line": "Miss Ward’s match, indeed, when it came to the point, was not contemptible: Sir Thomas being happily able to give his friend an income in the living of Mansfield; and Mr. and Mrs. Norris began their career of conjugal felicity with very…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Norris",
+     "also": [],
+     "line": "…came to the point, was not contemptible: Sir Thomas being happily able to give his friend an income in the living of Mansfield; and Mr. and Mrs. Norris began their career of conjugal felicity with very little less than a thousand a year.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Bertram",
+     "also": [],
+     "line": "Lady Bertram, who was a woman of very tranquil feelings, and a temper remarkably easy and indolent, would have contented herself with merely giving up her sister, and thinking no more of the matter; but Mrs. Norris had a spirit of…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Bertram",
+     "also": [],
+     "line": "…how to preserve in the minds of my daughters the consciousness of what they are, without making them think too lowly of their cousin; and how, without depressing her spirits too far, to make her remember that she is not a Miss Bertram .",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Price",
+     "also": [],
+     "line": "To save herself from useless remonstrance, Mrs. Price never wrote to her family on the subject till actually married.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Norris",
+     "also": [],
+     "line": "Having no children of my own, who should I look to in any little matter I may ever have to bestow, but the children of my sisters?—and I am sure Mr. Norris is too just—but you know I am a woman of few words and professions.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Lee",
+     "also": [],
+     "line": "It will be an education for the child, said I, only being with her cousins; if Miss Lee taught her nothing, she would learn to be good and clever from them .”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Ward",
+     "also": [
+      "Miss Maria",
+      "Miss Maria Ward"
+     ],
+     "line": "She had two sisters to be benefited by her elevation; and such of their acquaintance as thought Miss Ward and Miss Frances quite as handsome as Miss Maria, did not scruple to predict their marrying with almost equal advantage.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Nanny",
+     "also": [],
+     "line": "I will send Nanny to London on purpose, and she may have a bed at her cousin the saddler’s, and the child be appointed to meet her there.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Frances",
+     "also": [],
+     "line": "She had two sisters to be benefited by her elevation; and such of their acquaintance as thought Miss Ward and Miss Frances quite as handsome as Miss Maria, did not scruple to predict their marrying with almost equal advantage.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Fanny",
+     "also": [],
+     "line": "…of the matter; but Mrs. Norris had a spirit of activity, which could not be satisfied till she had written a long and angry letter to Fanny, to point out the folly of her conduct, and threaten her with all its possible ill consequences.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Edmund",
+     "also": [],
+     "line": "A week had passed in this way, and no suspicion of it conveyed by her quiet passive manner, when she was found one morning by her cousin Edmund, the youngest of the sons, sitting crying on the attic stairs.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "William",
+     "also": [],
+     "line": "William, the eldest, a year older than herself, her constant companion and friend; her advocate with her mother (of whom he was the darling) in every distress.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mrs. Grant",
+     "also": [],
+     "line": "The Doctor was very fond of eating, and would have a good dinner every day; and Mrs. Grant, instead of contriving to gratify him at little expense, gave her cook as high wages as they did at Mansfield Park, and was scarcely ever seen in…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Dr. Grant",
+     "also": [],
+     "line": "On Mr. Norris’s death the presentation became the right of a Dr. Grant, who came consequently to reside at Mansfield; and on proving to be a hearty man of forty-five, seemed likely to disappoint Mr. Bertram’s calculations.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Bertram",
+     "also": [],
+     "line": "On Mr. Norris’s death the presentation became the right of a Dr. Grant, who came consequently to reside at Mansfield; and on proving to be a hearty man of forty-five, seemed likely to disappoint Mr. Bertram’s calculations.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Antigua",
+     "also": [],
+     "line": "Sir Thomas found it expedient to go to Antigua himself, for the better arrangement of his affairs, and he took his eldest son with him, in the hope of detaching him from some bad connexions at home.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Henry Crawford",
+     "also": [
+      "Miss Crawford",
+      "Mrs. Crawford",
+      "Henry"
+     ],
+     "line": "…in the month of July; and Fanny had just reached her eighteenth year, when the society of the village received an addition in the brother and sister of Mrs. Grant, a Mr. and Miss Crawford, the children of her mother by a second marriage.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Rushworth",
+     "also": [],
+     "line": "…Maria Bertram was beginning to think matrimony a duty; and as a marriage with Mr. Rushworth would give her the enjoyment of a larger income than her father’s, as well as ensure her the house in town, which was now a prime object, it…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Maria",
+     "also": [],
+     "line": "Julia Bertram was only twelve, and Maria but a year older.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Rushworth",
+     "also": [],
+     "line": "Mrs. Rushworth acknowledged herself very desirous that her son should marry, and declared that of all the young ladies she had ever seen, Miss Bertram seemed, by her amiable qualities and accomplishments, the best adapted to make him happy.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "She was delighted with each, but Mary was her dearest object; and having never been able to glory in beauty of her own, she thoroughly enjoyed the power of being proud of her sister’s.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Miss Price",
+     "also": [],
+     "line": "Miss Price is not out.”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Anderson",
+     "also": [],
+     "line": "You must have had Miss Anderson in your eye, in describing an altered young lady.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Augusta",
+     "also": [],
+     "line": "Miss Augusta should have been with her governess.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Sneyd",
+     "also": [],
+     "line": "Miss Augusta ought not to have been noticed for the next six months; and Miss Sneyd, I believe, has never forgiven me.”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mrs. Holford",
+     "also": [],
+     "line": "I met her at Mrs. Holford’s, and did not recollect her.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mrs. Sneyd",
+     "also": [],
+     "line": "I made my bow in form; and as Mrs. Sneyd was surrounded by men, attached myself to one of her daughters, walked by her side all the way home, and made myself as agreeable as I could; the young lady perfectly easy in her manners, and as…",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Julia",
+     "also": [],
+     "line": "Was she ill? or was anybody angry with her? or had she quarrelled with Maria and Julia? or was she puzzled about anything in her lesson that he could explain?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Repton",
+     "also": [],
+     "line": "“Your best friend upon such an occasion,” said Miss Bertram calmly, “would be Mr. Repton, I imagine.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Julia Bertram",
+     "also": [],
+     "line": "The subject of improving grounds, meanwhile, was still under consideration among the others; and Mrs. Grant could not help addressing her brother, though it was calling his attention from Miss Julia Bertram.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Captain Marshall",
+     "also": [],
+     "line": "“Do you know anything of my cousin’s captain?” said Edmund; “Captain Marshall?",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mr. Green",
+     "also": [],
+     "line": "…myself, indeed; but I cannot be in two places at once; and I was talking to Mr. Green at that very time about your mother’s dairymaid, by her desire, and had promised John Groom to write to Mrs. Jefferies about his son, and the poor…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Jefferies",
+     "also": [],
+     "line": "…two places at once; and I was talking to Mr. Green at that very time about your mother’s dairymaid, by her desire, and had promised John Groom to write to Mrs. Jefferies about his son, and the poor fellow was waiting for me half an hour.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Mrs. Eleanors",
+     "also": [],
+     "line": "The young Mrs. Eleanors and Mrs. Bridgets—starched up into seeming piety, but with heads full of something very different—especially if the poor chaplain were not worth looking at—and, in those days, I fancy parsons were very inferior even…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mrs. Bridgets",
+     "also": [],
+     "line": "The young Mrs. Eleanors and Mrs. Bridgets—starched up into seeming piety, but with heads full of something very different—especially if the poor chaplain were not worth looking at—and, in those days, I fancy parsons were very inferior even…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Smith",
+     "also": [],
+     "line": "As he has done so well by Smith, I think I had better have him at once.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mrs. Whitaker",
+     "also": [],
+     "line": "That Mrs. Whitaker is a treasure!",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Tom Bertram",
+     "also": [
+      "Tom"
+     ],
+     "line": "Edmund was uniformly kind himself; and she had nothing worse to endure on the part of Tom than that sort of merriment which a young man of seventeen will always think fair with a child of ten.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mr. Yates",
+     "also": [
+      "Yates"
+     ],
+     "line": "If you look at them you may see they are so many couple of lovers—all but Yates and Mrs. Grant—and, between ourselves, she, poor woman, must want a lover as much as any one of them.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Lord Ravenshaw",
+     "also": [],
+     "line": "…only a grandmother, and all happening two hundred miles off, I think there would have been no great harm, and it was suggested, I know; but Lord Ravenshaw, who I suppose is one of the most correct men in England, would not hear of it.”",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Count Cassel",
+     "also": [],
+     "line": "The play had been Lovers’ Vows, and Mr. Yates was to have been Count Cassel.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Lady Ravenshaw",
+     "also": [],
+     "line": "“Lovers’ Vows were at an end, and Lord and Lady Ravenshaw left to act My Grandmother by themselves.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Parsonage",
+     "also": [],
+     "line": "He had been considering her as a particularly welcome addition at the Parsonage, as a desirable companion to an aunt who had no children of her own; but he found himself wholly mistaken.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Cottager",
+     "also": [],
+     "line": "She had better do the old countrywoman: the Cottager’s wife; you had, indeed, Julia.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Baron Wildenheim",
+     "also": [],
+     "line": "The storm through Baron Wildenheim was the height of his theatrical ambition; and with the advantage of knowing half the scenes by heart already, he did now, with the greatest alacrity, offer his services for the part.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Lord Duberley",
+     "also": [],
+     "line": "…fifth time he then proposed the Heir at Law, doubting only whether to prefer Lord Duberley or Dr. Pangloss for himself; and very earnestly, but very unsuccessfully, trying to persuade the others that there were some fine tragic parts in…",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Dr. Pangloss",
+     "also": [],
+     "line": "…proposed the Heir at Law, doubting only whether to prefer Lord Duberley or Dr. Pangloss for himself; and very earnestly, but very unsuccessfully, trying to persuade the others that there were some fine tragic parts in the rest of the…",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mr. Manager",
+     "also": [],
+     "line": "A little more justice, Mr. Manager, if you please.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Mr. Edmund Bertram",
+     "also": [],
+     "line": "Mr. Edmund Bertram, as you do not act yourself, you will be a disinterested adviser; and, therefore, I apply to you .",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Charles Maddox",
+     "also": [
+      "Mr. Maddox"
+     ],
+     "line": "Yes, Mr. Charles Maddox dined at my sister’s one day, did not he, Henry?",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Lord Macartney",
+     "also": [],
+     "line": "How does Lord Macartney go on?”—opening a volume on the table and then taking up some others.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Christopher Jackson",
+     "also": [],
+     "line": "It appears a neat job, however, as far as I could judge by candlelight, and does my friend Christopher Jackson credit.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Mr. John",
+     "also": [],
+     "line": "“I grant you the name is good in itself, and Lord Edmund or Sir Edmund sound delightfully; but sink it under the chill, the annihilation of a Mr., and Mr. Edmund is no more than Mr. John or Mr. Thomas.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Mrs. Brown",
+     "also": [],
+     "line": "…heard of such things being done in England, I could not believe it; and when Mrs. Brown, and the other women at the Commissioner’s at Gibraltar, appeared in the same trim, I thought they were mad; but Fanny can reconcile me to…",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Mr. Price",
+     "also": [],
+     "line": "“I have had the pleasure of seeing your sister dance, Mr. Price,” said Henry Crawford, leaning forward, “and will engage to answer every inquiry which you can make on the subject, to your entire satisfaction.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Mrs. Chapman",
+     "also": [],
+     "line": "Mrs. Chapman had just reached the attic floor, when Miss Price came out of her room completely dressed, and only civilities were necessary; but Fanny felt her aunt’s attention almost as much as Lady Bertram or Mrs. Chapman could do…",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Mr. Owen",
+     "also": [],
+     "line": "His friend Mr. Owen had sisters; he might find them attractive.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Lady Prescott",
+     "also": [],
+     "line": "…it was that she had heard about one of the Miss Maddoxes, or what it was that Lady Prescott had noticed in Fanny: she was not sure whether Colonel Harrison had been talking of Mr. Crawford or of William when he said he was the finest…",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Colonel Harrison",
+     "also": [],
+     "line": "…what it was that Lady Prescott had noticed in Fanny: she was not sure whether Colonel Harrison had been talking of Mr. Crawford or of William when he said he was the finest young man in the room—somebody had whispered something to her…",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Admiral",
+     "also": [],
+     "line": "Admiral and Mrs. Crawford, though agreeing in nothing else, were united in affection for these children, or, at least, were no farther adverse in their feelings than that each had their favourite, to whom they showed the greatest fondness…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "M. Sloop Thrush",
+     "also": [],
+     "line": "…opportunity of proving his regard for Admiral Crawford, and that the circumstance of Mr. William Price’s commission as Second Lieutenant of H.M. Sloop Thrush being made out was spreading general joy through a wide circle of great people.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Mrs. Fraser",
+     "also": [],
+     "line": "Mrs. Fraser has been my intimate friend for years.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Lady Stornaway",
+     "also": [],
+     "line": "And when I have done with her I must go to her sister, Lady Stornaway, because she was rather my most particular friend of the two, but I have not cared much for her these three years.”",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Mr. Fraser",
+     "also": [],
+     "line": "When she comes to know the truth she will, very likely, wish me in Northamptonshire again; for there is a daughter of Mr. Fraser, by a first wife, whom she is wild to get married, and wants Henry to take.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Lord Stornaway",
+     "also": [],
+     "line": "…so much to say for my friend Flora, who jilted a very nice young man in the Blues for the sake of that horrid Lord Stornaway, who has about as much sense, Fanny, as Mr. Rushworth, but much worse-looking, and with a blackguard character.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Susan",
+     "also": [],
+     "line": "You will tell my mother how it all ought to be, and you will be so useful to Susan, and you will teach Betsey, and make the boys love and mind you.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Betsey",
+     "also": [],
+     "line": "You will tell my mother how it all ought to be, and you will be so useful to Susan, and you will teach Betsey, and make the boys love and mind you.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Northamptonshire",
+     "also": [],
+     "line": "…her ever going amongst them again, even for a visit, nobody at home seemed to want her; but William determining, soon after her removal, to be a sailor, was invited to spend a week with his sister in Northamptonshire before he went to sea.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Campbell",
+     "also": [],
+     "line": "The next bustle brought in Mr. Campbell, the surgeon of the Thrush, a very well-behaved young man, who came to call for his friend, and for whom there was with some contrivance found a chair, and with some hasty washing of the young…",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Captain Walsh",
+     "also": [],
+     "line": "I should not wonder if you had your orders to-morrow: but you cannot sail with this wind, if you are to cruise to the westward; and Captain Walsh thinks you will certainly have a cruise to the westward, with the Elephant.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mrs. Admiral Maxwell",
+     "also": [],
+     "line": "It was the gift of her good godmother, old Mrs. Admiral Maxwell, only six weeks before she was taken for death.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Aunt Norris",
+     "also": [],
+     "line": "Aunt Norris lives too far off to think of such little people as you.”",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [
+    {
+     "name": "Dr. Johnson",
+     "also": [],
+     "line": "…appeared to her before the end of a week, Fanny was tempted to apply to them Dr. Johnson’s celebrated judgment as to matrimony and celibacy, and say, that though Mansfield Park might have some pains, Portsmouth could have no pleasures.",
+     "from": 39,
+     "from_label": "Chapter XXXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [
+    {
+     "name": "Lady Lascelle",
+     "also": [],
+     "line": "I was in it two years ago, when it was Lady Lascelle’s, and prefer it to almost any I know in London, and certainly she will then feel, to use a vulgar phrase, that she has got her pennyworth for her penny.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Mansfield",
+     "also": [],
+     "line": "So, if you are not against it, I will write to my poor sister tomorrow, and make the proposal; and, as soon as matters are settled, I will engage to get the child to Mansfield; you shall have no trouble about it.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Crown",
+     "also": [],
+     "line": "He had reached it late the night before, was come for a day or two, was staying at the Crown, had accidentally met with a navy officer or two of his acquaintance since his arrival, but had no object of that kind in coming.",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLVII",
+   "people": [
+    {
+     "name": "Mr. Harding",
+     "also": [],
+     "line": "Mrs. Rushworth had left her husband’s house: Mr. Rushworth had been in great anger and distress to him (Mr. Harding) for his advice; Mr. Harding feared there had been at least very flagrant indiscretion.",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    }
+   ]
+  }
+ ]
+}

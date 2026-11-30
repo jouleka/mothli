@@ -1,0 +1,419 @@
+{
+ "slug": "northanger-abbey",
+ "rank": 120,
+ "built": "2026-11-30",
+ "pg": 121,
+ "title": "Northanger Abbey",
+ "author": "Jane Austen",
+ "blurb": "\"Northanger Abbey\" by Jane Austen is a coming-of-age novel and satire of Gothic fiction completed in 1799 and published posthumously in 1817. The story follows naïve seventeen-year-old Catherine Morland, whose active imagination and fondness for Gothic novels distort her view of reality.",
+ "genres": [
+  "Classics",
+  "Romance",
+  "Horror & gothic"
+ ],
+ "minutes": 312,
+ "short": "Northanger Abbey",
+ "chapters": 32,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Catherine",
+     "also": [],
+     "line": "She had three sons before Catherine was born; and instead of dying in bringing the latter into the world, as anybody might expect, she still lived on—lived to have six children more—to see them growing up around her, and to enjoy excellent…",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Morland",
+     "also": [],
+     "line": "…the benefit of a gouty constitution—and his lady, a good-humoured woman, fond of Miss Morland, and probably aware that if adventures will not befall a young lady in her own village, she must seek them abroad, invited her to go with them.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Allen",
+     "also": [],
+     "line": "Mr. Allen, who owned the chief of the property about Fullerton, the village in Wiltshire where the Morlands lived, was ordered to Bath for the benefit of a gouty constitution—and his lady, a good-humoured woman, fond of Miss Morland, and…",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Morland",
+     "also": [],
+     "line": "She learnt a year, and could not bear it; and Mrs. Morland, who did not insist on her daughters being accomplished in spite of incapacity or distaste, allowed her to leave off.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mrs. Allen",
+     "also": [],
+     "line": "Nothing more alarming occurred than a fear, on Mrs. Allen’s side, of having once left her clogs behind her at an inn, and that fortunately proved to be groundless.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mr. Tilney",
+     "also": [],
+     "line": "How proper Mr. Tilney might be as a dreamer or a lover had not yet perhaps entered Mr. Allen’s head, but that he was not objectionable as a common acquaintance for his young charge he was on inquiry satisfied; for he had early in the…",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. King",
+     "also": [],
+     "line": "“I danced with a very agreeable young man, introduced by Mr. King; had a great deal of conversation with him—seems a most extraordinary genius—hope I may know more of him.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Richardson",
+     "also": [],
+     "line": "[1] Vide a letter from Mr. Richardson, No. 97, Vol. ii, Rambler.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Miss Thorpe",
+     "also": [
+      "Thorpe",
+      "Mrs. Thorpe",
+      "John"
+     ],
+     "line": "This question answered, as it readily was, the stranger pronounced hers to be Thorpe; and Mrs. Allen immediately recognized the features of a former schoolfellow and intimate, whom she had seen only once since their respective marriages…",
+     "from": 5,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. James Morland",
+     "also": [],
+     "line": "…and her daughters had scarcely begun the history of their acquaintance with Mr. James Morland, before she remembered that her eldest brother had lately formed an intimacy with a young man of his own college, of the name of Thorpe; and…",
+     "from": 5,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Isabella",
+     "also": [],
+     "line": "“My dear Mrs. Allen, I long to introduce them; they will be so delighted to see you: the tallest is Isabella, my eldest; is not she a fine young woman?",
+     "from": 5,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Andrews",
+     "also": [],
+     "line": "“Yes, quite sure; for a particular friend of mine, a Miss Andrews, a sweet girl, one of the sweetest creatures in the world, has read every one of them.",
+     "from": 7,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Charles Grandison",
+     "also": [],
+     "line": "She very often reads Sir Charles Grandison herself; but new books do not fall in our way.”",
+     "from": 7,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Captain Hunt",
+     "also": [],
+     "line": "I told Captain Hunt at one of our assemblies this winter that if he was to tease me all night, I would not dance with him, unless he would allow Miss Andrews to be as beautiful as an angel.",
+     "from": 7,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "James",
+     "also": [],
+     "line": "These manners did not please Catherine; but he was James’s friend and Isabella’s brother; and her judgment was further bought off by Isabella’s assuring her, when they withdrew to see the new hat, that John thought her the most charming…",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Radcliffe",
+     "also": [],
+     "line": "No, if I read any, it shall be Mrs. Radcliffe’s; her novels are amusing enough; they are worth reading; some fun and nature in them .”",
+     "from": 8,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Miss Tilney",
+     "also": [],
+     "line": "Here they were interrupted by a request from Mrs. Thorpe to Mrs. Allen, that she would move a little to accommodate Mrs. Hughes and Miss Tilney with seats, as they had agreed to join their party.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mrs. Hughes",
+     "also": [],
+     "line": "Here they were interrupted by a request from Mrs. Thorpe to Mrs. Allen, that she would move a little to accommodate Mrs. Hughes and Miss Tilney with seats, as they had agreed to join their party.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Dr. Skinner",
+     "also": [],
+     "line": "A neighbour of ours, Dr. Skinner, was here for his health last winter, and came away quite stout.”",
+     "from": 9,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Miss Drummond",
+     "also": [],
+     "line": "Mrs. Tilney was a Miss Drummond, and she and Mrs. Hughes were schoolfellows; and Miss Drummond had a very large fortune; and, when she married, her father gave her twenty thousand pounds, and five hundred to buy wedding-clothes.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Drummond",
+     "also": [],
+     "line": "…am sure Mrs. Tilney is dead, because Mrs. Hughes told me there was a very beautiful set of pearls that Mr. Drummond gave his daughter on her wedding-day and that Miss Tilney has got now, for they were put by for her when her mother died.”",
+     "from": 10,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "General Tilney",
+     "also": [],
+     "line": "It is General Tilney, my father.”",
+     "from": 11,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Miss Smith",
+     "also": [],
+     "line": "Was not the young lady he danced with on Monday a Miss Smith?”",
+     "from": 11,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Mr. Henry Tilney",
+     "also": [],
+     "line": "On the beginning of the fifth, however, the sudden view of Mr. Henry Tilney and his father, joining a party in the opposite box, recalled her to anxiety and distress.",
+     "from": 13,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Henry",
+     "also": [],
+     "line": "Is there a Henry in the world who could be insensible to such a declaration?",
+     "from": 13,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Eleanor",
+     "also": [],
+     "line": "“My dear Eleanor, the riot is only in your own brain.",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Miss Anne",
+     "also": [
+      "Anne"
+     ],
+     "line": "“They set off at eight this morning,” said Miss Anne, “and I am sure I do not envy them their drive.",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Emily",
+     "also": [],
+     "line": "It always puts me in mind of the country that Emily and her father travelled through, in The Mysteries of Udolpho.",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Hume",
+     "also": [],
+     "line": "If a speech be well drawn up, I read it with pleasure, by whomsoever it may be made—and probably with much greater, if the production of Mr. Hume or Mr. Robertson, than if the genuine words of Caractacus, Agricola, or Alfred the Great.”",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Robertson",
+     "also": [],
+     "line": "If a speech be well drawn up, I read it with pleasure, by whomsoever it may be made—and probably with much greater, if the production of Mr. Hume or Mr. Robertson, than if the genuine words of Caractacus, Agricola, or Alfred the Great.”",
+     "from": 15,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Maria",
+     "also": [],
+     "line": "Belle went with your brother, and John drove Maria.”",
+     "from": 15,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Captain Tilney",
+     "also": [],
+     "line": "At the end of the first dance, Captain Tilney came towards them again, and, much to Catherine’s dissatisfaction, pulled his brother away.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "General Courteney",
+     "also": [],
+     "line": "A letter from my steward tells me that my presence is wanted at home; and being disappointed in my hope of seeing the Marquis of Longtown and General Courteney here, some of my very old friends, there is nothing to detain me longer in Bath.",
+     "from": 18,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Mamma",
+     "also": [],
+     "line": "If I could but have Papa and Mamma, and the rest of them here, I suppose I should be too happy!",
+     "from": 11,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Frederick",
+     "also": [],
+     "line": "Even Frederick, my eldest son, you see, who will perhaps inherit as considerable a landed property as any private man in the county, has his profession.”",
+     "from": 23,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Lady Frasers",
+     "also": [],
+     "line": "But then it was such a dead time of year, no wild-fowl, no game, and the Lady Frasers were not in the country.",
+     "from": 27,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Lord Longtown",
+     "also": [],
+     "line": "We are going to Lord Longtown’s, near Hereford, for a fortnight.",
+     "from": 29,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Sarah",
+     "also": [],
+     "line": "Sally, or rather Sarah (for what young lady of common gentility will reach the age of sixteen without altering her name as far as she can?), must from situation be at this time the intimate friend and confidante of her sister.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Richard",
+     "also": [],
+     "line": "Her father was a clergyman, without being neglected, or poor, and a very respectable man, though his name was Richard—and he had never been handsome.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  }
+ ]
+}

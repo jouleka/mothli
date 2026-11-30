@@ -1,0 +1,281 @@
+{
+ "slug": "peter-and-wendy",
+ "rank": 262,
+ "built": "2026-11-30",
+ "pg": 26654,
+ "title": "Peter and Wendy",
+ "author": "J. M. Barrie",
+ "blurb": "\"Peter and Wendy\" by J. M. Barrie is a novel published in 1911, adapted from his 1904 play. It tells the story of Peter Pan, a mischievous boy who can fly and never grows up. He invites Wendy Darling and her brothers to the magical island of Neverland, home to mermaids, fairies, and pirates.",
+ "genres": [
+  "Children’s"
+ ],
+ "minutes": 188,
+ "short": "Peter and Wendy",
+ "chapters": 14,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Peter Pan",
+     "also": [
+      "Peter"
+     ],
+     "line": "They are not really friendly to Peter, who has a mischievous way of stealing up behind them and trying to blow them out; but they are so fond of fun that they were on his side to-night, and anxious to get the grown-ups out of the way.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Wendy",
+     "also": [],
+     "line": "'I mean,' Wendy said nicely, remembering that she was hostess, 'is that what they put on the letters?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "John",
+     "also": [],
+     "line": "'I think,' she said, 'it is perfectly lovely the way you talk about girls; John there just despises us.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Tink",
+     "also": [],
+     "line": "'Tinker Bell,' he called softly, after making sure that the children were asleep, 'Tink, where are you?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Darling",
+     "also": [],
+     "line": "For a moment after Mr. and Mrs. Darling left the house the night-lights by the beds of the three children continued to burn clearly.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Tinker Bell",
+     "also": [],
+     "line": "'Tinker Bell,' he called softly, after making sure that the children were asleep, 'Tink, where are you?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Nana",
+     "also": [],
+     "line": "Nana, who had been barking distressfully all the evening, was quiet now.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Darling",
+     "also": [],
+     "line": "Mr. Darling would have rushed upstairs, but Mrs. Darling signed to him to go softly.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Michael",
+     "also": [],
+     "line": "'Peter, would you teach John and Michael to fly too?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Hook",
+     "also": [],
+     "line": "'Hook,' answered Peter; and his face became very stern as he said that hated word.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Smee",
+     "also": [],
+     "line": "…his ways of killing; and Skylights (Morgan's Skylights); and the Irish bo'sun Smee, an oddly genial man who stabbed, so to speak, without offence, and was the only Nonconformist in Hook's crew; and Noodler, whose hands were fixed on…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Slightly",
+     "also": [],
+     "line": "Next comes Nibs, the gay and debonair, followed by Slightly, who cuts whistles out of the trees and dances ecstatically to his own tunes.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Nibs",
+     "also": [],
+     "line": "Next comes Nibs, the gay and debonair, followed by Slightly, who cuts whistles out of the trees and dances ecstatically to his own tunes.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Bill Jukes",
+     "also": [],
+     "line": "Here is Bill Jukes, every inch of him tattooed, the same Bill Jukes who got six dozen on the Walrus from Flint before he would drop the bag of moidores; and Cookson, said to be Black Murphy's brother (but this was never proved); and…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Tootles",
+     "also": [],
+     "line": "Tootles, the fairy Tink who is bent on mischief this night is looking for a tool, and she thinks you the most easily tricked of the boys.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Curly",
+     "also": [],
+     "line": "Curly is fourth; he is a pickle, and so often has he had to deliver up his person when Peter said sternly, 'Stand forth the one who did this thing,' that now at the command he stands forth automatically whether he has done it or not.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Queen Mab",
+     "also": [],
+     "line": "The couch, as she always called it, was a genuine Queen Mab, with club legs; and she varied the bedspreads according to what fruit-blossom was in season.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Starkey",
+     "also": [],
+     "line": "As the pirates advanced, the quick eye of Starkey sighted Nibs disappearing through the wood, and at once his pistol flashed out.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Twins",
+     "also": [],
+     "line": "Last come the Twins, who cannot be described because we should be sure to be describing the wrong one.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Panther",
+     "also": [],
+     "line": "In the van, on all fours, is Great Big Little Panther, a brave of so many scalps that in his present position they somewhat impede his progress.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Cecco",
+     "also": [],
+     "line": "He rose out of it into the arms of Cecco, who flung him to Smee, who flung him to Starkey, who flung him to Bill Jukes, who flung him to Noodler, and so he was tossed from one to another till he fell at the feet of the black pirate.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Flint",
+     "also": [],
+     "line": "'I am the only man whom Barbecue feared,' he urged; 'and Flint himself feared Barbecue.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Cookson",
+     "also": [],
+     "line": "All pirates are superstitious; and Cookson cried, 'They do say the surest sign a ship's accurst is when there's one on board more than can be accounted for.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Noodler",
+     "also": [],
+     "line": "…and Skylights (Morgan's Skylights); and the Irish bo'sun Smee, an oddly genial man who stabbed, so to speak, without offence, and was the only Nonconformist in Hook's crew; and Noodler, whose hands were fixed on backwards; and Robt.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mullins",
+     "also": [],
+     "line": "Mullins and Alf Mason and many another ruffian long known and feared on the Spanish Main.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Jane",
+     "also": [],
+     "line": "It was Jane's nursery now, for her father had bought it at the three per cents. from Wendy's father, who was no longer fond of stairs.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Liza",
+     "also": [],
+     "line": "And thus when Liza entered, holding Nana, the nursery seemed quite its old self, very dark; and you could have sworn you heard its three wicked inmates breathing angelically as they slept.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  }
+ ]
+}

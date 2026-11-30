@@ -1,0 +1,764 @@
+{
+ "slug": "catriona",
+ "rank": 87,
+ "built": "2026-11-30",
+ "pg": 589,
+ "title": "Catriona",
+ "author": "Robert Louis Stevenson",
+ "blurb": "\"Catriona\" by Robert Louis Stevenson is a novel published in 1893 as a sequel to \"Kidnapped\". The story follows David Balfour as he attempts to secure justice for a man wrongly accused of murder in 18th-century Scotland.",
+ "genres": [
+  "Adventure",
+  "Romance",
+  "Historical fiction"
+ ],
+ "minutes": 379,
+ "short": "Catriona",
+ "chapters": 32,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 3,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Balfour",
+     "also": [],
+     "line": "I had three visits to make, all immediately needful: to my kinsman Mr. Balfour of Pilrig, to Stewart the Writer that was Appin’s agent, and to William Grant Esquire of Prestongrange, Lord Advocate of Scotland.",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Stewart",
+     "also": [
+      "Stewart"
+     ],
+     "line": "I had three visits to make, all immediately needful: to my kinsman Mr. Balfour of Pilrig, to Stewart the Writer that was Appin’s agent, and to William Grant Esquire of Prestongrange, Lord Advocate of Scotland.",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Drummond",
+     "also": [],
+     "line": "“Miss Drummond,” I said, “I told you I was in my lucky day.",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Advocate",
+     "also": [
+      "Lord Advocate Grant"
+     ],
+     "line": "I was like to have a bad enough time of it with my Lord Advocate Grant, the best of ways; but to go to him hot-foot from Appin’s agent, was little likely to mend my own affairs, and might prove the mere ruin of friend Alan’s.",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Campbell",
+     "also": [],
+     "line": "…the city, had grown to form a brotherhood of spies; and I knew from tales of Mr. Campbell’s how they communicated one with another, what a rage of curiosity they conceived as to their employer’s business, and how they were like eyes and…",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Catriona",
+     "also": [],
+     "line": "…of the Gregara and less of James More and his doings, but since the while I have been standing in this close, I seem to know something of yourself; and if you will just say ‘a friend to Miss Catriona’ I will see you are the less cheated.”",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Drummond-Ogilvy",
+     "also": [],
+     "line": "“I stop beyond the village of Dean, on the north side of the water, with Mrs. Drummond-Ogilvy of Allardyce, who is my near friend and will be glad to thank you.”",
+     "from": 3,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "King James",
+     "also": [
+      "James"
+     ],
+     "line": "“Are you a daughter of James More’s?”",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Writer",
+     "also": [],
+     "line": "Mr. Charles Stewart the Writer dwelt at the top of the longest stair ever mason set a hand to; fifteen flights of it, no less; and when I had come to his door, and a clerk had opened it, and told me his master was within, I had scarce…",
+     "from": 4,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "King George",
+     "also": [],
+     "line": "But for my private part I have no particular desire to harm King George; and as for King James, God bless him! he does very well for me across the water.",
+     "from": 4,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Rob",
+     "also": [],
+     "line": "“There’ll be Andie Scougal, in the Thristle ,” replied Rob.",
+     "from": 4,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Robin",
+     "also": [],
+     "line": "Why, it’s Robin that manages that branch of my affairs.",
+     "from": 4,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "King Lewie",
+     "also": [],
+     "line": "I ken fine: Act of 1736: recruiting for King Lewie.",
+     "from": 4,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Whig",
+     "also": [],
+     "line": "Then why are you here with Alan’s button? and what kind of a black-foot traffic is this that I find ye out in, Mr. Whig?",
+     "from": 4,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Henderland",
+     "also": [],
+     "line": "“Then,” said I, “there’s a Mr. Henderland, a licensed preacher and missionary in Ardgour, that I would like well to get some snuff into the hands of; and, as I daresay you keep touch with your friends in Appin (so near by), it’s a job you…",
+     "from": 4,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Alan Breck",
+     "also": [
+      "Alan"
+     ],
+     "line": "I was like to have a bad enough time of it with my Lord Advocate Grant, the best of ways; but to go to him hot-foot from Appin’s agent, was little likely to mend my own affairs, and might prove the mere ruin of friend Alan’s.",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. David",
+     "also": [],
+     "line": "These are deep waters, Mr. David, and you are a young man.",
+     "from": 5,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Rankeillor",
+     "also": [],
+     "line": "Rankeillor’s son was short and small in the girth; his clothes scarce held on me; and it was plain I was ill qualified to strut in the front of a bank-porter.",
+     "from": 3,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Advocate",
+     "also": [],
+     "line": "James More lies shackled in prison; but this time past they will be bringing him down here daily to the Advocate’s. . . .”",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord President Culloden",
+     "also": [],
+     "line": "The late Lord President Culloden, for one; he played a man’s part, and small thanks he got for it—even as I, whom you see before you, straining every nerve in the same service, look for no reward beyond the conscience of my duties done.",
+     "from": 6,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Miss Grant",
+     "also": [],
+     "line": "“This is my new friend, Mr Balfour,” said he, presenting me by the arm, “David, here is my sister, Miss Grant, who is so good as keep my house for me, and will be very pleased if she can help you.",
+     "from": 7,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Davie",
+     "also": [
+      "Davie"
+     ],
+     "line": "A fair question to ye, Mr. Davie: which of the three is the best favoured?",
+     "from": 7,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Macgregor",
+     "also": [],
+     "line": "“Well, Mr. Macgregor,” said I, “I understand the main thing for a soldier is to be silent, and the first of his virtues never to complain.”",
+     "from": 7,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Baith",
+     "also": [],
+     "line": "I could have wished it was your cousin I had met, or his brother Baith himself.",
+     "from": 7,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Prestongrange",
+     "also": [],
+     "line": "I had three visits to make, all immediately needful: to my kinsman Mr. Balfour of Pilrig, to Stewart the Writer that was Appin’s agent, and to William Grant Esquire of Prestongrange, Lord Advocate of Scotland.",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Simon",
+     "also": [
+      "Mr. Simon Fraser",
+      "Mr. Fraser"
+     ],
+     "line": "Mr. David, this is Mr. Simon Fraser, whom we used to call by another title, but that is an old song.",
+     "from": 8,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Simon",
+     "also": [],
+     "line": "And I know our friend Simon to be ambitious,” says he, striking lightly on Fraser’s shoulder.",
+     "from": 8,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Lady Allardyce",
+     "also": [
+      "Allardyce"
+     ],
+     "line": "“I stop beyond the village of Dean, on the north side of the water, with Mrs. Drummond-Ogilvy of Allardyce, who is my near friend and will be glad to thank you.”",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Ogilvy",
+     "also": [],
+     "line": "…the only two ladies I had known, Mrs. Campbell and my mother, being most devout and most particular women; and I suppose my amazement must have been depicted in my countenance, for Mrs. Ogilvy burst forth suddenly in a fit of laughter.",
+     "from": 9,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Lord Lovat",
+     "also": [],
+     "line": "Peril of slavery, peril of shipwreck, peril of sword and shot, I had stood all of these without discredit; but the peril there was in the sharp voice and the fat face of Simon, properly Lord Lovat, daunted me wholly.",
+     "from": 9,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Campbell",
+     "also": [],
+     "line": "…with such expressions from a lady’s tongue, the only two ladies I had known, Mrs. Campbell and my mother, being most devout and most particular women; and I suppose my amazement must have been depicted in my countenance, for Mrs. Ogilvy…",
+     "from": 9,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Lieutenant Hector Duncansby",
+     "also": [
+      "Duncansby"
+     ],
+     "line": "From these I was recalled by one of the officers, Lieutenant Hector Duncansby, a gawky, leering Highland boy, asking if my name was not “Palfour.”",
+     "from": 10,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Erskine",
+     "also": [],
+     "line": "The truth is, they were three at the one table—Prestongrange, Simon Fraser, and Mr. Erskine, Sheriff of Perth; and as they were met in consultation on the very business of the Appin murder, they were a little disturbed at my appearance…",
+     "from": 10,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Dancansby",
+     "also": [],
+     "line": "It seems it was not good enough for Mr. Dancansby, who spied some flaw in my manœuvres, paused, looked upon me sharply, and came off and on, and menaced me with his blade in the air.",
+     "from": 10,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Lord Justice Clerk",
+     "also": [],
+     "line": "No sooner did I get the news than I petitioned the Lord Justice Clerk.",
+     "from": 11,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Prince Charlie",
+     "also": [],
+     "line": "She kissed my hand, as she had kissed Prince Charlie’s, with a higher passion than the common kind of clay has any sense of.",
+     "from": 12,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mrs. Drumond-Ogilvy",
+     "also": [],
+     "line": "And having quite satisfied myself with this disingenuous debate, I made the better speed of it, and came a little after four to Mrs. Drumond-Ogilvy’s.",
+     "from": 12,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "King Geordie",
+     "also": [],
+     "line": "“But as you’ll be in King Lewie’s coat, and I’ll be in King Geordie’s, we’ll have a dainty meeting of it.”",
+     "from": 14,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Count Drummond-Melfort",
+     "also": [],
+     "line": "“Ye see, I stand well in with my colonel, Count Drummond-Melfort; and, what’s mair to the purpose I have a cousin of mine lieutenant-colonel in a regiment of the Scots-Dutch.",
+     "from": 14,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Lord Melfort",
+     "also": [],
+     "line": "And Lord Melfort, who is a very scienteefic kind of a man, and writes books like Cæsar, would be doubtless very pleased to have the advantage of my observes.”",
+     "from": 14,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Lord Meloort",
+     "also": [],
+     "line": "“Is Lord Meloort an author, then?",
+     "from": 14,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mrs. Cadell",
+     "also": [],
+     "line": "Though they were building herring-busses there at Mrs. Cadell’s, it seemed a desert-like, back-going town, about half full of ruined houses; but the ale-house was clean, and Alan, who was now in a glowing heat, must indulge himself with a…",
+     "from": 14,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "General Cope",
+     "also": [],
+     "line": "I did not profit by Alan’s pilotage as he had done by his marchings under General Cope; for I can scarce tell what way we went.",
+     "from": 15,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mr. Andie",
+     "also": [
+      "Andie"
+     ],
+     "line": "“Andie picks him up at Gillane sands to-morrow, Wednesday.",
+     "from": 11,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Dale",
+     "also": [
+      "Tam"
+     ],
+     "line": "Then there’ll be Tam Stobo; but I’m none so sure of Tam.",
+     "from": 4,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Captain Palliser",
+     "also": [],
+     "line": "…a remark upon the rigging of that ship by which I ever after knew it miles away; and this was a means (under Providence) of my averting from a friend a great calamity, and inflicting on Captain Palliser himself a sensible disappointment.",
+     "from": 16,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Neil",
+     "also": [],
+     "line": "And here is this son of trouble, Neil, son of Duncan, has lost my four-penny piece that was to buy that snuff, and James More must go wanting, and will think his daughter has forgotten him.”",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sandie",
+     "also": [],
+     "line": "“It looks unco like a body,” quo’ Sandie, who was nearer in.",
+     "from": 17,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Highlanders",
+     "also": [],
+     "line": "But we are Highlanders civilised, and it is not so with the great mass of our clans and families.",
+     "from": 6,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lapraik",
+     "also": [],
+     "line": "The second was ane Lapraik, whom the folk ca’d Tod Lapraik maistly, but whether for his name or his nature I could never hear tell.",
+     "from": 17,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Queensferry",
+     "also": [],
+     "line": "…afterwards that she had despatched a horseman by daylight to Rankeillor at the Queensferry, whom she knew to be the doer for Shaws, and had then in her pocket a letter from that good friend of mine, presenting, in the most favourable…",
+     "from": 12,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Colstoun",
+     "also": [],
+     "line": "James Stewart’s counsel were four in number—Sheriffs Brown of Colstoun and Miller, Mr. Robert Macintosh, and Mr. Stewart younger of Stewart Hall.",
+     "from": 19,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Sheriff Miller",
+     "also": [],
+     "line": "No sooner the cloth lifted, and the first bowl very artfully compounded by Sheriff Miller, than we fell to the subject in hand.",
+     "from": 19,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Robert Macintosh",
+     "also": [
+      "Mr. Macintosh"
+     ],
+     "line": "The panel kent it, ‘ Ye may do what ye will for me ,’ whispers he two days ago. ‘ Ye ken my fate by what the Duke of Argyle has just said to Mr. Macintosh .",
+     "from": 19,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Lord Ordinary",
+     "also": [],
+     "line": "Who that had only seen him at a counsel’s back before the Lord Ordinary or following a golf ball and laying down his clubs on Bruntsfield links, could have recognised for the same person this voluble and violent clansman?",
+     "from": 19,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Hope",
+     "also": [],
+     "line": "The woman was still in durance; my friend Mr. Hope of Rankeillor did what was humanly possible; and how did he speed?",
+     "from": 19,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Miller",
+     "also": [],
+     "line": "Through all this Mr. Miller sat quiet.",
+     "from": 19,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Thomas Miller",
+     "also": [],
+     "line": "“I might condescend, exempli gratia , upon a Mr. George Brown, a Mr. Thomas Miller, and a Mr. David Balfour.",
+     "from": 19,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Mr. Doig",
+     "also": [
+      "Doig"
+     ],
+     "line": "I had a written word for Doig, my lord’s private hand that was thought to be in all his secrets—a worthy little plain man, all fat and snuff and self-sufficiency.",
+     "from": 21,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Annie",
+     "also": [],
+     "line": "‘He has thrown her out, overboard, his ain dear Annie!’” she hummed; “and his ain dear Annie and her two sisters had to taigle home by theirselves like a string of green geese!",
+     "from": 21,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Pilrig",
+     "also": [],
+     "line": "I had three visits to make, all immediately needful: to my kinsman Mr. Balfour of Pilrig, to Stewart the Writer that was Appin’s agent, and to William Grant Esquire of Prestongrange, Lord Advocate of Scotland.",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Government",
+     "also": [],
+     "line": "…he should be doing in Grant’s house; I could not conceive that he had been called to the bar, had eaten all his principles, and was now currying favour with the Government even to the extent of acting Advocate-Depute in the Appin murder.",
+     "from": 8,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Ramsay",
+     "also": [
+      "Miss Tibbie Ramsay"
+     ],
+     "line": "…me there and put me to entertain her friend with the narrative of my misfortunes: and Miss Tibbie Ramsay (that was her name) was particular kind, and told me a great deal that was worth knowledge of old folks and past affairs in Scotland.",
+     "from": 22,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Highland",
+     "also": [],
+     "line": "One was a girl; she was dressed like a lady, and had a screen of the Drummond colours on her head; but her comrades or (I should say) followers were ragged gillies, such as I had seen the matches of by the dozen in my Highland journey.",
+     "from": 3,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Sang",
+     "also": [],
+     "line": "But she was to make up for lost time, and in what remained of the passage was extraordinary assiduous with the old lady, and on deck began to make a great deal more than I thought wise of Captain Sang.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mrs. Gebbie",
+     "also": [],
+     "line": "Mrs. Gebbie (for that was her name) was by great good fortune heavily incommoded by the sea, and lay day and night on the broad of her back.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Glengyle",
+     "also": [],
+     "line": "I rode on a little Highland horse on the right hand of my father, James More, and of Glengyle himself.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Mr. Drummond",
+     "also": [],
+     "line": "“Then I will make that much freedom with your kindness as trouble you for your last news of Mr. Drummond.”",
+     "from": 24,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Mr. Gebbie",
+     "also": [],
+     "line": "There was a pretty country simplicity in this that made some laugh, others looked the more sorry, and Mr. Gebbie fall outright in a passion.",
+     "from": 24,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Mr. Sprott",
+     "also": [],
+     "line": "“Under your favour, Mr. Sprott,” said I, “this young lady is come from Scotland seeking him, and by whatever mistake, was given the name of your house for a direction.",
+     "from": 24,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Miss Balfour",
+     "also": [],
+     "line": "And I could not but reflect that Miss Balfour had rather suddenly outgrown her bashfulness.",
+     "from": 25,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Mr. Gregory",
+     "also": [],
+     "line": "…might harbour till the Rose was loaden; declared he would then blithely carry her back to Leith for nothing and see her safe in the hands of Mr. Gregory; and in the meanwhile carried us to a late ordinary for the meal we stood in need of.",
+     "from": 25,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Dr. Heineccius",
+     "also": [],
+     "line": "It was a substantial, instructive book that I had bought, by the late Dr. Heineccius, in which I was to do a great deal reading these next few days, and often very glad that I had no one to question me of what I read.",
+     "from": 26,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "David",
+     "also": [],
+     "line": "“And what is it, cousin David!” said he—“since it appears that we are cousins—what is this that I can do for you!",
+     "from": 5,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Bazin",
+     "also": [],
+     "line": "Here Bazin, who was an ill-looking, big man, told us the Scottish gentleman was gone abroad he knew not where, but the young lady was above, and he would call her down to us.",
+     "from": 31,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Lord Holderness",
+     "also": [],
+     "line": "This was to England and to see Lord Holderness; and it has always been a bitter thought that my good money helped to pay the charges of the same.",
+     "from": 31,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Bohaldie",
+     "also": [],
+     "line": "…it seemed the most prudent to carry the girl to Paris to the hands of her own chieftain, Macgregor of Bohaldie, who would be very willing to help his kinswoman, on the one hand, and not at all anxious to dishonour James upon other.",
+     "from": 32,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mr. Jamieson",
+     "also": [],
+     "line": "But Mr. Jamieson is a man privileged, and might set fire to my corn-barn; and the name they know him by now in France is the Chevalier Stewart.",
+     "from": 32,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Miss Barbara",
+     "also": [],
+     "line": "That very fine great lady that is Miss Barbara’s name-mamma is no other than the same Miss Grant that made so much a fool of David Balfour in the house of the Lord Advocate.",
+     "from": 32,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mr. Alan Balfour",
+     "also": [],
+     "line": "And now, Miss Barbara Balfour (to set the ladies first), and Mr. Alan Balfour younger of Shaws, here is the story brought fairly to an end.",
+     "from": 32,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mr. Alan",
+     "also": [],
+     "line": "…were not so wise as we might have been, and made a great deal of sorrow out of nothing; but you will find as you grow up that even the artful Miss Barbara, and even the valiant Mr. Alan, will be not so very much wiser than their parents.",
+     "from": 32,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  }
+ ]
+}

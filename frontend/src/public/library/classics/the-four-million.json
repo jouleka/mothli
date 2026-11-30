@@ -1,0 +1,831 @@
+{
+ "slug": "the-four-million",
+ "rank": 168,
+ "built": "2026-11-30",
+ "pg": 2776,
+ "title": "The Four Million",
+ "author": "O. Henry",
+ "blurb": "\"The Four Million\" by O. Henry is a collection of short stories published in 1906. This volume contains twenty-five tales set largely in New York City, exploring the lives of ordinary people across the metropolis.",
+ "genres": [
+  "Short stories"
+ ],
+ "minutes": 215,
+ "short": "The Four Million",
+ "chapters": 24,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Tobin",
+     "also": [],
+     "line": "…sweetheart, of County Sligo, lost since she started for America three months before with two hundred dollars, her own savings, and one hundred dollars from the sale of Tobin’s inherited estate, a fine cottage and pig on the Bog Shannaugh.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Madame Zozo",
+     "also": [],
+     "line": "The sign over the door says it is Madame Zozo the Egyptian Palmist.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Jim",
+     "also": [],
+     "line": "Tomorrow would be Christmas Day, and she had only $1.87 with which to buy Jim a present.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Della",
+     "also": [],
+     "line": "Three times Della counted it.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. James Dillingham",
+     "also": [],
+     "line": "Also appertaining thereunto was a card bearing the name “Mr. James Dillingham Young.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. James Dillingham",
+     "also": [],
+     "line": "But whenever Mr. James Dillingham Young came home and reached his flat above he was called “Jim” and greatly hugged by Mrs. James Dillingham Young, already",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "King Solomon",
+     "also": [],
+     "line": "Had King Solomon been the janitor, with all his treasures piled up in the basement, Jim would have pulled out his watch every time he passed, just to see him pluck at his beard from envy.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mme. Sofronie",
+     "also": [],
+     "line": "Where she stopped the sign read: “Mme. Sofronie.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mr. Kipling",
+     "also": [],
+     "line": "And my glee was roused because I had caught Mr. Kipling napping.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Coglan",
+     "also": [],
+     "line": "While Coglan was describing to me the topography along the Siberian Railway the orchestra glided into a medley.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "McCarthy",
+     "also": [],
+     "line": "I called McCarthy, one of the French garçons , and asked him the cause of the conflict.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mrs. McCaskey",
+     "also": [],
+     "line": "In one of the second-floor front windows Mrs. McCaskey awaited her husband.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. McCaskey",
+     "also": [],
+     "line": "Mr. McCaskey reckoned that the benign May moon had softened the breast of his spouse.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Murphy",
+     "also": [],
+     "line": "The May moon shone bright upon the private boarding-house of Mrs. Murphy.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Toomey",
+     "also": [],
+     "line": "Mr. Toomey, an insurance solicitor by birth and an investigator by profession, went inside to analyse the scream.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mike",
+     "also": [],
+     "line": "He returned with the news that Mrs. Murphy’s little boy, Mike, was lost.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Purdy",
+     "also": [],
+     "line": "“Think of that dear little babe,” said Miss Purdy, “lost from his mother’s side—perhaps already fallen beneath the iron hoofs of galloping steeds—oh, isn’t it dreadful?”",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Phelan",
+     "also": [],
+     "line": "“But if we had, Jawn, think what sorrow would be in our hearts this night, with our little Phelan run away and stolen in the city nowheres at all.”",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Policeman Cleary",
+     "also": [],
+     "line": "On the sidewalk at the corner of the house Policeman Cleary was standing with one ear upturned, listening to the crash of household utensils.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Pat",
+     "also": [],
+     "line": "“’Tis foolishness, of course,” said he, roughly, “but I’d be cut up some meself if our little Pat was kidnapped or anything.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Major Grigg",
+     "also": [],
+     "line": "Major Grigg, who sat by his fat wife on the top step, arose and buttoned his coat.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Miss Leeson",
+     "also": [
+      "Miss Elsie Leeson",
+      "Miss Elsie"
+     ],
+     "line": "One day Miss Leeson came hunting for a room.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Parker",
+     "also": [],
+     "line": "First Mrs. Parker would show you the double parlours.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Skidder",
+     "also": [],
+     "line": "If you survived Mrs. Parker’s scorn, you were taken to look at Mr. Skidder’s large hall room on the third floor.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Longnecker",
+     "also": [],
+     "line": "But Miss Longnecker, the tall blonde who taught in a public school and said, “Well, really!” to everything you said, sat on the top step and sniffed.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Hoover",
+     "also": [],
+     "line": "And especially Mr. Hoover, who was forty-five, fat, flush and foolish.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Dorn",
+     "also": [],
+     "line": "And Miss Dorn, who shot at the moving ducks at Coney every Sunday and worked in a department store, sat on the bottom step and sniffed.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Evans",
+     "also": [],
+     "line": "And especially very young Mr. Evans, who set up a hollow cough to induce her to ask him to leave off cigarettes.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Toosenberry",
+     "also": [],
+     "line": "Convinced by her second-floor manner that it was worth the $12 that Mr. Toosenberry always paid for it until he left to take charge of his brother’s orange plantation in Florida near Palm Beach, where Mrs. McIntyre always spent the winters…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. McIntyre",
+     "also": [],
+     "line": "…to take charge of his brother’s orange plantation in Florida near Palm Beach, where Mrs. McIntyre always spent the winters that had the double front room with private bath, you managed to babble that you wanted something still cheaper.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Dr. William Jackson",
+     "also": [],
+     "line": "“Dr. William Jackson, the ambulance physician who attended the case, says the patient will recover.”",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Joe",
+     "also": [],
+     "line": "Joe and Delia met in an atelier where a number of art and music students had gathered to discuss chiaroscuro, Wagner, music, Rembrandt’s works, pictures, Waldteufel, wall paper, Chopin and Oolong.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Delia",
+     "also": [],
+     "line": "Joe and Delia met in an atelier where a number of art and music students had gathered to discuss chiaroscuro, Wagner, music, Rembrandt’s works, pictures, Waldteufel, wall paper, Chopin and Oolong.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "General Pinkney",
+     "also": [
+      "Pinkney"
+     ],
+     "line": "But Gen. Pinkney is the dearest old man!",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Dele",
+     "also": [],
+     "line": "“That’s all right for you, Dele,” said Joe, attacking a can of peas with a carving knife and a hatchet, “but how about me?",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Clementina",
+     "also": [],
+     "line": "“My pupil is his daughter Clementina.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. Magister",
+     "also": [],
+     "line": "Money was lacking to pay Mr. Magister and Herr Rosenstock their prices.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Herr Rosenstock",
+     "also": [],
+     "line": "Money was lacking to pay Mr. Magister and Herr Rosenstock their prices.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mrs. Larrabee",
+     "also": [],
+     "line": "Mr. and Mrs. Larrabee began housekeeping in a flat.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Jimmy",
+     "also": [],
+     "line": "He’s two inches taller than Jimmy, and an up-to-date dresser.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. O’Sullivan",
+     "also": [
+      "Mr. Terry O’Sullivan",
+      "O’Sullivan"
+     ],
+     "line": "“A friend of mine, Mr. Terry O’Sullivan,” was Maggie’s formula of introduction.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Maggie",
+     "also": [],
+     "line": "So Anna always made Jimmy Burns take her by Maggie’s house every Saturday night so that her friend could go to the dance with them.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Dempsey",
+     "also": [],
+     "line": "Dempsey was the leader of the association.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Anna",
+     "also": [],
+     "line": "So Anna always made Jimmy Burns take her by Maggie’s house every Saturday night so that her friend could go to the dance with them.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Miss Toole",
+     "also": [],
+     "line": "At 8:30 Miss Toole swept into the hall with her escort.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Prince Charming",
+     "also": [],
+     "line": "Terry O’Sullivan was a victorious Prince Charming, and Maggie Toole winged her first butterfly flight.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Mrs. Fish",
+     "also": [],
+     "line": "He isn’t exactly—well, he fits in between Mrs. Fish’s receptions and private boxing bouts.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Soapy",
+     "also": [],
+     "line": "When wild geese honk high of nights, and when women without sealskin coats grow kind to their husbands, and when Soapy moves uneasily on his bench in the park, you may know that winter is near at hand.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Kraft",
+     "also": [],
+     "line": "The painter was a young scrub out of the West named Kraft, who had a favourite food and a pet theory.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Judkins",
+     "also": [],
+     "line": "“She will grow fat?” asked Judkins, fearsomely.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Lady Longshoremen",
+     "also": [],
+     "line": "…spent most of his life in a cheap New York flat, sleeping in a corner on an old sateen underskirt (the one she spilled port wine on at the Lady Longshoremen’s banquet), mustn’t be expected to perform any tricks with the art of speech.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Ikey",
+     "also": [],
+     "line": "Therefore Ikey’s corniform, be-spectacled nose and narrow, knowledge-bowed figure was well known in the vicinity of the Blue Light, and his advice and notice were much desired.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. McGowan",
+     "also": [
+      "McGowan"
+     ],
+     "line": "Mr. McGowan was also striving to catch the bright smiles tossed about by Rosy.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Chunk",
+     "also": [],
+     "line": "“I thought,” went on Chunk hopefully, “that if I had one of them powders to give Rosy when I see her at supper to-night it might brace her up and keep her from reneging on the proposition to skip.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mrs. Riddle",
+     "also": [],
+     "line": "Mrs. Riddle had a daughter named Rosy.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Riddle",
+     "also": [],
+     "line": "Mr. Riddle was a stout man, brick-dusty of complexion and sudden in action.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Anthony Rockwall",
+     "also": [
+      "Brother Anthony",
+      "Mr. Rockwall",
+      "Rockwall",
+      "Anthony"
+     ],
+     "line": "And then Anthony Rockwall, who never cared for bells, went to the door of his library and shouted “Mike!” in the same voice that had once chipped off pieces of the welkin on the Kansas prairies.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Richard",
+     "also": [],
+     "line": "Richard, only six months home from college, was startled a little.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Kelly",
+     "also": [],
+     "line": "The next day a person with red hands and a blue polka-dot necktie, who called himself Kelly, called at Anthony Rockwall’s house, and was at once received in the library.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Miss Lantry",
+     "also": [],
+     "line": "At the station he captured Miss Lantry out of the gadding mob at eight thirty-two.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Aunt Ellen",
+     "also": [],
+     "line": "That night came Aunt Ellen, gentle, sentimental, wrinkled, sighing, oppressed by wealth, in to Brother Anthony at his evening paper, and began discourse on the subject of lovers’ woes.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "New Yorker",
+     "also": [],
+     "line": "I knew a New Yorker who was kidnapped for ransom by some Afghanistan bandits.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Father Time",
+     "also": [],
+     "line": "Well, of course, you can’t order eternity wrapped up and delivered at your residence for a price, but I’ve seen Father Time get pretty bad stone bruises on his heels when he walked through the gold diggings.”",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Sarah",
+     "also": [],
+     "line": "Sarah had managed to pry apart the shells with her unhandy weapon far enough to nibble a wee bit at the cold and clammy world within.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Walter Franklin",
+     "also": [
+      "Walter"
+     ],
+     "line": "But young Walter Franklin was a modern agriculturist.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Rudolf",
+     "also": [],
+     "line": "One evening Rudolf was strolling along a crosstown street in the older central part of the city.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Miss Libbey",
+     "also": [],
+     "line": "He wore his tie drawn through a topaz ring instead of fastened with a stick pin; and once he had written to the editor of a magazine that “Junie’s Love Test” by Miss Libbey, had been the book that had most influenced his life.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Jerry",
+     "also": [],
+     "line": "Night-hawk was Jerry called; but no more lustrous or cleaner hansom than his ever closed its doors upon point lace and November violets.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Norah",
+     "also": [],
+     "line": "Before stepping into the cab Norah sighed profoundly.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Dulcie",
+     "also": [],
+     "line": "Of what she earned, Dulcie received six dollars per week.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "General Kitchener",
+     "also": [],
+     "line": "General Kitchener was her only friend.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Sadie",
+     "also": [],
+     "line": "On the dresser were her treasures—a gilt china vase presented to her by Sadie, a calendar issued by a pickle works, a book on the divination of dreams, some rice powder in a glass dish, and a cluster of artificial cherries tied with a pink…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Reverend Doctor",
+     "also": [],
+     "line": "The remainder was credited to her and debited to somebody else’s account in the ledger kept by G–––– Oh, primal energy, you say, Reverend Doctor—Well then, in the Ledger of Primal Energy.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Wiggins",
+     "also": [],
+     "line": "“Name is Mr. Wiggins.”",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Prince Michael",
+     "also": [],
+     "line": "Prince Michael, of the Electorate of Valleluna, sat on his favourite bench in the park.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "James Williams",
+     "also": [
+      "Mrs. James Williams",
+      "Mrs. Williams"
+     ],
+     "line": "On the highest, rear seat was James Williams, of Cloverdale, Missouri, and his Bride.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Donovan",
+     "also": [],
+     "line": "Donovan went to the hind wheel and looked up at James Williams.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Uncle Thomas",
+     "also": [],
+     "line": "In an hour came Mrs. James Williams, with Uncle Thomas, of Madison Avenue, in a respect-compelling motor car and proofs of the hero’s innocence—for all the world like the third act of a drama backed by an automobile mfg. co.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Mr. Pitcher",
+     "also": [
+      "Pitcher"
+     ],
+     "line": "Pitcher, confidential clerk in the office of Harvey Maxwell, broker, allowed a look of mild interest and surprise to visit his usually expressionless countenance when his employer briskly entered at half past nine in company with his young…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Mr. Maxwell",
+     "also": [
+      "Maxwell"
+     ],
+     "line": "The young lady had been Maxwell’s stenographer for a year.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Miss Leslie",
+     "also": [],
+     "line": "Miss Leslie has given perfect satisfaction during the year she has been here.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Mr. Chandler",
+     "also": [
+      "Mr. Towers Chandler",
+      "Chandler"
+     ],
+     "line": "Mr. Towers Chandler was pressing his evening suit in his hall bedroom.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Miss Marian",
+     "also": [],
+     "line": "So he began to prate to Miss Marian of clubs, of teas, of golf and riding and kennels and cotillions and tours abroad and threw out hints of a yacht lying at Larchmont.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mme. Theo",
+     "also": [],
+     "line": "I only ran down to Mme. Theo’s to tell her to use mauve insertion instead of pink.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Miss Ashburton",
+     "also": [],
+     "line": "Tell him I saw him and Miss Ashburton beneath the pink oleander.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Dr. Arnold",
+     "also": [],
+     "line": "Dear Dr. Arnold : I want to thank you for your most kind and opportune aid to my daughter last Friday evening, when she was overcome by an attack of her old heart-trouble in the conservatory at Mrs. Waldron’s reception.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mrs. Waldron",
+     "also": [],
+     "line": "Dear Dr. Arnold : I want to thank you for your most kind and opportune aid to my daughter last Friday evening, when she was overcome by an attack of her old heart-trouble in the conservatory at Mrs. Waldron’s reception.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Mrs. Purdy",
+     "also": [],
+     "line": "So she fetched it and sat with Mrs. Purdy in one of those subterranean retreats where house-keepers foregather and the worm dieth seldom.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mrs. McCool",
+     "also": [],
+     "line": "It was Mrs. McCool’s night to go with the can for beer.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Miss B’retta Sprowls",
+     "also": [
+      "Miss Sprowls"
+     ],
+     "line": "Miss B’retta Sprowls—you may have heard of her—Oh, that was just the stage names—right there over the dresser is where the marriage certificate hung, framed.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Miss Eloise Vashner",
+     "also": [
+      "Miss Vashner"
+     ],
+     "line": "“A young girl—Miss Vashner—Miss Eloise Vashner—do you remember such a one among your lodgers?",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mr. Doyle",
+     "also": [],
+     "line": "Before him was Missis Crowder and her two children, that stayed four months; and back of them was old Mr. Doyle, whose sons paid for him.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  }
+ ]
+}

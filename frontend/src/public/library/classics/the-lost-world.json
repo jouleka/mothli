@@ -1,0 +1,314 @@
+{
+ "slug": "the-lost-world",
+ "rank": 150,
+ "built": "2026-11-30",
+ "pg": 139,
+ "title": "The Lost World",
+ "author": "Arthur Conan Doyle",
+ "blurb": "\"The Lost World\" by Arthur Conan Doyle is an adventure and science fiction novel published in 1912. When journalist Edward Malone seeks a dangerous assignment to prove himself, he joins the formidable Professor Challenger on an expedition to a remote South American plateau.",
+ "genres": [
+  "Adventure",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 301,
+ "short": "The Lost World",
+ "chapters": 17,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Hungerton",
+     "also": [],
+     "line": "Mr. Hungerton, her father, really was the most tactless person upon earth,—a fluffy, feathery, untidy cockatoo of a man, perfectly good-natured, but absolutely centered upon his own silly self.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Stanley",
+     "also": [],
+     "line": "And Lady Stanley!",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Professor Challenger",
+     "also": [],
+     "line": "\"Professor Challenger, the famous zoologist!",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Malone",
+     "also": [],
+     "line": "\"Well, Mr. Malone, from all I hear, you seem to be doing very well,\" said he in his kindly Scotch accent.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Wadley",
+     "also": [],
+     "line": "There was poor old Wadley, of the Zoological Institute.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Austin",
+     "also": [],
+     "line": "With these encouraging words the lady handed me over to the taciturn Austin, who had waited like a bronze statue of discretion during our short interview, and I was conducted to the end of the passage.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Tarp Henry",
+     "also": [],
+     "line": "This was the letter that I read aloud to Tarp Henry, who had come down early to hear the result of my venture.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. McArdle",
+     "also": [],
+     "line": "\"But Mr. McArdle—my news editor, you know—will want to know what I have done.\"",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Percival Waldron",
+     "also": [
+      "Waldron"
+     ],
+     "line": "\"You will perceive that Mr. Percival Waldron, a naturalist of some popular repute, is announced to lecture at eight-thirty at the Zoological Institute's Hall upon 'The Record of the Ages.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Challenger",
+     "also": [],
+     "line": "Hardly was it shut when Mrs. Challenger darted out from the dining-room.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Professor Summerlee",
+     "also": [],
+     "line": "\"Then I move,\" said Professor Challenger, \"that both these gentlemen be elected, as representatives of this meeting, to accompany Professor Summerlee upon his journey to investigate and to report upon the truth of my statements.\"",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lord John Roxton",
+     "also": [],
+     "line": "\"Lord John Roxton's reputation as a sportsman and a traveler is, of course, world-famous,\" said the chairman; \"at the same time it would certainly be as well to have a member of the Press upon such an expedition.\"",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Summerlee",
+     "also": [],
+     "line": "Mr. Summerlee, the veteran Professor of Comparative Anatomy, rose among the audience, a tall, thin, bitter man, with the withered aspect of a theologian.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Professor Murray",
+     "also": [
+      "Professor Ronald Murray"
+     ],
+     "line": "The uproar of his advent had not yet died away when Professor Ronald Murray, the chairman, and Mr. Waldron, the lecturer, threaded their way to the front, and the proceedings began.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Professor Munchausen",
+     "also": [],
+     "line": "Professor Munchausen—how's that for an inset headline?",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir John Mandeville",
+     "also": [],
+     "line": "Sir John Mandeville redivivus—Cagliostro—all the imposters and bullies in history.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Doctor Meldrum",
+     "also": [],
+     "line": "Thus, when old Doctor Meldrum, with his well-known curly-brimmed opera-hat, appeared upon the platform, there was such a universal query of \"Where DID you get that tile?\" that he hurriedly removed it, and concealed it furtively under his…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Chairman",
+     "also": [],
+     "line": "\"I will go, Mr. Chairman,\" I kept repeating over and over again.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Lord John",
+     "also": [],
+     "line": "Good-bye, Lord John.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Sir John Ballinger",
+     "also": [],
+     "line": "Sir John Ballinger is the best gentleman jock in the north country.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Sir George Beaumont",
+     "also": [],
+     "line": "…I was after the wonderful happenings of the day, I sat late with McArdle, the news editor, explaining to him the whole situation, which he thought important enough to bring next morning before the notice of Sir George Beaumont, the chief.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Bolivia",
+     "also": [],
+     "line": "Besides these, we had engaged three Mojo Indians from Bolivia, who are the most skilful at fishing and boat work of all the river tribes.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Shortman",
+     "also": [],
+     "line": "Here we were rescued from the limited attractions of the local inn by Mr. Shortman, the representative of the British and Brazilian Trading Company.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "There followed several pages which were filled with small sketches of Indians and their ways.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Zambo",
+     "also": [],
+     "line": "The first is a gigantic negro named Zambo, who is a black Hercules, as willing as any horse, and about as intelligent.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Gomez",
+     "also": [],
+     "line": "It was at Para also that we engaged Gomez and Manuel, two half-breeds from up the river, just come down with a cargo of redwood.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Dr. Illingworth",
+     "also": [],
+     "line": "By some good fortune we discovered about this time that both our savants had the very poorest opinion of Dr. Illingworth of Edinburgh.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "James Colver",
+     "also": [],
+     "line": "He was not alone at the time, but there was a friend, an American named James Colver, who remained in the boat and did not meet this ecclesiastic.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Lord Chief Justice",
+     "also": [],
+     "line": "Challenger presided with a solemnity as if he were the Lord Chief Justice on the Bench.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Gladys",
+     "also": [],
+     "line": "If anything could have driven me from Gladys, it would have been the thought of such a father-in-law.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Macdona",
+     "also": [],
+     "line": "As I was racking my brain as to how I should best describe it, my eyes fell upon the issue of my own Journal for the morning of the 8th of November with the full and excellent account of my friend and fellow-reporter Macdona.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Professor Sergius",
+     "also": [],
+     "line": "Sweden was also represented, in the person of Professor Sergius, the famous Zoologist of the University of Upsala.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Inspector Scoble",
+     "also": [],
+     "line": "The general public, however, which most unreasonably entertained a grievance at having been excluded, stormed the doors at a quarter to eight, after a prolonged melee in which several people were injured, including Inspector Scoble of H.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  }
+ ]
+}

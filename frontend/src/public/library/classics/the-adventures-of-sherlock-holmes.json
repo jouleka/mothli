@@ -1,0 +1,794 @@
+{
+ "slug": "the-adventures-of-sherlock-holmes",
+ "rank": 5,
+ "built": "2026-11-30",
+ "pg": 1661,
+ "title": "The Adventures of Sherlock Holmes",
+ "author": "Arthur Conan Doyle",
+ "blurb": "\"The Adventures of Sherlock Holmes\" by Arthur Conan Doyle is a collection of short stories first published in 1892. These twelve tales feature the legendary consulting detective Sherlock Holmes and his companion Dr. Watson, narrated from Watson's perspective.",
+ "genres": [
+  "Mystery & crime",
+  "Short stories"
+ ],
+ "minutes": 405,
+ "short": "The Adventures of Sherlock Holmes",
+ "chapters": 12,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Sherlock Holmes",
+     "also": [
+      "Holmes",
+      "Mister Sherlock Holmes",
+      "Mr. Sherlock Holmes",
+      "Mr. Holmes"
+     ],
+     "line": "…of his own establishment, were sufficient to absorb all my attention, while Holmes, who loathed every form of society with his whole Bohemian soul, remained in our lodgings in Baker Street, buried among his old books, and alternating…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dr. Watson",
+     "also": [
+      "Watson"
+     ],
+     "line": "“I think, Watson, that you have put on seven and a half pounds since I saw you.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Irene Adler",
+     "also": [
+      "Miss Irene Adler",
+      "Miss Adler",
+      "Miss Irene"
+     ],
+     "line": "It was not that he felt any emotion akin to love for Irene Adler.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Count Von Kramm",
+     "also": [],
+     "line": "“You may address me as the Count Von Kramm, a Bohemian nobleman.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Godfrey Norton",
+     "also": [],
+     "line": "The chances are that she would be as averse to its being seen by Mr. Godfrey Norton, as our client is to its coming to the eyes of his princess.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Turner",
+     "also": [],
+     "line": "“When Mrs. Turner has brought in the tray I will make it clear to you.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. John Hare",
+     "also": [],
+     "line": "His broad black hat, his baggy trousers, his white tie, his sympathetic smile, and general look of peering and benevolent curiosity were such as Mr. John Hare alone could have equalled.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Wilson",
+     "also": [
+      "Mr. Jabez Wilson"
+     ],
+     "line": "This gentleman, Mr. Wilson, has been my partner and helper in many of my most successful cases, and I have no doubt that he will be of the utmost use to me in yours also.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Merryweather",
+     "also": [],
+     "line": "Let me introduce you to Mr. Merryweather, who is to be our companion in to-night’s adventure.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Jones",
+     "also": [
+      "Jones"
+     ],
+     "line": "“Watson, I think you know Mr. Jones, of Scotland Yard?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Mary Sutherland",
+     "also": [],
+     "line": "…the other day, just before we went into the very simple problem presented by Miss Mary Sutherland, that for strange effects and extraordinary combinations we must go to life itself, which is always far more daring than any effort of the…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Duncan Ross",
+     "also": [],
+     "line": "The table was set out ready for me, and Mr. Duncan Ross was there to see that I got fairly to work.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Vincent Spaulding",
+     "also": [
+      "Spaulding"
+     ],
+     "line": "Spaulding, he came down into the office just this day eight weeks, with this very paper in his hand, and he says:",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "John Clay",
+     "also": [
+      "Mr. John Clay"
+     ],
+     "line": "“John Clay, the murderer, thief, smasher, and forger.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Ezekiah Hopkins",
+     "also": [],
+     "line": "As far as I can make out, the League was founded by an American millionaire, Ezekiah Hopkins, who was very peculiar in his ways.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. William Morris",
+     "also": [],
+     "line": "“I started off, Mr. Holmes, but when I got to that address it was a manufactory of artificial knee-caps, and no one in it had ever heard of either Mr. William Morris or Mr. Duncan Ross.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mr. Hosmer Angel",
+     "also": [
+      "Mr. Angel"
+     ],
+     "line": "At last, when nothing else would do, he went off to France upon the business of the firm, but we went, mother and I, with Mr. Hardy, who used to be our foreman, and it was there I met Mr. Hosmer Angel.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Windibank",
+     "also": [
+      "Mr. James Windibank"
+     ],
+     "line": "…in the Tottenham Court Road, and he left a tidy business behind him, which mother carried on with Mr. Hardy, the foreman; but when Mr. Windibank came he made her sell the business, for he was very superior, being a traveller in wines.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Hosmer",
+     "also": [],
+     "line": "“Well, father was going off to France again in a week, and Hosmer wrote and said that it would be safer and better not to see each other until he had gone.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Hardy",
+     "also": [],
+     "line": "…in the Tottenham Court Road, and he left a tidy business behind him, which mother carried on with Mr. Hardy, the foreman; but when Mr. Windibank came he made her sell the business, for he was very superior, being a traveller in wines.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Etherege",
+     "also": [],
+     "line": "“I came to you, sir, because I heard of you from Mrs. Etherege, whose husband you found so easy when the police and everyone had given him up for dead.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Lestrade",
+     "also": [
+      "Lestrade"
+     ],
+     "line": "…and among them Miss Turner, the daughter of the neighbouring landowner, who believe in his innocence, and who have retained Lestrade, whom you may recollect in connection with the Study in Scarlet, to work out the case in his interest.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. McCarthy",
+     "also": [],
+     "line": "The game-keeper adds that within a few minutes of his seeing Mr. McCarthy pass he had seen his son, Mr. James McCarthy, going the same way with a gun under his arm.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Turner",
+     "also": [
+      "Mr. John Turner"
+     ],
+     "line": "The largest landed proprietor in that part is a Mr. John Turner, who made his money in Australia and returned some years ago to the old country.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Alice",
+     "also": [],
+     "line": "I married, too, and though my wife died young she left me my dear little Alice.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Turner",
+     "also": [],
+     "line": "There are several people in the neighbourhood, however, and among them Miss Turner, the daughter of the neighbouring landowner, who believe in his innocence, and who have retained Lestrade, whom you may recollect in connection with the…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "James",
+     "also": [],
+     "line": "When I saw him that afternoon so enwrapped in the music at St. James’s Hall I felt that an evil time might be coming upon those whom he had set himself to hunt down.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. James McCarthy",
+     "also": [],
+     "line": "“Mr. James McCarthy, the only son of the deceased, was then called and gave evidence as follows: ‘I had been away from home for three days at Bristol, and had only just returned upon the morning of last Monday, the 3rd.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Charles McCarthy",
+     "also": [],
+     "line": "One of the farms which he held, that of Hatherley, was let to Mr. Charles McCarthy, who was also an ex-Australian.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Dr. Willows",
+     "also": [],
+     "line": "He has taken to his bed, and Dr. Willows says that he is a wreck and that his nervous system is shattered.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "John Openshaw",
+     "also": [
+      "Colonel Openshaw"
+     ],
+     "line": "These, we presume, indicated the nature of the papers which had been destroyed by Colonel Openshaw.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Major Prendergast",
+     "also": [],
+     "line": "I heard from Major Prendergast how you saved him in the Tankerville Club scandal.”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Elias",
+     "also": [],
+     "line": "“You must know that my grandfather had two sons—my uncle Elias and my father Joseph.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Captain James Calhoun",
+     "also": [
+      "Captain Calhoun"
+     ],
+     "line": "Then he sealed it and addressed it to “Captain James Calhoun, Barque Lone Star , Savannah, Georgia.”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Fordham",
+     "also": [],
+     "line": "Kindly sign the paper where Mr. Fordham shows you.’",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Major Freebody",
+     "also": [],
+     "line": "“On the third day after the coming of the letter my father went from home to visit an old friend of his, Major Freebody, who is in command of one of the forts upon Portsdown Hill.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Neville",
+     "also": [
+      "Neville"
+     ],
+     "line": "It is the vilest murder-trap on the whole riverside, and I fear that Neville St. Clair has entered it never to leave it more.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lascar",
+     "also": [],
+     "line": "Had I been recognised in that den my life would not have been worth an hour’s purchase; for I have used it before now for my own purposes, and the rascally Lascar who runs it has sworn to have vengeance upon me.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Inspector Bradstreet",
+     "also": [
+      "Bradstreet"
+     ],
+     "line": "“I wish to have a quiet word with you, Bradstreet.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Kate",
+     "also": [],
+     "line": "How you startled me, Kate!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Isa Whitney",
+     "also": [],
+     "line": "“There is a friend of mine here, Mr. Isa Whitney, and I wish to speak with him.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Inspector Barton",
+     "also": [],
+     "line": "Inspector Barton, who had charge of the case, made a very careful examination of the premises, but without finding anything which threw any light upon the matter.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Peterson",
+     "also": [],
+     "line": "The facts are these: about four o’clock on Christmas morning, Peterson, who, as you know, is a very honest fellow, was returning from some small jollification and was making his way homeward down Tottenham Court Road.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Henry Baker",
+     "also": [
+      "Mr. Baker"
+     ],
+     "line": "Here is the stone; the stone came from the goose, and the goose came from Mr. Henry Baker, the gentleman with the bad hat and all the other characteristics with which I have bored you.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Horner",
+     "also": [],
+     "line": "…at the hotel, gave his evidence to the effect that he had shown Horner up to the dressing-room of the Countess of Morcar upon the day of the robbery in order that he might solder the second bar of the grate, which was loose.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Oakshott",
+     "also": [],
+     "line": "Well, Watson, we are, I fancy, nearing the end of our quest, and the only point which remains to be determined is whether we should go on to this Mrs. Oakshott to-night, or whether we should reserve it for to-morrow.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Hudson",
+     "also": [],
+     "line": "By the way, in view of recent occurrences, perhaps I ought to ask Mrs. Hudson to examine its crop.”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Windigate",
+     "also": [],
+     "line": "You are endeavouring to trace some geese which were sold by Mrs. Oakshott, of Brixton Road, to a salesman named Breckinridge, by him in turn to Mr. Windigate, of the Alpha, and by him to his club, of which Mr. Henry Baker is a member.”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Henry Baker",
+     "also": [],
+     "line": "It is true that ‘For Mrs. Henry Baker’ was printed upon a small card which was tied to the bird’s left leg, and it is also true that the initials ‘H.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Breckinridge",
+     "also": [],
+     "line": "“Now for Mr. Breckinridge,” he continued, buttoning up his coat as we came out into the frosty air.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Cocksure",
+     "also": [],
+     "line": "“Now then, Mr. Cocksure,” said the salesman, “I thought that I was out of geese, but before I finish you’ll find that there is still one left in my shop.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Ryder",
+     "also": [],
+     "line": "You look cold, Mr. Ryder.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Dr. Roylott",
+     "also": [
+      "Dr. Grimesby Roylott",
+      "Miss Roylott"
+     ],
+     "line": "“When Dr. Roylott was in India he married my mother, Mrs. Stoner, the young widow of Major-General Stoner, of the Bengal Artillery.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Stoner",
+     "also": [
+      "Mrs. Stoner",
+      "Miss Helen Stoner"
+     ],
+     "line": "“When Dr. Roylott was in India he married my mother, Mrs. Stoner, the young widow of Major-General Stoner, of the Bengal Artillery.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Julia",
+     "also": [],
+     "line": "My sister Julia and I were twins, and we were only two years old at the time of my mother’s re-marriage.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mrs. Farintosh",
+     "also": [],
+     "line": "I have heard of you, Mr. Holmes; I have heard of you from Mrs. Farintosh, whom you helped in the hour of her sore need.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Miss Honoria Westphail",
+     "also": [],
+     "line": "We had, however, an aunt, my mother’s maiden sister, Miss Honoria Westphail, who lives near Harrow, and we were occasionally allowed to pay short visits at this lady’s house.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Armitage",
+     "also": [],
+     "line": "His name is Armitage—Percy Armitage—the second son of Mr. Armitage, of Crane Water, near Reading.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Mr. Hatherley",
+     "also": [
+      "Hatherley",
+      "Mr. Victor Hatherley"
+     ],
+     "line": "One of the farms which he held, that of Hatherley, was let to Mr. Charles McCarthy, who was also an ex-Australian.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Colonel Lysander Stark",
+     "also": [
+      "Colonel Stark"
+     ],
+     "line": "He brought up a card, too, with the name of ‘Colonel Lysander Stark’ engraved upon it.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Berkshire",
+     "also": [],
+     "line": "“The family was at one time among the richest in England, and the estates extended over the borders into Berkshire in the north, and Hampshire in the west.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Dr. Becher",
+     "also": [],
+     "line": "“No, sir, Dr. Becher is an Englishman, and there isn’t a man in the parish who has a better-lined waistcoat.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Ferguson",
+     "also": [],
+     "line": "‘Mr. Ferguson and I will take you up to see the machine.’",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Colonel Warburton",
+     "also": [],
+     "line": "…been submitted to my friend, Mr. Sherlock Holmes, for solution during the years of our intimacy, there were only two which I was the means of introducing to his notice—that of Mr. Hatherley’s thumb, and that of Colonel Warburton’s madness.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Jeremiah Hayling",
+     "also": [],
+     "line": "Listen to this: ‘Lost, on the 9th inst., Mr. Jeremiah Hayling, aged twenty-six, a hydraulic engineer.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Simon",
+     "also": [],
+     "line": "T he Lord St. Simon marriage, and its curious termination, have long ceased to be a subject of interest in those exalted circles in which the unfortunate bridegroom moves.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Frank",
+     "also": [],
+     "line": "We were engaged to each other, Frank and I; but then one day father struck a rich pocket and made a pile, while poor Frank here had a claim that petered out and came to nothing.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Pa",
+     "also": [],
+     "line": "The richer Pa grew the poorer was Frank; so at last Pa wouldn’t hear of our engagement lasting any longer, and he took me away to ’Frisco.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Aloysius Doran",
+     "also": [
+      "Mr. Doran"
+     ],
+     "line": "…was a very quiet one, no one being present save the father of the bride, Mr. Aloysius Doran, the Duchess of Balmoral, Lord Backwater, Lord Eustace and Lady Clara St. Simon (the younger brother and sister of the bridegroom), and Lady…",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss Hatty Doran",
+     "also": [
+      "Miss Doran"
+     ],
+     "line": "Lord St. Simon, who has shown himself for over twenty years proof against the little god’s arrows, has now definitely announced his approaching marriage with Miss Hatty Doran, the fascinating daughter of a California millionaire.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Lord Robert",
+     "also": [
+      "Lord Robert Walsingham de Vere"
+     ],
+     "line": "“Here he is,” said he, sitting down and flattening it out upon his knee. “‘Lord Robert Walsingham de Vere St. Simon, second son of the Duke of Balmoral.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Lord Backwater",
+     "also": [],
+     "line": "SHERLOCK HOLMES,—Lord Backwater tells me that I may place implicit reliance upon your judgment and discretion.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss Flora Millar",
+     "also": [],
+     "line": "“That Miss Flora Millar, the lady who had caused the disturbance, has actually been arrested.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mrs. Francis Hay Moulton",
+     "also": [
+      "Mrs. Moulton"
+     ],
+     "line": "“Perhaps, Mrs. Moulton, you would like my friend and me to leave the room while you explain this matter?”",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Lord Eustace",
+     "also": [],
+     "line": "…one, no one being present save the father of the bride, Mr. Aloysius Doran, the Duchess of Balmoral, Lord Backwater, Lord Eustace and Lady Clara St. Simon (the younger brother and sister of the bridegroom), and Lady Alicia Whittington.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Lady Clara",
+     "also": [],
+     "line": "…one, no one being present save the father of the bride, Mr. Aloysius Doran, the Duchess of Balmoral, Lord Backwater, Lord Eustace and Lady Clara St. Simon (the younger brother and sister of the bridegroom), and Lady Alicia Whittington.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Lady Alicia Whittington",
+     "also": [],
+     "line": "…one, no one being present save the father of the bride, Mr. Aloysius Doran, the Duchess of Balmoral, Lord Backwater, Lord Eustace and Lady Clara St. Simon (the younger brother and sister of the bridegroom), and Lady Alicia Whittington.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Moulton",
+     "also": [],
+     "line": "“It is always a joy to meet an American, Mr. Moulton, for I am one of those who believe that the folly of a monarch and the blundering of a minister in far-gone years will not prevent our children from being some day citizens of the same…",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Arthur",
+     "also": [],
+     "line": "He is older than Arthur, a man of the world to his finger-tips, one who had been everywhere, seen everything, a brilliant talker, and a man of great personal beauty.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Holder",
+     "also": [],
+     "line": "“‘Mr. Holder,’ said he, ‘I have been informed that you are in the habit of advancing money.’",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Sir George Burnwell",
+     "also": [
+      "Sir George"
+     ],
+     "line": "He tried more than once to break away from the dangerous company which he was keeping, but each time the influence of his friend, Sir George Burnwell, was enough to draw him back again.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "So I think, and so, too, thinks my little Mary, who has a woman’s quick insight into character.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Miss Holder",
+     "also": [
+      "Miss Mary Holder"
+     ],
+     "line": "“I believe I have the honour of addressing Miss Mary Holder.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Miss Hunter",
+     "also": [
+      "Miss Violet Hunter"
+     ],
+     "line": "Good-day to you, Miss Hunter.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. Rucastle",
+     "also": [],
+     "line": "Mr. Rucastle seemed to be a very kind, good-natured man.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mrs. Rucastle",
+     "also": [
+      "Miss Alice Rucastle",
+      "Miss Rucastle",
+      "Miss Alice"
+     ],
+     "line": "Mrs. Rucastle is not mad.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Stoper",
+     "also": [],
+     "line": "“Well, when I called last week I was shown into the little office as usual, but I found that Miss Stoper was not alone.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mrs. Toller",
+     "also": [],
+     "line": "There only remains Mrs. Toller, who might give the alarm.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. Fowler",
+     "also": [],
+     "line": "She was slighted like and had no say in anything, but it never really became bad for her until after she met Mr. Fowler at a friend’s house.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Colonel Spence Munro",
+     "also": [],
+     "line": "“I have been a governess for five years,” said she, “in the family of Colonel Spence Munro, but two months ago the colonel received an appointment at Halifax, in Nova Scotia, and took his children over to America with him, so that I found…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Lord Southerton",
+     "also": [],
+     "line": "This ground in front belongs to the house, but the woods all round are part of Lord Southerton’s preserves.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  }
+ ]
+}

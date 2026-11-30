@@ -1,0 +1,706 @@
+{
+ "slug": "things-near-far",
+ "rank": 55,
+ "built": "2026-11-30",
+ "pg": 78106,
+ "title": "Things Near & Far",
+ "author": "Arthur Machen",
+ "blurb": "Things near & far by Arthur Machen is a memoir written in the early 20th century. It blends luminous recollections of his Welsh childhood and family with frank accounts of his literary apprenticeship in London, digressions on occult literature and aesthetics, and wry reflections on poverty…",
+ "genres": [
+  "Science fiction & fantasy",
+  "Horror & gothic"
+ ],
+ "minutes": 191,
+ "short": "Things Near & Far",
+ "chapters": 14,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 4,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Aunt Maria",
+     "also": [
+      "Maria"
+     ],
+     "line": "“Your grandfather,” Aunt Maria said to me years afterwards, “was a most amiable man, but he could not bear radishes or the Adeste fideles .”",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Cousin Blanche",
+     "also": [],
+     "line": "Poor Cousin Blanche perished of consumption in her fresh youth; no summer sun could allay the racking of that cough of hers.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Brother John Edward",
+     "also": [
+      "Master John"
+     ],
+     "line": "Jones from her affectionate Brother John Edward On her Birthday, and in remembrance of the 29th September, 1857⁠ [A] April 16th, 1858.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Tennyson",
+     "also": [],
+     "line": "…marry somebody nice, and what a pity it was that John was not at home when Mr. Tennyson came to Caerleon and stayed at the Hanbury Arms, and smoked a black clay tobacco pipe with his feet on the mantelpiece; very odd, but poets always…",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Leonard",
+     "also": [],
+     "line": "…London on August 12th to shoot grouse on the mountain; Church matters; how a Mr. Leonard had just been given the living of Kemeys Commander and had actually been heard to say, “I call myself a Catholic priest” and, in spite of the…",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Williams Pantyreos",
+     "also": [],
+     "line": "…John, and how glad he would be to be at home again, and how lucky it was that Mrs. Williams Pantyreos had come in that very morning because John always said that he never got butter like the Pantyreos butter anywhere, and how it was to…",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Aunt Mary",
+     "also": [],
+     "line": "…the weather would keep up till Wednesday when they were all going to drive to Aunt Mary’s at Abergavenny—except Mamma, who said, “Young gadabout ne’er won a clout”—and how this beautiful sunshine must be doing Cousin Blanche’s cough a…",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Pratt",
+     "also": [],
+     "line": "…sisters walk along the white limestone road, picking a flower now and again, for Anne paints flowers and Maria is much interested in Botany—I am not sure whether she had acquired Miss Pratt’s three-volume work on the subject at that date.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Joneses",
+     "also": [],
+     "line": "…just before they made the line, and never will I speak of this omnibus as a ’bus—comes lumbering on its way, and the old driver, recognising the “two Miss Joneses the Vicarage” and knowing that Master John is inside, causes it to stop.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Madame Blavatsky",
+     "also": [],
+     "line": "Madame Blavatsky, for example, her coadjutors and assessors and successors need not detain us.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Rev. Vale Owen",
+     "also": [],
+     "line": "Their revelations as to the life of the world to come as given through the Rev. Vale Owen need not trouble us.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Arthur Conan Doyle",
+     "also": [],
+     "line": "All repeat the Lord’s Prayer, and Sir Arthur Conan Doyle expresses his intense gratification.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Vizetelly",
+     "also": [],
+     "line": "Down below were the publishing offices of old Mr. Vizetelly, who was issuing English translations of Zola at the time, and was at last sent to gaol for publishing an English version of “La Terre,” an obscene book that every judicious…",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Boffin",
+     "also": [],
+     "line": "I drop the other terms, or Sephiroth, of the Decad—in Mrs. Boffin’s presence—and come to the last two numerals: nine, ἐννέα, novem, naw, neun, compared with new, νέος, novus, newydd, neu.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mr. Quaritch",
+     "also": [],
+     "line": "I had written to Mr. Quaritch, stating my experience in cataloguing, and asking for employment.",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Duke Humphrey",
+     "also": [],
+     "line": "Two of these oddities survive, the Dedication to Humphrey, Duke of Gloucester, as the Patron of men of letters; a dreadful quip founded on the old saying about “dining with Duke Humphrey,” which meant that you had not had any dinner.",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Hobbes",
+     "also": [],
+     "line": "…we are able to pay Your Grace, who in spite of mean dress and poverty (justly accounted by Mr. Hobbes for shame and dishonour) is pleased to entertain us at that board, where so great a multitude of our brotherhood has feasted before.",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Peter Corneille",
+     "also": [],
+     "line": "…de la Mancha must, I suppose, have often dined with the Duke of his age, Mr. Peter Corneille and Mr. Otway, Senhor Camoens, Rare Old Ben, Signori Tasso and Ariosto not seldom: while young Mr. Chatterton the poet did not only dine…",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Otway",
+     "also": [],
+     "line": "…I suppose, have often dined with the Duke of his age, Mr. Peter Corneille and Mr. Otway, Senhor Camoens, Rare Old Ben, Signori Tasso and Ariosto not seldom: while young Mr. Chatterton the poet did not only dine, but break his fast, take…",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Chatterton",
+     "also": [],
+     "line": "…Camoens, Rare Old Ben, Signori Tasso and Ariosto not seldom: while young Mr. Chatterton the poet did not only dine, but break his fast, take his morning draught, and sup with Your Grace’s great-grandfather, till at last he died of a…",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Sampson Brass",
+     "also": [],
+     "line": "I agree with Mr. Sampson Brass in holding that the truth is often highly unpleasant and inconvenient.",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Master Leolinus",
+     "also": [],
+     "line": "…looking kindly upon me (though some call him a stern and awful noble) said: “Why, Master Leolinus, you look but sickly, poor gentleman, poor gentleman, I protest you’re but a shadow, do not your Abbreviatures bring you in a goodly revenue?",
+     "from": 5,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Master Scholar",
+     "also": [],
+     "line": "What say you, Master Scholar, to the Lordship of an Island and no less an Island than Farre Joyaunce in the Western Seas?",
+     "from": 5,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mrs. Bardell",
+     "also": [],
+     "line": "You remember the party in the cabrioily that called on Mrs. Bardell?",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "M. Octave Uzanne",
+     "also": [
+      "M. Uzanne"
+     ],
+     "line": "I am content to abide by the verdict of M. Octave Uzanne, who is held, I believe, to be a good judge of letters.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Bixby",
+     "also": [],
+     "line": "It is a debatable point, I suppose, whether life, taking it all round, by and large, as Mr. Bixby said, is a horrible business.",
+     "from": 6,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "John",
+     "also": [],
+     "line": "And what would John say to that?",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Balzac",
+     "also": [],
+     "line": "So to Touraine I went; to see the land of Rabelais, of Beroalde, of Balzac.",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Augusta Webster",
+     "also": [],
+     "line": "The festivity was not furious; simply a little and most informal dance given by Mrs. Augusta Webster, in those days an admired poetess; and I suppose that it was half-past one when I got home from Hammersmith.",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Sogden",
+     "also": [],
+     "line": "She said that Mr. and Mrs. Sogden had been very much alarmed by hearing footsteps in the middle of the night, and had made preparations for receiving burglars; and on the whole the landlady thought that I should be much more comfortable at…",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Thingumbob",
+     "also": [],
+     "line": "I once found myself, to my dumb, almost awestruck horror, in a drawing-room where a number of tolerably well-educated people were engaged in taking the works of ... well, Miss Thingumbob, seriously.",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Walkley",
+     "also": [],
+     "line": "Mr. Walkley of “The Times” proposes to solve the difficulty of criticism by making the critic address himself to ὁ χαρίεις, the well-graced and accomplished man.",
+     "from": 7,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Pickwick",
+     "also": [],
+     "line": "Mr. Pickwick at Bury St. Edmunds has nothing to do with the history of the famous abbey.",
+     "from": 7,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Cousin Machen",
+     "also": [],
+     "line": "Rather, I am afraid, in the steps of a relative of my own, some distant Cousin Machen, whom business, I suppose, took to Cathay in the ’fifties and ’sixties of the last century.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Venerable Raymondus Anglus",
+     "also": [],
+     "line": "And perhaps, also, I fancied that I was beginning to follow a little in the faithful steps of Venerable Raymondus Anglus, who was slowly sliced into little pieces in Cathay.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Captain Costigan",
+     "also": [],
+     "line": "I should then have been left with sixty pounds a year at the outside, and even with the “aconomy” recommended by Captain Costigan, there is very little to be done in these days with £60 per annum.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "M. Mirobolant",
+     "also": [],
+     "line": "…to these places to find out, say, the exact method employed by the new chef, M. Mirobolant, in cooking red herrings for the famous Joy Teas in the Venetian Hall—everybody has heard of the Joy Teas at the Splendide, and of the Joy Band…",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lord Chesterfield",
+     "also": [],
+     "line": "…thought that, whatever pains the Doctor may have suffered, while he waited in Lord Chesterfield’s outward rooms or was repulsed from that nobleman’s door, my case was more humiliating still, since an English nobleman of race is a much…",
+     "from": 8,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Brothers",
+     "also": [],
+     "line": "When I made my application, the Brothers—let us say—took me down to the place in the basement where my work would have to be done.",
+     "from": 9,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Casanova",
+     "also": [],
+     "line": "Casanova is a work that runs into twelve sizeable volumes, and the task of turning it into English took me a year, and I think the cost to the firm will be held to have been strictly moderate.",
+     "from": 9,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Brother Charles",
+     "also": [],
+     "line": "For example, Brother Charles was trying to teach me how to catalogue their very beautiful collection of French eighteenth-century illustrated books, the sort of books that have illustrations by Fragonard.",
+     "from": 9,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. Jackson",
+     "also": [],
+     "line": "This Mr. Jackson, or whatever his name was, had been found guilty of selling obscene books, and had been sent to gaol, for nine months, if I remember.",
+     "from": 9,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Brother Ned",
+     "also": [],
+     "line": "I mentioned the matter to Brother Ned as I entered.",
+     "from": 9,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "M. Ménard",
+     "also": [],
+     "line": "Therefore: poor M. Ménard!",
+     "from": 9,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. Charles",
+     "also": [],
+     "line": "“Mr. Charles,” I replied, “I did the job as well as I could; and I don’t think I can make it any better.”",
+     "from": 9,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Bacon",
+     "also": [],
+     "line": "Shakespeare has confessed to him that all his plays were written by Bacon.",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Smith",
+     "also": [],
+     "line": "Poor valiant, simple, stricken Charlotte was being entertained in town by Mr. and Mrs. Smith.",
+     "from": 10,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Ben Jonson",
+     "also": [],
+     "line": "There are no jolly taverns for you, and your favourite authors do not write like men—“my son Cartwright writes all like a man,” said Ben Jonson—but like psycho-analytical chemists.",
+     "from": 10,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Harry Quilter",
+     "also": [
+      "Mr. Quilter"
+     ],
+     "line": "Mr. Harry Quilter, something of a figure in those days, did better.",
+     "from": 10,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Wells",
+     "also": [],
+     "line": "And both Mr. Wells and myself were asked to contribute; I was to do a series of horror stories.",
+     "from": 10,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lady Clarinda Belsize",
+     "also": [],
+     "line": "At Lady Clarinda Belsize’s Hookah Tea last Wednesday, two native musicians played the tom-tom and the guzla behind a curtain, or purdah , as I am told it is called.",
+     "from": 10,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lord Northcliffe",
+     "also": [],
+     "line": "Lord Northcliffe gave the little essay the honour of a special mention in one of his famous communiqués —as I believe they were called.",
+     "from": 10,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Gaskell",
+     "also": [],
+     "line": "—One of the saddest books in the world is Mrs. Gaskell’s wonderful “Life of Charlotte Brontë.",
+     "from": 10,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Smith",
+     "also": [],
+     "line": "“There were only seven gentlemen at dinner besides Mr. Smith, but of these five were critics—men more dreaded in the world of letters than you can conceive.",
+     "from": 10,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Girdlestone",
+     "also": [],
+     "line": "And a new weekly paper was projected by Mr. Raven Hill and Mr. Girdlestone, a paper that was to be called “The Unicorn.",
+     "from": 10,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Jacobs",
+     "also": [],
+     "line": "For me, Mr. Jacobs must speak through an everlasting Night Watchman, through an eternal countryman draining the last dregs of his beer on the settle at the Cauliflower : with these immortals I am happy.",
+     "from": 10,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Heinemann",
+     "also": [],
+     "line": "But before sending the manuscript to Mr. Lane, I had tried Mr. Heinemann.",
+     "from": 10,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Garrick",
+     "also": [],
+     "line": "We know that the best judges of the eighteenth century found Garrick natural, simple, affecting; but we know no more.",
+     "from": 8,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Charles Whibley",
+     "also": [
+      "Mr. Whibley"
+     ],
+     "line": "Mr. Whibley was discussing the picaresque in literature.",
+     "from": 11,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Pascal",
+     "also": [],
+     "line": "…built a year, which was eighteen hundred years old or more: all these are Provence; not at all forgetting the Bouillabaisse which Pascal makes in the Old Port, Pascal who roasts his incomparable partridges before a fire of vine boughs.",
+     "from": 11,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Professor Gregg",
+     "also": [],
+     "line": "…of the City man was highly unsatisfactory and unconvincing: so I tore up the tale, and wrote instead of it the surprising narrative of Professor Gregg and his disastrous search for the fairies among the hills of my native country.",
+     "from": 11,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Sir Oliver Lodge",
+     "also": [],
+     "line": "I believe that it was the case of Eusapia Palladino that was engaging Sir Oliver Lodge’s attention just then; and he advanced the striking hypothesis that the piano was played and the objects fetched from the sideboard by a kind of…",
+     "from": 11,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Sir Frank Benson",
+     "also": [],
+     "line": "…in my time; they did these things very well in the days of the elder Irving at the Lyceum, but I never enjoyed any of those tempests half so much as a storm I once watched from the wings, while Sir Frank Benson was playing King Lear.",
+     "from": 11,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "King Lear",
+     "also": [],
+     "line": "…in my time; they did these things very well in the days of the elder Irving at the Lyceum, but I never enjoyed any of those tempests half so much as a storm I once watched from the wings, while Sir Frank Benson was playing King Lear.",
+     "from": 11,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Grant Richards",
+     "also": [],
+     "line": "The book was finished, somehow, in the March of 1897, and just then, as if he had come upon his cue, a new publisher, Mr. Grant Richards, wrote to me asking if I had any manuscripts that I should like to have published.",
+     "from": 11,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Grail",
+     "also": [],
+     "line": "One would like to think of the Knights of the Grail who were ware of the “odour of all the rarest spiceries in the world” before the Vision was given to them: but ... if one is not a Knight of the Grail, but far otherwise?",
+     "from": 12,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr. Jones-Robinson",
+     "also": [],
+     "line": "Mr. Jones-Robinson told the tale without any sense, apparently, that it had any special significance; it was part of his occult pack, that was all; and he went on to some sick rubbish about the “correspondence” of the Tarot Trumps with the…",
+     "from": 12,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Mr. O’Malley",
+     "also": [
+      "Mr. Charles O’Malley"
+     ],
+     "line": "Mr. O’Malley did not say that he had salvaged a Spanish galleon wrecked beneath the rocks on which Castle O’Malley was built, and that in consequence he had more money than he knew what to do with.",
+     "from": 13,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Man",
+     "also": [],
+     "line": "…the husks of spirits from a ruined world that brought about the Fall of Man; the strange mystery of that place “which is called Zion and Jerusalem”—duly here comparing Böhme on the Recovery of Paradise when innocent man and maid…",
+     "from": 4,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Lally",
+     "also": [],
+     "line": "Both Miss Lally and the Young Man in Spectacles still live; but they have become useful members of society and eminently successful, as I believe, in their several employments.",
+     "from": 13,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "King Solomon",
+     "also": [],
+     "line": "They are grouped about some fact, actual or symbolic, as the ritual of Freemasonry is said to have as its centre certain events connected with the building of King Solomon’s Temple, and they keep within their limits.",
+     "from": 13,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Mr. Lillyvick",
+     "also": [],
+     "line": "I knew what it meant, having associated, like Mr. Lillyvick, with members of the theatrical profession in the provincial, that is more or less, the less fortunate grade.",
+     "from": 13,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Brydone",
+     "also": [],
+     "line": "It was not only what Benson said at rehearsal, it was also what Asche or Rodney or Brydone or Swete said after the rehearsal or after the show, and often what they said was, quite rightly, highly uncomplimentary.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Henry Ainley",
+     "also": [],
+     "line": "I have just told of that happy moment of June, 1901, when Henry Ainley repeated to me George Alexander’s kindly praise of my acting.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "People",
+     "also": [],
+     "line": "…story of the fairy gold: at night the man who had had happy commerce with the People of the Hills found himself enriched with boundless and wonderful treasure; but in the morning the marvel of gold had all turned into a heap of dead…",
+     "from": 13,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Prince Arthur",
+     "also": [],
+     "line": "The scene was the discovery of the dead body of Prince Arthur.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Alexander",
+     "also": [],
+     "line": "And, do you know, Alexander said to me: ‘You’ve got a remarkably good actor in your Company; and I couldn’t even find his name in the cast.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Lord Essex",
+     "also": [],
+     "line": "“Lord Essex, I am none!”",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Rodney",
+     "also": [],
+     "line": "…were rehearsing other scenes, very likely, on the stage, and the Prompter’s: “Mr. Rodney will come on on that cue from the right upper entrance, where that table is, and you go up to him and meet him Centre and say so and so, and then he…",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Miss Denvil",
+     "also": [],
+     "line": "But I got through, somehow; and I hope the Old Woman of the Company, Miss Denvil, as admirable an actress as George Weir was an actor, meant what she said after I had made my Exit Left along the terrace.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Walter Plinge",
+     "also": [],
+     "line": "…to do so under his own name, so I was either not in the bill at all or else I appeared as “Mr. Walter Plinge,” the Mrs. Harris of the Benson Company, who often came in useful on occasions like this, or when there was a case of “doubling.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mrs. Harris",
+     "also": [],
+     "line": "…to do so under his own name, so I was either not in the bill at all or else I appeared as “Mr. Walter Plinge,” the Mrs. Harris of the Benson Company, who often came in useful on occasions like this, or when there was a case of “doubling.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Denton",
+     "also": [],
+     "line": "But the sketch was not booked on—and no wonder—so I went to Mr. Denton’s in Maiden Lane.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Charles Terry",
+     "also": [],
+     "line": "He sent me to Mr. Charles Terry, who was taking out a melodrama called “The Silent Vengeance,” written by Mr. Harry Grattan round the personality of Mr. Silward, that wonderful animal impersonator.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Harry Grattan",
+     "also": [],
+     "line": "He sent me to Mr. Charles Terry, who was taking out a melodrama called “The Silent Vengeance,” written by Mr. Harry Grattan round the personality of Mr. Silward, that wonderful animal impersonator.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Silward",
+     "also": [],
+     "line": "He sent me to Mr. Charles Terry, who was taking out a melodrama called “The Silent Vengeance,” written by Mr. Harry Grattan round the personality of Mr. Silward, that wonderful animal impersonator.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mr. Leon Quartermaine",
+     "also": [],
+     "line": "Poor Ernest Cosham was the Comedian and Mr. Leon Quartermaine played the juvenile leads; and I hope he has not forgotten a famous game of Blind Hookey in a little inn at Westbury-on-Avon, the only card game that I ever enjoyed.",
+     "from": 14,
+     "from_label": "Chapter 11"
+    }
+   ]
+  }
+ ]
+}

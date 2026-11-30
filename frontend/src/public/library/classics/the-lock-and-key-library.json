@@ -1,0 +1,719 @@
+{
+ "slug": "the-lock-and-key-library",
+ "rank": 115,
+ "built": "2026-11-30",
+ "pg": 2038,
+ "title": "The Lock and Key Library: Classic Mystery and Detective Stories: Modern English",
+ "author": "",
+ "blurb": "\"The Lock and Key Library: Classic Mystery and Detective Stories: Modern English\" edited by Julian Hawthorne is a collection of classic mystery and detective stories compiled in the early 20th century. This anthology features notable authors such as Rudyard Kipling, A.",
+ "genres": [
+  "Mystery & crime",
+  "Short stories"
+ ],
+ "minutes": 477,
+ "short": "The Lock and Key Library",
+ "chapters": 55,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Suddhoo",
+     "also": [],
+     "line": "Suddhoo is a great friend of mine, because his cousin had a son who secured, thanks to my recommendation, the post of head messenger to a big firm in the Station.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Senior Subaltern",
+     "also": [
+      "Mrs. Senior Subaltern"
+     ],
+     "line": "He was so good and so anxious to learn, and flushed so pink, that his education was cut short, and he was left to his own devices by everyone except the Senior Subaltern who continued to make life a burden to The Worm.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Worm",
+     "also": [],
+     "line": "The Worm did nothing except fall off his pony, and knock chips out of gate posts with his trap.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Janoo",
+     "also": [],
+     "line": "The two upper rooms used to be occupied by Janoo and Azizun and a little black-and-tan terrier that was stolen from an Englishman's house and given to Janoo by a soldier.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mess",
+     "also": [],
+     "line": "The Worm wasn't angry in the least, and the rest of the Mess shouted.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Sherlock Holmes",
+     "also": [
+      "Mr. Holmes",
+      "Holmes"
+     ],
+     "line": "A Case of Identity \"My dear fellow,\" said Sherlock Holmes, as we sat on either side of the fire in his lodgings at Baker Street, \"life is infinitely stranger than anything which the mind of man can invent.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Hosmer Angel",
+     "also": [
+      "Mr. Angel"
+     ],
+     "line": "At last, when nothing else would do, he went off to France upon the business of the firm; but we went, mother and I, with Mr. Hardy, who used to be our foreman, and it was there I met Mr. Hosmer Angel.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Windibank",
+     "also": [
+      "Mr. James Windibank"
+     ],
+     "line": "…in the Tottenham Court Road, and he left a tidy business behind him, which mother carried on with Mr. Hardy, the foreman; but when Mr. Windibank came he made her sell the business, for he was very superior, being a traveler in wines.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Sutherland",
+     "also": [
+      "Miss Mary Sutherland"
+     ],
+     "line": "As he spoke, there was a tap at the door, and the boy in buttons entered to announce Miss Mary Sutherland, while the lady herself loomed behind his small black figure like a full-sailed merchantman behind a tiny pilot boat.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Hosmer",
+     "also": [],
+     "line": "\"Well, father was going off to France again in a week, and Hosmer wrote and said that it would be safer and better not to see each other until he had gone.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Hardy",
+     "also": [],
+     "line": "…in the Tottenham Court Road, and he left a tidy business behind him, which mother carried on with Mr. Hardy, the foreman; but when Mr. Windibank came he made her sell the business, for he was very superior, being a traveler in wines.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Doctor Watson",
+     "also": [],
+     "line": "\"This is my friend, Doctor Watson, before whom you can speak as freely as before myself.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Etherege",
+     "also": [],
+     "line": "\"I came to you, sir, because I heard of you from Mrs. Etherege, whose husband you found so easily when the police and everyone had given him up for dead.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Uncle Ned",
+     "also": [],
+     "line": "It is quite separate, and was left me by my Uncle Ned in Auckland.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Irene Adler",
+     "also": [
+      "Miss Irene Adler",
+      "Miss Adler",
+      "Miss Irene"
+     ],
+     "line": "It is a little souvenir from the King of Bohemia, in return for my assistance in the case of the Irene Adler papers.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Godfrey Norton",
+     "also": [],
+     "line": "The chances are that she would be as averse to its being seen by Mr. Godfrey Norton as our client is to its coming to the eyes of his princess.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mrs. Turner",
+     "also": [],
+     "line": "\"When Mrs. Turner has brought in the tray I will make it clear to you.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. John Hare",
+     "also": [],
+     "line": "His broad, black hat, his baggy trousers, his white tie, his sympathetic smile, and general look of peering and benevolent curiosity were such as Mr. John Hare alone could have equaled.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Mr. Wilson",
+     "also": [
+      "Mr. Jabez Wilson"
+     ],
+     "line": "This gentleman, Mr. Wilson, has been my partner and helper in many of my most successful cases, and I have no doubt that he will be of the utmost use to me in yours also.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Merryweather",
+     "also": [],
+     "line": "Let me introduce you to Mr. Merryweather, who is to be our companion in to-night's adventure.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Jones",
+     "also": [
+      "Jones"
+     ],
+     "line": "\"Watson, I think you know Mr. Jones, of Scotland Yard?",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Duncan Ross",
+     "also": [],
+     "line": "The table was set out ready for me, and Mr. Duncan Ross was there to see that I got fairly to work.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Vincent Spaulding",
+     "also": [
+      "Spaulding"
+     ],
+     "line": "Vincent Spaulding seemed to know so much about it that I thought he might prove useful, so I just ordered him to put up the shutters for the day, and to come right away with me.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "John Clay",
+     "also": [
+      "Mr. John Clay"
+     ],
+     "line": "\"John Clay, the murderer, thief, smasher, and forger.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Ezekiah Hopkins",
+     "also": [],
+     "line": "As far as I can make out, the League was founded by an American millionaire, Ezekiah Hopkins, who was very peculiar in his ways.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Dr. Watson",
+     "also": [],
+     "line": "I ask you, not merely because my friend, Dr. Watson, has not heard the opening part, but also because the peculiar nature of the story makes me anxious to have every possible detail from your lips.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. William Morris",
+     "also": [],
+     "line": "\"I started off, Mr. Holmes, but when I got to that address it was a manufactory of artificial knee-caps, and no one in it had ever heard of either Mr. William Morris or Mr. Duncan Ross.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Mr. Marshfield",
+     "also": [
+      "Marshfield"
+     ],
+     "line": "A few of our company evinced signs of sleepiness, but most of us who knew Marshfield, and that he could, unless he had something novel to say, be as silent and retiring as he now evinced signs of being copious, awaited further developments…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Baron Kossowski",
+     "also": [],
+     "line": "On the road to Hungary I bethought myself opportunely of proving the once pressingly offered hospitality of the Baron Kossowski.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Major Travers",
+     "also": [],
+     "line": "I doubt, for instance, if even you, Major Travers, notwithstanding your well-known exploits against man and beast, notwithstanding that doubtful smile of yours, could match the strangeness of a certain hunting adventure in which I played…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Cossack",
+     "also": [],
+     "line": "\"We came delicately forth, and the Cossack hurriedly barred the great door behind us.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Baroness Kassowski",
+     "also": [],
+     "line": "Then I recognized the Baroness Kassowski, and I no longer wondered at the young hair being white.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Master Andrew",
+     "also": [
+      "Andrew"
+     ],
+     "line": "\"Simon and Andrew his brother!",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Martin",
+     "also": [],
+     "line": "I could not sleep last night for thinking of it, and the risk Martin runs.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Aubergenville",
+     "also": [],
+     "line": "Is he not brother to the smith at Aubergenville who has just shod my horse?",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "M. Boisrosé",
+     "also": [],
+     "line": "…from the Memoirs of Maximilian de Bethune, Duke of Sully What I am going to relate may seem to some merely to be curious and on a party with the diverting story of M. Boisrosé, which I have set down in an earlier part of my memoirs.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Madame Geneviève",
+     "also": [],
+     "line": "…off an old grudge,\" I answered, \"for there was a time when Paris liked me little; but hark ye, master smith, I am not sure that this is not an act of treason to conspire with Madame Geneviève against the comfort of the king's minister.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Northmour",
+     "also": [],
+     "line": "Northmour, Esquire, of Graden Easter, in Scotland.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Mr. Cassilis",
+     "also": [],
+     "line": "\"Mr. Cassilis!\" she cried; \"Mr. Cassilis!",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Mr. Huddlestone",
+     "also": [],
+     "line": "It was strange to myself that, while I read these details, I continued rather to sympathize with Mr. Huddlestone than with his victims; so complete already was the empire of my love for my wife.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Clara",
+     "also": [],
+     "line": "Nor could Clara doubt that her hand had been stipulated as the price of passage.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Miss Huddlestone",
+     "also": [],
+     "line": "\"And so, Miss Huddlestone,\" he continued slowly, but savagely, \"this is how you keep your faith to your father and to me?",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mrs. Cassilis",
+     "also": [],
+     "line": "\"But she's not yet Mrs. Cassilis.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Italians",
+     "also": [],
+     "line": "He had had many affairs in Italy, and with Italians resident in London, in the latter years of his business; and these last, as Clara fancied, were somehow connected with the doom that threatened him.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Mrs. Fairbank",
+     "also": [],
+     "line": "Mrs. Fairbank and I are mounted on two of the best horses in my friend's stables.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Mademoiselle Clotilde Delorge",
+     "also": [],
+     "line": "She was Mademoiselle Clotilde Delorge—when I was first presented to her at her father's house in France.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Mr. Landlord",
+     "also": [],
+     "line": "In short, dear Mr. Landlord, tell us the whole story!",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Mr. Max",
+     "also": [],
+     "line": "Mr. Max, of Underbridge, he bred the horse; and Mr. Pooley, of Yeovil, he built the shay.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Mr. Pooley",
+     "also": [],
+     "line": "Mr. Max, of Underbridge, he bred the horse; and Mr. Pooley, of Yeovil, he built the shay.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Mrs. Chance",
+     "also": [
+      "Chance"
+     ],
+     "line": "The time was the close of day, and there were three of us at the table, namely, my mother, myself, and my mother's sister, Mrs. Chance.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Alicia",
+     "also": [],
+     "line": "By Alicia's advice, I was to describe her as having been one of my fellow servants during the time I was employed under my kind master and mistress in London.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Mr. Raven",
+     "also": [],
+     "line": "Leaving the surgeon to caution Mrs. Fairbank on the subject of Leap Year, I went to the stables to see Mr. Raven.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Mr. Beldheimer",
+     "also": [],
+     "line": "Mr. Beldheimer was a large wine grower on the banks of the Moselle.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Mrs. Beldheimer",
+     "also": [],
+     "line": "My wife received a letter, inviting us to assist in celebrating the \"Silver Wedding\" of two worthy German neighbors of ours—Mr. and Mrs. Beldheimer.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "Mr. Fairbank",
+     "also": [],
+     "line": "The wish that he expressed was backed by Mr. Fairbank's authority.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Barnes",
+     "also": [],
+     "line": "Knowles ushered in not only Barnes, the coachman, but Moysey, the footman, too.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Mr. Knowles",
+     "also": [],
+     "line": "Handing the sheet of paper to Mr. Knowles, his grace turned his attention to the envelope which had been inclosed.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Ivor Dacre",
+     "also": [
+      "Mr. Dacre",
+      "Mr. Ivor Dacre",
+      "Ivor"
+     ],
+     "line": "Mr. Dacre looked the Duke of Datchet up and down in that languid way he has.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Datchet",
+     "also": [],
+     "line": "Unless your grace does as you are requested, the Duchess of Datchet's left-hand little finger will be at once cut off, and sent home in time to receive the prince to dinner.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Mr. Poulter",
+     "also": [
+      "Poulter"
+     ],
+     "line": "You have of course heard of the world-renowned Poulter's Pills.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    },
+    {
+     "name": "Mr. Dale",
+     "also": [],
+     "line": "\"How do you do again, Mr. Dale?\" he said as though we were old acquaintances; \"you see I have come sharp to my time.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [
+    {
+     "name": "Tress",
+     "also": [],
+     "line": "It was really very handsome of Tress—very handsome!",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Sir Walter Raleigh",
+     "also": [],
+     "line": "…extent that he has been known, at least on one occasion, to declare that one single pipe of his—I believe he alluded to the Brummagem relic preposterously attributed to Sir Walter Raleigh—was worth the whole of my collection put together.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "Pugh",
+     "also": [],
+     "line": "Good day, Pugh.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Bob",
+     "also": [],
+     "line": "\"Bob\"—whose real name was Robert Haines, though I should think he must have forgotten the fact, so seldom was he addressed by it—was Tress's servant.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Brasher",
+     "also": [],
+     "line": "Brasher is an old friend of mine.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Hatton Garden",
+     "also": [],
+     "line": "…faint, vague, very vague idea of taking the contents of your ninepenny puzzle to a certain firm in Hatton Garden, who are dealers in precious stones, and to learn from them if they are disposed to give anything for it, and if so, what.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Lady Carwitchet",
+     "also": [
+      "Carwitchet"
+     ],
+     "line": "Not the mother of the Carwitchet who—\" \"Just so.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Mr. Acton",
+     "also": [
+      "Sir Thomas Acton"
+     ],
+     "line": "I had never seen the stone itself when I began to write about it, and it was not till one evening last spring, while staying with my nephew, Sir Thomas Acton, that I came within measurable distance of it.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Miss Panton",
+     "also": [],
+     "line": "A dinner party was impending, and, at my instigation, the Bishop of Northchurch and Miss Panton, his daughter and heiress, were among the invited guests.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Uncle Paul",
+     "also": [],
+     "line": "\"Are you going to wear your sapphire, Uncle Paul!\" she cried in a tone of dismay.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Sir Harry Landor",
+     "also": [],
+     "line": "…she was talking with quite unnecessary empressement to her neighbor, Sir Harry Landor, though Leta is one of those few women who understand the importance of letting a man settle down tranquilly and with an undisturbed mind to…",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Lady Landor",
+     "also": [],
+     "line": "Lady Landor on one side of Tom, on the other who?",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  }
+ ]
+}

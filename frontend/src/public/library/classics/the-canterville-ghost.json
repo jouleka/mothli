@@ -1,0 +1,235 @@
+{
+ "slug": "the-canterville-ghost",
+ "rank": 160,
+ "built": "2026-11-30",
+ "pg": 14522,
+ "title": "The Canterville Ghost",
+ "author": "Oscar Wilde",
+ "blurb": "\"The Canterville Ghost\" by Oscar Wilde is a humorous short story published in 1887. When an American family moves into a haunted English castle, they refuse to be frightened by its resident ghost, Sir Simon de Canterville.",
+ "genres": [
+  "Humour",
+  "Short stories"
+ ],
+ "minutes": 58,
+ "short": "The Canterville Ghost",
+ "chapters": 8,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "the opening pages",
+   "people": [
+    {
+     "name": "Lord Bilton",
+     "also": [],
+     "line": "Otis \"Had once raced old Lord Bilton on her pony\" \"Blood has been spilled on that spot\" \"I really must insist on your oiling those chains\" \"The twins ... at once discharged two pellets on him\" \"Its head was bald and burnished\" \"He met with…",
+     "from": 1,
+     "from_label": "the opening pages"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Washington Otis",
+     "also": [
+      "Mr. Otis",
+      "Washington",
+      "Mrs. Otis"
+     ],
+     "line": "Indeed, Lord Canterville himself, who was a man of the most punctilious honour, had felt it his duty to mention the fact to Mr. Otis when they came to discuss terms.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Canterville",
+     "also": [
+      "Sir Simon de Canterville",
+      "Sir Simon"
+     ],
+     "line": "Indeed, Lord Canterville himself, who was a man of the most punctilious honour, had felt it his duty to mention the fact to Mr. Otis when they came to discuss terms.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Minister",
+     "also": [],
+     "line": "OTIS A few weeks after this, the purchase was concluded, and at the close of the season the Minister and his family went down to Canterville Chase.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Umney",
+     "also": [],
+     "line": "This was Mrs. Umney, the housekeeper, whom Mrs. Otis, at Lady Canterville's earnest request, had consented to keep in her former position.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Canterville",
+     "also": [
+      "Lady Eleanore de Canterville"
+     ],
+     "line": "The old woman smiled, and answered in the same low, mysterious voice, \"It is the blood of Lady Eleanore de Canterville, who was murdered on that very spot by her own husband, Sir Simon de Canterville, in 1575.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Rev. Augustus Dampier",
+     "also": [],
+     "line": "…for dinner, and I feel bound to tell you, Mr. Otis, that the ghost has been seen by several living members of my family, as well as by the rector of the parish, the Rev. Augustus Dampier, who is a Fellow of King's College, Cambridge.",
+     "from": 2,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Miss Fanny Devonport",
+     "also": [],
+     "line": "…of cultured Americans of the better class, such as the immense superiority of Miss Fanny Devonport over Sarah Bernhardt as an actress; the difficulty of obtaining green corn, buckwheat cakes, and hominy, even in the best English houses…",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir William Gull",
+     "also": [],
+     "line": "…was coming late one night from the library, and who had been under the care of Sir William Gull ever since, a perfect martyr to nervous disorders; and of old Madame de Tremouillac, who, having wakened up one morning early and seen a…",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lady Stutfield",
+     "also": [],
+     "line": "…because he had seen a green hand tapping at the window-pane, to the beautiful Lady Stutfield, who was always obliged to wear a black velvet band round her throat to hide the mark of five fingers burnt upon her white skin, and who drowned…",
+     "from": 3,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Virginia",
+     "also": [],
+     "line": "The only person who did not enter into the joke was little Virginia, who, for some unexplained reason, was always a good deal distressed at the sight of the blood-stain, and very nearly cried the morning it was emerald-green.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lord Raker",
+     "also": [],
+     "line": "It was said to have turned Lord Raker's wig grey in a single night, and had certainly made three of Lady Canterville's French governesses give warning before their month was up.",
+     "from": 4,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Doctor Dobell",
+     "also": [],
+     "line": "\"I am afraid you are far from well,\" she said, \"and have brought you a bottle of Doctor Dobell's tincture.",
+     "from": 4,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Cheshire",
+     "also": [],
+     "line": "…winning by a length and a half, just in front of the Achilles statue, to the huge delight of the young Duke of Cheshire, who proposed for her on the spot, and was sent back to Eton that very night by his guardians, in floods of tears.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Barbara Modish",
+     "also": [
+      "Lady Barbara"
+     ],
+     "line": "Poor Jack was afterwards shot in a duel by Lord Canterville on Wandsworth Common, and Lady Barbara died of a broken heart at Tunbridge Wells before the year was out, so, in every way, it had been a great success.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lord Rufford",
+     "also": [],
+     "line": "…the Graveless, or the Corpse-Snatcher of Chertsey Barn,\" one of his most remarkable impersonations, and one which the Cantervilles had every reason to remember, as it was the real origin of their quarrel with their neighbour, Lord Rufford.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lord Francis Stilton",
+     "also": [],
+     "line": "…heard that among the guests was the young Duke of Cheshire, whose grand-uncle, Lord Francis Stilton, had once bet a hundred guineas with Colonel Carbury that he would play dice with the Canterville ghost, and was found the next morning…",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Colonel Carbury",
+     "also": [],
+     "line": "…whose grand-uncle, Lord Francis Stilton, had once bet a hundred guineas with Colonel Carbury that he would play dice with the Canterville ghost, and was found the next morning lying on the floor of the card-room in such a helpless…",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lord Tattle",
+     "also": [],
+     "line": "…feelings of the two noble families, every attempt was made to hush it up, and a full account of all the circumstances connected with it will be found in the third volume of Lord Tattle's Recollections of the Prince Regent and his Friends .",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Prince Regent",
+     "also": [],
+     "line": "…feelings of the two noble families, every attempt was made to hush it up, and a full account of all the circumstances connected with it will be found in the third volume of Lord Tattle's Recollections of the Prince Regent and his Friends .",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Lady Startup",
+     "also": [],
+     "line": "…Monk, or the Bloodless Benedictine,\" a performance so horrible that when old Lady Startup saw it, which she did on one fatal New Year's Eve, in the year 1764, she went off into the most piercing shrieks, which culminated in violent…",
+     "from": 5,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mr. Ghost",
+     "also": [
+      "Ghost"
+     ],
+     "line": "\"Well, I quite admit it,\" said the Ghost, petulantly, \"but it was a purely family matter, and concerned no one else.",
+     "from": 6,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Cecil",
+     "also": [],
+     "line": "\"Cecil and I have been riding all over the country looking for you, and your mother has been frightened to death.",
+     "from": 7,
+     "from_label": "Chapter VI"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "slug": "dr-mabuse-master-of-mystery",
+ "rank": 253,
+ "built": "2026-11-30",
+ "pg": 75967,
+ "title": "Dr. Mabuse, Master of Mystery : $b a Novel",
+ "author": "Norbert Jacques",
+ "blurb": "\"Dr. Mabuse, Master of Mystery: A Novel\" by Norbert Jacques is a crime and psychological thriller novel written in the early 20th century. The story centers around a mysterious, manipulative criminal mastermind known as Dr.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 326,
+ "short": "Dr. Mabuse, Master of Mystery",
+ "chapters": 24,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 4,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Hull",
+     "also": [],
+     "line": "He had been brought to the club by young Hull, the heir to an industrial concern worth millions, into which his father allowed him to dip freely.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Karstens",
+     "also": [],
+     "line": "He wore a suit of fashionable and well-cut clothes, however, and his scarf-pin was a single white pearl in a somewhat quaint setting, its dazzling purity recalling the whiteness of a lovely blonde’s shoulders, as Karstens remarked.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Herr Balling",
+     "also": [
+      "Balling"
+     ],
+     "line": "Herr Balling was there, he was told, and requested the gentleman to send up his card.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Dr. Schramm",
+     "also": [],
+     "line": "“Here we are: Dr. Schramm, Psychopathological treatment, 35, Ludwigstrasse....”",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Herr Baron",
+     "also": [],
+     "line": "“An excellent one, Herr Baron, a twenty-horsepower at the least—a closed car with a body like a royal cradle, if one may use such a comparison nowadays ... so smooth and well rounded and polished.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Herr von Wenk",
+     "also": [
+      "Wenk"
+     ],
+     "line": "Wenk’s position appears to combine some of the offices which would here be delegated to various individuals acting more or less independently as subordinates to a higher and single authority.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "State Attorney",
+     "also": [],
+     "line": "Hull refused to discuss the matter, but the visitor told him he was a State Attorney and showed his credentials.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Basch",
+     "also": [],
+     "line": "With a quiet and drowsy movement Basch pushed the notes lying on the oval in front of him over to the stranger.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Cara",
+     "also": [],
+     "line": "Cara sat with a stranger behind a player with whom she was sharing the stakes.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Professor Grote",
+     "also": [],
+     "line": "“No. 10, you see, sir, is Professor Grote, from The Hague.”",
+     "from": 7,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Dr. Mabuse",
+     "also": [
+      "Mabuse"
+     ],
+     "line": "Dr. Mabuse , Neurologist.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Spoerri",
+     "also": [],
+     "line": "At 2 p.m. we must be at Schachen, and before that we meet Spoerri at Opfenbach and Pesch on the Lindau Hill.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "George",
+     "also": [],
+     "line": "My orders are clear, and there is nothing between Yes and No. You have heard from George what my wishes are.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Dr. Ebenhügel",
+     "also": [],
+     "line": "Inform Dr. Ebenhügel that fresh securities have been deposited, and that I want him to make use of the first favourable opportunity and sell for milreis....",
+     "from": 8,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Count Told",
+     "also": [],
+     "line": "Count Told was an extremely thin man, and gave an impression of excessive sprightliness.",
+     "from": 9,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Countess Told",
+     "also": [],
+     "line": "Ask for Countess Told, at Tutzing.”",
+     "from": 9,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Eddie",
+     "also": [],
+     "line": "“Eddie, a game of cards in full swing—someone holding the bank—closed doors, and a State official looking on!",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Stamm",
+     "also": [],
+     "line": "“Now, Stamm, I don’t want to hear your impressions —I only want to know what you saw with your eyes and heard with your ears.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Herr Grube",
+     "also": [],
+     "line": "Au revoir, Herr Grube.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Dr. Dringer",
+     "also": [],
+     "line": "“Hulloa, Dr. Dringer speaking.",
+     "from": 12,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Dr. Müller",
+     "also": [],
+     "line": "“Certainly, give it here,” and the man glanced at the address, but it was directed to the State Attorney, Dr. Müller, and he said, “You are making a mistake.",
+     "from": 12,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Doctor Dringer",
+     "also": [],
+     "line": "“Doctor Dringer speaking!",
+     "from": 12,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Herr Hungerbühler",
+     "also": [],
+     "line": "Mabuse left his house on foot, went to one of the fashionable hotels, and asked for the general manager, Herr Hungerbühler.",
+     "from": 12,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Poldringer",
+     "also": [],
+     "line": "He had left the place about a month before, and said he was going to Ravensburg, and after that the room had been taken by a commercial traveller named Poldringer.",
+     "from": 12,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Privy Councillor",
+     "also": [
+      "Councillor"
+     ],
+     "line": "“I am asking your neighbour at the supper-table next Monday for another sitting with our medium,” the old Councillor had said to her with a mischievous smile.",
+     "from": 13,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Privy Councillor Wendel",
+     "also": [
+      "Herr Wendel"
+     ],
+     "line": "Next evening Dr. Mabuse was invited to spend the evening at the house of Privy Councillor Wendel, who was interested in hypnotism.",
+     "from": 13,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Governor",
+     "also": [],
+     "line": "“The lady left here long before four o’clock,” said the Governor.",
+     "from": 14,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Lucy",
+     "also": [],
+     "line": "If I weep, may I not possibly destroy a picture that I have hitherto loved and worshipped, or abuse my man, or act improperly to Lucy’s maid?”",
+     "from": 15,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Schachen",
+     "also": [],
+     "line": "At 2 p.m. we must be at Schachen, and before that we meet Spoerri at Opfenbach and Pesch on the Lindau Hill.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sergeant Schmied",
+     "also": [
+      "Schmied"
+     ],
+     "line": "As it was driving without lights, I ordered Schmied to follow on a bicycle.",
+     "from": 17,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Munich",
+     "also": [],
+     "line": "There he propped him up on a bench, and then drove back to Munich.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Weltmann",
+     "also": [],
+     "line": "In the home of one of our countrymen, about whom I will tell you a few things in confidence, Weltmann is giving an entertainment this very evening.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Hungarian",
+     "also": [],
+     "line": "The Hungarian told of various interesting and complicated cases occurring during the practice of his profession.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Vörös",
+     "also": [],
+     "line": "Vörös conducted him to the cloakroom, which was filled with overcoats.",
+     "from": 23,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Baron Prewitz",
+     "also": [],
+     "line": "Then he noticed that Baron Prewitz, whom everybody had forgotten, followed him up.",
+     "from": 23,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Dr. Mab",
+     "also": [],
+     "line": "“Dr. Mab ..., Dr. Mab ...,” whispered the secret voices.",
+     "from": 23,
+     "from_label": "Chapter 21"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "slug": "the-adventures-of-pinocchio",
+ "rank": 132,
+ "built": "2026-11-30",
+ "pg": 500,
+ "title": "The Adventures of Pinocchio",
+ "author": "Carlo Collodi",
+ "blurb": "\"The Adventures of Pinocchio\" by Carlo Collodi is a children's fantasy novel published in 1883. It follows the mischievous adventures of an animated marionette named Pinocchio who faces countless perils and temptations as he journeys through life.",
+ "genres": [
+  "Classics",
+  "Children’s"
+ ],
+ "minutes": 164,
+ "short": "The Adventures of Pinocchio",
+ "chapters": 36,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mastro Cherry",
+     "also": [],
+     "line": "How it happened that Mastro Cherry, carpenter, found a piece of wood that wept and laughed like a child.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Geppetto",
+     "also": [],
+     "line": "Mastro Cherry gives the piece of wood to his friend Geppetto, who takes it to make himself a Marionette that will dance, fence, and turn somersaults.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mastro Antonio",
+     "also": [],
+     "line": "His real name was Mastro Antonio, but everyone called him Mastro Cherry, for the tip of his nose was so round and red and shiny that it looked like a ripe cherry.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Marionette",
+     "also": [],
+     "line": "Mastro Cherry gives the piece of wood to his friend Geppetto, who takes it to make himself a Marionette that will dance, fence, and turn somersaults.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Pinocchio",
+     "also": [],
+     "line": "I knew a whole family of Pinocchi once—Pinocchio the father, Pinocchia the mother, and Pinocchi the children—and they were all lucky.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Talking Cricket",
+     "also": [
+      "Cricket"
+     ],
+     "line": "The story of Pinocchio and the Talking Cricket, in which one sees that bad children do not like to be corrected by those who know more than they do.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Harlequin",
+     "also": [],
+     "line": "Harlequin and Pulcinella were reciting on the stage and, as usual, they were threatening each other with sticks and blows.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Pulcinella",
+     "also": [],
+     "line": "Harlequin and Pulcinella were reciting on the stage and, as usual, they were threatening each other with sticks and blows.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Fire Eater",
+     "also": [],
+     "line": "The Marionettes recognize their brother Pinocchio, and greet him with loud cheers; but the Director, Fire Eater, happens along and poor Pinocchio almost loses his life.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Fox",
+     "also": [],
+     "line": "Fire Eater gives Pinocchio five gold pieces for his father, Geppetto; but the Marionette meets a Fox and a Cat and follows them.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Cat",
+     "also": [],
+     "line": "Fire Eater gives Pinocchio five gold pieces for his father, Geppetto; but the Marionette meets a Fox and a Cat and follows them.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Blackbird",
+     "also": [],
+     "line": "At that moment, a Blackbird, perched on the fence along the road, called out sharp and clear:",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Dame Fortune",
+     "also": [],
+     "line": "“Think well, Pinocchio, you are turning your back on Dame Fortune.”",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Innkeeper",
+     "also": [],
+     "line": "It was the Innkeeper who had come to tell him that midnight had struck.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Assassins",
+     "also": [],
+     "line": "Pinocchio, not having listened to the good advice of the Talking Cricket, falls into the hands of the Assassins.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Fairy",
+     "also": [],
+     "line": "The Fairy clapped her hands twice.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Crow",
+     "also": [],
+     "line": "“I am sorry,” said the Owl, “to have to contradict the Crow, my famous friend and colleague.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Owl",
+     "also": [],
+     "line": "“I am sorry,” said the Owl, “to have to contradict the Crow, my famous friend and colleague.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Falcon",
+     "also": [],
+     "line": "At the signal, a loud whirr of wings in quick flight was heard and a large Falcon came and settled itself on the window ledge.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Mr. Parrot",
+     "also": [
+      "Parrot"
+     ],
+     "line": "He turned sharply, and there, just above him on the branch of a tree, sat a large Parrot, busily preening his feathers.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Jailer",
+     "also": [],
+     "line": "“If the others go, I go, too,” said Pinocchio to the Jailer.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Mr. Serpent",
+     "also": [
+      "Serpent"
+     ],
+     "line": "Freed from prison, Pinocchio sets out to return to the Fairy; but on the way he meets a Serpent and later is caught in a trap.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Farmer",
+     "also": [],
+     "line": "Pinocchio is caught by a Farmer, who uses him as a watchdog for his chicken coop.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Glowworm",
+     "also": [],
+     "line": "A little because of the sharp pain in his legs, a little because of fright at finding himself alone in the darkness of the field, the Marionette was about to faint, when he saw a tiny Glowworm flickering by.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Pigeon",
+     "also": [],
+     "line": "He meets a Pigeon, who carries him to the seashore.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Dolphin",
+     "also": [],
+     "line": "“Even two, if you want,” answered the fish, who happened to be a very polite Dolphin.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mr. Fish",
+     "also": [],
+     "line": "“Hey there, Mr. Fish, may I have a word with you?”",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Coal Man",
+     "also": [],
+     "line": "“So much the better for you!” answered the Coal Man.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Bricklayer",
+     "also": [],
+     "line": "A few minutes after, a Bricklayer passed by, carrying a pail full of plaster on his shoulder.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Dr. Know-all",
+     "also": [],
+     "line": "“Hurrah for Dr. Know-all!",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Eugene",
+     "also": [],
+     "line": "My poor Eugene!",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Mother",
+     "also": [],
+     "line": "“Mother mine!” cried the Marionette, scared to death; and dressing himself as fast as he could, he turned to the Dolphin and said:",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Green Fisherman",
+     "also": [
+      "Fisherman"
+     ],
+     "line": "At the same time, he saw a Fisherman come out of the cave, a Fisherman so ugly that Pinocchio thought he was a sea monster.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Dog",
+     "also": [],
+     "line": "But they were disappointed, for the Dog and Pinocchio raised so much dust on the road that, after a few moments, it was impossible to see them.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Snail",
+     "also": [],
+     "line": "Finally, after a full half hour, a top-floor window (the house had four stories) opened and Pinocchio saw a large Snail look out.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Lamp-Wick",
+     "also": [],
+     "line": "Lamp-Wick was the laziest boy in the school and the biggest mischief-maker, but Pinocchio loved him dearly.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Mr. Driver",
+     "also": [],
+     "line": "“Hey, Mr. Driver!” cried the Marionette.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Dormouse",
+     "also": [],
+     "line": "The Dormouse took Pinocchio’s wrist between her paws and, after a few minutes, looked up at him sorrowfully and said: “My friend, I am sorry, but I must give you some very sad news.”",
+     "from": 32,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Donkey",
+     "also": [],
+     "line": "In a little while he changes into a real Donkey and begins to bray.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Manager",
+     "also": [],
+     "line": "When the first part of the performance was over, the Owner and Manager of the circus, in a black coat, white knee breeches, and patent leather boots, presented himself to the public and in a loud, pompous voice made the following…",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Tunny",
+     "also": [],
+     "line": "“It is I, a poor Tunny swallowed by the Shark at the same time as you.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Goat",
+     "also": [],
+     "line": "High on the rock stood a little Goat bleating and calling and beckoning to the Marionette to come to her.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Circus Owner",
+     "also": [],
+     "line": "I was taken to the fair and sold to a Circus Owner, who tried to make me dance and jump through the rings.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Shark",
+     "also": [],
+     "line": "“Is this Shark very big?” asked Pinocchio, who was beginning to tremble with fright.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  }
+ ]
+}

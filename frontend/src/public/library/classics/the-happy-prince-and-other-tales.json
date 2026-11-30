@@ -1,0 +1,164 @@
+{
+ "slug": "the-happy-prince-and-other-tales",
+ "rank": 142,
+ "built": "2026-11-30",
+ "pg": 902,
+ "title": "The Happy Prince, and Other Tales",
+ "author": "Oscar Wilde",
+ "blurb": "\"The Happy Prince, and Other Tales\" by Oscar Wilde is a collection of stories published in May 1888. This work contains five tales that blend beauty with moral lessons, exploring themes of sacrifice, selfishness, and compassion.",
+ "genres": [
+  "Children’s",
+  "Short stories"
+ ],
+ "minutes": 75,
+ "short": "The Happy Prince, and Other Tales",
+ "chapters": 4,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Swallow",
+     "also": [],
+     "line": "“Shall I love you?” said the Swallow, who liked to come to the point at once, and the Reed made him a low bow.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Happy",
+     "also": [],
+     "line": "“Why can’t you be like the Happy Prince?” asked a sensible mother of her little boy who was crying for the moon.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Town Councillors",
+     "also": [],
+     "line": "“How shabby indeed!” cried the Town Councillors, who always agreed with the Mayor; and they went up to look at it.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mayor",
+     "also": [],
+     "line": "Early the next morning the Mayor was walking in the square below in company with the Town Councillors.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mathematical",
+     "also": [],
+     "line": "“Ah! but we have, in our dreams,” answered the children; and the Mathematical Master frowned and looked very severe, for he did not approve of children dreaming.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Nightingale",
+     "also": [],
+     "line": "“Here at last is a true lover,” said the Nightingale.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Student",
+     "also": [],
+     "line": "“ She said that she would dance with me if I brought her red roses,” cried the young Student; “but in all my garden there is no red rose.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Tree",
+     "also": [],
+     "line": "But the Tree shook its head.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Moon",
+     "also": [],
+     "line": "…and carry amber beads in their hands; of the King of the Mountains of the Moon, who is as black as ebony, and worships a large crystal; of the great green snake that sleeps in a palm-tree, and has twenty priests to feed it with…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Chamberlain",
+     "also": [],
+     "line": "“I am afraid it will not go with my dress,” she answered; “and, besides, the Chamberlain’s nephew has sent me some real jewels, and everybody knows that jewels cost far more than flowers.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Selfish Giant",
+     "also": [
+      "Giant"
+     ],
+     "line": "Every afternoon, as they were coming from school, the children used to go and play in the Giant’s garden.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Hans",
+     "also": [],
+     "line": "“Little Hans had a great many friends, but the most devoted friend of all was big Hugh the Miller.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miller",
+     "also": [],
+     "line": "“Little Hans had a great many friends, but the most devoted friend of all was big Hugh the Miller.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Water-rat",
+     "also": [],
+     "line": "“What disobedient children!” cried the old Water-rat; “they really deserve to be drowned.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Linnet",
+     "also": [],
+     "line": "“Let me tell you a story on the subject,” said the Linnet.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Duck",
+     "also": [],
+     "line": "“And how do you like the Water-rat?” asked the Duck, who came paddling up some minutes afterwards.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Wife",
+     "also": [],
+     "line": "…as the winter was over, and the primroses began to open their pale yellow stars, the Miller said to his wife that he would go down and see little Hans. “‘Why, what a good heart you have!’ cried his Wife; ‘you are always thinking of others.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  }
+ ]
+}

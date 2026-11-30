@@ -1,0 +1,1067 @@
+{
+ "slug": "household-tales-by-brothers-grimm",
+ "rank": 183,
+ "built": "2026-11-30",
+ "pg": 5314,
+ "title": "Household Tales by Brothers Grimm",
+ "author": "Jacob Grimm, Wilhelm Grimm",
+ "blurb": "\"Household Tales by Brothers Grimm\" by Jacob Grimm and Wilhelm Grimm is a collection of fairy tales first published in 1812. Born into hardship after their father's death, the brothers collected oral tales from friends and acquaintances to preserve German history and folklore.",
+ "genres": [
+  "Classics",
+  "Children’s",
+  "Short stories",
+  "Myths & folklore"
+ ],
+ "minutes": 1036,
+ "short": "Household Tales by Brothers Grimm",
+ "chapters": 210,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Virgin Mary",
+     "also": [
+      "Mary"
+     ],
+     "line": "The wood-cutter obeyed, brought his child, and gave her to the Virgin Mary, who took her up to heaven with her.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Faithful John",
+     "also": [],
+     "line": "Faithful John was his favourite servant, and was so called, because he had for his whole life long been so true to him.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Jew",
+     "also": [],
+     "line": "A Jew, who was standing by and had heard the conversation, ran after the peasant, held him by the coat, and said, “Oh, wonder! what a luck-child thou art!",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lord King",
+     "also": [],
+     "line": "“Ah, Lord King,” replied the peasant, “what can you expect from an ox, but beef?",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Benjamin",
+     "also": [],
+     "line": "The mother, however, now sat and lamented all day long, until the youngest son, who was always with her, and whom she had named Benjamin, from the Bible, said to her, “Dear mother, why art thou so sad?”",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Rapunzel",
+     "also": [],
+     "line": "The man in his terror consented to everything, and when the woman was brought to bed, the enchantress appeared at once, gave the child the name of Rapunzel, and took it away with her.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Dame Gothel",
+     "also": [],
+     "line": "Then Rapunzel lost her fear, and when he asked her if she would take him for her husband, and she saw that he was young and handsome, she thought, “He will love me more than old Dame Gothel does;” and she said yes, and laid her hand in his.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Grethel",
+     "also": [],
+     "line": "15 Hansel and Grethel",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Hansel",
+     "also": [],
+     "line": "15 Hansel and Grethel",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Flounder",
+     "also": [],
+     "line": "And once as he was sitting with his rod, looking at the clear water, his line suddenly went down, far down below, and when he drew it up again he brought out a large Flounder.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Fisherman",
+     "also": [],
+     "line": "There was once on a time a Fisherman who lived with his wife in a miserable hovel close by the sea, and every day he went out fishing.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Mother Holle",
+     "also": [],
+     "line": "She stayed some time with Mother Holle, and then she became sad.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Red-Cap",
+     "also": [],
+     "line": "One day her mother said to her, “Come, Little Red-Cap, here is a piece of cake and a bottle of wine; take them to your grandmother, she is ill and weak, and they will do her good.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Lady Queen",
+     "also": [],
+     "line": "A snow-white maiden came out of the little house and said, “Welcome, Lady Queen,” and conducted her inside.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Hans",
+     "also": [],
+     "line": "The mother of Hans said, “Whither away, Hans?",
+     "from": 32,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Clever Elsie",
+     "also": [
+      "Elsie"
+     ],
+     "line": "There was once a man who had a daughter who was called Clever Elsie.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Saint Peter",
+     "also": [
+      "Peter"
+     ],
+     "line": "One very fine day it came to pass that the good God wished to enjoy himself in the heavenly garden, and took all the apostles and saints with him, so that no one stayed in heaven but Saint Peter.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Redskin",
+     "also": [],
+     "line": "“Ah,” answered Redskin, “a fierce beast is in my cave and stared at me with its fiery eyes.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Thumbling",
+     "also": [],
+     "line": "Then said they, “It is as we wished it to be, and it shall be our dear child;” and because of its size, they called it Thumbling.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Mr. Fox",
+     "also": [],
+     "line": "After this still more came, each with one tail more than the other, but they were all turned away, until at last one came who had nine tails, like old Mr. Fox.",
+     "from": 38,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Mrs. Fox",
+     "also": [],
+     "line": "Mrs. Fox went up to her room, shut herself in, and her maid, Miss Cat, sat by the fire, and did the cooking.",
+     "from": 38,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Miss Cat",
+     "also": [],
+     "line": "Mrs. Fox went up to her room, shut herself in, and her maid, Miss Cat, sat by the fire, and did the cooking.",
+     "from": 38,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Mistress Fox",
+     "also": [],
+     "line": "The cat goes up the stairs trip, trap, The door she knocks at tap, tap, tap, “Mistress Fox, are you inside?",
+     "from": 38,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Mrs. Cat",
+     "also": [],
+     "line": "“Good day, Mrs. Cat of Kehrewit, “How comes it that alone you sit?",
+     "from": 38,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Herr Korbes",
+     "also": [],
+     "line": "41 Herr Korbes",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Frau Trude",
+     "also": [],
+     "line": "Her parents absolutely forbade her, and said, “Frau Trude is a bad woman, who does wicked things, and if thou goest to her; thou art no longer our child.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Death",
+     "also": [],
+     "line": "…of the King, and when he entered, he saw death standing by the child’s head and cured it with the water, and he did the same a second time, but the third time Death was standing by its feet, and then he knew the child was forced to die.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Mr. Potato-King",
+     "also": [],
+     "line": "Farewell, Mr. Potato-King.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Marlinchen",
+     "also": [],
+     "line": "After this Marlinchen came into the kitchen to her mother, who was standing by the fire with a pan of hot water before her which she was constantly stirring round.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Sultan",
+     "also": [],
+     "line": "A farmer once had a faithful dog called Sultan, who had grown old, and lost all his teeth, so that he could no longer hold anything fast.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "Fundevogel",
+     "also": [],
+     "line": "The one, however, which he had found on a tree was called Fundevogel, because a bird had carried it away.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Lina",
+     "also": [],
+     "line": "The forester climbed up, brought the child down, and thought to himself, “Thou wilt take him home with thee, and bring him up with thy Lina.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "King Thrushbeard",
+     "also": [],
+     "line": "52 King Thrushbeard",
+     "from": 52,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Snow-white",
+     "also": [],
+     "line": "Soon after that she had a little daughter, who was as white as snow, and as red as blood, and her hair was as black as ebony; and she was therefore called Little Snow-white.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Mistress Miller",
+     "also": [],
+     "line": "But all at once the door opened, and in came a little man, and said, “Good evening, Mistress Miller; why are you crying so?",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Mistress Queen",
+     "also": [],
+     "line": "And when soon afterwards the little man came in, and asked, “Now, Mistress Queen, what is my name?” at first she said, “Is your name Conrad?",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [
+    {
+     "name": "Roland",
+     "also": [],
+     "line": "When she had gone away, the girl got up and went to her sweetheart, who was called Roland, and knocked at his door.",
+     "from": 56,
+     "from_label": "Chapter 56"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [
+    {
+     "name": "Bird",
+     "also": [],
+     "line": "23 The Mouse, the Bird, and the Sausage",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Horse",
+     "also": [],
+     "line": "But the two brothers threw him backwards into the well, took the maiden, the Horse, and the Bird, and went home to their father.",
+     "from": 57,
+     "from_label": "Chapter 57"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [
+    {
+     "name": "Frederick",
+     "also": [],
+     "line": "There was once on a time a man who was called Frederick and a woman called Catherine, who had married each other and lived together as young married folks.",
+     "from": 59,
+     "from_label": "Chapter 59"
+    },
+    {
+     "name": "Catherine",
+     "also": [],
+     "line": "There was once on a time a man who was called Frederick and a woman called Catherine, who had married each other and lived together as young married folks.",
+     "from": 59,
+     "from_label": "Chapter 59"
+    },
+    {
+     "name": "Kate",
+     "also": [],
+     "line": "“Just go, Frederick,” answered Kate, “just go, I will have all ready for you.",
+     "from": 59,
+     "from_label": "Chapter 59"
+    },
+    {
+     "name": "Mr. Pastor",
+     "also": [],
+     "line": "He ran away into the village to the pastor, and said, “Mr. Pastor, the devil is in your turnip-ground, rooting up turnips.",
+     "from": 59,
+     "from_label": "Chapter 59"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "Mayor",
+     "also": [],
+     "line": "The Mayor, however, said, “But my servant must go first.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [
+    {
+     "name": "Simpleton",
+     "also": [],
+     "line": "The youngest, who was called Simpleton, set out to seek his brothers, but when at length he found them they mocked him for thinking that he with his simplicity could get through the world, when they two could not make their way, and yet…",
+     "from": 62,
+     "from_label": "Chapter 62"
+    },
+    {
+     "name": "Queen Bee",
+     "also": [],
+     "line": "62 The Queen Bee",
+     "from": 62,
+     "from_label": "Chapter 62"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Dummling",
+     "also": [],
+     "line": "There was a man who had three sons, the youngest of whom was called Dummling, and was despised, mocked, and put down on every occasion.",
+     "from": 64,
+     "from_label": "Chapter 64"
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [
+    {
+     "name": "Jorinda",
+     "also": [],
+     "line": "Now, there was once a maiden who was called Jorinda, who was fairer than all other girls.",
+     "from": 69,
+     "from_label": "Chapter 69"
+    },
+    {
+     "name": "Joringel",
+     "also": [],
+     "line": "She and a handsome youth named Joringel had promised to marry each other.",
+     "from": 69,
+     "from_label": "Chapter 69"
+    }
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter 74",
+   "people": [
+    {
+     "name": "Mrs. Gossip",
+     "also": [],
+     "line": "He enjoyed himself at the feast, and made merry; afterwards he said, “Dear Mrs. Gossip, it is our duty to take care of the child, it must have good food that it may be strong.",
+     "from": 74,
+     "from_label": "Chapter 74"
+    },
+    {
+     "name": "Mistress Gossip",
+     "also": [],
+     "line": "There lay the fox, who pretended to be full of complaints, and said, “Ah, dear Mistress Gossip, how ill I have fared, the peasants have fallen on me, and have broken every limb I have; if you do not want me to lie where I am and perish…",
+     "from": 74,
+     "from_label": "Chapter 74"
+    }
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 81",
+   "people": [
+    {
+     "name": "Brother Lustig",
+     "also": [],
+     "line": "Then Brother Lustig also received his dismissal, and besides that, nothing but a small loaf of contract-bread, and four kreuzers in money, with which he departed.",
+     "from": 81,
+     "from_label": "Chapter 81"
+    }
+   ]
+  },
+  {
+   "chapter": 89,
+   "label": "Chapter 89",
+   "people": [
+    {
+     "name": "Conrad",
+     "also": [],
+     "line": "The boy was called Conrad, and the true bride had to help him to tend the geese.",
+     "from": 89,
+     "from_label": "Chapter 89"
+    },
+    {
+     "name": "Falada",
+     "also": [],
+     "line": "So now when she wanted to mount her horse again, the one that was called Falada, the waiting-maid said, “Falada is more suitable for me, and my nag will do for thee” and the princess had to be content with that.",
+     "from": 89,
+     "from_label": "Chapter 89"
+    }
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Chapter 98",
+   "people": [
+    {
+     "name": "Doctor Knowall",
+     "also": [],
+     "line": "Then he was told about Doctor Knowall who lived in such and such a village, and must know what had become of the money.",
+     "from": 98,
+     "from_label": "Chapter 98"
+    },
+    {
+     "name": "Crabb",
+     "also": [],
+     "line": "There was once on a time a poor peasant called Crabb, who drove with two oxen a load of wood to the town, and sold it to a doctor for two thalers.",
+     "from": 98,
+     "from_label": "Chapter 98"
+    },
+    {
+     "name": "Grethe",
+     "also": [],
+     "line": "“Oh, yes, but Grethe, my wife, must go too.",
+     "from": 98,
+     "from_label": "Chapter 98"
+    },
+    {
+     "name": "Dr. Knowall",
+     "also": [],
+     "line": "Then Dr. Knowall showed the count where the money was, but did not say who had stolen it, and received from both sides much money in reward, and became a renowned man.",
+     "from": 98,
+     "from_label": "Chapter 98"
+    }
+   ]
+  },
+  {
+   "chapter": 101,
+   "label": "Chapter 101",
+   "people": [
+    {
+     "name": "Bearskin",
+     "also": [],
+     "line": "But as Bearskin thrust his hand into his pocket and pulled out a handful of ducats, the host let himself be persuaded and gave him a room in an outhouse.",
+     "from": 101,
+     "from_label": "Chapter 101"
+    }
+   ]
+  },
+  {
+   "chapter": 107,
+   "label": "Chapter 107",
+   "people": [
+    {
+     "name": "Queen-bee",
+     "also": [],
+     "line": "The bees came flying out, and the Queen-bee asked him if he had a stiff neck, since he held his head so awry?",
+     "from": 107,
+     "from_label": "Chapter 107"
+    },
+    {
+     "name": "Cousin Longlegs",
+     "also": [],
+     "line": "“Well, be off, Cousin Longlegs,” said the tailor.",
+     "from": 107,
+     "from_label": "Chapter 107"
+    }
+   ]
+  },
+  {
+   "chapter": 108,
+   "label": "Chapter 108",
+   "people": [
+    {
+     "name": "Hedgehog",
+     "also": [],
+     "line": "So a little straw was put behind the stove, and Hans the Hedgehog was laid on it.",
+     "from": 108,
+     "from_label": "Chapter 108"
+    }
+   ]
+  },
+  {
+   "chapter": 119,
+   "label": "Chapter 119",
+   "people": [
+    {
+     "name": "Master Schulz",
+     "also": [],
+     "line": "Master Schulz was so terrified that he all but dropped the spear, and a cold perspiration broke out over his whole body.",
+     "from": 119,
+     "from_label": "Chapter 119"
+    },
+    {
+     "name": "Jackli",
+     "also": [],
+     "line": "Jackli, who was behind him holding the spear, and who perceived some kind of a smell, said, “Something is most certainly going on, for I taste powder and matches.",
+     "from": 119,
+     "from_label": "Chapter 119"
+    }
+   ]
+  },
+  {
+   "chapter": 130,
+   "label": "Chapter 130",
+   "people": [
+    {
+     "name": "Two-eyes",
+     "also": [],
+     "line": "However, as Two-eyes saw just as other human beings did, her sisters and her mother could not endure her.",
+     "from": 130,
+     "from_label": "Chapter 130"
+    },
+    {
+     "name": "Three-eyes",
+     "also": [],
+     "line": "…she had only one eye in the middle of her forehead, and the second, Two-eyes, because she had two eyes like other folks, and the youngest, Three-eyes, because she had three eyes; and her third eye was also in the centre of her forehead.",
+     "from": 130,
+     "from_label": "Chapter 130"
+    },
+    {
+     "name": "One-eye",
+     "also": [],
+     "line": "There was once a woman who had three daughters, the eldest of whom was called One-eye, because she had only one eye in the middle of her forehead, and the second, Two-eyes, because she had two eyes like other folks, and the youngest…",
+     "from": 130,
+     "from_label": "Chapter 130"
+    }
+   ]
+  },
+  {
+   "chapter": 131,
+   "label": "Chapter 131",
+   "people": [
+    {
+     "name": "Brother High-and-Mighty",
+     "also": [],
+     "line": "“Oh, yes, if Mother Malcho (Milch-cow), Brother High-and-Mighty, Sister Käsetraut, and fair Katrinelje are willing, you can have her.”",
+     "from": 131,
+     "from_label": "Chapter 131"
+    },
+    {
+     "name": "Father Hollenthe",
+     "also": [],
+     "line": "“Oh, yes, if Father Hollenthe, Brother High-and-Mighty, Sister Käsetraut, and fair Katrinelje are willing, you can have her.",
+     "from": 131,
+     "from_label": "Chapter 131"
+    },
+    {
+     "name": "Sister Käsetraut",
+     "also": [],
+     "line": "“Oh, yes, if Mother Malcho (Milch-cow), Brother High-and-Mighty, Sister Käsetraut, and fair Katrinelje are willing, you can have her.”",
+     "from": 131,
+     "from_label": "Chapter 131"
+    }
+   ]
+  },
+  {
+   "chapter": 134,
+   "label": "Chapter 134",
+   "people": [
+    {
+     "name": "Stout",
+     "also": [],
+     "line": "So the Stout One followed the prince, and after a while they found another man who was lying on the ground with his ear laid to the turf.",
+     "from": 134,
+     "from_label": "Chapter 134"
+    },
+    {
+     "name": "Tall",
+     "also": [],
+     "line": "The Tall One stooped down a little, and brought out the ring with his hand.",
+     "from": 134,
+     "from_label": "Chapter 134"
+    },
+    {
+     "name": "Listener",
+     "also": [],
+     "line": "But the Listener had sharpened his ears, and heard the secret discourse of the old woman.",
+     "from": 134,
+     "from_label": "Chapter 134"
+    }
+   ]
+  },
+  {
+   "chapter": 135,
+   "label": "Chapter 135",
+   "people": [
+    {
+     "name": "Reginer",
+     "also": [],
+     "line": "The step-daughter, however, had a brother called Reginer, whom she loved much, and she told him all that had happened.",
+     "from": 135,
+     "from_label": "Chapter 135"
+    }
+   ]
+  },
+  {
+   "chapter": 136,
+   "label": "Chapter 136",
+   "people": [
+    {
+     "name": "Iron John",
+     "also": [],
+     "line": "Iron John came, and already knew what had happened.",
+     "from": 136,
+     "from_label": "Chapter 136"
+    }
+   ]
+  },
+  {
+   "chapter": 137,
+   "label": "Chapter 137",
+   "people": [
+    {
+     "name": "Mr. Burgomaster",
+     "also": [],
+     "line": "Then it was proclaimed that whosoever did not say, “Mr. Burgomaster,” should be put to death on the gallows.",
+     "from": 137,
+     "from_label": "Chapter 137"
+    }
+   ]
+  },
+  {
+   "chapter": 140,
+   "label": "Chapter 140",
+   "people": [
+    {
+     "name": "Wild",
+     "also": [],
+     "line": "“My child Wild, thy child Wild; my man Cham, thy man Cham; I to Walpe, thou to Walpe, so, so, together we’ll go.",
+     "from": 140,
+     "from_label": "Chapter 140"
+    }
+   ]
+  },
+  {
+   "chapter": 162,
+   "label": "Chapter 162",
+   "people": [
+    {
+     "name": "Rose-Red",
+     "also": [],
+     "line": "161 Snow-White and Rose-Red",
+     "from": 162,
+     "from_label": "Chapter 162"
+    },
+    {
+     "name": "Mr. Bear",
+     "also": [],
+     "line": "Then in the dread of his heart he cried, “Dear Mr. Bear, spare me, I will give you all my treasures; look, the beautiful jewels lying there!",
+     "from": 162,
+     "from_label": "Chapter 162"
+    }
+   ]
+  },
+  {
+   "chapter": 165,
+   "label": "Chapter 165",
+   "people": [
+    {
+     "name": "Harry",
+     "also": [],
+     "line": "So Harry got up, set his weary legs in motion, and went right across the street, for it was no farther, to where the parents of fat Trina lived, and asked for their industrious and virtuous daughter in marriage.",
+     "from": 165,
+     "from_label": "Chapter 165"
+    },
+    {
+     "name": "Trina",
+     "also": [],
+     "line": "One day a peasant took his good hazel-stick out of the corner and said to his wife, “Trina, I am going across country, and shall not return for three days.",
+     "from": 104,
+     "from_label": "Chapter 104"
+    }
+   ]
+  },
+  {
+   "chapter": 166,
+   "label": "Chapter 166",
+   "people": [
+    {
+     "name": "Griffin",
+     "also": [],
+     "line": "The King wondered how Hans had been able to take a hundred hares to graze without losing any of them; he would, however, not give him his daughter yet, and said he must now bring him a feather from the Griffin’s tail.",
+     "from": 166,
+     "from_label": "Chapter 166"
+    },
+    {
+     "name": "Uele",
+     "also": [],
+     "line": "At length Uele arrived at the palace, and made it known that he had brought apples which would cure the King’s daughter if she ate them.",
+     "from": 166,
+     "from_label": "Chapter 166"
+    },
+    {
+     "name": "Seame",
+     "also": [],
+     "line": "Then the father sent the next son, who was called Seame, but all went with him just as it had gone with Uele.",
+     "from": 166,
+     "from_label": "Chapter 166"
+    }
+   ]
+  },
+  {
+   "chapter": 167,
+   "label": "Chapter 167",
+   "people": [
+    {
+     "name": "Fir-twister",
+     "also": [],
+     "line": "Fir-twister stayed at home the first, and Hans and Rock-splitter went out hunting.",
+     "from": 167,
+     "from_label": "Chapter 167"
+    }
+   ]
+  },
+  {
+   "chapter": 169,
+   "label": "Chapter 169",
+   "people": [
+    {
+     "name": "Long Laurence",
+     "also": [],
+     "line": "She scoured everything with ashes, from morning till evening, and burdened her husband, Long Laurence, with so much work that he had heavier weights to carry than an ass with three sacks.",
+     "from": 169,
+     "from_label": "Chapter 169"
+    }
+   ]
+  },
+  {
+   "chapter": 179,
+   "label": "Chapter 179",
+   "people": [
+    {
+     "name": "Master Pfriem",
+     "also": [
+      "Pfriem"
+     ],
+     "line": "Master Pfriem was a short, thin, but lively man, who never rested a moment.",
+     "from": 179,
+     "from_label": "Chapter 179"
+    },
+    {
+     "name": "Master Cobbler",
+     "also": [],
+     "line": "178 Master Pfriem (Master Cobbler’s Awl)",
+     "from": 179,
+     "from_label": "Chapter 179"
+    }
+   ]
+  },
+  {
+   "chapter": 181,
+   "label": "Chapter 181",
+   "people": [
+    {
+     "name": "Eve",
+     "also": [],
+     "line": "When Adam and Eve were driven out of Paradise, they were compelled to build a house for themselves on unfruitful ground, and eat their bread in the sweat of their brow.",
+     "from": 181,
+     "from_label": "Chapter 181"
+    }
+   ]
+  },
+  {
+   "chapter": 193,
+   "label": "Chapter 193",
+   "people": [
+    {
+     "name": "Sir Count",
+     "also": [],
+     "line": "“Good morning, Sir Count,” he cried to him, “here is the horse, which I have got safely out of the stable!",
+     "from": 193,
+     "from_label": "Chapter 193"
+    }
+   ]
+  },
+  {
+   "chapter": 197,
+   "label": "Chapter 197",
+   "people": [
+    {
+     "name": "Rinkrank",
+     "also": [],
+     "line": "When she had lived with him for many years, and had grown quite old, he called her Mother Mansrot, and she had to call him Old Rinkrank.",
+     "from": 197,
+     "from_label": "Chapter 197"
+    }
+   ]
+  },
+  {
+   "chapter": 199,
+   "label": "Chapter 199",
+   "people": [
+    {
+     "name": "Maid Maleen",
+     "also": [],
+     "line": "There was once a King who had a son who asked in marriage the daughter of a mighty King; she was called Maid Maleen, and was very beautiful.",
+     "from": 199,
+     "from_label": "Chapter 199"
+    }
+   ]
+  },
+  {
+   "chapter": 200,
+   "label": "Chapter 200",
+   "people": [
+    {
+     "name": "Brother Bright-boots",
+     "also": [],
+     "line": "After a while the soldier got up and said, “I can stay no longer, hunger drives me onwards; but, Brother Bright-boots, where does this road lead to?",
+     "from": 200,
+     "from_label": "Chapter 200"
+    },
+    {
+     "name": "Brother Brightboots",
+     "also": [],
+     "line": "“Brother Brightboots, come and eat,” cried he to the huntsman; “thou must be as hungry as I am, and cannot have better roast meat at home,” but the huntsman would not eat.",
+     "from": 200,
+     "from_label": "Chapter 200"
+    }
+   ]
+  },
+  {
+   "chapter": 202,
+   "label": "Chapter 202",
+   "people": [
+    {
+     "name": "Joseph",
+     "also": [],
+     "line": "An old man, who had a snow-white beard and looked venerable, opened it for her; and he was no other than St. Joseph.",
+     "from": 202,
+     "from_label": "Chapter 202"
+    }
+   ]
+  },
+  {
+   "chapter": 203,
+   "label": "Chapter 203",
+   "people": [
+    {
+     "name": "Saviour",
+     "also": [],
+     "line": "They slept, however, three hundred years, until the night when the Saviour of the world was born.",
+     "from": 203,
+     "from_label": "Chapter 203"
+    }
+   ]
+  }
+ ]
+}

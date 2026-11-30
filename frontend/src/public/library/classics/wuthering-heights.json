@@ -1,0 +1,407 @@
+{
+ "slug": "wuthering-heights",
+ "rank": 31,
+ "built": "2026-11-30",
+ "pg": 768,
+ "title": "Wuthering Heights",
+ "author": "Emily Brontë",
+ "blurb": "\"Wuthering Heights\" by Emily Brontë is a novel published in 1847. Set on the Yorkshire moors, it follows two landowning families and their turbulent relationships with Heathcliff, a mysterious foster son.",
+ "genres": [
+  "Classics",
+  "Romance",
+  "Horror & gothic"
+ ],
+ "minutes": 463,
+ "short": "Wuthering Heights",
+ "chapters": 34,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Heathcliff",
+     "also": [],
+     "line": "A perfect misanthropist’s Heaven—and Mr. Heathcliff and I are such a suitable pair to divide the desolation between us.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Lockwood",
+     "also": [],
+     "line": "When he saw my horse’s breast fairly pushing the barrier, he did put out his hand to unchain it, and then sullenly preceded me up the causeway, calling, as we entered the court,—“Joseph, take Mr. Lockwood’s horse; and bring up some wine.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Hareton Earnshaw",
+     "also": [
+      "Hareton"
+     ],
+     "line": "“My name is Hareton Earnshaw,” growled the other; “and I’d counsel you to respect it!”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Joseph",
+     "also": [],
+     "line": "Joseph was an elderly, nay, an old man, very old, perhaps, though hale and sinewy.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Earnshaw",
+     "also": [],
+     "line": "“Well, Mr. Earnshaw,” she cried, “I wonder what you’ll have agait next?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Heathcliff",
+     "also": [],
+     "line": "“I’m afraid, Mrs. Heathcliff, the door must bear the consequence of your servants’ leisure attendance: I had hard work to make them hear me.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "King Lear",
+     "also": [],
+     "line": "…then, hatless and trembling with wrath, I ordered the miscreants to let me out—on their peril to keep me one minute longer—with several incoherent threats of retaliation that, in their indefinite depth of virulency, smacked of King Lear.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Miss Cathy",
+     "also": [
+      "Cathy"
+     ],
+     "line": "Miss Cathy’s riven th’ back off “Th’ Helmet o’ Salvation,” un’ Heathcliff’s pawsed his fit into t’ first part o’ “T’ Brooad Way to Destruction!",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Zillah",
+     "also": [],
+     "line": "This was Zillah, the stout housewife; who at length issued forth to inquire into the nature of the uproar.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Jabez",
+     "also": [],
+     "line": "However, in my dream, Jabez had a full and attentive congregation; and he preached—good God! what a sermon; divided into four hundred and ninety parts, each fully equal to an ordinary address from the pulpit, and each discussing a separate…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Reverend Jabez Branderham",
+     "also": [],
+     "line": "Was not the Reverend Jabez Branderham akin to you on the mother’s side?",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mrs. Linton",
+     "also": [],
+     "line": "“No; he is the late Mrs. Linton’s nephew.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Linton",
+     "also": [],
+     "line": "“Yes; and her husband was her cousin also: one on the mother’s, the other on the father’s side: Heathcliff married Mr. Linton’s sister.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Hindley",
+     "also": [],
+     "line": "Hindley is a detestable substitute—his conduct to Heathcliff is atrocious—H. and I are going to rebel—we took our initiatory step this evening.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Dean",
+     "also": [],
+     "line": "With this intention I asked Mrs. Dean why Heathcliff let Thrushcross Grange, and preferred living in a situation and residence so much inferior.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Earnshaw",
+     "also": [],
+     "line": "Mrs. Earnshaw expected him by supper-time on the third evening, and she put the meal off hour after hour; there were no signs of his coming, however, and at last the children got tired of running down to the gate to look.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Hindley Earnshaw",
+     "also": [],
+     "line": "…story—I was almost always at Wuthering Heights; because my mother had nursed Mr. Hindley Earnshaw, that was Hareton’s father, and I got used to playing with the children: I ran errands too, and helped to make hay, and hung about the…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Catherine Earnshaw",
+     "also": [
+      "Catherine"
+     ],
+     "line": "It was a Testament, in lean type, and smelling dreadfully musty: a fly-leaf bore the inscription—“Catherine Earnshaw, her book,” and a date some quarter of a century back.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Miss Catherine",
+     "also": [],
+     "line": "…received no flogging, but he was told that the first word he spoke to Miss Catherine should ensure a dismissal; and Mrs. Earnshaw undertook to keep her sister-in-law in due restraint when she returned home; employing art, not…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Earnshaw",
+     "also": [],
+     "line": "‘That’s Miss Earnshaw!’ he whispered to his mother, ‘and look how Skulker has bitten her—how her foot bleeds!’",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Master Linton",
+     "also": [],
+     "line": "“They are long enough already,” observed Master Linton, peeping from the doorway; “I wonder they don’t make his head ache.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Master Edgar",
+     "also": [],
+     "line": "Next time, Master Edgar, take the law into your own fists—it will give you an appetite!”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Linton",
+     "also": [],
+     "line": "“Catherine Linton,” it replied, shiveringly (why did I think of Linton ?",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Edgar",
+     "also": [],
+     "line": "…she had not reckoned on his taking it into his head to be idle; and imagining she would have the whole place to herself, she managed, by some means, to inform Mr. Edgar of her brother’s absence, and was then preparing to receive him.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Kenneth",
+     "also": [],
+     "line": "I left her because she would not hold her tongue; and she must—tell her Mr. Kenneth says she must be quiet.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Dame Archer",
+     "also": [],
+     "line": "Dame Archer brought the cherub down to master, in the house, and his face just began to light up, when the old croaker steps forward, and says he—‘Earnshaw, it’s a blessing your wife has been spared to leave you this son.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Miss Linton",
+     "also": [],
+     "line": "Miss Linton regarded her sister-in-law with indignation.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss Isabella",
+     "also": [],
+     "line": "Set two tables here, Ellen: one for your master and Miss Isabella, being gentry; the other for Heathcliff and myself, being of the lower orders.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Dame Catherine",
+     "also": [],
+     "line": "I’ course, he tells Dame Catherine how her fathur’s goold runs into his pocket, and her fathur’s son gallops down t’ broad road, while he flees afore to oppen t’ pikes!",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "Oh, my dear Mary, look here!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Throttler",
+     "also": [],
+     "line": "An unexpected aid presently appeared in the shape of Throttler, whom I now recognised as a son of our old Skulker: it had spent its whelphood at the Grange, and was given by my father to Mr. Hindley.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Fanny",
+     "also": [],
+     "line": "…for her to remain another hour, she stepped on to a chair, kissed Edgar’s and Catherine’s portraits, bestowed a similar salute on me, and descended to the carriage, accompanied by Fanny, who yelped wild with joy at recovering her mistress.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Ellen",
+     "also": [],
+     "line": "Ellen, help Miss Catherine off with her things—Stay, dear, you will disarrange your curls—let me untie your hat.”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Aunt Isabella",
+     "also": [],
+     "line": "Aunt Isabella sent papa a beautiful lock of his hair; it was lighter than mine—more flaxen, and quite as fine.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Master Heathcliff",
+     "also": [],
+     "line": "Next morning I answered the letter by a slip of paper, inscribed, “Master Heathcliff is requested to send no more notes to Miss Linton, as she will not receive them.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Minny",
+     "also": [],
+     "line": "The pure heather-scented air, the bright sunshine, and the gentle canter of Minny, relieved his despondency after a while.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Mr. Green",
+     "also": [],
+     "line": "He said Mr. Green, the lawyer, was out when he arrived at his house, and he had to wait two hours for his re-entrance; and then Mr. Green told him he had a little business in the village that must be done; but he would be at Thrushcross…",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Doctor Kenneth",
+     "also": [],
+     "line": "“He’s in the court,” he replied, “talking to Doctor Kenneth; who says uncle is dying, truly, at last.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Juno",
+     "also": [],
+     "line": "I obeyed; and hemmed, and called the villain Juno, who deigned, at this second interview, to move the extreme tip of her tail, in token of owning my acquaintance.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  }
+ ]
+}

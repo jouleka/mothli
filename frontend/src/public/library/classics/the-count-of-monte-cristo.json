@@ -1,0 +1,2003 @@
+{
+ "slug": "the-count-of-monte-cristo",
+ "rank": 13,
+ "built": "2026-11-30",
+ "pg": 1184,
+ "title": "The Count of Monte Cristo",
+ "author": "Alexandre Dumas, Auguste Maquet",
+ "blurb": "\"The Count of Monte Cristo\" by Alexandre Dumas and Auguste Maquet is an adventure novel serialized from 1844 to 1846. When sailor Edmond Dantès is falsely accused and imprisoned on his wedding day, he spends fourteen years in solitary confinement.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Historical fiction"
+ ],
+ "minutes": 1857,
+ "short": "The Count of Monte Cristo",
+ "chapters": 117,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Edmond Dantès",
+     "also": [
+      "Dantès",
+      "Edmond"
+     ],
+     "line": "“Ah, is it you, Dantès?” cried the man in the skiff.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Morrel",
+     "also": [],
+     "line": "“A great misfortune, M. Morrel,” replied the young man, “a great misfortune, for me especially!",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Danglars",
+     "also": [],
+     "line": "“Now, if you will come on board, M. Morrel,” said Dantès, observing the owner’s impatience, “here is your supercargo, M. Danglars, coming out of his cabin, who will furnish you with every particular.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Captain Leclere",
+     "also": [],
+     "line": "After a long talk with the harbor-master, Captain Leclere left Naples greatly disturbed in mind.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mercédès",
+     "also": [],
+     "line": "“True, Dantès, I forgot that there was at the Catalans someone who expects you no less impatiently than your father—the lovely Mercédès.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Fernand",
+     "also": [],
+     "line": "“I have answered you a hundred times, Fernand, and really you must be very stupid to ask me again.”",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Catalan",
+     "also": [],
+     "line": "“Well, every time I have seen Mercédès come into the city she has been accompanied by a tall, strapping, black-eyed Catalan, with a red complexion, brown skin, and fierce air, whom she calls cousin.”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "M. Policar Morrel",
+     "also": [],
+     "line": "Then added in a low whisper, “You understand that, on account of your uncle, M. Policar Morrel, who served under the other government, and who does not altogether conceal what he thinks on the subject, you are strongly suspected of…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "de Saint-Méran",
+     "also": [],
+     "line": "“Oh, M. de Villefort,” cried a beautiful young creature, daughter to the Comte de Salvieux, and the cherished friend of Mademoiselle de Saint-Méran, “do try and get up some famous trial while we are at Marseilles.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Renée",
+     "also": [],
+     "line": "“Dear mother,” interposed Renée, “you know very well it was agreed that all these disagreeable reminiscences should forever be laid aside.”",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Comte de Salvieux",
+     "also": [
+      "Salvieux"
+     ],
+     "line": "“Oh, M. de Villefort,” cried a beautiful young creature, daughter to the Comte de Salvieux, and the cherished friend of Mademoiselle de Saint-Méran, “do try and get up some famous trial while we are at Marseilles.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "M. Villefort",
+     "also": [],
+     "line": "M. Villefort, I beg to remind you my mother speaks to you.”",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Marquise de Saint-Méran",
+     "also": [],
+     "line": "“Ah,” said the Marquise de Saint-Méran, a woman with a stern, forbidding eye, though still noble and distinguished in appearance, despite her fifty years—“ah, these revolutionists, who have driven us from those very possessions they…",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Count Noirtier",
+     "also": [],
+     "line": "…remark, that while my family remained among the staunchest adherents of the exiled princes, your father lost no time in joining the new government; and that while the Citizen Noirtier was a Girondin, the Count Noirtier became a senator.”",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Corsican",
+     "also": [],
+     "line": "Come, come, do not strip the latter of his just rights to bestow them on the Corsican, who, to my mind, has usurped quite enough.”",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mademoiselle Renée",
+     "also": [],
+     "line": "“You will present my excuses to the marquise and Mademoiselle Renée, whom I leave on such a day with great regret.”",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Marseilles",
+     "also": [],
+     "line": "Marseilles—The Arrival",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Duc de Blacas",
+     "also": [
+      "Blacas",
+      "Duc"
+     ],
+     "line": "“Sire,” continued M. de Blacas, “if it only be to reassure a faithful servant, will your majesty send into Languedoc, Provence, and Dauphiné, trusty men, who will bring you back a faithful report as to the feeling in these three provinces?”",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "M. Dandré",
+     "also": [
+      "Dandré"
+     ],
+     "line": "M. Dandré leaned very respectfully on the back of a chair with his two hands, and said:",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "General Quesnel",
+     "also": [],
+     "line": "At the name of General Quesnel, Villefort trembled.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "King Louis",
+     "also": [
+      "Louis"
+     ],
+     "line": "Louis made a gesture of indescribable anger and alarm, and then drew himself up as if this sudden blow had struck him at the same moment in heart and countenance.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Noirtier",
+     "also": [],
+     "line": "“Oh, if he knows the contents of this!” murmured he, “and that Noirtier is the father of Villefort, I am lost!",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Gérard",
+     "also": [],
+     "line": "“And if I have come, my dear father,” said Gérard, drawing closer to M. Noirtier, “do not complain, for it is for you that I came, and my journey will be your salvation.”",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Germain",
+     "also": [],
+     "line": "…doubt, that he might be overheard in the antechamber, he opened the door again, nor was the precaution useless, as appeared from the rapid retreat of Germain, who proved that he was not exempt from the sin which ruined our first parents.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Napoleon",
+     "also": [],
+     "line": "Napoleon is the Mahomet of the West, and is worshipped by his commonplace but ambitious followers, not only as a leader and lawgiver, but also as the personification of equality.”",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Abbé Faria",
+     "also": [
+      "Faria"
+     ],
+     "line": "“My information dates from the day on which I was arrested,” returned the Abbé Faria; “and as the emperor had created the kingdom of Rome for his infant son, I presume that he has realized the dream of Machiavelli and Cæsar Borgia, which…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Inspector",
+     "also": [],
+     "line": "“Mr. Inspector,” continued the governor, “I can tell you the story as well as he, for it has been dinned in my ears for the last four or five years.”",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "General Monarchy",
+     "also": [],
+     "line": "The work I speak of is called A Treatise on the Possibility of a General Monarchy in Italy , and will make one large quarto volume.”",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Cæsar Borgia",
+     "also": [
+      "Cæsar"
+     ],
+     "line": "“‘The great wars of Romagna had ended; Cæsar Borgia, who had completed his conquest, had need of money to purchase all Italy.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Cardinal Rospigliosi",
+     "also": [],
+     "line": "…sole purpose of assuring myself whether any increase of fortune had occurred to them on the death of the Cardinal Cæsar Spada; but could only trace the acquisition of the property of the Cardinal Rospigliosi, his companion in misfortune.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Bentivoglio",
+     "also": [],
+     "line": "Alexander VI., and fearing that not... he may desire to become my heir, and re... and Bentivoglio, who were poisoned,... my sole heir, that I have bu... and has visited with me, that is, in...",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Guido Spada",
+     "also": [],
+     "line": "…Caprara and Bentivoglio, who were poisoned,...I declare to my nephew, Guido Spada, my sole heir, that I have bu...ried in a place he knows and has visited with me, that is, in...the caves of the small Island of Monte Cristo, all…",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Jacopo",
+     "also": [],
+     "line": "“What is that to you, Jacopo?” returned the Captain.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Doctor Pangloss",
+     "also": [],
+     "line": "This world was not then so good as Doctor Pangloss believed it, neither was it so wicked as Dantès thought it, since this man, who had nothing to expect from his comrade but the inheritance of his share of the prize-money, manifested so…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "La Jeune Amélie",
+     "also": [],
+     "line": "The master of La Jeune Amélie , who was very desirous of retaining amongst his crew a man of Edmond’s value, had offered to advance him funds out of his future profits, which Edmond had accepted.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Captain Baldi",
+     "also": [],
+     "line": "“Listen, Captain Baldi; there’s one way of settling this,” said Jacopo.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "…yacht was under trial in the bay; this yacht had been built by order of an Englishman, who, having heard that the Genoese excelled all other builders along the shores of the Mediterranean in the construction of fast-sailing vessels…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Lord Wilmore",
+     "also": [],
+     "line": "…de Meilhan belonged, Dantès next proceeded thither, and, under the name of Lord Wilmore (the name and title inscribed on his passport), purchased the small dwelling for the sum of twenty-five thousand francs, at least ten thousand…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "La Carconte",
+     "also": [],
+     "line": "The sobriquet of La Carconte had been bestowed on Madeleine Radelle from the fact that she had been born in a village, so called, situated between Salon and Lambesc; and as a custom existed among the inhabitants of that part of France…",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "Monsieur Morrel",
+     "also": [],
+     "line": "…not altogether forsaken,” continued Caderousse, “for Mercédès the Catalan and Monsieur Morrel were very kind to him; but somehow the poor old man had contracted a profound hatred for Fernand—the very person,” added Caderousse with a…",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "M. Caderousse",
+     "also": [],
+     "line": "…than extreme surprise at his own want of attention to an inquiry so courteously worded, he deemed it as well to terminate this dumb show, and therefore said, speaking with a strong Italian accent, “You are, I presume, M. Caderousse?”",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Baron Danglars",
+     "also": [],
+     "line": "He is a millionaire, and they have made him a baron, and now he is the Baron Danglars, with a fine residence in the Rue du Mont-Blanc, with ten horses in his stables, six footmen in his antechamber, and I know not how many millions in his…",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "De Boville",
+     "also": [
+      "Boville"
+     ],
+     "line": "…is all I can say, sir; if you wish to learn more, address yourself to M. de Boville, the inspector of prisons, No. 15, Rue de Nouailles; he has, I believe, two hundred thousand francs in Morrel’s hands, and if there be any grounds for…",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Emmanuel",
+     "also": [],
+     "line": "Emmanuel received him; this young man was alarmed by the appearance of every new face, for every new face might be that of a new creditor, come in anxiety to question the head of the house.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Julie",
+     "also": [],
+     "line": "Madame Morrel sat down by her husband and took one of his hands in hers, Julie still lay with her head on his shoulder, Emmanuel stood in the centre of the chamber and seemed to form the link between Morrel’s family and the sailors at the…",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Cocles",
+     "also": [],
+     "line": "Cocles remained in M. Morrel’s service, and a most singular change had taken place in his position; he had at the same time risen to the rank of cashier, and sunk to the rank of a servant.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Penelon",
+     "also": [],
+     "line": "“Draw nearer, Penelon,” said the young man, “and tell us all about it.”",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Madame Morrel",
+     "also": [],
+     "line": "Madame Morrel sat down by her husband and took one of his hands in hers, Julie still lay with her head on his shoulder, Emmanuel stood in the centre of the chamber and seemed to form the link between Morrel’s family and the sailors at the…",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Captain Gaumard",
+     "also": [],
+     "line": "…Blanc and Cape Boyador, sailing with a fair breeze, south-south-west after a week’s calm, when Captain Gaumard comes up to me—I was at the helm I should tell you—and says, ‘Penelon, what do you think of those clouds coming up over there?",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "M. Emmanuel",
+     "also": [],
+     "line": "The young man, wishing to spare his employer the pain of this interview, questioned the new-comer; but the stranger declared that he had nothing to say to M. Emmanuel, and that his business was with M. Morrel in person.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Mademoiselle Julie",
+     "also": [],
+     "line": "“M. Morrel is in his room, is he not, Mademoiselle Julie?” said the cashier.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Maximilian Morrel",
+     "also": [
+      "Maximilian"
+     ],
+     "line": "Besides, Maximilian Morrel, though hardly two-and-twenty, had great influence over his father.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Albert",
+     "also": [],
+     "line": "They had agreed to see the Carnival at Rome that year, and that Franz, who for the last three or four years had inhabited Italy, should act as cicerone to Albert.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Franz",
+     "also": [],
+     "line": "They had agreed to see the Carnival at Rome that year, and that Franz, who for the last three or four years had inhabited Italy, should act as cicerone to Albert.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Ali",
+     "also": [],
+     "line": "Ali approached his master, took his hand, and kissed it.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Signor Pastrini",
+     "also": [],
+     "line": "…at Rome, especially when you have no great desire to sleep on the Piazza del Popolo, or the Campo Vaccino, they wrote to Signor Pastrini, the proprietor of the Hôtel de Londres, Piazza di Spagna, to reserve comfortable apartments for them.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Gaetano",
+     "also": [],
+     "line": "It is probable that if Gaetano had related this previous to proposing the expedition, Franz would have hesitated, but now that they had started, he thought it would be cowardly to draw back.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Signor Sinbad",
+     "also": [
+      "Sinbad"
+     ],
+     "line": "“Mademoiselle,” said the stranger, “one day you will receive a letter signed ‘Sinbad the Sailor.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Baron Franz",
+     "also": [],
+     "line": "T owards the beginning of the year 1838, two young men belonging to the first society of Paris, the Viscount Albert de Morcerf and the Baron Franz d’Épinay, were at Florence.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Signor Aladdin",
+     "also": [],
+     "line": "“Well, then, Signor Aladdin,” replied the singular Amphitryon, “you heard our repast announced, will you now take the trouble to enter the dining-room, your humble servant going first to show the way?”",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Captain Marryat",
+     "also": [],
+     "line": "“I knew there were smugglers, but I thought that since the capture of Algiers, and the destruction of the regency, pirates existed only in the romances of Cooper and Captain Marryat.”",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Monsieur Appert",
+     "also": [],
+     "line": "Such as you see me I am, a sort of philosopher, and one day perhaps I shall go to Paris to rival Monsieur Appert, and the man in the little blue cloak.”",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Luigi Vampa",
+     "also": [
+      "Signor Vampa",
+      "Luigi",
+      "Vampa"
+     ],
+     "line": "“Pray, who may this famous Luigi Vampa be?” inquired Albert; “he may be very famous at Rome, but I can assure you he is quite unknown at Paris.”",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Teresa",
+     "also": [],
+     "line": "Teresa alone ruled by a look, a word, a gesture, this impetuous character, which yielded beneath the hand of a woman, and which beneath the hand of a man might have broken, but could never have been bended.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Carlini",
+     "also": [],
+     "line": "The young girl’s lover was in Cucumetto’s troop; his name was Carlini.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Cucumetto",
+     "also": [],
+     "line": "After some time Cucumetto became the object of universal attention; the most extraordinary traits of ferocious daring and brutality were related of him.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Rita",
+     "also": [],
+     "line": "Carlini besought his chief to make an exception in Rita’s favor, as her father was rich, and could pay a large ransom.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "San-Felice",
+     "also": [],
+     "line": "The curate related the incident to the Count of San-Felice, who sent for the little shepherd, made him read and write before him, ordered his attendant to let him eat with the domestics, and to give him two piastres a month.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Carmela",
+     "also": [],
+     "line": "The ball was given by the Count for the particular pleasure of his daughter Carmela, whom he adored.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Baron Cervetri",
+     "also": [],
+     "line": "…mingle together, played, laughed, and conversed together; in the evening they separated the Count of San-Felice’s flock from those of Baron Cervetri, and the children returned to their respective farms, promising to meet the next morning.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Peppino",
+     "also": [],
+     "line": "Perhaps some of these days I may be entrapped, like poor Peppino and may be very glad to have some little nibbling mouse to gnaw the meshes of my net, and so help me out of prison.”",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Lord Ruthven",
+     "also": [],
+     "line": "“Why, that he is no other than Lord Ruthven himself in a living form.”",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "M. Albert",
+     "also": [],
+     "line": "“Well,” said Franz, “this time, M. Albert, I am bound to give you credit for having hit upon a most capital idea.”",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Madame Villefort",
+     "also": [],
+     "line": "I was to have been presented to her when I met her at Madame Villefort’s ball.”",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Andrea",
+     "also": [],
+     "line": "Andrea was short and fat; his visage, marked with brutal cruelty, did not indicate age; he might be thirty.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "M. Bertuccio",
+     "also": [],
+     "line": "“Very well, you can retire, M. Bertuccio; I need you no longer.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Monsieur Bertuccio",
+     "also": [],
+     "line": "“Monsieur Bertuccio,” said the count, “you have procured me windows looking on the Piazza del Popolo, as I ordered you yesterday.”",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Prince Lobanieff",
+     "also": [],
+     "line": "“And your excellency has one, which was let to Prince Lobanieff; but I was obliged to pay a hundred——”",
+     "from": 35,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "I am Captain Dantès, a loyal Frenchman, thought accused of treason; tell me where you are conducting me, and I promise you on my honor I will submit to my fate.”",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Beppo",
+     "also": [],
+     "line": "“Your excellency is perfectly right in so thinking,” said the man; “I came here direct from the Castle of St. Angelo, and I had an immense deal of trouble before I could get a chance to speak to Beppo.”",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Viscount",
+     "also": [],
+     "line": "“Your excellency,” he said, “the master of the Hôtel de Londres has sent to let you know that a man is waiting for you with a letter from the Viscount of Morcerf.”",
+     "from": 37,
+     "from_label": "Chapter 37"
+    },
+    {
+     "name": "Signor Torlonia",
+     "also": [],
+     "line": "These words were addressed to the Countess G——, who had just arrived, and was leaning on the arm of Signor Torlonia, the duke’s brother.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Death",
+     "also": [],
+     "line": "It was the twilight of that mysterious country called Death!",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "M. Aguado",
+     "also": [],
+     "line": "…that, as a millionaire, I might have become a partner in the speculations of M. Aguado and M. Rothschild; but as my motive in travelling to your capital would not have been for the pleasure of dabbling in stocks, I stayed away till some…",
+     "from": 38,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "M. Rothschild",
+     "also": [],
+     "line": "…I might have become a partner in the speculations of M. Aguado and M. Rothschild; but as my motive in travelling to your capital would not have been for the pleasure of dabbling in stocks, I stayed away till some favorable…",
+     "from": 38,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "M. Beauchamp",
+     "also": [
+      "Beauchamp"
+     ],
+     "line": "“M. Beauchamp,” announced the servant.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Madame Danglars",
+     "also": [],
+     "line": "“One by the post, Madame Danglars’ footman left the other.”",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "M. Lucien Debray",
+     "also": [
+      "Debray",
+      "Lucien"
+     ],
+     "line": "A moment after, a carriage stopped before the door, and the servant announced M. Lucien Debray.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "M. Humann",
+     "also": [],
+     "line": "Address yourself to M. Humann, section of the indirect contributions, corridor A., No. 26.”",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Monte Cristo",
+     "also": [],
+     "line": "Island of Monte Cristo, all I poss... jewels, diamonds, gems; that I alone... may amount to nearly two mil... will find on raising the twentieth ro... creek to the east in a right line.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Baron de Château-Renaud",
+     "also": [
+      "Château-Renaud"
+     ],
+     "line": "“Do not say that, Debray,” returned Beauchamp, laughing, “for here is Château-Renaud, who, to cure you of your mania for paradoxes, will pass the sword of Renaud de Montauban, his ancestor, through your body.”",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Mademoiselle Eugénie Danglars",
+     "also": [
+      "Mlle. Eugénie Danglars"
+     ],
+     "line": "Recollect that Parisian gossip has spoken of a marriage between myself and Mlle. Eugénie Danglars; I cannot in conscience, therefore, let you run down the speeches of a man who will one day say to me, ‘Vicomte, you know I give my daughter…",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Hercules",
+     "also": [],
+     "line": "But the rock was too heavy, and too firmly wedged, to be moved by anyone man, were he Hercules himself.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Pope",
+     "also": [],
+     "line": "“I gave one to the Sultan, who mounted it in his sabre; another to our holy father the Pope, who had it set in his tiara, opposite to one nearly as large, though not so fine, given by the Emperor Napoleon to his predecessor, Pius VII.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Arabs",
+     "also": [],
+     "line": "Six Arabs came up, full gallop, to cut off my head.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Sultan",
+     "also": [],
+     "line": "“I gave one to the Sultan, who mounted it in his sabre; another to our holy father the Pope, who had it set in his tiara, opposite to one nearly as large, though not so fine, given by the Emperor Napoleon to his predecessor, Pius VII.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Captain Morrel",
+     "also": [],
+     "line": "“We gather from all this, baron, that Captain Morrel saved your life.”",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "King Charles",
+     "also": [],
+     "line": "“But you forget,” replied Debray, laughing, “that we are Franks by name and franks by nature, as King Charles said, and that the moment she puts her foot in France your slave becomes free.”",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Épinay",
+     "also": [],
+     "line": "T owards the beginning of the year 1838, two young men belonging to the first society of Paris, the Viscount Albert de Morcerf and the Baron Franz d’Épinay, were at Florence.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "de Morcerf",
+     "also": [],
+     "line": "Albert summoned his servant, and ordered him to acquaint M. and Madame de Morcerf of the arrival of the Count of Monte Cristo.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Sailor",
+     "also": [],
+     "line": "“Mademoiselle,” said the stranger, “one day you will receive a letter signed ‘Sinbad the Sailor.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "Mr. Notary",
+     "also": [],
+     "line": "“The deed, if you please, Mr. Notary.”",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Abbé Busoni",
+     "also": [],
+     "line": "“But, your excellency,” replied Bertuccio hesitatingly, “did not the Abbé Busoni, who heard my confession in the prison at Nîmes, tell you that I had a heavy burden upon my conscience?”",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Nîmes",
+     "also": [],
+     "line": "It was agreed in a brief council held among them, that Julie should write to her brother, who was in garrison at Nîmes, to come to them as speedily as possible.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "M. Joannes",
+     "also": [
+      "Joannes"
+     ],
+     "line": "Joannes, the jeweller.’",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Palais Royal",
+     "also": [],
+     "line": "I have been myself to the best engraver of the Palais Royal, who did the plate in my presence.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Assunta",
+     "also": [],
+     "line": "I left five hundred with Assunta, my sister-in-law, and with the other five hundred I set off for Nîmes.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Wasilio",
+     "also": [],
+     "line": "“One day, when Benedetto was about five or six, our neighbor Wasilio, who, according to the custom of the country, never locked up his purse or his valuables—for, as your excellency knows, there are no thieves in Corsica—complained that he…",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "M. Baptistin",
+     "also": [],
+     "line": "This corroboration of the lesson he had just received put the finishing stroke to the wonder and stupefaction of M. Baptistin.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Monsieur Baptistin",
+     "also": [],
+     "line": "“Monsieur Baptistin,” said the count, “you have been in my service one year, the time I generally give myself to judge of the merits or demerits of those about me.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Baroness Danglars",
+     "also": [],
+     "line": "For the present, I will confine myself (if perfectly agreeable to you) to introducing you to the Baroness Danglars—excuse my impatience, my dear count, but a client like you is almost like a member of the family.”",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Baron Rothschild",
+     "also": [],
+     "line": "See, here are two similar letters to that you have yourself received; one from the house of Arstein & Eskeles of Vienna, to Baron Rothschild, the other drawn by Baring of London, upon M. Lafitte.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "M. Lafitte",
+     "also": [],
+     "line": "See, here are two similar letters to that you have yourself received; one from the house of Arstein & Eskeles of Vienna, to Baron Rothschild, the other drawn by Baring of London, upon M. Lafitte.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "De Villefort",
+     "also": [],
+     "line": "“De Villefort!",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Eugénie",
+     "also": [],
+     "line": "Come, don’t look so angry, and you shall have 4,000 francs of the money to do what you like with, and Eugénie shall have 2,000.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Edward",
+     "also": [],
+     "line": "My child, my darling Edward; speak to your mother—open your dear eyes and look on me once again!",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Madame Héloïse de Villefort",
+     "also": [],
+     "line": "“And I am Madame Héloïse de Villefort.”",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Haydée",
+     "also": [],
+     "line": "Well, Ali, my Nubian, believes me to be an Arab; Bertuccio, my steward, takes me for a Roman; Haydée, my slave, thinks me a Greek.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [
+    {
+     "name": "Madame Herbault",
+     "also": [
+      "Madame Emmanuel Herbault"
+     ],
+     "line": "Cocles opened the gate, and Baptistin, springing from the box, inquired whether Monsieur and Madame Herbault and Monsieur Maximilian Morrel would see his excellency the Count of Monte Cristo.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "M. Delaunay",
+     "also": [],
+     "line": "We can dispose of the business, if we please, in an hour, for I have received a letter from M. Delaunay, in which he offers to purchase the good-will of the house, to unite with his own, for 300,000 francs.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "Valentine",
+     "also": [],
+     "line": "In contrast with the old man, who is dragging his way to the tomb, are two children just entering into life—Valentine, the daughter by my first wife—Mademoiselle Renée de Saint-Méran—and Edward, the boy whose life you have this day saved.”",
+     "from": 48,
+     "from_label": "Chapter 48"
+    },
+    {
+     "name": "Mademoiselle Danglars",
+     "also": [],
+     "line": "While the rest of the company were discussing the approaching marriage of Mademoiselle Danglars, I was reading the paper to my grandfather; but when I came to the paragraph about you, although I had done nothing else but read it over to…",
+     "from": 51,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "Abbé Adelmonte",
+     "also": [
+      "Doctor Adelmonte"
+     ],
+     "line": "Thus, for instance, the excellent Abbé Adelmonte, of whom I spoke just now, made in this way some marvellous experiments.”",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Sicily",
+     "also": [],
+     "line": "These baskets contained four pyramids of most splendid fruit; there were Sicily pine-apples, pomegranates from Malaga, oranges from the Balearic Isles, peaches from France, and dates from Tunis.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "King Mithridates",
+     "also": [],
+     "line": "…was his Cornelius Nepos that Master Edward was repeating when he referred to King Mithridates,” continued the count, “and you interrupted him in a quotation which proves that his tutor has by no means neglected him, for your son is…",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Lady Macbeth",
+     "also": [],
+     "line": "Thus was Lady Macbeth served by her conscience, when she sought to give her son, and not her husband (whatever Shakespeare may say), a throne.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "M. Magendie",
+     "also": [],
+     "line": "What procureur has ever ventured to draw up an accusation against M. Magendie or M. Flourens, in consequence of the rabbits, cats, and guinea-pigs they have killed?—not one.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "M. Flourens",
+     "also": [],
+     "line": "What procureur has ever ventured to draw up an accusation against M. Magendie or M. Flourens, in consequence of the rabbits, cats, and guinea-pigs they have killed?—not one.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Monsieur Planche",
+     "also": [],
+     "line": "…thing is difficult to find in France, and your abbé is not probably disposed to make a journey to Paris on my account, I must continue to use Monsieur Planche’s anti-spasmodics; and mint and Hoffman’s drops are among my favorite remedies.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Mademoiselle Louise",
+     "also": [
+      "Louise"
+     ],
+     "line": "Still, though not actually received at the Hôtel Danglars in the light of an acknowledged friend, Louise was treated with far more kindness and consideration than is usually bestowed on a governess.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    },
+    {
+     "name": "Comte de Morcerf",
+     "also": [],
+     "line": "…box was placed at the disposal of Lucien Debray, who offered it to the Comte de Morcerf, who again, upon his rejection of it by Mercédès, sent it to Danglars, with an intimation that he should probably do himself the honor of…",
+     "from": 53,
+     "from_label": "Chapter 53"
+    },
+    {
+     "name": "Mademoiselle Mars",
+     "also": [],
+     "line": "“Why,” said Albert, “he was talked about for a week; then the coronation of the queen of England took place, followed by the theft of Mademoiselle Mars’s diamonds; and so people talked of something else.”",
+     "from": 53,
+     "from_label": "Chapter 53"
+    },
+    {
+     "name": "Major Black",
+     "also": [],
+     "line": "…louis; you save the lives of ladies of high rank and beauty; under the name of Major Black you run thoroughbreds ridden by tiny urchins not larger than marmots; then, when you have carried off the golden trophy of victory, instead of…",
+     "from": 53,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Major Cavalcanti",
+     "also": [],
+     "line": "This Major Cavalcanti is an old friend of yours, then?”",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Major Bartolomeo Cavalcanti",
+     "also": [],
+     "line": "“Then to admit no one except Major Bartolomeo Cavalcanti and his son.”",
+     "from": 54,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "M. Cavalcanti",
+     "also": [],
+     "line": "“And you want money; that is a matter of course, my dear M. Cavalcanti.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Monsieur Cavalcanti",
+     "also": [],
+     "line": "Now, you understand, my dear Monsieur Cavalcanti, that it is useless for you to tell people in France that you have been separated from your son for fifteen years.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [
+    {
+     "name": "Signor Gozzi",
+     "also": [],
+     "line": "…kind intention of the writer of this letter, you will find enclosed an order for 2,400 francs, payable in Florence, at Signor Gozzi’s; also a letter of introduction to the Count of Monte Cristo, on whom I give you a draft of 48,000 francs.",
+     "from": 56,
+     "from_label": "Chapter 56"
+    },
+    {
+     "name": "M. Ferrea",
+     "also": [],
+     "line": "I enclose a draft for 5,000 livres, payable on M. Ferrea, banker at Nice, and also a letter of introduction to the Count of Monte Cristo, whom I have directed to supply all your wants.",
+     "from": 56,
+     "from_label": "Chapter 56"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [
+    {
+     "name": "Barrois",
+     "also": [],
+     "line": "Both of the visitors, after saluting the old man and speaking to Barrois, a faithful servant, who had been twenty-five years in his service, took their places on either side of the paralytic.",
+     "from": 58,
+     "from_label": "Chapter 58"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [
+    {
+     "name": "M. Deschamps",
+     "also": [],
+     "line": "The same day the will was made, the witnesses were brought, it was approved by the old man, sealed in the presence of all and given in charge to M. Deschamps, the family notary.",
+     "from": 59,
+     "from_label": "Chapter 59"
+    },
+    {
+     "name": "Mademoiselle Valentine de Villefort",
+     "also": [],
+     "line": "“What,” said the notary, “do you not intend making Mademoiselle Valentine de Villefort your residuary legatee?”",
+     "from": 59,
+     "from_label": "Chapter 59"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [
+    {
+     "name": "Mademoiselle Noirtier de Villefort",
+     "also": [],
+     "line": "It would be noble to see Mademoiselle Noirtier de Villefort assuming the title of Madame Franz d’Épinay.”",
+     "from": 60,
+     "from_label": "Chapter 60"
+    },
+    {
+     "name": "Madame Franz",
+     "also": [],
+     "line": "It would be noble to see Mademoiselle Noirtier de Villefort assuming the title of Madame Franz d’Épinay.”",
+     "from": 60,
+     "from_label": "Chapter 60"
+    },
+    {
+     "name": "M. Duchâtel",
+     "also": [],
+     "line": "The moment I understand it there will no longer exist a telegraph for me; it will be nothing more than a sign from M. Duchâtel, or from M. Montalivet, transmitted to the prefect of Bayonne, mystified by two Greek words, têle , graphein .",
+     "from": 60,
+     "from_label": "Chapter 60"
+    },
+    {
+     "name": "M. Montalivet",
+     "also": [],
+     "line": "The moment I understand it there will no longer exist a telegraph for me; it will be nothing more than a sign from M. Duchâtel, or from M. Montalivet, transmitted to the prefect of Bayonne, mystified by two Greek words, têle , graphein .",
+     "from": 60,
+     "from_label": "Chapter 60"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "Mère Simon",
+     "also": [],
+     "line": "It must be the son of Mère Simon who has stolen them; I saw him strolling about here this morning.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter 62",
+   "people": [
+    {
+     "name": "Spahis",
+     "also": [],
+     "line": "“My dear Albert,” said he, “let me introduce to you M. Maximilian Morrel, captain of Spahis, my friend; and what is more—however the man speaks for himself—my preserver.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "Parisians",
+     "also": [],
+     "line": "…and yet the first day you set foot in Paris you instinctively display the greatest virtue, or rather the chief defect, of us eccentric Parisians,—that is, you assume the vices you have not, and conceal the virtues you possess.”",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Romans",
+     "also": [],
+     "line": "Could you comprehend how the Romans stuffed their pheasants with assafœtida, and the Chinese eat swallows’ nests?",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Master Benedetto",
+     "also": [],
+     "line": "“Yes,” said the man, thrusting his hands into his pockets, and looking impudently at the youth; “I have taken the whim into my head; do you understand, Master Benedetto?”",
+     "from": 64,
+     "from_label": "Chapter 64"
+    },
+    {
+     "name": "Master Caderousse",
+     "also": [],
+     "line": "“I warn you, Master Caderousse, that you are mistaken.”",
+     "from": 64,
+     "from_label": "Chapter 64"
+    },
+    {
+     "name": "M. Bossuet",
+     "also": [],
+     "line": "“Do you think so, M. Bossuet?",
+     "from": 64,
+     "from_label": "Chapter 64"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [
+    {
+     "name": "Armilly",
+     "also": [],
+     "line": "“It is Mademoiselle Louise d’Armilly, who is playing while Mademoiselle Danglars is in bed.”",
+     "from": 65,
+     "from_label": "Chapter 65"
+    },
+    {
+     "name": "Hermine",
+     "also": [],
+     "line": "“You are, then, doubtless, the Count of Monte Cristo, of whom Hermine has talked to me so much?”",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Mademoiselle Cornélie",
+     "also": [],
+     "line": "At the door of her apartment the baroness met Mademoiselle Cornélie, her confidential maid.",
+     "from": 65,
+     "from_label": "Chapter 65"
+    },
+    {
+     "name": "M. Demoustier",
+     "also": [],
+     "line": "My money boxes are my Pactolus, as, I think, M. Demoustier says, and I will not retard its course, or disturb its calm.",
+     "from": 65,
+     "from_label": "Chapter 65"
+    }
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [
+    {
+     "name": "Tuscany",
+     "also": [],
+     "line": "At this moment he will have left Elba, to go whither I know not, but assuredly to attempt a landing either at Naples, or on the coast of Tuscany, or perhaps on the shores of France.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Monsieur Danglars",
+     "also": [],
+     "line": "…in the same degree diminish your credit and fictitious fortune; to follow out my simile, your skin has been opened by bleeding, and this if repeated three or four times will cause death—so pay attention to it, my dear Monsieur Danglars.",
+     "from": 66,
+     "from_label": "Chapter 66"
+    }
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [
+    {
+     "name": "Count Cavalcanti",
+     "also": [],
+     "line": "“Yes, with Count Cavalcanti, the marquis his father, Madame Danglars, M. and Madame de Villefort,—charming people,—M. Debray, Maximilian Morrel, and M. de Château-Renaud.”",
+     "from": 68,
+     "from_label": "Chapter 68"
+    },
+    {
+     "name": "Queen Mab",
+     "also": [],
+     "line": "…to have stayed with his mother for four days at Tréport, it would have been a condescension or a martyrdom, while I return, more contented, more peaceful—shall I say more poetic!—than if I had taken Queen Mab or Titania as my companion.”",
+     "from": 68,
+     "from_label": "Chapter 68"
+    },
+    {
+     "name": "Count Saint-Germain",
+     "also": [],
+     "line": "I believe, while the Countess G—— takes you for Lord Ruthven, my mother imagines you to be Cagliostro or the Count Saint-Germain.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [
+    {
+     "name": "M. Zaccone",
+     "also": [],
+     "line": "“I knew his father, M. Zaccone.”",
+     "from": 69,
+     "from_label": "Chapter 69"
+    },
+    {
+     "name": "King Otho",
+     "also": [],
+     "line": "After the battle of Navarino, when the Greek government was consolidated, he asked of King Otho a mining grant for that district, which was given him.",
+     "from": 69,
+     "from_label": "Chapter 69"
+    },
+    {
+     "name": "Monsieur Zaccone",
+     "also": [],
+     "line": "“You mean Monsieur Zaccone, I presume?”",
+     "from": 69,
+     "from_label": "Chapter 69"
+    }
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter 74",
+   "people": [
+    {
+     "name": "M. Nortier",
+     "also": [],
+     "line": "“Tell M. Nortier,” resumed Villefort, “that what he demands is impossible.”",
+     "from": 74,
+     "from_label": "Chapter 74"
+    }
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 75",
+   "people": [
+    {
+     "name": "General de Quesnel",
+     "also": [],
+     "line": "“I believe I know M. Franz d’Épinay,” said the count; “is he not the son of General de Quesnel, who was created Baron d’Épinay by Charles X.?”",
+     "from": 60,
+     "from_label": "Chapter 60"
+    },
+    {
+     "name": "General Durand",
+     "also": [],
+     "line": "“‘To be given, after my death, to General Durand, who shall bequeath the packet to his son, with an injunction to preserve it as containing an important document.’",
+     "from": 75,
+     "from_label": "Chapter 75"
+    },
+    {
+     "name": "General Flavien de Quesnel",
+     "also": [],
+     "line": "…Elba, recommending to the kindness and the confidence of the Bonapartist Club, General Flavien de Quesnel, who having served the emperor from 1804 to 1814 was supposed to be devoted to the interests of the Napoleon dynasty…",
+     "from": 75,
+     "from_label": "Chapter 75"
+    }
+   ]
+  },
+  {
+   "chapter": 76,
+   "label": "Chapter 76",
+   "people": [
+    {
+     "name": "Prince Cavalcanti",
+     "also": [],
+     "line": "Then, turning to Monte Cristo, he said, “Prince Cavalcanti is a charming young man, is he not?",
+     "from": 76,
+     "from_label": "Chapter 76"
+    },
+    {
+     "name": "Catalane",
+     "also": [],
+     "line": "“Well,” said he, filling the glasses, “let us drink to Captain Edmond Dantès, husband of the beautiful Catalane!”",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Hamlet",
+     "also": [],
+     "line": "“Yes,” said Monte Cristo, “I have heard that; but, as Claudius said to Hamlet, ‘it is a law of nature; their fathers died before them, and they mourned their loss; they will die before their children, who will, in their turn, grieve for…",
+     "from": 76,
+     "from_label": "Chapter 76"
+    },
+    {
+     "name": "Sir Mocker",
+     "also": [],
+     "line": "“Oh, don’t worry about me, Sir Mocker,” said Danglars; then turning to Monte Cristo he said:",
+     "from": 76,
+     "from_label": "Chapter 76"
+    }
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter 77",
+   "people": [
+    {
+     "name": "Selim",
+     "also": [],
+     "line": "“Near the barrels stood Selim, my father’s favorite, whom I mentioned to you just now.",
+     "from": 77,
+     "from_label": "Chapter 77"
+    },
+    {
+     "name": "Vasiliki",
+     "also": [],
+     "line": "‘Take courage, Vasiliki,’ said he; ‘today arrives the firman of the master, and my fate will be decided.",
+     "from": 77,
+     "from_label": "Chapter 77"
+    },
+    {
+     "name": "Palikares",
+     "also": [],
+     "line": "‘Take away Vasiliki!’ said my father to his Palikares.",
+     "from": 77,
+     "from_label": "Chapter 77"
+    },
+    {
+     "name": "Albanian",
+     "also": [],
+     "line": "“Countess,” returned Franz, totally unheeding her raillery, “I asked you a short time since if you knew any particulars respecting the Albanian lady opposite; I must now beseech you to inform me who and what is her husband?”",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Kourchid",
+     "also": [],
+     "line": "“Had treated with the Seraskier [15] Kourchid, who had been sent by the sultan to gain possession of the person of my father; it was then that Ali Tepelini—after having sent to the sultan a French officer in whom he reposed great…",
+     "from": 77,
+     "from_label": "Chapter 77"
+    },
+    {
+     "name": "Mademoiselle Goodness",
+     "also": [],
+     "line": "“Oh, that is charming,” said Albert, “how I should like to hear my countrywomen called Mademoiselle Goodness, Mademoiselle Silence, Mademoiselle Christian Charity!",
+     "from": 77,
+     "from_label": "Chapter 77"
+    },
+    {
+     "name": "Mademoiselle Silence",
+     "also": [],
+     "line": "“Oh, that is charming,” said Albert, “how I should like to hear my countrywomen called Mademoiselle Goodness, Mademoiselle Silence, Mademoiselle Christian Charity!",
+     "from": 77,
+     "from_label": "Chapter 77"
+    },
+    {
+     "name": "Mademoiselle Chastity-Modesty-Innocence Danglars",
+     "also": [],
+     "line": "Only think, then, if Mademoiselle Danglars, instead of being called Claire-Marie-Eugénie, had been named Mademoiselle Chastity-Modesty-Innocence Danglars; what a fine effect that would have produced on the announcement of her marriage!”",
+     "from": 77,
+     "from_label": "Chapter 77"
+    }
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 78",
+   "people": [
+    {
+     "name": "M. Fernand Mondego",
+     "also": [
+      "Colonel Fernand",
+      "General Fernand"
+     ],
+     "line": "“He is merely my father,” said Albert—“M. Fernand Mondego, Count of Morcerf, an old soldier who has fought in twenty battles and whose honorable scars they would denounce as badges of disgrace.”",
+     "from": 78,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "Philip",
+     "also": [],
+     "line": "And Philip, urged by his own curiosity, entered the gallery; a second afterwards, Monte Cristo appeared on the threshold.",
+     "from": 78,
+     "from_label": "Chapter 78"
+    }
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 79",
+   "people": [
+    {
+     "name": "Avrigny",
+     "also": [],
+     "line": "Madeleine was the daughter of M. d’Avrigny, and Antoinette his niece.",
+     "from": 72,
+     "from_label": "Chapter 72"
+    },
+    {
+     "name": "Monsieur Officer",
+     "also": [],
+     "line": "“And now remember one thing, Monsieur Officer, that my grandfather commands you not to take any rash or ill-advised step which would be likely to compromise our happiness.”",
+     "from": 79,
+     "from_label": "Chapter 79"
+    }
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [
+    {
+     "name": "Madeleine",
+     "also": [],
+     "line": "Madeleine was the daughter of M. d’Avrigny, and Antoinette his niece.",
+     "from": 72,
+     "from_label": "Chapter 72"
+    }
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 81",
+   "people": [
+    {
+     "name": "Monsieur Pailletin",
+     "also": [],
+     "line": "“Monsieur Pailletin, if you please, my good woman,” replied Andrea.",
+     "from": 81,
+     "from_label": "Chapter 81"
+    },
+    {
+     "name": "Count Benedetto",
+     "also": [],
+     "line": "I might as well say Count Benedetto.",
+     "from": 81,
+     "from_label": "Chapter 81"
+    },
+    {
+     "name": "Monsieur Count",
+     "also": [],
+     "line": "“I was saying to him only yesterday, ‘You are imprudent, Monsieur Count; for when you go to Auteuil and take your servants the house is left unprotected.",
+     "from": 81,
+     "from_label": "Chapter 81"
+    }
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 83",
+   "people": [
+    {
+     "name": "Toulon",
+     "also": [],
+     "line": "…the smugglers replied that, although successful in landing their cargo in safety, they had scarcely done so when they received intelligence that a guard-ship had just quitted the port of Toulon and was crowding all sail towards them.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 85",
+   "people": [
+    {
+     "name": "Shakespeare",
+     "also": [],
+     "line": "Thus was Lady Macbeth served by her conscience, when she sought to give her son, and not her husband (whatever Shakespeare may say), a throne.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    },
+    {
+     "name": "Florentin",
+     "also": [],
+     "line": "“Florentin here!” cried he, starting up; “is my mother ill?",
+     "from": 85,
+     "from_label": "Chapter 85"
+    }
+   ]
+  },
+  {
+   "chapter": 86,
+   "label": "Chapter 86",
+   "people": [
+    {
+     "name": "Mr. President",
+     "also": [],
+     "line": "“‘Mr. President,—I can furnish the committee of inquiry into the conduct of the Lieutenant-General the Count of Morcerf in Epirus and in Macedonia with important particulars.’",
+     "from": 86,
+     "from_label": "Chapter 86"
+    }
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 90",
+   "people": [
+    {
+     "name": "Yanina",
+     "also": [],
+     "line": "“Did I hear rightly, monsieur,” said Monte Cristo “that you served at Yanina?”",
+     "from": 53,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 92",
+   "people": [
+    {
+     "name": "General Morcerf",
+     "also": [],
+     "line": "Ten minutes afterwards, General Morcerf was seen on the steps in a black coat with a military collar, black pantaloons, and black gloves.",
+     "from": 92,
+     "from_label": "Chapter 92"
+    }
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 94",
+   "people": [
+    {
+     "name": "Monsieur Procureur",
+     "also": [],
+     "line": "“In his study, Monsieur Procureur—in his study!",
+     "from": 94,
+     "from_label": "Chapter 94"
+    },
+    {
+     "name": "Signor Giacomo Busoni",
+     "also": [],
+     "line": "This new tenant, who, as we have said, was an Italian, was called Il Signor Giacomo Busoni.",
+     "from": 94,
+     "from_label": "Chapter 94"
+    }
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Chapter 97",
+   "people": [
+    {
+     "name": "M. Léon",
+     "also": [],
+     "line": "“M. Léon d’Armilly, twenty years of age; profession, artist; hair black, eyes black; travelling with his sister.”",
+     "from": 97,
+     "from_label": "Chapter 97"
+    }
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Chapter 98",
+   "people": [
+    {
+     "name": "Mr. Commissary",
+     "also": [],
+     "line": "“Follow me, Mr. Commissary!” said the brigadier; “tread in my steps.”",
+     "from": 98,
+     "from_label": "Chapter 98"
+    }
+   ]
+  },
+  {
+   "chapter": 99,
+   "label": "Chapter 99",
+   "people": [
+    {
+     "name": "M. Benedetto",
+     "also": [],
+     "line": "Impostor, indeed!—M. Andrea Cavalcanti, or rather M. Benedetto, is nothing more nor less than an assassin!”",
+     "from": 99,
+     "from_label": "Chapter 99"
+    }
+   ]
+  },
+  {
+   "chapter": 107,
+   "label": "Chapter 107",
+   "people": [
+    {
+     "name": "M. Racine",
+     "also": [],
+     "line": "“’Tis you who have named him, as M. Racine says.",
+     "from": 107,
+     "from_label": "Chapter 107"
+    },
+    {
+     "name": "Monsieur Pixérécourt",
+     "also": [],
+     "line": "Well, am I to rush into his arms, and strain him to my heart, crying, ‘My father, my father!’ like Monsieur Pixérécourt.” [27]",
+     "from": 107,
+     "from_label": "Chapter 107"
+    }
+   ]
+  },
+  {
+   "chapter": 110,
+   "label": "Chapter 110",
+   "people": [
+    {
+     "name": "Mr. Procureur",
+     "also": [],
+     "line": "“Are you looking for anything, Mr. Procureur?” asked Benedetto, with his most ingratiating smile.",
+     "from": 110,
+     "from_label": "Chapter 110"
+    }
+   ]
+  },
+  {
+   "chapter": 111,
+   "label": "Chapter 111",
+   "people": [
+    {
+     "name": "Titans",
+     "also": [],
+     "line": "Dantès redoubled his efforts; he seemed like one of the ancient Titans, who uprooted the mountains to hurl against the father of the gods.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "M. Procureur",
+     "also": [],
+     "line": "“You are not exactly right, M. Procureur; you must go farther back.”",
+     "from": 111,
+     "from_label": "Chapter 111"
+    }
+   ]
+  },
+  {
+   "chapter": 114,
+   "label": "Chapter 114",
+   "people": [
+    {
+     "name": "Gracchi",
+     "also": [],
+     "line": "All these preparations had collected a number of idlers round the door of Signor Pastrini’s; the descendants of Marius and the Gracchi were also not wanting.",
+     "from": 114,
+     "from_label": "Chapter 114"
+    }
+   ]
+  },
+  {
+   "chapter": 115,
+   "label": "Chapter 115",
+   "people": [
+    {
+     "name": "Monsieur Deniseau",
+     "also": [],
+     "line": "…cheese more fresh, while those dreadful vulgar onions recalled to his mind certain sauces and side-dishes, which his cook prepared in a very superior manner whenever he said, “Monsieur Deniseau, let me have a nice little fricassee today.",
+     "from": 115,
+     "from_label": "Chapter 115"
+    }
+   ]
+  },
+  {
+   "chapter": 116,
+   "label": "Chapter 116",
+   "people": [
+    {
+     "name": "Papal States",
+     "also": [],
+     "line": "…above the head, stared at the traveller, the post-chaise, and the horses; to these were added about fifty little vagabonds from the Papal States, who earned a pittance by diving into the Tiber at high water from the bridge of St. Angelo.",
+     "from": 114,
+     "from_label": "Chapter 114"
+    }
+   ]
+  },
+  {
+   "chapter": 117,
+   "label": "Chapter 117",
+   "people": [
+    {
+     "name": "Amphitrite",
+     "also": [],
+     "line": "…of the fanciful ideas in heathen mythology, its indiscreet rays reappeared on the summit of every wave, as if the god of fire had just sunk upon the bosom of Amphitrite, who in vain endeavored to hide her lover beneath her azure mantle.",
+     "from": 117,
+     "from_label": "Chapter 117"
+    }
+   ]
+  }
+ ]
+}

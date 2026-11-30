@@ -1,0 +1,240 @@
+{
+ "slug": "the-valley-of-eyes-unseen",
+ "rank": 248,
+ "built": "2026-11-30",
+ "pg": 76222,
+ "title": "The Valley of Eyes Unseen",
+ "author": "Gilbert Collins",
+ "blurb": "The valley of eyes unseen by Gilbert Collins is a novel written in the early 20th century. It appears to be a lost-world adventure framed as a manuscript within a narrative, following Hugh Jevons, the scholar-adventurer Ronald Mirlees, and the commanding Saunders Philipson as they’re drawn into a…",
+ "genres": [
+  "Adventure",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 339,
+ "short": "The Valley of Eyes Unseen",
+ "chapters": 16,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr. Mirlees",
+     "also": [
+      "Mr. Ronald Mirlees",
+      "Mirlees"
+     ],
+     "line": "\"Our Shanghai correspondent writes: 'Mr. Ronald Mirlees, the well-known author, was discovered dead in the Marco Polo Hotel of this city, this morning about eight o'clock, under circumstances of considerable mystery.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Artificer",
+     "also": [],
+     "line": "It wouldn't square with my idea of the Great Artificer.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Alexis Delabre",
+     "also": [],
+     "line": "The boy becoming terror-stricken screamed for help, and other servants rushed in, followed by Mr. Alexis Delabre (Manager, Marco Polo Hotel), who overheard the boy's cries.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "European",
+     "also": [],
+     "line": "Arrangements to publish Treasure of Asia had confined me a good deal to the European quarter of Shanghai, a city for which I never harboured any great love, and I felt once more the stirrings that have so often driven me up country to the…",
+     "from": 2,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Saunders Philipson",
+     "also": [
+      "Philipson",
+      "Mr. Saunders Philipson"
+     ],
+     "line": "'Now,' said Philipson, waving me back to my settee and taking a chair himself.",
+     "from": 3,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Stephen Poyning",
+     "also": [
+      "Poyning"
+     ],
+     "line": "Poyning faced the landlady.",
+     "from": 4,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Cathay",
+     "also": [],
+     "line": "…him I have gone away for an indefinite period, and that he is to shut the house and return to his people; if he does not hear from me in six months, he is to hand over my belongings to the manager of the Bank of Cathay, who is my executor.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Sing",
+     "also": [],
+     "line": "The launch has been held ready day and night for the past week, and I have no doubt Ah Sing at least is glad matters have come to a head.",
+     "from": 3,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Lo Eng",
+     "also": [],
+     "line": "'My boy, Lo Eng, will let you in.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Kalliboas",
+     "also": [],
+     "line": "The tall greyhead, whose name we had discovered to be Kalliboas—that is the nearest I can get in our letters to the very musical way we always heard it pronounced—now led through to rooms that had been made ready for us.",
+     "from": 10,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Tibetan",
+     "also": [],
+     "line": "The obo consists of slabs of slate—which often lies ready to hand on the mountain sides—set up like a house of cards and inscribed all over with Tibetan characters.",
+     "from": 4,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Alexander",
+     "also": [],
+     "line": "An idle fancy of mine, of course, but the reason I addressed him as worthy Macedonian was that his features bear a perfect resemblance to the busts of Alexander the Great.'",
+     "from": 4,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Princess Helene",
+     "also": [
+      "Helene"
+     ],
+     "line": "The Princess Helene said I would walk again in three days, and—'",
+     "from": 13,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Major Fetherston",
+     "also": [],
+     "line": "My father's last letter to me had mentioned that he was going up country to investigate native traditions, but in this letter to Major Fetherston he actually specified the tradition.",
+     "from": 14,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Princess Euphrosune",
+     "also": [],
+     "line": "It was then that I learned her name was indeed Helene, and that she was twin sister of the Princess Euphrosune.",
+     "from": 14,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Hephaistion",
+     "also": [],
+     "line": "His best friend among the generals of his army, Hephaistion, had died, leaving him almost alone in the midst of a swarm of traitors awaiting only the moment to revolt.",
+     "from": 11,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Macedonians",
+     "also": [],
+     "line": "We know that the conqueror's features were remarkably like those of his friend Hephaistion, and from this may reasonably assume that his was a type of personal beauty not uncommon among the Macedonians who followed him into Asia.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "M. Ford",
+     "also": [],
+     "line": "M. Ford ( Ford Madox Hueffer )",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Lady Dorothy Mills",
+     "also": [],
+     "line": "THE ROAD By Lady Dorothy Mills",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  }
+ ]
+}

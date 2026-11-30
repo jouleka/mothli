@@ -1,0 +1,86 @@
+{
+ "slug": "the-sorrows-of-young-werther",
+ "rank": 99,
+ "built": "2026-11-30",
+ "pg": 2527,
+ "title": "The Sorrows of Young Werther",
+ "author": "Johann Wolfgang von Goethe",
+ "blurb": "\"The Sorrows of Young Werther\" by Johann Wolfgang Goethe is an epistolary novel published in 1774. Through passionate letters to a friend, young artist Werther recounts his enchantment with a fictional village and its simple peasants.",
+ "genres": [
+  "Classics",
+  "Romance"
+ ],
+ "minutes": 173,
+ "short": "The Sorrows of Young Werther",
+ "chapters": 3,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Charlotte",
+     "also": [],
+     "line": "I talked with Charlotte of the inconceivable manner in which men allow themselves to be blinded; how any one could avoid suspecting some deception, when seven florins only were allowed to defray expenses twice as great.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Albert",
+     "also": [],
+     "line": "Albert is arrived, and I must take my departure.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Wilhelm",
+     "also": [],
+     "line": "And yet, Wilhelm, with all this heavenly confidence,—if I know myself, and should ever dare—you understand me.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Creator",
+     "also": [],
+     "line": "…the inaccessible mountains, across the desert which no mortal foot has trod, far as the confines of the unknown ocean, breathes the spirit of the eternal Creator; and every atom to which he has given existence finds favour in his sight.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Werther",
+     "also": [],
+     "line": "We shall live again, Werther!\" she continued, with a firm but feeling voice; \"but shall we know one another again—what do you think? what do you say?\"",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Daura",
+     "also": [],
+     "line": "Daura, my daughter, thou wert fair, fair as the moon on Fura, white as the driven snow, sweet as the breathing gale.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Colma",
+     "also": [],
+     "line": "Oft had they seen the grave of Salgar, the dark dwelling of white-bosomed Colma.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1550 @@
+{
+ "slug": "jane-seton",
+ "rank": 141,
+ "built": "2026-11-30",
+ "pg": 64836,
+ "title": "Jane Seton; Or, The King's Advocate: A Scottish Historical Romance",
+ "author": "James Grant",
+ "blurb": "\"Jane Seton; or, The King's Advocate: A Scottish Historical Romance\" by James Grant is a historical romance novel written in the mid-19th century.",
+ "genres": [
+  "Romance",
+  "Historical fiction"
+ ],
+ "minutes": 655,
+ "short": "Jane Seton",
+ "chapters": 61,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Redhall",
+     "also": [],
+     "line": "This man was Sir Adam Otterburn, of Redhall, the King's Advocate in the recently-instituted College of Justice, a great favourite with his royal master, and one who, for his learning, probity, courage, and office, was loved by some…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Jane Seton",
+     "also": [
+      "Lady Jane Seton"
+     ],
+     "line": "The younger ladies were Jane Seton, her daughter, Marion Logan of Restalrig, Alison Hume of Fastcastle, and Sybil Douglas of Kilspindie, all noble damsels, who had come to Edinburgh to witness the splendid entrée of Queen Magdalene.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Master Sabrino",
+     "also": [
+      "Sabrino"
+     ],
+     "line": "…nose, capacious mouth, and long pendent ears adorned with massive silver rings, Master Sabrino, being the first or the second person of his colour ever seen in Scotland, was an object of fear to some, disgust to others, and wonder to all.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Queen Magdalene",
+     "also": [
+      "Magdalene"
+     ],
+     "line": "The younger ladies were Jane Seton, her daughter, Marion Logan of Restalrig, Alison Hume of Fastcastle, and Sybil Douglas of Kilspindie, all noble damsels, who had come to Edinburgh to witness the splendid entrée of Queen Magdalene.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "King James",
+     "also": [],
+     "line": "…a circumstance which alone, on this auspicious day, confined him to a cushioned chair at the window of his house, which overlooked the High-street, where all the beauty and bravery of Edinburgh had thronged to welcome home King James.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Angus",
+     "also": [
+      "Angus"
+     ],
+     "line": "…accused of leaguing with that false traitor, Archibald Douglas, sometime Earl of Angus, who had recently been on the borders, at the head of some English moss-troopers, infesting the bounds of the knight, Sir Mark Kerr, of Cessford.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Adam Otterburn",
+     "also": [],
+     "line": "This man was Sir Adam Otterburn, of Redhall, the King's Advocate in the recently-instituted College of Justice, a great favourite with his royal master, and one who, for his learning, probity, courage, and office, was loved by some…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Earl",
+     "also": [],
+     "line": "\"How little can they imagine that I am so near them,\" said the Earl of Ashkirk (for the stranger was no other than he), as he dived among the crowd and disappeared.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Scots",
+     "also": [],
+     "line": "…to their old hereditary line of princes was then an inborn sentiment in the Scots, who were devout believers in the divine right of kings, and had not yet been taught by their preachers to view their old regal race as tyrants and…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Robert Barton",
+     "also": [],
+     "line": "…Magdalene, on landing from the high-pooped and gaily-bannered ship of Sir Robert Barton, the king's admiral, knelt gracefully down on the sands of Leith, and lifting a handful to her lips, kissed it ere she threw it away…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Provost",
+     "also": [],
+     "line": "…the city sword and mace, and his own helmet and banner borne before him, the Lord Provost, Sir James Lawson, of the Highrigs, with all the baillies and burgesses clad in gowns of scarlet, furred with miniver, and wearing chains of gold…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir James Lawson",
+     "also": [],
+     "line": "…and mace, and his own helmet and banner borne before him, the Lord Provost, Sir James Lawson, of the Highrigs, with all the baillies and burgesses clad in gowns of scarlet, furred with miniver, and wearing chains of gold; the heralds…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Abbot",
+     "also": [],
+     "line": "…Holyrood kept the Canongate (which is but a further continuation of the same thoroughfare) well causewayed, for which the reverend Lord Abbot levied a duty upon every cart, laden or unladen, which entered the eastern barrier of the burgh.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Countess Dowager",
+     "also": [],
+     "line": "…a hauteur of brow which the sweet expression of her mouth alone relieved, the Countess Dowager of Ashkirk, though all but unable to read or write (for letters were then held in low repute), was a woman of a shrewd and masculine turn of…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Chancellor",
+     "also": [],
+     "line": "…sixth Earl of Angus, and Knight of St. Michael, from his high offices of Lord Chancellor and Lieutenant of the East and Middle Marches, with all the noblesse of his surname and faction, to exile in England; where, like all Scottish…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Mark Kerr",
+     "also": [],
+     "line": "…accused of leaguing with that false traitor, Archibald Douglas, sometime Earl of Angus, who had recently been on the borders, at the head of some English moss-troopers, infesting the bounds of the knight, Sir Mark Kerr, of Cessford.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Sir Roland",
+     "also": [
+      "Sir Roland Vipont",
+      "Roland"
+     ],
+     "line": "Tall, and finely formed, with an erect bearing and athletic figure, Sir Roland Vipont was the very model of a graceful cavalier.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sybil Douglas",
+     "also": [
+      "Sybil"
+     ],
+     "line": "The younger ladies were Jane Seton, her daughter, Marion Logan of Restalrig, Alison Hume of Fastcastle, and Sybil Douglas of Kilspindie, all noble damsels, who had come to Edinburgh to witness the splendid entrée of Queen Magdalene.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "James",
+     "also": [],
+     "line": "\"Then, James must be ascending the West Bow,\" replied the countess, as a commotion and murmur became apparent among the mighty masses that crowded the whole street.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lady Jane",
+     "also": [],
+     "line": "\"I trust your majesty is mistaken,\" replied the young man, hurriedly, and with confusion; \"she is the countess dowager of Ashkirk, with her daughter the Lady Jane.\"",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Marion Logan",
+     "also": [
+      "Marion"
+     ],
+     "line": "The younger ladies were Jane Seton, her daughter, Marion Logan of Restalrig, Alison Hume of Fastcastle, and Sybil Douglas of Kilspindie, all noble damsels, who had come to Edinburgh to witness the splendid entrée of Queen Magdalene.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Ashkirk",
+     "also": [],
+     "line": "\"Of the queen's, you mean, Lady Ashkirk,\" said Alison Home, \"for his lordship is a great admirer of beauty.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Alison Home",
+     "also": [
+      "Alison"
+     ],
+     "line": "Alison of Fastcastle was a beautiful blonde; she carried a falcon on her wrist, and from time to time pressed its smooth pinions against her dimpled cheek.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Andrew Preston",
+     "also": [],
+     "line": "Under the high sheriff of Lothian and Sir Andrew Preston of Gourtoun, a strong body of mounted spearmen, sheathed in dark armour, cleared and lined the streets, while the provost, Sir James Lawson of the Highrigs, chequered them with…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "King David",
+     "also": [],
+     "line": "Deeply and hoarsely carthoun and culverin thundered from the towers of St. Margaret and King David, and a deafening shout of welcome and acclamation resounded from the crowded streets.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Fastcastle",
+     "also": [],
+     "line": "Alison of Fastcastle was a beautiful blonde; she carried a falcon on her wrist, and from time to time pressed its smooth pinions against her dimpled cheek.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Archibald",
+     "also": [],
+     "line": "\"Whom think ye, but I ; and my leal Lord Archibald was the errant knight who saved me from the savage warrior, and he was no other than thy father, dear Alison, Sir Cuthbert Home of Fastcastle, who died by King James's side at Flodden; for…",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir David Lindesay",
+     "also": [],
+     "line": "The young man sighed and bit his lips as he checked his horse a little, and permitted Sir David Lindesay of the Mount, another favourite, to assume his place by the side of the king.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Queen Margaret",
+     "also": [],
+     "line": "…espoused the younger sister of Henry Tudor, though liking not the English match, I was appointed a lady of honour to Queen Margaret, for then—(and the countess spoke bitterly)— then to be a Douglas was different from what it is to-day!",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir Norman Leslie",
+     "also": [],
+     "line": "He was Sir Norman Leslie of Rothes, who, a few years after, slew the cardinal in his archiepiscopal palace.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir Rowland Vipont",
+     "also": [],
+     "line": "\"By my troth, lady countess,\" said Alison Home, \"if you mean Sir Rowland Vipont, the Master of the King's Ordnance, I think him so finished a cavalier that no court in Europe could improve him more.\"",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "King Cupid",
+     "also": [],
+     "line": "\"Save the court of King Cupid,\" said Marion.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "King Francis",
+     "also": [],
+     "line": "When thou seemest so much pleased with her, what surety have I that I was not forgotten by her admirer, amid all the gaieties, the fêtes, and splendour of King Francis' court?\"",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "King Arthur",
+     "also": [],
+     "line": "I think she is like la belle Isonde, in Sir Thomas Malory's 'Romance of King Arthur,'\" replied Vipont, drawing near Jane, while, as if instinctively, the other persons present withdrew to the extreme end of the apartment, and conversed…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Sir David Falconer",
+     "also": [],
+     "line": "…mine own ladyekin, of the solemn vow he swore, when, by the troopers of Angus, Sir David Falconer was slain by his side, under the ramparts of Tantallon—that solemn vow made above a crucifix and dagger, never while he lived to forgive a…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Sir Thomas Malory",
+     "also": [],
+     "line": "I think she is like la belle Isonde, in Sir Thomas Malory's 'Romance of King Arthur,'\" replied Vipont, drawing near Jane, while, as if instinctively, the other persons present withdrew to the extreme end of the apartment, and conversed…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Queen Eleonora",
+     "also": [],
+     "line": "\"He sat by the side of Queen Eleonora, and when the sixth cavalier was unhorsed, sprang up from his seat, and throwing his blue bonnet into the air, exclaimed, 'Now, God be with thee, my valiant Vipont, thou hast well sustained our…",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "King William",
+     "also": [],
+     "line": "The pages of the Forest Laws , written by King William the Lion, lay before him, but his eyes were fixed on his jewelled poniard that lay on the table close by, showing how his mind wandered from the subject he had sat down to study to the…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Nichol Birrel",
+     "also": [
+      "Birrel",
+      "Nichol"
+     ],
+     "line": "This worthy was Nichol Birrel, the brodder or witch-pricker of the newly-established high court of justiciary, one of the most unscrupulous and atrocious ruffians that ever occupied this important, and, in after years, lucrative situation.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lady Seton",
+     "also": [],
+     "line": "…him in the gloaming by Leith Loan or the Burghmuir; for they were pure cloth-of-gold, and champit with pearls, so that I marvel not the Lady Seton smiled so brightly; for, if love maketh a woman's eye bright, gold will make it brighter.\"",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir Thomas",
+     "also": [],
+     "line": "\"I crave pardon, Sir Adam; but when I bethink me that this Sir Thomas of Bombie had the lairds of Achlane, Glenshannoch, and Bourg, with nine other knights of his surname to avenge him, I surely ran some risk.\"",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Lord Ashkirk",
+     "also": [],
+     "line": "\"Rejoiced as I am to see you, Lord Ashkirk, for the memory of our old friendship, I would rather you were a thousand miles hence than standing to-night in the streets of Edinburgh.\"",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Cardinal Beaton",
+     "also": [],
+     "line": "\"Something might have been achieved by his eminence the Cardinal Beaton, whom I know to be my friend—for I am come, like himself, of an old Fifeshire family—when lo! the first barge from the shore brought a packet from Sir Adam Otterburn…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Sir Captain",
+     "also": [],
+     "line": "\"Methinks, Sir Captain of the Ordnance, it was fortunate for thee that I was not even one mile from this when those ruffians had thee at such vantage; but dost know wherefore they beset thee so?\"",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Sir James Poulis",
+     "also": [],
+     "line": "…of his day; and not many weeks had elapsed since, at the head of three hundred men-at-arms, he had been severely repulsed in an attempt to sack and burn the tower of his neighbour, Sir James Poulis of Colinton, the lord clerk register.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Sir John Forrester",
+     "also": [
+      "Forrester"
+     ],
+     "line": "\"Holy mass!\" said Forrester, looking down the long staircase, \"here cometh Vipont, and his new valet with the outrageous sword!\"",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Henry",
+     "also": [],
+     "line": "\" Redlegs! soh! a ceremonious title for his eminence; I pray God, you have not become tainted by the damning heresies of this English Henry, who has so long been your patron.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Albany",
+     "also": [],
+     "line": "It was one of his new additions to the regal mansion which his uncle Albany, and his father, James IV., had first engrafted on the old monastic edifice of the Holy Cross.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Sir John",
+     "also": [],
+     "line": "\"Nay, Sir John of Kincavil,\" said the king, \"thou art too severe to be gallant.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Englishmen",
+     "also": [],
+     "line": "\"The mere rebellion of Earl John of Ashkirk I might have forgotten, and that of his son I could have forgiven, but his leaguing with Englishmen never!",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Rothes",
+     "also": [],
+     "line": "He was Sir Norman Leslie of Rothes, who, a few years after, slew the cardinal in his archiepiscopal palace.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir Thomas Clifford",
+     "also": [],
+     "line": "…as they marched between the double ranks that led to the foot of the grand staircase, jostling as they ascended the train of Sir Thomas Clifford, the ambassador of England—a country which the cardinal abhorred, politically and religiously.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Lord Jeffrey",
+     "also": [],
+     "line": "…conversed in the old-court Scots, then \"the language of a whole country\" (says Lord Jeffrey in one of his able essays), \"an independent kingdom, still separate in laws, character, and manners; a language by no means common to the vulgar…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Queen Claud",
+     "also": [],
+     "line": "This charming daughter of Queen Claud the Good was (as we have elsewhere said) only in her sixteenth year.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Lord Arran",
+     "also": [
+      "Arran"
+     ],
+     "line": "Margaret Countess of Arran, the ladies of Barncleugh and Evandale, Dalserf, and Drumrye, of Raploch, and others, all wives and daughters of knights and gentlemen of the hostile surname, were gazing stolidly upon her.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Limoges",
+     "also": [],
+     "line": "…prythee, rascal, act soberly, and assist me to dress and truss my points with care; for I am to dine with his eminence the cardinal and the lord bishop of Limoges to-day, and thereafter we are all going to the queen's masque at Holyrood.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Kinleith",
+     "also": [],
+     "line": "\"As we were talking of sorcery, what hath the high sheriff of Lothian done with your vassal, the forester of Kinleith, who buried a living cat under his hearthstone, as a charm against evil?\"",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Lintstock",
+     "also": [],
+     "line": "However, Lintstock, my servant, a wary old gunner of King James IV., is with him, and will see he is neither insulted nor discovered.\"",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Kincavil",
+     "also": [],
+     "line": "\"Nay, Sir John of Kincavil,\" said the king, \"thou art too severe to be gallant.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Sir John Hamilton",
+     "also": [],
+     "line": "\"Thou art a gallant man, Sir John Hamilton; and may the devil take me if I make any such request; but methinks I have taught you the danger of jesting with the names of noble ladies.\"",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Master Mossman",
+     "also": [],
+     "line": "Master Mossman, a short and pursy, but well-fed burgess, clad in a cassocke-coat of Galloway cloth, was just in the act of giving the finishing touches to a silver maizer, or drinking-cup.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Lady Jane Gordon",
+     "also": [],
+     "line": "\"'Tis a great secret, and yet withal a simple one; for with it my mother, the Lady Jane Gordon of Glenbucket (quhom God assoilzie), made a whole man of her sister's son, the abbot of Pluscardine, who hath now departed to the company of the…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Sir James Crichton",
+     "also": [],
+     "line": "…the town, for, in the year of grace 1477, when the potent and valiant knight Sir James Crichton of Ruthven was lord provost of our good city, it had been ordained that hay and corn should be sold in the Cowgate, and salt in Niddry's…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Dobbie",
+     "also": [],
+     "line": "Strike again, Dobbie, thou coward and dog!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Douglasdale",
+     "also": [],
+     "line": "There are spears by the Liddle and archers in Douglasdale who may one day absolve him, as his grandsire was absolved on the field of Sauchieburn.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Deacon Plane",
+     "also": [],
+     "line": "\"Gudesake! she bringeth her black devil into the very kirk wi' her!\" said Deacon Plane, under his thick beard, to his better half.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "St. Mary keep us! how year runs after year.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir David",
+     "also": [],
+     "line": "His large scarlet hat lay upon a side table, near the two-handed sword of his grandfather, old Sir David of Pitmilly.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Lord Caithness",
+     "also": [],
+     "line": "…of Ayr slew the Earl of Cassilis; the islesmen of Orkney expelled and slew the Lord Caithness; the knight of Tulliallan slew the Abbot of Culrosse; and some ruffian of hell murdered my steadfast friend and true, Sir Thomas Maclellan of…",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Sir Thomas Maclellan",
+     "also": [],
+     "line": "…the islesmen of Orkney expelled and slew the Lord Caithness; the knight of Tulliallan slew the Abbot of Culrosse; and some ruffian of hell murdered my steadfast friend and true, Sir Thomas Maclellan of Bombie, at the door of St. Giles.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Princess Dorothea",
+     "also": [],
+     "line": "\"When Christian II. of Denmark offered his daughter, the Princess Dorothea, though she was already contracted to the beggarly Elector Frederick, I dismissed him, and briefly too; for my whole soul was bent on preserving the ancient league…",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Josina Henrison",
+     "also": [
+      "Josina"
+     ],
+     "line": "The Prioress Josina—thou rememberest the beautiful Josina Henrison, who with me was a damoiselle of honour to madam the Duchess Anne of Albany?",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Queen Ellen",
+     "also": [],
+     "line": "\"Nay, fear not, madam, for this is Friday,\" replied the old priest, \"and the festival of Queen Ellen to boot.\"",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Sir John Colquhoun",
+     "also": [],
+     "line": "…so, and in two hours thereafter news came frae the west countrie that my kinsman, Sir John Colquhoun of Luss, who was lord chamberlain and ambassador to England in 1487, was killed at the siege of Dumbarton, by a ball from a culverin.\"",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Sir David Scott",
+     "also": [],
+     "line": "Is not the Knight of Casche now a prisoner in the castle for carrying off the wife of Sir David Scott, whom he slew in the kirk of Strathmiglo?",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Duchess Anne",
+     "also": [],
+     "line": "The Prioress Josina—thou rememberest the beautiful Josina Henrison, who with me was a damoiselle of honour to madam the Duchess Anne of Albany?",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Restalrig",
+     "also": [],
+     "line": "Marion of Restalrig was a tall, flaxen-haired, and blue-eyed beauty, ever laughing and ever gay; while Sybil Douglas of Kilspindie was a brunette, like all the beauties of her house.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dr. Syntax",
+     "also": [],
+     "line": "Dr. Syntax , Canto XIV.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Master Buchanan",
+     "also": [],
+     "line": "Master Buchanan is now in the oubliette of St. Andrew's, where he will likely pay dearly for his satire Franciscanus .\"",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Lady Anne",
+     "also": [],
+     "line": "My faith! 'tis Lady Anne of Arran, whom rumour says thou lovest, Leslie.\"",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Gilzean Seton",
+     "also": [
+      "Gilzean"
+     ],
+     "line": "…for in addition to several female attendants and the black page, there were Gilzean Seton, the countess's esquire, or seneschal, and six or eight tall fellows in steel bonnets or corslets, armed with Jedwood axes and wheel-lock…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Sir James Hamilton",
+     "also": [],
+     "line": "Rolled up in a warm cloak of couleur-du-roi, Sir James Hamilton, of Barncleugh, captain of the tower, was ready at the landing-place with a few soldiers and torchbearers to receive them.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Janet",
+     "also": [],
+     "line": "…was seriously discomposed, and she was just feeling for an Agnus Dei, which Father St. Bernard had given her to keep away the nightmare, when Janet her tire-woman, and Sabrino the page, with his poniard unsheathed, rushed into the room.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Jeanie",
+     "also": [],
+     "line": "\"Oh, my winsome bairn—my daughter Jeanie—when again, shall I ever behold thee?\" exclaimed the poor old countess, as she stretched her trembling hands in the direction of the city, which being then buried in the gloom and obscurity of…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Orkney",
+     "also": [],
+     "line": "The high-sheriff of Ayr slew the Earl of Cassilis; the islesmen of Orkney expelled and slew the Lord Caithness; the knight of Tulliallan slew the Abbot of Culrosse; and some ruffian of hell murdered my steadfast friend and true, Sir Thomas…",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "King Lot",
+     "also": [],
+     "line": "…reached the account of that dreadful battle fought by Arthur against Nero and King Lot of Orkney, who was so foully deceived by the wicked enchanter Merlin, and drawn into that strife around the castle Terrible, where Sir Kaye the…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Sir Kaye",
+     "also": [],
+     "line": "…enchanter Merlin, and drawn into that strife around the castle Terrible, where Sir Kaye the seneschal and Sir Hervis de Revel performed such deeds as none ever achieved but knights of the Round Table; and where twelve valiant kings were…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Sir Hervis de Revel",
+     "also": [],
+     "line": "…into that strife around the castle Terrible, where Sir Kaye the seneschal and Sir Hervis de Revel performed such deeds as none ever achieved but knights of the Round Table; and where twelve valiant kings were slain, and buried in…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Sir Herald",
+     "also": [],
+     "line": "…tying on her hood and cloak of sables with trembling hands, \"Alison Hume, do thou look to my jewels and other valuables; they lie in that strong cabinet; but, Sir Herald, what of these three noble ladies, my guests and kinswomen; they——\"",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Queen Regent",
+     "also": [],
+     "line": "…the royal arms of Scotland, it was deemed a place of such importance that the Queen Regent, Mary of Guise, and the French ambassador, John de Montluc, the learned bishop of Valence, paid it a visit twelve years after the date of this our…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Monsieur Desbois",
+     "also": [],
+     "line": "…Biron had half his helmet driven into his head by the shot of one arquebuse; Monsieur Desbois, his standard-bearer, was siain by another, while the Cavaliere Gaspare Strozzi, captain of the Italians, and many more, fell before the…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Lord Surrey",
+     "also": [],
+     "line": "We were but ten thousand that day, and the Lord Surrey had six-and-twenty thousand under his banner: but say nae mair o' Flodden, for I feel as if this corslet would burst when I think o't.\"",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Barncleugh",
+     "also": [],
+     "line": "Margaret Countess of Arran, the ladies of Barncleugh and Evandale, Dalserf, and Drumrye, of Raploch, and others, all wives and daughters of knights and gentlemen of the hostile surname, were gazing stolidly upon her.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Sir James",
+     "also": [],
+     "line": "The countess replied, \"Heaven grant I may soon return the welcome in my own house, Sir James.\"",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Darnagaber",
+     "also": [],
+     "line": "I would do much for thee, John of Darnagaber, who art mine own natural-born clansman, and more for the widow of gallant Earl John of Ashkirk (a Seton and Douglas man though he was), but, by my holy dame! this black devil, whom I have no…",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Lord Howard",
+     "also": [],
+     "line": "…brother of that other gallant Admiral Sir Andrew Barton, who, when returning from fighting the Portuguese, with two solitary ships, was waylaid by Lord Howard and the whole English fleet in the Downs, where he was slain by a cannon-ball.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Sir Andrew Barton",
+     "also": [],
+     "line": "…the pennon of Admiral Sir Robert Barton, brother of that other gallant Admiral Sir Andrew Barton, who, when returning from fighting the Portuguese, with two solitary ships, was waylaid by Lord Howard and the whole English fleet in the…",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Sir Alan Vipont",
+     "also": [],
+     "line": "\"The leal gudeman of Aberdour, Sits in Sir Alan Vipont's tower.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "de Brissac",
+     "also": [
+      "Mademoiselle Brissac"
+     ],
+     "line": "Among this group were Madame de Montreuil, Mademoiselle de Brissac, and several noble Frenchwomen, who had known Vipont in France, and greeted with a smile of welcome.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Sanders Screw",
+     "also": [
+      "Sanders"
+     ],
+     "line": "\"Are Dobbie the doomster, and Sanders the torturer below?",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir Michael Scott",
+     "also": [],
+     "line": "Sir Michael Scott had this secret of a learned clerk at Salamanca, whither he rode in one night, and ere daybreak was again at his castle of Balwearie.\"",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "General Monk",
+     "also": [],
+     "line": "…succeeding their capture, to this lonely fortlet, which stood among thick woodlands above the Leith, and just where a modern mansion occupies the site of that more ancient Redhall which the soldiers of General Monk besieged and destroyed.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Trotter",
+     "also": [],
+     "line": "\"Excuse me, friend Trotter; by simpleton, I merely mean one who is neither subtle nor abstruse—nor steeped in guilt, like the rascal, thy master.\"",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Tam",
+     "also": [],
+     "line": "\"Well, friend Tam, couldst get me a razor, in addition to this splendid toilet apparatus?",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Thomas",
+     "also": [],
+     "line": "Be easy; compose thyself, friend Thomas, for I assure thee I have got the knife, and will begone to-morrow.\"",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Cairntable",
+     "also": [],
+     "line": "\"Thou knowest the lands of my kinsman, Fleming of the Cairntable, whose bounds they are approaching?\"",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Monce Meg",
+     "also": [],
+     "line": "…of cannon from the castle, amid which the vast report of Old Mons or rather Monce Meg of Galloway was conspicuous, the young queen, with her anxious husband riding by her litter, and attended by a select number of courtiers (forming…",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Sir John Seton",
+     "also": [],
+     "line": "…example of a similar edifice now in Scotland, is the fortified grange of Sir John Seton of Barns, which crowns a height southward of Haddington, where its ruined towers resemble the remains of an ancient city, from their strength…",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Anthony",
+     "also": [],
+     "line": "I will carry off the cock from St. Anthony's spire at Leith!\"",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Sir James Riddel",
+     "also": [],
+     "line": "Bareheaded and ungloved, the castellan, Sir James Riddel, of Cranstoun-Riddel, a gallant and courtly soldier, received her with the utmost respect, and assisted her to alight.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Lady Jean",
+     "also": [],
+     "line": "\"You owe me nothing, Lady Jean; my mother was a Seton.\"",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Sir John de Seton",
+     "also": [],
+     "line": "There were Sir John de Seton, and his kinsman Sir Christopher de Seton, captain of Lochdoon, who were so barbarously murdered after surrender by English Edward, and my grandsire, William Seton, who fell at Verneuil, fighting against the…",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Sir Christopher de Seton",
+     "also": [],
+     "line": "There were Sir John de Seton, and his kinsman Sir Christopher de Seton, captain of Lochdoon, who were so barbarously murdered after surrender by English Edward, and my grandsire, William Seton, who fell at Verneuil, fighting against the…",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Lord Buchan",
+     "also": [],
+     "line": "…Christopher de Seton, captain of Lochdoon, who were so barbarously murdered after surrender by English Edward, and my grandsire, William Seton, who fell at Verneuil, fighting against the English, under Lord Buchan, the Constable of France.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Lord Sinclair",
+     "also": [],
+     "line": "When all that district was covered by an old primeval forest, three sons of Henry Lord Sinclair, who was baron of the Ravenscraig, and justiciar of Kirkwall, were said to have met on that spot unexpectedly, and at midnight.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Lord Cassilis",
+     "also": [],
+     "line": "\"My gallant grey!\" said he; \"'tis a gift to me from the Laird of Largo, who took him from the Lord Cassilis at Linlithgow Bridge, on the day of that unhappy battle.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Silvermills",
+     "also": [],
+     "line": "John of the Silvermills was an old man with keen grey eyes that twinkled under bushy brows; a long hooked nose; a vast white beard that flowed over his sad-coloured cassock-coat.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "de Montreuil",
+     "also": [],
+     "line": "…queen, for the ladies of Ashkirk, Roland was in high spirits, for he had procured it through the influence of Madame de Montreuil, the governess of Magdalene; and, with his face all smiles, he sprung from his horse and entered the mansion.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Sir Simon Preston",
+     "also": [],
+     "line": "…and one hour after the portes were unclosed, the Right Honourable Knight, Sir Simon Preston of Craigmillar, the new Lord Provost of the city and Admiral of the Forth, entered by the Kirk-of-field Wynd, sheathed in full armour, with a…",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Lord David Hamilton",
+     "also": [],
+     "line": "Headed by Lord David Hamilton (a son of the Earl of Arran), their chancellor, or, as we would now turn him, their foreman, the jury, which was principally composed of Hamiltons, occupied a recess on one side of the hall; while the ten…",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "King Duff",
+     "also": [],
+     "line": "In the year 980, our own King Duff, who pined under a grievous illness in Murrayshire, was rescued from death when the witch was burned and her images broken.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Lord Auldhame",
+     "also": [],
+     "line": "\"The pine was consecrated, by the heathens of old, to Pluto, King of Demons,\" said Lord Auldhame.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Master Robert Galbraith",
+     "also": [],
+     "line": "Master Robert Galbraith and Master Henry Spittal, the most able of the ten advocates, spoke in the defence of the accused long and ably, but all their arguments were overborne by the sophistry and eloquence of Redhall, and by the cloud of…",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Master Henry Spittal",
+     "also": [],
+     "line": "Master Robert Galbraith and Master Henry Spittal, the most able of the ten advocates, spoke in the defence of the accused long and ably, but all their arguments were overborne by the sophistry and eloquence of Redhall, and by the cloud of…",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Lord Hugh",
+     "also": [],
+     "line": "…Mahomet, had one in the shape of a black cock, which, when it crew, set all the cocks in the world crowing; and the Lord Hugh of Zester had a black demon named Gudeshovel , who dug for him his goblin hall beneath the surface of the earth.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Lord Kinloss",
+     "also": [],
+     "line": "\"The mark of hell—the signet of Satan is always thus,\" said the Lord Kinloss; \"for it is lost to all sensation, and deadened to the touch of every instrument—it is bloodless.\"",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Lord Advocate",
+     "also": [],
+     "line": "\"My Lord Advocate, we have no jurisdiction here in ecclesiastical matters.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Prince Above",
+     "also": [],
+     "line": "CALDERSON'S Constant Prince Above the clang of steel and the trampling of feet, a voice was heard that thrilled Jane to the heart; and though feeble, aided by the iron railing of the bar, she suddenly arose, with her hands outstretched and…",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Father Abbot",
+     "also": [],
+     "line": "\"Father Abbot, my Lord President, justice—I sue for justice!\" said he.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Lord President",
+     "also": [],
+     "line": "\"Father Abbot, my Lord President, justice—I sue for justice!\" said he.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Sir William",
+     "also": [],
+     "line": "Sir William of Balwearie, Sir John of Lundie, Sir Adam Otterburn of Auldhame, do you hear me?\"",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Torphichen",
+     "also": [],
+     "line": "…repeated the testy abbot; \"'tis such a cloister of religieux as our knights of Torphichen, who spend night and day in drinking and dicing, fighting anent their prerogatives, and debauching the country maidens on their fiefs and baronies.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Dr. Johnson",
+     "also": [],
+     "line": "* Firth, from Fiord ; not Frith , from Fretum , as Dr. Johnson erroneously supposed.",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [
+    {
+     "name": "Hughie",
+     "also": [],
+     "line": "Hughie could as easily have raised the Bass Rock as a hundred pieces of gold; and he went homewards, with his bonnet owre his eyen, groaning in great anguish of mind.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Archibald",
+     "also": [],
+     "line": "The elder lady was Margaret Douglas, of the house of Kilspindie, dowager of John Earl of Ashkirk, and mother of Archibald, the present earl, who was then under doom of exile with Lord Angus, his kinsman and ally.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [
+    {
+     "name": "Master Porter",
+     "also": [],
+     "line": "…of high curtain walls, higher rocks, cannon, towers, and portcullises, the Master Porter of the castle (that supernatural guards might not be wanting) had painted on the chamber door a flaming red cross; and thereafter nailed on a…",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Lady Cranstoun Riddel",
+     "also": [],
+     "line": "All shrunk from her now; even Lady Cranstoun Riddel, who had formerly been so kind, avoided her; while her husband, the governor, having before his eyes the wrath of the king and the cardinal (who was more dreaded than ten kings), also…",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Sir David Straitoun",
+     "also": [],
+     "line": "She remembered the burning of Sir David Straitoun and of Father Norman Gourlay, two hapless Protestants, who, on the 27th of August, three years before, had suffered martyrdom at the Rood of Greenside, below the western brow of the Calton…",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Father Norman Gourlay",
+     "also": [],
+     "line": "She remembered the burning of Sir David Straitoun and of Father Norman Gourlay, two hapless Protestants, who, on the 27th of August, three years before, had suffered martyrdom at the Rood of Greenside, below the western brow of the Calton…",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Master Apothegar",
+     "also": [],
+     "line": "\"Oh, good Master Apothegar!\" she exclaimed, while the tears almost started into her arid eyes at the sight of a face that was familiar, and which seemed to regard her with something akin to commiseration.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
+     "name": "Master Doctor",
+     "also": [],
+     "line": "\"Oh, Master Doctor,\" she added, taking his hands in her own, \"dost thou think they will destroy him too?\"",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [
+    {
+     "name": "Father Macgridius",
+     "also": [],
+     "line": "\"Hech! ye'll hae gude profit off a' this; for I ken ye saved as mickle tar, flax, and faggots frae the burning and worrying o' fat Father Macgridius as will put ye owre this job, and mair.\"",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLV",
+   "people": [
+    {
+     "name": "Franciscan",
+     "also": [],
+     "line": "Harkee, Janet, let its neck be drawn, and bestow it as an almous on the first Franciscan who comes hither wi' his begging box.\"",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Sir John Melville",
+     "also": [],
+     "line": "This man, my lord, was one whom the secret orations of the Reformers and the mal-influence of his chief, for he was a follower of old Sir John Melville of Raith, had partly led astray from the fold of the true faith.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Lord Gilbert Kennedy",
+     "also": [],
+     "line": "…and now I hear that the Earl of Cassilis (whom I know to be an arch-heretic, traitor, and corresponder with Henry of England) is about to secure him from me in his castle of Culzean, as a tutor for his son, the Lord Gilbert Kennedy.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Sir James Kirkaldy",
+     "also": [],
+     "line": "…others; but he told me, that your deadliest enemies, John Leslie of Parkhill, Peter Carmichael of Kilmadie, Sir James Kirkaldy of the Grange, the Melvilles of Raith and of Carnbee, the Lord Rothes, and the Laird of Kinfawns would be there.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Sir Henry Moultray",
+     "also": [],
+     "line": "…persons, all fleetly mounted and well armed with arquebuses and wheel-lock calivers, posted themselves among the copsewood that overhang certain thick hedge-rows, which lies between Kinghorn and Sir Henry Moultray's tower at Seafield.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [
+    {
+     "name": "Balquhan",
+     "also": [],
+     "line": "His lieutenant, Louis Leslie of Balquhan, in the Garioch, was similarly arrayed; and both were remarkably elegant and military-looking young men.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Lady Cranstoun-Riddel",
+     "also": [],
+     "line": "I know my Lady Cranstoun-Riddel's little tire-woman,\" said Leslie, winking, and clanking his gold spurs.",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter XLIX",
+   "people": [
+    {
+     "name": "Aberlady",
+     "also": [],
+     "line": "\"But there is many a crofter at Kilspindie, and many a stout fisherman at Aberlady, who will shelter us for the love they bear our grandsire Sir Archibald Douglas, and for the sake of the old race.",
+     "from": 49,
+     "from_label": "Chapter XLIX"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [
+    {
+     "name": "Wolsey",
+     "also": [],
+     "line": "Our Scottish Wolsey was seated near a table covered with books and papers; there were several portfolios marked with the fleur-de-lys, the rose, the eagle, &c., containing the memorandums of correspondence with France, England, the Empire…",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Lady Vane",
+     "also": [],
+     "line": "…round the Moss of Kirkforthar to visit a certain fair dame, who is still known in Fifeshire tradition as the Lady Vane; thus it was the forenoon of the 24th July, before he approached Falkland; and on the next night Jane Seton was—to die.",
+     "from": 50,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "Lord Claud Hamilton",
+     "also": [],
+     "line": "\"The cardinal himself, or may the devil take me!\" cried little Lord Claud Hamilton, the king's favourite page, a saucy boy of sixteen, with a long feather in his cap, and a precocious moustache on his upper lip, as he sprang off the bench…",
+     "from": 50,
+     "from_label": "Chapter L"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter LI",
+   "people": [
+    {
+     "name": "Sir Robert",
+     "also": [],
+     "line": "\"By my soul, I thought it was the Lord Howard with the fleet of my uncle Henry; and that he had come to blows with stout Sir Robert.\"",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Lord Sanquhar",
+     "also": [],
+     "line": "The Earl of Buchan commands on the eastern marches, the Lord Sanquhar on the west; and the Lord Tester commands the middle.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Lord Tester",
+     "also": [],
+     "line": "The Earl of Buchan commands on the eastern marches, the Lord Sanquhar on the west; and the Lord Tester commands the middle.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Lord John",
+     "also": [],
+     "line": "…and sought in this tower of Falkland, the very chamber where her sire the Lord John of Ashkirk, and her grandsire Sir Archibald of Kilspindie, detained me once a prisoner, with a guard of some five hundred Douglases, from whose…",
+     "from": 51,
+     "from_label": "Chapter LI"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter LII",
+   "people": [
+    {
+     "name": "Bandon",
+     "also": [],
+     "line": "…Chitto, who hath a plea before the lords; tell him, that if he wishes well to his ease, a certain horseman must not pass the Lomond-hill; there are the Lindesays of Kirkforthar and Bandon, who are the sworn foemen of the House of Balquhan.",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter LIII",
+   "people": [
+    {
+     "name": "Parkhill",
+     "also": [],
+     "line": "\"Anent what hath all this been?\" asked John Leslie of Parkhill, an elderly gentleman, sheathing his sword.",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "John Leslie",
+     "also": [],
+     "line": "…him not to criminate others; but he told me, that your deadliest enemies, John Leslie of Parkhill, Peter Carmichael of Kilmadie, Sir James Kirkaldy of the Grange, the Melvilles of Raith and of Carnbee, the Lord Rothes, and the Laird…",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter LV",
+   "people": [
+    {
+     "name": "Steenie",
+     "also": [],
+     "line": "\"'Tis very strange, Steenie—where was my father seen last?\"",
+     "from": 55,
+     "from_label": "Chapter LV"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter LIX",
+   "people": [
+    {
+     "name": "Dominican",
+     "also": [],
+     "line": "Such incidental brawls were generally quelled by the interference of some passing grey friar or Dominican.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Reformers",
+     "also": [],
+     "line": "* St. Giles was the crest of Edinburgh until 1560, when an anchor was substituted by the Reformers; but the doe still remains as a supporter.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Power",
+     "also": [],
+     "line": "\"Aid me, thou blessed Power, whom all these hearts have invoked! aid me for her sake!",
+     "from": 59,
+     "from_label": "Chapter LIX"
+    },
+    {
+     "name": "Queen Elinor",
+     "also": [],
+     "line": "And now a fyer was built of wood, And a stake was made of tree; And now Queen Elinor forth was led, A sorrowful sight to see.",
+     "from": 59,
+     "from_label": "Chapter LIX"
+    },
+    {
+     "name": "Sir Aldrinyar",
+     "also": [],
+     "line": "Sir Aldrinyar, an old Ballad.",
+     "from": 59,
+     "from_label": "Chapter LIX"
+    },
+    {
+     "name": "Sir Robert Forrest",
+     "also": [],
+     "line": "…John Keillior, and John Beverage, two Dominican priests, Duncan Simpson, and Sir Robert Forrest, a gentleman of Stirlingshire, were burned for heresy in presence of the regal court, on the night of the 2nd of March, two years after the…",
+     "from": 59,
+     "from_label": "Chapter LIX"
+    },
+    {
+     "name": "Sir Andrew",
+     "also": [],
+     "line": "…great inborn courage to a point of rashness and bravery that made him feel strong as a Hercules, bold as a lion, and fitted to encounter, without a shadow of fear or qualm of doubt, Sir Andrew of Gourtoun's fifty lances in a general mêlée.",
+     "from": 59,
+     "from_label": "Chapter LIX"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter LX",
+   "people": [
+    {
+     "name": "Lord Hertford",
+     "also": [],
+     "line": "This was Lord Hertford's famous invasion in 1544.",
+     "from": 60,
+     "from_label": "Chapter LX"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "Scotsman",
+     "also": [],
+     "line": "Lieut.-Colonel Hobson proved upon the spot the fallacy of the fellow's trial of the woman; and then the Scotsman cleared her, and said she was not a child of the devil.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    },
+    {
+     "name": "Lord Glammis",
+     "also": [],
+     "line": "In the year 1537, Jane Douglas, the young and beautiful widow of Lord Glammis, and sister of the Earl of Angus, together with her second husband, the Laird of Skipness, an aged priest, and others, were accused by a person named William…",
+     "from": 61,
+     "from_label": "Chapter 61"
+    },
+    {
+     "name": "Colonel Hobson",
+     "also": [],
+     "line": "Lieut.-Colonel Hobson proved upon the spot the fallacy of the fellow's trial of the woman; and then the Scotsman cleared her, and said she was not a child of the devil.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    },
+    {
+     "name": "Lord Cockburn",
+     "also": [],
+     "line": "The heart-shaped stone, on which parties were wont to press their wetted thumbs, when ratifying their bargains at the Cross of Edinburgh, was presented about three years ago by the Town Council to Lord Cockburn.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    }
+   ]
+  }
+ ]
+}

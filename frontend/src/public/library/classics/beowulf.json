@@ -1,0 +1,305 @@
+{
+ "slug": "beowulf",
+ "rank": 28,
+ "built": "2026-11-30",
+ "pg": 16328,
+ "title": "Beowulf: An Anglo-Saxon Epic Poem",
+ "author": "",
+ "blurb": "\"Beowulf: An Anglo-Saxon Epic Poem\" by J. Lesslie Hall is an epic poem written in the late 19th century. The narrative focuses on the heroic figure Beowulf, a warrior from Geatland, who seeks to help Hrothgar, the Danish king, rid his land of the monstrous creature Grendel that has been terrorizing…",
+ "genres": [
+  "Classics",
+  "Poetry",
+  "Myths & folklore"
+ ],
+ "minutes": 200,
+ "short": "Beowulf",
+ "chapters": 44,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Scyld",
+     "also": [],
+     "line": "Scyld, their mighty king, in honor of whom they are often called Scyldings.",
+     "from": 2,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Father Almighty",
+     "also": [],
+     "line": "To tell from of old earthmen’s beginnings, That Father Almighty earth had created, 40 The winsome wold that the water encircleth, Set exultingly the sun’s and the moon’s beams To lavish their lustre on land-folk and races, And earth He…",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Father Cain",
+     "also": [],
+     "line": "For that bitter murder, 55 The killing of Abel, all-ruling Father Cain is referred to as a progenitor of Grendel, and of monsters in general.",
+     "from": 3,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "King Hrothgar",
+     "also": [
+      "Hrothgar"
+     ],
+     "line": "He is the great-grandfather of Hrothgar, so prominent in the poem.",
+     "from": 2,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "King Healfdene",
+     "also": [],
+     "line": "Our intentions towards King Hrothgar are of the kindest. 10 We, kindly of spirit, the lord of thy people, The son of King Healfdene, have come here to visit, Folk-troop’s defender: be free in thy counsels!",
+     "from": 6,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Wulfgar",
+     "also": [],
+     "line": "Wulfgar addressed then His friendly liegelord: “Folk of the Geatmen He thereupon urges his liegelord to receive the visitors courteously.",
+     "from": 7,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "King Higelac",
+     "also": [
+      "Higelac"
+     ],
+     "line": "So Higelac’s liegeman, Good amid Geatmen, of Grendel’s achievements Heard in his home: 1 of heroes then living He was stoutest and strongest, sturdy and noble. 10 He bade them prepare him a bark that was trusty; He said he the war-king…",
+     "from": 5,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Beowulf",
+     "also": [],
+     "line": "After was borne him A son is born to him, who receives the name of Beowulf—a name afterwards made so famous by the hero of the poem.",
+     "from": 2,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Healfdene",
+     "also": [],
+     "line": "Healfdene’s birth.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Queen Wealhtheow",
+     "also": [],
+     "line": "Wealhtheow advanced then, Queen Wealhtheow plays the hostess.",
+     "from": 11,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Had",
+     "also": [],
+     "line": "…On the Heathoremes’ shore the holm-currents tossed him, Sought he thenceward the home of his fathers, Beloved of his liegemen, the land of the Brondings, The peace-castle pleasant, where a people he wielded, 25 Had borough and jewels.",
+     "from": 10,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Queen Hildeburg",
+     "also": [],
+     "line": "Sure Hildeburg needed not mention approving The faith of the Jutemen: though blameless entirely, Queen Hildeburg is not only wife of Finn, but a kinswoman of the murdered Hnæf.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Hengest",
+     "also": [],
+     "line": "…that Folcwalda’s son would Day after day the Danemen honor 40 When gifts were giving, and grant of his ring-store To Hengest’s earl-troop ever so freely, Of his gold-plated jewels, as he encouraged the Frisians Equality of gifts agreed on.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Grendel",
+     "also": [],
+     "line": "For that bitter murder, 55 The killing of Abel, all-ruling Father Cain is referred to as a progenitor of Grendel, and of monsters in general.",
+     "from": 3,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Ecgtheow",
+     "also": [],
+     "line": "His father long dead now was Ecgtheow titled, Him Hrethel the Geatman granted at home his 5 One only daughter; his battle-brave son Is come but now, sought a trustworthy friend.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Hrethel",
+     "also": [],
+     "line": "His father long dead now was Ecgtheow titled, Him Hrethel the Geatman granted at home his 5 One only daughter; his battle-brave son Is come but now, sought a trustworthy friend.",
+     "from": 8,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Queen Hygd",
+     "also": [],
+     "line": "Beowulf sits by his liegelord. 15 He sat by the man then who had lived through the struggle, Kinsman by kinsman, when the king of the people Had in lordly language saluted the dear one, Queen Hygd receives the heroes.",
+     "from": 30,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Scylding",
+     "also": [],
+     "line": "The best of the Scylding braves was then fully Prepared for the pile; at the pyre was seen clearly The blood-gory burnie, the boar with his gilding, The iron-hard swine, athelings many 60 Fatally wounded; no few had been slaughtered.",
+     "from": 18,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "King Heregar",
+     "also": [],
+     "line": "…expressly, Wise-mooded atheling, thereafter to tell thee 3 The whole of its history, said King Heregar owned it, 15 Dane-prince for long: yet he wished not to give then The mail to his son, though dearly he loved him, Hereward the hardy.",
+     "from": 32,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Tis",
+     "also": [],
+     "line": "Though laden with winters, I have sung thee these measures. ’Tis a marvel to tell it, Hrothgar moralizes. 75 How all-ruling God from greatness of spirit Giveth wisdom to children of men, Manor and earlship: all things He ruleth.",
+     "from": 26,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Ohthere",
+     "also": [],
+     "line": "Ohthere’s son then Went with a war-troop o’er the wide-stretching currents 5 With warriors and weapons: with woe-journeys cold he After avenged him, the king’s life he took.",
+     "from": 35,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XL",
+   "people": [
+    {
+     "name": "Wihstan",
+     "also": [],
+     "line": "Then heard I that Wihstan’s son very quickly, These words being uttered, heeded his liegelord Wounded and war-sick, went in his armor, His well-woven ring-mail, ’neath the roof of the barrow. 5 Then the trusty retainer treasure-gems many…",
+     "from": 39,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Onela",
+     "also": [],
+     "line": "…carried his kinsman the clear-shining helmet, The ring-made burnie, the old giant-weapon 15 That Onela gave him, his boon-fellow’s armor, Ready war-trappings: he the feud did not mention, Though he’d fatally smitten the son of his brother.",
+     "from": 37,
+     "from_label": "Chapter XXXVI"
+    }
+   ]
+  }
+ ]
+}

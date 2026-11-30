@@ -1,0 +1,500 @@
+{
+ "slug": "room-13",
+ "rank": 282,
+ "built": "2026-11-30",
+ "pg": 76168,
+ "title": "Room 13",
+ "author": "Edgar Wallace",
+ "blurb": "\"Room 13\" by Edgar Wallace is a novel written in the early 20th century. It appears to be a fast-paced crime thriller centered on an ex-convict, a reformed mastermind, and a revenge plot that tangles forged banknotes with a ruthless marriage scheme.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 246,
+ "short": "Room 13",
+ "chapters": 34,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Johnny Gray",
+     "also": [
+      "Johnny"
+     ],
+     "line": "In cold weather, and employing the argot of his companions, Johnny Gray translated this as “Parky Subjects”—it certainly had no significance as “Spare the Vanquished,” for he had been neither vanquished nor spared.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Peter Kane",
+     "also": [
+      "Mr. Kane",
+      "Peter"
+     ],
+     "line": "Him and Peter Kane smashed the strong-room of the Orsonic and got away with a million dollars.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Major Floyd",
+     "also": [],
+     "line": "Marney is marrying Major Floyd, of Toronto, and I know that you’re big enough and fine enough to wish her luck.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lal",
+     "also": [],
+     "line": "“I know you’re innocent—everybody is,” said Lal soothingly.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Jeff Legge",
+     "also": [
+      "Mr. Jeff Legge",
+      "Jeff"
+     ],
+     "line": "He could not guess that he was known to the man he “shopped,” for Jeff Legge was an illusive person.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Parker",
+     "also": [],
+     "line": "The excellent Parker might have been welcoming his master from a short sojourn at Monte Carlo, so very unemotional was he.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "John Gray",
+     "also": [
+      "John"
+     ],
+     "line": "“Peter was never a mug-catcher,” said John Gray sharply.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Ford",
+     "also": [],
+     "line": "I won’t have it, Mr. Ford!”",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Emanuel Legge",
+     "also": [
+      "Emanuel",
+      "Mr. Emanuel Legge"
+     ],
+     "line": "It was dead easy getting away, but Emanuel started boasting what a clever fellow he was; and he drank a bit.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Barney",
+     "also": [],
+     "line": "Ex-convict, ex-burglar and ex-prize-fighter, his seamy past was in some degree redeemed by his affection for the man whose bread he ate and in whose service he pretended to be, though a worse butler had never put on uniform than Barney.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Floyd",
+     "also": [],
+     "line": "“Where is Miss Marney—Mrs. Floyd?”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Marney",
+     "also": [],
+     "line": "“Where is Miss Marney—Mrs. Floyd?”",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Captain Gray",
+     "also": [],
+     "line": "“I want you to meet Captain Gray, a very old friend of mine,” she said with a catch in her voice.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Lila",
+     "also": [],
+     "line": "“I think you and I ought to get better acquainted, Lila,” he said, and took her unresisting hand.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Gray",
+     "also": [],
+     "line": "“I didn’t know you were that type of flirting man, Mr. Gray—you’re a Captain, though, aren’t you?”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Kane",
+     "also": [],
+     "line": "“And very much in love with Miss Kane.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Lila Sain",
+     "also": [],
+     "line": "“I’m getting at you, Miss Lila Sain,” he said, “and if you attempt to get away from me, I’ll throttle you!”",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Craig",
+     "also": [],
+     "line": "As old Barney bent over to serve a dish, Craig gave a sidelong glance at his companion.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Marney",
+     "also": [],
+     "line": "But Peter Kane never once mentioned Marney, and Marney had not written since… a long time.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Aunt Rebecca Jane",
+     "also": [],
+     "line": "“Promise your Aunt Rebecca Jane!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Jeffrey Legge",
+     "also": [
+      "Mrs. Jeffrey Legge",
+      "Mr. Jeffrey Legge",
+      "Jeffrey"
+     ],
+     "line": "Jeffrey Legge’s cold hand gripped his.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mr. Reeder",
+     "also": [
+      "Reeder"
+     ],
+     "line": "At Dartmoor they say Reeder knows everything.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Lawford",
+     "also": [],
+     "line": "“Thanks,” said Johnny, “that was I!” and the hitherto reticent Mr. Lawford became almost conversational in his apologies.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Mrs. Legge",
+     "also": [],
+     "line": "You’re Mrs. Legge, and I lowered myself to marry the daughter of such a squealing old hound!",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Legge",
+     "also": [],
+     "line": "“Will you kindly tell him,” said Emanuel with his most winning smile and a beam of benevolence behind his thick glasses, “that Mr. Legge from Devonshire would like to see him on a very particular matter of business?”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Highlow",
+     "also": [],
+     "line": "There was every reason why Emanuel should be respected at the Highlow, for he was, in truth, the proprietor of the club, and his son had exercised control of the place during many of the years his father had been in prison.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. George Kurlu",
+     "also": [],
+     "line": "“There is Mr. George Kurlu, with a party of friends in No. 3; there’s Mr. Bob Albutt and those two young ladies he goes about with—they’re in No. 4.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Bob Albutt",
+     "also": [],
+     "line": "“There is Mr. George Kurlu, with a party of friends in No. 3; there’s Mr. Bob Albutt and those two young ladies he goes about with—they’re in No. 4.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mr. William Brown",
+     "also": [],
+     "line": "He took his pencil and wrote, on the line where Johnny Gray’s name should have been, “Mr. William Brown of Toronto.”",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Stevens",
+     "also": [],
+     "line": "You, I suppose, Stevens?",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Mrs. Jones",
+     "also": [
+      "Mrs. Gwenda Jones"
+     ],
+     "line": "When I turned, Mrs. Jones was running up the steps.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Inspector Flaherty",
+     "also": [],
+     "line": "In view of what followed when Johnny reached his flat in the early hours of the morning, this testimony to the integrity of Inspector Flaherty seemed a little misguided.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Mr. Golden",
+     "also": [],
+     "line": "“Yes, Mr. Golden could not stand this climate.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Harvey",
+     "also": [],
+     "line": "Jeff, what Harvey says is right.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Fenner",
+     "also": [],
+     "line": "In desperation the unfortunate Fenner had hit back, and had been tried.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Sergeant Shilto",
+     "also": [
+      "Shilto"
+     ],
+     "line": "That night, in some respects, Emanuel’s luck was in, when he found Sergeant Shilto in his office.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Mr. Manileg",
+     "also": [],
+     "line": "“Yes, Mr. Manileg?” said the officer, alert, for Emanuel did not call up police head-quarters unless there was something unusual afoot.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Pietro",
+     "also": [],
+     "line": "Pietro grunted something and, picking up an iron bar, lifted open the big door of the furnace.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Fernando",
+     "also": [],
+     "line": "“Fernando, you have made all the arrangements about the dinner to-night?”",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mr. Lacey",
+     "also": [],
+     "line": "Mr. Lacey smiled.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Browning",
+     "also": [],
+     "line": "The moment I went in he was slipping the magazine in the butt of a Browning—I saw him put it in his coat pocket, and then I went downstairs.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Bill",
+     "also": [],
+     "line": "“Bill’s my name,” said the man, “and you needn’t call me Bill either.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "William",
+     "also": [],
+     "line": "“They’ve got you, alas, my poor William,” said Johnny sadly.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Major Foyd",
+     "also": [],
+     "line": "Change “Marney is marrying Major Foyd , of Toronto, and I know” to Floyd .",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Mr. Jeffery Legge",
+     "also": [],
+     "line": "(“I can turn Mr. Jeffery Legge into Dartmoor Jail,”) to Jeffrey .",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  }
+ ]
+}

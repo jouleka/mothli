@@ -180,3 +180,60 @@ export function guideStructuredData(page: {
   }
   return data;
 }
+
+/** A free-library book page: the book (public domain, free to read, Project Gutenberg's edition),
+ * the way to read it in Mothli, and where the page sits. */
+export function bookStructuredData(page: {
+  path: string;
+  title: string;
+  author: string;
+  description: string;
+  pg: number;
+  genres: string[];
+  image: string | null;
+  readPath: string;
+  updated: string;
+  crumbs: { name: string; path: string }[];
+}): unknown[] {
+  const authors = page.author.split(",").map((name) => name.trim()).filter(Boolean);
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "Book",
+      "@id": `${absolute(page.path)}#book`,
+      name: page.title,
+      ...(authors.length ? { author: authors.map((name) => ({ "@type": "Person", name })) } : {}),
+      description: page.description,
+      url: absolute(page.path),
+      mainEntityOfPage: absolute(page.path),
+      image: absolute(page.image ?? CARD_IMAGE.path),
+      inLanguage: "en",
+      bookFormat: "https://schema.org/EBook",
+      ...(page.genres.length ? { genre: page.genres } : {}),
+      isAccessibleForFree: true,
+      copyrightNotice: "Public domain in the United States.",
+      sameAs: `https://www.gutenberg.org/ebooks/${page.pg}`,
+      dateModified: page.updated,
+      potentialAction: {
+        "@type": "ReadAction",
+        target: absolute(page.readPath),
+        expectsAcceptanceOf: { "@type": "Offer", price: "0", priceCurrency: "USD", availability: "https://schema.org/InStock" },
+      },
+      publisher: { "@id": ORGANIZATION_ID, "@type": "Organization", name: SITE_NAME, url: absolute("/") },
+    },
+    breadcrumbData(page.crumbs),
+  ];
+}
+
+export function breadcrumbData(crumbs: { name: string; path: string }[]): unknown {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: crumbs.map((crumb, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: crumb.name,
+      item: absolute(crumb.path),
+    })),
+  };
+}

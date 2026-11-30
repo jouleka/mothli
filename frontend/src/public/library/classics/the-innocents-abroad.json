@@ -1,0 +1,1035 @@
+{
+ "slug": "the-innocents-abroad",
+ "rank": 173,
+ "built": "2026-11-30",
+ "pg": 3176,
+ "title": "The Innocents Abroad",
+ "author": "Mark Twain",
+ "blurb": "\"The Innocents Abroad\" by Mark Twain is a travel book published in 1869. It humorously chronicles Twain's five-month voyage through Europe and the Holy Land aboard the steamship Quaker City in 1867.",
+ "genres": [
+  "Humour",
+  "Travel"
+ ],
+ "minutes": 766,
+ "short": "The Innocents Abroad",
+ "chapters": 69,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Lieutenant General Sherman",
+     "also": [
+      "General Sherman"
+     ],
+     "line": "Lieutenant General Sherman was to have been of the party also, but the Indian war compelled his presence on the plains.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Blucher",
+     "also": [],
+     "line": "I walked about the city a good deal with a young Mr. Blucher, who was booked for the excursion.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Captain Marryatt",
+     "also": [],
+     "line": "Captain Marryatt writes: “I do not know a spot on the globe which so much astonishes and delights upon first arrival as Madeira.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Reverend Henry Ward Beecher",
+     "also": [],
+     "line": "Reverend Henry Ward Beecher was to have accompanied the expedition, but urgent duties obliged him to give up the idea.",
+     "from": 1,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Captain Duncan",
+     "also": [],
+     "line": "It was Captain Duncan, chief of the expedition.",
+     "from": 2,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Captain Bursley",
+     "also": [],
+     "line": "“Who is that overgrown pirate with the whiskers and the discordant voice?\" p036.jpg (39K) “It’s Captain Bursley—executive officer—sailing master.”",
+     "from": 2,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Captain Jones",
+     "also": [],
+     "line": "“It’s Captain Jones, sir—the chief mate.”",
+     "from": 2,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "King David",
+     "also": [],
+     "line": "Not many leagues from here is a tribe of Jews whose ancestors fled thither after an unsuccessful revolt against King David, and these their descendants are still under a ban and keep to themselves.",
+     "from": 7,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Moor",
+     "also": [],
+     "line": "No amount of suffering can bring down the pride of a Moor or make him shame his dignity with a cry.",
+     "from": 8,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Dan",
+     "also": [],
+     "line": "Dan soliloquized after a pause:",
+     "from": 6,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "George",
+     "also": [],
+     "line": "George didn’t know the tunes, either, which was also a drawback to his performances.",
+     "from": 3,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mr. Ferguson",
+     "also": [
+      "Ferguson"
+     ],
+     "line": "Without debate, we expunged Billfinger as Billfinger, and called him Ferguson.",
+     "from": 12,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Pierre Abelard",
+     "also": [
+      "Abelard"
+     ],
+     "line": "…Latin, which was the language of literature and polite society at that period. p142.jpg (15K) Just at this time, Pierre Abelard, who had already made himself widely famous as a rhetorician, came to found a school of rhetoric in Paris.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Heloise",
+     "also": [],
+     "line": "This is the grave of Abelard and Heloise—a grave which has been more revered, more widely known, more written and sung about and wept over, for seven hundred years, than any other in Christendom save only that of the Saviour.",
+     "from": 13,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "I expected to have a guide named Henri de Montmorency, or Armand de la Chartreuse, or something that would sound grand in letters to the villagers at home, but to think of a Frenchman by the name of Billfinger!",
+     "from": 12,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Fulbert",
+     "also": [],
+     "line": "She lived with her uncle Fulbert, a canon of the cathedral of Paris.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Exposition",
+     "also": [],
+     "line": "Everybody was going to the famous Paris Exposition—I, too, was going to the Paris Exposition.",
+     "from": 1,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Madame Maintenon",
+     "also": [],
+     "line": "In a large dining room stood the table at which Louis XIV and his mistress Madame Maintenon, and after them Louis XV, and Pompadour, had sat at their meals naked and unattended—for the table stood upon a trapdoor, which descended with it…",
+     "from": 15,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Mr. Laura",
+     "also": [],
+     "line": "But who says a word in behalf of poor Mr. Laura?",
+     "from": 18,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Mr. Davis",
+     "also": [],
+     "line": "It was an allegory, representing Mr. Davis in the act of signing a secession act or some such document.",
+     "from": 18,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Count Luigi Gennaro Guido",
+     "also": [],
+     "line": "Nearly seven hundred years ago, that castle was the property of the noble Count Luigi Gennaro Guido Alphonso di Genova----”",
+     "from": 19,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Count Leonardo",
+     "also": [],
+     "line": "San Paolo be my witness that did ye but find the stout Count Leonardo in his cups, sheer from the castle’s topmost battlements would he hurl ye all!",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Venice",
+     "also": [],
+     "line": "Six hundred years ago, Venice was the Autocrat of Commerce; her mart was the great commercial centre, the distributing-house from whence the enormous trade of the Orient was spread abroad over the Western world.",
+     "from": 21,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Lord Byron",
+     "also": [],
+     "line": "In this church, also, is a monument to the doge Foscari, whose name a once resident of Venice, Lord Byron, has made permanently famous.",
+     "from": 22,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "General Garibaldi",
+     "also": [],
+     "line": "A visit paid in a friendly way to General Garibaldi yesterday (by cordial invitation,) by some of our passengers, has gone far to confirm the dread suspicions the government harbors toward us.",
+     "from": 23,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Deity",
+     "also": [],
+     "line": "…seclusion is guarded by a cordon of sentinel peaks that lift their frosty fronts nine thousand feet above the level world; a sea whose every aspect is impressive, whose belongings are all beautiful, whose lonely majesty types the Deity!",
+     "from": 19,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Medicis",
+     "also": [],
+     "line": "Let her plant Medicis and build grand monuments over them to testify how gratefully she was wont to lick the hand that scourged her. p245.jpg (21K) Magnanimous Florence!",
+     "from": 23,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Apostle",
+     "also": [],
+     "line": "We could not help admiring the Apostle’s modesty in never once mentioning in his writings that he could paint.",
+     "from": 16,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "General Slaughter",
+     "also": [],
+     "line": "The General Slaughter was rendered with a faithfulness to details which reflects the highest credit upon the late participants in it.",
+     "from": 25,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Bologna",
+     "also": [],
+     "line": "In Genoa, he designed every thing; in Milan he or his pupils designed every thing; he designed the Lake of Como; in Padua, Verona, Venice, Bologna, who did we ever hear of, from guides, but Michael Angelo?",
+     "from": 26,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Judge Oliver",
+     "also": [],
+     "line": "I find it in all the books concerning Rome--and here latterly it reminds me of Judge Oliver.",
+     "from": 26,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Saviour",
+     "also": [],
+     "line": "We visited a Jesuit cathedral nearly two hundred years old and found in it a piece of the veritable cross upon which our Saviour was crucified.",
+     "from": 5,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Brother Anselmo--dead",
+     "also": [],
+     "line": "“This was Brother Anselmo--dead three hundred years--a good man.”",
+     "from": 27,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Brother Alexander--dead",
+     "also": [],
+     "line": "“This was Brother Alexander--dead two hundred and eighty years.",
+     "from": 27,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Brother Carlo--dead",
+     "also": [],
+     "line": "This was Brother Carlo--dead about as long.”",
+     "from": 27,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Brother Thomas",
+     "also": [],
+     "line": "“This,” he said, “was Brother Thomas.",
+     "from": 27,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Broadway",
+     "also": [],
+     "line": "Everywhere you go, in any direction, you find either a hard, smooth, level thoroughfare, just sprinkled with black lava sand, and bordered with little gutters neatly paved with small smooth pebbles, or compactly paved ones like Broadway.",
+     "from": 5,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Princes",
+     "also": [],
+     "line": "Naked boys of nine years and the fancy-dressed children of luxury; shreds and tatters, and brilliant uniforms; jackass-carts and state-carriages; beggars, Princes and Bishops, jostle each other in every street.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "General Grant",
+     "also": [],
+     "line": "What may be left of General Grant’s great name forty centuries hence?",
+     "from": 38,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Dr. Birch",
+     "also": [],
+     "line": "The villains came up and searched a bundle Dr. Birch had in his hand, and scowled upon him when they found it had nothing in it but some holy rocks from Mars Hill, and these were not contraband.",
+     "from": 39,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Naples",
+     "also": [],
+     "line": "From Leghorn to Naples (calling at Civita Vecchia to land any who may prefer to go to Rome from that point), the distance will be made in about thirty-six hours; the route will lay along the coast of Italy, close by Caprera, Elba, and…",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Jack",
+     "also": [],
+     "line": "One of our favorite youths, Jack, a splendid young fellow with a head full of good sense, and a pair of legs that were a wonder to look upon in the way of length and straightness and slimness, used to report progress every morning in the…",
+     "from": 3,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "New Jersey",
+     "also": [],
+     "line": "Then this New Jersey phantom rose up and bowed and begged pardon, then with the officer beside him, the file of men marching behind him, and with every mark of respect, he was escorted to his carriage by the imperial Cent Gardes!",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "King Otho",
+     "also": [],
+     "line": "Under King Otho the revenues of the State were five millions of dollars—raised from a tax of one-tenth of all the agricultural products of the land (which tenth the farmer had to bring to the royal granaries on pack-mules any distance not…",
+     "from": 40,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Lord High Chancellors",
+     "also": [],
+     "line": "…of useless Grand Equerries in Waiting, First Grooms of the Bedchamber, Lord High Chancellors of the Exploded Exchequer, and all the other absurdities which these puppy-kingdoms indulge in, in imitation of the great monarchies; and…",
+     "from": 40,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Sultan",
+     "also": [],
+     "line": "We inquired what it was all about and learned that the Emperor of the French and the Sultan of Turkey were about to review twenty-five thousand troops at the Arc de l’Etoile.",
+     "from": 12,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Malakoff",
+     "also": [],
+     "line": "The Malakoff tower is on a hill which is right in the edge of the town.",
+     "from": 42,
+     "from_label": "Chapter XXXV"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Grand",
+     "also": [],
+     "line": "The Grand Duke Michael had sent to invite us to his palace also.",
+     "from": 44,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Czar",
+     "also": [],
+     "line": "It was in this park that that fellow with an unpronounceable name made the attempt upon the Russian Czar’s life last spring with a pistol.",
+     "from": 13,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Empress",
+     "also": [],
+     "line": "…I found a revolving pistol several hundred years old which looked strangely like a modern Colt, but just then I heard that the Empress of the French was in another part of the building, and hastened away to see what she might look like.",
+     "from": 12,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Duke Michael",
+     "also": [],
+     "line": "The Grand Duke Michael had sent to invite us to his palace also.",
+     "from": 44,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Duchess Marie",
+     "also": [],
+     "line": "…the Dukes and Princes, Admirals and Maids of Honor dropped into free-and-easy chat with first one and then another of our party, and whoever chose stepped forward and spoke with the modest little Grand Duchess Marie, the Czar’s daughter.",
+     "from": 44,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Prince Dolgorouki",
+     "also": [],
+     "line": "Prince Dolgorouki and a Grand Admiral or two, whom we had seen yesterday at the reception, came on board also.",
+     "from": 44,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Baron Wrangel",
+     "also": [],
+     "line": "Baron Wrangel came, also.",
+     "from": 44,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Baron Ungern-Sternberg",
+     "also": [],
+     "line": "Baron Ungern-Sternberg, a boisterous, whole-souled old nobleman, came with the rest.",
+     "from": 44,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "General Todtleben",
+     "also": [],
+     "line": "We had General Todtleben (the famous defender of Sebastopol, during the siege,) and many inferior army and also navy officers, and a number of unofficial Russian ladies and gentlemen.",
+     "from": 44,
+     "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Polycarp",
+     "also": [],
+     "line": "…here in the first century of the Christian era; and the grave and the place of martyrdom of the venerable Polycarp, who suffered in Smyrna for his religion some eighteen hundred years ago. p413.jpg (31K) We took little donkeys and started.",
+     "from": 45,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Lord High Admirals",
+     "also": [],
+     "line": "…perched himself on the capstan, careless of the flying spray; his tarred and weather-beaten Chamberlains, Dukes and Lord High Admirals surrounded him, arrayed in all the pomp that spare tarpaulins and remnants of old sails could furnish.",
+     "from": 45,
+     "from_label": "Chapter XXXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Noah",
+     "also": [],
+     "line": "There are the three layers again and the solid earth between—and, besides, there were only eight in Noah’s family, and they could not have eaten all these oysters in the two or three months they staid on top of that mountain.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Cleopatra",
+     "also": [],
+     "line": "The ruins of Caesar’s Palace, Pompey’s Pillar, Cleopatra’s Needle, the Catacombs, and ruins of ancient Alexandria will be found worth the visit.",
+     "from": 1,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Ephesus",
+     "also": [],
+     "line": "A sufficient stay will be made here to give opportunity of visiting Ephesus, fifty miles distant by rail.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "King Maximilianus",
+     "also": [],
+     "line": "It came to pass that the good King Maximilianus, (I am telling this story for nice little boys and girls,) it came to pass, I say, that the good King Maximilianus fell to persecuting the Christians, and as time rolled on he made it very…",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "King Solomon",
+     "also": [],
+     "line": "…Phoenicians of ancient times we read so much about; all around us are what were once the dominions of Hiram, King of Tyre, who furnished timber from the cedars of these Lebanon hills to build portions of King Solomon’s Temple with.",
+     "from": 48,
+     "from_label": "Chapter XLI"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Joshua",
+     "also": [],
+     "line": "Joshua, and another person, were the two spies who were sent into this land of Canaan by the children of Israel to report upon its character—I mean they were the spies who reported favorably.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter XLIV",
+   "people": [
+    {
+     "name": "Mahomet",
+     "also": [],
+     "line": "I think I have read about four hundred times that when Mahomet was a simple camel-driver he reached this point and looked down upon Damascus for the first time, and then made a certain renowned remark.",
+     "from": 51,
+     "from_label": "Chapter XLIV"
+    },
+    {
+     "name": "Judas",
+     "also": [],
+     "line": "p460.jpg (27K) We were on our way to the reputed houses of Judas and Ananias.",
+     "from": 51,
+     "from_label": "Chapter XLIV"
+    },
+    {
+     "name": "Abana",
+     "also": [],
+     "line": "It is the principal source of the Abana river—only one-half mile down to where it joins.",
+     "from": 51,
+     "from_label": "Chapter XLIV"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter XLV",
+   "people": [
+    {
+     "name": "Egyptian",
+     "also": [],
+     "line": "He had reserved what he considered to be his greatest wonder till the last--a royal Egyptian mummy, the best preserved in the world, perhaps.",
+     "from": 26,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Jericho",
+     "also": [],
+     "line": "However, had not we the seductive program still, with its Paris, its Constantinople, Smyrna, Jerusalem, Jericho, and “our friends the Bermudians?",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Shiek",
+     "also": [],
+     "line": "The princess—I mean the Shiek’s daughter—was only thirteen or fourteen years old, and had a very sweet face and a pretty one.",
+     "from": 52,
+     "from_label": "Chapter XLV"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter XLVI",
+   "people": [
+    {
+     "name": "Abraham",
+     "also": [],
+     "line": "…used by some bereaved family in that remote age when even the Pyramids of Egypt were young, Damascus a village, Abraham a prattling infant and ancient Troy not yet [dreampt] of, to receive the tears wept for some lost idol of a household.",
+     "from": 23,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "I am in elegant France now, and not scurrying through the great South Pass and the Wind River Mountains, among antelopes and buffaloes and painted Indians on the warpath.",
+     "from": 11,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "King Jabin",
+     "also": [],
+     "line": "Deborah, the prophetess, told Barak to take ten thousand men and sally forth against another King Jabin who had been doing something.",
+     "from": 53,
+     "from_label": "Chapter XLVI"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter XLVII",
+   "people": [
+    {
+     "name": "Peter",
+     "also": [],
+     "line": "They say that the Cathedral of Milan is second only to St. Peter’s at Rome.",
+     "from": 17,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Tyre",
+     "also": [],
+     "line": "…Phoenicians of ancient times we read so much about; all around us are what were once the dominions of Hiram, King of Tyre, who furnished timber from the cedars of these Lebanon hills to build portions of King Solomon’s Temple with.",
+     "from": 48,
+     "from_label": "Chapter XLI"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter XLVIII",
+   "people": [
+    {
+     "name": "Mr. Grimes",
+     "also": [],
+     "line": "Is it the province of Mr. Grimes to improve upon the work?",
+     "from": 55,
+     "from_label": "Chapter XLVIII"
+    },
+    {
+     "name": "Mr. Thompson",
+     "also": [],
+     "line": "I find it in Mr. Thompson’s “Land and the Book.",
+     "from": 55,
+     "from_label": "Chapter XLVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter XLIX",
+   "people": [
+    {
+     "name": "Arab",
+     "also": [],
+     "line": "When Morocco is in a state of war, Arab couriers carry letters through the country and charge a liberal postage.",
+     "from": 7,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Saladin",
+     "also": [],
+     "line": "Athwart his back, diagonally, and extending high above his left shoulder, was an Arab gun of Saladin’s time, that was splendid with silver plating from stock clear up to the end of its measureless stretch of barrel.",
+     "from": 56,
+     "from_label": "Chapter XLIX"
+    },
+    {
+     "name": "King Solomon-in-all-his-glory",
+     "also": [],
+     "line": "I rode to the front and struck up an acquaintance with King Solomon-in-all-his-glory, and got him to show me his lingering eternity of a gun.",
+     "from": 56,
+     "from_label": "Chapter XLIX"
+    },
+    {
+     "name": "Count Pallavicini",
+     "also": [],
+     "line": "One learns this latter truth never more to forget it, in that mimic land of enchantment, the wonderful garden of my lord the Count Pallavicini, near Genoa.",
+     "from": 56,
+     "from_label": "Chapter XLIX"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter L",
+   "people": [
+    {
+     "name": "Nazareth",
+     "also": [],
+     "line": "He went up to his old home at Nazareth, and saw his brothers Joses, and Judas, and James, and Simon—those persons who, being own brothers to Jesus Christ, one would expect to hear mentioned sometimes, yet who ever saw their names in a…",
+     "from": 54,
+     "from_label": "Chapter XLVII"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter LI",
+   "people": [
+    {
+     "name": "Bedouins",
+     "also": [],
+     "line": "They were tall, muscular, and very dark-skinned Bedouins, with inky black beards.",
+     "from": 53,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "Elisha",
+     "also": [],
+     "line": "Here, tradition says, the prophet Samuel was born, and here the Shunamite woman built a little house upon the city wall for the accommodation of the prophet Elisha.",
+     "from": 58,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Naboth",
+     "also": [],
+     "line": "Near him lived a man by the name of Naboth, who had a vineyard.",
+     "from": 58,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Jehu",
+     "also": [],
+     "line": "In after years, Jehu, who was King of Israel, marched down against Jezreel, by order of one of the Prophets, and administered one of those convincing rebukes so common among the people of those days: he killed many kings and their…",
+     "from": 58,
+     "from_label": "Chapter LI"
+    },
+    {
+     "name": "Jezebel",
+     "also": [],
+     "line": "Then Jezebel came and told the King, and said, Behold, Naboth is no more—rise up and seize the vineyard.",
+     "from": 58,
+     "from_label": "Chapter LI"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter LII",
+   "people": [
+    {
+     "name": "Shechem",
+     "also": [],
+     "line": "At two o’clock we stopped to lunch and rest at ancient Shechem, between the historic Mounts of Gerizim and Ebal, where in the old times the books of the law, the curses and the blessings, were read from the heights to the Jewish multitudes…",
+     "from": 58,
+     "from_label": "Chapter LI"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter LIII",
+   "people": [
+    {
+     "name": "Jerusalem",
+     "also": [],
+     "line": "From Joppa, Jerusalem, the River Jordan, the Sea of Tiberias, Nazareth, Bethany, Bethlehem, and other points of interest in the Holy Land can be visited, and here those who may have preferred to make the journey from Beirut through the…",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Adam",
+     "also": [],
+     "line": "…Syrian, and that is to say that it is thoroughly ugly, and cramped, squalid, uncomfortable, and filthy—just the style of cities that have adorned the country since Adam’s time, as all writers have labored hard to prove, and have succeeded.",
+     "from": 55,
+     "from_label": "Chapter XLVIII"
+    },
+    {
+     "name": "Tomb",
+     "also": [],
+     "line": "I have found him breaking a stone in two, and labeling half of it “Chunk busted from the pulpit of Demosthenes,” and the other half “Darnick from the Tomb of Abelard and Heloise.",
+     "from": 42,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Baldwin",
+     "also": [],
+     "line": "They showed us where the great Godfrey and his brother Baldwin, the first Christian Kings of Jerusalem, once lay buried by that sacred sepulchre they had fought so long and so valiantly to wrest from the hands of the infidel.",
+     "from": 60,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Maximilian",
+     "also": [],
+     "line": "…at this time,—[July, 1867.]—when in fancy I see his credulous victim, Maximilian, lying stark and stiff in Mexico, and his maniac widow watching eagerly from her French asylum for the form that will never come—but I do admire his…",
+     "from": 15,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "King Godfrey",
+     "also": [],
+     "line": "But the relic that touched us most was the plain old sword of that stout Crusader, Godfrey of Bulloigne—King Godfrey of Jerusalem.",
+     "from": 60,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Mr. Prime",
+     "also": [],
+     "line": "[The thought is Mr. Prime’s, not mine, and is full of good sense.",
+     "from": 60,
+     "from_label": "Chapter LIII"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter LIV",
+   "people": [
+    {
+     "name": "Pilate",
+     "also": [],
+     "line": "We passed under the “Ecce Homo Arch,” and saw the very window from which Pilate’s wife warned her husband to have nothing to do with the persecution of the Just Man.",
+     "from": 61,
+     "from_label": "Chapter LIV"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "label": "Chapter LV",
+   "people": [
+    {
+     "name": "Lazarus",
+     "also": [],
+     "line": "They showed us the tomb of Lazarus.",
+     "from": 62,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Lot",
+     "also": [],
+     "line": "Some forty centuries ago the city of Sodom was pillaged by the Arab princes of Mesopotamia, and among other prisoners they seized upon the patriarch Lot and brought him here on their way to their own possessions.",
+     "from": 53,
+     "from_label": "Chapter XLVI"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter LVII",
+   "people": [
+    {
+     "name": "Mr. Beach",
+     "also": [],
+     "line": "Mr. Beach gave his check for the money and so the troubles of the Jaffa colonists were at an end.",
+     "from": 64,
+     "from_label": "Chapter LVII"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter LVIII",
+   "people": [
+    {
+     "name": "Pharaoh",
+     "also": [],
+     "line": "Joseph was the real king, the strength, the brain of the monarchy, though Pharaoh held the title.",
+     "from": 54,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Sheiks",
+     "also": [],
+     "line": "The nuisance of an Arab guard is one which is created by the Sheiks and the Bedouins together, for mutual profit, it is said, and no doubt there is a good deal of truth in it.",
+     "from": 62,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "King Theodorus",
+     "also": [],
+     "line": "We had plenty of spectators when we mounted, for the hotel was full of English people bound overland to India and officers getting ready for the African campaign against the Abyssinian King Theodorus.",
+     "from": 65,
+     "from_label": "Chapter LVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter LX",
+   "people": [
+    {
+     "name": "Capt. Duncan",
+     "also": [],
+     "line": "He went back and complained in a high-handed way to Capt. Duncan.",
+     "from": 67,
+     "from_label": "Chapter LX"
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [
+    {
+     "name": "Americans",
+     "also": [],
+     "line": "The steamship lines were carrying Americans out of the various ports of the country at the rate of four or five thousand a week in the aggregate.",
+     "from": 1,
+     "from_label": "Chapter II"
+    }
+   ]
+  }
+ ]
+}

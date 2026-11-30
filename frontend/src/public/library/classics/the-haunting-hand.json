@@ -1,0 +1,260 @@
+{
+ "slug": "the-haunting-hand",
+ "rank": 56,
+ "built": "2026-11-30",
+ "pg": 78094,
+ "title": "The Haunting Hand",
+ "author": "Walter Adolphe Roberts",
+ "blurb": "The Haunting Hand by Walter Adolphe Roberts is a mystery novel written in the early 20th century. It follows Margot Anstruther, a rising film actress in New York, whose lively studio life collides with an unnerving, seemingly supernatural threat: a disembodied hand that appears in her room.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 243,
+ "short": "The Haunting Hand",
+ "chapters": 18,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Margot",
+     "also": [],
+     "line": "Margot stood on the diminutive roof-garden of her New York home, watching the moon rise over the house-tops.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Stoner",
+     "also": [
+      "Stoner"
+     ],
+     "line": "Funny, how Stoner had engaged her that day, and given her a real part in the new picture, A Toreador’s Love !",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Gene",
+     "also": [],
+     "line": "It was pleasant to be loved so ardently by Gene, but she surmised that it would be pleasanter if she could love as ardently in return.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Bellew",
+     "also": [],
+     "line": "I told Mrs. Bellew that I was going to buy a divan, and she promised to remove that monster over there.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Murchison",
+     "also": [],
+     "line": "“The very same day that the girl left here, an elderly man named Murchison, who had a garret room on the top floor, also disappeared, with equal finality.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Monsieur Dupin",
+     "also": [],
+     "line": "“Any more so than Monsieur Dupin?”",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Director",
+     "also": [],
+     "line": "How about that, Mr. Director?",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Miss Anstruther",
+     "also": [],
+     "line": "“What with that girl disappearing the way she did, and that man Murchison, and now this maniac loose in my house, I’m terribly upset, Miss Anstruther.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Quinlan",
+     "also": [],
+     "line": "She nodded quickly with a smile, then addressed Quinlan, briefly and a little crisply.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Boyle",
+     "also": [],
+     "line": "Boyle walked to the door opening on the roof, and Quinlan dragged the heavy bed aside, remarking comfortingly to Margot:",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Valery",
+     "also": [],
+     "line": "Then I telephoned to my friend Mr. Valery, made up a yarn about wanting him to translate some French I was reading, and got it over to him in French that a man—or something—was under my bed.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Anstrooter",
+     "also": [],
+     "line": "Better find somewheres else to sleep till mornin’, Miss Anstrooter.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Miss Delamar",
+     "also": [],
+     "line": "The unspoken challenge reached perhaps to the brain of Miss Delamar.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Lulu",
+     "also": [],
+     "line": "Funny how he had chosen her, instead of the lovely Lulu, for apparently no good reason!",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Stella Ball",
+     "also": [
+      "Stella",
+      "Miss Stella Ball"
+     ],
+     "line": "“Perhaps the old bird had money, and the girl, Stella, may have fallen for that.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Smartie",
+     "also": [],
+     "line": "“Say, look a-here, Miss Smartie!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Officer-of-the-Law",
+     "also": [],
+     "line": "“Don’t know what you’re trying to celebrate, Mr. Officer-of-the-Law.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Corinne",
+     "also": [],
+     "line": "To be sure, she was younger than Corinne—somewhat—and perhaps prettier, but there was no reason for fearing that she had designs upon the director.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Fred",
+     "also": [],
+     "line": "As a matter of fact, why haven’t you seen to it yourself, Fred?”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Irishman",
+     "also": [],
+     "line": "“And granting that, of course it’s quite simple to explain what Boyle experienced as the fevered imagination of a superstitious Irishman.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Sherlock Holmes",
+     "also": [],
+     "line": "“Well, Margot, by the time I’ve told you what I’ve doped out, I hope I’ll be able to share honors with you and Mr. Sherlock Holmes.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mr. Hart",
+     "also": [
+      "Hart"
+     ],
+     "line": "Hart listened attentively and prodded her with occasional questions.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Mr. Livingstone",
+     "also": [],
+     "line": "“By doing what I ask, Mr. Livingstone, you will be doing something for your company.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Miss Leinster",
+     "also": [],
+     "line": "Corinne summoned her maid and directed that she request Miss Leinster to meet Miss Delamar in her dressing-room within a half hour.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. President",
+     "also": [],
+     "line": "“Well, Mr. President,” Corinne smiled directly at him.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  }
+ ]
+}

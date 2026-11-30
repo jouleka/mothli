@@ -1,0 +1,383 @@
+{
+ "slug": "the-trouble-at-pinelands",
+ "rank": 54,
+ "built": "2026-11-30",
+ "pg": 78103,
+ "title": "The Trouble at Pinelands : $b A Detective Story",
+ "author": "Ernest M. Poate",
+ "blurb": "The Trouble at Pinelands by Ernest M. Poate is a detective novel written in the early 20th century. Set in a small North Carolina town, it follows elderly bachelor George Uhlman as he keeps watch over Dorothy McGregor, her exacting invalid aunt Mary, and their sleepy nurse in a gloomy, possibly…",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 311,
+ "short": "The Trouble at Pinelands",
+ "chapters": 34,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Dorothy",
+     "also": [],
+     "line": "Dorothy, Peter’s sister, her invalid aunt, and the nurse, Miss Christie, were all here.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lewis Parker",
+     "also": [
+      "Lewis"
+     ],
+     "line": "For my nephew, Lewis, Doctor C.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Aunt Mary",
+     "also": [
+      "Aunt Mary McGregor"
+     ],
+     "line": "But Dorothy was timid, as most young girls are; and her Aunt Mary, who was paralyzed, was highly nervous at the best and declared that she’d never close an eye without a man in the house.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Peter McGregor",
+     "also": [
+      "Peter"
+     ],
+     "line": "Dorothy, Peter’s sister, her invalid aunt, and the nurse, Miss Christie, were all here.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Christie",
+     "also": [],
+     "line": "Dorothy, Peter’s sister, her invalid aunt, and the nurse, Miss Christie, were all here.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Uncle George",
+     "also": [
+      "Mr. Uhlman"
+     ],
+     "line": "Uncle George, she is the sleepingest thing!",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss McGregor",
+     "also": [],
+     "line": "A yawn, a sleepy murmur, and then, when Aunt Mary had called once more: “Yes, Miss McGregor, I’m comin’!",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Miss Dor’thy",
+     "also": [],
+     "line": "But, ma’am, I done got my satisfy of ghosteses, Miss Dor’thy.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Aunt Mary’ll",
+     "also": [],
+     "line": "Aunt Mary’ll tell you all about it, if you can once get her started.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Doctor Gaskell",
+     "also": [
+      "Gaskell"
+     ],
+     "line": "To my mind Gaskell was a fine chap.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Aunt Ma’y",
+     "also": [],
+     "line": "Miss Dor’thy’s Aunt Ma’y, she’s done been took dretful bad.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Olsen",
+     "also": [],
+     "line": "Olsen looked troubled.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Floyd Somers",
+     "also": [
+      "Doctor Somers",
+      "Somers"
+     ],
+     "line": "“But really, honey, Floyd Somers is a fine old chap.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss O’Brien",
+     "also": [],
+     "line": "“Miss O’Brien had to leave, and we got this nurse through Doctor Gaskell.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Wakefield",
+     "also": [
+      "Wakefield"
+     ],
+     "line": "They talked together; Wakefield was accusing, Lewis apparently protesting; both were much agitated.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Sheriff Redden",
+     "also": [
+      "Redden",
+      "Mr. Redden"
+     ],
+     "line": "And, when Redden comes, you can turn my nephew right over to him.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Doctor Burgess",
+     "also": [
+      "Burgess"
+     ],
+     "line": "Doctor Burgess touched the dead man’s breast, moved an arm tentatively.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Mr. Vanbrugh",
+     "also": [],
+     "line": "“I will ask you to remember, Mr. Vanbrugh, that you’re supposed to be questioning this witness, not to be making a stump speech!”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mrs. Tracy",
+     "also": [],
+     "line": "We heard the confused noise of his shouting at poor old Mrs. Tracy; presently he came back to the car with a grape basket under one arm.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Uncle Gawge",
+     "also": [],
+     "line": "“Uhlman, ol’ Uncle Gawge, huh?",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. Satterfield",
+     "also": [],
+     "line": "“You’re a fine chap, Mr. Satterfield, sir!",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Rufe",
+     "also": [],
+     "line": "I supposed I was all alone out here until I heard Rufe yell; then I jumped and looked round, and there he was—dead!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Rosina",
+     "also": [],
+     "line": "Rosina departed kitchenward, muttering something unintelligible which I fancied was less than complimentary to Miss McGregor; and Dorothy pushed aside the portière and saw me.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Reverend Percy Duncan",
+     "also": [
+      "Mr. Duncan"
+     ],
+     "line": "I could see myself explaining to the Reverend Percy Duncan that Miss McGregor’s wedding was to be solemnized after all—in the village lockup, and that he was invited to officiate.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Cousin John",
+     "also": [],
+     "line": "I’ve been worried out of my life for weeks, just imagining what would happen if they should seat Cousin John beside Uncle Will Marshall.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Pinelands",
+     "also": [],
+     "line": "…what might be the history of this old mansion—for I was but newly come to Pinelands, a year ago—what dark deeds these walls had known in days long gone; what dreadful histories were bared in the self-communings of those ancient…",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Minnie",
+     "also": [],
+     "line": "But it’s worth looking into, especially as it seems Satterfield’s daughter, Minnie, is your night telephone operator.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Miss Minnie Satterfield",
+     "also": [
+      "Miss Satterfield"
+     ],
+     "line": "It would never do to keep Miss Satterfield waiting.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Lafe Rutledge",
+     "also": [
+      "Rutledge"
+     ],
+     "line": "“You tell ’em this word f’om me, f’om Lafe Rutledge, gyurl.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Mr. Roaring Lafe",
+     "also": [],
+     "line": "“When Satterfield reports to his mysterious chief and tells him that the three of us know all about this whisky-running game of theirs, it’s quite on the cards that Mr. Roaring Lafe may decide we could all be spared, just like Gaskell.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Cal",
+     "also": [],
+     "line": "And this Collender, this Cal Col, was his chief helper, a tall, thin man, with a sharp nose and a short chin, like those mountaineers have, and little, mean-looking eyes.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mr. Scott",
+     "also": [],
+     "line": "This is my uncle, George Winters and Mr. Scott.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Doctor Major",
+     "also": [],
+     "line": "“Doctor Major, down in the city, said you were the man to see,” replied Somers coolly.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  }
+ ]
+}

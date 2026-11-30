@@ -1,0 +1,1085 @@
+{
+ "slug": "king-arthur-and-the-knights-of-the-round-table",
+ "rank": 146,
+ "built": "2026-11-30",
+ "pg": 36462,
+ "title": "King Arthur and the Knights of the Round Table",
+ "author": "Thomas Malory, Sir",
+ "blurb": "\"King Arthur and the Knights of the Round Table\" by Sir Thomas Malory is a prose compilation written around 1470. This Middle English work weaves together legendary tales of King Arthur, Guinevere, Lancelot, Merlin, and the Knights of the Round Table.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Romance",
+  "Myths & folklore"
+ ],
+ "minutes": 370,
+ "short": "King Arthur and the Knights of the Round Table",
+ "chapters": 15,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "King Arthur",
+     "also": [
+      "Arthur"
+     ],
+     "line": "But now came forty noble knights out of King Arthur's host, and prayed that he would suffer them to break the enemy.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Merlin",
+     "also": [],
+     "line": "Then Merlin took his leave of Arthur and the two other kings, and went to see his master, Blaise, a holy hermit, dwelling in Northumberland, who had nourished him through all his youth.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Pellinore",
+     "also": [],
+     "line": "His name is King Pellinore, and he shall have two sons, who shall be passing valiant men, and, save one another, shall have no equal in prowess and in purity of life.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Griflet",
+     "also": [
+      "Griflet"
+     ],
+     "line": "At that stepped forth a squire named Griflet, who was very young, being of the same age with King Arthur, and besought the king, for all the service he had done, to give him knighthood.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Leodegrance",
+     "also": [
+      "Leodegrance"
+     ],
+     "line": "…DRIVES THE SAXONS FROM HIS REALM Anon, thereafter, came word to King Arthur that Ryence, King of North Wales, was making war upon King Leodegrance of Camelgard; whereat he was passing wroth, for he loved Leodegrance well, and hated Ryence.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Queen Morgan le Fay",
+     "also": [],
+     "line": "…a long while before dawn, he mounted up and took his shield and spear, and bade his chamberlain tarry till he came again; but he forbore to take Excalibur, for he had given it for safety into charge of his sister, Queen Morgan le Fay.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Lot",
+     "also": [],
+     "line": "Wherefore her husband, King Lot, was more than ever King Arthur's enemy, and hated him till death with a passing great hatred.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Cheldric",
+     "also": [],
+     "line": "Then the king bade Cador, Duke of Cornwall, follow Cheldric, the chief leader, and the remnant of his hosts, unto the uttermost.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Hoel",
+     "also": [],
+     "line": "Then with his nephew, Hoel, King of the Armorican Britons, who came with a great force to help him, King Arthur, with a mighty multitude of barons, knights, and fighting men, went swiftly up to Lincoln, which the Saxons lay besieging.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Blaise",
+     "also": [],
+     "line": "Then Merlin took his leave of Arthur and the two other kings, and went to see his master, Blaise, a holy hermit, dwelling in Northumberland, who had nourished him through all his youth.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Claudas",
+     "also": [],
+     "line": "Then did Kings Ban and Bors take leave, and went to their own country, where King Claudas worked great mischief.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Colgrin",
+     "also": [],
+     "line": "…together, therefore, his knights and men-at-arms, he rode with all his hosts to York, where Colgrin, the Saxon, lay with a great army; and there he fought a mighty battle, long and bloody, and drove him into the city, and besieged him.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Scots",
+     "also": [],
+     "line": "Then he pursued his purpose, which was no less than to destroy the race of Picts and Scots, who, beyond memory, had been a ceaseless torment to the Britons by their barbarous malice.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Picts",
+     "also": [],
+     "line": "Meanwhile, King Arthur turned from Badon Hill, and freed his nephew Hoel from the Scots and Picts, who besieged him in Alculd.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Knight",
+     "also": [],
+     "line": "\"Sir Knight,\" said King Arthur, \"leave that quest and suffer me to have it, and I will follow it other twelve months.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Sir Balin",
+     "also": [],
+     "line": "\"Lord,\" cried Sir Balin, \"hear me; this lady was the falsest living, and by her witchcraft hath destroyed many, and caused my mother also to be burnt to death by her false arts and treachery.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Key",
+     "also": [],
+     "line": "Then the king returned to his tent, and, calling Sir Key and Sir Bedwin, desired them to get horses ready for himself and them, for that after evensong he would ride a pilgrimage with them alone to St. Michael's Mount.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Balin",
+     "also": [],
+     "line": "So Balin took the sword by the girdle and hilt, and drew it lightly out, and looking on its workmanship and brightness, it pleased him greatly.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "King Ryence",
+     "also": [
+      "Ryence"
+     ],
+     "line": "…DRIVES THE SAXONS FROM HIS REALM Anon, thereafter, came word to King Arthur that Ryence, King of North Wales, was making war upon King Leodegrance of Camelgard; whereat he was passing wroth, for he loved Leodegrance well, and hated Ryence.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Northumberland",
+     "also": [],
+     "line": "Then Merlin took his leave of Arthur and the two other kings, and went to see his master, Blaise, a holy hermit, dwelling in Northumberland, who had nourished him through all his youth.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Brittany",
+     "also": [],
+     "line": "Here lieth dead my lady, Duchess of Brittany, wife to Sir Hoel, who was the fairest lady in the world, foully and shamefully slaughtered by that fiend!",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Bedwin",
+     "also": [],
+     "line": "Then the king returned to his tent, and, calling Sir Key and Sir Bedwin, desired them to get horses ready for himself and them, for that after evensong he would ride a pilgrimage with them alone to St. Michael's Mount.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Noran",
+     "also": [],
+     "line": "\"Yea,\" answered Sir Noran, \"I know him well, and there be few better or stronger knights upon a field than he; and he is passing proud and haughty in his heart; wherefore I doubt not, Lord, he will make war on thee with mighty power.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Sir Galahad",
+     "also": [],
+     "line": "And so, for many years, it floated to and fro around the island, till it swam down the river to Camelot, where young Sir Galahad achieved it, as shall be told hereafter.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Mark",
+     "also": [],
+     "line": "Anon by chance, as they were talking, came King Mark, of Cornwall, by that way, and when he saw the two dead bodies of Sir Lancear and his lady lying there, and heard the story of their death, he vowed to build a tomb to them before he…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Pelles",
+     "also": [],
+     "line": "I was lately at a tournament, and there I fought a knight who is brother to King Pelles, and overthrew him twice, for which he swore to be revenged on me through my best friend, and so he wounded my son, who cannot be recovered till I have…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir Balan",
+     "also": [
+      "Balan"
+     ],
+     "line": "And being unable to look on their bodies for sorrow, he turned aside into a forest, where presently as he rode, he saw the arms of his brother, Sir Balan.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir Lancear",
+     "also": [
+      "Lancear"
+     ],
+     "line": "His name was Lancear; and going to the king, he begged leave to follow after Sir Balin and avenge the insult he had put upon the court.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir Garlon",
+     "also": [
+      "Garlon"
+     ],
+     "line": "\"Alas,\" cried Sir Herleus (for so was he named), \"I am slain under thy guard and conduct, by that traitor knight called Garlon, who through magic and witchcraft rideth invisibly.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir Herleus",
+     "also": [],
+     "line": "Then went Sir Balin to the damsel, and rode forth with her; she carrying ever with her the truncheon of the spear wherewith Sir Herleus had been slain.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lady Lile",
+     "also": [],
+     "line": "Then Lady Lile gave her the sword, and told her that no man should draw it forth but one, a valiant knight and strong, who should avenge her on her brother.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir Perin",
+     "also": [],
+     "line": "But presently as they passed a hermitage fast by a churchyard, came the knight Garlon, again invisible, and smote Sir Perin through the body with a spear, and slew him as he had slain Sir Herleus.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Nero",
+     "also": [],
+     "line": "…and for sending him so speedily a prisoner to his castle, and told him how King Nero, Ryence's brother, had attacked him afterwards to deliver Ryence from prison; and how he had defeated him and slain him, and also King Lot, of…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Sir Lancelot",
+     "also": [],
+     "line": "And, in all those sports and games, a young knight lately come to Arthur's, court, Sir Lancelot by name, was passing strong, and won praise from all, being full of grace and hardihood; and Guinevere also ever looked on him with joy.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Sir Gawain",
+     "also": [
+      "Gawain"
+     ],
+     "line": "Anon came young Gawain, the king's nephew, praying to be made a knight, whom the king knighted then and there.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Sir Tor",
+     "also": [
+      "Tor"
+     ],
+     "line": "But when he brought them, none of them resembled Tor in size or shape or feature.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Orkney",
+     "also": [],
+     "line": "\"Yea, truly am I,\" said he; \"my name is Gawain, son of King Lot of Orkney, whom King Pellinore slew—and my mother, Belisent, is half-sister to the king.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Gaheris",
+     "also": [],
+     "line": "So Sir Gawain rode forth at a swift pace, and with him Gaheris, his brother, for a squire.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Guinevere",
+     "also": [],
+     "line": "\"Yea,\" said King Arthur, \"I love Guinevere, the daughter of King Leodegrance, of Camelgard, who also holdeth in his house the Round Table that he had from my father Uther; and as I think, that damsel is the gentlest and the fairest lady…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Camelgard",
+     "also": [],
+     "line": "…said King Arthur, \"I love Guinevere, the daughter of King Leodegrance, of Camelgard, who also holdeth in his house the Round Table that he had from my father Uther; and as I think, that damsel is the gentlest and the fairest lady…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Abellius",
+     "also": [],
+     "line": "I require my gift of thee as a true knight, or else will I shame thee in King Arthur's court; for this Abellius is the falsest knight alive, and a murderer of many.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Belisent",
+     "also": [],
+     "line": "…left, King Arthur rode to Caerleon, and thither came to him his half-sister Belisent, wife to King Lot, sent as a messenger, but in truth to espy his power; and with her came a noble retinue, and also her four sons—Gowain, Gaheris…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Hantzlake",
+     "also": [],
+     "line": "Then Sir Hantzlake ran King Pellinore's horse through with his sword, so that they might be all alike on foot.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "King Uther",
+     "also": [],
+     "line": "…needeth none—and better will it please him that I send him the Round Table of King Uther, his father, with a hundred good knights towards the furnishing of it with guests, for he will soon find means to gather more, and make the table…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Sir Allardin",
+     "also": [],
+     "line": "Then they fell on each other; but soon Sir Gawain struck him through the helm, so deeply and so hard, that all his brains were scattered, and Sir Allardin fell dead.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Sir Accolon",
+     "also": [],
+     "line": "King Urience, also, and Sir Accolon were each conducted into rooms of like magnificence.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Sir Damas",
+     "also": [],
+     "line": "The lord of this strong castle is Sir Damas, and is the falsest and most traitorous knight that liveth; and he hath a younger brother, a good and noble knight, whose name is Outzlake.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Sir Outzlake",
+     "also": [],
+     "line": "…knight and lady, and six squires, to Sir Accolon, and took him to a manor house hard by, and gave him noble cheer; and the house belonged to Sir Outzlake, the brother of Sir Damas, for so had Morgan le Fay contrived with her enchantments.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "King Urience",
+     "also": [],
+     "line": "King Urience, also, and Sir Accolon were each conducted into rooms of like magnificence.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Sir Bors",
+     "also": [],
+     "line": "Then Sir Gawain and Sir Bors rode forward, leaving the other two behind in ambush, and gave King Arthur's message.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Lionel",
+     "also": [],
+     "line": "And then the company of Sir Lionel and Sir Bedivere brake forth from their ambush and fell on the Romans, and slew and hewed them down, and forced them to return and flee, chasing them to their tents.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Emperor",
+     "also": [],
+     "line": "At that same time there came before the king twelve old men, ambassadors from Lucius Tiberius, Emperor of Rome, and demanded of Arthur tribute unto Cæsar for his realm, or else, said they, the emperor would destroy both him and his land.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Anguish",
+     "also": [],
+     "line": "Then said King Anguish of Scotland, \"Sir, thou oughtest of right to be above all other kings, for in all Christendom is there not thine equal; and I counsel thee never to obey the Romans.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Ewaine",
+     "also": [],
+     "line": "…and dukes, and barons, promised aid—as the lord of West Wales thirty thousand men, Sir Ewaine and his cousin thirty thousand men, and so forth; Sir Lancelot also, and every other knight of the Round Table, promised each man a great host.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Prianius",
+     "also": [
+      "Prianius"
+     ],
+     "line": "\"Sir,\" said the knight, \"my name is Prianius, and my father is a great prince, who hath rebelled against Rome.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Britons",
+     "also": [],
+     "line": "Then he pursued his purpose, which was no less than to destroy the race of Picts and Scots, who, beyond memory, had been a ceaseless torment to the Britons by their barbarous malice.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Bedivere",
+     "also": [],
+     "line": "And then the company of Sir Lionel and Sir Bedivere brake forth from their ambush and fell on the Romans, and slew and hewed them down, and forced them to return and flee, chasing them to their tents.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Cador",
+     "also": [],
+     "line": "Then he commanded his treasurers to give the ambassadors great gifts, and defray all their charges, and appointed Sir Cador to convey them worshipfully out of the land.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Berel",
+     "also": [],
+     "line": "But as they neared the camp, a great host more rushed forth, and turned the battle backwards, and in the turmoil, Sir Bors and Sir Berel fell into the Romans' hands.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Badewine",
+     "also": [],
+     "line": "Meanwhile, King Arthur having held a parliament at York, left the realm in charge of Sir Badewine and Sir Constantine, and crossed the sea from Sandwich to meet Lucius.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Constantine",
+     "also": [],
+     "line": "Meanwhile, King Arthur having held a parliament at York, left the realm in charge of Sir Badewine and Sir Constantine, and crossed the sea from Sandwich to meet Lucius.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Idrus",
+     "also": [],
+     "line": "…his good sword Galotine, and swore to see King Arthur's face no more if those two knights were not delivered; and then, with good Sir Idrus, made so sore an onslaught that the Romans fled and left Sir Bors and Sir Berel to their friends.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Florence",
+     "also": [],
+     "line": "And after a long time thus spent, King Arthur called Sir Florence, and told him they began to lack food for his hosts—\"And not far from hence,\" said he, \"are great forests full of cattle belonging to my enemies.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Clegis",
+     "also": [],
+     "line": "Go then, and bring by force all that thou canst find; and take with thee Sir Gawain, my nephew, and Sir Clegis, Sir Claremond, the Captain of Cardiff, and a strong band.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Claremond",
+     "also": [],
+     "line": "Go then, and bring by force all that thou canst find; and take with thee Sir Gawain, my nephew, and Sir Clegis, Sir Claremond, the Captain of Cardiff, and a strong band.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Thiébault",
+     "also": [],
+     "line": "\"His father loved Thiébault and trusted him so much that on his death-bed he committed to his care his little son, whom Thiébault cherished and protected, until the time came when the youth petitioned his daughter to give him her love; but…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Meliance",
+     "also": [],
+     "line": "The squire answered, \"Sir, Meliance of Lis, a brave and hardy knight.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lis",
+     "also": [],
+     "line": "The squire answered, \"Sir, Meliance of Lis, a brave and hardy knight.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Garin",
+     "also": [],
+     "line": "He is with Garin, the son of Bertan, who hath taken him to lodge at his house.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Sir Tristram",
+     "also": [],
+     "line": "\"Be it so, or not,\" said Sir Reynold, the third brother; \"let us now go to our brother Gaunter's rescue; we shall have enough to do to match that knight, for, by his stature, I believe it is Sir Lancelot or Sir Tristram.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Marhaus",
+     "also": [],
+     "line": "On yonder tree alone there are Sir Key's, Sir Brandel's, Sir Marhaus', Sir Galind's, and Sir Aliduke's, and many more; and also my two kinsmen's shields, Sir Ector de Maris' and Sir Lionel's.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Mador",
+     "also": [],
+     "line": "\"Sir Mador de la Port, Sir Modred, and Sir Gahalatine,\" replied the king.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "King Bagdemagus",
+     "also": [],
+     "line": "And there he saw King Bagdemagus and his daughter waiting for him.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Ector",
+     "also": [
+      "Sir Ector de Maris"
+     ],
+     "line": "On yonder tree alone there are Sir Key's, Sir Brandel's, Sir Marhaus', Sir Galind's, and Sir Aliduke's, and many more; and also my two kinsmen's shields, Sir Ector de Maris' and Sir Lionel's.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Turquine",
+     "also": [
+      "Turquine"
+     ],
+     "line": "…afterwards thrust into a deep prison, where many more knights, also, made great moans and lamentations, saying, \"Alas, alas! there is no man can help us but Sir Lancelot, for no other knight can match this tyrant Turquine, our conqueror.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Sagramour",
+     "also": [],
+     "line": "Then rode Sir Lancelot forward into a deep forest, and came upon four knights of King Arthur's court, under an oak tree—Sir Sagramour, Sir Ector, Sir Gawain, and Sir Ewaine.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Meliot",
+     "also": [
+      "Sir Meliot de Logres"
+     ],
+     "line": "Then came Sir Lancelot to Sir Meliot's sister, who, when she saw him, clapped her hands and wept for joy, and took him to the castle hard by, where Sir Meliot was.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Reynold",
+     "also": [],
+     "line": "\"Be it so, or not,\" said Sir Reynold, the third brother; \"let us now go to our brother Gaunter's rescue; we shall have enough to do to match that knight, for, by his stature, I believe it is Sir Lancelot or Sir Tristram.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Phelot",
+     "also": [],
+     "line": "\"His name,\" said she, \"is Sir Phelot, a knight of the King of Northgales.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Gaunter",
+     "also": [
+      "Gaunter"
+     ],
+     "line": "\"Be it so, or not,\" said Sir Reynold, the third brother; \"let us now go to our brother Gaunter's rescue; we shall have enough to do to match that knight, for, by his stature, I believe it is Sir Lancelot or Sir Tristram.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "King Ban",
+     "also": [],
+     "line": "In the morning early came the four queens to him, passing richly dressed; and said, \"Sir knight, thou must understand that thou art our prisoner, and that we know thee well for King Ban's son, Sir Lancelot du Lake.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Carados",
+     "also": [],
+     "line": "\"His name,\" said Turquine, \"is Sir Lancelot of the Lake; and he slew my brother Sir Carados, at the dolorous tower; wherefore, if ever I shall meet with him, one of us two shall slay the other; and thereto I have sworn by a great oath.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Gilmere",
+     "also": [],
+     "line": "Anon, they took their horses and galloped after Sir Lancelot; and Sir Gilmere first assailed him, but was smitten down forthwith, and lay stunned on the earth.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Helen",
+     "also": [],
+     "line": "…held the Roman Empire in their hands for many days, and also Constantine, the son of Helen, which is open evidence, not only that we owe Rome no tribute, but that I, being descended from them, may, of right, myself claim the empire.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Modred",
+     "also": [],
+     "line": "\"Sir Mador de la Port, Sir Modred, and Sir Gahalatine,\" replied the king.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Sir Beaumains",
+     "also": [
+      "Beaumains"
+     ],
+     "line": "Now, there was a stripling at the court called Beaumains, who served in the king's kitchen, a fair youth and of great stature.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Sir Gareth",
+     "also": [],
+     "line": "His name is Sir Gareth of Orkney, and he is brother to the good knight, Sir Gawain.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Round Table",
+     "also": [],
+     "line": "Then King Leodegrance delivered his daughter Guinevere to the messengers of King Arthur, and also the Round Table with the hundred knights.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Sir Palomedes",
+     "also": [],
+     "line": "Sir Epinogris, the son of the King of Northumberland, and Sir Palomedes the Saracen, and Sir Grummore Grummorsum, a good knight of Scotland, and Sir Brian des Iles, a noble knight, and Sir Carados of the Tower Dolorous, and Sir Tristram…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Redlands",
+     "also": [],
+     "line": "\"Sir,\" answered she, \"to the Castle Dangerous, where my sister is besieged by the Knight of the Redlands.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Sir Bleoberis",
+     "also": [],
+     "line": "Then the Knight of the Redlands and Sir Gareth met with Sir Bors and Sir Bleoberis; and the Knight of the Redlands and Sir Bors smote together so hard that their spears burst, and their horses fell groveling to the ground.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Sir Perseant",
+     "also": [],
+     "line": "And as she spake, Sir Perseant, who had espied them coming, sent a messenger to meet Sir Beaumains, and to ask him if he came in war or peace.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Green Knight",
+     "also": [],
+     "line": "Then the Green Knight rode to a thorn whereon hung a green horn, and, when he blew three notes, there came three damsels forth, who quickly armed him, and brought him a great horse and a green shield and spear.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Lady Lyones",
+     "also": [],
+     "line": "With that, he looked up to the window, and saw the Lady Lyones, who waved her handkerchief to her sister and to him to cheer them.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Black Knight",
+     "also": [],
+     "line": "With that came the Black Knight to the damsel, and said, \"Fair damsel, hast thou brought this knight from Arthur's court to be thy champion?",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Red Knight",
+     "also": [],
+     "line": "The tyrant that besiegeth her and wasteth her lands is called the Red Knight of the Redlands.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Dame Lyones",
+     "also": [],
+     "line": "\"Be of good cheer,\" said the damsel Linet to Sir Beaumains, \"for thy deadly enemy now cometh; and at yonder window is my lady and sister, Dame Lyones.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Sir Gringamors",
+     "also": [],
+     "line": "So she called Sir Gringamors, her brother, who dwelt with her, and prayed him to ride after Sir Beaumains till he found him sleeping, and then to take his dwarf away and bring him back to her.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Sir Lamoracke",
+     "also": [],
+     "line": "…his brothers Sir Agravain and Sir Gaheris, Sir Ewaine, Sir Tor, Sir Perceval, and Sir Lamoracke, Sir Lancelot also and his kindred, Sir Lionel, Sir Ector, Sir Bors and Sir Bedivere, likewise Sir Key and the most part of the Table Round.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Sir Galahaut",
+     "also": [],
+     "line": "Then Sir Galahaut, the noble prince, cried out, \"Knight of the many colors! thou hast jousted well; now make thee ready to joust with me.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Sir Agravain",
+     "also": [],
+     "line": "And her sons, Sir Gawain, Sir Agravain, and Sir Gaheris knelt before her and asked her blessing, for during fifteen years last past they had not seen her.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Tristram",
+     "also": [],
+     "line": "And anon he buried her solemnly and nobly, and called the child Tristram as she had desired.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Tramtrist",
+     "also": [
+      "Tramtrist"
+     ],
+     "line": "\"I am of the country of Lyonesse,\" he answered, \"and my name is Tramtrist;\" for he dared not tell his true name lest the vengeance of the queen should fall upon him for her brother's death.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Dinadan",
+     "also": [],
+     "line": "And as he went towards the ship a knight of King Arthur, named Sir Dinadan, who sought him, came and said, \"Fair knight, ere that you pass out of this country, I pray you joust with me!",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Brewnor",
+     "also": [],
+     "line": "And on the morrow came Sir Brewnor to Sir Tristram, and put him and Isault forth out of prison, and brought him a horse and armor, and bade him make ready, for all the commons and estates of that lordship waited in the field to see and…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "King Meliodas",
+     "also": [
+      "Meliodas"
+     ],
+     "line": "And on the next day came King Meliodas, whom Merlin had delivered, and when he heard of the queen's death his sorrow was greater than tongue can tell.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Governale",
+     "also": [],
+     "line": "Anon was Tristram sent abroad to France in care of one named Governale.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Persides",
+     "also": [],
+     "line": "And Sir Persides, the son of Sir Pellonnes, a good knight, came out to welcome them.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Kay Hedius",
+     "also": [],
+     "line": "While he abode still at that court, an earl named Grip made war upon King Howell, and besieged him; and Sir Kay Hedius, the king's son, went forth against him, but was beaten in battle and sore wounded.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "King Carados",
+     "also": [],
+     "line": "So on the morrow Sir Tristram commanded his servant to give him a black shield with no cognizance thereon, and he and Sir Persides rode into the tournament and joined King Carados' side.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Andret",
+     "also": [],
+     "line": "And as he rode, he met his cousin Sir Andret, who had been commanded by King Mark to bring home to him two knights of King Arthur's court who roamed the country thereabouts seeking adventures.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Dodinas le Savage",
+     "also": [
+      "Sir Dodinas"
+     ],
+     "line": "So Sir Andret rode into Cornwall, but Sir Tristram rode after the two knights who had misused him, namely, Sir Sagramour le Desirous, and Sir Dodinas le Savage.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Dame Bragwaine",
+     "also": [],
+     "line": "But when La Belle Isault was told the tidings she was very sorrowful and loth—yet made she ready to set forth with Sir Tristram, and took with her Dame Bragwaine, her chief gentlewoman.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Segwarides",
+     "also": [],
+     "line": "Anon ran in one of Sir Segwarides' squires, and told that his master was sore wounded, and at the point of death.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "King Howell",
+     "also": [],
+     "line": "While he abode still at that court, an earl named Grip made war upon King Howell, and besieged him; and Sir Kay Hedius, the king's son, went forth against him, but was beaten in battle and sore wounded.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Tauleas",
+     "also": [],
+     "line": "Now in that forest was a giant named Tauleas, who, for fear of Tristram, had hid himself within a castle, but when they told him he was mad, came forth and went at large again.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Dinaunt",
+     "also": [],
+     "line": "And on a certain day he saw a knight of Cornwall, named Sir Dinaunt, pass by with a lady, and when he had alighted by a well to rest, the giant leaped out from his ambush, and took him by the throat to slay him.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Sir Percival",
+     "also": [],
+     "line": "These were Sir Lancelot, his father, and Sir Percival, but neither knew the other.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Arimathea",
+     "also": [],
+     "line": "\"That shield was made in the days of Joseph of Arimathea, the gentle knight who took our Lord down from the cross.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "King Evelake",
+     "also": [],
+     "line": "He, when he left Jerusalem with his kindred, came to the country of King Evelake, who warred continually with one Tollome; and when, by the teaching of Joseph, King Evelake became a Christian, this shield was made for him in our Lord's…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Sir Pridan",
+     "also": [
+      "Sir Pridan le Noir"
+     ],
+     "line": "…were the daughters of King Anianse, who left them all his lands between them; and how her sister was the wife of a strong knight, named Sir Pridan le Noir, who had taken from herself all her lands, save the one tower wherein she dwelt.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Sir Colgrevance",
+     "also": [],
+     "line": "…by the helm and unlaced it, to have stricken off his head, and so he would have done, but suddenly was pulled off backwards by a knight of the Round Table, who, by the will of Heaven, was passing by that place—Sir Colgrevance by name.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Nacien",
+     "also": [],
+     "line": "…who loved knights would have gone with them, but were forbidden by the hermit Nacien, who sent this message to all who had sworn themselves to the quest: \"Take with ye no lady nor gentlewoman, for into so high a service as ye go in, no…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Sir Uwaine",
+     "also": [],
+     "line": "And there he was unarmed, and met two knights of the Round Table, King Bagdemagus, and Sir Uwaine.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "King Tollome",
+     "also": [],
+     "line": "…to the country of King Evelake, who warred continually with one Tollome; and when, by the teaching of Joseph, King Evelake became a Christian, this shield was made for him in our Lord's name; and through its aid King Tollome was defeated.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "King Anianse",
+     "also": [],
+     "line": "Then she told him how she and her sister were the daughters of King Anianse, who left them all his lands between them; and how her sister was the wife of a strong knight, named Sir Pridan le Noir, who had taken from herself all her lands…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Lord Himself",
+     "also": [],
+     "line": "Then saw they come forth from the holy vessel the vision of a man bleeding all openly, whom they knew well by the tokens of His passion for the Lord Himself.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "King Estouranse",
+     "also": [],
+     "line": "Then the chief men of the city took counsel together who should be king in his stead, and as they talked, a voice cried in their midst, \"Choose ye the youngest of the three knights King Estouranse cast into prison for your king.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Sir Lavaine",
+     "also": [],
+     "line": "And, if it please you, my youngest son, Sir Lavaine, shall ride with you to the jousts, for he is of his age full strong and mighty; and I deem ye be a noble knight, wherefore I pray ye tell me your name.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Sir Bernard",
+     "also": [],
+     "line": "Now Sir Bernard had a daughter passing beautiful, called the Fair Maid of Astolat, and when she saw Sir Lancelot she loved him from that instant with her whole heart, and could not stay from gazing on him.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Sir Patrice",
+     "also": [],
+     "line": "And so it chanced as they ate and made merry, Sir Patrice, who sat next to Sir Gawain, took one of the poisoned apples and eat it, and when he had eaten he suddenly swelled up and fell down dead.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Sir Pinell",
+     "also": [
+      "Sir Pinell le Savage"
+     ],
+     "line": "…Agravaine, Sir Gaheris, and Sir Gareth; also Sir Modred, Sir Bors, Sir Blamor, Sir Bleoberis, Sir Ector, Sir Lionel, Sir Palomedes, Sir Mador de la Port, and his cousin Sir Patrice—a knight of Ireland, Sir Pinell le Savage, and many more.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Sir Torre",
+     "also": [],
+     "line": "\"Sir,\" said his host, \"ye shall have your desire, for here is the shield of my eldest son, Sir Torre, who was hurt the day he was made knight, so that he cannot ride; and his shield, therefore, is not known.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Sir Baldwin",
+     "also": [],
+     "line": "Anon came out the knight-hermit, whose name was Sir Baldwin, and asked, \"Who is this wounded knight?",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Sir Safire",
+     "also": [],
+     "line": "Then, drawing his sword, Sir Lancelot fought fiercely on the right hand and the left, and unhorsed Sir Safire, Sir Epinogris, and Sir Galleron.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Sir Galleron",
+     "also": [],
+     "line": "Then, drawing his sword, Sir Lancelot fought fiercely on the right hand and the left, and unhorsed Sir Safire, Sir Epinogris, and Sir Galleron.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  }
+ ]
+}

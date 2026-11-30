@@ -1,0 +1,668 @@
+{
+ "slug": "sense-and-sensibility",
+ "rank": 27,
+ "built": "2026-11-30",
+ "pg": 161,
+ "title": "Sense and Sensibility",
+ "author": "Jane Austen",
+ "blurb": "\"Sense and Sensibility\" by Jane Austen is a novel published in 1811. When the Dashwood sisters are forced from their family estate into reduced circumstances, they face romantic trials that test their contrasting natures.",
+ "genres": [
+  "Classics",
+  "Romance"
+ ],
+ "minutes": 475,
+ "short": "Sense and Sensibility",
+ "chapters": 50,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mrs. Dashwood",
+     "also": [],
+     "line": "…which qualified her, though only nineteen, to be the counsellor of her mother, and enabled her frequently to counteract, to the advantage of them all, that eagerness of mind in Mrs. Dashwood which must generally have led to imprudence.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. John Dashwood",
+     "also": [],
+     "line": "But Mrs. John Dashwood was a strong caricature of himself;—more narrow-minded and selfish.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Dashwood",
+     "also": [],
+     "line": "His son was sent for as soon as his danger was known, and to him Mr. Dashwood recommended, with all the strength and urgency which illness could command, the interest of his mother-in-law and sisters.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. John Dashwood",
+     "also": [],
+     "line": "Mr. John Dashwood had not the strong feelings of the rest of the family; but he was affected by a recommendation of such a nature at such a time, and he promised to do every thing in his power to make them comfortable.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Henry Dashwood",
+     "also": [],
+     "line": "…a great alteration in his home; for to supply her loss, he invited and received into his house the family of his nephew Mr. Henry Dashwood, the legal inheritor of the Norland estate, and the person to whom he intended to bequeath it.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Henry Dashwood",
+     "also": [],
+     "line": "The constant attention of Mr. and Mrs. Henry Dashwood to his wishes, which proceeded not merely from interest, but from goodness of heart, gave him every degree of solid comfort which his age could receive; and the cheerfulness of the…",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Fanny",
+     "also": [],
+     "line": "“He did not stipulate for any particular sum, my dear Fanny; he only requested me, in general terms, to assist them, and make their situation more comfortable than it was in his power to do.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Harry",
+     "also": [],
+     "line": "It was very well known that no affection was ever supposed to exist between the children of any man by different marriages; and why was he to ruin himself, and their poor little Harry, by giving away all his money to his half sisters?",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Elinor",
+     "also": [],
+     "line": "Elinor saw, with concern, the excess of her sister’s sensibility; but by Mrs. Dashwood it was valued and cherished.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Marianne",
+     "also": [],
+     "line": "…sister, was a good-humored, well-disposed girl; but as she had already imbibed a good deal of Marianne’s romance, without having much of her sense, she did not, at thirteen, bid fair to equal her sisters at a more advanced period of life.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Sir John",
+     "also": [],
+     "line": "The house, too, as described by Sir John, was on so simple a scale, and the rent so uncommonly moderate, as to leave her no right of objection on either point; and, therefore, though it was not a plan which brought any charm to her fancy…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Ferrars",
+     "also": [],
+     "line": "…talking to her so expressively of her brother’s great expectations, of Mrs. Ferrars’s resolution that both her sons should marry well, and of the danger attending any young woman who attempted to draw him in; that Mrs. Dashwood…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Sir John Middleton",
+     "also": [],
+     "line": "She instantly wrote Sir John Middleton her acknowledgment of his kindness, and her acceptance of his proposal; and then hastened to show both letters to her daughters, that she might be secure of their approbation before her answer were…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Lady Middleton",
+     "also": [],
+     "line": "…into Devonshire, to prepare the house for their mistress’s arrival; for as Lady Middleton was entirely unknown to Mrs. Dashwood, she preferred going directly to the cottage to being a visitor at Barton Park; and she relied so…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Norland",
+     "also": [],
+     "line": "To him therefore the succession to the Norland estate was not so really important as to his sisters; for their fortune, independent of what might arise to them from their father’s inheriting that property, could be but small.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mrs. Jennings",
+     "also": [],
+     "line": "Mrs. Jennings, Lady Middleton’s mother, was a good-humoured, merry, fat, elderly woman, who talked a great deal, seemed very happy, and rather vulgar.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Colonel Brandon",
+     "also": [],
+     "line": "Colonel Brandon, the friend of Sir John, seemed no more adapted by resemblance of manner to be his friend, than Lady Middleton was to be his wife, or Mrs. Jennings to be Lady Middleton’s mother.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Miss Dashwood",
+     "also": [],
+     "line": "His name, he replied, was Willoughby, and his present home was at Allenham, from whence he hoped she would allow him the honour of calling tomorrow to enquire after Miss Dashwood.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Willoughby",
+     "also": [],
+     "line": "“I do not believe,” said Mrs. Dashwood, with a good humoured smile, “that Mr. Willoughby will be incommoded by the attempts of either of my daughters towards what you call catching him .",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Jennings",
+     "also": [],
+     "line": "…times; and had Elinor’s memory been equal to her means of improvement, she might have known very early in their acquaintance all the particulars of Mr. Jennings’s last illness, and what he said to his wife a few minutes before he died.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Miss Margaret",
+     "also": [
+      "Margaret"
+     ],
+     "line": "Margaret, the other sister, was a good-humored, well-disposed girl; but as she had already imbibed a good deal of Marianne’s romance, without having much of her sense, she did not, at thirteen, bid fair to equal her sisters at a more…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Queen Mab",
+     "also": [],
+     "line": "When you leave Barton to form your own establishment in a more lasting home, Queen Mab shall receive you.”",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mrs. Smith",
+     "also": [],
+     "line": "“Yes, Marianne, but I would not go while Mrs. Smith was there, and with no other companion than Mr. Willoughby.”",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Brandon",
+     "also": [],
+     "line": "“But if you write a note to the housekeeper, Mr. Brandon,” said Marianne, eagerly, “will it not be sufficient?”",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Miss Careys",
+     "also": [],
+     "line": "Consider, here are the two Miss Careys come over from Newton, the three Miss Dashwoods walked up from the cottage, and Mr. Willoughby got up two hours before his usual time, on purpose to go to Whitwell.”",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Impudence",
+     "also": [],
+     "line": "“Yes, yes, Mr. Impudence, I know that very well, and I was determined to find out where you had been to.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Mr. Ferrars",
+     "also": [],
+     "line": "They are a very respectable family, Mr. Ferrars; and towards us have behaved in the friendliest manner.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Edward",
+     "also": [],
+     "line": "But Edward had no turn for great men or barouches.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Mrs. Palmer",
+     "also": [],
+     "line": "Mrs. Palmer was several years younger than Lady Middleton, and totally unlike her in every respect.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Mr. Palmer",
+     "also": [],
+     "line": "Mr. Palmer made her no answer, and did not even raise his eyes from the newspaper.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Charlotte",
+     "also": [],
+     "line": "Charlotte is very pretty, I can tell you.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Mama",
+     "also": [],
+     "line": "And besides all this, I am afraid, Mama, he has no real taste.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Lucy Steele",
+     "also": [
+      "Lucy",
+      "Miss Steele",
+      "Miss Lucy"
+     ],
+     "line": "Lucy is monstrous pretty, and so good humoured and agreeable!",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr. Rose",
+     "also": [],
+     "line": "Now there’s Mr. Rose at Exeter, a prodigious smart young man, quite a beau, clerk to Mr. Simpson, you know, and yet if you do but meet him of a morning, he is not fit to be seen.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr. Simpson",
+     "also": [],
+     "line": "Now there’s Mr. Rose at Exeter, a prodigious smart young man, quite a beau, clerk to Mr. Simpson, you know, and yet if you do but meet him of a morning, he is not fit to be seen.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Mr. Pratt",
+     "also": [],
+     "line": "“Yes; Mr. Pratt.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Mr. Robert Ferrars",
+     "also": [],
+     "line": "“No,” replied Lucy, “not to Mr. Robert Ferrars—I never saw him in my life; but,” fixing her eyes upon Elinor, “to his eldest brother.”",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Mr. Edward Ferrars",
+     "also": [],
+     "line": "“Mr. Edward Ferrars, the eldest son of Mrs. Ferrars, of Park Street, and brother of your sister-in-law, Mrs. John Dashwood, is the person I mean; you must allow that I am not likely to be deceived as to the name of the man on who all my…",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Annamaria",
+     "also": [],
+     "line": "“And here is my sweet little Annamaria,” she added, tenderly caressing a little girl of three years old, who had not made a noise for the last two minutes; “And she is always so gentle and quiet—Never was there such a quiet little thing!”",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Miss Grey",
+     "also": [],
+     "line": "Mrs. Taylor told me of it half an hour ago, and she was told it by a particular friend of Miss Grey herself, else I am sure I should not have believed it; and I was almost ready to sink as it was.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mrs. Ellison",
+     "also": [],
+     "line": "The communicative lady I learnt, on inquiry, for I stayed in the shop till they were gone, was a Mrs. Ellison, and that, as I have been since informed, is the name of Miss Grey’s guardian.”",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Mrs. Taylor",
+     "also": [],
+     "line": "Mrs. Taylor told me of it half an hour ago, and she was told it by a particular friend of Miss Grey herself, else I am sure I should not have believed it; and I was almost ready to sink as it was.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Miss Walker",
+     "also": [],
+     "line": "…heard her mentioned; except that Mrs. Taylor did say this morning, that one day Miss Walker hinted to her, that she believed Mr. and Mrs. Ellison would not be sorry to have Miss Grey married, for she and Mrs. Ellison could never agree.”",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Eliza",
+     "also": [],
+     "line": "…to me; and gladly would I have discharged it in the strictest sense, by watching over her education myself, had the nature of our situations allowed it; but I had no family, no home; and my little Eliza was therefore placed at school.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Mrs. Brandon",
+     "also": [],
+     "line": "The consequence of this, upon a mind so young, so lively, so inexperienced as Mrs. Brandon’s, was but too natural.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "Mrs. Willoughby",
+     "also": [],
+     "line": "…to the interest of her own assemblies, and therefore determined (though rather against the opinion of Sir John) that as Mrs. Willoughby would at once be a woman of elegance and fortune, to leave her card with her as soon as she married.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Dr. Davies",
+     "also": [],
+     "line": "Dr. Davies was coming to town, and so we thought we’d join him in a post-chaise; and he behaved very genteelly, and paid ten or twelve shillings more than we did.”",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Miss Morton",
+     "also": [],
+     "line": "Miss Morton, only daughter of the late Lord Morton, with thirty thousand pounds.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Dorsetshire",
+     "also": [],
+     "line": "…school, to place her under the care of a very respectable woman, residing in Dorsetshire, who had the charge of four or five other girls of about the same time of life; and for two years I had every reason to be pleased with her…",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Mr. Gray",
+     "also": [],
+     "line": "Their affection and pleasure in meeting was just enough to make a very creditable appearance in Mr. Gray’s shop.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Lord Morton",
+     "also": [],
+     "line": "Miss Morton, only daughter of the late Lord Morton, with thirty thousand pounds.",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "William",
+     "also": [],
+     "line": "…land, and breaking horses—but then it was all over; and one subject only engaged the ladies till coffee came in, which was the comparative heights of Harry Dashwood, and Lady Middleton’s second son William, who were nearly of the same age.",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Lady Elliott",
+     "also": [],
+     "line": "I immediately saw that there could be no difficulty in it, so I said, ‘My dear Lady Elliott, do not be uneasy.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Lord Courtland",
+     "also": [],
+     "line": "My friend Lord Courtland came to me the other day on purpose to ask my advice, and laid before me three different plans of Bonomi’s.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Mrs. Dennison",
+     "also": [],
+     "line": "The consideration of Mrs. Dennison’s mistake, in supposing his sisters their guests, had suggested the propriety of their being really invited to become such, while Mrs. Jennings’s engagements kept her from home.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Nancy",
+     "also": [],
+     "line": "…was kept a great secret, for fear of Mrs. Ferrars, and neither she nor your brother or sister suspected a word of the matter: till this very morning, poor Nancy, who, you know, is a well-meaning creature, but no conjurer, popt it all out.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Mr. Donavan",
+     "also": [],
+     "line": "But Charlotte, she would not be satisfied, so Mr. Donavan was sent for; and luckily he happened to just come in from Harley Street, so he stepped over directly, and as soon as ever he saw the child, he said just as we did, that it was…",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Betty",
+     "also": [],
+     "line": "Lord! how snug they might live in such another cottage as yours—or a little bigger—with two maids, and two men; and I believe I could help them to a housemaid, for my Betty has a sister out of place, that would fit them exactly.”",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    },
+    {
+     "name": "Miss Sparks",
+     "also": [],
+     "line": "But it was said, I know, very well, and by more than one; for Miss Godby told Miss Sparks, that nobody in their senses could expect Mr. Ferrars to give up a woman like Miss Morton, with thirty thousand pounds to her fortune, for Lucy…",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mrs. Richardson",
+     "also": [],
+     "line": "…then I could not hear any more, for my cousin called from below to tell me Mrs. Richardson was come in her coach, and would take one of us to Kensington Gardens; so I was forced to go into the room and interrupt them, to ask Lucy if…",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mrs. Clarke",
+     "also": [],
+     "line": "You see I cannot leave Mrs. Clarke.”",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Miss Godby",
+     "also": [],
+     "line": "But it was said, I know, very well, and by more than one; for Miss Godby told Miss Sparks, that nobody in their senses could expect Mr. Ferrars to give up a woman like Miss Morton, with thirty thousand pounds to her fortune, for Lucy…",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Robert",
+     "also": [],
+     "line": "…there is one thing more preparing against him, which must be worse than all—his mother has determined, with a very natural kind of spirit, to settle that estate upon Robert immediately, which might have been Edward’s, on proper conditions.",
+     "from": 37,
+     "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [
+    {
+     "name": "Mr. Harris",
+     "also": [],
+     "line": "Mr. Harris, who attended her every day, still talked boldly of a speedy recovery, and Miss Dashwood was equally sanguine; but the expectation of the others was by no means so cheerful.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [
+    {
+     "name": "Mrs. Robert Ferrars",
+     "also": [],
+     "line": "“Perhaps you mean—my brother—you mean Mrs.—Mrs. Robert Ferrars.”",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    },
+    {
+     "name": "Mrs. Edward Ferrars",
+     "also": [],
+     "line": "“I meant,” said Elinor, taking up some work from the table, “to enquire for Mrs. Edward Ferrars.”",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter XLIX",
+   "people": [
+    {
+     "name": "Mrs. Burgess",
+     "also": [],
+     "line": "…had not seven shillings in the world; so I was very glad to give her five guineas to take her down to Exeter, where she thinks of staying three or four weeks with Mrs. Burgess, in hopes, as I tell her, to fall in with the Doctor again.",
+     "from": 49,
+     "from_label": "Chapter XLIX"
+    }
+   ]
+  }
+ ]
+}

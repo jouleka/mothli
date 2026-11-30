@@ -1,0 +1,473 @@
+{
+ "slug": "kate-plus-10",
+ "rank": 281,
+ "built": "2026-11-30",
+ "pg": 76212,
+ "title": "Kate Plus 10",
+ "author": "Edgar Wallace",
+ "blurb": "\"Kate plus 10\" by Edgar Wallace is a novel written in the early 20th century. It’s a brisk crime thriller about Kate Westhanger, a brilliant young strategist at the center of a refined criminal network, and Inspector Michael Pretherston, the sharp, sardonic detective who knows her best.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 214,
+ "short": "Kate Plus 10",
+ "chapters": 21,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Michael Pretherston",
+     "also": [
+      "Inspector Michael Pretherston",
+      "Mr. Pretherston",
+      "Michael"
+     ],
+     "line": "Michael Pretherston was a bad match from every point of view, though his invalid cousin was a peer of the realm and Michael would one day be Pretherston of Pretherston.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Flanborough",
+     "also": [
+      "Flanborough"
+     ],
+     "line": "Lord Flanborough was slightly over middle age, thin, bald and dyspeptic.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Moya",
+     "also": [],
+     "line": "Moya’s voice was a trifle hard and without body; it was also just a little unsympathetic.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Colonel Westhanger",
+     "also": [],
+     "line": "He also knows that my uncle, Colonel Westhanger, has been mixed up in a very serious scandal which brought him within the reach of the law.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Tenby",
+     "also": [],
+     "line": "“Father, you asked me to let you have Miss Tenby this morning,” said Lady Moya with a nod for the girl.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Ralph Sapson",
+     "also": [],
+     "line": "I danced with quiet, respectable people—Sir Ralph Sapson, Sir George Felixburn, Lord Fethington, Major Aitkens, and that awfully nice boy of Machinstones.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Moya",
+     "also": [],
+     "line": "She was dressed neatly in black, and her prettiness was of a different type to that of her employer (for Lady Moya indulged in the luxury of a secretary).",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Moya Felton",
+     "also": [],
+     "line": "The Lady Moya Felton was twenty-two and pretty.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Martin",
+     "also": [],
+     "line": "“I am so sorry you have been worried about this, Mrs. Martin,” he said, “but when people lose very valuable property they are also inclined to lose their very valuable heads.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sibble",
+     "also": [],
+     "line": "Yet, in such awe was his lordship held that morning by his man-servants, his maid-servants and everything within his gates, that Sibble, the first footman, made the distance in five.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Baron Felton",
+     "also": [
+      "Mr. George Felton"
+     ],
+     "line": "For George Percy Allington Felton, Earl of Flanborough, Baron Felton and Baron Sedgely of Waybrook, was only remotely related to the illustrious line of Feltons and had inherited the title and the heavily mortgaged estates of his…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Inspector Pretherston",
+     "also": [],
+     "line": "“ ‘Sending Inspector Pretherston’—by Jove!”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Baron Sedgely",
+     "also": [],
+     "line": "For George Percy Allington Felton, Earl of Flanborough, Baron Felton and Baron Sedgely of Waybrook, was only remotely related to the illustrious line of Feltons and had inherited the title and the heavily mortgaged estates of his…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Machinstones",
+     "also": [],
+     "line": "Firstly, I had the pearls when I was at Lady Machinstones’ house.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir George Felixburn",
+     "also": [],
+     "line": "I danced with quiet, respectable people—Sir Ralph Sapson, Sir George Felixburn, Lord Fethington, Major Aitkens, and that awfully nice boy of Machinstones.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Fethington",
+     "also": [],
+     "line": "I danced with quiet, respectable people—Sir Ralph Sapson, Sir George Felixburn, Lord Fethington, Major Aitkens, and that awfully nice boy of Machinstones.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Kate",
+     "also": [],
+     "line": "By-the-way, the Colonel must be out by now, Kate.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mike",
+     "also": [],
+     "line": "“Gold Flavours!” she said scornfully; “can you beat it, Mike?",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mr. Mulberry",
+     "also": [
+      "Mulberry"
+     ],
+     "line": "Mulberry, a respectable and methodical man, who went to his little office in Chancery Lane every morning of his life by the 9:15 and returned to his home at exactly 5:30 P.M. year in and year out.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Dr. Garon",
+     "also": [
+      "Dr. Philip Garon"
+     ],
+     "line": "Number One, the most modest of all the buildings, was in the occupation of Dr. Philip Garon, an American practitioner who made frequent visits across the Atlantic and invariably returned to deposit a very handsome surplus in the local…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Cunningham",
+     "also": [],
+     "line": "Number Three, a pretty house smothered in clematis in the proper season of the year, with its white window sashes and its sober red front, was the town house of Mr. Cunningham, who, apparently, had no initial and no Christian name.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Millet",
+     "also": [],
+     "line": "Mr. Millet sighed and murmured something about misfortunes which overtake mankind and added a pious expression of his desire to forget the past and to end his days in that security and peace which sin denies its votaries.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Colling Jacques",
+     "also": [
+      "Mr. Colling Jacques"
+     ],
+     "line": "The civil engineer, Colling Jacques, pointed out to the district surveyor that the very character of the passage suggested that this was some storm water drain which had been laid down and forgotten by the contractor.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Westhanger",
+     "also": [],
+     "line": "“Kate?” asked the puzzled Mr. Millet; “oh, you mean, Miss Westhanger.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Uncle Tom",
+     "also": [],
+     "line": "“Cut all that Little Eva stuff out, Uncle Tom,” said Michael coarsely.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Gregori",
+     "also": [],
+     "line": "“What beautiful impulse brought you to this sheltered home and how is the Colonel and friend Gregori and all those dear boys?",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Ali Baba",
+     "also": [],
+     "line": "“In the meantime,” said her uncle practically, “you are Miss Ali Baba, chief strategist of our little army and a very exigent young lady—by-the-way, Gregori is kicking.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Reggie Boltover",
+     "also": [
+      "Mr. Reggie Boltover",
+      "Reggie"
+     ],
+     "line": "“Who is Reggie Boltover?” asked his companion.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Boltover",
+     "also": [],
+     "line": "“I didn’t expect to meet you,” repeated Mr. Boltover, who, when he had got hold of one complete sentence, held tight to it until his groping mentality had reached out and securely grasped another.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Vera Flemming",
+     "also": [
+      "Miss Flemming",
+      "Vera"
+     ],
+     "line": "“If you were an hour late or five hours late or a day late,” said the young man with gentle ecstasy, “I should be content to wait, Miss Flemming.”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Reginald Boltover",
+     "also": [],
+     "line": "He made his way across the room to where Mr. Reginald Boltover and his fair companion sat.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Sergeant Pears",
+     "also": [],
+     "line": "“Is that Sergeant Pears?” he asked.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Princess Bacheffski",
+     "also": [],
+     "line": "“I am the Princess Bacheffski.”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Lord Katstock",
+     "also": [],
+     "line": "Old Lord Katstock who was a political lord who had once occupied a position as under-secretary in some forgotten administration, the Marquis of Cheddar who was a sporting lord and had theories on the Bruce Low system of breeding, Lord…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Lord Dumburton",
+     "also": [],
+     "line": "…who was a sporting lord and had theories on the Bruce Low system of breeding, Lord Dumburton who was a soldier lord, very poor and very wicked, unless rumour lied, and an assortment of directors which included Mr. Reginald Boltover who…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Ralph",
+     "also": [],
+     "line": "For an engaged lover Ralph had been singularly remiss.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Evangeline",
+     "also": [],
+     "line": "“No, sir,” said the girl impressively, “my name is Evangeline.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Lady Moya Melton",
+     "also": [],
+     "line": "“I know you,” he said, breaking off in the midst of a sardonic dissertation on art, “you are Lady Moya Melton or Pelton.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Mr. Stockmar",
+     "also": [
+      "Stockmar"
+     ],
+     "line": "…respectable man with his grey side-whiskers and his sad dog-like eyes, was discussing Renaissance architecture with the other Stockmar and the Colonel, pacing the room impatiently, stopped now and again to fling a word to one or the other.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mrs. Gray",
+     "also": [],
+     "line": "Mrs. Gray,” he called to the door and a stout middle-aged woman with a pleasant face appeared, “you will perform the same kind office for Miss Westhanger.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Policeman",
+     "also": [],
+     "line": "“She is not the kind you can cure with psalms, Mr. Policeman!",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Prince Dimitri Bacheffski",
+     "also": [],
+     "line": "“She is neither,” said the other, “she is the wife of Prince Dimitri Bacheffski, who is a large land-owner in Poland.”",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Alphonso Blaxton",
+     "also": [],
+     "line": "Both might have been enlightened, had they stood on Cannon Street Station one Sunday morning and seen the distress of Mr. Alphonso Blaxton as the big minute hand of the station clock grew nearer to nine.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mercedes",
+     "also": [],
+     "line": "Her little Mercedes was unattended and he cranked it up for her.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Fonso",
+     "also": [],
+     "line": "“Fonso stands for Alphonso, a perfectly rotten name, isn’t it?",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Alphonso",
+     "also": [],
+     "line": "“Fonso stands for Alphonso, a perfectly rotten name, isn’t it?",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Quexley Paddocks",
+     "also": [],
+     "line": "At Maidmore, Stanborn, Quexley Paddocks and Catford Bridge, on the outskirts of London, the train was reported and timed.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Stanborn",
+     "also": [],
+     "line": "At Maidmore, Stanborn, Quexley Paddocks and Catford Bridge, on the outskirts of London, the train was reported and timed.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Barr",
+     "also": [],
+     "line": "“You’re the very man, Barr,” he said; “pick up Mr. Pretherston and don’t lose him—you may choose your own opposite number.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  }
+ ]
+}

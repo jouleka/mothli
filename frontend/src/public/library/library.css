@@ -1,0 +1,87 @@
+/* The free library's book pages and index (library/model.ts): the guides' article (guides.css)
+ * with a cover, the who's who as closed chapters, and a grid of books. Colours and type from
+ * theme/mothli.css. */
+
+.lb-head { display: grid; grid-template-columns: 160px 1fr; gap: 24px; align-items: end; margin-bottom: 24px; }
+.lb-head h1 { margin-bottom: 4px; }
+.lb-head-words p { margin: 0 0 6px; }
+.lb-author { font: 500 21px/1.3 var(--m-display); color: var(--m-ink); }
+.lb-full-title { font-style: italic; }
+
+.lb-cover,
+.lb-cloth {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  border-radius: 3px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.12), 0 8px 20px -10px rgb(0 0 0 / 0.35);
+  object-fit: cover;
+  background: var(--m-surface-2);
+}
+.lb-cloth {
+  display: grid;
+  align-content: space-between;
+  padding: 14px 12px;
+  box-sizing: border-box;
+  color: #f6efe0;
+  background: #6b2a2f;
+  font: 600 17px/1.2 var(--m-display);
+}
+.lb-cloth-author { font: 400 13px/1.3 var(--m-ui); opacity: 0.85; }
+
+.lb-cta { margin-top: 24px; grid-template-columns: minmax(0, 1fr); }
+/* A long title in the button wraps instead of widening the page. */
+.pp-article .lb-cta .ui-button { max-width: 100%; height: auto; min-height: 44px; white-space: normal; text-align: center; }
+
+.lb-cast > p { max-width: 40rem; }
+.lb-chapter { border-bottom: 1px solid var(--m-line-strong); }
+.lb-chapter:first-of-type { border-top: 1px solid var(--m-line-strong); margin-top: 16px; }
+.lb-chapter summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  padding: 14px 4px;
+  cursor: pointer;
+  list-style: none;
+  font: 600 19px/1.3 var(--m-display);
+  color: var(--m-ink);
+}
+.lb-chapter summary::-webkit-details-marker { display: none; }
+.lb-chapter summary::before { content: "+"; width: 1em; margin-right: 6px; color: var(--m-accent); font-family: var(--m-ui); }
+.lb-chapter[open] summary::before { content: "−"; }
+.lb-chapter-name { flex: 1; }
+.lb-chapter summary:focus-visible { outline: 2px solid var(--m-accent); outline-offset: 2px; }
+
+.lb-people { margin: 0 0 16px; padding: 0 0 0 28px; list-style: none; }
+.lb-people li { margin: 0 0 18px; }
+.lb-people h3 { margin: 8px 0 2px; font: 600 20px/1.25 var(--m-display); color: var(--m-ink); }
+.lb-also { margin: 0 0 6px; font: 400 15px/1.4 var(--m-ui); color: var(--m-soft); }
+.lb-line { margin: 4px 0 0; padding: 2px 0 2px 14px; border-left: 2px solid var(--m-line-strong); }
+.lb-line p { margin: 0 0 4px; font-style: italic; }
+.lb-line footer { margin: 0; }
+
+.lb-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 28px 20px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lb-grid li { margin: 0; }
+.pp-article .lb-grid a { display: grid; gap: 6px; color: var(--m-ink); text-decoration: none; }
+.pp-article .lb-grid a:hover .lb-grid-title { color: var(--m-accent); text-decoration: underline; }
+.lb-grid-title { font: 600 16px/1.25 var(--m-display); }
+.lb-grid .pp-quiet { font-size: 14px; }
+.lb-grid .lb-cloth { font-size: 15px; }
+
+@media (max-width: 560px) {
+  .lb-head { grid-template-columns: 1fr; gap: 16px; align-items: start; }
+  .lb-head .lb-cover,
+  .lb-head .lb-cloth { width: 120px; }
+  .lb-people { padding-left: 12px; }
+  .lb-grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 22px 14px; }
+}

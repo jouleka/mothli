@@ -1,7 +1,8 @@
 // After `vite build`: the public pages written out as plain HTML (src/public/prerender.tsx), into
 // prerendered/public-pages.json, which the backend image carries and fills in at each request
-// (backend/app/hosted/public_pages.py); and the guides and comparisons, sitemap.xml, robots.txt and llms.txt
-// (src/public/guides/render.tsx), into dist/, which the proxy serves as they are. Run by
+// (backend/app/hosted/public_pages.py); and the guides and comparisons, the free library's book
+// pages, sitemap.xml, robots.txt and llms.txt (src/public/guides/render.tsx), into dist/, which the
+// proxy serves as they are. Run by
 // `npm run build`; nothing here runs on the server.
 //
 // The app's components are drawn in a browser-like setting (jsdom, as the tests use) at the
@@ -36,8 +37,10 @@ try {
   const documents = Object.values(written.pages).reduce((sum, versions) => sum + Object.keys(versions).length, 0);
   console.log(`public pages: ${documents} documents, ${Object.keys(written.money).length} currencies -> prerendered/public-pages.json`);
 
-  const { guideFiles, sitemap, robotsText, llmsText } = await server.ssrLoadModule("/src/public/guides/render.tsx");
-  const files = guideFiles(shell);
+  const { guideFiles, libraryFiles, sitemap, robotsText, llmsText } = await server.ssrLoadModule("/src/public/guides/render.tsx");
+  const guides = guideFiles(shell);
+  const books = libraryFiles(shell);
+  const files = { ...guides, ...books };
   for (const [name, html] of Object.entries(files)) {
     const file = resolve(here, "dist", name);
     mkdirSync(dirname(file), { recursive: true });
@@ -46,7 +49,7 @@ try {
   writeFileSync(resolve(here, "dist/sitemap.xml"), sitemap(new Date().toISOString().slice(0, 10)));
   writeFileSync(resolve(here, "dist/robots.txt"), robotsText());
   writeFileSync(resolve(here, "dist/llms.txt"), llmsText());
-  console.log(`guides: ${Object.keys(files).length} pages, sitemap.xml, robots.txt and llms.txt -> dist/`);
+  console.log(`guides: ${Object.keys(guides).length} pages, library: ${Object.keys(books).length} pages, sitemap.xml, robots.txt and llms.txt -> dist/`);
 } finally {
   await server.close();
 }

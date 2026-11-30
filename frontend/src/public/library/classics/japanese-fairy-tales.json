@@ -1,0 +1,537 @@
+{
+ "slug": "japanese-fairy-tales",
+ "rank": 265,
+ "built": "2026-11-30",
+ "pg": 4018,
+ "title": "Japanese Fairy Tales",
+ "author": "Yei Theodora Ozaki",
+ "blurb": "\"Japanese Fairy Tales\" by Yei Theodora Ozaki is a collection of traditional Japanese stories compiled in the early 20th century. This anthology features enchanting tales that reflect the rich culture and folklore of Japan, presenting a blend of adventure, morality, and fantastical elements.",
+ "genres": [
+  "Children’s",
+  "Short stories",
+  "Myths & folklore"
+ ],
+ "minutes": 269,
+ "short": "Japanese Fairy Tales",
+ "chapters": 23,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr. Andrew Lang",
+     "also": [],
+     "line": "This collection of Japanese fairy tales is the outcome of a suggestion made to me indirectly through a friend by Mr. Andrew Lang.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Fusa Okamoto",
+     "also": [],
+     "line": "Yasuoka, Miss Fusa Okamoto, my brother Nobumori Ozaki, Dr. Yoshihiro Takaki, and Miss Kameko Yamao, who have helped me with translations.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Yoshihiro Takaki",
+     "also": [],
+     "line": "Yasuoka, Miss Fusa Okamoto, my brother Nobumori Ozaki, Dr. Yoshihiro Takaki, and Miss Kameko Yamao, who have helped me with translations.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Kameko Yamao",
+     "also": [],
+     "line": "Yasuoka, Miss Fusa Okamoto, my brother Nobumori Ozaki, Dr. Yoshihiro Takaki, and Miss Kameko Yamao, who have helped me with translations.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Kakuzo Fujiyama",
+     "also": [],
+     "line": "The pictures were drawn by Mr. Kakuzo Fujiyama, a Tokio artist.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Hidesato",
+     "also": [],
+     "line": "At first Hidesato could not help feeling alarmed at the sight of this horrible reptile lying in his path, for he must either turn back or walk right over its body.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lord Bag",
+     "also": [],
+     "line": "The fame of Hidesato’s fortune spread far and wide, and as there was no need for him to spend money on rice or silk or firing, he became very rich and prosperous, and was henceforth known as My Lord Bag of Rice.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Lady Sparrow",
+     "also": [],
+     "line": "Then the Lady Sparrow, as we will now call her, introduced all her family to the old man.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Suzume San",
+     "also": [],
+     "line": "“What a dreadful misfortune for my poor Suzume San to lose her tongue!” he said to himself.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Sparrow",
+     "also": [],
+     "line": "“Where is Suzume San (Miss Sparrow) today?”",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Urashima",
+     "also": [],
+     "line": "…had been a fisherman before him, and his skill had more than doubly descended to his son, for Urashima was the most skillful fisher in all that country side, and could catch more Bonito and Tai in a day than his comrades could in a week.",
+     "from": 5,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Tortoise",
+     "also": [],
+     "line": "Mr. Tortoise, with your kind permission I will get on your back.",
+     "from": 5,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Otohime Sama",
+     "also": [],
+     "line": "Then Otohime Sama began to weep, and said softly and sadly:",
+     "from": 5,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Kotei",
+     "also": [],
+     "line": "Kotei was the son of the Emperor Yuhi.",
+     "from": 7,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Mr. Kintaro",
+     "also": [
+      "Kintaro"
+     ],
+     "line": "Another favorite pastime of Kintaro’s was to smash up rocks and stones.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Monkey",
+     "also": [],
+     "line": "Now, Mr. Monkey and Mr. Hare, if you are both ready, please walk out and take your places on the platform.”",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lord Raiko",
+     "also": [],
+     "line": "Now if you really wish him to be a SAMURAI (a knight), I will take him and present him to the Lord Raiko as a candidate for his service.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Hare",
+     "also": [],
+     "line": "Now, Mr. Monkey and Mr. Hare, if you are both ready, please walk out and take your places on the platform.”",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Deer",
+     "also": [],
+     "line": "Now, Mr. Deer, you are to be umpire!”",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lord Minamoto-no-Raiko",
+     "also": [],
+     "line": "My name is Sadamitsu, and I am a vassal of the powerful Lord Minamoto-no-Raiko.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Emperor",
+     "also": [],
+     "line": "No matter however strong and brave the Emperor’s soldiers were, the rebel with his magic could always escape in the end.",
+     "from": 7,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Hase-Hime",
+     "also": [],
+     "line": "On presenting the child to her husband, they both decided to call her Hase-Hime, or the Princess of Hase, because she was the gift of the Kwannon at that place.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Prince Toyonari",
+     "also": [
+      "Prince Toyonari Fujiwara"
+     ],
+     "line": "So the Prince Toyonari and his wife went to the temple of Kwannon at Hase and stayed there for a long time, both daily offering incense and praying to Kwannon, the Heavenly Mother, to grant them the desire of their whole lives.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Princess Terute",
+     "also": [],
+     "line": "But Princess Terute, her step-mother, who was a lazy woman and never took the trouble to practice daily, broke down in her accompaniment and had to request one of the Court ladies to take her place.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Princess Hase",
+     "also": [],
+     "line": "Then it was whispered in Court circles that the Princess Hase, the daughter of Prince Toyonari Fujiwara, second minister at Court, was the most gifted poetess of the day, though still so young, and her masters confirmed the report.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Princess Murasaki",
+     "also": [],
+     "line": "His wife was a noble, good, and beautiful woman called Princess Murasaki (Violet).",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Lady Terute",
+     "also": [],
+     "line": "…with patience, and even waited upon her step-mother kindly and obeyed her in every way and never gave any trouble, just as she had been trained by her own good mother, so that the Lady Terute had no cause for complaint against her.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Sentaro",
+     "also": [],
+     "line": "Sentaro had often heard the tale of the Chinese King named Shin-no-Shiko.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Jofuku",
+     "also": [],
+     "line": "The Emperor ordered Jofuku to set out for the land of Horaizan, to find the hermits, and to bring him back a phial of the magic elixir.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Princess Moonlight",
+     "also": [],
+     "line": "…of their new-found child, so the old couple called in a celebrated name-giver, and he gave her the name of Princess Moonlight, because her body gave forth so much soft bright light that she might have been a daughter of the Moon God.",
+     "from": 11,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Knight",
+     "also": [],
+     "line": "Princess Moonlight then sent word to the First Knight that she requested him to bring her the stone bowl which had belonged to Buddha in India.",
+     "from": 11,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mr. Boar",
+     "also": [],
+     "line": "“Good Mr. Boar, I have heard of your excellent wisdom.",
+     "from": 14,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Happy Hunter",
+     "also": [],
+     "line": "One day the Happy Hunter came to his brother, the Skillful Fisher, and said:",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Ryn Jin",
+     "also": [
+      "King Ryn Jin"
+     ],
+     "line": "“I am the eldest daughter of Ryn Jin, the King of the Sea, and my name is Princess Tayotama.”",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Skillful Fisher",
+     "also": [],
+     "line": "One day the Happy Hunter came to his brother, the Skillful Fisher, and said:",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Princess Tayotama",
+     "also": [],
+     "line": "In a few moments the Princess Tayotama and the Happy Hunter reached the entrance, and the Sea King and his wife bowed to the ground and thanked him for the honor he did them in coming to see them.",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Princess Tamayori",
+     "also": [],
+     "line": "“And,” said the younger maiden, who at last found her tongue, “I am her sister, the Princess Tamayori.”",
+     "from": 15,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Shiro",
+     "also": [],
+     "line": "Their only pet was a dog named Shiro, and on him they lavished all the affection of their old age.",
+     "from": 16,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Daimio",
+     "also": [],
+     "line": "The Daimio, who had been impatiently awaiting the old man’s coming, as soon as he saw him asked him at once:",
+     "from": 16,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Dragon",
+     "also": [],
+     "line": "Hidesato felt very sorry for the Dragon King on hearing his story, and readily promised to do what he could to help him.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Rin Jin",
+     "also": [],
+     "line": "He was called Rin Jin, or the Dragon King of the Sea.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Jelly Fish",
+     "also": [],
+     "line": "“What a pity it was, Mr. Jelly Fish, that you did not speak of this before we left the island!”",
+     "from": 17,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Mr. Mortar",
+     "also": [],
+     "line": "After talking for a long time as to the ways and means of carrying out their plans they separated, and Mr. Mortar went home with the young crab to help him bury his poor father.",
+     "from": 18,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Okuni-nushi-no-Mikoto",
+     "also": [],
+     "line": "The hare humbled himself before this great fairy Okuni-nushi-no-Mikoto, whom many in that part of the land worshiped as a god.",
+     "from": 19,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mr. Crocodile",
+     "also": [],
+     "line": "“Mr. Crocodile, you live in the sea and I live on this island, and we do not often meet, so I know very little about you.",
+     "from": 19,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Japan",
+     "also": [],
+     "line": "The whole family came and bowed down before the warrior, calling him their preserver and the bravest warrior in all Japan.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Princess Ototachibana",
+     "also": [
+      "Ototachibana"
+     ],
+     "line": "His wife, the Princess Ototachibana, had accompanied him, and he bade her bring him the robe his aunt the priestess of Ise had given him, and to help him attire himself as a woman.",
+     "from": 20,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Prince Yamato Take",
+     "also": [
+      "Prince Yamato"
+     ],
+     "line": "At last King Keiko ordered his younger son Prince Yamato to subdue the brigands and, if possible, to rid the land of their evil lives.",
+     "from": 20,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Yamato",
+     "also": [],
+     "line": "He knew there were many stories in ancient history of emperors who had lived a thousand years, and there was a Princess of Yamato, who, it was said, lived to the age of five hundred.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Ise",
+     "also": [],
+     "line": "His wife, the Princess Ototachibana, had accompanied him, and he bade her bring him the robe his aunt the priestess of Ise had given him, and to help him attire himself as a woman.",
+     "from": 20,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Princess Miyadzu",
+     "also": [],
+     "line": "And the Prince was ashamed of his sunburnt wife in her travel-stained garments, and bade her remain behind while he went to visit the Princess Miyadzu.",
+     "from": 20,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Tokio",
+     "also": [],
+     "line": "The pictures were drawn by Mr. Kakuzo Fujiyama, a Tokio artist.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Keiko",
+     "also": [],
+     "line": "At last King Keiko ordered his younger son Prince Yamato to subdue the brigands and, if possible, to rid the land of their evil lives.",
+     "from": 20,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Princess Yamato",
+     "also": [],
+     "line": "…Court he went to pray at the shrine of Ise and to take leave of his aunt the Princess Yamato, for his heart was somewhat heavy at the thought of the dangers he had to face, and he felt that he needed the protection of his ancestress…",
+     "from": 20,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Momotaro",
+     "also": [],
+     "line": "One day Momotaro came to his foster-father and said solemnly:",
+     "from": 21,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Watanabe",
+     "also": [],
+     "line": "Watanabe, the second knight, could not bear the thought that his companion should believe he was afraid, so he answered quickly:",
+     "from": 22,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Hojo",
+     "also": [],
+     "line": "One evening as the five knights sat at a feast quaffing SAKE in their rice bowls and eating all kinds of fish, raw, and stewed, and broiled, and toasting each other’s healths and exploits, the first knight, Hojo, said to the others:",
+     "from": 22,
+     "from_label": "Chapter 21"
+    }
+   ]
+  }
+ ]
+}

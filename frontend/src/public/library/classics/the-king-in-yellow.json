@@ -1,0 +1,768 @@
+{
+ "slug": "the-king-in-yellow",
+ "rank": 32,
+ "built": "2026-11-30",
+ "pg": 8492,
+ "title": "The King in Yellow",
+ "author": "Robert W. Chambers",
+ "blurb": "\"The King in Yellow\" by Robert W. Chambers is a collection of short stories published in 1895. The book opens with supernatural horror tales connected by a forbidden play that drives readers to madness.",
+ "genres": [
+  "Mystery & crime",
+  "Science fiction & fantasy",
+  "Horror & gothic",
+  "Short stories"
+ ],
+ "minutes": 294,
+ "short": "The King in Yellow",
+ "chapters": 38,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr. Wilde",
+     "also": [],
+     "line": "However, I answered him quietly: “I think I shall drop in and see Mr. Wilde for a moment or two.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Hawberk",
+     "also": [],
+     "line": "I glanced in at the doorway and saw Hawberk busy in his little shop at the end of the hall.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Louis",
+     "also": [],
+     "line": "Constance, his daughter, rose to meet me as I crossed the threshold, and held out her pretty hand, but I saw the blush of disappointment on her cheeks, and knew that it was another Castaigne she had expected, my cousin Louis.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Constance",
+     "also": [
+      "Constance"
+     ],
+     "line": "Constance, his daughter, rose to meet me as I crossed the threshold, and held out her pretty hand, but I saw the blush of disappointment on her cheeks, and knew that it was another Castaigne she had expected, my cousin Louis.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Castaigne",
+     "also": [],
+     "line": "“Did you see your cousin, Mr. Castaigne, there?” she asked, with the slightest tremor of her soft eyelashes.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Archer",
+     "also": [],
+     "line": "I had walked down that day from Dr. Archer’s house on Madison Avenue, where I had been as a mere formality.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Avonshire",
+     "also": [],
+     "line": "“Yes,” he continued, slowly, “about armour also—may be—but he is wrong in regard to the Marquis of Avonshire, who, as you know, killed his wife’s traducer years ago, and went to Australia where he did not long survive his wife.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "General Von Gartenlaube",
+     "also": [],
+     "line": "…the republic, and the temporary occupation of Norfolk by the invading army had been forgotten in the joy over repeated naval victories, and the subsequent ridiculous plight of General Von Gartenlaube’s forces in the State of New Jersey.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "General Staff",
+     "also": [],
+     "line": "…well supplied with land fortifications; the army under the parental eye of the General Staff, organized according to the Prussian system, had been increased to 300,000 men, with a territorial reserve of a million; and six magnificent…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Colonel Livingston",
+     "also": [],
+     "line": "…Brooklyn, the Inspector-General of Police, the Commandant of the state troops, Colonel Livingston, military aid to the President of the United States, General Blount, commanding at Governor’s Island, Major-General Hamilton, commanding the…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "General Blount",
+     "also": [],
+     "line": "…Colonel Livingston, military aid to the President of the United States, General Blount, commanding at Governor’s Island, Major-General Hamilton, commanding the garrison of New York and Brooklyn, Admiral Buffby of the fleet in the…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Doctor Archer",
+     "also": [],
+     "line": "He looked at me narrowly, much as Doctor Archer used to, and I knew he thought I was mentally unsound.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Steylette",
+     "also": [],
+     "line": "“Mr. Steylette,” was the answer.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "General Sheridan",
+     "also": [],
+     "line": "We sat down in the sunshine on the bench at the foot of the equestrian statue of General Sheridan.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Vance",
+     "also": [],
+     "line": "When I had finished Mr. Wilde took the manuscript and, turning to the dark passage which leads from his study to his bed-chamber, called out in a loud voice, “Vance.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Louis Castaigne",
+     "also": [],
+     "line": "“Captain and Mrs. Louis Castaigne, eh, Hildred?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Boris Yvain",
+     "also": [
+      "Boris"
+     ],
+     "line": "A splendid marble group of the “Fates” stood before the door, the work of a young American sculptor, Boris Yvain, who had died in Paris when only twenty-three years old.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Jack Scott",
+     "also": [
+      "Mr. Scott"
+     ],
+     "line": "And yet there were only two of us whom he addressed in the same familiar way—Jack Scott and myself.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Geneviève",
+     "also": [],
+     "line": "He picked up an Easter lily which Geneviève had brought that morning from Notre Dame, and dropped it into the basin.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Tessie",
+     "also": [],
+     "line": "I called Tessie, the model.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Hope",
+     "also": [],
+     "line": "For three years I had been listening to the voice of Hope, and for three years I had waited for a footstep on my threshold.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Mr. Whyte",
+     "also": [],
+     "line": "“Oh, Maggie, you know, Mr. Whyte’s model, and Pinkie McCormick—we call her Pinkie because she’s got that beautiful red hair you artists like so much—and Lizzie Burke.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Miss Carmichel",
+     "also": [],
+     "line": "I took supper that night, or rather we took supper, Miss Carmichel and I, at Solari’s, and the dawn was just beginning to gild the cross on the Memorial Church as I entered Washington Square after leaving Edith at the Brunswick.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Pelagie",
+     "also": [],
+     "line": "Then she asked me in her soft quaint accent how I had passed the night, and whether I was very much inconvenienced by wearing the clothes which old Pelagie had put there for me while I slept.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Raoul",
+     "also": [],
+     "line": "“Raoul is a good fauconnier, and I shall some day make him grand veneur.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Countess Jeanne",
+     "also": [],
+     "line": "Then the colour heightened in her cheeks and she held up her finger again, saying, “Listen; I wish to speak of falconry—” “I listen, Countess Jeanne d’Ys.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Truth",
+     "also": [],
+     "line": "Then by degrees he led Vance along the ramifications of the Imperial family, to Uoht and Thale, from Naotalba and Phantom of Truth, to Aldones, and then tossing aside his manuscript and notes, he began the wonderful story of the Last King.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Death",
+     "also": [],
+     "line": "Death and the awful abode of lost souls, whither my weakness long ago had sent him—they had changed him for every other eye, but not for mine.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Clown",
+     "also": [],
+     "line": "THE GREEN ROOM The Clown turned his powdered face to the mirror.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Love",
+     "also": [],
+     "line": "THE LOVE TEST “If it is true that you love,” said Love, “then wait no longer.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Severn",
+     "also": [],
+     "line": "Severn laid down his palette, and held out a hand of welcome.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Cabane",
+     "also": [],
+     "line": "The butcher on the rue de Seine, where I bought your meat, knows you, and old Cabane the baker identified you with needless sarcasm.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Trent",
+     "also": [],
+     "line": "“All right,” said Trent, with a smile, to the concierge; “but tell me, how is Papa Cottard?",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Braith",
+     "also": [],
+     "line": "Braith, who was painting in bed to keep warm, looked up, laughed, and shook hands.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Monsieur Fallowby",
+     "also": [
+      "Fallowby"
+     ],
+     "line": "Monsieur Jack! this was left by Monsieur Fallowby!",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Beaux Arts",
+     "also": [],
+     "line": "Every one in the Beaux Arts called him Boris.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "General Trochu",
+     "also": [],
+     "line": "General Trochu sent orders last night.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Colette",
+     "also": [],
+     "line": "“I will bet,” he said, throwing down his palette and walking over to the window beside her, “that Colette has been here to-day.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Sylvia",
+     "also": [],
+     "line": "Sylvia is a woman’s name, Elven is the name of a town.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Hartman",
+     "also": [],
+     "line": "He said he didn’t care whether Hartman liked it or not; he was telling him, not arguing with him.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Odile",
+     "also": [],
+     "line": "I have written to Thorne, and the Guernalecs will come with their cousin Odile.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Marie Guernalec",
+     "also": [
+      "Monsieur Guernalec",
+      "Guernalec"
+     ],
+     "line": "Marie Guernalec, who had been chattering with Colette, jumped up and took Thorne’s arm and Monsieur Guernalec drew Odile’s arm through his.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Thorne",
+     "also": [],
+     "line": "I have written to Thorne, and the Guernalecs will come with their cousin Odile.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Secretary",
+     "also": [],
+     "line": "Nobody envied the Secretary of Fine Arts, either his cabinet position or his portfolio.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mobile",
+     "also": [],
+     "line": "The shoemaker on the rue de Buci had it from a Mobile who had heard a Franctireur repeat it to a captain of the National Guard.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Captain Southwark",
+     "also": [],
+     "line": "“I have a word to say to Captain Southwark, I won’t detain him,” said Trent hastily, and dropping his voice, “Southwark, help me now.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Dr. Byram",
+     "also": [
+      "Reverend Joel Byram",
+      "Reverend Byram"
+     ],
+     "line": "Perhaps the most respectable portion lies between the rue de la Grande Chaumière and the rue Vavin, at least this was the conclusion arrived at by the Reverend Joel Byram, as he rambled through it with Hastings in charge.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Frainch",
+     "also": [],
+     "line": "My husband does spik Frainch wiss ze pensionnaires.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Madame Marotte",
+     "also": [],
+     "line": "Madame Marotte accompanied them to the door and rang for the maid, but as Hastings stepped out into the gravel walk, his guide and mentor paused a moment and fixed Madame with his watery eyes.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Mr. Bladen",
+     "also": [],
+     "line": "After a while Mr. Bladen threw down the Petit Journal , which he daily studied at the expense of the house, and turning to Hastings, started to make himself agreeable.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Miss Byng",
+     "also": [
+      "Miss Susie",
+      "Miss Susie Byng",
+      "Mrs. Byng"
+     ],
+     "line": "In the course of events Miss Susie, forgetting to address herself exclusively to Mr. Bladen, and Hastings replying to her general question, the entente cordiale was established, and Susie and her mother extended a protectorate over what…",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Americans",
+     "also": [],
+     "line": "They could not endure the Americans, who filled the room with their chatter.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Mr. Hastings",
+     "also": [],
+     "line": "“Mr. Hastings, you must not desert the pension every evening as Mr. Bladen does.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Monsieur Clifford",
+     "also": [],
+     "line": "“Monsieur Clifford is so perfectly harebrained,” she smiled, “it is embarrassing sometimes.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Monsieur Hastings",
+     "also": [],
+     "line": "For a moment they faced each other, and then Clifford, very red, stammered, “With your permission I have the honour of presenting to you my friend, Monsieur Hastings.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Randall",
+     "also": [],
+     "line": "“Give me my boat, I say,” he cried, “and don’t call me René, for my name’s Randall and you know it!",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Monsieur Julian",
+     "also": [],
+     "line": "“Monsieur Bouguereau told me that Monsieur Julian was so astonished that he only shook hands with Monsieur Clifford in a dazed manner, and actually forgot to pat him on the back!",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Mr. Clifford",
+     "also": [],
+     "line": "When Mr. Clifford presented me he only mentioned mine.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Monsieur Student",
+     "also": [],
+     "line": "“Well, Monsieur Student,” growled the policeman.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Monsieur Bouguereau",
+     "also": [],
+     "line": "“Monsieur Bouguereau told me that Monsieur Julian was so astonished that he only shook hands with Monsieur Clifford in a dazed manner, and actually forgot to pat him on the back!",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Monsieur René",
+     "also": [],
+     "line": "“Monsieur René, when you decide to come here you may have your boat.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Elliott",
+     "also": [],
+     "line": "“I’m with my friend Elliott.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Valentine",
+     "also": [],
+     "line": "“Valentine,” thought Hastings, “what a quaint name;” and he started to follow the Reverend Joel Byram, who was shuffling towards the nearest tramway station.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Mr. Laffat",
+     "also": [
+      "Laffat"
+     ],
+     "line": "IV “There is a nouveau here,” drawled Laffat, leaning around his easel and addressing his friend Bowles, “there is a nouveau here who is so tender and green and appetizing that Heaven help him if he should fall into a salad bowl.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Bowles",
+     "also": [],
+     "line": "IV “There is a nouveau here,” drawled Laffat, leaning around his easel and addressing his friend Bowles, “there is a nouveau here who is so tender and green and appetizing that Heaven help him if he should fall into a salad bowl.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Eugene",
+     "also": [],
+     "line": "A waiter passed and she repeated her demand for Eugene, who presently appeared, noiselessly skipping, and bowed murmuring, “Madame.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Miss Helyett",
+     "also": [],
+     "line": "He read it, smiled, whistled a bar or two from “Miss Helyett,” and sat down to answer it on his best cream-laid note-paper.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "M. Clifford",
+     "also": [],
+     "line": "The concierge departed with a snort in which unwillingness for the errand and affection for M. Clifford were blended.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Madame Madelon",
+     "also": [],
+     "line": "“No one in the cabinets, madame; in the half Madame Madelon and Monsieur Gay, Monsieur de Clamart, Monsieur Clisson, Madame Marie and their set.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Monsieur Gay",
+     "also": [],
+     "line": "“No one in the cabinets, madame; in the half Madame Madelon and Monsieur Gay, Monsieur de Clamart, Monsieur Clisson, Madame Marie and their set.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Monsieur Clisson",
+     "also": [],
+     "line": "“No one in the cabinets, madame; in the half Madame Madelon and Monsieur Gay, Monsieur de Clamart, Monsieur Clisson, Madame Marie and their set.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Monsieur Rowden",
+     "also": [
+      "Rowden"
+     ],
+     "line": "It was Rowden, who seized him and told him to come along.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Ept",
+     "also": [],
+     "line": "He left everything to Geneviève, and in case of her dying childless, I was to take control of the house in the Rue Sainte-Cécile, and Jack Scott the management at Ept.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Jacqueline",
+     "also": [],
+     "line": "She and Rowden and Jacqueline are coming to Boulant’s.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Fields",
+     "also": [],
+     "line": "Perhaps it was our gentle Lady of the Fields who forgave them both.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Mademoiselle Murphy",
+     "also": [],
+     "line": "Then they had a quarrel; she accusing him of behaviour unworthy of a child in arms, and he denying it, and bringing counter charges, until Mademoiselle Murphy laughed in sympathy, and the last croisson was eaten under a flag of truce.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Selby",
+     "also": [],
+     "line": "Selby, shy and nervous, walked over and began: “My name is Selby,—I have just arrived in Paris, and bring a letter of introduction—” His voice was lost in the crash of a falling easel, the owner of which promptly assaulted his neighbour…",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Luxembourg",
+     "also": [],
+     "line": "I have deceived you;—it happened before I knew you, but since that first day when you found me weeping in the Luxembourg and spoke to me, Jack, I have been faithful to you in every thought and deed.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "M. Boulanger",
+     "also": [],
+     "line": "Wednesday came, and with it M. Boulanger.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Rue Barrée",
+     "also": [
+      "Rue"
+     ],
+     "line": "A spring sun was shining on the Rue St. Honoré, as I ran down the church steps.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Monsieur Vanity",
+     "also": [],
+     "line": "I do not know you, Monsieur, but vanity is man’s other name;—be content, Monsieur Vanity, I shall be punctilious—oh, most punctilious in returning your salute.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  }
+ ]
+}

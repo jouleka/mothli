@@ -1,0 +1,959 @@
+{
+ "slug": "unnatural-death",
+ "rank": 82,
+ "built": "2026-11-30",
+ "pg": 70008,
+ "title": "Unnatural Death",
+ "author": "Dorothy L. Sayers",
+ "blurb": "\"Unnatural Death\" by Dorothy L. Sayers is a mystery novel published in 1927. Lord Peter Wimsey investigates the seemingly natural death of an elderly cancer patient, despite no evidence of foul play.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 349,
+ "short": "Unnatural Death",
+ "chapters": 29,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 5,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Charles",
+     "also": [],
+     "line": "Pritchard “But if he thought the woman was being murdered—” “My dear Charles,” said the young man with the monocle, “it doesn’t do for people, especially doctors, to go about ‘thinking’ things.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Peter",
+     "also": [],
+     "line": "Temptation of St. Peter 141 XVI.",
+     "from": 2,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Sir Warburton Giles",
+     "also": [
+      "Sir Warburton"
+     ],
+     "line": "I wanted the old lady to stay in town under Sir Warburton’s eye, but she was vigorously opposed to this.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Paterson",
+     "also": [],
+     "line": "In Pritchard’s case, I consider Dr. Paterson did all he reasonably could by refusing a certificate for Mrs. Taylor and sending that uncommonly disquieting letter to the Registrar.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Taylor",
+     "also": [],
+     "line": "If there had only been an inquest on Mrs. Taylor, Pritchard would probably have been frightened off and left his wife alone.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Prince Florizel",
+     "also": [],
+     "line": "“I feel,” said the monocled man, “exactly like Prince Florizel of Bohemia.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Lord Peter",
+     "also": [
+      "Wimsey",
+      "Lord Peter Wimsey"
+     ],
+     "line": "“It’s very good of you,” replied the visitor, absently, taking his hat and stick from the man-servant, who had answered Wimsey’s ring.",
+     "from": 6,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Inspector Sugg",
+     "also": [],
+     "line": "“Inspector Sugg rang up, my lord, and left this message, and said would you be good enough to give him a call as soon as you came in.",
+     "from": 6,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss So-and-so",
+     "also": [],
+     "line": "Presently I found my practice dropping away from me, and discovered I was getting known as ‘the man who practically accused that charming Miss So-and-so of murder.",
+     "from": 6,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Sherlock Holmes",
+     "also": [],
+     "line": "I have an ulterior motive, said he, throwing off his side-whiskers and disclosing the well-known hollow jaws of Mr. Sherlock Holmes.",
+     "from": 6,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Detective-Inspector Parker",
+     "also": [
+      "Mr. Parker",
+      "Parker"
+     ],
+     "line": "This is the real sleuth—my friend Detective-Inspector Parker of Scotland Yard.",
+     "from": 6,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Miss Climpson",
+     "also": [],
+     "line": "Miss Climpson promptly subdued this riot by carrying the tray bodily on to the landing.",
+     "from": 7,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Edward",
+     "also": [],
+     "line": "…coat and skirt, a high-necked blouse and a long gold neck-chain with a variety of small ornaments dangling from it at intervals, and her iron-grey hair was dressed under a net, in the style fashionable in the reign of the late King Edward.",
+     "from": 7,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Winbottle",
+     "also": [],
+     "line": "Mrs. Winbottle will leave the pail on the stairs, and always in that very dark corner.",
+     "from": 7,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Williams",
+     "also": [],
+     "line": "It is most unusual for me not to have my little book of stamps—so handy I always think they are—but only last night Mrs. Williams borrowed my last stamps to send a very urgent letter to her son in Japan.",
+     "from": 7,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Miss Whittaker",
+     "also": [],
+     "line": "No wonder poor Miss Whittaker couldn’t stand it any longer and gave the girl the sack—none too soon, in my opinion.",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Dawson",
+     "also": [],
+     "line": "Mrs. Budge heartily agreed with me, and a little discreet questioning brought out the whole story of Miss Dawson’s illness and the ‘carryings-on’ (as she termed them) of Dr. Carr and the nurse !",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Dr. Carr",
+     "also": [
+      "Dr. Edward Carr"
+     ],
+     "line": "Mrs. Budge heartily agreed with me, and a little discreet questioning brought out the whole story of Miss Dawson’s illness and the ‘carryings-on’ (as she termed them) of Dr. Carr and the nurse !",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Budge",
+     "also": [
+      "Mrs. Hamilton Budge"
+     ],
+     "line": "Mrs. Budge heartily agreed with me, and a little discreet questioning brought out the whole story of Miss Dawson’s illness and the ‘carryings-on’ (as she termed them) of Dr. Carr and the nurse !",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Nurse Philliter",
+     "also": [
+      "Miss Philliter"
+     ],
+     "line": "A sly, red-headed, baggage , and it’s my belief that all Dr. Carr’s fussing over Miss Dawson and his visits all day and every day were just to get love-making with Nurse Philliter.",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Tredgold",
+     "also": [],
+     "line": "I also made careful inquiries about the Vicar , Mr. Tredgold, and was much gratified to find that he teaches sound Catholic doctrine, so that I shall be able to attend the Church (S.",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Sir Julian Freke",
+     "also": [],
+     "line": "“You—you gave evidence against Sir Julian Freke.",
+     "from": 8,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Mary Whittaker",
+     "also": [
+      "Mary"
+     ],
+     "line": "I said to poor Mary Whittaker only the other day, ‘Don’t you find it very lonely in that house, my dear, now that your poor dear Aunt is no more?",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Findlater",
+     "also": [
+      "Mrs. Findlater"
+     ],
+     "line": "The form which the avenging Erinyes assumed was that of the youngest Miss Findlater—the gushing one—who came romping over to them, her hands filled with baby-linen, and plumped down on the end of the sofa beside Miss Whittaker.",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Peasgood",
+     "also": [],
+     "line": "Mrs. Peasgood, do you hear that?",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Murgatroyd",
+     "also": [],
+     "line": "CHAPTER V Gossip “ With vollies of eternal babble. ” Butler, Hudibras “So you are thinking of coming to live in Leahampton,” said Miss Murgatroyd.",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Vicar",
+     "also": [],
+     "line": "As it happens, all is well , and I have written to my very good friend , the Vicar of S.",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Tredgold",
+     "also": [],
+     "line": "Let me see—you are staying in Nelson Avenue, I think Mrs. Tredgold said?",
+     "from": 9,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Mr. Murbles",
+     "also": [],
+     "line": "Lord Peter’s gravity was somewhat upset by this diatribe against the highly respectable Mr. Murbles of Staple Inn, whose own version of Mrs. Gulliver’s communication had been decently expurgated.",
+     "from": 10,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mrs. Cropper",
+     "also": [],
+     "line": "A fine temper she ’ad, or so poor Bertha said, though Miss Evelyn—her as is now Mrs. Cropper— she always ’ad an idea as there was somethink at the back of it.",
+     "from": 10,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Bertha Gotobed",
+     "also": [
+      "Bertha",
+      "Miss Bertha"
+     ],
+     "line": "A funny one, or I shouldn’t remember it—Gotobed, that was it—Bertha and Evelyn Gotobed.",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Agatha Dawson",
+     "also": [
+      "Miss Agatha Dawson"
+     ],
+     "line": "The Agatha Dawson certificate is the correct one, and the dreadful scandal about Dr. Carr is still very much alive, I am sorry to say for the sake of human nature .",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Gulliver",
+     "also": [],
+     "line": "Lord Peter’s gravity was somewhat upset by this diatribe against the highly respectable Mr. Murbles of Staple Inn, whose own version of Mrs. Gulliver’s communication had been decently expurgated.",
+     "from": 10,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Miss Evelyn",
+     "also": [],
+     "line": "Still, Miss Evelyn, she was always the go-ahead one of the two, and she did very well for herself, I will say, meetin’ Mr. Cropper as used to take his breakfast regular at the Corner House every morning and took a liking to the girl in the…",
+     "from": 10,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mrs. Merdle",
+     "also": [],
+     "line": "Little Dorrit . . . remember . . . call her Mrs. Merdle . . . for that reason . . . presently we’ll see what she can do.",
+     "from": 10,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Andrew Mackenzie",
+     "also": [
+      "Sir Andrew"
+     ],
+     "line": "The Chief of Scotland Yard, Sir Andrew Mackenzie, was a very old friend of Lord Peter’s.",
+     "from": 10,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Walmisley",
+     "also": [],
+     "line": "“You’re having this note traced, Walmisley, I suppose?",
+     "from": 10,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. Cropper",
+     "also": [],
+     "line": "…was always the go-ahead one of the two, and she did very well for herself, I will say, meetin’ Mr. Cropper as used to take his breakfast regular at the Corner House every morning and took a liking to the girl in the most honourable way.",
+     "from": 10,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Mrs. Forrest",
+     "also": [],
+     "line": "It is one of a series paid out to a Mrs. Forrest, living in South Audley Street.",
+     "from": 11,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Templeton",
+     "also": [],
+     "line": "But I give you my solemn assurance, Mr. Templeton, that I know nothing about your friend, Mr. Lyndhurst—” “Major Lyndhurst,” put in Wimsey, plaintively.",
+     "from": 11,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Lyndhurst",
+     "also": [],
+     "line": "But I give you my solemn assurance, Mr. Templeton, that I know nothing about your friend, Mr. Lyndhurst—” “Major Lyndhurst,” put in Wimsey, plaintively.",
+     "from": 11,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Major Lyndhurst",
+     "also": [],
+     "line": "But I give you my solemn assurance, Mr. Templeton, that I know nothing about your friend, Mr. Lyndhurst—” “Major Lyndhurst,” put in Wimsey, plaintively.",
+     "from": 11,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Lyndhurst",
+     "also": [],
+     "line": "“And if Mrs. Lyndhurst is not satisfied, and likes to come round and see me, I will do my best to satisfy her of the fact.",
+     "from": 11,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Clara Whittaker",
+     "also": [
+      "Miss Clara Whittaker",
+      "Miss Clara"
+     ],
+     "line": "It seems that, until five years ago, Miss Dawson lived in Warwickshire with her cousin, a Miss Clara Whittaker, Mary Whittaker’s great-aunt on the father’s side.",
+     "from": 12,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Clemence Dane",
+     "also": [],
+     "line": "I must say, I think it rather unhealthy —you may remember Miss Clemence Dane’s very clever book on the subject?—I have seen so much of that kind of thing in my rather WOMAN-RIDDEN existence!",
+     "from": 12,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Mr. Simms-Gaythorpe",
+     "also": [],
+     "line": "She would have liked to oblige Mr. Simms-Gaythorpe, but she never undertook maternity work.",
+     "from": 13,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Nurse Forbes",
+     "also": [],
+     "line": "“Nurse Forbes was a charming person,” snapped Miss Murgatroyd, pink with indignation at being called elderly.",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Wordsworth",
+     "also": [],
+     "line": "Not at all, I had no intention of being rude, my child, that was a quotation from the poetry of Mr. Wordsworth . . . well, ring him again . . . thank you, is that Dr. Carr? . . .",
+     "from": 13,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Sir Edward Coke",
+     "also": [],
+     "line": "Part II THE LEGAL PROBLEM “ The gladsome light of jurisprudence. ” Sir Edward Coke NOTE —A genealogical table is printed at the end of the book",
+     "from": 14,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Mother",
+     "also": [],
+     "line": "Only I don’t want you to delay me, for I’ve got to go straight on down to Mother.",
+     "from": 15,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Cousin Hallelujah",
+     "also": [
+      "Rev. Hallelujah"
+     ],
+     "line": "She said that this person, whom she described as a nasty , DIRTY NIGGER(!!!) arrived one morning, dressed up as a CLERGYMAN !!!—and sent her—Miss Timmins—to announce him to Miss Dawson as her Cousin Hallelujah !!!",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Miss Timmins",
+     "also": [],
+     "line": "She said that this person, whom she described as a nasty , DIRTY NIGGER(!!!) arrived one morning, dressed up as a CLERGYMAN !!!—and sent her—Miss Timmins—to announce him to Miss Dawson as her Cousin Hallelujah !!!",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mrs. Piggin",
+     "also": [],
+     "line": "The landlady, Mrs. Piggin, served the travellers herself.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Rev. Charles",
+     "also": [],
+     "line": "“She promised it so often—besides, I daresay she was a just-minded old thing, and remembered that it was really Whittaker money which had come to her over the head of the Rev. Charles, or whatever his name was.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Cousin Tom",
+     "also": [],
+     "line": "He only read about it a few weeks ago in a sheet of newspaper wrapped round a salmon-tin, and now he’s rushing home from his distant farm in thing-ma-jig to proclaim himself as the long-lost Cousin Tom. . . .",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Cousin Somebody",
+     "also": [],
+     "line": "But I do believe there was something in it about a Cousin Somebody from some god-forsaken spot.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Rev. George",
+     "also": [],
+     "line": "“Dawson—Rev. George, Rev. Gordon, Rev. Gurney, Rev. Habbakuk, Rev. Hadrian, Rev. Hammond—no, there’s no Rev. Hallelujah.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Rev. Gordon",
+     "also": [],
+     "line": "“Dawson—Rev. George, Rev. Gordon, Rev. Gurney, Rev. Habbakuk, Rev. Hadrian, Rev. Hammond—no, there’s no Rev. Hallelujah.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Rev. Gurney",
+     "also": [],
+     "line": "“Dawson—Rev. George, Rev. Gordon, Rev. Gurney, Rev. Habbakuk, Rev. Hadrian, Rev. Hammond—no, there’s no Rev. Hallelujah.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Rev. Habbakuk",
+     "also": [],
+     "line": "“Dawson—Rev. George, Rev. Gordon, Rev. Gurney, Rev. Habbakuk, Rev. Hadrian, Rev. Hammond—no, there’s no Rev. Hallelujah.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Rev. Hadrian",
+     "also": [],
+     "line": "“Dawson—Rev. George, Rev. Gordon, Rev. Gurney, Rev. Habbakuk, Rev. Hadrian, Rev. Hammond—no, there’s no Rev. Hallelujah.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Rev. Hammond",
+     "also": [],
+     "line": "“Dawson—Rev. George, Rev. Gordon, Rev. Gurney, Rev. Habbakuk, Rev. Hadrian, Rev. Hammond—no, there’s no Rev. Hallelujah.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Sir Galahad",
+     "also": [],
+     "line": "Lead and I follow, as Sir Galahad says.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Cleveland",
+     "also": [],
+     "line": "Mr. Cleveland, he bought the best part of the stock, and is doin’ well with them.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Colonel Fletcher",
+     "also": [],
+     "line": "…me sayin’ that—the ’ounds, I says, is goin’ to the dogs—well, as I was sayin’, Colonel Fletcher and some of the older gentlemen, they says, we must carry on somehow, they says, and so they ’ad one or two scratch meets as you might say…",
+     "from": 16,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mr. Probyn",
+     "also": [],
+     "line": "Obviously Mr. Probyn is the bird to get hold of.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Cobling",
+     "also": [],
+     "line": "Beautiful morning, my lord—’morning, Mr. Cobling—I see you’ve made each other’s acquaintance already.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mrs. Cobling",
+     "also": [],
+     "line": "Mrs. Cobling turned out to be a delightful old lady, exactly like a dried-up pippin and only two years younger than her husband.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Henry",
+     "also": [
+      "Mr. Henry Dawson"
+     ],
+     "line": "Hadn’t her mother been housekeeper to Mr. Henry Dawson, Miss Agatha’s papa, and to his father before him?",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Stephen",
+     "also": [],
+     "line": "Mr. Stephen—him as should have been the heir—ah, dear! only the trouble came and that killed his poor father and there was nothing left.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Miss Harriet",
+     "also": [],
+     "line": "That was when Miss Harriet was only three years old—her as afterwards married Mr. James Whittaker.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Paul",
+     "also": [],
+     "line": "But Mr. Paul, he fell in love with one of her sisters, and the sister had been vowed to religion, as they called it, and had shut herself up in a nunnery.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Ben",
+     "also": [],
+     "line": "If you’d like to go round and see them to-morrow, sir, you’ll find Ben’s memory as good as ever it was.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Piggin",
+     "also": [],
+     "line": "Mr. Piggin, two pints of bitter, please, and will you join us?",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. James Whittaker",
+     "also": [],
+     "line": "That was when Miss Harriet was only three years old—her as afterwards married Mr. James Whittaker.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Lord He’ll",
+     "also": [],
+     "line": "“When I sees a beautiful May day like this, I pray the Lord He’ll spare me to live in this wonderful world of His a few years longer.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. John",
+     "also": [],
+     "line": "And Mr. John, he was their only son.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mrs. Whittaker",
+     "also": [],
+     "line": "…Agatha and Miss Harriet and Miss Clara Whittaker was all at the same school together, and Mrs. Whittaker asked the two young ladies to go and spend their holidays with Miss Clara, and that was when Mr. James fell in love with Miss Harriet.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. James",
+     "also": [],
+     "line": "…Agatha and Miss Harriet and Miss Clara Whittaker was all at the same school together, and Mrs. Whittaker asked the two young ladies to go and spend their holidays with Miss Clara, and that was when Mr. James fell in love with Miss Harriet.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Charles Whittaker",
+     "also": [],
+     "line": "She is Miss Harriet’s grand-daughter, Mr. Charles Whittaker’s only child.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Charles",
+     "also": [],
+     "line": "Mr. Charles and his wife was killed in one of these dreadful motors—dear, dear—it seemed we was fated to have nothing but one tragedy after another.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Simon",
+     "also": [],
+     "line": "Ben, do you think it could be that?—Old Simon, you know?",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Bishop Lambert",
+     "also": [],
+     "line": "“Well, well—we’ll have a spot of lunch and write a letter to Mr. Probyn and another to my good friend Bishop Lambert of the Orinoco Mission to get a line on Cousin Hallelujah, Smile, smile, smile.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Dawson",
+     "also": [],
+     "line": "“I’ll tell Mr. Dawson you’re here,” said he, and vanished, with the volume of theology still clutched in his hand.",
+     "from": 18,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Father Paul",
+     "also": [],
+     "line": "“Here is our Father Paul—the bad boy who turned R.C. and became a monk.",
+     "from": 18,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Mr. Towkington",
+     "also": [],
+     "line": "Mr. Towkington, taken at a disadvantage without his authorities, and hazarding an opinion on the spur of the moment, thought that in all probability the great-niece would be excluded from the succession under the new Act.",
+     "from": 19,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Queen Victoria",
+     "also": [],
+     "line": "At the time when Queen Victoria came to the throne, the word ‘issue’ had no legal meaning—no legal meaning at all.",
+     "from": 19,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Mr. Forrest",
+     "also": [],
+     "line": "Mr. Forrest and his sleuths were continually on the watch to get Mrs. Forrest into trouble, and the decree absolute was due to come up in a month’s time.",
+     "from": 20,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mrs. Elinor Glyn",
+     "also": [],
+     "line": "Never had he met a woman in whom “the great It,” eloquently hymned by Mrs. Elinor Glyn, was so completely lacking.",
+     "from": 20,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Mr. Markham",
+     "also": [],
+     "line": "Mary said in that quiet way of hers, ‘Oh, I think the subject is anything but dull, Mr. Markham.",
+     "from": 21,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Mr. Trigg",
+     "also": [],
+     "line": "Mr. Trigg was a pleasant, fresh-faced man in his early forties.",
+     "from": 22,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mr. Hodgson",
+     "also": [],
+     "line": "At her request, I forwarded all her private papers in my possession to Mr. Hodgson, of Leahampton, and I have not held any communication with any member of the family since that date.",
+     "from": 22,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Adolphus",
+     "also": [],
+     "line": "Oh, that must be my nephew Adolphus.",
+     "from": 22,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mr. Marbles",
+     "also": [],
+     "line": "…Country Lawyer’s Story “ And he that gives us in these days new lords may give us new laws. ” Wither, Contented Man’s Morrice Letter from Mr. Probyn, retired Solicitor, of Villa Bianca, Fiesole, to Mr. Marbles, Solicitor, of Staple Inn.",
+     "from": 22,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Miss Grant",
+     "also": [],
+     "line": "“I told the lady—Miss Grant was the name she gave, by the way—that I should like to take counsel’s opinion before giving her any advice, and asked if she could call again the following day.",
+     "from": 23,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Mrs. Mead",
+     "also": [
+      "Mrs. Marion Mead"
+     ],
+     "line": "She then said that her name was Mrs. Marion Mead, and proceeded to make a will, leaving her estate, which amounted to about £10,000, among various legatees, including a daughter and three or four sisters.",
+     "from": 23,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Soho",
+     "also": [],
+     "line": "The man with the monocle glanced round the little Soho restaurant with a faint smile.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Auntie",
+     "also": [],
+     "line": "“Anyhow, she went away then after paying my fee, and I noticed that the ‘friend’s great-aunt’ had suddenly become ‘Auntie,’ and decided that my client felt a certain personal interest in the matter.",
+     "from": 23,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Chief Constable",
+     "also": [],
+     "line": "Parker had brought another officer with him, and on the way they picked up the Chief Constable of the County, who appeared very dubiously disposed towards their errand.",
+     "from": 25,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Sir Charles",
+     "also": [],
+     "line": "The investigators took care not to arouse any alarm, and, leaving a trivial and polite message from Sir Charles, withdrew for a consultation.",
+     "from": 25,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Sir Charles Pillington",
+     "also": [],
+     "line": "When you hear from her, you might say Sir Charles Pillington called with a friend.",
+     "from": 25,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Sir James Lubbock",
+     "also": [],
+     "line": "…German laboratories were communicated in unreadable documents; and the life of Sir James Lubbock, who had the misfortune to be a particular friend of Lord Peter’s, was made a burden to him with daily inquiries as to the post-mortem…",
+     "from": 25,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Daily Yell",
+     "also": [],
+     "line": "The Daily Yell wrote anti-Red leaders and discovered a plot, somebody laid claim to a marquisate, and a Czecho-Slovakian pretended to swim the Channel.",
+     "from": 25,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Dr. Faulkner",
+     "also": [],
+     "line": "“It’s Dr. Faulkner to see you, sir,” said the constable, putting his head in.",
+     "from": 27,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mr. Austin Freeman",
+     "also": [],
+     "line": "Intensive study of the works of Mr. Austin Freeman, I should say.",
+     "from": 27,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Conscience",
+     "also": [],
+     "line": "Conscience sighed deeply, and her guardian angel dropped a tear among the sponges.",
+     "from": 28,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mr. Stanniforth",
+     "also": [],
+     "line": "“Good night, Mr. Stanniforth,” she said, quickly.",
+     "from": 28,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Crofton",
+     "also": [],
+     "line": "But Agatha did not care about marriage, any more than Clara , and the two ladies lived together in a big old house, with immense stables, in a village in Warwickshire—Crofton, I think the name was.",
+     "from": 12,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Chief Commissioner",
+     "also": [],
+     "line": "But he saw the Chief Commissioner next morning and reported that he was at last disposed to take the Dawson case seriously.",
+     "from": 19,
+     "from_label": "Chapter 15"
+    }
+   ]
+  }
+ ]
+}

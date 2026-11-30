@@ -1,0 +1,1226 @@
+{
+ "slug": "the-social-cancer",
+ "rank": 194,
+ "built": "2026-11-30",
+ "pg": 6737,
+ "title": "The Social Cancer: A Complete English Version of Noli Me Tangere",
+ "author": "José Rizal",
+ "blurb": "\"The Social Cancer: A Complete English Version of Noli Me Tangere by José Rizal\" is a novel published in 1887 during the Spanish colonial period of the Philippines.",
+ "genres": [
+  "Historical fiction"
+ ],
+ "minutes": 698,
+ "short": "The Social Cancer",
+ "chapters": 71,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 3,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Filipinos",
+     "also": [],
+     "line": "To the unselfish and heroic efforts of the early friars Spain in large measure owed her dominion over the Philippine Islands and the Filipinos a marked advance on the road to civilization and nationality.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "And so that they may see the father protects them, when the said Spaniards come to the village, the father opposes them and takes the part of the Indians.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Johnson",
+     "also": [],
+     "line": "…on the “miserable Indians,” and give the friars great credit for “patriotism,” a term which in this connection they dragged from depth to depth until it quite aptly fitted Dr. Johnson’s famous definition, “the last refuge of a scoundrel.”",
+     "from": 3,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Tagalog",
+     "also": [],
+     "line": "…the native priests brought the natural demand for more equitable treatment by the Spanish friar, so insistent that it even broke out into open rebellion in 1843 on the part of a young Tagalog who thought himself aggrieved in this respect.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Rizal",
+     "also": [],
+     "line": "Rizal was not one of those rabid, self-seeking revolutionists who would merely overthrow the government and maintain the old system with themselves in the privileged places of the former rulers, nor is he to be classed among the misguided…",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Santo Tomas",
+     "also": [],
+     "line": "A committee of learned doctors from Santo Tomas, who were appointed to examine the work, unmercifully scored it as attacking everything from the state religion to the integrity of the Spanish dominions, so the circulation of it in the…",
+     "from": 4,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Civil Guard",
+     "also": [],
+     "line": "Meanwhile, the author had returned to the Philippines for a visit to his family, during which time he was constantly attended by an officer of the Civil Guard, detailed ostensibly as a body-guard.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Bonifacio",
+     "also": [],
+     "line": "…until in May, 1896, a Filipino doctor named Pio Valenzuela, a creature of Bonifacio’s, was despatched to Dapitan, taking along a blind man as a pretext for the visit to the famous oculist, to lay the plans before him for his consent…",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Despujols",
+     "also": [],
+     "line": "The friars were already clamoring for his blood, but Despujols seems to have been more in sympathy with Rizal than with the men whose tool he found himself forced to be.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "General Ramon Blanco",
+     "also": [
+      "General Blanco"
+     ],
+     "line": "General Ramon Blanco was governor and seems to have been about the only person who kept his head at all.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Kipling",
+     "also": [],
+     "line": "But the whole affair was a mockery of justice, for the Spanish government in the Philippines had finally and hopelessly reached the condition graphically pictured by Mr. Kipling:",
+     "from": 5,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Doña Victorina",
+     "also": [],
+     "line": "“You too, Señor Laruja,” exclaimed Doña Victorina in mild reproach, as she fanned herself.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Franciscan",
+     "also": [],
+     "line": "Quite in contrast, the other priest, a Franciscan, talks much and gesticulates more.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Fray Damaso",
+     "also": [],
+     "line": "Fray Damaso was so greatly surprised that he nearly let his glass fall.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Dominican",
+     "also": [],
+     "line": "Fray Domingo Perez, evidently a man of courage and conviction, for he later lost his life in the work of which he wrote, was the Dominican vicar on the Zambales coast when that Order temporarily took over the district from the Recollects.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Fray Sibyla",
+     "also": [],
+     "line": "…in subtleties with laymen, the able disputant B. de Luna had never been able either to catch or to confuse him, the distinctions made by Fray Sibyla leaving his opponent in the situation of a fisherman who tries to catch eels with a lasso.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Padre Sibyla",
+     "also": [],
+     "line": "“But I, by accidens and for my own part, understand his motives, Padre Sibyla,” broke in the old soldier, who saw himself about to be entangled in so many distinctions that he feared lest he might still be held to blame.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Señor Laruja",
+     "also": [
+      "Laruja"
+     ],
+     "line": "“It’s true,” affirmed the little man, who was referred to as Señor Laruja.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Doctor De Espadaña",
+     "also": [],
+     "line": "The group welcomed them heartily, and Doctor De Espadaña and his señora, the Doctora Doña Victorina, took their seats among our acquaintances.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "General Calamity",
+     "also": [],
+     "line": "But a little General—a little General Calamity—”",
+     "from": 8,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Capitan Tiago",
+     "also": [],
+     "line": "A cousin of Capitan Tiago, a sweet-faced old woman, who speaks Spanish quite badly, is the only one receiving the ladies.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Padre Damaso",
+     "also": [],
+     "line": "Padre Damaso, my father’s intimate friend!”",
+     "from": 9,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Spaniard",
+     "also": [],
+     "line": "Other guests had come in, among them a lame old Spaniard of mild and inoffensive aspect leaning on the arm of an elderly Filipina, who was resplendent in frizzes and paint and a European gown.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Aunt Isabel",
+     "also": [
+      "Isabel"
+     ],
+     "line": "The little girl grew up under the care of her aunt Isabel, that good old lady of monkish urbanity whom we met at the beginning of the story.",
+     "from": 13,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Virgin",
+     "also": [],
+     "line": "Furthermore, to the Virgin of Antipolo he ascribed greater power and efficiency than to all the other Virgins combined, whether they carried silver canes, naked or richly clothed images of the Christ Child, scapularies, rosaries, or…",
+     "from": 13,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Santa Cruz",
+     "also": [],
+     "line": "He married a pretty young woman of Santa Cruz, who gave him social position and helped him to make his fortune.",
+     "from": 13,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Santiago",
+     "also": [],
+     "line": "Our host, Santiago, will tell you whether I am speaking the truth, for he has a lot of land there and that was where we first became friends.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Prosperous Voyages",
+     "also": [],
+     "line": "The inscription on this reads: “Our Lady of Peace and Prosperous Voyages, who is worshiped in Antipolo, visiting in the disguise of a beggar the holy and renowned Capitana Inez during her sickness.” 1 While the work reveals little taste or…",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Image",
+     "also": [],
+     "line": "This fact perhaps explains why infidel Chinese and even Spaniards may be seen kneeling in the famous sanctuary; what is not explained is why the priests run away with the money of the terrible Image, go to America, and get married there.",
+     "from": 13,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Doña Pia",
+     "also": [],
+     "line": "Aunt Isabel ascribed her half-European features to the longings of Doña Pia, whom she remembered to have seen many times weeping before the image of St. Anthony.",
+     "from": 13,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Maria Clara",
+     "also": [],
+     "line": "As St. Pascual had not granted the son that was asked, they gave the child the name of Maria Clara, in honor of the Virgin of Salambaw and St. Clara, punishing the worthy St. Pascual with silence.",
+     "from": 13,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Capitan Tinong",
+     "also": [],
+     "line": "Now he was pleasantly greeted by Capitan Tinong, who was passing in a carretela with his wife and two daughters.",
+     "from": 15,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Bagumbayan",
+     "also": [],
+     "line": "The star paled and disappeared, the dim light of the waning moon faded, but the friar did not move from his place—he was gazing out over the field of Bagumbayan and the sleeping sea at the far horizon wrapped in the morning mist.",
+     "from": 12,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Filipina",
+     "also": [],
+     "line": "Other guests had come in, among them a lame old Spaniard of mild and inoffensive aspect leaning on the arm of an elderly Filipina, who was resplendent in frizzes and paint and a European gown.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Fray Salvi",
+     "also": [],
+     "line": "As we have said, Fray Salvi was very assiduous in the fulfilment of his duties, too assiduous, the alferez thought.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Sage Tasio",
+     "also": [
+      "Tasio",
+      "Sage"
+     ],
+     "line": "Chapter XIV Tasio: Lunatic or Sage The peculiar old man wandered about the streets aimlessly.",
+     "from": 21,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Don Filipo",
+     "also": [],
+     "line": "Don Filipo was the teniente-mayor of the town and leader of one of the parties—the liberal faction, if it be possible to speak so, and if there exist parties in the towns of the Philippines.",
+     "from": 21,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Don Rafael",
+     "also": [],
+     "line": "Moreover, Don Rafael was a very upright man, more so than many of those who regularly attend confession and than the confessors themselves.",
+     "from": 11,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Doray",
+     "also": [],
+     "line": "Don Filipo closed the book which he held in his hand and Doray sat down at his side determined not to believe anything that the old man was about to say.",
+     "from": 21,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Zarathustra",
+     "also": [],
+     "line": "One of these was Zarathustra, or Zoroaster, who wrote part of the Zend-Avesta and founded a religion which in some points resembles ours, and Zarathustra, according to the scholars, flourished at least eight hundred years before Christ.",
+     "from": 21,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Job",
+     "also": [],
+     "line": "…himself face to face and to doubt His words, as is related in the holy book of Job, who carried our Lord Christ through the air as afterwards in the Dark Ages he carried the ghosts, and continues, according to report, to carry the asuang…",
+     "from": 18,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Irenaeus",
+     "also": [],
+     "line": "…of the Church who mentioned it were St. Clement of Alexandria, Origen, and St. Irenaeus, who were all perhaps influenced by Zarathustra’s religion, which still flourished and was widely spread throughout the East, since at every step we…",
+     "from": 21,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Crispin",
+     "also": [],
+     "line": "“Pull on the rope, Crispin, pull!” cried the elder to his little brother, who did as he was told, so that from above was heard a faint peal, instantly drowned out by the reechoing thunder.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Sisa",
+     "also": [],
+     "line": "He has gradually stripped her of her few jewels to pay the cost of his vices, and when the suffering Sisa no longer had anything that he might take to satisfy his whims, he had begun to maltreat her.",
+     "from": 23,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Thou",
+     "also": [],
+     "line": "A lurid flash, followed by frightful thunder and filling the air with deadly currents, lighted the old man as he stretched his hand toward the sky and cried out: “Thou protestest!",
+     "from": 21,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Basilio",
+     "also": [],
+     "line": "“But we already have permission—mother expects us at eight o’clock,” objected Basilio timidly.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Sister Rufa",
+     "also": [
+      "Rufa"
+     ],
+     "line": "“Not to give his hand to me, Matron of the Sisterhood, Sister Rufa!",
+     "from": 25,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Sister Sipa",
+     "also": [
+      "Sipa"
+     ],
+     "line": "“He didn’t go into the confessional this morning,” added Sister Sipa, a toothless old woman.",
+     "from": 25,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Sister Juana",
+     "also": [
+      "Juana"
+     ],
+     "line": "“Badly done, Sister Juana,” said the offended Rufa.",
+     "from": 25,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Brother Pedro",
+     "also": [],
+     "line": "“Well, I’ll know how to get out,” answered Brother Pedro with sublime confidence.",
+     "from": 25,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Don Anastasio",
+     "also": [],
+     "line": "Persons of culture called him Don Anastasio, or Tasio the Sage, while the great crowd of the ignorant knew him as Tasio the Lunatic, on account of his peculiar ideas and his eccentric manner of dealing with others.",
+     "from": 21,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Lieutenant Guevara",
+     "also": [],
+     "line": "Here’s where the grave-digger brought Lieutenant Guevara and me.”",
+     "from": 26,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mr. Squeers",
+     "also": [],
+     "line": "…to Maestro Ciruela in Spanish is somewhat similar to a mention in English of Mr. Squeers, of Dotheboys Hall fame.—TR. 4 By one of the provisions of a royal decree of December 20, 1863, the Catecismo de la Doctrina Cristina , by Gaspar…",
+     "from": 26,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Solomon",
+     "also": [],
+     "line": "Chapter VIII An Idyl on an Azotea The Song of Songs, which is Solomon’s.",
+     "from": 14,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Sinang",
+     "also": [],
+     "line": "My friend Sinang and my foster-sister, Andeng, say that he is somewhat touched, because he neither eats nor bathes and lives in darkness.",
+     "from": 29,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Victoria",
+     "also": [],
+     "line": "…taken them for goddesses of the night fleeing from the day, did we not know that they were Maria Clara and her four friends, the merry Sinang, the grave Victoria, the beautiful Iday, and the thoughtful Neneng of modest and timid beauty.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Albino",
+     "also": [],
+     "line": "“Take care,” said Albino, the ex-theological student, in a loud tone to another youth.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Iday",
+     "also": [],
+     "line": "…the impatience of those who were waiting to see the fishes taken alive and wriggling from their prison, the beautiful Iday got out the harp, for Iday not only played well on that instrument, but, besides, she had very pretty fingers.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Leon",
+     "also": [],
+     "line": "“Give it to me,” said Leon, Iday’s sweetheart.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Rhine",
+     "also": [],
+     "line": "“Madam,” replied the offender gravely, “I once heard of a poor trumpeter on the banks of the Rhine who, by playing on his trumpet, won in marriage a rich and noble maiden.”",
+     "from": 30,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Capitana Tika",
+     "also": [],
+     "line": "“There’s nothing to compare with salabat , drunk in the morning before going to mass,” said Capitana Tika, mother of the merry Sinang.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Elias",
+     "also": [],
+     "line": "“That you deliver to us at once a criminal named Elias, who was your pilot this morning,” was the threatening reply.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Padre Salvi",
+     "also": [],
+     "line": "Whenever these scandals reached the ears of Padre Salvi, he would smile, cross himself, and recite a paternoster.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Makiling",
+     "also": [],
+     "line": "A gloomy pathway opened a difficult passage through the thickets and led to the brook formed by certain warm springs, like many that flow from the slopes of Mr. Makiling.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Chinaman",
+     "also": [],
+     "line": "One is written in Chinese and is a greeting from the banks of the Hoang-Ho and the other, as the Chinaman whom I consulted supposes, must be in Japanese.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Isabella",
+     "also": [],
+     "line": "…decree of Ferdinand VII setting aside the Salic law and naming his daughter Isabella as his successor, and, upon the death of Ferdinand, supported the claim of the nearest male heir, Don Carlos de Bourbon, thus giving rise to the…",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Egyptians",
+     "also": [],
+     "line": "Neither the Brahmins, the Buddhists, nor the Egyptians, who may have given Rome her Charon and her Avernus, had anything like this idea.",
+     "from": 21,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Manila",
+     "also": [],
+     "line": "In fact, after the dreams of sudden wealth from gold and spices had faded, the islands were retained chiefly as a missionary conquest and a stepping-stone to the broader fields of Asia, with Manila as a depot for the Oriental trade.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Captain-General",
+     "also": [],
+     "line": "…of his people were ever the paramount consideration, so he wrote to the Captain-General requesting permission to remove his numerous relatives to Borneo to establish a colony there, for which purpose liberal concessions had been…",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Prince Villardo",
+     "also": [],
+     "line": "…of the curate, he chose a spectacle with magic and fireworks, entitled, “The Prince Villardo or the Captives Rescued from the Infamous Cave.” 1 From time to time the bells chime out merrily, those same bells that ten days ago were…",
+     "from": 33,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Baltazar",
+     "also": [],
+     "line": "The day in which you lose me you will find yourself like the plant of which our poet Baltazar tells: grown in the water, its leaves wither at the least scarcity of moisture and a moment’s heat dries it up.",
+     "from": 14,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Señor Ibarra",
+     "also": [],
+     "line": "He went directly to Ibarra and grasped his hand, saying, “Señor Ibarra, I’ve been eager to make your acquaintance.",
+     "from": 9,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Reverend Fray Hernando Sibyla",
+     "also": [],
+     "line": "One of the latter is the Very Reverend Fray Hernando Sibyla, who has come to honor this town with his presence, a distinction which its worthy inhabitants should never forget.",
+     "from": 35,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Reverend Fray Damaso Verdolagas",
+     "also": [],
+     "line": "The curate of the town, the Very Reverend Fray Bernardo Salvi, and the Very Reverend Fray Damaso Verdolagas, who is now by the special favor of Heaven recovered from the suffering caused him by an impious hand, in company with the Very…",
+     "from": 35,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Reverend Fray Bernardo Salvi",
+     "also": [],
+     "line": "The curate of the town, the Very Reverend Fray Bernardo Salvi, and the Very Reverend Fray Damaso Verdolagas, who is now by the special favor of Heaven recovered from the suffering caused him by an impious hand, in company with the Very…",
+     "from": 35,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Reverend Fray Manuel Martin",
+     "also": [],
+     "line": "After the reading of the Gospel, the Very Reverend Fray Manuel Martin, an Augustinian from the province of Batangas, ascended the pulpit and kept the whole audience enraptured and hanging on his words, especially the Spaniards, during the…",
+     "from": 35,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Tertiary Sisters",
+     "also": [
+      "Sisters"
+     ],
+     "line": "At this period of change, so full of mystery and romance, Maria Clara was placed, by the advice of the curate of Binondo, in the nunnery of St. Catherine 12 in order to receive strict religious training from the Sisters.",
+     "from": 13,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Christs",
+     "also": [],
+     "line": "…prayers of the poor, offered before a rude picture in the light of a dim wick, or do you perhaps desire wax tapers before bleeding Christs and Virgins with small mouths and crystal eyes, and masses in Latin recited mechanically by priests?",
+     "from": 23,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Sister Puté",
+     "also": [],
+     "line": "The sudden transition from noise to silence awoke our aged Sister Puté, who was already snoring under cover of the music.",
+     "from": 37,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "San Diego",
+     "also": [
+      "Diego"
+     ],
+     "line": "San Diego has a population of six thousand souls and I knew every inhabitant as well as if I had been his mother and wet-nurse.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Cicero",
+     "also": [],
+     "line": "…highest secular official is inferior to a friar-cook: cedant arma togae , said Cicero in the Senate— cedant arma cottae , say the friars in the Philippines. 2 But Fray Sibyla was a well-bred person, so he said, “Lieutenant, here we are in…",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "History",
+     "also": [],
+     "line": "Who then will pay those accounts which oppressed peoples present from time to time and which History preserves for us on her bloody pages?”",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Manilans",
+     "also": [],
+     "line": "“The devil!” exclaimed one of the two irreverent Manilans to his companion.",
+     "from": 38,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Ñor Juan",
+     "also": [],
+     "line": "This is the foreman of the work, Ñor Juan, architect, mason, carpenter, painter, locksmith, stonecutter, and, on occasions, sculptor.",
+     "from": 33,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Reverend Father",
+     "also": [],
+     "line": "1 Muy Reverendo Padre : Very Reverend Father. 2 Very rich landlord.",
+     "from": 39,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Pope",
+     "also": [],
+     "line": "The vow of obedience—whether considered as to the Pope, their highest religious authority, or to the King of Spain, their political liege—might not always be so callously disregarded, but it could be evaded and defied.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Petra",
+     "also": [],
+     "line": "“Send him to my house tomorrow, Petra,” cried the old man enthusiastically, “and I’ll teach him to weave the nito! ”",
+     "from": 41,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Voltaire",
+     "also": [],
+     "line": "Some of the friars did likewise, since they did not know that the Voltaire mentioned was the same Voltaire whom they had so often cursed and consigned to hell.",
+     "from": 41,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Vincent",
+     "also": [],
+     "line": "Well then, look at my Andoy, see if he hasn’t already the face of a St. Vincent!",
+     "from": 41,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Brother Mateo",
+     "also": [],
+     "line": "Does not Brother Mateo, a man who does not lie, say that Pope Sextus was a herder of carabaos in Batangas?",
+     "from": 41,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Capitana Maria",
+     "also": [],
+     "line": "“A father’s memory is more sacred!” replied Capitana Maria.",
+     "from": 42,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Capitana Tinay",
+     "also": [],
+     "line": "“It pleases me to see a son defend the memory of his parents, Capitana Tinay.",
+     "from": 42,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Nero",
+     "also": [],
+     "line": "While he was preaching—he was very fond of preaching—the doors of the church were closed, wherein he was like Nero, who allowed no one to leave the theater while he was singing.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Capitan Martin",
+     "also": [],
+     "line": "Now let us see what Capitan Martin wrote to his friend, Luis Chiquito:",
+     "from": 35,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Andeng",
+     "also": [],
+     "line": "My friend Sinang and my foster-sister, Andeng, say that he is somewhat touched, because he neither eats nor bathes and lives in darkness.",
+     "from": 29,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Christianity",
+     "also": [],
+     "line": "…idealization of the most ideal of all creatures, to that poetical creation of Christianity who unites in herself the two most beautiful phases of womanhood without its sorrows: those of virgin and mother,—to her whom we call Mary!",
+     "from": 43,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "Augustinians",
+     "also": [],
+     "line": "Padre Salvi, in spite of his gravity, wore a look of deep satisfaction, since there were serving him as deacon and subdeacon none less than two Augustinians.",
+     "from": 37,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Crisostomo Ibarra",
+     "also": [],
+     "line": "With tears she took leave of Padre Damaso and of the only lad who had been a friend of her childhood, Crisostomo Ibarra, who himself shortly afterward went away to Europe.",
+     "from": 13,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Savior",
+     "also": [],
+     "line": "…had arrived on the day before the fiesta and as his daughter kissed his hand, had presented her with a beautiful locket set with diamonds and emeralds, containing a sliver from St. Peter’s boat, in which Our Savior sat during the fishing.",
+     "from": 34,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "General Alava",
+     "also": [],
+     "line": "…thus describes one heard by him in Lipa, Batangas, in 1800, on the occasion of General Alava’s visit to that place: “He who is to recite the loa is seen in the center of the stage dressed as a Spanish cavalier, reclining in a chair as if…",
+     "from": 45,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Doña Consolacion",
+     "also": [],
+     "line": "His wife was an old Filipina of abundant rouge and paint, known as Doña Consolacion—although her husband and some others called her by quite another name.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Muse",
+     "also": [],
+     "line": "The Muse of the Civil Guard is as astute as she is malignant and she guessed that the pilot must be the bold person who threw her husband into the mudhole and who assaulted Padre Damaso.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Gomez",
+     "also": [],
+     "line": "Can it be that this Alonso Saavedra was an Indian?” 4 With these doubts he went to consult the sergeant Gomez, who, as a youth, had wanted to be a curate.",
+     "from": 46,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Moros",
+     "also": [],
+     "line": "After the selection of vaudeville, which was loudly applauded, the Prince Villardo presented himself, challenging to mortal combat the Moros who held his father prisoner.",
+     "from": 47,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Spanish-Filipino",
+     "also": [],
+     "line": "…appeared the first regular newspaper of importance, El Diario de Manila , and about a decade later the principal organ of the Spanish-Filipino population, El Comercio , which, with varying vicissitudes, has continued down to the present.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Reverend Padre Fray Bernardo",
+     "also": [],
+     "line": "…thanks, infinite thanks, to the opportune and active intervention of the Very Reverend Padre Fray Bernardo Salvi, who, defying every danger in the midst of the unbridled mob, without hat or cane, calmed the wrath of the crowd, using only…",
+     "from": 47,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Lucas",
+     "also": [],
+     "line": "“Sir, my name is Lucas, and I’m the brother of the man who was killed yesterday.”",
+     "from": 48,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Linares",
+     "also": [],
+     "line": "In regard to young Linares, that is another matter.",
+     "from": 49,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Madrid",
+     "also": [],
+     "line": "In Madrid he pursued the courses in medicine and philosophy, but a fact of even more consequence than his proficiency in his regular work was his persistent study of languages and his omnivorous reading.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Dr. Espadaña",
+     "also": [],
+     "line": "“Do you know Dr. Espadaña?” the foster-sister of Maria Clara asks Victoria curiously.",
+     "from": 49,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Dr. Guevara",
+     "also": [],
+     "line": "Look at Dr. Guevara; after performing a bungling operation that cost the life of both mother and child, he charged the widower fifty pesos.",
+     "from": 49,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Doctor Don Tiburcio de Espadaña",
+     "also": [],
+     "line": "…followed by Aunt Isabel, ran down the steps to welcome the new arrivals: the Doctor Don Tiburcio de Espadaña, his señora the Doctora Doña Victorina de los Reyes de De Espadaña, and a young Spaniard of pleasant countenance and agreeable…",
+     "from": 49,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Count El Campanario",
+     "also": [],
+     "line": "Because, you know, Don Santiago, in Madrid our cousin was the friend of ministers and dukes and dined in the house of Count El Campanario.”",
+     "from": 49,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 50",
+   "people": [
+    {
+     "name": "Pablo",
+     "also": [],
+     "line": "I was afraid they would arrest me and beat me and make me scrub out the barracks, as they did with Pablo, who is still sick from it.”",
+     "from": 24,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "Bruno",
+     "also": [],
+     "line": "Tarsilo stares at him in a foolish way and responds to Bruno’s nudge with a grunt.",
+     "from": 53,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Tarsilo",
+     "also": [],
+     "line": "“Don’t meddle in our affairs!” broke in Tarsilo, the elder.",
+     "from": 53,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Archbishop",
+     "also": [],
+     "line": "The Archbishop, himself a secular 5 clergyman, stoutly refused to degrade them from their holy office, and they wore their sacerdotal robes at the execution, which was conducted in a hurried, fearful manner.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "General Carlos Maria",
+     "also": [],
+     "line": "1 General Carlos Maria de let Torte y Nava Carrada, the first “liberal” governor of the Philippines, was Captain-General from 1869 to 1871.",
+     "from": 56,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Agustin",
+     "also": [],
+     "line": "…that the Indians can only be managed by blows: read what Padre Gaspar de San Agustin says! 2 “A woman thus condemned will curse the day on which her child is born, and this, besides prolonging her torture, violates every maternal…",
+     "from": 57,
+     "from_label": "Chapter 55"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 57",
+   "people": [
+    {
+     "name": "Don Crisostomo",
+     "also": [],
+     "line": "“Don Saturnino, the grandfather of Don Crisostomo.”",
+     "from": 39,
+     "from_label": "Chapter 37"
+    },
+    {
+     "name": "Visayan",
+     "also": [],
+     "line": "“It’s cold!” said one in Tagalog with a Visayan accent.",
+     "from": 59,
+     "from_label": "Chapter 57"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 58",
+   "people": [
+    {
+     "name": "Jesuits",
+     "also": [],
+     "line": "Among these influences four cumulative ones may be noted: the spread of journalism, the introduction of steamships into the Philippines, the return of the Jesuits, and the opening of the Suez Canal.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "Chinamen",
+     "also": [],
+     "line": "The fat curate ordered me to do so and to take it to the cemetery of the Chinamen.",
+     "from": 20,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 62",
+   "people": [
+    {
+     "name": "Andong",
+     "also": [],
+     "line": "“What name have you that is added to the name Andong?”",
+     "from": 64,
+     "from_label": "Chapter 62"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "Antonio",
+     "also": [],
+     "line": "Antonio, the son of Capitana Tinay, appeared crying like a baby, which only added to the lamentations of his family.",
+     "from": 65,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Don Primitivo",
+     "also": [
+      "Cousin Primitivo"
+     ],
+     "line": "This was their cousin, Don Primitivo, who had memorized the “Amat,” a man of some forty years, plump, big-paunched, and elegantly dressed.",
+     "from": 66,
+     "from_label": "Chapter 64"
+    },
+    {
+     "name": "Capitana Tinchang",
+     "also": [],
+     "line": "…rich and spacious sala of his Tondo house, Capitan Tinong was seated in a wide armchair, rubbing his hands in a gesture of despair over his face and the nape of his neck, while his wife, Capitana Tinchang, was weeping and preaching to him.",
+     "from": 66,
+     "from_label": "Chapter 64"
+    },
+    {
+     "name": "Latinist",
+     "also": [],
+     "line": "“A friend of his!” exclaimed the startled Latinist, rising. “ Amice, amicus Plato sed magis amica veritas .",
+     "from": 66,
+     "from_label": "Chapter 64"
+    },
+    {
+     "name": "General Joaquin Jovellar",
+     "also": [
+      "General Jovellar"
+     ],
+     "line": "It fell to the lot of General Jovellar, a kindly old man, much more soldier than administrator, to attempt the introduction of certain salutary reforms tending toward progress, hence his disfavor with the holy fathers.",
+     "from": 66,
+     "from_label": "Chapter 64"
+    }
+   ]
+  }
+ ]
+}

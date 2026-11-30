@@ -1,0 +1,89 @@
+{
+ "slug": "the-old-lady-flies",
+ "rank": 66,
+ "built": "2026-11-30",
+ "pg": 78035,
+ "title": "The Old Lady Flies",
+ "author": "Raoul Whitfield",
+ "blurb": "The Old Lady flies by Raoul Whitfield is a pulp aviation short story written in the early 20th century. It follows a loyal stunt pilot and his aging “Jenny” biplane as tensions in a flying circus lead to a risky movie-job gambit, testing pride, friendship, and the value of an old aircraft.",
+ "genres": [
+  "Short stories"
+ ],
+ "minutes": 33,
+ "short": "The Old Lady Flies",
+ "chapters": 7,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Russ Healy",
+     "also": [
+      "Russ"
+     ],
+     "line": "Russ Healy always insisted that the old girl understood.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Bob Brooks",
+     "also": [
+      "Brooks",
+      "Bob"
+     ],
+     "line": "However, when we made the jump from the outskirts of one town to the outskirts of another, the two mechanics each flew a ship, and Bob Brooks, who ran the Brooks’ Flying Circus, flew the other.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Duke Conroy",
+     "also": [],
+     "line": "Then Duke Conroy got in a spin, out of a side-slip—and we had to leave him at the hospital pretty badly hurt.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mac",
+     "also": [],
+     "line": "We’ll fly five ships over—I’ll ride with you, Mac.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Conant",
+     "also": [],
+     "line": "A fellow named Conant was directing a picture of war-flying days, and he wanted some crash stuff.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Simmons",
+     "also": [],
+     "line": "“Did Duke go over to the Old Lady?” he asked Simmons.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  }
+ ]
+}

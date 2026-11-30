@@ -74,7 +74,7 @@ function Questions({ faq }: { faq: Question[] }) {
   );
 }
 
-function Frame({ crumbs, children }: { crumbs: { name: string; path: string }[]; children: ReactNode }) {
+export function Frame({ crumbs, children }: { crumbs: { name: string; path: string }[]; children: ReactNode }) {
   return (
     <div className="mothli-library pp-page gd-page">
       <a className="skip-link" href="#page-main">Skip to the page</a>

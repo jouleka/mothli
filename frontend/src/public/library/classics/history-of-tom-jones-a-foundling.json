@@ -1,0 +1,1894 @@
+{
+ "slug": "history-of-tom-jones-a-foundling",
+ "rank": 23,
+ "built": "2026-11-30",
+ "pg": 6593,
+ "title": "History of Tom Jones, a Foundling",
+ "author": "Henry Fielding",
+ "blurb": "\"History of Tom Jones, a Foundling\" by Henry Fielding is a comic novel published in 1749. This picaresque tale follows Tom, an abandoned baby raised by the wealthy Squire Allworthy, as he grows into a spirited youth who falls in love with his neighbor's daughter, Sophia Western.",
+ "genres": [
+  "Classics",
+  "Humour"
+ ],
+ "minutes": 1356,
+ "short": "History of Tom Jones, a Foundling",
+ "chapters": 229,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mr Pope",
+     "also": [],
+     "line": "But the whole, to continue the same metaphor, consists in the cookery of the author; for, as Mr Pope tells us— “True wit is nature to advantage drest; What oft was thought, but ne'er so well exprest.”",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Miss Bridget Allworthy",
+     "also": [],
+     "line": "Chapter ii. — A short description of squire Allworthy, and a fuller account of Miss Bridget Allworthy, his sister.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Such-a-one",
+     "also": [],
+     "line": "…that she never mentioned that perfection, if it can be called one, without contempt; and would often thank God she was not as handsome as Miss Such-a-one, whom perhaps beauty had led into errors which she might have otherwise avoided.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Mr Allworthy",
+     "also": [],
+     "line": "I have told my reader, in the preceding chapter, that Mr Allworthy inherited a large fortune; that he had a good heart, and no family.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mrs Wilkins",
+     "also": [
+      "Mrs Deborah Wilkins",
+      "Mrs Deborah"
+     ],
+     "line": "…without the door till he had thrown some cloathes over his back, and was become incapable of shocking the pure eyes of Mrs Deborah Wilkins, who, though in the fifty-second year of her age, vowed she had never beheld a man without his coat.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Miss Bridget",
+     "also": [],
+     "line": "Great surprizes, as hath been observed, are apt to be silent; and so was Miss Bridget, till her brother began, and told her the whole story, which, as the reader knows it already, we shall not repeat.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Jenny Jones",
+     "also": [
+      "Jenny"
+     ],
+     "line": "…to scrutinize the characters of the several young girls who lived in any of those houses, and at last fixed their strongest suspicion on one Jenny Jones, who, they both agreed, was the likeliest person to have committed this fact.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mrs Bridget",
+     "also": [],
+     "line": "Whenever Mrs Deborah had occasion to exert any extraordinary condescension to Mrs Bridget, and by that means had a little soured her natural disposition, it was usual with her to walk forth among these people, in order to refine her…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Lady Seraphina",
+     "also": [],
+     "line": "…Homer would have you conceive came from Venus, when he calls her the laughter-loving goddess; nor was it one of those smiles which Lady Seraphina shoots from the stage-box, and which Venus would quit her immortality to be able to equal.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Dr Blifil",
+     "also": [],
+     "line": "Among others of this kind was Dr Blifil, a gentleman who had the misfortune of losing the advantage of great talents by the obstinacy of a father, who would breed him to a profession he disliked.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Mr Hogarth",
+     "also": [],
+     "line": "…attempt to draw her picture, but that is done already by a more able master, Mr Hogarth himself, to whom she sat many years ago, and hath been lately exhibited by that gentleman in his print of a winter's morning, of which she was no…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Mr Blifil",
+     "also": [],
+     "line": "“Look'ee, Mr Blifil,” answered the good man, “it hath been my constant maxim in life to make the best of all matters which happen.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Mr Creech",
+     "also": [],
+     "line": "…we wish we could give our readers a more adequate translation than that by Mr Creech— When dreadful Carthage frighted Rome with arms, And all the world was shook with fierce alarms; Whilst undecided yet, which part should fall, Which…",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Tommy",
+     "also": [],
+     "line": "…if she pleased, the new-born infant should be bred up together with little Tommy; to which she consented, though with some little reluctance: for she had truly a great complacence for her brother; and hence she had always behaved…",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Mr Partridge",
+     "also": [],
+     "line": "Nay, she had been treated with uncommon kindness, and her mistress had permitted Mr Partridge to give her those instructions which have been before commemorated.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Mrs Partridge",
+     "also": [],
+     "line": "Thus it happened to Mrs Partridge, who had submitted four years to her husband's teaching this young woman, and had suffered her often to neglect her work, in order to pursue her learning.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Mr John Fr",
+     "also": [],
+     "line": "…in any such heathen goddess, or from encouraging any superstition, so we wish Mr John Fr——, or some other such philosopher, would bestir himself a little, in order to find out the real cause of this sudden transition from good to bad…",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Fortune",
+     "also": [],
+     "line": "In which light their wretchedness appeared now to Fortune herself; for she at length took pity on this miserable couple, and considerably lessened the wretched state of Partridge, by putting a final end to that of his wife, who soon after…",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Aristotle",
+     "also": [],
+     "line": "Chapter iii. — The description of a domestic government founded upon rules directly contrary to those of Aristotle.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Tom Jones",
+     "also": [
+      "Tom"
+     ],
+     "line": "Tom Jones, who, bad as he is, must serve for the heroe of this history, had only one friend among all the servants of the family; for as to Mrs Wilkins, she had long since given him up, and was perfectly reconciled to her mistress.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Master Blifil",
+     "also": [],
+     "line": "…by the disadvantageous light in which they appeared when opposed to the virtues of Master Blifil, his companion; a youth of so different a cast from little Jones, that not only the family but all the neighbourhood resounded his praises.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Mr Thwackum",
+     "also": [],
+     "line": "In the morning, when Tom attended the reverend Mr Thwackum, the person to whom Mr Allworthy had committed the instruction of the two boys, he had the same questions put to him by that gentleman which he had been asked the evening before…",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Virtue",
+     "also": [],
+     "line": "They are indeed, as it were, a guard to Virtue, without which she can never be safe.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Black George",
+     "also": [
+      "George"
+     ],
+     "line": "Indeed, his behaviour to Black George much ingratiated him with all the servants; for though that fellow was before universally disliked, yet he was no sooner turned away than he was as universally pitied; and the friendship and gallantry…",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Mr Square",
+     "also": [],
+     "line": "That lady declared herself absolutely of Mr Square's side.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Mr Locke",
+     "also": [],
+     "line": "…with a flourish of drums and trumpets, in order to rouse a martial spirit in the audience, and to accommodate their ears to bombast and fustian, which Mr Locke's blind man would not have grossly erred in likening to the sound of a trumpet.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "King Pyrrhus",
+     "also": [],
+     "line": "King Pyrrhus was at dinner at an ale-house bordering on the theatre, when he was summoned to go on the stage.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Mr Wilks",
+     "also": [],
+     "line": "The heroe, being unwilling to quit his shoulder of mutton, and as unwilling to draw on himself the indignation of Mr Wilks (his brother-manager) for making the audience wait, had bribed these his harbingers to be out of the way.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Miss Sophia",
+     "also": [],
+     "line": "Chapter ii. — A short hint of what we can do in the sublime, and a description of Miss Sophia Western.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Lord Rochester",
+     "also": [],
+     "line": "Now if thou hast seen all these, be not afraid of the rude answer which Lord Rochester once gave to a man who had seen many things.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Lady Ranelagh",
+     "also": [],
+     "line": "She was most like the picture of Lady Ranelagh: and, I have heard, more still to the famous dutchess of Mazarine; but most of all she resembled one whose image never can depart from my breast, and whom, if thou dost remember, thou hast…",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Sir John Suckling",
+     "also": [],
+     "line": "Her nose was exactly regular, and her mouth, in which were two rows of ivory, exactly answered Sir John Suckling's description in those lines:— Her lips were red, and one was thin, Compar'd to that was next her chin.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
+    {
+     "name": "Dr Donne",
+     "also": [],
+     "line": "Then one might indeed cry out with the celebrated Dr Donne: —Her pure and eloquent blood Spoke in her cheeks, and so distinctly wrought That one might almost say her body thought.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Master Jones",
+     "also": [],
+     "line": "…would have done it; nay, if I had known what would have happened to the bird itself: for when Master Jones, who climbed up that tree after it, fell into the water, the bird took a second flight, and presently a nasty hawk carried it away.”",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "Mr Counsellor",
+     "also": [],
+     "line": "Then slapping a gentleman of the law, who was present, on the back, he cried out, “What say you to this, Mr Counsellor?",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Mr Jones",
+     "also": [],
+     "line": "And now, Mr Jones, I must ask you a favour.”",
+     "from": 43,
+     "from_label": "Chapter 43"
+    },
+    {
+     "name": "Nature",
+     "also": [],
+     "line": "I have, indeed, a much better opinion of this kind of men than is entertained by some, as I take them to answer the order of Nature, and the good purposes for which they were ordained, in a more ample manner than many others.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Sir Simon",
+     "also": [],
+     "line": "He never relished any music but what was light and airy; and indeed his most favourite tunes were Old Sir Simon the King, St George he was for England, Bobbing Joan, and some others.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    },
+    {
+     "name": "Mr Handel",
+     "also": [],
+     "line": "…as he was drunk, to hear his daughter play on the harpsichord; for he was a great lover of music, and perhaps, had he lived in town, might have passed for a connoisseur; for he always excepted against the finest compositions of Mr Handel.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Lord High Chancellor",
+     "also": [],
+     "line": "…age; it may be considered as sitting on its throne in the mind, like the Lord High Chancellor of this kingdom in his court; where it presides, governs, directs, judges, acquits, and condemns according to merit and justice, with a…",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Molly",
+     "also": [],
+     "line": "The second of these children was a daughter, whose name was Molly, and who was esteemed one of the handsomest girls in the whole country.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Butler",
+     "also": [],
+     "line": "…modern historians, nay, perhaps their muse, if we may believe the opinion of Butler, who attributes inspiration to ale, it ought likewise to be the potation of their readers, since every book ought to be read with the same spirit and in…",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Miss Crow",
+     "also": [],
+     "line": "Miss Crow, the daughter of a farmer; John Giddish, himself a farmer; Nan Slouch, Esther Codling, Will Spray, Tom Bennet; the three Misses Potter, whose father keeps the sign of the Red Lion; Betty Chambermaid, Jack Ostler, and many others…",
+     "from": 46,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Mr Freke",
+     "also": [],
+     "line": "To say the truth, as they both operate by friction, it may be doubted whether there is not something analogous between them, of which Mr Freke would do well to enquire, before he publishes the next edition of his book.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Squire Allworthy",
+     "also": [],
+     "line": "She created so much confusion in the congregation, that if Squire Allworthy had not silenced it, it would have interrupted the service: for I was once about to stop in the middle of the first lesson.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    },
+    {
+     "name": "Mr Supple",
+     "also": [],
+     "line": "Chapter x. — A story told by Mr Supple, the curate.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Sir Richard Steele",
+     "also": [],
+     "line": "As Sir Richard Steele says, `Gluttons who give high prices for delicacies, are very worthy to be called generous.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "Mr Osborne",
+     "also": [],
+     "line": "…the common opinion, from that natural timidity of the sex, which is, says Mr Osborne, “so great, that a woman is the most cowardly of all the creatures God ever made;”—a sentiment more remarkable for its bluntness than for its truth.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Mr Bayle",
+     "also": [],
+     "line": "Mr Bayle (I think, in his article of Helen) imputes this, and with greater probability, to their violent love of glory; for the truth of which, we have the authority of him who of all others saw farthest into human nature, and who…",
+     "from": 51,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "Squire Jones",
+     "also": [],
+     "line": "…am sure I hate Molly Seagrim as much as your ladyship can; and as for abusing Squire Jones, I can call all the servants in the house to witness, that whenever any talk hath been about bastards, I have always taken his part; for which of…",
+     "from": 52,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Lord Shaftesbury",
+     "also": [],
+     "line": "…pain, which was the worst consequence of such accidents, was the most contemptible thing in the world;” with more of the like sentences, extracted out of the second book of Tully's Tusculan questions, and from the great Lord Shaftesbury.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Miss Slouch",
+     "also": [],
+     "line": "Sha't take thy choice of all the horses in my stable to-morrow morning, except only the Chevalier and Miss Slouch.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [
+    {
+     "name": "Mr Constant",
+     "also": [],
+     "line": "…her husband, who, from love of quiet, or out of fear of his reputation—and sometimes, perhaps, from fear of the gallant, who, like Mr Constant in the play, wears a sword—is glad to shut his eyes, and content to put his horns in his pocket.",
+     "from": 58,
+     "from_label": "Chapter 58"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [
+    {
+     "name": "Doctor Misaubin",
+     "also": [],
+     "line": "Agreeable to these observations was, I remember, the complaint of the great Doctor Misaubin, who used very pathetically to lament the late applications which were made to his skill, saying, “Bygar, me believe my pation take me for de…",
+     "from": 60,
+     "from_label": "Chapter 60"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "Salisbury",
+     "also": [],
+     "line": "…a most melancholy countenance, and acquainted them that he brought sad news, that his mother was dead at Salisbury; that she had been seized on the road home with the gout in her head and stomach, which had carried her off in a few hours.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "Cleostratus",
+     "also": [],
+     "line": "He was, indeed, in a condition, in which, if reason had interposed, though only to advise, she might have received the answer which one Cleostratus gave many years ago to a silly fellow, who asked him, if he was not ashamed to be drunk?",
+     "from": 63,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [
+    {
+     "name": "King Porus",
+     "also": [],
+     "line": "In a third place stood the said Thwackum, like King Porus, sullenly submitting to the conqueror.",
+     "from": 65,
+     "from_label": "Chapter 65"
+    },
+    {
+     "name": "Mr Bayes",
+     "also": [],
+     "line": "…moment well strewed with human carcasses, and the next, the dead men, or infinitely the greatest part of them, might get up, like Mr Bayes's troops, and march off either at the sound of a drum or fiddle, as should be previously agreed on.",
+     "from": 65,
+     "from_label": "Chapter 65"
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "label": "Chapter 67",
+   "people": [
+    {
+     "name": "Dr Swift",
+     "also": [],
+     "line": "…the same with that surprising sect, who are honourably mentioned by the late Dr Swift, as having, by the mere force of genius alone, without the least assistance of any kind of learning, or even reading, discovered that profound and…",
+     "from": 67,
+     "from_label": "Chapter 67"
+    }
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [
+    {
+     "name": "King Alcinous",
+     "also": [],
+     "line": "King Alcinous, in Mr Pope's Odyssey, offers his daughter to Ulysses.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [
+    {
+     "name": "Sophy",
+     "also": [],
+     "line": "I knew Sophy was a good girl, and would not fall in love to make me angry.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    }
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 79",
+   "people": [
+    {
+     "name": "Conscience",
+     "also": [],
+     "line": "In return to which, Conscience, like a good lawyer, attempted to distinguish between an absolute breach of trust, as here, where the goods were delivered, and a bare concealment of what was found, as in the former case.",
+     "from": 79,
+     "from_label": "Chapter 79"
+    }
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [
+    {
+     "name": "Milton",
+     "also": [],
+     "line": "“Your ignorance, brother,” returned she, “as the great Milton says, almost subdues my patience.”[*] “D—n Milton!” answered the squire: “if he had the impudence to say so to my face, I'd lend him a douse, thof he was never so great a man.",
+     "from": 80,
+     "from_label": "Chapter 80"
+    }
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 82",
+   "people": [
+    {
+     "name": "Greeks",
+     "also": [],
+     "line": "Among the Greeks, barbers' news was a proverbial expression; and Horace, in one of his epistles, makes honourable mention of the Roman barbers in the same light.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mr William Mills",
+     "also": [],
+     "line": "Thus the man, as well as the player, may condemn what he himself acts; nay, it is common to see vice sit as awkwardly on some men, as the character of Iago would on the honest face of Mr William Mills.",
+     "from": 82,
+     "from_label": "Chapter 82"
+    }
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 84",
+   "people": [
+    {
+     "name": "Socrates",
+     "also": [],
+     "line": "She might indeed be called a lover of men, as Socrates was a lover of mankind, preferring one to another for corporeal, as he for mental qualifications; but never carrying this preference so far as to cause any perturbation in the…",
+     "from": 57,
+     "from_label": "Chapter 57"
+    },
+    {
+     "name": "Plato",
+     "also": [],
+     "line": "He was deeply read in the antients, and a profest master of all the works of Plato and Aristotle.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [
+    {
+     "name": "Squire Blifil",
+     "also": [],
+     "line": "…so bad as to be a servant; but because that if so be it was my case, I should find no manner of difficulty in it; for, in my poor opinion, young Squire Blifil is a charming, sweet, handsome man.”—“Don't mention such stuff,” cries Sophia.",
+     "from": 88,
+     "from_label": "Chapter 88"
+    }
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 91",
+   "people": [
+    {
+     "name": "Quaker",
+     "also": [],
+     "line": "…my honest friend might have thought himself at one of his silent meetings, the Quaker began to be moved by some spirit or other, probably that of curiosity, and said, “Friend, I perceive some sad disaster hath befallen thee; but pray be…",
+     "from": 91,
+     "from_label": "Chapter 91"
+    },
+    {
+     "name": "Robin",
+     "also": [],
+     "line": "For as for your own horse, as all the servants know a little how matters stand between my master and your la'ship, Robin will be hanged before he will suffer it to go out of the stable without my master's express orders.",
+     "from": 88,
+     "from_label": "Chapter 88"
+    },
+    {
+     "name": "Mr John Bearnes",
+     "also": [],
+     "line": "…“That he must keep the right-hand road for about a mile, or a mile and a half, or such a matter, and then he must turn short to the left, which would bring him round by Measter Jin Bearnes's.”—“But which is Mr John Bearnes's?” says Jones.",
+     "from": 91,
+     "from_label": "Chapter 91"
+    }
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 92",
+   "people": [
+    {
+     "name": "King George",
+     "also": [],
+     "line": "…noble resolution aloud, which was received with great pleasure by the whole company, who all cried out, “God bless King George and your honour;” and then added, with many oaths, “We will stand by you both to the last drops of our blood.”",
+     "from": 92,
+     "from_label": "Chapter 92"
+    }
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 93",
+   "people": [
+    {
+     "name": "Ensign Northerton",
+     "also": [
+      "Mr Northerton",
+      "Northerton"
+     ],
+     "line": "“Don't pretend to more ignorance than you have, Mr Northerton,” said the worthy lieutenant.",
+     "from": 93,
+     "from_label": "Chapter 93"
+    },
+    {
+     "name": "Mr Adderly",
+     "also": [],
+     "line": "Mr Adderly, which was the name of the other ensign, had sat hitherto kicking his heels and humming a tune, without seeming to listen to the discourse; he now answered, “ O, Monsieur, on ne parle pas de la religion dans la guerre .”—“Well…",
+     "from": 93,
+     "from_label": "Chapter 93"
+    },
+    {
+     "name": "Madam Daciere",
+     "also": [],
+     "line": "“Begar, me remember dem ver well,” said the French lieutenant: “me ave read them at school in dans Madam Daciere, des Greek, des Trojan, dey fight for von woman—ouy, ouy, me ave read all dat.”",
+     "from": 93,
+     "from_label": "Chapter 93"
+    }
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Chapter 98",
+   "people": [
+    {
+     "name": "Nero",
+     "also": [],
+     "line": "Thus a Trajan and an Antoninus, a Nero and a Caligula, have all met with the belief of posterity; and no one doubts but that men so very good, and so very bad, were once the masters of mankind.",
+     "from": 98,
+     "from_label": "Chapter 98"
+    },
+    {
+     "name": "Mr Derby",
+     "also": [],
+     "line": "…the history of Fisher; who having long owed his bread to the generosity of Mr Derby, and having one morning received a considerable bounty from his hands, yet, in order to possess himself of what remained in his friend's scrutore…",
+     "from": 98,
+     "from_label": "Chapter 98"
+    },
+    {
+     "name": "M. Dacier",
+     "also": [],
+     "line": "…are here apt to run into very different extremes; for while some are, with M. Dacier, ready to allow, that the same thing which is impossible may be yet probable,[**] others have so little historic or poetic faith, that they believe…",
+     "from": 98,
+     "from_label": "Chapter 98"
+    },
+    {
+     "name": "Dr Drelincourt",
+     "also": [],
+     "line": "…Villiers, which might with more propriety have been made a present of to Dr Drelincourt, to have kept the ghost of Mrs Veale company, at the head of his Discourse upon Death, than have been introduced into so solemn a work as the…",
+     "from": 98,
+     "from_label": "Chapter 98"
+    },
+    {
+     "name": "Mrs Veale",
+     "also": [],
+     "line": "…might with more propriety have been made a present of to Dr Drelincourt, to have kept the ghost of Mrs Veale company, at the head of his Discourse upon Death, than have been introduced into so solemn a work as the History of the Rebellion.",
+     "from": 98,
+     "from_label": "Chapter 98"
+    },
+    {
+     "name": "M. Antoninus",
+     "also": [],
+     "line": "Should the best parts of the story of M. Antoninus be ascribed to Nero, or should the worst incidents of Nero's life be imputed to Antoninus, what would be more shocking to belief than either instance? whereas both these being related of…",
+     "from": 98,
+     "from_label": "Chapter 98"
+    }
+   ]
+  },
+  {
+   "chapter": 99,
+   "label": "Chapter 99",
+   "people": [
+    {
+     "name": "Madam Sophia",
+     "also": [],
+     "line": "“Why, you thought, sir, I knew nothing of the matter, I warrant you, about Madam Sophia.”—“How,” says Jones, starting up, “do you know my Sophia?”—“Do I! ay marry,” cries the landlady; “many's the time hath she lain in this house.”—“With…",
+     "from": 99,
+     "from_label": "Chapter 99"
+    }
+   ]
+  },
+  {
+   "chapter": 102,
+   "label": "Chapter 102",
+   "people": [
+    {
+     "name": "Mr Benjamin",
+     "also": [
+      "Benjamin"
+     ],
+     "line": "This barber, who went by the name of Little Benjamin, was a fellow of great oddity and humour, which had frequently let him into small inconveniencies, such as slaps in the face, kicks in the breech, broken bones, &c.",
+     "from": 101,
+     "from_label": "Chapter 101"
+    },
+    {
+     "name": "Mr Barber",
+     "also": [],
+     "line": "My enemies will allow me that virtue.”—“And yet that is not the characteristic of your profession, Mr Barber,” answered Jones.",
+     "from": 102,
+     "from_label": "Chapter 102"
+    }
+   ]
+  },
+  {
+   "chapter": 103,
+   "label": "Chapter 103",
+   "people": [
+    {
+     "name": "Mr Surgeon",
+     "also": [],
+     "line": "“Mr Barber, or Mr Surgeon, or Mr Barber-surgeon,” said Jones.",
+     "from": 103,
+     "from_label": "Chapter 103"
+    },
+    {
+     "name": "Mr Barber-surgeon",
+     "also": [],
+     "line": "“Mr Barber, or Mr Surgeon, or Mr Barber-surgeon,” said Jones.",
+     "from": 103,
+     "from_label": "Chapter 103"
+    }
+   ]
+  },
+  {
+   "chapter": 104,
+   "label": "Chapter 104",
+   "people": [
+    {
+     "name": "Ulysses",
+     "also": [],
+     "line": "King Alcinous, in Mr Pope's Odyssey, offers his daughter to Ulysses.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    }
+   ]
+  },
+  {
+   "chapter": 105,
+   "label": "Chapter 105",
+   "people": [
+    {
+     "name": "Dowling",
+     "also": [],
+     "line": "…of Mrs Blifil's death to Mr Allworthy, and whose name, which I think we did not before mention, was Dowling: there was likewise present another person, who stiled himself a lawyer, and who lived somewhere near Linlinch, in Somersetshire.",
+     "from": 105,
+     "from_label": "Chapter 105"
+    },
+    {
+     "name": "Mrs Whitefield",
+     "also": [],
+     "line": "Mrs Whitefield happened to be in the yard when Jones and his attendant marched in.",
+     "from": 105,
+     "from_label": "Chapter 105"
+    },
+    {
+     "name": "Mr Timothy Harris",
+     "also": [],
+     "line": "…barbarously left poor Mrs Whitefield to do a penance, which I have often heard Mr Timothy Harris, and other publicans of good taste, lament, as the severest lot annexed to their calling, namely, that of being obliged to keep company with…",
+     "from": 105,
+     "from_label": "Chapter 105"
+    },
+    {
+     "name": "Mr Whitefield",
+     "also": [],
+     "line": "This dislike was now farther increased by a report which Mr Whitefield made from the kitchen, where Partridge had informed the company, “That though he carried the knapsack, and contented himself with staying among servants, while Tom…",
+     "from": 105,
+     "from_label": "Chapter 105"
+    }
+   ]
+  },
+  {
+   "chapter": 106,
+   "label": "Chapter 106",
+   "people": [
+    {
+     "name": "Lord Harry",
+     "also": [],
+     "line": "…pace will bring us back to Gloucester in an hour; but if we go forward, the Lord Harry knows when we shall arrive at any place; for I see at least fifty miles before me, and no house in all the way.”—“You see, indeed, a very fair…",
+     "from": 106,
+     "from_label": "Chapter 106"
+    },
+    {
+     "name": "Prince Charles",
+     "also": [],
+     "line": "…me the Catholicks did not expect to be any gainers by the change; for that Prince Charles was as good a Protestant as any in England; and that nothing but regard to right made him and the rest of the popish party to be Jacobites.”—“I…",
+     "from": 106,
+     "from_label": "Chapter 106"
+    }
+   ]
+  },
+  {
+   "chapter": 108,
+   "label": "Chapter 108",
+   "people": [
+    {
+     "name": "Frank",
+     "also": [],
+     "line": "Frank called out presently, Stop thief; and it being in the middle of the fair, it was impossible, you know, for the man to make his escape.",
+     "from": 108,
+     "from_label": "Chapter 108"
+    },
+    {
+     "name": "Sir George",
+     "also": [],
+     "line": "This was indeed the great art of Sir George, and by which he accomplished the ruin of many, whom he afterwards laughed at as fools and coxcombs, for vying, as he called it, with a man of his fortune.",
+     "from": 108,
+     "from_label": "Chapter 108"
+    },
+    {
+     "name": "Sir George Gresham",
+     "also": [],
+     "line": "“There was at the same college with myself one Sir George Gresham, a young fellow who was intitled to a very considerable fortune, which he was not, by the will of his father, to come into full possession of till he arrived at the age of…",
+     "from": 108,
+     "from_label": "Chapter 108"
+    },
+    {
+     "name": "Lord Justice Page",
+     "also": [],
+     "line": "Well, at last down came my Lord Justice Page to hold the assizes; and so the fellow was had up, and Frank was had up for a witness.",
+     "from": 108,
+     "from_label": "Chapter 108"
+    }
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Chapter 109",
+   "people": [
+    {
+     "name": "Mr Watson",
+     "also": [
+      "Watson"
+     ],
+     "line": "This gentleman, whose name was Watson, shook me heartily by the hand; and expressing great joy at meeting me, proposed our immediately drinking a bottle together.",
+     "from": 109,
+     "from_label": "Chapter 109"
+    }
+   ]
+  },
+  {
+   "chapter": 111,
+   "label": "Chapter 111",
+   "people": [
+    {
+     "name": "King James",
+     "also": [],
+     "line": "You know how King James behaved after getting the better of this attempt; how little he valued either his royal word, or coronation oath, or the liberties and rights of his people.",
+     "from": 111,
+     "from_label": "Chapter 111"
+    }
+   ]
+  },
+  {
+   "chapter": 114,
+   "label": "Chapter 114",
+   "people": [
+    {
+     "name": "Garrick",
+     "also": [],
+     "line": "As Garrick, whom I regard in tragedy to be the greatest genius the world hath ever produced, sometimes condescends to play the fool; so did Scipio the Great, and Laelius the Wise, according to Horace, many years ago; nay, Cicero reports…",
+     "from": 82,
+     "from_label": "Chapter 82"
+    },
+    {
+     "name": "Mr Miller",
+     "also": [],
+     "line": "How accurately soever the ingenious Mr Miller may have described the plant, he himself would advise his disciple to see it in the garden.",
+     "from": 114,
+     "from_label": "Chapter 114"
+    }
+   ]
+  },
+  {
+   "chapter": 115,
+   "label": "Chapter 115",
+   "people": [
+    {
+     "name": "Orpheus",
+     "also": [],
+     "line": "However, he had better fortune than what attended poor Orpheus, for he brought his companion, or rather follower, safe into the famous town of Upton.",
+     "from": 115,
+     "from_label": "Chapter 115"
+    }
+   ]
+  },
+  {
+   "chapter": 117,
+   "label": "Chapter 117",
+   "people": [
+    {
+     "name": "Mrs Waters",
+     "also": [],
+     "line": "The landlady, who heard from the stairs all that past between the serjeant and Mrs Waters, came hastily down, and running directly up to her, began to ask pardon for the offences she had committed, begging that all might be imputed to…",
+     "from": 117,
+     "from_label": "Chapter 117"
+    },
+    {
+     "name": "Captain Waters",
+     "also": [],
+     "line": "…upon which he stedfastly fixed his eyes on the lady, and having looked at her for near a minute, he came up to her, saying, “I ask pardon, madam; but I am certain I am not deceived; you can be no other person than Captain Waters's lady?”",
+     "from": 117,
+     "from_label": "Chapter 117"
+    }
+   ]
+  },
+  {
+   "chapter": 119,
+   "label": "Chapter 119",
+   "people": [
+    {
+     "name": "Mr Waters",
+     "also": [],
+     "line": "He said she was the wife of Mr Waters, who was a captain in their regiment, and had often been with him at quarters.",
+     "from": 119,
+     "from_label": "Chapter 119"
+    },
+    {
+     "name": "Mr Serjeant",
+     "also": [],
+     "line": "…so for matter o' that, it's all one and the same thing.”—“Excuse me there, Mr Serjeant,” quoth Partridge, “that's a non sequitur .”—“None of your outlandish linguo,” answered the serjeant, leaping from his seat; “I will not sit still…",
+     "from": 119,
+     "from_label": "Chapter 119"
+    }
+   ]
+  },
+  {
+   "chapter": 122,
+   "label": "Chapter 122",
+   "people": [
+    {
+     "name": "Shakespear",
+     "also": [],
+     "line": "So the immortal Shakespear— —Life's a poor player, That struts and frets his hour upon the stage, And then is heard no more.",
+     "from": 82,
+     "from_label": "Chapter 82"
+    },
+    {
+     "name": "Sir Fopling Flutter",
+     "also": [],
+     "line": "…every person, for instance, can distinguish between Sir Epicure Mammon and Sir Fopling Flutter; but to note the difference between Sir Fopling Flutter and Sir Courtly Nice requires a more exquisite judgment: for want of which, vulgar…",
+     "from": 122,
+     "from_label": "Chapter 122"
+    },
+    {
+     "name": "Sir Epicure Mammon",
+     "also": [],
+     "line": "…capable of the discovery; every person, for instance, can distinguish between Sir Epicure Mammon and Sir Fopling Flutter; but to note the difference between Sir Fopling Flutter and Sir Courtly Nice requires a more exquisite judgment: for…",
+     "from": 122,
+     "from_label": "Chapter 122"
+    },
+    {
+     "name": "Sir Courtly Nice",
+     "also": [],
+     "line": "…Fopling Flutter; but to note the difference between Sir Fopling Flutter and Sir Courtly Nice requires a more exquisite judgment: for want of which, vulgar spectators of plays very often do great injustice in the theatre; where I have…",
+     "from": 122,
+     "from_label": "Chapter 122"
+    }
+   ]
+  },
+  {
+   "chapter": 123,
+   "label": "Chapter 123",
+   "people": [
+    {
+     "name": "Mrs Fitzpatrick",
+     "also": [],
+     "line": "…my wife, and is got into bed with her.”—“What wife?” cries Maclachlan; “do not I know Mrs Fitzpatrick very well, and don't I see that the lady, whom the gentleman who stands here in his shirt is lying in bed with, is none of her?”",
+     "from": 123,
+     "from_label": "Chapter 123"
+    },
+    {
+     "name": "Mr Fitzpatrick",
+     "also": [],
+     "line": "…first added some shock to the decency of the lady, it made her presently amends by considerably abating her fears; for no sooner had the calabalaro entered the room than he cried out, “Mr Fitzpatrick, what the devil is the maning of this?",
+     "from": 123,
+     "from_label": "Chapter 123"
+    },
+    {
+     "name": "Mr Maclachlan",
+     "also": [],
+     "line": "Upon which the other immediately answered, “O, Mr Maclachlan!",
+     "from": 123,
+     "from_label": "Chapter 123"
+    },
+    {
+     "name": "Mrs Behn",
+     "also": [],
+     "line": "This young fellow lay in bed reading one of Mrs Behn's novels; for he had been instructed by a friend that he would find no more effectual method of recommending himself to the ladies than the improving his understanding, and filling his…",
+     "from": 123,
+     "from_label": "Chapter 123"
+    }
+   ]
+  },
+  {
+   "chapter": 124,
+   "label": "Chapter 124",
+   "people": [
+    {
+     "name": "Susan",
+     "also": [],
+     "line": "Victory must now have fallen to the side of the travellers (for the bravest troops must yield to numbers) had not Susan the chambermaid come luckily to support her mistress.",
+     "from": 116,
+     "from_label": "Chapter 116"
+    },
+    {
+     "name": "Mrs Hussey",
+     "also": [],
+     "line": "It may indeed be compared to the celebrated Mrs Hussey.[*] It is equally sure to set off every female perfection to the highest advantage, and to palliate and conceal every defect.",
+     "from": 124,
+     "from_label": "Chapter 124"
+    }
+   ]
+  },
+  {
+   "chapter": 125,
+   "label": "Chapter 125",
+   "people": [
+    {
+     "name": "Mrs Abigail",
+     "also": [
+      "Abigail"
+     ],
+     "line": "While the supper was preparing, Mrs Abigail began to lament she had not ordered a fire in the parlour; but, she said, that was now too late.",
+     "from": 125,
+     "from_label": "Chapter 125"
+    }
+   ]
+  },
+  {
+   "chapter": 127,
+   "label": "Chapter 127",
+   "people": [
+    {
+     "name": "Mr King",
+     "also": [],
+     "line": "…hitherto concluded was her own, was, indeed, a returned coach belonging to Mr King, of Bath, one of the worthiest and honestest men that ever dealt in horse-flesh, and whose coaches we heartily recommend to all our readers who travel…",
+     "from": 127,
+     "from_label": "Chapter 127"
+    }
+   ]
+  },
+  {
+   "chapter": 133,
+   "label": "Chapter 133",
+   "people": [
+    {
+     "name": "Madam Jenny Cameron",
+     "also": [],
+     "line": "This news determined the opinion of the wise man, and he resolved to make his court to the young lady when she arose; for he had now (he said) discovered that she was no other than Madam Jenny Cameron herself.",
+     "from": 133,
+     "from_label": "Chapter 133"
+    }
+   ]
+  },
+  {
+   "chapter": 135,
+   "label": "Chapter 135",
+   "people": [
+    {
+     "name": "Harriet",
+     "also": [],
+     "line": "…to suspend all curiosity till they arrived at some inn, “which I suppose,” says she, “can hardly be far distant; and, believe me, Harriet, I suspend as much curiosity on my side; for, indeed, I believe our astonishment is pretty equal.”",
+     "from": 133,
+     "from_label": "Chapter 133"
+    },
+    {
+     "name": "Miss Graveairs",
+     "also": [],
+     "line": "Alas! why are Miss Graveairs and Miss Giddy no more?",
+     "from": 135,
+     "from_label": "Chapter 135"
+    },
+    {
+     "name": "Miss Giddy",
+     "also": [],
+     "line": "Alas! why are Miss Graveairs and Miss Giddy no more?",
+     "from": 135,
+     "from_label": "Chapter 135"
+    },
+    {
+     "name": "Mr Nash",
+     "also": [],
+     "line": "And here I cannot omit expressing my gratitude to the kindness intended me by Mr Nash, who took me one day aside, and gave me advice, which if I had followed, I had been a happy woman. `Child,' says he, `I am sorry to see the familiarity…",
+     "from": 135,
+     "from_label": "Chapter 135"
+    }
+   ]
+  },
+  {
+   "chapter": 138,
+   "label": "Chapter 138",
+   "people": [
+    {
+     "name": "Countess D'Aulnois",
+     "also": [],
+     "line": "“I read a good deal in Daniel's English History of France; a great deal in Plutarch's Lives, the Atalantis, Pope's Homer, Dryden's Plays, Chillingworth, the Countess D'Aulnois, and Locke's Human Understanding.",
+     "from": 138,
+     "from_label": "Chapter 138"
+    }
+   ]
+  },
+  {
+   "chapter": 139,
+   "label": "Chapter 139",
+   "people": [
+    {
+     "name": "Mrs Gwynn",
+     "also": [],
+     "line": "…an impudent rascal who called your ladyship a wh—re.' `You blockhead,' replied Mrs Gwynn, `at this rate you must fight every day of your life; why, you fool, all the world knows it.' `Do they?' cries the fellow, in a muttering voice…",
+     "from": 139,
+     "from_label": "Chapter 139"
+    },
+    {
+     "name": "Dr Cheney",
+     "also": [],
+     "line": "It was not, therefore, without reason, that the learned Dr Cheney used to call drinking punch pouring liquid fire down your throat.",
+     "from": 139,
+     "from_label": "Chapter 139"
+    }
+   ]
+  },
+  {
+   "chapter": 141,
+   "label": "Chapter 141",
+   "people": [
+    {
+     "name": "Lady Bellaston",
+     "also": [],
+     "line": "Thus the two cousins parted, and Sophia repaired directly to Lady Bellaston, where she found a most hearty, as well as a most polite, welcome.",
+     "from": 141,
+     "from_label": "Chapter 141"
+    }
+   ]
+  },
+  {
+   "chapter": 143,
+   "label": "Chapter 143",
+   "people": [
+    {
+     "name": "Mr Moore",
+     "also": [],
+     "line": "The omission of this was highly blameable in one Mr Moore, who, having formerly borrowed some lines of Pope and company, took the liberty to transcribe six of them into his play of the Rival Modes.",
+     "from": 143,
+     "from_label": "Chapter 143"
+    }
+   ]
+  },
+  {
+   "chapter": 144,
+   "label": "Chapter 144",
+   "people": [
+    {
+     "name": "Grimalkin",
+     "also": [],
+     "line": "Thus fable reports that the fair Grimalkin, whom Venus, at the desire of a passionate lover, converted from a cat into a fine woman, no sooner perceived a mouse than, mindful of her former sport, and still retaining her pristine nature…",
+     "from": 144,
+     "from_label": "Chapter 144"
+    },
+    {
+     "name": "Sir Roger L'Estrange",
+     "also": [],
+     "line": "The truth is, as the sagacious Sir Roger L'Estrange observes, in his deep reflections, that, “if we shut Nature out at the door, she will come in at the window; and that puss, though a madam, will be a mouser still.",
+     "from": 144,
+     "from_label": "Chapter 144"
+    }
+   ]
+  },
+  {
+   "chapter": 145,
+   "label": "Chapter 145",
+   "people": [
+    {
+     "name": "Upton",
+     "also": [],
+     "line": "However, he had better fortune than what attended poor Orpheus, for he brought his companion, or rather follower, safe into the famous town of Upton.",
+     "from": 115,
+     "from_label": "Chapter 115"
+    }
+   ]
+  },
+  {
+   "chapter": 147,
+   "label": "Chapter 147",
+   "people": [
+    {
+     "name": "Joan",
+     "also": [],
+     "line": "He said, “The present age was not improved in anything so much as in their puppet-shows; which, by throwing out Punch and his wife Joan, and such idle trumpery, were at last brought to be a rational entertainment.",
+     "from": 147,
+     "from_label": "Chapter 147"
+    },
+    {
+     "name": "Lady Townley",
+     "also": [],
+     "line": "…told the master she would bring her two daughters the next night, as he did not show any stuff; and an attorney's clerk and an exciseman both declared, that the characters of Lord and Lady Townley were well preserved, and highly in nature.",
+     "from": 147,
+     "from_label": "Chapter 147"
+    }
+   ]
+  },
+  {
+   "chapter": 149,
+   "label": "Chapter 149",
+   "people": [
+    {
+     "name": "Mr Thomson",
+     "also": [],
+     "line": "I don't therefore dissuade you, Mr Thomson (to the exciseman), nor the gentleman, nor anybody else.”",
+     "from": 149,
+     "from_label": "Chapter 149"
+    }
+   ]
+  },
+  {
+   "chapter": 150,
+   "label": "Chapter 150",
+   "people": [
+    {
+     "name": "Merry-Andrew",
+     "also": [],
+     "line": "But though the Merry-Andrew was a little fellow, and not very strong, he had nevertheless some choler about him.",
+     "from": 150,
+     "from_label": "Chapter 150"
+    }
+   ]
+  },
+  {
+   "chapter": 152,
+   "label": "Chapter 152",
+   "people": [
+    {
+     "name": "Jove",
+     "also": [],
+     "line": "…of this kind, the best narrative of plain matter of fact must overpower every reader; for nothing but the ever lasting watchfulness, which Homer has ascribed only to Jove himself, can be proof against a newspaper of many volumes.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Miss Lalage",
+     "also": [],
+     "line": "“Why, then, here's Miss Lalage's health with all my heart,” cries Dowling.",
+     "from": 152,
+     "from_label": "Chapter 152"
+    }
+   ]
+  },
+  {
+   "chapter": 158,
+   "label": "Chapter 158",
+   "people": [
+    {
+     "name": "Monsieur Romance",
+     "also": [],
+     "line": "To soothe thy wearied limbs in slumber, Alderman History tells his tedious tale; and, again, to awaken thee, Monsieur Romance performs his surprizing tricks of dexterity.",
+     "from": 158,
+     "from_label": "Chapter 158"
+    }
+   ]
+  },
+  {
+   "chapter": 159,
+   "label": "Chapter 159",
+   "people": [
+    {
+     "name": "Dr Misaubin",
+     "also": [],
+     "line": "The learned Dr Misaubin used to say, that the proper direction to him was To Dr Misaubin, in the World ; intimating that there were few people in it to whom his great reputation was not known.",
+     "from": 159,
+     "from_label": "Chapter 159"
+    }
+   ]
+  },
+  {
+   "chapter": 160,
+   "label": "Chapter 160",
+   "people": [
+    {
+     "name": "Mrs Etoff",
+     "also": [],
+     "line": "Here the reader will be apt to wonder; but the truth is, that Mrs Etoff, who had the honour to pin and unpin the Lady Bellaston, had received compleat information concerning the said Mr Jones, and had faithfully conveyed the same to her…",
+     "from": 160,
+     "from_label": "Chapter 160"
+    }
+   ]
+  },
+  {
+   "chapter": 162,
+   "label": "Chapter 162",
+   "people": [
+    {
+     "name": "Miss Nancy",
+     "also": [],
+     "line": "…vanquished gentleman had recovered breath enough to thank Mr Jones for his seasonable assistance; he received likewise the hearty thanks of the young woman present, who was indeed no other than Miss Nancy, the eldest daughter of the house.",
+     "from": 162,
+     "from_label": "Chapter 162"
+    },
+    {
+     "name": "Mr Broughton",
+     "also": [],
+     "line": "…boxers, and could, with great ease, have beaten all the muffled[*] graduates of Mr Broughton's school. [*] Lest posterity should be puzzled by this epithet, I think proper to explain it by an advertisement which was published Feb. 1, 1747.",
+     "from": 162,
+     "from_label": "Chapter 162"
+    }
+   ]
+  },
+  {
+   "chapter": 163,
+   "label": "Chapter 163",
+   "people": [
+    {
+     "name": "Mr Nightingale",
+     "also": [],
+     "line": "But when Mr Nightingale was asked, he delivered a very different opinion.",
+     "from": 163,
+     "from_label": "Chapter 163"
+    }
+   ]
+  },
+  {
+   "chapter": 165,
+   "label": "Chapter 165",
+   "people": [
+    {
+     "name": "Nancy",
+     "also": [],
+     "line": "Of these two daughters, Nancy, the elder, was now arrived at the age of seventeen, and Betty, the younger, at that of ten.",
+     "from": 162,
+     "from_label": "Chapter 162"
+    }
+   ]
+  },
+  {
+   "chapter": 167,
+   "label": "Chapter 167",
+   "people": [
+    {
+     "name": "Mr Anderson",
+     "also": [],
+     "line": "Mrs Miller sung forth the praises of Jones during the whole evening, in which Mr Anderson, while he stayed, so passionately accompanied her, that he was often on the very point of mentioning the circumstance of the robbery.",
+     "from": 167,
+     "from_label": "Chapter 167"
+    }
+   ]
+  },
+  {
+   "chapter": 171,
+   "label": "Chapter 171",
+   "people": [
+    {
+     "name": "Mr Essex",
+     "also": [],
+     "line": "…talents to have composed a treatise on the art of dancing: I believe it will be readily agreed they could not have equalled the excellent treatise which Mr Essex hath given us on that subject, entitled, The Rudiments of Genteel Education.",
+     "from": 171,
+     "from_label": "Chapter 171"
+    }
+   ]
+  },
+  {
+   "chapter": 176,
+   "label": "Chapter 176",
+   "people": [
+    {
+     "name": "Betsy",
+     "also": [],
+     "line": "…myself outlive any accident of that nature.—What then will become of my little Betsy, a helpless infant orphan? and the poor little wretch will, I believe, break her heart at the miseries with which she sees her sister and myself…",
+     "from": 176,
+     "from_label": "Chapter 176"
+    }
+   ]
+  },
+  {
+   "chapter": 178,
+   "label": "Chapter 178",
+   "people": [
+    {
+     "name": "Cicero",
+     "also": [],
+     "line": "In like manner are the antients, such as Homer, Virgil, Horace, Cicero, and the rest, to be esteemed among us writers, as so many wealthy squires, from whom we, the poor of Parnassus, claim an immemorial custom of taking whatever we can…",
+     "from": 143,
+     "from_label": "Chapter 143"
+    },
+    {
+     "name": "Miss Harris",
+     "also": [],
+     "line": "“My son married to Miss Harris!” answered he again.",
+     "from": 178,
+     "from_label": "Chapter 178"
+    }
+   ]
+  },
+  {
+   "chapter": 183,
+   "label": "Chapter 183",
+   "people": [
+    {
+     "name": "Lord Fellamar",
+     "also": [],
+     "line": "Lord Fellamar (for that was the title of this young nobleman) was no sooner introduced to her ladyship, than she attacked him in the following strain: “Bless me, my lord, are you here yet?",
+     "from": 183,
+     "from_label": "Chapter 183"
+    },
+    {
+     "name": "Lady Betty",
+     "also": [
+      "Betty"
+     ],
+     "line": "This consideration gave him no little uneasiness, till Betty, the elder sister, was so kind, some time afterwards, entirely to cure him by a hint, that one Will Barnes, and not himself, had been the first seducer of Molly; and that the…",
+     "from": 59,
+     "from_label": "Chapter 59"
+    },
+    {
+     "name": "Miss Eagle",
+     "also": [],
+     "line": "Here will be nobody but Lady Betty, and Miss Eagle, and Colonel Hampsted, and Tom Edwards; they will all go soon—and I shall be at home to nobody.",
+     "from": 183,
+     "from_label": "Chapter 183"
+    },
+    {
+     "name": "Colonel Hampsted",
+     "also": [],
+     "line": "Here will be nobody but Lady Betty, and Miss Eagle, and Colonel Hampsted, and Tom Edwards; they will all go soon—and I shall be at home to nobody.",
+     "from": 183,
+     "from_label": "Chapter 183"
+    }
+   ]
+  },
+  {
+   "chapter": 184,
+   "label": "Chapter 184",
+   "people": [
+    {
+     "name": "Mr Edwards",
+     "also": [],
+     "line": "Mr Edwards then began as follows: “The fault is not mine, madam: it lies in the dulness of the age, that doth nothing worth talking of.——O la! though now I think on't there hath a terrible accident befallen poor Colonel Wilcox.——Poor…",
+     "from": 184,
+     "from_label": "Chapter 184"
+    },
+    {
+     "name": "Colonel Wilcox",
+     "also": [],
+     "line": "…mine, madam: it lies in the dulness of the age, that doth nothing worth talking of.——O la! though now I think on't there hath a terrible accident befallen poor Colonel Wilcox.——Poor Ned.——You know him, my lord, everybody knows him; faith!",
+     "from": 184,
+     "from_label": "Chapter 184"
+    }
+   ]
+  },
+  {
+   "chapter": 185,
+   "label": "Chapter 185",
+   "people": [
+    {
+     "name": "Lady Edgely",
+     "also": [],
+     "line": "I must send to Lady Edgely for one of her best drams.",
+     "from": 185,
+     "from_label": "Chapter 185"
+    },
+    {
+     "name": "Mr Hook",
+     "also": [],
+     "line": "Your lordship, perhaps, will admire my reading; but I think Mr Hook tells us, they made tolerable good wives afterwards.",
+     "from": 185,
+     "from_label": "Chapter 185"
+    }
+   ]
+  },
+  {
+   "chapter": 191,
+   "label": "Chapter 191",
+   "people": [
+    {
+     "name": "Onur",
+     "also": [],
+     "line": "I beg ure Onur not to menshion ani thing of what I haf sad, for I wish ure Onur all thee gud luk in the wurld; and I don't cuestion butt thatt u will haf Madam Sofia in the end; butt ass to miself ure onur nose I kant bee of ani farder…",
+     "from": 191,
+     "from_label": "Chapter 191"
+    },
+    {
+     "name": "Mrs Nightingale",
+     "also": [],
+     "line": "…to persuade him, that Mr Jones having in his last speech called her daughter Mrs Nightingale (it being the first time that agreeable sound had ever reached her ears), gave the fond mother more satisfaction, and warmed her heart more…",
+     "from": 191,
+     "from_label": "Chapter 191"
+    },
+    {
+     "name": "Madam Sofia",
+     "also": [],
+     "line": "…Onur all thee gud luk in the wurld; and I don't cuestion butt thatt u will haf Madam Sofia in the end; butt ass to miself ure onur nose I kant bee of ani farder sarvis to u in that matar, nou bein under thee cumand off anuther parson, and…",
+     "from": 191,
+     "from_label": "Chapter 191"
+    }
+   ]
+  },
+  {
+   "chapter": 192,
+   "label": "Chapter 192",
+   "people": [
+    {
+     "name": "Mrs Hunt",
+     "also": [],
+     "line": "There was a lady, one Mrs Hunt, who had often seen Jones at the house where he lodged, being intimately acquainted with the women there, and indeed a very great friend to Mrs Miller.",
+     "from": 192,
+     "from_label": "Chapter 192"
+    }
+   ]
+  },
+  {
+   "chapter": 193,
+   "label": "Chapter 193",
+   "people": [
+    {
+     "name": "Mr Seagrim",
+     "also": [],
+     "line": "He had best make haste then, says I, or somebody will have her before he comes; and, indeed, says I, Mr Seagrim, it is a thousand pities somebody should not have her; for he certainly loves her above all the women in the world.",
+     "from": 193,
+     "from_label": "Chapter 193"
+    }
+   ]
+  },
+  {
+   "chapter": 196,
+   "label": "Chapter 196",
+   "people": [
+    {
+     "name": "Hercules Pillars",
+     "also": [],
+     "line": "…regale himself over a bottle of wine, with his parson and the landlord of the Hercules Pillars, who, as the squire said, would make an excellent third man, and could inform them of the news of the town, and how affairs went; for to be…",
+     "from": 196,
+     "from_label": "Chapter 196"
+    }
+   ]
+  },
+  {
+   "chapter": 198,
+   "label": "Chapter 198",
+   "people": [
+    {
+     "name": "Thalestris",
+     "also": [],
+     "line": "…two-handed a wench (according to the phrase) as any in the country, and would, I believe, have beat the famed Thalestris herself, or any of her subject Amazons; for her form was robust and man-like, and every way made for such encounters.",
+     "from": 116,
+     "from_label": "Chapter 116"
+    }
+   ]
+  },
+  {
+   "chapter": 202,
+   "label": "Chapter 202",
+   "people": [
+    {
+     "name": "Captain Egglane",
+     "also": [],
+     "line": "In the heat of resentment he had, indeed, given a commission to Captain Egglane, which the captain had far exceeded in the execution; nor had it been executed at all, had his lordship been able to find the captain after he had seen Lady…",
+     "from": 202,
+     "from_label": "Chapter 202"
+    }
+   ]
+  },
+  {
+   "chapter": 208,
+   "label": "Chapter 208",
+   "people": [
+    {
+     "name": "Lady Catherine",
+     "also": [],
+     "line": "There was my lady cousin Bellaston, and my Lady Betty, and my Lady Catherine, and my lady I don't know who; d—n me, if ever you catch me among such a kennel of hoop-petticoat b—s!",
+     "from": 208,
+     "from_label": "Chapter 208"
+    }
+   ]
+  },
+  {
+   "chapter": 211,
+   "label": "Chapter 211",
+   "people": [
+    {
+     "name": "Lady Thomas Hatchet",
+     "also": [],
+     "line": "That lady was most unluckily to dine this very day with her aunt Western, and in the afternoon they were all three, by appointment, to go together to the opera, and thence to Lady Thomas Hatchet's drum.",
+     "from": 211,
+     "from_label": "Chapter 211"
+    }
+   ]
+  },
+  {
+   "chapter": 214,
+   "label": "Chapter 214",
+   "people": [
+    {
+     "name": "Jack",
+     "also": [],
+     "line": "Mr Watson answered, `I thought, Jack, you and I had been too old acquaintance for you to mention such a matter.",
+     "from": 109,
+     "from_label": "Chapter 109"
+    }
+   ]
+  },
+  {
+   "chapter": 217,
+   "label": "Chapter 217",
+   "people": [
+    {
+     "name": "Mr George",
+     "also": [],
+     "line": "“What do you say, Mr George?” cried Jones.",
+     "from": 217,
+     "from_label": "Chapter 217"
+    }
+   ]
+  },
+  {
+   "chapter": 219,
+   "label": "Chapter 219",
+   "people": [
+    {
+     "name": "Dr Harrington",
+     "also": [],
+     "line": "Dr Harrington and Dr Brewster have informed me that there is no hopes of my recovery.",
+     "from": 219,
+     "from_label": "Chapter 219"
+    },
+    {
+     "name": "Dr Brewster",
+     "also": [],
+     "line": "Dr Harrington and Dr Brewster have informed me that there is no hopes of my recovery.",
+     "from": 219,
+     "from_label": "Chapter 219"
+    }
+   ]
+  },
+  {
+   "chapter": 222,
+   "label": "Chapter 222",
+   "people": [
+    {
+     "name": "Mr Summer",
+     "also": [],
+     "line": "“Sir,” said she, “that Mr Summer, the son of your friend, educated at your expense, who, after living a year in the house as if he had been your own son, died there of the small-pox, was tenderly lamented by you, and buried as if he had…",
+     "from": 222,
+     "from_label": "Chapter 222"
+    }
+   ]
+  },
+  {
+   "chapter": 226,
+   "label": "Chapter 226",
+   "people": [
+    {
+     "name": "Irishman",
+     "also": [],
+     "line": "The good Irishman, therefore, thinking he had now an opportunity to do an act of service to his uncle, and by that means might possibly obtain his favour, stept up to Jones, and cried out, “Upon my conscience, sir, you may be ashamed of…",
+     "from": 128,
+     "from_label": "Chapter 128"
+    }
+   ]
+  },
+  {
+   "chapter": 228,
+   "label": "Chapter 228",
+   "people": [
+    {
+     "name": "Mr Abraham Adams",
+     "also": [],
+     "line": "But in his stead, Mr Allworthy hath lately taken Mr Abraham Adams into his house, of whom Sophia is grown immoderately fond, and declares he shall have the tuition of her children.",
+     "from": 228,
+     "from_label": "Chapter 228"
+    },
+    {
+     "name": "Miss Molly Seagrim",
+     "also": [],
+     "line": "…hath again set up a school, in which he meets with much better encouragement than formerly, and there is now a treaty of marriage on foot between him and Miss Molly Seagrim, which, through the mediation of Sophia, is likely to take effect.",
+     "from": 228,
+     "from_label": "Chapter 228"
+    }
+   ]
+  }
+ ]
+}

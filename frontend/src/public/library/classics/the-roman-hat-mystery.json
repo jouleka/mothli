@@ -1,0 +1,720 @@
+{
+ "slug": "the-roman-hat-mystery",
+ "rank": 241,
+ "built": "2026-11-30",
+ "pg": 76339,
+ "title": "The Roman Hat Mystery : $b A Problem in Deduction",
+ "author": "Ellery Queen",
+ "blurb": "\"The Roman Hat Mystery: A Problem in Deduction\" by Ellery Queen is a detective novel written in the early 20th century. It presents a classic closed-circle murder set in a Broadway theatre, where Inspector Richard Queen and his son Ellery investigate the poisoning of a notorious lawyer during a…",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 403,
+ "short": "The Roman Hat Mystery",
+ "chapters": 29,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr. Field",
+     "also": [],
+     "line": "In Which the Queens Meet Mr. Field’s Very Best Friend 105 IX.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Inspector Queen Conducts",
+     "also": [],
+     "line": "In Which Inspector Queen Conducts Some Legal Conversations 56 VI.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Queen Works",
+     "also": [],
+     "line": "In Which One Queen Works and Another Queen Watches 12 III.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Queen Watches",
+     "also": [],
+     "line": "In Which One Queen Works and Another Queen Watches 12 III.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Michaels Appears",
+     "also": [],
+     "line": "In Which the Mysterious Mr. Michaels Appears 123 X.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Michaels Writes",
+     "also": [],
+     "line": "In Which Mr. Michaels Writes a Letter 286 XXI.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Inspector Queen Makes",
+     "also": [],
+     "line": "In Which Inspector Queen Makes a Capture— 290 XXII. —And Explains 295",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mrs. Ellery",
+     "also": [],
+     "line": "Mrs. Ellery Queen—Ellery was now the husband of a glorious creature and the startled father of an infant who resembled his grandfather to an extraordinary degree—was as gracious as the name she bore.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. Queen",
+     "also": [],
+     "line": "Mrs. Queen held her husband’s arm as he was about to close the incident with a workmanlike fist; Djuna clucked gravely; and even Ellery, Jr., extracted his pudgy hand from his mouth long enough to make a comment in the gurgle-language of…",
+     "from": 3,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mrs. Phillips",
+     "also": [],
+     "line": "Mrs. Phillips .",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Angela Russo",
+     "also": [],
+     "line": "Mrs. Angela Russo , a lady of reputation.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Stuttgard",
+     "also": [],
+     "line": "Dr. Stuttgard .",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Thaddeus Jones",
+     "also": [],
+     "line": "Dr. Thaddeus Jones , toxicologist of the City of New York.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Samuel Prouty",
+     "also": [],
+     "line": "Dr. Samuel Prouty , Assistant to the Chief Medical Examiner.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Franklin Ives-Pope",
+     "also": [],
+     "line": "Mrs. Franklin Ives-Pope , a maternal hypochondriac .",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Richard",
+     "also": [],
+     "line": "Mr. Richard Queen Mr. Ellery Queen",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "General Lounge",
+     "also": [],
+     "line": "M: Stairway leading downstairs to General Lounge.",
+     "from": 5,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Panzer",
+     "also": [
+      "Panzer"
+     ],
+     "line": "“I’ll have to ask you to close every exit this minute and see that they’re kept closed, Mr. Panzer,” he growled.",
+     "from": 6,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Inspector Queen",
+     "also": [],
+     "line": "The whole crew of ’em are to stay right where they are until Inspector Queen lets them go home—understand?",
+     "from": 6,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Velie",
+     "also": [],
+     "line": "“I’m Velie, detective-sergeant from headquarters,” said the plainclothes man abruptly.",
+     "from": 6,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Doyle",
+     "also": [],
+     "line": "Doyle , a gendarme with brains.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "William Pusak",
+     "also": [
+      "Mr. Pusak",
+      "Pusak"
+     ],
+     "line": "William Pusak , clerk.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Madame Murphy",
+     "also": [],
+     "line": "…in garish clothes—the very fine imported actress billed in the character of Madame Murphy, “keeper of the public house”—her name was Hilda Orange; the slight, graceful figure of “the street waif, Nanette”—Eve Ellis, leading-lady of the…",
+     "from": 6,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "M. Le Brun",
+     "also": [],
+     "line": "…old man whose faultless evening clothes attested to the tailoring genius of M. Le Brun, costumer extraordinary to the entire cast of “Gunplay”; the heavy-set villain, whose stage-scowl was dissolved in a foggy docility as he surveyed…",
+     "from": 6,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Manager",
+     "also": [],
+     "line": "“Better trot up to the stage and make an announcement, Mr. Manager.",
+     "from": 6,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Queen",
+     "also": [],
+     "line": "“I verified that, Mr. Queen,” answered Velie.",
+     "from": 7,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Flint",
+     "also": [],
+     "line": "Hesse, Piggott, Flint, Johnson, Hagstrom, Ritter , gentlemen of the Homicide Squad.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Inspector Richard",
+     "also": [],
+     "line": "There was nothing remarkable in either the physique or the manner of Inspector Richard Queen.",
+     "from": 7,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Jablow",
+     "also": [],
+     "line": "“Well, I was sitting there in that seat with my—with Miss Jablow—and we were enjoying the show pretty much.",
+     "from": 7,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Hagstrom",
+     "also": [],
+     "line": "Hesse, Piggott, Flint, Johnson, Hagstrom, Ritter , gentlemen of the Homicide Squad.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Jess Lynch",
+     "also": [],
+     "line": "Jess Lynch , the obliging orangeade-boy.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss O’Connell",
+     "also": [
+      "O’Connell"
+     ],
+     "line": "“Do you remember ushering this man to his seat to-night, Miss O’Connell?”",
+     "from": 8,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Peale",
+     "also": [
+      "Peale"
+     ],
+     "line": "“Glad to be of service, Inspector,” replied Peale, in a rich baritone.",
+     "from": 8,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Elinor",
+     "also": [],
+     "line": "“Well, I wanted to take the stand right away, sir, but Elinor and me—we got to talking there—and Elinor said why not stay in the alley till the next intermission....",
+     "from": 8,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Benjamin Morgan",
+     "also": [
+      "Mr. Morgan",
+      "Morgan"
+     ],
+     "line": "Benjamin Morgan .",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Parson Johnny",
+     "also": [
+      "Parson"
+     ],
+     "line": "John Cazzanelli , alias “ Parson Johnny ,” naturally takes a professional interest in “Gunplay.”",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Johnson",
+     "also": [],
+     "line": "Hesse, Piggott, Flint, Johnson, Hagstrom, Ritter , gentlemen of the Homicide Squad.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Stephen Barry",
+     "also": [
+      "Mr. Stephen Barry",
+      "Barry"
+     ],
+     "line": "And this is Mr. Stephen Barry, my fiancé.”",
+     "from": 10,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Frances",
+     "also": [],
+     "line": "Frances turned from her companions to the Inspector with a pleading look.",
+     "from": 10,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Ives-Pope",
+     "also": [],
+     "line": "“Well, Miss Ives-Pope,” he chuckled, “I suppose it is mysterious to a layman.",
+     "from": 10,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Eve Ellis",
+     "also": [
+      "Miss Eve Ellis"
+     ],
+     "line": "Allow me to introduce Miss Hilda Orange and Miss Eve Ellis, my very dear friends.",
+     "from": 10,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Cop",
+     "also": [],
+     "line": "“I ain’t telling everything, Mr. Cop,” she answered pertly.",
+     "from": 10,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Frances Ives-Pope",
+     "also": [],
+     "line": "“Now, Miss Frances Ives-Pope,” he said clearly, “this is all the business I have to transact with you....",
+     "from": 10,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Cazzanelli",
+     "also": [],
+     "line": "“Officer, suppose you frisk Mr. Cazzanelli’s person, eh?”",
+     "from": 10,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Hilda Orange",
+     "also": [],
+     "line": "Allow me to introduce Miss Hilda Orange and Miss Eve Ellis, my very dear friends.",
+     "from": 10,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "District Attorney Sampson",
+     "also": [
+      "Sampson"
+     ],
+     "line": "I want you to know, sir—I want you to know!—that unless you permit my party to leave at once, I shall get in touch with my very good friend District Attorney Sampson and lodge a personal complaint against you!”",
+     "from": 7,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Henry",
+     "also": [],
+     "line": "Tricks, my dear Henry, are at present in a state of complete nullity.",
+     "from": 11,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Watson",
+     "also": [],
+     "line": "“One moment, my dear Watson, as Ellery would say,” chuckled Queen, with that startling change of temperament so characteristic of him.",
+     "from": 11,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Cohen",
+     "also": [],
+     "line": "“And then Mr. Cohen, who was the experienced man of the combination, knowing the ropes, making the ‘contacts’ with the firm’s clients, fixing the fees—and he could do that beautifully in spite of his inability to speak untainted…",
+     "from": 11,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Libby",
+     "also": [],
+     "line": "Mr. Libby, of Libby’s ice-cream parlor, whence came these elegant cakes, confirms Jess Lynch’s story about the ginger ale.",
+     "from": 11,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Elinor Libby",
+     "also": [],
+     "line": "And Miss Elinor Libby nicely corroborated the alley story.”",
+     "from": 11,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mayor",
+     "also": [],
+     "line": "I don’t care if you’re the Mayor himself, you—yeah, you there, in the monocle—stay down or I’ll shove you down!",
+     "from": 6,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Harry",
+     "also": [],
+     "line": "Sampson immediately whirled on Queen and said, “By the Lord Harry, Q, that’s going some!",
+     "from": 12,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Djuna",
+     "also": [],
+     "line": "…held her husband’s arm as he was about to close the incident with a workmanlike fist; Djuna clucked gravely; and even Ellery, Jr., extracted his pudgy hand from his mouth long enough to make a comment in the gurgle-language of his kind.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Detective Piggott",
+     "also": [
+      "Piggott"
+     ],
+     "line": "Have Hesse and Piggott direct traffic for a while, eh, son?”",
+     "from": 7,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Ritter",
+     "also": [],
+     "line": "Hesse, Piggott, Flint, Johnson, Hagstrom, Ritter , gentlemen of the Homicide Squad.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Inspector",
+     "also": [],
+     "line": "“I’m not answering any questions, Mr. Inspector, until I know what right you have to ask ’em.",
+     "from": 13,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "M. Brillon",
+     "also": [],
+     "line": "“‘I have failed, M. Brillon,’ he muttered.",
+     "from": 13,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Michaels",
+     "also": [],
+     "line": "Michaels’s expression and general bearing had remained unchanged; but his voice and enunciation were markedly different.",
+     "from": 14,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Lewin",
+     "also": [],
+     "line": "“Well, what do you think of this affair, Lewin?”",
+     "from": 15,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Hesse",
+     "also": [],
+     "line": "Hesse, Piggott, Flint, Johnson, Hagstrom, Ritter , gentlemen of the Homicide Squad.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Stoates",
+     "also": [
+      "Stoates"
+     ],
+     "line": "From what Sampson told me about Cronin—if there’s anything incriminating in these records and files, he’ll ferret it out.—Hesse, take Mr. Stoates outside and introduce him to Lewin.—That’s the office-manager, Stoates.",
+     "from": 15,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Stanford Ives-Pope",
+     "also": [
+      "Mr. Ives-Pope",
+      "Stanford"
+     ],
+     "line": "You haven’t the slightest idea, Mr. Ives-Pope, how nervous I’ve been about this meeting.",
+     "from": 16,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "District Attorney",
+     "also": [],
+     "line": "If you wish to make a complaint to the District Attorney, your very good friend, you may do so after you leave this theatre.",
+     "from": 7,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Ives-Pope",
+     "also": [],
+     "line": "“I can arrange it as you wish, Inspector,” replied Ives-Pope, “but I imagine Mrs. Ives-Pope will want to be there and I know that Mr. Barry will—my future son-in-law,” he explained dryly.",
+     "from": 16,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Tim Cronin",
+     "also": [
+      "Cronin",
+      "Mr. Cronin"
+     ],
+     "line": "Cronin, an assistant D.A. at the time, couldn’t get a thing on him.",
+     "from": 11,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Ellery",
+     "also": [],
+     "line": "“Catharine, my dear,” said Ives-Pope in a low voice to the stout woman as she sank into a great-chair, “these are the gentlemen whom I told you about—Inspector Richard Queen and Mr. Ellery Queen.”",
+     "from": 17,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Dr. Vincent Cornish",
+     "also": [],
+     "line": "The financier hurriedly introduced the white-haired man, Dr. Vincent Cornish, the family physician.",
+     "from": 17,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Medical Examiner",
+     "also": [],
+     "line": "He glanced at the back of the Medical Examiner, who was busy over the dead man; then looked away with repugnance.",
+     "from": 8,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Michaels",
+     "also": [],
+     "line": "Then Lawyer Field nicely got Mr. Michaels off on an entirely different count—something to do with petty larceny—and nothing was ever heard about the forgery business again.",
+     "from": 18,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Miller",
+     "also": [],
+     "line": "“Miller is ready to swear that not a person in this theatre either went upstairs from the orchestra or came downstairs from the balcony from the moment the curtain went up on the second act.”",
+     "from": 8,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Sir Walter",
+     "also": [],
+     "line": "Bless Sir Walter and all those hardy pioneers who championed the cause of the filthy weed!",
+     "from": 19,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mr. Davis",
+     "also": [],
+     "line": "“I’ll telephone Mr. Davis immediately to let him know the good news.",
+     "from": 19,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Mr. Man",
+     "also": [],
+     "line": "“As far as I know, Mr. Man, he had only one.",
+     "from": 20,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Mr. Sherlock Holmes",
+     "also": [],
+     "line": "…in sepulchral tones after a painful interval broken only by the snores of the policeman in the foyer, “I should say that the deductive method which has brought fame and fortune to Mr. Sherlock Holmes and his legions has gone awry.",
+     "from": 22,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Mr. Tetra Ethyl Lead",
+     "also": [],
+     "line": "“Happy to meet you again, Mr. Stephen Barry, and your good friend, Mr. Tetra Ethyl Lead!”",
+     "from": 27,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Queen Adds",
+     "also": [],
+     "line": "The Inspector’s photograph was displayed prominently and a rhapsodic story captioned “Queen Adds Another Laurel” ran two full columns of type down the sheet.",
+     "from": 28,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  }
+ ]
+}

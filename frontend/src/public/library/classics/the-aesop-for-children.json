@@ -1,0 +1,874 @@
+{
+ "slug": "the-aesop-for-children",
+ "rank": 176,
+ "built": "2026-11-30",
+ "pg": 19994,
+ "title": "The Aesop for Children: With Pictures by Milo Winter",
+ "author": "Aesop",
+ "blurb": "\"The Aesop for Children\" by Aesop is a collection of fables intended for a young audience, likely compiled in the early 20th century. This timeless work presents a series of moral tales that convey important life lessons through engaging animal characters and their adventures.",
+ "genres": [
+  "Children’s",
+  "Myths & folklore"
+ ],
+ "minutes": 115,
+ "short": "The Aesop for Children",
+ "chapters": 136,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Town Mouse",
+     "also": [
+      "Mouse"
+     ],
+     "line": "THE TOWN MOUSE AND THE COUNTRY MOUSE THE TOWN MOUSE AND THE COUNTRY MOUSE A Town Mouse once visited a relative who lived in the country.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Sons",
+     "also": [],
+     "line": "THE BUNDLE OF STICKS A certain Father had a family of Sons, who were forever quarreling among themselves.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Crane",
+     "also": [],
+     "line": "The Crane, as you can imagine, was very uneasy about putting her head in a Wolf's throat.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Oxen",
+     "also": [],
+     "line": "THE OXEN AND THE WHEELS A pair of Oxen were drawing a heavily loaded wagon along a miry country road.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Villagers",
+     "also": [],
+     "line": "His Master had told him to call for help should a Wolf attack the flock, and the Villagers would drive it away.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Bull",
+     "also": [],
+     "line": "THE GNAT AND THE BULL THE GNAT AND THE BULL A Gnat flew over the meadow with much buzzing for so small a creature and settled on the tip of one of the horns of a Bull.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Farmer",
+     "also": [],
+     "line": "But the party ended dismally with all the birds entangled in the meshes of the Farmer's net.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Pig",
+     "also": [],
+     "line": "THE SHEEP AND THE PIG One day a shepherd discovered a fat Pig in the meadow where his Sheep were pastured.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Jupiter",
+     "also": [],
+     "line": "Thus ungratefully, O Jupiter, do men receive their blessings!",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Frogs",
+     "also": [],
+     "line": "THE FROGS WHO WISHED FOR A KING THE FROGS WHO WISHED FOR A KING The Frogs were tired of governing themselves.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "King Log",
+     "also": [],
+     "line": "But they soon discovered how tame and peaceable King Log was.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Grasshopper",
+     "also": [],
+     "line": "One warm summer afternoon as she dozed away in her den in the old oak tree, a Grasshopper nearby began a joyous but very raspy song.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Owl",
+     "also": [],
+     "line": "Now there was a certain old Owl who had become very cross and hard to please as she grew older, especially if anything disturbed her daily slumbers.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Apollo",
+     "also": [],
+     "line": "Now that I think of it, I have a wonderful wine here, sent me from Olympus, of which I am told Apollo drinks before he sings to the high gods.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Reeds",
+     "also": [],
+     "line": "THE OAK AND THE REEDS THE OAK AND THE REEDS A Giant Oak stood near a brook in which grew some slender Reeds.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Oak",
+     "also": [],
+     "line": "THE OAK AND THE REEDS THE OAK AND THE REEDS A Giant Oak stood near a brook in which grew some slender Reeds.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Mr. Rat",
+     "also": [
+      "Rat"
+     ],
+     "line": "THE RAT AND THE ELEPHANT A Rat was traveling along the King's highway.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Ants",
+     "also": [],
+     "line": "…THE ANTS AND THE GRASSHOPPER One bright day in late autumn a family of Ants were bustling about in the warm sunshine, drying out the grain they had stored up during the summer, when a starving Grasshopper, his fiddle under his…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Ass",
+     "also": [],
+     "line": "Just as he was about to leap over, his master caught him by the tail and tried to pull him back, but the stubborn Ass would not yield and pulled with all his might.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Lion",
+     "also": [],
+     "line": "A timid little Mouse came upon him unexpectedly, and in her fright and haste to get away, ran across the Lion's nose.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Cock",
+     "also": [],
+     "line": "THE COCK AND THE JEWEL A Cock was busily scratching and scraping about to find something to eat for himself and his family, when he happened to turn up a precious jewel that had been lost by its owner.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Boar",
+     "also": [],
+     "line": "But the Boar kept right on with his work.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Beasts",
+     "also": [],
+     "line": "THE BIRDS, THE BEASTS, AND THE BAT The Birds and the Beasts declared war against each other.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Lamb",
+     "also": [],
+     "line": "As a rule Mr. Wolf snapped up such delicious morsels without making any bones about it, but this Lamb looked so very helpless and innocent that the Wolf felt he ought to have some kind of an excuse for taking its life.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Mr. Wolf",
+     "also": [],
+     "line": "As a rule Mr. Wolf snapped up such delicious morsels without making any bones about it, but this Lamb looked so very helpless and innocent that the Wolf felt he ought to have some kind of an excuse for taking its life.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Sheep",
+     "also": [],
+     "line": "THE SHEPHERD BOY AND THE WOLF THE SHEPHERD BOY AND THE WOLF A Shepherd Boy tended his master's Sheep near a dark forest not far from the village.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Stork",
+     "also": [],
+     "line": "\"I belong to the Stork family who you know are honest and birds of good character.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Mice",
+     "also": [],
+     "line": "In great fear the Mice scurried to a hiding place, where they lay quite still for a long time, hardly daring to breathe.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "House Dog",
+     "also": [
+      "Dog"
+     ],
+     "line": "When at last they ventured back to the feast, the door opened suddenly and in came the servants to clear the table, followed by the House Dog.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Master Wolf",
+     "also": [],
+     "line": "It happened to be a very lean and bony Dog, and Master Wolf would have turned up his nose at such meager fare had he not been more hungry than usual.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Jackdaw",
+     "also": [],
+     "line": "Now the black Jackdaw was not a very handsome bird, nor very refined in manner.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Monkey",
+     "also": [],
+     "line": "THE MONKEY AND THE CAMEL THE MONKEY AND THE CAMEL At a great celebration in honor of King Lion, the Monkey was asked to dance for the company.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Dolphin",
+     "also": [],
+     "line": "The Monkey sat up, grave and dignified, on the Dolphin's back.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "Mistress Cat",
+     "also": [],
+     "line": "Now the master came in, and away scampered the rascals, Mistress Cat with a burnt paw and no chestnuts.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Rabbit",
+     "also": [],
+     "line": "The Rabbit was quite angry—for a Rabbit—, and requested the Weasel to move out.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Bear",
+     "also": [],
+     "line": "THE LION, THE BEAR, AND THE FOX THE LION, THE BEAR, AND THE FOX Just as a great Bear rushed to seize a stray kid, a Lion leaped from another direction upon the same prey.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [
+    {
+     "name": "Master Heron",
+     "also": [
+      "Heron"
+     ],
+     "line": "The clear water swarmed with fish, but Master Heron was hard to please that morning.",
+     "from": 57,
+     "from_label": "Chapter 57"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [
+    {
+     "name": "Master Fox",
+     "also": [],
+     "line": "But just as he was about to put his head under his wing, his beady eyes caught a flash of red and a glimpse of a long pointed nose, and there just below him stood Master Fox.",
+     "from": 58,
+     "from_label": "Chapter 58"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter 63",
+   "people": [
+    {
+     "name": "Goat",
+     "also": [],
+     "line": "THE WOLF AND THE GOAT THE WOLF AND THE GOAT A hungry Wolf spied a Goat browsing at the top of a steep cliff where he could not possibly get at her.",
+     "from": 60,
+     "from_label": "Chapter 60"
+    }
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter 77",
+   "people": [
+    {
+     "name": "Birds",
+     "also": [],
+     "line": "THE CROW AND THE PITCHER THE CROW AND THE PITCHER In a spell of dry weather, when the Birds could find very little to drink, a thirsty Crow found a pitcher with a little water in it.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Dr. Cat",
+     "also": [],
+     "line": "The Birds peeped out, and Dr. Cat, with much solicitude, asked how they were.",
+     "from": 77,
+     "from_label": "Chapter 77"
+    }
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 81",
+   "people": [
+    {
+     "name": "Woodman",
+     "also": [],
+     "line": "MERCURY AND THE WOODMAN MERCURY AND THE WOODMAN A poor Woodman was cutting down a tree near the edge of a deep pool in the forest.",
+     "from": 81,
+     "from_label": "Chapter 81"
+    },
+    {
+     "name": "Mercury",
+     "also": [],
+     "line": "As he stood wringing his hands and weeping, the god Mercury suddenly appeared and asked what the trouble was.",
+     "from": 81,
+     "from_label": "Chapter 81"
+    }
+   ]
+  },
+  {
+   "chapter": 84,
+   "label": "Chapter 84",
+   "people": [
+    {
+     "name": "Countryman",
+     "also": [],
+     "line": "THE GOOSE AND THE GOLDEN EGG There was once a Countryman who possessed the most wonderful Goose you can imagine, for every day when he visited the nest, the Goose had laid a beautiful, glittering, golden egg.",
+     "from": 70,
+     "from_label": "Chapter 70"
+    }
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 94",
+   "people": [
+    {
+     "name": "Miser",
+     "also": [],
+     "line": "He made so many trips that a Thief, who had been observing him, guessed what it was the Miser had hidden, and one night quietly dug up the treasure and made off with it.",
+     "from": 94,
+     "from_label": "Chapter 94"
+    }
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Chapter 97",
+   "people": [
+    {
+     "name": "Bat",
+     "also": [],
+     "line": "Now the Bat family had not openly joined either side.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Weasel",
+     "also": [],
+     "line": "But he forgot to latch the door of his house and while he was gone a Weasel walked in and calmly made himself at home.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 98,
+   "label": "Chapter 98",
+   "people": [
+    {
+     "name": "Mr. Toad",
+     "also": [],
+     "line": "\"Mr. Toad,\" he said, \"I've been told that you cure anything!",
+     "from": 98,
+     "from_label": "Chapter 98"
+    }
+   ]
+  },
+  {
+   "chapter": 101,
+   "label": "Chapter 101",
+   "people": [
+    {
+     "name": "Butterfly",
+     "also": [],
+     "line": "After much pretty love-making and many whispered vows of constancy, the Butterfly took a tender leave of his sweetheart.",
+     "from": 101,
+     "from_label": "Chapter 101"
+    },
+    {
+     "name": "Miss Geranium",
+     "also": [],
+     "line": "I saw you kiss Miss Geranium, and you fluttered around Miss Mignonette until Honey Bee chased you away.",
+     "from": 101,
+     "from_label": "Chapter 101"
+    },
+    {
+     "name": "Miss Mignonette",
+     "also": [],
+     "line": "I saw you kiss Miss Geranium, and you fluttered around Miss Mignonette until Honey Bee chased you away.",
+     "from": 101,
+     "from_label": "Chapter 101"
+    },
+    {
+     "name": "Mr. Bumble Bee",
+     "also": [],
+     "line": "You carried on scandalously with Mr. Bumble Bee and you made eyes at every single Bug you could see.",
+     "from": 101,
+     "from_label": "Chapter 101"
+    }
+   ]
+  },
+  {
+   "chapter": 103,
+   "label": "Chapter 103",
+   "people": [
+    {
+     "name": "Boy",
+     "also": [],
+     "line": "But when they got there they found the Boy doubled up with laughter at the trick he had played on them.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 107,
+   "label": "Chapter 107",
+   "people": [
+    {
+     "name": "Porcupine",
+     "also": [],
+     "line": "THE PORCUPINE AND THE SNAKES A Porcupine was looking for a good home.",
+     "from": 107,
+     "from_label": "Chapter 107"
+    }
+   ]
+  },
+  {
+   "chapter": 108,
+   "label": "Chapter 108",
+   "people": [
+    {
+     "name": "Animals",
+     "also": [],
+     "line": "THE FOX AND THE MONKEY THE FOX AND THE MONKEY At a great meeting of the Animals, who had gathered to elect a new ruler, the Monkey was asked to dance.",
+     "from": 108,
+     "from_label": "Chapter 108"
+    }
+   ]
+  },
+  {
+   "chapter": 111,
+   "label": "Chapter 111",
+   "people": [
+    {
+     "name": "Eagle",
+     "also": [],
+     "line": "The Eagle was constantly pouncing on the Hare, and the Owl dined daily on Mice.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Kite",
+     "also": [],
+     "line": "A Kite saw her.",
+     "from": 111,
+     "from_label": "Chapter 111"
+    }
+   ]
+  },
+  {
+   "chapter": 112,
+   "label": "Chapter 112",
+   "people": [
+    {
+     "name": "Stag",
+     "also": [],
+     "line": "Then the Stag perceived that the legs of which he was so ashamed would have saved him had it not been for the useless ornaments on his head.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 113,
+   "label": "Chapter 113",
+   "people": [
+    {
+     "name": "Sir Wolf",
+     "also": [],
+     "line": "No longer could a fat young hen tempt Master Fox to dinner, nor a tender lamb rouse greedy Sir Wolf's appetite.",
+     "from": 113,
+     "from_label": "Chapter 113"
+    }
+   ]
+  },
+  {
+   "chapter": 116,
+   "label": "Chapter 116",
+   "people": [
+    {
+     "name": "Tortoise",
+     "also": [],
+     "line": "THE HARE AND THE TORTOISE A Hare was making fun of the Tortoise one day for being so slow.",
+     "from": 116,
+     "from_label": "Chapter 116"
+    }
+   ]
+  },
+  {
+   "chapter": 117,
+   "label": "Chapter 117",
+   "people": [
+    {
+     "name": "Wasps",
+     "also": [],
+     "line": "THE BEES AND WASPS, AND THE HORNET THE BEES AND WASPS, AND THE HORNET A store of honey had been found in a hollow tree, and the Wasps declared positively that it belonged to them.",
+     "from": 117,
+     "from_label": "Chapter 117"
+    },
+    {
+     "name": "Judge Hornet",
+     "also": [],
+     "line": "Such evidence did not help Judge Hornet to any decision, so he adjourned court for six weeks to give him time to think it over.",
+     "from": 117,
+     "from_label": "Chapter 117"
+    }
+   ]
+  },
+  {
+   "chapter": 118,
+   "label": "Chapter 118",
+   "people": [
+    {
+     "name": "Mother Lark",
+     "also": [],
+     "line": "\"Do not be frightened, children,\" said the Mother Lark.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    }
+   ]
+  },
+  {
+   "chapter": 122,
+   "label": "Chapter 122",
+   "people": [
+    {
+     "name": "Miller",
+     "also": [],
+     "line": "Though the Miller was not tired, he made the boy get down and climbed up himself to ride, just to please the Merchants.",
+     "from": 122,
+     "from_label": "Chapter 122"
+    }
+   ]
+  },
+  {
+   "chapter": 124,
+   "label": "Chapter 124",
+   "people": [
+    {
+     "name": "Man",
+     "also": [],
+     "line": "THE MAN AND THE LION A Lion and a Man chanced to travel in company through the forest.",
+     "from": 89,
+     "from_label": "Chapter 89"
+    },
+    {
+     "name": "Satyr",
+     "also": [],
+     "line": "THE MAN AND THE SATYR A long time ago a Man met a Satyr in the forest and succeeded in making friends with him.",
+     "from": 124,
+     "from_label": "Chapter 124"
+    }
+   ]
+  },
+  {
+   "chapter": 125,
+   "label": "Chapter 125",
+   "people": [
+    {
+     "name": "Kid",
+     "also": [],
+     "line": "THE KID AND THE WOLF A frisky young Kid had been left by the herdsman on the thatched roof of a sheep shelter to keep him out of harm's way.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 126,
+   "label": "Chapter 126",
+   "people": [
+    {
+     "name": "Crow",
+     "also": [],
+     "line": "THE CROW AND THE PITCHER THE CROW AND THE PITCHER In a spell of dry weather, when the Birds could find very little to drink, a thirsty Crow found a pitcher with a little water in it.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 130,
+   "label": "Chapter 130",
+   "people": [
+    {
+     "name": "Mole",
+     "also": [],
+     "line": "THE MOLE AND HIS MOTHER A little Mole once said to his Mother: \"Why, Mother, you said I was blind!",
+     "from": 130,
+     "from_label": "Chapter 130"
+    }
+   ]
+  },
+  {
+   "chapter": 131,
+   "label": "Chapter 131",
+   "people": [
+    {
+     "name": "Sun",
+     "also": [],
+     "line": "THE PEACOCK AND THE CRANE THE PEACOCK AND THE CRANE A Peacock, puffed up with vanity, met a Crane one day, and to impress him spread his gorgeous tail in the Sun.",
+     "from": 66,
+     "from_label": "Chapter 66"
+    }
+   ]
+  },
+  {
+   "chapter": 132,
+   "label": "Chapter 132",
+   "people": [
+    {
+     "name": "Hare",
+     "also": [],
+     "line": "The Eagle was constantly pouncing on the Hare, and the Owl dined daily on Mice.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 133,
+   "label": "Chapter 133",
+   "people": [
+    {
+     "name": "Wolves",
+     "also": [],
+     "line": "The Shepherd suspected a Wolf of the deed and so set out toward a rocky region among the hills, where there were caves infested by Wolves.",
+     "from": 114,
+     "from_label": "Chapter 114"
+    }
+   ]
+  },
+  {
+   "chapter": 134,
+   "label": "Chapter 134",
+   "people": [
+    {
+     "name": "Mr. Fox",
+     "also": [],
+     "line": "He soon roused the whole hen yard, and when the Farmer came running out, that was the end of Mr. Fox.",
+     "from": 134,
+     "from_label": "Chapter 134"
+    }
+   ]
+  }
+ ]
+}

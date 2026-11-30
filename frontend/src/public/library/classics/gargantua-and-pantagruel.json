@@ -1,0 +1,3080 @@
+{
+ "slug": "gargantua-and-pantagruel",
+ "rank": 171,
+ "built": "2026-11-30",
+ "pg": 1200,
+ "title": "Gargantua and Pantagruel",
+ "author": "François Rabelais",
+ "blurb": "\"Gargantua and Pantagruel\" by François Rabelais is a pentalogy of novels written in the 16th century. It chronicles the adventures of two giants—Gargantua and his son Pantagruel—through a series of outrageous exploits.",
+ "genres": [
+  "Classics",
+  "Humour"
+ ],
+ "minutes": 1260,
+ "short": "Gargantua and Pantagruel",
+ "chapters": 280,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Panurge",
+     "also": [],
+     "line": "Chapter 2.IX.—How Pantagruel found Panurge, whom he loved all his lifetime.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Gargantua",
+     "also": [],
+     "line": "Chapter 2.III.—Of the grief wherewith Gargantua was moved at the decease of his wife Badebec.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Anarchus",
+     "also": [],
+     "line": "Chapter 2.XXXI.—How Pantagruel entered into the city of the Amaurots, and how Panurge married King Anarchus to an old lantern-carrying hag, and made him a crier of green sauce.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Epistemon",
+     "also": [],
+     "line": "Chapter 2.XXV.—How Panurge, Carpalin, Eusthenes, and Epistemon, the gentlemen attendants of Pantagruel, vanquished and discomfited six hundred and threescore horsemen very cunningly.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Judge Bridlegoose",
+     "also": [
+      "Bridlegoose"
+     ],
+     "line": "Chapter 3.XXXIX.—How Pantagruel was present at the trial of Judge Bridlegoose, who decided causes and controversies in law by the chance and fortune of the dice.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Herr Trippa",
+     "also": [],
+     "line": "Chapter 3.XXV.—How Panurge consulteth with Herr Trippa.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Master Francis Villon",
+     "also": [],
+     "line": "Chapter 4.XIII.—How, like Master Francis Villon, the Lord of Basche commended his servants.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Colonel Maul-chitterling",
+     "also": [],
+     "line": "Chapter 4.XXXVII.—How Pantagruel sent for Colonel Maul-chitterling and Colonel Cut-pudding; with a discourse well worth your hearing about the names of places and persons.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Colonel Cut-pudding",
+     "also": [],
+     "line": "Chapter 4.XXXVII.—How Pantagruel sent for Colonel Maul-chitterling and Colonel Cut-pudding; with a discourse well worth your hearing about the names of places and persons.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Queen Whims",
+     "also": [],
+     "line": "Chapter 5.XVIII.—How our ships were stranded, and we were relieved by some people that were subject to Queen Whims (qui tenoient de la Quinte).",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Master Aedituus",
+     "also": [],
+     "line": "Chapter 5.VII.—How Panurge related to Master Aedituus the fable of the horse and the ass.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Lord Jupeter",
+     "also": [],
+     "line": "…Dissecting Society—portrait2 Francois Rabelais—portrait Prologue4 My Hatchet, Lord Jupeter—4-00-400 He Comes to Chinon—4-00-406 Cost What They Will, Trade With Me—4-07-420 All of Them Forced to Sea and Drowned—4-08-422 Messire…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Rabelais",
+     "also": [],
+     "line": "Be as fastidious as you will; make up your mind to recognize only those who are, without any manner of doubt, beyond and above all others; however few the names you keep, Rabelais’ will always remain.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Limousin",
+     "also": [],
+     "line": "Chapter 2.VI.—How Pantagruel met with a Limousin, who too affectedly did counterfeit the French language.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Motteux",
+     "also": [],
+     "line": "The continuation by Motteux, who was also the translator of Don Quixote, has merits of its own.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Renaissance",
+     "also": [],
+     "line": "…Petronius, Martial, flew in the face of decency in their ideas as well as in the words they used, and they dragged after them in this direction not a few of the Latin poets of the Renaissance, who believed themselves bound to imitate them.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "M. Jannet",
+     "also": [],
+     "line": "But since the edition issued by M. Jannet, the well-known publisher of the Bibliotheque Elzevirienne, who was the first to get rid of this patchwork, this mosaic, Rabelais’ latest text has been given, accompanied by all the earlier…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Bibliotheque Elzevirienne",
+     "also": [],
+     "line": "But since the edition issued by M. Jannet, the well-known publisher of the Bibliotheque Elzevirienne, who was the first to get rid of this patchwork, this mosaic, Rabelais’ latest text has been given, accompanied by all the earlier…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Baldo",
+     "also": [],
+     "line": "It is the adventures of Baldo, son of Guy de Montauban, the very lively history of his youth, his trial, imprisonment and deliverance, his journey in search of his father, during which he visits the Planets and Hell.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Cingar",
+     "also": [],
+     "line": "But Fracasso, Baldo’s friend, is a giant; another friend, Cingar, who delivers him, is Panurge exactly, and quite as much given to practical joking.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Queen Anne",
+     "also": [],
+     "line": "Queen Anne was, without any doubt, one of the most virtuous women in the world.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Queen Claude",
+     "also": [],
+     "line": "…executed for Francis I., and placed, not against a wall, but in the middle of Queen Claude’s chamber at Fontainebleau, has behind it an attribute which would have been more in place on a statue of Priapus, and which was the symbol of…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Captain Urquhart",
+     "also": [],
+     "line": "…later, during the full sway of the Commonwealth—and Maitre Alcofribas Nasier must have been a surprising apparition in the midst of Puritan severity—Captain Urquhart undertook to translate him and to naturalize him completely in England.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "M. Brunet",
+     "also": [],
+     "line": "M. Brunet said the last word on the subject in his Researches in 1852, and in the important article in the fifth edition of his Manuel du Libraire (iv., 1863, pp. 1037-1071).",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "M. Paul Lacroix",
+     "also": [],
+     "line": "In 1840 there appeared in the Bibliotheque Charpentier the Rabelais in a single duodecimo volume, begun by Charles Labiche, and, after his death, completed by M. Paul Lacroix, whose share is the larger.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "M. Rathery",
+     "also": [],
+     "line": "In the biographical notice M. Rathery for the first time treated as they deserve the foolish prejudices which have made Rabelais misunderstood, and M. Burgaud des Marets set the text on a quite new base.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "M. Burgaud",
+     "also": [],
+     "line": "In the biographical notice M. Rathery for the first time treated as they deserve the foolish prejudices which have made Rabelais misunderstood, and M. Burgaud des Marets set the text on a quite new base.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Hercules",
+     "also": [],
+     "line": "…the like reason Jupiter made the night, wherein he lay with Alcmena, last forty-eight hours, a shorter time not being sufficient for the forging of Hercules, who cleansed the world of the monsters and tyrants wherewith it was suppressed.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Homer",
+     "also": [],
+     "line": "…and most proper hour wherein to write these high matters and deep sciences: as Homer knew very well, the paragon of all philologues, and Ennius, the father of the Latin poets, as Horace calls him, although a certain sneaking jobernol…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Gargamelle",
+     "also": [],
+     "line": "In the vigour of his age he married Gargamelle, daughter to the King of the Parpaillons, a jolly pug, and well-mouthed wench.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Master Haultechaussade",
+     "also": [],
+     "line": "Then was it that men began to tie their breeches to their doublets, and not their doublets to their breeches: for it is against nature, as hath most amply been showed by Ockham upon the exponibles of Master Haultechaussade.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Herr Pracontal",
+     "also": [],
+     "line": "His purse was made of the cod of an elephant, which was given him by Herr Pracontal, proconsul of Lybia.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Captain Chappuys",
+     "also": [],
+     "line": "All this was made by Captain Chappuys, and Alcofribas his good agent.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Lord Admiral",
+     "also": [],
+     "line": "In France you have a taste of them in the device or impresa of my Lord Admiral, which was carried before that time by Octavian Augustus.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Frenchmen",
+     "also": [],
+     "line": "Under this double name is known and cited a large sheet divided by lines and cross lines into little squares, containing about a hundred heads of illustrious Frenchmen.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "M. Juventi",
+     "also": [],
+     "line": "Gellius, lib. 3, c. 15, and many other writers,—to Diagoras the Rhodian, Chilon, Sophocles, Dionysius the tyrant of Sicily, Philippides, Philemon, Polycrates, Philistion, M. Juventi, and others who died with joy.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Lord Breadinbag",
+     "also": [],
+     "line": "…but especially the stables; whereupon the steward and harbinger of the said Lord Breadinbag, to know if there were any other empty stable in the house, came to Gargantua, a little young lad, and secretly asked him where the stables of…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Scotus",
+     "also": [],
+     "line": "…nourishment; although there were not wanting some doctors of the opinion of Scotus, who affirmed that his own mother gave him suck, and that she could draw out of her breasts one thousand, four hundred, two pipes, and nine pails of…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Master John",
+     "also": [],
+     "line": "…nectar, as our old women here used to say; but in this, according to my judgment, that they wipe their tails with the neck of a goose, holding her head betwixt their legs, and such is the opinion of Master John of Scotland, alias Scotus.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Signor Brought",
+     "also": [],
+     "line": "In shitting yes’day I did know The sess I to my arse did owe: The smell was such came from that slunk, That I was with it all bestunk: O had but then some brave Signor Brought her to me I waited for, In shitting!",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Alexander",
+     "also": [],
+     "line": "…to his governesses, Philip, king of Macedon, knew the great wit of his son Alexander by his skilful managing of a horse; for his horse Bucephalus was so fierce and unruly that none durst adventure to ride him, after that he had given…",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Aristotle",
+     "also": [],
+     "line": "Marcus Varro, in his satire inscribed The Testament, alleging to this purpose the authority of Aristotle.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Master Tubal Holofernes",
+     "also": [],
+     "line": "Presently they appointed him a great sophister-doctor, called Master Tubal Holofernes, who taught him his ABC so well, that he could say it by heart backwards; and about this he was five years and three months.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Master Jobelin Bride",
+     "also": [],
+     "line": "Afterwards he got an old coughing fellow to teach him, named Master Jobelin Bride, or muzzled dolt, who read unto him Hugutio, Hebrard(‘s) Grecism, the Doctrinal, the Parts, the Quid est, the Supplementum, Marmotretus, De moribus in mensa…",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Master Janotus de Bragmardo",
+     "also": [],
+     "line": "And notwithstanding the good reasons given in by some of the university why this charge was fitter for an orator than a sophister, there was chosen for this purpose our Master Janotus de Bragmardo.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Brie",
+     "also": [],
+     "line": "…money for them of those of London in Cahors, yea and those of Bourdeaux in Brie, who would have bought them for the substantific quality of the elementary complexion, which is intronificated in the terrestreity of their quidditative…",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Philemon",
+     "also": [],
+     "line": "…given up the ghost, in rendering their souls to God: even just as Crassus did, seeing a lubberly ass eat thistles; and as Philemon, who, for seeing an ass eat those figs which were provided for his own dinner, died with force of laughing.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "…and dice; so that at last he understood so well both the theory and practical part thereof, that Tunstall the Englishman, who had written very largely of that purpose, confessed that verily in comparison of him he had no skill at all.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Master Theodorus",
+     "also": [],
+     "line": "Therefore, to begin his work the better, he requested a learned physician of that time, called Master Theodorus, seriously to perpend, if it were possible, how to bring Gargantua into a better course.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
+    {
+     "name": "Master Appetite",
+     "also": [],
+     "line": "In the meantime Master Appetite came, and then very orderly sat they down at table.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Marquet",
+     "also": [],
+     "line": "Then Marquet, a prime man in the confraternity of the cake-bakers, said unto him, Yea, sir, thou art pretty well crest-risen this morning, thou didst eat yesternight too much millet and bolymong.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Forgier",
+     "also": [],
+     "line": "To which provoking words, one amongst them, called Forgier, an honest fellow of his person and a notable springal, made answer very calmly thus: How long is it since you have got horns, that you are become so proud?",
+     "from": 35,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Lord Shagrag",
+     "also": [],
+     "line": "At dinner he despatched his commissions, and by his express edict my Lord Shagrag was appointed to command the vanguard, wherein were numbered sixteen thousand and fourteen arquebusiers or firelocks, together with thirty thousand and…",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Captain Swillwind",
+     "also": [],
+     "line": "Thus being hastily furnished, before they would set forward, they sent three hundred light horsemen, under the conduct of Captain Swillwind, to discover the country, clear the avenues, and see whether there was any ambush laid for them.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Friar John",
+     "also": [],
+     "line": "Chapter 3.XXVI.—How Panurge consulteth with Friar John of the Funnels.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lady Nytouch",
+     "also": [],
+     "line": "O the holy Lady Nytouch, said one, the good Sanctess; O our Lady of Succours, said another, help, help!",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Father Grangousier",
+     "also": [],
+     "line": "Thy Father Grangousier.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "King Grangousier",
+     "also": [],
+     "line": "It is therefore no wonder if King Grangousier, my master, be full of high displeasure and much disquieted in mind upon thy outrageous and hostile coming; but truly it would be a marvel if he were not sensible of and moved with the…",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 42",
+   "people": [
+    {
+     "name": "Gallet",
+     "also": [],
+     "line": "Chapter 1.XXXI.—The speech made by Gallet to Picrochole.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    },
+    {
+     "name": "Captain Touquedillon",
+     "also": [],
+     "line": "Picrochole would not so much as let them in, nor go to speak with them, but sent them word that he was busy, and that they should deliver their mind to Captain Touquedillon, who was then planting a piece of ordnance upon the wall.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Octavian Augustus",
+     "also": [],
+     "line": "In France you have a taste of them in the device or impresa of my Lord Admiral, which was carried before that time by Octavian Augustus.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Echephron",
+     "also": [],
+     "line": "…in the wars, a stern soldier, and who had been in many great hazards, named Echephron, who, hearing this discourse, said, I do greatly doubt that all this enterprise will be like the tale or interlude of the pitcher full of milk…",
+     "from": 43,
+     "from_label": "Chapter 43"
+    },
+    {
+     "name": "Captain Dirt-tail",
+     "also": [],
+     "line": "…came before Picrochole the Duke of Smalltrash, the Earl Swashbuckler, and Captain Dirt-tail (Menuail, Spadassin, Merdaille.), who said unto him, Sir, this day we make you the happiest, the most warlike and chivalrous prince that ever…",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Eudemon",
+     "also": [],
+     "line": "…the said Des Marays brought in a young page of his, of Ville-gouges, called Eudemon, so neat, so trim, so handsome in his apparel, so spruce, with his hair in so good order, and so sweet and comely in his behaviour, that he had the…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Vauguyon",
+     "also": [],
+     "line": "But Ponocrates counselled him to go unto the Lord of Vauguyon, who at all times had been their friend and confederate, and that by him they should be better advised in their business.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Captain Tripet",
+     "also": [],
+     "line": "…rogues looked upon him, opening their throats a foot wide, and putting out their tongues like greyhounds, in hopes to drink after him; but Captain Tripet, in the very nick of that their expectation, came running to him to see who it was.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Gymnast",
+     "also": [],
+     "line": "…as soon as he had read his father’s letters, coming upon his great mare, had already passed the Nunnery-bridge, himself, Ponocrates, Gymnast, and Eudemon, who all three, the better to enable them to go along with him, took post-horses.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Fourniller",
+     "also": [],
+     "line": "Laqueus contritus est, by Fourniller, et nos liberati sumus.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Lord Belloniere",
+     "also": [],
+     "line": "My Lord Belloniere promised me a lanner, but he wrote to me not long ago that he was become pursy.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    },
+    {
+     "name": "Lord Huntlittle",
+     "also": [],
+     "line": "A groom was leading him to my Lord Huntlittle, and I robbed him of him.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "Lord Meurles",
+     "also": [],
+     "line": "Did you never hear of my Lord Meurles his greyhound, which was not worth a straw in the fields?",
+     "from": 52,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Captain Drawforth",
+     "also": [],
+     "line": "Chapter 1.XLIII.—How the scouts and fore-party of Picrochole were met with by Gargantua, and how the Monk slew Captain Drawforth (Tirevant.), and then was taken prisoner by his enemies.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    },
+    {
+     "name": "Count Drawforth",
+     "also": [],
+     "line": "Therefore sent he under the command and conduct of the Count Drawforth, for discovering of the country, the number of sixteen hundred horsemen, all well mounted upon light horses for skirmish and thoroughly besprinkled with holy water; and…",
+     "from": 53,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Touchfaucet",
+     "also": [],
+     "line": "…pike, sword, lance, nor gun with him, and those who carried the pilgrims bound he made to alight, and gave their horses unto the said pilgrims, keeping them there with him under the hedge, and also Touchfaucet, who was then his prisoner.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Sweer-to-go",
+     "also": [],
+     "line": "…of that night in a lodge near unto Coudray, where they were comforted in their miseries by the gracious words of one of their company, called Sweer-to-go, who showed them that this adventure had been foretold by the prophet David, Psalm.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [
+    {
+     "name": "Saracens",
+     "also": [],
+     "line": "Never did Maugis the Hermit bear himself more valiantly with his bourdon or pilgrim’s staff against the Saracens, of whom is written in the Acts of the four sons of Aymon, than did this monk against his enemies with the staff of the cross.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [
+    {
+     "name": "Rashcalf",
+     "also": [],
+     "line": "Chapter 1.XLVII.—How Grangousier sent for his legions, and how Touchfaucet slew Rashcalf, and was afterwards executed by the command of Picrochole.",
+     "from": 57,
+     "from_label": "Chapter 57"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [
+    {
+     "name": "Duke Phrontist",
+     "also": [],
+     "line": "Then staying there some space and none coming against him, he sent the Duke Phrontist to advise Gargantua to advance towards the hill upon the left hand, to hinder Picrochole’s retreat at that gate; which Gargantua did with all expedition…",
+     "from": 58,
+     "from_label": "Chapter 58"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter 59",
+   "people": [
+    {
+     "name": "Ponocrates",
+     "also": [],
+     "line": "…schoolmaster they should choose for him, and it was betwixt them resolved that Ponocrates, the tutor of Eudemon, should have the charge, and that they should go altogether to Paris, to know what was the study of the young men of France at…",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Captain Tolmere",
+     "also": [],
+     "line": "…to call the muster-roll of his men, which when he had done, he found that there were very few either killed or wounded, only some few foot of Captain Tolmere’s company, and Ponocrates, who was shot with a musket-ball through the doublet.",
+     "from": 59,
+     "from_label": "Chapter 59"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [
+    {
+     "name": "Picrochole",
+     "also": [],
+     "line": "Chapter 1.XXVI.—How the inhabitants of Lerne, by the commandment of Picrochole their king, assaulted the shepherds of Gargantua unexpectedly and on a sudden.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Cicero",
+     "also": [],
+     "line": "…delivered with such proper gestures, such distinct pronunciation, so pleasant a delivery, in such exquisite fine terms, and so good Latin, that he seemed rather a Gracchus, a Cicero, an Aemilius of the time past, than a youth of this age.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Julius Caesar",
+     "also": [],
+     "line": "I consider likewise that Julius Caesar, who was so gracious an emperor that Cicero said of him that his fortune had nothing more excellent than that he could, and his virtue nothing better than that he would always save and pardon every…",
+     "from": 60,
+     "from_label": "Chapter 60"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter 61",
+   "people": [
+    {
+     "name": "Smalltrash",
+     "also": [],
+     "line": "…and the money and cakes secured, there came before Picrochole the Duke of Smalltrash, the Earl Swashbuckler, and Captain Dirt-tail (Menuail, Spadassin, Merdaille.), who said unto him, Sir, this day we make you the happiest, the most…",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter 66",
+   "people": [
+    {
+     "name": "Lord Nausiclete",
+     "also": [],
+     "line": "They were furnished with matter and stuff from the hands of the Lord Nausiclete, who every year brought them seven ships from the Perlas and Cannibal Islands, laden with ingots of gold, with raw silk, with pearls and precious stones.",
+     "from": 66,
+     "from_label": "Chapter 66"
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [
+    {
+     "name": "Mr. Hugh Salel",
+     "also": [],
+     "line": "Mr. Hugh Salel to Rabelais.",
+     "from": 69,
+     "from_label": "Chapter 69"
+    }
+   ]
+  },
+  {
+   "chapter": 72,
+   "label": "Chapter 72",
+   "people": [
+    {
+     "name": "Greeks",
+     "also": [],
+     "line": "Besides, Rabelais was fed on the Italians of his time as on the Greeks and Romans.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [
+    {
+     "name": "Badebec",
+     "also": [],
+     "line": "Chapter 2.III.—Of the grief wherewith Gargantua was moved at the decease of his wife Badebec.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Phaeton",
+     "also": [],
+     "line": "…time when Phoebus gave the government of his resplendent chariot to his son Phaeton, the said Phaeton, unskilful in the art, and not knowing how to keep the ecliptic line betwixt the two tropics of the latitude of the sun’s course…",
+     "from": 73,
+     "from_label": "Chapter 73"
+    }
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 78",
+   "people": [
+    {
+     "name": "M. Vaurillonis",
+     "also": [],
+     "line": "Rostocostojambedanesse de mustarda post prandium servienda, libri quatuordecim, apostillati per M. Vaurillonis.",
+     "from": 78,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "M. Albericum de Rosata",
+     "also": [],
+     "line": "De calcaribus removendis, Decades undecim, per M. Albericum de Rosata.",
+     "from": 78,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "M. Jacobo Hocstraten",
+     "also": [],
+     "line": "Calibistratorium caffardiae, authore M. Jacobo Hocstraten hereticometra.",
+     "from": 78,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "M. Lupoldum",
+     "also": [],
+     "line": "Lyrippii Sorbonici Moralisationes, per M. Lupoldum.",
+     "from": 78,
+     "from_label": "Chapter 78"
+    },
+    {
+     "name": "M. Guingolphum",
+     "also": [],
+     "line": "Ingeniositas invocandi diabolos et diabolas, per M. Guingolphum.",
+     "from": 78,
+     "from_label": "Chapter 78"
+    }
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 79",
+   "people": [
+    {
+     "name": "Son",
+     "also": [],
+     "line": "…happy is that man that shall not be scandalized, but shall always continue to the end in aiming at that mark which God by his dear Son hath set before us, without being distracted or diverted by his carnal affections and depraved nature.",
+     "from": 68,
+     "from_label": "Chapter 68"
+    }
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [
+    {
+     "name": "Utopia",
+     "also": [],
+     "line": "…upon his wife named Badebec, daughter to the king of the Amaurots in Utopia, who died in childbirth; for he was so wonderfully great and lumpish that he could not possibly come forth into the light of the world without thus…",
+     "from": 73,
+     "from_label": "Chapter 73"
+    },
+    {
+     "name": "Goths",
+     "also": [],
+     "line": "…of ignorance, and savouring a little of the infelicity and calamity of the Goths, who had, wherever they set footing, destroyed all good literature, which in my age hath by the divine goodness been restored unto its former light and…",
+     "from": 79,
+     "from_label": "Chapter 79"
+    }
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 81",
+   "people": [
+    {
+     "name": "Lord Kissbreech",
+     "also": [
+      "Kissbreech"
+     ],
+     "line": "Chapter 2.XI.—How the Lords of Kissbreech and Suckfist did plead before Pantagruel without and attorney.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lord Suckfist",
+     "also": [],
+     "line": "…lords, of which one was called my Lord Kissbreech, plaintiff of one side, and the other my Lord Suckfist, defendant of the other; whose controversy was so high and difficult in law that the court of parliament could make nothing of it.",
+     "from": 81,
+     "from_label": "Chapter 81"
+    },
+    {
+     "name": "Master Pantagruel",
+     "also": [],
+     "line": "You have heard much talking of that worthy personage named Master Pantagruel, who hath been found to be learned above the capacity of this present age, by the proofs he gave in those great disputations which he held publicly against all…",
+     "from": 81,
+     "from_label": "Chapter 81"
+    }
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 82",
+   "people": [
+    {
+     "name": "Switzers",
+     "also": [],
+     "line": "This hurt I cured by wiping myself with a page’s cap, garnished with a feather after the Switzers’ fashion.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Master Antitus",
+     "also": [],
+     "line": "This was done at his return from the little paltry town, even then when Master Antitus of Cressplots was licentiated, and had passed his degrees in all dullery and blockishness, according to this sentence of the canonists, Beati Dunces…",
+     "from": 82,
+     "from_label": "Chapter 82"
+    }
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 83",
+   "people": [
+    {
+     "name": "King Charles",
+     "also": [],
+     "line": "…of meadow ground of the greatest breadth will make three butts of fine ink, without paying ready money; considering that, at the funeral of King Charles, we might have had the fathom in open market for one and two, that is, deuce ace.",
+     "from": 83,
+     "from_label": "Chapter 83"
+    }
+   ]
+  },
+  {
+   "chapter": 85,
+   "label": "Chapter 85",
+   "people": [
+    {
+     "name": "Solomon",
+     "also": [],
+     "line": "Who does not remember the fantastic quarrel of the cook with the poor devil who had flavoured his dry bread with the smoke of the roast, and the judgment of Seyny John, truly worthy of Solomon?",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Master Bugrino",
+     "also": [],
+     "line": "…he intended, although he did not spare all the force he had to thrust it forward, came up to him and said, Master Bugrino, thou dost here but trifle away thy time, or rashly lose it, for thou wilt never kill thyself thus as thou doest.",
+     "from": 85,
+     "from_label": "Chapter 85"
+    }
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [
+    {
+     "name": "Hebrews",
+     "also": [],
+     "line": "…accipies, that is, that for one penny I should take a hundred; for accipies is spoken according to the manner of the Hebrews, who use the future tense instead of the imperative, as you have in the law, Diliges Dominum, that is, Dilige.",
+     "from": 88,
+     "from_label": "Chapter 88"
+    },
+    {
+     "name": "Master Fifi",
+     "also": [],
+     "line": "I had another very filthy and beastly process against the dung-farmer called Master Fifi and his deputies, that they should no more read privily the pipe, puncheon, nor quart of sentences, but in fair full day, and that in the Fodder…",
+     "from": 88,
+     "from_label": "Chapter 88"
+    }
+   ]
+  },
+  {
+   "chapter": 89,
+   "label": "Chapter 89",
+   "people": [
+    {
+     "name": "Plato",
+     "also": [],
+     "line": "Or, did you ever see a dog with a marrowbone in his mouth,—the beast of all other, says Plato, lib. 2, de Republica, the most philosophical?",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Thaumast",
+     "also": [],
+     "line": "Chapter 2.XX.—How Thaumast relateth the virtues and knowledge of Panurge.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Pythagoras",
+     "also": [],
+     "line": "…in Anacharsis, who came out of Scythia, even unto Athens, to see Solon; in Pythagoras, who travelled far to visit the memphitical vaticinators; in Plato, who went a great way off to see the magicians of Egypt, and Architus of…",
+     "from": 89,
+     "from_label": "Chapter 89"
+    },
+    {
+     "name": "Titus Livius",
+     "also": [],
+     "line": "Tuscul., Verrius, Aristotle, Titus Livius, in his relation of the battle of Cannae, Plinius, lib. 7, cap. 32 and 34, A.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 90",
+   "people": [
+    {
+     "name": "Mercury",
+     "also": [],
+     "line": "The roaster or turnspit fell asleep by the divine will, or else by the virtue of some good Mercury, who cunningly brought Argus into a sleep for all his hundred eyes.",
+     "from": 85,
+     "from_label": "Chapter 85"
+    }
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 92",
+   "people": [
+    {
+     "name": "Master John Goodfellow",
+     "also": [],
+     "line": "Hold! —showing his long codpiece—this is Master John Goodfellow, that asks for lodging!—and with that would have embraced her; but she began to cry out, yet not very loud.",
+     "from": 92,
+     "from_label": "Chapter 92"
+    }
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 94",
+   "people": [
+    {
+     "name": "Picardy",
+     "also": [],
+     "line": "…mountebanks, and quacksalvers, and considered their cunning, their shifts, their somersaults and smooth tongue, especially of those of Chauny in Picardy, who are naturally great praters, and brave givers of fibs, in matter of green apes.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "King Pharamond",
+     "also": [],
+     "line": "…monachus, set down in the Acts of the Kings of Canarre, saying that in old times countries were not distinguished into leagues, miles, furlongs, nor parasangs, until that King Pharamond divided them, which was done in manner as followeth.",
+     "from": 94,
+     "from_label": "Chapter 94"
+    }
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 95",
+   "people": [
+    {
+     "name": "Heraclitus",
+     "also": [],
+     "line": "But, as thou hast protested, we will confer of these doubts together, and will seek out the resolution, even unto the bottom of that undrainable well where Heraclitus says the truth lies hidden.",
+     "from": 89,
+     "from_label": "Chapter 89"
+    },
+    {
+     "name": "Master Francisco di Nianto",
+     "also": [],
+     "line": "…anything written upon this or no, I have made use of a good part of that which Master Francisco di Nianto, the Tuscan, sets down, who hath written the manner of reading letters that do not appear; that which Zoroastes published, Peri…",
+     "from": 95,
+     "from_label": "Chapter 95"
+    }
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Chapter 97",
+   "people": [
+    {
+     "name": "Carpalin",
+     "also": [],
+     "line": "Chapter 2.XXV.—How Panurge, Carpalin, Eusthenes, and Epistemon, the gentlemen attendants of Pantagruel, vanquished and discomfited six hundred and threescore horsemen very cunningly.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Loupgarou",
+     "also": [],
+     "line": "Nevertheless, not fully so great as you, except one that is their head, named Loupgarou, who is armed from head to foot with cyclopical anvils.",
+     "from": 97,
+     "from_label": "Chapter 97"
+    }
+   ]
+  },
+  {
+   "chapter": 100,
+   "label": "Chapter 100",
+   "people": [
+    {
+     "name": "Eusthenes",
+     "also": [],
+     "line": "Chapter 2.XXV.—How Panurge, Carpalin, Eusthenes, and Epistemon, the gentlemen attendants of Pantagruel, vanquished and discomfited six hundred and threescore horsemen very cunningly.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Almighty",
+     "also": [],
+     "line": "For thou art the Almighty, who in thine own cause, and where thine own business is taken to heart, canst defend it far beyond all that we can conceive, thou who hast thousand thousands of hundreds of millions of legions of angels, the…",
+     "from": 100,
+     "from_label": "Chapter 100"
+    }
+   ]
+  },
+  {
+   "chapter": 101,
+   "label": "Chapter 101",
+   "people": [
+    {
+     "name": "Pope Julius",
+     "also": [
+      "Pope"
+     ],
+     "line": "By the belly of Sanct Buff, let us talk of our drink: I never drink but at my hours, like the Pope’s mule.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "King Tigranes",
+     "also": [],
+     "line": "The King Tigranes, a mender of thatched houses.",
+     "from": 101,
+     "from_label": "Chapter 101"
+    },
+    {
+     "name": "Master John Le Maire",
+     "also": [],
+     "line": "I saw Master John Le Maire there personate the Pope in such fashion that he made all the poor kings and popes of this world kiss his feet, and, taking great state upon him, gave them his benediction, saying, Get the pardons, rogues, get…",
+     "from": 101,
+     "from_label": "Chapter 101"
+    }
+   ]
+  },
+  {
+   "chapter": 107,
+   "label": "Chapter 107",
+   "people": [
+    {
+     "name": "Venus",
+     "also": [],
+     "line": "To you it was to whom Paris ought to have adjudged the golden apple, not to Venus, no, nor to Juno, nor to Minerva, for never was there so much magnificence in Juno, so much wisdom in Minerva, nor so much comeliness in Venus as there is in…",
+     "from": 92,
+     "from_label": "Chapter 92"
+    },
+    {
+     "name": "Scriptures",
+     "also": [],
+     "line": "I’ll be judged by the blind born so renowned in the sacred Scriptures, who, having at his choice to ask whatever he would from him who is Almighty, and whose word in an instant is effectually performed, asked nothing else but that he might…",
+     "from": 107,
+     "from_label": "Chapter 107"
+    },
+    {
+     "name": "Corinth",
+     "also": [],
+     "line": "When Philip, King of Macedon, enterprised the siege and ruin of Corinth, the Corinthians having received certain intelligence by their spies that he with a numerous army in battle-rank was coming against them, were all of them, not without…",
+     "from": 107,
+     "from_label": "Chapter 107"
+    }
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Chapter 109",
+   "people": [
+    {
+     "name": "King Euergetes",
+     "also": [],
+     "line": "Therefore was he by all men deservedly entitled the Great King Euergetes, that is to say, Benefactor, which style he obtained by virtue of the command of Jupiter to (one) Pamyla.",
+     "from": 109,
+     "from_label": "Chapter 109"
+    }
+   ]
+  },
+  {
+   "chapter": 113,
+   "label": "Chapter 113",
+   "people": [
+    {
+     "name": "King Louis",
+     "also": [],
+     "line": "Therefore would I beseech you to leave me some few centuries of debts; as King Louis the Eleventh, exempting from suits in law the Reverend Miles d’Illiers, Bishop of Chartres, was by the said bishop most earnestly solicited to leave him…",
+     "from": 113,
+     "from_label": "Chapter 113"
+    },
+    {
+     "name": "Reverend Miles",
+     "also": [],
+     "line": "…me some few centuries of debts; as King Louis the Eleventh, exempting from suits in law the Reverend Miles d’Illiers, Bishop of Chartres, was by the said bishop most earnestly solicited to leave him some few for the exercise of his mind.",
+     "from": 113,
+     "from_label": "Chapter 113"
+    }
+   ]
+  },
+  {
+   "chapter": 114,
+   "label": "Chapter 114",
+   "people": [
+    {
+     "name": "King Crackart",
+     "also": [],
+     "line": "Just so did the King Crackart, after the battle of the Cornets, not cashier us (speaking properly), I mean me and the Quail-caller, but for our refreshment remanded us to our houses; and he is as yet seeking after his own.",
+     "from": 114,
+     "from_label": "Chapter 114"
+    }
+   ]
+  },
+  {
+   "chapter": 115,
+   "label": "Chapter 115",
+   "people": [
+    {
+     "name": "Galen",
+     "also": [],
+     "line": "True it is, that this little is more savoury and delicious than the great quantities of other sorts of meat, because the marrow (as Galen testifieth, 5. facult. nat. & 11. de usu partium) is a nourishment most perfectly elaboured by nature.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 116,
+   "label": "Chapter 116",
+   "people": [
+    {
+     "name": "Moses",
+     "also": [],
+     "line": "I consider that Moses, the meekest man that was in his time upon the earth, did severely punish the mutinous and seditious people of Israel.",
+     "from": 60,
+     "from_label": "Chapter 60"
+    },
+    {
+     "name": "Dame Nature",
+     "also": [],
+     "line": "Take notice, sir, quoth Panurge, when Dame Nature had prompted him to his own arming, what part of the body it was, where, by her inspiration, he clapped on the first harness.",
+     "from": 116,
+     "from_label": "Chapter 116"
+    },
+    {
+     "name": "Lord Humphrey de Merville",
+     "also": [],
+     "line": "For this and other causes, the Lord Humphrey de Merville, following of his king to a certain warlike expedition, whilst he was in trying upon his own person a new suit of armour, for of his old rusty harness he could make no more use, by…",
+     "from": 116,
+     "from_label": "Chapter 116"
+    }
+   ]
+  },
+  {
+   "chapter": 118,
+   "label": "Chapter 118",
+   "people": [
+    {
+     "name": "Socrates",
+     "also": [],
+     "line": "…lottery have many hit upon their destinies; as is testified in the person of Socrates, who, whilst he was in prison, hearing the recitation of this verse of Homer, said of Achilles in the Ninth of the Iliads— Emati ke tritato Phthien…",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "Mr. Peter Amy",
+     "also": [],
+     "line": "When Mr. Peter Amy did in like manner explore and make trial if he should escape the ambush of the hobgoblins who lay in wait all-to-bemaul him, he fell upon this verse in the Third of the Aeneids— Heu! fuge crudeles terras, fuge littus…",
+     "from": 118,
+     "from_label": "Chapter 118"
+    }
+   ]
+  },
+  {
+   "chapter": 120,
+   "label": "Chapter 120",
+   "people": [
+    {
+     "name": "Juno",
+     "also": [],
+     "line": "Juno was born, who, under the rainbow, Was a-bird-catching with her duck below: When her with such a grievous trick they plied That she had almost been bethwacked by it.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Sir Martin Wagstaff",
+     "also": [],
+     "line": "Sir Martin Wagstaff will perform that office, and in default of a cudgel, the devil gulp him, if I should not eat her up quick, as Candaul the Lydian king did his wife, whom he ravened and devoured.",
+     "from": 120,
+     "from_label": "Chapter 120"
+    }
+   ]
+  },
+  {
+   "chapter": 121,
+   "label": "Chapter 121",
+   "people": [
+    {
+     "name": "Virgil",
+     "also": [],
+     "line": "Such was the branch of gold consecrated to the subterranean goddess, which Virgil treats of so sublimely.",
+     "from": 107,
+     "from_label": "Chapter 107"
+    }
+   ]
+  },
+  {
+   "chapter": 122,
+   "label": "Chapter 122",
+   "people": [
+    {
+     "name": "Cornish",
+     "also": [],
+     "line": "And my wife will be jocund, feat, compt, neat, quaint, dainty, trim, tricked up, brisk, smirk, and smug, even as a pretty little Cornish chough.",
+     "from": 122,
+     "from_label": "Chapter 122"
+    },
+    {
+     "name": "Father John",
+     "also": [],
+     "line": "Then cried out Father John with a loud voice, He tells the truth; upon my conscience, thou wilt be a cuckold—an honest one, I warrant thee.",
+     "from": 122,
+     "from_label": "Chapter 122"
+    }
+   ]
+  },
+  {
+   "chapter": 123,
+   "label": "Chapter 123",
+   "people": [
+    {
+     "name": "Mr. Mush",
+     "also": [],
+     "line": "He shall be craftier, and do far greater wonders than ever did Mr. Mush, who shall be able any more this year to bring me on the stage of preparation for a dreaming verdict.",
+     "from": 123,
+     "from_label": "Chapter 123"
+    }
+   ]
+  },
+  {
+   "chapter": 124,
+   "label": "Chapter 124",
+   "people": [
+    {
+     "name": "King Darius",
+     "also": [],
+     "line": "…the Great, immediately after his having obtained a glorious victory over the King Darius in Arbela, refused, in the presence of the splendid and illustrious courtiers that were about him, to give audience to a poor certain…",
+     "from": 124,
+     "from_label": "Chapter 124"
+    }
+   ]
+  },
+  {
+   "chapter": 127,
+   "label": "Chapter 127",
+   "people": [
+    {
+     "name": "Herodotus",
+     "also": [],
+     "line": "You do not then believe what Herodotus wrote of two children, who, at the special command and appointment of Psammeticus, King of Egypt, having been kept in a petty country cottage, where they were nourished and entertained in a perpetual…",
+     "from": 127,
+     "from_label": "Chapter 127"
+    },
+    {
+     "name": "Sister Fatbum",
+     "also": [],
+     "line": "You know very well how at Brignoles, when the religious nun, Sister Fatbum, was made big with child by the young Stiffly-stand-to’t, her pregnancy came to be known, and she cited by the abbess, and, in a full convention of the convent…",
+     "from": 127,
+     "from_label": "Chapter 127"
+    },
+    {
+     "name": "Sir Nello de Gabrielis",
+     "also": [],
+     "line": "…very seriously reporteth that even in his time there was in Eugubia one named Sir Nello de Gabrielis, who, although he by a sad mischance became altogether deaf, understood nevertheless everyone that talked in the Italian dialect…",
+     "from": 127,
+     "from_label": "Chapter 127"
+    }
+   ]
+  },
+  {
+   "chapter": 129,
+   "label": "Chapter 129",
+   "people": [
+    {
+     "name": "Raminagrobis",
+     "also": [],
+     "line": "Chapter 3.XXI.—How Panurge consulteth with an old French poet, named Raminagrobis.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lady Broadsow",
+     "also": [],
+     "line": "We have here, near to the town of Villomere, a man that is both old and a poet, to wit, Raminagrobis, who to his second wife espoused my Lady Broadsow, on whom he begot the fair Basoche.",
+     "from": 129,
+     "from_label": "Chapter 129"
+    }
+   ]
+  },
+  {
+   "chapter": 130,
+   "label": "Chapter 130",
+   "people": [
+    {
+     "name": "Jacobins",
+     "also": [],
+     "line": "…take me, if I do not! he doth so villainously rail at the Mendicant Friars and Jacobins, who are the two hemispheres of the Christian world; by whose gyronomonic circumbilvaginations, as by two celivagous filopendulums, all the…",
+     "from": 130,
+     "from_label": "Chapter 130"
+    }
+   ]
+  },
+  {
+   "chapter": 131,
+   "label": "Chapter 131",
+   "people": [
+    {
+     "name": "Troy",
+     "also": [],
+     "line": "…As a Mason Does--2-29-204 The giants, seeing all their camp drowned, carried away their king Anarchus upon their backs as well as they could out of the fort, as Aeneas did to his father Anchises, in the time of the conflagration of Troy.",
+     "from": 100,
+     "from_label": "Chapter 100"
+    },
+    {
+     "name": "Anchises",
+     "also": [],
+     "line": "…As a Mason Does--2-29-204 The giants, seeing all their camp drowned, carried away their king Anarchus upon their backs as well as they could out of the fort, as Aeneas did to his father Anchises, in the time of the conflagration of Troy.",
+     "from": 100,
+     "from_label": "Chapter 100"
+    },
+    {
+     "name": "Monsieur Lucifer",
+     "also": [],
+     "line": "…not hear the rustling, thumping bustle of their strokes and blows, as they scuffle with one another, like true devils indeed, who shall gulp up the Raminagrobis soul, and be the first bringer of it, whilst it is hot, to Monsieur Lucifer?",
+     "from": 131,
+     "from_label": "Chapter 131"
+    },
+    {
+     "name": "Mr. Greasyfist",
+     "also": [],
+     "line": "…and division in the continuity of their aerial and invisible substances; as if some lackey, snatching at the lard-slices stuck in a piece of roast meat on the spit, should get from Mr. Greasyfist a good rap on the knuckles with a cudgel.",
+     "from": 131,
+     "from_label": "Chapter 131"
+    }
+   ]
+  },
+  {
+   "chapter": 132,
+   "label": "Chapter 132",
+   "people": [
+    {
+     "name": "Argives",
+     "also": [],
+     "line": "…all people, and all languages and nations, except the ancient Syracusans and certain Argives, who had cross and thwarting souls, when they mean outwardly to give evidence of their sorrow, go in black; and all mourning is done with black.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Tiresias",
+     "also": [],
+     "line": "…was of old, quoth Epistemon, the custom of the grand vaticinator and prophet Tiresias, who used always, by way of a preface, to say openly and plainly at the beginning of his divinations and predictions that what he was to tell would…",
+     "from": 130,
+     "from_label": "Chapter 130"
+    },
+    {
+     "name": "Enguerrant",
+     "also": [],
+     "line": "…a hare’s ears tied to it, either the aforesaid vainglorious champion, or that Enguerrant, who having forgot the art and manner of writing histories set down by the Samosatian philosopher, maketh a most tediously long narrative and…",
+     "from": 132,
+     "from_label": "Chapter 132"
+    }
+   ]
+  },
+  {
+   "chapter": 133,
+   "label": "Chapter 133",
+   "people": [
+    {
+     "name": "Martial",
+     "also": [],
+     "line": "Then, in turning to Epistemon, he said: Lo here the true Olus of Martial, who addicted and devoted himself wholly to the observing the miseries, crosses, and calamities of others, whilst his own wife, in the interim, did keep an open…",
+     "from": 133,
+     "from_label": "Chapter 133"
+    },
+    {
+     "name": "Lady Giacoma Rodogina",
+     "also": [],
+     "line": "By gastromancy, which kind of ventral fatiloquency was for a long time together used in Ferrara by Lady Giacoma Rodogina, the Engastrimythian prophetess.",
+     "from": 133,
+     "from_label": "Chapter 133"
+    }
+   ]
+  },
+  {
+   "chapter": 134,
+   "label": "Chapter 134",
+   "people": [
+    {
+     "name": "Salmigondinois",
+     "also": [],
+     "line": "…no malefactor shall by justice be executed within my jurisdiction of Salmigondinois, who shall not, for a day or two at least before, be permitted to culbut and foraminate onocrotalwise, that there remain not in all his vessels…",
+     "from": 134,
+     "from_label": "Chapter 134"
+    }
+   ]
+  },
+  {
+   "chapter": 135,
+   "label": "Chapter 135",
+   "people": [
+    {
+     "name": "Mahomet",
+     "also": [],
+     "line": "…Priapaean prowess of the fabulous fornicators, Hercules, Proculus Caesar, and Mahomet, who in his Alkoran doth vaunt that in his cods he had the vigour of three score bully ruffians; but let no zealous Christian trust the rogue,—the…",
+     "from": 135,
+     "from_label": "Chapter 135"
+    }
+   ]
+  },
+  {
+   "chapter": 136,
+   "label": "Chapter 136",
+   "people": [
+    {
+     "name": "Hans Carvel",
+     "also": [
+      "Master Carvel"
+     ],
+     "line": "For Hans Carvel, the king of Melinda’s jeweller, esteemed them at the rate of threescore nine millions, eight hundred ninety-four thousand, and eighteen French crowns of Berry, and at so much did the Foucres of Augsburg prize them.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "King Pantagruel",
+     "also": [],
+     "line": "…I doubt most, and have greatest reason to dread and suspect is, that through some long absence of our King Pantagruel (to whom I must needs bear company should he go to all the devils of Barathrum), my future wife shall make me a cuckold.",
+     "from": 136,
+     "from_label": "Chapter 136"
+    }
+   ]
+  },
+  {
+   "chapter": 137,
+   "label": "Chapter 137",
+   "people": [
+    {
+     "name": "Father Hippothadee",
+     "also": [],
+     "line": "Therefore, on the next ensuing Sunday, let the divine be our godly Father Hippothadee, the physician our honest Master Rondibilis, and our legist our friend Bridlegoose.",
+     "from": 137,
+     "from_label": "Chapter 137"
+    },
+    {
+     "name": "Master Rondibilis",
+     "also": [],
+     "line": "Therefore, on the next ensuing Sunday, let the divine be our godly Father Hippothadee, the physician our honest Master Rondibilis, and our legist our friend Bridlegoose.",
+     "from": 137,
+     "from_label": "Chapter 137"
+    },
+    {
+     "name": "Boissonet",
+     "also": [],
+     "line": "…for the promoval of the good of that youth, or otherwise serve for bettering of the dignity and office of the worthy Boissonet, whom I do so love and respect for one of the ablest and most sufficient in his way that anywhere are extant.",
+     "from": 137,
+     "from_label": "Chapter 137"
+    }
+   ]
+  },
+  {
+   "chapter": 139,
+   "label": "Chapter 139",
+   "people": [
+    {
+     "name": "Hippocrates",
+     "also": [],
+     "line": "For, according to the sentence of Hippocrates, Youth is impatient of hunger, chiefly if it be vigorous, lively, frolic, brisk, stirring, and bouncing.",
+     "from": 110,
+     "from_label": "Chapter 110"
+    },
+    {
+     "name": "Father Scyllino",
+     "also": [],
+     "line": "That is the very same thing, quoth Friar John, which Father Scyllino, Prior of Saint Victor at Marseilles, calleth by the name of maceration and taming of the flesh.",
+     "from": 139,
+     "from_label": "Chapter 139"
+    }
+   ]
+  },
+  {
+   "chapter": 140,
+   "label": "Chapter 140",
+   "people": [
+    {
+     "name": "Dionysius",
+     "also": [],
+     "line": "Gellius, lib. 3, c. 15, and many other writers,—to Diagoras the Rhodian, Chilon, Sophocles, Dionysius the tyrant of Sicily, Philippides, Philemon, Polycrates, Philistion, M. Juventi, and others who died with joy.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 141,
+   "label": "Chapter 141",
+   "people": [
+    {
+     "name": "Vulcan",
+     "also": [],
+     "line": "By the belly of Saint Buff, quoth Panurge, should I be Vulcan, whom the poet blazons?",
+     "from": 120,
+     "from_label": "Chapter 120"
+    },
+    {
+     "name": "Monsieur Cuckoldry",
+     "also": [],
+     "line": "Nevertheless, so importuned was he by the continual supplications of Monsieur Cuckoldry, that he, in fine, placed him in the rank, list, roll, rubric, and catalogue, and appointed honours, sacrifices, and festival rites to be observed on…",
+     "from": 141,
+     "from_label": "Chapter 141"
+    }
+   ]
+  },
+  {
+   "chapter": 143,
+   "label": "Chapter 143",
+   "people": [
+    {
+     "name": "Sparta",
+     "also": [],
+     "line": "Such another answer, quoth Pantagruel, was once made by a certain bouncing wench of Sparta, who being asked if at any time she had had to do with a man?",
+     "from": 143,
+     "from_label": "Chapter 143"
+    },
+    {
+     "name": "Doctor Rondibilis",
+     "also": [],
+     "line": "…to wit, whether he should marry, or not marry? that Father Hippothadee and Doctor Rondibilis had already despatched their resolutions thereupon; and that, just as his majesty was coming in, the faithful Trouillogan in the delivery of…",
+     "from": 143,
+     "from_label": "Chapter 143"
+    }
+   ]
+  },
+  {
+   "chapter": 144,
+   "label": "Chapter 144",
+   "people": [
+    {
+     "name": "Saint Christopher",
+     "also": [],
+     "line": "…himself up to his very ballocks, and layeth upon his back, like a fair little Saint Christopher, the load of the said supplicant Dodin, and so carried him gaily and with a good will, as Aeneas bore his father Anchises through the…",
+     "from": 131,
+     "from_label": "Chapter 131"
+    },
+    {
+     "name": "Master Somebody",
+     "also": [],
+     "line": "By the belly of the wooden horse at Troy, Master Somebody, I shall bang, belam thee, and claw thee well for thy labour.",
+     "from": 144,
+     "from_label": "Chapter 144"
+    }
+   ]
+  },
+  {
+   "chapter": 145,
+   "label": "Chapter 145",
+   "people": [
+    {
+     "name": "John Andrew",
+     "also": [],
+     "line": "…I suppose, swerve much from the purpose in hand, if I relate unto you what John Andrew said upon the return of a papal writ, which was directed to the mayor and burgesses of Rochelle, and after him by Panorme, upon the same pontifical…",
+     "from": 145,
+     "from_label": "Chapter 145"
+    }
+   ]
+  },
+  {
+   "chapter": 148,
+   "label": "Chapter 148",
+   "people": [
+    {
+     "name": "Master Othoman Vadet",
+     "also": [],
+     "line": "The late Master Othoman Vadet (Vadere), a prime physician, as you would say, Cod. de Comit. et Archi. lib. 12, hath frequently told me that the lack and default of bodily exercise is the chief, if not the sole and only cause of the little…",
+     "from": 148,
+     "from_label": "Chapter 148"
+    },
+    {
+     "name": "Master Tielman Picquet",
+     "also": [],
+     "line": "And at the very same time was Master Tielman Picquet one of the players of that game of muss.",
+     "from": 148,
+     "from_label": "Chapter 148"
+    }
+   ]
+  },
+  {
+   "chapter": 149,
+   "label": "Chapter 149",
+   "people": [
+    {
+     "name": "Dandin",
+     "also": [],
+     "line": "Then was it that I came in pudding time, Dandin, my son, nor is the fat of bacon more relishing to boiled peas than was my verdict then agreeable to them.",
+     "from": 149,
+     "from_label": "Chapter 149"
+    }
+   ]
+  },
+  {
+   "chapter": 152,
+   "label": "Chapter 152",
+   "people": [
+    {
+     "name": "Talmudists",
+     "also": [],
+     "line": "In doing whereof he did not stray from the sense of Talmudists, who say that there is so little harm in that manner of searching the truth, that in the anxiety and perplexedness of human wits God oftentimes manifesteth the secret pleasure…",
+     "from": 152,
+     "from_label": "Chapter 152"
+    },
+    {
+     "name": "Effege",
+     "also": [],
+     "line": "He dying, she, after the expiring of a year and day, married again, and to her second husband bore a boy called Effege.",
+     "from": 152,
+     "from_label": "Chapter 152"
+    }
+   ]
+  },
+  {
+   "chapter": 154,
+   "label": "Chapter 154",
+   "people": [
+    {
+     "name": "Triboulet",
+     "also": [],
+     "line": "Chapter 3.XXXVIII.—How Triboulet is set forth and blazed by Pantagruel and Panurge.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Be",
+     "also": [],
+     "line": "Be as fastidious as you will; make up your mind to recognize only those who are, without any manner of doubt, beyond and above all others; however few the names you keep, Rabelais’ will always remain.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 155,
+   "label": "Chapter 155",
+   "people": [
+    {
+     "name": "Xenomanes",
+     "also": [],
+     "line": "To this Panurge made answer, that his friend Xenomanes would abundantly suffice for the plenary discharge and performance of the sibyl’s office; and that, furthermore, in passing through the Lanternatory revelling country, they should take…",
+     "from": 155,
+     "from_label": "Chapter 155"
+    },
+    {
+     "name": "Lord Debitis",
+     "also": [],
+     "line": "…conducting away of Triboulet, in his passing by hearkened a little to the discourse they were upon; then spoke out, saying, Ho, Panurge, master freeman, take my Lord Debitis at Calais alongst with you, for he is goud-fallot, a good fellow.",
+     "from": 155,
+     "from_label": "Chapter 155"
+    }
+   ]
+  },
+  {
+   "chapter": 156,
+   "label": "Chapter 156",
+   "people": [
+    {
+     "name": "Proserpina",
+     "also": [],
+     "line": "The bargain was, that, of that throatful, she Should of Proserpina have two eggs free; And if that she thereafter should be found, She to a hawthorn hill should be fast bound.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Priamus",
+     "also": [],
+     "line": "Priamus, a seller of old clouts.",
+     "from": 101,
+     "from_label": "Chapter 101"
+    }
+   ]
+  },
+  {
+   "chapter": 158,
+   "label": "Chapter 158",
+   "people": [
+    {
+     "name": "Ulysses",
+     "also": [],
+     "line": "Ulysses, a hay-mower.",
+     "from": 101,
+     "from_label": "Chapter 101"
+    },
+    {
+     "name": "Arabians",
+     "also": [],
+     "line": "For I see that all good historiographers have thus handled their chronicles, not only the Arabians, Barbarians, and Latins, but also the gentle Greeks, who were eternal drinkers.",
+     "from": 72,
+     "from_label": "Chapter 72"
+    },
+    {
+     "name": "Aesculapius",
+     "also": [],
+     "line": "Were it Aesculapius himself, his body would immediately rot, and the chafing soul, full of indignation, take its flight to all the devils of hell after my money.",
+     "from": 111,
+     "from_label": "Chapter 111"
+    },
+    {
+     "name": "King Juba",
+     "also": [],
+     "line": "…from the king Eupator; Telephion from Telephus; Euphorbium from Euphorbus, King Juba’s physician; Clymenos from Clymenus; Alcibiadium from Alcibiades; Gentiane from Gentius, King of Sclavonia, and so forth, through a great many other…",
+     "from": 158,
+     "from_label": "Chapter 158"
+    }
+   ]
+  },
+  {
+   "chapter": 159,
+   "label": "Chapter 159",
+   "people": [
+    {
+     "name": "King Latinus",
+     "also": [],
+     "line": "…manner of Phyllis, Queen of Thracia, of Bonosus, Emperor of Rome, of Amata, King Latinus’s wife, of Iphis, Autolycus, Lycambe, Arachne, Phaedra, Leda, Achius, King of Lydia, and many thousands more, who were chiefly angry and vexed at…",
+     "from": 159,
+     "from_label": "Chapter 159"
+    }
+   ]
+  },
+  {
+   "chapter": 160,
+   "label": "Chapter 160",
+   "people": [
+    {
+     "name": "Larignum",
+     "also": [],
+     "line": "To which ordinance all of them were obedient, save only those as were within the garrison of Larignum, who, trusting in the natural strength of the place, would not pay their contribution.",
+     "from": 160,
+     "from_label": "Chapter 160"
+    }
+   ]
+  },
+  {
+   "chapter": 161,
+   "label": "Chapter 161",
+   "people": [
+    {
+     "name": "Roman",
+     "also": [],
+     "line": "The contrast between the modern form of the word and its Roman garb produces the most amusing effect.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Cato",
+     "also": [],
+     "line": "…they would sometimes separate the water from the wine that was therewith mixed, as Cato teacheth, De re rustica, and Pliny with an ivy cup would wash the wine in a basinful of water, then take it out again with a funnel as pure as ever.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Mr. Bays",
+     "also": [],
+     "line": "…of taking prefaces, as there are but two kinds of prologues to plays; for Mr. Bays was doubtless in the right when he said that if thunder and lightning could not fright an audience into complaisance, the sight of the poet with a…",
+     "from": 161,
+     "from_label": "Chapter 161"
+    },
+    {
+     "name": "Mr. Translator",
+     "also": [],
+     "line": "…performance; for, after all, you readers care no more for this or that apology, or pretence of Mr. Translator, if the version does not please you, than we do for a blundering cook’s excuse after he has spoiled a good dish in the dressing.",
+     "from": 161,
+     "from_label": "Chapter 161"
+    }
+   ]
+  },
+  {
+   "chapter": 162,
+   "label": "Chapter 162",
+   "people": [
+    {
+     "name": "Latona",
+     "also": [],
+     "line": "He foolishly answered, No; if Latona, the mother of those lovely twins, Phoebus and Diana, begot thee.",
+     "from": 162,
+     "from_label": "Chapter 162"
+    },
+    {
+     "name": "Lord Cardinal du Bellay",
+     "also": [],
+     "line": "…to confirm me these happy news at Paris; and also lately, when you visited my Lord Cardinal du Bellay, who, for the benefit of his health, after a lingering distemper, was retired to St. Maur, that place (or rather paradise) of…",
+     "from": 162,
+     "from_label": "Chapter 162"
+    }
+   ]
+  },
+  {
+   "chapter": 163,
+   "label": "Chapter 163",
+   "people": [
+    {
+     "name": "Bacchus",
+     "also": [],
+     "line": "Chapter 5.XXXIX.—How we saw Bacchus’s army drawn up in battalia in mosaic work.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Tom",
+     "also": [],
+     "line": "The light-heeled deity saw that it was honest Tom, who asked for his lost hatchet; and accordingly he made his report to the synod.",
+     "from": 163,
+     "from_label": "Chapter 163"
+    },
+    {
+     "name": "Germans",
+     "also": [],
+     "line": "…and commend above the skies the ancient memorable institution of the pristine Germans, who ordained the responses and documents of old women to be highly extolled, most cordially reverenced, and prized at a rate in nothing inferior to…",
+     "from": 124,
+     "from_label": "Chapter 124"
+    },
+    {
+     "name": "Icaromenippus",
+     "also": [],
+     "line": "And sometimes they did talk together as Icaromenippus did to Jupiter, according to the report of Lucian.",
+     "from": 72,
+     "from_label": "Chapter 72"
+    },
+    {
+     "name": "Pantagruelism",
+     "also": [],
+     "line": "So I perceive in them all one and the same specifical form, and the like individual properties, which our ancestors called Pantagruelism; by virtue whereof they will bear with anything that floweth from a good, free, and loyal heart.",
+     "from": 107,
+     "from_label": "Chapter 107"
+    },
+    {
+     "name": "Landerousse",
+     "also": [],
+     "line": "As it evidently appeareth by the usurers of Landerousse, who not long since hanged themselves because the price of the corn and wines was fallen by the return of a gracious season.",
+     "from": 111,
+     "from_label": "Chapter 111"
+    },
+    {
+     "name": "King Jupiter",
+     "also": [],
+     "line": "King Jupiter, answered Priapus, standing up and taking off his cowl, his snout uncased and reared up, fiery and stiffly propped, since you compare the one to a yelping snarling cur and the other to sly Reynard the fox, my advice is, with…",
+     "from": 163,
+     "from_label": "Chapter 163"
+    },
+    {
+     "name": "Lord Jupiter",
+     "also": [],
+     "line": "…without ceasing was roaring out, by way of litany, at every repetition of his supplications, My hatchet, Lord Jupiter, my hatchet! my hatchet! only my hatchet, O Jupiter, or money to buy another, and nothing else! alas, my poor hatchet!",
+     "from": 163,
+     "from_label": "Chapter 163"
+    },
+    {
+     "name": "Master Peter du Coignet",
+     "also": [],
+     "line": "And because, according to the Limosin proverb, to make an oven’s mouth there must be three stones, you may associate them with Master Peter du Coignet, whom you formerly petrified for the same cause.",
+     "from": 163,
+     "from_label": "Chapter 163"
+    },
+    {
+     "name": "Monsieur Priapus",
+     "also": [],
+     "line": "You deal too kindly by them, said Jupiter, for aught I see, Monsieur Priapus.",
+     "from": 163,
+     "from_label": "Chapter 163"
+    },
+    {
+     "name": "Lord Jupeter--4-00-400 Long John",
+     "also": [],
+     "line": "My Hatchet, Lord Jupeter--4-00-400 Long John to bed went to his bride, And laid a mallet by his side: What means this mallet, John? saith she.",
+     "from": 163,
+     "from_label": "Chapter 163"
+    }
+   ]
+  },
+  {
+   "chapter": 165,
+   "label": "Chapter 165",
+   "people": [
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "Chapter 5.XL.—How the battle in which the good Bacchus overthrew the Indians was represented in mosaic work.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Thalassa",
+     "also": [],
+     "line": "The old gentleman, according to the laudable custom of the primitive Christians, devoutly prayed for the happy voyage of his son and his whole company, and then they took shipping at the port of Thalassa.",
+     "from": 165,
+     "from_label": "Chapter 165"
+    },
+    {
+     "name": "King David",
+     "also": [],
+     "line": "After the prayers was melodiously sung a psalm of the holy King David, which begins, When Israel went out of Egypt; and that being ended, tables were placed upon deck, and a feast speedily served up.",
+     "from": 165,
+     "from_label": "Chapter 165"
+    }
+   ]
+  },
+  {
+   "chapter": 166,
+   "label": "Chapter 166",
+   "people": [
+    {
+     "name": "Scythian",
+     "also": [],
+     "line": "If you wonder at this, wonder rather at the tails of the Scythian rams, which weighed above thirty pounds each; and of the Surian sheep, who need, if Tenaud say true, a little cart at their heels to bear up their tail, it is so long and…",
+     "from": 26,
+     "from_label": "Chapter 26"
+    },
+    {
+     "name": "King Megistus",
+     "also": [],
+     "line": "…with every needful particular, action, countenance, look, gait, feature, and deportment, being an original by Master Charles Charmois, principal painter to King Megistus; and he paid for them in the court fashion, with conge and grimace.",
+     "from": 166,
+     "from_label": "Chapter 166"
+    },
+    {
+     "name": "King Philophanes",
+     "also": [],
+     "line": "Pantagruel, inquiring who governed there, heard that it was King Philophanes, absent at that time upon account of the marriage of his brother Philotheamon with the infanta of the kingdom of Engys.",
+     "from": 166,
+     "from_label": "Chapter 166"
+    }
+   ]
+  },
+  {
+   "chapter": 168,
+   "label": "Chapter 168",
+   "people": [
+    {
+     "name": "Redeemer",
+     "also": [],
+     "line": "My dearest son, the peace of Jesus Christ our Redeemer be with thee.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Stoics",
+     "also": [],
+     "line": "…live and die ungrateful; unless that crime be redressed by the sentence of the Stoics, who say that there are three parts in a benefit, the one of the giver, the other of the receiver, the third of the remunerator; and that the receiver…",
+     "from": 168,
+     "from_label": "Chapter 168"
+    }
+   ]
+  },
+  {
+   "chapter": 169,
+   "label": "Chapter 169",
+   "people": [
+    {
+     "name": "King Ohabe",
+     "also": [],
+     "line": "We were told also that if we touched at the great kingdom of Gebarim, we should be honourably received and treated by the sovereign of that country, King Ohabe, who, as well as all his subjects, speaks Touraine French.",
+     "from": 169,
+     "from_label": "Chapter 169"
+    }
+   ]
+  },
+  {
+   "chapter": 175,
+   "label": "Chapter 175",
+   "people": [
+    {
+     "name": "Lord Philip Strozzi",
+     "also": [],
+     "line": "I cannot imagine what kind of pleasure you can have taken in gazing on the lions and Africans (so methinks you call their tigers) near the belfry, or in ogling the porcupines and estridges in the Lord Philip Strozzi’s palace.",
+     "from": 175,
+     "from_label": "Chapter 175"
+    },
+    {
+     "name": "Mr. Poet",
+     "also": [],
+     "line": "…into one of the tents, where his cooks used to dress his meat, and finding there poet Antagoras frying a conger, and holding the pan himself, merrily asked him, Pray, Mr. Poet, was Homer frying congers when he wrote the deeds of Agamemnon?",
+     "from": 175,
+     "from_label": "Chapter 175"
+    }
+   ]
+  },
+  {
+   "chapter": 176,
+   "label": "Chapter 176",
+   "people": [
+    {
+     "name": "Sir Oudart",
+     "also": [
+      "Oudart"
+     ],
+     "line": "…among them) he sent for one Loire, his baker, and his spouse, and for one Oudart, the vicar of his parish, who was also his butler, as the custom was then in France; then said to them before his gentlemen and other servants: You all…",
+     "from": 176,
+     "from_label": "Chapter 176"
+    }
+   ]
+  },
+  {
+   "chapter": 177,
+   "label": "Chapter 177",
+   "people": [
+    {
+     "name": "Mr. Steward",
+     "also": [],
+     "line": "In the second place, you, Mr. Steward, take this silver basin; I give it you freely.",
+     "from": 177,
+     "from_label": "Chapter 177"
+    }
+   ]
+  },
+  {
+   "chapter": 178,
+   "label": "Chapter 178",
+   "people": [
+    {
+     "name": "Lord Basche",
+     "also": [],
+     "line": "…Oudart was toping in his office; the gentlemen were playing at tennis; the Lord Basche at in-and-out with my lady; the waiting-men and gentle-women at push-pin; the officers at lanterloo, and the pages at hot-cockles, giving one…",
+     "from": 178,
+     "from_label": "Chapter 178"
+    }
+   ]
+  },
+  {
+   "chapter": 179,
+   "label": "Chapter 179",
+   "people": [
+    {
+     "name": "Mr. Manhound",
+     "also": [],
+     "line": "…directed his discourse to the bum with the pouting jaw, and told him: What, Mr. Manhound, was it not enough thus to have morcrocastebezasteverestegrigeligoscopapopondrillated us all in our upper members with your botched mittens, but…",
+     "from": 179,
+     "from_label": "Chapter 179"
+    },
+    {
+     "name": "Master King",
+     "also": [],
+     "line": "The devil go with it, said Basche; there was much need indeed that this same Master King (this was the catchpole’s name) should thus break my wife’s back; however, I forgive him now; these are little nuptial caresses.",
+     "from": 179,
+     "from_label": "Chapter 179"
+    }
+   ]
+  },
+  {
+   "chapter": 181,
+   "label": "Chapter 181",
+   "people": [
+    {
+     "name": "Aeschylus",
+     "also": [],
+     "line": "Aeschylus, if Plutarch in his Symposiacs merit any faith, drank composing, and drinking composed.",
+     "from": 107,
+     "from_label": "Chapter 107"
+    },
+    {
+     "name": "King Mecloth",
+     "also": [],
+     "line": "They likewise told us there that the King of Cullan in Bohu had routed the grandees of King Mecloth, and made sad work with the fortresses of Belima.",
+     "from": 181,
+     "from_label": "Chapter 181"
+    }
+   ]
+  },
+  {
+   "chapter": 182,
+   "label": "Chapter 182",
+   "people": [
+    {
+     "name": "Sir Astrophil",
+     "also": [],
+     "line": "Look to the needle of your compass, I beseech you, good Sir Astrophil, and tell us, if you can, whence comes this storm.",
+     "from": 182,
+     "from_label": "Chapter 182"
+    }
+   ]
+  },
+  {
+   "chapter": 183,
+   "label": "Chapter 183",
+   "people": [
+    {
+     "name": "Madame Proserpine",
+     "also": [],
+     "line": "In truth, here is a sad lightning and thundering; I think that all the devils are got loose; it is holiday with them; or else Madame Proserpine is in child’s labour: all the devils dance a morrice.",
+     "from": 183,
+     "from_label": "Chapter 183"
+    }
+   ]
+  },
+  {
+   "chapter": 184,
+   "label": "Chapter 184",
+   "people": [
+    {
+     "name": "Lord Harry",
+     "also": [],
+     "line": "Sound, friend, in the Lord Harry’s name.",
+     "from": 184,
+     "from_label": "Chapter 184"
+    },
+    {
+     "name": "Mr. Abstractor",
+     "also": [],
+     "line": "Confiteor; one poor word or two by way of testament, Friar John, my ghostly father; good Mr. Abstractor, my crony, my Achates, Xenomanes, my all.",
+     "from": 184,
+     "from_label": "Chapter 184"
+    }
+   ]
+  },
+  {
+   "chapter": 188,
+   "label": "Chapter 188",
+   "people": [
+    {
+     "name": "Anacharsis",
+     "also": [],
+     "line": "…not idling and doing nothing, like this tatterdemalion of a monk here, this Friar Jack, who is fain to drink to hearten himself up, and dies for fear. —Rare weather.—I now find the answer of Anacharsis, the noble philosopher, very proper.",
+     "from": 188,
+     "from_label": "Chapter 188"
+    }
+   ]
+  },
+  {
+   "chapter": 189,
+   "label": "Chapter 189",
+   "people": [
+    {
+     "name": "Macrobius",
+     "also": [],
+     "line": "Chapter 4.XXVI.—How the good Macrobius gave us an account of the mansion and decease of the heroes.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Pantagruelists",
+     "also": [],
+     "line": "My masters, the ancient Pantagruelists, have confirmed that which I say, and withal declared it to be not only possible, but also maintained the lawful birth and legitimation of the infant born of a woman in the eleventh month after the…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 191,
+   "label": "Chapter 191",
+   "people": [
+    {
+     "name": "Master Gabriel",
+     "also": [],
+     "line": "…the Lords D’Assier, Chemant, one-eyed Mailly, St. Ayl, Villeneufue-la-Guyart, Master Gabriel, physician of Savillan, Rabelais, Cohuau, Massuau, Majorici, Bullou, Cercu, alias Bourgmaistre, Francis Proust, Ferron, Charles Girard, Francis…",
+     "from": 191,
+     "from_label": "Chapter 191"
+    }
+   ]
+  },
+  {
+   "chapter": 192,
+   "label": "Chapter 192",
+   "people": [
+    {
+     "name": "Thamous",
+     "also": [],
+     "line": "When they were got thither, some of the passengers being asleep, others awake, the rest eating and drinking, a voice was heard that called aloud, Thamous! which cry surprised them all.",
+     "from": 192,
+     "from_label": "Chapter 192"
+    },
+    {
+     "name": "Tiberius",
+     "also": [],
+     "line": "The news of this—many being present then—was soon spread at Rome; insomuch that Tiberius, who was then emperor, sent for this Thamous, and having heard him gave credit to his words.",
+     "from": 192,
+     "from_label": "Chapter 192"
+    }
+   ]
+  },
+  {
+   "chapter": 193,
+   "label": "Chapter 193",
+   "people": [
+    {
+     "name": "Quande",
+     "also": [],
+     "line": "St. Nicholas between Quande and Montsoreau, I honestly mean that it shall be a chapel of rose-water, which shall be where neither cow nor calf shall be fed; for between you and I, I intend to throw it to the bottom of the water.",
+     "from": 188,
+     "from_label": "Chapter 188"
+    },
+    {
+     "name": "Mr. Shrovetide",
+     "also": [],
+     "line": "I bid you good night, sweet Mr. Shrovetide; I recommend to you the Chitterlings, and pray don’t forget the puddings.",
+     "from": 193,
+     "from_label": "Chapter 193"
+    }
+   ]
+  },
+  {
+   "chapter": 196,
+   "label": "Chapter 196",
+   "people": [
+    {
+     "name": "Cyrus",
+     "also": [],
+     "line": "Cyrus, a cowherd.",
+     "from": 101,
+     "from_label": "Chapter 101"
+    }
+   ]
+  },
+  {
+   "chapter": 198,
+   "label": "Chapter 198",
+   "people": [
+    {
+     "name": "Parthians",
+     "also": [],
+     "line": "…day on which Brutus, conquering Spain, taught its strutting dons to truckle under him, and that niggardly miser Crassus was routed and knocked on the head by the Parthians, Pantagruel took his leave of the good Gargantua, his royal father.",
+     "from": 165,
+     "from_label": "Chapter 165"
+    }
+   ]
+  },
+  {
+   "chapter": 199,
+   "label": "Chapter 199",
+   "people": [
+    {
+     "name": "Dido",
+     "also": [],
+     "line": "And such a life also was it assevered to be by Dido in her lamentations.",
+     "from": 144,
+     "from_label": "Chapter 144"
+    }
+   ]
+  },
+  {
+   "chapter": 200,
+   "label": "Chapter 200",
+   "people": [
+    {
+     "name": "Jacob",
+     "also": [],
+     "line": "That word, quoth Epistemon, in ancient times cost very much, and was dearly sold to the children of Jacob.",
+     "from": 122,
+     "from_label": "Chapter 122"
+    },
+    {
+     "name": "Dinah",
+     "also": [],
+     "line": "Thus Jacob’s children destroyed the Sichemites, to revenge the rape of their sister Dinah.",
+     "from": 200,
+     "from_label": "Chapter 200"
+    }
+   ]
+  },
+  {
+   "chapter": 202,
+   "label": "Chapter 202",
+   "people": [
+    {
+     "name": "Chitterling",
+     "also": [],
+     "line": "The serpent that tempted Eve, too, was of the Chitterling kind, and yet it is recorded of him that he was more subtle than any beast of the field.",
+     "from": 202,
+     "from_label": "Chapter 202"
+    }
+   ]
+  },
+  {
+   "chapter": 203,
+   "label": "Chapter 203",
+   "people": [
+    {
+     "name": "King Nebuchadnezzar",
+     "also": [],
+     "line": "Why was Nabuzardan, King Nebuchadnezzar’s head-cook, chosen to the exclusion of all other captains to besiege and destroy Jerusalem?",
+     "from": 203,
+     "from_label": "Chapter 203"
+    }
+   ]
+  },
+  {
+   "chapter": 204,
+   "label": "Chapter 204",
+   "people": [
+    {
+     "name": "Monsieur Ragout",
+     "also": [],
+     "line": "Monsieur Ragout.",
+     "from": 204,
+     "from_label": "Chapter 204"
+    }
+   ]
+  },
+  {
+   "chapter": 205,
+   "label": "Chapter 205",
+   "people": [
+    {
+     "name": "Queen Dick",
+     "also": [],
+     "line": "…teeth like a topaz; its tail long and black, like jet; its feet white, diaphanous and transparent like a diamond, somewhat broad, and of the splay kind, like those of geese, and as Queen Dick’s used to be at Toulouse in the days of yore.",
+     "from": 205,
+     "from_label": "Chapter 205"
+    }
+   ]
+  },
+  {
+   "chapter": 208,
+   "label": "Chapter 208",
+   "people": [
+    {
+     "name": "Wide-nostrils",
+     "also": [],
+     "line": "Chapter 4.XVII.—How Pantagruel came to the islands of Tohu and Bohu; and of the strange death of Wide-nostrils, the swallower of windmills.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 209,
+   "label": "Chapter 209",
+   "people": [
+    {
+     "name": "Mr. Plough-jobber",
+     "also": [],
+     "line": "Ay, but the ground is none of thine, Mr. Plough-jobber, cried the devil, but mine; for since the time that you mocked the pope all this land has been proscribed, adjudged, and abandoned to us.",
+     "from": 209,
+     "from_label": "Chapter 209"
+    }
+   ]
+  },
+  {
+   "chapter": 210,
+   "label": "Chapter 210",
+   "people": [
+    {
+     "name": "Thou",
+     "also": [],
+     "line": "Each one cried out, Thou filthy collier toad, Doth it become thee to be found abroad?",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Lord Lucifer",
+     "also": [],
+     "line": "My Lord Lucifer has the griping in the guts; they’ll make a dainty warm dish for his honour’s maw.",
+     "from": 210,
+     "from_label": "Chapter 210"
+    }
+   ]
+  },
+  {
+   "chapter": 215,
+   "label": "Chapter 215",
+   "people": [
+    {
+     "name": "Homenas",
+     "also": [],
+     "line": "Chapter 4.XLIX.—How Homenas, Bishop of Papimany, showed us the Uranopet decretals.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 219,
+   "label": "Chapter 219",
+   "people": [
+    {
+     "name": "Brutus",
+     "also": [],
+     "line": "In the month of June, on Vesta’s holiday, the very numerical day on which Brutus, conquering Spain, taught its strutting dons to truckle under him, and that niggardly miser Crassus was routed and knocked on the head by the Parthians…",
+     "from": 165,
+     "from_label": "Chapter 165"
+    }
+   ]
+  },
+  {
+   "chapter": 221,
+   "label": "Chapter 221",
+   "people": [
+    {
+     "name": "Egyptians",
+     "also": [],
+     "line": "…spoils and booties which by his victories he had acquired, presenting to the Egyptians, in the open view of the people, a Bactrian camel all black, and a party-coloured slave, in such sort as that the one half of his body was black and…",
+     "from": 107,
+     "from_label": "Chapter 107"
+    },
+    {
+     "name": "Master Gaster",
+     "also": [],
+     "line": "The ruler of this place was one Master Gaster, the first master of arts in this world.",
+     "from": 221,
+     "from_label": "Chapter 221"
+    },
+    {
+     "name": "Doyac",
+     "also": [],
+     "line": "…to the feet, and almost as inaccessible as the mountain of Dauphine, which is somewhat like a toadstool, and was never climbed as any can remember by any but Doyac, who had the charge of King Charles the Eighth’s train of artillery.",
+     "from": 221,
+     "from_label": "Chapter 221"
+    }
+   ]
+  },
+  {
+   "chapter": 224,
+   "label": "Chapter 224",
+   "people": [
+    {
+     "name": "King Belshazzar",
+     "also": [],
+     "line": "…of their fault, I will assure you, if this same god of theirs was not publicly, preciously, and plentifully served in the sacrifices, better yet than Heliogabalus’s idol; nay, more than Bel and the Dragon in Babylon, under King Belshazzar.",
+     "from": 224,
+     "from_label": "Chapter 224"
+    },
+    {
+     "name": "King Antigonus",
+     "also": [],
+     "line": "And as King Antigonus, first of the name, when one Hermodotus (as poets will flatter, especially princes) in some of his fustian dubbed him a god, and made the sun adopt him for his son, said to him: My lasanophore (or, in plain English…",
+     "from": 224,
+     "from_label": "Chapter 224"
+    }
+   ]
+  },
+  {
+   "chapter": 225,
+   "label": "Chapter 225",
+   "people": [
+    {
+     "name": "Master Philibert",
+     "also": [],
+     "line": "…ballists, and catapults, whose shapes were shown to us, not over-well understood by our engineers, architects, and other disciples of Vitruvius; as Master Philibert de l’Orme, King Megistus’s principal architect, has owned to us.",
+     "from": 225,
+     "from_label": "Chapter 225"
+    }
+   ]
+  },
+  {
+   "chapter": 226,
+   "label": "Chapter 226",
+   "people": [
+    {
+     "name": "Turnus",
+     "also": [],
+     "line": "…which is common in Candia, and eat a little of it, presently the shafts come out and all is well again; even as kind Venus cured her beloved byblow Aeneas when he was wounded on the right thigh with an arrow by Juturna, Turnus’s sister.",
+     "from": 226,
+     "from_label": "Chapter 226"
+    },
+    {
+     "name": "Euphorion",
+     "also": [],
+     "line": "Whereof a right pregnant instance by them is given in the nativities of Aeneas and Choroebus; the latter of which two is by Euphorion said to have been a fool, and yet had with the former the same aspects and heavenly genethliac influences.",
+     "from": 145,
+     "from_label": "Chapter 145"
+    }
+   ]
+  },
+  {
+   "chapter": 227,
+   "label": "Chapter 227",
+   "people": [
+    {
+     "name": "Rhizotome",
+     "also": [],
+     "line": "Rhizotome purchased another, wherein Echo was drawn to the life.",
+     "from": 166,
+     "from_label": "Chapter 166"
+    }
+   ]
+  },
+  {
+   "chapter": 229,
+   "label": "Chapter 229",
+   "people": [
+    {
+     "name": "Silenus",
+     "also": [],
+     "line": "For my part, I know what I do when I drink; and it is a true thing (though ‘tis in your Euripides) that is said by that jolly toper Silenus of blessed memory, that— The man’s emphatically mad, Who drinks the best, yet can be sad.",
+     "from": 229,
+     "from_label": "Chapter 229"
+    }
+   ]
+  },
+  {
+   "chapter": 230,
+   "label": "Chapter 230",
+   "people": [
+    {
+     "name": "Madam Proserpine",
+     "also": [],
+     "line": "If thou art so afraid, dunghill, do not go; stay here and be hanged; or go and hide thy loggerhead under Madam Proserpine’s petticoat.",
+     "from": 230,
+     "from_label": "Chapter 230"
+    }
+   ]
+  },
+  {
+   "chapter": 231,
+   "label": "Chapter 231",
+   "people": [
+    {
+     "name": "Sienese",
+     "also": [],
+     "line": "Vinet took it, and made several offers as if he would in good earnest have hit the signor, but all in vain; so the Sienese said to him, Si tu non fai altramente, tu non fai nulla; pero sforzati di adoperarli piu guagliardamente.",
+     "from": 231,
+     "from_label": "Chapter 231"
+    },
+    {
+     "name": "Prithee",
+     "also": [],
+     "line": "Prithee, who will transmit it to the executors?",
+     "from": 185,
+     "from_label": "Chapter 185"
+    }
+   ]
+  },
+  {
+   "chapter": 235,
+   "label": "Chapter 235",
+   "people": [
+    {
+     "name": "Siticines",
+     "also": [],
+     "line": "Chapter 5.II.—How the Ringing Island had been inhabited by the Siticines, who were become birds.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Progne",
+     "also": [],
+     "line": "…copied and done from the needle-work formerly wrought by Philomela, showing to her sister Progne how her brother-in-law Tereus had by force handselled her copyhold, and then cut out her tongue that she might not (as women will) tell tales.",
+     "from": 166,
+     "from_label": "Chapter 166"
+    }
+   ]
+  },
+  {
+   "chapter": 237,
+   "label": "Chapter 237",
+   "people": [
+    {
+     "name": "Iphis",
+     "also": [],
+     "line": "…is done by your frantic inamoradoes, who, when crossed in their wild desires, grow stark staring mad, and choose this life suggested to them by their despair, too cowardly to make them swing, like their brother Iphis of doleful memory.",
+     "from": 237,
+     "from_label": "Chapter 237"
+    }
+   ]
+  },
+  {
+   "chapter": 240,
+   "label": "Chapter 240",
+   "people": [
+    {
+     "name": "Sir Grandpaw",
+     "also": [
+      "Mr. Steed",
+      "Sir Grandpaw Steed"
+     ],
+     "line": "I’ troth, sir, I can but love you and thank you, returned the ass; I’ll wait on you, good Mr. Steed.",
+     "from": 240,
+     "from_label": "Chapter 240"
+    },
+    {
+     "name": "Roger",
+     "also": [],
+     "line": "Roger, who was a wag, had a dish of chat with her, and after some ifs, ands, and buts, hems and heighs on her side, got her in the mind to get up behind him, to go and see his stable, and there take a bit by the bye in a civil way.",
+     "from": 240,
+     "from_label": "Chapter 240"
+    }
+   ]
+  },
+  {
+   "chapter": 241,
+   "label": "Chapter 241",
+   "people": [
+    {
+     "name": "Mr. Antitus",
+     "also": [],
+     "line": "He that spoke last, spoke well, Mr. Antitus, quoth Friar John; while we are looking on these devilish birds we do nothing but blaspheme; and while we are taking a cup we do nothing but praise God.",
+     "from": 241,
+     "from_label": "Chapter 241"
+    }
+   ]
+  },
+  {
+   "chapter": 243,
+   "label": "Chapter 243",
+   "people": [
+    {
+     "name": "Helen",
+     "also": [],
+     "line": "Helen, a broker for chambermaids.",
+     "from": 101,
+     "from_label": "Chapter 101"
+    }
+   ]
+  },
+  {
+   "chapter": 244,
+   "label": "Chapter 244",
+   "people": [
+    {
+     "name": "Thebans",
+     "also": [],
+     "line": "…was the true effigies of Justice Gripe-men-all; far different from the institution of the ancient Thebans, who set up the statues of their dicasts without hands, in marble, silver, or gold, according to their merit, even after their death.",
+     "from": 244,
+     "from_label": "Chapter 244"
+    }
+   ]
+  },
+  {
+   "chapter": 245,
+   "label": "Chapter 245",
+   "people": [
+    {
+     "name": "Mr. Prate-apace",
+     "also": [],
+     "line": "Why, how now, Mr. Prate-apace, cried Gripe-men-all, taking him short, marry come up, who made you so saucy as to open your lips before you were spoken to?",
+     "from": 245,
+     "from_label": "Chapter 245"
+    }
+   ]
+  },
+  {
+   "chapter": 246,
+   "label": "Chapter 246",
+   "people": [
+    {
+     "name": "Mr. Rogue-enough",
+     "also": [],
+     "line": "IMG Furred Law Cats Scrambling After the Crowns--5-13-564 Gripe-men-all, as if he had not heard what Friar John said, directed his discourse to Panurge, saying to him, Well, what have you to say for yourself, Mr. Rogue-enough, hah?",
+     "from": 246,
+     "from_label": "Chapter 246"
+    },
+    {
+     "name": "Lady Gripe-men-all",
+     "also": [],
+     "line": "…who advised us before we came to our ships not to offer to leave the place until we had made the usual presents, first to the Lady Gripe-men-all, then to all the Furred Law-pusses; otherwise we must return to the place from whence we came.",
+     "from": 246,
+     "from_label": "Chapter 246"
+    }
+   ]
+  },
+  {
+   "chapter": 248,
+   "label": "Chapter 248",
+   "people": [
+    {
+     "name": "Rhadamanthus",
+     "also": [],
+     "line": "I saw Pathelin, the treasurer of Rhadamanthus, who, in cheapening the pudding-pies that Pope Julius cried, asked him how much a dozen.",
+     "from": 101,
+     "from_label": "Chapter 101"
+    },
+    {
+     "name": "Miss Semele",
+     "also": [],
+     "line": "…be what I heartily wish them, that Jupiter may give ‘em a short visit, only some two or three hours long, and walk among their lordships in the same equipage that attended him when he came last to his Miss Semele, jolly Bacchus’s mother.",
+     "from": 248,
+     "from_label": "Chapter 248"
+    }
+   ]
+  },
+  {
+   "chapter": 249,
+   "label": "Chapter 249",
+   "people": [
+    {
+     "name": "Double-fee",
+     "also": [],
+     "line": "He was a good likely sort of a body, and his name, as we heard afterwards, was Double-fee.",
+     "from": 249,
+     "from_label": "Chapter 249"
+    }
+   ]
+  },
+  {
+   "chapter": 252,
+   "label": "Chapter 252",
+   "people": [
+    {
+     "name": "Lascaris",
+     "also": [],
+     "line": "Then they studied the art of painting or carving; or brought into use the antique play of tables, as Leonicus hath written of it, and as our good friend Lascaris playeth at it.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Lady Quintessence",
+     "also": [],
+     "line": "Cousin, quoth Panurge to him that asked the question, we are of Touraine, and come from France, being ambitious of paying our respects to the Lady Quintessence and visit this famous realm of Entelechy.",
+     "from": 252,
+     "from_label": "Chapter 252"
+    }
+   ]
+  },
+  {
+   "chapter": 253,
+   "label": "Chapter 253",
+   "people": [
+    {
+     "name": "Queen Quintessence",
+     "also": [],
+     "line": "So that Queen Whims, or Queen Quintessence (which you please), perceiving that we stood as mute as fishes, said: Your taciturnity speaks you not only disciples of Pythagoras, from whom the venerable antiquity of my progenitors in…",
+     "from": 253,
+     "from_label": "Chapter 253"
+    }
+   ]
+  },
+  {
+   "chapter": 258,
+   "label": "Chapter 258",
+   "people": [
+    {
+     "name": "Athenian",
+     "also": [],
+     "line": "…haters, set against everybody, like to Ishmael, Metabus, or Timon the Athenian, who for that cause was named Misanthropos, in such sort that it would prove much more easy in nature to have fish entertained in the air and bullocks…",
+     "from": 111,
+     "from_label": "Chapter 111"
+    }
+   ]
+  },
+  {
+   "chapter": 264,
+   "label": "Chapter 264",
+   "people": [
+    {
+     "name": "Hearsay",
+     "also": [],
+     "line": "Chapter 5.XXXI.—How in the land of Satin we saw Hearsay, who kept a school of vouching.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 266,
+   "label": "Chapter 266",
+   "people": [
+    {
+     "name": "Mirebalais",
+     "also": [],
+     "line": "Then shouted Panurge, O the gentle Goatsnose, I will give him a farm near Cinais, and a windmill hard by Mirebalais!",
+     "from": 128,
+     "from_label": "Chapter 128"
+    }
+   ]
+  },
+  {
+   "chapter": 267,
+   "label": "Chapter 267",
+   "people": [
+    {
+     "name": "Madam Lantern",
+     "also": [],
+     "line": "This makes me willing to believe what you said, dear Madam Lantern.",
+     "from": 267,
+     "from_label": "Chapter 267"
+    }
+   ]
+  },
+  {
+   "chapter": 268,
+   "label": "Chapter 268",
+   "people": [
+    {
+     "name": "Princess Bacbuc",
+     "also": [
+      "Bacbuc"
+     ],
+     "line": "Chapter 5.XLIV.—How Bacbuc, the high-priestess, brought Panurge before the Holy Bottle.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Cain",
+     "also": [],
+     "line": "I have found it in the sacred writ, said I, that Cain was the first that built a town; we may then reasonably conjecture that from his name he gave it that of Cainon.",
+     "from": 268,
+     "from_label": "Chapter 268"
+    }
+   ]
+  },
+  {
+   "chapter": 271,
+   "label": "Chapter 271",
+   "people": [
+    {
+     "name": "Zeuxis",
+     "also": [],
+     "line": "Nor of the painter Zeuxis, who killed himself with laughing at the sight of the antique jobbernowl of an old hag drawn by him.",
+     "from": 181,
+     "from_label": "Chapter 181"
+    }
+   ]
+  },
+  {
+   "chapter": 272,
+   "label": "Chapter 272",
+   "people": [
+    {
+     "name": "Pan",
+     "also": [],
+     "line": "The goodly Bacchus also carries horns, —Pan, Jupiter Ammon, with a great many others.",
+     "from": 122,
+     "from_label": "Chapter 122"
+    },
+    {
+     "name": "Amazons",
+     "also": [],
+     "line": "Thus the plains of the island of Samos are called Panema, which signifies bloody, because Bacchus there overtook the Amazons, who fled from the country of Ephesus, and there let ‘em blood, so that they all died of phlebotomy.",
+     "from": 272,
+     "from_label": "Chapter 272"
+    }
+   ]
+  },
+  {
+   "chapter": 275,
+   "label": "Chapter 275",
+   "people": [
+    {
+     "name": "King Hermias",
+     "also": [],
+     "line": "…emerald, above five hundred and fifty times more precious than that of Serapis in the labyrinth of the Egyptians, and more verdant and shining than those that were fixed, instead of eyes, in the marble lion’s head near King Hermias’s tomb.",
+     "from": 275,
+     "from_label": "Chapter 275"
+    },
+    {
+     "name": "King Necepsus",
+     "also": [],
+     "line": "…equinoxes, the ecliptic line, with some of the most remarkable fixed stars about the antartic pole and elsewhere, so curiously engraven that I fancied them to be the workmanship of King Necepsus, or Petosiris, the ancient mathematician.",
+     "from": 275,
+     "from_label": "Chapter 275"
+    }
+   ]
+  },
+  {
+   "chapter": 277,
+   "label": "Chapter 277",
+   "people": [
+    {
+     "name": "Father Noah",
+     "also": [],
+     "line": "Antidote to Frauds and Lies, Wine, that mounts us to the Skies, May thy Father Noah’s Brood Like him drown, but in thy Flood.",
+     "from": 277,
+     "from_label": "Chapter 277"
+    }
+   ]
+  },
+  {
+   "chapter": 280,
+   "label": "Chapter 280",
+   "people": [
+    {
+     "name": "Theseus",
+     "also": [],
+     "line": "…companion of his travels; Aesculapius, Mercury; Orpheus, Musaeus; Pythagoras, Aglaophemus; and, among princes and warriors, Hercules in his most difficult achievements had his singular friend Theseus; Ulysses, Diomedes; Aeneas, Achates.",
+     "from": 280,
+     "from_label": "Chapter 280"
+    }
+   ]
+  }
+ ]
+}

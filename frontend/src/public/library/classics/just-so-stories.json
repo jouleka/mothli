@@ -1,0 +1,391 @@
+{
+ "slug": "just-so-stories",
+ "rank": 164,
+ "built": "2026-11-30",
+ "pg": 2781,
+ "title": "Just So Stories",
+ "author": "Rudyard Kipling",
+ "blurb": "\"Just So Stories\" by Rudyard Kipling is a collection of origin stories published in 1902. These playful tales explain how animals acquired their distinctive features—why the whale has a tiny throat, how the camel got his hump, and how the leopard got his spots.",
+ "genres": [
+  "Children’s",
+  "Short stories",
+  "Myths & folklore"
+ ],
+ "minutes": 124,
+ "short": "Just So Stories",
+ "chapters": 7,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Kangaroo",
+     "also": [],
+     "line": "NOT always was the Kangaroo as now we do behold him, but a Different Animal with four short legs.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dingo",
+     "also": [],
+     "line": "Nqong called Dingo—Yellow-Dog Dingo—always hungry, dusty in the sunshine, and showed him Kangaroo.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Nqong",
+     "also": [],
+     "line": "He went to Nqong at ten before dinner-time, saying, ‘Make me different from all other animals; make me popular and wonderfully run after by five this afternoon.’",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Stickly-Prickly Hedgehog",
+     "also": [
+      "Stickly-Prickly"
+     ],
+     "line": "In the very middle of those times was a Stickly-Prickly Hedgehog, and he lived on the banks of the turbid Amazon, eating shelly snails and things.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Painted Jaguar",
+     "also": [],
+     "line": "But also, and at the same time, in those High and Far-Off Times, there was a Painted Jaguar, and he lived on the banks of the turbid Amazon too; and he ate everything that he could catch.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Slow-and-Solid Tortoise",
+     "also": [
+      "Slow-and-Solid"
+     ],
+     "line": "I said that your mother said that you were to scoop me out of my shell,’ said Slow-and-Solid.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Slow-Solid Tortoise",
+     "also": [
+      "Slow-Solid"
+     ],
+     "line": "And he had a friend, a Slow-Solid Tortoise, who lived on the banks of the turbid Amazon, eating green lettuces and things.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mother Jaguar",
+     "also": [],
+     "line": "‘Son, son!’ said Mother Jaguar ever so many times, graciously waving her tail, ‘a Hedgehog is a Hedgehog, and can’t be anything but a Hedgehog; and a Tortoise is a Tortoise, and can never be anything else.’",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Taffy",
+     "also": [],
+     "line": "And his little girl-daughter’s name was Taffimai Metallumai, and that means, ‘Small-person-without-any-manners-who-ought-to-be-spanked’; but I’m going to call her Taffy.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Tegumai",
+     "also": [],
+     "line": "His name was Tegumai Bopsulai, and that means, ‘Man-who-does-not-put-his-foot-forward-in-a-hurry’; but we, O Best Beloved, will call him Tegumai, for short.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mummy",
+     "also": [],
+     "line": "‘Are you sure of what your Mummy told you?’ said Stickly-Prickly Hedgehog.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Stranger-man",
+     "also": [],
+     "line": "Just then a Stranger-man came along the river, but he belonged to a far tribe, the Tewaras, and he did not understand one word of Tegumai’s language.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Tribe",
+     "also": [],
+     "line": "However, he said nothing till all the Tribe of Tegumai were assembled, and then he led them back to the bank of the Wagai river, and there they found Taffy making daisy-chains, and Tegumai carefully spearing small carp with his mended…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Head Chief",
+     "also": [
+      "Chief"
+     ],
+     "line": "She must be the daughter of that noble Chief who is so great that he won’t take any notice of me.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Neolithic",
+     "also": [],
+     "line": "…you know he was a Tewara?—hurried away with the picture and ran for some miles, till quite by accident he found Teshumai Tewindrow at the door of her Cave, talking to some other Neolithic ladies who had come in to a Primitive lunch.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Teshumai Tewindrow",
+     "also": [],
+     "line": "And his wife’s name was Teshumai Tewindrow, and that means, ‘Lady-who-asks-a-very-many-questions’; but we, O Best Beloved, will call her Teshumai, for short.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Daddy",
+     "also": [],
+     "line": "Then she said—‘I say, Daddy, it’s an awful nuisance that you and I don’t know how to write, isn’t it?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Man",
+     "also": [],
+     "line": "…evening, when people and things grow restless and tired, there came up the Man (With his own little girl-daughter?)—Yes, with his own best beloved little girl-daughter sitting upon his shoulder, and he said, ‘What is this play, Eldest…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Eldest Magician",
+     "also": [],
+     "line": "…when people and things grow restless and tired, there came up the Man (With his own little girl-daughter?)—Yes, with his own best beloved little girl-daughter sitting upon his shoulder, and he said, ‘What is this play, Eldest Magician?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Pau Amma",
+     "also": [],
+     "line": "Now, while the two were talking together, Pau Amma the Crab, who was next in the game, scuttled off sideways and stepped into the sea, saying to himself, ‘I will play my play alone in the deep waters, and I will never be obedient to this…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Moon",
+     "also": [],
+     "line": "Then the Moon rose big and full over the water, and the Eldest Magician said to the hunchbacked old man who sits in the Moon spinning a fishing-line with which he hopes one day to catch the world, ‘Ho!",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Magic",
+     "also": [],
+     "line": "And the Man said, ‘If you choose, I will make a Magic, so that both the deep water and the dry ground will be a home for you and your children—so that you shall be able to hide both on the land and in the sea.’",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "King Crab",
+     "also": [
+      "Crab"
+     ],
+     "line": "Now, while the two were talking together, Pau Amma the Crab, who was next in the game, scuttled off sideways and stepped into the sea, saying to himself, ‘I will play my play alone in the deep waters, and I will never be obedient to this…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Fisherman",
+     "also": [],
+     "line": "‘No,’ said the Fisherman, ‘I am spinning a line with which I shall some day catch the world; but I do not play with the Sea.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "All-the-Elephant-there-was",
+     "also": [],
+     "line": "He took the Elephant—All-the-Elephant-there-was—and said, ‘Play at being an Elephant,’ and All-the-Elephant-there-was played.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "All-the-Turtle-there-was",
+     "also": [],
+     "line": "He took the Turtle—All-the-Turtle there-was and said, ‘Play at being a Turtle,’ and All-the-Turtle-there-was played.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Rat",
+     "also": [],
+     "line": "Now there is also a Rat up in the Moon who always bites the old Fisherman’s line as fast as it is made, and the Eldest Magician said to him, ‘Ho!",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "All-the-Beaver-there-was",
+     "also": [],
+     "line": "He took the Beaver—All-the-Beaver-there-was and said, ‘Play at being a Beaver,’ and All-the Beaver-there-was played.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "All-the-Cow-there-was",
+     "also": [],
+     "line": "He took the Cow—All-the Cow-there-was—and said, ‘Play at being a Cow,’ and All-the-Cow-there-was played.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Pusat Taseks",
+     "also": [],
+     "line": "You can see when you go to the beach, how all Pau Amma’s babies make little Pusat Taseks for themselves under every stone and bunch of weed on the sands; you can see them waving their little scissors; and in some parts of the world they…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Lloyds",
+     "also": [],
+     "line": "…instead of Lagos, Or a fat Shaw-Savill bore Passengers to Singapore, Or a White Star were to try a Little trip to Sourabaya, Or a B.S.A. went on Past Natal to Cheribon, Then great Mr. Lloyds would come With a wire and drag them home!",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Cat",
+     "also": [],
+     "line": "But the wildest of all the wild animals was the Cat.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Cave",
+     "also": [],
+     "line": "He was a Primitive, and he lived cavily in a Cave, and he wore very few clothes, and he couldn’t read and he couldn’t write and he didn’t want to, and except when he was hungry he was quite happy.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Woman",
+     "also": [],
+     "line": "He didn’t even begin to be tame till he met the Woman, and she told him that she did not like living in his wild ways.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Wild Dog",
+     "also": [
+      "Dog"
+     ],
+     "line": "The Dog was wild, and the Horse was wild, and the Cow was wild, and the Sheep was wild, and the Pig was wild—as wild as wild could be—and they walked in the Wet Wild Woods by their wild lones.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Baby",
+     "also": [],
+     "line": "One evening Bat said, ‘There is a Baby in the Cave.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Wild Horse",
+     "also": [],
+     "line": "Then Wild Horse stamped with his wild foot and said, ‘O my Friends and O my Enemies, why have the Man and the Woman made that great light in that great Cave, and what harm will it do us?’",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Bat",
+     "also": [],
+     "line": "Only the Bat—the little upside-down Bat—that hung inside the Cave, knew where Cat hid; and every evening Bat would fly to Cat with news of what was happening.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Butterfly",
+     "also": [],
+     "line": "Then Suleiman-bin-Daoud forgot his nine hundred and ninety-nine bothersome wives, and laughed, till the camphor-tree shook, at the Butterfly’s boast.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Queens",
+     "also": [],
+     "line": "And she said to him, ‘O my Lord and Light of my Eyes, turn the ring upon your finger and show these Queens of Egypt and Mesopotamia and Persia and China that you are the great and terrible King.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Queen Balkis",
+     "also": [
+      "Balkis"
+     ],
+     "line": "He understood everything, from the bishop on the bench to the hyssop on the wall, and Balkis, his Head Queen, the Most Beautiful Queen Balkis, was nearly as wise as he was.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Beautiful",
+     "also": [],
+     "line": "He understood everything, from the bishop on the bench to the hyssop on the wall, and Balkis, his Head Queen, the Most Beautiful Queen Balkis, was nearly as wise as he was.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Animal",
+     "also": [],
+     "line": "Suleiman-bin-Daoud was very surprised and said, ‘O Animal, who are you?",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lord Suleiman-bin-Daoud",
+     "also": [],
+     "line": "…has made complaint against his wife because she quarrelled with him, and it has pleased our Lord Suleiman-bin-Daoud to teach her a lesson in low-speaking and humbleness, for that is counted a virtue among the wives of the butterflies.’",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "King Suleiman-bin-Daoud",
+     "also": [],
+     "line": "…and beneath his camphor-tree, still weak with laughing, they saw the Most Wise King Suleiman-bin-Daoud rocking back and forth with a Butterfly on either hand, and they heard him say, ‘O wife of my brother in the air, remember after this…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  }
+ ]
+}

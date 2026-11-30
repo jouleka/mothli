@@ -1,0 +1,412 @@
+{
+ "slug": "the-zeppelins-passenger",
+ "rank": 118,
+ "built": "2026-11-30",
+ "pg": 1931,
+ "title": "The Zeppelin's Passenger",
+ "author": "E. Phillips Oppenheim",
+ "blurb": "\"The Zeppelin's Passenger\" by E. Phillips Oppenheim is a novel likely written in the early 20th century, set during World War I.",
+ "genres": [
+  "Mystery & crime",
+  "Historical fiction"
+ ],
+ "minutes": 264,
+ "short": "The Zeppelin's Passenger",
+ "chapters": 33,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Helen",
+     "also": [],
+     "line": "Helen asked.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Cranston",
+     "also": [],
+     "line": "Helen Fairclough, who was doing the honours for Lady Cranston, her absent hostess, assumed the slight air of superiority to which the circumstances of the case entitled her.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Nora",
+     "also": [
+      "Nora"
+     ],
+     "line": "I can't think where Nora is.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Fairclough",
+     "also": [],
+     "line": "“Have you heard, Miss Fairclough,” his younger companion enquired, a little diffidently, “whether Lady Cranston had any luck in town?”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Major Felstead",
+     "also": [],
+     "line": "“Major Felstead is Lady Cranston's only brother, is he not?",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Harrison",
+     "also": [
+      "Harrison"
+     ],
+     "line": "“You'll find some cigarettes on that table, Mr. Harrison.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Somerfield",
+     "also": [],
+     "line": "How do you do, Mr. Somerfield?” she added, smiling at the young man who had followed Nora into the room.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Philippa",
+     "also": [],
+     "line": "Philippa exchanged a general salutation with her guests.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mills",
+     "also": [],
+     "line": "“It is very kind of you, Mills,” Philippa said, with rather a wan little smile.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mr. Lessingham",
+     "also": [
+      "Mr. Hamar Lessingham",
+      "Lessingham"
+     ],
+     "line": "“Is it possible, Mr. Lessingham, that you have seen Major Felstead lately?”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Richard",
+     "also": [],
+     "line": "…every sort of enquiry, and I know just as much now as I did when I left here—that Richard was a prisoner at Wittenberg the last time they heard, and that they have received no notification whatever concerning him for the last two months.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Bertram Maderstrom",
+     "also": [
+      "Baron Maderstrom",
+      "Maderstrom"
+     ],
+     "line": "I have had a very rough time here, but by the grace of Providence I stumbled up against an old friend the other day, Bertram Maderstrom, whom you must have heard me speak of in my college days.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Sir Henry",
+     "also": [],
+     "line": "Sir Henry patted her cheek and turned to greet his wife.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Jimmy Dumble",
+     "also": [
+      "Dumble",
+      "Jimmy"
+     ],
+     "line": "Mr. Lessingham's taste in clothes, or Jimmy Dumble's comings and goings, are not what I want to hear or talk about.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Sir Henry Cranston",
+     "also": [],
+     "line": "The inspector about?—That you, Inspector?—Sir Henry Cranston speaking.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mrs. Silvester",
+     "also": [],
+     "line": "There are two more young officers for the Depot, and the young lady for the Grange, and Mr. and Mrs. Silvester returned home last night.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Lord Rayton",
+     "also": [],
+     "line": "“Give up your fishing expedition to-morrow, go back to London by the first train and let me write to Lord Rayton.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mr. Windover",
+     "also": [],
+     "line": "“Your neighbour, Mr. Windover, to whom these woods apparently belong, asked me to bring my gun out this morning and try and get a woodcock.”",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Gretchen",
+     "also": [],
+     "line": "“You know that you ought to be saying that to some Gretchen away across that terrible North Sea,” she laughed.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Skimpole",
+     "also": [],
+     "line": "You see, I didn't know that I was marrying a sort of sporting Mr. Skimpole.”",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Sinclair",
+     "also": [],
+     "line": "“Two of the young officers from the Depot, sir—Mr. Harrison and Mr. Sinclair—and Mr. Hamar Lessingham.”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Mr. Ben Oates",
+     "also": [],
+     "line": "“Mr. Ben Oates, indeed, told me some wonderful stories about it.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "M. Hm",
+     "also": [],
+     "line": "M. Hm!",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Mr. Hayter",
+     "also": [],
+     "line": "“Lady Cranston, will you permit me to introduce my friend—Mr. Hayter.”",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Sir Henry Cranton",
+     "also": [],
+     "line": "Sir Henry Cranton's fishing excursions are myths.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Admiral",
+     "also": [],
+     "line": "“The brute was lunching with my wife at the Carlton to-day, and, as luck would have it, I was landed with that Russian Admiral's wife and sister-in-law.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Princess Ollaneff",
+     "also": [],
+     "line": "Of course,” he went on ruminatively, “it is rather a misfortune that the Princess Ollaneff and her sister are such jolly good-looking women.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Herr Horridge",
+     "also": [],
+     "line": "“Perhaps if they'd a Herr Horridge to send over here for it, they'd have got it before now.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Horridge",
+     "also": [],
+     "line": "“Find Mr. Horridge a comfortable room,” his chief directed, “and one of our confidential typists.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Commandant",
+     "also": [],
+     "line": "“I suppose the child really can keep the hat, can't she?” she added, turning to the Commandant.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Johnson",
+     "also": [],
+     "line": "Mrs. Johnson, who was a dark and somewhat forbidding-looking lady, smiled.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Depot",
+     "also": [],
+     "line": "There are two more young officers for the Depot, and the young lady for the Grange, and Mr. and Mrs. Silvester returned home last night.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Johnson",
+     "also": [],
+     "line": "Mr. Johnson will probably call on you to-morrow—they may even ask you to dine—the vicar will write and ask for a subscription, and Dolly Fenwick will invite you to play golf with her.”",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Captain Griffith",
+     "also": [],
+     "line": "“A few weeks ago,” Captain Griffith continued, “we received information that this neighbourhood would probably be visited by some person connected with the Secret Service of Germany.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Inspector Fisher",
+     "also": [],
+     "line": "Through the open door they caught a vision of two other soldiers and Inspector Fisher.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Dick",
+     "also": [],
+     "line": "Here we are living in luxury, without a single privation, whilst Dick, the dearest thing on earth to both of us, is being starved and goaded to death in a foul German prison!”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Magdalen",
+     "also": [],
+     "line": "“You were at Magdalen with my brother.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Admiralty",
+     "also": [],
+     "line": "I want to know whether you have succeeded in getting anything from the Admiralty?”",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  }
+ ]
+}

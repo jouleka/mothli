@@ -1,0 +1,512 @@
+{
+ "slug": "the-scarlet-pimpernel",
+ "rank": 218,
+ "built": "2026-11-30",
+ "pg": 60,
+ "title": "The Scarlet Pimpernel",
+ "author": "Emmuska Orczy Orczy, Baroness",
+ "blurb": "\"The Scarlet Pimpernel\" by Baroness Emmuska Orczy Orczy is a historical fiction novel published in 1905. Set during the French Revolution's Reign of Terror, it follows a mysterious Englishman who rescues aristocrats from the guillotine.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Historical fiction"
+ ],
+ "minutes": 351,
+ "short": "The Scarlet Pimpernel",
+ "chapters": 31,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "‘Aye! and the driver was none other than that cursed Englishman, the Scarlet Pimpernel.’”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sergeant Bibot",
+     "also": [
+      "Bibot"
+     ],
+     "line": "Sergeant Bibot especially at the West Gate had a wonderful nose for scenting an aristo in the most perfect disguise.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sergeant Grospierre",
+     "also": [
+      "Grospierre"
+     ],
+     "line": "Sergeant Grospierre had been sent to the guillotine for allowing a whole family of aristos to slip out of the North Gate under his very nose.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Madame Guillotine",
+     "also": [],
+     "line": "“I made friends with Madame Guillotine’s lover,” she said with a coarse laugh, “he cut these off for me from the heads as they rolled down.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Jellyband",
+     "also": [
+      "Jellyband"
+     ],
+     "line": "That Mr. Jellyband, landlord of “The Fisherman’s Rest” at Dover, was a prosperous man, was of course clear to the most casual observer.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir Andrew Ffoulkes",
+     "also": [],
+     "line": "Dukes and duchesses from over the water yonder, whom the young lord and his friend, Sir Andrew Ffoulkes, and other young noblemen have helped out of the clutches of them murderin’ devils.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Hempseed",
+     "also": [],
+     "line": "“Lud! did you ever see such a wet September, Mr. Jellyband?” asked Mr. Hempseed.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lord Tony",
+     "also": [],
+     "line": "“Get on with my Lord Tony’s supper, for, if it ain’t the best we can do, and ’e not satisfied, see what you’ll get, that’s all.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Pitt",
+     "also": [],
+     "line": "“Maybe, Mr. ’Empseed,” interrupted Jellyband, with biting sarcasm, “as you’re a personal friend of Mr. Pitt, and as you says along with Mr. Fox: ‘Let ’em murder!’ says you.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Sally",
+     "also": [],
+     "line": "The two little kitchen-maids bustled around, eager to help, hot and panting, with cotton sleeves well tucked up above the dimpled elbows, and giggling over some private jokes of their own, whenever Miss Sally’s back was turned for a moment.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Jimmy Pitkin",
+     "also": [],
+     "line": "…hair, and eager, bright blue eyes, was engaging most of her attention and the whole of her time, whilst broad witticisms anent Jimmy Pitkin’s fictitious grandmother flew from mouth to mouth, mixed with heavy puffs of pungent tobacco smoke.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Harry Waite",
+     "also": [],
+     "line": "…from every side of the room loud guffaws accompanied pleasant, if not highly intellectual, conversation—while Sally’s repeated giggles testified to the good use Mr. Harry Waite was making of the short time she seemed inclined to spare him.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Fox",
+     "also": [],
+     "line": "“Maybe, Mr. ’Empseed,” interrupted Jellyband, with biting sarcasm, “as you’re a personal friend of Mr. Pitt, and as you says along with Mr. Fox: ‘Let ’em murder!’ says you.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Burke",
+     "also": [],
+     "line": "There’s all them Frenchy devils over the Channel yonder a-murderin’ their king and nobility, and Mr. Pitt and Mr. Fox and Mr. Burke a-fightin’ and a-wranglin’ between them, if we Englishmen should ’low them to go on in their ungodly way.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Peppercorn",
+     "also": [],
+     "line": "“You seem to think, mine honest friend,” he said quietly, “that these Frenchmen—spies I think you called them—are mighty clever fellows to have made mincemeat so to speak of your friend Mr. Peppercorn’s opinions.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "King Charles",
+     "also": [],
+     "line": "…of foam-crowned jugs from the shelf, and began filling a number of pewter tankards with some of that home-brewed ale for which “The Fisherman’s Rest” had been famous since the days of King Charles. “’E knows ’ow busy we are in ’ere.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Sir Percy",
+     "also": [
+      "Sir Percy Blakeney"
+     ],
+     "line": "He says that my lady’s brother is crossing over to France to-day in the Day Dream , which is Sir Percy’s yacht, and Sir Percy and my lady will come with him as far as here to see the last of him.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lady Blakeney",
+     "also": [],
+     "line": "“Lady Blakeney?” queried Lord Antony, in some astonishment.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lord Antony",
+     "also": [
+      "Lord Antony Dewhurst"
+     ],
+     "line": "Lord Antony Dewhurst, one of the sons of the Duke of Exeter, was in those days a very perfect type of a young English gentleman—tall, well set-up, broad of shoulders and merry of face, his laughter rang loudly wherever he went.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "King George",
+     "also": [],
+     "line": "That gentleman over there is as true and loyal a subject of King George as you are yourself, my lord, saving your presence.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Suzanne",
+     "also": [],
+     "line": "Suzanne blushed again; she had lost count of time and of place whilst she had stood beside the fire, allowing the handsome young Englishman’s eyes to dwell upon her sweet face, and his hand, as if unconsciously, to rest upon hers.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Vicomte",
+     "also": [],
+     "line": "“Faith, Madame!” said Lord Antony, after a while, “mine was no idle toast; seeing yourself, Mademoiselle Suzanne and my friend the Vicomte safely in England now, surely you must feel reassured as to the fate of Monsieur le Comte.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "King Louis",
+     "also": [],
+     "line": "“To His Majesty King Louis of France,” added Sir Andrew, with solemnity.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mademoiselle Suzanne",
+     "also": [],
+     "line": "“Faith, Madame!” said Lord Antony, after a while, “mine was no idle toast; seeing yourself, Mademoiselle Suzanne and my friend the Vicomte safely in England now, surely you must feel reassured as to the fate of Monsieur le Comte.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "la Comtesse",
+     "also": [],
+     "line": "“Sport, Madame la Comtesse, sport,” asserted Lord Antony, with his jovial, loud and pleasant voice; “we are a nation of sportsmen, you know, and just now it is the fashion to pull the hare from between the teeth of the hound.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Armand",
+     "also": [],
+     "line": "Her love for her brother, Armand St. Just, was deep and touching in the extreme.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Sir Algernon",
+     "also": [
+      "Sir Algernon Blakeney"
+     ],
+     "line": "His father, the late Sir Algernon Blakeney, had had the terrible misfortune of seeing an idolized young wife become hopelessly insane after two years of happy married life.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Mlle. Suzanne",
+     "also": [],
+     "line": "…dressed—you’ll never credit it!—as an old market woman, and driving—until they were safely out of the city—the covered cart, under which the Comtesse de Tournay, Mlle. Suzanne, and the Vicomte lay concealed among the turnips and cabbages.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Lord Grenville",
+     "also": [],
+     "line": "Lord Grenville—Foreign Secretary of State—paid him marked, though frigid deference.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Lady Portarles",
+     "also": [],
+     "line": "…black silk, with only a white lace kerchief to relieve the aspect of mourning about her person, she sat beside Lady Portarles, who was vainly trying by witty sallies and somewhat broad jokes, to bring a smile to the Comtesse’s sad mouth.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "M. Chauvelin",
+     "also": [],
+     "line": "M. Chauvelin is the accredited agent of his Government . . .”",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Lord Hastings",
+     "also": [],
+     "line": "I saw Lord Hastings yesterday . . . he reassured me again.”",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Monsieur Chauvelin",
+     "also": [],
+     "line": "Excuse me—er—Monsieur Chauvelin—I had not observed you. . . .”",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Comtesse de Tournay",
+     "also": [],
+     "line": "“The cart contained the ci-devant Comtesse de Tournay and her two children, all of them traitors and condemned to death.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Scarlet Pimpernel",
+     "also": [],
+     "line": "The paper always contained a brief notice that the band of meddlesome Englishmen were at work, and it was always signed with a device drawn in red—a little star-shaped flower, which we in England call the Scarlet Pimpernel.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lord Fancourt",
+     "also": [],
+     "line": "“Lord Fancourt,” she said to the Minister, “will you do me a service?”",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Cabinet Minister",
+     "also": [
+      "Minister"
+     ],
+     "line": "She thought of all this, as she sat listening to the witty discourse of the Cabinet Minister, who, no doubt, felt that he had found in Lady Blakeney a most perfect listener.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Herr Glück",
+     "also": [],
+     "line": "I thereupon engaged the young gallant in a long and animated conversation—we discussed Herr Glück’s singular success in London—until a lady claimed his arm for supper.”",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "…had been suppressed by the law with a very stern hand; still to him, a Frenchman, whose notions of bravery and honour were based upon a code that had centuries of tradition to back it, the spectacle of a gentleman actually…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Percy",
+     "also": [],
+     "line": "Percy had just been born when the late Lady Blakeney fell a prey to the terrible malady which in those days was looked upon as hopelessly incurable and nothing short of a curse of God upon the entire family.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Blue Beard",
+     "also": [],
+     "line": "Gently, on tip-toe, she crossed the landing and, like Blue Beard’s wife, trembling half with excitement and wonder, she paused a moment on the threshold, strangely perturbed and irresolute.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Margot",
+     "also": [],
+     "line": "“Nay!” he interrupted energetically, “I will distress myself on your account, my Margot.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Sister Theresa",
+     "also": [],
+     "line": "Do you remember?—some we did not even confide to Sister Theresa of the Holy Angels—though she was such a dear.”",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Jelly",
+     "also": [],
+     "line": "Jelly!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mistress Sally",
+     "also": [],
+     "line": "“Don’t sit up, honest Jellyband,” continued Marguerite, kindly, “nor you either, Mistress Sally.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Brogard",
+     "also": [],
+     "line": "The landlord of the “Chat Gris”—by name, Brogard—had taken no further notice of his guests; he concluded that presently they would order supper, and in the meanwhile it was not for a free citizen to show deference, or even courtesy, to…",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Desgas",
+     "also": [],
+     "line": "In him Marguerite at once recognised Desgas, Chauvelin’s secretary and confidential factotum, whom she had often seen in Paris, in the days gone by.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Captain Jutley",
+     "also": [],
+     "line": "“Ah!—good!—” muttered Chauvelin, “and now, about Captain Jutley?—what did he say?”",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Monsieur Chaubertin",
+     "also": [],
+     "line": "“Only as far as Lille—not Paris for me . . . beastly uncomfortable place Paris, just now . . . eh, Monsieur Chaubertin . . . beg pardon . . .",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Jew",
+     "also": [],
+     "line": "About five minutes later, Desgas returned, followed by an elderly Jew, in a dirty, threadbare gaberdine, worn greasy across the shoulders.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Fate",
+     "also": [],
+     "line": "The few words which Marguerite Blakeney had managed to read on the half-scorched piece of paper, seemed literally to be the words of Fate.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mlle. Suzanne de Tournay de Basserive",
+     "also": [],
+     "line": "…is on record that at the brilliant wedding of Sir Andrew Ffoulkes, Bart., with Mlle. Suzanne de Tournay de Basserive, a function at which H.R.H. the Prince of Wales and all the élite of fashionable society were present, the most beautiful…",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,509 @@
+{
+ "slug": "a-room-with-a-view",
+ "rank": 14,
+ "built": "2026-11-30",
+ "pg": 2641,
+ "title": "A Room with a View",
+ "author": "E. M. Forster",
+ "blurb": "\"A Room with a View\" by E. M. Forster is a novel published in 1908. Young Lucy Honeychurch travels to Italy with her uptight cousin as chaperone, where an unexpected encounter with the unconventional George Emerson stirs confusing emotions.",
+ "genres": [
+  "Romance",
+  "Humour"
+ ],
+ "minutes": 277,
+ "short": "A Room with a View",
+ "chapters": 20,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Lucy",
+     "also": [],
+     "line": "“And a Cockney, besides!” said Lucy, who had been further saddened by the Signora’s unexpected accent.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Bartlett",
+     "also": [],
+     "line": "“The Signora had no business to do it,” said Miss Bartlett, “no business at all.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Beebe",
+     "also": [],
+     "line": "Why, it’s Mr. Beebe!",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Emerson",
+     "also": [],
+     "line": "Mr. Emerson was talking about it in the smoking-room, and knowing what I did, I encouraged him to make the offer again.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Honeychurch",
+     "also": [],
+     "line": "I expect that you have forgotten us: Miss Bartlett and Miss Honeychurch, who were at Tunbridge Wells when you helped the Vicar of St. Peter’s that very cold Easter.”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Rev. Cuthbert Eager",
+     "also": [],
+     "line": "…and red bottles of wine that ran between the English people; at the portraits of the late Queen and the late Poet Laureate that hung behind the English people, heavily framed; at the notice of the English church (Rev. Cuthbert Eager, M. A.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Miss Lavish",
+     "also": [],
+     "line": "Miss Lavish—for that was the clever lady’s name—turned to the right along the sunny Lung’ Arno.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "George",
+     "also": [],
+     "line": "“This is my son,” said the old man; “his name’s George.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Harry Otway",
+     "also": [],
+     "line": "Do you know Sir Harry Otway—a Radical if ever there was?”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Butterworth",
+     "also": [],
+     "line": "“And old Mrs. Butterworth the philanthropist?”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Lucy",
+     "also": [],
+     "line": "Take the word of an old woman, Miss Lucy: you will never repent of a little civility to your inferiors.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Teresa",
+     "also": [],
+     "line": "Amongst them were the two little old ladies of the Pension Bertolini—Miss Teresa and Miss Catherine Alan.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Contessa Baroncelli",
+     "also": [],
+     "line": "A dear friend of mine, Contessa Baroncelli, has two daughters, and when she cannot send a maid to school with them, she lets them go in sailor-hats instead.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Lady Louisa",
+     "also": [],
+     "line": "They tried to remember the last name of Lady Louisa someone, who had taken a house near Summer Street the other year, but she had not liked it, which was odd of her.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Ruskin",
+     "also": [],
+     "line": "There was no one even to tell her which, of all the sepulchral slabs that paved the nave and transepts, was the one that was really beautiful, the one that had been most praised by Mr. Ruskin.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Grundy",
+     "also": [],
+     "line": "“If it is Mrs. Grundy who is troubling you, I do assure you that you can neglect the good person.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Gladstone",
+     "also": [],
+     "line": "My father always voted for Mr. Gladstone, until he was so dreadful about Ireland.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Catherine Alan",
+     "also": [],
+     "line": "Amongst them were the two little old ladies of the Pension Bertolini—Miss Teresa and Miss Catherine Alan.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mrs. Honeychurch",
+     "also": [],
+     "line": "“Doesn’t Mrs. Honeychurch like music?”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Charlotte",
+     "also": [],
+     "line": "Oh, Charlotte, we must stop now, however bad the rooms are.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Alan",
+     "also": [],
+     "line": "Miss Alan did not follow, but gathered that she was being mocked in an agreeable way.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Italians",
+     "also": [],
+     "line": "No one was inside it, except one tourist; but its platforms were overflowing with Italians, who preferred to stand.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Catharine Alan",
+     "also": [],
+     "line": "She opened the window to inspect, and a cold blast entered the room, drawing a plaintive cry from Miss Catharine Alan, who entered at the same moment by the door.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Pole",
+     "also": [],
+     "line": "“I don’t know, Miss Honeychurch, if you have noticed that Miss Pole, the lady who has so much yellow hair, takes lemonade.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Victorier",
+     "also": [],
+     "line": "Beyond them stood the unreliable Signora, bowing good-evening to her guests, and supported by ’Enery, her little boy, and Victorier, her daughter.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lord Tennyson",
+     "also": [],
+     "line": "Teresa was very much annoyed, and left the table before the cheese, saying as she did so: ‘There, Miss Lavish, is one who can confute you better than I,’ and pointed to that beautiful picture of Lord Tennyson.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mrs. Vyse",
+     "also": [],
+     "line": "“Mrs. Vyse and her son have gone to Rome,” said Lucy, giving the news that interested her least.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Lucia",
+     "also": [],
+     "line": "“My dear Lucia—”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Piazza Signoria",
+     "also": [],
+     "line": "Charlotte, with the complacency of fate, led her from the river to the Piazza Signoria.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Baedekers",
+     "also": [],
+     "line": "He knew the people who never walked about with Baedekers, who had learnt to take a siesta after lunch, who took drives the pension tourists had never heard of, and saw by private influence galleries which were closed to them.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Phaethon",
+     "also": [],
+     "line": "It was Phaethon who drove them to Fiesole that memorable day, a youth all irresponsibility and fire, recklessly urging his master’s horses up the stony hill.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Persephone",
+     "also": [],
+     "line": "And it was Persephone whom he asked leave to pick up on the way, saying that she was his sister—Persephone, tall and slender and pale, returning with the Spring to her mother’s cottage, and still shading her eyes from the unaccustomed…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Punch",
+     "also": [],
+     "line": "Lucy stood by the central table, heedless of Punch and the Graphic, trying to answer, or at all events to formulate the questions rioting in her brain.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Reverend Arthur Beebe",
+     "also": [],
+     "line": "Chapter VI The Reverend Arthur Beebe, the Reverend Cuthbert Eager, Mr. Emerson, Mr. George Emerson, Miss Eleanor Lavish, Miss Charlotte Bartlett, and Miss Lucy Honeychurch Drive Out in Carriages to See a View; Italians Drive Them.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lady Helen Laverstock",
+     "also": [],
+     "line": "Lady Helen Laverstock is at present busy over Fra Angelico.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Someone Something",
+     "also": [],
+     "line": "But Mr. Eager proceeded to tell Miss Honeychurch that on the right lived Mr. Someone Something, an American of the best type—so rare!—and that the Somebody Elses were farther down the hill.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Pan",
+     "also": [],
+     "line": "Pan had been amongst them—not the great god Pan, who has been buried these two thousand years, but the little god Pan, who presides over social contretemps and unsuccessful picnics.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Cecil",
+     "also": [],
+     "line": "“I am glad that Cecil is asking her this once more.”",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Freddy",
+     "also": [],
+     "line": "And as it is, the glass over our front door was broken last election, and Freddy is sure it was the Tories; but mother says nonsense, a tramp.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Vyse",
+     "also": [],
+     "line": "He said: ‘Mr. Vyse is an ideal bachelor.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Flack",
+     "also": [],
+     "line": "He has bought Cissie and Albert from Mr. Flack!”",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Bertolini",
+     "also": [],
+     "line": "A very wet afternoon at the Bertolini permitted her to do the thing she really liked, and after lunch she opened the little draped piano.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Flack",
+     "also": [],
+     "line": "Not till Mrs. Flack had laid the foundation stone, and the apparition of red and cream brick began to rise did he take alarm.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mrs. Harris",
+     "also": [],
+     "line": "“Let’s hope that Mrs. Harris there warn’t no sich person,” said her mother.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Miss Flack",
+     "also": [],
+     "line": "I can’t, I really can’t turn out Miss Flack.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Lady Otway",
+     "also": [],
+     "line": "But really I am so worried, and Lady Otway will only say that I cannot be too careful, which is quite true, but no real help.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mr. Honeychurch",
+     "also": [],
+     "line": "When Mr. Honeychurch died, he had the satisfaction—which few honest solicitors despise—of leaving his family rooted in the best society obtainable.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Harris",
+     "also": [],
+     "line": "Indeed, so ample was the Muse’s equipment that she permitted Mr. Harris, never a very robust criminal, to droop his head, to be forgotten, and to die.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mr. Floyd",
+     "also": [],
+     "line": "“Then, if you’re so selfish, Mr. Floyd must share a room with Freddy.”",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Minnie Beebe",
+     "also": [
+      "Minnie"
+     ],
+     "line": "Playing bumble-puppy with Minnie Beebe, niece to the rector, and aged thirteen—an ancient and most honourable game, which consists in striking tennis-balls high into the air, so that they fall over the net and immoderately bounce; some hit…",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss What’s-her-name",
+     "also": [],
+     "line": "No, I don’t see and I never shall see why Miss What’s-her-name shouldn’t pay that bob for the driver.”",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "General Manager",
+     "also": [],
+     "line": "He is a clerk in the General Manager’s office at one of the big railways—not a porter! and runs down to his father for week-ends.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Being",
+     "also": [],
+     "line": "Being English, Miss Honeychurch will be perfectly safe.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Cockney",
+     "also": [],
+     "line": "It made a curious little scene, this attempt of the Cockney to convey the grace and geniality of the South.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Powell",
+     "also": [],
+     "line": "…pompoms, and the wind blowing your skirts about, and the ground so hard that not a prop will stick in, and then the carriage having to go out, when I had counted on having Powell, who—give everyone their due—does tie up dahlias properly.”",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Mrs. Beebe",
+     "also": [],
+     "line": "She was upstairs with old Mrs. Beebe, don’t you remember, and then went straight to the church.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,953 @@
+{
+ "slug": "three-hundred-aesops-fables",
+ "rank": 123,
+ "built": "2026-11-30",
+ "pg": 21,
+ "title": "Three Hundred Aesop’s Fables: Translated by George Fyler Townsend",
+ "author": "Aesop",
+ "blurb": "\"Three Hundred Aesop's Fables\" by Aesop is a collection of fables originating between 620 and 564 BCE. These timeless tales feature talking animals, plants, and humans navigating moral dilemmas and life lessons.",
+ "genres": [
+  "Classics",
+  "Myths & folklore"
+ ],
+ "minutes": 182,
+ "short": "Three Hundred Aesop’s Fables",
+ "chapters": 315,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "M. Mezeriac",
+     "also": [],
+     "line": "It remains to state, that prior to this publication of M. Mezeriac, the life of Æsop was from the pen of Maximus Planudes, a monk of Constantinople, who was sent on an embassy to Venice by the Byzantine Emperor Andronicus the elder, and…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Claude Gaspard Bachet",
+     "also": [],
+     "line": "…a patient search and diligent perusal of ancient authors, by a Frenchman, M. Claude Gaspard Bachet de Mezeriac, who declined the honour of being tutor to Louis XIII. of France, from his desire to devote himself exclusively to…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Lion",
+     "also": [],
+     "line": "It happened shortly after this that the Lion was caught by some hunters, who bound him by strong ropes to the ground.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Lamb",
+     "also": [],
+     "line": "WOLF, meeting with a Lamb astray from the fold, resolved not to lay violent hands on him, but to find some plea to justify to the Lamb the Wolf’s right to eat him.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Weasel",
+     "also": [],
+     "line": "Shortly afterwards the Bat again fell to the ground and was caught by another Weasel, whom he likewise entreated not to eat him.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Hare",
+     "also": [],
+     "line": "And after the Hare said this, he ran for his life.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Tortoise",
+     "also": [],
+     "line": "A HARE one day ridiculed the short feet and slow pace of the Tortoise, who replied, laughing: “Though you be swift as the wind, I will beat you in a race.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Fuller",
+     "also": [],
+     "line": "One day he met a friend, a Fuller, and entreated him to come and live with him, saying that they should be far better neighbors and that their housekeeping expenses would be lessened.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Mother",
+     "also": [],
+     "line": "The Mole and His Mother",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Farmer",
+     "also": [],
+     "line": "ONE WINTER a Farmer found a Snake stiff and frozen with cold.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Eagle",
+     "also": [],
+     "line": "An Eagle, hovering near, heard her lamentation and demanded what reward she would give him if he would take her aloft and float her in the air.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Fox",
+     "also": [],
+     "line": "The Hare, believing her assertion to be simply impossible, assented to the proposal; and they agreed that the Fox should choose the course and fix the goal.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Goat",
+     "also": [],
+     "line": "A Goat, overcome with thirst, came to the same well, and seeing the Fox, inquired if the water was good.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [
+    {
+     "name": "Cottager",
+     "also": [],
+     "line": "A SNAKE, having made his hole close to the porch of a cottage, inflicted a mortal bite on the Cottager’s infant son.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "Horse",
+     "also": [],
+     "line": "A GROOM used to spend whole days in currycombing and rubbing down his Horse, but at the same time stole his oats and sold them for his own profit.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Lapdog",
+     "also": [],
+     "line": "The Lapdog knew many tricks and was a great favourite with his master, who often fondled him and seldom went out to dine without bringing him home some tidbit to eat.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Butchers",
+     "also": [],
+     "line": "THE OXEN once upon a time sought to destroy the Butchers, who practiced a trade destructive to their race.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter 65",
+   "people": [
+    {
+     "name": "Wolves",
+     "also": [],
+     "line": "The Sheep, poor silly creatures, were easily beguiled and dismissed the Dogs, whereupon the Wolves destroyed the unguarded flock at their own pleasure.",
+     "from": 65,
+     "from_label": "Chapter 65"
+    }
+   ]
+  },
+  {
+   "chapter": 74,
+   "label": "Chapter 74",
+   "people": [
+    {
+     "name": "Miller",
+     "also": [],
+     "line": "Miller, I had indeed to go campaigning before, but I was barbed from counter to tail, and a man went along to groom me; and now I cannot understand what ailed me to prefer the mill before the battle.",
+     "from": 74,
+     "from_label": "Chapter 74"
+    }
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 90",
+   "people": [
+    {
+     "name": "Bramble",
+     "also": [],
+     "line": "The Pomegranate, Apple-Tree, and Bramble",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 92",
+   "people": [
+    {
+     "name": "Hawk",
+     "also": [],
+     "line": "The Hawk, the Kite, and the Pigeons",
+     "from": 81,
+     "from_label": "Chapter 81"
+    },
+    {
+     "name": "Frog",
+     "also": [],
+     "line": "The Ox and the Frog",
+     "from": 70,
+     "from_label": "Chapter 70"
+    }
+   ]
+  },
+  {
+   "chapter": 94,
+   "label": "Chapter 94",
+   "people": [
+    {
+     "name": "Sheep",
+     "also": [],
+     "line": "A young Pig was shut up in a fold-yard with a Goat and a Sheep.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 96,
+   "label": "Chapter 96",
+   "people": [
+    {
+     "name": "Man",
+     "also": [],
+     "line": "The Man and the Lion",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  },
+  {
+   "chapter": 97,
+   "label": "Chapter 97",
+   "people": [
+    {
+     "name": "Fisherman",
+     "also": [],
+     "line": "A HUNTSMAN, returning with his dogs from the field, fell in by chance with a Fisherman who was bringing home a basket well laden with fish.",
+     "from": 97,
+     "from_label": "Chapter 97"
+    }
+   ]
+  },
+  {
+   "chapter": 100,
+   "label": "Chapter 100",
+   "people": [
+    {
+     "name": "Ass",
+     "also": [],
+     "line": "The Ass, the Fox, and the Lion",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 101,
+   "label": "Chapter 101",
+   "people": [
+    {
+     "name": "Stag",
+     "also": [],
+     "line": "…assembly of all the birds and beasts, and drew up conditions for a universal league, in which the Wolf and the Lamb, the Panther and the Kid, the Tiger and the Stag, the Dog and the Hare, should live together in perfect peace and amity.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Oxen",
+     "also": [],
+     "line": "A HEAVY WAGON was being dragged along a country lane by a team of Oxen.",
+     "from": 36,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 102,
+   "label": "Chapter 102",
+   "people": [
+    {
+     "name": "Housedog",
+     "also": [],
+     "line": "The Housedog replied, “Do not blame me, my friend, but find fault with the master, who has not taught me to labor, but to depend for subsistence on the labor of others.”",
+     "from": 102,
+     "from_label": "Chapter 102"
+    }
+   ]
+  },
+  {
+   "chapter": 104,
+   "label": "Chapter 104",
+   "people": [
+    {
+     "name": "Dolphin",
+     "also": [],
+     "line": "The Lion and the Dolphin",
+     "from": 104,
+     "from_label": "Chapter 104"
+    }
+   ]
+  },
+  {
+   "chapter": 108,
+   "label": "Chapter 108",
+   "people": [
+    {
+     "name": "Cat",
+     "also": [],
+     "line": "The Cat and the Cock",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 110,
+   "label": "Chapter 110",
+   "people": [
+    {
+     "name": "Mice",
+     "also": [],
+     "line": "…the many plans suggested, the one that found most favour was the proposal to tie a bell to the neck of the Cat, so that the Mice, being warned by the sound of the tinkling, might run away and hide themselves in their holes at his approach.",
+     "from": 108,
+     "from_label": "Chapter 108"
+    }
+   ]
+  },
+  {
+   "chapter": 128,
+   "label": "Chapter 128",
+   "people": [
+    {
+     "name": "Sculptor",
+     "also": [],
+     "line": "For this purpose he assumed the character of a man and visited in this disguise a Sculptor’s studio having looked at various statues, he demanded the price of two figures of Jupiter and Juno.",
+     "from": 128,
+     "from_label": "Chapter 128"
+    }
+   ]
+  },
+  {
+   "chapter": 132,
+   "label": "Chapter 132",
+   "people": [
+    {
+     "name": "Wolf",
+     "also": [],
+     "line": "WOLF, meeting with a Lamb astray from the fold, resolved not to lay violent hands on him, but to find some plea to justify to the Lamb the Wolf’s right to eat him.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 136,
+   "label": "Chapter 136",
+   "people": [
+    {
+     "name": "Monkey",
+     "also": [],
+     "line": "The Fox and the Monkey",
+     "from": 75,
+     "from_label": "Chapter 75"
+    }
+   ]
+  },
+  {
+   "chapter": 147,
+   "label": "Chapter 147",
+   "people": [
+    {
+     "name": "Mouse",
+     "also": [],
+     "line": "A LION was awakened from sleep by a Mouse running over his face.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 149,
+   "label": "Chapter 149",
+   "people": [
+    {
+     "name": "Cock",
+     "also": [],
+     "line": "A CAT caught a Cock, and pondered how he might find a reasonable excuse for eating him.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 152,
+   "label": "Chapter 152",
+   "people": [
+    {
+     "name": "Dame Fortune",
+     "also": [],
+     "line": "Just as he was about to fall into the water, Dame Fortune, it is said, appeared to him and waking him from his slumber thus addressed him: “Good Sir, pray wake up: for if you fall into the well, the blame will be thrown on me, and I shall…",
+     "from": 152,
+     "from_label": "Chapter 152"
+    }
+   ]
+  },
+  {
+   "chapter": 155,
+   "label": "Chapter 155",
+   "people": [
+    {
+     "name": "Ants",
+     "also": [],
+     "line": "The Ants and the Grasshopper",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 165,
+   "label": "Chapter 165",
+   "people": [
+    {
+     "name": "Hound",
+     "also": [],
+     "line": "The Hound, feeling much aggrieved at this, reproached his companion, saying, “It is very hard to have all this labor, while you, who do not assist in the chase, luxuriate on the fruits of my exertions.",
+     "from": 102,
+     "from_label": "Chapter 102"
+    }
+   ]
+  },
+  {
+   "chapter": 169,
+   "label": "Chapter 169",
+   "people": [
+    {
+     "name": "Crane",
+     "also": [],
+     "line": "A WOLF who had a bone stuck in his throat hired a Crane, for a large sum, to put her head into his mouth and draw out the bone.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 175,
+   "label": "Chapter 175",
+   "people": [
+    {
+     "name": "Lioness",
+     "also": [],
+     "line": "They rushed clamorously into the presence of the Lioness and demanded of her the settlement of the dispute.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 178,
+   "label": "Chapter 178",
+   "people": [
+    {
+     "name": "Crab",
+     "also": [],
+     "line": "The Crab and Its Mother",
+     "from": 86,
+     "from_label": "Chapter 86"
+    }
+   ]
+  },
+  {
+   "chapter": 179,
+   "label": "Chapter 179",
+   "people": [
+    {
+     "name": "Shepherd",
+     "also": [],
+     "line": "The Shepherd’s Boy and the Wolf",
+     "from": 56,
+     "from_label": "Chapter 56"
+    }
+   ]
+  },
+  {
+   "chapter": 180,
+   "label": "Chapter 180",
+   "people": [
+    {
+     "name": "Hedgehog",
+     "also": [],
+     "line": "A Hedgehog, passing by, saw his anguish and inquired if he should drive away the flies that were tormenting him.",
+     "from": 180,
+     "from_label": "Chapter 180"
+    }
+   ]
+  },
+  {
+   "chapter": 185,
+   "label": "Chapter 185",
+   "people": [
+    {
+     "name": "Bull",
+     "also": [],
+     "line": "Shortly afterwards the Bull with his horns gored him as if he were an enemy.",
+     "from": 123,
+     "from_label": "Chapter 123"
+    }
+   ]
+  },
+  {
+   "chapter": 187,
+   "label": "Chapter 187",
+   "people": [
+    {
+     "name": "Wild Sow",
+     "also": [],
+     "line": "The Wild Sow, whom you see daily digging up the earth, wishes to uproot the oak, so she may on its fall seize our families as food for her young.",
+     "from": 187,
+     "from_label": "Chapter 187"
+    }
+   ]
+  },
+  {
+   "chapter": 194,
+   "label": "Chapter 194",
+   "people": [
+    {
+     "name": "Thief",
+     "also": [],
+     "line": "The Thief sat down beside him and talked with him.",
+     "from": 194,
+     "from_label": "Chapter 194"
+    },
+    {
+     "name": "Innkeeper",
+     "also": [],
+     "line": "When he had waited some days in vain, he saw the Innkeeper dressed in a new and handsome coat and sitting before his door.",
+     "from": 194,
+     "from_label": "Chapter 194"
+    }
+   ]
+  },
+  {
+   "chapter": 195,
+   "label": "Chapter 195",
+   "people": [
+    {
+     "name": "Hart",
+     "also": [],
+     "line": "He was just in the act of seizing her, when a fine young Hart trotted by, and he left the Hare to follow him.",
+     "from": 158,
+     "from_label": "Chapter 158"
+    }
+   ]
+  },
+  {
+   "chapter": 204,
+   "label": "Chapter 204",
+   "people": [
+    {
+     "name": "Wife",
+     "also": [],
+     "line": "A MAN had a Wife who made herself hated by all the members of his household.",
+     "from": 204,
+     "from_label": "Chapter 204"
+    }
+   ]
+  },
+  {
+   "chapter": 206,
+   "label": "Chapter 206",
+   "people": [
+    {
+     "name": "Dog",
+     "also": [],
+     "line": "A TRAVELER about to set out on a journey saw his Dog stand at the door stretching himself.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 207,
+   "label": "Chapter 207",
+   "people": [
+    {
+     "name": "Traveler",
+     "also": [],
+     "line": "When he was quite gone, the other Traveler descended from the tree, and jocularly inquired of his friend what it was the Bear had whispered in his ear.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Apes",
+     "also": [],
+     "line": "One of the Apes, who had raised himself to be king, commanded them to be seized and brought before him, that he might know what was said of him among men.",
+     "from": 207,
+     "from_label": "Chapter 207"
+    }
+   ]
+  },
+  {
+   "chapter": 211,
+   "label": "Chapter 211",
+   "people": [
+    {
+     "name": "Juno",
+     "also": [],
+     "line": "For this purpose he assumed the character of a man and visited in this disguise a Sculptor’s studio having looked at various statues, he demanded the price of two figures of Jupiter and Juno.",
+     "from": 128,
+     "from_label": "Chapter 128"
+    }
+   ]
+  },
+  {
+   "chapter": 223,
+   "label": "Chapter 223",
+   "people": [
+    {
+     "name": "Grasshopper",
+     "also": [],
+     "line": "A Grasshopper, perishing with famine, passed by and earnestly begged for a little food.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 228,
+   "label": "Chapter 228",
+   "people": [
+    {
+     "name": "Draught-Mule",
+     "also": [],
+     "line": "The Fly and the Draught-Mule",
+     "from": 228,
+     "from_label": "Chapter 228"
+    }
+   ]
+  },
+  {
+   "chapter": 232,
+   "label": "Chapter 232",
+   "people": [
+    {
+     "name": "Partridges",
+     "also": [],
+     "line": "THE WASPS and the Partridges, overcome with thirst, came to a Farmer and besought him to give them some water to drink.",
+     "from": 232,
+     "from_label": "Chapter 232"
+    }
+   ]
+  },
+  {
+   "chapter": 255,
+   "label": "Chapter 255",
+   "people": [
+    {
+     "name": "Ox",
+     "also": [],
+     "line": "A HEIFER saw an Ox hard at work harnessed to a plow, and tormented him with reflections on his unhappy fate in being compelled to labor.",
+     "from": 72,
+     "from_label": "Chapter 72"
+    }
+   ]
+  },
+  {
+   "chapter": 258,
+   "label": "Chapter 258",
+   "people": [
+    {
+     "name": "Satyr",
+     "also": [],
+     "line": "A MAN and a Satyr once drank together in token of a bond of alliance being formed between them.",
+     "from": 258,
+     "from_label": "Chapter 258"
+    }
+   ]
+  },
+  {
+   "chapter": 260,
+   "label": "Chapter 260",
+   "people": [
+    {
+     "name": "Jackdaw",
+     "also": [],
+     "line": "The Jackdaw, knowing his own ugliness, searched through the woods and fields, and collected the feathers which had fallen from the wings of his companions, and stuck them in all parts of his body, hoping thereby to make himself the most…",
+     "from": 67,
+     "from_label": "Chapter 67"
+    }
+   ]
+  },
+  {
+   "chapter": 263,
+   "label": "Chapter 263",
+   "people": [
+    {
+     "name": "Whelps",
+     "also": [],
+     "line": "But at last the Bitch, protected by the bodyguard of her Whelps, who had now grown up and were able to defend themselves, asserted her exclusive right to the place and would not permit the shepherd to approach.",
+     "from": 263,
+     "from_label": "Chapter 263"
+    }
+   ]
+  },
+  {
+   "chapter": 270,
+   "label": "Chapter 270",
+   "people": [
+    {
+     "name": "Workman",
+     "also": [],
+     "line": "On his saying that it was not his, Mercury disappeared beneath the water a second time, returned with a silver axe in his hand, and again asked the Workman if it were his.",
+     "from": 270,
+     "from_label": "Chapter 270"
+    }
+   ]
+  },
+  {
+   "chapter": 274,
+   "label": "Chapter 274",
+   "people": [
+    {
+     "name": "Jupiter",
+     "also": [],
+     "line": "THE FROGS, grieved at having no established Ruler, sent ambassadors to Jupiter entreating for a King.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 284,
+   "label": "Chapter 284",
+   "people": [
+    {
+     "name": "Amaranth",
+     "also": [],
+     "line": "The Rose and the Amaranth",
+     "from": 284,
+     "from_label": "Chapter 284"
+    }
+   ]
+  },
+  {
+   "chapter": 287,
+   "label": "Chapter 287",
+   "people": [
+    {
+     "name": "Crow",
+     "also": [],
+     "line": "THE SWALLOW and the Crow had a contention about their plumage.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 294,
+   "label": "Chapter 294",
+   "people": [
+    {
+     "name": "Fowler",
+     "also": [],
+     "line": "A Fowler observed her staying so long in one spot, and having well bird-limed his reeds, caught her.",
+     "from": 281,
+     "from_label": "Chapter 281"
+    }
+   ]
+  },
+  {
+   "chapter": 295,
+   "label": "Chapter 295",
+   "people": [
+    {
+     "name": "Flea",
+     "also": [],
+     "line": "The Flea and the Ox",
+     "from": 255,
+     "from_label": "Chapter 255"
+    }
+   ]
+  },
+  {
+   "chapter": 297,
+   "label": "Chapter 297",
+   "people": [
+    {
+     "name": "File",
+     "also": [],
+     "line": "He more particularly addressed himself to a File, and asked of him the favour of a meal.",
+     "from": 297,
+     "from_label": "Chapter 297"
+    }
+   ]
+  },
+  {
+   "chapter": 301,
+   "label": "Chapter 301",
+   "people": [
+    {
+     "name": "Kite",
+     "also": [],
+     "line": "THE PIGEONS, terrified by the appearance of a Kite, called upon the Hawk to defend them.",
+     "from": 81,
+     "from_label": "Chapter 81"
+    }
+   ]
+  },
+  {
+   "chapter": 307,
+   "label": "Chapter 307",
+   "people": [
+    {
+     "name": "Fly",
+     "also": [],
+     "line": "The Fly and the Draught-Mule",
+     "from": 228,
+     "from_label": "Chapter 228"
+    }
+   ]
+  },
+  {
+   "chapter": 315,
+   "label": "Chapter 315",
+   "people": [
+    {
+     "name": "M. Bayle",
+     "also": [],
+     "line": "16 ( return ) [ The claims of Babrias also found a warm advocate in the learned Frenchman, M. Bayle, who, in his admirable Dictionary, ( Dictionnaire Historique et Critique de Pierre Bayle .",
+     "from": 315,
+     "from_label": "Chapter 315"
+    },
+    {
+     "name": "Dr. Bentley",
+     "also": [],
+     "line": "18 ( return ) [ See Dr. Bentley’s Dissertations upon the Epistles of Phalaris.]",
+     "from": 315,
+     "from_label": "Chapter 315"
+    },
+    {
+     "name": "Professor Theodore Bergh",
+     "also": [],
+     "line": "14 ( return ) [ Professor Theodore Bergh.",
+     "from": 315,
+     "from_label": "Chapter 315"
+    },
+    {
+     "name": "M. Balzac",
+     "also": [],
+     "line": "…“De Ludicrâ Dictione” was written A.D. 1658, at the request of the celebrated M. Balzac (though published after his death), for the purpose of showing that the burlesque style of writing adopted by Scarron and D’Assouci, and at that time…",
+     "from": 315,
+     "from_label": "Chapter 315"
+    },
+    {
+     "name": "Rev. James Davies",
+     "also": [],
+     "line": "See Fables of Babrias, translated by Rev. James Davies.",
+     "from": 315,
+     "from_label": "Chapter 315"
+    }
+   ]
+  }
+ ]
+}

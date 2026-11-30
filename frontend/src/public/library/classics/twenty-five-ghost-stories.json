@@ -1,0 +1,541 @@
+{
+ "slug": "twenty-five-ghost-stories",
+ "rank": 166,
+ "built": "2026-11-30",
+ "pg": 53419,
+ "title": "Twenty-Five Ghost Stories",
+ "author": "",
+ "blurb": "\"Twenty-Five Ghost Stories\" by W. Bob Holland is a collection of supernatural tales compiled and edited in the early 20th century. This anthology captures the essence of ghostly encounters, eerie experiences, and the enigmatic presence of spirits.",
+ "genres": [
+  "Mystery & crime",
+  "Horror & gothic",
+  "Short stories"
+ ],
+ "minutes": 225,
+ "short": "Twenty-Five Ghost Stories",
+ "chapters": 24,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Sara",
+     "also": [],
+     "line": "So much blue denim rather surprised me, because blue is not complimentary to Sara’s complexion—she always wears some shade of red, by preference.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mrs. Marriner",
+     "also": [],
+     "line": "I ran hastily downstairs into the passage, and found my landlady, Mrs. Marriner, standing at the open door with a female friend.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Singleton",
+     "also": [],
+     "line": "Said crib is the mansion of Miss Singleton, that ’ere rich old lady as lives out on the Mapleton Road.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Parker",
+     "also": [],
+     "line": "“Mr. Parker,” said Mrs. Marriner, “sorry am I to say it, sir, but you’re either intoxicated or else you’re a-sickening for brain fever, sir.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Higgins",
+     "also": [],
+     "line": "Mrs. Higgins sighed deeply.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Professor Davenport",
+     "also": [],
+     "line": "He concluded that Professor Davenport had knocked Miss Ida down with a blow of his fist, or had kicked her as she approached him.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Ida Soutchotte",
+     "also": [
+      "Miss Ida"
+     ],
+     "line": "About three o’clock on the afternoon of February 3, Professor Davenport and Miss Ida Soutchotte, a very pale and delicate young girl, who had submitted to the tests of Professor Davenport for a number of years, were finishing their dinner…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Professor Benjamin Davenport",
+     "also": [
+      "Mr. Davenport"
+     ],
+     "line": "Professor Benjamin Davenport was a celebrity, but it was said that he owed his fame to somewhat questionable means.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Harding",
+     "also": [],
+     "line": "When the waiter had made his last visit—he did not go far—the following conversation took place in the room: “There is to be a seance this evening at the residence of Mrs. Harding,” began the medium.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Davenport",
+     "also": [],
+     "line": "They say I broke Mrs. Davenport’s heart.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Benjamin",
+     "also": [],
+     "line": "After a pause, she asked: “Whose spirit are you going to control this evening, Benjamin?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Arabella Davenport",
+     "also": [
+      "Mrs. Arabella"
+     ],
+     "line": "But the young woman, Mrs. Arabella, the real one, whom he so well remembered, she had come in response to his summons, and advanced in a direct line toward Benjamin, who in terror covered his eyes to shut out the ghastly sight, and with a…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Ned",
+     "also": [],
+     "line": "Ned was a doctor; perhaps he was a shade more matter-of-fact than Gilbert; at all events, when the latter told his story of the house and the woman, he attributed the affair solely to liver.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Gilbert Dent",
+     "also": [],
+     "line": "Then he went up to Gilbert Dent, who stood in the middle of the room with his hands before his eyes, and took his shoulder and shook it none too gently.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Madame Albert",
+     "also": [
+      "Albert"
+     ],
+     "line": "Albert was an old companion of my youth, and I had been present at his wedding.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Juliette",
+     "also": [],
+     "line": "“Soon my old valet, Prosper, who had helped me place Juliette in her coffin and lay her away for her last sleep, came in noiselessly to see if he could not induce me to eat.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Prosper",
+     "also": [],
+     "line": "“Soon my old valet, Prosper, who had helped me place Juliette in her coffin and lay her away for her last sleep, came in noiselessly to see if he could not induce me to eat.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Sandy",
+     "also": [],
+     "line": "Old Kit’s voice failed him for a moment, but he quickly regained his composure and continued: “But when old Sandy, my good old pard, give up I didn’t keer fer nothin’.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Kit",
+     "also": [],
+     "line": "Something in the younger man’s frank face had softened old Kit into a reminiscent mood and made him strangely inclined to gratify an idle curiosity.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Jack",
+     "also": [],
+     "line": "Old Jack was naturally asked why he didn’t care about visiting the Gibbet’s place at night.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Harrison",
+     "also": [],
+     "line": "I was ’gaged by Mr. Harrison in hauling salt from de factory at Mississippi City, on de beach ober to Mobile, an’ I had been making a trip ebery week or so.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mister Gibbet",
+     "also": [],
+     "line": "Den I saw I was at Mister Gibbet’s place.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Gibbet",
+     "also": [],
+     "line": "I sez to myself, I’ll go up to de house an’ get old Mr. Gibbet to give me a turn.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Miss Gibbet",
+     "also": [],
+     "line": "It showed out froo de windows, an’ I saw shadders of Miss Gibbet and Mrs. Gibbet on de window curtain—shore, honeys, shore.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mrs. Gibbet",
+     "also": [],
+     "line": "It showed out froo de windows, an’ I saw shadders of Miss Gibbet and Mrs. Gibbet on de window curtain—shore, honeys, shore.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Squire Pasture",
+     "also": [],
+     "line": "Jes’ den old Squire Pasture kem along de road from Mobile, an’ he tells me de news.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Hagadorn",
+     "also": [],
+     "line": "Hagadorn’s father, who lived up there with the Lake Superior Indians and worked in the copper mines, had once welcomed a woman at his hut on a bitter night who was gone by morning, and who left wolf tracks in the snow—yes, it was so, and…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "David",
+     "also": [],
+     "line": "“And it is so near your school,” said the mother; “and I used to worry so over the long walk; and David can come home to lunch now, and you don’t know what a pleasure that will be.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Margaret",
+     "also": [],
+     "line": "“Blessings on the ghost!” cried Margaret, gaily, as she ran about as merry as a child.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mrs. Craig",
+     "also": [],
+     "line": "“Never mind, children,” said Mrs. Craig, wearily, “I would much rather do the work than be troubled in this way.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Nancy Black",
+     "also": [],
+     "line": "…entrance from the fierce tumult; and as I sat there, again I thought of Nancy Black, the old schoolgirl friend who had loved me so dearly, and the night when she went forth to meet the doom appointed her; resting my head upon my…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "George Carson",
+     "also": [
+      "Mrs. Carson",
+      "Mr. Carson",
+      "George"
+     ],
+     "line": "We nodded, and the doctor, taking a sip as an antidote to the shivers, began: “You remember George Carson, who played for the ‘Varsity some years ago; big chap, with a light mustache?",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Miss Stonor",
+     "also": [],
+     "line": "…party was a small one; besides George and his father and mother, there were only a couple of Misses Carson, who, being somewhere in the early teens, didn’t count, and Miss Stonor, who, of course, counted a good deal, and, lastly, myself.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Sir Francis",
+     "also": [
+      "Colonel Lynton",
+      "Sir Francis Lynton"
+     ],
+     "line": "Besides my hosts, there were their two daughters, Colonel Lynton, a brother of Sir Francis, the chaplain, and some others, whom I do not remember distinctly.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Lady Lynton",
+     "also": [],
+     "line": "After breakfast and the disposal of the newspapers, Lynton retired to his letters, and I asked Lady Lynton if one of her daughters might show me the house.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mrs. Hampshire",
+     "also": [],
+     "line": "…took the horses, in answer to a question from Lynton, said that Colonel and Mrs. Hampshire had arrived about an hour ago, and that, one of the horses being lame, the carriage in which they had driven over from Castle Frampton was to…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Colonel Hampshire",
+     "also": [],
+     "line": "At breakfast Colonel Hampshire and his wife asked if anything had happened in the night, as they had been much disturbed by noises overhead, to which Lynton replied that I had not been very well, and had an attack of cramp, and that he had…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Sir Richard",
+     "also": [],
+     "line": "You know now that, owing to the death of my father when quite young, I and my brother and sister were brought up here with our grandfather, Sir Richard.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Miss James",
+     "also": [],
+     "line": "“I saw a ghost here last night, Miss James,” announces our cashier with much eclat and evident pride.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Captain Jim",
+     "also": [],
+     "line": "Captain Jim was not garrulous.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Captain Nate",
+     "also": [],
+     "line": "“That’s where the Old Mansion stood,” he will be informed by Captain Nate or Captain Sam, or whatever particular captain it may chance to be, and if by good fortune it chances to be Captain Jim, he will hear a story that will pleasantly…",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Captain Sam",
+     "also": [],
+     "line": "“That’s where the Old Mansion stood,” he will be informed by Captain Nate or Captain Sam, or whatever particular captain it may chance to be, and if by good fortune it chances to be Captain Jim, he will hear a story that will pleasantly…",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Lieutenant Irving",
+     "also": [],
+     "line": "Lieutenant Irving asked me if I had slept well.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Lieutenant Higby",
+     "also": [],
+     "line": "Lieutenant Higby King describes his initial experience when he was assigned to duty on the Eagre in this way: “She had her full complement of officers minus one when I boarded her at Newport to complete the list.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Lieutenant King",
+     "also": [],
+     "line": "Lieutenant Irving and others corroborate the story of Lieutenant King, and as additional evidence that the Eagre is haunted, Lieutenant Irving describes a New Year’s eve experience of the Eagre’s officers, that is, to say the least, novel…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Kate",
+     "also": [],
+     "line": "At once Tom, poker in hand, boldly started in search of the burglar, followed by Kate, wildly clutching at his coat-tail, and in a state of tremor.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Aunt Julia",
+     "also": [],
+     "line": "…so trifling when they thought of that lovely repousse salad bowl, sent by Aunt Julia, which stood near by, that nothing was said of the loss outside of the family, and the little household settled into its normal state once more of…",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mr. Howard",
+     "also": [],
+     "line": "Dear Mr. Howard : I send you by express three articles of silver, which my wife suggests may belong to you, as they are marked with your initials, namely, two silver pepper-pots and a salt-cellar; they were found, the other day, during the…",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mrs. Howard",
+     "also": [],
+     "line": "Kind regards to Mrs. Howard.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Hoyt",
+     "also": [],
+     "line": "…turned on end, in order that the corpse might face the camera properly, but Hoyt said he could overcome the recumbent attitude and make it appear that the face was taken in the position it would naturally hold in life, and so they went…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Mr. Morris",
+     "also": [],
+     "line": "Then I managed to say: ‘What do you think of that, Mr. Morris?",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Reilly",
+     "also": [],
+     "line": "The sun rose higher and higher and Reilly pedaled on down the valley, passing every now and then quaint, pleasant-looking farmhouses, many of which, no doubt, had been built anterior to the period which had given the vicinity its history.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Harry",
+     "also": [],
+     "line": "Harry stopped the little procession of four in front of one of the larger of the log houses.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "General Washington",
+     "also": [
+      "Washington"
+     ],
+     "line": "All around him were the hills and fields and roads over which Washington and his half-starved army had foraged and roamed throughout the trying winter of 1777-8—one hundred and twenty-six years ago.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  }
+ ]
+}

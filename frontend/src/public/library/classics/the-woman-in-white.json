@@ -1,0 +1,763 @@
+{
+ "slug": "the-woman-in-white",
+ "rank": 77,
+ "built": "2026-11-30",
+ "pg": 583,
+ "title": "The Woman in White",
+ "author": "Wilkie Collins",
+ "blurb": "\"The Woman in White\" by Wilkie Collins is a mystery novel written in 1860. When a young drawing teacher encounters a mysterious woman dressed entirely in white on a London street, he unknowingly steps into a web of secrets and conspiracy.",
+ "genres": [
+  "Romance",
+  "Mystery & crime",
+  "Horror & gothic"
+ ],
+ "minutes": 946,
+ "short": "The Woman in White",
+ "chapters": 61,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Professor Pesca",
+     "also": [],
+     "line": "I had hardly rung the bell before the house door was opened violently; my worthy Italian friend, Professor Pesca, appeared in the servant’s place; and darted out joyously to receive me, with a shrill foreign parody on an English cheer.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mr. Fairlie",
+     "also": [],
+     "line": "The references were to be sent to Mr. Fairlie’s friend in London, who was empowered to conclude all necessary arrangements.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Walter",
+     "also": [
+      "Hartright"
+     ],
+     "line": "“I don’t know what would have happened, Walter,” said my mother, “if you had delayed much longer.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Papa",
+     "also": [],
+     "line": "…fat; three young Misses, fair and fat; two young Misters, fair and fat; and a Papa, the fairest and the fattest of all, who is a mighty merchant, up to his eyes in gold—a fine man once, but seeing that he has got a naked head and two…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Misses",
+     "also": [],
+     "line": "I teach the sublime Dante to the young Misses, and ah!—my-soul-bless-my-soul!—it is not in human language to say how the sublime Dante puzzles the pretty heads of all three!",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sarah",
+     "also": [],
+     "line": "…which I have yet to relate make it necessary to mention in this place that my father had been dead some years at the period of which I am now writing; and that my sister Sarah and I were the sole survivors of a family of five children.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Pesca",
+     "also": [],
+     "line": "And—stop, stop, Mr. Pesca—before you go to your friend, you had better take a note.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mrs. Fairlie",
+     "also": [],
+     "line": "Mrs. Fairlie is dead; and her husband is dead; and their little girl may be married and gone away by this time.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Marian Halcombe",
+     "also": [
+      "Mr. Halcombe",
+      "Miss Halcombe"
+     ],
+     "line": "My mother was twice married: the first time to Mr. Halcombe, my father; the second time to Mr. Fairlie, my half-sister’s father.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Fairlie",
+     "also": [],
+     "line": "My name is Marian Halcombe; and I am as inaccurate as women usually are, in calling Mr. Fairlie my uncle, and Miss Fairlie my sister.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Vesey",
+     "also": [],
+     "line": "Mrs. Vesey is an excellent person, who possesses all the cardinal virtues, and counts for nothing; and Mr. Fairlie is too great an invalid to be a companion for anybody.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Laura Fairlie",
+     "also": [
+      "Laura"
+     ],
+     "line": "At that time Mr. and Mrs. Fairlie, and my half-sister Laura, had been living for years in this house; and I was away from them completing my education at a school in Paris.”",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Anne Catherick",
+     "also": [
+      "Mrs. Catherick",
+      "Anne"
+     ],
+     "line": "This sister comes all the way from Hampshire—her name is Mrs. Catherick.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Philip",
+     "also": [],
+     "line": "“‘You will be tired, my dear Philip, of hearing perpetually about my schools and my scholars.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Kempe",
+     "also": [],
+     "line": "When she left Hampshire to nurse her sister, Mrs. Kempe, through her last illness, she had been obliged to bring her daughter with her, through having no one at home to take care of the little girl.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Sir Percival",
+     "also": [
+      "Sir Percival Glyde"
+     ],
+     "line": "Sir —Sir Percival!",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Baronet",
+     "also": [],
+     "line": "Yes; I had told her so, either before or after that strange question of hers, when she had asked me so distrustfully if I knew many men of the rank of Baronet.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Mr. Gilmore",
+     "also": [],
+     "line": "He has written to London, to the family solicitor, Mr. Gilmore.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Scripture",
+     "also": [],
+     "line": "See what Scripture says about dreams and their fulfilment (Genesis xl. 8, xli. 25; Daniel iv. 18-25), and take the warning I send you before it is too late.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Mr. Dempster",
+     "also": [],
+     "line": "This is a new accession indeed to the hard labour of forming the youthful mind at Limmeridge, and I heartily wish you well through it, Mr. Dempster.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Jacob",
+     "also": [],
+     "line": "Jacob’s fortitude deserted him at the double disappearance of his schoolfellows and his prospect of dinner.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mistress Fairlie",
+     "also": [],
+     "line": "“T’ ghaist of Mistress Fairlie,” answered Jacob in a whisper.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Mrs. Todd",
+     "also": [],
+     "line": "“Mrs. Todd is right about your looking too particular, yesterday, all in white.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mr. Todd",
+     "also": [],
+     "line": "They both came back safe last night, after they left you, and they passed the first part of the evening with Mr. Todd’s family as usual.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Mrs. Philip Fairlie",
+     "also": [],
+     "line": "The house was not what it used to be in the time of Mr. and Mrs. Philip Fairlie.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Lady Glyde",
+     "also": [],
+     "line": "If Lady Glyde died without leaving children, her half-sister Miss Halcombe, and any other relatives or friends whom she might be anxious to benefit, would, on her husband’s death, divide among them such shares of her money as she desired…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Count Fosco",
+     "also": [],
+     "line": "Count Fosco, though not a rich man, was not a penniless adventurer either.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Madame Fosco",
+     "also": [],
+     "line": "…the ten thousand pounds, was thus rendered doubtful in the extreme; and Madame Fosco resented her brother’s treatment of her as unjustly as usual in such cases, by refusing to see her niece, and declining to believe that Miss…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Merriman",
+     "also": [],
+     "line": "Just as it had fluttered to the ground, there was a knock at my door, and Sir Percival’s solicitor, Mr. Merriman, was shown in.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Philip Fairlie",
+     "also": [],
+     "line": "As events turned out, Mr. Philip Fairlie died leaving an only daughter, the Laura of this story, and the estate, in consequence, went, in course of law, to the second brother, Frederick, a single man.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Frederick",
+     "also": [],
+     "line": "As events turned out, Mr. Philip Fairlie died leaving an only daughter, the Laura of this story, and the estate, in consequence, went, in course of law, to the second brother, Frederick, a single man.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Frederick Fairlie",
+     "also": [],
+     "line": "As matters stood, my client—Miss Fairlie not having yet completed her twenty-first year—Mr. Frederick Fairlie, was her guardian.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Eleanor",
+     "also": [],
+     "line": "Besides this, she had a life-interest in ten thousand pounds more, which latter amount was to go, on her decease, to her aunt Eleanor, her father’s only sister.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Magdalen",
+     "also": [],
+     "line": "If she died single, or died childless, the estate would revert to her cousin, Magdalen, the daughter of Mr. Arthur Fairlie.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Arthur Fairlie",
+     "also": [],
+     "line": "If she died single, or died childless, the estate would revert to her cousin, Magdalen, the daughter of Mr. Arthur Fairlie.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Mr. Arnold",
+     "also": [],
+     "line": "The only visitor will be our old friend, Mr. Arnold, who is to come from Polesdean to give Laura away, her uncle being far too delicate to trust himself outside the door in such inclement weather as we now have.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Queen Elizabeth",
+     "also": [],
+     "line": "The main body of the building is of the time of that highly-overrated woman, Queen Elizabeth.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Englishmen",
+     "also": [],
+     "line": "There are times when it is almost impossible to detect by his accent that he is not a countryman of our own, and as for fluency, there are very few born Englishmen who can talk with as few stoppages and repetitions as the Count.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Countess Fosco",
+     "also": [],
+     "line": "The two guests—the Count and Countess Fosco—come next in my catalogue.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Eighth",
+     "also": [],
+     "line": "I have asked whether Henry the Eighth was an amiable character?",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mr. Murderer",
+     "also": [],
+     "line": "Whether Mr. Murderer and Mrs. Murderess Manning were not both unusually stout people?",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mrs. Murderess Manning",
+     "also": [],
+     "line": "Whether Mr. Murderer and Mrs. Murderess Manning were not both unusually stout people?",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Percival",
+     "also": [],
+     "line": "Sometimes she writes “Percival” only, but very seldom—in nine cases out of ten she gives him his title.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Mouse",
+     "also": [],
+     "line": "You marry the poor man whom you love, Mouse, and one half your friends pity, and the other half blame you.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Figaro",
+     "also": [],
+     "line": "He was singing Figaro’s famous song in the Barber of Seville, with that crisply fluent vocalisation which is never heard from any other than an Italian throat, accompanying himself on the concertina, which he played with ecstatic…",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mr. Scoundrel",
+     "also": [],
+     "line": "Is the prison that Mr. Scoundrel lives in at the end of his career a more uncomfortable place than the workhouse that Mr. Honesty lives in at the end of his career?",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mr. Honesty",
+     "also": [],
+     "line": "Is the prison that Mr. Scoundrel lives in at the end of his career a more uncomfortable place than the workhouse that Mr. Honesty lives in at the end of his career?",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Mr. Kyrle",
+     "also": [],
+     "line": "That man was Mr. Gilmore’s partner, Mr. Kyrle, who conducted the business now that our old friend had been obliged to withdraw from it, and to leave London on account of his health.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Mrs. Michelson",
+     "also": [],
+     "line": "“Mrs. Michelson is more likely to be getting up just now than going to bed.”",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Mrs. Markland",
+     "also": [],
+     "line": "Mrs. Markland had the reputation of sketching very beautifully, and some of the guests prevailed on her to show us her drawings.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Fanny",
+     "also": [],
+     "line": "Fanny was Laura’s maid—a good affectionate girl who had been with her for years—the only person in the house whose fidelity and devotion we could both depend upon.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Louis",
+     "also": [],
+     "line": "“Louis,” said Mr. Fairlie, dreamily dusting the tips of his fingers with one of the tiny brushes for the coins, “I made some entries in my tablettes this morning.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Mr. Dawson",
+     "also": [],
+     "line": "He despatched a groom, on horseback, for the nearest medical man, Mr. Dawson, of Oak Lodge.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Mrs. Rubelle",
+     "also": [],
+     "line": "I was instructed that this person’s name was Mrs. Rubelle.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Margaret Porcher",
+     "also": [],
+     "line": "I had, since that time, discovered that her name was Margaret Porcher, and that she was the most awkward, slatternly, and obstinate servant in the house.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Mr. Goodricke",
+     "also": [],
+     "line": "Mr. Goodricke brought his partner, Mr. Garth, with him to advise.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Mr. Garth",
+     "also": [],
+     "line": "Mr. Goodricke brought his partner, Mr. Garth, with him to advise.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Mrs. Cook",
+     "also": [],
+     "line": "Shall I order for you, shall I market for you, Mrs. Cook?",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Prof. Title",
+     "also": [],
+     "line": "Prof. Title.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Mrs. Gould",
+     "also": [],
+     "line": "She had recently left her place in consequence of a disagreement with her mistress, and she was lodging with some people in the neighbourhood whom Mrs. Gould knew.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Sir Felix Glyde",
+     "also": [
+      "Sir Felix"
+     ],
+     "line": "His father, Sir Felix Glyde, had suffered from his birth under a painful and incurable deformity, and had shunned all society from his earliest years.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Grimsby",
+     "also": [],
+     "line": "…had gradually communicated itself to Mrs. Clements, and she had determined on removing to one of the most out-of-the-way places in England—to the town of Grimsby in Lincolnshire, where her deceased husband had passed all his early life.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Major Donthorne",
+     "also": [],
+     "line": "“Did Mr. Catherick, or did any one else you knew, ever hear that Sir Percival was a friend of Major Donthorne’s, or ever see Sir Percival in the neighbourhood of Varneck Hall?”",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Lizzie",
+     "also": [],
+     "line": "There have been wicked women before her time, Lizzie, who have used honest men who loved them as a means of saving their characters, and I’m sorely afraid this Mrs. Catherick is as wicked as the worst of them.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Mr. What’s-your-name",
+     "also": [],
+     "line": "“You don’t know how I have lived in this place, and what I have done in this place, Mr. What’s-your-name,” she went on.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Mr. Churchwarden Soward",
+     "also": [],
+     "line": "Mr. Churchwarden Soward held the plate, and bowed to me.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Mr. Wansborough",
+     "also": [],
+     "line": "Mr. Wansborough got it for me—the son of my old master that I was telling you of.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Miss Elster",
+     "also": [],
+     "line": "I might institute inquiries about “Miss Elster of Knowlesbury,” on the chance of advancing towards the main object of my investigation, by first discovering the secret of Mrs. Catherick’s contempt for Sir Percival’s mother.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Sir Something",
+     "also": [],
+     "line": "Sir Something; Sir means Knight.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "Cumberland",
+     "also": [],
+     "line": "First, That Frederick Fairlie, Esquire, of Limmeridge House, Cumberland, wanted to engage the services of a thoroughly competent drawing-master, for a period of four months certain.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [
+    {
+     "name": "Monsieur Rubelle",
+     "also": [],
+     "line": "“Mr. Hartright—Monsieur Rubelle,” said the Count, introducing us.",
+     "from": 57,
+     "from_label": "Chapter 57"
+    },
+    {
+     "name": "General Benevolent",
+     "also": [],
+     "line": "…Crown, Perpetual Arch-Master of the Rosicrucian Masons of Mesopotamia; Attached (in Honorary Capacities) to Societies Musical, Societies Medical, Societies Philosophical, and Societies General Benevolent, throughout Europe; etc. etc. etc.)",
+     "from": 57,
+     "from_label": "Chapter 57"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 58",
+   "people": [
+    {
+     "name": "Madame Rubelle",
+     "also": [],
+     "line": "I refer to that respectable matron, Madame Rubelle, to whom I addressed a letter, at her residence in London, by the hands of my wife.",
+     "from": 58,
+     "from_label": "Chapter 58"
+    },
+    {
+     "name": "Rembrandt",
+     "also": [],
+     "line": "His talk was to the same purpose as usual—all about himself and his ailments, his wonderful coins, and his matchless Rembrandt etchings.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mrs. Clement",
+     "also": [],
+     "line": "Having suggested to Mrs. Clement (or Clements, I am not sure which) that the best method of keeping Anne out of Percival’s reach was to remove her to London—having found that my proposal was eagerly received, and having appointed a day to…",
+     "from": 58,
+     "from_label": "Chapter 58"
+    }
+   ]
+  }
+ ]
+}

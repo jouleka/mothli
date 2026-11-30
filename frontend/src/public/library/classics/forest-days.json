@@ -1,0 +1,875 @@
+{
+ "slug": "forest-days",
+ "rank": 214,
+ "built": "2026-11-30",
+ "pg": 49987,
+ "title": "Forest Days: A Romance of Old Times",
+ "author": "G. P. R. James",
+ "blurb": "\"Forest Days: A Romance of Old Times\" by G. P. R. James is a historical novel written in the mid-19th century. The story is set in medieval England and revolves around the life of the peasantry, particularly focusing on the character of Hardy the Hunchback, who is depicted as a resilient and clever…",
+ "genres": [
+  "Adventure",
+  "Romance",
+  "Historical fiction"
+ ],
+ "minutes": 647,
+ "short": "Forest Days",
+ "chapters": 51,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 5,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Richard de Ashby",
+     "also": [],
+     "line": "…by such boisterous proceedings called in pretty Kate Greenly, the landlord's daughter, who, although she had a great reverence and regard for all the serving men of Richard de Ashby, was not fond of seeing poor Hardy ill-treated.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Hardy",
+     "also": [],
+     "line": "…for attendance called the girl away from her coquettish sparring with Hardy, who, resuming his seat, put the tankard of ale to his lips, and did not seem to find it unpalatable, notwithstanding the Bourdeaux by which it had been…",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir Richard",
+     "also": [],
+     "line": "…quit the room, it was not taken; for the hunchback remained fixed to the table, having recourse from time to time to his jug of ale, and looking towards the door more than once, after Sir Richard and the lord's man had quitted the chamber.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Earl",
+     "also": [],
+     "line": "\"He's a kinsman of the Earl of Ashby, one of our people, whom I came principally to meet.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Kate Greenly",
+     "also": [
+      "Kate"
+     ],
+     "line": "\"He's toying without, I'll aver,\" said the peasant, \"with pretty Kate, the landlord's daughter.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Prince Edward",
+     "also": [],
+     "line": "\"Or the Prince Edward's,\" added Hardy.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Master Yeoman",
+     "also": [],
+     "line": "\"It's good for my sort of farming,\" replied the other, shooting a shrewd glance at him, along the side of his very peculiar nose; \"you have a mile to go yet, Master Yeoman, and we may as well go through a bit of the woodland.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Master Ploughman",
+     "also": [],
+     "line": "\"Why, Master Ploughman,\" said the lord's man, at length, \"you seem plunging into the thick of the wood.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Master Greycoat",
+     "also": [],
+     "line": "\"Now had we a hawk,\" said the peasant, \"we would very soon have Master Greycoat there, as surely as foul Richard de Ashby will catch pretty Kate Greenly before he has done.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Lord Hugh",
+     "also": [
+      "Hugh"
+     ],
+     "line": "\"Of course, Lord Hugh will take part against me,\" exclaimed Richard de Ashby, \"or old Earl Hubert's blood will not be in his veins!",
+     "from": 7,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Ralph Harland",
+     "also": [
+      "Harland"
+     ],
+     "line": "He had better not let young Harland, the franklin's son, see him, or his poll and a crab-stick cudgel may be better acquainted.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "John Greenly",
+     "also": [],
+     "line": "…once to the low inn door, which was nearly blocked up by the jovial person of John Greenly himself, he sprang to the ground lightly and gracefully, asking, in such a tone that all around could hear what he said, whether the Earl of Ashby…",
+     "from": 7,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Master Violer",
+     "also": [],
+     "line": "Come, Master Violer, let us hear the notes of the catgut!",
+     "from": 7,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Master Hardy--they",
+     "also": [],
+     "line": "\"Run for it, Master Hardy--they are the lords Greenly talked of!",
+     "from": 7,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Alured de Ashby",
+     "also": [
+      "Lord Alured",
+      "Alured"
+     ],
+     "line": "His son, Alured de Ashby, resembled his father in many points; but many of his mother's qualities entered into his character likewise.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Blawket",
+     "also": [],
+     "line": "This accusation was brought by my good yeoman, Blawket, who vows he saw that man with you when I sent him to meet you and others here but a few days ago.--Sir, you seem agitated, and I know that such a charge must necessarily affect any…",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Richard Keen",
+     "also": [],
+     "line": "Blawket may have been deceived, too; but that I should say may soon be proved, for he declares that the leopards of Henry of Winchester will be found upon the breast of your servant, Richard Keen.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Sir Charles Le Moore",
+     "also": [
+      "Sir Charles"
+     ],
+     "line": "Sir Charles Le Moore, I pr'ythee bid them send hither this Richard Keen.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Master Greenly",
+     "also": [],
+     "line": "\"Ay, Master Greenly, Master Greenly!\" said the tapster--\"it is May-day evening, remember.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Baron Amesbury",
+     "also": [],
+     "line": "…he was altogether independent of his uncle, being the son of that James de Monthermer, who was summoned to parliament in the first year of the reign of Henry the Third, as Baron Amesbury, having married the heiress of that ancient house.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Robin Hood",
+     "also": [
+      "Master Robin",
+      "Robin"
+     ],
+     "line": "We have been so much accustomed, in ballad and story, to see the hero of the forest, Robin Hood, placed in the days of Richard I., that it will seem, perhaps, somewhat bold in me to depict him as living and acting in the reign of Henry III.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Robert",
+     "also": [],
+     "line": "\"Well, tell him,\" replied the person he addressed, with a smile upon his countenance, \"that it is Robert of the Lees by Ely, sent you.",
+     "from": 9,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Master Forester",
+     "also": [],
+     "line": "\"The same, Master Forester,\" replied the yeoman.",
+     "from": 9,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Lucy de Ashby",
+     "also": [
+      "Lucy"
+     ],
+     "line": "Lucy looked not older than her years, for she was small and delicately formed; but yet there was the fulness of womanhood in every line.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Lindwell",
+     "also": [],
+     "line": "Hugh de Monthermer's lip quivered, but all he said was, \"This is horrible indeed, my lord, that your lordship's daughter cannot ride from Lindwell to Nottingham in safety!",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Bill",
+     "also": [],
+     "line": "You, Bill, go round the wood, and catch them on the other side.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Lord Ashby",
+     "also": [],
+     "line": "…for the traces of horses' feet, but though he gazed eagerly, he could perceive none, till, at length, they reached the gates of Nottingham, and entering the city, proceeded at once to what was called the lodging of the Lord Ashby.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "King Henry",
+     "also": [
+      "Henry"
+     ],
+     "line": "Blawket may have been deceived, too; but that I should say may soon be proved, for he declares that the leopards of Henry of Winchester will be found upon the breast of your servant, Richard Keen.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Outlaw",
+     "also": [],
+     "line": "Hugh de Monthermer looked doubtfully from the face of the Outlaw to that of his uncle, and then demanded, \"Have I your word that she has not passed this way?",
+     "from": 17,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Wakefield",
+     "also": [],
+     "line": "\"No lady higher than a franklin's daughter has gone on the road to Mansfield,\" replied Robin Hood, \"except the Prioress of Wakefield, who came by yesterday with about a dozen men on foot, and a nun with her.",
+     "from": 17,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Harry",
+     "also": [],
+     "line": "If Harry would throw open his forests to us, and not give to proud Frenchmen and Spaniards rights that he denies to his English nobles, we might help him in such matters; but as it is, no free-forester shall ever be arrested by our people…",
+     "from": 8,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Cicely",
+     "also": [],
+     "line": "When you are tired, and wish to go to bed, call for Cicely or Tangel, and they will show you the way.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Sir Knight",
+     "also": [],
+     "line": "\"Why, how is that, Sir Knight?\" demanded Lucy, a shade of disappointment coming over her bright countenance, at the thought of being detained longer in the forest; for, however gaily we may bear it, the loss of liberty is always painful…",
+     "from": 18,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Maypole",
+     "also": [],
+     "line": "Amongst other groups in the gay and animated scene, was one which remained ungreeted by any of the good people of the town, but which was suffered to pass along uninterrupted till it reached a second-rate inn, called the Maypole.",
+     "from": 19,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Master Serving-man",
+     "also": [],
+     "line": "Try them--try them--they are good for the complexion: and now, Master Serving-man, what think you of the wine?",
+     "from": 19,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Tangel",
+     "also": [],
+     "line": "You have been feasting in the forest, I know, and carried off little Harry with you to pamper him on wine and comfits, and left Tangel behind with the women.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Sir Man",
+     "also": [],
+     "line": "\"Counsel, I mean, Sir Man at Arms.",
+     "from": 20,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "De Montfort",
+     "also": [],
+     "line": "So long as the Prince is in the hands of De Montfort, the freedom of England is secure.",
+     "from": 11,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Leicester",
+     "also": [],
+     "line": "…Earl; \"but I pledge you my knightly word, Robin, that I did my best to have the outlawry reversed whenever we got the power into our own hands, but it was Gloucester opposed it, and the Earl of Leicester judged it dangerous to thwart him.",
+     "from": 11,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Ralph Basset",
+     "also": [
+      "Lord Ralph Basset"
+     ],
+     "line": "One of those was the old Earl of Monthermer, and the other a man considerably younger, but yet grey-headed, and well known in the history of the times as the Lord Ralph Basset.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Gloucester",
+     "also": [],
+     "line": "The enmity of my lord of Gloucester stood me in good stead.",
+     "from": 11,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "De Clare",
+     "also": [],
+     "line": "Indeed, the reason why I intruded on you now, was but to tell you that Alured de Ashby, his sister, and some twelve or fourteen archers, had been captured by De Clare, between Gloucester and Charlton.",
+     "from": 22,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Thomas de Clare",
+     "also": [],
+     "line": "\"I hope you feel better, my lord, to-night,\" said young Thomas de Clare, the Earl of Gloucester's brother.",
+     "from": 23,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Blundel",
+     "also": [],
+     "line": "Blundel, I am glad you are here--you are a judge of horses; and De Clare has given me one, which he declares will make an excellent charger--God speed the mark!",
+     "from": 25,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Ingelby",
+     "also": [],
+     "line": "\"Thanks, Ingelby, thanks,\" replied the Prince with a look of total indifference as to what he did with the fruit.",
+     "from": 23,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Sir William de Cantelupe",
+     "also": [
+      "Cantelupe"
+     ],
+     "line": "See, how proud Blundel is of his horse! and yet I would bet a silver tankard against a pewter can, that Cantelupe's would beat it for the distance of half a mile, or Ingelby's either.",
+     "from": 25,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Lord Ralph",
+     "also": [],
+     "line": "\"You cannot!\" said the officer, sternly; \"he is in close conference with the Earl of Oxford and Lord Ralph.",
+     "from": 25,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Sir Adam de Newfort",
+     "also": [],
+     "line": "What were we saying, Sir Adam de Newfort!--oh, about bringing the troops from Chester;\" and he entered again upon the subject which they had before been discussing, seeming to dismiss from his mind the escape of the Prince, as if it had…",
+     "from": 25,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Lord Thomas",
+     "also": [],
+     "line": "\"Lord Thomas left the castle an hour ago,\" replied the page, \"and his servants are all gone likewise.",
+     "from": 25,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Lord Lovell",
+     "also": [],
+     "line": "I command you, halt!--Lord Lovell, Sir Thomas Grey, I charge you, halt!",
+     "from": 26,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Sir Thomas Grey",
+     "also": [],
+     "line": "I command you, halt!--Lord Lovell, Sir Thomas Grey, I charge you, halt!",
+     "from": 26,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Lord Hugh--depart",
+     "also": [],
+     "line": "Depart, Lord Hugh--depart in peace; it is the Prince's will, and we obey.",
+     "from": 26,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Lord Lovel",
+     "also": [],
+     "line": "\"Had I but one half your numbers, Lord Lovel,\" answered Hugh, \"I would not go without taking this traitor with me.",
+     "from": 26,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Lord Simon de Montfort",
+     "also": [],
+     "line": "\"Letters,\" answered the other voice--\"letters from the Lord Simon de Montfort, to his father, the most noble Earl of Leicester.",
+     "from": 27,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "le Despenser",
+     "also": [],
+     "line": "…1265, when Simon de Montfort--having the King upon his right hand, with Lord le Despenser, the high justiciary, on the monarch's right, the Earl of Monthermer and Lord Ralph Basset, on his own left, and some four or five and twenty…",
+     "from": 29,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Sir John",
+     "also": [],
+     "line": "\"Bear him from the field, Sir John,\" replied Hugh.",
+     "from": 29,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Bigod",
+     "also": [],
+     "line": "Charge after charge was poured upon the left wing of De Montfort's army; but Mortimer, Bigod, and the Earl of Pembroke, in vain led down their horse against the gallant band of spearmen and archers.",
+     "from": 29,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Lord Ralph--I",
+     "also": [],
+     "line": "Hugh was away in a moment, and De Montfort continued, turning in the saddle--\"My kind friend, Monthermer--my good Lord Ralph--I beseech you, array the men as they issue forth from between the banks.",
+     "from": 29,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Princess Eleanor",
+     "also": [],
+     "line": "At length the Prince turned, and bending gracefully to Lucy de Ashby, and another lady who was with the party, told them that, though the Queen was still absent in France, the Princess Eleanor waited for them in the hall.",
+     "from": 30,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Sir Guy de Margan",
+     "also": [],
+     "line": "\"Stand back, Sir Guy de Margan!\" cried the young knight, sternly; \"stand back, I say.",
+     "from": 31,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Mortimer",
+     "also": [],
+     "line": "He was first with Mortimer, and then with Gloucester; and then, making a circuit round, to seem as if he came from the side of Norfolk, he visited Leicester at Northampton, and spent two days there, seeing the King thrice, and the Prince…",
+     "from": 11,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Harry Grey",
+     "also": [
+      "Sir Harry"
+     ],
+     "line": "Perhaps the courtier, Sir Harry Grey, who now spoke with Richard de Ashby, had in view to provoke him to one of those outbursts of passion which to our corrupt hearts generally afford matter of merriment rather than commiseration; but if…",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Sir Andrew Geary",
+     "also": [
+      "Sir Andrew"
+     ],
+     "line": "\"Faith, you're mistaken,\" rejoined Sir Andrew Geary, who was one of those keen-sighted men who seem intuitively to see into men's motives, under whatsoever specious disguises they may endeavour to conceal them--\"faith, you are mistaken.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "William de Valence",
+     "also": [],
+     "line": "…seemed likely to be a fierce one, was stopped on his very lips; for the door of the King's chamber opened at that moment, and the well-known William de Valence, Earl of Pembroke, came forth, bearing two or three sealed letters in his hand.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Mountsorrel",
+     "also": [],
+     "line": "The good monks of Mountsorrel, who since the beginning of of the century, when the castle was destroyed, had managed matters their own way, were celebrated for the excellence of their cheer; and their refectory certainly displayed, for the…",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Sir Thomas le Strange",
+     "also": [],
+     "line": "You, Sir Thomas le Strange, will proceed on a similar mission to Chester; and you, Sir Roger de Leiburn, will go on before with these to Derby.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Sir Roger de Leiburn",
+     "also": [],
+     "line": "You, Sir Thomas le Strange, will proceed on a similar mission to Chester; and you, Sir Roger de Leiburn, will go on before with these to Derby.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Lord Audley",
+     "also": [],
+     "line": "Then there is the young lady, De Veux, and Lord Audley's daughter; and chief of all, Hugh de Monthermer's lady-love, your fair cousin, Lucy de Ashby.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Sir William Geary",
+     "also": [],
+     "line": "\"Nay, nay, no riddles, most jovial sphinx,\" replied Sir William Geary; \"speak in plain language and I may help thee, but I am not inclined to play [OE]dipus for thy convenience.",
+     "from": 34,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "De Margan",
+     "also": [],
+     "line": "\"De Margan will do better than defy him,\" said the fifth personage.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Sir William",
+     "also": [],
+     "line": "\"Assuredly,\" answered Sir William, with a bitter smile--\"assuredly--to a suspicious mind;\" and with this sarcasm, he turned, and led the way to his own apartment in the castle.",
+     "from": 34,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Sir William Lemwood",
+     "also": [],
+     "line": "I saw him last with Sir William Lemwood, and all the rest of that crew, who were then hot for rebellion.",
+     "from": 34,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Monarch",
+     "also": [],
+     "line": "…strongly adhered to De Montfort, during his days of prosperity, now met the Monarch, whose oppression and exactions he had risen to curb, and the Prince, before whose sword he had fallen, with the loudest shouts, and most cheerful…",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "King John",
+     "also": [],
+     "line": "…entered; but the moment the weak and tyrannical Sovereign's eyes fell upon him, an angry scowl came upon his countenance, which brought King John strongly back to the minds of those who remembered that feeble and cold-blooded Prince.",
+     "from": 35,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Yockley",
+     "also": [],
+     "line": "I expect no one from such a quarter to-night; but I must answer; and Yockley will bring him hither.",
+     "from": 36,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Sir Forester",
+     "also": [],
+     "line": "Hear before you answer, Sir Forester.",
+     "from": 36,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Nottingham",
+     "also": [],
+     "line": "So much was necessary to be said, to give the reader any idea of the scene into the midst of which we must now plunge, leaving Barnsdale behind us, and quitting Yorkshire for Nottingham.",
+     "from": 9,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lords",
+     "also": [],
+     "line": "His uncle, the Lords of Mandeville, Basset, Crespigny, Beauchamp, and Le Despenser, were standing dismounted round the famous Earl of Leicester, who was stretched upon the ground, with his head and shoulders supported by the knee and arm…",
+     "from": 29,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Lord Pembroke",
+     "also": [],
+     "line": "He had solemnly appealed against the sentence, telling Lord Pembroke, who had brought the announcement thereof, that such a deed was mere murder.",
+     "from": 37,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Sir Priest",
+     "also": [],
+     "line": "\"Pass on, and mind your own business, Sir Priest!\" replied the sentry, who was not a very reverent son of the church.",
+     "from": 37,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Ellerby",
+     "also": [],
+     "line": "I will write to Ellerby too, he is ready for any desperate work, and in his store of knowledge has always information where to find persons as fearless and as shrewd as himself.",
+     "from": 33,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Dighton",
+     "also": [],
+     "line": "\"Well, well,\" cried Dighton, who carried the daring of his villany to a somewhat impudent excess--\"we must not fall out, lest certain other people should come by their own.",
+     "from": 38,
+     "from_label": "Chapter 36"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Eastwood",
+     "also": [],
+     "line": "…said one of the attendants, \"that some of the neighbouring yeomen, or franklins, coming and going from Eastwood to Nottingham market, which falls today, may have chanced upon the body, and carried it to some house or cottage near.",
+     "from": 39,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Shakspeare",
+     "also": [],
+     "line": "…thou as cold as ice, as chaste as snow, thou shalt not 'scape calumny,\" cried Shakspeare, addressing woman; and he might have said to the whole race of man--\"Armour thyself in the whole panoply of virtue, cover thee from head to foot in…",
+     "from": 40,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Sir John Lemwood",
+     "also": [],
+     "line": "…the friar whom you accused of carrying treasonable communications between him and Sir John Lemwood, had only been sent by the old Earl of Monthermer to beseech Sir John not to risk the life and honour of his friends by hopeless rebellion.",
+     "from": 41,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Scathelock",
+     "also": [],
+     "line": "As it was, the arrow remained hanging amongst his black hair, and when he drew it forth, with a white cheek, and a somewhat trembling hand, he read imprinted in black letters, on the wood just below the feather, \"Scathelock.",
+     "from": 7,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Father Mark",
+     "also": [],
+     "line": "The time seemed long; she began to fear that the murderer would remain obdurate, and she had risen, thinking it would be better to send for Father Mark at once.",
+     "from": 43,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Dickon",
+     "also": [],
+     "line": "Away, with you, good Dickon, and when in Derby, tell good Margery Green, of the Setting Sun, to send me what tidings she has had out of Cumberland,--Here, bring forward the torch!--Now, boy, what do you want with me?",
+     "from": 36,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Sir Guy--my",
+     "also": [],
+     "line": "My mind misgives me, Sir Guy--my mind misgives me!",
+     "from": 45,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Claude",
+     "also": [],
+     "line": "\"You know not where I go, Claude,\" replied Lucy; \"you know not, indeed, that I am going anywhere!",
+     "from": 49,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Sir Knight--'tis",
+     "also": [],
+     "line": "'Tis a true proverb, Sir Knight--'tis a true proverb.",
+     "from": 50,
+     "from_label": "Chapter 48"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "slug": "rip-van-winkle",
+ "rank": 172,
+ "built": "2026-11-30",
+ "pg": 60976,
+ "title": "Rip Van Winkle",
+ "author": "Washington Irving",
+ "blurb": "\"Rip Van Winkle\" by Washington Irving is a short story published in 1819. It follows a Dutch-American villager who encounters mysterious strangers in the Catskill Mountains, drinks their liquor, and falls into a deep sleep.",
+ "genres": [
+  "Science fiction & fantasy",
+  "Short stories",
+  "Myths & folklore"
+ ],
+ "minutes": 48,
+ "short": "Rip Van Winkle",
+ "chapters": 20,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Dame Van Winkle",
+     "also": [],
+     "line": "Oh! that flagon! that wicked flagon! what excuse shall I make to Dame Van Winkle?” 12",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Queen Anne",
+     "also": [],
+     "line": "…by certain biscuit-bakers, who have gone so far as to imprint his likeness on their new-year cakes; and have thus given him a chance for immortality, almost equal to the being stamped on a Waterloo medal, or a Queen Anne’s farthing.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Rip Van Winkle",
+     "also": [
+      "Rip"
+     ],
+     "line": "Rip’s daughter and grandchild 20",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Wolf",
+     "also": [],
+     "line": "Rip’s sole domestic adherent was his dog Wolf, who was as much hen-pecked as his master; for Dame Van Winkle regarded them as companions in idleness, and even looked upon Wolf with an evil eye, as the cause of his master’s going so often…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Nicholas Vedder",
+     "also": [],
+     "line": "The opinions of this junto were completely controlled by Nicholas Vedder, a patriarch of the village, and landlord of the inn, at the door of which he took his seat from morning till night, just moving sufficiently to avoid the sun and…",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "King George",
+     "also": [],
+     "line": "He recognised on the sign, however, the ruby face of King George, under which he had smoked so many a peaceful pipe; but even this was singularly metamorphosed.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "General Washington",
+     "also": [],
+     "line": "The red coat was changed for one of blue and buff, a sword was held in the hand instead of a sceptre, the head was decorated with a cocked hat, and underneath was painted in large characters, “ General Washington .”",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Mr. Doolittle",
+     "also": [],
+     "line": "He used to tell his story to every stranger that arrived at Mr. Doolittle’s hotel.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Mr. Knickerbocker",
+     "also": [],
+     "line": "NOTE The foregoing tale, one would suspect, had been suggested to Mr. Knickerbocker by a little German superstition about the Emperor Frederick der Rothbart , and the Kypphäuser mountain; the subjoined note, however, which he had appended…",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  }
+ ]
+}

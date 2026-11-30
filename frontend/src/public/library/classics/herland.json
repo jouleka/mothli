@@ -1,0 +1,219 @@
+{
+ "slug": "herland",
+ "rank": 219,
+ "built": "2026-11-30",
+ "pg": 32,
+ "title": "Herland",
+ "author": "Charlotte Perkins Gilman",
+ "blurb": "\"Herland\" by Charlotte Perkins Gilman is a feminist utopian novel written in 1915. Three male explorers discover an isolated society composed entirely of women who reproduce without men. What they find challenges every assumption they hold about gender, civilization, and human nature.",
+ "genres": [
+  "Classics",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 219,
+ "short": "Herland",
+ "chapters": 12,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Terry",
+     "also": [],
+     "line": "There were three of us, classmates and friends—Terry O.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Jeff",
+     "also": [],
+     "line": "Terry was strong on facts—geography and meteorology and those; Jeff could beat him any time on biology, and I didn’t care what it was they talked about, so long as it connected with human life, somehow.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Yellow Press",
+     "also": [],
+     "line": "“We’ve made a great mistake not to let Mr. Yellow Press in on this.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mr. Jeff Margrave",
+     "also": [],
+     "line": "“Mr. Jeff Margrave,” he said clearly; Jeff bowed as gracefully as a man could in the fork of a great limb.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Vandyck Jennings",
+     "also": [],
+     "line": "“Mr. Vandyck Jennings”—I also tried to make an effective salute and nearly lost my balance.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Miss Zava",
+     "also": [],
+     "line": "Jeff said Miss Zava—he would put on a title, though they apparently had none—was a darling, that she reminded him of his Aunt Esther at home; but Terry refused to be won, and rather jeered at his own companion, when we were alone.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Aunt Esther",
+     "also": [],
+     "line": "Jeff said Miss Zava—he would put on a title, though they apparently had none—was a darling, that she reminded him of his Aunt Esther at home; but Terry refused to be won, and rather jeered at his own companion, when we were alone.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Somel",
+     "also": [],
+     "line": "Mine was named Somel, Jeff’s Zava, and Terry’s Moadine.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Lady Burbanks",
+     "also": [],
+     "line": "What do you suppose these Lady Burbanks had done with their cats?",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Moadine",
+     "also": [],
+     "line": "But they made notes; Moadine read them to us.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Ellador",
+     "also": [],
+     "line": "There they were—Celis, Alima, Ellador—looking just as they had when we first saw them, standing a little way off from us, as interested, as mischievous as three schoolboys.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Alima",
+     "also": [],
+     "line": "This was Alima, a tall long-limbed lass, well-knit and evidently both strong and agile.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Celis",
+     "also": [],
+     "line": "There they were—Celis, Alima, Ellador—looking just as they had when we first saw them, standing a little way off from us, as interested, as mischievous as three schoolboys.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Motherhood",
+     "also": [],
+     "line": "Then they decided it must be a direct gift from the gods, and placed the proud mother in the Temple of Maaia—their Goddess of Motherhood—under strict watch.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Nicholson",
+     "also": [],
+     "line": "“You are going to be Mrs. Nicholson,” he said.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Sir Almroth Wright",
+     "also": [],
+     "line": "I see now clearly enough why a certain kind of man, like Sir Almroth Wright, resents the professional development of women.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Epictetus",
+     "also": [],
+     "line": "Ellador, at times like this, always reminded me of Epictetus.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mrs. Josephine Dodge Daskam",
+     "also": [],
+     "line": "Oh, we value them, all right, “in their place,” which place is the home, where they perform that mixture of duties so ably described by Mrs. Josephine Dodge Daskam Bacon, in which the services of “a mistress” are carefully specified.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Sir Almwroth Wright",
+     "also": [],
+     "line": "He sounded like Sir Almwroth Wright.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Lucretius",
+     "also": [],
+     "line": "If Mr. Lucretius had asked him how he came to be in his wife’s bedroom overlooking her morals, what could he have said?",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "slug": "the-red-seal",
+ "rank": 156,
+ "built": "2026-11-30",
+ "pg": 1747,
+ "title": "The Red Seal",
+ "author": "Natalie Sumner Lincoln",
+ "blurb": "\"The Red Seal\" by Natalie Sumner Lincoln is a mystery novel likely written during the early 20th century. The narrative begins in a police court, where the complex circumstances surrounding a case of house-breaking unfold, involving the unfortunate incident of James Turnbull, a bank cashier who…",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 240,
+ "short": "The Red Seal",
+ "chapters": 21,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Philip Rochester",
+     "also": [
+      "Rochester"
+     ],
+     "line": "At that instant Helen caught sight of Benjamin Clymer and his companion, Philip Rochester, and her pale cheeks flushed faintly at the lawyer's approach.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Barbara",
+     "also": [],
+     "line": "A gray-haired patrolman, cap in hand, was in the lead of the small procession which filed up the aisle, and Clymer gazed in astonishment at Helen McIntyre and her twin sister, Barbara.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Benjamin Clymer",
+     "also": [
+      "Mr. Clymer",
+      "Clymer"
+     ],
+     "line": "“According to your testimony, Mr. Clymer, the prisoner, John Sylvester, was honest and reliable, and faithfully performed his duties as confidential clerk,” he stated.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dr. Stone",
+     "also": [
+      "Dr. Amos Stone",
+      "Doctor Stone",
+      "Stone"
+     ],
+     "line": "Barbara, sensitive to the concentrated regard which their entrance had attracted, drew closer to Dr. Amos Stone, their family physician, who had accompanied them at her particular request.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss McIntyre",
+     "also": [],
+     "line": "“Has Miss McIntyre been here?”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Officer O'Ryan",
+     "also": [
+      "O'Ryan"
+     ],
+     "line": "I retained enough presence of mind to steal across to the closet and turn the key in the door; then I ran to the window and fortunately saw Officer O'Ryan standing under the arc light across the street.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Sylvester",
+     "also": [],
+     "line": "Except for Mrs. Sylvester, she and her sister were the only white women in the room.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Judge Hildebrand",
+     "also": [
+      "Judge James Hildebrand"
+     ],
+     "line": "“During the winter of 1918 I shared an apartment with Judge James Hildebrand, who employed Sylvester.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Helen McIntyre",
+     "also": [],
+     "line": "“Miss Helen McIntyre,” answered one of the twins composedly.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Colonel Charles McIntyre",
+     "also": [],
+     "line": "Colonel Charles McIntyre, a wealthy manufacturer, had, upon his retirement from active business, made the National Capital his home, and his name had become a household word for philanthropy, while his twin daughters were both popular in…",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Turnbull",
+     "also": [
+      "Turnbull"
+     ],
+     "line": "Turnbull made no secret of suffering from that disease.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Helen",
+     "also": [],
+     "line": "At that instant Helen caught sight of Benjamin Clymer and his companion, Philip Rochester, and her pale cheeks flushed faintly at the lawyer's approach.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Ferguson",
+     "also": [],
+     "line": "“How came he here in this fix?” asked Ferguson with more force than grammatic clarity.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Dr. Penfield",
+     "also": [
+      "Penfield"
+     ],
+     "line": "Courteously acknowledging Helen's act, Penfield stepped briskly across the threshold and stopped abruptly on catching sight of the lonely figure on the floor.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Mrs. Brewster",
+     "also": [],
+     "line": "Mrs. Brewster welcomed her cousin with frank relief.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Colonel McIntyre",
+     "also": [],
+     "line": "The handsome carved Venetian furniture, the rich hangings and valuable paintings on the walls gave evidence of Colonel McIntyre's artistic taste and appreciation of the beautiful.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Kent",
+     "also": [
+      "Mr. Harry Kent"
+     ],
+     "line": "“Mr. Rochester just telephoned that his partner, Mr. Harry Kent, is out of town, Miss”—bowing to the silent girl.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Dame Rumor",
+     "also": [],
+     "line": "Had Dame Rumor spoken truly in the report, widely circulated, that the colonel had fallen a victim to the charms of Margaret Brewster, his daughters' guest?",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Gilmore",
+     "also": [],
+     "line": "Mr. Gilmore told Colonel McIntyre that these securities had been given to Jimmie Turnbull last Saturday on his presentation of a letter from McIntyre requesting that they be turned over to the bank's cashier.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Judge Advocate",
+     "also": [],
+     "line": "…that he would dissolve their partnership if the older man continued to neglect his practice, had been given only a month before and upon Kent's return from eight months' service in the Judge Advocate General's Department in France.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Judge Mackall",
+     "also": [],
+     "line": "Upon the evidence submitted Judge Mackall held the prisoner for trial by the grand jury.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Washington",
+     "also": [],
+     "line": "…wealthy manufacturer, had, upon his retirement from active business, made the National Capital his home, and his name had become a household word for philanthropy, while his twin daughters were both popular in Washington's gay younger set.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Dr. McLane",
+     "also": [],
+     "line": "“Good guess; I noticed the odor and went at once to Dr. McLane.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Stuart",
+     "also": [],
+     "line": "“Have you any idea who sent the message, Mr. Stuart?”",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Grimes",
+     "also": [],
+     "line": "A heavy paper knife, nicely balanced between McIntyre's well manicured fingers, dropped to the floor as a step sounded behind him and the butler, Grimes, stopped by his side.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Barbara",
+     "also": [],
+     "line": "“How about your sister, Miss Barbara; did she recognize him?”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Parker",
+     "also": [],
+     "line": "Parker drew out copy paper and a pencil, and waited for her reply.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Babs",
+     "also": [],
+     "line": "“But come away now, Babs; this is no place for you and Helen.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Post",
+     "also": [],
+     "line": "“I'm Parker of the Post,” the reporter introduced himself with a bow which included Clymer.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Thomas",
+     "also": [],
+     "line": "“Grimes, the butler; Martha, our maid; Jane, the chambermaid; Hope, our cook; and Thomas, our second man; the chauffeur, Harris, the scullery maid, and the laundress do not stay at night.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Dr. Mayo",
+     "also": [],
+     "line": "The coroner waited until Dr. Mayo, who had been writing with feverish haste, had picked up a fresh sheet of paper before resuming his examination.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mrs. Charles Grosvenor",
+     "also": [],
+     "line": "“At a dance given by Mr. and Mrs. Charles Grosvenor.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Grant",
+     "also": [],
+     "line": "Penfield regarded Grant in silence for a minute.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Coroner",
+     "also": [],
+     "line": "“I would suggest, Mr. Coroner, that you confine your questions and conjectures to matters pertinent to this inquiry.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mrs. Chase",
+     "also": [],
+     "line": "“She was brought home by friends, Colonel and Mrs. Chase.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mrs. Sherlock Holmes",
+     "also": [],
+     "line": "“Good night, Mrs. Sherlock Holmes,” he said jestingly, “I'll follow your advice”—There was no opportunity to say more, for several men had discovered the widow's perch on the stairs and came to claim their dances.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Jimmie",
+     "also": [],
+     "line": "“Do you not know Jimmie?” asked her sister.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Sylvester",
+     "also": [],
+     "line": "I asked Mr. Sylvester who she was, and he told me.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Black",
+     "also": [],
+     "line": "“Mr. Black called, also Colonel Thorne, Senator Harris, and Mrs. Brewster.”",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Colonel Thorne",
+     "also": [],
+     "line": "“Mr. Black called, also Colonel Thorne, Senator Harris, and Mrs. Brewster.”",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Taylor",
+     "also": [],
+     "line": "“You know Taylor,” he said by way of introduction.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mr. Harding",
+     "also": [
+      "Harding"
+     ],
+     "line": "“And this is Mr. Harding of New York—Mr. Kent,” he turned around in his swivel chair to face the three men.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mr. McDonald",
+     "also": [],
+     "line": "“Do hurry, Mr. McDonald; father is waiting for me.”",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Mr. Detective",
+     "also": [],
+     "line": "Now, Mr. Detective, how did I kill Jimmie Turnbull before all those people without any one becoming aware of the fact?”",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Margaret",
+     "also": [],
+     "line": "“Then, Margaret, what do you wish to see me about?",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. McIntyre",
+     "also": [],
+     "line": "“My sister was taught in a French convent, and she is an excellent seamstress, when she isn't drunk, as Mrs. McIntyre knows.”",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  }
+ ]
+}

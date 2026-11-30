@@ -1,0 +1,433 @@
+{
+ "slug": "kate-mulhall",
+ "rank": 51,
+ "built": "2026-11-30",
+ "pg": 78040,
+ "title": "Kate Mulhall : $b A Romance of the Oregon Trail",
+ "author": "Ezra Meeker",
+ "blurb": "\"Kate Mulhall\" by Ezra Meeker is a historical romance novel written in the early 20th century. The story follows a strong-willed Missouri farm girl who joins her family’s overland migration to the Oregon Country, mixing frontier hardships with questions of conscience.",
+ "genres": [
+  "Westerns"
+ ],
+ "minutes": 317,
+ "short": "Kate Mulhall",
+ "chapters": 8,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Kate",
+     "also": [],
+     "line": "Neither Ben, the Squire nor Kate knew anything about oxen; but all realized that they must have a team.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Ben Hardy",
+     "also": [
+      "Ben"
+     ],
+     "line": "Ben Hardy, whose mother hesitated but finally gave way to his pleadings, was engaged to take charge of one of the teams.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Linda",
+     "also": [],
+     "line": "But mother Shaeffer had detected more than mere friendship between Ben and Linda; and under the circumstances developments were not likely to be long delayed.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Whitman",
+     "also": [
+      "Dr. Whitman"
+     ],
+     "line": "It will be recalled how Dr. Whitman swam the Platte where it was a mile wide, and re-crossed with the cattle until nearly exhausted, while Mrs. Whitman and",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Catherine",
+     "also": [],
+     "line": "Now for once in his life he had something to keep from Catherine, who had told him what she had surmised—and in fact knew—Kate's secret, although only through her motherly instinct to read signs often plainer than words.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Squire Mulhall",
+     "also": [],
+     "line": "Squire Mulhall could see the humor of the incident, but realized a very serious side to it, as illustrating how little they knew about outfitting for the great journey.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Spalding",
+     "also": [],
+     "line": "Mrs. Spalding were towed over in a frail bullboat by two Indian women swimming, accompanied by Indian boys who assisted them heroically.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Mulhall",
+     "also": [],
+     "line": "Kate's companion had exercised much the same influence upon her as the Quaker mother had upon Mrs. Mulhall; and shortly after midnight she also passed from consciousness to sweet slumber.",
+     "from": 1,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Sarah",
+     "also": [],
+     "line": "The scene was enough to melt a heart of stone; the faltering voice, the Scotch brogue, the deep sympathy with the distressed child, and Sarah's",
+     "from": 2,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Craig",
+     "also": [],
+     "line": "Craig deeply sympathized with the stricken family.",
+     "from": 2,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Americans",
+     "also": [],
+     "line": "Had the Company encouraged settlement, as the Americans did when they arrived from the eastern and central western States, the final solution of the question as to which Government would come into final ownership of the Pacific Northwest…",
+     "from": 2,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Meeker",
+     "also": [],
+     "line": "Here, in Mr. Meeker's story, Kate Mulhall unyoked her oxen for the last time: see page 89 .",
+     "from": 2,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "Outfits had been separated and cattle gone astray, children were separated from their parents, and thieving Indians mingled with the throng.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Andrew",
+     "also": [],
+     "line": "Andrew and Jennie were in blissful ignorance of their master's intention to liberate them; and Pelton had been very careful not to drop a hint of it, acting on the principle that the only sure way to keep a secret is to say nothing about…",
+     "from": 3,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Isaac",
+     "also": [],
+     "line": "Kate had no knowledge of Isaac's resolution, while at that very moment he, with the one absorbing purpose in his mind, was feverishly carrying out plans to make the trip to Oregon and win her for his wife.",
+     "from": 2,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Sally",
+     "also": [],
+     "line": "Sally's boy, named Pete after the great humanitarian, Peter Skene Ogden, a courageous and trusted Factor of the Hudson's Bay Company, was the first one out of the canoe.",
+     "from": 3,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Price",
+     "also": [],
+     "line": "After the Mulhall outfit left, Price berated himself for being such a laggard and entertaining a false pride; and resolved that he would go to Oregon the following year.",
+     "from": 3,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Steicca",
+     "also": [
+      "Steicca"
+     ],
+     "line": "Steicca was a person of note among his people, and had gained the confidence of the men at the fort.",
+     "from": 3,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Quaker",
+     "also": [],
+     "line": "That evening an elderly Quaker with his wife and daughter came to Mulhall's camp.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Pelton",
+     "also": [],
+     "line": "Mrs. Pelton—let us continue to call her Kate, which sounds so much better—wondered why her father had bought a barrel of apples and some candies, nuts and other delicacies she found in the pantry.",
+     "from": 3,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Smith",
+     "also": [],
+     "line": "So a \"Mr. Smith\" one might meet in the new community may have been Mr. Jones before leaving his former place of residence.",
+     "from": 3,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Jones",
+     "also": [],
+     "line": "So a \"Mr. Smith\" one might meet in the new community may have been Mr. Jones before leaving his former place of residence.",
+     "from": 3,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Jennie",
+     "also": [],
+     "line": "Andrew and Jennie were in blissful ignorance of their master's intention to liberate them; and Pelton had been very careful not to drop a hint of it, acting on the principle that the only sure way to keep a secret is to say nothing about…",
+     "from": 3,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Bess",
+     "also": [],
+     "line": "But there was one disturbing element; Bess and Sarah were unmistakably jealous of Pelton.",
+     "from": 3,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Father Mulhall",
+     "also": [],
+     "line": "Father Mulhall suggested that they celebrate a little by an oyster supper, even at the unseasonable hour; and Kate, who the very evening before had secured some Puget Sound oysters from an Indian, instantly seconded the suggestion.",
+     "from": 4,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Capt. Pierson",
+     "also": [],
+     "line": "Capt. Pierson was past middle age but in perfect health, and an impulsive jollity pervaded his whole being.",
+     "from": 4,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Captain Pierson",
+     "also": [],
+     "line": "Captain Pierson believed the reason the Indians did not return the fire was that their spokesman wanted to take Kate captive, for they could have destroyed the little honeymoon party without mercy.",
+     "from": 4,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Pelton",
+     "also": [],
+     "line": "For the first time in her life she had called Pelton \"uncle\"; before it was either \"Mr. Pelton,\" \"Sir,\" or some monosyllable to address or make reply.",
+     "from": 4,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mrs. Shaeffer",
+     "also": [],
+     "line": "Mothers who have had similar experiences of impending separation from beloved and loving daughters will sympathize with Mrs. Shaeffer; such is life and the story of each generation!",
+     "from": 5,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Captain Lewis",
+     "also": [],
+     "line": "[ 1 ] A similar instance is recorded in the case of York, the slave of Captain Lewis of the Lewis & Clark Expedition, upon whom the Indians looked with superstitious awe mingled with terror.",
+     "from": 5,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Father Shaeffer",
+     "also": [],
+     "line": "Father Shaeffer's farm was better equipped for assembling an outfit than his mother's; besides the",
+     "from": 5,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Adam",
+     "also": [],
+     "line": "Time passed and another child—a boy—came; Isaac said the name should be Adam to perpetuate the memory of his own father, Adam Pelton.",
+     "from": 6,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Benjamin",
+     "also": [],
+     "line": "It was in memory of the husband and for the welfare of her boy, the younger Benjamin, that she resolved that life was worth living; and right well did she prove the correctness of the resolution.",
+     "from": 5,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Dr. Marshall",
+     "also": [],
+     "line": "Dr. Marshall advises against it,\" he replied, which, they all knew the doctor would not; and so the momentous decision that the trip would be made in the spring, when the maple trees were in full leaf, was reached.",
+     "from": 6,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Father Pelton",
+     "also": [],
+     "line": "Father Pelton took off his coat and joined Adam in some repairs made necessary by the rough going, and Sarah appeared on the scene ready to help.",
+     "from": 7,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Trail",
+     "also": [],
+     "line": "Reaching the crest of the Continent at the South Pass, they camped a short distance off the Trail; and when morning came found banks of snow in the hollows and on the northern slopes, and thin ice in the camp bucket.",
+     "from": 2,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Oregon Country",
+     "also": [],
+     "line": "…took the track of this man and followed it for days before overtaking him; but was well rewarded by finding his new acquaintance a very intelligent, well-read man with large experience in the Oregon Country—just the one he was seeking.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "States",
+     "also": [],
+     "line": "Looking around to size up the situation, he found people there from several States, of all conditions in life and with nearly as varied outfits as there were camps—scarcely any two alike.",
+     "from": 1,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Clark",
+     "also": [],
+     "line": "The Indian guide pointed out the lodge of the Chief to Lewis and Clark, who halted the column; and dismounting a little distance off, approached it on foot.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Narcissa",
+     "also": [],
+     "line": "…I could bear up under all those things, sustained by the knowledge that it is in the service of the Master, were it not that I would be leaving behind to me the most precious thing on this earth—you, Narcissa, the idol of my affections.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Dr. McLoughlin",
+     "also": [
+      "Dr. John McLoughlin"
+     ],
+     "line": "That grand old autocrat Dr. John McLoughlin had word of our arrival, came out to meet us and in the most courtly manner but with unaffected ease and dignity, ushered us into his private apartments where he said we were to be his guests…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Chief",
+     "also": [],
+     "line": "The explorers learned from these Indians that the big Chief of the tribe was encamped about two days' travel down the river, and that a messenger had already been dispatched to notify him of the arrival of these strange men in his country.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Rockies",
+     "also": [],
+     "line": "Among the fleeting clouds well up on the eastern slope of the Rockies, nearly a mile and a half in altitude above the home they had left in old Missouri, they buried her in the shifting sands of the Sweetwater River Valley.",
+     "from": 2,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Spalding",
+     "also": [],
+     "line": "Mr. Spalding died August 3, 1874, in his 71st year, and is buried in the Nez Perces country a few miles from Lewiston, Idaho.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Boston",
+     "also": [],
+     "line": "Wyeth, of Boston, who had organized a fur company to carry on that business in the Oregon Country; and had some forty or fifty men in his party.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Sacajawea",
+     "also": [],
+     "line": "…them as the wife of Toussaint Chaboneau, their French-Canadian guide, a young and handsome Indian woman of the Snake tribe—Sahcajahweah, meaning \"bird-woman,\" commonly known in later history by the shortened and simplified name \"Sacajawea.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Supreme Being",
+     "also": [],
+     "line": "…more than probable that they possessed a better knowledge of worshipping the Supreme Being than the poor and ignorant Indians—thoughts about which continued to agitate the minds of this truth-seeking tribe long after the departure of…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Walker",
+     "also": [],
+     "line": "Anxious to see those aborigines from beyond the Rocky Mountains, Mr. Walker interviewed them and gives an interesting account of their appearance and the reason for their coming.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Judge Stephen Prentiss",
+     "also": [
+      "Judge Prentiss"
+     ],
+     "line": "She was the daughter of Judge Stephen Prentiss, a highly respected and well-to-do citizen of the Lake Region in New York State.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Sager",
+     "also": [],
+     "line": "Mr. Sager, a blacksmith, went in 1838 from Ohio to Missouri; in the fall of 1843 he moved to St. Joseph in that State, and in the spring of 1844 joined the Gillman party bound for the Oregon Country.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mrs. Shaw",
+     "also": [],
+     "line": "The baby member of the family was in the care and custody of Mrs. Shaw, whose husband somewhat thoughtlessly asked Mrs. Whitman if she had any children of her own.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  }
+ ]
+}

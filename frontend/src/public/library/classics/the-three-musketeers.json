@@ -1,0 +1,1244 @@
+{
+ "slug": "the-three-musketeers",
+ "rank": 116,
+ "built": "2026-11-30",
+ "pg": 1257,
+ "title": "The Three Musketeers",
+ "author": "Alexandre Dumas, Auguste Maquet",
+ "blurb": "\"The three musketeers by Alexandre Dumas and Auguste Maquet\" is a historical adventure novel written and published in 1844. Set in 1625 France, it follows young d'Artagnan who travels to Paris hoping to join the elite Musketeers of the Guard.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Historical fiction"
+ ],
+ "minutes": 926,
+ "short": "The Three Musketeers",
+ "chapters": 68,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Milady",
+     "also": [],
+     "line": "“It is not necessary for Milady* to be seen by this fellow,” continued the stranger.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "de Tréville",
+     "also": [
+      "Tréville"
+     ],
+     "line": "…at court, and have only taken part in religious wars as a volunteer; I speak of Monsieur de Tréville, who was formerly my neighbor, and who had the honor to be, as a child, the play-fellow of our king, Louis XIII., whom God preserve!",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Gascon",
+     "also": [],
+     "line": "You ought to be brave for two reasons: the first is that you are a Gascon, and the second is that you are my son.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mme. D’Artagnan",
+     "also": [],
+     "line": "…that M. d’Artagnan did not love his son, who was his only offspring, but M. d’Artagnan was a man, and he would have considered it unworthy of a man to give way to his feelings; whereas Mme. D’Artagnan was a woman, and still more, a mother.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Master Joker",
+     "also": [],
+     "line": "He drew his sword entirely from the scabbard, and followed him, crying, “Turn, turn, Master Joker, lest I strike you behind!”",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Father Joseph",
+     "also": [],
+     "line": "There was, to be sure, Father Joseph, but his name was never pronounced but with a subdued voice, such was the terror inspired by his Gray Eminence, as the cardinal’s familiar was called.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Aramis",
+     "also": [],
+     "line": "This other Musketeer formed a perfect contrast to his interrogator, who had just designated him by the name of Aramis.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Musketeer",
+     "also": [],
+     "line": "The center of the most animated group was a Musketeer of great height and haughty countenance, dressed in a costume so peculiar as to attract general attention.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Chalais",
+     "also": [],
+     "line": "“What do you think of the story Chalais’s esquire relates?” asked another Musketeer, without addressing anyone in particular, but on the contrary speaking to everybody.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mme. Cambalet",
+     "also": [],
+     "line": "Some sang ballads about Mme. d’Aguillon, his mistress, and Mme. Cambalet, his niece; while others formed parties and plans to annoy the pages and guards of the cardinal duke—all things which appeared to D’Artagnan monstrous impossibilities.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Athos",
+     "also": [],
+     "line": "Ah, don’t be angry, I beg of you, that would be useless; you know what is agreed upon between you, Athos and me.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Guards",
+     "also": [],
+     "line": "“He told me that he should henceforth recruit his Musketeers from among the Guards of Monsieur the Cardinal.”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Béarnese",
+     "also": [],
+     "line": "…the gentleman made one of his most knowing and profound remarks respecting the Béarnese pony, his two auditors laughed even louder than before, and he himself, though contrary to his custom, allowed a pale smile (if I may be allowed to…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Eminence",
+     "also": [],
+     "line": "He paraded his Musketeers before the Cardinal Armand Duplessis with an insolent air which made the gray moustache of his Eminence curl with ire.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "King Solomon",
+     "also": [],
+     "line": "“Perfectly just,” cried the other two Guardsmen, “the judgment of King Solomon!",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Monsieur Man-in-a-hurry",
+     "also": [],
+     "line": "“Monsieur Man-in-a-hurry, you can find me without running— me , you understand?”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Master Abbé",
+     "also": [],
+     "line": "“And I will send you back to your Mass book, Master Abbé.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Monsieur Porthos",
+     "also": [],
+     "line": "“What!” cried D’Artagnan, “is your first witness Monsieur Porthos?”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Jussac",
+     "also": [],
+     "line": "But scarcely had the two rapiers clashed, when a company of the Guards of his Eminence, commanded by M. de Jussac, turned the corner of the convent.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Monsieur Guardsman",
+     "also": [
+      "Guardsman"
+     ],
+     "line": "D’Artagnan interpreted it; with a terrible bound he sprang to the side of Cahusac, crying, “To me, Monsieur Guardsman; I will slay you!”",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Bicarat",
+     "also": [],
+     "line": "Porthos had Bicarat, and Aramis found himself opposed to two adversaries.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Trémouille",
+     "also": [],
+     "line": "The cardinal’s Guards and M. de la Trémouille’s people retreated into the hôtel, the doors of which they closed just in time to prevent their enemies from entering with them.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Guardsmen",
+     "also": [],
+     "line": "…they had appointed to meet at the Carmes-Deschaux, when they were disturbed by de Jussac, Cahusac, Bicarat, and two other Guardsmen, who certainly did not go there in such a numerous company without some ill intention against the edicts.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Monsieur Bernajoux",
+     "also": [
+      "Bernajoux"
+     ],
+     "line": "Indeed, the name of Bernajoux was known to all the world, D’Artagnan alone excepted, perhaps; for it was one of those which figured most frequently in the daily brawls which all the edicts of the cardinal could not repress.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Monsieur Cardinal",
+     "also": [],
+     "line": "This did not prevent the king from being as complacent to him as possible whenever he met him, or from asking in the kindest tone, “Well, Monsieur Cardinal, how fares it with that poor Jussac and that poor Bernajoux of yours?”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "M. Dessessart",
+     "also": [],
+     "line": "Of three Guardsmen of the company of M. Dessessart who were passing, two came to the assistance of the four companions, while the other ran toward the hôtel of M. de Tréville, crying, “To the rescue, Musketeers!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Gascony",
+     "also": [],
+     "line": "…conviction, he pulled his cap down over his eyes, and endeavoring to copy some of the court airs he had picked up in Gascony among young traveling nobles, he advanced with one hand on the hilt of his sword and the other resting on his hip.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Monsieur Dessessart",
+     "also": [],
+     "line": "…were retiring, “as you have no room in the Musketeers, and as we have besides decided that a novitiate is necessary before entering that corps, place this young man in the company of the Guards of Monsieur Dessessart, your brother-in-law.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Monsieur Duke",
+     "also": [],
+     "line": "Go, Monsieur Duke, and return often.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "La Chesnaye",
+     "also": [],
+     "line": "“La Chesnaye,” said the king, “let someone go instantly and find Monsieur de la Trémouille; I wish to speak with him this evening.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Monsieur Captain",
+     "also": [],
+     "line": "“Come here, Monsieur Captain,” said he, “come here, that I may growl at you.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Monsieur So-and-so",
+     "also": [],
+     "line": "This was, in fact, the worst complaint of Louis XIII., who would sometimes take one of his courtiers to a window and say, “Monsieur So-and-so, let us weary ourselves together.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Grimaud",
+     "also": [],
+     "line": "Sometimes, Grimaud, who feared his master as he did fire, while entertaining a strong attachment to his person and a great veneration for his talents, believed he perfectly understood what he wanted, flew to execute the order received, and…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mousqueton",
+     "also": [],
+     "line": "Mousqueton was a Norman, whose pacific name of Boniface his master had changed into the infinitely more sonorous name of Mousqueton.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Picard",
+     "also": [],
+     "line": "He was a Picard, whom the glorious Musketeer had picked up on the Bridge Tournelle, making rings and plashing in the water.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Master Planchet",
+     "also": [],
+     "line": "With regard to D’Artagnan, we know how he was lodged, and we have already made acquaintance with his lackey, Master Planchet.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Monsieur Bonacieux",
+     "also": [
+      "Bonacieux"
+     ],
+     "line": "“You call yourself Bonacieux?” interrupted D’Artagnan.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Monsieur Laporte",
+     "also": [],
+     "line": "Did I not tell you that she was the goddaughter of Monsieur Laporte, the confidential man of the queen?",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Monsieur Putange",
+     "also": [],
+     "line": "“As well as you do, gentlemen; for I was among those who seized him in the garden at Amiens, into which Monsieur Putange, the queen’s equerry, introduced me.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Monsieur Boisrenard",
+     "also": [],
+     "line": "“Monsieur Boisrenard.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Buckingham",
+     "also": [],
+     "line": "“She believes that someone has written to the Duke of Buckingham in her name.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "M. Laporte",
+     "also": [],
+     "line": "…pocket; but what probability was there that Mme. Bonacieux, who had sent for M. Laporte in order to be reconducted to the Louvre, should be running about the streets of Paris at half past eleven at night, at the risk of being abducted a…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Monsieur Hypocrite",
+     "also": [],
+     "line": "“Ah, Monsieur Hypocrite, I understand how you study theology.”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Austria",
+     "also": [],
+     "line": "But there is the cardinal always at hand, who does not leave me a moment’s repose; who talks to me about Spain, who talks to me about Austria, who talks to me about England!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Anne",
+     "also": [],
+     "line": "It was thus he had succeeded in approaching several times the beautiful and proud Anne of Austria, and in making himself loved by dazzling her.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Lord Duke",
+     "also": [],
+     "line": "…the course of a long corridor, descended a flight, went a few steps farther, introduced a key into a lock, opened a door, and pushed the duke into an apartment lighted only by a lamp, saying, “Remain here, my Lord Duke; someone will come.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Artagnan",
+     "also": [],
+     "line": "Upon which M. d’Artagnan the elder girded his own sword round his son, kissed him tenderly on both cheeks, and gave him his benediction.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Monsieur Commissary",
+     "also": [],
+     "line": "“But, Monsieur Commissary,” said he, calmly, “believe that I know and appreciate, more than anybody, the merit of the incomparable eminence by whom we have the honor to be governed.”",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Comte de Rochefort",
+     "also": [
+      "Rochefort"
+     ],
+     "line": "“He relates that he met at Brussels Rochefort, the âme damnée of the cardinal disguised as a Capuchin, and that this cursed Rochefort, thanks to his disguise, had tricked Monsieur de Laigues, like a ninny as he is.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Richelieu",
+     "also": [],
+     "line": "It was not uncommon for Richelieu and Louis XIII. to dispute over their evening game of chess upon the merits of their servants.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "de Lannoy",
+     "also": [],
+     "line": "“Madame de Lannoy, who is devoted to your Eminence, as you know.”",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Monsieur Officer",
+     "also": [],
+     "line": "“Yes, Monsieur Officer,” stammered the mercer, more dead than alive, “at your service.”",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Bastille",
+     "also": [],
+     "line": "“Madame, those men were more dangerous than any robbers could have been, for they are the agents of the cardinal; and as to your husband, Monsieur Bonacieux, he is not here because he was yesterday evening conducted to the Bastille.”",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Donna Estafania",
+     "also": [],
+     "line": "In a corner was the Spanish companion, Donna Estafania, who had followed her from Madrid.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "King Charles",
+     "also": [],
+     "line": "Arrest the prime minister of King Charles I.!",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mme. Guémené",
+     "also": [],
+     "line": "Mme. Guémené was reading aloud, and everybody was listening to her with attention with the exception of the queen, who had, on the contrary, desired this reading in order that she might be able, while feigning to listen, to pursue the…",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Madame Preacher",
+     "also": [],
+     "line": "“Eh, eh!” said Bonacieux, slapping a plump, round bag, which returned a sound of money; “what do you think of this, Madame Preacher?”",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Patrick",
+     "also": [],
+     "line": "Patrick soon caught the sound of his master’s voice calling his falcon.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Lubin",
+     "also": [],
+     "line": "But he was soon aroused from these reflections by Lubin, who uttered loud cries and screamed for help with all his might.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    },
+    {
+     "name": "Monsieur Count",
+     "also": [],
+     "line": "“Shall you see him on your return, Monsieur Count?”",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Mr. O’Reilly",
+     "also": [],
+     "line": "“Mr. O’Reilly,” said the duke, leading him into the chapel, “look at these diamond studs, and tell me what they are worth apiece.”",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr. Jackson",
+     "also": [],
+     "line": "“Mr. Jackson,” said he, “go instantly to the Lord Chancellor, and tell him that I charge him with the execution of these orders.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Lord Chancellor",
+     "also": [],
+     "line": "“Mr. Jackson,” said he, “go instantly to the Lord Chancellor, and tell him that I charge him with the execution of these orders.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "M. Duhallier",
+     "also": [],
+     "line": "The company of French guards was composed of half of M. Duhallier’s men and half of M. Dessessart’s men.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Laffemas",
+     "also": [],
+     "line": "…of Meung, related to his young tenant the persecutions of that monster, M. de Laffemas, whom he never ceased to designate, during his account, by the title of the “cardinal’s executioner,” and expatiated at great length upon the…",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Monsieur Planchet",
+     "also": [],
+     "line": "“Well, if you are really afraid, Monsieur Planchet,” resumed D’Artagnan, “I will go without you.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Madame Coquenard",
+     "also": [],
+     "line": "“Why, she is the old wife of a procurator* of the Châtelet, monsieur, named Madame Coquenard, who, although she is at least fifty, still gives herself jealous airs.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "de Cavois",
+     "also": [],
+     "line": "“Monsieur de Cavois.”",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Monsieur Jester",
+     "also": [],
+     "line": "“No, Monsieur Jester,” replied D’Artagnan; “but with our four horses we may bring back our three friends, if we should have the good fortune to find them living.”",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Duchess Coquenard",
+     "also": [],
+     "line": "Be satisfied,” said D’Artagnan, laughing, “Porthos will pay you with the money of the Duchess Coquenard.”",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Jesuit",
+     "also": [],
+     "line": "“Admirable and dogmatic!” repeated the curate, who, about as strong as D’Artagnan with respect to Latin, carefully watched the Jesuit in order to keep step with him, and repeated his words like an echo.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "M. Bazin",
+     "also": [],
+     "line": "But D’Artagnan took very little heed of the eloquent discourse of M. Bazin; and as he had no desire to support a polemic discussion with his friend’s valet, he simply moved him out of the way with one hand, and with the other turned the…",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Monsieur Voiture",
+     "also": [],
+     "line": "…then,” said Aramis, pinching his ear to make it red, as he rubbed his hands to make them white, “and then I made a certain rondeau upon it last year, which I showed to Monsieur Voiture, and that great man paid me a thousand compliments.”",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Monsieur Patru",
+     "also": [],
+     "line": "“Now,” hastily interrupted the Jesuit, on seeing that his acolyte was going astray, “now your thesis would please the ladies; it would have the success of one of Monsieur Patru’s pleadings.”",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Monsieur Bazin",
+     "also": [],
+     "line": "“Come, Monsieur Bazin, make yourself easy,” said D’Artagnan; “people of all conditions gain the kingdom of heaven.”",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "As to the second reproach, I have heard it said that she does not love the English, but an Englishman.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Monsieur Créquy",
+     "also": [],
+     "line": "“Yes,” continued Athos, “four times only; once at the house of Monsieur Créquy; another time at my own house in the country, in my château at—when I had a château; a third time at Monsieur de Tréville’s where it surprised us all; and the…",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "Mme. Coquenard",
+     "also": [],
+     "line": "Porthos had seen neither the footman nor the carriage, but with the eye of a jealous woman, Mme. Coquenard had seen everything.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Dover",
+     "also": [],
+     "line": "…thought her much prettier than the lady with the black hood; a great effect upon D’Artagnan, who recognized in her the lady of Meung, of Calais, and of Dover, whom his persecutor, the man with the scar, had saluted by the name of Milady.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Negro",
+     "also": [],
+     "line": "The lady with the black hood followed through all their wanderings the looks of Porthos, and perceived that they rested upon the lady with the velvet cushion, the little Negro, and the maid-servant.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    },
+    {
+     "name": "Monsieur Coquenard",
+     "also": [],
+     "line": "How is your husband, our dear Monsieur Coquenard?",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Amiens",
+     "also": [],
+     "line": "“As well as you do, gentlemen; for I was among those who seized him in the garden at Amiens, into which Monsieur Putange, the queen’s equerry, introduced me.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Baron Sheffield",
+     "also": [],
+     "line": "“I am Lord de Winter, Baron Sheffield.”",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Monsieur Baron",
+     "also": [],
+     "line": "“Well, then, I am your servant, Monsieur Baron,” said D’Artagnan, “though you have names rather difficult to recollect.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "de Winter",
+     "also": [],
+     "line": "D’Artagnan picked it up and offered it to Lord de Winter.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Kitty",
+     "also": [],
+     "line": "In the corridor he again met the pretty Kitty; that was the name of the soubrette .",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    },
+    {
+     "name": "Englishmen",
+     "also": [],
+     "line": "There was a moment of silence; but at length the two Englishmen felt ashamed to draw back, and the angrier one descended the five or six steps which led to the cellar, and gave a kick against the door enough to split a wall.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter XXXII",
+   "people": [
+    {
+     "name": "M. Coquenard",
+     "also": [],
+     "line": "He was about at last to pass that mysterious threshold, to climb those unknown stairs by which, one by one, the old crowns of M. Coquenard had ascended.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "M. Porthos",
+     "also": [],
+     "line": "M. Coquenard, firm upon his legs, would have declined all relationship with M. Porthos.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Cousin Porthos",
+     "also": [],
+     "line": "“Will you eat any of these beans, Cousin Porthos?” said Mme. Coquenard, in that tone which says, “Take my advice, don’t touch them.”",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Monsieur Chevalier",
+     "also": [
+      "Chevalier"
+     ],
+     "line": "“I wish to say three words to you, Monsieur Chevalier,” stammered the soubrette .",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Monsieur El Comte de Wardes",
+     "also": [],
+     "line": "“Monsieur El Comte de Wardes.”",
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Dame Nature",
+     "also": [],
+     "line": "D’Artagnan looked at the two women, one after the other, and was forced to acknowledge that in his opinion Dame Nature had made a mistake in their formation.",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXVII",
+   "people": [
+    {
+     "name": "Comte de Wardes",
+     "also": [],
+     "line": "This being properly done, they drew the Comte de Wardes close to his servant; and as night was approaching, and as the wounded man and the bound man were at some little distance within the wood, it was evident they were likely to remain…",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "de Bois-Tracy",
+     "also": [],
+     "line": "You go to Madame d’Aguillon’s, and you pay your court to her; you go to Madame de Bois-Tracy’s, the cousin of Madame de Chevreuse, and you pass for being far advanced in the good graces of that lady.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter XXXIX",
+   "people": [
+    {
+     "name": "De Wardes",
+     "also": [],
+     "line": "De Wardes, one of the cardinal’s men, a cousin of Rochefort!",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [
+    {
+     "name": "King Henry",
+     "also": [],
+     "line": "“I am the son of him who served in the Religious Wars under the great King Henry, the father of his gracious Majesty.”",
+     "from": 40,
+     "from_label": "Chapter XL"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Rochellais",
+     "also": [],
+     "line": "The first and the most natural was that it might be an ambuscade of the Rochellais, who might not be sorry to kill one of his Majesty’s Guards, because it would be an enemy the less, and this enemy might have a well-furnished purse in his…",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Bassompierre",
+     "also": [],
+     "line": "…lady’s men, one of the softest whisperers of interesting nothings of his day; the bonnes fortunes of de Tréville were talked of as those of M. de Bassompierre had been talked of twenty years before, and that was not saying a little.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter XLII",
+   "people": [
+    {
+     "name": "Englishwoman",
+     "also": [],
+     "line": "The conversation took place in English—a language which D’Artagnan could not understand; but by the accent the young man plainly saw that the beautiful Englishwoman was in a great rage.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    },
+    {
+     "name": "Fourreau",
+     "also": [],
+     "line": "…called in the assistance of the lackey of one of his master’s guests, named Fourreau, and the false soldier who had tried to kill D’Artagnan and who, belonging to no corps, had entered into the service of D’Artagnan, or rather of…",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLIII",
+   "people": [
+    {
+     "name": "Angoulême",
+     "also": [],
+     "line": "Bassompierre and Schomberg, against the Duc d’Angoulême.",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Schomberg",
+     "also": [],
+     "line": "Bassompierre and Schomberg were marshals of France, and claimed their right of commanding the army under the orders of the king; but the cardinal, who feared that Bassompierre, a Huguenot at heart, might press but feebly the English and…",
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Gospel",
+     "also": [],
+     "line": "Besides, what does the Gospel say?",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLIV",
+   "people": [
+    {
+     "name": "Queen Marie de Médicis",
+     "also": [],
+     "line": "Only I say that if I were named Madame de Montpensier, or the Queen Marie de Médicis, I should use less precautions than I take, being simply called Milady Clarik.”",
+     "from": 44,
+     "from_label": "Chapter XLIV"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLVI",
+   "people": [
+    {
+     "name": "Swiss",
+     "also": [],
+     "line": "At three o’clock came two companies of the Guards, one French, the other Swiss.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "de Busigny",
+     "also": [
+      "Busigny"
+     ],
+     "line": "“Well,” said Athos, “don’t you hear Monsieur de Busigny, who does you the honor to ask you a question?",
+     "from": 46,
+     "from_label": "Chapter XLVI"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLVII",
+   "people": [
+    {
+     "name": "Huguenots",
+     "also": [],
+     "line": "…n the first Monday of the month of April, 1625, the market town of Meung, in which the author of Romance of the Rose was born, appeared to be in as perfect a state of revolution as if the Huguenots had just made a second La Rochelle of it.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVIII",
+   "people": [
+    {
+     "name": "Pope",
+     "also": [],
+     "line": "“The Pope is the successor of St. Peter, and represents the three divine powers; the rest— ordines inferiores —of the ecclesiastical hierarchy bless in the name of the holy archangels and angels.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Monsieur Abbé",
+     "also": [],
+     "line": "You will come off splendidly at those two exercises; but pass the pen over to Monsieur Abbé.",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    },
+    {
+     "name": "Mlle. Michon",
+     "also": [
+      "Michon"
+     ],
+     "line": "“Good God!” cried he, laughing, “I quite despair of my poor Michon; she will never write like Monsieur de Voiture.”",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    },
+    {
+     "name": "Lord D’Artagnan",
+     "also": [],
+     "line": "I request, then, that Planchet may be chosen, more particularly as he has already been to London with me, and knows how to speak correctly: London, sir, if you please, and my master, Lord D’Artagnan .",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter XLIX",
+   "people": [
+    {
+     "name": "Mr. Felton",
+     "also": [],
+     "line": "“All is well, I thank you; now leave us alone, Mr. Felton.”",
+     "from": 49,
+     "from_label": "Chapter XLIX"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter L",
+   "people": [
+    {
+     "name": "John",
+     "also": [],
+     "line": "Well, I call you, and say to you: Friend Felton, John, my child, guard me, and more particularly guard yourself, against this woman.",
+     "from": 50,
+     "from_label": "Chapter L"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter LI",
+   "people": [
+    {
+     "name": "La Rochelle",
+     "also": [],
+     "line": "…n the first Monday of the month of April, 1625, the market town of Meung, in which the author of Romance of the Rose was born, appeared to be in as perfect a state of revolution as if the Huguenots had just made a second La Rochelle of it.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter LIII",
+   "people": [
+    {
+     "name": "King James",
+     "also": [],
+     "line": "…she recognized one of those gloomy Puritans she had so often met, not only in the court of King James, but in that of the King of France, where, in spite of the remembrance of the St. Bartholomew, they sometimes came to seek refuge.",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Madame Messalina",
+     "also": [],
+     "line": "“What, you talk of debaucheries, Madame Messalina, Lady Macbeth!",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Lady Macbeth",
+     "also": [],
+     "line": "“What, you talk of debaucheries, Madame Messalina, Lady Macbeth!",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    },
+    {
+     "name": "Madame Puritan",
+     "also": [],
+     "line": "Come, come, calm yourself, Madame Puritan, or I’ll remove you to a dungeon.",
+     "from": 53,
+     "from_label": "Chapter LIII"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter LIX",
+   "people": [
+    {
+     "name": "Lieutenant Felton",
+     "also": [],
+     "line": "“Lieutenant Felton, from Lord de Winter,” said Patrick.",
+     "from": 59,
+     "from_label": "Chapter LIX"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter LX",
+   "people": [
+    {
+     "name": "Tours",
+     "also": [],
+     "line": "The duchess is at Tours, and the duke at Boulogne.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter LXI",
+   "people": [
+    {
+     "name": "Fère",
+     "also": [],
+     "line": "And the name of Athos as well concealed the Comte de la Fère, as the name Milady Clarik concealed Anne de Breuil.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Frenchwoman",
+     "also": [],
+     "line": "“No. It is a gift from my beautiful Englishwoman, or rather Frenchwoman—for I am convinced she was born in France, though I have not questioned her.”",
+     "from": 35,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Monsieur Dujart",
+     "also": [],
+     "line": "I am acquainted with Monsieur de Putange; I met Monsieur Dujart in England; I know Monsieur de Tréville.”",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter LXIII",
+   "people": [
+    {
+     "name": "Béthune",
+     "also": [],
+     "line": "“M Y DEAR C OUSIN , I think I shall make up my mind to set out for Béthune, where my sister has placed our little servant in the convent of the Carmelites; this poor child is quite resigned, as she knows she cannot live elsewhere without…",
+     "from": 51,
+     "from_label": "Chapter LI"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter LXIV",
+   "people": [
+    {
+     "name": "Carmelites",
+     "also": [],
+     "line": "…up my mind to set out for Béthune, where my sister has placed our little servant in the convent of the Carmelites; this poor child is quite resigned, as she knows she cannot live elsewhere without the salvation of her soul being in danger.",
+     "from": 51,
+     "from_label": "Chapter LI"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter LXV",
+   "people": [
+    {
+     "name": "Charlotte Backson",
+     "also": [],
+     "line": "Tell me his name, and I will put it in the place of the name of Charlotte Backson.",
+     "from": 54,
+     "from_label": "Chapter LIV"
+    }
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [
+    {
+     "name": "Chevreuse",
+     "also": [],
+     "line": "One of the grand causes of this prejudice was the friendship of Anne of Austria for Mme. de Chevreuse.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  }
+ ]
+}

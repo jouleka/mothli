@@ -1,0 +1,223 @@
+{
+ "slug": "carmilla",
+ "rank": 68,
+ "built": "2026-11-30",
+ "pg": 10007,
+ "title": "Carmilla",
+ "author": "Joseph Sheridan Le Fanu",
+ "blurb": "\"Carmilla\" by Joseph Sheridan Le Fanu is a Gothic novella published in 1872. A foundational work of vampire literature that predated \"Dracula\" by 25 years, it tells the story of young Laura, who lives in an isolated Austrian castle.",
+ "genres": [
+  "Classics",
+  "Science fiction & fantasy",
+  "Horror & gothic"
+ ],
+ "minutes": 121,
+ "short": "Carmilla",
+ "chapters": 17,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Doctor Hesselius",
+     "also": [],
+     "line": "Upon a paper attached to the Narrative which follows, Doctor Hesselius has written a rather elaborate note, which he accompanies with a reference to his Essay on the strange subject which the MS. illuminates.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Madame Perrodon",
+     "also": [],
+     "line": "This was Madame Perrodon, a native of Berne, whose care and good nature now in part supplied to me the loss of my mother, whom I do not even remember, so early I lost her.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "General Spielsdorf",
+     "also": [],
+     "line": "The nearest inhabited schloss of any historic associations, is that of old General Spielsdorf, nearly twenty miles away to the right.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mademoiselle De Lafontaine",
+     "also": [],
+     "line": "There was a fourth, Mademoiselle De Lafontaine, a lady such as you term, I believe, a “finishing governess.",
+     "from": 2,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mademoiselle Rheinfeldt",
+     "also": [],
+     "line": "He was to have brought with him a young lady, his niece and ward, Mademoiselle Rheinfeldt, whom I had never seen, but whom I had heard described as a very charming girl, and in whose society I had promised myself many happy days.",
+     "from": 3,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Bertha",
+     "also": [],
+     "line": "I thought I was receiving into my house innocence, gaiety, a charming companion for my lost Bertha.",
+     "from": 3,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Monsieur Buffon",
+     "also": [],
+     "line": "So says Monsieur Buffon, in his big book, in the next room.”",
+     "from": 5,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Countess Karnstein",
+     "also": [],
+     "line": "The name is Mircalla, Countess Karnstein, and this is a little coronet over and underneath A.D.",
+     "from": 6,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Miss Laura",
+     "also": [
+      "Laura"
+     ],
+     "line": "“I wish my poor Laura was looking more like herself”; and he sighed.",
+     "from": 9,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Doctor Spielsberg",
+     "also": [],
+     "line": "Laura, come here, dear; now attend to Doctor Spielsberg, and recollect yourself.”",
+     "from": 10,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Count Carlsfeld",
+     "also": [],
+     "line": "“In the meantime we had an invitation to my old friend the Count Carlsfeld, whose schloss is about six leagues to the other side of Karnstein.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Duke Charles",
+     "also": [],
+     "line": "It was to attend the series of fetes which, you remember, were given by him in honor of his illustrious visitor, the Grand Duke Charles.”",
+     "from": 12,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Millarca",
+     "also": [],
+     "line": "Millarca, there, is my daughter; I cannot then be young, even in the opinion of people whom time has taught to be indulgent, and I may not like to be compared with what you remember me.",
+     "from": 12,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Countess Mircalla",
+     "also": [
+      "Mircalla"
+     ],
+     "line": "“We have a portrait, at home, of Mircalla, the Countess Karnstein; should you like to see it?” asked my father.",
+     "from": 14,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Moravian",
+     "also": [],
+     "line": "When the vampire returned from his prowlings and missed his clothes, he cried furiously to the Moravian, whom he saw at the summit of the tower, and who, in reply, beckoned him to ascend and take them.",
+     "from": 14,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Mademoiselle Carmilla",
+     "also": [],
+     "line": "The first thing I recollect after, is Madame standing before me, and impatiently repeating again and again, the question, “Where is Mademoiselle Carmilla?”",
+     "from": 15,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Baron Vordenburg",
+     "also": [],
+     "line": "My father related to the Baron Vordenburg, who remained with us for two or three weeks after the expulsion of Carmilla, the story about the Moravian nobleman and the vampire at Karnstein churchyard, and then he asked the Baron how he had…",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Uncle Silas Checkmate Carmilla",
+     "also": [],
+     "line": "The Cock and Anchor Torlogh O’Brien The House by the Churchyard Uncle Silas Checkmate Carmilla The Wyvern Mystery Guy Deverell Ghost Stories and Tales of Mystery The Chronicles of Golden Friars In a Glass Darkly The Purcell Papers The…",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Madam Growl",
+     "also": [],
+     "line": "…Purcell Papers The Watcher and Other Weird Stories A Chronicle of Golden Friars and Other Stories Madam Growl’s Ghost and Other Tales of Mystery Green Tea and Other Stories Sheridan LeFanu: The Diabolic Genius Best Ghost Stories of J.S.",
+     "from": 17,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  }
+ ]
+}

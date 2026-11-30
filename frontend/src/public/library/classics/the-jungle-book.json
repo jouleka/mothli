@@ -1,0 +1,445 @@
+{
+ "slug": "the-jungle-book",
+ "rank": 98,
+ "built": "2026-11-30",
+ "pg": 236,
+ "title": "The Jungle Book",
+ "author": "Rudyard Kipling",
+ "blurb": "\"The Jungle Book\" by Rudyard Kipling is a collection of stories published in 1894. The tales follow Mowgli, a boy raised by wolves in the Indian jungle, alongside animal characters like Shere Khan the tiger and Baloo the bear.",
+ "genres": [
+  "Adventure",
+  "Children’s",
+  "Short stories"
+ ],
+ "minutes": 203,
+ "short": "The Jungle Book",
+ "chapters": 14,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mowgli",
+     "also": [],
+     "line": "THE JUNGLE BOOK By Rudyard Kipling {0010} “Little Toomai laid himself down close to the great neck lest a swinging bough should sweep him to the ground.” {5004} Mowgli and the lone wolf",
+     "from": 1,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Bagheera",
+     "also": [],
+     "line": "It was Bagheera the Black Panther, inky black all over, but with the panther markings showing up in certain lights like the pattern of watered silk.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Baloo",
+     "also": [],
+     "line": "Then the only other creature who is allowed at the Pack Council—Baloo, the sleepy brown bear who teaches the wolf cubs the Law of the Jungle: old Baloo, who can come and go where he pleases because he eats only nuts and roots and…",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Shere Khan",
+     "also": [],
+     "line": "Shere Khan was the tiger who lived near the Waingunga River, twenty miles away.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Akela",
+     "also": [],
+     "line": "Akela, the great gray Lone Wolf, who led all the Pack by strength and cunning, lay out at full length on his rock, and below him sat forty or more wolves of every size and color, from badger-colored veterans who could handle a buck alone…",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Pack",
+     "also": [],
+     "line": "He shall live to run with the Pack and to hunt with the Pack; and in the end, look you, hunter of little naked cubs—frog-eater—fish-killer—he shall hunt thee!",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Father Wolf",
+     "also": [],
+     "line": "…Jungle It was seven o’clock of a very warm evening in the Seeonee hills when Father Wolf woke up from his day’s rest, scratched himself, yawned, and spread out his paws one after the other to get rid of the sleepy feeling in their tips.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Jungle",
+     "also": [],
+     "line": "The Law of the Jungle, which never orders anything without a reason, forbids every beast to eat Man except when he is killing to show his children how to kill, and then he must hunt outside the hunting grounds of his pack or tribe.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Tabaqui",
+     "also": [],
+     "line": "It was the jackal—Tabaqui, the Dish-licker—and the wolves of India despise Tabaqui because he runs about making mischief, and telling tales, and eating rags and pieces of leather from the village rubbish-heaps.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mother Wolf",
+     "also": [],
+     "line": "“His mother did not call him Lungri [the Lame One] for nothing,” said Mother Wolf quietly.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Black Panther",
+     "also": [
+      "Panther"
+     ],
+     "line": "It was Bagheera the Black Panther, inky black all over, but with the panther markings showing up in certain lights like the pattern of watered silk.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Free People",
+     "also": [],
+     "line": "What have the Free People to do with the orders of any save the Free People?",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lone Wolf",
+     "also": [],
+     "line": "Akela, the great gray Lone Wolf, who led all the Pack by strength and cunning, lay out at full length on his rock, and below him sat forty or more wolves of every size and color, from badger-colored veterans who could handle a buck alone…",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Kaa",
+     "also": [],
+     "line": "Kaa’s Hunting His spots are the joy of the Leopard: his horns are the Buffalo’s pride.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Bandar-Log",
+     "also": [],
+     "line": "Road-Song of the Bandar-Log",
+     "from": 1,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Bear",
+     "also": [],
+     "line": "Oppress not the cubs of the stranger, but hail them as Sister and Brother, For though they are little and fubsy, it may be the Bear is their mother.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Wild Elephant",
+     "also": [],
+     "line": "…aside to tell Bagheera how he had begged the Master Words from Hathi the Wild Elephant, who knows all about these things, and how Hathi had taken Mowgli down to a pool to get the Snake Word from a water-snake, because Baloo could…",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Monkey-Folk",
+     "also": [],
+     "line": "Why did I not warn thee against the Monkey-Folk instead of breaking thy head?",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Cub",
+     "also": [],
+     "line": "“There is none like to me!” says the Cub in the pride of his earliest kill; But the jungle is large and the Cub he is small.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Hyaena",
+     "also": [],
+     "line": "Roll me into the hives of the wild bees that I may be stung to death, and bury me with the Hyaena, for I am most miserable of bears!",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Master Word",
+     "also": [],
+     "line": "The boy held the Master Word.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Buldeo",
+     "also": [],
+     "line": "It was the village club, and the head-man and the watchman and the barber, who knew all the gossip of the village, and old Buldeo, the village hunter, who had a Tower musket, met and smoked.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Gray",
+     "also": [],
+     "line": "“Phew!” said Gray Brother (he was the eldest of Mother Wolf’s cubs).",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Messua",
+     "also": [],
+     "line": "The priest was a clever man, and he knew that Messua was wife to the richest villager in the place.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Kotick",
+     "also": [],
+     "line": "Kotick, Matkah’s baby, was born in the middle of that confusion, and he was all head and shoulders, with pale, watery blue eyes, as tiny seals must be, but there was something about his coat that made his mother look at him very closely.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Novastoshnah",
+     "also": [],
+     "line": "Seal Lullaby All these things happened several years ago at a place called Novastoshnah, or North East Point, on the Island of St. Paul, away and away in the Bering Sea.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Sea Cow",
+     "also": [],
+     "line": "He was going to find Sea Cow, if there was such a person in the sea, and he was going to find a quiet island with good firm beaches for seals to live on, where men could not get at them.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Matkah",
+     "also": [],
+     "line": "Sea Catch had just finished his forty-fifth fight one spring when Matkah, his soft, sleek, gentle-eyed wife, came up out of the sea, and he caught her by the scruff of the neck and dumped her down on his reservation, saying gruffly: “Late…",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Sea Vitch",
+     "also": [],
+     "line": "But look here—you seem to have a fondness for talking to your betters—suppose you go to Walrus Islet and talk to Sea Vitch.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Sea Catch",
+     "also": [],
+     "line": "Sea Catch knew that, and every spring would swim from whatever place he happened to be in—would swim like a torpedo-boat straight for Novastoshnah and spend a month fighting with his companions for a good place on the rocks, as close to…",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Pacific",
+     "also": [],
+     "line": "They set out together across the Pacific, and Matkah showed Kotick how to sleep on his back with his flippers tucked down by his side and his little nose just out of the water.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Kerick",
+     "also": [],
+     "line": "Then he stepped near and the seals began to move, and Kerick headed them inland, and they never tried to get back to their companions.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Patalamon",
+     "also": [],
+     "line": "The men were no less than Kerick Booterin, the chief of the seal-hunters on the island, and Patalamon, his son.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Sea Lion",
+     "also": [],
+     "line": "So they went on very slowly, past Sea Lion’s Neck, past Webster House, till they came to the Salt House just beyond the sight of the seals on the beach.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Killer Whale",
+     "also": [],
+     "line": "…big shark’s fin, drifting along close to shore, and he knew that that was the Killer Whale, the Grampus, who eats young seals when he can get them; and Kotick would head for the beach like an arrow, and the fin would jig off slowly, as…",
+     "from": 8,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Rikki-tikki",
+     "also": [],
+     "line": "The motto of all the mongoose family is “Run and find out,” and Rikki-tikki was a true mongoose.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Nag",
+     "also": [],
+     "line": "Eye to eye and head to head, ( Keep the measure, Nag. ) This shall end when one is dead; ( At thy pleasure, Nag. ) Turn for turn and twist for twist— ( Run and hide thee, Nag. ) Hah!",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Teddy",
+     "also": [],
+     "line": "“Good gracious,” said Teddy’s mother, “and that’s a wild creature!",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Nagaina",
+     "also": [],
+     "line": "He jumped up in the air as high as he could go, and just under him whizzed by the head of Nagaina, Nag’s wicked wife.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Darzee",
+     "also": [],
+     "line": "It was Darzee, the Tailor-bird, and his wife.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Chuchundra",
+     "also": [],
+     "line": "Darzee, the Tailorbird, helped him, and Chuchundra, the muskrat, who never comes out into the middle of the floor, but always creeps round by the wall, gave him advice, but Rikki-tikki did the real fighting.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Rikki",
+     "also": [],
+     "line": "…hopes to be a house mongoose some day and have rooms to run about in; and Rikki-tikki’s mother (she used to live in the general’s house at Segowlee) had carefully told Rikki what to do if ever he came across white men. {9200} He came…",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Rikki-Tikki-Tavi",
+     "also": [],
+     "line": "“Rikki-Tikki-Tavi” At the hole where he went in Red-Eye called to Wrinkle-Skin.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Red-Eye",
+     "also": [],
+     "line": "“Rikki-Tikki-Tavi” At the hole where he went in Red-Eye called to Wrinkle-Skin.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Big Toomai",
+     "also": [
+      "Toomai"
+     ],
+     "line": "Toomai of the Elephants I will remember what I was, I am sick of rope and chain— I will remember my old strength and all my forest affairs.",
+     "from": 12,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Petersen Sahib",
+     "also": [
+      "Sahib"
+     ],
+     "line": "He did not know much of white men, but Petersen Sahib was the greatest white man in the world to him.",
+     "from": 12,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Keddah",
+     "also": [],
+     "line": "But the really good time came when the driving out began, and the Keddah—that is, the stockade—looked like a picture of the end of the world, and men had to make signs to one another, because they could not hear themselves speak.",
+     "from": 12,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Machua Appa",
+     "also": [],
+     "line": "Big Toomai went up to the clerk with Little Toomai behind him, and Machua Appa, the head tracker, said in an undertone to a friend of his, “There goes one piece of good elephant stuff at least. ’Tis a pity to send that young jungle-cock to…",
+     "from": 12,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Shiv",
+     "also": [],
+     "line": "…their ropes, and squealed and trumpeted from time to time, and he could hear his mother in the camp hut putting his small brother to sleep with an old, old song about the great God Shiv, who once told all the animals what they should eat.",
+     "from": 12,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Billy",
+     "also": [],
+     "line": "The gun-bullocks lay down together and began chewing the cud, but the young mule huddled close to Billy.",
+     "from": 14,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Vixen",
+     "also": [],
+     "line": "Little Vixen, my fox terrier, went out through the other side; and then there was a roaring and a grunting and bubbling, and I saw the tent cave in, as the pole snapped, and begin to dance about like a mad ghost.",
+     "from": 14,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Viceroy",
+     "also": [],
+     "line": "And at that last wild yell the whole line flung up their trunks till the tips touched their foreheads, and broke out into the full salute—the crashing trumpet-peal that only the Viceroy of India hears, the Salaamut of the Keddah.",
+     "from": 12,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Amir",
+     "also": [],
+     "line": "He was receiving a visit from the Amir of Afghanistan—a wild king of a very wild country.",
+     "from": 14,
+     "from_label": "Chapter 13"
+    }
+   ]
+  }
+ ]
+}

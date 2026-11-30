@@ -1,0 +1,612 @@
+{
+ "slug": "whose-body-a-lord-peter-wimsey-novel",
+ "rank": 42,
+ "built": "2026-11-30",
+ "pg": 58820,
+ "title": "Whose Body? A Lord Peter Wimsey Novel",
+ "author": "Dorothy L. Sayers",
+ "blurb": "\"Whose Body? A Lord Peter Wimsey Novel\" by Dorothy L. Sayers is a mystery novel published in 1923. When an architect discovers a naked corpse wearing only pince-nez spectacles in his London bathtub, the amateur detective Lord Peter Wimsey takes on the puzzling case.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 250,
+ "short": "Whose Body? A Lord Peter Wimsey Novel",
+ "chapters": 17,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "the opening pages",
+   "people": [
+    {
+     "name": "Lord Peter Wimsey Novel",
+     "also": [],
+     "line": "A Lord Peter Wimsey Novel",
+     "from": 2,
+     "from_label": "the opening pages"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "the opening pages",
+   "people": [
+    {
+     "name": "Lord Peter",
+     "also": [],
+     "line": "If it had not been for your brutal insistence, Lord Peter would never have staggered through to the end of this enquiry.",
+     "from": 4,
+     "from_label": "the opening pages"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Sir Julian",
+     "also": [
+      "Sir Julian Freke"
+     ],
+     "line": "…and, connected with it by a covered way, the residence of the famous surgeon, Sir Julian Freke, who directed the surgical side of the great new hospital, and was, in addition, known in Harley Street as a distinguished neurologist with a…",
+     "from": 5,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Thipps",
+     "also": [
+      "Mr. Alfred Thipps"
+     ],
+     "line": "Mr. Alfred Thipps was a small, nervous man, whose flaxen hair was beginning to abandon the unequal struggle with destiny.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Inspector Sugg",
+     "also": [
+      "Sugg"
+     ],
+     "line": "But the police-inspector—Inspector Sugg, they called him, from the Yard—he was very sharp with her, poor girl.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Thipps",
+     "also": [],
+     "line": "Good-bye, Mrs. Thipps,” he bawled kindly into the ear of the old lady.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lord Peter Wimsey",
+     "also": [],
+     "line": "“Oh, damn!” said Lord Peter Wimsey at Piccadilly Circus.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Queen Caroline Mansions",
+     "also": [],
+     "line": "This information was poured into Lord Peter’s ear at considerable length by Mr. Thipps, who seemed to feel that the neighbourhood of anybody so distinguished shed a kind of halo of glory over Queen Caroline Mansions.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Throgmorton",
+     "also": [],
+     "line": "Mrs. Throgmorton positively blushed when she was telling me.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mr. Parker",
+     "also": [
+      "Parker"
+     ],
+     "line": "“Mr. Parker, my lord.”",
+     "from": 6,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Reuben",
+     "also": [
+      "Sir Reuben Levy"
+     ],
+     "line": "But as a matter of fact, the man in the bath is no more Sir Reuben Levy than Adolf Beck, poor devil, was John Smith.",
+     "from": 6,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lady Levy",
+     "also": [],
+     "line": "“Sir Reuben and Lady Levy, who are a most devoted couple, always share the same room.",
+     "from": 6,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Dr. Thingumtight",
+     "also": [],
+     "line": "‘Are you prepared to swear, Dr. Thingumtight, that the onset of rigor mortis indicates the hour of death without the possibility of error?",
+     "from": 6,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Lady Worthington",
+     "also": [],
+     "line": "Then you’re better off than I am, because I’d have to behave myself to Lady Worthington if I hadn’t a penny.",
+     "from": 6,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Biggs",
+     "also": [],
+     "line": "‘Ah!’ says Biggs, ‘but this is a Court of Justice, Doctor, not a Parliamentary election.",
+     "from": 6,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Ralph Brocklebury",
+     "also": [],
+     "line": "I’ve got a Dante, and a Caxton folio that is practically unique, at Sir Ralph Brocklebury’s sale.",
+     "from": 6,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Peter",
+     "also": [],
+     "line": "“Lady Levy seems to have had the knack of makin’ people devoted to her,” said Peter.",
+     "from": 7,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dowager",
+     "also": [],
+     "line": "“Oh, there you are, dear,” replied the voice of the Dowager Duchess.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Appledore",
+     "also": [],
+     "line": "The husband, indeed, when appealed to by Lord Peter, showed a little human weakness, but Mrs. Appledore, appearing suddenly in a warm dressing-gown,",
+     "from": 7,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lord Attenbury",
+     "also": [],
+     "line": "Nobody paid me for finding Lord Attenbury’s emeralds for you.”",
+     "from": 7,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Theophilus",
+     "also": [],
+     "line": "…are innocent, and I am sure I hope they are, it is very unfortunate for them, but I must say that the circumstances seem to me most suspicious, and to Theophilus too, and I should not like to have it said that we had assisted murderers.",
+     "from": 7,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lord Beaconsfield",
+     "also": [],
+     "line": "Parker, indeed, they could not easily turn away, but Lord Peter found himself confronted with a surly manner and what Lord Beaconsfield described as a",
+     "from": 7,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Simons",
+     "also": [],
+     "line": "…wouldn’t have minded so much if he’d pretended to be something else, like that Mr. Simons we met at Mrs. Porchester’s, who always tells everybody that he got his nose in Italy at the Renaissance, and claims to be descended somehow or…",
+     "from": 7,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Porchester",
+     "also": [],
+     "line": "…so much if he’d pretended to be something else, like that Mr. Simons we met at Mrs. Porchester’s, who always tells everybody that he got his nose in Italy at the Renaissance, and claims to be descended somehow or other from La Bella…",
+     "from": 7,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lady Mainwaring",
+     "also": [],
+     "line": "…now, and I know ever so many people have tried to get hold of him—there was Lady Mainwaring wanted him for that eldest girl of hers, though I remember saying at the time it was no use expecting a surgeon to be taken in by a figure that…",
+     "from": 7,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mr. Bunter",
+     "also": [],
+     "line": "Sir Reuben Levy’s cook, with her eye upon Mr. Bunter’s gentlemanly and well-tailored appearance, hastened to produce what was necessary.",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Milligan",
+     "also": [],
+     "line": "Mr. Milligan was annoyed at the interruption, but, like many of his nation, if he had a weak point, it was the British aristocracy.",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Denver",
+     "also": [],
+     "line": "“Her Grace has just called up from Denver, my lord.",
+     "from": 5,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Graves",
+     "also": [],
+     "line": "Oh, please, Mr. Graves, you mustn’t touch it—it’s as much as my place is worth to have it touched.”",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mrs. Pemming",
+     "also": [],
+     "line": "Now the little book—no, I’ll pick that up myself—with these gloves, you see, and by the edges—I’m a careful criminal, Mrs. Pemming, I don’t want to leave any traces.",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Mabel",
+     "also": [],
+     "line": "That’s a name I’m uncommonly partial to—that’s very nicely done, you’ve a steady hand, Miss Mabel—see that?",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Ford",
+     "also": [],
+     "line": "…there’s less thought of that these days, and I will say, for a self-made man, no one could call Sir Reuben vulgar, and my lady at any rate is county—Miss Ford, she was, one of the Hampshire Fords, and both of them always most considerate.”",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Rachel",
+     "also": [],
+     "line": "…the cook; “the meals he and her ladyship have when they’re by themselves with Miss Rachel—well, there now—if it wasn’t for the dinners, which is always good when there’s company, I’d be wastin’ my talents and education here, if you…",
+     "from": 8,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Scoot",
+     "also": [],
+     "line": "Mr. Scoot rose silently to open the door, uncoiling as he did so a portentous length of thin leg, hitherto hidden by the desk.",
+     "from": 8,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Mr. Crimplesham",
+     "also": [
+      "Crimplesham"
+     ],
+     "line": "“Either it is some extraordinary misunderstanding,” said Lord Peter, “or Mr. Crimplesham is a very bold and cunning villain.",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Wicks",
+     "also": [],
+     "line": "When, escorted by Mr. Wicks, he arrived at the Minster Hotel, he was informed by the porter that Lord Peter Wimsey had strolled out, mentioning that he thought of attending Evensong.",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Munns",
+     "also": [],
+     "line": "The telephone bell rang, and he crawled wretchedly out of bed and into the sitting-room, where Mrs. Munns, who did for him by the day, was laying the table, sneezing as she went.",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Stock Exchange",
+     "also": [],
+     "line": "The terrible fighter of the Stock Exchange, who could with one nod set the surly bear dancing, or bring the savage bull to feed out of his hand, whose breath devastated whole districts with famine or swept financial potentates from their…",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Arbuthnot",
+     "also": [],
+     "line": "‘Mr. Arbuthnot dropped in to tea; he wants to marry Rachel, but I should like someone steadier for my treasure.",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lord Erith",
+     "also": [],
+     "line": "“Lord Erith’s collection is going to be sold, my lord.",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Professor Snupshed",
+     "also": [],
+     "line": "On Hypothesis 1 (strongly advocated by my distinguished colleague Professor Snupshed), the criminal, whom we may designate as X, is not identical with Crimplesham, but is using the name of Crimplesham as his shield, or aegis.",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Lord Dewsbury",
+     "also": [],
+     "line": "All visitors and entertainments were duly entered, from a very magnificent lunch to Lord Dewsbury, the Minister for Foreign Affairs, and Dr. Jabez K.",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Crimplesham’ll",
+     "also": [],
+     "line": "Not but what Mr. Crimplesham’ll be retiring soon, sir, I don’t doubt, for he must be close on eighty, sir, if he’s a day, but then there’s young Mr. Wicks to carry on the business, and he’s a very nice, steady-like young gentleman.”",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Queen Victoria",
+     "also": [],
+     "line": "office, obviously furnished in the early years of Queen Victoria’s reign, and never altered since.",
+     "from": 9,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Dr. Philpots",
+     "also": [],
+     "line": "“I know practically nobody in London, except the friend with whom I was staying in Balham, Dr. Philpots, and I should be very greatly surprised at his practising a jest upon me.",
+     "from": 9,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Mr. Coroner",
+     "also": [
+      "Coroner"
+     ],
+     "line": "When an expostulation by a woman juror—an elderly lady in spectacles who kept a sweet-shop, and appeared to wish she was back there—had been summarily quashed by the Coroner, the jury departed to view the body.",
+     "from": 10,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Gladys Horrocks",
+     "also": [
+      "Miss Horrocks",
+      "Gladys"
+     ],
+     "line": "Then they pumped Gladys Horrocks, who let out he wasn’t back till after 11.45.",
+     "from": 7,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Grimbold",
+     "also": [],
+     "line": "Dr. Grimbold, called, corroborated his distinguished colleague in every particular, except that, in his opinion, death had not occurred for several days after the blow.",
+     "from": 10,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. Williams",
+     "also": [],
+     "line": "The vicar of St. Mary’s would speak to her character and to Mr. Williams’s.",
+     "from": 10,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Lady Swaffham",
+     "also": [],
+     "line": "“Lady Swaffham rang up, my lord, and said she hoped your lordship had not forgotten you were lunching with her.”",
+     "from": 11,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Anderson",
+     "also": [],
+     "line": "…spoke of looking forward to joining Lady Levy later on—perhaps at Christmas—and referred with great satisfaction to this morning’s business transaction, in which one of them—a man called Anderson of Wyndham’s—was himself concerned.”",
+     "from": 6,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mrs. Tommy Frayle",
+     "also": [],
+     "line": "By a natural transition, Mrs. Tommy Frayle referred to the man who was hanged for murdering three brides in a bath.",
+     "from": 11,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Freemantle",
+     "also": [],
+     "line": "Mrs. Freemantle was the wife of an eminent railway director, and celebrated for her ignorance of the world of finance.",
+     "from": 11,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Tommy",
+     "also": [],
+     "line": "“ Were you ever there, Lord Peter?” inquired Mrs. Tommy, anxiously.",
+     "from": 11,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Mr. Appledore",
+     "also": [],
+     "line": "…several days after the blow”—india-rubber gloves—even, faintly, the voice of Mr. Appledore, “He called on me, sir, with an anti-vivisectionist pamphlet”—all these things and many others rang together and made one sound, they swung…",
+     "from": 12,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Professor Freud",
+     "also": [],
+     "line": "…of Psycho-Therapy to the Treatment of Shell-Shock, 1917; An Answer to Professor Freud, with a Description of Some Experiments Carried Out at the Base Hospital at Amiens, 1919; Structural Modifications Accompanying the More…",
+     "from": 12,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Sergeant Bunter",
+     "also": [],
+     "line": "“Bloody little fool!” said Sergeant Bunter.",
+     "from": 12,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Mr. Cummings",
+     "also": [],
+     "line": "Bunter : I know better than that, Mr. Cummings.",
+     "from": 13,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Andrew Mackenzie",
+     "also": [],
+     "line": "You will see Sir Andrew Mackenzie personally, and get the paper sent out at once, by his authority; you will tell him that you have solved the problems of the Levy murder and the Battersea mystery”—Mr. Parker made an astonished noise to…",
+     "from": 13,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mrs. Cummings",
+     "also": [],
+     "line": "Bunter : Does Mrs. Cummings live with you at Battersea?",
+     "from": 13,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Professor Moriarty",
+     "also": [],
+     "line": "Ready to tackle Professor Moriarty or Leon Kestrel or any of ’em.”",
+     "from": 13,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Mr. Piggott",
+     "also": [
+      "Piggott"
+     ],
+     "line": "…carpet had cost on which Parker was carelessly spilling cigar ash; your father was an upholsterer—Mr. Piggott, of Piggott & Piggott, Liverpool—and you knew enough about carpets to know that you couldn’t even guess at the price of this one.",
+     "from": 14,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Tommy Pringle",
+     "also": [
+      "Tommy"
+     ],
+     "line": "“No. I was in at the Hospital as usual, I suppose, and, being Tuesday, there’d be a lecture on something or the other—dashed if I know what—and in the evening I went out with Tommy Pringle—no, that must have been Monday—or was it Wednesday?",
+     "from": 14,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Mr. Cunningham",
+     "also": [],
+     "line": "Which day does Mr. Cunningham lecture?”",
+     "from": 14,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Sir James Hodges",
+     "also": [],
+     "line": "“Sir James Hodges’.”",
+     "from": 15,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Mr. Levett",
+     "also": [],
+     "line": "We are sorry to drag you out on such a day, Mr. Levett.”",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Dr. Colegrove",
+     "also": [],
+     "line": "Yes, but there are reasons why Sir Julian can’t be present; I’m asking you , Dr. Colegrove.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Wingate",
+     "also": [],
+     "line": "Just bring the light closer, Mr. Wingate, if you please.",
+     "from": 16,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mr. Bentley",
+     "also": [],
+     "line": "that well-thought-out little work of Mr. Bentley’s, I had examined Levy’s mouth for false teeth, but he had none.",
+     "from": 17,
+     "from_label": "Chapter 13"
+    }
+   ]
+  }
+ ]
+}

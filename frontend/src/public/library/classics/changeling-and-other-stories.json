@@ -1,0 +1,708 @@
+{
+ "slug": "changeling-and-other-stories",
+ "rank": 43,
+ "built": "2026-11-30",
+ "pg": 59892,
+ "title": "Changeling, and Other Stories",
+ "author": "Donn Byrne",
+ "blurb": "\"Changeling and Other Stories\" by Donn Byrne is a collection of short stories written in the early 20th century. The title story, \"Changeling,\" introduces readers to Anna Janssen, a chorus girl on trial for the murder of her former lover, Alastair de Vries, as the courtroom drama unfolds with a…",
+ "genres": [
+  "Mystery & crime",
+  "Short stories"
+ ],
+ "minutes": 360,
+ "short": "Changeling, and Other Stories",
+ "chapters": 55,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Janssen",
+     "also": [],
+     "line": "…spiritual strength, it seemed impossible that this woman was the chorus girl Janssen who had been the cast-off mistress of the rake and spendthrift De Vries, who had been drunk, who attended cabarets with wine-merchants and Broadway…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "McCarthy",
+     "also": [],
+     "line": "Here was the great attraction of the trial—the story of McCarthy and Anna Janssen alone on a desert island, a murderess and the officer who arrested her.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "De Vries",
+     "also": [
+      "Mr. De Vries"
+     ],
+     "line": "…strength, it seemed impossible that this woman was the chorus girl Janssen who had been the cast-off mistress of the rake and spendthrift De Vries, who had been drunk, who attended cabarets with wine-merchants and Broadway belles.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Alastair de Vries",
+     "also": [],
+     "line": "And the one to whom she fell victim was Alastair de Vries, who had forsaken Fifth Avenue to travel westward to Broadway.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Donegan",
+     "also": [],
+     "line": "\"It is hardly regular, at this period, Mr. Donegan,\" the judge said, puzzled.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Eve",
+     "also": [],
+     "line": "But the body of Anna Janssen the chorus girl was soft and white and made for sinister loving, while that of the woman in the dock was healthy and hard and tanned, after the fashion of Eve, whom the Lord God made in the garden.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. District Attorney",
+     "also": [],
+     "line": "\"Your Honor, men of the jury, and Mr. District Attorney, at any point I could have obstructed the course of this trial until all of you were weary in your chairs.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Baron Wilkins",
+     "also": [],
+     "line": "Baron Wilkins's and Nigger Mike's.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Chambers",
+     "also": [],
+     "line": "And Mr. Chambers had written \"The Danger Mark,\" and Lieutenant Becker still patrolled the streets.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Lieutenant Becker",
+     "also": [],
+     "line": "And Mr. Chambers had written \"The Danger Mark,\" and Lieutenant Becker still patrolled the streets.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Parkhurst",
+     "also": [],
+     "line": "And the voice of Dr. Parkhurst was heard through the land.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Howland Christy",
+     "also": [],
+     "line": "Mr. Howland Christy, De Vries's relative—I could have shaken him on the stand until he would have been uncertain of his testimony, for he is an honest man.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Inspector O'Gara",
+     "also": [],
+     "line": "\"I was on the vice squad under Inspector O'Gara.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Grant",
+     "also": [],
+     "line": "Grant's eyebrows raised in puzzlement.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Joe",
+     "also": [],
+     "line": "He might have asked his red- and curly-headed brother Joe, who had once shipped from Newry to Iceland, and to Archangel, in Russia, and to Vladivostok, coming home by way of the China Seas.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Levine",
+     "also": [],
+     "line": "Her name was Miss Levine—Ada Levine.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Lord Edward",
+     "also": [],
+     "line": "…were the guns he remembered from his boyhood—his father's double-barreled fowling-piece with the long, true barrels; his grandfather's old musket; and the flintlock his great-grandfather had borne when he went out with Lord Edward in '98.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Mister Aleck",
+     "also": [
+      "Mr. Robertson",
+      "Mr. Aleck Robertson"
+     ],
+     "line": "\"He 's a pleasant fellow, Mr. Robertson,\" they agreed.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Jeanie Lindsay",
+     "also": [],
+     "line": "And now they had to take Jeanie Lindsay from him, the only woman he had liked wholly in all his days.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Captain Macneill",
+     "also": [],
+     "line": "\"The championship of Ireland,\" they tell me, \"Captain Macneill got it then and he held it for three years and then your Uncle Simon for a year, and then Mr. Campbell o' Kilkee, and then—who was it, then?—the linen man of Belfast—what the…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Uncle Simon",
+     "also": [],
+     "line": "…of Ireland,\" they tell me, \"Captain Macneill got it then and he held it for three years and then your Uncle Simon for a year, and then Mr. Campbell o' Kilkee, and then—who was it, then?—the linen man of Belfast—what the deuce is his name?",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Campbell",
+     "also": [],
+     "line": "…of Ireland,\" they tell me, \"Captain Macneill got it then and he held it for three years and then your Uncle Simon for a year, and then Mr. Campbell o' Kilkee, and then—who was it, then?—the linen man of Belfast—what the deuce is his name?",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Lovat",
+     "also": [],
+     "line": "…back, after a brief visit in the South American capital, to the gorge where he was building the great bridge, Lovat's heart would throb and his throat swell with pride as he looked at the great stone structure spanning the Andean chasm.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Gamaliel Stanford",
+     "also": [
+      "Stanford"
+     ],
+     "line": "And then had come the days of obscurity, working for others until Gamaliel Stanford, the big, bluff builder, had recognized his genius and given him his chance.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Argyle",
+     "also": [],
+     "line": "He hated to think of his infancy in the little Argyle town where he was born.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Cecily",
+     "also": [],
+     "line": "And there Lovat met Cecily, Stanford's daughter....",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Master Mason",
+     "also": [],
+     "line": "I—I 'm just a helper of the Master Mason, and if the bridge were to fall, I should feel I was a poor, an unworthy helper.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "King Cheops",
+     "also": [],
+     "line": "\"King Cheops knew when he builded his great pyramid at Ghizeh.\"",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Lady Margery",
+     "also": [],
+     "line": "And it's Lady Margery you 're looking for?",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Dame Alice Kyteler",
+     "also": [
+      "Dame Alice"
+     ],
+     "line": "…viceroys against the O'Bernes and O'Tooles and O'Moores of the Wicklow hills; and antiquarians remembered that Dame Alice Kyteler was the most sinister witch of all Ireland, and was burned at the stake in Kilkenny many centuries before.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "Lord Kyteler",
+     "also": [],
+     "line": "Now when the last Lord Kyteler died, there was very little fuss made.",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Reverend Septimus",
+     "also": [],
+     "line": "A title may help her, curates and captains in the army having a belief that the daughters of earls will help them to preferment; also, it sounds well, they think—the Reverend Septimus and Lady Jones, Captain and Lady Plantagenet Murphy.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Lady Jones",
+     "also": [],
+     "line": "A title may help her, curates and captains in the army having a belief that the daughters of earls will help them to preferment; also, it sounds well, they think—the Reverend Septimus and Lady Jones, Captain and Lady Plantagenet Murphy.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Lady Plantagenet Murphy",
+     "also": [],
+     "line": "A title may help her, curates and captains in the army having a belief that the daughters of earls will help them to preferment; also, it sounds well, they think—the Reverend Septimus and Lady Jones, Captain and Lady Plantagenet Murphy.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Mr. O'Conor",
+     "also": [
+      "O'Conor"
+     ],
+     "line": "My name's O'Conor.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mr. Kelly",
+     "also": [],
+     "line": "Also, there was Mr. Kelly.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Miss Kyteler",
+     "also": [],
+     "line": "I 'll come, then, Miss Kyteler.\"",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Colonel Nolan",
+     "also": [],
+     "line": "'T was he cured Colonel Nolan's charger of biting.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Sheila",
+     "also": [],
+     "line": "And not only the servants but the old drowsing dog, Sheila, the little Scottie bitch, who was drawing on fourteen years old and nearly blind, and the foxhound puppies, who waited for her when she was n't there, and ancient Fenian, the old…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Reynardine",
+     "also": [],
+     "line": "Yes, it was all of twenty years, nearly to a day, since he had left for foreign parts, and Reynardine, his wife, had died.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Sir John Burroughs",
+     "also": [],
+     "line": "There was old Sir John Burroughs, spare as a lance, and old McGinty, who owned the Mill Farm.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Baroness Rothlin",
+     "also": [],
+     "line": "And that Grecian profile—was n't that Di Connors, who was now Baroness Rothlin?",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Morgan",
+     "also": [],
+     "line": "The big gray hunter caracoled under him, and with a vicious twitch of curb and snaffle Morgan brought him to stand.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Lord Harry",
+     "also": [],
+     "line": "Ten, by the Lord Harry!",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Sir Maurice",
+     "also": [],
+     "line": "It isn't the master, is it, or Sir Maurice?\"",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Berenice",
+     "also": [],
+     "line": "And his wife, Berenice—oh, she was a sweet girl, a nice girl, but—hadn't he perhaps made a mistake?",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "Mr. Valance",
+     "also": [],
+     "line": "And one remembered only how pretty he looked, how kind the doctor was, how Mr. Valance, her husband, had put his hand on her shoulder in his big, kindly way.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    },
+    {
+     "name": "Barry",
+     "also": [],
+     "line": "Because Barry had hinted it annoyed him to have her in the house while he was trying to write, Berenice had decided to go out for an hour or so, to give the poor lad a chance.",
+     "from": 35,
+     "from_label": "Chapter 35"
+    },
+    {
+     "name": "Madame Blavatsky",
+     "also": [],
+     "line": "And their talk of psychic things—why, when she was a grown woman, did n't they have the queer Eddys in Vermont, and that strange Russian woman, Madame Blavatsky, and Home, the medium, who floated through a window, feet first!",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Balkis",
+     "also": [],
+     "line": "A different world, and in the different atmosphere there came a faltering, a waver into the heart of Balkis.",
+     "from": 38,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Sheba",
+     "also": [],
+     "line": "…jeweled with humming-birds and the sheen of parrots, she was like some barbaric princess of ancient days, such as Balkis, Queen of Sheba, must have been when she went forth from Arabia Felix to view the magnificence of Solomon the king.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "David",
+     "also": [],
+     "line": "\"You 're back again, Willie John,\" he said simply and quietly; but behind the simple words Grant felt there was a wealth of welcome and of pleasure that David could not psalm.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Solomon",
+     "also": [],
+     "line": "He was suddenly clothed in the majesty of Solomon.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Moses",
+     "also": [],
+     "line": "…pyramids themselves; older than the Hebrews who helped build them; older than Moses, who revolted and used black magic against the Pharaoh of his time; older than the tradition of yellow shaven priests; older than Isis and Osiris whom…",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Cleopatra",
+     "also": [],
+     "line": "And Cleopatra, who was Lilith reborn, played with Rome for a doll.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Samson",
+     "also": [],
+     "line": "Oh, yes, they remembered Samson, after twenty years!",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Galilee",
+     "also": [],
+     "line": "…day, when the master masons and their helpers had gone, he brought her to the temple he was building to his god, the great temple that Hiram, the trader king of Tyre, was embellishing for the reward of twenty cities in the land of Galilee.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Delilah",
+     "also": [],
+     "line": "Eastward the green hills of Canaan were, Delilah knew, and in imagination she could see the soft blue down of the budding corn, the clouds of flowers, the piping green of the vines, the darkness of the olive-trees.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    },
+    {
+     "name": "Israelites",
+     "also": [],
+     "line": "…centuries now they had been an irritating minor political problem, and when the question of relations with Egypt sagged, or there was a lull in the discussion of the great trade route to the East, the matter of the Israelites always arose.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    },
+    {
+     "name": "Hebrew",
+     "also": [],
+     "line": "Lucifer, they called him, so I 've heard old angels say, and the Hebrew or something for Him who does be bearing light, such a gorgeous angel he was.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Philistia",
+     "also": [],
+     "line": "In all Gaza, in all Philistia, there was not one to refuse her reverence, excepting, of course, the strange gipsy people who contended she had ruined their champion and lord.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "Philistines",
+     "also": [],
+     "line": "The Philistines, with their suave Egyptian tolerance, could only smile.",
+     "from": 49,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Li Sin",
+     "also": [
+      "Mr. Sin"
+     ],
+     "line": "It never occurred to them, either, that Li Sin was a Manchu duke, with a genealogy that extended back to the days of Tang.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Manchu",
+     "also": [],
+     "line": "It never occurred to them, either, that Li Sin was a Manchu duke, with a genealogy that extended back to the days of Tang.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Mr. Dreghorn",
+     "also": [
+      "Dreghorn"
+     ],
+     "line": "Dreghorn watched him with an amused, contemptuous glance.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Cantonese",
+     "also": [],
+     "line": "He called Hong Kop, his body-servant, to him—that subtle and inscrutable Cantonese.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Bokhara",
+     "also": [],
+     "line": "In the rear of the store he discovered a roughly hammered silver brooch from Bokhara, a marvel of intricacy and sweeping lines; he had bought it in Bokhara himself for two rubles.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Dr. Gray",
+     "also": [],
+     "line": "\"Dr. Gray,\" he said simply, \"you will pardon a man who is twenty years older than you, and who has seen much of the world and much of life, but—that is not what happened.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Mrs. Madge Eaton",
+     "also": [
+      "Mrs. Eaton"
+     ],
+     "line": "But above all in my mind there is the tragic case of Mrs. Madge Eaton, who is now happy as a woman farmer on Long Island.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Mr. Rensselaer",
+     "also": [],
+     "line": "\"I 'm afraid you won't, Mr. Rensselaer,\" the Manchu answered blandly.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Mr. McCann",
+     "also": [],
+     "line": "The social standing of Mr. McCann on Twenty-fourth Street was something of a phenomenon.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Italians",
+     "also": [],
+     "line": "…blossoming of the boughs to him nor the happy population on the river and the beach, and the little Italians with their ice-cream carts, nor children crooning over great segments of watermelon, but just a time when it was oppressively hot.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  }
+ ]
+}

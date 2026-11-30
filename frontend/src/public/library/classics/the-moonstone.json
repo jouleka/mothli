@@ -1,0 +1,690 @@
+{
+ "slug": "the-moonstone",
+ "rank": 78,
+ "built": "2026-11-30",
+ "pg": 155,
+ "title": "The Moonstone",
+ "author": "Wilkie Collins",
+ "blurb": "\"The Moonstone\" by Wilkie Collins is a novel published in 1868. A cursed Indian diamond, stolen during a colonial siege, arrives as an inheritance for young Rachel Verinder on her eighteenth birthday.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 757,
+ "short": "The Moonstone",
+ "chapters": 63,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "General Baird",
+     "also": [],
+     "line": "The private difference between my cousin and me took its rise in a great public event in which we were both concerned—the storming of Seringapatam, under General Baird, on the 4th of May, 1799.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Seringapatam",
+     "also": [],
+     "line": "The Diamond fell into the possession of Tippoo, Sultan of Seringapatam, who caused it to be placed as an ornament in the handle of a dagger, and who commanded it to be kept among the choicest treasures of his armoury.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sultan",
+     "also": [],
+     "line": "Even then—in the palace of the Sultan himself—the three guardian priests still kept their watch in secret.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "John Herncastle",
+     "also": [
+      "Herncastle"
+     ],
+     "line": "My object is to explain the motive which has induced me to refuse the right hand of friendship to my cousin, John Herncastle.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Lady Verinder",
+     "also": [],
+     "line": "FIRST PERIOD THE LOSS OF THE DIAMOND (1848) The Events related by Gabriel Betteredge, house-steward in the service of Julia, Lady Verinder.",
+     "from": 7,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Mr. Franklin",
+     "also": [
+      "Mr. Franklin Blake"
+     ],
+     "line": "Only this morning (May twenty-first, eighteen hundred and fifty), came my lady’s nephew, Mr. Franklin Blake, and held a short conversation with me, as follows:—",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mr. Bruff",
+     "also": [],
+     "line": "Mr. Bruff thinks as I think, that the whole story ought, in the interests of truth, to be placed on record in writing—and the sooner the better.”",
+     "from": 8,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Miss Rachel",
+     "also": [],
+     "line": "Shortly afterwards Sir John died, and my lady was left with her little girl, Miss Rachel, and no other child.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Penelope",
+     "also": [],
+     "line": "I was left with my little girl Penelope, and with no other child.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Sir John",
+     "also": [],
+     "line": "“Sir John,” she says, “I can’t do without Gabriel Betteredge.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Sir John Verinder",
+     "also": [],
+     "line": "There I lived till Miss Julia married the late Sir John Verinder.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Julia",
+     "also": [],
+     "line": "Miss Adelaide; Miss Caroline; and Miss Julia—this last being the youngest and the best of the three sisters, in my opinion; and I had opportunities of judging, as you shall presently see.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Adelaide",
+     "also": [],
+     "line": "Miss Adelaide; Miss Caroline; and Miss Julia—this last being the youngest and the best of the three sisters, in my opinion; and I had opportunities of judging, as you shall presently see.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Caroline",
+     "also": [],
+     "line": "Miss Adelaide; Miss Caroline; and Miss Julia—this last being the youngest and the best of the three sisters, in my opinion; and I had opportunities of judging, as you shall presently see.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Gabriel Betteredge",
+     "also": [
+      "Betteredge",
+      "Mr. Betteredge"
+     ],
+     "line": "“Betteredge,” says Mr. Franklin, “I have been to the lawyer’s about some family matters; and, among other things, we have been talking of the loss of the Indian Diamond, in my aunt’s house in Yorkshire, two years since.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Rosanna Spearman",
+     "also": [
+      "Rosanna"
+     ],
+     "line": "…words than might be needful under the circumstances, it struck me that I had nothing particular to do, and that I might as well fetch Rosanna myself; giving her a hint to be punctual in future, which I knew she would take kindly from me .",
+     "from": 11,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Nancy",
+     "also": [],
+     "line": "Not my daughter again; only Nancy, the kitchen-maid, this time.",
+     "from": 11,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Miss Verinder",
+     "also": [],
+     "line": "“Tell Colonel Herncastle,” she said, when I gave her her brother’s message, “that Miss Verinder is engaged, and that I decline to see him.",
+     "from": 12,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Indians",
+     "also": [],
+     "line": "I got to an open door, and saw the bodies of two Indians (by their dress, as I guessed, officers of the palace) lying across the entrance, dead.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Samuel",
+     "also": [],
+     "line": "Towards midnight, I went round the house to lock up, accompanied by my second in command (Samuel, the footman), as usual.",
+     "from": 14,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Mr. Godfrey",
+     "also": [
+      "Mr. Ablewhite",
+      "Mr. Godfrey Ablewhite"
+     ],
+     "line": "There was terrible work in the family when the Honourable Caroline insisted on marrying plain Mr. Ablewhite, the banker at Frizinghall.",
+     "from": 15,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Godfrey",
+     "also": [],
+     "line": "I didn’t know; but I began to suspect that cousin Godfrey might not be far away from cousin Rachel.",
+     "from": 16,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mrs. Ablewhite",
+     "also": [],
+     "line": "Only the philanthropist’s father and mother—Mr. and Mrs. Ablewhite.",
+     "from": 16,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Mr. Candy",
+     "also": [],
+     "line": "The guest on her left was Mr. Candy, our doctor at Frizinghall.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Murthwaite",
+     "also": [],
+     "line": "…who sat on my young lady’s right hand, was an eminent public character—being no other than the celebrated Indian traveller, Mr. Murthwaite, who, at risk of his life, had penetrated in disguise where no European had ever set foot before.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Bouncers",
+     "also": [],
+     "line": "There, on either side of her, knelt the two Bouncers, devouring the jewel with their eyes, and screaming with ecstasy every time it flashed on them in a new light.",
+     "from": 16,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mrs. Threadgall",
+     "also": [],
+     "line": "One of our ladies present at dinner was worthy Mrs. Threadgall, widow of the late Professor of that name.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Father Time",
+     "also": [],
+     "line": "If we could only hold on for another hour, old Father Time would bring up their carriages, and relieve us of them altogether.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Mr. Superintendent",
+     "also": [],
+     "line": "Mr. Superintendent proved equal to the occasion; he looked at them with his resolute eye, and he cowed them with his military voice.",
+     "from": 18,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Seegrave",
+     "also": [],
+     "line": "Mr. Seegrave was tall and portly, and military in his manners.",
+     "from": 18,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Policeman",
+     "also": [],
+     "line": "“I’ve never been taught to tell lies Mr. Policeman!—and if father can stand there and hear me accused of falsehood and thieving, and my own bedroom shut against me, and my character taken away, which is all a poor girl has left, he’s not…",
+     "from": 18,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Sergeant Cuff",
+     "also": [],
+     "line": "It seems that he had heard some curious anecdotes about Sergeant Cuff, from his father’s lawyer, during his stay in London.",
+     "from": 19,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mr. Gardener",
+     "also": [],
+     "line": "Grass, Mr. Gardener—grass walks between your roses; gravel’s too hard for them.",
+     "from": 19,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mr. Sergeant",
+     "also": [],
+     "line": "When they came out, Mr. Superintendent was excited, and Mr. Sergeant was yawning.",
+     "from": 19,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Mr. Cuff",
+     "also": [],
+     "line": "“I suppose you know, Mr. Cuff,” he said, “that you are treading on delicate ground?”",
+     "from": 21,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Mrs. Yolland",
+     "also": [],
+     "line": "In about a quarter of an hour from the time when we entered the kitchen, good Mrs. Yolland was persuaded that she was talking to Rosanna’s best friend, and was pressing Sergeant Cuff to comfort his stomach and revive his spirits out of the…",
+     "from": 22,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Mr. Begbie",
+     "also": [],
+     "line": "The head gardener (Mr. Begbie) came in at the same time, with his weekly account.",
+     "from": 23,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Mr. Ezra Jennings",
+     "also": [],
+     "line": "His assistant—a certain Mr. Ezra Jennings—was at our disposal, to be sure.",
+     "from": 24,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Mr. Joyce",
+     "also": [
+      "Joyce"
+     ],
+     "line": "Joyce was the Frizinghall policeman, who had been left by Superintendent Seegrave at Sergeant Cuff’s disposal.",
+     "from": 25,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Mr. Septimus Luker",
+     "also": [],
+     "line": "He wrote accordingly on a blank leaf—“Mr. Septimus Luker, Middlesex-place, Lambeth, London.”",
+     "from": 29,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 29",
+   "people": [
+    {
+     "name": "Miss Clack",
+     "also": [],
+     "line": "Certain speculations followed, referring to a poor relation of the family—one Miss Clack, whom I have mentioned in my account of the birthday dinner, as sitting next to Mr. Godfrey, and having a pretty taste in champagne.",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Franklin",
+     "also": [],
+     "line": "My dear Franklin, you, in your way, must imitate my patience, and wait, as I do, for a fitter time.",
+     "from": 30,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Mr. Jeffco",
+     "also": [],
+     "line": "It ended in my writing, by the Sunday’s post, to his father’s valet, Mr. Jeffco (whom I had known in former years) to beg he would let me know what Mr. Franklin had settled to do, on arriving in London.",
+     "from": 30,
+     "from_label": "Chapter 29"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Aunt Verinder",
+     "also": [],
+     "line": "The whim has seized him to stir up the deplorable scandal of the Moonstone: and I am to help him by writing the account of what I myself witnessed while visiting at Aunt Verinder’s house in London.",
+     "from": 33,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Miss Bellows",
+     "also": [],
+     "line": "It proved to be an early edition—only the twenty-fifth—of the famous anonymous work (believed to be by precious Miss Bellows), entitled The Serpent at Home .",
+     "from": 36,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Aunt Ablewhite",
+     "also": [],
+     "line": "My Aunt Ablewhite is a large, silent, fair-complexioned woman, with one noteworthy point in her character.",
+     "from": 39,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Ladies",
+     "also": [],
+     "line": "I am sadly behind-hand with my Committee Work and my dear Ladies.",
+     "from": 34,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Miss Jane Ann Stamper",
+     "also": [],
+     "line": "I discovered in one of my friend’s precious publications—the Life, Letters, and Labours of Miss Jane Ann Stamper , forty-fourth edition—passages which bore with a marvellous appropriateness on Rachel’s present position.",
+     "from": 40,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Englishwoman",
+     "also": [],
+     "line": "Oh, what Pagan emotions to expect from a Christian Englishwoman anchored firmly on her faith!",
+     "from": 35,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Mrs. Bruff",
+     "also": [],
+     "line": "Will you honour Mrs. Bruff by becoming her guest?",
+     "from": 40,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Mr. Smalley",
+     "also": [],
+     "line": "This message brought Mr. Smalley back to my office in company with his brother.",
+     "from": 42,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Mrs. Macann",
+     "also": [],
+     "line": "It had been left for the Indians by one Mrs. Macann, of whom they had hired the lodging in which they lived; and it had been delivered at Mrs. Macann’s door, in ordinary course of post, on the previous morning.",
+     "from": 44,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Mrs. Merridew",
+     "also": [],
+     "line": "She was living under the care of a widowed sister of the late Sir John Verinder—one Mrs. Merridew—whom her mother’s executors had requested to act as guardian, and who had accepted the proposal.",
+     "from": 46,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Robinson Crusoe",
+     "also": [],
+     "line": "CHAPTER I In the first part of Robinson Crusoe , at page one hundred and twenty-nine, you will find it thus written:",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Hotherstone",
+     "also": [],
+     "line": "“Mrs. Hotherstone herself, sir, asked for my good word to recommend the rooms, yesterday.”",
+     "from": 47,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 49",
+   "people": [
+    {
+     "name": "Mr. Yolland",
+     "also": [],
+     "line": "I went straight to Cobb’s Hole, to Mr. Yolland’s cottage.",
+     "from": 50,
+     "from_label": "Chapter 49"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Death",
+     "also": [],
+     "line": "It is then that Death gathers in his human harvest most abundantly.",
+     "from": 54,
+     "from_label": "Chapter 53"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "…the command of money; the services, when needed, of that shady sort of Englishman, who lives in the byways of foreign life in London; and, lastly, the secret sympathy of such few men of their own country, and (formerly, at least)…",
+     "from": 44,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Mr. Combe",
+     "also": [],
+     "line": "The book in your hand is Doctor Elliotson’s Human Physiology ; and the case which the doctor cites rests on the well-known authority of Mr. Combe.”",
+     "from": 55,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Dr. Carpenter",
+     "also": [],
+     "line": "Here, in the first place, is the physiological principle on which I am acting, stated by no less a person than Dr. Carpenter.",
+     "from": 55,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Doctor Elliotson",
+     "also": [],
+     "line": "The book in your hand is Doctor Elliotson’s Human Physiology ; and the case which the doctor cites rests on the well-known authority of Mr. Combe.”",
+     "from": 55,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Dr. Abel",
+     "also": [],
+     "line": "“Dr. Abel informed me,” says Mr. Combe, “of an Irish porter to a warehouse, who forgot, when sober, what he had done when drunk; but, being drunk, again recollected the transactions of his former state of intoxication.",
+     "from": 55,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Diamond",
+     "also": [],
+     "line": "The deity breathed the breath of his divinity on the Diamond in the forehead of the god.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter 57",
+   "people": [
+    {
+     "name": "Gooseberry",
+     "also": [],
+     "line": "Gooseberry looked longingly at his master, as he opened the cab door.",
+     "from": 58,
+     "from_label": "Chapter 57"
+    }
+   ]
+  }
+ ]
+}

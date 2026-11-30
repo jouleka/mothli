@@ -1,0 +1,125 @@
+{
+ "slug": "the-world-below",
+ "rank": 229,
+ "built": "2026-11-30",
+ "pg": 76352,
+ "title": "The World Below",
+ "author": "S. Fowler Wright",
+ "blurb": "\"The World Below\" by S. Fowler Wright is a science fiction novel first published in 1929. A man journeys 500,000 years into the future using a time machine, discovering a transformed Earth inhabited by strange new beings.",
+ "genres": [
+  "Adventure",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 406,
+ "short": "The World Below",
+ "chapters": 38,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Killers",
+     "also": [],
+     "line": "It was to descend to the level of the Killers themselves.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Leader",
+     "also": [],
+     "line": "I passed the information to my Leader’s mind, but received no instructions to do more than observe it.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Amphibian",
+     "also": [],
+     "line": "These creatures had carnivorous feasts at regular intervals, in anticipation of which they hunted the wild things of the land, and set traps for them, into one of which the unfortunate Amphibian had fallen.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter 28",
+   "people": [
+    {
+     "name": "Deity",
+     "also": [],
+     "line": "When you suppose that you can release me in such a way, you assume a position of Deity—and of a Deity who could alter the essentials of what is right and wrong.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Dweller",
+     "also": [],
+     "line": "It was inevitable that we should take much longer in our descent than had the Dweller, whose stride from platform to platform was so different from our shorter steps, yet when we arrived again on the level ground she was still there, and…",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Twilight",
+     "also": [],
+     "line": "There is no man shall cross the Blue Darkness, nor enter into the Place of Twilight.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 33,
+   "label": "Chapter 33",
+   "people": [
+    {
+     "name": "Librarian",
+     "also": [],
+     "line": "He commenced speaking immediately, and, as he did so, the Librarian arose from her couch so instantly and so quietly as to lead me to wonder whether she had been asleep at all.",
+     "from": 33,
+     "from_label": "Chapter 33"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter 37",
+   "people": [
+    {
+     "name": "False-Skin Age",
+     "also": [],
+     "line": "Two Primitives of the False-Skin Age were captured by the 42nd Coast Patrol.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Primitive",
+     "also": [],
+     "line": "…of the Dwellers for the purpose of recalling her, but not otherwise, nor shall they invite or receive any communication from her while she remain upon any part of that territory or within it, nor with the Primitive who was her companion.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Mrs. Brett",
+     "also": [],
+     "line": "Mrs. Brett will have something to say.",
+     "from": 38,
+     "from_label": "Chapter 38"
+    }
+   ]
+  }
+ ]
+}

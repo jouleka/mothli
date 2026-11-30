@@ -1,0 +1,624 @@
+{
+ "slug": "four-arthurian-romances",
+ "rank": 76,
+ "built": "2026-11-30",
+ "pg": 831,
+ "title": "Four Arthurian Romances",
+ "author": "de Troyes Chrétien, active 12th century",
+ "blurb": "\"Four Arthurian Romances\" by Chrétien de Troyes is a collection of medieval narratives written in the latter part of the 12th century.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Romance",
+  "Science fiction & fantasy",
+  "Historical fiction",
+  "Myths & folklore"
+ ],
+ "minutes": 694,
+ "short": "Four Arthurian Romances",
+ "chapters": 14,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Erec",
+     "also": [],
+     "line": "I do not know whether Erec has avenged his grief, or whether this knight has defeated Erec.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Gawain",
+     "also": [],
+     "line": "In the bower 112 outside the great hall, Gawain and Kay the seneschal and a great number of other lords were gathered.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Arthur",
+     "also": [
+      "Arthur"
+     ],
+     "line": "In brief, when King Arthur saw all his lords assembled, his heart was glad.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Kay",
+     "also": [],
+     "line": "Queen Guinevere ran up, and even the King came with Kay and Perceval of Wales, and with them my lord Gawain and Tor, the son of King Ares; Lucan the cupbearer was there, too, and many another doughty knight.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Enide",
+     "also": [],
+     "line": "As yet no one knew her name, but now for the first time it was made known: Enide was her baptismal name. 122 The Archbishop of Canterbury, who had come to the court, blessed them, as is his right.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Lac",
+     "also": [],
+     "line": "Even the Count himself embraces him, who above the rest was glad, and said: \"Sire, if you please, you ought by right to lodge in my house, since you are the son of King Lac.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Queen Guinevere",
+     "also": [],
+     "line": "Queen Guinevere ran up, and even the King came with Kay and Perceval of Wales, and with them my lord Gawain and Tor, the son of King Ares; Lucan the cupbearer was there, too, and many another doughty knight.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Impetuous",
+     "also": [],
+     "line": "…young man of great merit, Loholt the son of King Arthur, 117 and Sagremor the Impetuous, who should not be forgotten, nor Bedoiier the Master of the Horse, who was skilled at chess and trictrac, nor Bravain, nor King Lot, nor Galegantin…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Lot",
+     "also": [],
+     "line": "…Master of the Horse, who was skilled at chess and trictrac, nor Bravain, nor King Lot, nor Galegantin of Wales, nor Gronosis, versed in evil, who was son of Kay the Seneschal, nor Labigodes the Courteous, nor Count Cadorcaniois, nor…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Brien",
+     "also": [],
+     "line": "Bilis, on the one hand, was the smallest of all the dwarfs, while his brother Brien was a half-foot or full palm taller than any other knight in the kingdom.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Ares",
+     "also": [],
+     "line": "Queen Guinevere ran up, and even the King came with Kay and Perceval of Wales, and with them my lord Gawain and Tor, the son of King Ares; Lucan the cupbearer was there, too, and many another doughty knight.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Quenedic",
+     "also": [],
+     "line": "Next sat Karadues the Shortarmed, a knight of good cheer; and Caveron of Robendic, and the son of King Quenedic and the Youth of Quintareus and Yder of the Dolorous Mount.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Aras",
+     "also": [],
+     "line": "…Amauguin and Gales the Bald, Grain, Gornevain, and Carabes, and Tor the son of King Aras, Girflet the son of Do, and Taulas, who never wearied of arms: and a young man of great merit, Loholt the son of King Arthur, 117 and Sagremor the…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Count Cadorcaniois",
+     "also": [],
+     "line": "…in evil, who was son of Kay the Seneschal, nor Labigodes the Courteous, nor Count Cadorcaniois, nor Letron of Prepelesant, whose manners were so excellent, nor Breon the son of Canodan, nor the Count of Honolan who had such a head of…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Count Brandes",
+     "also": [],
+     "line": "With a rich escort and one hundred extra mounts Count Brandes of Gloucester came.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Count Godegrain",
+     "also": [],
+     "line": "The Count of Treverain came, too, with a hundred of his knights, and Count Godegrain with as many more.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Guivret",
+     "also": [],
+     "line": "My liegemen are Irishmen, and there is none who does not have to pay me rent. 129 My name is Guivret the Little.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Death",
+     "also": [],
+     "line": "Why does Death delay and hesitate to come and seize me without respite?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "King Evrain",
+     "also": [],
+     "line": "King Evrain had it fortified, and he has possessed it all his days unmolested, and will possess it all his life.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Count Oringle",
+     "also": [],
+     "line": "Count Oringle of Limors had found them both, and had caused the corpse to be borne away, and wished himself to espouse the lady; but she refused him.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Cadoc",
+     "also": [],
+     "line": "My name is Cadoc of Tabriol: know that thus I am called.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Alexander",
+     "also": [],
+     "line": "Alexander, who conquered so much that he subdued the whole world, and who was so lavish and rich, compared with him was poor and mean.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Tristan",
+     "also": [],
+     "line": "And Tristan who never laughed sat beside Bliobleheris, and beside Brun of Piciez was his brother Gru the Sullen.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Nantes",
+     "also": [],
+     "line": "…he together with his wife, at the approaching Christmastide; and he added: \"You must go hence to Nantes in Brittany; there you shall carry a royal ensign with crown on head and sceptre in hand; this gift and privilege I bestow upon you.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Mark",
+     "also": [],
+     "line": "113 ( return ) [ Tristan killed Morholt, the uncle of Iseut, when he came to claim tribute form King Mark (cf.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Prof. Foerster",
+     "also": [],
+     "line": "NOTE: Endnotes supplied by Prof. Foerster are indicated by \"(F.)\"; all other endnotes are supplied by W.W.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Laurentum",
+     "also": [],
+     "line": "I intended to say no more of her; but whoever could consider well all her attire and her beauty might well say that never did Lavinia of Laurentum, who was so fair and comely, possess the quarter of her beauty.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Galloway",
+     "also": [],
+     "line": "Into the palace they brought her the courteous Gawain escorting her on one side, and on the other the generous King of Galloway, who loved her dearly on account of Erec who was his nephew.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "M. Wilmotte",
+     "also": [],
+     "line": "Also M. Wilmotte, \"L'Evolution du roman francais aux environs de 1150\" (Paris, 1903).",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "M. Johnston",
+     "also": [],
+     "line": "O.M. Johnston in \"Ztsch fur romanische Philologie\", xxxii. 705-710.]",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Cadoalant",
+     "also": [],
+     "line": "Gawain hastens and was not slow, and with him King Cadoalant and the generous King of Galloway.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Lady Charlotte Guest",
+     "also": [],
+     "line": "11 ( return ) [ A Welsh version, \"Geraint the Son of Erbin\", included in Lady Charlotte Guest's translation of \"The Mabinogion\" (London, 1838-49; a modern edition will be found in Everyman Library, London, 1906), tells the same story as…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Mangount",
+     "also": [],
+     "line": "Wulff, Lund, 1888), which tells how a certain King Mangount of Moraine sent a magic drinking-cup to Arthur.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Cornwall",
+     "also": [],
+     "line": "Parallels will be found in the \"Voyage de Charlemagne\", in the first tale of the \"Arabian Nights\", in the poem \"Biterolf and Dietlieb\", and in the English ballad of \"King Arthur and King Cornwall\".",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Professor Child",
+     "also": [],
+     "line": "Professor Child, in his \"English and Scotch Ballads\", indexes the ballads in his collection, which present this motive, under the following caption: \"King who regards himself as the richest, most magnificent, etc., in the world, is told…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Friedrich Sachse",
+     "also": [],
+     "line": "His role in the German romances has been touched upon by Dr. Friedrich Sachse, \"Ueber den Ritter Kei\" (Berlin, 1860).]",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "M. Warren",
+     "also": [],
+     "line": "F.M. Warren in \"Modern Philology\", iii. 179-209; iii. 513-539; iv. 655-675.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Love",
+     "also": [],
+     "line": "Now Love will make her grieve, and will avenge himself for all the pride and scorn with which she has always treated him.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Soredamors",
+     "also": [],
+     "line": "Into the ship in which the King sailed there entered no youth or maiden save only Alexander and Soredamors, whom the Queen brought with her.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Nature",
+     "also": [],
+     "line": "Now she looked so charming and fair that I do not believe that you could find her equal in any land, search as you might, so skilfully had Nature wrought in her.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Count Angres",
+     "also": [],
+     "line": "By common consent, it seems, the trust was assigned to Count Angres of Windsor, for it was their judgement that there was no more trustworthy lord in all the King's realm.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Canterbury",
+     "also": [],
+     "line": "As yet no one knew her name, but now for the first time it was made known: Enide was her baptismal name. 122 The Archbishop of Canterbury, who had come to the court, blessed them, as is his right.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Nabunal",
+     "also": [],
+     "line": "But upon the advice of Nabunal, who was a Greek of great wisdom, the approach was blocked so that relief could not arrive in time; for those below had tarried too long, either from cowardice or sloth.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Cligés",
+     "also": [],
+     "line": "No more beautiful child was ever born before or since than he whom they now called Cligés.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Greeks",
+     "also": [],
+     "line": "Before six o'clock in the morning the Greeks had arrived at the court.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Fenice",
+     "also": [],
+     "line": "Fenice was the maiden's name, and for this there was good reason: 225 for if the Phoenix bird is unique as the most beautiful of all the birds, so Fenice, it seems to me, had no equal in beauty.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Thessala",
+     "also": [],
+     "line": "Her old nurse's name was Thessala, 229 who was skilled in necromancy, having been born in Thessaly, where devilish charms are taught and wrought; for the women of that country perform many a charm and mystic rite.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Saxons",
+     "also": [],
+     "line": "But those of Germany and the Greeks are overjoyed when they see their party drive off the Saxons, who retreat discomfited.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Saxony",
+     "also": [],
+     "line": "I must speak now of the damsel and of Cligés, and you shall hear of the Duke of Saxony, who has sent to Cologne a young nephew of his.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "John",
+     "also": [],
+     "line": "No one could cope with John's best efforts in any art, however varied it might be.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Solomon",
+     "also": [],
+     "line": "In countenance he resembled Absalom, in language he seemed a Solomon, in boldness he equalled Samson, 124 and in generous giving and spending he was the equal of Alexander.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Chrétien",
+     "also": [],
+     "line": "…numerous references to the story of King Mark, Tristan, and Iseut in the extant poems of Chrétien support his own statement, made at the outset of \"Cligés\", that he himself composed a poem on the nephew and wife of the King of Cornwall.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Greece",
+     "also": [],
+     "line": "He was so bold and so ambitious that he left Greece and went to England, which was called Britain in those days, in order to win fame and renown.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Bertrand",
+     "also": [],
+     "line": "The hawk of Bertrand (for such was his name) having missed a lark, had flown away, and Bertrand thought how great his loss would be if he should lose his hunting-bird.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Thomas",
+     "also": [],
+     "line": "We have fragments of poems on Tristan by the Anglo-Norman poets Beroul and Thomas, who were contemporaries of Chrétien.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Boer",
+     "also": [],
+     "line": "This episode has been ascribed to Chrétien de Troyes by many recent critics, and has been separately edited by C. de Boer, who offers in his Introduction a lengthy discussion of its authorship.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Sir Cleges",
+     "also": [],
+     "line": "The English metrical romance \"Sir Cleges\" has nothing to do with the French romance.]",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Miss Weston",
+     "also": [],
+     "line": "29 ( return ) [ As Miss Weston has remarked (\"The Three Days' Tournament\", p. 45), the peculiar georgraphy of this poem \"is distinctly Anglo-Norman rather than Arthurian\".]",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "King Dagobert",
+     "also": [],
+     "line": "Vollmuller, Heilbronn, 1883) he is represented as a contemporary of King Dagobert!]",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Countess Marie de Champagne",
+     "also": [],
+     "line": "…here insists upon his divergence from the famous dictum attributed to the Countess Marie de Champagne by Andre le Chapelain: \"Praeceptum tradit amoris, quod nulla etiam coniugata regis poterit amoris praemio coronari, nisi extra…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Yvain",
+     "also": [],
+     "line": "Eslit was there with Briien, and Yvain the son of Uriien.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Urien",
+     "also": [],
+     "line": "Know that he is no less a man than the son of King Urien.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Count Alier",
+     "also": [],
+     "line": "For Count Alier, who is at war with you, has made upon you a fierce attack.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Duke Laudunet",
+     "also": [],
+     "line": "From the hand of her chaplain he received the lady, Laudine de Landuc, daughter of Duke Laudunet, of whom they sing a lay.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Lunete",
+     "also": [],
+     "line": "However, I call her so not only because of her good repute, but because her name is, in fact, Lunete.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Lion",
+     "also": [],
+     "line": "You will never hear of 'The Knight with the Lion' without hearing of me; for I wish to be known by that name.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Professor Foerster",
+     "also": [],
+     "line": "311 ( return ) [ The damsel's surprise and fright at the sight of Yvain, which puzzled Professor Foerster, is satisfactorily explained by J.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "M. Pfeffer",
+     "also": [],
+     "line": "M. Pfeffer in \"Ztsch. fur romanische Philogie\", ix. 1-74, and L.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Count Guinable",
+     "also": [],
+     "line": "…hear: \"Alas, alas, if you only knew it, I am sure you would never allow me without interference to be led away a step.\" 44 She thought she had spoken in a very low tone; but Count Guinable heard her, who was standing by when she mounted.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Lancelot",
+     "also": [],
+     "line": "Before all the excellent knights, Gawain ought to be named the first, and second Erec the son of Lac, and third Lancelot of the Lake. 116 Gornemant of Gohort was fourth, and the fifth was the Handsome Coward.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Meleagant",
+     "also": [],
+     "line": "Then the damsel relates to them the following story: \"In truth, my lords, Meleagant, a tall and powerful knight, son of the King of Gorre, has taken her off into the kingdom whence no foreigner returns, but where he must perforce remain in…",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "King Bademagu",
+     "also": [
+      "Bademagu"
+     ],
+     "line": "At the window there sat King Bademagu, who was very scrupulous and precise about matters of honour and what was right, and who was careful to observe and practise loyalty above all else; and beside him stood his son, who always did…",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Sir Knight",
+     "also": [],
+     "line": "The damsel called out to the Knight of the Cart: \"May God bless thy heart, Sir Knight, with whatever delights thee most!",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Taulas",
+     "also": [],
+     "line": "…and Carabes, and Tor the son of King Aras, Girflet the son of Do, and Taulas, who never wearied of arms: and a young man of great merit, Loholt the son of King Arthur, 117 and Sagremor the Impetuous, who should not be forgotten…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Ider",
+     "also": [],
+     "line": "That is King Ider, in truth.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  }
+ ]
+}

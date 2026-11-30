@@ -1,0 +1,1209 @@
+{
+ "slug": "moby-dick",
+ "rank": 3,
+ "built": "2026-11-30",
+ "pg": 2701,
+ "title": "Moby Dick; Or, The Whale",
+ "author": "Herman Melville",
+ "blurb": "\"Moby Dick; Or, The Whale\" by Herman Melville is an epic novel published in 1851. Sailor Ishmael narrates the obsessive quest of Captain Ahab, who commands the whaling ship Pequod in pursuit of Moby Dick, a giant white sperm whale that destroyed his leg.",
+ "genres": [
+  "Classics",
+  "Adventure"
+ ],
+ "minutes": 851,
+ "short": "Moby Dick",
+ "chapters": 136,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Fates",
+     "also": [],
+     "line": "…it into my head to go on a whaling voyage; this the invisible police officer of the Fates, who has the constant surveillance of me, and secretly dogs me, and influences me in some unaccountable way—he can better answer than any one else.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Ishmael",
+     "also": [],
+     "line": "But go on, Ishmael, said I at last; don’t you hear? get away from before the door; your patched boots are stopping the way.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Dives",
+     "also": [],
+     "line": "Euroclydon! says old Dives, in his red silken wrapper—(he had a redder one afterwards) pooh, pooh!",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Sal",
+     "also": [],
+     "line": "Why, afore we give it up, Sal used to put our Sam and little Johnny in the foot of it.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Herr Alexander",
+     "also": [],
+     "line": "Can Herr Alexander perform a feat like that?",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Pacific",
+     "also": [],
+     "line": "In this same New Bedford there stands a Whaleman’s Chapel, and few are the moody fishermen, shortly bound for the Indian Ocean or Pacific, who fail to make a Sunday visit to the spot.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Jove",
+     "also": [],
+     "line": "Why did the Greeks give it a separate deity, and own brother of Jove?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Father Mapple",
+     "also": [],
+     "line": "Yes, it was the famous Father Mapple, so called by the whalemen, among whom he was a very great favourite.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Jonah",
+     "also": [],
+     "line": "No wonder, then, that they made a straight wake for the whale’s mouth—the bar—when the wrinkled little old Jonah, there officiating, soon poured them out brimmers all round.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "General Washington",
+     "also": [],
+     "line": "It may seem ridiculous, but it reminded me of General Washington’s head, as seen in the popular busts of him.",
+     "from": 10,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Queequeg",
+     "also": [],
+     "line": "“Don’t be afraid now,” said he, grinning again, “Queequeg here wouldn’t harm a hair of your head.”",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Nantucket",
+     "also": [],
+     "line": "Much was I disappointed upon learning that the little packet for Nantucket had already sailed, and that no way of reaching that place would offer, till the following Monday.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Moss",
+     "also": [],
+     "line": "Gaining the more open water, the bracing breeze waxed fresh; the little Moss tossed the quick foam from her bows, as a young colt his snortings.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Hosea Hussey",
+     "also": [
+      "Cousin Hosea",
+      "Mr. Hosea Hussey",
+      "Mrs. Hussey"
+     ],
+     "line": "…us to his cousin Hosea Hussey of the Try Pots, whom he asserted to be the proprietor of one of the best kept hotels in all Nantucket, and moreover he had assured us that Cousin Hosea, as he called him, was famous for his chowders.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Try Pots",
+     "also": [],
+     "line": "…of the Spouter-Inn had recommended us to his cousin Hosea Hussey of the Try Pots, whom he asserted to be the proprietor of one of the best kept hotels in all Nantucket, and moreover he had assured us that Cousin Hosea, as he called…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Captain Peleg",
+     "also": [
+      "Peleg"
+     ],
+     "line": "But concentrating all his crow’s feet into one scowl, Captain Peleg started me on the errand.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Captain Bildad",
+     "also": [
+      "Bildad"
+     ],
+     "line": "It turned out to be Captain Bildad, who along with Captain Peleg was one of the largest owners of the vessel; the other shares, as is sometimes the case in these ports, being held by a crowd of old annuitants; widows, fatherless children…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Captain Ahab",
+     "also": [],
+     "line": "Captain Ahab is the Captain of this ship.”",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Aunt Charity",
+     "also": [],
+     "line": "And like a sister of charity did this charitable Aunt Charity bustle about hither and thither, ready to turn her hand and heart to anything that promised to yield safety, comfort, and consolation to all on board a ship in which her beloved…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Mr. Elijah",
+     "also": [
+      "Elijah"
+     ],
+     "line": "Elijah! thought I, and we walked away, both commenting, after each other’s fashion, upon this ragged old sailor; and agreed that he was nothing but a humbug, trying to be a bugbear.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Mr. Stubb",
+     "also": [
+      "Stubb"
+     ],
+     "line": "…Charity had come off in a whale-boat, with her last gift—a night-cap for Stubb, the second mate, her brother-in-law, and a spare Bible for the steward—after all this, the two Captains, Peleg and Bildad, issued from the cabin, and…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mr. Starbuck",
+     "also": [
+      "Starbuck"
+     ],
+     "line": "“No need of profane words, however great the hurry, Peleg,” said Bildad, “but away with thee, friend Starbuck, and do our bidding.”",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mr. Flask",
+     "also": [],
+     "line": "Luck to ye, Starbuck—luck to ye, Mr. Stubb—luck to ye, Mr. Flask—good-bye and good luck to ye all—and this day three years I’ll have a hot supper smoking for ye in old Nantucket.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Queen Mab",
+     "also": [],
+     "line": "Queen Mab.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Mr. Humpback",
+     "also": [],
+     "line": "‘And what business is that of yours, I should like to know, Mr. Humpback?",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Captain Scoresby",
+     "also": [],
+     "line": "“No branch of Zoology is so much involved as that which is entitled Cetology,” says Captain Scoresby, A.D. 1820.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Sir Martin Frobisher",
+     "also": [
+      "Sir Martin"
+     ],
+     "line": "Black Letter tells me that Sir Martin Frobisher on his return from that voyage, when Queen Bess did gallantly wave her jewelled hand to him from a window of Greenwich Palace, as his bold ship sailed down the Thames; “when Sir Martin…",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Sir Thomas Browne",
+     "also": [],
+     "line": "Run over a few:—The Authors of the Bible; Aristotle; Pliny; Aldrovandi; Sir Thomas Browne; Gesner; Ray; Linnæus; Rondeletius; Willoughby; Green; Artedi; Sibbald; Brisson; Marten; Lacépède; Bonneterre; Desmarest; Baron Cuvier; Frederick…",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Baron Cuvier",
+     "also": [],
+     "line": "…Pliny; Aldrovandi; Sir Thomas Browne; Gesner; Ray; Linnæus; Rondeletius; Willoughby; Green; Artedi; Sibbald; Brisson; Marten; Lacépède; Bonneterre; Desmarest; Baron Cuvier; Frederick Cuvier; John Hunter; Owen; Scoresby; Beale; Bennett; J.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Queen Bess",
+     "also": [],
+     "line": "…Letter tells me that Sir Martin Frobisher on his return from that voyage, when Queen Bess did gallantly wave her jewelled hand to him from a window of Greenwich Palace, as his bold ship sailed down the Thames; “when Sir Martin returned…",
+     "from": 32,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Dough-Boy",
+     "also": [],
+     "line": "It is noon; and Dough-Boy, the steward, thrusting his pale loaf-of-bread face from the cabin-scuttle, announces dinner to his lord and master; who, sitting in the lee quarter-boat, has just been taking an observation of the sun; and is now…",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "King Ahab",
+     "also": [],
+     "line": "But ere stepping into the cabin doorway below, he pauses, ships a new face altogether, and, then, independent, hilarious little Flask enters King Ahab’s presence, in the character of Abjectus, or the Slave.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "New Zealand",
+     "also": [],
+     "line": "Placing these on the old chest in the middle of the room, he then took the New Zealand head—a ghastly thing enough—and crammed it down into the bag.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Captain Sleet",
+     "also": [],
+     "line": "In the fireside narrative of Captain Sleet, entitled “A Voyage among the Icebergs, in quest of the Greenland Whale, and incidentally for the re-discovery of the Lost Icelandic Colonies of Old Greenland;” in this admirable volume, all…",
+     "from": 35,
+     "from_label": "Chapter 35"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter 36",
+   "people": [
+    {
+     "name": "Tashtego",
+     "also": [],
+     "line": "Next was Tashtego, an unmixed Indian from Gay Head, the most westerly promontory of Martha’s Vineyard, where there still exists the last remnant of a village of red men, which has long supplied the neighboring island of Nantucket with many…",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Daggoo",
+     "also": [],
+     "line": "Third among the harpooneers was Daggoo, a gigantic, coal-black negro-savage, with a lion-like tread—an Ahasuerus to behold.",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "Pip",
+     "also": [],
+     "line": "Strike the bell eight, thou Pip! thou blackling! and let me call the watch.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter 41",
+   "people": [
+    {
+     "name": "Nantucketer",
+     "also": [],
+     "line": "Let America add Mexico to Texas, and pile Cuba upon Canada; let the English overswarm all India, and hang out their blazing banner from the sun; two thirds of this terraqueous globe are the Nantucketer’s.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Adam",
+     "also": [],
+     "line": "He piled upon the whale’s white hump the sum of all the general rage and hate felt by his whole race from Adam down; and then, as if his chest had been a mortar, he burst his hot heart’s shell upon it.",
+     "from": 41,
+     "from_label": "Chapter 41"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Lieutenant Maury",
+     "also": [],
+     "line": "…to construct elaborate migratory charts of the sperm whale.* *Since the above was written, the statement is happily borne out by an official circular, issued by Lieutenant Maury, of the National Observatory, Washington, April 16th, 1851.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Captain Pollard",
+     "also": [],
+     "line": "At this day Captain Pollard is a resident of Nantucket.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Captain D’Wolf",
+     "also": [],
+     "line": "Now, the Captain D’Wolf here alluded to as commanding the ship in question, is a New Englander, who, after a long life of unusual adventures as a sea-captain, this day resides in the village of Dorchester near Boston.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Captain Butler",
+     "also": [],
+     "line": "…with that express object as much in view, as in setting out through the Narragansett Woods, Captain Butler of old had it in his mind to capture that notorious murderous savage Annawon, the headmost warrior of the Indian King Philip.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "King Philip",
+     "also": [],
+     "line": "…with that express object as much in view, as in setting out through the Narragansett Woods, Captain Butler of old had it in his mind to capture that notorious murderous savage Annawon, the headmost warrior of the Indian King Philip.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Captain Langsdorff",
+     "also": [],
+     "line": "Captain Langsdorff thus begins his seventeenth chapter:",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Captain Davis",
+     "also": [],
+     "line": "Captain Davis, who lay with his head on a gun, was thrown out of his cabin!",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Gay-Header",
+     "also": [],
+     "line": "High aloft in the cross-trees was that mad Gay-Header, Tashtego.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Fedallah",
+     "also": [],
+     "line": "But with all their eyes again riveted upon the swart Fedallah and his crew, the inmates of the other boats obeyed not the command.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    },
+    {
+     "name": "King-Post",
+     "also": [],
+     "line": "They called him King-Post on board of the Pequod; because, in form, he could be well likened to the short, square timber known by that name in Arctic whalers; and which by the means of many radiating side timbers inserted into it, serves…",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Archy",
+     "also": [],
+     "line": "It was in the midst of this repose, that Archy, one of the cordon, whose post was near the after-hatches, whispered to his neighbor, a Cholo, the words above.",
+     "from": 43,
+     "from_label": "Chapter 43"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "King Solomon",
+     "also": [],
+     "line": "Were this world an endless plain, and by sailing eastward we could for ever reach new distances, and discover sights more sweet and strange than any Cyclades or Islands of King Solomon, then there were promise in the voyage.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Dr. Johnson",
+     "also": [],
+     "line": "Dr. Johnson never attained to that erudition; Noah Webster’s ark does not hold it.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Pequod",
+     "also": [],
+     "line": "After much prolonged sauntering and many random inquiries, I learnt that there were three ships up for three-years’ voyages—The Devil-dam, the Tit-bit, and the Pequod.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Steelkilt",
+     "also": [],
+     "line": "…perfect safety at her port without the occurrence of the least fatality, had it not been for the brutal overbearing of Radney, the mate, a Vineyarder, and the bitterly provoked vengeance of Steelkilt, a Lakeman and desperado from Buffalo.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Lakeman",
+     "also": [],
+     "line": "Pray, what is a Lakeman, and where is Buffalo?’ said Don Sebastian, rising in his swinging mat of grass.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Mr. Radney",
+     "also": [
+      "Radney"
+     ],
+     "line": "…perfect safety at her port without the occurrence of the least fatality, had it not been for the brutal overbearing of Radney, the mate, a Vineyarder, and the bitterly provoked vengeance of Steelkilt, a Lakeman and desperado from Buffalo.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Town-Ho",
+     "also": [],
+     "line": "It was not very long after speaking the Goney that another homeward-bound whaleman, the Town-Ho,* was encountered.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Don Sebastian",
+     "also": [],
+     "line": "“‘Well for our northern friend, Dame Isabella’s Inquisition wanes in Lima,’ laughed Don Sebastian.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Don Pedro",
+     "also": [],
+     "line": "I see!’ impetuously exclaimed Don Pedro, spilling his chicha upon his silvery ruffles.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Dame Isabella",
+     "also": [],
+     "line": "“‘Well for our northern friend, Dame Isabella’s Inquisition wanes in Lima,’ laughed Don Sebastian.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Captain Colnett",
+     "also": [],
+     "line": "Then again, there is an imposing quarto, written by one Captain Colnett, a Post Captain in the English navy, entitled “A Voyage round Cape Horn into the South Seas, for the purpose of extending the Spermaceti Whale Fisheries.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter 60",
+   "people": [
+    {
+     "name": "King Edward",
+     "also": [],
+     "line": "…white cedar of the whale-boat, when thus hung in hangman’s nooses; and, like the six burghers of Calais before King Edward, the six men composing the crew pull into the jaws of death, with a halter around every neck, as you may say.",
+     "from": 60,
+     "from_label": "Chapter 60"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter 64",
+   "people": [
+    {
+     "name": "Fleece",
+     "also": [],
+     "line": "Sullenly taking the offered lantern, old Fleece limped across the deck to the bulwarks; and then, with one hand dropping his light low over the sea, so as to get a good view of his congregation, with the other hand he solemnly flourished…",
+     "from": 64,
+     "from_label": "Chapter 64"
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter 69",
+   "people": [
+    {
+     "name": "Doctor Johnson",
+     "also": [],
+     "line": "There are other ghosts than the Cock-Lane one, and far deeper men than Doctor Johnson who believe in them.",
+     "from": 69,
+     "from_label": "Chapter 69"
+    }
+   ]
+  },
+  {
+   "chapter": 70,
+   "label": "Chapter 70",
+   "people": [
+    {
+     "name": "Paul",
+     "also": [],
+     "line": "It stood on a sharp bleak corner, where that tempestuous wind Euroclydon kept up a worse howling than ever it did about poor Paul’s tossed craft.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 71",
+   "people": [
+    {
+     "name": "Gabriel",
+     "also": [],
+     "line": "Do you think the archangel Gabriel thinks anything the less of me, because I promptly and respectfully obey that old hunks in that particular instance?",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Death",
+     "also": [],
+     "line": "…whether thou lookest out at it from a glass window where the frost is all on the outside, or whether thou observest it from that sashless window, where the frost is on both sides, and of which the wight Death is the only glazier.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Captain Mayhew",
+     "also": [
+      "Mayhew"
+     ],
+     "line": "It turned out that the Jeroboam had a malignant epidemic on board, and that Mayhew, her captain, was fearful of infecting the Pequod’s company.",
+     "from": 71,
+     "from_label": "Chapter 71"
+    },
+    {
+     "name": "Mr. Harry Macey",
+     "also": [
+      "Mr. Harry"
+     ],
+     "line": "Meantime, Ahab holding the letter, muttered, “Mr. Har—yes, Mr. Harry—(a woman’s pinny hand,—the man’s wife, I’ll wager)—Aye—Mr. Harry Macey, Ship Jeroboam;—why it’s Macey, and he’s dead!”",
+     "from": 71,
+     "from_label": "Chapter 71"
+    },
+    {
+     "name": "Mr. Har",
+     "also": [],
+     "line": "Meantime, Ahab holding the letter, muttered, “Mr. Har—yes, Mr. Harry—(a woman’s pinny hand,—the man’s wife, I’ll wager)—Aye—Mr. Harry Macey, Ship Jeroboam;—why it’s Macey, and he’s dead!”",
+     "from": 71,
+     "from_label": "Chapter 71"
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "label": "Chapter 73",
+   "people": [
+    {
+     "name": "Beelzebub",
+     "also": [],
+     "line": "…wreck, oars, whaleboats, canoes, blown-off Japanese junks, and what not; that Beelzebub himself might climb up the side and step down into the cabin to chat with the captain, and it would not create any unsubduable excitement in the…",
+     "from": 50,
+     "from_label": "Chapter 50"
+    }
+   ]
+  },
+  {
+   "chapter": 75,
+   "label": "Chapter 75",
+   "people": [
+    {
+     "name": "Queen Anne",
+     "also": [],
+     "line": "It was in Queen Anne’s time that the bone was in its glory, the farthingale being then all the fashion.",
+     "from": 75,
+     "from_label": "Chapter 75"
+    }
+   ]
+  },
+  {
+   "chapter": 78,
+   "label": "Chapter 78",
+   "people": [
+    {
+     "name": "Tash",
+     "also": [],
+     "line": "Start her, Tash, my boy—start her, all; but keep cool, keep cool—cucumbers is the word—easy, easy—only start her like grim death and grinning devils, and raise the buried dead perpendicular out of their graves, boys—that’s all.",
+     "from": 61,
+     "from_label": "Chapter 61"
+    }
+   ]
+  },
+  {
+   "chapter": 79,
+   "label": "Chapter 79",
+   "people": [
+    {
+     "name": "Sir William Jones",
+     "also": [],
+     "line": "If then, Sir William Jones, who read in thirty languages, could not read the simplest peasant’s face in its profounder and more subtle meanings, how may unlettered Ishmael hope to read the awful Chaldee of the Sperm Whale’s brow?",
+     "from": 79,
+     "from_label": "Chapter 79"
+    }
+   ]
+  },
+  {
+   "chapter": 80,
+   "label": "Chapter 80",
+   "people": [
+    {
+     "name": "Quebec",
+     "also": [],
+     "line": "…not prepared to see Father Mapple after gaining the height, slowly turn round, and stooping over the pulpit, deliberately drag up the ladder step by step, till the whole was deposited within, leaving him impregnable in his little Quebec.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 81,
+   "label": "Chapter 81",
+   "people": [
+    {
+     "name": "Captain Derick De Deer",
+     "also": [],
+     "line": "…much it may invertedly contradict the old proverb about carrying coals to Newcastle, yet sometimes such a thing really happens; and in the present case Captain Derick De Deer did indubitably conduct a lamp-feeder as Flask did declare.",
+     "from": 81,
+     "from_label": "Chapter 81"
+    }
+   ]
+  },
+  {
+   "chapter": 82,
+   "label": "Chapter 82",
+   "people": [
+    {
+     "name": "Leviathan",
+     "also": [],
+     "line": "Where else but from Nantucket did those aboriginal whalemen, the Red-Men, first sally out in canoes to give chase to the Leviathan?",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Vishnoo",
+     "also": [],
+     "line": "Was not this Vishnoo a whaleman, then? even as a man who rides a horse is called a horseman?",
+     "from": 82,
+     "from_label": "Chapter 82"
+    }
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 83",
+   "people": [
+    {
+     "name": "Romans",
+     "also": [],
+     "line": "But then there were some sceptical Greeks and Romans, who, standing out from the orthodox pagans of their times, equally doubted the story of Hercules and the whale, and Arion and the dolphin; and yet their doubting those traditions did…",
+     "from": 83,
+     "from_label": "Chapter 83"
+    }
+   ]
+  },
+  {
+   "chapter": 86,
+   "label": "Chapter 86",
+   "people": [
+    {
+     "name": "King Juba",
+     "also": [],
+     "line": "For according to King Juba, the military elephants of antiquity often hailed the morning with their trunks uplifted in the profoundest silence.",
+     "from": 86,
+     "from_label": "Chapter 86"
+    }
+   ]
+  },
+  {
+   "chapter": 87,
+   "label": "Chapter 87",
+   "people": [
+    {
+     "name": "Moby Dick",
+     "also": [],
+     "line": "“Captain Ahab,” said Tashtego, “that white whale must be the same that some call Moby Dick.”",
+     "from": 36,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "King Porus",
+     "also": [],
+     "line": "…martial columns in which they had been hitherto rapidly and steadily swimming, were now broken up in one measureless rout; and like King Porus’ elephants in the Indian battle with Alexander, they seemed going mad with consternation.",
+     "from": 87,
+     "from_label": "Chapter 87"
+    }
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [
+    {
+     "name": "Nature",
+     "also": [],
+     "line": "Not Coleridge first threw that spell; but God’s great, unflattering laureate, Nature.*",
+     "from": 42,
+     "from_label": "Chapter 42"
+    },
+    {
+     "name": "Lord Whale",
+     "also": [],
+     "line": "For like certain other omnivorous roving lovers that might be named, my Lord Whale has no taste for the nursery, however much for the bower; and so, being a great traveller, he leaves his anonymous babies all over the world; every baby an…",
+     "from": 88,
+     "from_label": "Chapter 88"
+    }
+   ]
+  },
+  {
+   "chapter": 89,
+   "label": "Chapter 89",
+   "people": [
+    {
+     "name": "Lord Ellenborough",
+     "also": [],
+     "line": "Mr. Erskine was counsel for the defendants; Lord Ellenborough was the judge.",
+     "from": 89,
+     "from_label": "Chapter 89"
+    },
+    {
+     "name": "Woebegone",
+     "also": [],
+     "line": "What is the ruinous discount which Mordecai, the broker, gets from poor Woebegone, the bankrupt, on a loan to keep Woebegone’s family from starvation; what is that ruinous discount but a Fast-Fish?",
+     "from": 89,
+     "from_label": "Chapter 89"
+    },
+    {
+     "name": "Mr. Erskine",
+     "also": [],
+     "line": "Mr. Erskine was counsel for the defendants; Lord Ellenborough was the judge.",
+     "from": 89,
+     "from_label": "Chapter 89"
+    },
+    {
+     "name": "Brother Jonathan",
+     "also": [],
+     "line": "What to that apostolic lancer, Brother Jonathan, is Texas but a Fast-Fish?",
+     "from": 89,
+     "from_label": "Chapter 89"
+    }
+   ]
+  },
+  {
+   "chapter": 90,
+   "label": "Chapter 90",
+   "people": [
+    {
+     "name": "Lord Warden",
+     "also": [],
+     "line": "Now the Cinque Ports are partially or somehow under the jurisdiction of a sort of policeman or beadle, called a Lord Warden.",
+     "from": 90,
+     "from_label": "Chapter 90"
+    },
+    {
+     "name": "Lord Duke",
+     "also": [],
+     "line": "To which my Lord Duke in substance replied (both letters were published) that he had already done so, and received the money, and would be obliged to the reverend gentleman if for the future he (the reverend gentleman) would decline…",
+     "from": 90,
+     "from_label": "Chapter 90"
+    }
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 91",
+   "people": [
+    {
+     "name": "Guernsey-man",
+     "also": [],
+     "line": "He now perceived that the Guernsey-man, who had just got into the chains, and was using a cutting-spade, had slung his nose in a sort of bag.",
+     "from": 91,
+     "from_label": "Chapter 91"
+    }
+   ]
+  },
+  {
+   "chapter": 92,
+   "label": "Chapter 92",
+   "people": [
+    {
+     "name": "Captain Coffin",
+     "also": [],
+     "line": "Now this ambergris is a very curious substance, and so important as an article of commerce, that in 1791 a certain Nantucket-born Captain Coffin was examined at the bar of the English House of Commons on that subject.",
+     "from": 92,
+     "from_label": "Chapter 92"
+    }
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 95",
+   "people": [
+    {
+     "name": "Queen Maachah",
+     "also": [],
+     "line": "Such an idol as that found in the secret groves of Queen Maachah in Judea; and for worshipping which, King Asa, her son, did depose her, and destroyed the idol, and burnt it for an abomination at the brook Kedron, as darkly set forth in…",
+     "from": 95,
+     "from_label": "Chapter 95"
+    },
+    {
+     "name": "King Asa",
+     "also": [],
+     "line": "…in the secret groves of Queen Maachah in Judea; and for worshipping which, King Asa, her son, did depose her, and destroyed the idol, and burnt it for an abomination at the brook Kedron, as darkly set forth in the 15th chapter of the…",
+     "from": 95,
+     "from_label": "Chapter 95"
+    }
+   ]
+  },
+  {
+   "chapter": 99,
+   "label": "Chapter 99",
+   "people": [
+    {
+     "name": "Zodiac",
+     "also": [],
+     "line": "For there and then, for several consecutive years, Moby Dick had been periodically descried, lingering in those waters for awhile, as the sun, in its annual round, loiters for a predicted interval in any one sign of the Zodiac.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Gemini",
+     "also": [],
+     "line": "Hem, hem, hem; here they are—here they go—all alive:—Aries, or the Ram; Taurus, or the Bull and Jimimi! here’s Gemini himself, or the Twins.",
+     "from": 99,
+     "from_label": "Chapter 99"
+    }
+   ]
+  },
+  {
+   "chapter": 100,
+   "label": "Chapter 100",
+   "people": [
+    {
+     "name": "Dr. Bunger",
+     "also": [
+      "Bunger"
+     ],
+     "line": "Oh! a great watcher, and very dietetically severe, is Dr. Bunger.",
+     "from": 100,
+     "from_label": "Chapter 100"
+    },
+    {
+     "name": "Englishman",
+     "also": [],
+     "line": "…such meetings do not very often occur, and when they do occur there is too apt to be a sort of shyness between them; for your Englishman is rather reserved, and your Yankee, he does not fancy that sort of thing in anybody but himself.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    },
+    {
+     "name": "Captain Boomer",
+     "also": [],
+     "line": "“It was a shocking bad wound,” began the whale-surgeon; “and, taking my advice, Captain Boomer here, stood our old Sammy—”",
+     "from": 100,
+     "from_label": "Chapter 100"
+    },
+    {
+     "name": "Englishmen",
+     "also": [],
+     "line": "And this reminds me that certain Englishmen, who long ago were accidentally left in Greenland by a whaling vessel—that these men actually lived for several months on the mouldy scraps of whales which had been left ashore after trying out…",
+     "from": 65,
+     "from_label": "Chapter 65"
+    },
+    {
+     "name": "Mr. Mounttop",
+     "also": [],
+     "line": "…on a whale-line); seeing all this, I say, I jumped into my first mate’s boat—Mr. Mounttop’s here (by the way, Captain—Mounttop; Mounttop—the captain);—as I was saying, I jumped into Mounttop’s boat, which, d’ye see, was gunwale and…",
+     "from": 100,
+     "from_label": "Chapter 100"
+    }
+   ]
+  },
+  {
+   "chapter": 101,
+   "label": "Chapter 101",
+   "people": [
+    {
+     "name": "Dr. Snodhead",
+     "also": [],
+     "line": "But my friend Dr. Snodhead, a very learned man, professor of Low Dutch and High German in the college of Santa Claus and St. Pott’s, to whom I handed the work for translation, giving him a box of sperm candles for his trouble—this same Dr.…",
+     "from": 101,
+     "from_label": "Chapter 101"
+    }
+   ]
+  },
+  {
+   "chapter": 102,
+   "label": "Chapter 102",
+   "people": [
+    {
+     "name": "King Tranquo",
+     "also": [
+      "Tranquo"
+     ],
+     "line": "And as for my exact knowledge of the bones of the leviathan in their gigantic, full grown development, for that rare knowledge I am indebted to my late royal friend Tranquo, king of Tranque, one of the Arsacides.",
+     "from": 102,
+     "from_label": "Chapter 102"
+    },
+    {
+     "name": "Sir Clifford",
+     "also": [
+      "Sir Clifford Constable"
+     ],
+     "line": "Moreover, at a place in Yorkshire, England, Burton Constable by name, a certain Sir Clifford Constable has in his possession the skeleton of a Sperm Whale, but of moderate size, by no means of the full-grown magnitude of my friend King…",
+     "from": 102,
+     "from_label": "Chapter 102"
+    }
+   ]
+  },
+  {
+   "chapter": 104,
+   "label": "Chapter 104",
+   "people": [
+    {
+     "name": "Judge Creagh",
+     "also": [],
+     "line": "But by far the most wonderful of all Cetacean relics was the almost complete vast skeleton of an extinct monster, found in the year 1842, on the plantation of Judge Creagh, in Alabama.",
+     "from": 104,
+     "from_label": "Chapter 104"
+    }
+   ]
+  },
+  {
+   "chapter": 108,
+   "label": "Chapter 108",
+   "people": [
+    {
+     "name": "Prometheus",
+     "also": [],
+     "line": "I do deem it now a most meaning thing, that that old Greek, Prometheus, who made men, they say, should have been a blacksmith, and animated them with fire; for what’s made in fire must properly belong to fire; and so hell’s probable.",
+     "from": 108,
+     "from_label": "Chapter 108"
+    }
+   ]
+  },
+  {
+   "chapter": 110,
+   "label": "Chapter 110",
+   "people": [
+    {
+     "name": "Captain Noah",
+     "also": [],
+     "line": "…and weedy the aspect of the lowermost puncheons, that you almost looked next for some mouldy corner-stone cask containing coins of Captain Noah, with copies of the posted placards, vainly warning the infatuated old world from the flood.",
+     "from": 110,
+     "from_label": "Chapter 110"
+    }
+   ]
+  },
+  {
+   "chapter": 113,
+   "label": "Chapter 113",
+   "people": [
+    {
+     "name": "Perth",
+     "also": [],
+     "line": "…in preparation for the peculiarly active pursuits shortly to be anticipated, Perth, the begrimed, blistered old blacksmith, had not removed his portable forge to the hold again, after concluding his contributory work for Ahab’s leg, but…",
+     "from": 112,
+     "from_label": "Chapter 112"
+    }
+   ]
+  },
+  {
+   "chapter": 117,
+   "label": "Chapter 117",
+   "people": [
+    {
+     "name": "Parsee",
+     "also": [],
+     "line": "And Ahab chanced so to stand, that the Parsee occupied his shadow; while, if the Parsee’s shadow was there at all it seemed only to blend with, and lengthen Ahab’s.",
+     "from": 73,
+     "from_label": "Chapter 73"
+    }
+   ]
+  },
+  {
+   "chapter": 125,
+   "label": "Chapter 125",
+   "people": [
+    {
+     "name": "Manxman",
+     "also": [],
+     "line": "Yet, this wild hint seemed inferentially negatived, by what a grey Manxman insinuated, an old sepulchral man, who, having never before sailed out of Nantucket, had never ere this laid eye upon wild Ahab.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    }
+   ]
+  },
+  {
+   "chapter": 128,
+   "label": "Chapter 128",
+   "people": [
+    {
+     "name": "Captain Gardiner",
+     "also": [],
+     "line": "“Avast,” cried Ahab—“touch not a rope-yarn”; then in a voice that prolongingly moulded every word—“Captain Gardiner, I will not do it.",
+     "from": 128,
+     "from_label": "Chapter 128"
+    }
+   ]
+  },
+  {
+   "chapter": 132,
+   "label": "Chapter 132",
+   "people": [
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "A touch, and Starbuck may survive to hug his wife and child again.—Oh Mary!",
+     "from": 123,
+     "from_label": "Chapter 123"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "slug": "the-mystery-of-edwin-drood",
+ "rank": 71,
+ "built": "2026-11-30",
+ "pg": 564,
+ "title": "The Mystery of Edwin Drood",
+ "author": "Charles Dickens",
+ "blurb": "\"The Mystery of Edwin Drood\" by Charles Dickens is a novel published in 1870. Dickens's final and unfinished work centers on John Jasper, a cathedral choirmaster and opium addict who desires his pupil Rosa Bud—the fiancée of his nephew Edwin Drood.",
+ "genres": [
+  "Classics",
+  "Mystery & crime"
+ ],
+ "minutes": 390,
+ "short": "The Mystery of Edwin Drood",
+ "chapters": 24,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Crisparkle",
+     "also": [
+      "Reverend Septimus Crisparkle",
+      "Reverend Septimus"
+     ],
+     "line": "“And when and how has Mr. Jasper been taken—for, as Mr. Crisparkle has remarked, it is better to say taken—taken—” repeats the Dean; “when and how has Mr. Jasper been Taken—”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Jasper",
+     "also": [
+      "Jasper"
+     ],
+     "line": "“And when and how has Mr. Jasper been taken—for, as Mr. Crisparkle has remarked, it is better to say taken—taken—” repeats the Dean; “when and how has Mr. Jasper been Taken—”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Edwin Drood",
+     "also": [
+      "Master Edwin",
+      "Mrs. Edwin Drood",
+      "Edwin"
+     ],
+     "line": "“Never you mind me, Master Edwin,” retorts the Verger’s wife; “I can take care of myself.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Jack",
+     "also": [],
+     "line": "“Now I am right, and now I’ll take my corner, Jack.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Pussy",
+     "also": [],
+     "line": "Pussy’s!”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Tope",
+     "also": [],
+     "line": "“I’d Pussy you, young man, if I was Pussy, as you call her,” Mrs. Tope blushingly retorts, after being saluted.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Tope",
+     "also": [],
+     "line": "Mr. Tope, Chief Verger and Showman, and accustomed to be high with excursion parties, declines with a silent loftiness to perceive that any suggestion has been tendered to him.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Ned",
+     "also": [],
+     "line": "“You forget, Mrs. Tope,” Mr. Jasper interposes, taking his place at the table with a genial smile, “and so do you, Ned, that Uncle and Nephew are words prohibited here by common consent and express agreement.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Verger",
+     "also": [],
+     "line": "“Never you mind me, Master Edwin,” retorts the Verger’s wife; “I can take care of myself.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Dean",
+     "also": [],
+     "line": "“Yes, Mr. Dean.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Dean",
+     "also": [],
+     "line": "…the Dean as nearly cocks his quaint hat as a Dean in good spirits may, and directs his comely gaiters towards the ruddy dining-room of the snug old red-brick house where he is at present, “in residence” with Mrs. Dean and Miss Dean.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Dean",
+     "also": [],
+     "line": "…the Dean as nearly cocks his quaint hat as a Dean in good spirits may, and directs his comely gaiters towards the ruddy dining-room of the snug old red-brick house where he is at present, “in residence” with Mrs. Dean and Miss Dean.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Scornful Pert",
+     "also": [],
+     "line": "If I don’t find it on her face, I leave it there.—You know I do, Miss Scornful Pert.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Impudence",
+     "also": [],
+     "line": "Of Pussy’s being beautiful there cannot be a doubt;—and when you are good besides, Little Miss Impudence,” once more apostrophising the portrait, “I’ll burn your comic likeness, and paint your music-master another.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Rosa",
+     "also": [],
+     "line": "“Once for all, Rosa, will you uncover that ridiculous little head of yours and give me a welcome?”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Twinkleton",
+     "also": [],
+     "line": "They are neither of Miss Twinkleton’s inclusive regulars, nor of her extras.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Eddy",
+     "also": [],
+     "line": "“Well, I will in a minute, Eddy, but I can’t just yet.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Rosa",
+     "also": [
+      "Miss Bud",
+      "Miss Rosa Bud"
+     ],
+     "line": "An awkward interest (awkward because romantic) attaches to Miss Bud in the minds of the young ladies, on account of its being known to them that a husband has been chosen for her by will and bequest, and that her guardian is bound down to…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Tisher",
+     "also": [],
+     "line": "…companion in both states of existence, and equally adaptable to either, is one Mrs. Tisher: a deferential widow with a weak back, a chronic sigh, and a suppressed voice, who looks after the young ladies’ wardrobes, and leads them to infer…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Rosebud",
+     "also": [],
+     "line": "The Nuns’ House is never in such a state of flutter as when this allotted husband calls to see little Rosebud.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Porters",
+     "also": [],
+     "line": "But with no better effect—possibly some unfelt touch of foolish Mr. Porters has undermined the endeavour—than to evoke from the young ladies an unanimous bedchamber cry of “O, what a pretending old thing Miss Twinkleton is, my dear!”",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lord Treasurers",
+     "also": [],
+     "line": "…friars; while every ploughman in its outlying fields renders to once puissant Lord Treasurers, Archbishops, Bishops, and such-like, the attention which the Ogre in the story-book desired to render to his unbidden visitor, and grinds…",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Sapsea",
+     "also": [
+      "Mr. Thomas Sapsea"
+     ],
+     "line": "Mr. Sapsea is very proud of this, and of his voice, and of his style.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Durdles",
+     "also": [],
+     "line": "Durdles is a stonemason; chiefly in the gravestone, tomb, and monument way, and wholly of their colour from head to foot.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Sapsea",
+     "also": [],
+     "line": "We were to speak of the late Mrs. Sapsea.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Brobity",
+     "also": [],
+     "line": "The world did notice that as time flowed by, my style became traceable in the dictation-exercises of Miss Brobity’s pupils.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Deputy",
+     "also": [],
+     "line": "“All us man-servants at Travellers’ Lodgings is named Deputy.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Reverend Gentleman",
+     "also": [],
+     "line": "“Late Incumbent;” introducing the Reverend Gentleman’s broken column.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Mr. Neville",
+     "also": [
+      "Neville"
+     ],
+     "line": "“‘Therefore, dear Madam, you will please prepare your son, the Rev. Mr. Septimus, to expect Neville as an inmate to be read with, on Monday next.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Minor Canon",
+     "also": [],
+     "line": "…never was), the old lady standing to say the Lord’s Prayer aloud, and her son, Minor Canon nevertheless, standing with bent head to hear it, he being within five years of forty: much as he had stood to hear the same words from the same…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Honeythunder",
+     "also": [],
+     "line": "Mr. Honeythunder in his public character of Professor of Philanthropy had come to know Mrs. Crisparkle during the last re-matching of the china ornaments (in other words during her last annual visit to her sister), after a public occasion…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Ma",
+     "also": [],
+     "line": "Here’s wind, Ma.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Helena",
+     "also": [
+      "Miss Helena Landless"
+     ],
+     "line": "…and when Mr. Crisparkle called with his mother upon Miss Twinkleton, to arrange for the reception of Miss Helena Landless at the Nuns’ House, the two other invitations having reference to that establishment were proffered and accepted.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Septimus",
+     "also": [],
+     "line": "The Reverend Septimus Crisparkle (Septimus, because six little brother Crisparkles before him went out, one by one, as they were born, like six weak little rushlights, as they were lighted), having broken the thin morning ice near…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Committee",
+     "also": [],
+     "line": "…the old lady read on with a little extra emphasis, “‘a meeting of our Convened Chief Composite Committee of Central and District Philanthropists, at our Head Haven as above; and it is their unanimous pleasure that I take the chair.’”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Helena",
+     "also": [],
+     "line": "On the same day Helena will accompany him to Cloisterham, to take up her quarters at the Nuns’ House, the establishment recommended by yourself and son jointly.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Landless",
+     "also": [],
+     "line": "Jasper brought down his hands, looked over his shoulder, and begged to thank Miss Landless for her vindication of his character.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Mr. Grewgious",
+     "also": [],
+     "line": "Mr. Grewgious had been well selected for his trust, as a man of incorruptible integrity, but certainly for no other appropriate quality discernible on the surface.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Miss Ferdinand",
+     "also": [],
+     "line": "…gentlemen occurring last night within a hundred miles of these peaceful walls (Miss Ferdinand, being apparently incorrigible, will have the kindness to write out this evening, in the original language, the first four fables of our…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Miss Giggles",
+     "also": [],
+     "line": "…all day, nevertheless, that Miss Ferdinand got into new trouble by surreptitiously clapping on a paper moustache at dinner-time, and going through the motions of aiming a water-bottle at Miss Giggles, who drew a table-spoon in defence.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Monsieur La Fontaine",
+     "also": [],
+     "line": "…being apparently incorrigible, will have the kindness to write out this evening, in the original language, the first four fables of our vivacious neighbour, Monsieur La Fontaine) had been very grossly exaggerated by Rumour’s voice.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Queen Elizabeth",
+     "also": [],
+     "line": "Mrs. Tisher at the same time grouped herself behind her chief, as representing Queen Elizabeth’s first historical female friend at Tilbury fort.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Miss Jennings",
+     "also": [],
+     "line": "…some reference to the ancient superstition that that bird of graceful plumage (Miss Jennings will please stand upright) sang sweetly on the approach of death, for which we have no ornithological authority,—Rumour, Ladies, had been…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Miss Reynolds",
+     "also": [],
+     "line": "…one of the gladiators in the bloodless arena in question (the impropriety of Miss Reynolds’s appearing to stab herself in the hand with a pin, is far too obvious, and too glaringly unladylike, to be pointed out), we descended from our…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Sept",
+     "also": [],
+     "line": "“I say, every morning of my life, that you’ll do it at last, Sept,” remarked the old lady, looking on; “and so you will.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lady Macbeth",
+     "also": [],
+     "line": "…of dried rose-leaves, and into the other great bowl of dried lavender, and then would go out, as confident in the sweetening powers of Cloisterham Weir and a wholesome mind, as Lady Macbeth was hopeless of those of all the seas that roll.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Mr. Bazzard",
+     "also": [
+      "Bazzard"
+     ],
+     "line": "“Now, Bazzard,” said Mr. Grewgious, on the entrance of his clerk: looking up from his papers as he arranged them for the night: “what is in the wind besides fog?”",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Doctor Kitchener",
+     "also": [],
+     "line": "To hear the out-door clerks sneezing, wheezing, and beating their feet on the gravel was a zest far surpassing Doctor Kitchener’s.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Mr. Mayor",
+     "also": [
+      "Mayor"
+     ],
+     "line": "Mr. Sapsea’s importance has received enhancement, for he has become Mayor of Cloisterham.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mister Jarsper",
+     "also": [],
+     "line": "“He can take care of himself, can Mister Jarsper.”",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. Jarsper",
+     "also": [],
+     "line": "Now I’ll tell you, Mr. Jarsper.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mr. Addison",
+     "also": [],
+     "line": "Did we say, on such an occasion, in the opening words of Mr. Addison’s impressive tragedy:",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Twelfth Cake",
+     "also": [],
+     "line": "…of mistletoe hanging in the greengrocer’s shop doorway, and a poor little Twelfth Cake, culminating in the figure of a Harlequin—such a very poor little Twelfth Cake, that one would rather called it a Twenty-fourth Cake or a…",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Signor Jacksonini",
+     "also": [],
+     "line": "…up the lane; and a new grand comic Christmas pantomime is to be produced at the Theatre: the latter heralded by the portrait of Signor Jacksonini the clown, saying “How do you do to-morrow?” quite as large as life, and almost as miserably.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Mr. Tartar",
+     "also": [],
+     "line": "Where are you going Mr. Tartar?",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Philanthropist",
+     "also": [],
+     "line": "Instructions were then despatched to the Philanthropist for the departure and arrival, in good time for dinner, of Mr. Neville and Miss Helena; and stock for soup became fragrant in the air of Minor Canon Corner.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Mr. Datchery",
+     "also": [],
+     "line": "“Anything Cathedraly, now,” Mr. Datchery suggested.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Mrs. Billickin",
+     "also": [
+      "Billickin"
+     ],
+     "line": "Personal faintness, and an overpowering personal candour, were the distinguishing features of Mrs. Billickin’s organisation.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Mill",
+     "also": [],
+     "line": "Preparations were in progress for a moral little Mill somewhere on the rural circuit, and other Professors were backing this or that Heavy-Weight as good for such or such speech-making hits, so very much after the manner of the sporting…",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Lobley",
+     "also": [],
+     "line": "…Rosa who was really doing nothing, and to Mr. Grewgious who was doing this much that he steered all wrong; but what did that matter, when a turn of Mr. Tartar’s skilful wrist, or a mere grin of Mr. Lobley’s over the bow, put all to rights!",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Princess Puffer",
+     "also": [],
+     "line": "Last of all comes Mr. Datchery into a stall, one of a choice empty collection very much at his service, and glancing about him for Her Royal Highness the Princess Puffer.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Reverend Parsons",
+     "also": [],
+     "line": "Better far than all the Reverend Parsons put together know him.”",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Kimber",
+     "also": [],
+     "line": "A somewhat popular member of the Eight Club, was a member by the name of Kimber.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Mr. Peartree",
+     "also": [
+      "Peartree"
+     ],
+     "line": "Mr. Peartree is not accountable to me for his opinions, and I say no more of them here than that he attends the poor gratis whenever they want him, and is not the parish doctor.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Dickens",
+     "also": [],
+     "line": "That chapter, being among the last things Dickens wrote, seems to contain so much of interest that it may be well to reprint it here.— ED.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  }
+ ]
+}

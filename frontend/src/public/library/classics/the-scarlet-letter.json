@@ -1,0 +1,264 @@
+{
+ "slug": "the-scarlet-letter",
+ "rank": 22,
+ "built": "2026-11-30",
+ "pg": 25344,
+ "title": "The Scarlet Letter",
+ "author": "Nathaniel Hawthorne",
+ "blurb": "\"The Scarlet Letter\" by Nathaniel Hawthorne is a historical novel published in 1850. Set in Puritan Massachusetts during the 1640s, it follows Hester Prynne, who bears a child out of wedlock and must wear a scarlet \"A\" as punishment for adultery.",
+ "genres": [
+  "Classics",
+  "Historical fiction"
+ ],
+ "minutes": 351,
+ "short": "The Scarlet Letter",
+ "chapters": 29,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Hester Prynne",
+     "also": [
+      "Hester",
+      "Mistress Prynne"
+     ],
+     "line": "Hester at her Needle 90 VI.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Surveyor Pue",
+     "also": [
+      "Mr. Pue"
+     ],
+     "line": "But, on examining the papers which the parchment commission served to envelop, I found more traces of Mr. Pue’s mental part, and the internal operations of his head, than the frizzled wig had contained of the venerable skull itself.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Uncle Sam",
+     "also": [],
+     "line": "On emerging from the Old Manse, it was chiefly this strange, indolent, unjoyous attachment for my native town, that brought me to fill a place in Uncle Sam’s brick edifice, when I might as well, or better, have gone somewhere else.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "King Derby",
+     "also": [],
+     "line": "…of Salem might be discovered, and memorials of her princely merchants,—old King Derby, old Billy Gray, old Simon Forrester, and many another magnate in his day; whose powdered head, however, was scarcely in the tomb, before his…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "General Miller",
+     "also": [],
+     "line": "General Miller was radically conservative; a man over whose kindly nature habit had no slight influence; attaching himself strongly to familiar faces, and with difficulty moved to change, even when change might have brought unquestionable…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "General Taylor",
+     "also": [],
+     "line": "P.”—was the election of General Taylor to the Presidency.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Mistress Hibbins",
+     "also": [],
+     "line": "It might be, too, that a witch, like old Mistress Hibbins, the bitter-tempered widow of the magistrate, was to die upon the gallows.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Governor Bellingham",
+     "also": [],
+     "line": "Here, to witness the scene which we are describing, sat Governor Bellingham himself, with four sergeants about his chair, bearing halberds, as a guard of honor.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Wilson",
+     "also": [],
+     "line": "“Speak to the woman, my brother,” said Mr. Wilson.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Roger Chillingworth",
+     "also": [],
+     "line": "His name was announced as Roger Chillingworth.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Master Brackett",
+     "also": [],
+     "line": "As night approached, it proving impossible to quell her insubordination by rebuke or threats of punishment, Master Brackett, the jailer, thought fit to introduce a physician.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Pearl",
+     "also": [],
+     "line": "Pearl 104 VII.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Quakers",
+     "also": [],
+     "line": "He was likewise a bitter persecutor, as witness the Quakers, who have remembered him in their histories, and relate an incident of his hard severity towards a woman of their sect, which will last longer, it is to be feared, than any record…",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "King James",
+     "also": [],
+     "line": "The wide circumference of an elaborate ruff, beneath his gray beard, in the antiquated fashion of King James’s reign, caused his head to look not a little like that of John the Baptist in a charger.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Master Wilson",
+     "also": [],
+     "line": "Good Master Wilson, I pray you, examine this Pearl,—since that is her name,—and see whether she hath had such Christian nurture as befits a child of her age.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Sir Thomas Overbury",
+     "also": [],
+     "line": "…handicraftsman, it is true, who had been a citizen of London at the period of Sir Thomas Overbury’s murder, now some thirty years agone; he testified to having seen the physician, under some other name, which the narrator of the story…",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Sir Kenelm Digby",
+     "also": [],
+     "line": "He was heard to speak of Sir Kenelm Digby, and other famous men,—whose scientific attainments were esteemed hardly less than supernatural,—as having been his correspondents or associates.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Doctor Forman",
+     "also": [],
+     "line": "…thirty years agone; he testified to having seen the physician, under some other name, which the narrator of the story had now forgotten, in company with Doctor Forman, the famous old conjurer, who was implicated in the affair of Overbury.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Isaac Johnson",
+     "also": [],
+     "line": "It had the graveyard, originally Isaac Johnson’s home-field, on one side, and so was well adapted to call up serious reflections, suited to their respective employments, in both minister and man of physic.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Governor Winthrop",
+     "also": [],
+     "line": "The good old minister came freshly from the death-chamber of Governor Winthrop, who had passed from earth to heaven within that very hour.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Father Wilson",
+     "also": [],
+     "line": "The venerable Father Wilson continued to step slowly onward, looking carefully at the muddy pathway before his feet, and never once turning his head towards the guilty platform.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Thou",
+     "also": [],
+     "line": "Thou mayest conceal it, too, from the ministers and magistrates, even as thou didst this day, when they sought to wrench the name out of thy heart, and give thee a partner on thy pedestal.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Puritan",
+     "also": [],
+     "line": "But, in that early severity of the Puritan character, an inference of this kind could not so indubitably be drawn.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter 26",
+   "people": [
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "…of what they had beheld in proud old London,—we will not say at a royal coronation, but at a Lord Mayor’s show,—might be traced in the customs which our forefathers instituted, with reference to the annual installation of magistrates.",
+     "from": 26,
+     "from_label": "Chapter 26"
+    }
+   ]
+  }
+ ]
+}

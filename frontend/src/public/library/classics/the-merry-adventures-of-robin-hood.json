@@ -1,0 +1,674 @@
+{
+ "slug": "the-merry-adventures-of-robin-hood",
+ "rank": 239,
+ "built": "2026-11-30",
+ "pg": 10148,
+ "title": "The Merry Adventures of Robin Hood",
+ "author": "Howard Pyle",
+ "blurb": "\"The Merry Adventures of Robin Hood\" by Howard Pyle is a novel published in 1883. This retelling transforms traditional Robin Hood ballads into a unified adventure story for young readers.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Science fiction & fantasy",
+  "Historical fiction",
+  "Myths & folklore"
+ ],
+ "minutes": 414,
+ "short": "The Merry Adventures of Robin Hood",
+ "chapters": 23,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Robin Hood",
+     "also": [
+      "Robin"
+     ],
+     "line": "PROLOGUE Giving an account of Robin Hood and his adventure with the King's Foresters.",
+     "from": 1,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Stutely",
+     "also": [],
+     "line": "But now the distant twigs and branches rustled with the coming of men, and suddenly a score or two of good stout yeomen, all clad in Lincoln green, burst from out the covert, with merry Will Stutely at their head.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Henry",
+     "also": [],
+     "line": "IN MERRY ENGLAND in the time of old, when good King Henry the Second ruled the land, there lived within the green glades of Sherwood Forest, near Nottingham Town, a famous outlaw whose name was Robin Hood.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "King Harry",
+     "also": [],
+     "line": "\"Knowest thou not,\" said another, \"that thou hast killed the King's deer, and, by the laws of our gracious lord and sovereign King Harry, thine ears should be shaven close to thy head?\"",
+     "from": 2,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Tinker",
+     "also": [],
+     "line": "Robin Hood and the Tinker",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "King Arthur",
+     "also": [
+      "Arthur"
+     ],
+     "line": "Never did the Knights of Arthur's Round Table meet in a stouter fight than did these two.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Sir Robert",
+     "also": [],
+     "line": "Why, lads, did I not meet that mad wag Simon of Ely, even at the famous fair at Hertford Town, and beat him in the ring at that place before Sir Robert of Leslie and his lady?",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Dame Hostess",
+     "also": [],
+     "line": "Hey, Dame Hostess, come listen, an thou wouldst hear a song, and thou too, thou bonny lass, for never sing I so well as when bright eyes do look upon me the while.\"",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Gawaine",
+     "also": [],
+     "line": "…an ancient ballad of the time of good King Arthur, called \"The Marriage of Sir Gawaine,\" which you may some time read yourself, in stout English of early times; and as he sang, all listened to that noble tale of noble knight and his…",
+     "from": 3,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Queen Eleanor",
+     "also": [],
+     "line": "In London King Henry and his fair Queen Eleanor held their court, gay with ladies in silks and satins and velvets and cloth of gold, and also brave knights and gallant courtiers.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dell",
+     "also": [],
+     "line": "…own head archer, and Diccon Cruikshank of Lincoln Town, and Adam o' the Dell, a man of Tamworth, of threescore years and more, yet hale and lusty still, who in his time had shot in the famous match at Woodstock, and had there…",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Master Sheriff",
+     "also": [],
+     "line": "But look well to it, Master Sheriff, for I will have my laws obeyed by all men within my kingdom, and if thou art not able to enforce them thou art no sheriff for me.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir Amyas",
+     "also": [],
+     "line": "\"Now by our gracious Lady fair,\" quoth old Sir Amyas o' the Dell, who, bowed with fourscore years and more, sat near the Sheriff, \"ne'er saw I such archery in all my life before, yet have I seen the best hands at the longbow for threescore…",
+     "from": 4,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Doncaster",
+     "also": [],
+     "line": "Then young David of Doncaster spoke up and said, \"Now listen, I pray thee, good master, unto what I say.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir Sheriff",
+     "also": [],
+     "line": "\"Give a sword into my hand, Sir Sheriff,\" said he, \"and wounded man though I be, I will fight thee and all thy men till life and strength be gone.\"",
+     "from": 5,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Eadom",
+     "also": [],
+     "line": "I have come straight from our friend Eadom o' the Blue Boar, and there I heard the full news of this same match.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Palmer",
+     "also": [],
+     "line": "When David of Doncaster told Robin Hood what the Palmer had said to him, Robin called the band around him and spoke to them thus:",
+     "from": 5,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Butcher",
+     "also": [],
+     "line": "Merrily whistled the Butcher as he jogged along, for he was going to the market, and the day was fresh and sweet, making his heart blithe within him.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Swanthold",
+     "also": [],
+     "line": "'Ne'er buy a horse, good friend, without first looking into its mouth,' as our good gaffer Swanthold says.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Lincoln",
+     "also": [],
+     "line": "Each man was clad in Lincoln green, and a fine show they made, seated upon the sward beneath that fair, spreading tree.",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Reynold Greenleaf",
+     "also": [],
+     "line": "\"Hey for the tall archer!\" shouted the crowd, and some among them shouted, \"Hey for Reynold Greenleaf!\" for this was the name that Little John had called himself that day.",
+     "from": 7,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Cook",
+     "also": [],
+     "line": "When the Steward saw the Cook, he came to him, and, putting one arm over his shoulder, \"Alas, sweet friend!\" quoth he—for the Cook was a tall, stout man—\"seest thou what that vile knave Reynold Greenleaf hath done?",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Master Steward",
+     "also": [
+      "Steward"
+     ],
+     "line": "Then Little John said, \"Ho, Master Steward, a hungry man am I, for nought have I had for all this blessed morn.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Master Fireblaze",
+     "also": [],
+     "line": "\"Thy breakfast, Master Fireblaze, is in the pantry,\" answered the Steward.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Lord Sheriff",
+     "also": [],
+     "line": "\"Right merrily have I lived at the Lord Sheriff's,\" answered Little John, \"and I have come straight thence.",
+     "from": 8,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Tanner",
+     "also": [],
+     "line": "Across the Tanner's shoulders was slung his stout quarterstaff, ever near enough to him to be gripped quickly, and on his head was a cap of doubled cowhide, so tough that it could hardly be cloven even by a broadsword.",
+     "from": 9,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Gamwell",
+     "also": [],
+     "line": "Will Gamwell!\" cried Robin, placing both hands upon the other's shoulders and holding him off at arm's length.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Sir Edward",
+     "also": [],
+     "line": "But tell me, how camest thou to leave Sir Edward and thy mother?\"",
+     "from": 10,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "David",
+     "also": [],
+     "line": "Then young David of Doncaster spoke up and said, \"Now listen, I pray thee, good master, unto what I say.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miller",
+     "also": [],
+     "line": "\"Hold, friend!\" cried Robin to the Miller; whereupon he turned slowly, with the weight of the bag upon his shoulder, and looked at each in turn all bewildered, for though a good stout man his wits did not skip like roasting chestnuts.",
+     "from": 11,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Sir Keith",
+     "also": [],
+     "line": "Have ye ever heard of the wooing of Sir Keith, the stout young Cornish knight, in good King Arthur's time?\"",
+     "from": 11,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Sir Tristram",
+     "also": [],
+     "line": "\"Sat Lancelot with raven locks, Gawaine with golden hair, Sir Tristram, Kay who kept the locks, And many another there.",
+     "from": 11,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Sir Kay",
+     "also": [],
+     "line": "Quoth he, 'It cannot be, For ne'er can I my stomach bring To do it willingly.' \"'Wilt thou, Sir Kay, thou scornful wight?",
+     "from": 11,
+     "from_label": "Chapter 10"
+    },
+    {
+     "name": "Sir Geraint",
+     "also": [],
+     "line": "'Sir Geraint?",
+     "from": 11,
+     "from_label": "Chapter 10"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Scarlet",
+     "also": [],
+     "line": "Robin Hood and Will Scarlet",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Allan",
+     "also": [],
+     "line": "For many a day he sang ballads to the band, until the famous Allan a Dale joined them, before whose sweet voice all others seemed as harsh as a raven's; but of him we will learn hereafter.",
+     "from": 3,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Ellen",
+     "also": [],
+     "line": "\"Then give me thy hand, Allan,\" cried Robin, \"and let me tell thee, I swear by the bright hair of Saint AElfrida that this time two days hence Ellen a Dale shall be thy wife.",
+     "from": 12,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Stephen",
+     "also": [],
+     "line": "…seen her last, he had heard and knew it to be so, that she was to marry old Sir Stephen of Trent, two days hence, for Ellen's father thought it would be a grand thing to have his daughter marry so high, albeit she wished it not; nor…",
+     "from": 12,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Hugh",
+     "also": [],
+     "line": "The bridegroom was Sir Hugh the Bold, All clad in silk and cloth of gold.",
+     "from": 12,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Friar Tuck",
+     "also": [
+      "Friar",
+      "Tuck"
+     ],
+     "line": "…ahead of us is a shallow ford which in no place is deeper than thy mid-thigh, and upon the other side of the stream is a certain little hermitage hidden amidst the bosky tangle of the thickets wherein dwelleth the Friar of Fountain Dale.",
+     "from": 13,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Lord Bishop",
+     "also": [
+      "Bishop"
+     ],
+     "line": "The first was the Bishop of Hereford, and a fine figure he cut, I wot.",
+     "from": 14,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Hereford",
+     "also": [],
+     "line": "The first was the Bishop of Hereford, and a fine figure he cut, I wot.",
+     "from": 14,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Sir Knight",
+     "also": [],
+     "line": "Thou, Sir Knight, so old, and she so young, and thou thinkest to make her thy wife?",
+     "from": 14,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Sir Richard",
+     "also": [],
+     "line": "…\"I know not why I should be ashamed, for it should be no shame to me; but, friend, I tell thee the truth, when I say that in my purse are ten shillings, and that that is every groat that Sir Richard of the Lea hath in all the wide world.\"",
+     "from": 15,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Sir Walter",
+     "also": [],
+     "line": "Now, Robin, Sir Walter had great friends at court, therefore his kinsmen stirred up things against my son so that, to save him from prison, I had to pay a ransom of six hundred pounds in gold.",
+     "from": 15,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Prior Vincent",
+     "also": [
+      "Prior",
+      "Sir Prior"
+     ],
+     "line": "Look, Prior, hither cometh our cousin Sir Stephen, and his ladylove.\"",
+     "from": 14,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Egbert",
+     "also": [],
+     "line": "Now there had been great doings that morning, for a certain yeoman named Egbert, who came from Stoke over in Staffordshire, had thrown with ease all those that came against him; but a man of Denby, well known through all the countryside as…",
+     "from": 16,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Peddler",
+     "also": [],
+     "line": "\"Ho, landlord!\" cried the Peddler, \"bring this good fellow another pot of ale, for truly it is a credit to us all to have one among us who can empty a canakin so lustily.\"",
+     "from": 17,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Saint Wilfred",
+     "also": [],
+     "line": "I would have thee know, fair friend, that I am, as it were, a votary at the shrine of Saint Wilfred who, thou mayst know, took, willy-nilly, all their gold from the heathen, and melted it up into candlesticks.",
+     "from": 10,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Brother Ambrose",
+     "also": [],
+     "line": "…loosed his nose from the red-hot tongs where he had held it fast; but when they had crossed the crest of the hill and the inn was lost to sight, quoth the fat Brother to the thin Brother, \"Brother Ambrose, had we not better mend our pace?\"",
+     "from": 17,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Brother Thomas",
+     "also": [],
+     "line": "\"Come, Brother Thomas, let us forward.\"",
+     "from": 17,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Beggar",
+     "also": [],
+     "line": "\"Give thee good den, holy father,\" quoth the merry Beggar with a grin.",
+     "from": 17,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Malmsey",
+     "also": [],
+     "line": "Who knowest but that thou mayest catch Robin Hood yet, if thou drinkest less good sack and Malmsey, and bringest down the fat about thy paunch and the dust from out thy brain.",
+     "from": 6,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Corn Engrosser",
+     "also": [],
+     "line": "So, after a while, the Corn Engrosser came riding up to where Robin sat; whereupon merry Robin stepped straightway forth, in all his rags and tatters, his bags and pouches dangling about him, and laid his hand upon the horse's bridle rein…",
+     "from": 18,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Riccon",
+     "also": [],
+     "line": "Then stout Robin saw his chance, and, ere you could count three, Riccon's staff was over the hedge, and Riccon himself lay upon the green grass with no more motion than you could find in an empty pudding bag.",
+     "from": 18,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Dumb",
+     "also": [],
+     "line": "Down went the Dumb man, and away flew his cudgel from his hand as he fell.",
+     "from": 18,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Gilbert",
+     "also": [],
+     "line": "These six men were Gilbert o' the Red Cap, Adam o' the Dell, Diccon Cruikshank, William o' Leslie, Hubert o' Cloud, and Swithin o' Hertford.",
+     "from": 4,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Sir Page",
+     "also": [
+      "Page"
+     ],
+     "line": "The landlord came and brought a pottle of wine and a long narrow glass upon a salver, which he held up to the Page as he sat upon his horse.",
+     "from": 19,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Partington",
+     "also": [],
+     "line": "Young Partington poured forth the bright yellow wine and holding the glass aloft, cried, \"Here is to the health and long happiness of my royal mistress, the noble Queen Eleanor; and may my journey and her desirings soon have end, and I…",
+     "from": 19,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Nottingham",
+     "also": [],
+     "line": "Why, boy, thy mother's milk is yet scarce dry upon thy lips, and yet thou pratest of standing up with good stout men at Nottingham butts, thou who art scarce able to draw one string of a two-stone bow.\"",
+     "from": 2,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Cobbler",
+     "also": [],
+     "line": "Hearing himself so called upon, the Cobbler stopped, and, seeing a well-clad stranger in blue, he spoke to him in seemly wise.",
+     "from": 20,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Quince",
+     "also": [],
+     "line": "…to answer his prayer, for along the road came plodding a certain cobbler, one Quince, of Derby, who had been to take a pair of shoes to a farmer nigh Kirk Langly, and was now coming back home again, with a fair boiled capon in his pouch…",
+     "from": 20,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Derby",
+     "also": [],
+     "line": "…his prayer, for along the road came plodding a certain cobbler, one Quince, of Derby, who had been to take a pair of shoes to a farmer nigh Kirk Langly, and was now coming back home again, with a fair boiled capon in his pouch and a stout…",
+     "from": 20,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Brother What-e'er",
+     "also": [],
+     "line": "Quoth he, \"Good Brother What-e'er- thy-name-may-be, as thou hast borrowed my bed so freely I'll e'en borrow thy clothes in return.",
+     "from": 20,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Gisbourne",
+     "also": [],
+     "line": "It is Guy of Gisbourne, and thou mayst have heard it before.",
+     "from": 21,
+     "from_label": "Chapter 20"
+    },
+    {
+     "name": "King Nicholas",
+     "also": [],
+     "line": "Had I done an evil thing, or did my conscience trouble me, I would be afraid of thee, thinking that thou wast someone from down below bringing a message bidding me come straightway to King Nicholas.\"",
+     "from": 21,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Sir Henry",
+     "also": [],
+     "line": "Then up spake young Sir Henry of the Lea, a great favorite with the King, under whom he had fought in Palestine.",
+     "from": 22,
+     "from_label": "Chapter 21"
+    },
+    {
+     "name": "Sir Hubert",
+     "also": [],
+     "line": "Then up spake Sir Hubert of Gingham, laughing: \"If Your Majesty hath such a desire upon you it is not so hard to satisfy.",
+     "from": 22,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Yorkshire",
+     "also": [],
+     "line": "Come forth, thou limb of evil, and I will carve thee into as fine pudding meat as e'er a wife in Yorkshire cooked of a Sunday.",
+     "from": 13,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Sir William Dale",
+     "also": [],
+     "line": "Now there was present at court a certain knight, Sir William Dale, as gallant a soldier as ever donned harness.",
+     "from": 23,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Sir William",
+     "also": [],
+     "line": "Likewise the King gave Sir William his signet ring to show to the Sheriff, that he might raise all his armed men to aid the others in their chase of Robin.",
+     "from": 23,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "King John",
+     "also": [],
+     "line": "So he went straightway to King John and besought leave of him to visit Nottingham for a short season.",
+     "from": 23,
+     "from_label": "Chapter 22"
+    }
+   ]
+  }
+ ]
+}

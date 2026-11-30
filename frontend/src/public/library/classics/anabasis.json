@@ -1,0 +1,703 @@
+{
+ "slug": "anabasis",
+ "rank": 135,
+ "built": "2026-11-30",
+ "pg": 1170,
+ "title": "Anabasis",
+ "author": "Xenophon",
+ "blurb": "\"Anabasis\" by Xenophon is a historical account written around 370 BC. It chronicles the harrowing journey of ten thousand Greek mercenaries stranded deep in Persia after their employer, Cyrus the Younger, dies attempting to seize the throne.",
+ "genres": [
+  "Adventure",
+  "History"
+ ],
+ "minutes": 372,
+ "short": "Anabasis",
+ "chapters": 57,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Cyrus",
+     "also": [],
+     "line": "Darius and Parysatis had two sons: the elder was named Artaxerxes, and the younger Cyrus.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Menon",
+     "also": [],
+     "line": "He was also a lover of Menon, whom he appears to have sent on this expedition instead of himself.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Arcadian",
+     "also": [],
+     "line": "…those at home, and to despatch to him the troops in his employ; to Xenias the Arcadian, who was acting as general-in-chief of the foreign troops in the cities, to present himself with all the men available, excepting only those who were…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Macmichael",
+     "also": [],
+     "line": "…being then as now deserted, but the suggestion is clearly at times \"thickly inhabited,\" \"populous.\" (5) Lit. \"paradise,\" an oriental word = park or pleasure ground. (6) Perhaps this should be Agias the Arcadian, as Mr. Macmichael suggests.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Clearchus",
+     "also": [],
+     "line": "A third army was being collected for him in the Chersonese, over against Abydos, the origin of which was as follows: There was a Lacedaemonian exile, named Clearchus, with whom Cyrus had become associated.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Abrocomas",
+     "also": [],
+     "line": "This was a body of four hundred hoplites, Hellenic mercenaries in the service of Abrocomas, who deserted him for Cyrus, and joined in the campaign against the king.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Thessalian",
+     "also": [],
+     "line": "Here he remained seven days, and was joined by Menon the Thessalian, who arrived with one thousand hoplites and five hundred peltasts, Dolopes, Aenianes, and Olynthians.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Sir John Maundeville",
+     "also": [],
+     "line": "…affairs in three parts—Assyrian, Median, Persian—with a chapter \"On Tributes;\" (2) a history of Indian affairs (written in the vein of Sir John Maundeville, Kt.); (3) a Periplus; (4) a treatise on Mountains; (5) a treatise on Rivers.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Ariaeus",
+     "also": [],
+     "line": "…faithful bodyguard of friends and table-companions, with the sole exception of Ariaeus, who was in command of the cavalry on the left, and he no sooner perceived the fall of Cyrus than he betook himself to flight, with the whole body of…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Persians",
+     "also": [],
+     "line": "Then Cyrus summoned to his tent seven of the noblest Persians among his personal attendants, and sent orders to the Hellenic generals to bring up a body of hoplites.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Proxenus",
+     "also": [],
+     "line": "Further, he bade Proxenus, a Boeotian, who was another friend, get together as many men as possible, and join him in an expedition which he meditated against the Pisidians (4), who were causing annoyance to his territory.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Artaxerxes",
+     "also": [],
+     "line": "Darius and Parysatis had two sons: the elder was named Artaxerxes, and the younger Cyrus.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Hellene",
+     "also": [],
+     "line": "…indeed, with the single exception of some one on the left wing who was said to have been wounded by an arrow, did any Hellene in this battle suffer a single hurt. (4) Some critics regard this sentence as an editor's or commentator's note.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Phalinus",
+     "also": [],
+     "line": "This was a certain Phalinus, a Hellene who lived at the court of Tissaphernes, and was held in high esteem.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "King Darius",
+     "also": [],
+     "line": "…minded to come, he would wait for this one day, but on the morrow he should return home again to Ionia, whence he came. (1) The Spartan king who was deposed in B.C. 491, whereupon he fled to King Darius, and settled in south-western Mysia.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Tissaphernes",
+     "also": [],
+     "line": "Thus Cyrus went up, taking with him Tissaphernes as his friend, and accompanied also by a body of Hellenes, three hundred heavy armed men, under the command of Xenias the Parrhasian (1). (1) Parrhasia, a district and town in the south-west…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Orontas",
+     "also": [],
+     "line": "Now there was a Persian, named Orontas; he was closely related to the king by birth: and in matters pertaining to war reckoned among the best of Persian warriors.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Xenophon",
+     "also": [],
+     "line": "Olympiodorus and the Scholiast both think that Plato here refers to Xenophon and this passage of the \"Anabasis.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Athenian",
+     "also": [],
+     "line": "These were Cleanor the Orchomenian (3), and Sophaenetus the Stymphalion, attended by Xenophon the Athenian, who went to learn news of Proxenus.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Boeotian",
+     "also": [],
+     "line": "Further, he bade Proxenus, a Boeotian, who was another friend, get together as many men as possible, and join him in an expedition which he meditated against the Pisidians (4), who were causing annoyance to his territory.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Artaozus",
+     "also": [],
+     "line": "As soon as Proxenus had said: \"I am he, whom you seek,\" the man replied: \"I have been sent by Ariaeus and Artaozus, who have been trusty friends to Cyrus in past days, and are your well-wishers.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Prof. Jowlett",
+     "also": [],
+     "line": "…(3) For a less repulsive conception of Menon's character, however unhistorical, see Plato's \"Meno,\" and Prof. Jowlett's Introduction, \"Plato,\" vol. i. p. 265: \"He is a Thessalian Alcibiades, rich and luxurious—a spoilt child of fortune.\"",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Cheirisophus",
+     "also": [],
+     "line": "With these words he sent back the messengers and with them he sent Cheirisophus the Laconian, and Menon the Thessalian.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Socrates",
+     "also": [],
+     "line": "Similarly two other friends, Sophaenetus the Stymphalian (5), and Socrates the Achaean, had orders to get together as many men as possible and come to him, since he was on the point of opening a campaign, along with Milesian exiles…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Apollo",
+     "also": [],
+     "line": "Here is the place where Apollo is said to have flayed Marsyas, when he had conquered him in the contest of skill.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Grote",
+     "also": [],
+     "line": "…fetch him from home, promising, if he would come, to introduce him to Cyrus, \"whom,\" said Proxenus, \"I consider to be worth my fatherland and more to me.\" (1) The reader should turn to Grote's comments on the first appearance of Xenophon.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Timasion",
+     "also": [],
+     "line": "These were Timasion the Dardanian, in place of Clearchus; Xanthicles, an Achaean, in place of Socrates; Cleanor, an Arcadian, in place of Agias; Philesius, an Achaean, in place of Menon; and in place of Proxenus, Xenophon the Athenian.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "General Skobelef",
+     "also": [],
+     "line": "(1) So it is said of the Russian General Skobelef, that he had a strange custom of going into battle in his cleanest uniform, perfumed, and wearing a diamond-hilted sword, \"in order that,\" as he said, \"he might die in his best attire.\" (2)…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Mithridates",
+     "also": [],
+     "line": "However, they did not all come; only Ariaeus came, and Artaozus and Mithridates, who were Cyrus's most faithful friends; but the interpreter of the Hellenes said he saw and recognised the brother of Tissaphernes also with them.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Asiatics",
+     "also": [],
+     "line": "Of the Asiatics, a body of Paphlagonian cavalry, one thousand strong, were posted beside Clearchus on the right, and with them stood the Hellenic peltasts.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Queen Nitocris",
+     "also": [],
+     "line": "Some think \"the wall of Media\" should be \"Medea's wall,\" constructed in the period of Queen Nitocris, B.C. 560.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Dr. Kiepert",
+     "also": [],
+     "line": "…they made truce or treaty with the satrap in the plain, and, for the nonce, there would be intercourse: \"they will come in and out amongst us,\" \"and we will go in and out amongst them,\" said the captives. (1) See Dr. Kiepert, \"Man.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Carduchians",
+     "also": [],
+     "line": "The advance into the country of the Carduchians was conducted with a view partly to secrecy, and partly to speed, so as to effect their entry before the enemy could occupy the passes.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Parrhasia",
+     "also": [],
+     "line": "…up, taking with him Tissaphernes as his friend, and accompanied also by a body of Hellenes, three hundred heavy armed men, under the command of Xenias the Parrhasian (1). (1) Parrhasia, a district and town in the south-west of Arcadia.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Lycius",
+     "also": [],
+     "line": "…and next day as many as fifty horse and horsemen passed muster as duly qualified; buff jackets and cuirasses were provided for them, and a commandant of cavalry appointed to command—Lycius, the son of Polystratus, by name, an Athenian.",
+     "from": 21,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Cleanor",
+     "also": [],
+     "line": "These were Cleanor the Orchomenian (3), and Sophaenetus the Stymphalion, attended by Xenophon the Athenian, who went to learn news of Proxenus.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter 31",
+   "people": [
+    {
+     "name": "Methydrian",
+     "also": [],
+     "line": "…using his best precaution; and Agasis the Stymphalian, and Aristonymous the Methydrian, who were also officers of the rearguard, were posted as supports outside the trees; for it was not possible for more than a single company to stand…",
+     "from": 31,
+     "from_label": "Chapter 31"
+    },
+    {
+     "name": "Aristonymous",
+     "also": [],
+     "line": "So, without a word of summons to his neighbour, Aristonymous, or to Eurylochus of Lusia, both comrades of his, or to any one else, off he set on his own account, and passed the whole detachment.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "label": "Chapter 32",
+   "people": [
+    {
+     "name": "Colchians",
+     "also": [],
+     "line": "At this point they were confronted by a great mountain chain, which however was accessible, and on it the Colchians were drawn up for battle.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Aeschines",
+     "also": [],
+     "line": "Then Lycius, who commanded the cavalry, and Aeschines, who was in command of the division of light infantry attached to Cheirisophus, no sooner saw them fleeing so lustily than they were after them, and the soldiers shouted not to fall…",
+     "from": 27,
+     "from_label": "Chapter 27"
+    },
+    {
+     "name": "Priam",
+     "also": [],
+     "line": "He is thinking of the Homeric line (\"Iliad\", iv. 35) \"Perchance wert thou to enter within the gates and long walls and devour Priam raw, and Priam's sons and all the Trojans, then mightest thou assuage thine anger.\"—Leaf.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter 38",
+   "people": [
+    {
+     "name": "Cotyorites",
+     "also": [],
+     "line": "Provisions they got in meanwhile, partly from Paphlagonia, partly from the estates of the Cotyorites, for the latter would neither provide them a market nor receive their sick within their walls.",
+     "from": 38,
+     "from_label": "Chapter 38"
+    },
+    {
+     "name": "Hecatonymus",
+     "also": [],
+     "line": "Hecatonymus, who was reported to be a clever orator, acted as their spokesman: \"Soldiers,\" he said, \"the city of the Sinopeans has sent us to offer you, as Hellenes, our compliments and congratulations on your victories over the…",
+     "from": 38,
+     "from_label": "Chapter 38"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Silanus",
+     "also": [],
+     "line": "Here Cyrus summoned Silanus, his Ambraciot soothsayer, and presented him with three thousand darics; because eleven days back, when sacrificing, he had told him that the king would not fight within ten days, and Cyrus had answered: \"Well…",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter 43",
+   "people": [
+    {
+     "name": "Thracians",
+     "also": [],
+     "line": "And, first of all, I went to war with the Thracians, and with you to aid, I wreaked vengeance on them in behalf of Hellas; driving them out of the Chersonese, when they wanted to deprive its Hellenic inhabitants of their lands.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Paphlagonians",
+     "also": [],
+     "line": "Hecatonymus rose and wished at once to offer an apology with regard to what he had said about the possibility of making friends with the Paphlagonians.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    },
+    {
+     "name": "Corylas",
+     "also": [],
+     "line": "He would not have spoken so, but for his friendship with Corylas, whose official representative he was.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Lacedaemonian",
+     "also": [],
+     "line": "A third army was being collected for him in the Chersonese, over against Abydos, the origin of which was as follows: There was a Lacedaemonian exile, named Clearchus, with whom Cyrus had become associated.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Achaeans",
+     "also": [],
+     "line": "Why, that they, the Arcadians and Achaeans, should make common cause, choose generals for themselves independently, continue the march, and try somewhat to better their condition.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Heracleots",
+     "also": [],
+     "line": "So when it reached the ears of the men of Sinope and the Heracleots, they sent to Timasion and pressed him to accept of a gratuity, in return for which he was to arrange for the departure of the troops.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Smicres",
+     "also": [],
+     "line": "…infantry; and now that they were got together they first attacked the company of the Arcadian general, Smicres, who had done his work and was retiring to the appointed meeting-place, driving along a large train of captives and cattle.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter 48",
+   "people": [
+    {
+     "name": "Cleander",
+     "also": [],
+     "line": "\"Every one for himself,\" he said, for he had heard from Cheirisophus that Cleander, the Spartan governor-general at Byzantium, talked of coming to Calpe Haven with some war vessels.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Agasias",
+     "also": [],
+     "line": "Agasias, seeing how Callimachus was amusing himself, and the whole army looking on as spectators, was seized with the fear that he might miss his chance of being first to run the gauntlet of the enemy's fire and get into the place.",
+     "from": 31,
+     "from_label": "Chapter 31"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter 50",
+   "people": [
+    {
+     "name": "Pharnabazus",
+     "also": [],
+     "line": "But when they had reached the villages and began to scatter for the purpose of foraging, Pharnabazus's cavalry were the first to fall upon them.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Theban",
+     "also": [],
+     "line": "Then Proxenus the Theban said: \"For my part, I marvel if the king demands our arms as our master, or for the sake of friendship merely, as presents.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter 51",
+   "people": [
+    {
+     "name": "Seuthes",
+     "also": [],
+     "line": "He became involved in some meddling and making in Thrace at the court of Seuthes, and was put to death by the Laconian Nicander.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Medosades",
+     "also": [],
+     "line": "Now Seuthes the Thracian sent Medosades and begged Xenophon to use his influence to get the army across.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Anaxibius",
+     "also": [],
+     "line": "Then Cheirisophus got up and said: \"I have a friend, sirs, who, as good hap will have it, is now high admiral, Anaxibius.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    },
+    {
+     "name": "Aristarchus",
+     "also": [],
+     "line": "…Anaxibius, while prosecuting his voyage from Byzantium, was met at Cyzicus by Aristarchus, the new governor, who was to succeed Cleander at Byzantium; and report said that a new admiral, Polus, if he had not actually arrived, would…",
+     "from": 51,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "Dardanian",
+     "also": [],
+     "line": "These were Timasion the Dardanian, in place of Clearchus; Xanthicles, an Achaean, in place of Socrates; Cleanor, an Arcadian, in place of Agias; Philesius, an Achaean, in place of Menon; and in place of Proxenus, Xenophon the Athenian.",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Medocus",
+     "also": [],
+     "line": "Then the affairs of the Odrysians took a bad turn, and my father was driven out of this country, and later on died himself of sickness, leaving me to be brought up as an orphan at the court of Medocus, the present king.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter 53",
+   "people": [
+    {
+     "name": "Elis",
+     "also": [],
+     "line": "…\"I thought to find you all dead men.\" (3) If this is the same man as Hieronymus of Elis, who has been mentioned two or three times already, possibly the word {Euodea} points to some town or district of Elis; or perhaps the text is corrupt.",
+     "from": 53,
+     "from_label": "Chapter 53"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter 54",
+   "people": [
+    {
+     "name": "Heracleides",
+     "also": [],
+     "line": "Heracleides reminded them: \"Medocus is up country twelve days' journey from the sea; but Seuthes, now that he has got this army, will be lord on the sea-coast; as your neighbour, then, he is the man to do you good or do you ill.",
+     "from": 52,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter 55",
+   "people": [
+    {
+     "name": "Thibron",
+     "also": [],
+     "line": "They were sent to say that the Lacedaemonians had resolved to open a campaign against Tissaphernes, and that Thibron, who had set sail to conduct the war, was anxious to avail himself of the troops.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    },
+    {
+     "name": "Polynicus",
+     "also": [],
+     "line": "These were two agents from Thibron—Charminus, a Lacedaemonian, and Polynicus.",
+     "from": 55,
+     "from_label": "Chapter 55"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter 57",
+   "people": [
+    {
+     "name": "Hug",
+     "also": [],
+     "line": "(2) Hug, after Rehdantz, would omit the words \"in the plenitude of health and strength.\" (3) Or, \"the invalids.\"",
+     "from": 29,
+     "from_label": "Chapter 29"
+    }
+   ]
+  }
+ ]
+}

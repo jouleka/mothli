@@ -1,0 +1,1495 @@
+{
+ "slug": "the-adventures-of-roderick-random",
+ "rank": 25,
+ "built": "2026-11-30",
+ "pg": 4085,
+ "title": "The Adventures of Roderick Random",
+ "author": "T. Smollett",
+ "blurb": "\"The Adventures of Roderick Random\" by T. Smollett is a picaresque novel published in 1748. Born to a Scottish gentleman and cast out by his family, young Roderick Random must survive by his wits alone in eighteenth-century Britain.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Historical fiction"
+ ],
+ "minutes": 746,
+ "short": "The Adventures of Roderick Random",
+ "chapters": 71,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Monsieur Le Sage",
+     "also": [],
+     "line": "…method has been practised by other Spanish and French authors, and by none more successfully than by Monsieur Le Sage, who, in his Adventures of Gil Blas , has described the knavery and foibles of life, with infinite humour and sagacity.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mr. Monkey",
+     "also": [],
+     "line": "…repaired to the lodging of the painter, and finding him at home, “Hark ye, Mr. Monkey,” said he, “I have a good mind to convince you, that though the bear has lost his teeth, he retains his paws, and that he is not so drunk but he can…",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Caesar",
+     "also": [],
+     "line": "Thus equipped, he set out with me (who by his bounty made a very decent appearance) for my grandfather’s house, where we were saluted by Jowler and Caesar, whom my cousin, young master, had let loose at our approach.",
+     "from": 5,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Bowling",
+     "also": [],
+     "line": "Upon which, the dying man turned his languid eyes towards us, and Mr. Bowling went on—“Here’s poor Roy come to see you before you die, and to receive your blessing.",
+     "from": 6,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mr. Syntax",
+     "also": [],
+     "line": "His offer being joyfully embraced, he addressed himself to Mr. Syntax, and begged him to accompany us; but this invitation he refused with great disdain, telling my benefactor he was not the man he took him to be.",
+     "from": 7,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Captain Oakum",
+     "also": [],
+     "line": "…Tiberoon, in the Island of Hispaniola; having received his fire and returned it, which went through his body: and I would serve the best man so that ever stepped between stem and stern, if so be that he struck me, as Captain Oakum did.",
+     "from": 8,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Potion",
+     "also": [
+      "Mr. Roger Potion"
+     ],
+     "line": "He did not leave me long under this mistake; for, recovering himself from his confusion, he told me he was grieved at my misfortune, and desired to know what had passed between my landlord, Mr. Potion, and me.",
+     "from": 8,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Squire Gawky",
+     "also": [],
+     "line": "On my return, I met my comrade, Squire Gawky, whom his father had sent, some time ago, to town, for his improvement in writing, dancing, fencing, and other modish qualifications.",
+     "from": 8,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mr. Crab",
+     "also": [
+      "Mr. Launcelot Crab",
+      "Crab"
+     ],
+     "line": "…public-house, whither immediately I repaired; and was introduced to one Mr. Launcelot Crab, a surgeon in town, who was engaged with two more in drinking a liquor called pop-in, composed by mixing a quartern of brandy with a quart…",
+     "from": 9,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Potion",
+     "also": [],
+     "line": "…with my master’s wife, whose esteem I acquired and cultivated, by representing Mrs. Potion in the most ridiculous lights my satirical talents could invent, as well as by rendering her some Christian offices, when she had been too familiar…",
+     "from": 9,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Strap",
+     "also": [],
+     "line": "His master, perceiving his disorder, bade another supply his place, and after the operation was performed, gave Strap leave to pass the rest of the day with me.",
+     "from": 10,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mrs. Betty",
+     "also": [
+      "Betty"
+     ],
+     "line": "Mrs. Betty told him he need not be uneasy: there were only three poor travellers, who, missing the road, had taken up their lodgings in the house, and were asleep long ago.",
+     "from": 10,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Rifle",
+     "also": [],
+     "line": "…ease in his mind, but on the contrary, so possessed with the dreadful idea of Rifle, that he solicited me strongly to follow our countryman’s example, and so elude the fatal resentment of that terrible adventurer, who would certainly…",
+     "from": 10,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Scotchmen",
+     "also": [],
+     "line": "…his sweetheart interposing, assured him, there was only a couple of poor young Scotchmen, who were too raw and ignorant to give him the least cause of suspicion; and the third was a presbyterian pedlar of the same nation, who had often…",
+     "from": 10,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Smack",
+     "also": [],
+     "line": "…to appease this exasperated robber, by saying he might be mistaken in Smack, who perhaps kept no correspondence with the other gentleman that robbed his coach; and that, if an accident had disappointed him to-day, he might soon…",
+     "from": 10,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Squire Bumpkin",
+     "also": [],
+     "line": "To which interrogation he answered in the negative, saying, he had been to visit Squire Bumpkin, who had drank himself into a high fever at the last assizes; and that he had, on leaving his own house, told Betty he should dine at home.",
+     "from": 11,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Lord Trifte",
+     "also": [],
+     "line": "He picked up some scraps of learning while he served young Lord Trifte at the university.",
+     "from": 11,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Squire Tattle",
+     "also": [],
+     "line": "No one knows his talents better than I, for I was valet-de-chambre to Squire Tattle an intimate companion of Shuffle’s lord.",
+     "from": 11,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Biddy",
+     "also": [],
+     "line": "…conjecturing the occasion, immediately paid the exorbitant demand, which was no sooner done than Biddy returned with two stout fellows, who came in on pretence of taking their morning draught, but in reality to frighten us into compliance.",
+     "from": 12,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Miss Jenny",
+     "also": [
+      "Jenny"
+     ],
+     "line": "This was no sooner said than all of us declared against the proposal, and Miss Jenny (our other female passenger), observed that, if Captain Weazel and his lady had a mind to sup by themselves, they might wait until we should have done.",
+     "from": 13,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Scotchman",
+     "also": [],
+     "line": "That Scotchman who carries the knapsack shall not breathe this vital air another day, if my name be Weazel.",
+     "from": 13,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Captain Weazel",
+     "also": [],
+     "line": "We were all assembled in the kitchen, when Captain Weazel (for that was his name) desired a room with a fire for himself and spouse, and told the landlord they would up by themselves.",
+     "from": 13,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Weazel",
+     "also": [],
+     "line": "Mrs. Weazel, enraged to find herself in such a pickle through the precipitation of her husband, arose in her shift, and with the heel of her shoe which she found by the bedside, belaboured the captain’s bald pate till he roared “Murder.",
+     "from": 13,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Sir John",
+     "also": [],
+     "line": "I am sure if my lady or Sir John were to know where we are they would not sleep this night for vexation.",
+     "from": 13,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mrs. Abigail",
+     "also": [],
+     "line": "…frown, and looked very big, without speaking; while his yokefellow, with a disdainful toss of her nose, muttered something about “Creature!” which Miss Jenny overhearing, stepped up to her, saying, “None of your names, good Mrs. Abigail.",
+     "from": 13,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Joey",
+     "also": [],
+     "line": "We, therefore, bargained with the driver, whose name was Joey, to give us a cast to the next stage for a shilling; at which place we should meet the master of the waggon, with whom we might agree for the rest of the journey.",
+     "from": 13,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Isaac",
+     "also": [],
+     "line": "Well, Isaac, positively you shall never gain my favour till you turn over a new leaf, grow honest, and live like a gentleman.",
+     "from": 13,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Squire Gobble",
+     "also": [],
+     "line": "…“The last affair happened that very day on which I received a love-letter from Squire Gobble, and don’t you remember, my dear, I was prodigiously sick that very night with eating ortolans, when my Lord Diddle took notice of my…",
+     "from": 14,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Lord Diddle",
+     "also": [],
+     "line": "…from Squire Gobble, and don’t you remember, my dear, I was prodigiously sick that very night with eating ortolans, when my Lord Diddle took notice of my complexion’s being altered, and my lady was so alarmed that she had well nigh fainted?",
+     "from": 14,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Lord Frizzle",
+     "also": [],
+     "line": "That he had served my Lord Frizzle in quality of valet-de-chambre many years, while he lived separate from his lady; but, upon their reconciliation, she expressly insisted upon Weazel’s being turned off, as well as the woman he kept: when…",
+     "from": 14,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Ramper",
+     "also": [],
+     "line": "This singular piece of behaviour incensed Miss Ramper so much that she cried, “D—n your pitiful soul, you are as arrant a poltroon, as ever was drummed out of a regiment.",
+     "from": 14,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mrs. Weazle",
+     "also": [],
+     "line": "“A poor unfortunate woman,” answered Mrs. Weazle, “upon whom I beg you, for Christ’s sake, to have compassion.",
+     "from": 14,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Lord Trippett",
+     "also": [],
+     "line": "“Know him,” said Weazel, “many a time has he filled a glass of Burgundy for me, at my Lord Trippett’s table.",
+     "from": 14,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Mr. Cringer",
+     "also": [],
+     "line": "…drunk our pot, and dried our clothes, we inquired of the landlord if he knew Mr. Cringer, the member of parliament, and were amazed at his replying in the negative; for we imagined he must be altogether as conspicuous here as in the…",
+     "from": 15,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "King Charles",
+     "also": [],
+     "line": "He was dressed in a night-gown of plaid, fastened about his middle with a sergeant’s old sash, and a tie-periwig with a foretop three inches high, in the fashion of King Charles the Second’s reign.",
+     "from": 16,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Lord Terrier",
+     "also": [],
+     "line": "…informed that Mr. Cringer gave audience by candle-light to all his dependents, he himself being obliged to attend the levee of my Lord Terrier at break of day, because his lordship made one at the minister’s between eight and nine o’clock.",
+     "from": 16,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Board",
+     "also": [],
+     "line": "…letter directed to the commissioners, which qualification I must deliver to the secretary of the Board, who would open it in my presence, and read the contents; after which I must employ my interest to be provided for as soon as possible.",
+     "from": 17,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Staytape",
+     "also": [],
+     "line": "…the mystery—I present myself to Cringer—he recommends and turns me over to Mr. Staytape—I become acquainted with a fellow dependent, who explains the character of Cringer and Staytape—and informs me of the method to be pursued at the…",
+     "from": 17,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mr. Gawky",
+     "also": [],
+     "line": "So saying, he left me, exceedingly mortified at the different reception Mr. Gawky and I had met with from this upstart, proud, mean member, who, I imagined, would have been glad of an opportunity to be grateful for the obligations he owed…",
+     "from": 17,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mrs. Staytape",
+     "also": [],
+     "line": "…and familiarity, called him his good friend, and asked very kindly after Mrs. Staytape and the young ladies; then, after a whisper, which continued some minutes, wherein I overheard the word ‘honour’ repeated several times with…",
+     "from": 17,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Roderick Random",
+     "also": [
+      "Mr. Random"
+     ],
+     "line": "He’s new rigged, i’faith; his cloth don’t shake in the wind so much as it wont to do. ’Tis my nephew, d’y see, Roderick Random—your own flesh and blood, old gentleman.",
+     "from": 5,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Jackson",
+     "also": [],
+     "line": "…and on our way thither carried me to ’Change, where I was in hopes of finding Mr. Jackson (for that was the name of the person who had broke his appointment), I sought him there to no purpose, and on our way towards the other end of the…",
+     "from": 18,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Squire Jackson",
+     "also": [],
+     "line": "This young man likewise added another circumstance of Squire Jackson’s history, which was, that being destitute of all means to equip himself for sea, when he received his last warrant, he had been recommended to a person who lent him a…",
+     "from": 18,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Mr. Snarler",
+     "also": [],
+     "line": "…it was owing to the simplicity of my answer, or the archness of the question, I know not, but every member at the board deigned to smile, except Mr. Snarler, who seemed to have very little of the ‘animal risible’ in his constitution.",
+     "from": 19,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mr. Constable",
+     "also": [],
+     "line": "Mr. Constable, I charge you with this uncivil person, who has been guilty of a riot here; I shall take care and bring an action against him for defamation.”",
+     "from": 19,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mrs. Harridan",
+     "also": [],
+     "line": "I see—old offenders; oh, your humble servant, Mrs. Harridan!",
+     "from": 19,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Mr. Lavement",
+     "also": [],
+     "line": "When I entered the room, I perceived four or five people smoking, one of whom the schoolmaster accosted thus: “Mr. Lavement, here’s the young man of whom I spoke to you.",
+     "from": 20,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Concordance",
+     "also": [],
+     "line": "Next morning Mr. Concordance carried me to the apothecary’s house, where the bargain was made, and orders given to provide an apartment for me immediately.",
+     "from": 20,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Monsieur Concordance",
+     "also": [],
+     "line": "This person, I say, after having eyed me some time, said, “Oho, ’tis ver well, Monsieur Concordance; young man, you are ver welcome, take one coup of bierre—and come to mine house to-morrow morning; Monsieur Concordance vil show you de way.",
+     "from": 20,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Captain O’Donnell",
+     "also": [],
+     "line": "…me upon observing the behaviour of my mistress more narrowly for the future: and it was not long before I had reason to believe that she looked upon her daughter as a rival in the affections of Captain O’Donnell, who lodged in the house.",
+     "from": 21,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Covent Garden",
+     "also": [],
+     "line": "One afternoon, when her husband was abroad, and his daughter gone to visit, this lady ordered me to call a hackney-coach, in which she and the captain drove towards Covent Garden.",
+     "from": 21,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Squire O’Donnell",
+     "also": [],
+     "line": "…was employed in concerting with myself some method of revenge against Squire O’Donnell and his inamorata, whom I looked upon as the author of my misfortune; when miss, who was not at home at my arrival, entered my chamber, and…",
+     "from": 22,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Mrs. Gawky",
+     "also": [],
+     "line": "And I am afraid, madam (turning to Mrs. Gawky) you have too easily entered into the sentiments of your husband.",
+     "from": 23,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Captain Gawky",
+     "also": [],
+     "line": "However, I made shift to get home, where I was informed of Captain Gawky’s being robbed and abused by a company of footpads, and was ordered by my master to prepare an emollient glyster and paregoric draught, in order to allay and compose…",
+     "from": 23,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Horatio",
+     "also": [],
+     "line": "At length, Horatio (for so I shall call my new friend) returned, and telling me I had nothing to fear, delivered into my hands a billet containing these words.",
+     "from": 24,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Bet",
+     "also": [],
+     "line": "“I’ll tell thee what, my dear Bet,” replied he, “I never had, nor ever shall, while my name is Rifle, have such a glorious booty as I missed to-day.",
+     "from": 10,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mrs. Coupler",
+     "also": [],
+     "line": "This success alarmed the pride and jealousy of Mrs. Coupler, who could not bear the thoughts of being eclipsed: she therefore made a merit of her envy, and whispered among the customers that I was unsound.",
+     "from": 25,
+     "from_label": "Chapter XXIII"
+    },
+    {
+     "name": "Mr. Vulture",
+     "also": [],
+     "line": "Mr. Vulture, for that was the bailiff’s name, finding he had to deal with one who would not be imposed upon, began to look very sullen and perplexed, and, leaning his forehead on his hand, entered into a deliberation with himself, which…",
+     "from": 25,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Mr. Thompson",
+     "also": [
+      "Thompson"
+     ],
+     "line": "…arrival on board at a man-of-war, where I am put in irons, and released by the good offices of Mr. Thompson, who recommends me as assistant to the surgeon—-he relates his own story—characters of the captain, surgeon, and first mate",
+     "from": 26,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Jack Rattlin",
+     "also": [
+      "Jack"
+     ],
+     "line": "I would fain know why my sister’s son is more neglected than that there fair-weather Jack” (pointing to the young squire, who with the rest of my cousins had followed us into the room).",
+     "from": 5,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Lieutenant Bowling",
+     "also": [],
+     "line": "I no sooner heard him name the Thunder, than I asked if he had belonged to that ship long; and be giving me to understand he had belonged to her five years, I inquired if he knew Lieutenant Bowling?",
+     "from": 26,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Tom Bowling",
+     "also": [],
+     "line": "My name is Tom Bowling, and this here boy, you look as if you did not know him neither; ’tis like you mayn’t.",
+     "from": 5,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Mr. Morgan",
+     "also": [
+      "Morgan"
+     ],
+     "line": "Here Mr. Thompson let me know, that the person we heard was Mr. Morgan, the first mate, who was just come on board from the hospital, whither he had attended some of the sick in the morning; at the same time I saw him come into the berth.",
+     "from": 27,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Doctor Atkins",
+     "also": [],
+     "line": "Go your ways, you rapscallion, and tell Doctor Atkins that I desire and request that he will give a look upon the tying man, and order something for him, if he be dead or alive, and I will see him take it by and by, when my craving stomach…",
+     "from": 27,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Caractacus",
+     "also": [],
+     "line": "…family, than he discovered a particular good-will to me on that account, deducing his own pedigree in a direct line from the famous Caractacus, king of the Britons, who was first the prisoner, and afterwards the friend of Claudius Caesar.",
+     "from": 27,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Welshman",
+     "also": [],
+     "line": "Meanwhile the sailor, whom Mr. Morgan had sent to the doctor, brought a prescription for his messmate, which when the Welshman had read, he got up to prepare it, and asked, “if the man was dead or alive.",
+     "from": 27,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Doctor Mackshane",
+     "also": [],
+     "line": "The third complained of a pleuritic stitch, and spitting of blood, for which Doctor Mackshane prescribed exercise at the pump to promote expectoration! but whether this was improper for one in his situation, or that it was used to excess…",
+     "from": 29,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Surgeon",
+     "also": [],
+     "line": "I acquire the friendship of the Surgeon, who procures a warrant for me, and makes me a present of clothes—a battle between a Midshipman and me—the Surgeon leaves the ship—the Captain comes on board with another Surgeon—a dialogue between…",
+     "from": 29,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Mr. Mackshane",
+     "also": [],
+     "line": "Mr. Mackshane (for that was the doctor’s name), having felt his pulse, protested he was as well as any man in the world; and the captain delivered him over to the boatswain’s mate, with orders that he should receive a round dozen at the…",
+     "from": 29,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Indies",
+     "also": [],
+     "line": "…of meat, and that these meagre days were called banyan days, the reason of which they did not know; but I have since learned they take their denomination from a sect of devotees in some parts of the East Indies, who never taste flesh.",
+     "from": 27,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Dr. Mackshane",
+     "also": [],
+     "line": "…as it was, had the desired effect upon the captain, being exactly calculated for the meridan of his intellects; more especially as Dr. Mackshane espoused this opinion, in consequence of his previous declaration that the man was not mad.",
+     "from": 30,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter XXXIII",
+   "people": [
+    {
+     "name": "Spaniards",
+     "also": [],
+     "line": "“God preserve us all in our right wits!” cried he, “would you turn soldier, and perhaps be sent abroad against the Spaniards, where you must stand and be shot at like a woodcock?",
+     "from": 18,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXIV",
+   "people": [
+    {
+     "name": "Crampley",
+     "also": [],
+     "line": "My old enemy, the midshipman (whose name was Crampley), entertaining an implacable animosity against me for the disgrace he had suffered on my account, had since that time taken all opportunities of reviling and ridiculing me, when I was…",
+     "from": 29,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Captain Whiffle",
+     "also": [],
+     "line": "In this garb, Captain Whiffle, for that was his name, took possession of the ship, surrounded with a crowd of attendants, all of whom, in their different degrees, seemed to be of their patron’s disposition; and the air was so impregnated…",
+     "from": 36,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Captain Fifle",
+     "also": [],
+     "line": "“Cot is my judge,” replied be, “Captain Fifle did call me both; ay, and all the waters in the Tawy will not wash it out of my remembrance.",
+     "from": 36,
+     "from_label": "Chapter XXXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Chapter XXXV",
+   "people": [
+    {
+     "name": "Mr. Tomlins",
+     "also": [],
+     "line": "…shocked at his appearance, and communicated my sentiments on that subject to Mr. Tomlins the surgeon, who told me that Crampley, by dint of some friends about the admiral, had procured a commission, constituting him lieutenant on board…",
+     "from": 37,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Mr. Simper",
+     "also": [
+      "Simper"
+     ],
+     "line": "What an unfortunate dog was I to come on board without my own surgeon, Mr. Simper.",
+     "from": 37,
+     "from_label": "Chapter XXXV"
+    },
+    {
+     "name": "Englishmen",
+     "also": [],
+     "line": "With him I was sent to attend the wounded Spaniards as well as Englishmen, who amounted to sixteen, and to take care of them on shore in a house that was to be hired as an hospital.",
+     "from": 37,
+     "from_label": "Chapter XXXV"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Chapter XXXVI",
+   "people": [
+    {
+     "name": "Briton",
+     "also": [],
+     "line": "…of a schooner belonging to Rhode Island, bound for Jamaica, with a cargo of geese, pigs, onions, and cheese, and that the master’s name was Robertson, by birth a North Briton, whom I knew at first sight to be an old school-fellow of mine.",
+     "from": 38,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "Mr. Brayl",
+     "also": [],
+     "line": "I needed not a second invitation; but Mr. Brayl, who was a diligent and excellent officer, could not be persuaded to sleep out of the ship; however, he supped with us, and, after having drank a cheerful glass, set out for the vessel, which…",
+     "from": 38,
+     "from_label": "Chapter XXXVI"
+    },
+    {
+     "name": "King William",
+     "also": [],
+     "line": "…given to a man turned of fourscore, who had been lieutenant since the reign of King William, and, notwithstanding his long service, would have probably died in that station, had he not applied some prize-money he had lately received, to…",
+     "from": 38,
+     "from_label": "Chapter XXXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XXXIX",
+   "people": [
+    {
+     "name": "Narcissa",
+     "also": [],
+     "line": "Though I was not very dexterous at this work, I performed it pretty well for a beginner, and, when dinner was upon the table, saw my mistress approach, accompanied by the young lady, whose name for the present shall be Narcissa.",
+     "from": 41,
+     "from_label": "Chapter XXXIX"
+    },
+    {
+     "name": "Mrs. Sagely",
+     "also": [],
+     "line": "“Here’s the young man,” replied my conductress, “whom Mrs. Sagely recommended as a footman to your ladyship.",
+     "from": 41,
+     "from_label": "Chapter XXXIX"
+    },
+    {
+     "name": "Sir Timothy",
+     "also": [
+      "Sir Timothy Thicket"
+     ],
+     "line": "…my fellow servants sat down to ours in the kitchen, where I understood that Sir Timothy Thicket was a wealthy knight in the neighbourhood, between whom and Narcissa a match had been projected by her brother, who promised at the same…",
+     "from": 41,
+     "from_label": "Chapter XXXIX"
+    },
+    {
+     "name": "Squire Bumper",
+     "also": [],
+     "line": "…to undergo a fox chase to-morrow morning, in company with Sir Timothy Thicket, Squire Bumper, and a great many other gentlemen of the same stamp, whom he had invited on that occasion! so that by daybreak the whole house would be in an…",
+     "from": 41,
+     "from_label": "Chapter XXXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Uncle Lieutenant Bowling",
+     "also": [],
+     "line": "…is rescued by me, who revenge myself on my rival—I declare my passion, and retreat to the seaside—am surrounded by smugglers, and carried to Boulogne—find my Uncle Lieutenant Bowling in great distress, and relieve him—our conversation",
+     "from": 43,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Miss Thicket",
+     "also": [],
+     "line": "Narcissa went one day to visit Miss Thicket, who lived with her brother within less than a mile of our house, and was persuaded to walk home in the cool of the evening, accompanied by Sir Timothy, who, having a good deal of the brute in…",
+     "from": 43,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Captain Oakun",
+     "also": [],
+     "line": "…and sufferings, which affected him more than I could have imagined; and concluded with telling him that Captain Oakun was still alive, and that he might return to England when he would to solicit his affairs, without danger or molestation.",
+     "from": 43,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Monsieur D’Antin",
+     "also": [],
+     "line": "…she was laid up as unfit for service, and he was received on board one of Monsieur D’Antin’s squadron, in quality of quartermaster; which office he performed in a voyage to the West Indies, where he engaged with our ship, as before…",
+     "from": 43,
+     "from_label": "Chapter XLI"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter XLII",
+   "people": [
+    {
+     "name": "Priest",
+     "also": [],
+     "line": "He takes his passage in a cutter for Deal—we are accosted by a Priest, who proves to be a Scotchman—his profession on friendship—he is affronted by the Lieutenant, who afterwards appeases him by submission—my uncle embarks—I am introduced…",
+     "from": 44,
+     "from_label": "Chapter XLII"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter XLIII",
+   "people": [
+    {
+     "name": "Capuchin",
+     "also": [],
+     "line": "…who afterwards appeases him by submission—my uncle embarks—I am introduced by a Priest to a Capuchin, in whose company I set out for Paris—the character of my fellow traveller—an adventure on the road—I am shocked at his behaviour",
+     "from": 44,
+     "from_label": "Chapter XLII"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter XLIV",
+   "people": [
+    {
+     "name": "Mareschal Duc de Noailles",
+     "also": [],
+     "line": "…regiments, and march with all expedition into Germany, in order to reinforce Mareschal Duc de Noailles, who was then encamped with his army on the side of the river Mayne, to watch the motions of the English, Hanoverians, Austrians, and…",
+     "from": 45,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "Lord Stair",
+     "also": [],
+     "line": "…my province to relate; I shall only observe that, when we had taken possession of our ground, I heard an old officer in conversation with another express a surprise at the conduct of Lord Stair, who had the reputation of a good general.",
+     "from": 46,
+     "from_label": "Chapter XLIV"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter XLV",
+   "people": [
+    {
+     "name": "Mr. Medlar",
+     "also": [
+      "Medlar"
+     ],
+     "line": "This ridiculous oddity danced up to the table at which we sat, and, after a thousand grimaces, asked my friend by the name of Mr. Medlar, if we were not engaged upon business.",
+     "from": 47,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Mr Chatter",
+     "also": [
+      "Master Billy Chatter"
+     ],
+     "line": "Sir John Shrug, and Master Billy Chatter, who is actually a very facetious young gentleman.",
+     "from": 47,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Doctor Wagtail",
+     "also": [],
+     "line": "I inquire for my Uncle, and understand he is gone to sea—take Lodgings at Charing Cross—go to the Play, where I meet with an adventure—Dine at an ordinary—the Guests described—become acquainted with Medlar and Doctor Wagtail",
+     "from": 47,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Lord Straddle",
+     "also": [],
+     "line": "There was also my Lord Straddle.",
+     "from": 47,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Monsieur Cohorn",
+     "also": [],
+     "line": "In a council of war, Monsieur Cohorn, the famous engineer, affirmed that the place could not be taken.",
+     "from": 47,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Lady Flareit",
+     "also": [],
+     "line": "He then began, after two or three hems, in this manner: “You must know, sir, I am just come from dinner at my Lady Flareit’s (then addressing himself to me), a lady of quality, sir, at whose table I have the honour of dining sometimes.",
+     "from": 47,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Lady Stately",
+     "also": [],
+     "line": "There was Lady Stately and my Lady Larum, and Mrs. Dainty, and Miss Biddy Giggler, upon my word, a very good-natured young lady, with a very pretty fortune sir.",
+     "from": 47,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Lady Larum",
+     "also": [],
+     "line": "There was Lady Stately and my Lady Larum, and Mrs. Dainty, and Miss Biddy Giggler, upon my word, a very good-natured young lady, with a very pretty fortune sir.",
+     "from": 47,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Mrs. Dainty",
+     "also": [],
+     "line": "There was Lady Stately and my Lady Larum, and Mrs. Dainty, and Miss Biddy Giggler, upon my word, a very good-natured young lady, with a very pretty fortune sir.",
+     "from": 47,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Miss Biddy Giggler",
+     "also": [],
+     "line": "There was Lady Stately and my Lady Larum, and Mrs. Dainty, and Miss Biddy Giggler, upon my word, a very good-natured young lady, with a very pretty fortune sir.",
+     "from": 47,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Sir John Shrug",
+     "also": [],
+     "line": "Sir John Shrug, and Master Billy Chatter, who is actually a very facetious young gentleman.",
+     "from": 47,
+     "from_label": "Chapter XLV"
+    }
+   ]
+  },
+  {
+   "chapter": 48,
+   "label": "Chapter XLVI",
+   "people": [
+    {
+     "name": "Mr. Banter",
+     "also": [
+      "Banter"
+     ],
+     "line": "Then, turning to me, “Mr. Random, this is Mr. Bragwell—Mr. Banter, sir—Mr. Chatter—my friend Mr. Slyboot, and Mr. Ranter sir.",
+     "from": 48,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "Mr. Bragwell",
+     "also": [
+      "Bragwell"
+     ],
+     "line": "Then, turning to me, “Mr. Random, this is Mr. Bragwell—Mr. Banter, sir—Mr. Chatter—my friend Mr. Slyboot, and Mr. Ranter sir.",
+     "from": 48,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "Mr. Slyboot",
+     "also": [
+      "Slyboot"
+     ],
+     "line": "Then, turning to me, “Mr. Random, this is Mr. Bragwell—Mr. Banter, sir—Mr. Chatter—my friend Mr. Slyboot, and Mr. Ranter sir.",
+     "from": 48,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "Mr. Ranter",
+     "also": [
+      "Ranter"
+     ],
+     "line": "Then, turning to me, “Mr. Random, this is Mr. Bragwell—Mr. Banter, sir—Mr. Chatter—my friend Mr. Slyboot, and Mr. Ranter sir.",
+     "from": 48,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "Dr. Wagtail",
+     "also": [],
+     "line": "They no sooner perceived me enter with Dr. Wagtail (for that was my companion’s name) than they tittered and whispered one to another, and I was not a little surprised to find that they were the gentlemen to whose acquaintance he designed…",
+     "from": 48,
+     "from_label": "Chapter XLVI"
+    },
+    {
+     "name": "Solomon",
+     "also": [],
+     "line": "Indeed as to the money part of it, that was owing to our own folly.—Solomon says, ‘Bray a fool in a mortar, and he will never be wise.",
+     "from": 17,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "label": "Chapter XLVII",
+   "people": [
+    {
+     "name": "Melinda",
+     "also": [],
+     "line": "…ordinary, and in the evening went to the Opera with him and Mr Chatter, who pointed out Melinda in one of the boxes, and offered to introduce me to her, observing at the same time, that she was a reigning toast worth ten thousand pounds.",
+     "from": 49,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Lord Hobble",
+     "also": [],
+     "line": "Full of this confidence I repaired to Hampstead in company with Billy Chatter, my Lord Hobble, and Doctor Wagtail.",
+     "from": 49,
+     "from_label": "Chapter XLVII"
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "label": "Chapter XLIX",
+   "people": [
+    {
+     "name": "Mr. Gahagan",
+     "also": [],
+     "line": "…she was never kind enough to send an answer, or even to admit him into her presence; and that the promise he mentioned in his letter was made by his friend Mr. Gahagan, who assured him that no woman could resist a man of his appearance.",
+     "from": 51,
+     "from_label": "Chapter XLIX"
+    },
+    {
+     "name": "Mr. Oregan",
+     "also": [],
+     "line": "…of Strap—but immediately released upon explaining my Affair—the Behaviour of Mr. Oregan and his two Friends—I visit Melinda, whom I divert with an account of the Duel—propose Marriage—she refers the Matter to her Mother, of whom I make…",
+     "from": 51,
+     "from_label": "Chapter XLIX"
+    },
+    {
+     "name": "Miss Melinda Goosetrap",
+     "also": [],
+     "line": "“Sir,—Whereas I am informed that you make love to Miss Melinda Goosetrap, this is to let you know that she is under promise of marriage to me; and that I am at this present waiting at the back of Montague House, with a pair of good pistols…",
+     "from": 51,
+     "from_label": "Chapter XLIX"
+    },
+    {
+     "name": "Captain Oregan",
+     "also": [],
+     "line": "We were accordingly surrounded, and I put in arrest by the corporal, who was commanding officer; but Captain Oregan disengaged himself, and ran with such speed towards Tottenham Court Road that he was out of sight in a moment.",
+     "from": 51,
+     "from_label": "Chapter XLIX"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter L",
+   "people": [
+    {
+     "name": "Miss Gripewell",
+     "also": [
+      "Miss Biddy Gripewell"
+     ],
+     "line": "Upon further inquiry, I found this person’s name was Miss Biddy Gripewell; that her father, who had been a pawnbroker, died intestate, by which means all his substance descended to his daughter, who was so little a favourite that, could…",
+     "from": 52,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "Dulcinea",
+     "also": [],
+     "line": "My hoary Dulcinea, who, no doubt, had been alarmed at my confusion, no sooner learned the cause to which I now ascribed it, than she discovered her joy in a thousand amorous coquetries, and assumed the sprightly airs of a girl of sixteen.",
+     "from": 52,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "Miss Sparkle",
+     "also": [],
+     "line": "Heaven and earth! how shall I paint my situation, when I found Miss Sparkle converted into a wrinkled hag turned of seventy!",
+     "from": 52,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "Sir John Sparkle",
+     "also": [],
+     "line": "When it came to his turn to mention Sir John Sparkle, he represented him as a man of an immense estate and narrow disposition, who mewed up his only child, a fine young lady, from the conversation of mankind, under the strict watch and…",
+     "from": 52,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "Miss Withers",
+     "also": [],
+     "line": "Left thus to our mutual endearments, Miss Withers (for she was still a maiden) began to talk of matrimony, and expressed so much impatience in all her behaviour that, had she been fifty years younger, I might possibly have gratified her…",
+     "from": 52,
+     "from_label": "Chapter L"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "label": "Chapter LI",
+   "people": [
+    {
+     "name": "Lord Strutwell",
+     "also": [
+      "Strutwell"
+     ],
+     "line": "…were immediately unbended, and the transition was so affecting, that he wept with joy, calling my Lord Strutwell by the appellations of Jewel, Phoenix, Rara avis; and praising God, that there was still some virtue left among our nobility.",
+     "from": 53,
+     "from_label": "Chapter LI"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "label": "Chapter LII",
+   "people": [
+    {
+     "name": "Jew",
+     "also": [],
+     "line": "At the same time, a Jew, who sat near the other, insinuated that I was more beholden to art than fortune for what I had got; that he had observed me wipe the table very often, and that some of the divisions appeared to be greasy.",
+     "from": 54,
+     "from_label": "Chapter LII"
+    },
+    {
+     "name": "Gascon",
+     "also": [],
+     "line": "…of war, gave me to understand, that he was master of the sword, and would in a very short time instruct me so thoroughly in that noble science, that I should be able to chastise the old Gascon for his insolent boasting at my expense.",
+     "from": 46,
+     "from_label": "Chapter XLIV"
+    },
+    {
+     "name": "Necessity",
+     "also": [],
+     "line": "…by my Importunity—am reduced to my last Guinea—obliged to inform Strap of my Necessity, who is almost distracted with the News, but nevertheless obliged to pawn my best Sword for present Subsistence—that small Supply being exhausted, I…",
+     "from": 54,
+     "from_label": "Chapter LII"
+    },
+    {
+     "name": "Miss Lavement",
+     "also": [],
+     "line": "After half-a-dozen curtsies, she began to sob, and told me her name was Gawky; upon which information I immediately recollected the features of Miss Lavement, who had been the first occasion of my misfortunes.",
+     "from": 54,
+     "from_label": "Chapter LII"
+    },
+    {
+     "name": "Monsieur Lavement",
+     "also": [],
+     "line": "After mutual salutation, Monsieur Lavement began a long apology for the unjust treatment I had received; but I saved him a good deal of breath by interrupting his harangue, and assuring him that, far from entertaining a resentment against…",
+     "from": 54,
+     "from_label": "Chapter LII"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "label": "Chapter LIII",
+   "people": [
+    {
+     "name": "Miss Snapper",
+     "also": [],
+     "line": "This reprimand, softened with the appellation of child, convinced me that the satirical lady was no other than Miss Snapper, and I resolved to regulate my conduct accordingly.",
+     "from": 55,
+     "from_label": "Chapter LIII"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter LIV",
+   "people": [
+    {
+     "name": "Mrs. Snapper",
+     "also": [],
+     "line": "I was a good deal chagrined at the stately reserve of Mrs. Snapper, who, I thought, did not use me with all the complaisance I deserved; and my companion declared that he had been a traveller for twenty years, and never knew the stage…",
+     "from": 56,
+     "from_label": "Chapter LIV"
+    },
+    {
+     "name": "Officer",
+     "also": [],
+     "line": "…Snapper—the Captain’s Behaviour on this Occasion—the Prude reproaches me in a Soliloquy—I upbraid her in the same Manner—the Behaviour of Miss Snapper, at Breakfast, disobliges me—the Lawyer is witty upon the Officer, who threatens him",
+     "from": 56,
+     "from_label": "Chapter LIV"
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "label": "Chapter LV",
+   "people": [
+    {
+     "name": "Duke Humphrey",
+     "also": [],
+     "line": "…of us and, in all likelihood, my mistress and her mother must have dined with Duke Humphrey, had I not exerted myself in their behalf, and bribed the landlord with a glass of wine to curtail his lordship’s entertainment of a couple of…",
+     "from": 57,
+     "from_label": "Chapter LV"
+    },
+    {
+     "name": "Mr. Nash",
+     "also": [],
+     "line": "The celebrated Mr. Nash, who commonly attends in this place, as master of the ceremonies, perceiving the disposition of the assembly, took upon himself the task of gratifying their ill-nature further, by exposing my mistress to the edge of…",
+     "from": 57,
+     "from_label": "Chapter LV"
+    }
+   ]
+  },
+  {
+   "chapter": 58,
+   "label": "Chapter LVI",
+   "people": [
+    {
+     "name": "Mr. Freeman",
+     "also": [
+      "Freeman"
+     ],
+     "line": "In the afternoon, I drank tea at the house of Mr. Freeman, to whom I had been recommended by Banter; where I had not sat five minutes, till the foxhunter came in, and by his familiar behaviour appeared to be intimate with my friend.",
+     "from": 58,
+     "from_label": "Chapter LVI"
+    },
+    {
+     "name": "Bruin",
+     "also": [],
+     "line": "But so far was Bruin from entertaining the least suspicion, that he encouraged me to begin a conversation with my mistress in a language unknown to him, by telling her, that he had a gentleman who could jabber with her in French and other…",
+     "from": 58,
+     "from_label": "Chapter LVI"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "label": "Chapter LVII",
+   "people": [
+    {
+     "name": "Mr. Randan",
+     "also": [],
+     "line": "Mr. Randan,” cried the squire, “is she not a delicate piece of stuff? ’Sdeath!",
+     "from": 59,
+     "from_label": "Chapter LVII"
+    }
+   ]
+  },
+  {
+   "chapter": 60,
+   "label": "Chapter LVIII",
+   "people": [
+    {
+     "name": "Lord Quiverwit",
+     "also": [],
+     "line": "…of his being no other than Strap—Melinda slanders me—I become acquainted with Lord Quiverwit, who endeavours to sound me with regard to Narcissa—the Squire is introduced to his Lordship, and grows cold towards me—I learn from my…",
+     "from": 60,
+     "from_label": "Chapter LVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "label": "Chapter LIX",
+   "people": [
+    {
+     "name": "Mr. Topehall",
+     "also": [],
+     "line": "Nor was an opportunity wanting; for I no sooner approached than he asked, with a stern countenance, what business I had in Mr. Topehall’s garden so early in the morning?",
+     "from": 61,
+     "from_label": "Chapter LIX"
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "label": "Chapter LXI",
+   "people": [
+    {
+     "name": "Mr. Melopoyn",
+     "also": [],
+     "line": "He then turned towards us, and honoured Jackson with a particular salutation, upon which my friend, in a formal manner, introduced him to me by the name of Mr. Melopoyn.",
+     "from": 63,
+     "from_label": "Chapter LXI"
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "label": "Chapter LXII",
+   "people": [
+    {
+     "name": "Mr. Supple",
+     "also": [],
+     "line": "I will make you acquainted with this good priest, who is an excellent scholar, and if he should approve of your play, his recommendation will go a great way in determining Mr. Supple to bring it on the stage.",
+     "from": 64,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Mr. O’Varnish",
+     "also": [],
+     "line": "I told him my business was with Mr. Supple, and that I came from Mr. O’Varnish.",
+     "from": 64,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Father O’Varnish",
+     "also": [],
+     "line": "…the exact image of the former, which was conveyed to him by my good friend Father O’Varnish, who told me next day, that Mr. Supple would revise it superficially, in order to judge of its sameness with the other, and then give his…",
+     "from": 64,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Mr. Pope",
+     "also": [],
+     "line": "I was charmed with this prospect, and having heard what friends Mr. Pope acquired by his pastorals, set about a work of that kind, and in less than six weeks composed as many eclogues, which I forthwith offered to an eminent bookseller…",
+     "from": 64,
+     "from_label": "Chapter LXII"
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "label": "Chapter LXIII",
+   "people": [
+    {
+     "name": "Mr. Marmozet",
+     "also": [],
+     "line": "…intimate, to espouse my cause, and, in particular, make me acquainted with one Mr. Marmozet, a celebrated player, who had lately appeared on the stage with astonishing eclat, and bore such sway in the house where he acted, that the…",
+     "from": 65,
+     "from_label": "Chapter LXIII"
+    },
+    {
+     "name": "Mr. Brayer",
+     "also": [],
+     "line": "…his injunctions with all the expedition in my power; but, before I could present the new copy, my good friend Mr. Supple had disposed of his property and patent to one Mr. Brayer; so that fresh interest was to be made with the new manager.",
+     "from": 65,
+     "from_label": "Chapter LXIII"
+    },
+    {
+     "name": "Lord Rattle",
+     "also": [],
+     "line": "…of fortune, promised to countenance and support it as much as they could; and Lord Rattle, assuring me that he would act the part of a careful nurse to it, desired me to carry it home, and alter it immediately according to their remarks.",
+     "from": 65,
+     "from_label": "Chapter LXIII"
+    },
+    {
+     "name": "Mr. Vandal",
+     "also": [],
+     "line": "…of my play, which he now professed himself ignorant of; and I was extremely mortified at hearing from his own mouth, that his interest with Mr. Vandal was so very low as to be insufficient of itself to bring a new piece upon the stage.",
+     "from": 65,
+     "from_label": "Chapter LXIII"
+    },
+    {
+     "name": "Earl Sheerwit",
+     "also": [
+      "Lord Sheerwit"
+     ],
+     "line": "…told me, she was well acquainted with the wife of a gentleman who was very well known to a lady, who had great interest with a person who was intimate with Earl Sheerwit: and that, if I pleased, she would use her influence in my behalf.",
+     "from": 65,
+     "from_label": "Chapter LXIII"
+    },
+    {
+     "name": "Mr. Bellower",
+     "also": [],
+     "line": "…other house, which I eagerly accepting, he forthwith wrote a letter of recommendation to Mr. Bellower, actor and prime minister to Mr. Vandal, proprietor of that theatre, and desired me to deliver it with my tragedy, without loss of time.",
+     "from": 65,
+     "from_label": "Chapter LXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 66,
+   "label": "Chapter LXIV",
+   "people": [
+    {
+     "name": "Captain Bowling",
+     "also": [],
+     "line": "…a pause of some minutes, he insisted upon going along with me; and at my desire was made ship’s steward by Captain Bowling, who promised to be at the expense of fitting him out, and to lend him two hundred pounds to purchase an adventure.",
+     "from": 66,
+     "from_label": "Chapter LXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter LXVI",
+   "people": [
+    {
+     "name": "Don Rodrigo",
+     "also": [],
+     "line": "Next morning, while we were at breakfast, three mules, richly caparisoned, arrived with a message from Don Rodrigo, desiring our company, and that of Don Antonio, at his house, which was situated about ten miles further up in the country.",
+     "from": 68,
+     "from_label": "Chapter LXVI"
+    },
+    {
+     "name": "Charlotte",
+     "also": [],
+     "line": "Don Rodrigo, understanding that he was his brother-in-law, embraced him affectionately, saying, “Are you my Charlotte’s brother?",
+     "from": 68,
+     "from_label": "Chapter LXVI"
+    },
+    {
+     "name": "Don Antonio",
+     "also": [],
+     "line": "Understanding from Don Antonio that we were his countrymen, he saluted us all round very complacently, and fixing his eyes attentively on me, uttered a deep sigh.",
+     "from": 68,
+     "from_label": "Chapter LXVI"
+    },
+    {
+     "name": "Signor Thoma",
+     "also": [],
+     "line": "…accosted us in English, professed his satisfaction at seeing so many of his countrymen in such a remote place, and asked the captain, who went by the name of Signor Thoma, from what part of Britain he had sailed and whither he was bound.",
+     "from": 68,
+     "from_label": "Chapter LXVI"
+    },
+    {
+     "name": "Captain Thoma",
+     "also": [],
+     "line": "Having spent the best part of the day with us, he took his leave, telling Captain Thoma, that he should hear from him in a short time.",
+     "from": 68,
+     "from_label": "Chapter LXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "label": "Chapter LXVII",
+   "people": [
+    {
+     "name": "Mr. Rantom",
+     "also": [],
+     "line": "At these words he looked up again, and starting, cried, “As Cot is my—sure it cannot—yes, by my salfation, I pelieve it is my dear friend Mr. Rantom.",
+     "from": 69,
+     "from_label": "Chapter LXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter LXIX",
+   "people": [
+    {
+     "name": "Rory",
+     "also": [],
+     "line": "…did not understand those matters himself, he was well informed as how Rory was the best scholar of his age in all the country; the truth of which he would maintain, by laying a wager of his whole half-year’s pay on the boy’s…",
+     "from": 5,
+     "from_label": "Chapter III"
+    }
+   ]
+  }
+ ]
+}

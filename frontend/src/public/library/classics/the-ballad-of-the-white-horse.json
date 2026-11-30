@@ -1,0 +1,136 @@
+{
+ "slug": "the-ballad-of-the-white-horse",
+ "rank": 122,
+ "built": "2026-11-30",
+ "pg": 1719,
+ "title": "The Ballad of the White Horse",
+ "author": "G. K. Chesterton",
+ "blurb": "\"The Ballad of the White Horse\" by G. K. Chesterton is a poem published in 1911. Written in traditional epic ballad form, it tells the story of Saxon King Alfred the Great's struggle against invading Danes. Hiding on a river island after near-defeat, Alfred receives a vision from the Virgin Mary.",
+ "genres": [
+  "Poetry",
+  "Myths & folklore"
+ ],
+ "minutes": 95,
+ "short": "The Ballad of the White Horse",
+ "chapters": 8,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "King Alfred",
+     "also": [
+      "Alfred"
+     ],
+     "line": "And there was death on the Emperor And night upon the Pope: And Alfred, hiding in deep grass, Hardened his heart with hope.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Danes",
+     "also": [],
+     "line": "King Alfred gazed all sorrowful At thistle and mosses grey, Till a rally of Danes with shield and bill Rolled drunk over the dome of the hill, And, hearing of his harp and skill, They dragged him to their play.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "King Guthrum",
+     "also": [
+      "King Guthrum Went"
+     ],
+     "line": "…Guthrum of the Northern Sea, The emperor of the ships— With three great earls King Guthrum Went the rounds from fire to fire, With Harold, nephew of the King, And Ogier of the Stone and Sling, And Elf, whose gold lute had a string That…",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Eldred",
+     "also": [],
+     "line": "The King went gathering Christian men, As wheat out of the husk; Eldred, the Franklin by the sea, And Mark, the man from Italy, And Colan of the Sacred Tree, From the old tribe on Usk.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "King Shouldering",
+     "also": [],
+     "line": "THE WOMAN IN THE FOREST Thick thunder of the snorting swine, Enormous in the gloam, Rending among all roots that cling, And the wild horses whinnying, Were the night's noises when the King Shouldering his harp, went home.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Harold",
+     "also": [],
+     "line": "…Sea, The emperor of the ships— With three great earls King Guthrum Went the rounds from fire to fire, With Harold, nephew of the King, And Ogier of the Stone and Sling, And Elf, whose gold lute had a string That sighed like all desire.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Mark",
+     "also": [],
+     "line": "The King went gathering Christian men, As wheat out of the husk; Eldred, the Franklin by the sea, And Mark, the man from Italy, And Colan of the Sacred Tree, From the old tribe on Usk.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Marcus",
+     "also": [],
+     "line": "And even as he stood and stared Drew round him in the dusk Those friends creeping from far-off farms, Marcus with all his slaves in arms, And the strange spears hung with ancient charms Of Colan of the Usk.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Prince Colan",
+     "also": [],
+     "line": "Prince Colan slew a score of them, And was stricken to his knee; King Alfred slew a score and seven And was borne back on a tree.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "King Egbert",
+     "also": [],
+     "line": "And there came to his chrism-loosing Lords of all lands afar, And a line was drawn north-westerly That set King Egbert's empire free, Giving all lands by the northern sea To the sons of the northern star.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Lord King",
+     "also": [],
+     "line": "And even as he said it A post ran in amain, Crying: \"Arm, Lord King, the hamlets arm, In the horror and the shade of harm, They have burnt Brand of Aynger's farm— The Danes are come again!",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  }
+ ]
+}

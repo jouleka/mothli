@@ -1,0 +1,911 @@
+{
+ "slug": "the-book-of-wonders",
+ "rank": 207,
+ "built": "2026-11-30",
+ "pg": 75948,
+ "title": "The Book of Wonders : $b Gives Plain and Simple Answers to the Thousands of Everyday Questions That Are Asked and Which All Should Be Able To, but Cannot Answer...",
+ "author": "",
+ "blurb": "\"The Book of Wonders: Gives Plain and Simple Answers to the Thousands of...\" edited by Rudolph J. Bodmer is an illustrated educational compendium written in the early 20th century.",
+ "genres": [
+  "Children’s",
+  "Science & nature"
+ ],
+ "minutes": 982,
+ "short": "The Book of Wonders",
+ "chapters": 577,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mr. Samuel Harrison",
+     "also": [],
+     "line": "Many attempts, however, had been made to supersede the quill by a pen not so easily injured by use, but it was not until about 1780 that, after much experimenting and numerous failures, Mr. Samuel Harrison introduced the first metallic pen.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. James Perry",
+     "also": [],
+     "line": "Mr. James Perry, in 1824, started in England the manufacture of pens on a large scale, and to him as well as Gillott is due the many improvements which followed.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Greeks",
+     "also": [],
+     "line": "Among the Greeks and Romans the system was early adopted and proved satisfactory.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Captain Behr",
+     "also": [],
+     "line": "Captain Behr was ably assisted in this work by Engineer J.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "M. Weaver",
+     "also": [],
+     "line": "M. Weaver, holds our shores and harbors in a state of alert preparedness against foreign aggression.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter 30",
+   "people": [
+    {
+     "name": "Rev. Alexander John Forsythe",
+     "also": [],
+     "line": "In the year 1807 the Rev. Alexander John Forsythe, LL.D., got his patent papers for something far better than even the steady old flint.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "label": "Chapter 44",
+   "people": [
+    {
+     "name": "Mrs. Smith",
+     "also": [],
+     "line": "The operator inserts a “plug” in a little hole on the switchboard called a “jack,” directly above the tiny light which appeared when Mrs. Smith lifted the receiver.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Mrs. Jones",
+     "also": [],
+     "line": "Mrs. Smith gives the number; the operator repeats it to be sure there is no mistake, places another “plug” in a “jack” corresponding to the number of Mrs. Jones’ telephone and makes the connection.",
+     "from": 44,
+     "from_label": "Chapter 44"
+    },
+    {
+     "name": "Prof. Bell",
+     "also": [],
+     "line": "…BACK OF A MULTIPLE SWITCHBOARD container THE BIRTHPLACE OF THE TELEPHONE, 109 COURT STREET, BOSTON On the top floor of this building, in 1875, Prof. Bell carried on his experiments and first succeeded in transmitting speech by electricity",
+     "from": 44,
+     "from_label": "Chapter 44"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Mr. Watson",
+     "also": [],
+     "line": "THE FIRST SOUND OVER A WIRE Mr. Watson has dramatically described the incident as follows: “On the afternoon of June 2, 1875, we were hard at work on the same old job, testing some modification of the instruments.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "Mr. Hubbard",
+     "also": [],
+     "line": "Professor Bell himself describes the incident in the following interesting manner: “Mr. Hubbard and Mr. Saunders, who were financially interested in the telephone, wanted this instrument to be exhibited at the Centennial Exhibition.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Mr. Saunders",
+     "also": [],
+     "line": "Professor Bell himself describes the incident in the following interesting manner: “Mr. Hubbard and Mr. Saunders, who were financially interested in the telephone, wanted this instrument to be exhibited at the Centennial Exhibition.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "label": "Chapter 47",
+   "people": [
+    {
+     "name": "Sir William Thomson",
+     "also": [],
+     "line": "And he put it down; and then Sir William Thomson took it up and one after another in the crowd took it up and listened.",
+     "from": 47,
+     "from_label": "Chapter 47"
+    }
+   ]
+  },
+  {
+   "chapter": 100,
+   "label": "Chapter 100",
+   "people": [
+    {
+     "name": "King Pharaoh",
+     "also": [],
+     "line": "…indomitable producer of wealth is the silkworm, and a producer of wealth it has been from an age as remote as when Joseph was down in old Egypt, interpreting the dreams of King Pharaoh’s butler and baker and later that of the King himself.",
+     "from": 100,
+     "from_label": "Chapter 100"
+    },
+    {
+     "name": "Dr. Pasteur",
+     "also": [],
+     "line": "That was about 1860, when Dr. Pasteur was making a study of a germ disease which was threatening the industry.",
+     "from": 100,
+     "from_label": "Chapter 100"
+    }
+   ]
+  },
+  {
+   "chapter": 109,
+   "label": "Chapter 109",
+   "people": [
+    {
+     "name": "Civil War",
+     "also": [],
+     "line": "During the Civil War, the tune of “Dixie” was to the Southern people what “Yankee Doodle” had always been to the people of the whole Union and what it continued, in war times, to be to the Northern people, the comic national air.",
+     "from": 109,
+     "from_label": "Chapter 109"
+    },
+    {
+     "name": "M. Cooley",
+     "also": [],
+     "line": "M. Cooley, “Away Down South where Grows the Cotton,” and that of Dan Emmett, the refrain usually containing the word “Dixie” or the words “Dixie’s Land.",
+     "from": 109,
+     "from_label": "Chapter 109"
+    }
+   ]
+  },
+  {
+   "chapter": 117,
+   "label": "Chapter 117",
+   "people": [
+    {
+     "name": "Dr. Samuel Pierpont Langley",
+     "also": [],
+     "line": "But the tree from which all the flying machines, or aeroplanes, of today have sprung undoubtedly is Dr. Samuel Pierpont Langley, third secretary of the Smithsonian Institution.",
+     "from": 117,
+     "from_label": "Chapter 117"
+    }
+   ]
+  },
+  {
+   "chapter": 118,
+   "label": "Chapter 118",
+   "people": [
+    {
+     "name": "Mr. Curtiss",
+     "also": [],
+     "line": "…Langley machine not only lifted the weight it was designed to fly with, but also carried pontoon and other fittings, added by Mr. Curtiss to make flight from the water possible, which added 340 pounds to the original weight of the machine.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "Wright Brothers",
+     "also": [],
+     "line": "WHAT TWO BROTHERS ACCOMPLISHED FOR FLYING The Wright Brothers, for Wilbur Wright was joined by his brother Orville in the experiments, were the first to reap success from the seeds of Dr. Langley’s sowing.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "Mr. Chanute",
+     "also": [
+      "Mr. Octave Chanute"
+     ],
+     "line": "…not obvious until 1911, when the Smithsonian Institution published memoirs written by Dr. Langley in 1897, and some memoirs of Mr. Octave Chanute, a French engineer who resided in Chicago, and who forms one of the main connecting links.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "M. Bleriot",
+     "also": [],
+     "line": "With the exception of M. Bleriot it is doubtful if the others fully realized the source of their inspiration,—not to call it information.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "Mr. Wright",
+     "also": [],
+     "line": "To the Chanute machine, as described to him, Mr. Wright added first the idea of flexing or warping the wings, after the fashion set by the Lilienthals.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "Sir George Cayley",
+     "also": [],
+     "line": "…details of the aeroplane during the past century we find that a century ago Sir George Cayley built a machine on lines very similar to those accepted today, and he went so far as to foretell the necessity of developing the internal…",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "Mr. Horatio Phillips",
+     "also": [],
+     "line": "Mr. Horatio Phillips, an Englishman, discovered, and patented, the use of curved instead of flat surfaces for the planes.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "Mr. William Thaw",
+     "also": [],
+     "line": "For his early experiments Dr. Langley was afforded financial assistance by Mr. William Thaw of Pittsburg.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "M. Herring",
+     "also": [],
+     "line": "M. Herring to Mr. Chanute and by him transmitted to Mr. Wilbur Wright, finding expression in the Wright type of biplane.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "Mr. Wilbur Wright",
+     "also": [],
+     "line": "M. Herring to Mr. Chanute and by him transmitted to Mr. Wilbur Wright, finding expression in the Wright type of biplane.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "M. Farman",
+     "also": [],
+     "line": "M. Farman adopted the auxiliary planes used by the A.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "Mr. Rodman Wanamaker",
+     "also": [],
+     "line": "Mr. Rodman Wanamaker already has agreed to furnish the financial support for Mr. Curtiss’ attempt to build a machine to fly across the Atlantic Ocean, from America to Europe.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "Lieutenant Selfridge",
+     "also": [],
+     "line": "On the 17th, the tests were terminated by an accident in which Lieutenant Selfridge met his death and Mr. Wright was severely injured, so that he was not able to complete the tests until the following year.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    }
+   ]
+  },
+  {
+   "chapter": 162,
+   "label": "Chapter 162",
+   "people": [
+    {
+     "name": "Aeetes",
+     "also": [],
+     "line": "…us are familiar with the story of Jason who set sail on the Argo in search of the Golden Fleece, arrived at the kingdom of Aeetes, won the hand of Medea, the daughter of Aeetes, who eloped with him after he had secured the coveted fleece.",
+     "from": 162,
+     "from_label": "Chapter 162"
+    }
+   ]
+  },
+  {
+   "chapter": 231,
+   "label": "Chapter 231",
+   "people": [
+    {
+     "name": "Mr. Brunel",
+     "also": [],
+     "line": "The first shield was used by Mr. Brunel to make a tunnel across the Thames River at London, England.",
+     "from": 231,
+     "from_label": "Chapter 231"
+    },
+    {
+     "name": "Sir Thomas Cochrane",
+     "also": [],
+     "line": "…first real invention of compressed air for this purpose was made by Admiral Sir Thomas Cochrane who, in 1830, took out a patent for the use of compressed air to expel the water from the ground in shafts and tunnels and, by this means…",
+     "from": 231,
+     "from_label": "Chapter 231"
+    }
+   ]
+  },
+  {
+   "chapter": 253,
+   "label": "Chapter 253",
+   "people": [
+    {
+     "name": "Count Rumford",
+     "also": [],
+     "line": "About the end of the 18th century, however, it was shown by Benjamin Thompson (Count Rumford), that substances when rubbed give off heat.",
+     "from": 253,
+     "from_label": "Chapter 253"
+    }
+   ]
+  },
+  {
+   "chapter": 265,
+   "label": "Chapter 265",
+   "people": [
+    {
+     "name": "Lord Clarendon",
+     "also": [],
+     "line": "…head bare, to allow his wife’s maid to comb his hair and wash his ears; and Lord Clarendon, in his essay, speaking of the decay of respect due the aged, says “that in his younger days he never kept his hat on before those older than…",
+     "from": 265,
+     "from_label": "Chapter 265"
+    }
+   ]
+  },
+  {
+   "chapter": 273,
+   "label": "Chapter 273",
+   "people": [
+    {
+     "name": "Mr. Isaac Roberts",
+     "also": [],
+     "line": "Ball, in one of his lectures mentioned a photograph which had been obtained by Mr. Isaac Roberts representing a small part of the constellation of the Swan.",
+     "from": 273,
+     "from_label": "Chapter 273"
+    }
+   ]
+  },
+  {
+   "chapter": 288,
+   "label": "Chapter 288",
+   "people": [
+    {
+     "name": "Professor John Tyndall",
+     "also": [],
+     "line": "…learned men, puzzled their brains about it and searched for the answer long ago, until finally, as always happens when a lot of people study a subject, Professor John Tyndall, a noted scientist of the last century, discovered the answer.",
+     "from": 288,
+     "from_label": "Chapter 288"
+    }
+   ]
+  },
+  {
+   "chapter": 304,
+   "label": "Chapter 304",
+   "people": [
+    {
+     "name": "Dr. William Reid Clanny",
+     "also": [],
+     "line": "Dr. William Reid Clanny, a retired ship’s surgeon, was probably the first to undertake the task (in the year 1808), which he successfully finished with energy and skill.",
+     "from": 304,
+     "from_label": "Chapter 304"
+    }
+   ]
+  },
+  {
+   "chapter": 322,
+   "label": "Chapter 322",
+   "people": [
+    {
+     "name": "Dr. Bushnell",
+     "also": [
+      "Dr. David Bushnell"
+     ],
+     "line": "The first really serious attempt at submarine navigation was made by a Connecticut man, a Dr. David Bushnell, who lived at Saybrook during the Revolutionary War.",
+     "from": 322,
+     "from_label": "Chapter 322"
+    },
+    {
+     "name": "Mr. Holland",
+     "also": [],
+     "line": "Mr. Holland had, in 1894, received a contract for a submarine vessel for the United States Navy, and her construction was started in 1895.",
+     "from": 322,
+     "from_label": "Chapter 322"
+    },
+    {
+     "name": "General Washington",
+     "also": [],
+     "line": "General Washington complimented Dr. Bushnell on having so nearly accomplished the destruction of the frigate.",
+     "from": 322,
+     "from_label": "Chapter 322"
+    },
+    {
+     "name": "Mr. Lake",
+     "also": [],
+     "line": "Mr. Lake’s design of vessel was also provided with wheels to enable it to navigate on the water bed.",
+     "from": 322,
+     "from_label": "Chapter 322"
+    },
+    {
+     "name": "Mr. Baker",
+     "also": [],
+     "line": "In Europe, Gustave Zede, Goubet and Drzwiezki, and in this country Mr. Baker and Mr. John P.",
+     "from": 322,
+     "from_label": "Chapter 322"
+    }
+   ]
+  },
+  {
+   "chapter": 331,
+   "label": "Chapter 331",
+   "people": [
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "Penaud, a Frenchman, in experimenting with models, seems to have been the first to discover the necessity of vertical and horizontal rudders in maintaining balance.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "Queen Victoria",
+     "also": [],
+     "line": "From this latter date the production of fire was much facilitated, and a few years before Queen Victoria came to the throne, John Walker—a chemist of Stockton-on-Tees—produced the first friction matches of which there is any certain record.",
+     "from": 331,
+     "from_label": "Chapter 331"
+    }
+   ]
+  },
+  {
+   "chapter": 335,
+   "label": "Chapter 335",
+   "people": [
+    {
+     "name": "Egyptians",
+     "also": [],
+     "line": "So we find that in the time of the Egyptians, about fourteen or fifteen centuries B.C., an iron stylus was in use for marking on soapstone, limestone and waxed surfaces.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 336,
+   "label": "Chapter 336",
+   "people": [
+    {
+     "name": "Roman",
+     "also": [],
+     "line": "Caius indicates that he is Roman; Julius is the gentile name given him and the Caesar a sort of hereditary nickname.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 339,
+   "label": "Chapter 339",
+   "people": [
+    {
+     "name": "Vienna",
+     "also": [],
+     "line": "Austrians claim its invention for Casper Zollner, of Vienna, who cut straight grooves in the barrel’s bore.",
+     "from": 30,
+     "from_label": "Chapter 30"
+    },
+    {
+     "name": "Lord Mayor",
+     "also": [],
+     "line": "In the middle of the same century the Lord Mayor and Common Council applied to Parliament for power to light the streets of London better.",
+     "from": 339,
+     "from_label": "Chapter 339"
+    }
+   ]
+  },
+  {
+   "chapter": 346,
+   "label": "Chapter 346",
+   "people": [
+    {
+     "name": "Professor Conrad Roentgen",
+     "also": [
+      "Roentgen"
+     ],
+     "line": "For want of a better name to give to a disturbance which was not well understood, Roentgen called his discovery the X-Ray, but it is now frequently called in his honor the Roentgen ray.",
+     "from": 346,
+     "from_label": "Chapter 346"
+    }
+   ]
+  },
+  {
+   "chapter": 355,
+   "label": "Chapter 355",
+   "people": [
+    {
+     "name": "King Charles",
+     "also": [],
+     "line": "Tobias Hobson was a livery stable keeper at Cambridge, England, during the reign of King Charles I.",
+     "from": 355,
+     "from_label": "Chapter 355"
+    }
+   ]
+  },
+  {
+   "chapter": 361,
+   "label": "Chapter 361",
+   "people": [
+    {
+     "name": "Mr. Hanway",
+     "also": [],
+     "line": "Mr. Hanway is said to be the first man who walked in the streets of London with an open umbrella over his head to keep off the rain.",
+     "from": 361,
+     "from_label": "Chapter 361"
+    }
+   ]
+  },
+  {
+   "chapter": 366,
+   "label": "Chapter 366",
+   "people": [
+    {
+     "name": "Sir Edmund Becket",
+     "also": [],
+     "line": "This train is equipped with Dennison’s double three-legged gravity escapement, which was invented by Sir Edmund Becket, chiefly for use on the famous Westminster clock, installed in the Parliament Buildings, in London, England.",
+     "from": 366,
+     "from_label": "Chapter 366"
+    }
+   ]
+  },
+  {
+   "chapter": 395,
+   "label": "Chapter 395",
+   "people": [
+    {
+     "name": "Manila",
+     "also": [],
+     "line": "The bales are first opened up—in the case of Manila this means cutting the straw matting put on to protect the fiber in shipment.",
+     "from": 395,
+     "from_label": "Chapter 395"
+    }
+   ]
+  },
+  {
+   "chapter": 410,
+   "label": "Chapter 410",
+   "people": [
+    {
+     "name": "Mr. Morehouse",
+     "also": [
+      "Mr. Morehouse Etienne Girardot"
+     ],
+     "line": "Flannery, an Express Agent John Bunny Mr. Morehouse Etienne Girardot Clerk in Complaint Dept.",
+     "from": 410,
+     "from_label": "Chapter 410"
+    },
+    {
+     "name": "Mr. Morgan",
+     "also": [],
+     "line": "William Shea Mr. Morgan, Head of Tariff Dept.",
+     "from": 410,
+     "from_label": "Chapter 410"
+    },
+    {
+     "name": "Prof. Gordon George Stevens",
+     "also": [],
+     "line": "Albert Roccardi President of Company Anders Randolf Prof. Gordon George Stevens After a strenuous argument with Flannery, the local Express Agent, Mr. Morehouse refuses to pay the 30c charges on each of two guinea pigs shipped him…",
+     "from": 410,
+     "from_label": "Chapter 410"
+    }
+   ]
+  },
+  {
+   "chapter": 449,
+   "label": "Chapter 449",
+   "people": [
+    {
+     "name": "Captain Steer",
+     "also": [],
+     "line": "How Does a Captain Steer His Ship Across the Ocean?",
+     "from": 449,
+     "from_label": "Chapter 449"
+    }
+   ]
+  },
+  {
+   "chapter": 454,
+   "label": "Chapter 454",
+   "people": [
+    {
+     "name": "Mr. Nightingale",
+     "also": [],
+     "line": "…born, and when his song changes—to destroy the nest and contents, you would at once find Mr. Nightingale return to his beautiful song of love to inspire his mate to help him build another nest and start all over again to raise a family.",
+     "from": 454,
+     "from_label": "Chapter 454"
+    }
+   ]
+  },
+  {
+   "chapter": 469,
+   "label": "Chapter 469",
+   "people": [
+    {
+     "name": "Sir Humphry Davy",
+     "also": [],
+     "line": "The names of Sir Humphry Davy and Michael Faraday are inseparably connected with this advance.",
+     "from": 469,
+     "from_label": "Chapter 469"
+    }
+   ]
+  },
+  {
+   "chapter": 470,
+   "label": "Chapter 470",
+   "people": [
+    {
+     "name": "Government",
+     "also": [],
+     "line": "The English Government passed a bill calling for uniform postage of One Penny in 1840 and furnished envelopes bearing stamps printed on them.",
+     "from": 105,
+     "from_label": "Chapter 105"
+    },
+    {
+     "name": "Scotchman",
+     "also": [],
+     "line": "He worked along the lines laid down by the unknown Scotchman, whom we have supposed to be Charles Morrison.",
+     "from": 470,
+     "from_label": "Chapter 470"
+    },
+    {
+     "name": "Sir Francis Ronalds",
+     "also": [],
+     "line": "Sir Francis Ronalds’ invention cost him much care, anxiety and money.",
+     "from": 470,
+     "from_label": "Chapter 470"
+    }
+   ]
+  },
+  {
+   "chapter": 471,
+   "label": "Chapter 471",
+   "people": [
+    {
+     "name": "Sir William Fothergill Cooke",
+     "also": [],
+     "line": "In England Sir Charles Wheatstone and Sir William Fothergill Cooke worked out a practical method and instruments, which with few changes, are in use to-day.",
+     "from": 471,
+     "from_label": "Chapter 471"
+    }
+   ]
+  },
+  {
+   "chapter": 472,
+   "label": "Chapter 472",
+   "people": [
+    {
+     "name": "Professor Morse",
+     "also": [],
+     "line": "…instrument, saying that the Morse invention “preceded the three European inventions” and that it would be impossible to examine the latter without perceiving at once “the decided superiority of the one invented by Professor Morse.”",
+     "from": 472,
+     "from_label": "Chapter 472"
+    },
+    {
+     "name": "Dr. Jackson",
+     "also": [],
+     "line": "While on a voyage from Havre to America in 1832 he met on board ship a Dr. Jackson, who told him of the latest scientific discoveries in regard to the electric current and the electro-magnet.",
+     "from": 472,
+     "from_label": "Chapter 472"
+    }
+   ]
+  },
+  {
+   "chapter": 473,
+   "label": "Chapter 473",
+   "people": [
+    {
+     "name": "Alfred Vail",
+     "also": [],
+     "line": "With the apparatus devised by Morse and his partner Alfred Vail, a message was sent from Washington to Baltimore in 1844.",
+     "from": 472,
+     "from_label": "Chapter 472"
+    },
+    {
+     "name": "Uncle Sam Helped Build",
+     "also": [],
+     "line": "Uncle Sam Helped Build the First Telegraph Line.",
+     "from": 473,
+     "from_label": "Chapter 473"
+    }
+   ]
+  },
+  {
+   "chapter": 475,
+   "label": "Chapter 475",
+   "people": [
+    {
+     "name": "Mr. Field",
+     "also": [],
+     "line": "While many doubted the feasibility of the project and others thought it the dream of a disordered brain, Mr. Field found many who believed in him and his idea and who loaned him their financial support for the undertaking.",
+     "from": 475,
+     "from_label": "Chapter 475"
+    }
+   ]
+  },
+  {
+   "chapter": 483,
+   "label": "Chapter 483",
+   "people": [
+    {
+     "name": "Mr. Marconi",
+     "also": [],
+     "line": "During the year following Mr. Marconi gave several demonstrations to the officials of the various European governments and communication was established up to 34 miles.",
+     "from": 483,
+     "from_label": "Chapter 483"
+    },
+    {
+     "name": "Lord Kelvin",
+     "also": [],
+     "line": "On June 3, 1898, Lord Kelvin visited this station and sent the first paid Marconigram.",
+     "from": 483,
+     "from_label": "Chapter 483"
+    }
+   ]
+  },
+  {
+   "chapter": 491,
+   "label": "Chapter 491",
+   "people": [
+    {
+     "name": "Uncle Sam",
+     "also": [],
+     "line": "The name Uncle Sam is a jocular name long in use for the Government of the United States.",
+     "from": 491,
+     "from_label": "Chapter 491"
+    },
+    {
+     "name": "Uncle Sam Wilson",
+     "also": [],
+     "line": "He said in reply that he did not know but thought they probably meant Elbert Anderson and Uncle Sam Wilson, and that they had left off the W which would stand for Wilson.",
+     "from": 491,
+     "from_label": "Chapter 491"
+    },
+    {
+     "name": "Uncle Sam Originate",
+     "also": [],
+     "line": "How Did the Name Uncle Sam Originate?",
+     "from": 491,
+     "from_label": "Chapter 491"
+    }
+   ]
+  },
+  {
+   "chapter": 517,
+   "label": "Chapter 517",
+   "people": [
+    {
+     "name": "Persians",
+     "also": [],
+     "line": "Other nations, such as the early Chinese, the Persians, the Hindus and the Hebrews, had stringed instruments much resembling the lyre.",
+     "from": 517,
+     "from_label": "Chapter 517"
+    }
+   ]
+  },
+  {
+   "chapter": 544,
+   "label": "Chapter 544",
+   "people": [
+    {
+     "name": "Sir Walter Raleigh",
+     "also": [],
+     "line": "Sir Walter Raleigh took it to England, Jean Nicot, whose name is immortalized in nicotine, introduced it to the French; adventurous traders brought the seed to Turkey and Syria, and Spanish argosies carried it westward from Mexico to the…",
+     "from": 544,
+     "from_label": "Chapter 544"
+    }
+   ]
+  },
+  {
+   "chapter": 555,
+   "label": "Chapter 555",
+   "people": [
+    {
+     "name": "President",
+     "also": [],
+     "line": "The matter finally reaches the President, who writes a friend, a Zoological Professor.",
+     "from": 410,
+     "from_label": "Chapter 410"
+    }
+   ]
+  },
+  {
+   "chapter": 556,
+   "label": "Chapter 556",
+   "people": [
+    {
+     "name": "Sir William Herschel",
+     "also": [],
+     "line": "The system was first used by the police in the Province of Bengal, India, at the instigation of Sir William Herschel.",
+     "from": 556,
+     "from_label": "Chapter 556"
+    },
+    {
+     "name": "Prof. Purkinje",
+     "also": [],
+     "line": "Then, in 1823, Prof. Purkinje, of Breslau, read a paper before the University of Breslau on the subject.",
+     "from": 556,
+     "from_label": "Chapter 556"
+    },
+    {
+     "name": "Mr. Francis Galton",
+     "also": [],
+     "line": "Mr. Francis Galton, the famous traveler and scientist, was perhaps the first to give serious attention to the subject of finger prints.",
+     "from": 556,
+     "from_label": "Chapter 556"
+    },
+    {
+     "name": "M. Bertillon",
+     "also": [],
+     "line": "Compared to anthropometry, for instance, invented by M. Bertillon, in which measurements of certain portions of the body are relied upon as a medium of identification, the finger-print system is certainly preferable.",
+     "from": 556,
+     "from_label": "Chapter 556"
+    }
+   ]
+  },
+  {
+   "chapter": 560,
+   "label": "Chapter 560",
+   "people": [
+    {
+     "name": "Queen Bee",
+     "also": [],
+     "line": "What Does the Queen Bee Do?",
+     "from": 560,
+     "from_label": "Chapter 560"
+    }
+   ]
+  },
+  {
+   "chapter": 568,
+   "label": "Chapter 568",
+   "people": [
+    {
+     "name": "Men",
+     "also": [],
+     "line": "Men thought at one time that a ship would sink if made of iron, and therefore built all of their ships of wood.",
+     "from": 92,
+     "from_label": "Chapter 92"
+    }
+   ]
+  },
+  {
+   "chapter": 574,
+   "label": "Chapter 574",
+   "people": [
+    {
+     "name": "Gordon McKay",
+     "also": [],
+     "line": "This invention of Blake’s was purchased by Gordon McKay, who spent large sums of money in perfecting it, and the first machine was established in Lynn in 1861.",
+     "from": 573,
+     "from_label": "Chapter 573"
+    },
+    {
+     "name": "M. Co",
+     "also": [],
+     "line": "M. Co.",
+     "from": 574,
+     "from_label": "Chapter 574"
+    }
+   ]
+  }
+ ]
+}

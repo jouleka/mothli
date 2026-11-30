@@ -1,0 +1,609 @@
+{
+ "slug": "eloisa",
+ "rank": 91,
+ "built": "2026-11-30",
+ "pg": 76639,
+ "title": "Eloisa : $b Or, A Series of Original Letters",
+ "author": "Jean-Jacques Rousseau",
+ "blurb": "This book concerns the forbidden love between a middle-rank tutor named St. Preux and his aristocratic student, the titular Eloisa.",
+ "genres": [
+  "Classics",
+  "Romance"
+ ],
+ "minutes": 1207,
+ "short": "Eloisa",
+ "chapters": 173,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Eloisa",
+     "also": [],
+     "line": "No, charming Eloisa; your beauty might have dazzled my eyes, but it never would have misled my heart, had it not been animated with something yet more powerful.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Chaillot",
+     "also": [],
+     "line": "Is my dear cousin resolved to spend her whole life in bewailing her poor Chaillot, and will she forget the living because of the dead?",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Baron D'Etange",
+     "also": [],
+     "line": "Alas! my poor cousin——if there was the least glimmering——Baron D'Etange consent to give his daughter, his only child, to the son of an inconsiderable tradesman, without fortune!",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "label": "Chapter 34",
+   "people": [
+    {
+     "name": "Clara",
+     "also": [],
+     "line": "O Clara! strange things have happened since your departure.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 39,
+   "label": "Chapter 39",
+   "people": [
+    {
+     "name": "Mrs. Belon",
+     "also": [],
+     "line": "As I recovered from my confusion by degrees, I perceived your distress, till, by Mrs. Belon’s coming up to you, you was relieved.",
+     "from": 39,
+     "from_label": "Chapter 39"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter 40",
+   "people": [
+    {
+     "name": "M. Roguin",
+     "also": [],
+     "line": "I had almost forgot to tell you that M. Roguin made me the offer of a company in the regiment he is raising for the king of Sardinia.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "label": "Chapter 45",
+   "people": [
+    {
+     "name": "Mr. Merveilleux",
+     "also": [],
+     "line": "You will then go to Mr. Merveilleux, and try to obtain the young man’s release; spare neither money nor intreaties.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "label": "Chapter 46",
+   "people": [
+    {
+     "name": "M. Merveilleux",
+     "also": [],
+     "line": "M. Merveilleux stays at Neufchatel about a week longer, and Claud Anet is to set out in three or four days with the rest of the recruits.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "M. Marveilleux",
+     "also": [],
+     "line": "…heart on it; but I have been so teased for three years rent due last Easter, that not knowing where to get so much money, the young man listed at once in M. Marveilleux’s company, and brought me all the money he had received for enlisting.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "label": "Chapter 52",
+   "people": [
+    {
+     "name": "Love",
+     "also": [],
+     "line": "Love from henceforward can be the only guardian of your virtue.",
+     "from": 37,
+     "from_label": "Chapter 37"
+    }
+   ]
+  },
+  {
+   "chapter": 71,
+   "label": "Chapter 71",
+   "people": [
+    {
+     "name": "Hans",
+     "also": [],
+     "line": "Hans is not yet come.",
+     "from": 34,
+     "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 77,
+   "label": "Chapter 77",
+   "people": [
+    {
+     "name": "Mr. Wolmar",
+     "also": [],
+     "line": "…that, at an age of sedateness and maturity, a man of so cold a disposition as Mr. Wolmar should be so taken with you at first sight; that a whole family should be unanimous to idolize you; that you should be as much the darling of a man…",
+     "from": 77,
+     "from_label": "Chapter 77"
+    }
+   ]
+  },
+  {
+   "chapter": 83,
+   "label": "Chapter 83",
+   "people": [
+    {
+     "name": "Baron D’Etange",
+     "also": [],
+     "line": "My lord’s conversation with the Baron D’Etange, and his peremptory manner, which I took to be affected, the quarrel which ensued.",
+     "from": 83,
+     "from_label": "Chapter 83"
+    }
+   ]
+  },
+  {
+   "chapter": 88,
+   "label": "Chapter 88",
+   "people": [
+    {
+     "name": "Marini",
+     "also": [],
+     "line": "She says, it is to teach you to respect Marini, whom she patronizes and you have the presumption to ridicule.",
+     "from": 88,
+     "from_label": "Chapter 88"
+    }
+   ]
+  },
+  {
+   "chapter": 91,
+   "label": "Chapter 91",
+   "people": [
+    {
+     "name": "Regianino",
+     "also": [],
+     "line": "…to that which my brother gave me for their poetry; and for which I have been so well prepared by you, that I perceive easily the cadence of the verse: and, if may believe Regianino, have already a tolerable notion of the true accent .",
+     "from": 58,
+     "from_label": "Chapter 58"
+    },
+    {
+     "name": "Mr. Pope",
+     "also": [],
+     "line": "M. de Crouzas has lately given us a refutation of the ethic epistles of Mr. Pope, which I have read, but it did not please me.",
+     "from": 91,
+     "from_label": "Chapter 91"
+    },
+    {
+     "name": "Mr. Bosquet",
+     "also": [],
+     "line": "It is for you to write to me under a fictitious name; as for example, that of Mr. Bosquet, and to send your letters under cover addressed to Regianino, whom I shall take care to instruct.",
+     "from": 91,
+     "from_label": "Chapter 91"
+    }
+   ]
+  },
+  {
+   "chapter": 93,
+   "label": "Chapter 93",
+   "people": [
+    {
+     "name": "M. Sylvester",
+     "also": [],
+     "line": "I have delivered into Mr. Orbe’s hands a packet which he has engaged to forward to M. Sylvester, from whom you will receive it; but I caution you, my dear friend, not to open it, till you retire into your own chamber, and are quite alone.",
+     "from": 93,
+     "from_label": "Chapter 93"
+    }
+   ]
+  },
+  {
+   "chapter": 95,
+   "label": "Chapter 95",
+   "people": [
+    {
+     "name": "Mr. Silvester",
+     "also": [],
+     "line": "Since the receipt of your letter, I have been daily with Mr. Silvester, to see after the packet you mentioned: but my impatience has been seven times disappointed.",
+     "from": 95,
+     "from_label": "Chapter 95"
+    }
+   ]
+  },
+  {
+   "chapter": 103,
+   "label": "Chapter 103",
+   "people": [
+    {
+     "name": "Baroness D’Etange",
+     "also": [],
+     "line": "To The Baroness D’Etange.",
+     "from": 103,
+     "from_label": "Chapter 103"
+    }
+   ]
+  },
+  {
+   "chapter": 117,
+   "label": "Chapter 117",
+   "people": [
+    {
+     "name": "Bab",
+     "also": [],
+     "line": "My mother choses to leave her own woman behind; Bab, therefore, will be considered as a kind of governess to me.",
+     "from": 42,
+     "from_label": "Chapter 42"
+    }
+   ]
+  },
+  {
+   "chapter": 121,
+   "label": "Chapter 121",
+   "people": [
+    {
+     "name": "Being",
+     "also": [],
+     "line": "Being in doubt concerning your resolution, I write to you, unknown to your friend; lest a refusal on your part should ruin at once the expectations I have formed of the good effects my care and advice may have upon his mind.",
+     "from": 75,
+     "from_label": "Chapter 75"
+    },
+    {
+     "name": "M. Wolmar",
+     "also": [],
+     "line": "They entered into secret engagements, and M. Wolmar, who had some affairs to settle in one of the northern courts, where his family and fortune were, desired time, and took leave upon their mutual engagement.",
+     "from": 121,
+     "from_label": "Chapter 121"
+    },
+    {
+     "name": "Mr. Perret",
+     "also": [],
+     "line": "Whenever I should discover evident symptoms of my pregnancy, I was determined to make a public declaration of my condition to Mr. Perret, [43] in the presence of the whole family.",
+     "from": 121,
+     "from_label": "Chapter 121"
+    }
+   ]
+  },
+  {
+   "chapter": 124,
+   "label": "Chapter 124",
+   "people": [
+    {
+     "name": "Cato",
+     "also": [],
+     "line": "Did Caesar send a challenge to Cato, or Pompey to Caesar, for their many reciprocal affronts?",
+     "from": 63,
+     "from_label": "Chapter 63"
+    }
+   ]
+  },
+  {
+   "chapter": 128,
+   "label": "Chapter 128",
+   "people": [
+    {
+     "name": "Mr. George Anson",
+     "also": [
+      "Mr. Anson"
+     ],
+     "line": "The commodore is Mr. George Anson, a brave and experienced officer, and an old friend of mine.",
+     "from": 128,
+     "from_label": "Chapter 128"
+    }
+   ]
+  },
+  {
+   "chapter": 130,
+   "label": "Chapter 130",
+   "people": [
+    {
+     "name": "Mrs. Wolmar",
+     "also": [],
+     "line": "From Mrs. Wolmar to Mrs. Orbe.",
+     "from": 130,
+     "from_label": "Chapter 130"
+    }
+   ]
+  },
+  {
+   "chapter": 132,
+   "label": "Chapter 132",
+   "people": [
+    {
+     "name": "Europeans",
+     "also": [],
+     "line": "I have seen South-America, that vast continent which for want of arms has been obliged to submit to the Europeans, who have made it a desert, in order to secure their dominion.",
+     "from": 132,
+     "from_label": "Chapter 132"
+    }
+   ]
+  },
+  {
+   "chapter": 138,
+   "label": "Chapter 138",
+   "people": [
+    {
+     "name": "Madam Belon",
+     "also": [],
+     "line": "…is altered for the worse in one respect, which is, that he takes rather more notice of people who speak to him, which he cannot do but to your prejudice; nevertheless, I hope that I shall be able to reconcile him to Madam Belon.",
+     "from": 138,
+     "from_label": "Chapter 138"
+    }
+   ]
+  },
+  {
+   "chapter": 139,
+   "label": "Chapter 139",
+   "people": [
+    {
+     "name": "Swiss",
+     "also": [],
+     "line": "The only compliment which they made me, when they heard that I was a Swiss, was that they looked upon me as a brother, and I ought therefore to think myself at home.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Claud Anet",
+     "also": [
+      "Anet"
+     ],
+     "line": "Claud Anet (formerly in your father’s service) is a very sober discreet person, master of a good trade, and has taken a liking to me.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "This would be insupportable to the gallantry of a Frenchman, especially as the women of this country are in general so extremely handsome that one can hardly bear to be attended by the maid.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Italians",
+     "also": [],
+     "line": "The Italians, who live a great deal on vegetables, are soft and effeminate.",
+     "from": 139,
+     "from_label": "Chapter 139"
+    }
+   ]
+  },
+  {
+   "chapter": 140,
+   "label": "Chapter 140",
+   "people": [
+    {
+     "name": "Lord Cobham",
+     "also": [],
+     "line": "Such, for example, is Lord Cobham’s celebrated park at Stow.",
+     "from": 140,
+     "from_label": "Chapter 140"
+    }
+   ]
+  },
+  {
+   "chapter": 149,
+   "label": "Chapter 149",
+   "people": [
+    {
+     "name": "Fanny",
+     "also": [],
+     "line": "Can you be unmoved at my Fanny’s filial piety, at the integrity of her sentiments, and the simplicity of her innocence?",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Plato",
+     "also": [],
+     "line": "Have you forgot our dispute, when we were reading your Republic of Plato , about the moral distinction between the sexes?",
+     "from": 52,
+     "from_label": "Chapter 52"
+    }
+   ]
+  },
+  {
+   "chapter": 152,
+   "label": "Chapter 152",
+   "people": [
+    {
+     "name": "Harriot",
+     "also": [],
+     "line": "Harriot, who begins to know how to handle her needle, sat at work before Fanny, who was weaving lace, and rested her cushion on the back of her little chair.",
+     "from": 149,
+     "from_label": "Chapter 149"
+    },
+    {
+     "name": "Mamma",
+     "also": [],
+     "line": "Mamma, my little mamma shall settle it.",
+     "from": 138,
+     "from_label": "Chapter 138"
+    }
+   ]
+  },
+  {
+   "chapter": 153,
+   "label": "Chapter 153",
+   "people": [
+    {
+     "name": "Parisians",
+     "also": [],
+     "line": "It is not the Parisians that I study, but the inhabitants of a great city; and I know not whether the remarks I have made be not as applicable to those of Rome and London, as of Paris.",
+     "from": 89,
+     "from_label": "Chapter 89"
+    }
+   ]
+  },
+  {
+   "chapter": 157,
+   "label": "Chapter 157",
+   "people": [
+    {
+     "name": "Frenchwoman",
+     "also": [],
+     "line": "The child, seeing them both without motion, made such loud lamentations as soon brought the little Frenchwoman into the room; the one clung about her mother, the other ran to her mistress.",
+     "from": 152,
+     "from_label": "Chapter 152"
+    }
+   ]
+  },
+  {
+   "chapter": 158,
+   "label": "Chapter 158",
+   "people": [
+    {
+     "name": "Laura",
+     "also": [],
+     "line": "My lord easily gave in to my design; and, exceeding even the bounds of complaisance, perhaps to punish my importunities, by alarming me on the other side, affected a much greater warmth of passion for Laura than he really felt.",
+     "from": 158,
+     "from_label": "Chapter 158"
+    }
+   ]
+  },
+  {
+   "chapter": 159,
+   "label": "Chapter 159",
+   "people": [
+    {
+     "name": "Christianity",
+     "also": [],
+     "line": "This application however of the maxims of Christianity is very ill calculated to satisfy our judgment.",
+     "from": 124,
+     "from_label": "Chapter 124"
+    }
+   ]
+  },
+  {
+   "chapter": 164,
+   "label": "Chapter 164",
+   "people": [
+    {
+     "name": "Mr. Miol",
+     "also": [],
+     "line": "We had learnt of Mr. Miol, that your marriage was broken off; but she was ignorant of the part St. Preux had in that event: and you may be assured it will give her great pleasure to be informed of all he has done to merit your beneficence…",
+     "from": 164,
+     "from_label": "Chapter 164"
+    }
+   ]
+  },
+  {
+   "chapter": 165,
+   "label": "Chapter 165",
+   "people": [
+    {
+     "name": "Geneva",
+     "also": [],
+     "line": "He had formerly told me that he intended to pass the winter at Geneva, the summer at Lausanne and that he would come to Vevey before he returned into Italy.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    }
+   ]
+  },
+  {
+   "chapter": 168,
+   "label": "Chapter 168",
+   "people": [
+    {
+     "name": "Mrs. Guyon",
+     "also": [],
+     "line": "Thus that Mrs. Guyon you mention, had in my opinion done better to have carefully discharged her duty as mistress of her family, to have educated her children in the Christian faith; and to have governed her servants prudently, than to…",
+     "from": 168,
+     "from_label": "Chapter 168"
+    }
+   ]
+  },
+  {
+   "chapter": 171,
+   "label": "Chapter 171",
+   "people": [
+    {
+     "name": "Deity",
+     "also": [],
+     "line": "With these kind of reasoners, the Deity himself is not a free agent, and the word liberty is in fact a term of no meaning.",
+     "from": 167,
+     "from_label": "Chapter 167"
+    },
+    {
+     "name": "Mr. Bouffon",
+     "also": [],
+     "line": "“Mr. Bouffon, when it is necessary to flatter a timid patient as to the danger of his case, the precaution is humane, and I approve of it; but it is a piece of cruelty to lavish equally on all, the disagreeable remedies which to many may…",
+     "from": 171,
+     "from_label": "Chapter 171"
+    }
+   ]
+  },
+  {
+   "chapter": 173,
+   "label": "Chapter 173",
+   "people": [
+    {
+     "name": "Caesar",
+     "also": [],
+     "line": "Did Caesar send a challenge to Cato, or Pompey to Caesar, for their many reciprocal affronts?",
+     "from": 63,
+     "from_label": "Chapter 63"
+    },
+    {
+     "name": "Locke",
+     "also": [],
+     "line": "…it, and saying aloud to the next person, There goes Mr. Such-a-one! [78] Locke himself, the sagacious Locke, has forgot it, instructing us rather in the things we ought to require of our children, than in the means. [79] This…",
+     "from": 173,
+     "from_label": "Chapter 173"
+    },
+    {
+     "name": "Mr. Richardson",
+     "also": [],
+     "line": "…shew that she was ashamed, and would be despised; not one female of spirit would take notice of her. [41] Mr. Richardson makes a jest of these attachments founded at first sight, and founded on an unaccountable congeniality of nature.",
+     "from": 173,
+     "from_label": "Chapter 173"
+    },
+    {
+     "name": "M. D’Alembert",
+     "also": [],
+     "line": "…and shew that we are acquainted with the mode of the day. [53] In my Letter to M. D’Alembert, concerning the theatres, I have transcribed the following passage and some others; but as I was then preparing this edition, I thought it better…",
+     "from": 173,
+     "from_label": "Chapter 173"
+    },
+    {
+     "name": "Mr. Such-a-one",
+     "also": [],
+     "line": "…his equipage, admiring it, and saying aloud to the next person, There goes Mr. Such-a-one! [78] Locke himself, the sagacious Locke, has forgot it, instructing us rather in the things we ought to require of our children, than in the…",
+     "from": 173,
+     "from_label": "Chapter 173"
+    }
+   ]
+  }
+ ]
+}

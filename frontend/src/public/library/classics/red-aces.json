@@ -1,0 +1,627 @@
+{
+ "slug": "red-aces",
+ "rank": 274,
+ "built": "2026-11-30",
+ "pg": 76541,
+ "title": "Red Aces : $b Being Three Cases of Mr. Reeder",
+ "author": "Edgar Wallace",
+ "blurb": "\"Red aces: Being three cases of Mr. Reeder\" by Edgar Wallace is a collection of detective stories written in the early 20th century. It follows the mild, methodical investigator J.G. Reeder as he untangles coolly executed crimes rooted in money, fraud, and murder around London.",
+ "genres": [
+  "Mystery & crime",
+  "Short stories"
+ ],
+ "minutes": 281,
+ "short": "Red Aces",
+ "chapters": 27,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Mr. Reeder",
+     "also": [],
+     "line": "In the middle of the dinner the subject of Mr. Reeder arose again.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Machfield",
+     "also": [
+      "Mr. Rufus Machfield"
+     ],
+     "line": "Except Mr. Rufus Machfield, the confident in question, he had no friends.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Kenneth McKay",
+     "also": [
+      "Kenneth"
+     ],
+     "line": "Kenneth was a member of an inexpensive London club which sheltered at least one sympathetic soul.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Rufus",
+     "also": [],
+     "line": "He had called at the Leffingham that evening especially to see Rufus and confide his worries.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Ken",
+     "also": [],
+     "line": "“Even I admit that,” said Ken, rubbing his untidy hair.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Mr. Wentford",
+     "also": [
+      "Wentford"
+     ],
+     "line": "“It is old Wentford,” said the policeman.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Enward",
+     "also": [
+      "Enward"
+     ],
+     "line": "Mr. Enward, the lawyer, asked nervously.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Henry",
+     "also": [],
+     "line": "“He is dead, Henry,” said Mr. Enward severely, “and a dead person has no property.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Henry Green",
+     "also": [],
+     "line": "“This is my clerk, Mr. Henry Green.”",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Inspector Gaylor",
+     "also": [],
+     "line": "He was staring into the fire, the cigarette drooping limply from his mouth, on his face an air of unsettled melancholy; he did not even turn his head to address Inspector Gaylor.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Miss Lynn",
+     "also": [],
+     "line": "Miss Lynn acts as her uncle’s secretary, all of which facts, I think, gentlemen, you should know.”",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Mr. Gaylor",
+     "also": [],
+     "line": "“There is nothing to tell, my dear Mr. Gaylor; merely suspicion, bred, as I said, in my peculiarly morbid mind, having perhaps no foundation in fact.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Mr. Kingfether",
+     "also": [
+      "Kingfether"
+     ],
+     "line": "Mr. Kingfether, the sub-manager of the Beaconsfield branch of the Great Central Bank, read this account and was rightly agitated.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. McKay",
+     "also": [],
+     "line": "The search fell off because—um—Mr. McKay owed me money.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. George McKay",
+     "also": [],
+     "line": "Mr. McKay—Mr. George McKay did not leave his house last night, and at the moment the murder was committed was entertaining the—um—vicar to dinner.”",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mr. Lynn",
+     "also": [],
+     "line": "“Because I—um—was the incompetent private detective engaged to find Mr. Lynn, or, as he called himself, Mr. Wentford.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Mrs. Coleforth-Ebling",
+     "also": [],
+     "line": "“Perhaps you will come and see me one day—I am Mrs. Coleforth-Ebling, and my ’phone number—do write this down——”",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Ena",
+     "also": [],
+     "line": "CHAPTER VIII When her visitor was gone, Ena opened the letter he had left with her, read a few lines of it, then threw letter and envelope into the fire.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Margot",
+     "also": [],
+     "line": "Kenneth went over to Beaconsfield every morning on his noisy motor-bicycle and came back every night, sometimes very late, because Margot lived in London.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Grible",
+     "also": [],
+     "line": "She offered the woman tea, and Mrs. Grible, who said very little, embarrassed her by making it.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mrs. Reeder",
+     "also": [],
+     "line": "I did not know you were entertaining Mr. and Mrs. Reeder.”",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 10",
+   "people": [
+    {
+     "name": "Monsieur Lamontaine",
+     "also": [
+      "Lamontaine"
+     ],
+     "line": "So they went together to the little flat in Park Lane, and Lamontaine, the pallid, middle-aged valet who spoke English with no trace of a foreign accent, prepared a meal that justified the praise of his master.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Jake",
+     "also": [],
+     "line": "It reminded Jake that the barefaced perjury of Mr. J.G.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Vladimir",
+     "also": [],
+     "line": "He wore no collar or tie—when Vladimir reached his fourth whisky he invariably discarded these—and he spoke loudly of a diamond clasp of fabulous value.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mr. Litnoff",
+     "also": [],
+     "line": "Mr. Litnoff smiled, and bowed gracefully and stepped lightly from the dock.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "M. Prison",
+     "also": [],
+     "line": "To Jake came a letter from one who had been recently discharged from the hospitality of H.M. Prison at Princeton.",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Miss Gillette",
+     "also": [],
+     "line": "There were moments when he saw himself walking into the next room and addressing Miss Gillette in firm but fatherly tones.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Dr. Ingham",
+     "also": [],
+     "line": "Dr. Ingham looked a painful enquiry.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Seafield",
+     "also": [
+      "Seafield"
+     ],
+     "line": "Tommy and this man Seafield were at Oxford together, and when they came down they started a motor-car agency.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Public Prosecutor",
+     "also": [],
+     "line": "Besides, if Reeder was entering or had entered the Public Prosecutor’s Department, he would occupy a rank equivalent to superintendent.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Ralph",
+     "also": [
+      "Mr. Lance Ralph"
+     ],
+     "line": "“This morning I had a call from Mr. Ralph’s daughter.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Schmidt",
+     "also": [],
+     "line": "Mr. Schmidt, though a very healthy-looking gentleman, was an invalid.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Joan",
+     "also": [],
+     "line": "“Joan has a great friend in your office.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mrs. Adderly",
+     "also": [],
+     "line": "I was talking to Mrs. Adderly this afternoon about him.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Tommy",
+     "also": [],
+     "line": "Tommy and this man Seafield were at Oxford together, and when they came down they started a motor-car agency.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Miss Ralph",
+     "also": [],
+     "line": "“Miss Ralph had a fiancé—a young man in a prosperous business, as she tells me, who also vanished, leaving his partner——”",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Duke Alexander",
+     "also": [],
+     "line": "“Presented to me by the Grand Duke Alexander on the occasion of my performance in ‘ Revisor ’.”",
+     "from": 13,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Mr. Gelpin",
+     "also": [
+      "Gelpin"
+     ],
+     "line": "I was trying to trace a man named Gelpin, who was one of the biggest shareholders and one of the biggest dupes.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Mr. Benny Edelsheim",
+     "also": [
+      "Mr. Edelsheim",
+      "Edelsheim"
+     ],
+     "line": "Mr. Reeder poured out another cup of coffee, and from the warming effect of the fire and the hot drink Mr. Benny Edelsheim grew a little more confident.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Benny",
+     "also": [],
+     "line": "Benny munched the seed cake with an agonized expression; it was obvious he did not like seed cake, but his hunger had compelled him to overcome his scruples.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Pizarro",
+     "also": [],
+     "line": "“Never… he never spoke about jewellery except—that was years ago when I first met Frank—Daddy put some money into the Pizarro expedition and so did Frank; they were awfully enthusiastic about it.”",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mrs. Ingham",
+     "also": [],
+     "line": "With Mrs. Ingham the Pizarro case is an obsession.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Bloomsbury",
+     "also": [],
+     "line": "He parked his machine in a Bloomsbury square and made his way on foot to a big mansion block behind Gower Street.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Thomas",
+     "also": [],
+     "line": "“I expect poor Thomas was terribly disappointed,” said Mrs. Ingham.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Anton",
+     "also": [],
+     "line": "Dr. Ingham has been most kind and I shall never be sufficiently grateful to you for having been unconsciously instrumental in bringing Mr. Anton into touch with him.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Ingham",
+     "also": [],
+     "line": "“I didn’t hear you come in—you scare the life out of me sometimes,” she complained, and added: “Mr. Ingham is here.”",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Johnny Southers",
+     "also": [
+      "Johnny"
+     ],
+     "line": "He would stand in his back garden for hours discussing with the man next door the eccentricities of laying hens, and his acquaintance with Johnny Southers began in a fowl-house.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Desboyne",
+     "also": [
+      "Mr. Clive Desboyne"
+     ],
+     "line": "It was brought home to him when Mr. Clive Desboyne called in his glittering coupé to take Anna to a dinner-dance.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Joe Attymar",
+     "also": [
+      "Captain Attymar",
+      "Mr. Attymar"
+     ],
+     "line": "Joe Attymar’s house did not properly stand in the lane at all, and Shadwick Lane was only remotely interested in the barge-master, for the curious reason that he could reach his house and yard by Shadwick Passage, a tortuous alley that…",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Ligsey",
+     "also": [],
+     "line": "Ligsey went forward to where his youthful assistant sat on an overturned bucket, softly playing a mouth-organ.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Mr. Southers",
+     "also": [],
+     "line": "Mr. Southers did not seem disposed at the moment to offer a fuller explanation.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Mr. John Southers",
+     "also": [],
+     "line": "It was then that Mr. Reeder saw that one of the contestants was Mr. John Southers.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Anna Welford",
+     "also": [
+      "Miss Welford",
+      "Anna"
+     ],
+     "line": "Anna Welford lived in the house opposite, so that it may be said that the scene was set, for the curious tragedy of Joe Attymar, on a very small stage.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Monsatta",
+     "also": [],
+     "line": "…by the hundredweight, Lefere, the clever wholesale engraver of lire notes, Monsatta, who specialized in English fivers, Madame Pensa of Pisa, who for many years was the chief distributor of forged money in Eastern and Southern Europe…",
+     "from": 19,
+     "from_label": "Chapter 19"
+    },
+    {
+     "name": "Madame Pensa",
+     "also": [],
+     "line": "…wholesale engraver of lire notes, Monsatta, who specialized in English fivers, Madame Pensa of Pisa, who for many years was the chief distributor of forged money in Eastern and Southern Europe, Al Selinski, the paper maker, Don Leishmer…",
+     "from": 19,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Mason",
+     "also": [],
+     "line": "“I don’t see what there is fascinating about it,” said Mason, who did not know Mr. Reeder very well.",
+     "from": 18,
+     "from_label": "Chapter 18"
+    },
+    {
+     "name": "Miss Rosie Loop",
+     "also": [
+      "Miss Rosie"
+     ],
+     "line": "Miss Rosie Loop did not suggest romance; she was short, rather stout, had bad teeth and a red face; but for the moment she was important, and might not have seen Mr. Reeder but for the mistaken idea she had that he was associated with the…",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Rosie",
+     "also": [],
+     "line": "“I haven’t told the press yet,” said Rosie, who had a surprisingly shrill voice for one so equipped by nature for the deeper tones.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Master Hobbs",
+     "also": [],
+     "line": "The disconsolate Master Hobbs was still on board, and even the fact that he was now commander did not compensate him for his loneliness, though apparently the police had supplied him with food and had arranged to relieve him that evening.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 23",
+   "people": [
+    {
+     "name": "Chief Constable",
+     "also": [],
+     "line": "…to the big building on the Thames Embankment, sought, nay, demanded, an interview with the Chief Constable, who should have been at home and in bed, but was in fact in consultation with his five chiefs when the detective arrived.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Mr. Gurther",
+     "also": [],
+     "line": "The landlady at Mr. Gurther’s lodgings had a surprising and disconcerting story to tell.",
+     "from": 23,
+     "from_label": "Chapter 23"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 24",
+   "people": [
+    {
+     "name": "Marlow",
+     "also": [],
+     "line": "His taciturn father, brooding over his vanished fortune in his gaunt riverside house at Marlow, may have employed the few moments he gave to the consideration of other people’s troubles in consideration of his son’s new interest.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Red Robe",
+     "also": [],
+     "line": "Of one thing he was certain: Mr. Red Robe would not dare to run for the river.",
+     "from": 24,
+     "from_label": "Chapter 24"
+    },
+    {
+     "name": "Madame Puyeres",
+     "also": [],
+     "line": "Madame Puyeres…”",
+     "from": 24,
+     "from_label": "Chapter 24"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Mr. Reader",
+     "also": [],
+     "line": "Change (“I seldom read magazine stories,” said Mr. Reader ) to Reeder .",
+     "from": 27,
+     "from_label": "Chapter 27"
+    }
+   ]
+  }
+ ]
+}

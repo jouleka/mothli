@@ -1,0 +1,289 @@
+{
+ "slug": "peter-pan",
+ "rank": 44,
+ "built": "2026-11-30",
+ "pg": 16,
+ "title": "Peter Pan : $b [Peter and Wendy]",
+ "author": "J. M. Barrie",
+ "blurb": "\"Peter Pan: [Peter and Wendy]\" by J. M. Barrie is a work that began as a play in 1904 and became a novel in 1911. It tells the story of Peter Pan, a mischievous boy who can fly and never grows up.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Children’s"
+ ],
+ "minutes": 193,
+ "short": "Peter Pan",
+ "chapters": 17,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Peter Pan",
+     "also": [
+      "Peter"
+     ],
+     "line": "There never was a simpler happier family until the coming of Peter Pan.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Wendy",
+     "also": [],
+     "line": "Of course they lived at 14, and until Wendy came her mother was the chief one.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Michael",
+     "also": [],
+     "line": "There was the same excitement over John, and Michael had even a narrower squeak; but both were kept, and soon, you might have seen the three of them going in a row to Miss Fulsom’s Kindergarten school, accompanied by their nurse.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Darling",
+     "also": [],
+     "line": "I suppose she must have looked rather delightful, for Mrs. Darling put her hand to her heart and cried, “Oh, why can’t you remain like this for ever!",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Nana",
+     "also": [],
+     "line": "As they were poor, owing to the amount of milk the children drank, this nurse was a prim Newfoundland dog, called Nana, who had belonged to no one in particular until the Darlings engaged her.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Darling",
+     "also": [],
+     "line": "Mr. Darling used to boast to Wendy that her mother not only loved him but respected him.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Fulsom",
+     "also": [],
+     "line": "There was the same excitement over John, and Michael had even a narrower squeak; but both were kept, and soon, you might have seen the three of them going in a row to Miss Fulsom’s Kindergarten school, accompanied by their nurse.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "John",
+     "also": [],
+     "line": "There was the same excitement over John, and Michael had even a narrower squeak; but both were kept, and soon, you might have seen the three of them going in a row to Miss Fulsom’s Kindergarten school, accompanied by their nurse.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Tink",
+     "also": [],
+     "line": "“Tinker Bell,” he called softly, after making sure that the children were asleep, “Tink, where are you?",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Tinker Bell",
+     "also": [],
+     "line": "“Tinker Bell,” he called softly, after making sure that the children were asleep, “Tink, where are you?",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Hook",
+     "also": [],
+     "line": "Then indeed Michael began to cry, and even John could speak in gulps only, for they knew Hook’s reputation.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Smee",
+     "also": [],
+     "line": "…his ways of killing; and Skylights (Morgan’s Skylights); and the Irish bo’sun Smee, an oddly genial man who stabbed, so to speak, without offence, and was the only Non-conformist in Hook’s crew; and Noodler, whose hands were fixed on…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Slightly",
+     "also": [],
+     "line": "Next comes Nibs, the gay and debonair, followed by Slightly, who cuts whistles out of the trees and dances ecstatically to his own tunes.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Nibs",
+     "also": [],
+     "line": "Next comes Nibs, the gay and debonair, followed by Slightly, who cuts whistles out of the trees and dances ecstatically to his own tunes.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Bill Jukes",
+     "also": [],
+     "line": "Here is Bill Jukes, every inch of him tattooed, the same Bill Jukes who got six dozen on the Walrus from Flint before he would drop the bag of moidores; and Cookson, said to be Black Murphy’s brother (but this was never proved), and…",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Tootles",
+     "also": [],
+     "line": "Tootles, the fairy Tink, who is bent on mischief this night is looking for a tool, and she thinks you are the most easily tricked of the boys. ’Ware Tinker Bell.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Curly",
+     "also": [],
+     "line": "Curly is fourth; he is a pickle, and so often has he had to deliver up his person when Peter said sternly, “Stand forth the one who did this thing,” that now at the command he stands forth automatically whether he has done it or not.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Queen Mab",
+     "also": [],
+     "line": "The couch, as she always called it, was a genuine Queen Mab, with club legs; and she varied the bedspreads according to what fruit-blossom was in season.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Starkey",
+     "also": [],
+     "line": "As the pirates advanced, the quick eye of Starkey sighted Nibs disappearing through the wood, and at once his pistol flashed out.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Twins",
+     "also": [],
+     "line": "Last come the Twins, who cannot be described because we should be sure to be describing the wrong one.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Panther",
+     "also": [],
+     "line": "In the van, on all fours, is Great Big Little Panther, a brave of so many scalps that in his present position they somewhat impede his progress.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Cecco",
+     "also": [],
+     "line": "He rose out of it into the arms of Cecco, who flung him to Smee, who flung him to Starkey, who flung him to Bill Jukes, who flung him to Noodler, and so he was tossed from one to another till he fell at the feet of the black pirate.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Mullins",
+     "also": [],
+     "line": "Mullins and Alf Mason and many another ruffian long known and feared on the Spanish Main.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Cookson",
+     "also": [],
+     "line": "…dozen on the Walrus from Flint before he would drop the bag of moidores; and Cookson, said to be Black Murphy’s brother (but this was never proved), and Gentleman Starkey, once an usher in a public school and still dainty in his ways of…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Noodler",
+     "also": [],
+     "line": "…and Skylights (Morgan’s Skylights); and the Irish bo’sun Smee, an oddly genial man who stabbed, so to speak, without offence, and was the only Non-conformist in Hook’s crew; and Noodler, whose hands were fixed on backwards; and Robt.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Liza",
+     "also": [],
+     "line": "Lovely dances followed, in which the only other servant, Liza, was sometimes allowed to join.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Jane",
+     "also": [],
+     "line": "It was Jane’s nursery now, for her father had bought it at the three per cents from Wendy’s father, who was no longer fond of stairs.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,513 @@
+{
+ "slug": "kidnapped",
+ "rank": 145,
+ "built": "2026-11-30",
+ "pg": 421,
+ "title": "Kidnapped",
+ "author": "Robert Louis Stevenson",
+ "blurb": "\"Kidnapped\" by Robert Louis Stevenson is a historical fiction adventure novel first published in 1886. Seventeen-year-old David Balfour's life takes a dark turn when his uncle betrays him, leading to his kidnapping and forced voyage to colonial servitude.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Historical fiction",
+  "Children’s"
+ ],
+ "minutes": 307,
+ "short": "Kidnapped",
+ "chapters": 30,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr. Campbell",
+     "also": [],
+     "line": "Mr. Campbell, the minister of Essendean, was waiting for me by the garden gate, good man!",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Campbell",
+     "also": [],
+     "line": "The other three are gifties that Mrs. Campbell and myself would be blithe of your acceptance.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Mr. Balfour",
+     "also": [],
+     "line": "The next person I came across was a dapper little man in a beautiful white wig, whom I saw to be a barber on his rounds; and knowing well that barbers were great gossips, I asked him plainly what sort of a man was Mr. Balfour of the Shaws.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "David Balfour",
+     "also": [],
+     "line": "He gave me the letter, which was addressed in these words: “To the hands of Ebenezer Balfour, Esquire, of Shaws, in his house of Shaws, these will be delivered by my son, David Balfour.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Ebenezer",
+     "also": [
+      "Mr. Ebenezer Balfour"
+     ],
+     "line": "“I have come here with a letter,” I said, “to Mr. Ebenezer Balfour of Shaws.",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Davie",
+     "also": [],
+     "line": "‘So soon,’ says he, ‘as I am gone, and the house is redd up and the gear disposed of’ (all which, Davie, hath been done), ‘give my boy this letter into his hand, and start him off to the house of Shaws, not far from Cramond.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Ebenezer",
+     "also": [],
+     "line": "When we had made an end of our meal, my uncle Ebenezer unlocked a drawer, and drew out of it a clay pipe and a lump of tobacco, from which he cut one fill before he locked it up again.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mr. Rankeillor",
+     "also": [],
+     "line": "I will not seek to deny that I have had crosses with your doer, [4] Mr. Rankeillor; of which, if not speedily redd up, you may looke to see some losses follow.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Covenant",
+     "also": [],
+     "line": "“You see, Davie,” resumed my uncle, as soon as he saw that I had done, “I have a venture with this man Hoseason, the captain of a trading brig, the Covenant , of Dysart.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Shuan",
+     "also": [],
+     "line": "“That’s Mr. Shuan that navigates the brig; he’s the finest seaman in the trade, only for drink; and I tell you I believe it!",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Captain Hoseason",
+     "also": [],
+     "line": "I asked him of the brig (which he declared was the finest ship that sailed) and of Captain Hoseason, in whose praises he was equally loud.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Belflower",
+     "also": [],
+     "line": "I’ve brought a letter from old Heasyoasy to Mr. Belflower.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Ransome",
+     "also": [],
+     "line": "He told me his name was Ransome, and that he had followed the sea since he was nine, but could not say how old he was, as he had lost his reckoning.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Alexander",
+     "also": [],
+     "line": "“I thought not,” said he, “and yet ye have a kind of gliff [6] of Mr. Alexander.” [6] Look.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Mr. Riach",
+     "also": [
+      "Riach"
+     ],
+     "line": "“Give me leave, sir,” said Riach; “you’ve a good head upon your shoulders, and a good Scotch tongue to ask with; but I will leave you no manner of excuse; I want that boy taken out of this hole and put in the forecastle.”",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mrs. Hoseason",
+     "also": [],
+     "line": "…appeared, within some miles of Dysart, where the brig was built, and where old Mrs. Hoseason, the captain’s mother, had come some years before to live; and whether outward or inward bound, the Covenant was never suffered to go by that…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Alan",
+     "also": [],
+     "line": "The one that was already shut I secured in this fashion; but when I was proceeding to slide to the other, Alan stopped me.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "King George",
+     "also": [],
+     "line": "His estate is in the hands of the man they call King George; and it is his officers that collect the rents, or try to collect them.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Stewart",
+     "also": [],
+     "line": "“But indeed, Mr. Stewart, I would need to have eyes upon both sides to keep the two of them; for when my face is at the one, my back is to the other.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Jacobite",
+     "also": [],
+     "line": "“So?” said the gentleman in the fine coat: “are ye of the honest party?” (meaning, Was he a Jacobite? for each side, in these sort of civil broils, takes the name of honesty for its own).",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "King Louis",
+     "also": [],
+     "line": "All this I had, of course, heard tell of; and now I had a man under my eyes whose life was forfeit on all these counts and upon one more, for he was not only a rebel and a smuggler of rents, but had taken service with King Louis of France.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Betwixt-and-Between",
+     "also": [],
+     "line": "“But I’m saying, Mr. Betwixt-and-Between,” he added, “this bottle of yours is dry; and it’s hard if I’m to pay sixty guineas and be grudged a dram upon the back of it.”",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Duncan Stewart",
+     "also": [],
+     "line": "Alan cut me off one of the silver buttons from his coat “I had them,” says he, “from my father, Duncan Stewart; and now give ye one of them to be a keepsake for last night’s work.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Queen Carline",
+     "also": [],
+     "line": "So they were had into the palace and showed the whole art of the sword for two hours at a stretch, before King George and Queen Carline, and the Butcher Cumberland, and many more of whom I havenae mind.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Highlanders",
+     "also": [],
+     "line": "But I took little heed at the moment, for all my mind was occupied with the generosity of these poor Highlanders.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. Maclean",
+     "also": [],
+     "line": "As long as we went down a heathery valley that lay before Mr. Maclean’s house, all went well; only my guide looked constantly over his shoulder, and when I asked him the cause, only grinned at me.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Mr. Henderland",
+     "also": [
+      "Henderland"
+     ],
+     "line": "For my good friend, the minister of Essendean, had translated into the Gaelic in his by-time a number of hymns and pious books which Henderland used in his work, and held in great esteem.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Neil",
+     "also": [],
+     "line": "Neil on his part had no wish to prolong his dealings with me, only to fulfil his orders and be done with it; and he made haste to give me my route.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Claymore",
+     "also": [],
+     "line": "…the next day to Ardgour, and lie the night in the house of one John of the Claymore, who was warned that I might come; the third day, to be set across one loch at Corran and another at Balachulish, and then ask my way to the house of…",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "James Stewart",
+     "also": [
+      "James"
+     ],
+     "line": "This was the first time I heard the name of that James Stewart, who was afterwards so famous at the time of his hanging.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Glenure",
+     "also": [],
+     "line": "If he can hurt Ardshiel, he has his wish; if he can pluck the meat from my chieftain’s table, and the bit toys out of his children’s hands, he will gang hame singing to Glenure!”",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Argyle",
+     "also": [],
+     "line": "Still, I cried out that he was unjust to the Duke of Argyle, who (for all he was a Whig) was yet a wise and honest nobleman.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Mrs. Stewart",
+     "also": [],
+     "line": "But in this I saw I was wrong; for I had no sooner said the words, than Mrs. Stewart leaped out of her chair, came running over to us, and wept first upon my neck and then on Alan’s, blessing God for our goodness to her family.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "King William",
+     "also": [],
+     "line": "Wild mountains stood around it; there grew there neither grass nor trees; and I have sometimes thought since then, that it may have been the valley called Glencoe, where the massacre was in the time of King William.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter XXIII",
+   "people": [
+    {
+     "name": "Cluny",
+     "also": [],
+     "line": "…I must open my eyes again at once, and tumble and toss, and sit up and lie down; and look at the sky which dazzled me, or at Cluny’s wild and dirty sentries, peering out over the top of the brae and chattering to each other in the Gaelic.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Prince Charlie",
+     "also": [],
+     "line": "All the while Cluny entertained us with stories of Prince Charlie’s stay in the Cage, giving us the very words of the speakers, and rising from his place to show us where they stood.",
+     "from": 23,
+     "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "General Cope",
+     "also": [],
+     "line": "It was the air made in mockery of General Cope’s defeat at Preston Pans:",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Robin",
+     "also": [],
+     "line": "Robin told me shortly he was sorry he had put himself about, turned his back upon me without a sign of salutation, and as he went towards the door, I could hear him telling Duncan that I was “only some kinless loon that didn’t know his own…",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mrs. Maclaren",
+     "also": [],
+     "line": "I need not say if I was pleased to see him; Mrs. Maclaren, our hostess, thought nothing good enough for such a guest; and as Duncan Dhu (which was the name of our host) had a pair of pipes in his house, and was much of a lover of music…",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mr. Macgregor",
+     "also": [],
+     "line": "“Troth, Mr. Macgregor, it’s not a name to be ashamed of,” answered Alan.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Rob Roy",
+     "also": [],
+     "line": "There was but one thing happened worth narrating; and that is the visit I had of Robin Oig, one of the sons of the notorious Rob Roy.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Session",
+     "also": [],
+     "line": "…and a long story of wrongs that had been done him by all sorts of persons, from the Lord President of the Court of Session, who had denied him justice, down to the Bailies of Inverkeithing who had given him more of it than he desired.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Lord President",
+     "also": [],
+     "line": "…and a long story of wrongs that had been done him by all sorts of persons, from the Lord President of the Court of Session, who had denied him justice, down to the Bailies of Inverkeithing who had given him more of it than he desired.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter XXVII",
+   "people": [
+    {
+     "name": "Mr. Thomson",
+     "also": [],
+     "line": "We will call your friend, if you please, Mr. Thomson—that there may be no reflections.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Mr. Glen",
+     "also": [],
+     "line": "James Stewart, in like manner, was mentioned under the style of Mr. Thomson’s kinsman; Colin Campbell passed as a Mr. Glen; and to Cluny, when I came to that part of my tale, I gave the name of “Mr. Jameson, a Highland chief.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Mr. Jameson",
+     "also": [],
+     "line": "James Stewart, in like manner, was mentioned under the style of Mr. Thomson’s kinsman; Colin Campbell passed as a Mr. Glen; and to Cluny, when I came to that part of my tale, I gave the name of “Mr. Jameson, a Highland chief.",
+     "from": 27,
+     "from_label": "Chapter XXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "label": "Chapter XXVIII",
+   "people": [
+    {
+     "name": "Torrance",
+     "also": [],
+     "line": "Each had gone his proper errand; and when it came four o’clock, Torrance had been taking a glass and did not know his master, and I, who had forgot my spectacles, was so blind without them, that I give you my word I did not know my own…",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
+    {
+     "name": "Mrs. Rankeillor",
+     "also": [],
+     "line": "…taken hold upon his fancy, for he kept musing to himself till we were called to dinner and the company of Mrs. Rankeillor; and that lady had scarce left us again to ourselves and a bottle of wine, ere he was back harping on my proposal.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXIX",
+   "people": [
+    {
+     "name": "King Thomson",
+     "also": [],
+     "line": "“Only, sir, that you mentioned a king’s name,” replied Rankeillor; “and as there has never yet been a King Thomson, or his fame at least has never come my way, I judged you must refer to that you had in baptism.”",
+     "from": 29,
+     "from_label": "Chapter XXIX"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "label": "Chapter XXX",
+   "people": [
+    {
+     "name": "Lord Advocate Grant",
+     "also": [
+      "Lord Advocate"
+     ],
+     "line": "Now, that you may reach the Lord Advocate well recommended, I give you here a letter to a namesake of your own, the learned Mr. Balfour of Pilrig, a man whom I esteem.",
+     "from": 30,
+     "from_label": "Chapter XXX"
+    }
+   ]
+  }
+ ]
+}

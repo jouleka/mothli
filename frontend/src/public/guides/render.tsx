@@ -4,13 +4,23 @@
  * - each guide, comparison and section index as a plain HTML file under dist/ (`/compare/x` is
  *   `compare/x.html`), served as it is by the proxy (deploy/Caddyfile, `@content`): the built
  *   index.html's head and stylesheet, without the app's script, so nothing runs on them;
+ * - the free library's book pages and their index (library/model.ts), the same way: `/library/x`
+ *   is `library/x.html`;
  * - sitemap.xml: every public address;
  * - robots.txt: everything public may be read, the API not, and where the sitemap is;
  * - llms.txt: what Mothli is and where to read more, for AI assistants (llmstxt.org). */
 import { renderToStaticMarkup } from "react-dom/server";
 import { PAGE_PATHS } from "../pages";
 import { TITLES } from "../PublicPage";
-import { FRONT_DESCRIPTION, SITE_ORIGIN, absolute, escapeAttribute, guideStructuredData, headTags } from "../seo";
+import {
+  FRONT_DESCRIPTION, SITE_ORIGIN, absolute, bookStructuredData, breadcrumbData, escapeAttribute, guideStructuredData,
+  headTags,
+} from "../seo";
+import { BookPage, LibraryPage, crumbsOfBook } from "../library/BookPage";
+import {
+  BOOKS, LIBRARY_PATH, LIBRARY_TITLE, bookDescription, bookPath, bookSearchTitle, checkBooks, coverPath, firstAuthor,
+  readHref, type Book,
+} from "../library/model";
 import { COMPARISONS } from "./compare";
 import { FEATURE_GUIDES } from "./features";
 import { GuidePage, SectionPage, crumbsOf } from "./GuidePage";
@@ -108,14 +118,68 @@ export function guideFiles(shell: string): Record<string, string> {
   return files;
 }
 
+export const LIBRARY_DESCRIPTION =
+  "Characters of the most-read Project Gutenberg classics, chapter by chapter with no spoilers, and each book free to read online in Mothli.";
+
+/** The free library's book pages and their index, by their file under dist/. */
+export function libraryFiles(shell: string, books: Book[] = BOOKS): Record<string, string> {
+  checkBooks(books);
+  const files: Record<string, string> = {};
+  for (const book of books) {
+    const path = bookPath(book);
+    const description = bookDescription(book);
+    files[`${path.slice(1)}.html`] = staticDocument(shell, {
+      path,
+      title: `${bookSearchTitle(book)} · Mothli`,
+      description,
+      type: "article",
+      markup: renderToStaticMarkup(<BookPage book={book} books={books} />),
+      structured: bookStructuredData({
+        path, title: book.title, author: book.author, description: book.blurb, pg: book.pg, genres: book.genres,
+        image: book.cover ? coverPath(book) : null, readPath: readHref(book), updated: book.built,
+        crumbs: crumbsOfBook(book),
+      }),
+    });
+  }
+  const crumbs = [{ name: "Mothli", path: "/" }, { name: "Free classics", path: LIBRARY_PATH }];
+  files[`${LIBRARY_PATH.slice(1)}.html`] = staticDocument(shell, {
+    path: LIBRARY_PATH,
+    title: "Project Gutenberg Classics: Characters by Chapter · Mothli",
+    description: LIBRARY_DESCRIPTION,
+    type: "website",
+    markup: renderToStaticMarkup(<LibraryPage books={books} />),
+    structured: [
+      breadcrumbData(crumbs),
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: LIBRARY_TITLE,
+        url: absolute(LIBRARY_PATH),
+        description: LIBRARY_DESCRIPTION,
+        mainEntity: {
+          "@type": "ItemList",
+          numberOfItems: books.length,
+          itemListElement: books.map((book, index) => ({
+            "@type": "ListItem", position: index + 1, url: absolute(bookPath(book)), name: book.short,
+          })),
+        },
+      },
+    ],
+  });
+  return files;
+}
+
 const xml = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-/** Every public address: the front page, the guides and their indexes, and the small print. */
+/** Every public address: the front page, the guides and their indexes, the free library's book
+ * pages, and the small print. */
 export function sitemap(built: string): string {
   const entries: { path: string; modified: string; priority: string }[] = [
     { path: "/", modified: built, priority: "1.0" },
     ...SECTIONS.map((section) => ({ path: SECTION_PATHS[section], modified: built, priority: "0.8" })),
     ...GUIDES.map((guide) => ({ path: guide.path, modified: guide.updated, priority: "0.7" })),
+    { path: LIBRARY_PATH, modified: built, priority: "0.7" },
+    ...BOOKS.map((book) => ({ path: bookPath(book), modified: book.built, priority: "0.6" })),
     ...Object.values(PAGE_PATHS).map((path) => ({ path, modified: built, priority: "0.3" })),
   ];
   const urls = entries.map(({ path, modified, priority }) =>
@@ -134,6 +198,8 @@ Sitemap: ${absolute("/sitemap.xml")}
 }
 
 /** What Mothli is, in plain words, with links: for AI assistants asked about reading apps. */
+const LLMS_BOOKS = 40;
+
 export function llmsText(): string {
   const list = (guides: Guide[]) => guides.map((guide) => `- [${guide.title}](${absolute(guide.path)}): ${guide.description}`).join("\n");
   return `# Mothli
@@ -153,6 +219,12 @@ ${list(GUIDES.filter((guide) => guide.section === "guides"))}
 ## Comparisons
 
 ${list(GUIDES.filter((guide) => guide.section === "compare"))}
+
+## Free classics
+
+Free-library book pages: each public-domain book free to read in Mothli, with a spoiler-free who's who by chapter. All of them: [${LIBRARY_TITLE}](${absolute(LIBRARY_PATH)}). The most read:
+
+${BOOKS.slice(0, LLMS_BOOKS).map((book) => `- [${book.short}, ${firstAuthor(book)}](${absolute(bookPath(book))})`).join("\n")}
 
 ## Small print
 

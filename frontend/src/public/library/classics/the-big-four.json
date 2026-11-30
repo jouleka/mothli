@@ -1,0 +1,594 @@
+{
+ "slug": "the-big-four",
+ "rank": 75,
+ "built": "2026-11-30",
+ "pg": 70114,
+ "title": "The Big Four",
+ "author": "Agatha Christie",
+ "blurb": "\"The Big Four\" by Agatha Christie is a detective novel published in 1927. When a dying stranger staggers into Hercule Poirot's bedroom and whispers about an international crime cartel, the famous detective and his friend Hastings find themselves pursuing a shadowy organization led by four powerful…",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 225,
+ "short": "The Big Four",
+ "chapters": 18,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter 1",
+   "people": [
+    {
+     "name": "Hercule Poirot",
+     "also": [
+      "M. Hercule Poirot"
+     ],
+     "line": "A little man with an egg-shaped head and green eyes—Hercule Poirot!",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Pearson",
+     "also": [],
+     "line": "Leaving our mysterious visitor in the charge of Mrs. Pearson, we drove away, and duly caught the train by the skin of our teeth.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Dr. Ridgeway",
+     "also": [],
+     "line": "And Dr. Ridgeway bustled out with his usual celerity.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Funnyface",
+     "also": [],
+     "line": "I'll have a word with that excellent Mrs. Funnyface of yours, and tell her to keep an eye on him.\"",
+     "from": 1,
+     "from_label": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Inspector Japp",
+     "also": [
+      "Japp"
+     ],
+     "line": "Finally, somewhat to my surprise, he rang up our old friend Inspector Japp, and asked him if he could possibly come round.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "Mr. Ingles",
+     "also": [
+      "Mr. John Ingles"
+     ],
+     "line": "Mr. Ingles was a squarely-built man, somewhat yellow of countenance, with deep-set eyes that were oddly reflective in character.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Grant",
+     "also": [],
+     "line": "Grant had gone to the farm to fetch the milk, which he does every day, and Betsy had stepped out to have a chat with a neighbour.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mayerling",
+     "also": [],
+     "line": "You are Mayerling.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Whalley",
+     "also": [
+      "Whalley"
+     ],
+     "line": "Whalley says plainly enough in his letter that the Big Four are on his track, and we know, you and I, that the Big Four is no bogey for the children.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Inspector Meadows",
+     "also": [],
+     "line": "Five minutes later we were closeted with Inspector Meadows.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Mr. Poirot",
+     "also": [],
+     "line": "\"Have a good look round, Mr. Poirot, and see all there is to be seen.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Madame Olivier",
+     "also": [],
+     "line": "He lunched alone at the Café Royal, went for a walk in the Bois, and then visited Madame Olivier at her house at Passy.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "M. Poirot",
+     "also": [],
+     "line": "\"You may remember reading, M. Poirot, that a number of torpedo boats and destroyers were sunk by being dashed upon the rocks off the American coast.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Halliday",
+     "also": [],
+     "line": "Mrs. Halliday seemed rather reluctant to answer, but at last she said:—-",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Captain Kent",
+     "also": [],
+     "line": "Captain Kent was a tall, lean American, with a singularly impassive face which looked as though it had been carved out of wood.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Professor Bourgoneau",
+     "also": [],
+     "line": "On the following morning, he had an appointment with Professor Bourgoneau, which he kept.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Halliday",
+     "also": [],
+     "line": "I haven't seen Mr. Halliday—and I'm not likely to, by all accounts.\"",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Monsieur Poirot",
+     "also": [],
+     "line": "Monsieur Poirot, I am so glad, so thankful.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Madame Curie",
+     "also": [],
+     "line": "Poirot nodded at the mention of the famous French woman chemist, who had eclipsed even Madame Curie in the brilliance of her achievements.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "M. Halliday",
+     "also": [],
+     "line": "To begin with, of what did you talk together, you and M. Halliday?\"",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Countess Rossakoff",
+     "also": [],
+     "line": "To my astonishment I recognised our old antagonist, the Countess Rossakoff, a Russian countess, who had engineered a particularly smart jewel robbery in London.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Madame Veroneau",
+     "also": [],
+     "line": "\"Madame Veroneau?",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Mademoiselle Claude",
+     "also": [],
+     "line": "\"Mademoiselle Claude, one of my assistants.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Monsieur Henri",
+     "also": [],
+     "line": "\"Monsieur Henri, an old and trusted friend.\"",
+     "from": 6,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "M. Felix Laon",
+     "also": [],
+     "line": "It contained two receipted bills in the name of M. Felix Laon, and a folded-up piece of paper which made my heart beat faster.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Mr. Ryland",
+     "also": [
+      "Mr. Abe Ryland",
+      "Ryland"
+     ],
+     "line": "The tone in which you said multi-millionaire was eloquent—but let me impress upon you one fact—this thing is being run by men at the top—and Mr. Ryland has the reputation of being no beauty in his business dealings.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Captain Hastings",
+     "also": [],
+     "line": "Seems he laid 'em a wager in the servants' hall that he could get taken for the old man by his nibs—that's you, Captain Hastings—and would hand him out a lot of spy stuff about a Big Four gang.\"",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Martin",
+     "also": [],
+     "line": "Of Miss Martin, the stenographer, I saw rather more.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Major Neville",
+     "also": [],
+     "line": "\"Do you know, Major Neville,\" she said, \"I am really thinking of resigning my post here.\"",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Appleby",
+     "also": [],
+     "line": "I saw very little of Mr. Appleby, the American secretary, but he seemed a pleasant, normal young American, very efficient in his work.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "Gerald Paynter",
+     "also": [
+      "Mr. Paynter"
+     ],
+     "line": "\"I suppose our rushing off like this is a pretty clear sign that you consider Mr. Paynter's death to be murder—not suicide or the result of an accident?\"",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Dr. Quentin",
+     "also": [],
+     "line": "Dr. Bolitho had attended him for some time, but when Dr. Quentin first saw his patient, he was mystified by some of the symptoms.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Belgian",
+     "also": [],
+     "line": "The little Belgian knows all.",
+     "from": 6,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "Dr. Bolitho",
+     "also": [],
+     "line": "To begin with, he was not the regular doctor, only a locum, putting in a month's work, whilst Dr. Bolitho was away on a well-earned holiday.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Doctor Quentin",
+     "also": [],
+     "line": "What passed between them was not then known, but before Doctor Quentin left, he asked to see the housekeeper, and mentioned that he had given Mr. Paynter a hypodermic injection as his heart was in a very weak state, recommended that he…",
+     "from": 9,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 11",
+   "people": [
+    {
+     "name": "Dr. Savaronoff",
+     "also": [],
+     "line": "Dr. Savaronoff, the Russian champion, was one of the players, and the other, who succumbed to heart failure, was the brilliant young American, Gilmour Wilson.\"",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sonia Daviloff",
+     "also": [
+      "Mademoiselle Daviloff"
+     ],
+     "line": "He is a semi-invalid, and seldom goes out, living alone with a niece, Sonia Daviloff, and a Russian man-servant in a flat down Westminster way.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Ivan",
+     "also": [],
+     "line": "\"It was Ivan who opened the door to you—and he has already said to me that in his opinion Gilmour Wilson did not die a natural death—that he was poisoned by mistake.\"",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Madame Gospoja",
+     "also": [],
+     "line": "Left him by Madame Gospoja whose husband was a sugar profiteer under the old regime.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "M. Gilmour Wilson",
+     "also": [],
+     "line": "\"I am making some inquiries about that sad affair the night before last—the death of M. Gilmour Wilson.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Sir Charles Kingwell",
+     "also": [],
+     "line": "\"Sir Charles Kingwell, a member of Parliament, sir.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Chinaman",
+     "also": [],
+     "line": "A Chinaman, an American, a Frenchwoman, and—another.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Li Chang Yen",
+     "also": [],
+     "line": "\"Li Chang Yen may be regarded as representing the brains of the Big Four.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Cinderella",
+     "also": [],
+     "line": "And your wife—little Cinderella as you call her, what does she say?\"",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Lord Aldington",
+     "also": [],
+     "line": "Nevertheless I have made my suspicions known in certain quarters—the highest—Lord Aldington, who enlisted my help in the matter of the stolen submarine plans, is fully cognisant of all my information respecting the Big Four—and while…",
+     "from": 12,
+     "from_label": "Chapter 12"
+    },
+    {
+     "name": "Mrs. Hastings",
+     "also": [],
+     "line": "\"Mrs. Hastings disappeared yesterday, feared been kidnapped by some gang calling itself big four cable instructions have notified police but no clue as yet.\"",
+     "from": 12,
+     "from_label": "Chapter 12"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter 14",
+   "people": [
+    {
+     "name": "Flossie Monro",
+     "also": [
+      "Miss Flossie Monro",
+      "Miss Monro"
+     ],
+     "line": "Miss Flossie Monro.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Darrell",
+     "also": [
+      "Mr. Claud Darrell"
+     ],
+     "line": "\"And so you can tell us something about Mr. Claud Darrell?\" continued Poirot.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. McNeil",
+     "also": [],
+     "line": "A taxi soon took us to our destination, and we were ushered into Mr. McNeil's private office.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Lloyd George",
+     "also": [],
+     "line": "The former class is quite likely to spend its days doing Mr. Lloyd George at different music halls, or impersonating old men with beards in repertory plays.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "M. Desjardeaux",
+     "also": [],
+     "line": "M. Desjardeaux looked mutely at Mr. Crowther as Poirot finished.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Mrs. Templeton",
+     "also": [],
+     "line": "The wife, Mrs. Templeton, is much younger than her husband, and he has a son by his first marriage who lives there.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Home Secretary",
+     "also": [],
+     "line": "Spread out in front of him was a letter which I could see out of the tail of my eye was in the Home Secretary's handwriting.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mr. Templeton",
+     "also": [],
+     "line": "Well, this illness of Mr. Templeton's seemed to me from the first to be very mysterious.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Frenchman",
+     "also": [],
+     "line": "As I was saying, you being a Frenchman won't be shocked.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Mr. Crowther",
+     "also": [],
+     "line": "M. Desjardeaux looked mutely at Mr. Crowther as Poirot finished.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Dr. Treves",
+     "also": [],
+     "line": "Dr. Treves said it was all perfectly natural and to be expected, and that Mr. Templeton could not possibly live long, but I've never seen anything like it before myself—not in all my long experience of nursing.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "M. Crowther",
+     "also": [],
+     "line": "To you, M. Crowther, I deliver this key, and this sealed envelope.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Madame Poirot",
+     "also": [],
+     "line": "I asked with some curiosity, putting aside a half-formed wonder as to the character and disposition of the late Madame Poirot, and her classical taste in Christian names.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
+     "name": "Miss Clark",
+     "also": [],
+     "line": "I thought perhaps he meant his wife and son, and the doctor, and perhaps Miss Clark, Mrs. Templeton's companion.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Doctor Ridgeway",
+     "also": [],
+     "line": "It was, as Doctor Ridgeway said, a perfect miracle that I had not been killed, but had escaped with a slight concussion.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Captain Harvey",
+     "also": [
+      "Harvey"
+     ],
+     "line": "Harvey looked at me with due appreciation, and I felt rather uncomfortable.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "M. Thomas Cook",
+     "also": [],
+     "line": "\"I dare say M. Thomas Cook would be more to the point.\"",
+     "from": 17,
+     "from_label": "Chapter 17"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Number",
+     "also": [],
+     "line": "There seems no doubt that Number Three is a woman, and her nationality French.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Achille Poirot",
+     "also": [
+      "M. Achille Poirot",
+      "Brother Achille"
+     ],
+     "line": "\"Achille Poirot,\" replied Poirot gravely.",
+     "from": 15,
+     "from_label": "Chapter 15"
+    }
+   ]
+  }
+ ]
+}

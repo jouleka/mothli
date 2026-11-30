@@ -1,0 +1,372 @@
+{
+ "slug": "the-murder-on-the-links",
+ "rank": 37,
+ "built": "2026-11-30",
+ "pg": 58866,
+ "title": "The Murder on the Links",
+ "author": "Agatha Christie",
+ "blurb": "\"The Murder on the Links\" by Agatha Christie is a detective novel published in 1923. Hercule Poirot and Captain Hastings travel to northern France to meet a client, only to discover he's been murdered and buried beside a golf course.",
+ "genres": [
+  "Mystery & crime"
+ ],
+ "minutes": 270,
+ "short": "The Murder on the Links",
+ "chapters": 29,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 2,
+   "label": "the opening pages",
+   "people": [
+    {
+     "name": "Jack Renauld",
+     "also": [
+      "Mrs. Renauld"
+     ],
+     "line": "5 Mrs. Renauld’s Story",
+     "from": 2,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "Madame Daubreuil",
+     "also": [],
+     "line": "7 The Mysterious Madame Daubreuil",
+     "from": 2,
+     "from_label": "the opening pages"
+    },
+    {
+     "name": "M. Giraud Finds",
+     "also": [],
+     "line": "9 M. Giraud Finds Some Clues",
+     "from": 2,
+     "from_label": "the opening pages"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter 2",
+   "people": [
+    {
+     "name": "Hercule Poirot",
+     "also": [
+      "Poirot"
+     ],
+     "line": "I had been transacting some business in Paris and was returning by the morning service to London where I was still sharing rooms with my old friend, the Belgian ex-detective, Hercule Poirot.",
+     "from": 3,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "M. Renauld",
+     "also": [],
+     "line": "I will manage M. Renauld.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Hastings",
+     "also": [],
+     "line": "“What an intelligence has my friend Hastings!” he exclaimed sarcastically.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Mr. Renauld",
+     "also": [],
+     "line": "Before starting Poirot had despatched a telegram to Mr. Renauld giving the time of our arrival at Calais.",
+     "from": 4,
+     "from_label": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter 3",
+   "people": [
+    {
+     "name": "M. Hautet",
+     "also": [],
+     "line": "M. Hautet and his clerk were sitting at a big round table.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "M. Bex",
+     "also": [
+      "M. Lucien Bex"
+     ],
+     "line": "“This is an English friend of mine, Captain Hastings—M. Lucien Bex.”",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Dr. Durand",
+     "also": [],
+     "line": "Standing by the mantelpiece was an elderly man, with slightly stooping shoulders, who was introduced to us as Dr. Durand.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Denise",
+     "also": [],
+     "line": "Then there are two young girls, sisters, Denise and Léonie Oulard.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Monsieur Renauld",
+     "also": [],
+     "line": "Madame Daubreuil then, and Monsieur Renauld, they were—” he paused delicately.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter 4",
+   "people": [
+    {
+     "name": "Françoise",
+     "also": [],
+     "line": "“There is old Françoise, the housekeeper, she lived for many years with the former owners of the Villa Geneviève.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Stonor",
+     "also": [],
+     "line": "A legacy of a thousand pounds to Mr. Stonor—who is he, by the way?”",
+     "from": 6,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter 5",
+   "people": [
+    {
+     "name": "Eloise",
+     "also": [],
+     "line": "“And everything else left unconditionally to his beloved wife, Eloise.",
+     "from": 6,
+     "from_label": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter 6",
+   "people": [
+    {
+     "name": "Giraud",
+     "also": [],
+     "line": "I saw at once that Giraud was prepared to be hostile.",
+     "from": 8,
+     "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Miss Cinderella",
+     "also": [],
+     "line": "“We all have our disappointments,” said Miss Cinderella sententiously.",
+     "from": 10,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter 9",
+   "people": [
+    {
+     "name": "M. Stonor",
+     "also": [],
+     "line": "“M. Stonor, the secretary, has just arrived from England.",
+     "from": 11,
+     "from_label": "Chapter 9"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter 13",
+   "people": [
+    {
+     "name": "Mademoiselle Cinderella",
+     "also": [],
+     "line": "“Mademoiselle Cinderella is staying at the Hôtel d’Angleterre you told me, did you not?”",
+     "from": 15,
+     "from_label": "Chapter 13"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Madame Beroldy",
+     "also": [],
+     "line": "That is a picture of the notorious Madame Beroldy!”",
+     "from": 17,
+     "from_label": "Chapter 15"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter 16",
+   "people": [
+    {
+     "name": "Georges Conneau",
+     "also": [],
+     "line": "It denounced the masked “Russians” as a myth, and asserted that the crime had been committed by Madame Beroldy and her lover, Georges Conneau.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Monsieur Beroldy",
+     "also": [
+      "Monsieur Arnold Beroldy"
+     ],
+     "line": "Some twenty years or so before the opening of the present story, Monsieur Arnold Beroldy, a native of Lyons, arrived in Paris accompanied by his pretty wife and their little daughter, a mere babe.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Trapp",
+     "also": [],
+     "line": "Mr. Trapp did his best, but relentlessly and agilely cross-questioned he was forced to admit that he loved the lady, and that, had she been free, he would have asked her to be his wife.",
+     "from": 18,
+     "from_label": "Chapter 16"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter 17",
+   "people": [
+    {
+     "name": "Auguste",
+     "also": [],
+     "line": "Auguste was charmed with Poirot’s interest, and was quite inclined to be garrulous.",
+     "from": 9,
+     "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter 18",
+   "people": [
+    {
+     "name": "Marthe",
+     "also": [],
+     "line": "“Françoise told our Amélie,” explained Marthe, with a blush.",
+     "from": 9,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "M. Paul Renauld",
+     "also": [],
+     "line": "He is under arrest for the murder of his father, M. Paul Renauld.”",
+     "from": 20,
+     "from_label": "Chapter 18"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 20",
+   "people": [
+    {
+     "name": "Masters",
+     "also": [],
+     "line": "Instead he inquired about the chauffeur, and learned that only yesterday, M. Renauld had declared that he was not likely to use the car, and that Masters might just as well take a holiday.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mademoiselle Dabreuil",
+     "also": [],
+     "line": "“I do not see that you can fix that definitely—unless you question Mademoiselle Dabreuil again.”",
+     "from": 22,
+     "from_label": "Chapter 20"
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "label": "Chapter 21",
+   "people": [
+    {
+     "name": "Miss Bella Duveen",
+     "also": [],
+     "line": "“Miss Bella Duveen.”",
+     "from": 23,
+     "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Mr. Aarons",
+     "also": [],
+     "line": "It took us some time to run Mr. Aarons to earth, and it was after midnight when we finally managed it.",
+     "from": 24,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "M. Aarons",
+     "also": [],
+     "line": "“ Eh bien , M. Aarons, I desire to find a young girl called Bella Duveen.”",
+     "from": 24,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Mr. George Robey",
+     "also": [],
+     "line": "…in greenish evening dress and exquisitely slicked hair, reeled off society patter and danced marvellously, stout prima donnas sang at the top of the human register, a comic comedian endeavoured to be Mr. George Robey and failed signally.",
+     "from": 24,
+     "from_label": "Chapter 22"
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "label": "Chapter 25",
+   "people": [
+    {
+     "name": "Maître Grosíer",
+     "also": [],
+     "line": "The prisoner and his counsel, Maître Grosíer, were accommodated with chairs.",
+     "from": 27,
+     "from_label": "Chapter 25"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter 27",
+   "people": [
+    {
+     "name": "Miss Robinson",
+     "also": [],
+     "line": "“Poirot,” I cried, keeping pace with him as he walked along the corridor, “who on earth is Miss Robinson?”",
+     "from": 29,
+     "from_label": "Chapter 27"
+    }
+   ]
+  }
+ ]
+}

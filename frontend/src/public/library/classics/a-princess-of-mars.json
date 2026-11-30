@@ -1,0 +1,290 @@
+{
+ "slug": "a-princess-of-mars",
+ "rank": 131,
+ "built": "2026-11-30",
+ "pg": 62,
+ "title": "A Princess of Mars",
+ "author": "Edgar Rice Burroughs",
+ "blurb": "\"A Princess of Mars\" by Edgar Rice Burroughs is a science fantasy novel first serialized in 1912. Confederate veteran John Carter is mysteriously transported to Mars, a dying desert planet called Barsoom.",
+ "genres": [
+  "Classics",
+  "Adventure",
+  "Science fiction & fantasy"
+ ],
+ "minutes": 266,
+ "short": "A Princess of Mars",
+ "chapters": 28,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Powell",
+     "also": [],
+     "line": "Powell, who was a mining engineer by education, stated that we had uncovered over a million dollars worth of ore in a trifle over three months.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Jack Carter",
+     "also": [],
+     "line": "My name is John Carter; I am better known as Captain Jack Carter of Virginia.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Sola",
+     "also": [],
+     "line": "Her name, as I afterward learned, was Sola, and she belonged to the retinue of Tars Tarkas.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Tars Tarkas",
+     "also": [],
+     "line": "My captor, whose name was Tars Tarkas, was virtually the vice-chieftain of the community, and a man of great ability as a statesman and warrior.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Sarkoja",
+     "also": [],
+     "line": "Sarkoja, one of the older women who shared our domicile, had been present at the audience as one of the captive’s guards, and it was toward her the question turned.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Lorquas Ptomel",
+     "also": [],
+     "line": "I could see Tars Tarkas explaining something to the principal chieftain, whose name, by the way, was, as nearly as I can translate it into English, Lorquas Ptomel, Jed; jed being his title.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Dejah Thoris",
+     "also": [],
+     "line": "“Dejah Thoris, daughter of Mors Kajak of Helium.”",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Captain Carter",
+     "also": [],
+     "line": "In Captain Carter’s manuscript it is mentioned always by the name used in the written language of Helium and is spelled in hieroglyphics which it would be difficult and useless to reproduce.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Virginia",
+     "also": [],
+     "line": "My name is John Carter; I am better known as Captain Jack Carter of Virginia.",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Tal Hajus",
+     "also": [],
+     "line": "Until we reach the headquarters of Tal Hajus it is the will of Lorquas Ptomel that you be accorded the respect your acts have earned you.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Zad",
+     "also": [],
+     "line": "As Sarkoja talked with Zad he cast occasional glances in my direction, while she seemed to be urging him very strongly to some action.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Woola",
+     "also": [],
+     "line": "Close at my heel, in his now accustomed place, followed Woola, the hound, and as I emerged upon the street Sola rushed up to me as though I had been the object of some search on her part.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Thark",
+     "also": [],
+     "line": "Either one of these accusations, if proved, would be sufficient grounds for your execution, but we are a just people and you shall have a trial on our return to Thark, if Tal Hajus so commands.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Bar Comas",
+     "also": [],
+     "line": "The jeddak, Bar Comas, who was comparatively young, was the object of the fierce and jealous hatred of his old lieutenant, Dak Kova, the jed who had captured me, and I could not but note the almost studied efforts which the latter made to…",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Martian",
+     "also": [],
+     "line": "Springing to my feet I received my first Martian surprise, for the effort, which on Earth would have brought me standing upright, carried me into the Martian air to the height of about three yards.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Kantos Kan",
+     "also": [],
+     "line": "My fellow prisoner was Kantos Kan, a padwar (lieutenant) in the navy of Helium.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Barsoom",
+     "also": [],
+     "line": "…did not molest us, and so Dejah Thoris, Princess of Helium, and John Carter, gentleman of Virginia, followed by the faithful Woola, passed through utter silence from the audience chamber of Lorquas Ptomel, Jed among the Tharks of Barsoom.",
+     "from": 10,
+     "from_label": "Chapter X"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Zodangan",
+     "also": [],
+     "line": "My metal and ornaments were also renewed in the style of a Zodangan gentleman, attached to the house of Ptor, which was the family name of my benefactors.",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Helium",
+     "also": [],
+     "line": "“It was a purely scientific research party sent out by my father’s father, the Jeddak of Helium, to rechart the air currents, and to take atmospheric density tests,” replied the fair prisoner, in a low, well-modulated voice.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "John Carter",
+     "also": [],
+     "line": "My name is John Carter; I am better known as Captain Jack Carter of Virginia.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Than Kosis",
+     "also": [],
+     "line": "His reply was the deadliest affront he could have put upon Than Kosis and the Zodangans, but his people love him the more for it and his strength in Helium is greater today than ever.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Sab Than",
+     "also": [],
+     "line": "Today I join the Zodangan navy as an air scout and I hope in this way to win the confidence of Sab Than, the prince, who is commander of this division of the navy, and thus learn the whereabouts of Dejah Thoris.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Zodanga",
+     "also": [],
+     "line": "…they had limped slowly toward Helium, but while passing near the city of Zodanga, the capital of Helium’s hereditary enemies among the red men of Barsoom, they had been attacked by a great body of war vessels and all but the craft…",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Tardos Mors",
+     "also": [],
+     "line": "But before the torture you shall be mine for one short hour, and word of that too shall go forth to Tardos Mors, Jeddak of Helium, your grandfather, that he may grovel upon the ground in the agony of his sorrow.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  }
+ ]
+}

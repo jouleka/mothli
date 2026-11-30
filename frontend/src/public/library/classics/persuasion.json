@@ -1,0 +1,565 @@
+{
+ "slug": "persuasion",
+ "rank": 95,
+ "built": "2026-11-30",
+ "pg": 105,
+ "title": "Persuasion",
+ "author": "Jane Austen",
+ "blurb": "\"Persuasion\" by Jane Austen is a novel published in 1817. Eight years after being persuaded to break off her engagement to naval officer Frederick Wentworth, twenty-seven-year-old Anne Elliot encounters him again when his sister rents her family's estate.",
+ "genres": [
+  "Romance"
+ ],
+ "minutes": 332,
+ "short": "Persuasion",
+ "chapters": 24,
+ "cover": true,
+ "cast": [
+  {
+   "chapter": 1,
+   "label": "Chapter I",
+   "people": [
+    {
+     "name": "Mr Elliot",
+     "also": [
+      "Sir Walter",
+      "Sir Walter Elliot"
+     ],
+     "line": "Precisely such had the paragraph originally stood from the printer’s hands; but Sir Walter had improved it by adding, for the information of himself and his family, these words, after the date of Mary’s birth—“Married, December 16, 1810…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Russell",
+     "also": [],
+     "line": "To Lady Russell, indeed, she was a most dear and highly valued god-daughter, favourite, and friend.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Elizabeth",
+     "also": [],
+     "line": "Elizabeth had succeeded, at sixteen, to all that was possible, of her mother’s rights and consequence; and being very handsome, and very like himself, her influence had always been great, and they had gone on together most happily.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Elliot",
+     "also": [
+      "Lady Elliot"
+     ],
+     "line": "Lady Elliot had been an excellent woman, sensible and amiable; whose judgement and conduct, if they might be pardoned the youthful infatuation which made her Lady Elliot, had never required indulgence afterwards.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr Shepherd",
+     "also": [],
+     "line": "Their two confidential friends, Mr Shepherd, who lived in the neighbouring market town, and Lady Russell, were called on to advise them; and both father and daughter seemed to expect that something should be struck out by one or the other…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Charles Musgrove",
+     "also": [
+      "Mrs Charles Musgrove"
+     ],
+     "line": "Mary had acquired a little artificial importance, by becoming Mrs Charles Musgrove; but Anne, with an elegance of mind and sweetness of character, which must have placed her high with any people of real understanding, was nobody with…",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "label": "Chapter II",
+   "people": [
+    {
+     "name": "Anne",
+     "also": [],
+     "line": "Lady Russell loved them all; but it was only in Anne that she could fancy the mother to revive again.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs Clay",
+     "also": [],
+     "line": "From situation, Mrs Clay was, in Lady Russell’s estimate, a very unequal, and in her character she believed a very dangerous companion; and a removal that would leave Mrs Clay behind, and bring a choice of more suitable intimates within…",
+     "from": 2,
+     "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter III",
+   "people": [
+    {
+     "name": "Admiral Croft",
+     "also": [
+      "Mrs Croft",
+      "Admiral"
+     ],
+     "line": "By the report which he hastened over to Kellynch to make, Admiral Croft was a native of Somersetshire, who having acquired a very handsome fortune, was wishing to settle in his own country, and had come down to Taunton in order to look at…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr Wentworth",
+     "also": [],
+     "line": "Mr Wentworth was the very man.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Somersetshire",
+     "also": [],
+     "line": "…which he hastened over to Kellynch to make, Admiral Croft was a native of Somersetshire, who having acquired a very handsome fortune, was wishing to settle in his own country, and had come down to Taunton in order to look at some…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Sir Basil",
+     "also": [
+      "Sir Basil Morley"
+     ],
+     "line": "‘In the name of heaven, who is that old fellow?’ said I to a friend of mine who was standing near, (Sir Basil Morley).",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "Mary had acquired a little artificial importance, by becoming Mrs Charles Musgrove; but Anne, with an elegance of mind and sweetness of character, which must have placed her high with any people of real understanding, was nobody with…",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Bath",
+     "also": [],
+     "line": "There had been three alternatives, London, Bath, or another house in the country.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs Musgrove",
+     "also": [],
+     "line": "Mr and Mrs Musgrove took me, and we were so crowded!",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr Musgrove",
+     "also": [],
+     "line": "I have not seen one of them to-day, except Mr Musgrove, who just stopped and spoke through the window, but without getting off his horse; and though I told him how ill I was, not one of them have been near me.",
+     "from": 5,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "label": "Chapter VI",
+   "people": [
+    {
+     "name": "Miss Musgrove",
+     "also": [],
+     "line": "…folks of the Great House were to spend the evening of this day at the Cottage; and it being now too late in the year for such visits to be made on foot, the coach was beginning to be listened for, when the youngest Miss Musgrove walked in.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mrs Charles",
+     "also": [],
+     "line": "I believe Mrs Charles is not quite pleased with my not inviting them oftener; but you know it is very bad to have children with one that one is obligated to be checking every moment; “don’t do this,” and “don’t do that;” or that one can…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Richard",
+     "also": [],
+     "line": "I am come on to give you notice, that papa and mamma are out of spirits this evening, especially mamma; she is thinking so much of poor Richard!",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Dick Musgrove",
+     "also": [
+      "Dick"
+     ],
+     "line": "…they could for him, by calling him “poor Richard,” been nothing better than a thick-headed, unfeeling, unprofitable Dick Musgrove, who had never done anything to entitle himself to more than the abbreviation of his name, living or dead.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Queen Squares",
+     "also": [],
+     "line": "…but remember, papa, if we do go, we must be in a good situation: none of your Queen Squares for us!” or in the anxious supplement from Mary, of—“Upon my word, I shall be pretty well off, when you are all gone away to be happy at Bath!”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter VII",
+   "people": [
+    {
+     "name": "Henrietta",
+     "also": [],
+     "line": "There was a numerous family; but the only two grown up, excepting Charles, were Henrietta and Louisa, young ladies of nineteen and twenty, who had brought from school at Exeter all the usual stock of accomplishments, and were now like…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr Robinson",
+     "also": [],
+     "line": "I perfectly understand Mr Robinson’s directions, and have no fears; and indeed, Mary, I cannot wonder at your husband.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Louisa",
+     "also": [],
+     "line": "…family; but the only two grown up, excepting Charles, were Henrietta and Louisa, young ladies of nineteen and twenty, who had brought from school at Exeter all the usual stock of accomplishments, and were now like thousands of other…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mrs Harville",
+     "also": [],
+     "line": "“But you, yourself, brought Mrs Harville, her sister, her cousin, and three children, round from Portsmouth to Plymouth.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Frederick",
+     "also": [],
+     "line": "…how reasonable it was, that Mrs Croft should be thinking and speaking of Edward, and not of Frederick; and with shame at her own forgetfulness applied herself to the knowledge of their former neighbour’s present state with proper interest.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lady Mary Grierson",
+     "also": [],
+     "line": "“If you had been a week later at Lisbon, last spring, Frederick, you would have been asked to give a passage to Lady Mary Grierson and her daughters.”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Charles Hayter",
+     "also": [
+      "Mrs Hayter",
+      "Mr Hayter"
+     ],
+     "line": "Charles Hayter was the eldest of all the cousins, and a very amiable, pleasing young man, between whom and Henrietta there had been a considerable appearance of attachment previous to Captain Wentworth’s introduction.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Dr Shirley",
+     "also": [],
+     "line": "It had then seemed the object nearest her heart, that Dr Shirley, the rector, who for more than forty years had been zealously discharging all the duties of his office, but was now growing too infirm for many of them, should be quite fixed…",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Edward",
+     "also": [],
+     "line": "…felt how reasonable it was, that Mrs Croft should be thinking and speaking of Edward, and not of Frederick; and with shame at her own forgetfulness applied herself to the knowledge of their former neighbour’s present state with proper…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Cousin Charles",
+     "also": [],
+     "line": "Henrietta fully thought so herself, before Captain Wentworth came; but from that time Cousin Charles had been very much forgotten.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Captain Benwick",
+     "also": [
+      "Benwick"
+     ],
+     "line": "…to feel that they had parted with Captain Wentworth long, when they saw him coming after them, with three companions, all well known already, by description, to be Captain and Mrs Harville, and a Captain Benwick, who was staying with them.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Captain Harville",
+     "also": [],
+     "line": "A letter from his friend, Captain Harville, having found him out at last, had brought intelligence of Captain Harville’s being settled with his family at Lyme for the winter; of their being therefore, quite unknowingly, within twenty miles…",
+     "from": 11,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter XII",
+   "people": [
+    {
+     "name": "Lord Byron",
+     "also": [],
+     "line": "Lord Byron’s “dark blue seas” could not fail of being brought forward by their present view, and she gladly gave him all her attention as long as attention was possible.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mrs Shirley",
+     "also": [],
+     "line": "Indeed I think it quite melancholy to have such excellent people as Dr and Mrs Shirley, who have been doing good all their lives, wearing out their last days in a place like Uppercross, where, excepting our family, they seem shut out from…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr Scott",
+     "also": [],
+     "line": "…to seek her again; and they walked together some time, talking as before of Mr Scott and Lord Byron, and still as unable as before, and as unable as any other two readers, to think exactly alike of the merits of either, till something…",
+     "from": 12,
+     "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XIII",
+   "people": [
+    {
+     "name": "Miss Louisa",
+     "also": [],
+     "line": "…after his brothers, was now living in her deserted nursery to mend stockings and dress all the blains and bruises she could get near her, and who, consequently, was only too happy in being allowed to go and help nurse dear Miss Louisa.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Master Harry",
+     "also": [],
+     "line": "…up all the children, and seen the very last, the lingering and long-petted Master Harry, sent to school after his brothers, was now living in her deserted nursery to mend stockings and dress all the blains and bruises she could get…",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Miss Harville",
+     "also": [],
+     "line": "Miss Harville only died last June.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Colonel Wallis",
+     "also": [],
+     "line": "…article not to be entered on by himself; but a very intimate friend of his, a Colonel Wallis, a highly respectable man, perfectly the gentleman, (and not an ill-looking man, Sir Walter added), who was living in very good style in…",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
+     "name": "Mrs Wallis",
+     "also": [],
+     "line": "Sir Walter thought much of Mrs Wallis; she was said to be an excessively pretty woman, beautiful.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Lady Dalrymple",
+     "also": [],
+     "line": "…cards of Dowager Viscountess Dalrymple, and the Honourable Miss Carteret, to be arranged wherever they might be most visible: and “Our cousins in Laura Place,”—“Our cousin, Lady Dalrymple and Miss Carteret,” were talked of to everybody.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Miss Carteret",
+     "also": [],
+     "line": "…arrival of the Dowager Viscountess Dalrymple, and her daughter, the Honourable Miss Carteret; and all the comfort of No. —, Camden Place, was swept away for many days; for the Dalrymples (in Anne’s opinion, most unfortunately) were…",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Mrs Smith",
+     "also": [],
+     "line": "Their mutual friend answered for the satisfaction which a visit from Miss Elliot would give Mrs Smith, and Anne therefore lost no time in going.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Miss Hamilton",
+     "also": [],
+     "line": "Miss Hamilton had left school, had married not long afterwards, was said to have married a man of fortune, and this was all that Anne had known of her, till now that their governess’s account brought her situation forward in a more decided…",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mrs Rooke",
+     "also": [],
+     "line": "“I do not suppose the situation my friend Mrs Rooke is in at present, will furnish much either to interest or edify me.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Sir Henry Russell",
+     "also": [],
+     "line": "“Sir Henry Russell’s widow, indeed, has no honours to distinguish her arms, but still it is a handsome equipage, and no doubt is well known to convey a Miss Elliot.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Sophy",
+     "also": [],
+     "line": "“He certainly means to have one or other of those two girls, Sophy,” said the Admiral; “but there is no saying which.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Sir Archibald Drew",
+     "also": [
+      "Sir Archibald"
+     ],
+     "line": "There comes old Sir Archibald Drew and his grandson.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Captain Brigden",
+     "also": [],
+     "line": "But here comes a friend, Captain Brigden; I shall only say, ‘How d’ye do?’ as we pass, however.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "Lady Alicia",
+     "also": [],
+     "line": "“You will wonder,” said she, “what has been fixing my eye so long; but I was looking after some window-curtains, which Lady Alicia and Mrs Frankland were telling me of last night.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Miss Atkinson",
+     "also": [],
+     "line": "“Yes, and Miss Atkinson, who dined with him once at the Wallises, says he is the most agreeable man she ever was in company with.”",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Mrs Frankland",
+     "also": [],
+     "line": "“You will wonder,” said she, “what has been fixing my eye so long; but I was looking after some window-curtains, which Lady Alicia and Mrs Frankland were telling me of last night.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Miss Larolles",
+     "also": [],
+     "line": "She could not do so, without comparing herself with Miss Larolles, the inimitable Miss Larolles; but still she did it, and not with much happier effect; though by what seemed prosperity in the shape of an early abdication in her next…",
+     "from": 20,
+     "from_label": "Chapter XX"
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "label": "Chapter XXI",
+   "people": [
+    {
+     "name": "Sir William",
+     "also": [],
+     "line": "He cannot bear the idea of not being Sir William.",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mr Smith",
+     "also": [],
+     "line": "From his wife’s account of him she could discern Mr Smith to have been a man of warm feelings, easy temper, careless habits, and not strong understanding, much more amiable than his friend, and very unlike him, led by him, and probably…",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Lady Mary Maclean",
+     "also": [],
+     "line": "“Old Lady Mary Maclean?",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "Mrs Speed",
+     "also": [],
+     "line": "“No. Was not it Mrs Speed, as usual, or the maid?",
+     "from": 21,
+     "from_label": "Chapter XXI"
+    }
+   ]
+  }
+ ]
+}
