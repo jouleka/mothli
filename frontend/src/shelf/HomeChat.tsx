@@ -8,19 +8,20 @@
  * earlier ones. */
 import { type FormEvent, useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 import { api, ApiError, type HomeTurn, type ReadSkipped, type SuggestedBook } from "../api";
+import { type HomeChatPorts, sendHomeQuestion, takeHomeKeptQuestion } from "../companion/homeChat";
+import { HOME_THINKING } from "../companion/lines";
 import { Button } from "../ui/Button";
-import { companionPause, needsPlan } from "../ui/companionPause";
+import { companionErrors } from "../ui/companionPause";
 import { Icon } from "../ui/Icon";
 import { Errand } from "../ui/Errand";
 import { useCycle } from "../ui/useCycle";
 import { Moth } from "../ui/Moth";
 import { KeptQuestion, MothliInvitation } from "../ui/MothliPlan";
-import { dropKeptQuestion, keepQuestion, takeKeptQuestion, useKeptQuestion } from "../ui/keptQuestion";
+import { dropKeptQuestion, keptQuestions, useKeptQuestion } from "../ui/keptQuestion";
 import { useMothliClosed, useMothliStanding } from "../ui/mothliStanding";
 import { MothliRemembers } from "./MothliRemembers";
 import "./home-chat.css";
 
-const NOTHING_SHOWN = "We haven’t got there yet, or I don’t have enough from what we’ve read to say.";
 const STARTERS = ["Where did I leave off?", "What should I read tonight?"];
 const INTRO = "Ask me about any book on your shelf: where you left off, who someone was, what to read next.";
 /** For a reader with nothing on the shelf yet, where "Where did I leave off?" means nothing. */
@@ -57,6 +58,10 @@ export const THINKING_LINES = [
   "Checking my notes in the margin…",
   "Got it. Writing it down…",
 ];
+
+/** The home chat's ports: the web's `api`, its kept questions and error rules. Its send path is
+ * the companion core's (companion/homeChat.ts); this panel draws it. */
+const homeChatPorts: HomeChatPorts = { api, kept: keptQuestions, errors: companionErrors };
 
 function exchangesOf(turns: HomeTurn[]): Exchange[] {
   const out: Exchange[] = [];
@@ -172,8 +177,8 @@ export function HomeChat({ onShelfChanged, shelfEmpty = false, invitedElsewhere 
   // nothing sends it again; removed, there is nothing to take. Where the server told nothing, it
   // waits.
   useEffect(() => {
-    if (standing?.state !== "paying" || closed || !loaded || turns === null || busy) return;
-    const question = takeKeptQuestion("home");
+    const question = takeHomeKeptQuestion(keptQuestions,
+      { paying: standing?.state === "paying", closed, loaded, conversationShown: turns !== null, busy });
     if (question) void sendRef.current?.(question, false);
   }, [standing?.state, loaded]);
   const thinkingLine = useCycle(THINKING_LINES, 2600, waiting);
@@ -235,71 +240,59 @@ export function HomeChat({ onShelfChanged, shelfEmpty = false, invitedElsewhere 
     thread.querySelector<HTMLElement>("[data-latest]")?.focus({ preventScroll: true });
   };
 
-  const send = async (value: string, fromBox: boolean) => {
-    if (value.length < 2 || busy) return;
-    // Mothli needs the plan: nothing is asked. The question is kept on screen as theirs, with the
-    // invitation under it, and sent once they join.
-    if (closed) {
-      keepQuestion("home", value);
-      if (fromBox) setQuestion("");
-      return;
-    }
-    setError(null);
-    setPause(null);
-    setConfirming(false);
-    setAsked(value);
-    setSentences([]);
-    setSpoken(["Mothli is thinking it over."]);
-    if (fromBox) setQuestion("");
-    following.current = true;
-    setUnseen(false);
-    const streamed: string[] = [];
-    const controller = new AbortController();
-    request.current = controller;
-    try {
-      const answer = await api.askHome(value, (sentence) => {
-        streamed.push(sentence);
+  const send = (value: string, fromBox: boolean) =>
+    sendHomeQuestion(homeChatPorts, { busy, closed, request }, value, fromBox, {
+      // Mothli needs the plan: nothing is asked. The question is kept on screen as theirs, with
+      // the invitation under it, and sent once they join.
+      keptInstead: (fromBox) => {
+        if (fromBox) setQuestion("");
+      },
+      started: (value, fromBox) => {
+        setError(null);
+        setPause(null);
+        setConfirming(false);
+        setAsked(value);
+        setSentences([]);
+        setSpoken([HOME_THINKING]);
+        if (fromBox) setQuestion("");
+        following.current = true;
+        setUnseen(false);
+      },
+      sentence: (sentence) => {
         setSentences((current) => [...current, sentence]);
         setSpoken((current) => [...current, sentence]);
-      }, controller.signal);
-      const claims = answer.claims.map((claim) => claim.text);
-      const reply = claims.join(" ") || NOTHING_SHOWN;
-      const unsaid = claims.length ? claims.filter((text) => !streamed.includes(text)) : [NOTHING_SHOWN];
-      if (unsaid.length) setSpoken((current) => [...current, ...unsaid]);
-      const next: HomeTurn[] = [...turns ?? [], { role: "user", content: value }, { role: "assistant", content: reply }];
-      setTurns(next); // nothing else changes the conversation while a reply is on its way
-      if (answer.offers?.length) {
-        setOffers({
-          exchange: exchangesOf(next).length - 1,
-          items: answer.offers.slice(0, 3).map((offer) => ({ ...offer, state: "open" })),
-        });
-      }
-      if (answer.suggested?.length) {
-        setSuggested({
-          exchange: exchangesOf(next).length - 1,
-          items: answer.suggested.slice(0, 3).map((book) => ({ ...book, state: "open" })),
-        });
-      }
-    } catch (reason) {
-      setSpoken([]);
-      // Mothli needs the plan: the question is kept, with the invitation under it, and no line
-      // is said.
-      if (needsPlan(reason)) {
-        keepQuestion("home", value);
-        return;
-      }
-      setQuestion((current) => current || value);
-      const paused = companionPause(reason, { shelf: true });
-      if (paused) setPause(paused.line);
-      else setError(reason instanceof ApiError && reason.status === 503
-        ? "Mothli can’t check its reply right now, so it said nothing. Try again in a moment."
-        : "That didn’t go through. Your question is still here.");
-    } finally {
-      if (request.current === controller) request.current = null;
-      setAsked(null);
-      setSentences([]);
-    }
-  };
+      },
+      answered: ({ turns: exchange, unsaid, offers, suggested }) => {
+        if (unsaid.length) setSpoken((current) => [...current, ...unsaid]);
+        const next: HomeTurn[] = [...turns ?? [], ...exchange];
+        setTurns(next); // nothing else changes the conversation while a reply is on its way
+        if (offers) {
+          setOffers({
+            exchange: exchangesOf(next).length - 1,
+            items: offers.map((offer) => ({ ...offer, state: "open" })),
+          });
+        }
+        if (suggested) {
+          setSuggested({
+            exchange: exchangesOf(next).length - 1,
+            items: suggested.map((book) => ({ ...book, state: "open" })),
+          });
+        }
+      },
+      failed: (outcome, value) => {
+        setSpoken([]);
+        // Mothli needs the plan: the question is kept, with the invitation under it, and no line
+        // is said.
+        if ("plan" in outcome) return;
+        setQuestion((current) => current || value);
+        if ("pause" in outcome) setPause(outcome.pause);
+        else setError(outcome.error);
+      },
+      settled: () => {
+        setAsked(null);
+        setSentences([]);
+      },
+    });
 
   sendRef.current = send;
 

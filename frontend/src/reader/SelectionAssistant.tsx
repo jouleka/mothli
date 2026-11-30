@@ -7,9 +7,10 @@ import { ProviderCost } from "./ProviderCost";
 import type { ReaderSelection } from "./ReaderMarksPanel";
 import { assistRequest } from "./assistRequests";
 
+import { PASSAGE_HELP_ABSENT } from "../companion/lines";
+
 /** Said when the server has no help for a picked passage (a 404: hosted mode, for now). */
-export const PASSAGE_HELP_ABSENT =
-  "I can’t help with a picked passage here yet. Just ask me about it in your own words.";
+export { PASSAGE_HELP_ABSENT };
 
 const LABELS: Record<SelectionAction, string> = {
   explain: "Explain this passage",

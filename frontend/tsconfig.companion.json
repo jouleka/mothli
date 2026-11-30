@@ -1,0 +1,21 @@
+{
+  // The companion core (src/companion) with no browser or Node types: plain ES2022 only, as a
+  // React Native host sees it. Checked by src/companion/purity.test.ts in `npm test`.
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "types": [],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["src/companion/**/*.ts"],
+  "exclude": ["src/companion/web.ts", "src/companion/**/*.test.ts"]
+}
