@@ -1,6 +1,6 @@
 {
  "slug": "the-castle-of-otranto",
- "rank": 193,
+ "rank": 188,
  "built": "2026-11-30",
  "pg": 696,
  "title": "The Castle of Otranto",
@@ -12,7 +12,7 @@
  ],
  "minutes": 160,
  "short": "The Castle of Otranto",
- "chapters": 6,
+ "chapters": 5,
  "cover": true,
  "authors": [
   {
@@ -38,14 +38,14 @@
  ],
  "cast": [
   {
-   "chapter": 2,
+   "chapter": 1,
    "label": "Chapter I",
    "people": [
     {
      "name": "Manfred",
      "also": [],
      "line": "Manfred, Prince of Otranto, had one son and one daughter: the latter, a most beautiful virgin, aged eighteen, was called Matilda.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
@@ -54,69 +54,69 @@
       "Isabella"
      ],
      "line": "Matilda remained endeavouring to assist her mother, and Isabella stayed for the same purpose, and to avoid showing any impatience for the bridegroom, for whom, in truth, she had conceived little affection.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Matilda",
      "also": [],
      "line": "Manfred, Prince of Otranto, had one son and one daughter: the latter, a most beautiful virgin, aged eighteen, was called Matilda.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Conrad",
      "also": [],
      "line": "Conrad, the son, was three years younger, a homely youth, sickly, and of no promising disposition; yet he was the darling of his father, who never showed any symptoms of affection to Matilda.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Jaquez",
      "also": [],
      "line": "“Oh! my Lord,” said Jaquez, “Diego has seen such a sight! your Highness would not believe our eyes.”",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Diego",
      "also": [],
      "line": "“Yes, I and Diego,” interrupted the second, who came up in still greater consternation.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Princess Hippolita",
      "also": [],
      "line": "The Princess Hippolita, without knowing what was the matter, but anxious for her son, swooned away.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Magician",
      "also": [],
      "line": "…that till the Church could take cognisance of the affair, he would have the Magician, whom they had thus detected, kept prisoner under the helmet itself, which he ordered his attendants to raise, and place the young man under it…",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 3,
+   "chapter": 2,
    "label": "Chapter II",
    "people": [
     {
      "name": "Theodore",
      "also": [],
      "line": "“I am a labourer at the next village,” said the peasant; “my name is Theodore.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Bianca",
      "also": [],
      "line": "She waited anxiously for the return of Bianca, a young damsel that attended her, whom she had sent to learn what was become of Isabella.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
@@ -125,27 +125,27 @@
       "Jerome"
      ],
      "line": "When thou art dismissed from this castle, repair to holy father Jerome, at the convent adjoining to the church of St. Nicholas, and make thy story known to him, as far as thou thinkest meet.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Friar",
      "also": [],
      "line": "Manfred, little suspecting the cause of the Friar’s arrival, and knowing he was employed by Hippolita in her charities, ordered him to be admitted, intending to leave them together, while he pursued his search after Isabella.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Lady Hippolita",
      "also": [],
      "line": "He does not know you, but takes you for one of my Lady Hippolita’s women.”",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 4,
+   "chapter": 3,
    "label": "Chapter III",
    "people": [
     {
@@ -154,7 +154,7 @@
       "Frederic"
      ],
      "line": "Frederic’s ancestors had assumed the style of Princes of Otranto, from the death of Alfonso the Good without issue; but Manfred, his father, and grandfather, had been too powerful for the house of Vicenza to dispossess them.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
@@ -163,110 +163,110 @@
       "Knight"
      ],
      "line": "…usurper of the principality of Otranto, from the renowned and invincible Knight, the Knight of the Gigantic Sabre: in the name of his Lord, Frederic, Marquis of Vicenza, he demands the Lady Isabella, daughter of that Prince, whom…",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Nicholas",
      "also": [],
      "line": "As these thoughts passed rapidly through her mind, she recollected a subterraneous passage which led from the vaults of the castle to the church of St. Nicholas.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Vicenza",
      "also": [],
      "line": "Frederic’s ancestors had assumed the style of Princes of Otranto, from the death of Alfonso the Good without issue; but Manfred, his father, and grandfather, had been too powerful for the house of Vicenza to dispossess them.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Herald",
      "also": [],
      "line": "At present you know my pleasure; and it is not a saucy Herald that shall save your son, if you do not return with the Princess.”",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Princes",
      "also": [],
      "line": "Frederic’s ancestors had assumed the style of Princes of Otranto, from the death of Alfonso the Good without issue; but Manfred, his father, and grandfather, had been too powerful for the house of Vicenza to dispossess them.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Don Ricardo",
      "also": [],
      "line": "You must know, your Lord knows, that I enjoy the principality of Otranto from my father, Don Manuel, as he received it from his father, Don Ricardo.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Princess Sanchia",
      "also": [],
      "line": "I reminded her of the transitory condition of mortality, and advised her to take the veil: I quoted the example of the holy Princess Sanchia of Arragon.”",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Prince Alfonso",
      "also": [],
      "line": "…who has been contracted in the face of Holy Church to my son, by the consent of her legal guardians; and to require me to resign my dominions to your Lord, who gives himself for the nearest of blood to Prince Alfonso, whose soul God rest!",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 5,
+   "chapter": 4,
    "label": "Chapter IV",
    "people": [
     {
      "name": "Marquis",
      "also": [],
      "line": "Manfred had contracted a marriage for his son with the Marquis of Vicenza’s daughter, Isabella; and she had already been delivered by her guardians into the hands of Manfred, that he might celebrate the wedding as soon as Conrad’s infirm…",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Count Falconara",
      "also": [],
      "line": "“Before she died,” continued Theodore, “she bound a writing about my arm under my garments, which told me I was the son of the Count Falconara.”",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Father Falconara",
      "also": [],
      "line": "Whoever weds Isabella, it shall not be Father Falconara’s started-up son.”",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 6,
+   "chapter": 5,
    "label": "Chapter V",
    "people": [
     {
      "name": "Count Marsigli",
      "also": [],
      "line": "Did your Highness never hear what Count Marsigli offered me, when he came a wooing to my Lady Matilda?”",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Reverend Father",
      "also": [],
      "line": "“Reverend Father, I sought the Lady Hippolita.”",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Lord Alfonso",
      "also": [],
      "line": "“For three months Lord Alfonso was wind-bound in Sicily.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     }
    ]

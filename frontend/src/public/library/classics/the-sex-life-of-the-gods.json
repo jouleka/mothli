@@ -1,6 +1,6 @@
 {
  "slug": "the-sex-life-of-the-gods",
- "rank": 167,
+ "rank": 162,
  "built": "2026-11-30",
  "pg": 40284,
  "title": "The Sex Life of the Gods",
@@ -13,7 +13,7 @@
  ],
  "minutes": 134,
  "short": "The Sex Life of the Gods",
- "chapters": 21,
+ "chapters": 19,
  "cover": true,
  "authors": [
   {
@@ -39,29 +39,7 @@
  "cast": [
   {
    "chapter": 2,
-   "label": "Chapter 1",
-   "people": [
-    {
-     "name": "Colonel Martin Griswold",
-     "also": [
-      "Colonel Griswold"
-     ],
-     "line": "At CQ operations office, in Washington D.C., Lt. Colonel Martin Griswold tossed the last report on his desk and pinched his lower lip thoughtfully.",
-     "from": 2,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Colonel Delbert",
-     "also": [],
-     "line": "Colonel Delbert, sitting across from him, looked serious.",
-     "from": 2,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 4,
-   "label": "Chapter 3",
+   "label": "Chapter Two",
    "people": [
     {
      "name": "Lieutenant Brice",
@@ -70,94 +48,94 @@
       "Brice",
       "Nolan"
      ],
-     "line": "[p 21 ] CHAPTER TWO Detective Lieutenant Nolan Brice braked the Fairlane at 2312 Weisman Drive and got out quickly.",
-     "from": 4,
-     "from_label": "Chapter 3"
+     "line": "Detective Lieutenant Nolan Brice braked the Fairlane at 2312 Weisman Drive and got out quickly.",
+     "from": 2,
+     "from_label": "Chapter Two"
     },
     {
      "name": "Cartwell",
      "also": [],
      "line": "Cartwell, a stocky looking thirty year old, with wavy blond hair, did the talking, while his dark complected friend puffed placidly on a cigar.",
-     "from": 4,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter Two"
     }
    ]
   },
   {
-   "chapter": 5,
-   "label": "Chapter 4",
+   "chapter": 3,
+   "label": "Chapter Three",
    "people": [
     {
      "name": "Nick",
      "also": [],
      "line": "Nick extinguished the light and put the wallet away.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     }
    ]
   },
   {
-   "chapter": 7,
-   "label": "Chapter 6",
+   "chapter": 5,
+   "label": "Chapter Five",
    "people": [
     {
      "name": "Mister Dickson",
      "also": [],
      "line": "“What d’you make of it, Mister Dickson?",
-     "from": 7,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter Five"
     }
    ]
   },
   {
-   "chapter": 8,
-   "label": "Chapter 7",
+   "chapter": 6,
+   "label": "Chapter Six",
    "people": [
     {
      "name": "Mr. Dickson",
      "also": [],
      "line": "“The Civil Air Patrol,” Mr. Dickson commented, “has been most cooperative and are now engaged in an air search of the area, while rescue squads work in the mountains.” [p 62 ] Mr. Dickson went on to state that the mystery crash will be…",
-     "from": 8,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     },
     {
      "name": "Major Gilbert Donnoue",
      "also": [],
      "line": "Major Gilbert Donnoue, of the Air Force Experimental Wing, refused to make a statement as to whether the plane was of Air Force origin.",
-     "from": 8,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     }
    ]
   },
   {
-   "chapter": 9,
-   "label": "Chapter 8",
+   "chapter": 7,
+   "label": "Chapter Seven",
    "people": [
     {
      "name": "Beth",
      "also": [],
      "line": "If this Beth woman was his wife, she could fill him in.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     }
    ]
   },
   {
-   "chapter": 10,
-   "label": "Chapter 9",
+   "chapter": 8,
+   "label": "Chapter Eight",
    "people": [
     {
      "name": "Danson",
      "also": [],
      "line": "Turn yourself in, Danson, he grimaced, and discover that you are wanted by the law for something?",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     }
    ]
   },
   {
-   "chapter": 11,
-   "label": "Chapter 10",
+   "chapter": 9,
+   "label": "Chapter Nine",
    "people": [
     {
      "name": "Uncle Sam",
@@ -165,69 +143,69 @@
       "Sam"
      ],
      "line": "Sam conned the farmer’s wife into making coffee for the boys.",
-     "from": 7,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter Five"
     },
     {
      "name": "Professor Nichols",
      "also": [],
      "line": "Professor Nichols was a wisp of a man who peered at them through small, bright eyes nearly hidden in fleshy folds.",
-     "from": 11,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter Nine"
     },
     {
      "name": "Morgan",
      "also": [],
      "line": "Stunned and puzzled, Brice dropped the watch into his pocket and decided not to say anything to Cartwell and Morgan.",
-     "from": 7,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter Five"
     },
     {
      "name": "Lieutenant Peters",
      "also": [],
      "line": "Where’s Lieutenant Peters?",
-     "from": 11,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter Nine"
     },
     {
      "name": "Doctor Bendtolz",
      "also": [],
      "line": "Doctor Bendtolz said you wanted to speak with me.",
-     "from": 11,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter Nine"
     }
    ]
   },
   {
-   "chapter": 13,
-   "label": "Chapter 12",
+   "chapter": 11,
+   "label": "Chapter Eleven",
    "people": [
     {
      "name": "Lors",
      "also": [],
      "line": "I wore a blue uniform with yellow stripes on the legs and my name was Lors, or Lars.",
-     "from": 6,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter Four"
     },
     {
      "name": "Narvi",
      "also": [],
      "line": "“Sorry, friend,” Narvi grinned, “but you can be glad to get this.",
-     "from": 13,
-     "from_label": "Chapter 12"
+     "from": 11,
+     "from_label": "Chapter Eleven"
     },
     {
      "name": "Thesa",
      "also": [],
      "line": "“There hasn’t been anyone around this farm in months,” Thesa replied, lapsing into English.",
-     "from": 13,
-     "from_label": "Chapter 12"
+     "from": 11,
+     "from_label": "Chapter Eleven"
     }
    ]
   },
   {
-   "chapter": 14,
-   "label": "Chapter 13",
+   "chapter": 12,
+   "label": "Chapter Twelve",
    "people": [
     {
      "name": "Commander Zark",
@@ -236,41 +214,41 @@
       "Zark"
      ],
      "line": "He remembered grey haired, friendly Zark, but more than that, he remembered Commander Zark’s beautiful, blond daughter, Jela.",
-     "from": 13,
-     "from_label": "Chapter 12"
+     "from": 11,
+     "from_label": "Chapter Eleven"
     }
    ]
   },
   {
-   "chapter": 15,
-   "label": "Chapter 14",
+   "chapter": 13,
+   "label": "Chapter Thirteen",
    "people": [
     {
      "name": "Terran",
      "also": [],
-     "line": "In a manner of speaking, he was the first Terran to fly an alien space ship, but he wasn’t thinking of that.",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "line": "To send an alien being down to take the place of the Terran they had stolen.",
+     "from": 9,
+     "from_label": "Chapter Nine"
     },
     {
      "name": "Spacer",
      "also": [],
      "line": "The charge had been a fake, an old military stunt that any green Spacer could have seen through.",
-     "from": 6,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter Four"
     }
    ]
   },
   {
-   "chapter": 18,
-   "label": "Chapter 17",
+   "chapter": 16,
+   "label": "Chapter Sixteen",
    "people": [
     {
      "name": "Doctor Zuloe",
      "also": [],
      "line": "He’s in the care of Doctor Zuloe.",
-     "from": 18,
-     "from_label": "Chapter 17"
+     "from": 16,
+     "from_label": "Chapter Sixteen"
     }
    ]
   }

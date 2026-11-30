@@ -13,7 +13,7 @@
  ],
  "minutes": 173,
  "short": "The Turn of the Screw",
- "chapters": 25,
+ "chapters": 24,
  "cover": true,
  "authors": [
   {
@@ -45,46 +45,26 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter I",
    "people": [
     {
      "name": "Mrs. Grose",
      "also": [],
-     "line": "…of Bly, which was healthy and secure, and had placed at the head of their little establishment—but below stairs only—an excellent woman, Mrs. Grose, whom he was sure his visitor would like and who had formerly been maid to his mother.",
+     "line": "The little girl who accompanied Mrs. Grose appeared to me on the spot a creature so charming as to make it a great fortune to have to do with her.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
-     "name": "Douglas",
+     "name": "Flora",
      "also": [],
-     "line": "It was this observation that drew from Douglas—not immediately, but later in the evening—a reply that had the interesting consequence to which I call attention.",
+     "line": "There were naturally things that in Flora’s presence could pass between us only as prodigious and gratified looks, obscure and roundabout allusions.",
      "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Mrs. Griffin",
-     "also": [],
-     "line": "Mrs. Griffin, however, expressed the need for a little more light.",
-     "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
   {
    "chapter": 2,
-   "label": "Chapter I",
-   "people": [
-    {
-     "name": "Flora",
-     "also": [],
-     "line": "Mrs. Grose, since then, in the way of manners and things, had done as she could for Flora; and there were, further, a cook, a housemaid, a dairywoman, an old pony, an old groom, and an old gardener, all likewise thoroughly respectable.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
    "label": "Chapter II",
    "people": [
     {
@@ -92,47 +72,47 @@
      "also": [
       "Miles"
      ],
-     "line": "She had done for them quite beautifully—she was a most respectable person—till her death, the great awkwardness of which had, precisely, left no alternative but the school for little Miles.",
-     "from": 1,
-     "from_label": "Chapter 1"
+     "line": "Miles may never go back at all.”",
+     "from": 2,
+     "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 6,
+   "chapter": 5,
    "label": "Chapter V",
    "people": [
     {
      "name": "Mr. Quint",
      "also": [],
      "line": "Mr. Quint is dead.”",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 8,
+   "chapter": 7,
    "label": "Chapter VII",
    "people": [
     {
      "name": "Miss Jessel",
      "also": [],
      "line": "“Miss Jessel?”",
-     "from": 8,
+     "from": 7,
      "from_label": "Chapter VII"
     }
    ]
   },
   {
-   "chapter": 11,
+   "chapter": 10,
    "label": "Chapter X",
    "people": [
     {
      "name": "Mrs. Marcet",
      "also": [],
      "line": "She absolutely declined to be puzzled; she turned her eyes to the flame of the candle as if the question were as irrelevant, or at any rate as impersonal, as Mrs. Marcet or nine-times-nine.",
-     "from": 11,
+     "from": 10,
      "from_label": "Chapter X"
     }
    ]

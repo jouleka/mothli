@@ -46,14 +46,14 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter I",
    "people": [
     {
      "name": "Marilla",
      "also": [],
      "line": "“I’ll just step over to Green Gables after tea and find out from Marilla where he’s gone and why,” the worthy woman finally concluded.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Matthew Cuthbert",
@@ -62,14 +62,14 @@
      ],
      "line": "…meek little man whom Avonlea people called “Rachel Lynde’s husband”—was sowing his late turnip seed on the hill field beyond the barn; and Matthew Cuthbert ought to have been sowing his on the big red brook field away over by Green Gables.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mrs. Rachel",
      "also": [],
      "line": "…a little triangular peninsula jutting out into the Gulf of St. Lawrence, with water on two sides of it, anybody who went out of it or into it had to pass over that hill road and so run the unseen gauntlet of Mrs. Rachel’s all-seeing eye.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mrs. Spencer",
@@ -78,7 +78,7 @@
      ],
      "line": "Her cousin lives there and Mrs. Spencer has visited her and knows all about it.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Rachel Lynde",
@@ -88,14 +88,14 @@
      ],
      "line": "Thomas Lynde—a meek little man whom Avonlea people called “Rachel Lynde’s husband”—was sowing his late turnip seed on the hill field beyond the barn; and Matthew Cuthbert ought to have been sowing his on the big red brook field away over…",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mrs. Rachel Lynde Is",
      "also": [],
      "line": "Mrs. Rachel Lynde Is Surprised",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
@@ -667,7 +667,7 @@
      "also": [],
      "line": "…meek little man whom Avonlea people called “Rachel Lynde’s husband”—was sowing his late turnip seed on the hill field beyond the barn; and Matthew Cuthbert ought to have been sowing his on the big red brook field away over by Green Gables.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
@@ -720,7 +720,7 @@
      "also": [],
      "line": "Rachel Lynde lived just where the Avonlea main road dipped down into a little hollow, fringed with alders and ladies’ eardrops and traversed by a brook that had its source away back in the woods of the old Cuthbert place; it was reputed to…",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mr. Sadler",

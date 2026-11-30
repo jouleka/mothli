@@ -1,6 +1,6 @@
 {
  "slug": "the-sun-also-rises",
- "rank": 296,
+ "rank": 283,
  "built": "2026-11-30",
  "pg": 67138,
  "title": "The Sun Also Rises",
@@ -48,7 +48,7 @@
       "Robert",
       "Cohn"
      ],
-     "line": "CHAPTER 1 Robert Cohn was once middleweight boxing champion of Princeton.",
+     "line": "Robert Cohn was once middleweight boxing champion of Princeton.",
      "from": 1,
      "from_label": "Chapter 1"
     },

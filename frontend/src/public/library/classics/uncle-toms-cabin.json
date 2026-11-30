@@ -1,6 +1,6 @@
 {
  "slug": "uncle-toms-cabin",
- "rank": 136,
+ "rank": 132,
  "built": "2026-11-30",
  "pg": 203,
  "title": "Uncle Tom's Cabin",
@@ -47,7 +47,7 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter I",
    "people": [
     {
      "name": "Mrs. Shelby",
@@ -57,7 +57,7 @@
      ],
      "line": "His companion, Mr. Shelby, had the appearance of a gentleman; and the arrangements of the house, and the general air of the housekeeping, indicated easy, and even opulent circumstances.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mr. Haley",
@@ -66,21 +66,21 @@
      ],
      "line": "“Why, the fact is, Haley, Tom is an uncommon fellow; he is certainly worth that sum anywhere,—steady, honest, capable, manages my whole farm like a clock.”",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Eliza",
      "also": [],
      "line": "Now, it had so happened that, in approaching the door, Eliza had caught enough of the conversation to know that a trader was making offers to her master for somebody.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Uncle Cudjoe",
      "also": [],
      "line": "“Now, Jim, walk like old Uncle Cudjoe, when he has the rheumatism,” said his master.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
@@ -93,7 +93,7 @@
      "also": [],
      "line": "Why, you silly child, who do you think would want to buy your Harry?",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mr. Harris",
@@ -136,7 +136,7 @@
      ],
      "line": "“Why, the fact is, Haley, Tom is an uncommon fellow; he is certainly worth that sum anywhere,—steady, honest, capable, manages my whole farm like a clock.”",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mas’r George",
@@ -394,7 +394,7 @@
      "also": [],
      "line": "“Now, Jim, walk like old Uncle Cudjoe, when he has the rheumatism,” said his master.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Sarai",
@@ -662,14 +662,14 @@
   },
   {
    "chapter": 19,
-   "label": "Chapter 19",
+   "label": "Chapter XIX",
    "people": [
     {
      "name": "Alfred",
      "also": [],
      "line": "From the cradle, Alfred was an aristocrat; and as he grew up, instinctively, all his sympathies and all his reasonings were in that line, and all mother’s exhortations went to the winds.",
      "from": 19,
-     "from_label": "Chapter 19"
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Prue",
@@ -683,21 +683,21 @@
      "also": [],
      "line": "Why, because my brother Quashy is ignorant and weak, and I am intelligent and strong,—because I know how, and can do it,—therefore, I may steal all he has, keep it, and give him only such and so much as suits my fancy.",
      "from": 19,
-     "from_label": "Chapter 19"
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Alf",
      "also": [],
      "line": "Well, of course, there was an end of plantation discipline; and Alf and I came to about the same point that I and my respected father did, years before.",
      "from": 19,
-     "from_label": "Chapter 19"
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Squire Sinclair",
      "also": [],
      "line": "You know very well how impossible it is to persuade some of the folks in your village that Squire Sinclair does not feel above them.",
      "from": 19,
-     "from_label": "Chapter 19"
+     "from_label": "Chapter XIX"
     }
    ]
   },

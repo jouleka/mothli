@@ -1,6 +1,6 @@
 {
  "slug": "a-christmas-carol",
- "rank": 279,
+ "rank": 47,
  "built": "2026-11-30",
  "pg": 24022,
  "title": "A Christmas Carol",
@@ -12,8 +12,9 @@
   "Children’s"
  ],
  "minutes": 126,
+ "units": "stave",
  "short": "A Christmas Carol",
- "chapters": 9,
+ "chapters": 5,
  "cover": true,
  "authors": [
   {
@@ -44,8 +45,8 @@
  ],
  "cast": [
   {
-   "chapter": 2,
-   "label": "Chapter 1",
+   "chapter": 1,
+   "label": "Stave One",
    "people": [
     {
      "name": "Mr. Scrooge",
@@ -53,15 +54,15 @@
       "Scrooge"
      ],
      "line": "And Scrooge's name was good upon 'Change for anything he chose to put his hand to.",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Stave One"
     },
     {
      "name": "Ghost",
      "also": [],
      "line": "But the Ghost sat down on the opposite side of the fireplace, as if he were quite used to it.",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Stave One"
     },
     {
      "name": "Jacob Marley",
@@ -69,28 +70,28 @@
       "Mr. Marley"
      ],
      "line": "'In life I was your partner, Jacob Marley.",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Stave One"
     },
     {
      "name": "Lord Mayor",
      "also": [],
      "line": "The Lord Mayor, in the stronghold of the mighty Mansion House, gave orders to his fifty cooks and butlers to keep Christmas as a Lord Mayor's household should; and even the little tailor, whom he had fined five shillings on the previous…",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Stave One"
     }
    ]
   },
   {
-   "chapter": 4,
-   "label": "Chapter 3",
+   "chapter": 2,
+   "label": "Stave Two",
    "people": [
     {
      "name": "Spirit",
      "also": [],
      "line": "'Are you the Spirit, sir, whose coming was foretold to me?' asked Scrooge.",
-     "from": 4,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Stave Two"
     },
     {
      "name": "Mrs. Fezziwig",
@@ -98,28 +99,28 @@
       "Fezziwig"
      ],
      "line": "At sight of an old gentleman in a Welsh wig, sitting behind such a high desk, that if he had been two inches taller, he must have knocked his head against the ceiling, Scrooge cried in great excitement — 'Why, it's old Fezziwig!",
-     "from": 4,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Stave Two"
     },
     {
      "name": "Fan",
      "also": [],
      "line": "'You are quite a woman, little Fan!' exclaimed the boy.",
-     "from": 4,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Stave Two"
     },
     {
      "name": "Sir Roger de Coverley",
      "also": [],
      "line": "The sort of man who knew his business better than you or I could have told it him!) struck up 'Sir Roger de Coverley.",
-     "from": 4,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Stave Two"
     }
    ]
   },
   {
-   "chapter": 6,
-   "label": "Chapter 5",
+   "chapter": 3,
+   "label": "Stave Three",
    "people": [
     {
      "name": "Bob Cratchit",
@@ -128,8 +129,8 @@
       "Bob"
      ],
      "line": "Bob Cratchit went down a slide on Cornhill, at the end of a lane of boys, twenty times, in honour of its being Christmas Eve The clerk observed that it was only once a year.",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Stave One"
     },
     {
      "name": "Tiny Tim",
@@ -137,29 +138,29 @@
       "Tim"
      ],
      "line": "…hid herself, and in came little Bob, the father, with at least three feet of comforter, exclusive of the fringe, hanging down before him, and his threadbare clothes darned up and brushed to look seasonable, and Tiny Tim upon his shoulder.",
-     "from": 6,
-     "from_label": "Chapter 5"
+     "from": 3,
+     "from_label": "Stave Three"
     },
     {
      "name": "Peter",
      "also": [],
      "line": "They were not a handsome family; they were not well dressed; their shoes were far from being waterproof; their clothes were scanty; and Peter might have known, and very likely did, the inside of a pawnbroker's.",
-     "from": 6,
-     "from_label": "Chapter 5"
+     "from": 3,
+     "from_label": "Stave Three"
     },
     {
      "name": "Fred",
      "also": [],
      "line": "'More shame for him, Fred!' said Scrooge's niece indignantly.",
-     "from": 6,
-     "from_label": "Chapter 5"
+     "from": 3,
+     "from_label": "Stave Three"
     },
     {
      "name": "Day",
      "also": [],
      "line": "For they said, it was a shame to quarrel upon Christmas Day.",
-     "from": 6,
-     "from_label": "Chapter 5"
+     "from": 3,
+     "from_label": "Stave Three"
     },
     {
      "name": "Master Peter",
@@ -167,56 +168,56 @@
       "Master Peter Cratchit"
      ],
      "line": "…by Belinda Cratchit, second of her daughters, also brave in ribbons; while Master Peter Cratchit plunged a fork into the saucepan of potatoes, and getting the corners of his monstrous shirt-collar (Bob's private property, conferred…",
-     "from": 6,
-     "from_label": "Chapter 5"
+     "from": 3,
+     "from_label": "Stave Three"
     },
     {
      "name": "Topper",
      "also": [],
      "line": "…family, and knew what they were about when they sung a Glee or Catch, I can assure you: especially Topper, who could growl away in the bass like a good one, and never swell the large veins in his forehead, or get red in the face over it.",
-     "from": 6,
-     "from_label": "Chapter 5"
+     "from": 3,
+     "from_label": "Stave Three"
     },
     {
      "name": "Martha",
      "also": [],
      "line": "And Martha warn't as late last Christmas Day by half an hour!",
-     "from": 6,
-     "from_label": "Chapter 5"
+     "from": 3,
+     "from_label": "Stave Three"
     },
     {
      "name": "Miss Belinda",
      "also": [],
      "line": "But now, the plates being changed by Miss Belinda, Mrs. Cratchit left the room alone—too nervous to bear witnesses—to take the pudding up, and bring it in.",
-     "from": 6,
-     "from_label": "Chapter 5"
+     "from": 3,
+     "from_label": "Stave Three"
     }
    ]
   },
   {
-   "chapter": 7,
-   "label": "Chapter 6",
+   "chapter": 4,
+   "label": "Stave Four",
    "people": [
     {
      "name": "Joe",
      "also": [],
      "line": "'You couldn't have met in a better place,' said old Joe, removing his pipe from his mouth.",
-     "from": 7,
-     "from_label": "Chapter 6"
+     "from": 4,
+     "from_label": "Stave Four"
     },
     {
      "name": "Mrs. Dilber",
      "also": [],
      "line": "'No, indeed!' said Mrs. Dilber and the man together.",
-     "from": 7,
-     "from_label": "Chapter 6"
+     "from": 4,
+     "from_label": "Stave Four"
     },
     {
      "name": "Mr. Cratchit",
      "also": [],
      "line": "\"I am heartily sorry for it, Mr. Cratchit,\" he said, \"and heartily sorry for your good wife.",
-     "from": 7,
-     "from_label": "Chapter 6"
+     "from": 4,
+     "from_label": "Stave Four"
     }
    ]
   }

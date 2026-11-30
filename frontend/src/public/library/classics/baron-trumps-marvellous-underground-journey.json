@@ -1,6 +1,6 @@
 {
  "slug": "baron-trumps-marvellous-underground-journey",
- "rank": 228,
+ "rank": 220,
  "built": "2026-11-30",
  "pg": 57426,
  "title": "Baron Trump's Marvellous Underground Journey",
@@ -13,7 +13,7 @@
  ],
  "minutes": 281,
  "short": "Baron Trump's Marvellous Underground Journey",
- "chapters": 35,
+ "chapters": 32,
  "cover": true,
  "authors": [
   {
@@ -49,296 +49,275 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
-   "people": [
-    {
-     "name": "Baron Trump",
-     "also": [],
-     "line": "…Thomases seem to take particular pleasure in popping up on all occasions, Jack-in-the-Box-like, it may be well to head them off in this particular instance by proving that Baron Trump was a real baron, and not a mere baron of the mind.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "label": "Chapter 3",
-   "people": [
-    {
-     "name": "Princess Crystallina",
-     "also": [],
-     "line": "Bulger parts his Master from Princess Crystallina 83",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Baron Something Wonderful",
-     "also": [],
-     "line": "Bulger shows the Baron Something Wonderful 179",
-     "from": 3,
-     "from_label": "Chapter 3"
-    }
-   ]
-  },
-  {
-   "chapter": 4,
    "label": "Chapter I",
    "people": [
     {
      "name": "Bulger",
      "also": [],
-     "line": "Bulger parts his Master from Princess Crystallina 83",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "line": "Bulger was not himself at all, dear friends.",
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 5,
+   "chapter": 2,
    "label": "Chapter II",
    "people": [
     {
      "name": "Ivan",
      "also": [],
      "line": "In spite of all I could do Bulger took a violent dislike to Ivan and Ivan to him; and if the bargain had not been made and the money paid over, I should have looked about me for another teamster.",
-     "from": 5,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 7,
+   "chapter": 4,
    "label": "Chapter IV",
    "people": [
+    {
+     "name": "Baron Trump",
+     "also": [],
+     "line": "Know, then, thou seest before thee the world-renowned traveller, Wilhelm Heinrich Sebastian von Troomp, commonly called ‘Little Baron Trump,’ that though short of stature and frail of limb, yet what there is of me is of iron.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
     {
      "name": "Yuliana",
      "also": [],
      "line": "“Hearken, little master,” whispered Yuliana; such was the name of the old woman who had taken care of me, “thou art not what thou seemst.",
-     "from": 7,
+     "from": 4,
      "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 10,
+   "chapter": 7,
    "label": "Chapter VII",
    "people": [
     {
      "name": "Queen Galaxa",
-     "also": [
-      "Galaxa"
-     ],
+     "also": [],
      "line": "…I had taken a seat beside him on the bench, “that we, the loving subjects of Queen Galaxa, whose royal heart is almost run down,—excuse these tears, living as we do in this beautiful world so unlike the one you inhabit, which our wise…",
-     "from": 10,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
      "name": "Master Cold Soul",
      "also": [],
      "line": "I thanked Master Cold Soul very warmly for the goggles, and proceeded to set one pair astride my nose and to tie the other in front of Bulger’s eyes.",
-     "from": 10,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
      "name": "Mikkamenky",
      "also": [],
      "line": "…said, under certain conditions, hence to shut off inquisitive glances each Mikkamenky is allowed to carry a black fan with which to cover the heart-shaped opening above described, and in this way conceal his or her feelings to a…",
-     "from": 10,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
      "name": "Sir Stranger",
      "also": [],
      "line": "“Yes, Sir Stranger,” said he, in a low, musical voice, “thou art indeed in the Land of the Mikkamenkies (Mica Men), in the Land of the Transparent Folk, called also Goggle Land; but if I should show thee my heart thou wouldst see that I am…",
-     "from": 10,
+     "from": 7,
      "from_label": "Chapter VII"
     }
    ]
   },
   {
-   "chapter": 12,
+   "chapter": 9,
    "label": "Chapter IX",
    "people": [
     {
      "name": "Glow Stone",
      "also": [],
      "line": "…had he gone half around the circle, feigning lameness, when the damozel Glow Stone began to weep herself, and stooping down commenced to caress Bulger and to kiss his lame foot, caresses which, to my more than surprise, Bulger was…",
-     "from": 12,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Doctor Nebulosus",
      "also": [],
      "line": "Their names, as nearly as I can translate them, were Doctor Nebulosus, Sir Amber O’Pake, and Lord Cornucore.",
-     "from": 12,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Lord Cornucore",
      "also": [],
      "line": "Their names, as nearly as I can translate them, were Doctor Nebulosus, Sir Amber O’Pake, and Lord Cornucore.",
-     "from": 12,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sir Amber O’Pake",
      "also": [],
      "line": "Their names, as nearly as I can translate them, were Doctor Nebulosus, Sir Amber O’Pake, and Lord Cornucore.",
-     "from": 12,
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Princess Crystallina",
+     "also": [],
+     "line": "…how I felt, dear friends, when as I was about to say, “Perfectly so, royal lady,” to my amazement I saw Bulger advance and sniff at the Princess Crystallina and then draw back and show his teeth as she stretched out her hand to caress him.",
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Doctor Somewhat Cloudy",
      "also": [],
      "line": "…explain to you, dear friends, the meaning of these names, for you might be inclined to think that Doctor Somewhat Cloudy, Sir Clear-as-Amber; and Lord Heart-of-Horn might indicate that they were more or less muddled in their intellects.",
-     "from": 12,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sir Clear-as-Amber",
      "also": [],
      "line": "…explain to you, dear friends, the meaning of these names, for you might be inclined to think that Doctor Somewhat Cloudy, Sir Clear-as-Amber; and Lord Heart-of-Horn might indicate that they were more or less muddled in their intellects.",
-     "from": 12,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Lord Heart-of-Horn",
      "also": [],
      "line": "…explain to you, dear friends, the meaning of these names, for you might be inclined to think that Doctor Somewhat Cloudy, Sir Clear-as-Amber; and Lord Heart-of-Horn might indicate that they were more or less muddled in their intellects.",
-     "from": 12,
+     "from": 9,
      "from_label": "Chapter IX"
     }
    ]
   },
   {
-   "chapter": 16,
+   "chapter": 13,
    "label": "Chapter XIII",
    "people": [
     {
      "name": "Light",
      "also": [],
      "line": "I should explain to thee, little baron, that owing to the capricious manner in which our River of Light is apt both to begin and to cease flowing, we are never able to tell how long a day or a night will prove to be.",
-     "from": 10,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
      "name": "Master Baron Sebastian von Troomp",
      "also": [],
      "line": "…was not sitting on the steps of the Crystal Throne, demand an audience for my Master Baron Sebastian von Troomp, commonly known as ‘Little Baron Trump,’ and prompted by him I ask, What are thirteen minutes of thy life, O Queen Galaxa, to…",
-     "from": 16,
+     "from": 13,
      "from_label": "Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 17,
+   "chapter": 14,
    "label": "Chapter XIV",
    "people": [
     {
      "name": "Sebastian",
      "also": [],
      "line": "Me, the sorrowing Sebastian, loaded with as heavy a heart as ever a mortal of my size had borne away with him, did the wise Bulger lead along the broad and silent highway, farther and yet farther from the city of the Mikkamenkies, until at…",
-     "from": 17,
+     "from": 14,
      "from_label": "Chapter XIV"
     },
     {
      "name": "Queen Crystallina",
      "also": [],
      "line": "When I awoke and, sitting up, looked back toward Queen Crystallina’s capital, I could see the River of Light pouring down its flood of white rays far away in the distance; but only a faint reflection came out to where we had passed the…",
-     "from": 17,
+     "from": 14,
      "from_label": "Chapter XIV"
     }
    ]
   },
   {
-   "chapter": 19,
+   "chapter": 16,
    "label": "Chapter XVI",
    "people": [
     {
      "name": "Formifolk",
      "also": [],
-     "line": "The Formifolk try the Beat of the Baron’s Heart by Telephone 95",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "line": "In some places he speaks of them as the Soodopsies, or Make-believe Eyes, and in others as the Formifolk or Ant People.",
+     "from": 15,
+     "from_label": "Chapter XV"
     },
     {
      "name": "Long Thumbs",
      "also": [],
      "line": "Long Thumbs, who was leading the way, and in whose large palm my little hand lay completely lost, suddenly turned to the right and led me up an arched way.",
-     "from": 19,
+     "from": 16,
      "from_label": "Chapter XVI"
     }
    ]
   },
   {
-   "chapter": 20,
+   "chapter": 17,
    "label": "Chapter XVII",
    "people": [
     {
      "name": "Soodopsies",
      "also": [],
      "line": "In some places he speaks of them as the Soodopsies, or Make-believe Eyes, and in others as the Formifolk or Ant People.",
-     "from": 18,
+     "from": 15,
      "from_label": "Chapter XV"
     },
     {
      "name": "Barrel Brow",
      "also": [],
-     "line": "Barrel Brow engaged in reading Four Books at once 107",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "line": "One day Long Thumbs conducted me to the house of the most aged and learned of the Soodopsies, Barrel Brow by name.",
+     "from": 17,
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Soodopsy",
      "also": [],
      "line": "Every Soodopsy carried at his girdle a little blank-book, if I may so term it, the covers being of thin silver plates variously carved and chased as the owner’s taste may prompt.",
-     "from": 18,
+     "from": 15,
      "from_label": "Chapter XV"
     }
    ]
   },
   {
-   "chapter": 23,
+   "chapter": 20,
    "label": "Chapter XX",
    "people": [
     {
      "name": "Pouting Lip",
      "also": [],
-     "line": "…bid thee quit the land of the Formifolk in all haste, for the notion has spread among our people that it was the dancing spectre at thy heels which caused the death of the gentle Pouting Lip, who disappeared so mysteriously the other day.",
-     "from": 23,
+     "line": "By a terrible misfortune, Pouting Lip, the gentle Soodopsy, had happened to be left behind when his brother laborers quit work, and the new silver doors of the chamber had been closed upon him.",
+     "from": 20,
      "from_label": "Chapter XX"
     }
    ]
   },
   {
-   "chapter": 25,
+   "chapter": 22,
    "label": "Chapter XXII",
    "people": [
     {
      "name": "King Gelidus",
      "also": [],
      "line": "Now I realized that what I had seen elsewhere in his palace of ice was in reality but a sample of its magnificence, for here the splendor of King Gelidus’ castle burst upon me in its fullest strength.",
-     "from": 25,
+     "from": 22,
      "from_label": "Chapter XXII"
     },
     {
      "name": "Schneeboule",
      "also": [],
      "line": "His frigid Majesty now presented me to his daughter Schneeboule, a pretty little maid of about sixteen crystal winters, with cheeks round as apples, and as deeply dimpled as the furrows of a cross-bun.",
-     "from": 25,
+     "from": 22,
      "from_label": "Chapter XXII"
     }
    ]
   },
   {
-   "chapter": 26,
+   "chapter": 23,
    "label": "Chapter XXIII",
    "people": [
     {
      "name": "Koltykwerps",
      "also": [],
      "line": "Unless his frigid Majesty Gelidus, King of the Koltykwerps, awaits thy coming, his guards will, at a signal from us, roll a few thousand tons of ice down upon thee if thou darest proceed another step.",
-     "from": 25,
+     "from": 22,
      "from_label": "Chapter XXII"
     },
     {
@@ -347,86 +326,86 @@
       "Bullibrain"
      ],
      "line": "Lord Bullibrain was never allowed to set foot inside the palace of ice.",
-     "from": 26,
+     "from": 23,
      "from_label": "Chapter XXIII"
     }
    ]
   },
   {
-   "chapter": 28,
+   "chapter": 25,
    "label": "Chapter XXV",
    "people": [
     {
      "name": "Glacierbhoy",
      "also": [],
      "line": "Their names were Jellikin, Phrostyphiz, Icikul, and Glacierbhoy.",
-     "from": 25,
+     "from": 22,
      "from_label": "Chapter XXII"
     }
    ]
   },
   {
-   "chapter": 29,
+   "chapter": 26,
    "label": "Chapter XXVI",
    "people": [
     {
      "name": "Frozen Smile",
      "also": [],
-     "line": "The Little Man with the Frozen Smile 167",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "line": "“Yes, little baron, a wonder,” she repeated: “the Little Man with the Frozen Smile.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
     },
     {
      "name": "Baron Sebastian von Troomp",
      "also": [],
      "line": "…up the long flights of steps leading to the Ice Palace, begging and entreating King Gelidus to let them have just a little look at Fuffcoojah, the little man set free from his icy cell by the famous traveller, Baron Sebastian von Troomp!",
-     "from": 29,
+     "from": 26,
      "from_label": "Chapter XXVI"
     }
    ]
   },
   {
-   "chapter": 30,
+   "chapter": 27,
    "label": "Chapter XXVII",
    "people": [
     {
      "name": "Fuffcoojah",
      "also": [],
      "line": "…morning, when it would be time for me to bundle up the Little Man—no longer him with the Frozen Smile, but Fuffcoojah, the Live Boy from Faraway, with his curious little face screwed up into such a funny look—and carry him to the palace.",
-     "from": 29,
+     "from": 26,
      "from_label": "Chapter XXVI"
     },
     {
      "name": "Fuff",
      "also": [],
      "line": "Coojah!” followed by a curious addition sounding like “Fuff!",
-     "from": 29,
+     "from": 26,
      "from_label": "Chapter XXVI"
     }
    ]
   },
   {
-   "chapter": 32,
+   "chapter": 29,
    "label": "Chapter XXIX",
    "people": [
     {
      "name": "Prince Chillychops",
      "also": [],
      "line": "Prince Chillychops, the former lamp-trimmer, was on hand with the rest of the Koltykwerpian nobles, but I flattered myself that Schneeboule loved me better than she did him.",
-     "from": 32,
+     "from": 29,
      "from_label": "Chapter XXIX"
     }
    ]
   },
   {
-   "chapter": 35,
+   "chapter": 32,
    "label": "Chapter XXXII",
    "people": [
     {
      "name": "Happy Forgetters",
      "also": [],
      "line": "Yes, that was it; and now I felt sure that I was standing in the presence of one of the curious folk inhabiting the World within a World, to whom Don Fum had given the strange name of Rattlebrains, or Happy Forgetters.",
-     "from": 34,
+     "from": 31,
      "from_label": "Chapter XXXI"
     },
     {
@@ -436,56 +415,56 @@
       "Mr. Ingersoll"
      ],
      "line": "He sees, says, and does queer things; accidents never heard of outside the lunatic asylums and Mr. Lockwood’s pages test his resources at every hand; to ‘grapple with an emergency’ is beneath him—he simply walks over it.",
-     "from": 35,
+     "from": 32,
      "from_label": "Chapter XXXII"
     },
     {
      "name": "Captain Doppelkop",
      "also": [],
      "line": "The idea of creating a character like that of Little Captain Doppelkop was a great stroke of genius.",
-     "from": 35,
+     "from": 32,
      "from_label": "Chapter XXXII"
     },
     {
      "name": "Mr. Edwards",
      "also": [],
      "line": "The pictures by Mr. Edwards are very comical, and as ingenious as they are quaint.",
-     "from": 35,
+     "from": 32,
      "from_label": "Chapter XXXII"
     },
     {
      "name": "Dr. Jekyll",
      "also": [],
      "line": "The boy, who was twins in himself, a sort of juvenile Dr. Jekyll and Mr. Hyde, has a lot of surprising and comical adventures that are narrated by himself—or perhaps we ought to say more truthfully, though ungrammatically, ‘themself’—with…",
-     "from": 35,
+     "from": 32,
      "from_label": "Chapter XXXII"
     },
     {
      "name": "Mr. Hyde",
      "also": [],
      "line": "The boy, who was twins in himself, a sort of juvenile Dr. Jekyll and Mr. Hyde, has a lot of surprising and comical adventures that are narrated by himself—or perhaps we ought to say more truthfully, though ungrammatically, ‘themself’—with…",
-     "from": 35,
+     "from": 32,
      "from_label": "Chapter XXXII"
     },
     {
      "name": "Queen Isabel",
      "also": [],
      "line": "…his raven, with the humorous account of Boab’s ancestors, his appearance in Queen Isabel’s court, his feats of strength, his exploits in the Spanish camp, together with all his subsequent journeyings, will be read and listened to and…",
-     "from": 35,
+     "from": 32,
      "from_label": "Chapter XXXII"
     },
     {
      "name": "Baron Munchausen",
      "also": [],
      "line": "Giant Boab is destined to be a formidable rival to Baron Munchausen himself.",
-     "from": 35,
+     "from": 32,
      "from_label": "Chapter XXXII"
     },
     {
      "name": "Mr. Clifton Johnson",
      "also": [],
      "line": "Mr. Clifton Johnson has added a large number of illustrations admirably suited to the text.",
-     "from": 35,
+     "from": 32,
      "from_label": "Chapter XXXII"
     }
    ]

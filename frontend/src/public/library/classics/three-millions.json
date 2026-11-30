@@ -1,6 +1,6 @@
 {
  "slug": "three-millions",
- "rank": 218,
+ "rank": 210,
  "built": "2026-11-30",
  "pg": 76553,
  "title": "Three Millions! : $b Or, The Way of the World",
@@ -11,7 +11,7 @@
  ],
  "minutes": 543,
  "short": "Three Millions!",
- "chapters": 40,
+ "chapters": 35,
  "cover": true,
  "authors": [
   {
@@ -35,49 +35,8 @@
  ],
  "cast": [
   {
-   "chapter": 5,
-   "label": "Chapter 1",
-   "people": [
-    {
-     "name": "Dr. Bilks",
-     "also": [],
-     "line": "Dr. Bilks on the Stand. 188",
-     "from": 5,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Mr. Eliot Buckstone",
-     "also": [],
-     "line": "Mr. Eliot Buckstone. 21",
-     "from": 5,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Doctor Bilks",
-     "also": [],
-     "line": "Doctor Bilks. 135",
-     "from": 5,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Doctor Lynch",
-     "also": [],
-     "line": "Doctor Lynch. 321",
-     "from": 5,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Doctor Himself",
-     "also": [],
-     "line": "The Doctor Himself again. 362",
-     "from": 5,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 6,
-   "label": "Chapter 2",
+   "chapter": 1,
+   "label": "Chapter I",
    "people": [
     {
      "name": "Eugene Hungerford",
@@ -85,149 +44,157 @@
       "Eugene"
      ],
      "line": "She declared that Eugene was a noble boy, and submitted without a murmur to his disappointment.",
-     "from": 6,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Mrs. Hungerford",
      "also": [],
      "line": "Mrs. Hungerford was a prudent and skilful woman, and she contrived to live very comfortably with her little family on the income of the stock, still occupying the small cottage which her husband had left.",
-     "from": 6,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Tom Lynch",
      "also": [],
      "line": "…of wealth, as before hinted, was not a bad nor a hard-hearted man, and though Tom Lynch, his wife’s son, was not the most promising youth in the world, John Hungerford derived a solid pleasure from his company, and favors which the…",
-     "from": 6,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "James",
      "also": [],
      "line": "…smiled upon him in a small way, and about the year 1790 he had emigrated to America, bringing with him his wife and his four children, the oldest of whom, John, junior, was nineteen years of age, while the youngest, James, was twelve.",
-     "from": 6,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Thomas Lynch",
      "also": [],
      "line": "To Julia Hungerford and Thomas Lynch he gave a like sum.",
-     "from": 6,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Mrs. Lynch",
      "also": [],
      "line": "Mrs. Lynch, who became Mrs. Hungerford by this arrangement, was an ambitious woman, who knew something of the extent of her husband’s possessions; but she found that John had an iron will.",
-     "from": 6,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Uncle John",
      "also": [],
      "line": "Uncle John was kind and attentive to them; and this was all they could expect of him.",
-     "from": 6,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 7,
-   "label": "Chapter 3",
+   "chapter": 2,
+   "label": "Chapter II",
    "people": [
+    {
+     "name": "Eliot Buckstone",
+     "also": [
+      "Mr. Eliot Buckstone",
+      "Mr. Buckstone"
+     ],
+     "line": "Mr. Eliot Buckstone, marine painter from the city of New York, sat on a rock at the extremity of Poppleton Point.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
     {
      "name": "Mr. Hungerford",
      "also": [],
      "line": "“It is Mr. Hungerford,” continued Miss Kingman, when the sail boat had come within hailing distance; and there was a smile of pleasure on her countenance which did not escape the keen observation of the artist.",
-     "from": 7,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "Miss Kingman",
      "also": [],
      "line": "Miss Kingman did not, perhaps, precisely comprehend this bold speech.",
-     "from": 7,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 8,
-   "label": "Chapter 4",
+   "chapter": 3,
+   "label": "Chapter III",
    "people": [
     {
      "name": "Dick Birch",
      "also": [
       "Dick"
      ],
-     "line": "Dick Birch. 144",
-     "from": 5,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Mary Kingman",
-     "also": [
-      "Mary"
-     ],
-     "line": "This beautiful girl was Mary Kingman, whom we left in the boat with Eliot Buckstone.",
-     "from": 8,
-     "from_label": "Chapter 4"
+     "line": "This boat had been purchased partly with reference to the expected visit of an old college friend, one Dick Birch, who had promised to spend a week with him in July.",
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Julia",
      "also": [],
      "line": "At the age of thirty-four he married a lady of twenty; but it was ten years later when his first child, Eugene, was born, who was followed, four years after, by a daughter, Julia.",
-     "from": 6,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "John Hungerford",
      "also": [],
      "line": "There had been three great epochs in the life of John Hungerford, the Baltimore millionnaire , at each of which he had annexed a zero to the number indicating his worldly wealth; and it must also be said that he was continually adding…",
-     "from": 6,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Miss Hungerford",
      "also": [],
      "line": "“This is the great moment of my life, Miss Hungerford,” said the guest.",
-     "from": 8,
-     "from_label": "Chapter 4"
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mary Kingman",
+     "also": [],
+     "line": "This beautiful girl was Mary Kingman, whom we left in the boat with Eliot Buckstone.",
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Squire Perkins",
      "also": [],
      "line": "On his return from college, where, to save expense, he had taken to the study of the law in the office of Squire Perkins at the Port, he saw her only occasionally.",
-     "from": 8,
-     "from_label": "Chapter 4"
+     "from": 3,
+     "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 10,
-   "label": "Chapter 6",
+   "chapter": 5,
+   "label": "Chapter V",
    "people": [
     {
      "name": "Mr. Birch",
      "also": [],
      "line": "As Mary passed along the entry, she saw Mr. Birch through the open, front door, on a little eminence before the house, apparently enjoying the view of the ocean and the surrounding scenery.",
-     "from": 10,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Captain Kingman",
      "also": [],
      "line": "It was Captain Kingman, the proprietor of the island and of the dilapidated buildings; and the ruinous aspect of everything about the place was sufficiently explained by his present condition.",
-     "from": 10,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Mrs. Kingman",
      "also": [],
      "line": "“He hain’t come home yit,” replied Mrs. Kingman, in the same low tone.",
-     "from": 10,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Mis’r Hung’ford",
@@ -235,21 +202,21 @@
       "Mr. Hung’ford"
      ],
      "line": "“How d’ do, Mis’r Hung’ford,” said Captain Kingman, in very loud and bluff tones, as he staggered up to Eugene and extended his hand.",
-     "from": 10,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Mrs. Kinsman",
      "also": [],
      "line": "“Dinner’s all ready, Mr. Hungerford,” interposed Mrs. Kinsman, coming out of the kitchen on the other side of the entry.",
-     "from": 10,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 11,
-   "label": "Chapter 7",
+   "chapter": 6,
+   "label": "Chapter VI",
    "people": [
     {
      "name": "Ross Kingman",
@@ -257,47 +224,47 @@
       "Ross"
      ],
      "line": "At the table Mr. Buckstone was introduced to another member of the family—Ross Kingman, the only son of the captain.",
-     "from": 10,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 13,
-   "label": "Chapter 9",
+   "chapter": 8,
+   "label": "Chapter VIII",
    "people": [
     {
      "name": "Baltimore",
      "also": [],
      "line": "…in number, including only the son and daughter of his only brother, for the Baltimore millionnaire could boast of no long line of ancestors, and the family tree, so far as his knowledge extended, had its root in the preceding…",
-     "from": 6,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 14,
-   "label": "Chapter 10",
+   "chapter": 9,
+   "label": "Chapter IX",
    "people": [
     {
      "name": "Dr. Lynch",
      "also": [],
      "line": "I did not deem them of importance enough to send to you; but in one of them Mr. Lester says this Dr. Lynch is a miserable reprobate, and has about run through the legacy your uncle left him.”",
-     "from": 14,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter IX"
     },
     {
      "name": "Mr. Lester",
      "also": [],
      "line": "I did not deem them of importance enough to send to you; but in one of them Mr. Lester says this Dr. Lynch is a miserable reprobate, and has about run through the legacy your uncle left him.”",
-     "from": 14,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter IX"
     }
    ]
   },
   {
-   "chapter": 15,
-   "label": "Chapter 11",
+   "chapter": 10,
+   "label": "Chapter X",
    "people": [
     {
      "name": "Mr. Dorning",
@@ -305,128 +272,142 @@
       "Dorning"
      ],
      "line": "When we reached Providence, we went to the house of my friend, Mr. Dorning.”",
-     "from": 15,
-     "from_label": "Chapter 11"
+     "from": 10,
+     "from_label": "Chapter X"
     }
    ]
   },
   {
-   "chapter": 16,
-   "label": "Chapter 12",
+   "chapter": 11,
+   "label": "Chapter XI",
    "people": [
+    {
+     "name": "Dr. Bilks",
+     "also": [],
+     "line": "Dr. Bilks was an ill-used man in his own estimation, and patients seemed to break their legs and arms, derange their stomachs, and disorder their livers, solely to punish him.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
     {
      "name": "Port",
      "also": [],
      "line": "Two miles north of the Port was another village, within the corporate limits of the town, which went by the name of Poppleton Mills.",
-     "from": 7,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "Dr. Hobhed",
      "also": [],
      "line": "Dr. Hobhed, the principal physician at the Port, had been growing unpopular for several years.",
-     "from": 16,
-     "from_label": "Chapter 12"
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Doctor Bilks",
+     "also": [],
+     "line": "Doctor Bilks came to the door himself.",
+     "from": 11,
+     "from_label": "Chapter XI"
     }
    ]
   },
   {
-   "chapter": 19,
-   "label": "Chapter 15",
+   "chapter": 14,
+   "label": "Chapter XIV",
    "people": [
     {
      "name": "Parkinson",
      "also": [],
      "line": "Parkinson, the man servant in the house, was a sharp, intelligent mulatto, imported from the city.",
-     "from": 18,
-     "from_label": "Chapter 14"
+     "from": 13,
+     "from_label": "Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 20,
-   "label": "Chapter 16",
+   "chapter": 15,
+   "label": "Chapter XV",
    "people": [
     {
      "name": "Mr. Darling",
      "also": [],
      "line": "…the duty of providing counsel for the defence of Ross Kingman, and he had immediately secured the services of Mr. Darling, an eminent legal gentleman, residing in Summerville, the county town, where the examination was to take place.",
-     "from": 20,
-     "from_label": "Chapter 16"
+     "from": 15,
+     "from_label": "Chapter XV"
     }
    ]
   },
   {
-   "chapter": 21,
-   "label": "Chapter 17",
+   "chapter": 16,
+   "label": "Chapter XVI",
    "people": [
     {
      "name": "Mr. Lowe",
      "also": [],
      "line": "“What do you expect to prove by this witness, Mr. Lowe?” asked the magistrate.",
-     "from": 21,
-     "from_label": "Chapter 17"
+     "from": 16,
+     "from_label": "Chapter XVI"
     },
     {
      "name": "Miss Julia Hungerford",
      "also": [],
      "line": "“Of course you are acquainted with Miss Julia Hungerford?”",
-     "from": 21,
-     "from_label": "Chapter 17"
+     "from": 16,
+     "from_label": "Chapter XVI"
     }
    ]
   },
   {
-   "chapter": 22,
-   "label": "Chapter 18",
+   "chapter": 17,
+   "label": "Chapter XVII",
    "people": [
     {
      "name": "Sandy",
      "also": [],
      "line": "Sandy lived by his wits—that is, by stealing and depredating upon exposed property.",
-     "from": 22,
-     "from_label": "Chapter 18"
+     "from": 17,
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Mrs. McGuire",
      "also": [],
      "line": "“Did you know the mother of the child?” demanded Dick, turning to Mrs. McGuire, who, out of respect to her liege lord, had been silent thus far.",
-     "from": 22,
-     "from_label": "Chapter 18"
+     "from": 17,
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Irishman",
      "also": [],
      "line": "The dwelling, which was one of the meanest in the Settlement, was occupied by one Sandy McGuire, an Irishman, who had married an American woman at least ten years his senior.",
-     "from": 22,
-     "from_label": "Chapter 18"
+     "from": 17,
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Mistress McGuire",
      "also": [],
      "line": "“Don’t say the firsht woord about it, Mistress McGuire,” interposed her husband, solemnly.",
-     "from": 22,
-     "from_label": "Chapter 18"
+     "from": 17,
+     "from_label": "Chapter XVII"
     }
    ]
   },
   {
-   "chapter": 23,
-   "label": "Chapter 19",
+   "chapter": 18,
+   "label": "Chapter XVIII",
    "people": [
     {
      "name": "Poppleton",
      "also": [],
      "line": "There were present at the reading only the three eminent merchants, the Hungerford family from Poppleton, and the housekeeper.",
-     "from": 6,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Hubbard",
      "also": [],
      "line": "“Hubbard, they say you were on the beach here the night of the murder,” began the lawyer.",
-     "from": 23,
-     "from_label": "Chapter 19"
+     "from": 18,
+     "from_label": "Chapter XVIII"
     },
     {
      "name": "Richard Birch",
@@ -434,14 +415,14 @@
       "Mr. Richard Birch"
      ],
      "line": "The prosecution expected to establish it from the confession of the prisoner to Dr. Bilks, and by Richard Birch, who was generally believed to be the person who had accompanied the murdered man to The Great Bell.",
-     "from": 20,
-     "from_label": "Chapter 16"
+     "from": 15,
+     "from_label": "Chapter XV"
     }
    ]
   },
   {
-   "chapter": 24,
-   "label": "Chapter 20",
+   "chapter": 19,
+   "label": "Chapter XIX",
    "people": [
     {
      "name": "Mr. Bangs",
@@ -449,67 +430,67 @@
       "Bangs"
      ],
      "line": "When he rose in the morning, even before the sun was up, he hastened to the house of Mr. Bangs, the deputy sheriff.",
-     "from": 24,
-     "from_label": "Chapter 20"
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Dr. White",
      "also": [],
      "line": "Dr. Bilks, Dr. Hobhed, and Dr. White were summoned to view the body, and procure the medical testimony in regard to the death of the deceased.",
-     "from": 24,
-     "from_label": "Chapter 20"
+     "from": 19,
+     "from_label": "Chapter XIX"
     }
    ]
   },
   {
-   "chapter": 25,
-   "label": "Chapter 21",
+   "chapter": 20,
+   "label": "Chapter XX",
    "people": [
     {
      "name": "Mr. Hobhed",
      "also": [],
      "line": "“Excuse me, Mr. Hobhed.",
-     "from": 25,
-     "from_label": "Chapter 21"
+     "from": 20,
+     "from_label": "Chapter XX"
     },
     {
      "name": "Mr. Sheriff",
      "also": [],
      "line": "“Mr. Sheriff,” said Dr. Bilks, when he had disposed of the letter to his own satisfaction, “I came here for another purpose.",
-     "from": 25,
-     "from_label": "Chapter 21"
+     "from": 20,
+     "from_label": "Chapter XX"
     }
    ]
   },
   {
-   "chapter": 28,
-   "label": "Chapter 24",
+   "chapter": 23,
+   "label": "Chapter XXIII",
    "people": [
     {
      "name": "Mrs. Bilks",
      "also": [],
      "line": "He was more than a physician to her, and yet Eugene had hardly thought of the possibility of such an event as his sister becoming Mrs. Bilks.",
-     "from": 28,
-     "from_label": "Chapter 24"
+     "from": 23,
+     "from_label": "Chapter XXIII"
     }
    ]
   },
   {
-   "chapter": 29,
-   "label": "Chapter 25",
+   "chapter": 24,
+   "label": "Chapter XXIV",
    "people": [
     {
      "name": "Father McCafferty",
      "also": [],
      "line": "When Eugene had bought the land, and staked out the chapel, Father McCafferty, the Catholic priest of the Mills, called upon him in high dudgeon, and squarely accused him of attempting to convert his flock to the “abominable religion.”",
-     "from": 29,
-     "from_label": "Chapter 25"
+     "from": 24,
+     "from_label": "Chapter XXIV"
     }
    ]
   },
   {
-   "chapter": 30,
-   "label": "Chapter 26",
+   "chapter": 25,
+   "label": "Chapter XXV",
    "people": [
     {
      "name": "Mr. Dunbar",
@@ -517,107 +498,107 @@
       "Mr. John Dunbar"
      ],
      "line": "For aught we know, you saved Mr. Dunbar’s life by dissecting that head.”",
-     "from": 30,
-     "from_label": "Chapter 26"
+     "from": 25,
+     "from_label": "Chapter XXV"
     },
     {
      "name": "Mrs. Black",
      "also": [],
      "line": "…ready to answer the question relating to his mother’s second husband, he had measured his surroundings; he had weighed Mrs. Black, the housekeeper, and had apparently satisfied himself that she could not turn the scale wholly against him.",
-     "from": 30,
-     "from_label": "Chapter 26"
+     "from": 25,
+     "from_label": "Chapter XXV"
     }
    ]
   },
   {
-   "chapter": 31,
-   "label": "Chapter 27",
+   "chapter": 26,
+   "label": "Chapter XXVI",
    "people": [
     {
      "name": "Mr. Loring",
      "also": [],
      "line": "A friend of mine wrote to Mr. Loring, at my desire, on business; to make inquiries in regard to me, and added that Dr. Lynch was going to ruin, and had actually spent most of his little fortune in three months.",
-     "from": 31,
-     "from_label": "Chapter 27"
+     "from": 26,
+     "from_label": "Chapter XXVI"
     }
    ]
   },
   {
-   "chapter": 32,
-   "label": "Chapter 28",
+   "chapter": 27,
+   "label": "Chapter XXVII",
    "people": [
     {
      "name": "Mr. Foreman",
      "also": [],
      "line": "“Mr. Foreman, have you agreed upon your verdict?” asked the clerk.",
-     "from": 32,
-     "from_label": "Chapter 28"
+     "from": 27,
+     "from_label": "Chapter XXVII"
     }
    ]
   },
   {
-   "chapter": 33,
-   "label": "Chapter 29",
+   "chapter": 28,
+   "label": "Chapter XXVIII",
    "people": [
     {
      "name": "Mrs. Jones",
      "also": [],
      "line": "Mrs. Jones would certainly die if she had one of her ill turns in his absence.",
-     "from": 33,
-     "from_label": "Chapter 29"
+     "from": 28,
+     "from_label": "Chapter XXVIII"
     },
     {
      "name": "Squire Green",
      "also": [],
      "line": "Squire Green was sure he could not survive another attack of liver complaint, if his old doctor, who had twice saved his life, could not attend him.",
-     "from": 33,
-     "from_label": "Chapter 29"
+     "from": 28,
+     "from_label": "Chapter XXVIII"
     },
     {
      "name": "Mrs. Brown",
      "also": [],
      "line": "Mrs. Brown hoped the Lord would spare her from any sickness till Dr. Lynch came back.",
-     "from": 33,
-     "from_label": "Chapter 29"
+     "from": 28,
+     "from_label": "Chapter XXVIII"
     }
    ]
   },
   {
-   "chapter": 34,
-   "label": "Chapter 30",
+   "chapter": 29,
+   "label": "Chapter XXIX",
    "people": [
     {
      "name": "Miss Thompson",
      "also": [],
      "line": "She was introduced to the doctor as Miss Thompson.",
-     "from": 34,
-     "from_label": "Chapter 30"
+     "from": 29,
+     "from_label": "Chapter XXIX"
     }
    ]
   },
   {
-   "chapter": 35,
-   "label": "Chapter 31",
+   "chapter": 30,
+   "label": "Chapter XXX",
    "people": [
     {
      "name": "Miss Perkins",
      "also": [],
      "line": "Dick Birch and Julia, Dr. Lynch and Miss Perkins, were groomsmen and bridesmaids.",
-     "from": 35,
-     "from_label": "Chapter 31"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Madame La Somebody",
      "also": [],
      "line": "Mary had been subjected to the manipulations of Madame La Somebody, from Paris, and her dress of white satin was the perfection of the mode.",
-     "from": 35,
-     "from_label": "Chapter 31"
+     "from": 30,
+     "from_label": "Chapter XXX"
     }
    ]
   },
   {
-   "chapter": 38,
-   "label": "Chapter 34",
+   "chapter": 33,
+   "label": "Chapter XXXIII",
    "people": [
     {
      "name": "John Porter",
@@ -625,35 +606,35 @@
       "Rev. John Porter"
      ],
      "line": "John Porter, whom I knew and loved in college, shall come and preach to them; and you shall help gather his flock.",
-     "from": 29,
-     "from_label": "Chapter 25"
+     "from": 24,
+     "from_label": "Chapter XXIV"
     },
     {
      "name": "Mrs. Birch",
      "also": [],
      "line": "In June, when Mr. and Mrs. Birch returned, their house—a duplicate of the Pine Hill mansion, and placed within ten rods of it—was half done; but the happy couple were cordially welcomed to their old home.",
-     "from": 38,
-     "from_label": "Chapter 34"
+     "from": 33,
+     "from_label": "Chapter XXXIII"
     }
    ]
   },
   {
-   "chapter": 39,
-   "label": "Chapter 35",
+   "chapter": 34,
+   "label": "Chapter XXXIV",
    "people": [
     {
      "name": "Johnnie",
      "also": [],
      "line": "Johnnie was not surpassed in anything by his remarkable cousin.",
-     "from": 39,
-     "from_label": "Chapter 35"
+     "from": 34,
+     "from_label": "Chapter XXXIV"
     },
     {
      "name": "Master Eugene Hungerford Birch",
      "also": [],
      "line": "Master Eugene Hungerford Birch is a remarkable child; it is absolutely necessary that this fact should be stated, otherwise it would not be known.",
-     "from": 39,
-     "from_label": "Chapter 35"
+     "from": 34,
+     "from_label": "Chapter XXXIV"
     },
     {
      "name": "Master Johnnie Hungerford",
@@ -661,35 +642,35 @@
       "Master Johnnie"
      ],
      "line": "Dr. Gardner, from the Mills, is ready to satisfy him that Master Johnnie is the child of his parents.",
-     "from": 39,
-     "from_label": "Chapter 35"
+     "from": 34,
+     "from_label": "Chapter XXXIV"
     },
     {
      "name": "Miss Mary Hungerford",
      "also": [],
      "line": "Though his “nose was out of joint” now, and had been for a year, by the appearance of Miss Mary Hungerford, the young gentleman hardly suffered by the addition of a sister to share his caresses.",
-     "from": 39,
-     "from_label": "Chapter 35"
+     "from": 34,
+     "from_label": "Chapter XXXIV"
     },
     {
      "name": "Dr. Gardner",
      "also": [],
      "line": "Dr. Gardner, from the Mills, is ready to satisfy him that Master Johnnie is the child of his parents.",
-     "from": 39,
-     "from_label": "Chapter 35"
+     "from": 34,
+     "from_label": "Chapter XXXIV"
     }
    ]
   },
   {
-   "chapter": 40,
-   "label": "Chapter 36",
+   "chapter": 35,
+   "label": "Chapter XXXV",
    "people": [
     {
      "name": "Captain Thompson",
      "also": [],
      "line": "Captain Thompson resolved that she should never return to her husband; but the stricken wife refused to be comforted.",
-     "from": 40,
-     "from_label": "Chapter 36"
+     "from": 35,
+     "from_label": "Chapter XXXV"
     }
    ]
   }

@@ -13,7 +13,7 @@
  ],
  "minutes": 415,
  "short": "Adventures of Huckleberry Finn",
- "chapters": 47,
+ "chapters": 42,
  "cover": true,
  "authors": [
   {
@@ -51,365 +51,324 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter I",
    "people": [
-    {
-     "name": "Aunt Sally",
-     "also": [],
-     "line": "Aunt Sally talks to Huck",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
     {
      "name": "Miss Watson",
      "also": [],
-     "line": "Miss Watson",
+     "line": "Her sister, Miss Watson, a tolerable slim old maid, with goggles on, had just come to live with her, and took a set at me now with a spelling-book.",
      "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Uncle Silas",
-     "also": [],
-     "line": "Uncle Silas in Danger",
-     "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Judge Thatcher",
      "also": [],
-     "line": "Judge Thatcher surprised",
+     "line": "Well, Judge Thatcher he took it and put it out at interest, and it fetched us a dollar a day apiece all the year round—more than a body could tell what to do with.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
-    {
-     "name": "Col. Grangerford",
-     "also": [],
-     "line": "Col. Grangerford",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Miss Charlotte",
-     "also": [],
-     "line": "Miss Charlotte",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Mr. Archibald Nichols",
-     "also": [],
-     "line": "“Mr. Archibald Nichols, I presume?”",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Mrs. Hotchkiss",
-     "also": [],
-     "line": "Old Mrs. Hotchkiss",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Duke Wrote",
-     "also": [],
-     "line": "The Duke Wrote",
-     "from": 1,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 5,
-   "label": "Chapter I",
-   "people": [
     {
      "name": "Aunt Polly",
      "also": [],
      "line": "I never seen anybody but lied one time or another, without it was Aunt Polly, or the widow, or maybe Mary.",
-     "from": 5,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Mr. Mark Twain",
      "also": [],
      "line": "That book was made by Mr. Mark Twain, and he told the truth, mainly.",
-     "from": 5,
+     "from": 1,
      "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 6,
+   "chapter": 2,
    "label": "Chapter II",
    "people": [
     {
      "name": "Jim",
      "also": [],
-     "line": "Jim",
-     "from": 1,
-     "from_label": "Chapter 1"
+     "line": "Miss Watson’s big nigger, named Jim, was setting in the kitchen door; we could see him pretty clear, because there was a light behind him.",
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "Tom Sawyer",
      "also": [
       "Tom"
      ],
-     "line": "Tom Sawyer’s Band of Robbers",
+     "line": "You don’t know about me without you have read a book by the name of The Adventures of Tom Sawyer; but that ain’t no matter.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Ben Rogers",
      "also": [],
      "line": "We went down the hill and found Jo Harper and Ben Rogers, and two or three more of the boys, hid in the old tanyard.",
-     "from": 6,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 9,
+   "chapter": 5,
    "label": "Chapter V",
    "people": [
     {
      "name": "General Washington",
      "also": [],
      "line": "I took up a book and begun something about General Washington and the wars.",
-     "from": 9,
+     "from": 5,
      "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 12,
+   "chapter": 8,
    "label": "Chapter VIII",
    "people": [
     {
      "name": "Huck",
      "also": [],
-     "line": "Huck and his Father",
-     "from": 1,
-     "from_label": "Chapter 1"
+     "line": "“But looky here, Huck, who wuz it dat ’uz killed in dat shanty ef it warn’t you?”",
+     "from": 8,
+     "from_label": "Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 15,
+   "chapter": 11,
    "label": "Chapter XI",
    "people": [
     {
      "name": "Abner Moore",
      "also": [],
      "line": "My mother’s down sick, and out of money and everything, and I come to tell my uncle Abner Moore.",
-     "from": 15,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Mrs. Judith Loftus",
      "also": [],
      "line": "Now trot along to your uncle, Sarah Mary Williams George Elexander Peters, and if you get into trouble you send word to Mrs. Judith Loftus, which is me, and I’ll do what I can to get you out of it.",
-     "from": 15,
+     "from": 11,
      "from_label": "Chapter XI"
     }
    ]
   },
   {
-   "chapter": 16,
+   "chapter": 12,
    "label": "Chapter XII",
    "people": [
     {
      "name": "Bill",
      "also": [],
      "line": "The man on the floor would shrivel up and say, “Oh, please don’t, Bill; I hain’t ever goin’ to tell.”",
-     "from": 16,
+     "from": 12,
      "from_label": "Chapter XII"
     },
     {
      "name": "Packard",
      "also": [],
      "line": "Packard didn’t take no notice of that, but hung up his lantern on a nail and started towards where I was there in the dark, and motioned Bill to come.",
-     "from": 16,
+     "from": 12,
      "from_label": "Chapter XII"
     }
    ]
   },
   {
-   "chapter": 17,
+   "chapter": 13,
    "label": "Chapter XIII",
    "people": [
     {
      "name": "Miss Hooker",
      "also": [],
      "line": "Miss Hooker was a-visiting up there to the town—”",
-     "from": 17,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "Hornback",
      "also": [],
      "line": "Miss Hooker she tole me, particular , that her uncle Hornback—”",
-     "from": 17,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "Miss What-you-may-call-her",
      "also": [],
      "line": "…her nigger woman in the horse-ferry to stay all night at her friend’s house, Miss What-you-may-call-her I disremember her name—and they lost their steering-oar, and swung around and went a-floating down, stern first, about two mile, and…",
-     "from": 17,
+     "from": 13,
      "from_label": "Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 18,
+   "chapter": 14,
    "label": "Chapter XIV",
    "people": [
     {
      "name": "King Sollermun",
      "also": [],
      "line": "I hain’t hearn ’bout none un um, skasely, but ole King Sollermun, onless you counts dem kings dat’s in a pack er k’yards.",
-     "from": 18,
+     "from": 14,
      "from_label": "Chapter XIV"
     }
    ]
   },
   {
-   "chapter": 20,
+   "chapter": 16,
    "label": "Chapter XVI",
    "people": [
     {
      "name": "Mr. Parker",
      "also": [],
      "line": "Good-bye, boy; you do as Mr. Parker told you, and you’ll be all right.”",
-     "from": 20,
+     "from": 16,
      "from_label": "Chapter XVI"
     }
    ]
   },
   {
-   "chapter": 21,
+   "chapter": 17,
    "label": "Chapter XVII",
    "people": [
     {
      "name": "Buck",
      "also": [],
-     "line": "“Betsy” (this was a nigger woman), “you fly around and get him something to eat as quick as you can, poor thing; and one of you girls go and wake up Buck and tell him—oh, here he is himself.",
-     "from": 21,
+     "line": "Buck looked about as old as me—thirteen or fourteen or along there, though he was a little bigger than me.",
+     "from": 17,
      "from_label": "Chapter XVII"
     },
     {
      "name": "Bob",
      "also": [],
      "line": "Rouse out Bob and Tom, some of you, and fetch the guns.",
-     "from": 21,
+     "from": 17,
      "from_label": "Chapter XVII"
     },
     {
      "name": "Mary Ann",
      "also": [],
      "line": "…was living on a little farm down at the bottom of Arkansaw, and my sister Mary Ann run off and got married and never was heard of no more, and Bill went to hunt them and he warn’t heard of no more, and Tom and Mort died, and then…",
-     "from": 21,
+     "from": 17,
      "from_label": "Chapter XVII"
     },
     {
      "name": "Dr. Gunn",
      "also": [],
      "line": "Another was Henry Clay’s Speeches, and another was Dr. Gunn’s Family Medicine, which told you all about what to do if a body was sick or dead.",
-     "from": 21,
+     "from": 17,
      "from_label": "Chapter XVII"
     }
    ]
   },
   {
-   "chapter": 22,
+   "chapter": 18,
    "label": "Chapter XVIII",
    "people": [
     {
      "name": "Miss Sophia",
      "also": [],
      "line": "So was her sister, Miss Sophia, but it was a different kind.",
-     "from": 22,
+     "from": 18,
      "from_label": "Chapter XVIII"
     },
     {
      "name": "Bud",
      "also": [],
      "line": "“Yes; we got one and they got one. ’Bout three months ago my cousin Bud, fourteen year old, was riding through the woods on t’other side of the river, and didn’t have no weapon with him, which was blame’ foolishness, and in a lonesome…",
-     "from": 22,
+     "from": 18,
      "from_label": "Chapter XVIII"
     },
     {
      "name": "Widow Douglas",
      "also": [],
      "line": "The Widow Douglas she took me for her son, and allowed she would sivilize me; but it was rough living in the house all the time, considering how dismal regular and decent the widow was in all her ways; and so when I couldn’t stand it no…",
-     "from": 5,
+     "from": 1,
      "from_label": "Chapter I"
+    },
+    {
+     "name": "Col. Grangerford",
+     "also": [],
+     "line": "Col. Grangerford was a gentleman, you see.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Miss Charlotte",
+     "also": [],
+     "line": "Then there was Miss Charlotte; she was twenty-five, and tall and proud and grand, but as good as she could be when she warn’t stirred up; but when she was, she had a look that would make you wilt in your tracks, like her father.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
     }
    ]
   },
   {
-   "chapter": 24,
+   "chapter": 20,
    "label": "Chapter XX",
    "people": [
     {
      "name": "Ike",
      "also": [],
      "line": "“My folks was living in Pike County, in Missouri, where I was born, and they all died off but me and pa and my brother Ike.",
-     "from": 24,
+     "from": 20,
      "from_label": "Chapter XX"
     },
     {
      "name": "Uncle Ben",
      "also": [],
      "line": "Pa, he ’lowed he’d break up and go down and live with Uncle Ben, who’s got a little one-horse place on the river, forty-four mile below Orleans.",
-     "from": 24,
+     "from": 20,
      "from_label": "Chapter XX"
     },
     {
      "name": "Dr. Armand de Montalban",
      "also": [],
      "line": "One bill said, “The celebrated Dr. Armand de Montalban, of Paris,” would “lecture on the Science of Phrenology” at such and such a place, on the blank day of blank, at ten cents admission, and “furnish charts of character at twenty-five…",
-     "from": 24,
+     "from": 20,
      "from_label": "Chapter XX"
     }
    ]
   },
   {
-   "chapter": 25,
+   "chapter": 21,
    "label": "Chapter XXI",
    "people": [
     {
      "name": "Joe",
      "also": [],
      "line": "Buck begun to cry and rip, and ’lowed that him and his cousin Joe (that was the other young chap) would make up for this day yet.",
-     "from": 22,
+     "from": 18,
      "from_label": "Chapter XVIII"
     },
     {
      "name": "Colonel Sherburn",
      "also": [],
      "line": "I looked over there to see who said it, and it was that Colonel Sherburn.",
-     "from": 25,
+     "from": 21,
      "from_label": "Chapter XXI"
     },
     {
      "name": "Mr. Garrick",
      "also": [],
      "line": "Mr. Garrick.",
-     "from": 25,
+     "from": 21,
      "from_label": "Chapter XXI"
     },
     {
      "name": "Mr. Kean",
      "also": [],
      "line": "Mr. Kean.",
-     "from": 25,
+     "from": 21,
      "from_label": "Chapter XXI"
     }
    ]
   },
   {
-   "chapter": 28,
+   "chapter": 24,
    "label": "Chapter XXIV",
    "people": [
     {
@@ -419,82 +378,82 @@
       "Peter"
      ],
      "line": "“When I first see you I says to myself, ‘It’s Mr. Wilks, sure, and he come mighty near getting here in time.",
-     "from": 28,
+     "from": 24,
      "from_label": "Chapter XXIV"
     },
     {
      "name": "William",
      "also": [],
      "line": "He most desperately wanted to see Harvey—and William, too, for that matter—because he was one of them kind that can’t bear to make a will.",
-     "from": 28,
+     "from": 24,
      "from_label": "Chapter XXIV"
     },
     {
      "name": "Dr. Robinson",
      "also": [],
      "line": "…Hovey, and Ben Rucker, and Abner Shackleford, and Levi Bell, the lawyer; and Dr. Robinson, and their wives, and the widow Bartley, and—well, there’s a lot of them; but these are the ones that Peter was thickest with, and used to write…",
-     "from": 28,
+     "from": 24,
      "from_label": "Chapter XXIV"
     },
     {
      "name": "King Lear",
      "also": [],
      "line": "He dressed Jim up in King Lear’s outfit—it was a long curtain-calico gown, and a white horse-hair wig and whiskers; and then he took his theater paint and painted Jim’s face and hands and ears and neck all over a dead, dull, solid blue…",
-     "from": 28,
+     "from": 24,
      "from_label": "Chapter XXIV"
     },
     {
      "name": "Reverend Elexander Blodgett",
      "also": [],
      "line": "“No, my name’s Blodgett—Elexander Blodgett— Reverend Elexander Blodgett, I s’pose I must say, as I’m one o’ the Lord’s poor servants.",
-     "from": 28,
+     "from": 24,
      "from_label": "Chapter XXIV"
     }
    ]
   },
   {
-   "chapter": 29,
+   "chapter": 25,
    "label": "Chapter XXV",
    "people": [
     {
      "name": "George",
      "also": [],
      "line": "Peter and George were the only ones that come out here; George was the married brother; him and his wife both died last year.",
-     "from": 28,
+     "from": 24,
      "from_label": "Chapter XXIV"
     },
     {
      "name": "Abner Shackleford",
      "also": [],
      "line": "There’s Hobson, the Babtis’ preacher; and Deacon Lot Hovey, and Ben Rucker, and Abner Shackleford, and Levi Bell, the lawyer; and Dr. Robinson, and their wives, and the widow Bartley, and—well, there’s a lot of them; but these are the ones…",
-     "from": 28,
+     "from": 24,
      "from_label": "Chapter XXIV"
     },
     {
      "name": "Mr. Ben Rucker",
      "also": [],
      "line": "…often in his letters; and so he will name the same, to wit, as follows, vizz.:—Rev. Mr. Hobson, and Deacon Lot Hovey, and Mr. Ben Rucker, and Abner Shackleford, and Levi Bell, and Dr. Robinson, and their wives, and the widow Bartley.",
-     "from": 29,
+     "from": 25,
      "from_label": "Chapter XXV"
     },
     {
      "name": "Rev. Hobson",
      "also": [],
      "line": "Rev. Hobson and Dr. Robinson was down to the end of the town a-hunting together—that is, I mean the doctor was shipping a sick man to t’other world, and the preacher was pinting him right.",
-     "from": 29,
+     "from": 25,
      "from_label": "Chapter XXV"
     }
    ]
   },
   {
-   "chapter": 30,
+   "chapter": 26,
    "label": "Chapter XXVI",
    "people": [
     {
      "name": "Mary Jane",
      "also": [],
      "line": "You see, he was pretty old, and George’s g’yirls was too young to be much company for him, except Mary Jane, the red-headed one; and so he was kinder lonesome after George and his wife died, and didn’t seem to care much to live.",
-     "from": 28,
+     "from": 24,
      "from_label": "Chapter XXIV"
     },
     {
@@ -503,195 +462,223 @@
       "Harvey"
      ],
      "line": "He most desperately wanted to see Harvey—and William, too, for that matter—because he was one of them kind that can’t bear to make a will.",
-     "from": 28,
+     "from": 24,
      "from_label": "Chapter XXIV"
     },
     {
-     "name": "Hare-Lip",
+     "name": "Hare-lip",
      "also": [],
-     "line": "Supper with the Hare-Lip",
-     "from": 1,
-     "from_label": "Chapter 1"
+     "line": "Then Susan she waltzed in; and if you’ll believe me, she did give Hare-lip hark from the tomb!",
+     "from": 26,
+     "from_label": "Chapter XXVI"
     }
    ]
   },
   {
-   "chapter": 31,
+   "chapter": 27,
    "label": "Chapter XXVII",
    "people": [
     {
      "name": "Reverend Hobson",
      "also": [],
      "line": "Then the Reverend Hobson opened up, slow and solemn, and begun to talk; and straight off the most outrageous row busted out in the cellar a body ever heard; it was only one dog, but he made a most powerful racket, and he kept it up right…",
-     "from": 31,
+     "from": 27,
      "from_label": "Chapter XXVII"
     }
    ]
   },
   {
-   "chapter": 32,
+   "chapter": 28,
    "label": "Chapter XXVIII",
    "people": [
     {
      "name": "Mr. Lothrop",
      "also": [],
      "line": "If I’ll tell you how I know the niggers will see each other again inside of two weeks—here in this house—and prove how I know it—will you go to Mr. Lothrop’s and stay four days?”",
-     "from": 32,
+     "from": 28,
      "from_label": "Chapter XXVIII"
     },
     {
      "name": "Miss Mary",
      "also": [],
      "line": "I got to tell the truth, and you want to brace up, Miss Mary, because it’s a bad kind, and going to be hard to take, but there ain’t no help for it.",
-     "from": 32,
+     "from": 28,
      "from_label": "Chapter XXVIII"
     },
     {
      "name": "Miss Susan",
      "also": [],
      "line": "I’ll tell Miss Susan to give your love to your uncles and say you’ve went away for a few hours for to get a little rest and change, or to see a friend, and you’ll be back to-night or early in the morning.”",
-     "from": 32,
+     "from": 28,
      "from_label": "Chapter XXVIII"
     },
     {
      "name": "Doctor Robinson",
      "also": [],
      "line": "The girls wouldn’t say nothing because they wanted to go to England; and the king and the duke would ruther Mary Jane was off working for the auction than around in reach of Doctor Robinson.",
-     "from": 32,
+     "from": 28,
      "from_label": "Chapter XXVIII"
     }
    ]
   },
   {
-   "chapter": 35,
+   "chapter": 31,
    "label": "Chapter XXXI",
    "people": [
     {
      "name": "Mr. Phelps",
      "also": [],
      "line": "Miss Watson, your runaway nigger Jim is down here two mile below Pikesville, and Mr. Phelps has got him and he will give him up for the reward if you send.",
-     "from": 35,
+     "from": 31,
      "from_label": "Chapter XXXI"
     },
     {
      "name": "Mr. Foster",
      "also": [],
      "line": "“So clear out,” he says; “and you can tell Mr. Foster whatever you want to.",
-     "from": 35,
+     "from": 31,
      "from_label": "Chapter XXXI"
     }
    ]
   },
   {
-   "chapter": 36,
+   "chapter": 32,
    "label": "Chapter XXXII",
    "people": [
+    {
+     "name": "Aunt Sally",
+     "also": [],
+     "line": "“Don’t say yes’m—say Aunt Sally.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
+    {
+     "name": "Silas",
+     "also": [],
+     "line": "Two years ago last Christmas your uncle Silas was coming up from Newrleans on the old Lally Rook , and she blowed out a cylinder-head and crippled a man.",
+     "from": 32,
+     "from_label": "Chapter XXXII"
+    },
     {
      "name": "Mrs. Phelps",
      "also": [],
      "line": "But I couldn’t get no show, Mrs. Phelps kept it up and run on so.",
-     "from": 36,
+     "from": 32,
      "from_label": "Chapter XXXII"
     }
    ]
   },
   {
-   "chapter": 37,
+   "chapter": 33,
    "label": "Chapter XXXIII",
    "people": [
     {
      "name": "Burton",
      "also": [],
      "line": "…to be any; and you couldn’t go if there was; because the runaway nigger told Burton and me all about that scandalous show, and Burton said he would tell the people; so I reckon they’ve drove the owdacious loafers out of town before this…",
-     "from": 37,
+     "from": 33,
+     "from_label": "Chapter XXXIII"
+    },
+    {
+     "name": "Mr. Archibald Nichols",
+     "also": [],
+     "line": "“Mr. Archibald Nichols, I presume?”",
+     "from": 33,
      "from_label": "Chapter XXXIII"
     }
    ]
   },
   {
-   "chapter": 39,
+   "chapter": 35,
    "label": "Chapter XXXV",
    "people": [
     {
      "name": "Baron Trenck",
      "also": [],
      "line": "Why, hain’t you ever read any books at all?—Baron Trenck, nor Casanova, nor Benvenuto Chelleeny, nor Henri IV., nor none of them heroes?",
-     "from": 39,
+     "from": 35,
      "from_label": "Chapter XXXV"
     }
    ]
   },
   {
-   "chapter": 42,
+   "chapter": 38,
    "label": "Chapter XXXVIII",
    "people": [
     {
      "name": "Lady Jane Grey",
      "also": [],
      "line": "“Look at Lady Jane Grey,” he says; “look at Gilford Dudley; look at old Northumberland!",
-     "from": 42,
+     "from": 38,
      "from_label": "Chapter XXXVIII"
     }
    ]
   },
   {
-   "chapter": 45,
+   "chapter": 41,
    "label": "Chapter XLI",
    "people": [
     {
      "name": "Sister Hotchkiss",
      "also": [],
      "line": "S’e, what do you think of it, Sister Hotchkiss, s’e?",
-     "from": 45,
+     "from": 41,
      "from_label": "Chapter XLI"
     },
     {
      "name": "Sister Phelps",
      "also": [],
      "line": "“Well, Sister Phelps, I’ve ransacked that-air cabin over, an’ I b’lieve the nigger was crazy.",
-     "from": 45,
+     "from": 41,
      "from_label": "Chapter XLI"
     },
     {
      "name": "Sister Damrell",
      "also": [],
      "line": "I says to Sister Damrell—didn’t I, Sister Damrell?—s’I, he’s crazy, s’I—them’s the very words I said.",
-     "from": 45,
+     "from": 41,
      "from_label": "Chapter XLI"
     },
     {
      "name": "Sister Dunlap",
      "also": [],
      "line": "I was a-sayin’—pass that-air sasser o’ m’lasses, won’t ye?—I was a-sayin’ to Sister Dunlap, jist this minute, how did they git that grindstone in there, s’I.",
-     "from": 45,
+     "from": 41,
+     "from_label": "Chapter XLI"
+    },
+    {
+     "name": "Mrs. Hotchkiss",
+     "also": [],
+     "line": "Old Mrs. Hotchkiss was the worst; her tongue was a-going all the time.",
+     "from": 41,
      "from_label": "Chapter XLI"
     },
     {
      "name": "Mrs. Damrell",
      "also": [],
      "line": "“An’ look at that-air ladder made out’n rags, Sister Hotchkiss,” says old Mrs. Damrell; “what in the name o’ goodness could he ever want of—”",
-     "from": 45,
+     "from": 41,
      "from_label": "Chapter XLI"
     },
     {
      "name": "Sister Utterback",
      "also": [],
      "line": "“The very words I was a-sayin’ no longer ago th’n this minute to Sister Utterback, ’n’ she’ll tell you so herself.",
-     "from": 45,
+     "from": 41,
      "from_label": "Chapter XLI"
     },
     {
      "name": "Brother Marples",
      "also": [],
      "line": "“People to help him, Brother Marples!",
-     "from": 45,
+     "from": 41,
      "from_label": "Chapter XLI"
     },
     {
      "name": "Sister Ridgeway",
      "also": [],
      "line": "“’Fraid to live! —why, I was that scared I dasn’t hardly go to bed, or get up, or lay down, or set down, Sister Ridgeway.",
-     "from": 45,
+     "from": 41,
      "from_label": "Chapter XLI"
     }
    ]

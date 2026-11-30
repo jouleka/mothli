@@ -1,6 +1,6 @@
 {
  "slug": "the-island-of-doctor-moreau",
- "rank": 212,
+ "rank": 204,
  "built": "2026-11-30",
  "pg": 159,
  "title": "The Island of Doctor Moreau",
@@ -43,28 +43,21 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter I",
    "people": [
     {
      "name": "Helmar",
      "also": [],
      "line": "The two other men who had escaped so far with me were a man named Helmar, a passenger like myself, and a seaman whose name I don’t know,—a short sturdy man, with a stammer.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Lady Vain",
      "also": [],
      "line": "I do not propose to add anything to what has already been written concerning the loss of the Lady Vain .",
      "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Doctor Moreau",
-     "also": [],
-     "line": "The Island of Doctor Moreau",
-     "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
@@ -106,6 +99,19 @@
      "line": "“Montgomery says you are an educated man, Mr. Prendick; says you know something of science.",
      "from": 6,
      "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Moreau",
+     "also": [],
+     "line": "Then as I handled the books on the shelf it came up in consciousness: Where had I heard the name of Moreau before?",
+     "from": 7,
+     "from_label": "Chapter VII"
     }
    ]
   },

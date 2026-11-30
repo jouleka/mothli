@@ -1,6 +1,6 @@
 {
  "slug": "siddhartha",
- "rank": 166,
+ "rank": 161,
  "built": "2026-11-30",
  "pg": 2500,
  "title": "Siddhartha",
@@ -11,7 +11,7 @@
  ],
  "minutes": 162,
  "short": "Siddhartha",
- "chapters": 11,
+ "chapters": 2,
  "cover": true,
  "authors": [
   {
@@ -43,100 +43,76 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "First Part",
    "people": [
     {
      "name": "Siddhartha",
      "also": [],
      "line": "Bliss leapt in his mother’s breast when she saw him, when she saw him walking, when she saw him sit down and get up, Siddhartha, strong, handsome, he who was walking on slender legs, greeting her with perfect respect.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "First Part"
     },
     {
      "name": "Govinda",
      "also": [],
      "line": "But more than all the others he was loved by Govinda, his friend, the son of a Brahman.",
      "from": 1,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "label": "Chapter 2",
-   "people": [
+     "from_label": "First Part"
+    },
+    {
+     "name": "Buddha",
+     "also": [],
+     "line": "…believe, many would doubt, but many would get on their way as soon as possible, to seek the wise man, the helper, just like this myth ran through the land, that fragrant myth of Gotama, the Buddha, the wise man of the family of Sakya.",
+     "from": 1,
+     "from_label": "First Part"
+    },
     {
      "name": "Brahman",
      "also": [],
      "line": "…sunshine of the riverbank near the boats, in the shade of the Sal-wood forest, in the shade of the fig tree is where Siddhartha grew up, the handsome son of the Brahman, the young falcon, together with his friend Govinda, son of a Brahman.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "First Part"
     }
    ]
   },
   {
-   "chapter": 3,
-   "label": "Chapter 3",
-   "people": [
-    {
-     "name": "Buddha",
-     "also": [],
-     "line": "…believe, many would doubt, but many would get on their way as soon as possible, to seek the wise man, the helper, just like this myth ran through the land, that fragrant myth of Gotama, the Buddha, the wise man of the family of Sakya.",
-     "from": 2,
-     "from_label": "Chapter 2"
-    }
-   ]
-  },
-  {
-   "chapter": 5,
-   "label": "Chapter 5",
+   "chapter": 2,
+   "label": "Second Part",
    "people": [
     {
      "name": "Kamala",
      "also": [],
      "line": "The next person who came along this path he asked about the grove and for the name of the woman, and was told that this was the grove of Kamala, the famous courtesan, and that, aside from the grove, she owned a house in the city.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "from": 2,
+     "from_label": "Second Part"
     },
     {
      "name": "Samana",
      "also": [],
      "line": "My desire is to become a Samana.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "First Part"
+    },
+    {
+     "name": "Vasudeva",
+     "also": [],
+     "line": "They had reached the middle of the river, and Vasudeva pushed the oar with more strength, in order to overcome the current.",
+     "from": 2,
+     "from_label": "Second Part"
+    },
+    {
+     "name": "Kamaswami",
+     "also": [],
+     "line": "Siddhartha went to Kamaswami the merchant, he was directed into a rich house, servants led him between precious carpets into a chamber, where he awaited the master of the house.",
+     "from": 2,
+     "from_label": "Second Part"
     },
     {
      "name": "Vishnu",
      "also": [],
      "line": "When the evening came, he made friends with barber’s assistant, whom he had seen working in the shade of an arch in a building, whom he found again praying in a temple of Vishnu, whom he told about stories of Vishnu and the Lakshmi.",
-     "from": 5,
-     "from_label": "Chapter 5"
-    }
-   ]
-  },
-  {
-   "chapter": 6,
-   "label": "Chapter 6",
-   "people": [
-    {
-     "name": "Kamaswami",
-     "also": [],
-     "line": "Siddhartha went to Kamaswami the merchant, he was directed into a rich house, servants led him between precious carpets into a chamber, where he awaited the master of the house.",
-     "from": 6,
-     "from_label": "Chapter 6"
-    }
-   ]
-  },
-  {
-   "chapter": 9,
-   "label": "Chapter 9",
-   "people": [
-    {
-     "name": "Vasudeva",
-     "also": [],
-     "line": "They had reached the middle of the river, and Vasudeva pushed the oar with more strength, in order to overcome the current.",
-     "from": 9,
-     "from_label": "Chapter 9"
+     "from": 2,
+     "from_label": "Second Part"
     }
    ]
   }

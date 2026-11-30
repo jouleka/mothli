@@ -14,7 +14,7 @@
  ],
  "minutes": 267,
  "short": "Treasure Island",
- "chapters": 35,
+ "chapters": 6,
  "cover": true,
  "authors": [
   {
@@ -46,51 +46,83 @@
  ],
  "cast": [
   {
-   "chapter": 3,
-   "label": "Chapter 1",
+   "chapter": 1,
+   "label": "Part One",
    "people": [
+    {
+     "name": "Jim Hawkins",
+     "also": [
+      "Mrs. Hawkins",
+      "Jim"
+     ],
+     "line": "Now, Mrs. Hawkins, just you run upstairs to your husband and tell him, if possible, nothing about it.",
+     "from": 1,
+     "from_label": "Part One"
+    },
     {
      "name": "Dr. Livesey",
      "also": [],
      "line": "Dr. Livesey came late one afternoon to see the patient, took a bit of dinner from my mother, and went into the parlour to smoke a pipe until his horse should come down from the hamlet, for we had no stabling at the old Benbow.",
-     "from": 3,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Part One"
     },
     {
-     "name": "Squire Trelawney",
+     "name": "Mr. Trelawney",
      "also": [],
-     "line": "Squire Trelawney, Dr. Livesey, and the rest of these gentlemen having asked me to write down the whole particulars about Treasure Island, from the beginning to the end, keeping nothing back but the bearings of the island, and that only…",
-     "from": 3,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 4,
-   "label": "Chapter 2",
-   "people": [
+     "line": "Long before it was done, Mr. Trelawney (that, you will remember, was the squire’s name) had got up from his seat and was striding about the room, and the doctor, as if to hear the better, had taken off his powdered wig and sat there…",
+     "from": 1,
+     "from_label": "Part One"
+    },
     {
-     "name": "Mrs. Hawkins",
+     "name": "Master Pew",
      "also": [
-      "Jim"
+      "Pew"
      ],
-     "line": "Now, Mrs. Hawkins, just you run upstairs to your husband and tell him, if possible, nothing about it.",
-     "from": 4,
-     "from_label": "Chapter 2"
+     "line": "I wish I had put his eyes out!” cried the blind man, Pew.",
+     "from": 1,
+     "from_label": "Part One"
     },
     {
      "name": "Black Dog",
      "also": [],
      "line": "“Black Dog as ever was, come for to see his old shipmate Billy, at the Admiral Benbow inn.",
-     "from": 4,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Part One"
+    },
+    {
+     "name": "Mr. Dance",
+     "also": [],
+     "line": "Mr. Dance stood there, as he said, “like a fish out of water,” and all he could do was to dispatch a man to B—— to warn the cutter.",
+     "from": 1,
+     "from_label": "Part One"
+    },
+    {
+     "name": "Captain Flint",
+     "also": [],
+     "line": "The name of Captain Flint, though it was strange to me, was well enough known to some there and carried a great weight of terror.",
+     "from": 1,
+     "from_label": "Part One"
     },
     {
      "name": "Doctor Livesey",
      "also": [],
      "line": "It was a happy relief for us when the door opened and Doctor Livesey came in, on his visit to my father.",
-     "from": 4,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Part One"
+    },
+    {
+     "name": "Squire Trelawney",
+     "also": [],
+     "line": "Squire Trelawney, Dr. Livesey, and the rest of these gentlemen having asked me to write down the whole particulars about Treasure Island, from the beginning to the end, keeping nothing back but the bearings of the island, and that only…",
+     "from": 1,
+     "from_label": "Part One"
+    },
+    {
+     "name": "King George",
+     "also": [],
+     "line": "…of him, “Will any kind friend inform a poor blind man, who has lost the precious sight of his eyes in the gracious defence of his native country, England—and God bless King George!—where or in what part of this country he may now be?”",
+     "from": 1,
+     "from_label": "Part One"
     },
     {
      "name": "Master Billy Bones",
@@ -98,83 +130,38 @@
       "Mr. Bones"
      ],
      "line": "“And now, Master Billy Bones, if that be your name, we’ll have a look at the colour of your blood.",
-     "from": 4,
-     "from_label": "Chapter 2"
-    }
-   ]
-  },
-  {
-   "chapter": 5,
-   "label": "Chapter 3",
-   "people": [
-    {
-     "name": "King George",
-     "also": [],
-     "line": "…of him, “Will any kind friend inform a poor blind man, who has lost the precious sight of his eyes in the gracious defence of his native country, England—and God bless King George!—where or in what part of this country he may now be?”",
-     "from": 5,
-     "from_label": "Chapter 3"
-    }
-   ]
-  },
-  {
-   "chapter": 6,
-   "label": "Chapter 4",
-   "people": [
-    {
-     "name": "Captain Flint",
-     "also": [],
-     "line": "The name of Captain Flint, though it was strange to me, was well enough known to some there and carried a great weight of terror.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Part One"
     },
     {
      "name": "Mrs. Crossley",
      "also": [],
      "line": "And I’ll thank you for that bag, Mrs. Crossley, to bring back our lawful money in.”",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Part One"
     }
    ]
   },
   {
-   "chapter": 7,
-   "label": "Chapter 5",
+   "chapter": 2,
+   "label": "Part Two",
    "people": [
     {
-     "name": "Master Pew",
+     "name": "Long John",
      "also": [
-      "Pew"
+      "John"
      ],
-     "line": "I wish I had put his eyes out!” cried the blind man, Pew.",
-     "from": 7,
-     "from_label": "Chapter 5"
+     "line": "Long John even got rid of two out of the six or seven I had already engaged.",
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
-     "name": "Mr. Dance",
+     "name": "Captain Smollett",
      "also": [],
-     "line": "Mr. Dance stood there, as he said, “like a fish out of water,” and all he could do was to dispatch a man to B—— to warn the cutter.",
-     "from": 7,
-     "from_label": "Chapter 5"
-    }
-   ]
-  },
-  {
-   "chapter": 8,
-   "label": "Chapter 6",
-   "people": [
-    {
-     "name": "Mr. Trelawney",
-     "also": [],
-     "line": "Long before it was done, Mr. Trelawney (that, you will remember, was the squire’s name) had got up from his seat and was striding about the room, and the doctor, as if to hear the better, had taken off his powdered wig and sat there…",
-     "from": 8,
-     "from_label": "Chapter 6"
-    }
-   ]
-  },
-  {
-   "chapter": 9,
-   "label": "Chapter 7",
-   "people": [
+     "line": "“Captain Smollett, sir, axing to speak with you,” said he.",
+     "from": 2,
+     "from_label": "Part Two"
+    },
     {
      "name": "Tom Redruth",
      "also": [
@@ -182,115 +169,79 @@
       "Tom"
      ],
      "line": "…practice; the squire was hard at work at Bristol; and I lived on at the hall under the charge of old Redruth, the gamekeeper, almost a prisoner, but full of sea-dreams and the most charming anticipations of strange islands and adventures.",
-     "from": 9,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Blandly",
-     "also": [],
-     "line": "I got her through my old friend, Blandly, who has proved himself throughout the most surprising trump.",
-     "from": 9,
-     "from_label": "Chapter 7"
-    }
-   ]
-  },
-  {
-   "chapter": 10,
-   "label": "Chapter 8",
-   "people": [
-    {
-     "name": "Long John",
-     "also": [],
-     "line": "Long John even got rid of two out of the six or seven I had already engaged.",
-     "from": 9,
-     "from_label": "Chapter 7"
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
      "name": "Morgan",
      "also": [],
      "line": "The man whom he called Morgan—an old, grey-haired, mahogany-faced sailor—came forward pretty sheepishly, rolling his quid.",
-     "from": 10,
-     "from_label": "Chapter 8"
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
-     "name": "Mr. Silver",
+     "name": "Hands",
      "also": [],
-     "line": "“Mr. Silver, sir?",
-     "from": 10,
-     "from_label": "Chapter 8"
-    }
-   ]
-  },
-  {
-   "chapter": 11,
-   "label": "Chapter 9",
-   "people": [
+     "line": "I heard Dick begin to rise, and then someone seemingly stopped him, and the voice of Hands exclaimed, “Oh, stow that!",
+     "from": 2,
+     "from_label": "Part Two"
+    },
     {
-     "name": "Captain Smollett",
+     "name": "Dick",
      "also": [],
-     "line": "“Captain Smollett, sir, axing to speak with you,” said he.",
-     "from": 11,
-     "from_label": "Chapter 9"
+     "line": "“Oh, I know’d Dick was square,” returned the voice of the coxswain, Israel Hands.",
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
      "name": "Mr. Arrow",
      "also": [],
      "line": "At last, however, we got alongside, and were met and saluted as we stepped aboard by the mate, Mr. Arrow, a brown old sailor with earrings in his ears and a squint.",
-     "from": 11,
-     "from_label": "Chapter 9"
-    }
-   ]
-  },
-  {
-   "chapter": 13,
-   "label": "Chapter 11",
-   "people": [
-    {
-     "name": "Dick",
-     "also": [],
-     "line": "“Oh, I know’d Dick was square,” returned the voice of the coxswain, Israel Hands.",
-     "from": 13,
-     "from_label": "Chapter 11"
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
      "name": "Israel",
      "also": [],
      "line": "“Israel,” said Silver, “your head ain’t much account, nor ever was.",
-     "from": 13,
-     "from_label": "Chapter 11"
-    }
-   ]
-  },
-  {
-   "chapter": 14,
-   "label": "Chapter 12",
-   "people": [
+     "from": 2,
+     "from_label": "Part Two"
+    },
     {
-     "name": "Hands",
-     "also": [],
-     "line": "I heard Dick begin to rise, and then someone seemingly stopped him, and the voice of Hands exclaimed, “Oh, stow that!",
-     "from": 13,
-     "from_label": "Chapter 11"
+     "name": "Mr. Blandly",
+     "also": [
+      "Blandly"
+     ],
+     "line": "I got her through my old friend, Blandly, who has proved himself throughout the most surprising trump.",
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
      "name": "Mr. Smollett",
      "also": [],
      "line": "“First point,” began Mr. Smollett.",
-     "from": 14,
-     "from_label": "Chapter 12"
+     "from": 2,
+     "from_label": "Part Two"
+    },
+    {
+     "name": "Mr. Silver",
+     "also": [],
+     "line": "“Mr. Silver, sir?",
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
      "name": "Capt. Kidd",
      "also": [],
      "line": "Aye, here it is: ‘Capt. Kidd’s Anchorage’—just the name my shipmate called it.",
-     "from": 14,
-     "from_label": "Chapter 12"
+     "from": 2,
+     "from_label": "Part Two"
     }
    ]
   },
   {
-   "chapter": 17,
-   "label": "Chapter 15",
+   "chapter": 3,
+   "label": "Part Three",
    "people": [
     {
      "name": "Ben Gunn",
@@ -298,87 +249,69 @@
       "Ben"
      ],
      "line": "Ben’s a good runner; few seamen run better than Ben.",
-     "from": 10,
-     "from_label": "Chapter 8"
+     "from": 2,
+     "from_label": "Part Two"
     }
    ]
   },
   {
-   "chapter": 18,
-   "label": "Chapter 16",
+   "chapter": 4,
+   "label": "Part Four",
    "people": [
     {
      "name": "Hunter",
      "also": [],
      "line": "It had been originally meant that the captain, Mr. Arrow, Hunter, Joyce, the doctor, and the squire were to occupy these six berths.",
-     "from": 11,
-     "from_label": "Chapter 9"
+     "from": 2,
+     "from_label": "Part Two"
+    },
+    {
+     "name": "Gray",
+     "also": [],
+     "line": "“The current’s less a’ready, sir,” said the man Gray, who was sitting in the fore-sheets; “you can ease her off a bit.”",
+     "from": 4,
+     "from_label": "Part Four"
     },
     {
      "name": "Joyce",
      "also": [],
      "line": "It had been originally meant that the captain, Mr. Arrow, Hunter, Joyce, the doctor, and the squire were to occupy these six berths.",
-     "from": 11,
-     "from_label": "Chapter 9"
-    }
-   ]
-  },
-  {
-   "chapter": 19,
-   "label": "Chapter 17",
-   "people": [
-    {
-     "name": "Gray",
-     "also": [],
-     "line": "“The current’s less a’ready, sir,” said the man Gray, who was sitting in the fore-sheets; “you can ease her off a bit.”",
-     "from": 19,
-     "from_label": "Chapter 17"
-    }
-   ]
-  },
-  {
-   "chapter": 22,
-   "label": "Chapter 20",
-   "people": [
+     "from": 2,
+     "from_label": "Part Two"
+    },
     {
      "name": "Master Silver",
      "also": [],
      "line": "Your ship’s in irons, Master Silver; you’re on a lee shore, and so you’ll find.",
-     "from": 22,
-     "from_label": "Chapter 20"
+     "from": 4,
+     "from_label": "Part Four"
     }
    ]
   },
   {
-   "chapter": 25,
-   "label": "Chapter 23",
+   "chapter": 5,
+   "label": "Part Five",
    "people": [
     {
      "name": "Hispaniola",
      "also": [],
      "line": "You never imagined a sweeter schooner—a child might sail her—two hundred tons; name, Hispaniola .",
-     "from": 9,
-     "from_label": "Chapter 7"
-    }
-   ]
-  },
-  {
-   "chapter": 27,
-   "label": "Chapter 25",
-   "people": [
+     "from": 2,
+     "from_label": "Part Two"
+    },
     {
      "name": "Captain Silver",
      "also": [],
      "line": "“And there’s an end to Captain Silver!”",
-     "from": 27,
-     "from_label": "Chapter 25"
+     "from": 5,
+     "from_label": "Part Five"
     },
     {
      "name": "Captain Kidd",
      "also": [],
-     "line": "“I’ll tell you one thing,” says I: “I’m not going back to Captain Kidd’s anchorage.",
-     "from": 27,
-     "from_label": "Chapter 25"
+     "line": "I remembered that the most easterly of the rivers which drain into Captain Kidd’s anchorage ran from the two-peaked hill upon my left, and I bent my course in that direction that I might pass the stream while it was small.",
+     "from": 5,
+     "from_label": "Part Five"
     }
    ]
   }

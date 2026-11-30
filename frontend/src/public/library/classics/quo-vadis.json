@@ -1,6 +1,6 @@
 {
  "slug": "quo-vadis",
- "rank": 222,
+ "rank": 214,
  "built": "2026-11-30",
  "pg": 2853,
  "title": "Quo Vadis: A Narrative of the Time of Nero",
@@ -11,7 +11,7 @@
  ],
  "minutes": 813,
  "short": "Quo Vadis",
- "chapters": 74,
+ "chapters": 73,
  "cover": true,
  "authors": [
   {
@@ -41,7 +41,7 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter I",
    "people": [
     {
      "name": "Marcus Vinicius",
@@ -51,28 +51,28 @@
      ],
      "line": "Vinicius was the son of his oldest sister, who years before had married Marcus Vinicius, a man of consular dignity from the time of Tiberius.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Cæsar",
      "also": [],
      "line": "Cæsar writes verses; hence all follow in his steps.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Petronius",
      "also": [],
      "line": "Petronius closed his eyes again, and had given command to bear him to the tepidarium, when from behind the curtain the nomenclator looked in, announcing that young Marcus Vinicius, recently returned from Asia Minor, had come to visit him.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Nero",
      "also": [],
      "line": "The evening before he had been at one of Nero’s feasts, which was prolonged till late at night.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Aulus Plautius",
@@ -82,7 +82,7 @@
      ],
      "line": "It happened that Plautius came up at the moment when the accident happened, and, seeing that I was suffering greatly, he took me to his house; there a slave of his, the physician Merion, restored me to health.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Pomponia Græcina",
@@ -91,184 +91,184 @@
      ],
      "line": "…the car of the conqueror; but, at the end of the solemnity,—since hostages cannot be considered captives, and since Pomponius did not know what to do with her definitely—he gave her to his sister Pomponia Græcina, the wife of Plautius.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Otho",
      "also": [],
      "line": "Dost thou know that that stupid Otho loves her yet to distraction?",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Rufinus",
      "also": [],
      "line": "And what is more, I should have written epigrams which I should not have read to any one,—not like that poor Rufinus.”",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Kos",
      "also": [],
      "line": "…were bending and flexible as serpents, combs and mirrors of polished steel; two Grecian maidens from Kos, who were simply like deities, waited as vestiplicæ, till the moment should come to put statuesque folds in the togas of the lords.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Suevi",
      "also": [],
      "line": "Thou art acquainted, perhaps personally, with Vannius, king of the Suevi, who, expelled from his country, spent a long time here in Rome, and became even famous for his skilful play with dice, and his good driving of chariots.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Vannius",
      "also": [],
      "line": "Vannius, who was really a strong man, ruled well at first, and warred with success; afterward, however, he began to skin not only his neighbors, but his own Suevi, too much.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Ethiopians",
      "also": [],
      "line": "In the unctorium the two Grecian maidens, the Phrygians, and the two Ethiopians began to put away the vessels with perfumes.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
   {
    "chapter": 2,
-   "label": "Chapter 2",
+   "label": "Chapter II",
    "people": [
     {
      "name": "Lygia",
      "also": [],
      "line": "But I do not know to a certainty her name even,—Lygia or Callina?",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Circus",
      "also": [],
      "line": "…had greeted her and returned thanks, he began to complain that he saw her so rarely, that it was not possible to meet her either in the Circus or the Amphitheatre; to which she answered calmly, laying her hand on the hand of her husband:",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     },
     {
      "name": "Tiber",
      "also": [],
      "line": "Meanwhile the sun had passed the Tiber long since, and had sunk low over the Janiculum.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     },
     {
      "name": "Vespasian",
      "also": [],
      "line": "“I have great love and esteem for Vespasian, whose life thou didst save,” said Aulus, “when he had the misfortune to doze while listening to Nero’s verses.”",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     },
     {
      "name": "Musonius",
      "also": [],
      "line": "While a youth I went to school to Musonius, who told me that happiness consists in wishing what the gods wish, and therefore depends on our will.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     },
     {
      "name": "Atelius Hister",
      "also": [],
      "line": "Claudius did not wish to interfere in a war among barbarians, but he wrote to Atelius Hister, who commanded the legions of the Danube, to turn a watchful eye on the course of the war, and not permit them to disturb our peace.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Fabricius Veiento",
      "also": [],
      "line": "What the lector has to read are codicilli of that poor Fabricius Veiento.”",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Rubelius Plautus",
      "also": [],
      "line": "…killed at his command; and Octavia, smothered in hot steam at the Pandataria, after her veins had been opened previously; and Rubelius Plautus, who had been banished; and Thrasea, to whom any morning might bring a death sentence.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     }
    ]
   },
   {
    "chapter": 3,
-   "label": "Chapter 3",
+   "label": "Chapter III",
    "people": [
     {
      "name": "Eros",
      "also": [],
      "line": "Know also that thou art not burning alone, for Eros has roused in her the flame too.",
      "from": 3,
-     "from_label": "Chapter 3"
+     "from_label": "Chapter III"
     },
     {
      "name": "King Attalus",
      "also": [],
      "line": "Chrysothemis seemed to me too a daughter of Jove, and still I did not marry her, just as Nero did not marry Acte, though they called her a daughter of King Attalus.",
      "from": 3,
-     "from_label": "Chapter 3"
+     "from_label": "Chapter III"
     }
    ]
   },
   {
    "chapter": 4,
-   "label": "Chapter 4",
+   "label": "Chapter IV",
    "people": [
     {
      "name": "Hasta",
      "also": [],
      "line": "“Aulus Plautius,” began Hasta, “Cæsar has learned that in thy house is dwelling the daughter of the king of the Lygians, whom that king during the life of the divine Claudius gave into the hands of the Romans as a pledge that the…",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Chapter IV"
     }
    ]
   },
   {
    "chapter": 5,
-   "label": "Chapter 5",
+   "label": "Chapter V",
    "people": [
     {
      "name": "Seneca",
      "also": [],
      "line": "After that feast, at which he was bored by the jesting of Vatinius with Nero, Lucan, and Seneca, he took part in a diatribe as to whether woman has a soul.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
   {
    "chapter": 7,
-   "label": "Chapter 7",
+   "label": "Chapter VII",
    "people": [
     {
      "name": "Ursus",
      "also": [],
      "line": "One of these, a tall and broad-shouldered Lygian, called Ursus in the house, who with other servants had in his time gone with Lygia’s mother and her to the camp of the Romans, fell now at her feet, and then bent down to the knees of…",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Chapter IV"
     },
     {
      "name": "Acte",
      "also": [],
      "line": "Chrysothemis seemed to me too a daughter of Jove, and still I did not marry her, just as Nero did not marry Acte, though they called her a daughter of King Attalus.",
      "from": 3,
-     "from_label": "Chapter 3"
+     "from_label": "Chapter III"
     },
     {
      "name": "Poppæa",
      "also": [],
      "line": "I knew at Heraklea a certain maiden from Colchis, for whom I would have given all the divorced women of this city, not excluding Poppæa.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Tullius Senecio",
@@ -277,128 +277,128 @@
      ],
      "line": "But I am ready to lay a wager with Tullius Senecio concerning his mistress, that, although at a feast, when all are reclining, it is difficult to judge the whole form, thou hast said in thy mind already, ‘Too narrow in the hips.’”",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     },
     {
      "name": "Grecian",
      "also": [],
      "line": "In the unctorium the two Grecian maidens, the Phrygians, and the two Ethiopians began to put away the vessels with perfumes.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Vestinius",
      "also": [],
      "line": "But Vestinius, thinking that the question was of dreams, exclaimed,—“But I believe in dreams, and Seneca told me on a time that he believes too.”",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     },
     {
      "name": "Lucan",
      "also": [],
      "line": "After that feast, at which he was bored by the jesting of Vatinius with Nero, Lucan, and Seneca, he took part in a diatribe as to whether woman has a soul.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Vitelius",
      "also": [],
      "line": "Vitelius, when he wishes to relieve himself, uses ivory fingers to thrust down his throat; others serve themselves with flamingo feathers steeped in olive oil or in a decoction of wild thyme.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     },
     {
      "name": "Terpnos",
      "also": [],
      "line": "The singer Diodorus had given him a lute of the kind called delta; another singer named Terpnos, who had to accompany him in playing, approached with an instrument called the nablium.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     },
     {
      "name": "Domitius Afer",
      "also": [],
      "line": "But Domitius Afer, a hardened criminal and informer, was indignant at the discourse, and through indignation spilled Falernian over his whole tunic.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     },
     {
      "name": "Calvia Crispinilla",
      "also": [],
      "line": "But Vitelius burst forth again in unexpected laughter, and began to search for his ring in the peplus of Calvia Crispinilla.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
    "chapter": 9,
-   "label": "Chapter 9",
+   "label": "Chapter IX",
    "people": [
     {
      "name": "Venus",
      "also": [],
      "line": "All knew that the divine poet and singer had composed a new hymn to Venus, compared with which Lucretius’s hymn was as the howl of a yearling wolf.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
    "chapter": 10,
-   "label": "Chapter 10",
+   "label": "Chapter X",
    "people": [
     {
      "name": "Chrysothemis",
      "also": [],
      "line": "All at once he remembered Chrysothemis, and pure laughter seized him.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     },
     {
      "name": "Atacinus",
      "also": [],
      "line": "In one moment Lygia recognized Atacinus, a freedman of Vinicius, who had visited the house of Aulus.",
      "from": 9,
-     "from_label": "Chapter 9"
+     "from_label": "Chapter IX"
     }
    ]
   },
   {
    "chapter": 11,
-   "label": "Chapter 11",
+   "label": "Chapter XI",
    "people": [
     {
      "name": "Lygian",
      "also": [],
      "line": "They call her Lygia in the house, for she comes of the Lygian nation; but she has her own barbarian name, Callina.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
   {
    "chapter": 12,
-   "label": "Chapter 12",
+   "label": "Chapter XII",
    "people": [
     {
      "name": "Tiresias",
      "also": [],
      "line": "Eunice rose, trembling, with tears in her eyes, and went out; after a time she returned with the chief of the atrium, Tiresias, a Cretan.",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Chapter XII"
     },
     {
      "name": "Fonteius Capiton",
      "also": [],
      "line": "He thought, also, that her beauty was more celebrated in Rome than it deserved; and that Fonteius Capiton, who had offered him three boys from Clazomene for Eunice, wanted to buy her too cheaply.",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Chapter XII"
     }
    ]
   },
   {
    "chapter": 13,
-   "label": "Chapter 13",
+   "label": "Chapter XIII",
    "people": [
     {
      "name": "Chilo Chilonides",
@@ -407,145 +407,145 @@
      ],
      "line": "Petronius and Vinicius passed into the atrium, where Chilo Chilonides was waiting.",
      "from": 13,
-     "from_label": "Chapter 13"
+     "from_label": "Chapter XIII"
     },
     {
      "name": "Eunice",
      "also": [],
      "line": "This admiration was evident even on the faces of those maidens from Kos who were arranging the folds of his toga; and one of whom, whose name was Eunice, loving him in secret, looked him in the eyes with submission and rapture.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
   {
    "chapter": 14,
-   "label": "Chapter 14",
+   "label": "Chapter XIV",
    "people": [
     {
      "name": "Glaucus",
      "also": [],
      "line": "He reminded me of Glaucus, whom I defended from murderers, and he touched me mainly by this.”",
      "from": 14,
-     "from_label": "Chapter 14"
+     "from_label": "Chapter XIV"
     },
     {
      "name": "Augustians",
      "also": [],
      "line": "…wild now from despair, and, confining himself in his apartments, refused food for two days; and though the palace was swarming with senators and Augustians, who hastened with marks of sorrow and sympathy, he denied audience to every one.",
      "from": 14,
-     "from_label": "Chapter 14"
+     "from_label": "Chapter XIV"
     }
    ]
   },
   {
    "chapter": 15,
-   "label": "Chapter 15",
+   "label": "Chapter XV",
    "people": [
     {
      "name": "Euricius",
      "also": [],
      "line": "“I will give thee a young man,” said Vinicius, “who will take the sum necessary; thou wilt say to Euricius that the youth is thy slave, and thou wilt count out to the old man, in the youth’s presence, this money.",
      "from": 14,
-     "from_label": "Chapter 14"
+     "from_label": "Chapter XIV"
     }
    ]
   },
   {
    "chapter": 16,
-   "label": "Chapter 16",
+   "label": "Chapter XVI",
    "people": [
     {
      "name": "King Priam",
      "also": [],
      "line": "“Aristotle teaches us, lord, that less things should be sacrificed for greater, and King Priam said frequently that old age was a grievous burden.",
      "from": 16,
-     "from_label": "Chapter 16"
+     "from_label": "Chapter XVI"
     }
    ]
   },
   {
    "chapter": 17,
-   "label": "Chapter 17",
+   "label": "Chapter XVII",
    "people": [
     {
      "name": "Hercules",
      "also": [],
      "line": "By the shield of Hercules, I tell thee that they did not tremble when clouds of Parthians advanced on our maniples with howls, but they trembled before the cistern.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     },
     {
      "name": "Quartus",
      "also": [],
      "line": "Euricius and his son Quartus listened to him as their benefactor almost on their knees.",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Urban",
      "also": [],
      "line": "“Urban, my brother, hast thou time to talk with me freely?”",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XVII"
     }
    ]
   },
   {
    "chapter": 18,
-   "label": "Chapter 18",
+   "label": "Chapter XVIII",
    "people": [
     {
      "name": "Hellas",
      "also": [],
      "line": "…eternal, indifferent smile on their faces; Numidians and Africans; Greeks from Hellas, who equally with the Romans commanded the city, but commanded through science, art, wisdom, and deceit; Greeks from the islands, from Asia Minor, from…",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     }
    ]
   },
   {
    "chapter": 19,
-   "label": "Chapter 19",
+   "label": "Chapter XIX",
    "people": [
     {
      "name": "Croton",
      "also": [],
      "line": "But the struggle was not too prolonged; for Croton, a master, and the founder of a school of gladiators, did not pass in vain for the strongest man in the empire.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
    "chapter": 21,
-   "label": "Chapter 21",
+   "label": "Chapter XXI",
    "people": [
     {
      "name": "God-man",
      "also": [],
      "line": "…crowd, and Lygia, listening with her whole soul to the words of the old man, as he narrated the passion, death, and resurrection of the God-man, who had redeemed the world, and promised it happiness on the other shore of the Styx.",
      "from": 21,
-     "from_label": "Chapter 21"
+     "from_label": "Chapter XXI"
     }
    ]
   },
   {
    "chapter": 23,
-   "label": "Chapter 23",
+   "label": "Chapter XXIII",
    "people": [
     {
      "name": "Crispus",
      "also": [],
      "line": "Though Crispus sprinkled water on his face, Vinicius fainted repeatedly from suffering; that was, however, a fortunate circumstance, since he did not feel the pain of putting his arm into joint, nor of setting it.",
      "from": 23,
-     "from_label": "Chapter 23"
+     "from_label": "Chapter XXIII"
     }
    ]
   },
   {
    "chapter": 24,
-   "label": "Chapter 24",
+   "label": "Chapter XXIV",
    "people": [
     {
      "name": "Apostle Peter",
@@ -555,604 +555,598 @@
      ],
      "line": "But let Glaucus be condemned previously by the elders among the brethren, by the bishop, or by the Apostle.",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Saviour",
      "also": [],
      "line": "Chilo spread out his arms in sign that that was not his fault, and then said,—“Lord, utter in Greek the following sentence: Jesus Christ, Son of God, Saviour.",
      "from": 14,
-     "from_label": "Chapter 14"
+     "from_label": "Chapter XIV"
     }
    ]
   },
   {
    "chapter": 25,
-   "label": "Chapter 25",
+   "label": "Chapter XXV",
    "people": [
     {
      "name": "Miriam",
      "also": [],
      "line": "“Miriam and her son must have returned, and perhaps the Apostle is with them, for he visits the widow and Crispus every day.”",
      "from": 24,
-     "from_label": "Chapter 24"
+     "from_label": "Chapter XXIV"
     },
     {
      "name": "Britons",
      "also": [],
      "line": "In Rome itself the conquered received pardon sometimes, as, for instance, Calicratus, king of the Britons, who, taken prisoner in the time of Claudius, and provided for by him bountifully, dwelt in the city in freedom.",
      "from": 25,
-     "from_label": "Chapter 25"
+     "from_label": "Chapter XXV"
     }
    ]
   },
   {
    "chapter": 27,
-   "label": "Chapter 27",
+   "label": "Chapter XXVII",
    "people": [
     {
      "name": "Tarsus",
      "also": [],
      "line": "Pomponia had not seen her, it is true, at meetings of confessors of the new faith; but she had heard from them that Acte had never refused them a service, and that she read the letters of Paul of Tarsus eagerly.",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Chapter IV"
     }
    ]
   },
   {
    "chapter": 28,
-   "label": "Chapter 28",
+   "label": "Chapter XXVIII",
    "people": [
     {
      "name": "Gulo",
      "also": [],
      "line": "Gulo, a German, an old slave, who had nursed Vinicius, and was inherited by him from his mother, the sister of Petronius, said,—",
      "from": 10,
-     "from_label": "Chapter 10"
+     "from_label": "Chapter X"
     }
    ]
   },
   {
    "chapter": 29,
-   "label": "Chapter 29",
+   "label": "Chapter XXIX",
    "people": [
     {
      "name": "Skopas",
      "also": [],
      "line": "A more beautiful figure than hers even Skopas himself has not chiselled.",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Chapter XII"
     }
    ]
   },
   {
    "chapter": 30,
-   "label": "Chapter 30",
+   "label": "Chapter XXX",
    "people": [
     {
      "name": "Tigellinus",
      "also": [],
      "line": "To-day Sophonius, Tigellinus, Petronius, or Vatinius have more influence.",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Chapter IV"
     },
     {
      "name": "Vatinius",
      "also": [],
      "line": "After that feast, at which he was bored by the jesting of Vatinius with Nero, Lucan, and Seneca, he took part in a diatribe as to whether woman has a soul.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Vesta",
      "also": [],
      "line": "…under the arches of the basilica of Julius Cæsar; crowds were sitting on the steps of Castor and Pollux, or walking around the temple of Vesta, resembling on that great marble background many-colored swarms of butterflies or beetles.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     }
    ]
   },
   {
    "chapter": 31,
-   "label": "Chapter 31",
+   "label": "Chapter XXXI",
    "people": [
     {
      "name": "Rubria",
      "also": [],
      "line": "Rubria alone has a human semblance, and so there would be two of us, though Rubria gets freckles in summer.”",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
    "chapter": 32,
-   "label": "Chapter 32",
+   "label": "Chapter XXXII",
    "people": [
     {
      "name": "Serapis",
      "also": [],
      "line": "I do not see, therefore, a reason why I should insist on an opposite opinion, or why I should not rear to Him an altar, if I am ready to rear one to Serapis, for instance.",
      "from": 28,
-     "from_label": "Chapter 28"
+     "from_label": "Chapter XXVIII"
     },
     {
      "name": "Eprius Marcellus",
      "also": [],
      "line": "“Peractum est!” muttered Eprius Marcellus, standing near, repeating that shout which the people gave always when a gladiator in the arena received such a blow that he needed no other.",
      "from": 14,
-     "from_label": "Chapter 14"
+     "from_label": "Chapter XIV"
     }
    ]
   },
   {
    "chapter": 33,
-   "label": "Chapter 33",
+   "label": "Chapter XXXIII",
    "people": [
     {
      "name": "Antium",
      "also": [],
      "line": "He was thinking even to go to Antium, to breathe the sea air.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     },
     {
      "name": "Nazarius",
      "also": [],
      "line": "…at his knees, on a low footstool, was Lygia; farther on, Glaucus, Crispus, Miriam, and at the edge, on one side Ursus, on the other Miriam’s son Nazarius, a youth with a handsome face, and long, dark hair reaching down to his shoulders.",
      "from": 25,
-     "from_label": "Chapter 25"
+     "from_label": "Chapter XXV"
     },
     {
      "name": "Quirites",
      "also": [],
      "line": "…on that swarm of people and on that Forum Romanum, which both dominated the sea of the world and was flooded by it, so that Petronius, who divined the thoughts of his companion, called it “the nest of the Quirites—without the Quirites.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     }
    ]
   },
   {
    "chapter": 34,
-   "label": "Chapter 34",
+   "label": "Chapter XXXIV",
    "people": [
     {
      "name": "Paul",
      "also": [],
      "line": "Pomponia had not seen her, it is true, at meetings of confessors of the new faith; but she had heard from them that Acte had never refused them a service, and that she read the letters of Paul of Tarsus eagerly.",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Chapter IV"
     }
    ]
   },
   {
    "chapter": 35,
-   "label": "Chapter 35",
+   "label": "Chapter XXXV",
    "people": [
     {
      "name": "Pythagoras",
      "also": [],
      "line": "Pythagoras, a young Greek of marvellous beauty,—the same to whom later the half-insane Nero commanded the flamens to marry him, with the observance of all rites,—knelt now at his feet.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
    "chapter": 36,
-   "label": "Chapter 36",
+   "label": "Chapter XXXVI",
    "people": [
     {
      "name": "Apollo",
      "also": [],
      "line": "Gradually people passed in greater and greater numbers under the lofty arch of the entrance, over which the splendid quadrigæ of Lysias seemed to bear Apollo and Diana into space.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
    "chapter": 37,
-   "label": "Chapter 37",
+   "label": "Chapter XXXVII",
    "people": [
     {
      "name": "Augusta",
      "also": [],
      "line": "“She is not a slave, divine Augusta, but a foster child of Pomponia Græcina, and a daughter of the Lygian king given by him as hostage to Rome.”",
      "from": 9,
-     "from_label": "Chapter 9"
+     "from_label": "Chapter IX"
     }
    ]
   },
   {
    "chapter": 39,
-   "label": "Chapter 39",
+   "label": "Chapter XXXIX",
    "people": [
     {
      "name": "Linus",
      "also": [],
      "line": "Linus is old, and besides him there are only two aged women in the house.”",
      "from": 32,
-     "from_label": "Chapter 32"
+     "from_label": "Chapter XXXII"
     },
     {
      "name": "Jew",
      "also": [],
      "line": "I asked him, by the way, as a Jew, if Christians and Jews were the same.",
      "from": 15,
-     "from_label": "Chapter 15"
+     "from_label": "Chapter XV"
     }
    ]
   },
   {
    "chapter": 40,
-   "label": "Chapter 40",
+   "label": "Chapter XL",
    "people": [
     {
      "name": "Ahenobarbus",
      "also": [],
      "line": "Ahenobarbus may be blamed on condition that to a small criticism a great flattery be added.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter II"
     }
    ]
   },
   {
    "chapter": 41,
-   "label": "Chapter 41",
+   "label": "Chapter XLI",
    "people": [
     {
      "name": "Diodorus",
      "also": [],
      "line": "The singer Diodorus had given him a lute of the kind called delta; another singer named Terpnos, who had to accompany him in playing, approached with an instrument called the nablium.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     },
     {
      "name": "Phaon",
      "also": [],
      "line": "Just then a movement and noise began in the entrance; and after a moment Cæsar’s freedman, Phaon, appeared from beyond the curtain.",
      "from": 41,
-     "from_label": "Chapter 41"
+     "from_label": "Chapter XLI"
     },
     {
      "name": "Lecanius",
      "also": [],
      "line": "Lecanius and Licinus will enter on the consulate with terror.",
      "from": 18,
-     "from_label": "Chapter 18"
+     "from_label": "Chapter XVIII"
     }
    ]
   },
   {
    "chapter": 42,
-   "label": "Chapter 42",
+   "label": "Chapter XLII",
    "people": [
     {
      "name": "Titan",
      "also": [],
      "line": "Here the thought of Ursus with his preterhuman power flashed into Vinicius’s head; but what could be done by a man, even were he a Titan, against the destructive force of fire?",
      "from": 42,
-     "from_label": "Chapter 42"
+     "from_label": "Chapter XLII"
     },
     {
      "name": "Junius",
      "also": [],
      "line": "Junius, a senator, whom Vinicius saw at the inn surrounded by a detachment of Batavian slaves, was the first to give more detailed news of the conflagration.",
      "from": 42,
-     "from_label": "Chapter 42"
+     "from_label": "Chapter XLII"
     }
    ]
   },
   {
    "chapter": 45,
-   "label": "Chapter 45",
+   "label": "Chapter XLV",
    "people": [
     {
      "name": "Lamb",
      "also": [],
      "line": "“Peace be with thee, faithful servant of the Lamb!",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XVII"
     }
    ]
   },
   {
    "chapter": 47,
-   "label": "Chapter 47",
+   "label": "Chapter XLVII",
    "people": [
     {
      "name": "Macrinus",
      "also": [],
      "line": "Macrinus, who was a Christian, confirmed Chilo’s report, that Linus, with Clement the chief priest, had gone to Ostrianum, where Peter was to baptize a whole company of confessors of the new faith.",
      "from": 45,
-     "from_label": "Chapter 45"
+     "from_label": "Chapter XLV"
     }
    ]
   },
   {
    "chapter": 48,
-   "label": "Chapter 48",
+   "label": "Chapter XLVIII",
    "people": [
     {
      "name": "Nerva",
      "also": [],
      "line": "…had not gone yet on his expedition to Judea, from which he returned for the crown of Cæsar, and his sons, and young Nerva, and Lucan, and Annius Gallo, and Quintianus, and a multitude of women renowned for wealth, beauty, luxury, and vice.",
      "from": 36,
-     "from_label": "Chapter 36"
+     "from_label": "Chapter XXXVI"
     }
    ]
   },
   {
    "chapter": 49,
-   "label": "Chapter 49",
+   "label": "Chapter XLIX",
    "people": [
     {
      "name": "Stoic",
      "also": [],
      "line": "“One who honors thee, O Cyrus; and, besides, a poor Stoic-”",
      "from": 49,
-     "from_label": "Chapter 49"
+     "from_label": "Chapter XLIX"
     },
     {
      "name": "Chrestos",
      "also": [],
      "line": "From him I learned in time that they worship a certain Chrestos, who promised to exterminate all people and destroy every city on earth, but to spare them if they helped him to exterminate the children of Deucalion.",
      "from": 49,
-     "from_label": "Chapter 49"
+     "from_label": "Chapter XLIX"
     }
    ]
   },
   {
    "chapter": 51,
-   "label": "Chapter 51",
+   "label": "Chapter LI",
    "people": [
     {
      "name": "Atlas",
      "also": [],
      "line": "…were brought in from Asia, crocodiles and hippopotamuses from the Nile, lions from the Atlas, wolves and bears from the Pyrenees, savage hounds from Hibernia, Molossian dogs from Epirus, bisons and the gigantic wild aurochs from Germany.",
      "from": 51,
-     "from_label": "Chapter 51"
+     "from_label": "Chapter LI"
     },
     {
      "name": "Brutus",
      "also": [],
      "line": "“Dost thou think that I have a soul inferior to that of Brutus, who spared not his own sons for the good of Rome?”",
      "from": 51,
-     "from_label": "Chapter 51"
+     "from_label": "Chapter LI"
     }
    ]
   },
   {
    "chapter": 53,
-   "label": "Chapter 53",
+   "label": "Chapter LIII",
    "people": [
     {
      "name": "Rufius",
      "also": [],
      "line": "He gave a villa in Antium to Rufius, her son by the first marriage; but thereby he merely angered Cæsar, who hated his step-son.",
      "from": 52,
-     "from_label": "Chapter 52"
+     "from_label": "Chapter LII"
     },
     {
      "name": "Ruflus",
      "also": [],
      "line": "“To-day I will speak more or less thus to Augusta,” said he: “‘Save Lygia for Vinicius, I will save Ruflus for thee.",
      "from": 53,
-     "from_label": "Chapter 53"
+     "from_label": "Chapter LIII"
     }
    ]
   },
   {
    "chapter": 54,
-   "label": "Chapter 54",
+   "label": "Chapter LIV",
    "people": [
     {
      "name": "Silvia",
      "also": [],
      "line": "…recovery of Rufius was willing to burn hecatombs to all the gods of the world, went that same evening through the Forum to the vestals, leaving care over the sick child to her faithful nurse, Silvia, by whom she herself had been reared.",
      "from": 54,
-     "from_label": "Chapter 54"
+     "from_label": "Chapter LIV"
     }
    ]
   },
   {
    "chapter": 55,
-   "label": "Chapter 55",
+   "label": "Chapter LV",
    "people": [
     {
      "name": "Charon",
      "also": [],
      "line": "The same old man appeared, dressed as Charon, who had called the gladiators to death, and, passing with slow step across the arena amid silence, he struck three times again on the door.",
      "from": 55,
-     "from_label": "Chapter 55"
+     "from_label": "Chapter LV"
     },
     {
      "name": "Calendio",
      "also": [],
      "line": "That instant Calendio, who feigned inability to wield the net, sprang aside, escaped the thrust, ran the trident between the knees of his opponent, and brought him to the earth.",
      "from": 55,
-     "from_label": "Chapter 55"
+     "from_label": "Chapter LV"
     },
     {
      "name": "Christus",
      "also": [],
      "line": "…charm of the old man, yielded, however, to a certain feverish curiosity to know what would flow from the lips of that companion of the mysterious “Christus,” and what that teaching was of which Lygia and Pomponia Græcina were followers.",
      "from": 20,
-     "from_label": "Chapter 20"
+     "from_label": "Chapter XX"
     }
    ]
   },
   {
    "chapter": 56,
-   "label": "Chapter 56",
+   "label": "Chapter LVI",
    "people": [
     {
      "name": "Niger",
      "also": [],
      "line": "At sunrise Niger, the manager, arrived from Corioli, bringing with him, at the order of Vinicius, mules, a litter, and four trusty men selected among slaves from Britain, whom, to save appearances, he had left at an inn in the Subura.",
      "from": 56,
-     "from_label": "Chapter 56"
+     "from_label": "Chapter LVI"
     },
     {
      "name": "Mercury",
      "also": [],
      "line": "I have made a vow also to Mercury, that if he helps me to find the maiden, I will sacrifice to him two heifers of the same size and color and will gild their horns.”",
      "from": 14,
-     "from_label": "Chapter 14"
+     "from_label": "Chapter XIV"
     },
     {
      "name": "Diana",
      "also": [],
      "line": "Gradually people passed in greater and greater numbers under the lofty arch of the entrance, over which the splendid quadrigæ of Lysias seemed to bear Apollo and Diana into space.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
    "chapter": 59,
-   "label": "Chapter 59",
+   "label": "Chapter LIX",
    "people": [
     {
      "name": "Himself",
      "also": [],
      "line": "But there was still more a deep and trusting faith, that by acting thus she was doing as the Divine Master had commanded, and that henceforth He Himself would watch over her, as over an obedient and faithful child.",
      "from": 9,
-     "from_label": "Chapter 9"
+     "from_label": "Chapter IX"
     }
    ]
   },
   {
    "chapter": 60,
-   "label": "Chapter 60",
+   "label": "Chapter LX",
    "people": [
     {
      "name": "Scevinus",
      "also": [],
      "line": "But that day the tesseræ were verified with greater care than usual; and what was more, the centurion Scevinus, a strict soldier, devoted soul and body to Cæsar, recognized Vinicius.",
      "from": 60,
-     "from_label": "Chapter 60"
+     "from_label": "Chapter LX"
     }
    ]
   },
   {
    "chapter": 62,
-   "label": "Chapter 62",
+   "label": "Chapter LXII",
    "people": [
     {
      "name": "Antistius Verus",
      "also": [],
      "line": "“Your divorced women wished to ruin my wife, whose virtue they envy,” said Antistius Verus, with no less alarm.",
      "from": 62,
-     "from_label": "Chapter 62"
+     "from_label": "Chapter LXII"
     }
    ]
   },
   {
    "chapter": 67,
-   "label": "Chapter 67",
+   "label": "Chapter LXVII",
    "people": [
     {
      "name": "Theocles",
      "also": [],
      "line": "Then he left Vinicius to his happiness, but went himself to inquire of Theocles touching the life and health of Lygia.",
      "from": 67,
-     "from_label": "Chapter 67"
+     "from_label": "Chapter LXVII"
     }
    ]
   },
   {
    "chapter": 68,
-   "label": "Chapter 68",
+   "label": "Chapter LXVIII",
    "people": [
     {
      "name": "Redeemer",
      "also": [],
      "line": "…that act was one he could not accept; if some one in his presence had raised hands on the Redeemer, if he had been with Him on that night—Oi! splinters would have shot from the soldiers, the servants of the priest, and the officials.",
      "from": 25,
-     "from_label": "Chapter 25"
+     "from_label": "Chapter XXV"
     }
    ]
   },
   {
    "chapter": 72,
-   "label": "Chapter 72",
+   "label": "Chapter LXXII",
    "people": [
     {
      "name": "Thou",
      "also": [],
      "line": "Thou wilt not pass any basilica, bath, library, or book-shop without seeing a poet gesticulating like a monkey.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Egyptians",
      "also": [],
      "line": "To him the science or the religion which commanded a Roman to love Parthians, Syrians, Greeks, Egyptians, Gauls, and Britons, to forgive enemies, to return them good for evil, and to love them, seemed madness.",
      "from": 20,
-     "from_label": "Chapter 20"
+     "from_label": "Chapter XX"
     },
     {
      "name": "Niobe",
      "also": [],
      "line": "And if thy God desires me to love such persons, why in His all might did He not give them the forms of Niobe’s children, for example, which thou hast seen on the Palatine?",
      "from": 72,
-     "from_label": "Chapter 72"
+     "from_label": "Chapter LXXII"
     },
     {
      "name": "Bithynians",
      "also": [],
      "line": "…that day Vinicius, while returning home through the Forum, saw at the entrance to the Vicus Tuscus the gilded litter of Petronius, carried by eight stalwart Bithynians, and, stopping it with a sign of his hand, he approached the curtains.",
      "from": 35,
-     "from_label": "Chapter 35"
+     "from_label": "Chapter XXXV"
     },
     {
      "name": "Pyrrho",
      "also": [],
      "line": "Pyrrho has taught me to esteem virtue more than philosophy; hence I cleave more and more to virtuous people.",
      "from": 45,
-     "from_label": "Chapter 45"
+     "from_label": "Chapter XLV"
     }
    ]
   },
   {
    "chapter": 73,
-   "label": "Chapter 73",
-   "people": [
-    {
-     "name": "Chronos",
-     "also": [],
-     "line": "But that first-born of Fortune might meditate now on the fickleness of his mother, or rather on her likeness to Chronos, who devoured his own children.",
-     "from": 50,
-     "from_label": "Chapter 50"
-    }
-   ]
-  },
-  {
-   "chapter": 74,
-   "label": "Chapter 74",
+   "label": "Chapter LXXIII",
    "people": [
     {
      "name": "Greeks",
      "also": [],
      "line": "And every moment he repeated: ‘See what the Greeks are! see what the Greeks are!",
      "from": 18,
-     "from_label": "Chapter 18"
+     "from_label": "Chapter XVIII"
     },
     {
      "name": "Epaphroditus",
      "also": [],
      "line": "He could not see me, for I was occupied with the child; but he inquired of Epaphroditus, and others of Cæsar’s servants, touching Lygia, and told them that he would come again to see me.”",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Chronos",
+     "also": [],
+     "line": "But that first-born of Fortune might meditate now on the fickleness of his mother, or rather on her likeness to Chronos, who devoured his own children.",
+     "from": 50,
+     "from_label": "Chapter L"
     },
     {
      "name": "Spiculus",
      "also": [],
      "line": "Petronius, inclining near Eunice, talked of Rome, of the latest divorces, of love affairs, of the races, of Spiculus, who had become famous recently in the arena, and of the latest books in the shops of Atractus and the Sozii.",
      "from": 73,
-     "from_label": "Chapter 73"
+     "from_label": "Chapter LXXIII"
     }
    ]
   }

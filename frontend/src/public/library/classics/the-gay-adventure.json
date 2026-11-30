@@ -1,6 +1,6 @@
 {
  "slug": "the-gay-adventure",
- "rank": 209,
+ "rank": 201,
  "built": "2026-11-30",
  "pg": 33823,
  "title": "The Gay Adventure: A Romance",
@@ -12,7 +12,7 @@
  ],
  "minutes": 313,
  "short": "The Gay Adventure",
- "chapters": 24,
+ "chapters": 23,
  "cover": true,
  "authors": [
   {
@@ -37,54 +37,54 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter IV",
    "people": [
     {
      "name": "Lionel",
      "also": [],
      "line": "Lionel was obliged to remind himself that the mistress had first claim on his affections.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter IV"
     },
     {
      "name": "Mizzi",
      "also": [],
      "line": "Whether Mizzi was as innocent as she seemed he could not decide, but now he was determined to let things take their course.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter IV"
     },
     {
      "name": "Mrs. Barker",
      "also": [],
      "line": "He fought against the temptation with a jest, for he felt that the pretty creature could not really know: \"You forget the disappointment of Mrs. Barker.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter IV"
     }
    ]
   },
   {
    "chapter": 2,
-   "label": "Chapter 2",
+   "label": "Chapter V",
    "people": [
     {
      "name": "Beatrice",
      "also": [],
      "line": "Lionel and Beatrice were rapidly cementing a friendship that was more than a friendship to him.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter V"
     },
     {
      "name": "Miss Blair",
      "also": [],
      "line": "Instead, they talked cheerfully of trivialities for a time, and then Miss Blair announced her intention of going out to do some shopping.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter V"
     }
    ]
   },
   {
    "chapter": 3,
-   "label": "Chapter 3",
+   "label": "Chapter VI",
    "people": [
     {
      "name": "Henry Brown",
@@ -95,13 +95,13 @@
      ],
      "line": "THE HISTORY OF HENRY BROWN Mr. Henry Brown was a man of forty, an age that is supposed to be the prime of life, though most of us would prefer to be ten years younger.",
      "from": 3,
-     "from_label": "Chapter 3"
+     "from_label": "Chapter VI"
     }
    ]
   },
   {
    "chapter": 4,
-   "label": "Chapter 4",
+   "label": "Chapter VII",
    "people": [
     {
      "name": "Robert Hedderwick",
@@ -112,40 +112,40 @@
      ],
      "line": "HEDDERWICK'S FIRST ADVENTURE \"Alicia, my dear,\" said Robert Hedderwick to his wife, as he was smoking after dinner, \"shall we talk about our annual holiday?",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Chapter VII"
     },
     {
      "name": "Alicia",
      "also": [],
      "line": "HEDDERWICK'S FIRST ADVENTURE \"Alicia, my dear,\" said Robert Hedderwick to his wife, as he was smoking after dinner, \"shall we talk about our annual holiday?",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Chapter VII"
     },
     {
      "name": "Mrs. Ainsley",
      "also": [],
      "line": "Also, he was not enthusiastic for another holiday spent under the wing of Alicia's mother, Mrs. Ainsley.",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
    "chapter": 5,
-   "label": "Chapter 5",
+   "label": "Chapter VIII",
    "people": [
     {
      "name": "Mr. Mortimer",
      "also": [],
      "line": "Now, Mr. Mortimer!",
      "from": 5,
-     "from_label": "Chapter 5"
+     "from_label": "Chapter VIII"
     }
    ]
   },
   {
    "chapter": 6,
-   "label": "Chapter 6",
+   "label": "Chapter IX",
    "people": [
     {
      "name": "Tony Wild",
@@ -154,33 +154,33 @@
      ],
      "line": "ENTER TONY WILD Tony Wild, whose address was The Albany, and who enjoyed an unearned income of two thousand a year, stood on the steps of the Tivoli Music-Hall at half past ten, smoking.",
      "from": 6,
-     "from_label": "Chapter 6"
+     "from_label": "Chapter IX"
     }
    ]
   },
   {
    "chapter": 8,
-   "label": "Chapter 8",
+   "label": "Chapter XI",
    "people": [
     {
      "name": "Miss Arkwright",
      "also": [],
      "line": "His eagerness to secure one who knew Miss Arkwright was poorly disguised.",
      "from": 8,
-     "from_label": "Chapter 8"
+     "from_label": "Chapter XI"
     },
     {
      "name": "Mrs. Lukos",
      "also": [],
      "line": "He was roused to common sense and depression by the remembrance that she was really Mrs. Lukos.",
      "from": 8,
-     "from_label": "Chapter 8"
+     "from_label": "Chapter XI"
     }
    ]
   },
   {
    "chapter": 10,
-   "label": "Chapter 10",
+   "label": "Chapter XIII",
    "people": [
     {
      "name": "Ashford Billing",
@@ -189,13 +189,13 @@
      ],
      "line": "One lay at that moment in the office of Ashford Billing, a prominent manager; she knew him, and promised to spur him to read Lionel's play himself.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter V"
     }
    ]
   },
   {
    "chapter": 11,
-   "label": "Chapter 11",
+   "label": "Chapter XIV",
    "people": [
     {
      "name": "Mr. Bangs",
@@ -204,196 +204,196 @@
      ],
      "line": "But in the end Tony again triumphed, and the blameless Hedderwick was dubbed Bangs.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Chapter XIV"
     },
     {
      "name": "Mr. Glew",
      "also": [],
      "line": "If you'll let me go up to-night after the pub's closed, Mr. Glew, I'll strip and climb.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Chapter XIV"
     },
     {
      "name": "Mr. Beckett",
      "also": [],
      "line": "But as the landlord opened his mouth to bellow for the boy, the man from up-stairs—\"Mr. Beckett\"—passed the door with his golf-clubs slung over his shoulder.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Chapter XIV"
     },
     {
      "name": "Fate",
      "also": [],
      "line": "It was unfortunate, no doubt, that Fate seemed to prefer the immolation of a friend, but that was not his fault,—it was Fate who should be reviled.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Chapter XIV"
     }
    ]
   },
   {
    "chapter": 12,
-   "label": "Chapter 12",
+   "label": "Chapter XV",
    "people": [
     {
      "name": "Mrs. Wetherby",
      "also": [],
      "line": "Mrs. Wetherby is sixty.",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Chapter XV"
     },
     {
      "name": "Lord Nelson",
      "also": [],
      "line": "Mrs. Wetherby shall protect you with the armor of a centurion—or of a Lord Nelson,\" he added scrupulously, remembering that the pre-dreadnought era would carry more conviction.",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Chapter XV"
     }
    ]
   },
   {
    "chapter": 14,
-   "label": "Chapter 14",
+   "label": "Chapter XVII",
    "people": [
     {
      "name": "Mr. Frohman",
      "also": [],
      "line": "The vicar, being a sensible man, would have been quite pleased to \"present\" (like Mr. Frohman) a simple meal.",
      "from": 14,
-     "from_label": "Chapter 14"
+     "from_label": "Chapter XVII"
     }
    ]
   },
   {
    "chapter": 16,
-   "label": "Chapter 16",
+   "label": "Chapter XIX",
    "people": [
     {
      "name": "Winifred",
      "also": [],
      "line": "But despite all this he claimed that Winifred might be Beatrice.",
      "from": 13,
-     "from_label": "Chapter 13"
+     "from_label": "Chapter XVI"
     }
    ]
   },
   {
    "chapter": 17,
-   "label": "Chapter 17",
+   "label": "Chapter XX",
    "people": [
     {
      "name": "Mrs. Grundy",
      "also": [],
      "line": "Have you never heard of les convenances —what you English call Mrs. Grundy?",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XX"
     },
     {
      "name": "Lord Quex",
      "also": [],
      "line": "Have you ever seen that Pinero play, The Gay Lord Quex ?",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XX"
     },
     {
      "name": "Herr Gott",
      "also": [],
      "line": "She looked at him with a lazy amusement. \" Herr Gott! \" she said with a scorn that seared his unbelief forever.",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XX"
     },
     {
      "name": "Miss Wetherby",
      "also": [],
      "line": "Before Miss Arkwright's cutting dissyllables and Miss Wetherby's damnatory mien she was crushed.",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XX"
     },
     {
      "name": "M. Kindly",
      "also": [],
      "line": "M. Kindly note hours of consultation.'—Hello!\" he said aloud; \"is anybody there?",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XX"
     }
    ]
   },
   {
    "chapter": 19,
-   "label": "Chapter 19",
+   "label": "Chapter XXII",
    "people": [
     {
      "name": "Charles",
      "also": [],
      "line": "\"I like my guests to see that I know how things ought to be done and are done, Charles,\" she said in a final tone: \"I will not have people saying that the vicarage ...\" and the rest.",
      "from": 14,
-     "from_label": "Chapter 14"
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Clara",
      "also": [],
      "line": "\"No, Clara,\" he said resolutely; \"I won't have that at any price—even the grocer's.",
      "from": 14,
-     "from_label": "Chapter 14"
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Jones",
      "also": [],
      "line": "…really does imagine himself a judge of tobacco; Brown, as a matter of fact, thinks you quite a pleasant chap, and his daughter is engaged; Jones never wrote a line in his life, save on a check; and Robinson for once has inside information.",
      "from": 14,
-     "from_label": "Chapter 14"
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Master Glew",
      "also": [],
      "line": "In this he was disappointed; for although the telegram seemed to give unbounded pleasure to the recipient, no money changed hands, and Master Glew retired, embittered and pessimistic.",
      "from": 19,
-     "from_label": "Chapter 19"
+     "from_label": "Chapter XXII"
     }
    ]
   },
   {
    "chapter": 20,
-   "label": "Chapter 20",
+   "label": "Chapter XXIII",
    "people": [
     {
      "name": "Boots",
      "also": [],
      "line": "Addressing the Boots, a \"lad\" of sixty-three, who acted as barman, beater, stable-boy, or butler as occasion or the seasons demanded, he said, \"Is Miss Schmidt ready?",
      "from": 20,
-     "from_label": "Chapter 20"
+     "from_label": "Chapter XXIII"
     },
     {
      "name": "Miss Schmidt",
      "also": [],
      "line": "Addressing the Boots, a \"lad\" of sixty-three, who acted as barman, beater, stable-boy, or butler as occasion or the seasons demanded, he said, \"Is Miss Schmidt ready?",
      "from": 20,
-     "from_label": "Chapter 20"
+     "from_label": "Chapter XXIII"
     }
    ]
   },
   {
    "chapter": 22,
-   "label": "Chapter 22",
+   "label": "Chapter XXV",
    "people": [
     {
      "name": "Forbes",
      "also": [],
      "line": "The servants were an aged cook, whom he never saw; a gardener; Forbes the footman; and the housekeeper, Mrs. Wetherby, a silent faded woman of over sixty, whose recreation outside her duties was the game of patience.",
      "from": 13,
-     "from_label": "Chapter 13"
+     "from_label": "Chapter XVI"
     },
     {
      "name": "Mr. Seaman",
      "also": [],
      "line": "You can imagine Mr. Seaman being introduced with, \"This is Mr. Seaman— Punch , you know.",
      "from": 22,
-     "from_label": "Chapter 22"
+     "from_label": "Chapter XXV"
     },
     {
      "name": "Mrs. Peter",
      "also": [],
      "line": "\"A smooth-spoken hypocrite!\" she thought ungratefully, remembering Mrs. Peter's description of Robert's accomplice during their mutual vigil.",
      "from": 22,
-     "from_label": "Chapter 22"
+     "from_label": "Chapter XXV"
     }
    ]
   }

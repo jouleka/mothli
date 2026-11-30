@@ -1,6 +1,6 @@
 {
  "slug": "the-mystery-of-the-yellow-room",
- "rank": 131,
+ "rank": 127,
  "built": "2026-11-30",
  "pg": 1685,
  "title": "The Mystery of the Yellow Room",
@@ -11,7 +11,7 @@
  ],
  "minutes": 306,
  "short": "The Mystery of the Yellow Room",
- "chapters": 32,
+ "chapters": 29,
  "cover": true,
  "authors": [
   {
@@ -37,56 +37,46 @@
  ],
  "cast": [
   {
-   "chapter": 2,
-   "label": "Chapter 1",
+   "chapter": 1,
+   "label": "Chapter I",
    "people": [
     {
      "name": "Mademoiselle Stangerson",
-     "also": [],
-     "line": "VIII The Examining Magistrate Questions Mademoiselle Stangerson",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "also": [
+      "Professor Stangerson",
+      "Monsieur Stangerson"
+     ],
+     "line": "On that night, while the master was working in his laboratory, an attempt was made to assassinate Mademoiselle Stangerson, who was sleeping in a chamber adjoining this laboratory.",
+     "from": 1,
+     "from_label": "Chapter I"
     },
-    {
-     "name": "Monsieur Robert Darzac",
-     "also": [],
-     "line": "V In which Joseph Rouletabille Makes a Remark to Monsieur Robert Darzac which Produces its Little Effect",
-     "from": 2,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 4,
-   "label": "Chapter I",
-   "people": [
     {
      "name": "Daddy Jacques",
      "also": [
       "Jacques"
      ],
      "line": "We have, at least, been able to interview Daddy Jacques—as he is called in the country—an old servant in the Stangerson family.",
-     "from": 4,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "de Marquet",
      "also": [],
      "line": "Finally, we have waited in a roadside inn, not far from the gate of the château, for the departure of Monsieur de Marquet, the magistrate of Corbeil.",
-     "from": 4,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Madame Curie",
      "also": [],
      "line": "These labours—the first that were attempted in radiography—served to open the way for Monsieur and Madame Curie to the discovery of radium.",
-     "from": 4,
+     "from": 1,
      "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 5,
+   "chapter": 2,
    "label": "Chapter II",
    "people": [
     {
@@ -94,41 +84,48 @@
      "also": [
       "Rouletabille"
      ],
-     "line": "XXVI In which Joseph Rouletabille is Awaited with Impatience",
+     "line": "It is not without a certain emotion that I begin to recount here the extraordinary adventures of Joseph Rouletabille.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Monsieur Robert Darzac",
+     "also": [],
+     "line": "Monsieur Robert Darzac, who was at that time about forty years of age, was a professor of physics at the Sorbonne.",
      "from": 2,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter II"
     },
     {
      "name": "Sainclair",
      "also": [],
      "line": "“We shall make something out of you yet, my dear Sainclair,” concluded Rouletabille.",
-     "from": 5,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 6,
+   "chapter": 3,
    "label": "Chapter III",
    "people": [
     {
      "name": "Registrar",
      "also": [],
      "line": "On the platform we found Monsieur de Marquet and his Registrar, who represented the Judicial Court of Corbeil.",
-     "from": 6,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Monsieur Maleine",
      "also": [],
      "line": "Having thus reassured his chief, Monsieur Maleine, with a discreet movement of the head, drew Monsieur de Marquet’s attention to us.",
-     "from": 6,
+     "from": 3,
      "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 8,
+   "chapter": 5,
    "label": "Chapter V",
    "people": [
     {
@@ -137,7 +134,7 @@
       "Larsan"
      ],
      "line": "…and at a late hour, the same journal announced that the Chief of the Sûreté had telegraphed to the famous detective, Frédéric Larsan, who had been sent to London for an affair of stolen securities, to return immediately to Paris.",
-     "from": 4,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
@@ -146,53 +143,53 @@
       "Fred"
      ],
      "line": "“I really don’t know, Monsieur Rouletabille,” replied Fred, shaking hands with my friend, whom he had several times met in the course of his difficult investigations.",
-     "from": 8,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Bar",
      "also": [],
      "line": "It was at the Bar café that I became intimately acquainted with him.",
-     "from": 5,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 9,
+   "chapter": 6,
    "label": "Chapter VI",
    "people": [
     {
      "name": "Madame Bernier",
      "also": [],
      "line": "We soon learned that in this ground floor, which had formerly served as a prison, Monsieur and Madame Bernier, the concierges, were confined.",
-     "from": 9,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
      "name": "Monsieur Robert",
      "also": [],
      "line": "“I ought not to allow anybody to enter, Monsieur Robert, but of course the order does not apply to you.",
-     "from": 9,
+     "from": 6,
      "from_label": "Chapter VI"
     }
    ]
   },
   {
-   "chapter": 10,
+   "chapter": 7,
    "label": "Chapter VII",
    "people": [
     {
      "name": "Dieu",
      "also": [],
      "line": "“The Bête du bon Dieu ,” muttered Daddy Jacques, “the Bête du bon Dieu herself, if she had committed the crime, could not have escaped.",
-     "from": 10,
+     "from": 7,
      "from_label": "Chapter VII"
     }
    ]
   },
   {
-   "chapter": 13,
+   "chapter": 10,
    "label": "Chapter X",
    "people": [
     {
@@ -201,94 +198,94 @@
       "Madame Mathieu"
      ],
      "line": "As the Green Man entered, Daddy Mathieu had started violently; but visibly mastering himself he said:—",
-     "from": 13,
+     "from": 10,
      "from_label": "Chapter X"
     },
     {
      "name": "Green Man",
      "also": [],
      "line": "“Get out!—and if the Green Man comes, don’t let me see him.”",
-     "from": 13,
+     "from": 10,
      "from_label": "Chapter X"
     },
     {
      "name": "Madame Angenoux",
      "also": [],
      "line": "“Then how was it, Madame Angenoux, that all through the night of the murder nothing but the cry of the Bête du bon Dieu was heard?”",
-     "from": 13,
+     "from": 10,
      "from_label": "Chapter X"
     }
    ]
   },
   {
-   "chapter": 14,
+   "chapter": 11,
    "label": "Chapter XI",
    "people": [
     {
      "name": "Sûreté",
      "also": [],
      "line": "…and at a late hour, the same journal announced that the Chief of the Sûreté had telegraphed to the famous detective, Frédéric Larsan, who had been sent to London for an affair of stolen securities, to return immediately to Paris.",
-     "from": 4,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Chief",
      "also": [],
      "line": "In conclusion, and at a late hour, the same journal announced that the Chief of the Sûreté had telegraphed to the famous detective, Frédéric Larsan, who had been sent to London for an affair of stolen securities, to return immediately to…",
-     "from": 4,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Monsieur Dax",
      "also": [],
      "line": "Monsieur Dax, the Chief of the Sûreté, who, so far, had been listening and examining the room, at length deigned to open his lips:—",
-     "from": 14,
+     "from": 11,
      "from_label": "Chapter XI"
     }
    ]
   },
   {
-   "chapter": 15,
+   "chapter": 12,
    "label": "Chapter XII",
    "people": [
     {
      "name": "Monsieur Cassette",
      "also": [],
      "line": "That evening, on reaching Paris, I saw Monsieur Cassette, dealer in walking-sticks and umbrellas, and wrote to my friend:—",
-     "from": 15,
+     "from": 12,
      "from_label": "Chapter XII"
     }
    ]
   },
   {
-   "chapter": 16,
+   "chapter": 13,
    "label": "Chapter XIII",
    "people": [
     {
      "name": "Philadelphia",
      "also": [],
      "line": "A citizen of Philadelphia, William Stangerson had been obliged to become naturalised in obedience to family exigencies at the time of his marriage with a French lady, she who was to be the mother of the illustrious Stangerson.",
-     "from": 7,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Mr. Rance",
      "also": [],
      "line": "Mademoiselle was near Mr. Rance, who was talking with much animation, his eyes, during the conversation, glowing with a singular brightness.",
-     "from": 16,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "Mr. Arthur William Rance",
      "also": [],
      "line": "Professor Stangerson, accosted by Mr. Arthur William Rance, one of the American savants, seated himself in the great gallery, and Monsieur Robert Darzac led Mademoiselle Stangerson into the conservatory.",
-     "from": 16,
+     "from": 13,
      "from_label": "Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 22,
+   "chapter": 19,
    "label": "Chapter XIX",
    "people": [
     {
@@ -298,26 +295,26 @@
       "Monsieur Arthur Rance"
      ],
      "line": "My young friend asked them at what hour Mr. Arthur Rance had arrived.",
-     "from": 22,
+     "from": 19,
      "from_label": "Chapter XIX"
     }
    ]
   },
   {
-   "chapter": 27,
+   "chapter": 24,
    "label": "Chapter XXIV",
    "people": [
     {
      "name": "Monsieur Rance",
      "also": [],
      "line": "Monsieur Rance had had tea served him in his room, because he had complained of a slight indisposition.",
-     "from": 27,
+     "from": 24,
      "from_label": "Chapter XXIV"
     }
    ]
   },
   {
-   "chapter": 29,
+   "chapter": 26,
    "label": "Chapter XXVI",
    "people": [
     {
@@ -326,20 +323,20 @@
       "President"
      ],
      "line": "I rose late, at ten o’clock, for my father and I had returned home late on the night previously, having been to dinner at the reception given by the President of the Republic, in honour of the Academy of Science of Philadelphia.",
-     "from": 11,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Maître Henri Robert",
      "also": [],
      "line": "He leaned forward towards his counsel, Maître Henri Robert, who, assisted by his chief secretary, Maître André Hesse, was busily turning over the folios of his brief.",
-     "from": 29,
+     "from": 26,
      "from_label": "Chapter XXVI"
     }
    ]
   },
   {
-   "chapter": 32,
+   "chapter": 29,
    "label": "Chapter XXIX",
    "people": [
     {
@@ -348,7 +345,7 @@
       "Monsieur Jean Roussel"
      ],
      "line": "Monsieur Stangerson, on making inquiries as to Monsieur Jean Roussel, found that the man was a swindler and an adventurer.",
-     "from": 32,
+     "from": 29,
      "from_label": "Chapter XXIX"
     }
    ]

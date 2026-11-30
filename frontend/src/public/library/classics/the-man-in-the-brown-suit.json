@@ -12,7 +12,7 @@
  ],
  "minutes": 304,
  "short": "The Man in the Brown Suit",
- "chapters": 37,
+ "chapters": 36,
  "cover": true,
  "authors": [
   {
@@ -42,28 +42,6 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
-   "people": [
-    {
-     "name": "Madame Nadina",
-     "also": [
-      "Nadina"
-     ],
-     "line": "PROLOGUE Nadina, the Russian dancer who had taken Paris by storm, swayed to the sound of the applause, bowed and bowed again.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Count Sergius Paulovitch",
-     "also": [],
-     "line": "The dancer stretched out a languid hand, but at the sight of the name on the card, “Count Sergius Paulovitch,” a sudden flicker of interest came into her eyes.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
    "label": "Chapter I",
    "people": [
     {
@@ -73,128 +51,128 @@
       "Anne"
      ],
      "line": "My father, Professor Beddingfeld, was one of England’s greatest living authorities on Primitive Man.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Sir Eustace Pedler",
      "also": [],
      "line": "Very fortunately, too, the gaps that I cannot supply from my own knowledge are amply covered by Sir Eustace Pedler’s diary, of which he has kindly begged me to make use.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Lord Nasby",
      "also": [],
-     "line": "CHAPTER I Everybody has been at me, right and left, to write this story from the great (represented by Lord Nasby) to the small (represented by our late maid of all work, Emily, whom I saw when I was last in England.",
-     "from": 2,
+     "line": "Everybody has been at me, right and left, to write this story from the great (represented by Lord Nasby) to the small (represented by our late maid of all work, Emily, whom I saw when I was last in England.",
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Emily",
      "also": [],
-     "line": "CHAPTER I Everybody has been at me, right and left, to write this story from the great (represented by Lord Nasby) to the small (represented by our late maid of all work, Emily, whom I saw when I was last in England.",
-     "from": 2,
+     "line": "Everybody has been at me, right and left, to write this story from the great (represented by Lord Nasby) to the small (represented by our late maid of all work, Emily, whom I saw when I was last in England.",
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Professor Peterson",
      "also": [],
      "line": "It is true that Professor Peterson once clasped me affectionately and said I had a “neat little waist” and then tried to kiss me.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Master Criminal",
      "also": [],
      "line": "She was not really clever, the Master Criminal of the Underworld caught her each time, but as he seemed loath to knock her on the head in a simple way, and always doomed her to death in a sewer-gas chamber or by some new and marvellous…",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 3,
+   "chapter": 2,
    "label": "Chapter II",
    "people": [
     {
      "name": "Mr. Flemming",
      "also": [],
      "line": "I feared that Mr. Flemming would be sure to have an aunt in Scotland who was in want of a bright young companion.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Mrs. Flemming",
      "also": [],
      "line": "“Oh, thank you, but will Mrs. Flemming——” “My wife will be delighted to welcome you.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "General Practitioner",
      "also": [],
      "line": "That seemed to fluster him a good deal, and he murmured that a wife was a great help to a General Practitioner.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 5,
+   "chapter": 4,
    "label": "Chapter IV",
    "people": [
     {
      "name": "Mrs. James",
      "also": [],
      "line": "Mrs. James, the wife of Sir Eustace Pedler’s gardener, who acted as caretaker to the Mill House and inhabited the small lodge opening on the main road, gave evidence.",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Inspector Meadow",
      "also": [],
      "line": "I observed with pleasure that Inspector Meadow’s pen wavered.",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 6,
+   "chapter": 5,
    "label": "Chapter V",
    "people": [
     {
      "name": "Lord Loamsley",
      "also": [],
      "line": "“To begin with,” I said with as great an appearance of coolness as I could manage, “I don’t know Lord Loamsley, and he certainly knows nothing about me.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 7,
+   "chapter": 6,
    "label": "Chapter VI",
    "people": [
     {
      "name": "Mr. Pagett",
      "also": [],
      "line": "He come back to England when he heard the news, and, as to the bended knees, that was a figure of speech, his secretary, Mr. Pagett, having offered us double pay to stay on, and, as my John says, money is money nowadays.",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
      "name": "John",
      "also": [],
      "line": "He come back to England when he heard the news, and, as to the bended knees, that was a figure of speech, his secretary, Mr. Pagett, having offered us double pay to stay on, and, as my John says, money is money nowadays.",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     }
    ]
   },
   {
-   "chapter": 9,
+   "chapter": 8,
    "label": "Chapter VIII",
    "people": [
     {
@@ -203,34 +181,34 @@
       "Milray"
      ],
      "line": "“Impossible,” said Milray, wagging his head in a senile fashion.",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "General Smuts",
      "also": [],
      "line": "Finally, he dropped his voice to a whisper and explained that certain documents had come to light which ought to be placed in the hands of General Smuts.",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Jarvis",
      "also": [],
      "line": "It was the following evening that Jarvis, my butler, informed me that a gentleman wished to see me on private business, but declined to give his name.",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 10,
+   "chapter": 9,
    "label": "Chapter IX",
    "people": [
     {
      "name": "Colonel Race",
      "also": [],
      "line": "Colonel Race and I decided that we should have the excitement of a funeral at sea—but you’ve disappointed us.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
@@ -239,7 +217,7 @@
       "Mrs. Clarence Blair"
      ],
      "line": "Mrs. Blair was very well known indeed as one of the smartest women of the day.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
@@ -249,33 +227,33 @@
       "Chichester"
      ],
      "line": "It was my neighbor at lunch, the Rev. Edward Chichester.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Miss Emery",
      "also": [],
      "line": "Miss Emery was the governness.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     }
    ]
   },
   {
-   "chapter": 13,
+   "chapter": 12,
    "label": "Chapter XII",
    "people": [
     {
      "name": "Brother Bill",
      "also": [],
      "line": "My grey hairs fortunately exempt me from the indignities of bobbing for apples, running up and down the deck with potatoes and eggs, and the more painful sports of “Brother Bill” and Bolster Bar.",
-     "from": 13,
+     "from": 12,
      "from_label": "Chapter XII"
     }
    ]
   },
   {
-   "chapter": 14,
+   "chapter": 13,
    "label": "Chapter XIII",
    "people": [
     {
@@ -284,7 +262,7 @@
       "Rayburn"
      ],
      "line": "My new secretary, Rayburn, was standing in the doorway.",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
@@ -293,125 +271,132 @@
       "Sir Laurence"
      ],
      "line": "I suppose most of you have heard of Sir Laurence Eardsley, the great South African mining magnate?",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "Lucas",
      "also": [],
      "line": "…size had been found before in the neighbourhood of the Essequibo and Mazaruni rivers, but these two young men, John Eardsley and his friend Lucas, claimed to have discovered beds of great carbon deposits at the common head of two streams.",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 15,
+   "chapter": 14,
    "label": "Chapter XIV",
    "people": [
     {
      "name": "Suzanne",
      "also": [],
      "line": "Suzanne will be ever so much better.",
-     "from": 15,
+     "from": 14,
      "from_label": "Chapter XIV"
     },
     {
      "name": "Mrs. Grey",
      "also": [],
      "line": "The cabin was booked in the name of Mrs. Grey—but it seems that Mrs. Grey was merely a pseudonym for the famous Madame Nadina.",
-     "from": 15,
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Madame Nadina",
+     "also": [],
+     "line": "The cabin was booked in the name of Mrs. Grey—but it seems that Mrs. Grey was merely a pseudonym for the famous Madame Nadina.",
+     "from": 14,
      "from_label": "Chapter XIV"
     }
    ]
   },
   {
-   "chapter": 19,
+   "chapter": 18,
    "label": "Chapter XVIII",
    "people": [
     {
      "name": "Papa",
      "also": [],
      "line": "Papa did not care for modern man—even Neolithic Man he despised as a mere herder of cattle, and he did not rise to enthusiasm until he reached the Mousterian period.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Mrs. Raffini",
      "also": [],
      "line": "“Mrs. Raffini?",
-     "from": 19,
+     "from": 18,
      "from_label": "Chapter XVIII"
     }
    ]
   },
   {
-   "chapter": 20,
+   "chapter": 19,
    "label": "Chapter XIX",
    "people": [
     {
      "name": "Dutchman",
      "also": [],
      "line": "He was a tall man, obviously a Dutchman, with a flaming orange beard.",
-     "from": 19,
+     "from": 18,
      "from_label": "Chapter XVIII"
     }
    ]
   },
   {
-   "chapter": 21,
+   "chapter": 20,
    "label": "Chapter XX",
    "people": [
     {
      "name": "Miss Pettigrew",
      "also": [],
      "line": "“Miss Pettigrew.",
-     "from": 21,
+     "from": 20,
      "from_label": "Chapter XX"
     }
    ]
   },
   {
-   "chapter": 23,
+   "chapter": 22,
    "label": "Chapter XXII",
    "people": [
     {
      "name": "Kafir",
      "also": [],
      "line": "Thefts do occur—like the case I told you of where the Kafir hid the stone in his wound.",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 25,
+   "chapter": 24,
    "label": "Chapter XXIV",
    "people": [
     {
      "name": "Falls",
      "also": [],
      "line": "Do you realize that you don’t arrive at the Falls until Saturday next?",
-     "from": 23,
+     "from": 22,
      "from_label": "Chapter XXII"
     }
    ]
   },
   {
-   "chapter": 26,
+   "chapter": 25,
    "label": "Chapter XXV",
    "people": [
     {
      "name": "Harry",
      "also": [],
      "line": "I remembered perfectly everything that had happened, my hurried flight from the hotel to meet Harry, the man in the shadows and that last terrible moment of falling. . . .",
-     "from": 26,
+     "from": 25,
      "from_label": "Chapter XXV"
     }
    ]
   },
   {
-   "chapter": 27,
+   "chapter": 26,
    "label": "Chapter XXVI",
    "people": [
     {
@@ -420,80 +405,80 @@
       "Carton"
      ],
      "line": "Carton.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 28,
+   "chapter": 27,
    "label": "Chapter XXVII",
    "people": [
     {
      "name": "Johannesburg",
      "also": [],
      "line": "He might, of course, have cabled instructions to some lieutenant of his in Johannesburg, who could have joined the Rhodesian train at Mafeking, but his instructions would have had to be particularly definite to allow of that note being…",
-     "from": 28,
+     "from": 27,
      "from_label": "Chapter XXVII"
     },
     {
      "name": "Ned",
      "also": [],
      "line": "His name was Ned—perhaps he had another, but I never heard it.",
-     "from": 28,
+     "from": 27,
      "from_label": "Chapter XXVII"
     }
    ]
   },
   {
-   "chapter": 33,
+   "chapter": 32,
    "label": "Chapter XXXII",
    "people": [
     {
      "name": "Mr. Chichester-Pettigrew",
      "also": [],
      "line": "I read Mr. Chichester-Pettigrew’s opinion so plainly written on his face that I hastened into speech once more.",
-     "from": 33,
+     "from": 32,
      "from_label": "Chapter XXXII"
     },
     {
      "name": "Lady Pedler",
      "also": [],
      "line": "“It’s a pity that the idea of being Lady Pedler doesn’t appeal to you.",
-     "from": 33,
+     "from": 32,
      "from_label": "Chapter XXXII"
     }
    ]
   },
   {
-   "chapter": 36,
+   "chapter": 35,
    "label": "Chapter XXXV",
    "people": [
     {
      "name": "Sir Lawrence Eardsley",
      "also": [],
      "line": "When the Revolution was finally quelled, Colonel Race came down to Cape Town and at his suggestion the big villa at Muizenberg that had belonged to Sir Lawrence Eardsley was reopened and we all took up our abode in it.",
-     "from": 36,
+     "from": 35,
      "from_label": "Chapter XXXV"
     }
    ]
   },
   {
-   "chapter": 37,
+   "chapter": 36,
    "label": "Chapter XXXVI",
    "people": [
     {
      "name": "Lady Eardsley",
      "also": [],
      "line": "By this time I have no doubt that you are no longer Anne Beddingfeld, but Lady Eardsley, queening it in Park Lane.",
-     "from": 37,
+     "from": 36,
      "from_label": "Chapter XXXVI"
     },
     {
      "name": "Mrs. Pagett",
      "also": [],
      "line": "I happened to hear that he—or rather Mrs. Pagett—had brought a sixth child into the world the other day.",
-     "from": 37,
+     "from": 36,
      "from_label": "Chapter XXXVI"
     }
    ]

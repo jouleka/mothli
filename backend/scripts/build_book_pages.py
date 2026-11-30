@@ -40,7 +40,8 @@ import httpx
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from app.book_cast import cast_by_chapter  # noqa: E402
+from app.book_cast import _label_by_files, cast_by_chapter  # noqa: E402
+from app.book_sections import divisions, files_spanning, spanning  # noqa: E402
 from app.play_cast import dialogue_cast, play_cast  # noqa: E402
 from app.classics import GENRES, _rows, title_key  # noqa: E402
 from app.ingest.extraction.chapter_text import chapter_texts  # noqa: E402
@@ -74,6 +75,27 @@ PLAYS = frozenset({"plays"})
 IDEAS = frozenset("philosophy essays".split())
 # A book of several plays: each should have its own page, not one for all of them.
 SEVERAL_PLAYS = re.compile(r"(?i)^plays\b|\bplays (of|by)\b|\bsecond series\b")
+# Books the section check catches that can't be cut cleanly, and why: left out rather than shipped
+# with a section that spans two of the book's own divisions. Any other book the check catches stops
+# the build.
+LEFT_OUT: dict[int, str] = {
+    60316: "The Bakhtyār Nāma: a frame tale whose stories are numbered inside chapters with headings missing; one section would hold most of the book",
+    69566: "The Egyptian Book of the Dead: chapter headings are missing in several places and the files don't say where they fall",
+    24869: "The Rámáyan of Válmíki: cantos inside books with no heading to tell them apart in the text; its files run cantos together",
+    42389: "The Pirate: two volumes, both numbered from Chapter I, with only an \"END OF VOL. I.\" line between them",
+    18947: "The Younger Edda: several works in one volume, each numbered from Chapter I under headings that aren't numbered",
+    23634: "Italian Popular Tales: chapters restart under unnumbered headings, and its files run chapters together",
+    76352: "The World Below: Book I's chapters have no headings in this edition, so they can't be told from Book II's",
+    50742: "The Story of Beowulf (prose): two section headings are missing and the files don't say where they fall",
+    66583: "The Magic of Jewels and Charms: its files run chapters together and its own headings don't number them in order",
+    36034: "White Nights and Other Stories: several stories, each numbered from Chapter I, with a heading missing so one section would hold most of the book",
+    36223: "The Boy with Wings: its first two chapters have no heading in this edition, and its files hold several chapters each",
+    22373: "Russian Fairy Tales: its first chapter has no heading, and its files run chapters together",
+    70652: "At the Mountains of Madness: its first two chapters have no heading in this edition, and its three files hold several chapters each",
+}
+# Two editions of one work: the one cut cleanly by its own headings is kept. A page that goes needs
+# a redirect in deploy/Caddyfile, or the build stops.
+CADDYFILE = ROOT / "deploy" / "Caddyfile"
 COLLECTED = re.compile(r"(?i)\b(complete|collected) (works|plays|poems|novels|stories)\b|\bworks of\b")
 _SMALL = frozenset("a an and as at but by for from in into nor of on or the to with".split())
 
@@ -133,6 +155,22 @@ def published_numbers() -> set[int]:
     return {json.loads(file.read_text(encoding="utf-8"))["pg"] for file in OUT.glob("*.json")}
 
 
+def work_of(title: str, author: str) -> str:
+    """What two editions of one work share: the first author and the title's first words ("A
+    Christmas Carol" and "A Christmas Carol in Prose" are one work; ``same_work`` compares them)."""
+    return f"{slug_of(author.split(',')[0])}/{slug_of(short_title(title))}"
+
+
+def same_work(a: str, b: str) -> bool:
+    author_a, title_a = a.split("/", 1)
+    author_b, title_b = b.split("/", 1)
+    if author_a != author_b or not author_a:
+        return False
+    words_a, words_b = title_a.split("-"), title_b.split("-")
+    shorter, longer = sorted((words_a, words_b), key=len)
+    return len(shorter) >= 2 and longer[:len(shorter)] == shorter
+
+
 def candidates(limit: int | None) -> list[dict]:
     """The books to try, most read first: English, judged clean, one edition a work."""
     clean = clean_numbers()
@@ -150,7 +188,7 @@ def candidates(limit: int | None) -> list[dict]:
         if work in seen:
             continue
         seen.add(work)
-        out.append({"pg": row.pg, "kind": kind, "title": row.title, "author": row.author or "", "blurb": row.blurb,
+        out.append({"pg": row.pg, "work": work_of(row.title, row.author or ""), "kind": kind, "title": row.title, "author": row.author or "", "blurb": row.blurb,
                     "genres": [label for genre, label in GENRES.items() if genre in row.genres],
                     "minutes": round(row.kb * 1024 / 6 / 250) if row.kb else None})
         if limit and len(out) >= limit:
@@ -315,15 +353,53 @@ def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
             return None
         cast, units = found
         extra = {"kind": "dialogue" if units in ("book", "part") else "play", "units": units}
+        if extra["kind"] == "dialogue":
+            parts = [{**chapter, "label": f"part {chapter['ordinal']}"} for chapter in chapters]
+            problems = spanning(parts)
+            if problems:
+                return {"pg": book["pg"], "problems": problems}
     else:
-        cast = cast_by_chapter(chapters) if len(chapters) >= 2 else []
+        # Cut at the book's own headings; a book with none is cut by its files, and checked.
+        sections, problems = divisions(chapters)
+        if sections is None or problems:
+            # Its files, when they keep to the book's divisions (each holds one at most).
+            labels = _label_by_files(chapters)
+            by_files = spanning([{**chapter, "label": labels[chapter["ordinal"]]} for chapter in chapters]) \
+                + files_spanning(chapters, sections or [])
+            if by_files:
+                return {"pg": book["pg"], "problems": problems + by_files}
+            sections, problems = chapters, []
+        cast = cast_by_chapter(sections) if len(sections) >= 2 else []
         people = sum(len(section["people"]) for section in cast)
         if people < MIN_PEOPLE or len(cast) < 2:
             print(f"  {book['pg']}: {people} people over {len(cast)} chapters, left out", flush=True)
             return None
+        extra = {"_cut": "headings" if sections is not chapters else "files"}
+        if sections is not chapters and all(section["label"].startswith("Stave ") for section in sections):
+            extra["units"] = "stave"  # A Christmas Carol: "stave by stave"
+        chapters = sections
     return {**book, **extra, "title": display_title(book["title"]), "short": display_title(short_title(book["title"])),
             "chapters": len(chapters), "cover": write_cover(book["pg"], cover),
             **record_facts(fetch_record(client, cache, book["pg"])), "cast": cast}
+
+
+def one_edition_a_work(built: list[dict]) -> list[dict]:
+    """One page a work: of two editions, the one cut by its own headings, then the one with more
+    sections in its who's who, then the most read (``built`` is most read first)."""
+    kept: list[dict] = []
+    for page in built:
+        rival = next((other for other in kept if same_work(other["work"], page["work"])), None)
+        if rival is None:
+            kept.append(page)
+            continue
+        better = (page.get("_cut") == "headings", len(page["cast"])) > (rival.get("_cut") == "headings", len(rival["cast"]))
+        loser = rival if better else page
+        print(f"  {loser['pg']}: another edition of {loser['short']} is kept", flush=True)
+        if better:
+            kept[kept.index(rival)] = page
+    for page in kept:
+        page.pop("work", None)
+    return kept
 
 
 def main() -> None:
@@ -345,6 +421,16 @@ def main() -> None:
         built = [page for page in pool.map(lambda book: build(book, client, args.cache), books) if page]
     if client is not None:
         client.close()
+    caught = {page["pg"]: page["problems"] for page in built if "problems" in page}
+    stopping = {pg: problems for pg, problems in caught.items() if pg not in LEFT_OUT}
+    for pg, reason in LEFT_OUT.items():
+        print(f"  {pg}: left out: {reason}", flush=True)
+    if stopping:
+        for pg, problems in stopping.items():
+            print(f"  {pg}: a section spans two of the book's own divisions: {'; '.join(problems[:3])}", flush=True)
+        sys.exit(f"{len(stopping)} books fail the section check: fix them or add them to LEFT_OUT with a reason")
+    built = [page for page in built if "problems" not in page]
+    built = one_edition_a_work(built)
     # A page already published keeps its address, whatever is added before it.
     published = {}
     for file in OUT.glob("*.json"):
@@ -364,7 +450,15 @@ def main() -> None:
         addressed[page["pg"]] = slug
     slugs: dict[str, dict] = {}
     for page in built:
+        page.pop("_cut", None)
         slugs[addressed[page["pg"]]] = page
+    # A published page that is no longer built must send its readers somewhere.
+    if args.limit is None and not args.cached_only:
+        caddyfile = CADDYFILE.read_text(encoding="utf-8")
+        gone = [slug for pg, slug in published.items() if slug not in slugs]
+        unsent = [slug for slug in gone if not re.search(rf"redir /library/{re.escape(slug)} /library(/[a-z0-9-]+)? 301", caddyfile)]
+        if unsent:
+            sys.exit(f"published pages no longer built, with no redirect in deploy/Caddyfile: {', '.join(unsent)}")
     written = set()
     stamp = datetime.now(UTC).strftime("%Y-%m-%d")
     for rank, (slug, page) in enumerate(slugs.items(), start=1):

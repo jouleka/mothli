@@ -34,7 +34,9 @@ _ACT = re.compile(
     rf"|(?P<b>FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH)\s+ACT\b)", re.M)
 _SCENE = re.compile(rf"^\s*SCENE\s+(?P<s>{_ROMAN})\b", re.M | re.I)
 # "HAMLET." / "MRS. HIGGINS." / "THE FLOWER GIRL [in the space…]" / "LYSISTRATA:" at a line's start.
-_LABEL = re.compile(r"^[ \t\u00a0]*(?P<label>(?:AN?[ ])?[A-Z][A-Z’'-]+(?:\.?[ ](?:[A-Z][A-Z’'-]+|OF|DE|LA|LE)){0,3})"
+_NAME_LABEL = r"(?:AN?[ ])?[A-Z][A-Z’'-]+(?:\.?[ ](?:(?!AND\b)[A-Z][A-Z’'-]+|OF|DE|LA|LE)){0,3}"
+# "CORNELIUS, VOLTEMAND." / "ROSENCRANTZ AND GUILDENSTERN.": a speech given to each of them.
+_LABEL = re.compile(rf"^[ \t\u00a0]*(?P<label>{_NAME_LABEL}(?:(?:,[ ]|[ ](?:AND|and)[ ]|[ ]&[ ]){_NAME_LABEL}){{0,3}})"
                     r"(?:\.|:|[ ]\[|[ \t]*$)", re.M)
 # A label starting with one of these is a heading or a direction, not a speaker.
 _NOT_SPEAKERS = frozenset("""
@@ -170,7 +172,8 @@ def play_cast(chapters: list[dict]) -> tuple[list[dict], str] | None:
     _TITLE_CASE_LABELS = len(_LABEL.findall(everything)) < 30
     for chapter in chapters:
         for match in _labels(chapter.get("text", "")):
-            labels_seen[_label_of(match)] = labels_seen.get(_label_of(match), 0) + 1
+            for part in _parts(_label_of(match)):
+                labels_seen[part] = labels_seen.get(part, 0) + 1
 
     def speaker(label: str) -> bool:
         words = label.replace(".", "").split()
@@ -198,23 +201,22 @@ def play_cast(chapters: list[dict]) -> tuple[list[dict], str] | None:
                     act = _next(act)  # "SCENE I" again with no act heading: the next act has begun
                 scene, started = value, True
                 continue
-            label = _label_of(value)
-            if not (started or headless) or not speaker(label):
+            speakers = [part for part in _parts(_label_of(value)) if speaker(part)]
+            if not (started or headless) or not speakers:
                 continue
             place = (act or "I", scene)
             if place not in places:
                 places.append(place)
-            entry = cast.find(label)
-            name = _shown(entry[0]) if entry else _shown(label)
-            if name in first:
-                continue
             end = marks[index + 1][0] if index + 1 < len(marks) else len(text)
             words = _first_words(text[value.end():end])
-            if not words:
-                continue
-            first[name] = {"name": name, "also": [_shown(label)] if _shown(label) != name else [],
-                           "role": _description(entry[1]) if entry else "", "line": words, "spoken": True,
-                           "place": place, "chapter": chapter["ordinal"]}
+            for label in speakers:  # a joint speech is each speaker's first words too
+                entry = cast.find(label)
+                name = _shown(entry[0]) if entry else _shown(label)
+                if name in first or not words:
+                    continue
+                first[name] = {"name": name, "also": [_shown(label)] if _shown(label) != name else [],
+                               "role": _description(entry[1]) if entry else "", "line": words, "spoken": True,
+                               "place": place, "chapter": chapter["ordinal"]}
     if not places or not first:
         return None
     has_scenes = any(scene for _act, scene in places)
@@ -264,6 +266,11 @@ def _labels(text: str):
 
 def _label_of(match) -> str:
     return match.group("label").upper()
+
+
+def _parts(label: str) -> list[str]:
+    """"CORNELIUS, VOLTEMAND" -> ["CORNELIUS", "VOLTEMAND"]."""
+    return [part.strip() for part in re.split(r",[ ]|[ ]AND[ ]|[ ]&[ ]", label.upper()) if part.strip()]
 
 
 def _ACT_BETWEEN(marks, index) -> bool:  # noqa: N802 - reads as a question

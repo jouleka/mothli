@@ -1,6 +1,6 @@
 {
  "slug": "the-air-pirate",
- "rank": 257,
+ "rank": 249,
  "built": "2026-11-30",
  "pg": 40361,
  "title": "The Air Pirate",
@@ -13,7 +13,7 @@
  ],
  "minutes": 259,
  "short": "The Air Pirate",
- "chapters": 21,
+ "chapters": 19,
  "cover": true,
  "authors": [
   {
@@ -397,14 +397,14 @@
     {
      "name": "Mr. Trewhella",
      "also": [],
-     "line": "CHAPTER X SIR JOHN CUSTANCE COMES UPON THE HOUSE OF HELZEPHRON Mr. Trewhella was an elderly Cornishman, with welcoming manners, the native shrewdness of his race, but without guile.",
+     "line": "SIR JOHN CUSTANCE COMES UPON THE HOUSE OF HELZEPHRON Mr. Trewhella was an elderly Cornishman, with welcoming manners, the native shrewdness of his race, but without guile.",
      "from": 10,
      "from_label": "Chapter X"
     },
     {
      "name": "Cornishman",
      "also": [],
-     "line": "CHAPTER X SIR JOHN CUSTANCE COMES UPON THE HOUSE OF HELZEPHRON Mr. Trewhella was an elderly Cornishman, with welcoming manners, the native shrewdness of his race, but without guile.",
+     "line": "SIR JOHN CUSTANCE COMES UPON THE HOUSE OF HELZEPHRON Mr. Trewhella was an elderly Cornishman, with welcoming manners, the native shrewdness of his race, but without guile.",
      "from": 10,
      "from_label": "Chapter X"
     }
@@ -479,123 +479,111 @@
      "line": "Perhaps to-night the Pirate Ship will make its last cruise!",
      "from": 11,
      "from_label": "Chapter XI"
-    }
-   ]
-  },
-  {
-   "chapter": 20,
-   "label": "Chapter 20",
-   "people": [
-    {
-     "name": "M. Visguis",
-     "also": [],
-     "line": "It was, moreover, always let in the time of the last owner, M. Visguis, of Nice.",
-     "from": 20,
-     "from_label": "Chapter 20"
-    }
-   ]
-  },
-  {
-   "chapter": 21,
-   "label": "Chapter 21",
-   "people": [
+    },
     {
      "name": "Princess Troubetzkoy",
      "also": [],
      "line": "Le Queux The Ides of March Mrs. Baillie Reynolds Worlds End Amelie Rives (Princess Troubetzkoy) Shadows of Flames Amelie Rives (Princess Troubetzkoy) Pan's Mountain Amelie Rives (Princess Troubetzkoy) The Long Lane's Turning Hallie Erminie…",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Mr. Berry",
      "also": [],
      "line": "Mr. Berry's book deals with the last year or two of aviation, the present position and what may be expected in the future.",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Countess Barcynska",
      "also": [],
      "line": "Each volume bound and with a most attractive picture wrapper Drusilla's Point of View By Madame Albanesi A Question of Quality Madame Albanesi The Honey Pot Countess Barcynska The Youngest Miss Mowbray Mrs. B.",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Madame Albanesi",
      "also": [],
      "line": "Each volume bound and with a most attractive picture wrapper Drusilla's Point of View By Madame Albanesi A Question of Quality Madame Albanesi The Honey Pot Countess Barcynska The Youngest Miss Mowbray Mrs. B.",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "M. Visguis",
+     "also": [],
+     "line": "It was, moreover, always let in the time of the last owner, M. Visguis, of Nice.",
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Lady Catherine Milnes Gaskell",
      "also": [],
      "line": "Under a thin guise of fiction Lady Catherine Milnes Gaskell has written a most sympathetic and entertaining account of her experiences during the war, and those of her friends and neighbours.",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Miss Peterson",
      "also": [],
      "line": "As in her last novel, \"The Sword Points of Love,\" Miss Peterson has chosen East Africa as the background for her new story.",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Mrs. Dudeney",
      "also": [],
      "line": "…a duchess who has had to do the work of a cook, and Enoch Wood, the musician who demands fame above all things, and Juniper Sadgrove, with her glorious voice, are the characters whose interplay form the plot of Mrs. Dudeney's latest novel.",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Miss Macnamara",
      "also": [],
      "line": "It is, as one expects from Miss Macnamara, unusually well written with excellent character drawing.",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Master Mind",
      "also": [],
      "line": "The Master Mind By FERGUS HUME Author of \"The Mystery of A Hansom Cab,\" \"Heart of Ice.\" etc.",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Mr. Douglas Newton",
      "also": [],
      "line": "Mr. Douglas Newton goes a long step forward with this novel, which reveals him in a new capacity.",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Captain Hayes",
      "also": [],
      "line": "FRIEDBERGER & FROHNER'S VETERINARY PATHOLOGY Translated and Edited by Captain Hayes .",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Miss Mowbray",
      "also": [],
      "line": "Each volume bound and with a most attractive picture wrapper Drusilla's Point of View By Madame Albanesi A Question of Quality Madame Albanesi The Honey Pot Countess Barcynska The Youngest Miss Mowbray Mrs. B.",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "M. Croker Red Bob",
      "also": [],
      "line": "M. Croker Red Bob of the Islands Beatrice Grimshaw Behold and See Lilith Hope Heart of Ice Fergus Hume The Hardy Norseman Edna Lyall Knight Errant Edna Lyall We Two Edna Lyall Won by Waiting Edna Lyall In the Golden Days Edna Lyall Donovan…",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
     },
     {
      "name": "Mrs. Baillie Reynolds Worlds",
      "also": [],
      "line": "Le Queux The Ides of March Mrs. Baillie Reynolds Worlds End Amelie Rives (Princess Troubetzkoy) Shadows of Flames Amelie Rives (Princess Troubetzkoy) Pan's Mountain Amelie Rives (Princess Troubetzkoy) The Long Lane's Turning Hallie Erminie…",
-     "from": 21,
-     "from_label": "Chapter 21"
+     "from": 19,
+     "from_label": "Chapter XIX"
     }
    ]
   }

@@ -329,6 +329,12 @@ def _families(names: dict[str, _Name]) -> tuple[_Families, set[str]]:
 
 
 def _label(chapters: list[dict]) -> dict[int, str]:
+    if chapters and all(chapter.get("label") for chapter in chapters):
+        return {chapter["ordinal"]: chapter["label"] for chapter in chapters}  # the book's own (book_sections)
+    return _label_by_files(chapters)
+
+
+def _label_by_files(chapters: list[dict]) -> dict[int, str]:
     """What each chapter is called on the page: the book's own numbering when its heading starts
     with one ("Chapter XII", "Letter 4", "IV. The Five Orange Pips"), with its part when numbers
     repeat; else "Chapter n" counted from the first chapter of prose. Never the heading's words, which can give away what

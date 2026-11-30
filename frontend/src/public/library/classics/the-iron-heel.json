@@ -1,6 +1,6 @@
 {
  "slug": "the-iron-heel",
- "rank": 196,
+ "rank": 191,
  "built": "2026-11-30",
  "pg": 1164,
  "title": "The Iron Heel",
@@ -11,7 +11,7 @@
  ],
  "minutes": 358,
  "short": "The Iron Heel",
- "chapters": 27,
+ "chapters": 25,
  "cover": true,
  "authors": [
   {
@@ -40,468 +40,455 @@
  ],
  "cast": [
   {
-   "chapter": 3,
-   "label": "Chapter 2",
+   "chapter": 1,
+   "label": "Chapter I",
    "people": [
     {
      "name": "Ernest",
      "also": [],
      "line": "I noticed that my father was annoyed because Ernest did not talk.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Dr. Hammerfield",
      "also": [],
      "line": "Dr. Hammerfield demanded, and already there was something unpleasant in his voice and manner of utterance.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Avis Everhard",
      "also": [
       "Mr. Everhard"
      ],
-     "line": "Yet we smile, indeed, and forgive Avis Everhard for the heroic lines upon which she modelled her husband.",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "line": "[5] John Cunningham, Avis Everhard’s father, was a professor at the State University at Berkeley, California.",
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Bishop Morehouse",
      "also": [],
      "line": "…could not avoid dropping my eyes, and I was quite relieved when I passed him on and turned to greet Bishop Morehouse—a favorite of mine, a sweet and serious man of middle age, Christ-like in appearance and goodness, and a scholar as well.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Berkeley",
      "also": [],
      "line": "It was in February, 1912, that I first met him, when, as a guest of my father’s [5] at dinner, he came to our house in Berkeley.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Era",
      "also": [],
      "line": "[8] Friederich Nietzsche, the mad philosopher of the nineteenth century of the Christian Era, who caught wild glimpses of truth, but who, before he was done, reasoned himself around the great circle of human thought and off into madness.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Dr. Ballingford",
      "also": [],
      "line": "Dr. Ballingford glanced around the table and was rewarded by nods and smiles of approval.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Texas",
      "also": [],
      "line": "But the man from Texas says, ‘You’ve got to put it in my hand.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Dr. Jordan",
      "also": [],
      "line": "“Dr. Jordan [9] has stated it very clearly,” Ernest said.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 4,
+   "chapter": 2,
    "label": "Chapter II",
    "people": [
     {
      "name": "Colonel Ingram",
      "also": [],
      "line": "“Colonel Ingram is leading counsel for the company.",
-     "from": 4,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "General Assembly",
      "also": [],
      "line": "In 1835 A.D., the General Assembly of the Presbyterian Church resolved that: “ slavery is recognized in both the Old and the New Testaments, and is not condemned by the authority of God. ” The Charleston Baptist Association issued the…",
-     "from": 4,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Miss Cunningham",
      "also": [],
      "line": "“I’ll tell you what you do, Miss Cunningham.",
-     "from": 4,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 5,
+   "chapter": 3,
    "label": "Chapter III",
    "people": [
     {
      "name": "Jackson",
      "also": [],
      "line": "Jackson had been working many hours, and his muscles had lost their resiliency and snap.",
-     "from": 4,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Mrs. Pertonwaithe",
      "also": [],
      "line": "“Oh, by the way, while you are ruining your own peace of mind and I am ruining the Bishop’s, you’d better look up Mrs. Wickson and Mrs. Pertonwaithe.",
-     "from": 5,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Judge Caldwell",
      "also": [],
      "line": "Colonel Ingram and Judge Caldwell are pretty friendly.",
-     "from": 5,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Mrs. Wickson",
      "also": [],
      "line": "“Oh, by the way, while you are ruining your own peace of mind and I am ruining the Bishop’s, you’d better look up Mrs. Wickson and Mrs. Pertonwaithe.",
-     "from": 5,
+     "from": 3,
      "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 6,
+   "chapter": 4,
    "label": "Chapter IV",
    "people": [
     {
      "name": "Chicago",
      "also": [],
      "line": "I remembered Ernest’s women of Chicago who toiled for ninety cents a week, and the child slaves of the Southern cotton mills he had described.",
-     "from": 6,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Mr. Wickson",
      "also": [],
      "line": "I saw Mr. Wickson and Mr. Pertonwaithe, the two men who held most of the stock in the Sierra Mills.",
-     "from": 6,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Mr. Pertonwaithe",
      "also": [],
      "line": "I saw Mr. Wickson and Mr. Pertonwaithe, the two men who held most of the stock in the Sierra Mills.",
-     "from": 6,
+     "from": 4,
      "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 7,
+   "chapter": 5,
    "label": "Chapter V",
    "people": [
     {
      "name": "Colonel Van Gilbert",
      "also": [],
      "line": "Colonel Van Gilbert was a great corporation lawyer.",
-     "from": 7,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Miss Brentwood",
      "also": [],
      "line": "It was the creation of Miss Brentwood, an enormously wealthy old maid; and it was her husband, and family, and toy.",
-     "from": 7,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Middle Ages",
      "also": [],
      "line": "You reminded me for all the world of the scholastics of the Middle Ages who gravely and learnedly debated the absorbing question of how many angels could dance on the point of a needle.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 8,
+   "chapter": 6,
    "label": "Chapter VI",
    "people": [
     {
      "name": "Wilcox",
      "also": [],
      "line": "Wilcox was the superannuated president of the university, whose withered mind was stored with generalizations that were young in 1870, and which he had since failed to revise.",
-     "from": 8,
+     "from": 6,
      "from_label": "Chapter VI"
     }
    ]
   },
   {
-   "chapter": 10,
+   "chapter": 8,
    "label": "Chapter VIII",
    "people": [
     {
      "name": "Mr. Calvin",
      "also": [],
      "line": "There was one other man who was quizzed by Ernest at this juncture, a Mr. Calvin, who had once been a great dairy-owner.",
-     "from": 10,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Mr. Asmunsen",
      "also": [],
      "line": "There were both partners of the big drug firm of Kowalt & Washburn, and Mr. Asmunsen, the owner of a large granite quarry in Contra Costa County.",
-     "from": 10,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Mr. Kowalt",
      "also": [],
      "line": "Ernest turned abruptly on Mr. Kowalt.",
-     "from": 10,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Mr. Owen",
      "also": [],
      "line": "He began with Mr. Owen.",
-     "from": 10,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Trust",
      "also": [],
      "line": "“I’m fighting the Trust on the only field where it is possible to fight—the political field.",
-     "from": 10,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Mr. Haasfurther",
      "also": [],
      "line": "“One of them, Mr. Haasfurther, has charge now of our prescription department,” was the answer.",
-     "from": 10,
+     "from": 8,
      "from_label": "Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 11,
+   "chapter": 9,
    "label": "Chapter IX",
    "people": [
     {
      "name": "Rockefeller",
      "also": [],
      "line": "[6] Standard Oil and Rockefeller—see footnote [10]",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Mr. Morgan",
      "also": [],
      "line": "It is their votes that make Mr. Morgan so potent, though, it may be added, they need his brains more than he needs their votes— at present, and the combination of the two constitutes in large measure the ‘community of interest.",
-     "from": 11,
+     "from": 9,
      "from_label": "Chapter IX"
     }
    ]
   },
   {
-   "chapter": 15,
+   "chapter": 13,
    "label": "Chapter XIII",
    "people": [
     {
      "name": "United States",
      "also": [],
      "line": "[7] This reference is to the socialist vote cast in the United States in 1910.",
-     "from": 5,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Lord Avebury",
      "also": [],
      "line": "As far back as 1906 A.D., Lord Avebury, an Englishman, uttered the following in the House of Lords: “ The unrest in Europe, the spread of socialism, and the ominous rise of Anarchism, are warnings to the governments and the ruling classes…",
-     "from": 15,
+     "from": 13,
      "from_label": "Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 16,
+   "chapter": 14,
    "label": "Chapter XIV",
    "people": [
     {
      "name": "Grangers",
      "also": [],
      "line": "Yet they were more fortunate than the Grangers, who captured a dozen state governments, and who, in the spring, were not permitted to take possession of the captured offices.",
-     "from": 15,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "O’Connor",
      "also": [],
      "line": "O’Connor, the president of the Association of Machinists, had been foremost of the six leaders present in refusing to give such assurance.",
-     "from": 16,
+     "from": 14,
      "from_label": "Chapter XIV"
     }
    ]
   },
   {
-   "chapter": 17,
+   "chapter": 15,
    "label": "Chapter XV",
    "people": [
     {
      "name": "M. Arthur",
      "also": [],
      "line": "M. Arthur was for twenty years Grand Chief of the Brotherhood.",
-     "from": 17,
+     "from": 15,
      "from_label": "Chapter XV"
     }
    ]
   },
   {
-   "chapter": 18,
+   "chapter": 16,
    "label": "Chapter XVI",
    "people": [
     {
      "name": "General Lampton",
      "also": [],
      "line": "Of necessity, many men were tried and condemned by proxy, as in the case of General Lampton.",
-     "from": 18,
+     "from": 16,
      "from_label": "Chapter XVI"
     }
    ]
   },
   {
-   "chapter": 19,
+   "chapter": 17,
    "label": "Chapter XVII",
    "people": [
     {
      "name": "Congressmen",
      "also": [],
      "line": "It is true, we elected fifty Congressmen; but when they took their seats in the spring of 1913, they found themselves without power of any sort.",
-     "from": 15,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "Mr. Speaker",
      "also": [],
      "line": "“Why do you not call your soldiers in, Mr. Speaker, and bid them do their work?",
-     "from": 19,
+     "from": 17,
      "from_label": "Chapter XVII"
     },
     {
      "name": "Father Peter Durban",
      "also": [],
      "line": "It was then that he sent for the Catholic priest, Father Peter Durban, and to him made confession.",
-     "from": 19,
+     "from": 17,
      "from_label": "Chapter XVII"
     }
    ]
   },
   {
-   "chapter": 20,
+   "chapter": 18,
    "label": "Chapter XVIII",
    "people": [
     {
      "name": "California",
      "also": [],
      "line": "It was after Everhard’s execution that his wife went to Wake Robin Lodge, a small bungalow in the Sonoma Hills of California.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 21,
+   "chapter": 19,
    "label": "Chapter XIX",
    "people": [
     {
      "name": "Sierra Mills",
      "also": [],
      "line": "“I understand you have money, or your father has, which is the same thing—money invested in the Sierra Mills.”",
-     "from": 4,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Donnelly",
      "also": [],
      "line": "All went well with Donnelly until, in the following year, he found among the sheaf of executions that fell to him the name of Timothy Donnelly.",
-     "from": 21,
+     "from": 19,
      "from_label": "Chapter XIX"
     }
    ]
   },
   {
-   "chapter": 22,
+   "chapter": 20,
    "label": "Chapter XX",
    "people": [
     {
      "name": "Biedenbach",
      "also": [],
      "line": "When Biedenbach, the German terrorist, hid with us some time later, he installed a smoke-consuming device that enabled us to sit by crackling wood fires on winter nights.",
-     "from": 20,
+     "from": 18,
      "from_label": "Chapter XVIII"
     },
     {
      "name": "John Carlson",
      "also": [],
      "line": "Before I go on I want to say a word for this comrade, John Carlson, a humble figure of the Revolution, one of the countless faithful ones in the ranks.",
-     "from": 20,
+     "from": 18,
      "from_label": "Chapter XVIII"
     }
    ]
   },
   {
-   "chapter": 24,
+   "chapter": 22,
    "label": "Chapter XXII",
    "people": [
     {
      "name": "Hartman",
      "also": [],
      "line": "Among the travellers in my Pullman was comrade Hartman, like myself in the secret service of the Iron Heel.",
-     "from": 24,
+     "from": 22,
      "from_label": "Chapter XXII"
     },
     {
      "name": "Dr. Galvin",
      "also": [],
      "line": "Dr. Galvin shook his head.",
-     "from": 24,
+     "from": 22,
      "from_label": "Chapter XXII"
     },
     {
      "name": "General Altendorff",
      "also": [],
      "line": "One of the men was General Altendorff; and the other two were Mason and Vanderbold, the brains of the inner circle of the Oligarchy’s secret service.",
-     "from": 24,
+     "from": 22,
      "from_label": "Chapter XXII"
     }
    ]
   },
   {
-   "chapter": 25,
+   "chapter": 23,
    "label": "Chapter XXIII",
    "people": [
     {
      "name": "Garthwaite",
      "also": [],
      "line": "As soon as death had thinned the jam, Garthwaite, still grasping my arm, led a rush of survivors into the wide entrance of an office building.",
-     "from": 25,
+     "from": 23,
      "from_label": "Chapter XXIII"
-    }
-   ]
-  },
-  {
-   "chapter": 26,
-   "label": "Chapter XXIV",
-   "people": [
-    {
-     "name": "George Milford",
-     "also": [],
-     "line": "This George Milford was an obscure agitator about whom nothing is known, save the one additional bit of information gained from the Manuscript, which mentions that he was shot in the Chicago Commune.",
-     "from": 2,
-     "from_label": "Chapter 1"
     }
    ]
   }

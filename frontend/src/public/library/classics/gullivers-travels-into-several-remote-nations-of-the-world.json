@@ -1,6 +1,6 @@
 {
  "slug": "gullivers-travels-into-several-remote-nations-of-the-world",
- "rank": 105,
+ "rank": 102,
  "built": "2026-11-30",
  "pg": 829,
  "title": "Gulliver's Travels into Several Remote Nations of the World",
@@ -13,7 +13,7 @@
  ],
  "minutes": 410,
  "short": "Gulliver's Travels into Several Remote Nations of the World",
- "chapters": 41,
+ "chapters": 39,
  "cover": true,
  "authors": [
   {
@@ -45,42 +45,7 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
-   "people": [
-    {
-     "name": "Mr. Gulliver",
-     "also": [
-      "Mr. Lemuel Gulliver"
-     ],
-     "line": "The author of these Travels, Mr. Lemuel Gulliver, is my ancient and intimate friend; there is likewise some relation between us on the mother’s side.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "label": "Chapter 2",
-   "people": [
-    {
-     "name": "Houyhnhnm",
-     "also": [],
-     "line": "…in the account of the academy of projectors, and several passages of my discourse to my master Houyhnhnm , you have either omitted some material circumstances, or minced or changed them in such a manner, that I do hardly know my own work.",
-     "from": 2,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Queen Anne",
-     "also": [],
-     "line": "…therefore, as to the latter, I do here renounce every thing of that kind; particularly a paragraph about her majesty Queen Anne, of most pious and glorious memory; although I did reverence and esteem her more than any of human species.",
-     "from": 2,
-     "from_label": "Chapter 2"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "label": "Chapter 3",
+   "label": "Part I, Chapter I",
    "people": [
     {
      "name": "Mr. Bates",
@@ -88,200 +53,226 @@
       "Mr. James Bates"
      ],
      "line": "…close to my studies; but the charge of maintaining me, although I had a very scanty allowance, being too great for a narrow fortune, I was bound apprentice to Mr. James Bates, an eminent surgeon in London, with whom I continued four years.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     },
     {
      "name": "Captain Abraham Pannel",
      "also": [],
      "line": "…from Leyden, I was recommended by my good master, Mr. Bates, to be surgeon to the Swallow, Captain Abraham Pannel, commander; with whom I continued three years and a half, making a voyage or two into the Levant, and some other parts.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     },
     {
      "name": "Mrs. Mary Burton",
      "also": [],
      "line": "I took part of a small house in the Old Jewry; and being advised to alter my condition, I married Mrs. Mary Burton, second daughter to Mr. Edmund Burton, hosier, in Newgate-street, with whom I received four hundred pounds for a portion.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     },
     {
      "name": "Mr. Edmund Burton",
      "also": [],
      "line": "I took part of a small house in the Old Jewry; and being advised to alter my condition, I married Mrs. Mary Burton, second daughter to Mr. Edmund Burton, hosier, in Newgate-street, with whom I received four hundred pounds for a portion.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     },
     {
      "name": "Captain William Prichard",
      "also": [],
      "line": "After three years expectation that things would mend, I accepted an advantageous offer from Captain William Prichard, master of the Antelope, who was making a voyage to the South Sea.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 1,
+     "from_label": "Part I, Chapter I"
     }
    ]
   },
   {
-   "chapter": 5,
-   "label": "Chapter 5",
+   "chapter": 3,
+   "label": "Part I, Chapter III",
    "people": [
     {
      "name": "Skyresh Bolgolam",
      "also": [],
      "line": "…for my liberty, that his majesty at length mentioned the matter, first in the cabinet, and then in a full council; where it was opposed by none, except Skyresh Bolgolam, who was pleased, without any provocation, to be my mortal enemy.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "from": 3,
+     "from_label": "Part I, Chapter III"
     }
    ]
   },
   {
-   "chapter": 8,
-   "label": "Chapter 8",
+   "chapter": 6,
+   "label": "Part I, Chapter VI",
    "people": [
     {
      "name": "Reldresal",
      "also": [],
      "line": "My friend Reldresal, principal secretary for private affairs, is, in my opinion, if I am not partial, the second after the treasurer; the rest of the great officers are much upon a par.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "from": 3,
+     "from_label": "Part I, Chapter III"
     }
    ]
   },
   {
-   "chapter": 10,
-   "label": "Chapter 10",
+   "chapter": 8,
+   "label": "Part I, Chapter VIII",
    "people": [
     {
      "name": "John",
      "also": [],
      "line": "My eldest uncle John had left me an estate in land, near Epping, of about thirty pounds a year; and I had a long lease of the Black Bull in Fetter Lane, which yielded me as much more; so that I was not in any danger of leaving my family…",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 8,
+     "from_label": "Part I, Chapter VIII"
     },
     {
      "name": "Mr. John Biddel",
      "also": [],
      "line": "The vessel was an English merchantman, returning from Japan by the North and South seas; the captain, Mr. John Biddel, of Deptford, a very civil man, and an excellent sailor.",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 8,
+     "from_label": "Part I, Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 11,
-   "label": "Chapter 11",
+   "chapter": 9,
+   "label": "Part II, Chapter I",
    "people": [
     {
      "name": "Captain John Nicholas",
      "also": [],
      "line": "…to active and restless life, in two months after my return, I again left my native country, and took shipping in the Downs, on the 20th day of June, 1702, in the Adventure, Captain John Nicholas, a Cornish man, commander, bound for Surat.",
-     "from": 11,
-     "from_label": "Chapter 11"
+     "from": 9,
+     "from_label": "Part II, Chapter I"
     }
    ]
   },
   {
-   "chapter": 12,
-   "label": "Chapter 12",
+   "chapter": 10,
+   "label": "Part II, Chapter II",
    "people": [
     {
      "name": "Glumdalclitch",
      "also": [],
      "line": "But the next morning Glumdalclitch, my little nurse, told me the whole matter, which she had cunningly picked out from her mother.",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 10,
+     "from_label": "Part II, Chapter II"
     }
    ]
   },
   {
-   "chapter": 18,
-   "label": "Chapter 18",
+   "chapter": 16,
+   "label": "Part II, Chapter VIII",
    "people": [
     {
      "name": "Mr. Thomas Wilcocks",
      "also": [],
      "line": "But the captain, Mr. Thomas Wilcocks, an honest worthy Shropshire man, observing I was ready to faint, took me into his cabin, gave me a cordial to comfort me, and made me turn in upon his own bed, advising me to take a little rest, of…",
-     "from": 18,
-     "from_label": "Chapter 18"
+     "from": 16,
+     "from_label": "Part II, Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 19,
-   "label": "Chapter 19",
+   "chapter": 17,
+   "label": "Part III, Chapter I",
    "people": [
     {
      "name": "Dutchman",
      "also": [],
      "line": "I observed among them a Dutchman, who seemed to be of some authority, though he was not commander of either ship.",
-     "from": 19,
-     "from_label": "Chapter 19"
+     "from": 17,
+     "from_label": "Part III, Chapter I"
     },
     {
      "name": "Captain William Robinson",
      "also": [],
      "line": "I had not been at home above ten days, when Captain William Robinson, a Cornish man, commander of the Hopewell, a stout ship of three hundred tons, came to my house.",
-     "from": 19,
-     "from_label": "Chapter 19"
+     "from": 17,
+     "from_label": "Part III, Chapter I"
     }
    ]
   },
   {
-   "chapter": 26,
-   "label": "Chapter 26",
+   "chapter": 24,
+   "label": "Part III, Chapter VIII",
    "people": [
     {
      "name": "Gassendi",
      "also": [],
      "line": "…philosophy, because he proceeded in many things upon conjecture, as all men must do; and he found that Gassendi, who had made the doctrine of Epicurus as palatable as he could, and the vortices of Descartes, were equally to be exploded.",
-     "from": 26,
-     "from_label": "Chapter 26"
+     "from": 24,
+     "from_label": "Part III, Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 30,
-   "label": "Chapter 30",
+   "chapter": 28,
+   "label": "Part IV, Chapter I",
    "people": [
     {
      "name": "Captain Pocock",
      "also": [],
      "line": "We set sail from Portsmouth upon the 7th day of August, 1710; on the 14th we met with Captain Pocock, of Bristol, at Teneriffe, who was going to the bay of Campechy to cut logwood.",
-     "from": 30,
-     "from_label": "Chapter 30"
+     "from": 28,
+     "from_label": "Part IV, Chapter I"
     }
    ]
   },
   {
-   "chapter": 40,
-   "label": "Chapter 40",
+   "chapter": 33,
+   "label": "Part IV, Chapter VI",
+   "people": [
+    {
+     "name": "Queen Anne",
+     "also": [],
+     "line": "A continuation of the state of England under Queen Anne.",
+     "from": 33,
+     "from_label": "Part IV, Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "label": "Part IV, Chapter X",
+   "people": [
+    {
+     "name": "Houyhnhnms",
+     "also": [],
+     "line": "The Houyhnhnms , who came to visit my master out of a design of seeing and talking with me, could hardly believe me to be a right Yahoo , because my body had a different covering from others of my kind.",
+     "from": 30,
+     "from_label": "Part IV, Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 38,
+   "label": "Part IV, Chapter XI",
    "people": [
     {
      "name": "Yahoo",
      "also": [],
-     "line": "Yahoo as I am, it is well known through all Houyhnhnmland , that, by the instructions and example of my illustrious master, I was able in the compass of two years (although I confess with the utmost difficulty) to remove that infernal…",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "line": "The beast and I were brought close together, and by our countenances diligently compared both by master and servant, who thereupon repeated several times the word Yahoo .",
+     "from": 29,
+     "from_label": "Part IV, Chapter II"
     },
     {
      "name": "Mr. Herman Moll",
      "also": [],
      "line": "…country at least three degrees more to the east than it really is; which thought I communicated many years ago to my worthy friend, Mr. Herman Moll, and gave him my reasons for it, although he has rather chosen to follow other authors.",
-     "from": 40,
-     "from_label": "Chapter 40"
+     "from": 38,
+     "from_label": "Part IV, Chapter XI"
     }
    ]
   },
   {
-   "chapter": 41,
-   "label": "Chapter 41",
+   "chapter": 39,
+   "label": "Part IV, Chapter XII",
    "people": [
     {
      "name": "Lord High Chancellor",
      "also": [],
      "line": "…permitted to publish his voyages, should be obliged to make oath before the Lord High Chancellor, that all he intended to print was absolutely true to the best of his knowledge; for then the world would no longer be deceived, as it…",
-     "from": 41,
-     "from_label": "Chapter 41"
+     "from": 39,
+     "from_label": "Part IV, Chapter XII"
     }
    ]
   }

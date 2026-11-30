@@ -1,6 +1,6 @@
 {
  "slug": "the-war-of-the-worlds",
- "rank": 113,
+ "rank": 109,
  "built": "2026-11-30",
  "pg": 36,
  "title": "The War of the Worlds",
@@ -45,126 +45,126 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Book One, Chapter I",
    "people": [
     {
      "name": "Ogilvy",
      "also": [],
      "line": "I might not have heard of the eruption at all had I not met Ogilvy, the well-known astronomer, at Ottershaw.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Book One, Chapter I"
     }
    ]
   },
   {
    "chapter": 2,
-   "label": "Chapter 2",
+   "label": "Book One, Chapter II",
    "people": [
     {
      "name": "Henderson",
      "also": [],
      "line": "That sobered him a little; and when he saw Henderson, the London journalist, in his garden, he called over the palings and made himself understood.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Book One, Chapter II"
     }
    ]
   },
   {
    "chapter": 3,
-   "label": "Chapter 3",
+   "label": "Book One, Chapter III",
    "people": [
     {
      "name": "Lord Hilton",
      "also": [],
      "line": "As soon as Ogilvy saw me among the staring crowd on the edge of the pit he called to me to come down, and asked me if I would mind going over to see Lord Hilton, the lord of the manor.",
      "from": 3,
-     "from_label": "Chapter 3"
+     "from_label": "Book One, Chapter III"
     }
    ]
   },
   {
    "chapter": 8,
-   "label": "Chapter 8",
+   "label": "Book One, Chapter VIII",
    "people": [
     {
      "name": "Major Eden",
      "also": [],
      "line": "Several officers from the Inkerman barracks had been on the common earlier in the day, and one, Major Eden, was reported to be missing.",
      "from": 8,
-     "from_label": "Chapter 8"
+     "from_label": "Book One, Chapter VIII"
     }
    ]
   },
   {
    "chapter": 15,
-   "label": "Chapter 15",
+   "label": "Book One, Chapter XV",
    "people": [
     {
      "name": "Martian",
      "also": [],
      "line": "Those who have never seen a living Martian can scarcely imagine the strange horror of its appearance.",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Book One, Chapter IV"
     },
     {
      "name": "Staines",
      "also": [],
      "line": "The two halted, the nearer to us standing and facing Sunbury, the remoter being a grey indistinctness towards the evening star, away towards Staines.",
      "from": 15,
-     "from_label": "Chapter 15"
+     "from_label": "Book One, Chapter XV"
     }
    ]
   },
   {
    "chapter": 16,
-   "label": "Chapter 16",
+   "label": "Book One, Chapter XVI",
    "people": [
     {
      "name": "Miss Elphinstone",
      "also": [],
      "line": "My brother woke from his torpor of astonishment and lifted her up, speaking gently to her, and carried her to Miss Elphinstone.",
      "from": 16,
-     "from_label": "Chapter 16"
+     "from_label": "Book One, Chapter XVI"
     },
     {
      "name": "Mrs. Elphinstone",
      "also": [],
      "line": "Mrs. Elphinstone—that was the name of the woman in white—would listen to no reasoning, and kept calling upon “George”; but her sister-in-law was astonishingly quiet and deliberate, and at last agreed to my brother’s suggestion.",
      "from": 16,
-     "from_label": "Chapter 16"
+     "from_label": "Book One, Chapter XVI"
     },
     {
      "name": "Lord Garrick",
      "also": [],
      "line": "“Lord Garrick!” said my brother; “the Chief Justice?”",
      "from": 16,
-     "from_label": "Chapter 16"
+     "from_label": "Book One, Chapter XVI"
     }
    ]
   },
   {
    "chapter": 17,
-   "label": "Chapter 17",
+   "label": "Book One, Chapter XVII",
    "people": [
     {
      "name": "Stanmore",
      "also": [],
      "line": "He learned they were the wife and the younger sister of a surgeon living at Stanmore, who had come in the small hours from a dangerous case at Pinner, and heard at some railway station on his way of the Martian advance.",
      "from": 16,
-     "from_label": "Chapter 16"
+     "from_label": "Book One, Chapter XVI"
     }
    ]
   },
   {
    "chapter": 19,
-   "label": "Chapter 19",
+   "label": "Book Two, Chapter II",
    "people": [
     {
      "name": "Professor Howes",
      "also": [],
      "line": "These bunches have since been named rather aptly, by that distinguished anatomist, Professor Howes, the hands .",
      "from": 19,
-     "from_label": "Chapter 19"
+     "from_label": "Book Two, Chapter II"
     }
    ]
   }

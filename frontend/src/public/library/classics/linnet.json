@@ -1,6 +1,6 @@
 {
  "slug": "linnet",
- "rank": 239,
+ "rank": 231,
  "built": "2026-11-30",
  "pg": 48296,
  "title": "Linnet: A Romance",
@@ -37,7 +37,7 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter III",
    "people": [
     {
      "name": "Andreas Hausberger",
@@ -46,40 +46,40 @@
      ],
      "line": "Strange to find such finished vocalists in a mere peasant hamlet!⁠—⁠but, there, no doubt they were some of Herr Hausberger’s Transatlantic performers.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter III"
     },
     {
      "name": "Mrs Grundy",
      "also": [],
      "line": "Florian’s lungs breathed freer in this rarified air: he had risen above the zone of Mrs Grundy.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter III"
     }
    ]
   },
   {
    "chapter": 2,
-   "label": "Chapter 2",
+   "label": "Chapter IV",
    "people": [
     {
      "name": "Linnet",
      "also": [],
      "line": "“Ah, you should just hear Linnet!” she cried, in unaffected self-depreciation.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter III"
     }
    ]
   },
   {
    "chapter": 5,
-   "label": "Chapter 5",
+   "label": "Chapter VII",
    "people": [
     {
      "name": "Herr Vicar",
      "also": [],
      "line": "But after a while, the Herr Vicar, whose acquaintance they had already made among the stones of the churchyard, spied them out by the entrance, and, with one hospitable fat forefinger extended and crooked, beckoned them into the Tanzboden .",
      "from": 5,
-     "from_label": "Chapter 5"
+     "from_label": "Chapter VII"
     },
     {
      "name": "Cousin Fridolin",
@@ -88,148 +88,148 @@
      ],
      "line": "One of them was Franz Lindner; the other was the young man with the scar on his forehead, whom Linnet described as her cousin Fridolin.",
      "from": 5,
-     "from_label": "Chapter 5"
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
    "chapter": 6,
-   "label": "Chapter 6",
+   "label": "Chapter VIII",
    "people": [
     {
      "name": "Herr Florian",
      "also": [],
      "line": "“Perhaps my cousin Fridolin⁠—⁠or perhaps the young man with the yellow beard⁠—⁠or perhaps the gnädige Herr’s honoured friend, Herr Florian.",
      "from": 6,
-     "from_label": "Chapter 6"
+     "from_label": "Chapter VIII"
     }
    ]
   },
   {
    "chapter": 7,
-   "label": "Chapter 7",
+   "label": "Chapter IX",
    "people": [
     {
      "name": "Mrs Deverill",
      "also": [],
      "line": "Plain Duty, therefore, to Will himself, to Mrs Deverill mère , to the just expectations of the ladies of England (who had clearly a prior claim on Will’s fortune and affection), compelled Florian to interfere before things went too far, so…",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter IX"
     },
     {
      "name": "Captain Cuttle",
      "also": [],
      "line": "“The point of these remarks lies in the application thereof, as Captain Cuttle puts it. . . .",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter IX"
     }
    ]
   },
   {
    "chapter": 8,
-   "label": "Chapter 8",
+   "label": "Chapter X",
    "people": [
     {
      "name": "Mrs Palmer",
      "also": [],
      "line": "“But you’ve heard about everybody, Mrs Palmer,” the first giggling inarticulate interposed, with a gurgle of admiration.",
      "from": 8,
-     "from_label": "Chapter 8"
+     "from_label": "Chapter X"
     },
     {
      "name": "Mr Deverill",
      "also": [],
-     "line": "Mr Deverill, may I trouble you to pass the mustard?",
+     "line": "The difficulty is⁠—⁠to produce, like Mr Deverill.",
      "from": 8,
-     "from_label": "Chapter 8"
+     "from_label": "Chapter X"
     },
     {
      "name": "Vision",
      "also": [],
      "line": "The drawing-room door opened, and through its portal a Vision of Beauty in an evening dress floated, Hellenic goddess-wise, into the salle-à-manger .",
      "from": 8,
-     "from_label": "Chapter 8"
+     "from_label": "Chapter X"
     },
     {
      "name": "Beauty",
      "also": [],
      "line": "The drawing-room door opened, and through its portal a Vision of Beauty in an evening dress floated, Hellenic goddess-wise, into the salle-à-manger .",
      "from": 8,
-     "from_label": "Chapter 8"
+     "from_label": "Chapter X"
     },
     {
      "name": "Mrs Medway",
      "also": [],
      "line": "…the name written legibly on the napkin ring by her plate, to be the Honourable Mrs Medway, and who was so profoundly filled with a sense of the importance of her own Honourableness that she feared to contaminate herself or her daughter by…",
      "from": 8,
-     "from_label": "Chapter 8"
+     "from_label": "Chapter X"
     },
     {
      "name": "Mr Lowell",
      "also": [],
      "line": "…made some politely condescending remark, of the sort so obnoxious to the late Mr Lowell, as to the correctness and delicacy of her English accent, and then, in order to show himself quite abreast of the times, inquired expansively if she…",
      "from": 8,
-     "from_label": "Chapter 8"
+     "from_label": "Chapter X"
     }
    ]
   },
   {
    "chapter": 9,
-   "label": "Chapter 9",
+   "label": "Chapter XI",
    "people": [
     {
      "name": "Miss Beard",
      "also": [],
      "line": "Miss Beard was inclined, indeed, to believe he was nothing more than a retired chemist; but she wasn’t even sure⁠—⁠with hushed and bated breath⁠—⁠that it mightn’t be as bad as grocery and provisions.",
      "from": 9,
-     "from_label": "Chapter 9"
+     "from_label": "Chapter XI"
     },
     {
      "name": "Gwyn",
      "also": [],
      "line": "Ossian’s Tomb was her favourite⁠—⁠she knew that one by heart; but Khosru Khan was sweet too; and Sister Clare made her cry; and then Gwyn !⁠—⁠ah, that dear Gwyn was just too lovely for anything!",
      "from": 9,
-     "from_label": "Chapter 9"
+     "from_label": "Chapter XI"
     },
     {
      "name": "Mr Palmer",
      "also": [],
      "line": "…few days at Innsbruck, it began to dawn dimly upon Florian’s open mind that their American friend, though she knew not the Van Rensselaers, the Vanderbilts, and the Livingstones, must have been “comfortably left” by the late Mr Palmer.",
      "from": 9,
-     "from_label": "Chapter 9"
+     "from_label": "Chapter XI"
     },
     {
      "name": "Sister Clare",
      "also": [],
      "line": "Ossian’s Tomb was her favourite⁠—⁠she knew that one by heart; but Khosru Khan was sweet too; and Sister Clare made her cry; and then Gwyn !⁠—⁠ah, that dear Gwyn was just too lovely for anything!",
      "from": 9,
-     "from_label": "Chapter 9"
+     "from_label": "Chapter XI"
     }
    ]
   },
   {
    "chapter": 10,
-   "label": "Chapter 10",
+   "label": "Chapter XII",
    "people": [
     {
      "name": "King Arthur",
      "also": [],
      "line": "…bronze ancestors round their descendant’s tomb⁠—⁠Theodoric the Ostrogoth and King Arthur the Briton, Mary of Burgundy and Eleonora of Portugal⁠—⁠strange efforts of struggling art in its first faint steps towards the attainment of the…",
      "from": 10,
-     "from_label": "Chapter 10"
+     "from_label": "Chapter XII"
     },
     {
      "name": "Count Frederick",
      "also": [],
      "line": "…ideas didn’t get as far as “Clovis, King of the Franks,” or even as “Count Frederick of Tyrol with the Empty Pockets”; but in a vague sort of way she gathered for herself that these were statues of archdukes and mighty heroes…",
      "from": 10,
-     "from_label": "Chapter 10"
+     "from_label": "Chapter XII"
     }
    ]
   },
   {
    "chapter": 11,
-   "label": "Chapter 11",
+   "label": "Chapter XIII",
    "people": [
     {
      "name": "Franz Lindner",
@@ -239,154 +239,154 @@
      ],
      "line": "In the summer, she gains breath and good health on the grassy mountains; in the winter, she gets training and advice and assistance from Lindner and myself, and whatever other teachers we can find in the Zillerthal.",
      "from": 3,
-     "from_label": "Chapter 3"
+     "from_label": "Chapter V"
     },
     {
      "name": "Philippina",
      "also": [],
      "line": "Philippina went with her, her companion on the alp.",
      "from": 10,
-     "from_label": "Chapter 10"
+     "from_label": "Chapter XII"
     },
     {
      "name": "Engländer",
      "also": [],
      "line": "Expectation and preparation kept her mind well employed during that busy week, and prevented it from dwelling too much or too long on the kindly Engländer, who had vanished from her ken across the sea to England.",
      "from": 10,
-     "from_label": "Chapter 10"
+     "from_label": "Chapter XII"
     },
     {
      "name": "Ethel",
      "also": [],
      "line": "I’ve just been explaining to Ethel and Eva that I mean henceforth to Ethel and Eva them.",
      "from": 10,
-     "from_label": "Chapter 10"
+     "from_label": "Chapter XII"
     },
     {
      "name": "Briton",
      "also": [],
      "line": "“Pretty girl,” one stout Briton observed aloud in his own tongue to his plentiful mate.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Chapter XIII"
     }
    ]
   },
   {
    "chapter": 12,
-   "label": "Chapter 12",
+   "label": "Chapter XIV",
    "people": [
     {
      "name": "Rue",
      "also": [],
      "line": "But Rue shall be your weekday name for the Brotherhood.",
      "from": 10,
-     "from_label": "Chapter 10"
+     "from_label": "Chapter XII"
     },
     {
      "name": "Meran",
      "also": [],
      "line": "Meran was the prettiest place in South Tyrol, she said; the pleasantest climate for the autumn months, the loveliest scenery.",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Chapter XIV"
     },
     {
      "name": "Queen Elizabeth",
      "also": [],
      "line": "And she quoted Queen Elizabeth⁠—⁠or was it Walter Raleigh?⁠—⁠",
      "from": 12,
-     "from_label": "Chapter 12"
+     "from_label": "Chapter XIV"
     }
    ]
   },
   {
    "chapter": 15,
-   "label": "Chapter 15",
+   "label": "Chapter XVII",
    "people": [
     {
      "name": "Doctor Faust",
      "also": [],
      "line": "…dry; its style was stilted, and it appeared to narrate the story of a certain Doctor Faust, his transactions with a gentleman of most doubtful shape (who caused Philippina to look round in some fear), and his wicked designs against the…",
      "from": 15,
-     "from_label": "Chapter 15"
+     "from_label": "Chapter XVII"
     }
    ]
   },
   {
    "chapter": 17,
-   "label": "Chapter 17",
+   "label": "Chapter XIX",
    "people": [
     {
      "name": "Herr Oberkellner",
      "also": [],
      "line": "…Linnet and her Engländer, and had ascertained by private inquiry from the Herr Oberkellner at the Erzherzog Johann that Herr Will was going away for a few days’ tour among the Botzen Dolomites,⁠—⁠why, taking opportunity by the…",
      "from": 17,
-     "from_label": "Chapter 17"
+     "from_label": "Chapter XIX"
     }
    ]
   },
   {
    "chapter": 18,
-   "label": "Chapter 18",
+   "label": "Chapter XX",
    "people": [
     {
      "name": "Nature",
      "also": [],
      "line": "Nature had designed him for an immortal bard; circumstances had turned him into an occasional leader-writer.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter III"
     }
    ]
   },
   {
    "chapter": 19,
-   "label": "Chapter 19",
+   "label": "Chapter XXI",
    "people": [
     {
      "name": "Robbler",
      "also": [],
      "line": "When a Tyrolese does so, he wills thereby to say he will make himself a Robbler.",
      "from": 4,
-     "from_label": "Chapter 4"
+     "from_label": "Chapter VI"
     },
     {
      "name": "Englishman",
      "also": [],
      "line": "It won’t do her much harm, even if it gets noised about, to have been seen on the hills, alone in the grey dawn, hand in hand with an Englishman.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter IX"
     }
    ]
   },
   {
    "chapter": 20,
-   "label": "Chapter 20",
+   "label": "Chapter XXII",
    "people": [
     {
      "name": "Mr Blades",
      "also": [],
      "line": "Mr Blades bowed and smiled as he scanned her card; he was a bullet-headed man with shifty grey eyes, a dubious mouth, and a sledge-hammer manner.",
      "from": 20,
-     "from_label": "Chapter 20"
+     "from_label": "Chapter XXII"
     },
     {
      "name": "Lord So-and-so",
      "also": [],
      "line": "“Among the guests on the Terrace, we noticed Lord So-and-so, Lady What’s-her-name of Ware, and Mrs Palmer of New York, whose pretty house in Hans Place is fast becoming a rallying point for all that is most interesting in London Society.",
      "from": 20,
-     "from_label": "Chapter 20"
+     "from_label": "Chapter XXII"
     },
     {
      "name": "Lady What’s-her-name",
      "also": [],
      "line": "“Among the guests on the Terrace, we noticed Lord So-and-so, Lady What’s-her-name of Ware, and Mrs Palmer of New York, whose pretty house in Hans Place is fast becoming a rallying point for all that is most interesting in London Society.",
      "from": 20,
-     "from_label": "Chapter 20"
+     "from_label": "Chapter XXII"
     }
    ]
   },
   {
    "chapter": 21,
-   "label": "Chapter 21",
+   "label": "Chapter XXIII",
    "people": [
     {
      "name": "Colorado Seer",
@@ -395,7 +395,7 @@
      ],
      "line": "The medium on this occasion, it appeared, was one Joaquin Holmes, otherwise known as the Colorado Seer, who professed to read the inmost thoughts of man or woman by direct brainwaves, without contact of any sort.",
      "from": 21,
-     "from_label": "Chapter 21"
+     "from_label": "Chapter XXIII"
     },
     {
      "name": "Joaquin Holmes",
@@ -405,14 +405,14 @@
      ],
      "line": "The medium on this occasion, it appeared, was one Joaquin Holmes, otherwise known as the Colorado Seer, who professed to read the inmost thoughts of man or woman by direct brainwaves, without contact of any sort.",
      "from": 21,
-     "from_label": "Chapter 21"
+     "from_label": "Chapter XXIII"
     },
     {
      "name": "Maud",
      "also": [],
      "line": "Will didn’t mean to marry Rue, it is true; but Maud thought he might; and that idea alone was more than enough to give a caustic tone to her critical comments.",
      "from": 21,
-     "from_label": "Chapter 21"
+     "from_label": "Chapter XXIII"
     },
     {
      "name": "Sir Henry",
@@ -421,14 +421,14 @@
      ],
      "line": "Sixth envelope, Sir Henry Martindale⁠—⁠I regret to say, a confirmed sceptic; Sir Henry didn’t believe I could read his thoughts, so he wrote down these rude words: ‘The performance is a sham, and the man’s a humbug.",
      "from": 21,
-     "from_label": "Chapter 21"
+     "from_label": "Chapter XXIII"
     },
     {
      "name": "Lady Martindale",
      "also": [],
      "line": "…smiling a self-satisfied though invisible smile, which could be heard in his voice in spite of the dense darkness, went on still more rapidly, “Fifth envelope, Lady Martindale, a familiar quotation, ‘A thing of beauty is a joy for ever.",
      "from": 21,
-     "from_label": "Chapter 21"
+     "from_label": "Chapter XXIII"
     },
     {
      "name": "Miss Violet Farrar",
@@ -437,115 +437,115 @@
      ],
      "line": "He ran through them all in the same rapid manner, till he reached the last, “Miss Violet Farrar,⁠—⁠kindly concentrate your thoughts on the subject, Señorita,⁠—⁠Miss Farrar wrote a couple of lines from Swinburne: rend=';' ‘Thou hast…",
      "from": 21,
-     "from_label": "Chapter 21"
+     "from_label": "Chapter XXIII"
     },
     {
      "name": "Colonel Quackenboss",
      "also": [],
      "line": "“For Moor, read blackamoor,” Colonel Quackenboss, the military attaché to the American Legation, murmured half under his breath to his next-door neighbour.",
      "from": 21,
-     "from_label": "Chapter 21"
+     "from_label": "Chapter XXIII"
     },
     {
      "name": "Colonel Marchmont",
      "also": [],
      "line": "Second envelope, Colonel Marchmont, containing inscription in English, ‘The general immediately ordered an advance, and the gallant 21st, regardless of danger, charged for the battery in magnificent style, sabring the enemy’s gunners in a…",
      "from": 21,
-     "from_label": "Chapter 21"
+     "from_label": "Chapter XXIII"
     }
    ]
   },
   {
    "chapter": 25,
-   "label": "Chapter 25",
+   "label": "Chapter XXVII",
    "people": [
     {
      "name": "Tyroler",
      "also": [],
      "line": "And your Tyroler is above all things conservative of his dignity.",
      "from": 2,
-     "from_label": "Chapter 2"
+     "from_label": "Chapter IV"
     },
     {
      "name": "Signor Francesco",
      "also": [],
      "line": "If you look in ze music shops, you will see on ze covers, ‘Written expressly for Signor Francesco.",
      "from": 25,
-     "from_label": "Chapter 25"
+     "from_label": "Chapter XXVII"
     },
     {
      "name": "Mr Florian",
      "also": [],
      "line": "And I have had ze intention more zan once of looking you up, as also Mr Florian.",
      "from": 25,
-     "from_label": "Chapter 25"
+     "from_label": "Chapter XXVII"
     }
    ]
   },
   {
    "chapter": 26,
-   "label": "Chapter 26",
+   "label": "Chapter XXVIII",
    "people": [
     {
      "name": "Romeo",
      "also": [],
      "line": "Why, ’twas of Romeo himself the Bard first asked, ‘What’s in a name? the rose,’ etcætera.",
      "from": 26,
-     "from_label": "Chapter 26"
+     "from_label": "Chapter XXVIII"
     },
     {
      "name": "Signor Romeo Papadopoli",
      "also": [],
      "line": "Heaven knows,” the Seer answered, with a short laugh; “but he calls himself Papadopoli⁠—⁠Signor Romeo Papadopoli.",
      "from": 26,
-     "from_label": "Chapter 26"
+     "from_label": "Chapter XXVIII"
     },
     {
      "name": "Mr D’Arcy Clift",
      "also": [],
      "line": "One afternoon that spring, Will returned to town from a visit to the Provinces in connection with his new opera, The Lady of Llandudno , then about to be performed in several country theatres by Mr D’Arcy Clift’s operatic company.",
      "from": 26,
-     "from_label": "Chapter 26"
+     "from_label": "Chapter XXVIII"
     },
     {
      "name": "Lord Beaconsfield",
      "also": [],
      "line": "“It’s my belief, if the late lamented Lord Beaconsfield had only been christened Benjamin Jacobs, or even Benjamin Israels, he never would have lived to be Prime Minister of England.",
      "from": 26,
-     "from_label": "Chapter 26"
+     "from_label": "Chapter XXVIII"
     },
     {
      "name": "Lady Barnes",
      "also": [],
      "line": "“I haven’t heard her myself; I’ve been away from town⁠—⁠you know how engaged I am⁠—⁠visits, visits in the country⁠—⁠Lady Barnes; Lady Ingleborough.",
      "from": 26,
-     "from_label": "Chapter 26"
+     "from_label": "Chapter XXVIII"
     },
     {
      "name": "Lady Ingleborough",
      "also": [],
      "line": "“I haven’t heard her myself; I’ve been away from town⁠—⁠you know how engaged I am⁠—⁠visits, visits in the country⁠—⁠Lady Barnes; Lady Ingleborough.",
      "from": 26,
-     "from_label": "Chapter 26"
+     "from_label": "Chapter XXVIII"
     }
    ]
   },
   {
    "chapter": 27,
-   "label": "Chapter 27",
+   "label": "Chapter XXIX",
    "people": [
     {
      "name": "Innsbruck",
      "also": [],
      "line": "With Innsbruck and Cortina and the untrodden Dolomites beckoning me on to come, you’ve planted me plump in this hole, and kept me here at your side⁠—⁠all for the sake of one Tyrolese cow-girl.",
      "from": 7,
-     "from_label": "Chapter 7"
+     "from_label": "Chapter IX"
     }
    ]
   },
   {
    "chapter": 28,
-   "label": "Chapter 28",
+   "label": "Chapter XXX",
    "people": [
     {
      "name": "Madame Casalmonte",
@@ -554,74 +554,74 @@
      ],
      "line": "“Will you take that down for me, Mr Holmes?” she asked, with a little tremor, “and tell one of the waiting-girls to give it at once to Madame Casalmonte’s husband.",
      "from": 28,
-     "from_label": "Chapter 28"
+     "from_label": "Chapter XXX"
     }
    ]
   },
   {
    "chapter": 30,
-   "label": "Chapter 30",
+   "label": "Chapter XXXII",
    "people": [
     {
      "name": "Madonna",
      "also": [],
      "line": "And the blessed Madonna, in Britannia metal, on an oval pendant, gave her courage for the trial.",
      "from": 11,
-     "from_label": "Chapter 11"
+     "from_label": "Chapter XIII"
     },
     {
      "name": "Lady Smith",
      "also": [],
      "line": "As for London itself, it went wild about Linnet. ’Twas the Casalmonte here, the Casalmonte there; the diva will sing at Lady Smith’s to-night; the diva will go with Sir Thomas Brown and party to supper.",
      "from": 30,
-     "from_label": "Chapter 30"
+     "from_label": "Chapter XXXII"
     },
     {
      "name": "Sir Thomas Brown",
      "also": [],
      "line": "As for London itself, it went wild about Linnet. ’Twas the Casalmonte here, the Casalmonte there; the diva will sing at Lady Smith’s to-night; the diva will go with Sir Thomas Brown and party to supper.",
      "from": 30,
-     "from_label": "Chapter 30"
+     "from_label": "Chapter XXXII"
     }
    ]
   },
   {
    "chapter": 32,
-   "label": "Chapter 32",
+   "label": "Chapter XXXIV",
    "people": [
     {
      "name": "Mr Wells",
      "also": [],
      "line": "…should definitely write an opera for Linnet; that he should offer it first to Mr Wells, the manager of the Harmony; and that if Wells refused it, it should go next to the Duke of Edinburgh’s, on condition that Linnet was engaged for the…",
      "from": 32,
-     "from_label": "Chapter 32"
+     "from_label": "Chapter XXXIV"
     },
     {
      "name": "Princess Berylla",
      "also": [],
      "line": "The Princess Berylla would do at a pinch.",
      "from": 32,
-     "from_label": "Chapter 32"
+     "from_label": "Chapter XXXIV"
     }
    ]
   },
   {
    "chapter": 34,
-   "label": "Chapter 34",
+   "label": "Chapter XXXVI",
    "people": [
     {
      "name": "Archbishop",
      "also": [],
      "line": "So Florian, who was really a good-natured fellow in a lazy sort of way, when things cost him no trouble, went to see his friend the Archbishop more than once about the dispensation.",
      "from": 34,
-     "from_label": "Chapter 34"
+     "from_label": "Chapter XXXVI"
     },
     {
      "name": "Baptist",
      "also": [],
      "line": "I was never a church member, nor even an inquirer, but a hard-shell Baptist I was and will be⁠—⁠and be durned to all Papists.",
      "from": 34,
-     "from_label": "Chapter 34"
+     "from_label": "Chapter XXXVI"
     },
     {
      "name": "Mr Theodore Livingstone",
@@ -630,145 +630,145 @@
      ],
      "line": "…in his easy-going Gallio mood, was of opinion that the problem might easily be solved by Mr Livingstone’s immediate conversion and reception into the bosom of the Church; a course to which he, for his part, saw no possible objection.",
      "from": 34,
-     "from_label": "Chapter 34"
+     "from_label": "Chapter XXXVI"
     }
    ]
   },
   {
    "chapter": 35,
-   "label": "Chapter 35",
+   "label": "Chapter XXXVII",
    "people": [
     {
      "name": "Signora",
      "also": [],
      "line": "You were a sennerin when I married you⁠—⁠and now you’re a lady, Signora.",
      "from": 30,
-     "from_label": "Chapter 30"
+     "from_label": "Chapter XXXII"
     },
     {
      "name": "Mrs Theodore Livingstone",
      "also": [],
      "line": "…wood-nymph after a new Dutch artist, very pure and precious⁠—⁠when Mr Barnes, that impeccable man-servant, opened the door with a flourish, and announced in his cut-and-dried official voice, “Signora Cazzlemonty; Mrs Theodore Livingstone!",
      "from": 35,
-     "from_label": "Chapter 35"
+     "from_label": "Chapter XXXVII"
     },
     {
      "name": "Mr Barnes",
      "also": [],
      "line": "…of a wood-nymph after a new Dutch artist, very pure and precious⁠—⁠when Mr Barnes, that impeccable man-servant, opened the door with a flourish, and announced in his cut-and-dried official voice, “Signora Cazzlemonty; Mrs Theodore…",
      "from": 35,
-     "from_label": "Chapter 35"
+     "from_label": "Chapter XXXVII"
     }
    ]
   },
   {
    "chapter": 37,
-   "label": "Chapter 37",
+   "label": "Chapter XXXIX",
    "people": [
     {
      "name": "Theodore",
      "also": [],
      "line": "In a week or two, she was madly in love with Mr Theodore Livingstone; they had dropped insensibly into Christian names; it was Theodore this, and Theodore that, and Theodore the other thing, till Andreas, out of joint, was fairly sick and…",
      "from": 34,
-     "from_label": "Chapter 34"
+     "from_label": "Chapter XXXVI"
     },
     {
      "name": "Fatherland",
      "also": [],
      "line": "Just like my own dear Fatherland!",
      "from": 31,
-     "from_label": "Chapter 31"
+     "from_label": "Chapter XXXIII"
     }
    ]
   },
   {
    "chapter": 38,
-   "label": "Chapter 38",
+   "label": "Chapter XL",
    "people": [
     {
      "name": "Wirth",
      "also": [],
      "line": "To the Wirth of St Valentin such excursions into the sister arts would have seemed mere waste of valuable time, for Andreas regarded music as a branch of trade, and had not that higher wisdom which understands instinctively how every form…",
      "from": 27,
-     "from_label": "Chapter 27"
+     "from_label": "Chapter XXIX"
     }
    ]
   },
   {
    "chapter": 42,
-   "label": "Chapter 42",
+   "label": "Chapter XLIV",
    "people": [
     {
      "name": "Pimlico",
      "also": [],
      "line": "As a matter of fact, he knew a lady⁠—⁠a most obliging lady⁠—⁠tolerably reputable, too⁠—⁠in a side street in Pimlico, who would be willing (for a slight consideration) to take Linnet in, and adopt any relation she was told to Florian.",
      "from": 42,
-     "from_label": "Chapter 42"
+     "from_label": "Chapter XLIV"
     },
     {
      "name": "Mrs Watts",
      "also": [],
      "line": "You can tell Mrs Watts to lay covers for two.",
      "from": 42,
-     "from_label": "Chapter 42"
+     "from_label": "Chapter XLIV"
     }
    ]
   },
   {
    "chapter": 44,
-   "label": "Chapter 44",
+   "label": "Chapter XLVI",
    "people": [
     {
      "name": "Lina Telser",
      "also": [],
      "line": "For herself, Philippina couldn’t think what the child had to cry about⁠—⁠except, of course, what you call her feelings; but all she could say was, she’d be very glad herself to make such a match as Lina Telser was making.",
      "from": 19,
-     "from_label": "Chapter 19"
+     "from_label": "Chapter XXI"
     }
    ]
   },
   {
    "chapter": 45,
-   "label": "Chapter 45",
+   "label": "Chapter XLVII",
    "people": [
     {
      "name": "Herr Karl von Forstemann",
      "also": [],
      "line": "He had given his name at the hotel as Herr Karl von Forstemann, a gentleman from Vienna; and as he sauntered along now through that gay little city, with five hundred pounds sterling in his trousers pocket, and twenty thousand awaiting him…",
      "from": 45,
-     "from_label": "Chapter 45"
+     "from_label": "Chapter XLVII"
     }
    ]
   },
   {
    "chapter": 46,
-   "label": "Chapter 46",
+   "label": "Chapter XLVIII",
    "people": [
     {
      "name": "Coloradan",
      "also": [],
      "line": "The Coloradan darted a furtive side-glance at Florian.",
      "from": 21,
-     "from_label": "Chapter 21"
+     "from_label": "Chapter XXIII"
     }
    ]
   },
   {
    "chapter": 47,
-   "label": "Chapter 47",
+   "label": "Chapter XLIX",
    "people": [
     {
      "name": "Frenchmen",
      "also": [],
      "line": "A couple of fat Frenchmen got into the carriage at Monaco; they were talking of some tragedy that had happened last night at an hotel at La Condamine.",
      "from": 47,
-     "from_label": "Chapter 47"
+     "from_label": "Chapter XLIX"
     }
    ]
   },
   {
    "chapter": 49,
-   "label": "Chapter 49",
+   "label": "Chapter LI",
    "people": [
     {
      "name": "Herr Kaiserlich-Königlich Commissary",
@@ -777,14 +777,14 @@
      ],
      "line": "And Franz answered in a firm and unshaken voice, “He is so, Herr Kaiserlich-Königlich Commissary.",
      "from": 49,
-     "from_label": "Chapter 49"
+     "from_label": "Chapter LI"
     },
     {
      "name": "Herr Landrath",
      "also": [],
      "line": "The Herr Landrath, they said, had come to arrest the murderer.",
      "from": 49,
-     "from_label": "Chapter 49"
+     "from_label": "Chapter LI"
     }
    ]
   }

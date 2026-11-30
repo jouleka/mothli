@@ -1,6 +1,6 @@
 {
  "slug": "the-prince-and-the-pauper",
- "rank": 150,
+ "rank": 145,
  "built": "2026-11-30",
  "pg": 1837,
  "title": "The Prince and the Pauper",
@@ -13,7 +13,7 @@
  ],
  "minutes": 288,
  "short": "The Prince and the Pauper",
- "chapters": 12,
+ "chapters": 31,
  "cover": true,
  "authors": [
   {
@@ -47,50 +47,50 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter III",
    "people": [
     {
      "name": "Tom Canty",
      "also": [
       "Tom"
      ],
-     "line": "Tom could always find something going on around the Maypole in Cheapside, and at the fairs; and now and then he and the rest of London had a chance to see a military parade when some famous unfortunate was carried prisoner to the Tower, by…",
+     "line": "Tom got up hungry, and sauntered hungry away, but with his thoughts busy with the shadowy splendours of his night’s dreams.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter III"
     },
     {
      "name": "Lady Jane Grey",
      "also": [],
      "line": "“The Lady Elizabeth, my sister, is fourteen, and the Lady Jane Grey, my cousin, is of mine own age, and comely and gracious withal; but my sister the Lady Mary, with her gloomy mien and—Look you: do thy sisters forbid their servants to…",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter III"
     },
     {
      "name": "Lady Elizabeth",
      "also": [],
      "line": "“The Lady Elizabeth, my sister, is fourteen, and the Lady Jane Grey, my cousin, is of mine own age, and comely and gracious withal; but my sister the Lady Mary, with her gloomy mien and—Look you: do thy sisters forbid their servants to…",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter III"
     },
     {
      "name": "Lady Mary",
      "also": [],
      "line": "…and the Lady Jane Grey, my cousin, is of mine own age, and comely and gracious withal; but my sister the Lady Mary, with her gloomy mien and—Look you: do thy sisters forbid their servants to smile, lest the sin destroy their souls?”",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter III"
     },
     {
      "name": "Father Andrew",
      "also": [],
      "line": "The good priest that is called Father Andrew taught me, of his kindness, from his books.”",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 2,
-   "label": "Chapter 2",
+   "chapter": 3,
+   "label": "Chapter V",
    "people": [
     {
      "name": "Lord Hertford",
@@ -98,130 +98,159 @@
       "Hertford"
      ],
      "line": "Go with thine uncle Hertford and thy people, and come again when my body is refreshed.”",
-     "from": 2,
-     "from_label": "Chapter 2"
-    },
+     "from": 3,
+     "from_label": "Chapter V"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter VI",
+   "people": [
     {
      "name": "John Canty",
      "also": [
       "John"
      ],
      "line": "The Lord St. John was announced, and after making obeisance to Tom, he said—",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 4,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Lord Mayor",
      "also": [],
      "line": "When it came out that the little ladies were to accompany him to the Lord Mayor’s banquet in the evening, his heart gave a bound of relief and delight, for he felt that he should not be friendless, now, among that multitude of strangers…",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 4,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Princess Elizabeth",
      "also": [],
      "line": "“We know it, sir,” said the Princess Elizabeth, taking her ‘brother’s’ hand between her two palms, respectfully but caressingly; “trouble not thyself as to that.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 4,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Sir William Herbert",
      "also": [],
      "line": "He touched a bell, and a page appeared, who was ordered to desire the presence of Sir William Herbert.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 4,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Lord Guilford Dudley",
      "also": [],
      "line": "Wherefore, at last, when the ladies’ visit was drawing to a close and the Lord Guilford Dudley was announced, they not only felt that their charge had been sufficiently taxed for the present, but also that they themselves were not in the…",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 4,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Baron Marley",
      "also": [],
      "line": "Dost not recall how that the old Baron Marley, being mad, forgot the favour of his own countenance that he had known for sixty years, and held it was another’s; nay, even claimed he was the son of Mary Magdalene, and that his head was made…",
-     "from": 2,
-     "from_label": "Chapter 2"
-    },
+     "from": 4,
+     "from_label": "Chapter VI"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter VII",
+   "people": [
     {
      "name": "Lord Chief Butler",
      "also": [],
      "line": "The Lord Chief Butler was there, and stood behind Tom’s chair, overseeing the solemnities, under command of the Lord Great Steward and the Lord Head Cook, who stood near.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 5,
+     "from_label": "Chapter VII"
     },
     {
      "name": "Lord Head Cook",
      "also": [],
      "line": "The Lord Chief Butler was there, and stood behind Tom’s chair, overseeing the solemnities, under command of the Lord Great Steward and the Lord Head Cook, who stood near.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 5,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Madam Parr",
+     "also": [],
+     "line": "This martial panoply belonged to the true prince—a recent present from Madam Parr the Queen.",
+     "from": 5,
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
-   "chapter": 3,
-   "label": "Chapter 3",
+   "chapter": 6,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Lord Chancellor",
+     "also": [
+      "Chancellor"
+     ],
+     "line": "His attendants perceiving that he was awake, one of them asked his pleasure concerning the Lord Chancellor, who was waiting without.",
+     "from": 6,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "label": "Chapter IX",
+   "people": [
+    {
+     "name": "Lord Edward",
+     "also": [],
+     "line": "A prolonged trumpet-blast followed, and a proclamation, “Way for the high and mighty the Lord Edward, Prince of Wales!",
+     "from": 7,
+     "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Chapter X",
    "people": [
     {
      "name": "Nan",
      "also": [],
      "line": "“Parents have I, sir, and a grand-dam likewise that is but indifferently precious to me, God forgive me if it be offence to say it—also twin sisters, Nan and Bet.”",
      "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Lord Chancellor",
-     "also": [
-      "Lord High Chancellor",
-      "Chancellor"
-     ],
-     "line": "His attendants perceiving that he was awake, one of them asked his pleasure concerning the Lord Chancellor, who was waiting without.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from_label": "Chapter III"
     },
     {
      "name": "Bet",
      "also": [],
      "line": "“Parents have I, sir, and a grand-dam likewise that is but indifferently precious to me, God forgive me if it be offence to say it—also twin sisters, Nan and Bet.”",
      "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Lord High Admiral",
-     "also": [],
-     "line": "And after them came a knight, then the Lord High Admiral, and with him five nobles, in doublets of crimson velvet, voyded low on the back and before to the cannell-bone, laced on the breasts with chains of silver; and over that, short…",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Madam Parr",
-     "also": [],
-     "line": "This martial panoply belonged to the true prince—a recent present from Madam Parr the Queen.",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Lord Edward",
-     "also": [],
-     "line": "A prolonged trumpet-blast followed, and a proclamation, “Way for the high and mighty the Lord Edward, Prince of Wales!",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from_label": "Chapter III"
     },
     {
      "name": "Mrs. Canty",
      "also": [],
      "line": "The Prince sprang away from Mrs. Canty, exclaiming—",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 8,
+     "from_label": "Chapter X"
     }
    ]
   },
   {
-   "chapter": 4,
-   "label": "Chapter 4",
+   "chapter": 9,
+   "label": "Chapter XI",
+   "people": [
+    {
+     "name": "Lord High Admiral",
+     "also": [],
+     "line": "And after them came a knight, then the Lord High Admiral, and with him five nobles, in doublets of crimson velvet, voyded low on the back and before to the cannell-bone, laced on the breasts with chains of silver; and over that, short…",
+     "from": 9,
+     "from_label": "Chapter XI"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter XII",
    "people": [
     {
      "name": "Miles Hendon",
@@ -230,15 +259,15 @@
       "Miles"
      ],
      "line": "Here stand I by thy side to prove it; and mind I tell thee thou might’st have a worser friend than Miles Hendon and yet not tire thy legs with seeking.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 9,
+     "from_label": "Chapter XI"
     },
     {
      "name": "Hugh",
      "also": [],
      "line": "I have two brothers: Arthur, my elder, with a soul like to his father’s; and Hugh, younger than I, a mean spirit, covetous, treacherous, vicious, underhanded—a reptile.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "from": 10,
+     "from_label": "Chapter XII"
     },
     {
      "name": "Sir Richard",
@@ -246,254 +275,266 @@
       "Sir Richard Hendon"
      ],
      "line": "My father, Sir Richard, is very rich, and of a most generous nature.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "from": 10,
+     "from_label": "Chapter XII"
     },
     {
      "name": "Lady Edith",
      "also": [],
      "line": "There is none other of us but the Lady Edith, my cousin—she was sixteen then—beautiful, gentle, good, the daughter of an earl, the last of her race, heiress of a great fortune and a lapsed title.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "from": 10,
+     "from_label": "Chapter XII"
     },
     {
      "name": "Arthur",
      "also": [],
      "line": "I have two brothers: Arthur, my elder, with a soul like to his father’s; and Hugh, younger than I, a mean spirit, covetous, treacherous, vicious, underhanded—a reptile.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "from": 10,
+     "from_label": "Chapter XII"
     },
     {
      "name": "King Edward",
      "also": [],
      "line": "…the most forlorn, outcast, and forsaken of God’s creatures—then another cry shook the night with its far-reaching thunders: \"Long live King Edward the Sixth!” and this made his eyes kindle, and thrilled him with pride to his fingers’ ends.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    }
-   ]
-  },
-  {
-   "chapter": 5,
-   "label": "Chapter 5",
-   "people": [
-    {
-     "name": "Earl",
-     "also": [],
-     "line": "He would have insisted, but his ‘uncle’ the Earl of Hertford whispered in his ear—",
-     "from": 2,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Lord Protector",
-     "also": [],
-     "line": "…on that day, too, Hertford would be formally chosen to the grand office of Lord Protector; other things of note were appointed for that fourth day, also; but to Tom they were all insignificant compared with the ordeal of dining all by…",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Humphrey",
-     "also": [],
-     "line": "He encouraged Humphrey to talk, and he was nothing loath.",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Bedchamber",
-     "also": [],
-     "line": "He opened his eyes—the richly clad First Lord of the Bedchamber was kneeling by his couch.",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Canterbury",
-     "also": [],
-     "line": "…it to the Hereditary Grand Diaperer, who passed it to the Lord High Admiral of England, who passed it to the Archbishop of Canterbury, who passed it to the First Lord of the Bedchamber, who took what was left of it and put it on Tom.",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "King-at-arms",
-     "also": [],
-     "line": "…in their full accoutrements, and with badges on their sleeves; then the Garter King-at-arms, in his tabard; then several Knights of the Bath, each with a white lace on his sleeve; then their esquires; then the judges, in their robes of…",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Buckhounds",
-     "also": [],
-     "line": "…up by the Chief Equerry in Waiting, who passed it to the First Lord of the Buckhounds, who passed it to the Second Gentleman of the Bedchamber, who passed it to the Head Ranger of Windsor Forest, who passed it to the Third Groom of…",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Waiting",
-     "also": [],
-     "line": "In the beginning, a shirt was taken up by the Chief Equerry in Waiting, who passed it to the First Lord of the Buckhounds, who passed it to the Second Gentleman of the Bedchamber, who passed it to the Head Ranger of Windsor Forest, who…",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Stole",
-     "also": [],
-     "line": "…to the Head Ranger of Windsor Forest, who passed it to the Third Groom of the Stole, who passed it to the Chancellor Royal of the Duchy of Lancaster, who passed it to the Master of the Wardrobe, who passed it to Norroy King-at-Arms, who…",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Lancaster",
-     "also": [],
-     "line": "…Groom of the Stole, who passed it to the Chancellor Royal of the Duchy of Lancaster, who passed it to the Master of the Wardrobe, who passed it to Norroy King-at-Arms, who passed it to the Constable of the Tower, who passed it to the…",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Wardrobe",
-     "also": [],
-     "line": "…Chancellor Royal of the Duchy of Lancaster, who passed it to the Master of the Wardrobe, who passed it to Norroy King-at-Arms, who passed it to the Constable of the Tower, who passed it to the Chief Steward of the Household, who passed it…",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Household",
-     "also": [],
-     "line": "…it to the Constable of the Tower, who passed it to the Chief Steward of the Household, who passed it to the Hereditary Grand Diaperer, who passed it to the Lord High Admiral of England, who passed it to the Archbishop of Canterbury…",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Hereditary Grand Diaperer",
-     "also": [],
-     "line": "…who passed it to the Chief Steward of the Household, who passed it to the Hereditary Grand Diaperer, who passed it to the Lord High Admiral of England, who passed it to the Archbishop of Canterbury, who passed it to the First Lord of…",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Lord Russell",
-     "also": [],
-     "line": "…finished by reading the signatures of the Executors, to wit: the Archbishop of Canterbury; the Lord Chancellor of England; William Lord St. John; John Lord Russell; Edward Earl of Hertford; John Viscount Lisle; Cuthbert Bishop of Durham—",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Sir Thomas Seymour",
-     "also": [],
-     "line": "…conferring the ducal degree upon the Earl of Hertford and raising his brother, Sir Thomas Seymour, to the peerage, and likewise Hertford’s son to an earldom, together with similar aggrandisements to other great servants of the Crown, the…",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Master Humphrey",
-     "also": [],
-     "line": "Seeing Master Humphrey hesitate, Tom encouraged him to go on, saying he was “in the granting mood.”",
-     "from": 5,
-     "from_label": "Chapter 5"
-    }
-   ]
-  },
-  {
-   "chapter": 6,
-   "label": "Chapter 6",
-   "people": [
-    {
-     "name": "Ruffler",
-     "also": [],
-     "line": "When something like quiet was presently come again, the Ruffler said, firmly, but with an accent of good nature—",
-     "from": 6,
-     "from_label": "Chapter 6"
-    },
-    {
-     "name": "Hobbs",
-     "also": [],
-     "line": "My name is changed, for wise reasons; it is Hobbs—John Hobbs; thine is Jack—charge thy memory accordingly.",
-     "from": 6,
-     "from_label": "Chapter 6"
-    }
-   ]
-  },
-  {
-   "chapter": 7,
-   "label": "Chapter 7",
-   "people": [
-    {
-     "name": "Hugo",
-     "also": [],
-     "line": "Hobbs and Hugo fell to talking together, in low voices, and the King removed himself as far as he could from their disagreeable company.",
-     "from": 6,
-     "from_label": "Chapter 6"
-    },
-    {
-     "name": "King Alfred",
-     "also": [],
-     "line": "…she kept him carding wool until he began to think he had laid the good King Alfred about far enough in the shade for the present in the matter of showy menial heroisms that would read picturesquely in story-books and histories…",
-     "from": 7,
-     "from_label": "Chapter 7"
-    }
-   ]
-  },
-  {
-   "chapter": 8,
-   "label": "Chapter 8",
-   "people": [
-    {
-     "name": "King Foo-foo",
-     "also": [],
-     "line": "Once more ‘King Foo-foo the First’ was roving with the tramps and outlaws, a butt for their coarse jests and dull-witted railleries, and sometimes the victim of small spitefulness at the hands of Canty and Hugo when the Ruffler’s back was…",
-     "from": 8,
-     "from_label": "Chapter 8"
-    }
-   ]
-  },
-  {
-   "chapter": 11,
-   "label": "Chapter 11",
-   "people": [
-    {
-     "name": "Protector",
-     "also": [],
-     "line": "The body of illustrious men named by the late King as his executors appeared, to ask Tom’s approval of certain acts of theirs—rather a form, and yet not wholly a form, since there was no Protector as yet.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "from": 10,
+     "from_label": "Chapter XII"
     }
    ]
   },
   {
    "chapter": 12,
-   "label": "Chapter 12",
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Humphrey",
+     "also": [],
+     "line": "He encouraged Humphrey to talk, and he was nothing loath.",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Bedchamber",
+     "also": [],
+     "line": "He opened his eyes—the richly clad First Lord of the Bedchamber was kneeling by his couch.",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Canterbury",
+     "also": [],
+     "line": "…it to the Hereditary Grand Diaperer, who passed it to the Lord High Admiral of England, who passed it to the Archbishop of Canterbury, who passed it to the First Lord of the Bedchamber, who took what was left of it and put it on Tom.",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "King-at-arms",
+     "also": [],
+     "line": "…in their full accoutrements, and with badges on their sleeves; then the Garter King-at-arms, in his tabard; then several Knights of the Bath, each with a white lace on his sleeve; then their esquires; then the judges, in their robes of…",
+     "from": 7,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Buckhounds",
+     "also": [],
+     "line": "…up by the Chief Equerry in Waiting, who passed it to the First Lord of the Buckhounds, who passed it to the Second Gentleman of the Bedchamber, who passed it to the Head Ranger of Windsor Forest, who passed it to the Third Groom of…",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Waiting",
+     "also": [],
+     "line": "In the beginning, a shirt was taken up by the Chief Equerry in Waiting, who passed it to the First Lord of the Buckhounds, who passed it to the Second Gentleman of the Bedchamber, who passed it to the Head Ranger of Windsor Forest, who…",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Stole",
+     "also": [],
+     "line": "…to the Head Ranger of Windsor Forest, who passed it to the Third Groom of the Stole, who passed it to the Chancellor Royal of the Duchy of Lancaster, who passed it to the Master of the Wardrobe, who passed it to Norroy King-at-Arms, who…",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Lancaster",
+     "also": [],
+     "line": "…Groom of the Stole, who passed it to the Chancellor Royal of the Duchy of Lancaster, who passed it to the Master of the Wardrobe, who passed it to Norroy King-at-Arms, who passed it to the Constable of the Tower, who passed it to the…",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Wardrobe",
+     "also": [],
+     "line": "…Chancellor Royal of the Duchy of Lancaster, who passed it to the Master of the Wardrobe, who passed it to Norroy King-at-Arms, who passed it to the Constable of the Tower, who passed it to the Chief Steward of the Household, who passed it…",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Household",
+     "also": [],
+     "line": "…it to the Constable of the Tower, who passed it to the Chief Steward of the Household, who passed it to the Hereditary Grand Diaperer, who passed it to the Lord High Admiral of England, who passed it to the Archbishop of Canterbury…",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Hereditary Grand Diaperer",
+     "also": [],
+     "line": "…who passed it to the Chief Steward of the Household, who passed it to the Hereditary Grand Diaperer, who passed it to the Lord High Admiral of England, who passed it to the Archbishop of Canterbury, who passed it to the First Lord of…",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Lord Russell",
+     "also": [],
+     "line": "…finished by reading the signatures of the Executors, to wit: the Archbishop of Canterbury; the Lord Chancellor of England; William Lord St. John; John Lord Russell; Edward Earl of Hertford; John Viscount Lisle; Cuthbert Bishop of Durham—",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Sir Thomas Seymour",
+     "also": [],
+     "line": "…conferring the ducal degree upon the Earl of Hertford and raising his brother, Sir Thomas Seymour, to the peerage, and likewise Hertford’s son to an earldom, together with similar aggrandisements to other great servants of the Crown, the…",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Master Humphrey",
+     "also": [],
+     "line": "Seeing Master Humphrey hesitate, Tom encouraged him to go on, saying he was “in the granting mood.”",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Earl",
+     "also": [],
+     "line": "He would have insisted, but his ‘uncle’ the Earl of Hertford whispered in his ear—",
+     "from": 4,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lord Protector",
+     "also": [],
+     "line": "…on that day, too, Hertford would be formally chosen to the grand office of Lord Protector; other things of note were appointed for that fourth day, also; but to Tom they were all insignificant compared with the ordeal of dining all by…",
+     "from": 13,
+     "from_label": "Chapter XV"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XVII",
+   "people": [
+    {
+     "name": "Ruffler",
+     "also": [],
+     "line": "When something like quiet was presently come again, the Ruffler said, firmly, but with an accent of good nature—",
+     "from": 15,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Hobbs",
+     "also": [],
+     "line": "My name is changed, for wise reasons; it is Hobbs—John Hobbs; thine is Jack—charge thy memory accordingly.",
+     "from": 15,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Hugo",
+     "also": [],
+     "line": "Hobbs and Hugo fell to talking together, in low voices, and the King removed himself as far as he could from their disagreeable company.",
+     "from": 15,
+     "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "label": "Chapter XIX",
+   "people": [
+    {
+     "name": "King Alfred",
+     "also": [],
+     "line": "…she kept him carding wool until he began to think he had laid the good King Alfred about far enough in the shade for the present in the matter of showy menial heroisms that would read picturesquely in story-books and histories…",
+     "from": 17,
+     "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "King Foo-foo",
+     "also": [],
+     "line": "Once more ‘King Foo-foo the First’ was roving with the tramps and outlaws, a butt for their coarse jests and dull-witted railleries, and sometimes the victim of small spitefulness at the hands of Canty and Hugo when the Ruffler’s back was…",
+     "from": 20,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Protector",
+     "also": [],
+     "line": "The body of illustrious men named by the late King as his executors appeared, to ask Tom’s approval of certain acts of theirs—rather a form, and yet not wholly a form, since there was no Protector as yet.",
+     "from": 12,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXIII",
    "people": [
     {
      "name": "Queen Mary",
      "also": [],
      "line": "…had too much sense to abuse his peculiar privilege; but he exercised it twice after the instance we have seen of it before he was called from this world—once at the accession of Queen Mary, and once at the accession of Queen Elizabeth.",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 31,
+     "from_label": "Chapter XXXIII"
     },
     {
      "name": "Queen Elizabeth",
      "also": [],
      "line": "…had too much sense to abuse his peculiar privilege; but he exercised it twice after the instance we have seen of it before he was called from this world—once at the accession of Queen Mary, and once at the accession of Queen Elizabeth.",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 31,
+     "from_label": "Chapter XXXIII"
     },
     {
      "name": "Queen Catherine",
      "also": [],
      "line": "Queen Catherine, when she wanted a salad, was obliged to despatch a messenger thither on purpose.—Hume’s History of England, vol. iii. p. 314.",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 31,
+     "from_label": "Chapter XXXIII"
     },
     {
      "name": "Queen Victoria",
      "also": [],
      "line": "This spectacle was witnessed by Queen Victoria and Prince Albert in 1845.",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 31,
+     "from_label": "Chapter XXXIII"
     },
     {
      "name": "Prince Albert",
      "also": [],
      "line": "This spectacle was witnessed by Queen Victoria and Prince Albert in 1845.",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 31,
+     "from_label": "Chapter XXXIII"
     }
    ]
   }

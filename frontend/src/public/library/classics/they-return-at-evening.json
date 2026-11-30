@@ -1,6 +1,6 @@
 {
  "slug": "they-return-at-evening",
- "rank": 273,
+ "rank": 263,
  "built": "2026-11-30",
  "pg": 76358,
  "title": "They Return at Evening : $b A Book of Ghost Stories",
@@ -12,7 +12,7 @@
  ],
  "minutes": 244,
  "short": "They Return at Evening",
- "chapters": 25,
+ "chapters": 2,
  "cover": true,
  "authors": [
   {
@@ -35,44 +35,22 @@
  ],
  "cast": [
   {
-   "chapter": 3,
-   "label": "the opening pages",
-   "people": [
-    {
-     "name": "Professor Pownall",
-     "also": [],
-     "line": "IV Professor Pownall’s Oversight 131",
-     "from": 3,
-     "from_label": "the opening pages"
-    }
-   ]
-  },
-  {
-   "chapter": 5,
-   "label": "Chapter 1",
+   "chapter": 1,
+   "label": "Part I",
    "people": [
     {
      "name": "Ethel",
      "also": [],
      "line": "I was thirty-one, wanting an heir, an ingenuous lover of beauty, and Ethel was certainly beautiful, and, I thought, a destined mother of robust children.",
-     "from": 5,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Margaret",
      "also": [],
      "line": "I found in Margaret just that congruent complement of myself—association with which makes life worth living—and nothing else does.",
-     "from": 5,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Mr. Weldon",
-     "also": [
-      "Weldon"
-     ],
-     "line": "Which consists of a letter written by Sir Arthur Paradown to his friend, Mr. Weldon, the Coroner.",
-     "from": 5,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Mr. Trench Senior",
@@ -80,173 +58,35 @@
       "Mr. Trench"
      ],
      "line": "With what censorious disdain old Weldon brushed aside the curiosity of Mr. Trench Senior!",
-     "from": 5,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Lady Frowse",
      "also": [],
      "line": "“You pretend to know all about Art, but the other day, when Lady Frowse was trying to discuss the Academy with you, you looked absolutely ‘gaga.’”",
-     "from": 5,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Miss Pascal",
      "also": [],
      "line": "And I knew why—it was because I was falling in love with Miss Pascal, and that it would make me exquisitely happy so to do.",
-     "from": 5,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Sir Arthur Paradown",
-     "also": [],
-     "line": "Which consists of a letter written by Sir Arthur Paradown to his friend, Mr. Weldon, the Coroner.",
-     "from": 5,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Fritaker",
-     "also": [],
-     "line": "Margaret found me lying there, and, poor darling, sent for dear old Fritaker, who tried to pretend his feet were scientifically pacing the bottom when he was hopelessly out of his depth.",
-     "from": 5,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Lady Pount",
      "also": [],
      "line": "She had repeated with the eager placid certainty of the natural scandal-monger a scabrous little rumour about the morals of Lady Pount’s niece in the presence of her Aunt.",
-     "from": 5,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Part I"
     }
    ]
   },
   {
-   "chapter": 7,
-   "label": "Chapter 3",
-   "people": [
-    {
-     "name": "Sir Roger",
-     "also": [],
-     "line": "But was there anything less appealing than to have always near one somebody who had been seriously suspected of having cut his master’s throat! for that was how Sir Roger had come to his end, as he remembered.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr. Ponders",
-     "also": [
-      "Mr. James Ponders"
-     ],
-     "line": "Mr. James Ponders rubbed his nose, and then read again his brother’s letter:—",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr. Millin",
-     "also": [
-      "Millin"
-     ],
-     "line": "He is a man of the name of Millin, who was my valet for a time many years ago; I don’t suppose you remember him.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Black Jack",
-     "also": [],
-     "line": "This Black Jack was the worst.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Sir Leonard",
-     "also": [],
-     "line": "“In some way, I suppose it does, sir,” replied Mr. Millin, “but it is so unlikely a tale that I wouldn’t have had the courage to tell it to anyone but Sir Leonard.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Leonard",
-     "also": [],
-     "line": "Had these questions been raised by anyone but his brother Leonard, Mr. Ponders would have scorned to put himself to the trouble of answering them.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr. Peters",
-     "also": [
-      "Peters"
-     ],
-     "line": "The fellow who’s here now, for example, Mr. Peters, well— he’s decided otherwise.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mrs. Miles",
-     "also": [],
-     "line": "The housekeeper, Mrs. Miles, who had been with him many years, told me the habit was growing upon him.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Sound",
-     "also": [],
-     "line": "Well, as soon as the Sound began, they all disappeared and were never seen again, and the keeper told me his dog wouldn’t go near the hall after dusk.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Sir Roger Wallington",
-     "also": [],
-     "line": "My brother has told me about your connection with Sir Roger Wallington, the difficult position in which you were placed, and your explanation.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Guv’nor",
-     "also": [],
-     "line": "“‘Get to hell from here, you poaching blackguard!’ cried the Guv’nor.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mrs. Dupine",
-     "also": [],
-     "line": "Mrs. Dupine did her best, Mr. Ponders conceded, but he had noted several little unpleasant omissions during the last three weeks.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr. Roper",
-     "also": [],
-     "line": "“Well, sir, after Mr. Roper’s death I was out of a position, and seeing Sir Roger’s advertisement in the Morning Post I answered it, and received a request from Sir Roger to go down to see him.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Sir Ruddy Roger",
-     "also": [],
-     "line": "Sir Ruddy Roger went to meet him.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Sir Marcus O’Reilly",
-     "also": [],
-     "line": "One of them, Sir Marcus O’Reilly, took me aside, and asked if this sort of thing had been going on long.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr. Arthur Pitts",
-     "also": [],
-     "line": "It is called ‘A True Account of the Curious Events connected with the death of Mr. Arthur Pitts.",
-     "from": 7,
-     "from_label": "Chapter 3"
-    }
-   ]
-  },
-  {
-   "chapter": 9,
-   "label": "Chapter 5",
+   "chapter": 2,
+   "label": "Part Two",
    "people": [
     {
      "name": "Mr. Bellamy",
@@ -255,8 +95,8 @@
       "Bellamy"
      ],
      "line": "Had these infatuated fowls gazed back at Mr. Bellamy they would have seen a pair of resolute and trustworthy eyes dominating a resolute, nondescript face, one that gave an indisputable impression of kindliness, candour and mental alacrity.",
-     "from": 9,
-     "from_label": "Chapter 5"
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
      "name": "Mr. Clinton",
@@ -264,190 +104,38 @@
       "Clinton"
      ],
      "line": "…to such revelations murmured that two of the maids were in the family way and that another had told him an hysterical little tale—floating in floods of tears—about how Clinton had made several attempts to force his way into her bedroom.",
-     "from": 9,
-     "from_label": "Chapter 5"
+     "from": 2,
+     "from_label": "Part Two"
+    },
+    {
+     "name": "Mr. Cheltenham",
+     "also": [],
+     "line": "Mr. Cheltenham , a rather dusty and musty, yet amiable-looking person, a veteran of some sixty publishing seasons, was seated at his desk in his charming if a little ricketty office in Willoughby Court, one placid September afternoon…",
+     "from": 2,
+     "from_label": "Part Two"
+    },
+    {
+     "name": "Mr. Baxter",
+     "also": [],
+     "line": "Mr. Baxter, the popular and efficient secretary, was a portly little person, kindly, considerate, but not very happy.",
+     "from": 2,
+     "from_label": "Part Two"
+    },
+    {
+     "name": "Mr. Partridge",
+     "also": [
+      "Mr. James Partridge"
+     ],
+     "line": "Before telling Mr. James Partridge’s displeasing experience at the Beach Hotel, Littleford, it may be as well to establish that gentleman’s credentials by briefly describing him.",
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
      "name": "Philip",
      "also": [],
      "line": "Philip, the best bat at Eton, almost too decorative, with a personal charm most people found irresistible, the heir to great possessions.",
-     "from": 9,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Mr. Solan",
-     "also": [],
-     "line": "Mr. Solan was an original and looked it.",
-     "from": 9,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Teddie",
-     "also": [],
-     "line": "I feel a sense of respectful shame towards you, my dear Teddie, which alone would keep me trotting at your heels.",
-     "from": 9,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Coroner",
-     "also": [],
-     "line": "For example, deferential condolences and preferential treatment (and no awkward questions) from the Coroner when one’s wife is found dead at the bottom of the steps into the garden.",
-     "from": 5,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Melrose",
-     "also": [],
-     "line": "“And then one day I got a letter from a friend of mine, Melrose, who was at the House when we were up.",
-     "from": 9,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Mr. Plank",
-     "also": [],
-     "line": "Mr. Plank, Bellamy’s clerk, had no superior in his profession, one which is the most searching test of character and adaptability.",
-     "from": 9,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Mr. Franton",
-     "also": [],
-     "line": "At the inquest the doctor stated he was satisfied that Mr. Franton’s death was due to a severe heart attack—he had never recovered from the gas, he said, and such a seizure was always possible.",
-     "from": 9,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Mr. James Stock",
-     "also": [],
-     "line": "But the result had been a signal triumph, for the Court of Criminal Appeal had taken his view of Mr. James Stock’s motives, and had substituted ten years’ penal servitude for a six-foot drop.",
-     "from": 9,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Mr. Jacobs",
-     "also": [],
-     "line": "He tried to read in bed, but between him and Mr. Jacobs’s ‘Night-Watchman’ a bestial and persistent phantasmagoria forced its way.",
-     "from": 9,
-     "from_label": "Chapter 5"
-    }
-   ]
-  },
-  {
-   "chapter": 12,
-   "label": "Chapter 8",
-   "people": [
-    {
-     "name": "Morisson",
-     "also": [],
-     "line": "I doubt if ever in the history of the human intellect there has been so continuous, so close, so exhausting a rivalry as that between Morisson and myself.",
-     "from": 12,
-     "from_label": "Chapter 8"
-    }
-   ]
-  },
-  {
-   "chapter": 14,
-   "label": "Chapter 10",
-   "people": [
-    {
-     "name": "Lanton",
-     "also": [],
-     "line": "There was one considerable compensation, however, in this proximity, for it was through it that I made the acquaintance of Lanton, one of the Asylum doctors.",
-     "from": 14,
-     "from_label": "Chapter 10"
-    },
-    {
-     "name": "Reverend Wellington Scot",
-     "also": [
-      "Mr. Scot"
-     ],
-     "line": "“The Reverend Wellington Scot was a mild, timid, East End curate.",
-     "from": 14,
-     "from_label": "Chapter 10"
-    },
-    {
-     "name": "Mr. Pecksniff",
-     "also": [],
-     "line": "All great moralists from Mr. Pecksniff to the Bishop of London would agree with me there.",
-     "from": 14,
-     "from_label": "Chapter 10"
-    },
-    {
-     "name": "Mr. Robert Porter",
-     "also": [],
-     "line": "I was “Mr. Robert Porter” on this occasion.",
-     "from": 14,
-     "from_label": "Chapter 10"
-    },
-    {
-     "name": "Miss Flint",
-     "also": [],
-     "line": "…evening to observe the reactions of humanity to the spectacle of a succession of thin, rather graceful hounds in pursuit of a metal mechanism, which I discovered about as much resembled a hare as poor Miss Flint resembled a “pretty girl.”",
-     "from": 14,
-     "from_label": "Chapter 10"
-    }
-   ]
-  },
-  {
-   "chapter": 16,
-   "label": "Chapter 12",
-   "people": [
-    {
-     "name": "Master Tim",
-     "also": [
-      "Tim"
-     ],
-     "line": "Mary said the garden was perfect, and there was the river for Tim at the bottom of it.",
-     "from": 16,
-     "from_label": "Chapter 12"
-    },
-    {
-     "name": "Mary",
-     "also": [],
-     "line": "(Mary was one of the housemaids, sir, with whom, I found, this Peters had been too free.)",
-     "from": 7,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Sir William",
-     "also": [],
-     "line": "So anyone who rents the Red Lodge in future will receive a copy of this document as well as some uncomfortable words from Sir William, and that scoundrel Wilkes can take what action he pleases.",
-     "from": 16,
-     "from_label": "Chapter 12"
-    },
-    {
-     "name": "Queen Anne",
-     "also": [],
-     "line": "…to look over it myself, but my wife reported extremely favourably—I take her word for most things—and I could tell by the photographs that it was a magnificent specimen of the medium-sized Queen Anne house, just the ideal thing for me.",
-     "from": 16,
-     "from_label": "Chapter 12"
-    },
-    {
-     "name": "Sir William Prowse",
-     "also": [],
-     "line": "But they were pleasant people, as a matter of fact, the Local Knuts, I gathered, who owned the Manor House; Sir William Prowse and his lady and his daughter.",
-     "from": 16,
-     "from_label": "Chapter 12"
-    },
-    {
-     "name": "Lord Passover",
-     "also": [],
-     "line": "The last case was Lord Passover’s butler in 1924.",
-     "from": 16,
-     "from_label": "Chapter 12"
-    }
-   ]
-  },
-  {
-   "chapter": 18,
-   "label": "Chapter 14",
-   "people": [
-    {
-     "name": "Mr. Cheltenham",
-     "also": [],
-     "line": "Mr. Cheltenham , a rather dusty and musty, yet amiable-looking person, a veteran of some sixty publishing seasons, was seated at his desk in his charming if a little ricketty office in Willoughby Court, one placid September afternoon…",
-     "from": 18,
-     "from_label": "Chapter 14"
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
      "name": "Mr. Kato",
@@ -455,276 +143,77 @@
       "Kato"
      ],
      "line": "Mr. Kato thereupon raised his left hand and placed on the table a beautifully bound manuscript on which were painted in a panel some sentences Mr. Cheltenham supposed were Japanese.",
-     "from": 18,
-     "from_label": "Chapter 14"
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
-     "name": "Jap",
+     "name": "Morisson",
      "also": [],
-     "line": "…him that Mr. Kato’s outline had been curiously smudgy and wavering, and as he walked away he had the impression that the little Jap’s shadow was walking out behind him, as if two little Orientals were passing across the room to the door.",
-     "from": 18,
-     "from_label": "Chapter 14"
+     "line": "I doubt if ever in the history of the human intellect there has been so continuous, so close, so exhausting a rivalry as that between Morisson and myself.",
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
-     "name": "Orientals",
+     "name": "Sir Roger",
      "also": [],
-     "line": "“The usual tripe,” he thought to himself, for he had met these Orientals before who spend many ingenious days translating into deliberately naïve English the lesser-known works of their compatriots and palming them off as their own.",
-     "from": 18,
-     "from_label": "Chapter 14"
+     "line": "But was there anything less appealing than to have always near one somebody who had been seriously suspected of having cut his master’s throat! for that was how Sir Roger had come to his end, as he remembered.",
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
-     "name": "Mr. Walsh",
-     "also": [],
-     "line": "“Don’t you be too sure he didn’t write ’em, sir,” said Mr. Walsh.",
-     "from": 18,
-     "from_label": "Chapter 14"
-    },
-    {
-     "name": "Miss Vera de Vere",
-     "also": [],
-     "line": "The latest masterpiece of his best-seller, Miss Vera de Vere, Passionate Desire , was selling passionately.",
-     "from": 18,
-     "from_label": "Chapter 14"
-    },
-    {
-     "name": "Inspector Walsh",
-     "also": [],
-     "line": "“Chief Inspector Walsh to see you, sir.”",
-     "from": 18,
-     "from_label": "Chapter 14"
-    }
-   ]
-  },
-  {
-   "chapter": 20,
-   "label": "Chapter 16",
-   "people": [
-    {
-     "name": "Mr. Baxter",
-     "also": [],
-     "line": "Mr. Baxter, the popular and efficient secretary, was a portly little person, kindly, considerate, but not very happy.",
-     "from": 20,
-     "from_label": "Chapter 16"
-    },
-    {
-     "name": "Cyril Ward",
+     "name": "Mr. Ponders",
      "also": [
-      "Cyril",
-      "Ward"
+      "Mr. James Ponders"
      ],
-     "line": "When young Cyril Ward, the only scratch player in the club, came in, the secretary asked him how he had fared.",
-     "from": 20,
-     "from_label": "Chapter 16"
+     "line": "Mr. James Ponders rubbed his nose, and then read again his brother’s letter:—",
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
-     "name": "Secretary",
+     "name": "Mr. Solan",
      "also": [],
-     "line": "He is the Secretary of ‘Ye Ancient Mysteries,’ a dining club I joined before the War.",
-     "from": 9,
-     "from_label": "Chapter 5"
+     "line": "Mr. Solan was an original and looked it.",
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
-     "name": "Mr. Markes",
-     "also": [],
-     "line": "On arriving in London it occurred to Mr. Baxter to call upon a friend of his, a Mr. Markes.",
-     "from": 20,
-     "from_label": "Chapter 16"
-    },
-    {
-     "name": "Pro",
-     "also": [],
-     "line": "He strolled across to the Pro.’s shop, whose tenant was standing in the doorway smoking a pipe, and gazing reflectively in front of him.",
-     "from": 20,
-     "from_label": "Chapter 16"
-    },
-    {
-     "name": "Dakers",
-     "also": [],
-     "line": "“Evening, Dakers,” said Mr. Baxter, “I thought I saw someone on the 17th a little while ago.",
-     "from": 20,
-     "from_label": "Chapter 16"
-    },
-    {
-     "name": "Simon",
-     "also": [],
-     "line": "But our friend Simon was very lucky to be able to leave ‘early next morning,’ though he didn’t escape altogether.",
-     "from": 20,
-     "from_label": "Chapter 16"
-    },
-    {
-     "name": "Surrey",
-     "also": [],
-     "line": "These brats have searching, malign eyes, and when they reach the age of puberty I should not be surprised if the birth statistics for East Surrey began to show a remarkable—even a magical—rise.",
-     "from": 9,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Mrs. Stannard",
-     "also": [],
-     "line": "Mr. and Mrs. Stannard finished a quarter of an hour ago; they were the last.”",
-     "from": 20,
-     "from_label": "Chapter 16"
-    },
-    {
-     "name": "Colonel Senlis",
-     "also": [],
-     "line": "The next day, the Saturday before the opening of the Autumn meeting, Mr. Baxter played an afternoon round with Colonel Senlis.",
-     "from": 20,
-     "from_label": "Chapter 16"
-    },
-    {
-     "name": "Miss Grant",
-     "also": [],
-     "line": "“Well, I dreamed that Miss Grant would be killed.”",
-     "from": 20,
-     "from_label": "Chapter 16"
-    }
-   ]
-  },
-  {
-   "chapter": 22,
-   "label": "Chapter 18",
-   "people": [
-    {
-     "name": "Mr. Partridge",
+     "name": "Mr. Millin",
      "also": [
-      "Mr. James Partridge"
+      "Millin"
      ],
-     "line": "Before telling Mr. James Partridge’s displeasing experience at the Beach Hotel, Littleford, it may be as well to establish that gentleman’s credentials by briefly describing him.",
-     "from": 22,
-     "from_label": "Chapter 18"
+     "line": "He is a man of the name of Millin, who was my valet for a time many years ago; I don’t suppose you remember him.",
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
-     "name": "Willie Cranmer",
+     "name": "Master Tim",
      "also": [
-      "Willie"
+      "Tim"
      ],
-     "line": "For example, Mr. Partridge asked Willie Cranmer if he had secured any notable prizes in the book-market lately.",
-     "from": 22,
-     "from_label": "Chapter 18"
+     "line": "Mary said the garden was perfect, and there was the river for Tim at the bottom of it.",
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
-     "name": "Boots",
+     "name": "Black Jack",
      "also": [],
-     "line": "He started and looked back quickly over his shoulder—it was only the Boots with his bag.",
-     "from": 22,
-     "from_label": "Chapter 18"
+     "line": "This Black Jack was the worst.",
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
-     "name": "George Dunbar",
-     "also": [
-      "Mr. George Dunbar"
-     ],
-     "line": "Mr. George Dunbar, K.C., masterful, hirsute, with a hypnotic power over juries, Mr. William Cranmer, who knows more about old books than most people, Mr. Alexander Frith, Professor of Moral Philosophy at an Ancient Foundation and a sceptic…",
-     "from": 22,
-     "from_label": "Chapter 18"
-    },
-    {
-     "name": "Mr. Alexander Frith",
-     "also": [
-      "Mr. Frith"
-     ],
-     "line": "…juries, Mr. William Cranmer, who knows more about old books than most people, Mr. Alexander Frith, Professor of Moral Philosophy at an Ancient Foundation and a sceptic of sceptics, made up the four who journeyed down to Littleford on…",
-     "from": 22,
-     "from_label": "Chapter 18"
-    },
-    {
-     "name": "Mr. Robert Lynd",
+     "name": "Mary",
      "also": [],
-     "line": "Though on the whole a modest man, he believes in his heart of hearts that he does this sort of thing better than “Y.Y.”—an opinion not widely shared, and least of all by Mr. Robert Lynd.",
-     "from": 22,
-     "from_label": "Chapter 18"
+     "line": "(Mary was one of the housemaids, sir, with whom, I found, this Peters had been too free.)",
+     "from": 2,
+     "from_label": "Part Two"
     },
     {
-     "name": "Mr. William Cranmer",
+     "name": "Sir William",
      "also": [],
-     "line": "Mr. George Dunbar, K.C., masterful, hirsute, with a hypnotic power over juries, Mr. William Cranmer, who knows more about old books than most people, Mr. Alexander Frith, Professor of Moral Philosophy at an Ancient Foundation and a sceptic…",
-     "from": 22,
-     "from_label": "Chapter 18"
-    },
-    {
-     "name": "Mr. Cranmer",
-     "also": [],
-     "line": "Mr. Cranmer, who is incorrigibly a man of peace, began suggesting he was rather partial to boarding-houses and wouldn’t mind a bit, but Mr. Partridge waved him aside and strode menacingly down the passage after the hotel-keeper, who went…",
-     "from": 22,
-     "from_label": "Chapter 18"
-    },
-    {
-     "name": "Mrs. Brown",
-     "also": [],
-     "line": "“Anyway, you’ve took a room for him at Mrs. Brown’s, it’s his look-out.”",
-     "from": 22,
-     "from_label": "Chapter 18"
-    },
-    {
-     "name": "Mr. Marcus Stone",
-     "also": [],
-     "line": "…Hotel properties—a chest of drawers with a couple of knobs missing, a wardrobe slightly down at one heel, one picture at a rakish angle, depicting Mr. Marcus Stone’s reactions to Sacred and Profane Love, a row of pegs with one missing.",
-     "from": 22,
-     "from_label": "Chapter 18"
-    }
-   ]
-  },
-  {
-   "chapter": 24,
-   "label": "Chapter 20",
-   "people": [
-    {
-     "name": "Patty",
-     "also": [],
-     "line": "Patty, who had planned the introduction, mobilised all her powers, and he was immediately overwhelmed.",
-     "from": 24,
-     "from_label": "Chapter 20"
-    },
-    {
-     "name": "Sir Rex",
-     "also": [
-      "Sir Rex Moore"
-     ],
-     "line": "And that might have been the end of the story but for the fact that Sir Rex Moore, the greatest expert on head wounds in the world, had read the very full description the local doctor had given of the injuries to Richard’s head, and…",
-     "from": 24,
-     "from_label": "Chapter 20"
-    },
-    {
-     "name": "Mr. Eagles",
-     "also": [],
-     "line": "“‘But surely you had no reason to suspect that Mr. Eagles would die for forty or fifty years.",
-     "from": 24,
-     "from_label": "Chapter 20"
-    },
-    {
-     "name": "Myers",
-     "also": [],
-     "line": "“Those are the salient passages,” said Myers, “but there was much else.",
-     "from": 24,
-     "from_label": "Chapter 20"
-    },
-    {
-     "name": "Miss Patty Golden",
-     "also": [],
-     "line": "“Eventually, probably inevitably, however, he got caught, and one ill-omened evening he was introduced to Miss Patty Golden at the Regent Night Club, where she was the professional dancer.",
-     "from": 24,
-     "from_label": "Chapter 20"
-    }
-   ]
-  },
-  {
-   "chapter": 25,
-   "label": "Chapter 21",
-   "people": [
-    {
-     "name": "Mademoiselle Dahlia",
-     "also": [],
-     "line": "Mademoiselle Dahlia",
-     "from": 25,
-     "from_label": "Chapter 21"
-    },
-    {
-     "name": "Miss Du Coudray",
-     "also": [],
-     "line": "Miss Du Coudray won the publisher’s prize for the best novel written by an Oxford or Cambridge undergraduate with this subtle story.",
-     "from": 25,
-     "from_label": "Chapter 21"
+     "line": "So anyone who rents the Red Lodge in future will receive a copy of this document as well as some uncomfortable words from Sir William, and that scoundrel Wilkes can take what action he pleases.",
+     "from": 2,
+     "from_label": "Part Two"
     }
    ]
   }

@@ -1,6 +1,6 @@
 {
  "slug": "the-case-book-of-sherlock-holmes",
- "rank": 79,
+ "rank": 78,
  "built": "2026-11-30",
  "pg": 69700,
  "title": "The Case-book of Sherlock Holmes",
@@ -12,7 +12,7 @@
  ],
  "minutes": 322,
  "short": "The Case-book of Sherlock Holmes",
- "chapters": 13,
+ "chapters": 12,
  "cover": true,
  "authors": [
   {
@@ -38,32 +38,27 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter I",
    "people": [
     {
      "name": "Sherlock Holmes",
      "also": [
+      "Mr. Holmes",
       "Mr. Sherlock Holmes",
       "Holmes"
      ],
-     "line": "I fear that Mr. Sherlock Holmes may become like one of those popular tenors who, having outlived their time, are still tempted to make repeated farewell bows to their indulgent audiences.",
+     "line": "Sir James begs to say that the matter upon which he desires to consult Mr. Holmes is very delicate, and also very important.",
      "from": 1,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "label": "Chapter I",
-   "people": [
+     "from_label": "Chapter I"
+    },
     {
      "name": "Dr. Watson",
      "also": [
       "Watson"
      ],
-     "line": "Perhaps in some humble corner of such a Valhalla, Sherlock and his Watson may for a time find a place, while some more astute sleuth with some even less astute comrade may fill the stage which they have vacated.",
+     "line": "\"I need not say that I have confirmed it, Watson,\" said Holmes, as I returned the paper.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Baron Gruner",
@@ -71,14 +66,14 @@
       "Baron Adelbert Gruner"
      ],
      "line": "Well, what has Baron Gruner been up to?",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Sir James",
      "also": [],
      "line": "Sir James begs to say that the matter upon which he desires to consult Mr. Holmes is very delicate, and also very important.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
@@ -87,21 +82,21 @@
       "Miss Kitty Winter"
      ],
      "line": "\"This is Miss Kitty Winter,\" said Shinwell Johnson, waving his fat hand as an introduction.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Miss Violet de Merville",
      "also": [],
      "line": "…boat Ruritania , starting from Liverpool on Friday, was the Baron Adelbert Gruner, who had some important financial business to settle in the States before his impending wedding to Miss Violet de Merville, only daughter of, etc., etc.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Shinwell Johnson",
      "also": [],
      "line": "I have not had occasion to mention Shinwell Johnson in these memoirs because I have seldom drawn my cases from the latter phases of my friend's career.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
@@ -111,145 +106,145 @@
       "Colonel James Damery"
      ],
      "line": "Colonel Damery threw up his kid-gloved hands with a laugh.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Dr. Hill Barton",
      "also": [],
      "line": "On the same evening, with the precious saucer in my hand and the card of Dr. Hill Barton in my pocket, I set off on my own adventure.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Adelbert",
      "also": [],
      "line": "I am aware that Adelbert, that my fiancé, has had a stormy life in which he has incurred bitter hatreds and most unjust aspersions.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Sir Leslie Oakshott",
      "also": [],
      "line": "I found Sir Leslie Oakshott, the famous surgeon in the hall and his brougham waiting at the kerb.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Sir George Lewis",
      "also": [],
      "line": "You may remember his negotiations with Sir George Lewis over the Hammerford Will case.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Professor Moriarty",
      "also": [],
      "line": "If your man is more dangerous than the late Professor Moriarty, or than the living Colonel Sebastian Moran, then he is indeed worth meeting.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Colonel Sebastian Moran",
      "also": [],
      "line": "If your man is more dangerous than the late Professor Moriarty, or than the living Colonel Sebastian Moran, then he is indeed worth meeting.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Reverend Abbess",
      "also": [],
      "line": "Miss Winter's advent rather amazed her, I think, but she waved us into our respective chairs like a Reverend Abbess receiving two rather leprous mendicants.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Lord Harry",
      "also": [],
      "line": "By the Lord Harry, he won't!",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 3,
+   "chapter": 2,
    "label": "Chapter II",
    "people": [
     {
      "name": "Colonel Emsworth",
      "also": [],
      "line": "He was Colonel Emsworth's only son—Emsworth, the Crimean V.C.—and he had the fighting blood in him, so it is no wonder he volunteered.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Mr. Kent",
      "also": [],
      "line": "Under pledge of secrecy, Mr. Kent, who is a surgeon, was prepared to stay with me.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Ralph",
      "also": [],
      "line": "There was a butler, old Ralph, who seemed about the same age as the house and there was his wife, who might have been older.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Mr. James",
      "also": [],
      "line": "Mr. James M. Dodd appeared to be the sort of person whom it would be better to have as a friend than as an enemy.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "M. Dodd",
      "also": [],
      "line": "I find from my notebook that it was in January, 1903, just after the conclusion of the Boer War, that I had my visit from Mr. James M. Dodd, a big, fresh, sunburned, upstanding Briton.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Mr. Dodd",
      "also": [],
      "line": "However, Mr. Dodd, it was not to discuss the science of observation that you called upon me this morning.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Master Godfrey",
      "also": [],
      "line": "Ask the master about Master Godfrey.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Mr. Godfrey",
      "also": [],
      "line": "Ralph, tell Mr. Godfrey and Mr. Kent that in five minutes we shall be with them.\"",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Sir James Saunders",
      "also": [],
      "line": "His name is Sir James Saunders.\"",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 4,
+   "chapter": 3,
    "label": "Chapter III",
    "people": [
     {
      "name": "Billy",
      "also": [],
      "line": "Finally, his eyes came round to the fresh and smiling face of Billy, the young but very wise and tactful page, who had helped a little to fill up the gap of loneliness and isolation which surrounded the saturnine figure of the great…",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
@@ -258,14 +253,14 @@
       "Count Negretto Sylvius"
      ],
      "line": "Sylvius is the name—Count Negretto Sylvius.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Lord Cantlemere",
      "also": [],
      "line": "\"Well, we'll hope he won't fail and that Lord Cantlemere will be confounded.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
@@ -275,96 +270,96 @@
       "Merton"
      ],
      "line": "The other is Sam Merton, the boxer.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Mrs. Hudson",
      "also": [],
      "line": "Mrs. Hudson asked.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Home Secretary",
      "also": [],
      "line": "I can get along with the Prime Minister, and I've nothing against the Home Secretary, who seemed a civil, obliging sort of man, but I can't stand his lordship.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Straubenzee",
      "also": [],
      "line": "He is as good at waxworks as your friend Straubenzee is at air-guns.\"",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Baron Dowson",
      "also": [],
      "line": "Old Baron Dowson said the night before he was hanged that in my case what the law had gained the stage had lost.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Mrs. Harold",
      "also": [],
      "line": "The real facts as to the death of old Mrs. Harold, who left you the Blymer estate, which you so rapidly gambled away.\"",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Miss Minnie Warrender",
      "also": [],
      "line": "\"And the complete life history of Miss Minnie Warrender.\"",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     },
     {
      "name": "Madame Tussaud",
      "also": [],
      "line": "Madame Tussaud ain't in it.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 5,
+   "chapter": 4,
    "label": "Chapter IV",
    "people": [
     {
      "name": "Susan",
      "also": [],
      "line": "Susan turned a sulky but amazed face upon her captor.",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Mrs. Maberley",
      "also": [],
      "line": "Here is Mrs. Maberley's note.",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Douglas",
      "also": [],
      "line": "\"Probably you would be more familiar with the name of my son Douglas.\"",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Mr. Sutro",
      "also": [],
      "line": "Luckily I showed it to Mr. Sutro, my lawyer, who lives in Harrow.",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 6,
+   "chapter": 5,
    "label": "Chapter V",
    "people": [
     {
@@ -374,41 +369,41 @@
       "Ferguson"
      ],
      "line": "Our client, Mr. Robert Ferguson, of Ferguson and Muirhead, tea brokers, of Mincing Lane, has made some inquiry from us in a communication of even date concerning vampires.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Dolores",
      "also": [],
      "line": "She has a maid who was with her before her marriage, Dolores by name—a friend rather than a servant.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Mrs. Mason",
      "also": [],
      "line": "\"Mrs. Mason, the nurse, has sworn that she will not leave it night or day.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Jack",
      "also": [],
      "line": "My wife, myself, my boy Jack, baby, Dolores, and Mrs. Mason.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Master Jacky",
      "also": [],
      "line": "We can quite understand your attacks upon Master Jacky.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 7,
+   "chapter": 6,
    "label": "Chapter VI",
    "people": [
     {
@@ -417,21 +412,21 @@
       "Mr. Nathan"
      ],
      "line": "I believe you have had a letter from my namesake, Mr. Nathan Garrideb, have you not?\"",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
      "name": "Mr. Garrideb",
      "also": [],
      "line": "Patience, Mr. Garrideb!\" said my friend in a soothing voice.",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
      "name": "Mr. John Garrideb",
      "also": [],
      "line": "Mr. John Garrideb, Counsellor at Law, was a short, powerful man with the round, fresh, clean-shaven face characteristic of so many American men of affairs.",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
@@ -440,34 +435,34 @@
       "Dr. Starr"
      ],
      "line": "I used to have a correspondent—he is dead now—old Dr. Lysander Starr, who was Mayor in 1890.\"",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
      "name": "Mrs. Saunders",
      "also": [],
      "line": "Mrs. Saunders, the caretaker, was about to leave, but she had no hesitation in admitting us, for the door shut with a spring lock and Holmes promised to see that all was safe before we left.",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
      "name": "Queen Anne",
      "also": [],
      "line": "\"I was wondering if this was Queen Anne or Georgian.\"",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
      "name": "Mr. Evans",
      "also": [],
      "line": "\"We don't do things like that, Mr. Evans.",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     }
    ]
   },
   {
-   "chapter": 8,
+   "chapter": 7,
    "label": "Chapter VII",
    "people": [
     {
@@ -476,14 +471,14 @@
       "Mr. Neil Gibson"
      ],
      "line": "Mr. Gibson is my employer.",
-     "from": 8,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
      "name": "Miss Dunbar",
      "also": [],
      "line": "I can't explain things—I can't even try to explain them, but I know beyond all doubt that Miss Dunbar is innocent.",
-     "from": 8,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
@@ -492,21 +487,21 @@
       "Mr. Marlow Bates"
      ],
      "line": "Mr. Marlow Bates was a stranger to both of us.",
-     "from": 8,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
      "name": "Hampshire",
      "also": [],
      "line": "There was some delay in the official pass, and instead of reaching Winchester that day we went down to Thor Place, the Hampshire estate of Mr. Neil Gibson.",
-     "from": 8,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
      "name": "Mrs. Gibson",
      "also": [],
      "line": "On the other hand, Miss Dunbar, as I understand it, admits that she had made an appointment to meet Mrs. Gibson at the bridge.",
-     "from": 8,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
@@ -515,27 +510,27 @@
       "Mr. Joyce Cummings"
      ],
      "line": "…the night at Winchester, as the formalities had not yet been completed, but next morning, in the company of Mr. Joyce Cummings, the rising barrister who was entrusted with the defence, we were allowed to see the young lady in her cell.",
-     "from": 8,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
      "name": "Sergeant Coventry",
      "also": [],
      "line": "He did not accompany us himself, but we had the address of Sergeant Coventry, of the local police, who had first examined into the affair.",
-     "from": 8,
+     "from": 7,
      "from_label": "Chapter VII"
     },
     {
      "name": "Mr. James Phillimore",
      "also": [],
      "line": "Among these unfinished tales is that of Mr. James Phillimore, who, stepping back into his own house to get his umbrella, was never more seen in this world.",
-     "from": 8,
+     "from": 7,
      "from_label": "Chapter VII"
     }
    ]
   },
   {
-   "chapter": 9,
+   "chapter": 8,
    "label": "Chapter VIII",
    "people": [
     {
@@ -545,41 +540,41 @@
       "Bennett"
      ],
      "line": "\"You will appreciate it, Watson, when I tell you that this gentleman, Mr. Trevor Bennett, is professional assistant to the great scientist, lives under his roof, and is engaged to his only daughter.",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Prague",
      "also": [],
      "line": "It chanced, however, that our client here, Mr. Bennett, received a letter from a fellow-student in Prague, who said that he was glad to have seen Professor Presbury there, although he had not been able to talk to him.",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Professor Presbury",
      "also": [],
      "line": "…was always of opinion that I should publish the singular facts connected with Professor Presbury, if only to dispel once for all the ugly rumours which some twenty years ago agitated the University and were echoed in the learned…",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Miss Presbury",
      "also": [],
      "line": "Edith—Miss Presbury—feels as I do, that we cannot wait passively any longer.\"",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     },
     {
      "name": "Professor Morphy",
      "also": [],
      "line": "He is sixty-one years of age, but he became engaged to the daughter of Professor Morphy, his colleague in the chair of Comparative Anatomy.",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 10,
+   "chapter": 9,
    "label": "Chapter IX",
    "people": [
     {
@@ -588,7 +583,7 @@
       "McPherson"
      ],
      "line": "This could only mean that poor McPherson had fallen as he ascended.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
@@ -599,28 +594,28 @@
       "Mr. Murdoch"
      ],
      "line": "Murdoch was the mathematical coach at the establishment, a tall, dark, thin man, so taciturn and aloof that none can be said to have been his friend.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Stackhurst",
      "also": [],
      "line": "Stackhurst himself was a well-known rowing Blue in his day, and an excellent all-round scholar.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Sussex",
      "also": [],
      "line": "And yet here in the very heart of the English Sussex—well, all this can be discussed with you in the morning.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Fitzroy",
      "also": [],
      "line": "\"We were engaged to be married, and we only kept it secret because Fitzroy's uncle, who is very old and said to be dying, might have disinherited him if he had married against his wish.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
@@ -629,82 +624,82 @@
       "Miss Bellamy"
      ],
      "line": "As I expected, nothing had been found in the small caves below the cliff, but he had examined the papers in McPherson's desk, and there were several which showed an intimate correspondence with a certain Miss Maud Bellamy, of Fulworth.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "William",
      "also": [],
      "line": "He and his son William run the business.\"",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Mr. Bellamy",
      "also": [],
      "line": "Mr. Bellamy proved to be a middle-aged man with a flaming red beard.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Inspector Bardie",
      "also": [],
      "line": "…swallowed my early cup of tea and was starting for the beach when I had a call from Inspector Bardie of the Sussex Constabulary—a steady, solid, bovine man with thoughtful eyes, which looked at me now with a very troubled expression.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     },
     {
      "name": "Mr. Bardie",
      "also": [],
      "line": "\"Or there may be some very different cause, Mr. Bardie.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     }
    ]
   },
   {
-   "chapter": 11,
+   "chapter": 10,
    "label": "Chapter X",
    "people": [
     {
      "name": "Mrs. Merrilow",
      "also": [],
      "line": "\"This is Mrs. Merrilow, of South Brixton,\" said my friend, with a wave of the hand.",
-     "from": 11,
+     "from": 10,
      "from_label": "Chapter X"
     },
     {
      "name": "Leonardo",
      "also": [],
      "line": "Several of the circus men, headed by Leonardo, the strongman, and Griggs, the clown, drove the creature off with poles, upon which it sprang back into the cage, and was at once locked in.",
-     "from": 11,
+     "from": 10,
      "from_label": "Chapter X"
     },
     {
      "name": "Mrs. Ronder",
      "also": [],
      "line": "'Mrs. Ronder,' I says, 'if you have anything that is troubling your soul, there's the clergy,' I says, 'and there's the police.",
-     "from": 11,
+     "from": 10,
      "from_label": "Chapter X"
     },
     {
      "name": "Mr. Edmunds",
      "also": [],
      "line": "\"I learned it when I had recovered my health and was examined by Mr. Edmunds, the County detective.",
-     "from": 11,
+     "from": 10,
      "from_label": "Chapter X"
     }
    ]
   },
   {
-   "chapter": 12,
+   "chapter": 11,
    "label": "Chapter XI",
    "people": [
     {
      "name": "Sir Robert",
      "also": [],
      "line": "\"First of all, Mr. Holmes, I think that my employer, Sir Robert, has gone mad.\"",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
@@ -713,55 +708,55 @@
       "Lady Beatrice Falder"
      ],
      "line": "He lives with his widowed sister, Lady Beatrice Falder.\"",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Stephens",
      "also": [],
      "line": "So Stephens, the butler, told me.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Sir Robert Norberton",
      "also": [],
      "line": "\"Sir Robert Norberton's wife, I presume!\"",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Sam Brewer",
      "also": [],
      "line": "My chief creditor is, unhappily, my most bitter enemy—a rascally fellow, Sam Brewer, whom I was once compelled to horsewhip on Newmarket Heath.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Mr. Barnes",
      "also": [],
      "line": "\"About midday, Mr. Barnes informs me, the old lady takes a drive, and the carriage must slow down while the gates are opened.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Mrs. Norlett",
      "also": [],
      "line": "Mrs. Norlett, under her maiden name of Evans, has for some years been my sister's confidential maid.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Sir Denis Falder",
      "also": [],
      "line": "…careful examination of the graves, ranging from a very ancient one, which appeared to be Saxon, in the centre, through a long line of Norman Hugos and Odos, until we reached the Sir William and Sir Denis Falder of the eighteenth century.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     }
    ]
   },
   {
-   "chapter": 13,
+   "chapter": 12,
    "label": "Chapter XII",
    "people": [
     {
@@ -770,21 +765,21 @@
       "Mr. Amberley"
      ],
      "line": "\"The Haven is the name of Mr. Josiah Amberley's house,\" I explained.",
-     "from": 13,
+     "from": 12,
      "from_label": "Chapter XII"
     },
     {
      "name": "Dr. Ray Ernest",
      "also": [],
      "line": "I have noted his name as Dr. Ray Ernest.",
-     "from": 13,
+     "from": 12,
      "from_label": "Chapter XII"
     },
     {
      "name": "Mrs. Amberley",
      "also": [],
      "line": "Ernest was frequently in the house, and an intimacy between him and Mrs. Amberley was a natural sequence, for you must admit that our unfortunate client has few outward graces, whatever his inner virtues may be.",
-     "from": 13,
+     "from": 12,
      "from_label": "Chapter XII"
     }
    ]

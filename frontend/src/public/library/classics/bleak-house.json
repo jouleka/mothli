@@ -1,6 +1,6 @@
 {
  "slug": "bleak-house",
- "rank": 122,
+ "rank": 118,
  "built": "2026-11-30",
  "pg": 1023,
  "title": "Bleak House",
@@ -11,7 +11,7 @@
  ],
  "minutes": 1363,
  "short": "Bleak House",
- "chapters": 68,
+ "chapters": 67,
  "cover": true,
  "authors": [
   {
@@ -222,7 +222,7 @@
     {
      "name": "Mrs. Jellyby",
      "also": [],
-     "line": "CHAPTER IV Telescopic Philanthropy We were to pass the night, Mr. Kenge told us when we arrived in his room, at Mrs. Jellyby’s; and then he turned to me and said he took it for granted I knew who Mrs. Jellyby was.",
+     "line": "Telescopic Philanthropy We were to pass the night, Mr. Kenge told us when we arrived in his room, at Mrs. Jellyby’s; and then he turned to me and said he took it for granted I knew who Mrs. Jellyby was.",
      "from": 4,
      "from_label": "Chapter IV"
     },
@@ -939,7 +939,7 @@
      "also": [
       "Mr. Bucket Allegory"
      ],
-     "line": "CHAPTER XXII Mr. Bucket Allegory looks pretty cool in Lincoln’s Inn Fields, though the evening is hot, for both Mr. Tulkinghorn’s windows are wide open, and the room is lofty, gusty, and gloomy.",
+     "line": "Mr. Bucket Allegory looks pretty cool in Lincoln’s Inn Fields, though the evening is hot, for both Mr. Tulkinghorn’s windows are wide open, and the room is lofty, gusty, and gloomy.",
      "from": 22,
      "from_label": "Chapter XXII"
     },

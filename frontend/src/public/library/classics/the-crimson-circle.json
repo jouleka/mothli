@@ -1,6 +1,6 @@
 {
  "slug": "the-crimson-circle",
- "rank": 300,
+ "rank": 287,
  "built": "2026-11-30",
  "pg": 76257,
  "title": "The Crimson Circle",
@@ -11,7 +11,7 @@
  ],
  "minutes": 269,
  "short": "The Crimson Circle",
- "chapters": 45,
+ "chapters": 43,
  "cover": true,
  "authors": [
   {
@@ -38,34 +38,19 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
-   "people": [
-    {
-     "name": "M. Pallion",
-     "also": [
-      "Monsieur Victor Pallion"
-     ],
-     "line": "M. Pallion entertained his three assistants to dinner at the Coq d’Or in the city of Toulouse, and the proceedings were both joyous and amiable.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
    "label": "Chapter I",
    "people": [
     {
      "name": "Mr. Felix Marl",
      "also": [],
      "line": "Mr. Felix Marl grinned.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 3,
+   "chapter": 2,
    "label": "Chapter II",
    "people": [
     {
@@ -77,29 +62,27 @@
       "Yale"
      ],
      "line": "Mr. Derrick Yale, with his amazing gifts, ran down the coloured man who had crept into Benson’s private car and killed him before he threw the body from the window, and the coloured man was hanged, without, however, revealing the identity…",
-     "from": 3,
-     "from_label": "Chapter II"
-    },
-    {
-     "name": "Thalia Drummond",
-     "also": [
-      "Miss Drummond"
-     ],
-     "line": "“You mean about Miss Drummond, father?”",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Mr. Beardmore",
      "also": [],
      "line": "Have you any news, Mr. Beardmore?”",
-     "from": 3,
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Drummond",
+     "also": [],
+     "line": "“You mean about Miss Drummond, father?”",
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 4,
+   "chapter": 3,
    "label": "Chapter III",
    "people": [
     {
@@ -110,93 +93,93 @@
       "Mr. Froyant"
      ],
      "line": "Froyant is in terror of his life that he will be marked down.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 5,
+   "chapter": 4,
    "label": "Chapter IV",
    "people": [
     {
      "name": "Mr. Marl",
      "also": [],
      "line": "They were nearing the house when suddenly and for no obvious reason the stout Mr. Marl emitted a frightened squeal and leapt back.",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Mr. Felix Marl Jack",
      "also": [],
      "line": "Mr. Felix Marl Jack Beardmore looked round, scanning the country.",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 6,
+   "chapter": 5,
    "label": "Chapter V",
    "people": [
     {
      "name": "Inspector Parr",
      "also": [],
      "line": "“That is because your father has not the same experience,” said the detective, “but I understand that he saw Chief Inspector Parr, and the inspector thought there was considerable danger.”",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Jim Beardmore",
      "also": [],
      "line": "Old Jim Beardmore looked up over his spectacles and his eyes were smiling.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 7,
+   "chapter": 6,
    "label": "Chapter VI",
    "people": [
     {
      "name": "Mr. Parr",
      "also": [],
      "line": "Mr. Parr rubbed his big chin and said nothing.",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
      "name": "Commissioner",
      "also": [],
      "line": "“Thalia Drummond is a Crook” The Commissioner looked down at the newspaper cutting before him and tugged at his grey moustache.",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     },
     {
      "name": "Colonel Morton",
      "also": [],
      "line": "“Well,” growled Colonel Morton, “what do you think of that, Parr?”",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     }
    ]
   },
   {
-   "chapter": 11,
+   "chapter": 10,
    "label": "Chapter X",
    "people": [
     {
      "name": "Mrs. Boled",
      "also": [],
      "line": "“That will do, Mrs. Boled.",
-     "from": 11,
+     "from": 10,
      "from_label": "Chapter X"
     }
    ]
   },
   {
-   "chapter": 12,
+   "chapter": 11,
    "label": "Chapter XI",
    "people": [
     {
@@ -205,13 +188,13 @@
       "Brabazon"
      ],
      "line": "“A bullet-proof waistcoat,” she noted mentally, and then aloud: “What am I to say to Mr. Brabazon about my earlier experience?”",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     }
    ]
   },
   {
-   "chapter": 13,
+   "chapter": 12,
    "label": "Chapter XII",
    "people": [
     {
@@ -220,33 +203,33 @@
       "Mr. Jack Beardmore"
      ],
      "line": "Derrick Yale’s visit had been an unmixed pleasure to Jack Beardmore.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 14,
+   "chapter": 13,
    "label": "Chapter XIII",
    "people": [
     {
      "name": "Mr. Johnson",
      "also": [],
      "line": "“ Mr. Johnson, 23, Mildred Street, City. ”",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "Mr. Marl Squeezes",
      "also": [],
      "line": "Mr. Marl Squeezes a Little More Another agent of the Crimson Circle found her lines cast in pleasant places.",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 15,
+   "chapter": 14,
    "label": "Chapter XIV",
    "people": [
     {
@@ -257,13 +240,13 @@
       "Macroy"
      ],
      "line": "“It is Milly,” said “Flush,” inwardly cursing the excellent memory of the police inspector.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     }
    ]
   },
   {
-   "chapter": 16,
+   "chapter": 15,
    "label": "Chapter XV",
    "people": [
     {
@@ -272,127 +255,127 @@
       "Barnet"
      ],
      "line": "Barnet looked sharply from one to the other, then back again at Milly Macroy.",
-     "from": 16,
+     "from": 15,
      "from_label": "Chapter XV"
     }
    ]
   },
   {
-   "chapter": 17,
+   "chapter": 16,
    "label": "Chapter XVI",
    "people": [
     {
      "name": "Mr. Marl Goes Out",
      "also": [],
      "line": "Mr. Marl Goes Out “ So you’ve come, eh?” said Mr. Marl, rising to greet the girl.",
-     "from": 17,
+     "from": 16,
      "from_label": "Chapter XVI"
     }
    ]
   },
   {
-   "chapter": 23,
+   "chapter": 22,
    "label": "Chapter XXII",
    "people": [
     {
      "name": "Crimson Circle",
      "also": [],
      "line": "“You are of the Crimson Circle,” said the other carefully.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "James Beardmore",
      "also": [],
      "line": "And then one morning there came to the breakfast table of James Beardmore, a square envelope containing a card, on which was stamped a Crimson Circle.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 25,
+   "chapter": 24,
    "label": "Chapter XXIV",
    "people": [
     {
      "name": "Mr. James Heggitt",
      "also": [],
      "line": "Heggitts’ had rendered him good service before, and the next morning brought a representative of the firm, Mr. James Heggitt, the senior partner, a wizened little man with a chronic sniff.",
-     "from": 25,
+     "from": 24,
      "from_label": "Chapter XXIV"
     },
     {
      "name": "Mrs. Marl",
      "also": [],
      "line": "Apparently a Mrs. Marl has turned up to claim his property, and she has told the whole story.",
-     "from": 25,
+     "from": 24,
      "from_label": "Chapter XXIV"
     }
    ]
   },
   {
-   "chapter": 30,
+   "chapter": 29,
    "label": "Chapter XXIX",
    "people": [
     {
      "name": "Jules",
      "also": [],
      "line": "The aged Jules nodded.",
-     "from": 30,
+     "from": 29,
      "from_label": "Chapter XXIX"
     },
     {
      "name": "Monsieur Brassard",
      "also": [],
      "line": "Monsieur Brassard offered his guest an emphatic welcome, which Mr. Froyant discounted on the ground that his former agent was under the impression that a new deal and a new commission was in prospect.",
-     "from": 30,
+     "from": 29,
      "from_label": "Chapter XXIX"
     },
     {
      "name": "Mr. Brassard",
      "also": [],
      "line": "Mr. Brassard looked at him open-mouthed.",
-     "from": 30,
+     "from": 29,
      "from_label": "Chapter XXIX"
     }
    ]
   },
   {
-   "chapter": 35,
+   "chapter": 34,
    "label": "Chapter XXXIV",
    "people": [
     {
      "name": "Prime Minister",
      "also": [],
      "line": "He felt an air of hostility as he came into the big room, and the chilly nod which the white-bearded Prime Minister gave him in response to his bow, confirmed this impression.",
-     "from": 35,
+     "from": 34,
      "from_label": "Chapter XXXIV"
     },
     {
      "name": "Government",
      "also": [],
      "line": "Blackmailing a Government When they reached London the evening newspapers were filled with the new sensation.",
-     "from": 35,
+     "from": 34,
      "from_label": "Chapter XXXIV"
     },
     {
      "name": "Mr. Samuel Heggitt",
      "also": [],
      "line": "…warning to others, and only this morning it has been Our unhappy duty to remove Mr. Samuel Heggitt, a lawyer, who was engaged by the late Harvey Froyant on particular work, in the course of which he came unpleasantly close to Our identity.",
-     "from": 35,
+     "from": 34,
      "from_label": "Chapter XXXIV"
     },
     {
      "name": "Mr. Heggitt",
      "also": [],
      "line": "Mr. Heggitt, who lives at Marsden, left London last night by train, and apparently the crime was committed en route .”",
-     "from": 35,
+     "from": 34,
      "from_label": "Chapter XXXIV"
     }
    ]
   },
   {
-   "chapter": 36,
+   "chapter": 35,
    "label": "Chapter XXXV",
    "people": [
     {
@@ -401,67 +384,74 @@
       "Willings"
      ],
      "line": "“You employ her, do you?” asked the astonished Commissioner, and then with a little smile, “I agree with you about her nerve, but how does a girl of that class come to be acquainted with Mr. Willings?”",
-     "from": 36,
+     "from": 35,
      "from_label": "Chapter XXXV"
     },
     {
      "name": "Lightman",
      "also": [],
-     "line": "At three o’clock in the morning it dawned upon M. Pallion that the occasion of his visit to Toulouse was the execution of an English malefactor named Lightman.",
-     "from": 1,
-     "from_label": "Chapter 1"
+     "line": "He and a man named Lightman made a fortune in France until they were caught.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
     },
     {
      "name": "Felix",
      "also": [],
      "line": "I saw a note on your desk from young Beardmore, saying that he had discovered some papers relating to the late Felix.",
-     "from": 36,
+     "from": 35,
      "from_label": "Chapter XXXV"
     }
    ]
   },
   {
-   "chapter": 39,
+   "chapter": 38,
    "label": "Chapter XXXVIII",
    "people": [
     {
      "name": "Raphael",
      "also": [],
      "line": "She did not scream, indeed, to Raphael, she seemed more yielding than he had dared to hope.",
-     "from": 39,
+     "from": 38,
      "from_label": "Chapter XXXVIII"
     },
     {
      "name": "Sir Thomas Summers",
      "also": [],
      "line": "“I know the dagger was there yesterday, because I was showing it to Sir Thomas Summers.",
-     "from": 39,
+     "from": 38,
      "from_label": "Chapter XXXVIII"
     }
    ]
   },
   {
-   "chapter": 41,
+   "chapter": 40,
    "label": "Chapter XL",
    "people": [
     {
      "name": "Mrs. Hardy",
      "also": [],
      "line": "It is not customary to look into every cell on these occasions, but at three o’clock this morning the wardress—Mrs. Hardy—looked through the observation hole and saw the prisoner was there.",
-     "from": 41,
+     "from": 40,
      "from_label": "Chapter XL"
     }
    ]
   },
   {
-   "chapter": 44,
+   "chapter": 43,
    "label": "Chapter XLIII",
    "people": [
     {
      "name": "Miss Parr",
      "also": [],
      "line": "“There is no need to bother about Miss Parr,” said this strange voice, that was speaking Jack’s thoughts, “we are getting married very soon.”",
-     "from": 44,
+     "from": 43,
+     "from_label": "Chapter XLIII"
+    },
+    {
+     "name": "M. Pallion",
+     "also": [],
+     "line": "“Have you ever heard of M. Pallion?",
+     "from": 43,
      "from_label": "Chapter XLIII"
     }
    ]

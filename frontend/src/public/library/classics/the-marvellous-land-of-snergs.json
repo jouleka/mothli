@@ -11,7 +11,7 @@
  ],
  "minutes": 223,
  "short": "The Marvellous Land of Snergs",
- "chapters": 64,
+ "chapters": 3,
  "cover": true,
  "authors": [
   {
@@ -31,49 +31,22 @@
  "shelves": [],
  "cast": [
   {
-   "chapter": 2,
-   "label": "Chapter 1",
-   "people": [
-    {
-     "name": "Miss Watkyns",
-     "also": [],
-     "line": "Miss Watkyns 2",
-     "from": 2,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Sir Percival",
-     "also": [],
-     "line": "Sir Percival’s Job 95",
-     "from": 2,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "King Kul",
-     "also": [],
-     "line": "King Kul I 167",
-     "from": 2,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "label": "Chapter 2",
+   "chapter": 1,
+   "label": "Part I",
    "people": [
     {
      "name": "Gorbo",
      "also": [],
-     "line": "Gorbo the Snerg 35",
-     "from": 2,
-     "from_label": "Chapter 1"
+     "line": "And just when the question of breakfast had become a really serious and mournful subject, they roused a shout of joy, for they saw coming towards them down the woodland ways one Gorbo, a Snerg.",
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Sylvia",
      "also": [],
      "line": "…very soon but it will be necessary to give some account of the two children, Sylvia and Joe, who got mixed up with the strange doings I have mentioned, and also of Vanderdecken and his men, because if it had not been for them I really…",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Master Joe",
@@ -81,273 +54,220 @@
       "Joe"
      ],
      "line": "…but it will be necessary to give some account of the two children, Sylvia and Joe, who got mixed up with the strange doings I have mentioned, and also of Vanderdecken and his men, because if it had not been for them I really don’t know…",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Part I"
+    },
+    {
+     "name": "Miss Watkyns",
+     "also": [
+      "Miss Watkyns Encyclopædia"
+     ],
+     "line": "The bay is named after Miss Watkyns, who is not only the Principal but the originator of the S.R.S.C., or Society for the Removal of Superfluous Children.",
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Snerg",
      "also": [],
-     "line": "They must not be confused with the large grizzly bears which, rumour has it, live beyond the deep river on the other side of the Snerg country, as also tigers, unicorns, a dragon or two, and other creatures full of original sin.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "line": "If the children go to the woods to collect berries or mushrooms or whatever else happens to be in season, or to play at outlaws or a little scalping party, a Snerg or two goes with them to shoo away obtrusive bears.",
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Miss Gribblestone",
      "also": [],
      "line": "Miss Gribblestone on the other hand was of opinion that if it were not for Sylvia’s encouragement Joe would be a pattern boy like that Edgar of the story-book who went out before breakfast and gathered fresh groundsel for his aunt’s canary.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Norah",
      "also": [],
      "line": "But she provided a capable nurse called Norah who was skilled in all things necessary for young ones, including interesting tales, and this worked finely until Norah had to go away and marry a young man in the sausage business.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Miss Scadging",
      "also": [],
      "line": "Miss Scadging was the one who had taken Sylvia away from her mother, and she said that Joe had an evil influence on the little girl and that he alone should be punished.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Household",
      "also": [],
      "line": "They are sometimes hard up for a reason for a feast, and then the Master of the Household, whose job it is, has to hunt for a reason, such as its being somebody’s birthday.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Mrs Walker",
      "also": [],
      "line": "Sylvia’s mother was a widow who lived in a commodious house in London and who was much admired, and whom we will call Mrs Walker because it was not her name.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Sir Samuel Gollop",
      "also": [],
      "line": "…Mrs Walker went into mourning and looked so absolutely sweet and lovely that Sir Samuel Gollop (Biscuits) asked for her hand and got it and serve him right, and she is now my Lady Gollop, with a house in one of the best parts and two…",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "Lady Gollop",
      "also": [],
      "line": "…so absolutely sweet and lovely that Sir Samuel Gollop (Biscuits) asked for her hand and got it and serve him right, and she is now my Lady Gollop, with a house in one of the best parts and two cars and a Pekinese which has taken a prize.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Part I"
     }
    ]
   },
   {
-   "chapter": 4,
-   "label": "Chapter 3",
+   "chapter": 2,
+   "label": "Part II",
    "people": [
+    {
+     "name": "Golithos",
+     "also": [],
+     "line": "“Golithos’ an ogre,” replied Gorbo, truthfully, but like the silly fool he was.",
+     "from": 1,
+     "from_label": "Part I"
+    },
+    {
+     "name": "Baldry",
+     "also": [],
+     "line": "I am his privy jester—Baldry is my name—and I ought to know.",
+     "from": 2,
+     "from_label": "Part II"
+    },
+    {
+     "name": "Mother Meldrum",
+     "also": [
+      "Mrs Meldrum"
+     ],
+     "line": "Mother Meldrum says that his castle is three-quarters dungeons.",
+     "from": 2,
+     "from_label": "Part II"
+    },
     {
      "name": "Vanderdecken",
      "also": [],
-     "line": "There is one exception to the rule that no outsider can sail near there, and that is the case of Vanderdecken and his men, who put in and camped some two and a half miles north of the bay.",
-     "from": 3,
-     "from_label": "Chapter 2"
+     "line": "…the two children, Sylvia and Joe, who got mixed up with the strange doings I have mentioned, and also of Vanderdecken and his men, because if it had not been for them I really don’t know how things would have come out as well as they did.",
+     "from": 1,
+     "from_label": "Part I"
+    },
+    {
+     "name": "Sir Percival",
+     "also": [],
+     "line": "Before Sir Percival could make any further objection he found that Sylvia had been hoisted up and placed in front of him.",
+     "from": 2,
+     "from_label": "Part II"
+    },
+    {
+     "name": "Tiger",
+     "also": [],
+     "line": "They even shared a puppy (whom they named Tiger owing to his ferocity with slippers and other small matters, and who was pure white all over except on one ear and the left side of the head where he looked as if he had been well rubbed in a…",
+     "from": 1,
+     "from_label": "Part I"
     },
     {
      "name": "King Merse",
      "also": [],
      "line": "She agreed readily to these requests, and they departed across the forest and joined King Merse and his men on the following morning.",
-     "from": 4,
-     "from_label": "Chapter 3"
-    }
-   ]
-  },
-  {
-   "chapter": 8,
-   "label": "Chapter 7",
-   "people": [
-    {
-     "name": "Golithos",
-     "also": [],
-     "line": "Golithos the Ogre 73",
      "from": 2,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 9,
-   "label": "Chapter 8",
-   "people": [
+     "from_label": "Part II"
+    },
     {
-     "name": "Tiger",
+     "name": "King Kul",
      "also": [],
-     "line": "They even shared a puppy (whom they named Tiger owing to his ferocity with slippers and other small matters, and who was pure white all over except on one ear and the left side of the head where he looked as if he had been well rubbed in a…",
-     "from": 3,
-     "from_label": "Chapter 2"
-    }
-   ]
-  },
-  {
-   "chapter": 10,
-   "label": "Chapter 9",
-   "people": [
-    {
-     "name": "Mother Meldrum",
-     "also": [],
-     "line": "Mother Meldrum goes 208",
+     "line": "She says nothing will go right until King Kul is laid out, and she keeps trying to get me to go for it.",
      "from": 2,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 14,
-   "label": "Chapter 13",
-   "people": [
+     "from_label": "Part II"
+    },
+    {
+     "name": "Margery",
+     "also": [],
+     "line": "…“here are no knights, none at all, nor indeed anybody but me and my old dame Margery who look after the castle while the family are away visiting cousins, though we should be glad if they had taken us too for a change of air would do us…",
+     "from": 2,
+     "from_label": "Part II"
+    },
     {
      "name": "Miss Ffolijambe",
      "also": [],
      "line": "(Miss Ffolijambe used to recite “Sir Galahad”.)",
-     "from": 14,
-     "from_label": "Chapter 13"
+     "from": 2,
+     "from_label": "Part II"
     },
     {
      "name": "Sir Galahad",
      "also": [],
      "line": "(Miss Ffolijambe used to recite “Sir Galahad”.)",
-     "from": 14,
-     "from_label": "Chapter 13"
-    }
-   ]
-  },
-  {
-   "chapter": 17,
-   "label": "Chapter 16",
-   "people": [
-    {
-     "name": "Margery",
-     "also": [],
-     "line": "…“here are no knights, none at all, nor indeed anybody but me and my old dame Margery who look after the castle while the family are away visiting cousins, though we should be glad if they had taken us too for a change of air would do us…",
-     "from": 17,
-     "from_label": "Chapter 16"
-    }
-   ]
-  },
-  {
-   "chapter": 20,
-   "label": "Chapter 19",
-   "people": [
-    {
-     "name": "Baldry",
-     "also": [],
-     "line": "The Sorrows of Baldry 107",
      "from": 2,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 31,
-   "label": "Chapter 30",
-   "people": [
+     "from_label": "Part II"
+    },
     {
      "name": "Lady Gwendoline",
      "also": [],
      "line": "“Good, my lord,” said the squire, “’tis likely that the Lady Gwendoline did but tell him to chase himself.",
-     "from": 31,
-     "from_label": "Chapter 30"
+     "from": 2,
+     "from_label": "Part II"
     }
    ]
   },
   {
-   "chapter": 38,
-   "label": "Chapter 37",
-   "people": [
-    {
-     "name": "Sir Bevis",
-     "also": [],
-     "line": "“To the famed Sir Bevis, Lord of the King’s marches,” replied the steward, who had followed him in and who now seemed to think this a case for discretion.",
-     "from": 38,
-     "from_label": "Chapter 37"
-    }
-   ]
-  },
-  {
-   "chapter": 40,
-   "label": "Chapter 39",
-   "people": [
-    {
-     "name": "Queen Mab",
-     "also": [],
-     "line": "It belonged originally to a cousin of Queen Mab; he used it to clear up some family trouble.",
-     "from": 40,
-     "from_label": "Chapter 39"
-    }
-   ]
-  },
-  {
-   "chapter": 42,
-   "label": "Chapter 41",
+   "chapter": 3,
+   "label": "Part III",
    "people": [
     {
      "name": "Sir Giles",
      "also": [],
      "line": "They halted for about half an hour at an inn to rest the horses and have breakfast; Sir Giles told the host to send the bill in to the Chancellor of the Exchequer.",
-     "from": 42,
-     "from_label": "Chapter 41"
-    }
-   ]
-  },
-  {
-   "chapter": 43,
-   "label": "Chapter 42",
-   "people": [
+     "from": 3,
+     "from_label": "Part III"
+    },
     {
      "name": "Lady Ermyntrude",
      "also": [],
-     "line": "“Your betrothed, the Lady Ermyntrude, can look after these little ones, for the hour is late, and we would have them to sit at our evening meal.",
-     "from": 43,
-     "from_label": "Chapter 42"
-    }
-   ]
-  },
-  {
-   "chapter": 47,
-   "label": "Chapter 46",
-   "people": [
+     "line": "With the assistance of a couple of maids, Sylvia and Joe were soon tubbed and scrubbed and then seated, each wrapped in a sheet, awaiting the decision of the Lady Ermyntrude, who took clothes seriously.",
+     "from": 3,
+     "from_label": "Part III"
+    },
     {
      "name": "Lord Chancellor",
      "also": [],
      "line": "Gorbo was brought in, loaded with an almost unnecessary length of chain, and stood before the Lord Chancellor, who was to conduct the case.",
-     "from": 47,
-     "from_label": "Chapter 46"
-    }
-   ]
-  },
-  {
-   "chapter": 50,
-   "label": "Chapter 49",
-   "people": [
+     "from": 3,
+     "from_label": "Part III"
+    },
+    {
+     "name": "Sir Bevis",
+     "also": [],
+     "line": "“To the famed Sir Bevis, Lord of the King’s marches,” replied the steward, who had followed him in and who now seemed to think this a case for discretion.",
+     "from": 3,
+     "from_label": "Part III"
+    },
+    {
+     "name": "Queen Mab",
+     "also": [],
+     "line": "It belonged originally to a cousin of Queen Mab; he used it to clear up some family trouble.",
+     "from": 3,
+     "from_label": "Part III"
+    },
     {
      "name": "Lord Buscoe",
      "also": [],
      "line": "As the late Lord Buscoe said to one who expostulated with him for coming to dinner in plus-fours, you cannot disguise a gentleman.",
-     "from": 50,
-     "from_label": "Chapter 49"
-    }
-   ]
-  },
-  {
-   "chapter": 60,
-   "label": "Chapter 59",
-   "people": [
+     "from": 3,
+     "from_label": "Part III"
+    },
     {
      "name": "Sir Bors",
      "also": [],
      "line": "The medallion was a tasteful thing, representing a man in full armour mending a saucepan (Sir Bors, a tinker knighted on the field of battle).",
-     "from": 60,
-     "from_label": "Chapter 59"
+     "from": 3,
+     "from_label": "Part III"
     }
    ]
   }

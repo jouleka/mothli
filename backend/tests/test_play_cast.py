@@ -98,3 +98,17 @@ def test_a_book_without_speakers_or_persons_is_left_out():
     prose = [{"ordinal": 1, "title": "I", "text": "It was a dark night. Nobody spoke."},
              {"ordinal": 2, "title": "II", "text": "PROOF. Nothing follows.\n\nCOROLLARY. Nothing again."}]
     assert dialogue_cast(prose) is None
+
+
+def test_a_joint_speech_is_each_speakers_first_words():
+    """The break it catches: "CORNELIUS and VOLTEMAND." crediting no one, so both are listed scenes
+    later than they first speak (Hamlet, Act I, Scene II)."""
+    scene_one = ("SCENE I. A hall.\n\nCLAUDIO.\nGo, both of you.\nCORNELIUS and VOLTEMAND.\nIn that we show our duty.\n"
+                 "CLAUDIO.\nFarewell.\nROSA.\nAnd I?\nCLAUDIO.\nStay.\nROSA.\nI stay.\nROSA.\nStill.\n\nACT II\n")
+    scene_two = ("SCENE I. The road.\n\nVOLTEMAND.\nWe are back.\nCORNELIUS.\nWith news.\nVOLTEMAND.\nGood news.\n"
+                 "CORNELIUS.\nIndeed.\n")
+    sections, _units = play_cast([{"ordinal": 1, "title": "THE TEST", "text": FRONT.replace("A MESSENGER", "CORNELIUS, a courtier\nVOLTEMAND, a courtier")},
+                                  {"ordinal": 2, "title": "SCENE I", "text": scene_one},
+                                  {"ordinal": 3, "title": "SCENE I", "text": scene_two}])
+    first = {person["name"]: section["label"] for section in sections for person in section["people"]}
+    assert first["Cornelius"] == first["Voltemand"] == "Act I, Scene I"

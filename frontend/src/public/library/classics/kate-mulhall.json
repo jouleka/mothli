@@ -11,7 +11,7 @@
  ],
  "minutes": 317,
  "short": "Kate Mulhall",
- "chapters": 8,
+ "chapters": 7,
  "cover": true,
  "authors": [
   {
@@ -316,19 +316,6 @@
    "label": "Chapter VIII",
    "people": [
     {
-     "name": "Father Pelton",
-     "also": [],
-     "line": "Father Pelton took off his coat and joined Adam in some repairs made necessary by the rough going, and Sarah appeared on the scene ready to help.",
-     "from": 7,
-     "from_label": "Chapter VIII"
-    }
-   ]
-  },
-  {
-   "chapter": 8,
-   "label": "Chapter 8",
-   "people": [
-    {
      "name": "Trail",
      "also": [],
      "line": "Reaching the crest of the Continent at the South Pass, they camped a short distance off the Trail; and when morning came found banks of snow in the hollows and on the northern slopes, and thin ice in the camp bucket.",
@@ -353,15 +340,15 @@
      "name": "Clark",
      "also": [],
      "line": "The Indian guide pointed out the lodge of the Chief to Lewis and Clark, who halted the column; and dismounting a little distance off, approached it on foot.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Narcissa",
      "also": [],
      "line": "…I could bear up under all those things, sustained by the knowledge that it is in the service of the Master, were it not that I would be leaving behind to me the most precious thing on this earth—you, Narcissa, the idol of my affections.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Dr. McLoughlin",
@@ -369,15 +356,15 @@
       "Dr. John McLoughlin"
      ],
      "line": "That grand old autocrat Dr. John McLoughlin had word of our arrival, came out to meet us and in the most courtly manner but with unaffected ease and dignity, ushered us into his private apartments where he said we were to be his guests…",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Chief",
      "also": [],
      "line": "The explorers learned from these Indians that the big Chief of the tribe was encamped about two days' travel down the river, and that a messenger had already been dispatched to notify him of the arrival of these strange men in his country.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Rockies",
@@ -390,36 +377,36 @@
      "name": "Mr. Spalding",
      "also": [],
      "line": "Mr. Spalding died August 3, 1874, in his 71st year, and is buried in the Nez Perces country a few miles from Lewiston, Idaho.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Boston",
      "also": [],
      "line": "Wyeth, of Boston, who had organized a fur company to carry on that business in the Oregon Country; and had some forty or fifty men in his party.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Sacajawea",
      "also": [],
      "line": "…them as the wife of Toussaint Chaboneau, their French-Canadian guide, a young and handsome Indian woman of the Snake tribe—Sahcajahweah, meaning \"bird-woman,\" commonly known in later history by the shortened and simplified name \"Sacajawea.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Supreme Being",
      "also": [],
      "line": "…more than probable that they possessed a better knowledge of worshipping the Supreme Being than the poor and ignorant Indians—thoughts about which continued to agitate the minds of this truth-seeking tribe long after the departure of…",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Mr. Walker",
      "also": [],
      "line": "Anxious to see those aborigines from beyond the Rocky Mountains, Mr. Walker interviewed them and gives an interesting account of their appearance and the reason for their coming.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Judge Stephen Prentiss",
@@ -427,22 +414,22 @@
       "Judge Prentiss"
      ],
      "line": "She was the daughter of Judge Stephen Prentiss, a highly respected and well-to-do citizen of the Lake Region in New York State.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Mr. Sager",
      "also": [],
      "line": "Mr. Sager, a blacksmith, went in 1838 from Ohio to Missouri; in the fall of 1843 he moved to St. Joseph in that State, and in the spring of 1844 joined the Gillman party bound for the Oregon Country.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Mrs. Shaw",
      "also": [],
      "line": "The baby member of the family was in the care and custody of Mrs. Shaw, whose husband somewhat thoughtlessly asked Mrs. Whitman if she had any children of her own.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter VIII"
     }
    ]
   }

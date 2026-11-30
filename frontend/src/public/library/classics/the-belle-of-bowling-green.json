@@ -1,6 +1,6 @@
 {
  "slug": "the-belle-of-bowling-green",
- "rank": 186,
+ "rank": 181,
  "built": "2026-11-30",
  "pg": 76576,
  "title": "The Belle of Bowling Green",
@@ -12,7 +12,7 @@
  ],
  "minutes": 347,
  "short": "The Belle of Bowling Green",
- "chapters": 12,
+ "chapters": 11,
  "cover": true,
  "authors": [
   {
@@ -37,29 +37,29 @@
  ],
  "cast": [
   {
-   "chapter": 2,
-   "label": "Chapter 2",
+   "chapter": 1,
+   "label": "Chapter One",
    "people": [
     {
      "name": "Annette",
      "also": [],
      "line": "Now I must go home, for I know that Annette is already afraid, and there is the dinner to order.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Mrs. Bloommaert",
      "also": [],
      "line": "Mrs. Bloommaert spoke coldly.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Sapphira",
      "also": [],
      "line": "Sapphira, his only daughter, a girl of eighteen years old, was, however, its chief charm and attraction.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Aunt Carlita",
@@ -67,98 +67,98 @@
       "Carlita"
      ],
      "line": "Oh, yes, Carlita, I know!",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Gerardus",
      "also": [],
      "line": "Her mother-in-law always set her temper on edge with the claim vibrating through the two words “our Gerardus.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Peter",
      "also": [],
      "line": "Peter and Christopher are all Dutch; they that run may read them, but in Sapphira the Dutch and French are discreetly mingled.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Judge Bloommaert",
      "also": [],
      "line": "This information hurried the dinner a little, and Judge Bloommaert took his smoke very restlessly.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Christopher",
      "also": [],
      "line": "His wife and his daughter stood at his right hand, and at his left his son Christopher held aloft the torn and stained colours that had floated above “Bloommaert’s Men” through the heroic days of the War for Independence.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Kouba",
      "also": [],
      "line": "Kouba was not here to wait on your father when he left the house—why?",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Madame Bloommaert",
      "also": [],
      "line": "At every turn she was recognised and saluted, for Madame Bloommaert was part and parcel of the honour of the city, and her bright, handsome face with its coal-black eyes and eyebrows, and snow-white hair lying like mist upon its brown…",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Mrs. Clark",
      "also": [],
      "line": "Mrs. Clark read it, laughed, and then called her daughter Sally.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Sally",
      "also": [],
      "line": "Mrs. Clark read it, laughed, and then called her daughter Sally.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Elsie",
      "also": [],
      "line": "It kept the silver posset pan that had made the baby’s food half a century ago; the christening cups of her son Gerardus and her daughter Elsie; and two beautiful lacquered tea-caddies from India and China.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Judge Gerardus Bloommaert",
      "also": [],
      "line": "…there had been Bloommaerts living in the old Beaver Path, and in Bloommaert’s Valley, or Broad Street, and when Judge Gerardus Bloommaert, in 1790, built himself a handsome dwelling, he desired no finer site for it than the Bowling Green.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Uncle Gerard",
      "also": [],
      "line": "“If I had been able to get rid of you, I should have gone with grandmother to Uncle Gerard’s house this morning; and, considering the news, we should certainly have remained there all day.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Mr. Clinton",
      "also": [],
      "line": "“Indeed, I have hardly time for my afternoon pipe, for I promised Mr. Clinton to meet him at four o’clock.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     }
    ]
   },
   {
-   "chapter": 3,
-   "label": "Chapter 3",
+   "chapter": 2,
+   "label": "Chapter Two",
    "people": [
     {
      "name": "Leonard Murray",
@@ -166,22 +166,22 @@
       "Leonard"
      ],
      "line": "Leonard Murray is only one of many rich young men who are raising companies at their own expense.",
-     "from": 2,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "New York",
      "also": [],
-     "line": "Here’s to the heart of New York, That beats on the Bowling Green!",
+     "line": "Monday’s Daughters E VERY city has some locality to which its heroic and civic memories especially cling; and this locality in the city of New York is the historic acre of the Bowling Green.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter One"
     },
     {
      "name": "Chris",
      "also": [],
      "line": "With beaming eyes she acknowledged this token of his affection, and then touching a piece of pale blue ribbon tied through a buttonhole of his jacket, she asked: “Pray, Chris, who is now your patron saint?",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter Two"
     },
     {
      "name": "Mr. Justice",
@@ -189,36 +189,36 @@
       "Mr. Justice Bloommaert"
      ],
      "line": "It is an honour, Mr. Justice, a great honour, and we are very proud of it.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter Two"
     },
     {
      "name": "Mr. Washington Irving",
      "also": [],
      "line": "Even the elegant Mr. Washington Irving said their movements were ‘the poetry of motion.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter Two"
     },
     {
      "name": "Miss Selwyn",
      "also": [],
      "line": "And I said, ‘So soon now, Miss Selwyn, that this must be our good-bye, I think.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter Two"
     },
     {
      "name": "Colonel Rutgers",
      "also": [],
      "line": "Colonel Rutgers told me his estate in land and houses and ready cash might be worth seven hundred thousand dollars.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter Two"
     },
     {
      "name": "James Murray",
      "also": [],
      "line": "“His great-grandfather was a Highland Scot, and James Murray, his father, cared for nothing but money.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter Two"
     },
     {
      "name": "Mr. Attorney Willis",
@@ -226,49 +226,49 @@
       "Mr. Attorney"
      ],
      "line": "Well, Mr. Attorney, the law is supreme, but we must not forget that the essence of the law is justice.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter Two"
     },
     {
      "name": "Mr. Webster",
      "also": [],
      "line": "“As I came up Cedar Street I saw Mary Selwyn cutting roses in Mr. Webster’s garden.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter Two"
     },
     {
      "name": "Captain Bloommaert",
      "also": [],
      "line": "And she said ‘Good-morning, Captain Bloommaert; I hear you are soon for the ocean, and the enemy, and God be with you!",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter Two"
     },
     {
      "name": "Mr. Jefferson",
      "also": [],
      "line": "It was only a question as to the brand of wine Mr. Jefferson drank, that made him insult Colonel Wilde, and in consequence fight a duel which has left him a cripple for life.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter Two"
     },
     {
      "name": "Colonel Wilde",
      "also": [],
      "line": "It was only a question as to the brand of wine Mr. Jefferson drank, that made him insult Colonel Wilde, and in consequence fight a duel which has left him a cripple for life.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter Two"
     }
    ]
   },
   {
-   "chapter": 4,
-   "label": "Chapter 4",
+   "chapter": 3,
+   "label": "Chapter Three",
    "people": [
     {
      "name": "Sappha",
      "also": [],
      "line": "She knew they were from Leonard, and that there had been trouble, and she knew Sappha would never name pink roses to Leonard.",
-     "from": 3,
-     "from_label": "Chapter 3"
+     "from": 2,
+     "from_label": "Chapter Two"
     },
     {
      "name": "Aaron Burr",
@@ -276,8 +276,8 @@
       "Burr"
      ],
      "line": "“Sixteen were you when you went to the front in the last war, Gerardus; and Aaron Burr, who was no older, if as old, carried messages between Arnold and Montgomery through the thick of the fight at Quebec; and when Montgomery fell, little…",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "from": 3,
+     "from_label": "Chapter Three"
     },
     {
      "name": "General Hull",
@@ -286,265 +286,265 @@
       "Captain Hull"
      ],
      "line": "The American flag was flying on both sides of the Niagara River, and from the grandiloquent proclamation Hull had made the Canadians, and his first dispatches, it really appeared as if Canada had fallen.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "from": 3,
+     "from_label": "Chapter Three"
     },
     {
      "name": "Madame Jonaca Bloommaert",
      "also": [],
      "line": "Her daughter-in-law had many other cares and duties; but the war to Madame Jonaca Bloommaert was the pivot on which all her interests hung.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "from": 3,
+     "from_label": "Chapter Three"
     },
     {
      "name": "General Bloomfield",
      "also": [],
      "line": "In some dim, undefined way, she came in a moment to the conclusion that this bit of military movement had been effected by General Bloomfield, in order to please his friend.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "from": 3,
+     "from_label": "Chapter Three"
     },
     {
      "name": "Colonel Harsen",
      "also": [],
      "line": "I heard, also, that the company raised by Leonard Murray had joined Colonel Harsen’s artillery regiment, and offered their services as a body to the governor, and that it has been accepted.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "from": 3,
+     "from_label": "Chapter Three"
     }
    ]
   },
   {
-   "chapter": 5,
-   "label": "Chapter 5",
+   "chapter": 4,
+   "label": "Chapter Four",
    "people": [
     {
      "name": "Mr. Achille",
      "also": [
       "Achille"
      ],
-     "line": "CHAPTER FOUR Introduces Mr. Achille St. Ange O N the afternoon of November the twenty-fifth Annette was sitting with her grandmother in the comfortable, large living room which the elder woman loved.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "line": "Introduces Mr. Achille St. Ange O N the afternoon of November the twenty-fifth Annette was sitting with her grandmother in the comfortable, large living room which the elder woman loved.",
+     "from": 4,
+     "from_label": "Chapter Four"
     },
     {
      "name": "Ange",
      "also": [],
-     "line": "CHAPTER FOUR Introduces Mr. Achille St. Ange O N the afternoon of November the twenty-fifth Annette was sitting with her grandmother in the comfortable, large living room which the elder woman loved.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "line": "Introduces Mr. Achille St. Ange O N the afternoon of November the twenty-fifth Annette was sitting with her grandmother in the comfortable, large living room which the elder woman loved.",
+     "from": 4,
+     "from_label": "Chapter Four"
     },
     {
      "name": "Mr. Murray",
      "also": [],
      "line": "And let me tell you, Sappha, I liked our Christopher’s song, and also I liked the music Mr. Murray wrote for it.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter Four"
     },
     {
      "name": "Mr. Edward Livingston",
      "also": [],
      "line": "I was acquainted with Mr. Edward Livingston, a lawyer in New Orleans, and who himself had married a beautiful refugee from the great Haitian insurrection, and he advised me not to sell my plantation, as in view of the war I could not get…",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter Four"
     },
     {
      "name": "Mrs. Skaats",
      "also": [],
      "line": "And in all New York no one is more respected; no one more interesting and lovable than Mr. and Mrs. Skaats.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter Four"
     },
     {
      "name": "Captain Christopher Bloommaert",
      "also": [],
      "line": "Then, in the midst of their distress, comes into port one day Captain Christopher Bloommaert.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter Four"
     },
     {
      "name": "Madame Duval",
      "also": [],
      "line": "“Madame Duval barely catches them,” she said plaintively, “and I suppose there will be dancing to-night.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter Four"
     },
     {
      "name": "Mr. Skaats",
      "also": [],
      "line": "“Mr. Skaats is custodian of the City Hall, and this delightful old couple often entertain the judges, lawyers, and the councilmen at their dinner table; on which is always found the Hollandish dishes we are so rapidly forgetting.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter Four"
     },
     {
      "name": "Mrs. Saint-Ange",
      "also": [],
      "line": "I dare say he went with Peter to the theatre. ” “Grandmother had a visitor to-day—a grandson of Mrs. Saint-Ange.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter Four"
     },
     {
      "name": "Mr. Grinnel",
      "also": [],
      "line": "He had been dining at Mr. Grinnel’s the previous evening, and had afterwards gone to the theatre with a large party.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter Four"
     },
     {
      "name": "Madame Lafarge",
      "also": [],
      "line": "“And Madame Lafarge’s charges for making dresses are extravagant—the making is the worst.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "from": 4,
+     "from_label": "Chapter Four"
     }
    ]
   },
   {
-   "chapter": 6,
-   "label": "Chapter 6",
+   "chapter": 5,
+   "label": "Chapter Five",
    "people": [
     {
      "name": "Dr. Smith",
      "also": [],
      "line": "Those most familiar with his habits knew that he very much preferred the society of the Friendly Club, which met in the parlour of Dr. Smith’s house in Pine Street.",
-     "from": 6,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter Five"
     },
     {
      "name": "Captain Jones",
      "also": [],
      "line": "…by two naval victories, the British war frigate Frolic having been captured by Captain Jones, and the Macedonian by Commodore Decatur, and as the successful commanders were expected in New York during December, great preparations were…",
-     "from": 6,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter Five"
     },
     {
      "name": "Miss Bloommaert",
      "also": [],
      "line": "The polite little note added that there was plenty of room in the box for the judge and for Mrs. and Miss Bloommaert, and begged them to accept its convenience.",
-     "from": 6,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter Five"
     },
     {
      "name": "Mr. James Bruce",
      "also": [],
      "line": "“I must ask your indulgence, Mr. Murray,” he said politely, “but I am just now accompanying Mr. James Bruce in search of the sources of the Nile; and it is not easy to live between Egypt and the Bowling Green.",
-     "from": 6,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter Five"
     },
     {
      "name": "Captain Tim Barnard",
      "also": [],
      "line": "Captain Tim Barnard of the privateer General Armstrong , when chasing an enemy, talks to his ship, as an Arabian to his horse; urges her, entreats her to put forth all her speed, makes her promises of additional guns, or a new flag, and…",
-     "from": 6,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter Five"
     },
     {
      "name": "General Armstrong",
      "also": [],
      "line": "Captain Tim Barnard of the privateer General Armstrong , when chasing an enemy, talks to his ship, as an Arabian to his horse; urges her, entreats her to put forth all her speed, makes her promises of additional guns, or a new flag, and…",
-     "from": 6,
-     "from_label": "Chapter 6"
+     "from": 5,
+     "from_label": "Chapter Five"
     }
    ]
   },
   {
-   "chapter": 7,
-   "label": "Chapter 7",
+   "chapter": 6,
+   "label": "Chapter Six",
    "people": [
     {
      "name": "Mr. Burr",
      "also": [],
      "line": "I suppose they referred to Mr. Burr’s duelling episode.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     },
     {
      "name": "Mr. Hamilton",
      "also": [],
      "line": "Mr. Hamilton had slandered Mr. Burr in public and in private, and even while Mr. Burr supposed him to be his friend he had disseminated the unguarded sallies of his host while a guest at his dinner table.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     },
     {
      "name": "Elma",
      "also": [],
      "line": "Distracted were her uncle and aunt, and everywhere, far and near, Elma was sought.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     },
     {
      "name": "Mr. Vanderlyn",
      "also": [],
      "line": "I said so to Mr. Vanderlyn, and he laughed at the idea.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     },
     {
      "name": "Ring",
      "also": [],
      "line": "Very well indeed I knew Elma Sands, for she lived with her uncle and aunt Ring, who were tenants of mine for many years.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     },
     {
      "name": "Mr. King",
      "also": [],
      "line": "Half an hour afterwards Mr. King said this same thing to me; and I went home and considered the subject.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     },
     {
      "name": "Cheetham",
      "also": [],
      "line": "…delighted and grateful, and said so, and Achille added: “We must remember that Cheetham, who edited Hamilton’s newspaper, asked the public through that organ: ‘Is the Vice-President sunk so low as to submit to be insulted by General…",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     },
     {
      "name": "Mrs. Ryckman",
      "also": [],
      "line": "“He went to Philadelphia about some magazine he is editing; but I heard that he is coming back to board with Mrs. Ryckman.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     },
     {
      "name": "Mrs. Jane Renwick",
      "also": [],
      "line": "Mrs. Bloommaert had gone to drink a cup of tea with Mrs. Jane Renwick, and hear her talk of “poor Robert Burns,” who had sung of her as The Blue-Eyed Lassie .",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     },
     {
      "name": "Mr. Read",
      "also": [],
      "line": "Mr. King and Mr. Read and several other men of affairs and experience told me I had selected a lawyer who had no compeer in land and property business.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     },
     {
      "name": "General Hamilton",
      "also": [],
      "line": "…and grateful, and said so, and Achille added: “We must remember that Cheetham, who edited Hamilton’s newspaper, asked the public through that organ: ‘Is the Vice-President sunk so low as to submit to be insulted by General Hamilton?",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     },
     {
      "name": "Judge Lansing",
      "also": [],
      "line": "She turned then to Judge Lansing, but he had left the bench.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     },
     {
      "name": "Master Murray",
      "also": [],
      "line": "“Master Murray mighty dissatisfied like,” he added, and then he looked curiously in Sappha’s face.",
-     "from": 7,
-     "from_label": "Chapter 7"
+     "from": 6,
+     "from_label": "Chapter Six"
     }
    ]
   },
   {
-   "chapter": 8,
-   "label": "Chapter 8",
+   "chapter": 7,
+   "label": "Chapter Seven",
    "people": [
     {
      "name": "Mr. Gilson",
@@ -552,22 +552,22 @@
       "Gilson"
      ],
      "line": "McKenzie continued talking, unmindful of Gilson’s entrance, but Leonard heard above all he said the sneering taunt and scoffing laugh of the man he despised and disliked.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "Jonaca",
      "also": [],
      "line": "Madame was present, and took an eager interest in the affair, for the child had been called by her name; and she had with her the deed of a house in Cedar Street, which she was going to put into the little Jonaca’s hand.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "McKenzie",
      "also": [],
      "line": "Then Leonard went with McKenzie, and after the little formalities with the men present in the guard-room were over, Leonard and McKenzie took chairs to an open window and began their consultation.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "Gouverneur Morris",
@@ -575,98 +575,98 @@
       "Mr. Morris"
      ],
      "line": "It is this: I can get you active employment with Gouverneur Morris, Simeon De Witt, and John Rutherford, who are busy yet in perfecting their plans for the streets of the future New York.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "General Moreau",
      "also": [],
      "line": "Did you hear that General Moreau is going back to Europe to join the allies?",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "Joanna de Vries",
      "also": [],
      "line": "Annette’s cousins, the Verplancks and the Van Burens, and her aunt, Joanna de Vries, speedily followed them, but it was only the women of the families that entered the house; the men hastened back to Broadway and the Battery to hear and to…",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "Captain King",
      "also": [],
      "line": "I be lieve the report, for it came by the privateer Tartar , Captain King.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "General Izard",
      "also": [],
      "line": "General Izard is an active and zealous officer.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "Mr. Burr Had",
      "also": [],
      "line": "Mr. Burr Had a tongue and a pen, as well as Mr. Hamilton.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "King Louis",
      "also": [],
      "line": "“Oh, but De Singeron was a gallant officer of King Louis!",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "Monsieur Auguste Louis de Singeron",
      "also": [],
      "line": "However, when Achille and I are married Achille will have to give up many things, and Monsieur Auguste Louis de Singeron will be one of them.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "Captain Lawrence",
      "also": [],
      "line": "It was while these Battery defences were being constructed that the city gave one of its usual great entertainments to Captain Lawrence, who in the Hornet had captured the British brig-of-war Peacock .",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "General Harrison",
      "also": [],
      "line": "General Harrison’s victory over Tecumseh followed, and these two successes had a special claim on the thankfulness of New York City and State; for “they gave security and repose to two hundred thousand families, who a week before then…",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "Madame Rutgers",
      "also": [],
      "line": "Here comes Madame Rutgers!",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "Dr. Romeyn",
      "also": [],
      "line": "And as they did so, they heard the embryo utterance of that remarkable “Bourbon speech” which he made a few days afterwards in Dr. Romeyn’s church in Cedar Street: “The Bourbons are restored.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "Miss Martin",
      "also": [],
      "line": "It is about Miss Martin.",
-     "from": 8,
-     "from_label": "Chapter 8"
+     "from": 7,
+     "from_label": "Chapter Seven"
     }
    ]
   },
   {
-   "chapter": 9,
-   "label": "Chapter 9",
+   "chapter": 8,
+   "label": "Chapter Eight",
    "people": [
     {
      "name": "Mr. Fisher",
@@ -674,35 +674,35 @@
       "Mr. Leonard Fisher"
      ],
      "line": "He turned quickly into Chambers Street, and saw Mr. Leonard Fisher coming towards him.",
-     "from": 9,
-     "from_label": "Chapter 9"
+     "from": 8,
+     "from_label": "Chapter Eight"
     },
     {
      "name": "Mr. Ogden",
      "also": [],
      "line": "…has been vapouring from Dan to Beersheba about your—cowardice, and your want of patriotism; and Mr. Ogden told me that when he instanced your frequent generous loans to the city Gilson laughed and said you had made forty per cent. on them.",
-     "from": 9,
-     "from_label": "Chapter 9"
+     "from": 8,
+     "from_label": "Chapter Eight"
     },
     {
      "name": "Doctor Stevens",
      "also": [],
      "line": "…the way met at least two painful incidents, which were not imagination: When opposite the City Hall Park he saw Doctor Stevens and his wife approaching him, and as soon as they perceived Leonard they crossed Broadway and entered the park.",
-     "from": 9,
-     "from_label": "Chapter 9"
+     "from": 8,
+     "from_label": "Chapter Eight"
     },
     {
      "name": "Mrs. Stevens",
      "also": [],
      "line": "…every one passing him without recognition; and I am sure he must have deserved the slight, or Doctor and Mrs. Stevens and Mr. Fisher would not have done so—on a Sunday, just coming out of church, too, when people ought to feel friendly.",
-     "from": 9,
-     "from_label": "Chapter 9"
+     "from": 8,
+     "from_label": "Chapter Eight"
     }
    ]
   },
   {
-   "chapter": 10,
-   "label": "Chapter 10",
+   "chapter": 9,
+   "label": "Chapter Nine",
    "people": [
     {
      "name": "Myron Hays",
@@ -710,132 +710,132 @@
       "Mr. Hays"
      ],
      "line": "He made all other arrangements for the duel, and Gilson promised that he and his friend Myron Hays would be on the ground at half-past seven the following morning.",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter Nine"
     },
     {
      "name": "De Singeron",
      "also": [],
      "line": "In spite of her complaints, he had lately spent all his days with De Singeron, who was now on the point of sailing for France; and the episode of Leonard’s duel had been specially aggravating, because she had not been taken into confidence…",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter Nine"
     },
     {
      "name": "Zavala",
      "also": [],
      "line": "Zavala answered, ‘It is most welcome to it, Señor.",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter Nine"
     },
     {
      "name": "General Jackson",
      "also": [],
      "line": "He himself had taken to the judge the information that Leonard was with General Jackson; and after this honourable certainty of her lover’s position he saw no reason for Sappha’s seclusion.",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter Nine"
     },
     {
      "name": "Mr. Goodrich",
      "also": [],
      "line": "Why, here comes Mr. Goodrich!",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter Nine"
     },
     {
      "name": "General Wilkinson",
      "also": [],
      "line": "For at noon that day Governor Claiborne and General Wilkinson, at the head of the American forces, entered New Orleans, and the French Commissioner Laussant gave up the keys of the City Hall to them.",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter Nine"
     },
     {
      "name": "Captain Ellis",
      "also": [],
      "line": "Many people say, because Captain Ellis is there.",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter Nine"
     },
     {
      "name": "Miss Bogardus",
      "also": [],
      "line": "How do you like Miss Bogardus?",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter Nine"
     },
     {
      "name": "Mr. Lang",
      "also": [],
      "line": "It is a great place of resort for the men of that quarter; but being Saturday night no one was there but Mr. Lang and Alderman Cebra; and they were just going to shut up the office when a pilot rushed in.",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter Nine"
     },
     {
      "name": "Miss Dellinger",
      "also": [],
      "line": "I went last night to Miss Dellinger’s concert and ball at the City Hotel.",
-     "from": 10,
-     "from_label": "Chapter 10"
+     "from": 9,
+     "from_label": "Chapter Nine"
     }
    ]
   },
   {
-   "chapter": 11,
-   "label": "Chapter 11",
+   "chapter": 10,
+   "label": "Chapter Ten",
    "people": [
     {
      "name": "Mrs. Livingston",
      "also": [],
      "line": "If she had only remained, I was going to tell her about Aglae Davezac, Mrs. Livingston’s lovely sister.",
-     "from": 11,
-     "from_label": "Chapter 11"
+     "from": 10,
+     "from_label": "Chapter Ten"
     },
     {
      "name": "Moray",
      "also": [],
      "line": "He went to the Earl of Moray, who had not been ‘out,’ and sold his estate to him on these conditions: To the third generation it was to be redeemable; but if not then ransomed it might be sold, though only to a purchaser bearing the name…",
-     "from": 11,
-     "from_label": "Chapter 11"
+     "from": 10,
+     "from_label": "Chapter Ten"
     }
    ]
   },
   {
-   "chapter": 12,
-   "label": "Chapter 12",
+   "chapter": 11,
+   "label": "Chapter Eleven",
    "people": [
     {
      "name": "Bowling Green",
      "also": [],
-     "line": "Lend me your names to conjure with, And bring back the fine old days— When the trade and wealth of the city Lay snugly the rivers between, And the homes of its merchant princes, Were built round the Bowling Green.",
+     "line": "Monday’s Daughters E VERY city has some locality to which its heroic and civic memories especially cling; and this locality in the city of New York is the historic acre of the Bowling Green.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter One"
     },
     {
      "name": "Gerard",
      "also": [],
      "line": "Gerard has gone with the little Van Sant girl; and of course Agatha Van Sant will be present.",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 11,
+     "from_label": "Chapter Eleven"
     },
     {
      "name": "Mr. Whitney",
      "also": [],
      "line": "…social loss; and when Stephen Whitney, who was a near neighbour of the Murrays, died in 1861, the prestige of its wealth departed, for Mr. Whitney was the richest man in New York, with the exception of some members of the Astor family.",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 11,
+     "from_label": "Chapter Eleven"
     },
     {
      "name": "Mrs. Agatha Van Sant",
      "also": [],
      "line": "I do not suppose the conductor would lift his baton until he saw Mrs. Agatha Van Sant enter her box; then, he would nod his satisfaction, and say with a lordly air, ‘Let the opera commence.",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 11,
+     "from_label": "Chapter Eleven"
     },
     {
      "name": "General Sam Houston",
      "also": [],
      "line": "Well, on this journey he met, in New Orleans, General Sam Houston.",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "from": 11,
+     "from_label": "Chapter Eleven"
     }
    ]
   }

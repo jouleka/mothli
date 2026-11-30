@@ -1,6 +1,6 @@
 {
  "slug": "one-woman",
- "rank": 88,
+ "rank": 87,
  "built": "2026-11-30",
  "pg": 57641,
  "title": "One Woman: Being the Second Part of a Romance of Sussex",
@@ -11,7 +11,7 @@
  ],
  "minutes": 352,
  "short": "One Woman",
- "chapters": 41,
+ "chapters": 40,
  "cover": true,
  "authors": [
   {
@@ -740,24 +740,18 @@
    "label": "Chapter XL",
    "people": [
     {
+     "name": "Tawney",
+     "also": [],
+     "line": "Wanted to join the Hammer-men or Manchesters with his friend Tawney; but I said No: every man his own job , and sent him off to the flying folk as air-mechanic.",
+     "from": 40,
+     "from_label": "Chapter XL"
+    },
+    {
      "name": "Mr. Er-um-ah",
      "also": [],
      "line": "\"Good evening, Mr. Er-um-ah!\" and rolled on down the road.",
      "from": 40,
      "from_label": "Chapter XL"
-    }
-   ]
-  },
-  {
-   "chapter": 41,
-   "label": "Chapter 41",
-   "people": [
-    {
-     "name": "Tawney",
-     "also": [],
-     "line": "Wanted to join the Hammer-men or Manchesters with his friend Tawney; but I said No: every man his own job , and sent him off to the flying folk as air-mechanic.",
-     "from": 41,
-     "from_label": "Chapter 41"
     }
    ]
   }

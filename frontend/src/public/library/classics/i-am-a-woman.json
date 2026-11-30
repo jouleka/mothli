@@ -1,6 +1,6 @@
 {
  "slug": "i-am-a-woman",
- "rank": 112,
+ "rank": 108,
  "built": "2026-11-30",
  "pg": 76178,
  "title": "I Am a Woman",
@@ -11,7 +11,7 @@
  ],
  "minutes": 308,
  "short": "I Am a Woman",
- "chapters": 20,
+ "chapters": 17,
  "cover": true,
  "authors": [
   {
@@ -36,156 +36,156 @@
  ],
  "cast": [
   {
-   "chapter": 3,
-   "label": "Chapter 1",
+   "chapter": 1,
+   "label": "Chapter One",
    "people": [
     {
      "name": "Laura",
      "also": [],
      "line": "He said everything he did was for Laura’s own good.",
-     "from": 3,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Marcie",
      "also": [],
      "line": "“I’m at West End and a hundred and first,” Marcie said when Laura got her.",
-     "from": 3,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Dr. Hollingsworth",
      "also": [],
      "line": "The next morning she was in the office of Dr. Hollingsworth, talking to his secretary.",
-     "from": 3,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Jean",
      "also": [],
      "line": "Jean was disposed to believe her, on a hunch.",
-     "from": 3,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Mr. Marquardt",
      "also": [],
      "line": "Mr. Marquardt doesn’t care, though.",
-     "from": 3,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Dr. Carstens",
      "also": [],
      "line": "He had two young assistants, Dr. Carstens and Dr. Hagstrom.",
-     "from": 3,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Dr. Hagstrom",
      "also": [],
      "line": "He had two young assistants, Dr. Carstens and Dr. Hagstrom.",
-     "from": 3,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Mrs. Proffitt",
      "also": [],
      "line": "Mrs. Proffitt.",
-     "from": 3,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Chapter One"
     },
     {
      "name": "Miss Lonelyhearts",
      "also": [],
      "line": "“You make me feel like Miss Lonelyhearts or something,” Laura said.",
-     "from": 3,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Chapter One"
     }
    ]
   },
   {
-   "chapter": 4,
-   "label": "Chapter 2",
+   "chapter": 2,
+   "label": "Chapter Two",
    "people": [
     {
      "name": "Burr",
      "also": [],
      "line": "I was there once with Burr.",
-     "from": 3,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Chapter One"
     }
    ]
   },
   {
-   "chapter": 6,
-   "label": "Chapter 4",
+   "chapter": 4,
+   "label": "Chapter Four",
    "people": [
     {
      "name": "Jack",
      "also": [],
      "line": "Jack could turn his wit on himself as well as on others.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 4,
+     "from_label": "Chapter Four"
     }
    ]
   },
   {
-   "chapter": 8,
-   "label": "Chapter 6",
+   "chapter": 6,
+   "label": "Chapter Six",
    "people": [
     {
      "name": "Dr. Smith",
      "also": [],
      "line": "“There is no Dr. Smith,” she said, taken aback.",
-     "from": 8,
-     "from_label": "Chapter 6"
+     "from": 6,
+     "from_label": "Chapter Six"
     }
    ]
   },
   {
-   "chapter": 9,
-   "label": "Chapter 7",
+   "chapter": 7,
+   "label": "Chapter Seven",
    "people": [
     {
      "name": "Beebo",
      "also": [],
      "line": "“Beebo’s a friend of mine.",
-     "from": 9,
-     "from_label": "Chapter 7"
+     "from": 7,
+     "from_label": "Chapter Seven"
     },
     {
      "name": "Sarah",
      "also": [],
      "line": "Sarah will be coming in in a minute—she’s the other secretary.",
-     "from": 3,
-     "from_label": "Chapter 1"
+     "from": 1,
+     "from_label": "Chapter One"
     }
    ]
   },
   {
-   "chapter": 10,
-   "label": "Chapter 8",
+   "chapter": 8,
+   "label": "Chapter Eight",
    "people": [
     {
      "name": "Nix",
      "also": [],
      "line": "Nix lifted his head but made no sound, only watching her as she advanced across the room on her tiptoes, her white slip gleaming as she passed through the light.",
-     "from": 10,
-     "from_label": "Chapter 8"
+     "from": 8,
+     "from_label": "Chapter Eight"
     },
     {
      "name": "Miss Prim",
      "also": [],
      "line": "“What were you last night, Miss Prim?",
-     "from": 10,
-     "from_label": "Chapter 8"
+     "from": 8,
+     "from_label": "Chapter Eight"
     }
    ]
   },
   {
-   "chapter": 13,
-   "label": "Chapter 11",
+   "chapter": 10,
+   "label": "Chapter Ten",
    "people": [
     {
      "name": "Mr. Merrill Landon",
@@ -193,41 +193,41 @@
       "Mr. Landon"
      ],
      "line": "“Is a Mr. Merrill Landon staying here?” she asked.",
-     "from": 13,
-     "from_label": "Chapter 11"
+     "from": 10,
+     "from_label": "Chapter Ten"
     },
     {
      "name": "Mr. Fleming",
      "also": [],
      "line": "“My friend, Mr. Fleming.”",
-     "from": 13,
-     "from_label": "Chapter 11"
+     "from": 10,
+     "from_label": "Chapter Ten"
     }
    ]
   },
   {
-   "chapter": 16,
-   "label": "Chapter 14",
+   "chapter": 13,
+   "label": "Chapter Thirteen",
    "people": [
     {
      "name": "Terry",
      "also": [],
      "line": "Oh, Terry!",
-     "from": 10,
-     "from_label": "Chapter 8"
+     "from": 8,
+     "from_label": "Chapter Eight"
     }
    ]
   },
   {
-   "chapter": 20,
-   "label": "Chapter 18",
+   "chapter": 17,
+   "label": "Chapter Seventeen",
    "people": [
     {
      "name": "Dutton",
      "also": [],
      "line": "Dutton, the sketch artist, was making a few bucks with the tourists.",
-     "from": 20,
-     "from_label": "Chapter 18"
+     "from": 17,
+     "from_label": "Chapter Seventeen"
     }
    ]
   }

@@ -11,7 +11,7 @@
  ],
  "minutes": 279,
  "short": "Bushy",
- "chapters": 42,
+ "chapters": 37,
  "cover": true,
  "authors": [
   {
@@ -35,80 +35,48 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "the opening pages",
-   "people": [
-    {
-     "name": "M. Westover",
-     "also": [],
-     "line": "Cynthia M. Westover",
-     "from": 1,
-     "from_label": "the opening pages"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "label": "Chapter 1",
+   "label": "Chapter I",
    "people": [
     {
      "name": "Bushy",
      "also": [],
-     "line": "Bushy is real, but she is no longer a little girl.",
-     "from": 3,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 4,
-   "label": "Chapter 2",
-   "people": [
+     "line": "The death of Mr. Block, which happened when Bushy was about four years old, caused an examination of the accounts, and it was discovered that he had, unknown to Bushy’s father, issued a large amount of paper in the firm’s name.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
     {
      "name": "Mr. Sukolt",
      "also": [],
-     "line": "“Lie close and cling tight,” cried Mr. Sukolt, just as he, too, went out of sight 54",
-     "from": 4,
-     "from_label": "Chapter 2"
+     "line": "Mr. Sukolt was of the firm of Sukolt & Block, the largest iron foundry of the State.",
+     "from": 1,
+     "from_label": "Chapter I"
     },
-    {
-     "name": "Shanks",
-     "also": [],
-     "line": "“‘ Go ’way, Shanks; you talked loud, too ’” 36",
-     "from": 4,
-     "from_label": "Chapter 2"
-    }
-   ]
-  },
-  {
-   "chapter": 5,
-   "label": "Chapter 3",
-   "people": [
     {
      "name": "Mrs. Golden",
      "also": [],
      "line": "His intention had been to leave Bushy for three or four years in the care of a Mrs. Golden, a dear friend of the family.",
-     "from": 5,
-     "from_label": "Chapter 3"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Mr. Block",
      "also": [],
      "line": "The death of Mr. Block, which happened when Bushy was about four years old, caused an examination of the accounts, and it was discovered that he had, unknown to Bushy’s father, issued a large amount of paper in the firm’s name.",
-     "from": 5,
-     "from_label": "Chapter 3"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Tommy Tiddles",
      "also": [],
      "line": "Mrs. Golden tucked Bushy safely into her little cot, knowing well that the child was thinking much more about naughty Tommy Tiddles and his bear story than about her prayers.",
-     "from": 5,
-     "from_label": "Chapter 3"
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 6,
-   "label": "Chapter 4",
+   "chapter": 2,
+   "label": "Chapter II",
    "people": [
     {
      "name": "Tom Cole",
@@ -116,106 +84,113 @@
       "Tom"
      ],
      "line": "But on the day before his departure, as Tom Cole, who was going with Mr. Sukolt as a driver, was loading the wagon with the necessary articles for such a journey, Bushy was found rolled up in some blankets that were to be put into the…",
-     "from": 5,
-     "from_label": "Chapter 3"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Ned",
      "also": [],
      "line": "It was not long before Shanks became the fourth one in this family—not counting Pete, the cat, Rover, the dog, and Ned, the pony, every one of which Bushy considered quite as important as herself.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "Pete",
      "also": [],
      "line": "Bushy loved Pete, for that was his name, more than she did anything else in the world, except her father.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 2,
+     "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 7,
-   "label": "Chapter 5",
+   "chapter": 3,
+   "label": "Chapter III",
    "people": [
     {
      "name": "Rover",
      "also": [],
      "line": "It was not long before Shanks became the fourth one in this family—not counting Pete, the cat, Rover, the dog, and Ned, the pony, every one of which Bushy considered quite as important as herself.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 2,
+     "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 8,
-   "label": "Chapter 6",
+   "chapter": 4,
+   "label": "Chapter IV",
    "people": [
+    {
+     "name": "Shanks",
+     "also": [],
+     "line": "It was not long before Shanks became the fourth one in this family—not counting Pete, the cat, Rover, the dog, and Ned, the pony, every one of which Bushy considered quite as important as herself.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
     {
      "name": "Mac",
      "also": [],
      "line": "Mac was a Southerner, who did not believe in the slaves being made free, and on more occasions than one Mr. Sukolt had cautioned him to keep his opinions to himself.",
-     "from": 8,
-     "from_label": "Chapter 6"
+     "from": 4,
+     "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 9,
-   "label": "Chapter 7",
+   "chapter": 5,
+   "label": "Chapter V",
    "people": [
     {
      "name": "Mr. Robinson",
      "also": [],
      "line": "Next day Mr. Robinson, whose camp she had gone to, told her father all about it.",
-     "from": 9,
-     "from_label": "Chapter 7"
+     "from": 5,
+     "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 12,
-   "label": "Chapter 10",
+   "chapter": 8,
+   "label": "Chapter VIII",
    "people": [
     {
      "name": "Billy",
      "also": [],
      "line": "Billy was a prairie-dog that Bushy had drowned out of his home over six months before.",
-     "from": 12,
-     "from_label": "Chapter 10"
+     "from": 8,
+     "from_label": "Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 14,
-   "label": "Chapter 12",
+   "chapter": 10,
+   "label": "Chapter X",
    "people": [
     {
      "name": "Spott",
      "also": [],
      "line": "Stone Gulch. —Spott has hurt her foot and limps dreadfully.",
-     "from": 14,
-     "from_label": "Chapter 12"
+     "from": 10,
+     "from_label": "Chapter X"
     }
    ]
   },
   {
-   "chapter": 15,
-   "label": "Chapter 13",
+   "chapter": 11,
+   "label": "Chapter XI",
    "people": [
     {
      "name": "Miss Cook",
      "also": [],
      "line": "“If you don’t mind, Miss Cook, I prefer my drinks not mixed; I will take first the soup and then the water.”",
-     "from": 15,
-     "from_label": "Chapter 13"
+     "from": 11,
+     "from_label": "Chapter XI"
     }
    ]
   },
   {
-   "chapter": 16,
-   "label": "Chapter 14",
+   "chapter": 12,
+   "label": "Chapter XII",
    "people": [
     {
      "name": "Mlle. Bushy Sukolt",
@@ -223,234 +198,234 @@
       "Mlle. Bushy"
      ],
      "line": "We will now present to you Mlle. Bushy Sukolt, famous not so much for her beauty as for being the only child in camp.",
-     "from": 16,
-     "from_label": "Chapter 14"
+     "from": 12,
+     "from_label": "Chapter XII"
     }
    ]
   },
   {
-   "chapter": 17,
-   "label": "Chapter 15",
+   "chapter": 13,
+   "label": "Chapter XIII",
    "people": [
     {
      "name": "General Putnam",
      "also": [],
      "line": "The miners to this day tell about Bushy’s ride, and say General Putnam’s break-neck plunge down the rocks with the British after him was nothing compared to Bushy’s leap with the pack of howling wolves at her heels.",
-     "from": 17,
-     "from_label": "Chapter 15"
+     "from": 13,
+     "from_label": "Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 20,
-   "label": "Chapter 18",
+   "chapter": 16,
+   "label": "Chapter XVI",
    "people": [
     {
      "name": "Padre",
      "also": [],
      "line": "…began to tremble, and at last, realizing that Pete would never play with her any more, she got up, and slipping her hand in her father’s, looked up with tears streaming from her eyes and said: “What’s the weason, Padre; what’s the weason?”",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "Mr. Tree",
      "also": [],
      "line": "“Well, I’m much obliged to you, Mr. Tree,” said Bushy, as she scrambled to her feet and looked down the precipice where she would surely have fallen several hundred feet had not her buckskin blouse been clutched by the queer-looking…",
-     "from": 20,
-     "from_label": "Chapter 18"
+     "from": 16,
+     "from_label": "Chapter XVI"
     }
    ]
   },
   {
-   "chapter": 22,
-   "label": "Chapter 20",
+   "chapter": 18,
+   "label": "Chapter XVIII",
    "people": [
     {
      "name": "Jip",
      "also": [],
      "line": "Jip, for that was the new horse’s name, turned his head and looked appealingly at the child who thought he was not good enough for her.",
-     "from": 22,
-     "from_label": "Chapter 20"
+     "from": 18,
+     "from_label": "Chapter XVIII"
     },
     {
      "name": "Bill",
      "also": [],
      "line": "Over his head on a pine board was written in big letters, “Bill, the horse-thief—to be cut down at nine o’clock to-morrow.",
-     "from": 8,
-     "from_label": "Chapter 6"
+     "from": 4,
+     "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 28,
-   "label": "Chapter 26",
+   "chapter": 24,
+   "label": "Chapter XXIV",
    "people": [
     {
      "name": "Willie",
      "also": [],
      "line": "She started to climb down from the wagon when she saw Willie’s mother smiling at her.",
-     "from": 28,
-     "from_label": "Chapter 26"
+     "from": 24,
+     "from_label": "Chapter XXIV"
     },
     {
      "name": "Mr. Goodwin",
      "also": [],
      "line": "…right,” said Shanks after examining the cut on Willie’s head; “and your wife, Mr. Goodwin,” he added, turning to Willie’s father, “will be herself in a little while; I imagine she fainted more from fright than from the blow on the head.”",
-     "from": 28,
-     "from_label": "Chapter 26"
+     "from": 24,
+     "from_label": "Chapter XXIV"
     }
    ]
   },
   {
-   "chapter": 31,
-   "label": "Chapter 29",
+   "chapter": 27,
+   "label": "Chapter XXVII",
    "people": [
     {
      "name": "Mrs. Goodwin",
      "also": [],
      "line": "Mrs. Goodwin and Willie had been carried back around a turn in the tunnel where the flames could not reach them, but they came very near suffocating.",
-     "from": 31,
-     "from_label": "Chapter 29"
+     "from": 27,
+     "from_label": "Chapter XXVII"
     }
    ]
   },
   {
-   "chapter": 32,
-   "label": "Chapter 30",
+   "chapter": 28,
+   "label": "Chapter XXVIII",
    "people": [
     {
      "name": "Mr. Richards",
      "also": [],
      "line": "“Oh! you are Mr. Sukolt’s little girl, are you?” inquired Mr. Richards, the owner of the store, and he smiled and leaned over to shake her by the hand.",
-     "from": 32,
-     "from_label": "Chapter 30"
+     "from": 28,
+     "from_label": "Chapter XXVIII"
     }
    ]
   },
   {
-   "chapter": 33,
-   "label": "Chapter 31",
+   "chapter": 29,
+   "label": "Chapter XXIX",
    "people": [
     {
      "name": "Mary",
      "also": [],
      "line": "It was little Mary, the pet of the school.",
-     "from": 33,
-     "from_label": "Chapter 31"
+     "from": 29,
+     "from_label": "Chapter XXIX"
     },
     {
      "name": "Mike",
      "also": [],
      "line": "Mike slipped out and soon brought the missing bundle, and by invitation of Mr. Sukolt the whole team of “steal sticks” went to the tent, where the children remained an hour to console Bushy on the disaster that had befallen her first pair…",
-     "from": 32,
-     "from_label": "Chapter 30"
+     "from": 28,
+     "from_label": "Chapter XXVIII"
     }
    ]
   },
   {
-   "chapter": 34,
-   "label": "Chapter 32",
+   "chapter": 30,
+   "label": "Chapter XXX",
    "people": [
     {
      "name": "Margarette",
      "also": [],
      "line": "Margarette, for that was the little one’s name, hid her face in Bushy’s lap and began to cry.",
-     "from": 34,
-     "from_label": "Chapter 32"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Mr. Teacher",
      "also": [],
      "line": "“Good-morning, Mr. Teacher,” said Bushy as she bounded into the school-room at eight o’clock and landed in front of the funny desk, behind which the little man sat writing.",
-     "from": 34,
-     "from_label": "Chapter 32"
+     "from": 30,
+     "from_label": "Chapter XXX"
     }
    ]
   },
   {
-   "chapter": 35,
-   "label": "Chapter 33",
+   "chapter": 31,
+   "label": "Chapter XXXI",
    "people": [
     {
      "name": "White Face",
      "also": [],
      "line": "Quick in her instinct, she determined to try the leap, and lash after lash fell on the fat side of White Face, the rawhide cutting into her flesh now as if applied with a man’s strong arm instead of a little girl’s.",
-     "from": 35,
-     "from_label": "Chapter 33"
+     "from": 31,
+     "from_label": "Chapter XXXI"
     }
    ]
   },
   {
-   "chapter": 36,
-   "label": "Chapter 34",
+   "chapter": 32,
+   "label": "Chapter XXXII",
    "people": [
     {
      "name": "Mollie",
      "also": [],
      "line": "Mollie and Bushy had, until this time, simply looked at each other; but Johnny, a boy of eight, had made up with Bushy on the first day, and helped carry the leaves, and drove nails, and tagged after Bushy wherever she went.",
-     "from": 36,
-     "from_label": "Chapter 34"
+     "from": 32,
+     "from_label": "Chapter XXXII"
     },
     {
      "name": "Johnny",
      "also": [],
      "line": "Mollie and Bushy had, until this time, simply looked at each other; but Johnny, a boy of eight, had made up with Bushy on the first day, and helped carry the leaves, and drove nails, and tagged after Bushy wherever she went.",
-     "from": 36,
-     "from_label": "Chapter 34"
+     "from": 32,
+     "from_label": "Chapter XXXII"
     },
     {
      "name": "Mr. Delaney",
      "also": [],
      "line": "Bushy was full of joy to learn that a Mr. Delaney had two girls and one boy in his family, and that Mr. Hogan, with his wife and a beautiful blue-eyed girl of seven, lived only a few yards from the place where Mr. Sukolt pitched his tent.",
-     "from": 36,
-     "from_label": "Chapter 34"
+     "from": 32,
+     "from_label": "Chapter XXXII"
     },
     {
      "name": "Belle",
      "also": [],
      "line": "Suddenly little Belle’s voice in a shrill scream brought both girls to their feet, and with blanched faces they rushed to the door and tried to get outside to see what was the matter.",
-     "from": 36,
-     "from_label": "Chapter 34"
+     "from": 32,
+     "from_label": "Chapter XXXII"
     },
     {
      "name": "Mr. Hogan",
      "also": [],
      "line": "Bushy was full of joy to learn that a Mr. Delaney had two girls and one boy in his family, and that Mr. Hogan, with his wife and a beautiful blue-eyed girl of seven, lived only a few yards from the place where Mr. Sukolt pitched his tent.",
-     "from": 36,
-     "from_label": "Chapter 34"
+     "from": 32,
+     "from_label": "Chapter XXXII"
     },
     {
      "name": "Mrs. Hogan",
      "also": [],
      "line": "She rushed over to Mrs. Hogan’s cabin and pounded on the door, but got no reply.",
-     "from": 36,
-     "from_label": "Chapter 34"
+     "from": 32,
+     "from_label": "Chapter XXXII"
     }
    ]
   },
   {
-   "chapter": 37,
-   "label": "Chapter 35",
+   "chapter": 33,
+   "label": "Chapter XXXIII",
    "people": [
     {
      "name": "Bob",
      "also": [],
      "line": "Bushy did not know what this meant until it was explained that old Bob had struck a rich vein of gold-bearing quartz that very afternoon.",
-     "from": 36,
-     "from_label": "Chapter 34"
+     "from": 32,
+     "from_label": "Chapter XXXII"
     },
     {
      "name": "California",
      "also": [],
      "line": "“You are all witnesses that this is no child’s play,” spoke up the California miner as he began to unbuckle his huge leather belt.",
-     "from": 37,
-     "from_label": "Chapter 35"
+     "from": 33,
+     "from_label": "Chapter XXXIII"
     }
    ]
   },
   {
-   "chapter": 40,
-   "label": "Chapter 38",
+   "chapter": 36,
+   "label": "Chapter XXXVI",
    "people": [
     {
      "name": "Mr. Hamilton",
@@ -458,28 +433,28 @@
       "Mr. Richard Hamilton"
      ],
      "line": "“Thank you,” replied Mr. Hamilton; “you will not regret placing her in the care of my mother.”",
-     "from": 40,
-     "from_label": "Chapter 38"
+     "from": 36,
+     "from_label": "Chapter XXXVI"
     }
    ]
   },
   {
-   "chapter": 41,
-   "label": "Chapter 39",
+   "chapter": 37,
+   "label": "Chapter XXXVII",
    "people": [
     {
      "name": "Walt",
      "also": [],
      "line": "An old fellow, named Walt, said he couldn’t stand it.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "Englishman",
      "also": [],
      "line": "Shanks, the big-hearted Englishman, who had grown to love Bushy as he might have loved a daughter, took her into his arms and murmured: “God help me, child! for the first time in my life, Bushy, I’m no good as a doctor.",
-     "from": 41,
-     "from_label": "Chapter 39"
+     "from": 37,
+     "from_label": "Chapter XXXVII"
     }
    ]
   }

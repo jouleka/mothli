@@ -41,49 +41,49 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "Chapter 1",
+   "label": "Chapter I",
    "people": [
     {
      "name": "Lucy",
      "also": [],
      "line": "“And a Cockney, besides!” said Lucy, who had been further saddened by the Signora’s unexpected accent.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Miss Bartlett",
      "also": [],
      "line": "“The Signora had no business to do it,” said Miss Bartlett, “no business at all.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mr. Beebe",
      "also": [],
      "line": "Why, it’s Mr. Beebe!",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Mr. Emerson",
      "also": [],
      "line": "Mr. Emerson was talking about it in the smoking-room, and knowing what I did, I encouraged him to make the offer again.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Miss Honeychurch",
      "also": [],
      "line": "I expect that you have forgotten us: Miss Bartlett and Miss Honeychurch, who were at Tunbridge Wells when you helped the Vicar of St. Peter’s that very cold Easter.”",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Rev. Cuthbert Eager",
      "also": [],
      "line": "…and red bottles of wine that ran between the English people; at the portraits of the late Queen and the late Poet Laureate that hung behind the English people, heavily framed; at the notice of the English church (Rev. Cuthbert Eager, M. A.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },
@@ -103,7 +103,7 @@
      "also": [],
      "line": "“This is my son,” said the old man; “his name’s George.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Sir Harry Otway",
@@ -193,7 +193,7 @@
      "also": [],
      "line": "Oh, Charlotte, we must stop now, however bad the rooms are.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Miss Alan",
@@ -228,7 +228,7 @@
      "also": [],
      "line": "Beyond them stood the unreliable Signora, bowing good-evening to her guests, and supported by ’Enery, her little boy, and Victorier, her daughter.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Lord Tennyson",
@@ -255,7 +255,7 @@
      "also": [],
      "line": "“My dear Lucia—”",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     },
     {
      "name": "Piazza Signoria",
@@ -301,7 +301,7 @@
     {
      "name": "Reverend Arthur Beebe",
      "also": [],
-     "line": "Chapter VI The Reverend Arthur Beebe, the Reverend Cuthbert Eager, Mr. Emerson, Mr. George Emerson, Miss Eleanor Lavish, Miss Charlotte Bartlett, and Miss Lucy Honeychurch Drive Out in Carriages to See a View; Italians Drive Them.",
+     "line": "The Reverend Arthur Beebe, the Reverend Cuthbert Eager, Mr. Emerson, Mr. George Emerson, Miss Eleanor Lavish, Miss Charlotte Bartlett, and Miss Lucy Honeychurch Drive Out in Carriages to See a View; Italians Drive Them.",
      "from": 6,
      "from_label": "Chapter VI"
     },
@@ -336,14 +336,14 @@
   },
   {
    "chapter": 8,
-   "label": "Chapter 8",
+   "label": "Chapter VIII",
    "people": [
     {
      "name": "Cecil",
      "also": [],
      "line": "“I am glad that Cecil is asking her this once more.”",
      "from": 8,
-     "from_label": "Chapter 8"
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Freddy",
@@ -357,14 +357,14 @@
      "also": [],
      "line": "He said: ‘Mr. Vyse is an ideal bachelor.",
      "from": 8,
-     "from_label": "Chapter 8"
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Mr. Flack",
      "also": [],
      "line": "He has bought Cissie and Albert from Mr. Flack!”",
      "from": 8,
-     "from_label": "Chapter 8"
+     "from_label": "Chapter VIII"
     }
    ]
   },
@@ -499,7 +499,7 @@
      "also": [],
      "line": "It made a curious little scene, this attempt of the Cockney to convey the grace and geniality of the South.",
      "from": 1,
-     "from_label": "Chapter 1"
+     "from_label": "Chapter I"
     }
    ]
   },

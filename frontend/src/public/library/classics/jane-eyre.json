@@ -12,7 +12,7 @@
  ],
  "minutes": 723,
  "short": "Jane Eyre",
- "chapters": 39,
+ "chapters": 38,
  "cover": true,
  "authors": [
   {
@@ -46,62 +46,62 @@
  ],
  "cast": [
   {
-   "chapter": 2,
+   "chapter": 1,
    "label": "Chapter I",
    "people": [
     {
      "name": "Mrs. Reed",
      "also": [],
      "line": "…indeed, in the leafless shrubbery an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further outdoor…",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Master Reed",
      "also": [],
      "line": "“Say, ‘What do you want, Master Reed?’” was the answer.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Master John",
      "also": [],
      "line": "What a fury to fly at Master John!”",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Madam Mope",
      "also": [],
      "line": "Madam Mope!” cried the voice of John Reed; then he paused: he found the room apparently empty.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Mr. Miles",
      "also": [],
      "line": "Mr. Miles, the master, affirmed that he would do very well if he had fewer cakes and sweetmeats sent him from home; but the mother’s heart turned from an opinion so harsh, and inclined rather to the more refined idea that John’s sallowness…",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 3,
+   "chapter": 2,
    "label": "Chapter II",
    "people": [
     {
      "name": "Bessie",
      "also": [],
      "line": "…to me was the coming home in the raw twilight, with nipped fingers and toes, and a heart saddened by the chidings of Bessie, the nurse, and humbled by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Miss Eyre",
      "also": [],
      "line": "“What shocking conduct, Miss Eyre, to strike a young gentleman, your benefactress’s son!",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
@@ -110,41 +110,41 @@
       "Abbot"
      ],
      "line": "Aid was near him: Eliza and Georgiana had run for Mrs. Reed, who was gone upstairs: she now came upon the scene, followed by Bessie and her maid Abbot.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Georgiana",
      "also": [],
      "line": "Aid was near him: Eliza and Georgiana had run for Mrs. Reed, who was gone upstairs: she now came upon the scene, followed by Bessie and her maid Abbot.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Eliza",
      "also": [],
      "line": "…to me was the coming home in the raw twilight, with nipped fingers and toes, and a heart saddened by the chidings of Bessie, the nurse, and humbled by the consciousness of my physical inferiority to Eliza, John, and Georgiana Reed.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Miss Jane",
      "also": [],
      "line": "“Miss Jane screamed so loud, ma’am,” pleaded Bessie.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Mr. Reed",
      "also": [],
      "line": "Mr. Reed had been dead nine years: it was in this chamber he breathed his last; here he lay in state; hence his coffin was borne by the undertaker’s men; and, since that day, a sense of dreary consecration had guarded it from frequent…",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 4,
+   "chapter": 3,
    "label": "Chapter III",
    "people": [
     {
@@ -154,95 +154,95 @@
       "Miss Jane Eyre"
      ],
      "line": "“Jane, I don’t like cavillers or questioners; besides, there is something truly forbidding in a child taking up her elders in that manner.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Mr. Lloyd",
      "also": [],
      "line": "…for instance, would have been), I scrutinised the face of the gentleman: I knew him; it was Mr. Lloyd, an apothecary, sometimes called in by Mrs. Reed when the servants were ailing: for herself and the children she employed a physician.",
-     "from": 4,
+     "from": 3,
      "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 5,
+   "chapter": 4,
    "label": "Chapter IV",
    "people": [
     {
      "name": "Miss Temple",
      "also": [],
      "line": "I shall send Miss Temple notice that she is to expect a new girl, so that there will be no difficulty about receiving her.",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Mr. Brocklehurst",
      "also": [],
      "line": "Mrs. Reed answered for me by an expressive shake of the head, adding soon, “Perhaps the less said on that subject the better, Mr. Brocklehurst.”",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Uncle Reed",
      "also": [],
      "line": "“What would Uncle Reed say to you, if he were alive?” was my scarcely voluntary demand.",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Miss Brocklehurst",
      "also": [],
      "line": "“Good-bye, Mr. Brocklehurst; remember me to Mrs. and Miss Brocklehurst, and to Augusta and Theodore, and Master Broughton Brocklehurst.”",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     },
     {
      "name": "Master Broughton Brocklehurst",
      "also": [],
      "line": "“Good-bye, Mr. Brocklehurst; remember me to Mrs. and Miss Brocklehurst, and to Augusta and Theodore, and Master Broughton Brocklehurst.”",
-     "from": 5,
+     "from": 4,
      "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 6,
+   "chapter": 5,
    "label": "Chapter V",
    "people": [
     {
      "name": "Miss Miller",
      "also": [],
      "line": "…been dead: then how old I was, what was my name, whether I could read, write, and sew a little: then she touched my cheek gently with her forefinger, and saying, “She hoped I should be a good child,” dismissed me along with Miss Miller.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Miss Scatcherd",
      "also": [],
      "line": "The only marked event of the afternoon was, that I saw the girl with whom I had conversed in the verandah dismissed in disgrace by Miss Scatcherd from a history class, and sent to stand in the middle of the large schoolroom.",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Miss Smith",
      "also": [],
      "line": "“The one with red cheeks is called Miss Smith; she attends to the work, and cuts out—for we make our own clothes, our frocks, and pelisses, and everything; the little one with black hair is Miss Scatcherd; she teaches history and grammar…",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     },
     {
      "name": "Madame Pierrot",
      "also": [],
      "line": "“Miss Scatcherd is hasty—you must take care not to offend her; Madame Pierrot is not a bad sort of person.”",
-     "from": 6,
+     "from": 5,
      "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 7,
+   "chapter": 6,
    "label": "Chapter VI",
    "people": [
     {
@@ -251,196 +251,196 @@
       "Helen"
      ],
      "line": "Still I felt that Helen Burns considered things by a light invisible to my eyes.",
-     "from": 7,
+     "from": 6,
      "from_label": "Chapter VI"
     }
    ]
   },
   {
-   "chapter": 8,
+   "chapter": 7,
    "label": "Chapter VII",
    "people": [
     {
      "name": "Lord Himself",
      "also": [],
      "line": "…Christians; to the torments of martyrs; to the exhortations of our blessed Lord Himself, calling upon His disciples to take up their cross and follow Him; to His warnings that man shall not live by bread alone, but by every word that…",
-     "from": 8,
+     "from": 7,
      "from_label": "Chapter VII"
     }
    ]
   },
   {
-   "chapter": 9,
+   "chapter": 8,
    "label": "Chapter VIII",
    "people": [
     {
      "name": "Mrs. Harden",
      "also": [],
      "line": "Mrs. Harden, be it observed, was the housekeeper: a woman after Mr. Brocklehurst’s own heart, made up of equal parts of whalebone and iron.",
-     "from": 9,
+     "from": 8,
      "from_label": "Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 10,
+   "chapter": 9,
    "label": "Chapter IX",
    "people": [
     {
      "name": "Mr. Bates",
      "also": [],
      "line": "While pondering this new idea, I heard the front door open; Mr. Bates came out, and with him was a nurse.",
-     "from": 10,
+     "from": 9,
      "from_label": "Chapter IX"
     }
    ]
   },
   {
-   "chapter": 11,
+   "chapter": 10,
    "label": "Chapter X",
    "people": [
     {
      "name": "Mrs. Fairfax",
      "also": [],
      "line": "…testimonial I accordingly received in about a month, forwarded a copy of it to Mrs. Fairfax, and got that lady’s reply, stating that she was satisfied, and fixing that day fortnight as the period for my assuming the post of governess in…",
-     "from": 11,
+     "from": 10,
      "from_label": "Chapter X"
     },
     {
      "name": "Missis",
      "also": [],
      "line": "“I’ve told Missis often my opinion about the child, and Missis agreed with me.",
-     "from": 3,
+     "from": 2,
      "from_label": "Chapter II"
     },
     {
      "name": "Mr. Eyre",
      "also": [],
      "line": "…are as much gentry as the Reeds are; for one day, nearly seven years ago, a Mr. Eyre came to Gateshead and wanted to see you; Missis said you were at school fifty miles off; he seemed so much disappointed, for he could not stay: he was…",
-     "from": 11,
+     "from": 10,
      "from_label": "Chapter X"
     },
     {
      "name": "Mr. John",
      "also": [],
      "line": "“Missis looks stout and well enough in the face, but I think she’s not quite easy in her mind: Mr. John’s conduct does not please her—he spends a deal of money.”",
-     "from": 11,
+     "from": 10,
      "from_label": "Chapter X"
     },
     {
      "name": "Miss Gryce",
      "also": [],
      "line": "Even when we finally retired for the night, the inevitable Miss Gryce was still my companion: we had only a short end of candle in our candlestick, and I dreaded lest she should talk till it was all burnt out; fortunately, however, the…",
-     "from": 11,
+     "from": 10,
      "from_label": "Chapter X"
     },
     {
      "name": "Mrs. Leaven",
      "also": [],
      "line": "“You’re not grown so very tall, Miss Jane, nor so very stout,” continued Mrs. Leaven.",
-     "from": 11,
+     "from": 10,
      "from_label": "Chapter X"
     }
    ]
   },
   {
-   "chapter": 12,
+   "chapter": 11,
    "label": "Chapter XI",
    "people": [
     {
      "name": "Mr. Rochester",
      "also": [],
      "line": "The present Mr. Rochester’s mother was a Fairfax, and second cousin to my husband: but I never presume on the connection—in fact, it is nothing to me; I consider myself quite in the light of an ordinary housekeeper: my employer is always…",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Adèle",
      "also": [],
      "line": "Adèle sang the canzonette tunefully enough, and with the naïveté of her age.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Sophie",
      "also": [],
      "line": "Sophie is my nurse; she came with me over the sea in a great ship with a chimney that smoked—how it did smoke!—and I was sick, and so was Sophie, and so was Mr. Rochester.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Miss Fairfax",
      "also": [],
      "line": "“Shall I have the pleasure of seeing Miss Fairfax to-night?",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Miss Varens",
      "also": [],
      "line": "I should have followed up my first inquiry, by asking in what way Miss Varens was connected with her; but I recollected it was not polite to ask too many questions: besides, I was sure to hear in time.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Madame Frédéric",
      "also": [],
      "line": "“With Madame Frédéric and her husband: she took care of me, but she is nothing related to me.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Miss Adela",
      "also": [],
      "line": "“Good morning, Miss Adela,” said Mrs. Fairfax.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Mademoiselle Adela",
      "also": [],
      "line": "…take pains with my accent, and imitating as closely as possible the pronunciation of my teacher, I had acquired a certain degree of readiness and correctness in the language, and was not likely to be much at a loss with Mademoiselle Adela.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Madame Fairfax",
      "also": [],
      "line": "She will be glad: nobody here understands her: Madame Fairfax is all English.",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     }
    ]
   },
   {
-   "chapter": 13,
+   "chapter": 12,
    "label": "Chapter XII",
    "people": [
     {
      "name": "Leah",
      "also": [],
      "line": "I say alone—Leah is a nice girl to be sure, and John and his wife are very decent people; but then you see they are only servants, and one can’t converse with them on terms of equality: one must keep them at due distance, for fear of…",
-     "from": 12,
+     "from": 11,
      "from_label": "Chapter XI"
     },
     {
      "name": "Mr. Carter",
      "also": [],
      "line": "…it; she entered, followed by Mrs. Fairfax, who repeated the news; adding that Mr. Carter the surgeon was come, and was now with Mr. Rochester: then she hurried out to give orders about tea, and I went upstairs to take off my things.",
-     "from": 13,
+     "from": 12,
      "from_label": "Chapter XII"
     }
    ]
   },
   {
-   "chapter": 14,
+   "chapter": 13,
    "label": "Chapter XIII",
    "people": [
     {
      "name": "Mr. Edward",
      "also": [],
      "line": "Mr. Rowland Rochester was not quite just to Mr. Edward; and perhaps he prejudiced his father against him.",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
@@ -449,47 +449,47 @@
       "Mr. Rowland"
      ],
      "line": "Mr. Rowland Rochester was not quite just to Mr. Edward; and perhaps he prejudiced his father against him.",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "Monsieur Edouard Fairfax de Rochester",
      "also": [],
      "line": "…angry, and made her sit still, she continued to talk incessantly of her “ami, Monsieur Edouard Fairfax de Rochester,” as she dubbed him (I had not before heard his prenomens), and to conjecture what presents he had brought her: for it…",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "Mademoiselle Eyre",
      "also": [],
      "line": "“N’est-ce pas, monsieur, qu’il y a un cadeau pour Mademoiselle Eyre dans votre petit coffre?”",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     }
    ]
   },
   {
-   "chapter": 16,
+   "chapter": 15,
    "label": "Chapter XV",
    "people": [
     {
      "name": "Pilot",
      "also": [],
      "line": "Two wax candles stood lighted on the table, and two on the mantelpiece; basking in the light and heat of a superb fire, lay Pilot—Adèle knelt near him.",
-     "from": 14,
+     "from": 13,
      "from_label": "Chapter XIII"
     },
     {
      "name": "Céline",
      "also": [],
      "line": "This passion Céline had professed to return with even superior ardour.",
-     "from": 16,
+     "from": 15,
      "from_label": "Chapter XV"
     }
    ]
   },
   {
-   "chapter": 17,
+   "chapter": 16,
    "label": "Chapter XVI",
    "people": [
     {
@@ -499,14 +499,14 @@
       "Miss Ingram"
      ],
      "line": "…Eshton and her three daughters—very elegant young ladies indeed; and there are the Honourable Blanche and Mary Ingram, most beautiful women, I suppose: indeed I have seen Blanche, six or seven years since, when she was a girl of eighteen.",
-     "from": 17,
+     "from": 16,
      "from_label": "Chapter XVI"
     },
     {
      "name": "Colonel Dent",
      "also": [],
      "line": "I believe there is quite a party assembled there; Lord Ingram, Sir George Lynn, Colonel Dent, and others.”",
-     "from": 17,
+     "from": 16,
      "from_label": "Chapter XVI"
     },
     {
@@ -515,41 +515,41 @@
       "Mrs. Eshton"
      ],
      "line": "“There are Mrs. Eshton and her three daughters—very elegant young ladies indeed; and there are the Honourable Blanche and Mary Ingram, most beautiful women, I suppose: indeed I have seen Blanche, six or seven years since, when she was a…",
-     "from": 17,
+     "from": 16,
      "from_label": "Chapter XVI"
     },
     {
      "name": "Mrs. Poole",
      "also": [],
      "line": "“Mrs. Poole,” said she, addressing Grace, “the servants’ dinner will soon be ready: will you come down?”",
-     "from": 17,
+     "from": 16,
      "from_label": "Chapter XVI"
     },
     {
      "name": "Sir George Lynn",
      "also": [],
      "line": "I believe there is quite a party assembled there; Lord Ingram, Sir George Lynn, Colonel Dent, and others.”",
-     "from": 17,
+     "from": 16,
      "from_label": "Chapter XVI"
     }
    ]
   },
   {
-   "chapter": 18,
+   "chapter": 17,
    "label": "Chapter XVII",
    "people": [
     {
      "name": "Blanche",
      "also": [],
      "line": "…dazzling arm be visible, and the delicate hand; omit neither diamond ring nor gold bracelet; portray faithfully the attire, aërial lace and glistening satin, graceful scarf and golden rose; call it ‘Blanche, an accomplished lady of rank.’",
-     "from": 17,
+     "from": 16,
      "from_label": "Chapter XVI"
     },
     {
      "name": "Louisa",
      "also": [],
      "line": "The second, Louisa, was taller and more elegant in figure; with a very pretty face, of that order the French term minois chiffoné : both sisters were fair as lilies.",
-     "from": 18,
+     "from": 17,
      "from_label": "Chapter XVII"
     },
     {
@@ -559,129 +559,129 @@
       "Mr. Frederick Lynn"
      ],
      "line": "Lady Lynn was a large and stout personage of about forty, very erect, very haughty-looking, richly dressed in a satin robe of changeful sheen: her dark hair shone glossily under the shade of an azure plume, and within the circlet of a band…",
-     "from": 18,
+     "from": 17,
      "from_label": "Chapter XVII"
     },
     {
      "name": "Theodore",
      "also": [],
      "line": "What tricks Theodore and I used to play on our Miss Wilsons, and Mrs. Greys, and Madame Jouberts!",
-     "from": 18,
+     "from": 17,
      "from_label": "Chapter XVII"
     },
     {
      "name": "Madame Joubert",
      "also": [],
      "line": "The best fun was with Madame Joubert: Miss Wilson was a poor sickly thing, lachrymose and low-spirited, not worth the trouble of vanquishing, in short; and Mrs. Grey was coarse and insensible; no blow took effect on her.",
-     "from": 18,
+     "from": 17,
      "from_label": "Chapter XVII"
     },
     {
      "name": "Miss Wilson",
      "also": [],
      "line": "The best fun was with Madame Joubert: Miss Wilson was a poor sickly thing, lachrymose and low-spirited, not worth the trouble of vanquishing, in short; and Mrs. Grey was coarse and insensible; no blow took effect on her.",
-     "from": 18,
+     "from": 17,
      "from_label": "Chapter XVII"
     },
     {
      "name": "Tedo",
      "also": [],
      "line": "“We did; and, Tedo, you know, I helped you in prosecuting (or persecuting) your tutor, whey-faced Mr. Vining—the parson in the pip, as we used to call him.",
-     "from": 18,
+     "from": 17,
      "from_label": "Chapter XVII"
     },
     {
      "name": "Mrs. Grey",
      "also": [],
      "line": "The best fun was with Madame Joubert: Miss Wilson was a poor sickly thing, lachrymose and low-spirited, not worth the trouble of vanquishing, in short; and Mrs. Grey was coarse and insensible; no blow took effect on her.",
-     "from": 18,
+     "from": 17,
      "from_label": "Chapter XVII"
     },
     {
      "name": "Mr. Vining",
      "also": [],
      "line": "“We did; and, Tedo, you know, I helped you in prosecuting (or persecuting) your tutor, whey-faced Mr. Vining—the parson in the pip, as we used to call him.",
-     "from": 18,
+     "from": 17,
      "from_label": "Chapter XVII"
     }
    ]
   },
   {
-   "chapter": 19,
+   "chapter": 18,
    "label": "Chapter XVIII",
    "people": [
     {
      "name": "Mr. Mason",
      "also": [],
      "line": "Mr. Mason, shivering as some one chanced to open the door, asked for more coal to be put on the fire, which had burnt out its flame, though its mass of cinder still shone hot and red.",
-     "from": 19,
+     "from": 18,
      "from_label": "Chapter XVIII"
     },
     {
      "name": "Sam",
      "also": [],
      "line": "“I have a curiosity to hear my fortune told: therefore, Sam, order the beldame forward.”",
-     "from": 19,
+     "from": 18,
      "from_label": "Chapter XVIII"
     },
     {
      "name": "Monsieur Rochester",
      "also": [],
      "line": "“Voilà Monsieur Rochester, qui revient!”",
-     "from": 19,
+     "from": 18,
      "from_label": "Chapter XVIII"
     },
     {
      "name": "Mr. Henry Lynn",
      "also": [],
      "line": "And then, to my great relief, Mr. Henry Lynn summoned them to the other side of the room, to settle some point about the deferred excursion to Hay Common.",
-     "from": 19,
+     "from": 18,
      "from_label": "Chapter XVIII"
     }
    ]
   },
   {
-   "chapter": 22,
+   "chapter": 21,
    "label": "Chapter XXI",
    "people": [
     {
      "name": "Robert",
      "also": [],
      "line": "“And are the family well at the house, Robert?”",
-     "from": 22,
+     "from": 21,
      "from_label": "Chapter XXI"
     },
     {
      "name": "Gibson",
      "also": [],
      "line": "John does not at all resemble his father, and I am glad of it: John is like me and like my brothers—he is quite a Gibson.",
-     "from": 22,
+     "from": 21,
      "from_label": "Chapter XXI"
     },
     {
      "name": "Lord Edwin Vere",
      "also": [],
      "line": "…me: I have had a specimen of it before in the trick you played me about Lord Edwin Vere: you could not bear me to be raised above you, to have a title, to be received into circles where you dare not show your face, and so you acted…",
-     "from": 22,
+     "from": 21,
      "from_label": "Chapter XXI"
     }
    ]
   },
   {
-   "chapter": 23,
+   "chapter": 22,
    "label": "Chapter XXII",
    "people": [
     {
      "name": "Queen Boadicea",
      "also": [],
      "line": "“You must see the carriage, Jane, and tell me if you don’t think it will suit Mrs. Rochester exactly; and whether she won’t look like Queen Boadicea, leaning back against those purple cushions.",
-     "from": 23,
+     "from": 22,
      "from_label": "Chapter XXII"
     }
    ]
   },
   {
-   "chapter": 24,
+   "chapter": 23,
    "label": "Chapter XXIII",
    "people": [
     {
@@ -690,26 +690,26 @@
       "Mrs. O’Gall"
      ],
      "line": "…render her; indeed I have already, through my future mother-in-law, heard of a place that I think will suit: it is to undertake the education of the five daughters of Mrs. Dionysius O’Gall of Bitternutt Lodge, Connaught, Ireland.",
-     "from": 24,
+     "from": 23,
      "from_label": "Chapter XXIII"
     }
    ]
   },
   {
-   "chapter": 25,
+   "chapter": 24,
    "label": "Chapter XXIV",
    "people": [
     {
      "name": "King Ahasuerus",
      "also": [],
      "line": "“Now, King Ahasuerus!",
-     "from": 25,
+     "from": 24,
      "from_label": "Chapter XXIV"
     }
    ]
   },
   {
-   "chapter": 27,
+   "chapter": 26,
    "label": "Chapter XXVI",
    "people": [
     {
@@ -718,67 +718,67 @@
       "Briggs"
      ],
      "line": "“My name is Briggs, a solicitor of —— Street, London.”",
-     "from": 27,
+     "from": 26,
      "from_label": "Chapter XXVI"
     }
    ]
   },
   {
-   "chapter": 28,
+   "chapter": 27,
    "label": "Chapter XXVII",
    "people": [
     {
      "name": "Hope",
      "also": [],
      "line": "“‘Go,’ said Hope, ‘and live again in Europe: there it is not known what a sullied name you bear, nor what a filthy burden is bound to you.",
-     "from": 28,
+     "from": 27,
      "from_label": "Chapter XXVII"
     },
     {
      "name": "Rowland",
      "also": [],
      "line": "My father and my brother Rowland knew all this; but they thought only of the thirty thousand pounds, and joined in the plot against me.",
-     "from": 28,
+     "from": 27,
      "from_label": "Chapter XXVII"
     },
     {
      "name": "Miss Mason",
      "also": [],
      "line": "My father said nothing about her money; but he told me Miss Mason was the boast of Spanish Town for her beauty: and this was no lie.",
-     "from": 28,
+     "from": 27,
      "from_label": "Chapter XXVII"
     }
    ]
   },
   {
-   "chapter": 29,
+   "chapter": 28,
    "label": "Chapter XXVIII",
    "people": [
     {
      "name": "Hannah",
      "also": [],
      "line": "“Yes, Hannah—a far larger country than England, where they talk in no other way.”",
-     "from": 29,
+     "from": 28,
      "from_label": "Chapter XXVIII"
     },
     {
      "name": "Mr. Oliver",
      "also": [],
      "line": "“Some were farm labourers; a good deal worked at Mr. Oliver’s needle-factory, and at the foundry.”",
-     "from": 29,
+     "from": 28,
      "from_label": "Chapter XXVIII"
     }
    ]
   },
   {
-   "chapter": 30,
+   "chapter": 29,
    "label": "Chapter XXIX",
    "people": [
     {
      "name": "Diana",
      "also": [],
      "line": "She wor the pictur’ o’ ye, Mary: Diana is more like your father.”",
-     "from": 29,
+     "from": 28,
      "from_label": "Chapter XXVIII"
     },
     {
@@ -787,66 +787,66 @@
       "Mr. Rivers"
      ],
      "line": "Old Mr. Rivers, she said, was a plain man enough, but a gentleman, and of as ancient a family as could be found.",
-     "from": 30,
+     "from": 29,
      "from_label": "Chapter XXIX"
     },
     {
      "name": "Miss Elliott",
      "also": [],
      "line": "Come to the sofa and sit down now, Miss Elliott.”",
-     "from": 30,
+     "from": 29,
      "from_label": "Chapter XXIX"
     }
    ]
   },
   {
-   "chapter": 31,
+   "chapter": 30,
    "label": "Chapter XXX",
    "people": [
     {
      "name": "Miss Oliver",
      "also": [],
      "line": "…year: her house is already furnished, very simply, but sufficiently, by the kindness of a lady, Miss Oliver; the only daughter of the sole rich man in my parish—Mr. Oliver, the proprietor of a needle-factory and iron-foundry in the valley.",
-     "from": 31,
+     "from": 30,
      "from_label": "Chapter XXX"
     }
    ]
   },
   {
-   "chapter": 32,
+   "chapter": 31,
    "label": "Chapter XXXI",
    "people": [
     {
      "name": "Miss Rosamond",
      "also": [],
      "line": "“Not to-night, Miss Rosamond, not to-night.”",
-     "from": 32,
+     "from": 31,
      "from_label": "Chapter XXXI"
     }
    ]
   },
   {
-   "chapter": 34,
+   "chapter": 33,
    "label": "Chapter XXXIII",
    "people": [
     {
      "name": "John Eyre",
      "also": [],
      "line": "…the carriage, and I sat back feverish and fagged, I remembered what, in the hurry of events, dark and bright, I had wholly forgotten—the letter of my uncle, John Eyre, to Mrs. Reed: his intention to adopt me and make me his legatee.",
-     "from": 25,
+     "from": 24,
      "from_label": "Chapter XXIV"
     }
    ]
   },
   {
-   "chapter": 35,
+   "chapter": 34,
    "label": "Chapter XXXIV",
    "people": [
     {
      "name": "Carlo",
      "also": [],
      "line": "…pastoral excursions: rain or fair, he would, when his hours of morning study were over, take his hat, and, followed by his father’s old pointer, Carlo, go out on his mission of love or duty—I scarcely know in which light he regarded it.",
-     "from": 31,
+     "from": 30,
      "from_label": "Chapter XXX"
     },
     {
@@ -856,54 +856,54 @@
       "Mr. Granby"
      ],
      "line": "“Rosamond Oliver,” said he, “is about to be married to Mr. Granby, one of the best connected and most estimable residents in S——, grandson and heir to Sir Frederic Granby: I had the intelligence from her father yesterday.”",
-     "from": 35,
+     "from": 34,
      "from_label": "Chapter XXXIV"
     }
    ]
   },
   {
-   "chapter": 38,
+   "chapter": 37,
    "label": "Chapter XXXVII",
    "people": [
     {
      "name": "Janet",
      "also": [],
      "line": "“Pass, Janet,” said he, making room for me to cross the stile: “go up home, and stay your weary little wandering feet at a friend’s threshold.”",
-     "from": 23,
+     "from": 22,
      "from_label": "Chapter XXII"
     },
     {
      "name": "Hindostanee",
      "also": [],
      "line": "He then went on to explain that Hindostanee was the language he was himself at present studying; that, as he advanced, he was apt to forget the commencement; that it would assist him greatly to have a pupil with whom he might again and…",
-     "from": 35,
+     "from": 34,
      "from_label": "Chapter XXXIV"
     }
    ]
   },
   {
-   "chapter": 39,
+   "chapter": 38,
    "label": "Chapter XXXVIII",
    "people": [
     {
      "name": "Lamb",
      "also": [],
      "line": "…which aims to fill a place in the first rank of those who are redeemed from the earth—who stand without fault before the throne of God, who share the last mighty victories of the Lamb, who are called, and chosen, and faithful.",
-     "from": 39,
+     "from": 38,
      "from_label": "Chapter XXXVIII"
     },
     {
      "name": "Captain Fitzjames",
      "also": [],
      "line": "Both Captain Fitzjames and Mr. Wharton love their wives, and are loved by them.",
-     "from": 39,
+     "from": 38,
      "from_label": "Chapter XXXVIII"
     },
     {
      "name": "Mr. Wharton",
      "also": [],
      "line": "Both Captain Fitzjames and Mr. Wharton love their wives, and are loved by them.",
-     "from": 39,
+     "from": 38,
      "from_label": "Chapter XXXVIII"
     }
    ]

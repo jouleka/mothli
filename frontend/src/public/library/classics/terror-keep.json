@@ -1,6 +1,6 @@
 {
  "slug": "terror-keep",
- "rank": 307,
+ "rank": 294,
  "built": "2026-11-30",
  "pg": 75949,
  "title": "Terror Keep",
@@ -12,7 +12,7 @@
  ],
  "minutes": 224,
  "short": "Terror Keep",
- "chapters": 22,
+ "chapters": 21,
  "cover": true,
  "authors": [
   {
@@ -58,7 +58,7 @@
       "Miss Belman",
       "Margaret"
      ],
-     "line": "CHAPTER I There were two subjects which irritated the mind of Margaret Belman as the Southern Express carried her towards Selford Junction and the branch-line train which crawled from the junction to Siltbury.",
+     "line": "There were two subjects which irritated the mind of Margaret Belman as the Southern Express carried her towards Selford Junction and the branch-line train which crawled from the junction to Siltbury.",
      "from": 1,
      "from_label": "Chapter I"
     },

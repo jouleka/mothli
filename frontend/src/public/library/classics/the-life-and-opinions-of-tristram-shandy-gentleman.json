@@ -1,6 +1,6 @@
 {
  "slug": "the-life-and-opinions-of-tristram-shandy-gentleman",
- "rank": 181,
+ "rank": 176,
  "built": "2026-11-30",
  "pg": 1079,
  "title": "The Life and Opinions of Tristram Shandy, Gentleman",
@@ -12,7 +12,7 @@
  ],
  "minutes": 743,
  "short": "The Life and Opinions of Tristram Shandy, Gentleman",
- "chapters": 315,
+ "chapters": 4,
  "cover": true,
  "authors": [
   {
@@ -42,1061 +42,363 @@
  "cast": [
   {
    "chapter": 2,
-   "label": "Chapter 2",
-   "people": [
-    {
-     "name": "Lord Chancellor",
-     "also": [],
-     "line": "…in all senses of the word, as much and as truly our fellow-creature as my Lord Chancellor of England. —He may be benefitted,—he may be injured,—he may obtain redress; in a word, he has all the claims and rights of humanity, which…",
-     "from": 2,
-     "from_label": "Chapter 2"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "label": "Chapter 3",
-   "people": [
-    {
-     "name": "Mr. Toby Shandy",
-     "also": [
-      "Toby"
-     ],
-     "line": "III T O my uncle Mr. Toby Shandy do I stand indebted for the preceding anecdote, to whom my father, who was an excellent natural philosopher, and much given to close reasoning upon the smallest matters, had oft, and heavily complained of…",
-     "from": 3,
-     "from_label": "Chapter 3"
-    }
-   ]
-  },
-  {
-   "chapter": 4,
-   "label": "Chapter 4",
-   "people": [
-    {
-     "name": "Mr. Horace",
-     "also": [
-      "Horace"
-     ],
-     "line": "…only of an epic poem or a tragedy;—(I forget which,) besides, if it was not so, I should beg Mr. Horace’s pardon;—for in writing what I have set about, I shall confine myself neither to his rules, nor to any man’s rules that ever lived.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    }
-   ]
-  },
-  {
-   "chapter": 5,
-   "label": "Chapter 5",
-   "people": [
-    {
-     "name": "Gentleman",
-     "also": [],
-     "line": "…months as any husband could in reason have expected,—was I Tristram Shandy , Gentleman, brought forth into this scurvy and disastrous world of ours.—I wish I had been born in the Moon, or in any of the planets, (except Jupiter or Saturn…",
-     "from": 5,
-     "from_label": "Chapter 5"
-    }
-   ]
-  },
-  {
-   "chapter": 7,
-   "label": "Chapter 7",
-   "people": [
-    {
-     "name": "Dr. Kunastrokius",
-     "also": [],
-     "line": "…in these kinds of fancies of his:—But every man to his own taste.—Did not Dr. Kunastrokius , that great man, at his leisure hours, take the greatest delight imaginable in combing of asses tails, and plucking the dead hairs out with…",
-     "from": 7,
-     "from_label": "Chapter 7"
-    }
-   ]
-  },
-  {
-   "chapter": 9,
-   "label": "Chapter 9",
-   "people": [
-    {
-     "name": "Moon",
-     "also": [],
-     "line": "…-H ORSES , but no more, shall stand dedicated to your Lordship.—The rest I dedicate to the Moon, who, by the bye, of all the P ATRONS or M ATRONS I can think of, has most power to set my book a-going, and make the world run mad after it.",
-     "from": 9,
-     "from_label": "Chapter 9"
-    },
-    {
-     "name": "Mr. Dodsley",
-     "also": [],
-     "line": "Be pleased, my good Lord, to order the sum to be paid into the hands of Mr. Dodsley , for the benefit of the author; and in the next edition care shall be taken that this chapter be expunged, and your Lordship’s titles, distinctions, arms…",
-     "from": 9,
-     "from_label": "Chapter 9"
-    }
-   ]
-  },
-  {
-   "chapter": 11,
-   "label": "Chapter 11",
+   "label": "Volume the Second",
    "people": [
     {
      "name": "Mr. Yorick",
      "also": [
       "Yorick"
      ],
-     "line": "…come into my head, that this post could be no other than that of the king’s chief Jester;—and that Hamlet ’s Yorick , in our Shakespeare , many of whose plays, you know, are founded upon authenticated facts, was certainly the very man.",
-     "from": 11,
-     "from_label": "Chapter 11"
+     "line": "We will send for Mr. Yorick , said my uncle Toby . ——You may send for whom you will, replied my father.",
+     "from": 2,
+     "from_label": "Volume the Second"
     },
     {
-     "name": "Mr. Noddy",
+     "name": "Susannah",
      "also": [],
-     "line": "I had just time, in my travels through Denmark with Mr. Noddy ’s eldest son, whom, in the year 1741, I accompanied as governor, riding along with him at a prodigious rate thro’ most parts of Europe, and of which original journey performed…",
-     "from": 11,
-     "from_label": "Chapter 11"
-    }
-   ]
-  },
-  {
-   "chapter": 12,
-   "label": "Chapter 12",
-   "people": [
-    {
-     "name": "Eugenius",
-     "also": [],
-     "line": "Eugenius would never admit this; and would often tell him, that one day or other he would certainly be reckoned with; and he would often add, in an accent of sorrowful apprehension,—to the uttermost mite.",
-     "from": 12,
-     "from_label": "Chapter 12"
+     "line": "XLVII —A ND how does your mistress? cried my father, taking the same step over again from the landing, and calling to Susannah , whom he saw passing by the foot of the stairs with a huge pin-cushion in her hand—how does your mistress?",
+     "from": 2,
+     "from_label": "Volume the Second"
     },
-    {
-     "name": "Shakespeare",
-     "also": [],
-     "line": "…come into my head, that this post could be no other than that of the king’s chief Jester;—and that Hamlet ’s Yorick , in our Shakespeare , many of whose plays, you know, are founded upon authenticated facts, was certainly the very man.",
-     "from": 11,
-     "from_label": "Chapter 11"
-    }
-   ]
-  },
-  {
-   "chapter": 16,
-   "label": "Chapter 16",
-   "people": [
-    {
-     "name": "Bobby",
-     "also": [],
-     "line": "…would go down, but the heavy blow he had sustain’d from the loss of a son, whom it seems he had fully reckon’d upon in his mind, and register’d down in his pocket-book, as a second staff for his old age, in case Bobby should fail him.",
-     "from": 16,
-     "from_label": "Chapter 16"
-    }
-   ]
-  },
-  {
-   "chapter": 18,
-   "label": "Chapter 18",
-   "people": [
-    {
-     "name": "Mr. Shandy",
-     "also": [],
-     "line": "Mr. Shandy: —Without any thing, Madam, but that tender and delicious sentiment which ever mixes in friendship, where there is a difference of sex.",
-     "from": 18,
-     "from_label": "Chapter 18"
-    },
-    {
-     "name": "Jenny",
-     "also": [],
-     "line": "…for the edification of the world;—which is March 9, 1759,——that my dear, dear Jenny , observing I looked a little grave, as she stood cheapening a silk of five-and-twenty shillings a yard,—told the mercer, she was sorry she had given him…",
-     "from": 18,
-     "from_label": "Chapter 18"
-    },
-    {
-     "name": "Dr. Manningham",
-     "also": [],
-     "line": "…often heard me mention; and before the week was well got round, as the famous Dr. Manningham was not to be had, she had come to a final determination in her mind,——notwithstanding there was a scientific operator within so near a call as…",
-     "from": 18,
-     "from_label": "Chapter 18"
-    },
-    {
-     "name": "Queen Elizabeth",
-     "also": [],
-     "line": "…upon the subject had unanimously agreed and lamented, from the beginning of Queen Elizabeth ’s reign down to his own time, that the current of men and money towards the metropolis, upon one frivolous errand or another,—set in so…",
-     "from": 18,
-     "from_label": "Chapter 18"
-    },
-    {
-     "name": "Sir Robert Filmer",
-     "also": [],
-     "line": "In this point he was entirely of Sir Robert Filmer ’s opinion, That the plans and institutions of the greatest monarchies in the eastern parts of the world, were, originally, all stolen from that admirable pattern and prototype of this…",
-     "from": 18,
-     "from_label": "Chapter 18"
-    }
-   ]
-  },
-  {
-   "chapter": 20,
-   "label": "Chapter 20",
-   "people": [
-    {
-     "name": "Mr. Tristram Shandy",
-     "also": [],
-     "line": "Mr. Tristram Shandy ’s compliments to Messrs. Le Moyne, De Romigny , and De Marcilly ; hopes they all rested well the night after so tiresome a consultation.—He begs to know, whether after the ceremony of marriage, and before that of…",
-     "from": 20,
-     "from_label": "Chapter 20"
-    }
-   ]
-  },
-  {
-   "chapter": 21,
-   "label": "Chapter 21",
-   "people": [
-    {
-     "name": "King William",
-     "also": [
-      "William"
-     ],
-     "line": "Andrew was something like a negative quantity in Algebra with him;—’twas worse, he said, than nothing.— William stood pretty high:—— Numps again was low with him:—and Nick , he said, was the D EVIL.",
-     "from": 19,
-     "from_label": "Chapter 19"
-    },
-    {
-     "name": "Dinah",
-     "also": [],
-     "line": "…I told you was a philosopher in grain,—speculative,—systematical;—and my aunt Dinah ’s affair was a matter of as much consequence to him, as the retrogradation of the planets to Copernicus :—The backslidings of Venus in her orbit…",
-     "from": 21,
-     "from_label": "Chapter 21"
-    }
-   ]
-  },
-  {
-   "chapter": 22,
-   "label": "Chapter 22",
-   "people": [
-    {
-     "name": "King James",
-     "also": [],
-     "line": "…Bishop Hall , I mean the famous Dr. Joseph Hall , who was Bishop of Exeter in King James the First’s reign, tells us in one of Decads , at the end of his divine art of meditation, imprinted at London , in the year 1610, by John Beal …",
-     "from": 22,
-     "from_label": "Chapter 22"
-    }
-   ]
-  },
-  {
-   "chapter": 27,
-   "label": "Chapter 27",
-   "people": [
-    {
-     "name": "Dolly",
-     "also": [],
-     "line": "When this is melted and dropped upon the letter, if Dolly fumbles too long for her thimble, till the wax is over hardened, it will not receive the mark of her thimble from the usual impulse which was wont to imprint it.",
-     "from": 27,
-     "from_label": "Chapter 27"
-    },
-    {
-     "name": "Sir Critick",
-     "also": [],
-     "line": "So, Sir Critick, I could have replied; but I scorn it.—’Tis language unurbane,—and only befitting the man who cannot give clear and satisfactory accounts of things, or dive deep enough into the first causes of human ignorance and confusion.",
-     "from": 27,
-     "from_label": "Chapter 27"
-    }
-   ]
-  },
-  {
-   "chapter": 29,
-   "label": "Chapter 29",
-   "people": [
-    {
-     "name": "Monsieur Ronjat",
-     "also": [],
-     "line": "…the force:—The surgeon was astonished; but much more so, when he heard my uncle Toby go on, and peremptorily insist upon his healing up the wound directly,—or sending for Monsieur Ronjat , the king’s serjeant-surgeon, to do it for him.",
-     "from": 29,
-     "from_label": "Chapter 29"
-    }
-   ]
-  },
-  {
-   "chapter": 30,
-   "label": "Chapter 30",
-   "people": [
-    {
-     "name": "Monsieur Blondel",
-     "also": [],
-     "line": "…against him, in his endeavouring to catch the snuffers in falling,——he thrust Monsieur Blondel off the table, and Count de Pagon o’top of him. ’Twas to no purpose for a man, lame as my uncle Toby was, to think of redressing these evils…",
-     "from": 30,
-     "from_label": "Chapter 30"
-    }
-   ]
-  },
-  {
-   "chapter": 31,
-   "label": "Chapter 31",
-   "people": [
     {
      "name": "Dr. Slop",
      "also": [],
-     "line": "…old midwife.—Then saddle a horse, quoth my father, and do you go directly for Dr. Slop , the man-midwife, with all our services,——and let him know your mistress is fallen into labour——and that I desire he will return with you with all…",
-     "from": 31,
-     "from_label": "Chapter 31"
-    }
-   ]
-  },
-  {
-   "chapter": 32,
-   "label": "Chapter 32",
-   "people": [
-    {
-     "name": "Master Piece",
-     "also": [],
-     "line": "It is said in Aristotle’s Master Piece , “That when a man doth think of any thing which is past,—he looketh down upon the ground;——but that when he thinketh of something that is to come, he looketh up towards the heavens.",
-     "from": 32,
-     "from_label": "Chapter 32"
-    }
-   ]
-  },
-  {
-   "chapter": 34,
-   "label": "Chapter 34",
-   "people": [
-    {
-     "name": "Doctor Slop",
-     "also": [],
-     "line": "XXXIV I MAGINE to yourself a little squat, uncourtly figure of a Doctor Slop , of about four feet and a half perpendicular height, with a breadth of back, and a sesquipedality of belly, which might have done honour to a serjeant in the…",
-     "from": 34,
-     "from_label": "Chapter 34"
-    }
-   ]
-  },
-  {
-   "chapter": 37,
-   "label": "Chapter 37",
-   "people": [
-    {
-     "name": "Brother Shandy",
-     "also": [],
-     "line": "…unless it was in my power (which it is not) to increase their measure? ——Brother Shandy , answered my uncle Toby , looking wistfully in his face,——you are much mistaken in this point:—for you do increase my pleasure very much, in…",
-     "from": 37,
-     "from_label": "Chapter 37"
-    }
-   ]
-  },
-  {
-   "chapter": 39,
-   "label": "Chapter 39",
-   "people": [
-    {
-     "name": "Prince Maurice",
-     "also": [],
-     "line": "…continued my uncle Toby , the celebrated sailing chariot, which belonged to Prince Maurice , and was of such wonderful contrivance and velocity, as to carry half a dozen people thirty German miles, in I don’t know how few minutes,——was…",
-     "from": 39,
-     "from_label": "Chapter 39"
-    }
-   ]
-  },
-  {
-   "chapter": 41,
-   "label": "Chapter 41",
-   "people": [
-    {
-     "name": "Tis",
-     "also": [],
-     "line": "…spice of that in his temper, which might, or might not, add to the number.—’Tis known by the name of perseverance in a good cause,—and of obstinacy in a bad one: Of this my mother had so much knowledge, that she knew ’twas to no…",
-     "from": 17,
-     "from_label": "Chapter 17"
-    }
-   ]
-  },
-  {
-   "chapter": 42,
-   "label": "Chapter 42",
-   "people": [
-    {
-     "name": "Trim",
-     "also": [],
-     "line": "…inform you, that this servant of my uncle Toby ’s, who went by the name of Trim , had been a corporal in my uncle’s own company,—his real name was James Butler ,—but having got the nick-name of Trim , in the regiment, my uncle Toby …",
-     "from": 30,
-     "from_label": "Chapter 30"
+     "line": "By all that’s unfortunate, quoth Dr. Slop , unless I make haste, the thing will actually befall me as it is.",
+     "from": 2,
+     "from_label": "Volume the Second"
     },
     {
-     "name": "Tom",
+     "name": "Obadiah",
      "also": [],
-     "line": "…for a moment into the prisons of the Inquisition.”—[God help my poor brother Tom. ]—“Behold Religion , with Mercy and Justice chained down under her feet,——there sitting ghastly upon a black tribunal, propped up with racks and…",
-     "from": 42,
-     "from_label": "Chapter 42"
+     "line": "…that I mean good, honest, devilish tight, hard knots, made bona fide , as Obadiah made his;——in which there is no quibbling provision made by the duplication and return of the two ends of the strings thro’ the annulus or noose made…",
+     "from": 2,
+     "from_label": "Volume the Second"
     },
-    {
-     "name": "Jew",
-     "also": [],
-     "line": "…nature of the argumentum ad hominem absolutely requires,—Would you, Sir, if a Jew of a godfather had proposed the name for your child, and offered you his purse along with it, would you have consented to such a desecration of him?——O my…",
-     "from": 19,
-     "from_label": "Chapter 19"
-    },
-    {
-     "name": "Solomon",
-     "also": [],
-     "line": "…, quoth my uncle Toby ,—but you do not consider, Trim , that the towers, in Solomon ’s days, were not such things as our bastions, flanked and defended by other works;—this, Trim , was an invention since Solomon ’s death; nor had they…",
-     "from": 42,
-     "from_label": "Chapter 42"
-    }
-   ]
-  },
-  {
-   "chapter": 46,
-   "label": "Chapter 46",
-   "people": [
-    {
-     "name": "Queen Anne",
-     "also": [],
-     "line": "In the latter end of Queen Anne ’s reign, and in the beginning of the reign of King George the first—“ Coat pockets were cut very low down in the skirt. ”—I need say no more—the father of mischief, had he been hammering at it a month…",
-     "from": 46,
-     "from_label": "Chapter 46"
-    },
-    {
-     "name": "King George",
-     "also": [],
-     "line": "In the latter end of Queen Anne ’s reign, and in the beginning of the reign of King George the first—“ Coat pockets were cut very low down in the skirt. ”—I need say no more—the father of mischief, had he been hammering at it a month…",
-     "from": 46,
-     "from_label": "Chapter 46"
-    }
-   ]
-  },
-  {
-   "chapter": 48,
-   "label": "Chapter 48",
-   "people": [
-    {
-     "name": "Being",
-     "also": [],
-     "line": "…upon what they were then doing;—that not only the production of a rational Being was concerned in it, but that possibly the happy formation and temperature of his body, perhaps his genius and the very cast of his mind;—and, for aught…",
-     "from": 1,
-     "from_label": "Chapter 1"
-    }
-   ]
-  },
-  {
-   "chapter": 54,
-   "label": "Chapter 54",
-   "people": [
-    {
-     "name": "Mr. Hammond Shandy",
-     "also": [],
-     "line": "…will come in more properly when I mention the catastrophe of my great uncle Mr. Hammond Shandy ,—a little man,—but of high fancy:—he rushed into the duke of Monmouth ’s affair:——nor, secondly, in this place, do I mean that particular…",
-     "from": 54,
-     "from_label": "Chapter 54"
-    }
-   ]
-  },
-  {
-   "chapter": 56,
-   "label": "Chapter 56",
-   "people": [
-    {
-     "name": "Son",
-     "also": [],
-     "line": "IV “B Y the authority of God Almighty, the Father, Son, and Holy Ghost, and of the holy canons, and of the undefiled Virgin Mary , mother and patroness of our Saviour.",
-     "from": 56,
-     "from_label": "Chapter 56"
-    },
-    {
-     "name": "Holy Ghost",
-     "also": [],
-     "line": "IV “B Y the authority of God Almighty, the Father, Son, and Holy Ghost, and of the holy canons, and of the undefiled Virgin Mary , mother and patroness of our Saviour.",
-     "from": 56,
-     "from_label": "Chapter 56"
-    },
-    {
-     "name": "Captain Shandy",
-     "also": [],
-     "line": "…, dropping the paper down to his knee, and addressing himself to my father——as you have read it over, Sir, so lately, to read it aloud——and as Captain Shandy seems to have no great inclination to hear it——I may as well read it to myself.",
-     "from": 56,
-     "from_label": "Chapter 56"
-    }
-   ]
-  },
-  {
-   "chapter": 65,
-   "label": "Chapter 65",
-   "people": [
-    {
-     "name": "Sirs",
-     "also": [],
-     "line": "Believe me, Sirs, the most virtuous way, and which both reason and conscience dictate——is to take our teeth or our fingers to them.——Dr. Slop had lost his teeth—his favourite instrument, by extracting in a wrong direction, or by some…",
-     "from": 54,
-     "from_label": "Chapter 54"
-    }
-   ]
-  },
-  {
-   "chapter": 67,
-   "label": "Chapter 67",
-   "people": [
-    {
-     "name": "Sir Roger Shandy",
-     "also": [],
-     "line": "…the same time) have been in the family, brother, ever since the civil wars;——Sir Roger Shandy wore them at the battle of Marston-Moor. —I declare I would not have taken ten pounds for them.——I’ll pay you the money, brother Shandy …",
-     "from": 67,
-     "from_label": "Chapter 67"
-    }
-   ]
-  },
-  {
-   "chapter": 69,
-   "label": "Chapter 69",
-   "people": [
     {
      "name": "Mrs. Bridget",
      "also": [
       "Bridget"
      ],
      "line": "…Trim ’s case there was a concurrence of nothing in the world, but of him and Bridget in the kitchen;—though in truth, the love and veneration he bore his master was such, and so fond was he of imitating him in all he did, that had my…",
-     "from": 69,
-     "from_label": "Chapter 69"
+     "from": 2,
+     "from_label": "Volume the Second"
     },
     {
-     "name": "Garrick",
+     "name": "Eugenius",
      "also": [],
-     "line": "Now, my dear friend Garrick , whom I have so much cause to esteem and honour—(why, or wherefore, ’tis no matter)—can it escape your penetration—I defy it—that so many play-wrights, and opificers of chit-chat have ever since been working…",
-     "from": 69,
-     "from_label": "Chapter 69"
-    }
-   ]
-  },
-  {
-   "chapter": 72,
-   "label": "Chapter 72",
-   "people": [
+     "line": "…you tell me, Gastripheres , what is best to take out the fire?——Ask Eugenius , said Gastripheres. ——That greatly depends, said Eugenius , pretending ignorance of the adventure, upon the nature of the part——If it is a tender…",
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
     {
-     "name": "Susannah",
+     "name": "Mr. Shandy",
      "also": [],
-     "line": "…a bow towards his left shoulder,—my Mistress is taken very badly.—And where’s Susannah running down the garden there, as if they were going to ravish her?——Sir, she is running the shortest cut into the town, replied Obadiah , to fetch…",
-     "from": 31,
-     "from_label": "Chapter 31"
-    }
-   ]
-  },
-  {
-   "chapter": 79,
-   "label": "Chapter 79",
-   "people": [
+     "line": "…question of baptism, was doubted by some, and denied by others——’twas thought proper to print the original of this excommunication; for the copy of which Mr. Shandy returns thanks to the chapter clerk of the dean and chapter of Rochester.",
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
     {
-     "name": "Brother Didius",
+     "name": "Tom",
      "also": [],
-     "line": "Brother Didius , Tribonius will answer—(now Tribonius the civilian and church lawyer’s beard being three inches and a half and three eighths longer than Didius his beard—I’m glad he takes up the cudgels for me, so I give myself no farther…",
-     "from": 79,
-     "from_label": "Chapter 79"
-    }
-   ]
-  },
-  {
-   "chapter": 83,
-   "label": "Chapter 83",
-   "people": [
+     "line": "…my uncle Toby .——I never think of his, continued Trim , and my poor brother Tom ’s misfortunes, for we were all three school-fellows, but I cry like a coward.——Tears are no proof of cowardice, Trim. —I drop them oft-times myself, cried…",
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
     {
      "name": "Prignitz",
      "also": [],
      "line": "…than his knowledge—he cool’d—his affections became divided——he got hold of Prignitz —purchased Scroderus, Andrea Paraeus, Bouchet ’s Evening Conferences, and above all, the great and learned Hafen Slawkenbergius ; of which, as I shall…",
-     "from": 80,
-     "from_label": "Chapter 80"
-    }
-   ]
-  },
-  {
-   "chapter": 89,
-   "label": "Chapter 89",
-   "people": [
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
     {
      "name": "Strasburgers",
      "also": [],
      "line": "The Compline bells were just ringing to call the Strasburgers to their devotions, and shut up the duties of the day in prayer:—no soul in all Strasburg heard ’em—the city was like a swarm of bees——men, women, and children, (the Compline…",
-     "from": 89,
-     "from_label": "Chapter 89"
-    }
-   ]
-  },
-  {
-   "chapter": 90,
-   "label": "Chapter 90",
-   "people": [
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
     {
      "name": "Julia",
      "also": [],
      "line": "O Julia, my lovely Julia!—nay I cannot stop to let thee bite that thistle——that ever the suspected tongue of a rival should have robbed me of enjoyment when I was upon the point of tasting it.—— ——Pugh!—’tis nothing but a thistle—never…",
-     "from": 89,
-     "from_label": "Chapter 89"
-    }
-   ]
-  },
-  {
-   "chapter": 104,
-   "label": "Chapter 104",
-   "people": [
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
     {
-     "name": "Sancho Pança",
+     "name": "Jenny",
      "also": [],
-     "line": "“God’s blessing,” said Sancho Pança , “be upon the man who first invented this self-same thing called sleep—it covers a man all over like a cloak.",
-     "from": 104,
-     "from_label": "Chapter 104"
-    }
-   ]
-  },
-  {
-   "chapter": 106,
-   "label": "Chapter 106",
-   "people": [
+     "line": "…you something, my good gentry, next year to be offended at——that’s my dear Jenny ’s way—but who my Jenny is—and which is the right and which the wrong end of a woman, is the thing to be concealed —it shall be told you in the next…",
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
     {
-     "name": "Goddess",
+     "name": "Bobby",
      "also": [],
-     "line": "…seen the bag with all that Obadiah had done to it,——and known likewise the great speed the Goddess can make when she thinks proper, who would have had the least doubt remaining in his mind—which of the two would have carried off the prize.",
-     "from": 52,
-     "from_label": "Chapter 52"
-    }
-   ]
-  },
-  {
-   "chapter": 116,
-   "label": "Chapter 116",
-   "people": [
+     "line": "My father had certainly sunk under this evil, as certainly as he had done under that of my CHRISTIAN NAME ——had he not been rescued out of it, as he was out of that, by a fresh evil——the misfortune of my brother Bobby ’s death.",
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
+    {
+     "name": "Mrs. Shandy",
+     "also": [],
+     "line": "…very same thought occurred.—’Tis God’s mercy, quoth he (to himself) that Mrs. Shandy has had so bad a time of it,——else she might have been brought to bed seven times told, before one half of these knots could have got untied.——But…",
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
     {
      "name": "Gastripheres",
      "also": [],
      "line": "…two minutes before the time that my uncle Toby interrupted Yorick ’s harangue— Gastripheres ’s chesnuts were brought in—and as Phutatorius ’s fondness for ’em was uppermost in the waiter’s head, he laid them directly before Phutatorius …",
-     "from": 115,
-     "from_label": "Chapter 115"
-    }
-   ]
-  },
-  {
-   "chapter": 117,
-   "label": "Chapter 117",
-   "people": [
-    {
-     "name": "Lord Coke",
-     "also": [],
-     "line": "…from the famous case, known commonly by the name of the Duke of Suffolk ’s case.——It is cited in Brook , said Triptolemus ——And taken notice of by Lord Coke , added Didius. —And you may find it in Swinburn on Testaments, said Kysarcius.",
-     "from": 117,
-     "from_label": "Chapter 117"
-    }
-   ]
-  },
-  {
-   "chapter": 119,
-   "label": "Chapter 119",
-   "people": [
-    {
-     "name": "Obadiah",
-     "also": [],
-     "line": "Pray, what’s all that racket over our heads, Obadiah? ——quoth my father;——my brother and I can scarce hear ourselves speak.",
-     "from": 31,
-     "from_label": "Chapter 31"
-    }
-   ]
-  },
-  {
-   "chapter": 121,
-   "label": "Chapter 121",
-   "people": [
-    {
-     "name": "Lady Baussiere",
-     "also": [],
-     "line": "The Lady Baussiere had got into a wilderness of conceits, with moralizing too intricately upon La Fosseuse ’s text——She mounted her palfrey, her page followed her——the host passed by—the Lady Baussiere rode on.",
-     "from": 121,
-     "from_label": "Chapter 121"
+     "from": 2,
+     "from_label": "Volume the Second"
     },
     {
-     "name": "Estella",
+     "name": "Dinah",
      "also": [],
-     "line": "The best word, in the best language of the best world, must have suffered under such combinations.——The curate of d’Estella wrote a book against them, setting forth the dangers of accessory ideas, and warning the Navarois against them.",
-     "from": 121,
-     "from_label": "Chapter 121"
+     "line": "…before them.—Never mind the bend-sinister , said my uncle Toby , putting on his tye-wig.——No, indeed, said my father—you may go with my aunt Dinah to a visitation with a bend-sinister , if you think fit—My poor uncle Toby blush’d.",
+     "from": 2,
+     "from_label": "Volume the Second"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Volume the Third",
+   "people": [
+    {
+     "name": "Mr. Trim",
+     "also": [
+      "Trim"
+     ],
+     "line": "…them both!——Dr. Slop is engaged with the midwife and my mother above stairs.—— Trim is busy in turning an old pair of jack-boots into a couple of mortars, to be employed in the siege of Messina next summer—and is this instant boring the…",
+     "from": 2,
+     "from_label": "Volume the Second"
     },
     {
-     "name": "Lady Carnavallette",
+     "name": "Mrs. Wadman",
      "also": [],
-     "line": "The Lady Carnavallette was counting her beads with both hands, unsuspected, under her farthingal——from St. Antony down to St. Ursula inclusive, not a saint passed through her fingers without whiskers; St. Francis , St. Dominick , St.…",
-     "from": 121,
-     "from_label": "Chapter 121"
-    }
-   ]
-  },
-  {
-   "chapter": 122,
-   "label": "Chapter 122",
-   "people": [
-    {
-     "name": "Mons",
-     "also": [],
-     "line": "In the second year my uncle Toby purchased Ramelli and Cataneo , translated from the Italian ;—likewise Stevinus, Moralis , the Chevalier de Ville, Lorini, Cochorn, Sheeter , the Count de Pagan , the Marshal Vauban , Mons.",
-     "from": 28,
-     "from_label": "Chapter 28"
-    }
-   ]
-  },
-  {
-   "chapter": 123,
-   "label": "Chapter 123",
-   "people": [
-    {
-     "name": "Tullia",
-     "also": [],
-     "line": "When Tully was bereft of his dear daughter Tullia , at first he laid it to his heart,—he listened to the voice of nature, and modulated his own unto it.—O my Tullia! my daughter! my child!—still, still, still,—’twas O my Tullia! —my Tullia!",
-     "from": 123,
-     "from_label": "Chapter 123"
-    }
-   ]
-  },
-  {
-   "chapter": 133,
-   "label": "Chapter 133",
-   "people": [
-    {
-     "name": "Socrates",
-     "also": [],
-     "line": "My father instantly exchanged the attitude he was in, for that in which Socrates is so finely painted by Raffael in his school of Athens ; which your connoisseurship knows is so exquisitely imagined, that even the particular manner of the…",
-     "from": 96,
-     "from_label": "Chapter 96"
-    }
-   ]
-  },
-  {
-   "chapter": 141,
-   "label": "Chapter 141",
-   "people": [
-    {
-     "name": "Count Solmes",
-     "also": [],
-     "line": "…and fell’d trees laid this way and that to cover them (as they always have).——Count Solmes should have sent us,——we would have fired muzzle to muzzle with them for their lives.——There was nothing to be done for the horse:——he had his…",
-     "from": 141,
-     "from_label": "Chapter 141"
-    }
-   ]
-  },
-  {
-   "chapter": 146,
-   "label": "Chapter 146",
-   "people": [
-    {
-     "name": "Rabelais",
-     "also": [],
-     "line": "…pannier loads of devils—(not of the Archbishop of Benevento ’s—I mean of Rabelais ’s devils), with their tails chopped off by their rumps, could not have made so diabolical a scream of it, as I did—when the accident befel me: it…",
-     "from": 146,
-     "from_label": "Chapter 146"
-    }
-   ]
-  },
-  {
-   "chapter": 154,
-   "label": "Chapter 154",
-   "people": [
-    {
-     "name": "Lord Verulam",
-     "also": [],
-     "line": "XXXIV W ITH two strokes, the one at Hippocrates , the other at Lord Verulam , did my father achieve it.",
-     "from": 154,
-     "from_label": "Chapter 154"
-    }
-   ]
-  },
-  {
-   "chapter": 166,
-   "label": "Chapter 166",
-   "people": [
-    {
-     "name": "Mrs. Modesty",
-     "also": [],
-     "line": "…’s spleen was ready to burst at it;——’Tis false, said Susannah. —Come, come, Mrs. Modesty, said Slop , not a little elated with the success of his last thrust,——If you won’t hold the candle, and look—you may hold it and shut your…",
-     "from": 166,
-     "from_label": "Chapter 166"
-    }
-   ]
-  },
-  {
-   "chapter": 168,
-   "label": "Chapter 168",
-   "people": [
+     "line": "…about the hardships of matrimony, as my mother broke silence.—— “—My brother Toby , quoth she, is going to be married to Mrs. Wadman. ” ——Then he will never, quoth my father, be able to lie diagonally in his bed again as long as he lives.",
+     "from": 3,
+     "from_label": "Volume the Third"
+    },
     {
      "name": "Le Fever",
      "also": [],
      "line": "…not death yourself.—I hope, Trim , I fear nothing, he would say, but the doing a wrong thing.——Well, he would add, whatever betides, I will take care of Le Fever ’s boy.—And with that, like a quieting draught, his honour would fall asleep.",
-     "from": 130,
-     "from_label": "Chapter 130"
+     "from": 3,
+     "from_label": "Volume the Third"
+    },
+    {
+     "name": "Tristram",
+     "also": [],
+     "line": "…parts of my story——I ruin the story I’m upon;——and if I tell it here——I anticipate matters, and ruin it there. —What would your worship have me to do in this case? —Tell it, Mr. Shandy , by all means.—You are a fool, Tristram , if you do.",
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
+    {
+     "name": "Jew",
+     "also": [],
+     "line": "…had but two things for it; either to suppose his brother to be the wandering Jew , or that his misfortunes had disordered his brain.—“May the Lord God of heaven and earth protect him and restore him!” said my uncle Toby , praying…",
+     "from": 3,
+     "from_label": "Volume the Third"
+    },
+    {
+     "name": "Socrates",
+     "also": [],
+     "line": "My father instantly exchanged the attitude he was in, for that in which Socrates is so finely painted by Raffael in his school of Athens ; which your connoisseurship knows is so exquisitely imagined, that even the particular manner of the…",
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
+    {
+     "name": "Doctor Slop",
+     "also": [],
+     "line": "…he lived next door to us——thousands suffer by choice, what I did by accident.——Doctor Slop made ten times more of it, than there was occasion:——some men rise, by the art of hanging great weights upon small wires,—and I am this day (…",
+     "from": 3,
+     "from_label": "Volume the Third"
+    },
+    {
+     "name": "Lady Baussiere",
+     "also": [],
+     "line": "The Lady Baussiere had got into a wilderness of conceits, with moralizing too intricately upon La Fosseuse ’s text——She mounted her palfrey, her page followed her——the host passed by—the Lady Baussiere rode on.",
+     "from": 3,
+     "from_label": "Volume the Third"
+    },
+    {
+     "name": "King William",
+     "also": [
+      "William"
+     ],
+     "line": "…oft-times affirm, there was not an oath from the great and tremendous oath of William the conqueror ( By the splendour of God ) down to the lowest oath of a scavenger ( Damn your eyes ) which was not to be found in Ernulphus. —In short…",
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
+    {
+     "name": "Mons",
+     "also": [],
+     "line": "Every body knows of the grand system of Universal Monarchy, wrote by order of Mons.",
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
+    {
+     "name": "Tullia",
+     "also": [],
+     "line": "When Tully was bereft of his dear daughter Tullia , at first he laid it to his heart,—he listened to the voice of nature, and modulated his own unto it.—O my Tullia! my daughter! my child!—still, still, still,—’twas O my Tullia! —my Tullia!",
+     "from": 3,
+     "from_label": "Volume the Third"
+    },
+    {
+     "name": "Rabelais",
+     "also": [],
+     "line": "…pannier loads of devils—(not of the Archbishop of Benevento ’s—I mean of Rabelais ’s devils), with their tails chopped off by their rumps, could not have made so diabolical a scream of it, as I did—when the accident befel me: it…",
+     "from": 3,
+     "from_label": "Volume the Third"
     },
     {
      "name": "Commodus",
      "also": [],
      "line": "Marcus Antoninus provided fourteen governors all at once to superintend his son Commodus ’s education,—and in six weeks he cashiered five of them;—I know very well, continued my father, that Commodus ’s mother was in love with a gladiator…",
-     "from": 168,
-     "from_label": "Chapter 168"
+     "from": 3,
+     "from_label": "Volume the Third"
+    },
+    {
+     "name": "Estella",
+     "also": [],
+     "line": "The best word, in the best language of the best world, must have suffered under such combinations.——The curate of d’Estella wrote a book against them, setting forth the dangers of accessory ideas, and warning the Navarois against them.",
+     "from": 3,
+     "from_label": "Volume the Third"
+    },
+    {
+     "name": "Goddess",
+     "also": [],
+     "line": "…towards the door, but from it, by which means her ear was brought to the chink)—she listened with all her powers:——the listening slave, with the Goddess of Silence at his back, could not have given a finer thought for an intaglio.",
+     "from": 3,
+     "from_label": "Volume the Third"
+    },
+    {
+     "name": "Lady Carnavallette",
+     "also": [],
+     "line": "The Lady Carnavallette was counting her beads with both hands, unsuspected, under her farthingal——from St. Antony down to St. Ursula inclusive, not a saint passed through her fingers without whiskers; St. Francis , St. Dominick , St.…",
+     "from": 3,
+     "from_label": "Volume the Third"
     }
    ]
   },
   {
-   "chapter": 174,
-   "label": "Chapter 174",
+   "chapter": 4,
+   "label": "Volume the Fourth",
    "people": [
     {
-     "name": "Doctor Paidagunes",
+     "name": "Nature",
      "also": [],
-     "line": "Doctor Paidagunes found me out. => Set a thief to catch a thief.—— On the back of half a dozen I find written, So, so, and no more——and upon a couple Moderato; by which, as far as one may gather from Altieri’s Italian dictionary,—but…",
-     "from": 174,
-     "from_label": "Chapter 174"
-    }
-   ]
-  },
-  {
-   "chapter": 177,
-   "label": "Chapter 177",
-   "people": [
+     "line": "…vie; & son pere pour faire voir un essai de son experience, entreprit d’achever l’ouvrage de la Nature, & de travailler à la formation de l’Enfant avec le même artifice que celui dont on se sert pour faire écclorre les Poulets en Egypte.",
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
     {
-     "name": "Master Shandy",
+     "name": "Maria",
      "also": [],
-     "line": "…so that in a week’s time, or less, it was in every body’s mouth, That poor Master Shandy * * * * * * * * * * * * entirely.—And F AME , who loves to double every thing,—in three days more, had sworn, positively she saw it,—and all the…",
-     "from": 177,
-     "from_label": "Chapter 177"
-    }
-   ]
-  },
-  {
-   "chapter": 197,
-   "label": "Chapter 197",
-   "people": [
+     "line": "The young fellow utter’d this with an accent and a look so perfectly in tune to a feeling heart, that I instantly made a vow, I would give him a four-and-twenty sous piece, when I got to Moulins —— ——And who is poor Maria? said I.",
+     "from": 4,
+     "from_label": "Volume the Fourth"
+    },
     {
-     "name": "Monsieur Tugghe",
+     "name": "Benevento",
      "also": [],
-     "line": "The French were so backwards all that summer in setting about that affair, and Monsieur Tugghe , the deputy from the magistrates of Dunkirk , presented so many affecting petitions to the queen,—beseeching her majesty to cause only her…",
-     "from": 197,
-     "from_label": "Chapter 197"
-    }
-   ]
-  },
-  {
-   "chapter": 202,
-   "label": "Chapter 202",
-   "people": [
+     "line": "…a principle) as was used by John de la Casse , the lord archbishop of Benevento , in compassing his Galatea; in which his Grace of Benevento spent near forty years of his life; and when the thing came out, it was not of above…",
+     "from": 3,
+     "from_label": "Volume the Third"
+    },
     {
-     "name": "Mrs. Wadman",
+     "name": "Bull",
      "also": [],
-     "line": "…about the hardships of matrimony, as my mother broke silence.—— “—My brother Toby , quoth she, is going to be married to Mrs. Wadman. ” ——Then he will never, quoth my father, be able to lie diagonally in his bed again as long as he lives.",
-     "from": 202,
-     "from_label": "Chapter 202"
-    }
-   ]
-  },
-  {
-   "chapter": 204,
-   "label": "Chapter 204",
-   "people": [
-    {
-     "name": "Tristram",
-     "also": [],
-     "line": "…sixteen, which was two years before I was born, he was at the pains of writing an express D ISSERTATION simply upon the word Tristram ,—shewing the world, with great candour and modesty, the grounds of his great abhorrence to the name.",
-     "from": 19,
-     "from_label": "Chapter 19"
-    }
-   ]
-  },
-  {
-   "chapter": 207,
-   "label": "Chapter 207",
-   "people": [
-    {
-     "name": "Addison",
-     "also": [],
-     "line": "Indeed toward the latter end of queen Anne , the great Addison began to patronize the notion, and more fully explained it to the world in one or two of his Spectators;—but the discovery was not his.—Then, fourthly and lastly, that this…",
-     "from": 21,
-     "from_label": "Chapter 21"
-    }
-   ]
-  },
-  {
-   "chapter": 224,
-   "label": "Chapter 224",
-   "people": [
-    {
-     "name": "Mademoiselle Margarita",
-     "also": [],
-     "line": "…the convent of Andoüillets , &c. &c. and out of friendship for the abbess and Mademoiselle Margarita , who was only in her noviciate, he had come along with them from the confines of Savoy , &c. &c.—and as how she had got a white…",
-     "from": 224,
-     "from_label": "Chapter 224"
-    }
-   ]
-  },
-  {
-   "chapter": 230,
-   "label": "Chapter 230",
-   "people": [
-    {
-     "name": "Monsieur Sequier",
-     "also": [],
-     "line": "…the abbey of Saint Germain , if it be only to see these bodies, of which Monsieur Sequier has given such a recommendation.——I’ll go see any body, quoth my uncle Toby; for he was all compliance through every step of the…",
-     "from": 230,
-     "from_label": "Chapter 230"
-    }
-   ]
-  },
-  {
-   "chapter": 231,
-   "label": "Chapter 231",
-   "people": [
+     "line": "…of the manor, or as impropriator of the great tythes, was obliged to keep a Bull for the service of the Parish, and Obadiah had led his cow upon a pop-visit to him one day or other the preceding summer——I say, one day or other—because…",
+     "from": 4,
+     "from_label": "Volume the Fourth"
+    },
     {
      "name": "Antony",
      "also": [],
      "line": "…her beads with both hands, unsuspected, under her farthingal——from St. Antony down to St. Ursula inclusive, not a saint passed through her fingers without whiskers; St. Francis , St. Dominick , St. Bennet , St. Basil , St. Bridget…",
-     "from": 121,
-     "from_label": "Chapter 121"
-    }
-   ]
-  },
-  {
-   "chapter": 234,
-   "label": "Chapter 234",
-   "people": [
+     "from": 3,
+     "from_label": "Volume the Third"
+    },
+    {
+     "name": "Venus",
+     "also": [],
+     "line": "…rational—— ——the other is natural —— the first ancient——without mother——where Venus had nothing to do: the second, begotten of Jupiter and Dione — ——Pray, brother, quoth my uncle Toby , what has a man who believes in God to do with this?",
+     "from": 4,
+     "from_label": "Volume the Fourth"
+    },
+    {
+     "name": "Monsieur Sequier",
+     "also": [],
+     "line": "…the abbey of Saint Germain , if it be only to see these bodies, of which Monsieur Sequier has given such a recommendation.——I’ll go see any body, quoth my uncle Toby; for he was all compliance through every step of the…",
+     "from": 4,
+     "from_label": "Volume the Fourth"
+    },
     {
      "name": "Monsieur Le Blanc",
      "also": [],
      "line": "…uncertain whether I should return to my inn, I had paid it——had moreover given the maid ten sous, and was just receiving the dernier compliments of Monsieur Le Blanc , for a pleasant voyage down the Rhône ——when I was stopped at the gate——",
-     "from": 234,
-     "from_label": "Chapter 234"
-    }
-   ]
-  },
-  {
-   "chapter": 237,
-   "label": "Chapter 237",
-   "people": [
+     "from": 4,
+     "from_label": "Volume the Fourth"
+    },
     {
      "name": "Madam Le Blanc",
      "also": [],
-     "line": "When the director of Madam Le Blanc ’s conscience coming in at that instant, and seeing a person in black, with a face as pale as ashes, at his devotions—looking still paler by the contrast and distress of his drapery—ask’d, if I stood in…",
-     "from": 237,
-     "from_label": "Chapter 237"
-    }
-   ]
-  },
-  {
-   "chapter": 238,
-   "label": "Chapter 238",
-   "people": [
+     "line": "Madam Le Blanc! did you see any papers of mine?—you maid of the house! run up stairs— François! run up after her—— —I must have my remarks——they were the best remarks, cried I, that ever were made—the wisest—the wittiest—What shall I…",
+     "from": 4,
+     "from_label": "Volume the Fourth"
+    },
     {
      "name": "Mr. Commissary",
      "also": [],
      "line": "…to say some smart thing upon the occasion, worth the money: And so I set off thus:—— ——And pray, Mr. Commissary, by what law of courtesy is a defenceless stranger to be used just the reverse from what you use a Frenchman in this matter?",
-     "from": 238,
-     "from_label": "Chapter 238"
-    }
-   ]
-  },
-  {
-   "chapter": 265,
-   "label": "Chapter 265",
-   "people": [
+     "from": 4,
+     "from_label": "Volume the Fourth"
+    },
     {
      "name": "Galway",
      "also": [],
      "line": "…for himself; and if it had not been for the regiments of Wyndham, Lumley , and Galway , which covered the retreat over the bridge Neerspeeken , the king himself could scarce have gained it——he was press’d hard, as your honour knows, on…",
-     "from": 265,
-     "from_label": "Chapter 265"
+     "from": 4,
+     "from_label": "Volume the Fourth"
+    },
+    {
+     "name": "Graaf",
+     "also": [],
+     "line": "She had peeped into Wharton upon the brain, and borrowed [45] Graaf upon the bones and muscles; but could make nothing of it.",
+     "from": 4,
+     "from_label": "Volume the Fourth"
+    },
+    {
+     "name": "Uncle Toby",
+     "also": [],
+     "line": "A D E D I C A T I O N TO A GREAT MAN H AVING , a priori , intended to dedicate The Amours of my Uncle Toby to Mr. ***——I see more reasons, a posteriori , for doing it to Lord *******.",
+     "from": 4,
+     "from_label": "Volume the Fourth"
+    },
+    {
+     "name": "Mademoiselle Margarita",
+     "also": [],
+     "line": "…the convent of Andoüillets , &c. &c. and out of friendship for the abbess and Mademoiselle Margarita , who was only in her noviciate, he had come along with them from the confines of Savoy , &c. &c.—and as how she had got a white…",
+     "from": 4,
+     "from_label": "Volume the Fourth"
+    },
+    {
+     "name": "Queen Anne",
+     "also": [],
+     "line": "Widow Wadman ’s night-shifts (as was the mode I suppose in King William ’s and Queen Anne ’s reigns) were cut however after this fashion; and if the fashion is changed (for in Italy they are come to nothing)——so much the worse for the…",
+     "from": 4,
+     "from_label": "Volume the Fourth"
     },
     {
      "name": "King Alphonsus",
      "also": [],
      "line": "…providence brings good out of every thing—and he avers, in his chronicle of King Alphonsus , who reduced Toledo , That in the year 1343, which was full thirty-seven years before that time, the secret of powder was well known, and…",
-     "from": 265,
-     "from_label": "Chapter 265"
-    }
-   ]
-  },
-  {
-   "chapter": 271,
-   "label": "Chapter 271",
-   "people": [
-    {
-     "name": "Venus",
-     "also": [],
-     "line": "…not well have fared worse with me in any of them (though I will not answer for Venus ) than it has in this vile, dirty planet of ours,—which, o’ my conscience, with reverence be it spoken, I take to be made up of the shreds and clippings…",
-     "from": 5,
-     "from_label": "Chapter 5"
-    }
-   ]
-  },
-  {
-   "chapter": 288,
-   "label": "Chapter 288",
-   "people": [
-    {
-     "name": "Count De la Motte",
-     "also": [],
-     "line": "…precaution, said my uncle Toby , laying his hand upon Trim ’s shoulder, that Count De la Motte lost the battle of Wynendale: he pressed too speedily into the wood; which if he had not done, Lisle had not fallen into our hands, nor Ghent…",
-     "from": 288,
-     "from_label": "Chapter 288"
-    }
-   ]
-  },
-  {
-   "chapter": 295,
-   "label": "Chapter 295",
-   "people": [
-    {
-     "name": "Benevento",
-     "also": [],
-     "line": "…a principle) as was used by John de la Casse , the lord archbishop of Benevento , in compassing his Galatea; in which his Grace of Benevento spent near forty years of his life; and when the thing came out, it was not of above…",
-     "from": 136,
-     "from_label": "Chapter 136"
-    }
-   ]
-  },
-  {
-   "chapter": 301,
-   "label": "Chapter 301",
-   "people": [
-    {
-     "name": "Nature",
-     "also": [],
-     "line": "Nature accommodates herself to these emergencies, cried the opponents—else what do you say to the case of a whole stomach—a whole pair of lungs, and but half a man, when both his legs have been unfortunately shot off?",
-     "from": 89,
-     "from_label": "Chapter 89"
-    }
-   ]
-  },
-  {
-   "chapter": 304,
-   "label": "Chapter 304",
-   "people": [
-    {
-     "name": "Maria",
-     "also": [],
-     "line": "The young fellow utter’d this with an accent and a look so perfectly in tune to a feeling heart, that I instantly made a vow, I would give him a four-and-twenty sous piece, when I got to Moulins —— ——And who is poor Maria? said I.",
-     "from": 304,
-     "from_label": "Chapter 304"
-    }
-   ]
-  },
-  {
-   "chapter": 305,
-   "label": "Chapter 305",
-   "people": [
-    {
-     "name": "King Garangantan",
-     "also": [],
-     "line": "…unsavoury appellations, as ever the cake-bakers of Lernè cast in the teeth of King Garangantan ’s shepherds——And I’ll let them do it, as Bridget said, as much as they please; for how was it possible they should foresee the necessity I…",
-     "from": 305,
-     "from_label": "Chapter 305"
-    }
-   ]
-  },
-  {
-   "chapter": 308,
-   "label": "Chapter 308",
-   "people": [
-    {
-     "name": "Graaf",
-     "also": [],
-     "line": "She had peeped into Wharton upon the brain, and borrowed [45] Graaf upon the bones and muscles; but could make nothing of it.",
-     "from": 308,
-     "from_label": "Chapter 308"
-    }
-   ]
-  },
-  {
-   "chapter": 315,
-   "label": "Chapter 315",
-   "people": [
-    {
-     "name": "Bull",
-     "also": [],
-     "line": "…of the manor, or as impropriator of the great tythes, was obliged to keep a Bull for the service of the Parish, and Obadiah had led his cow upon a pop-visit to him one day or other the preceding summer——I say, one day or other—because…",
-     "from": 315,
-     "from_label": "Chapter 315"
+     "from": 4,
+     "from_label": "Volume the Fourth"
     }
    ]
   }
