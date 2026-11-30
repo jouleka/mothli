@@ -12,6 +12,7 @@ import { PAGE_PATHS, type PublicPageName } from "./pages";
 import { fetchSite, planShown, type Operator, type PlanShown, type Site } from "./site";
 import "../shelf/shelf-redesign.css";
 import "./public.css";
+import "./guides/guides.css";
 
 export const NOT_OPEN =
   "Mothli isn’t open for sign-ups here yet. Who runs it and how to reach them aren’t published on this server, so its terms aren’t either. Please come back later.";
@@ -88,8 +89,9 @@ export function useSite(): { site: Site | null; failed: boolean; retry: () => vo
   return { site, failed, retry };
 }
 
-/** The footer on every signed-out page: the four pages, and who runs Mothli once known. Given
- * `site` (the front page), it also says when Mothli is not open for sign-ups here. */
+/** The footer on every signed-out page: the four pages, the guides and comparisons (guides/), and
+ * who runs Mothli once known. Given `site` (the front page), it also says when Mothli is not open
+ * for sign-ups here. */
 export function SiteFooter({ operator, site }: { operator?: Operator | null; site?: Site | null }) {
   const known = operator ?? site?.operator ?? null;
   return (
@@ -100,6 +102,13 @@ export function SiteFooter({ operator, site }: { operator?: Operator | null; sit
           <li><a href={PAGE_PATHS.privacy}>Privacy</a></li>
           <li><a href={PAGE_PATHS.refunds}>Refunds</a></li>
           <li><a href={PAGE_PATHS.contact}>Contact</a></li>
+        </ul>
+      </nav>
+      {/* The guides and comparisons: plain pages of their own (guides/), not the app's. */}
+      <nav aria-label="Reading guides">
+        <ul>
+          <li><a href="/guides">Guides</a></li>
+          <li><a href="/compare">Compare</a></li>
         </ul>
       </nav>
       {known && <p>Mothli is run by {known.legal_name}.</p>}

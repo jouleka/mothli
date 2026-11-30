@@ -87,7 +87,15 @@ describe("the pages written out", () => {
       for (const document of Object.values(versions)) {
         for (const link of NAV) expect(document).toContain(link);
         const path = page === "front" ? "/" : PAGE_PATHS[page as PublicPageName];
-        expect(document).toContain(`<link rel="canonical" href="${path}" />`);
+        expect(document).toContain(`<link rel="canonical" href="https://mothli.com${path}" />`);
+        expect(document).toContain(`<meta property="og:url" content="https://mothli.com${path}" />`);
+        expect(document).toContain('<meta property="og:image" content="https://mothli.com/mothli-card.png" />');
+        expect(document).toContain('<meta name="twitter:card" content="summary_large_image" />');
+        expect(document).toContain('<a href="/guides">Guides</a>');
+        // Structured data on the front page only, and never able to close its own element.
+        const structured = [...document.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+        expect(structured.length, page).toBe(page === "front" ? 3 : 0);
+        for (const [, json] of structured) expect(() => JSON.parse(json)).not.toThrow();
         expect(document).toContain('<script type="module" crossorigin src="/assets/index-abc.js"></script>');
         expect(document.match(/<title>/g)).toHaveLength(1);
         expect(document).not.toContain('<div id="root"></div>');

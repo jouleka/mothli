@@ -52,14 +52,15 @@ describe("SignInGate", () => {
     expect(screen.queryByText("The shelf")).toBeNull();
     expect(screen.getByRole("heading", { level: 1, name: "Read with a friend in the margin." })).toBeTruthy();
     // One way in, offered on the welcome and again beside the prices (L9 of the plan walk):
-    // the same door; every other link is the footer's (the public pages, ADR 0045 step 8).
+    // the same door; every other link is the footer's (the public pages, ADR 0045 step 8, and
+    // the guides).
     const doors = screen.getAllByRole("link", { name: "Sign in to start reading" });
     expect(doors).toHaveLength(2);
     const [door, again] = doors;
     expect(door.getAttribute("href")).toBe("/api/auth/login?return_to=%2F%3Fbook%3Db1");
     expect(again.getAttribute("href")).toBe(door.getAttribute("href"));
     expect(again.closest(".pp-about")).toBeTruthy();
-    const footer = screen.getByRole("navigation", { name: "About Mothli" });
+    const footer = screen.getByRole("navigation", { name: "About Mothli" }).closest("footer")!;
     expect(screen.getAllByRole("link").filter((link) => !footer.contains(link))).toEqual(doors);
     expect(container.querySelector("form, input")).toBeNull();
     expect(await axeAA(container)).toHaveNoViolations();

@@ -360,3 +360,19 @@ def test_the_answer_shape_is_what_the_frontend_reads() -> None:
     site_ts = (ROOT / "frontend" / "src" / "public" / "site.ts").read_text(encoding="utf-8")
     for name in ("legal_name", "country", "contact_email", "currency", "monthly", "yearly"):
         assert re.search(rf"\b{name}\b", site_ts), name
+
+
+def test_the_proxy_serves_the_guides_as_plain_files_for_everyone() -> None:
+    """The break it catches: the guides and comparisons (frontend/src/public/guides, written out
+    by ``npm run build`` as ``guides/x.html`` and ``compare/x.html``) answered 404, sent to the
+    backend, or answered with the app's own page in place of a missing one."""
+    caddyfile = (ROOT / "deploy" / "Caddyfile").read_text(encoding="utf-8")
+    matched = re.findall(r"^\t\t@content path (.+)$", caddyfile, flags=re.M)
+    assert len(matched) == 1
+    assert set(matched[0].split()) == {"/guides", "/compare", "/guides/*", "/compare/*"}
+    assert "\t\trewrite @content {path}.html\n" in caddyfile
+    # In the static handler, after the public pages' own rewrite; never in the backend's part.
+    static = caddyfile.split("\thandle {\n", 1)[1].split("\n\t}\n", 1)[0]
+    assert "@content path" in static and "file_server" in static
+    readable = caddyfile.split("\t@readable {\n", 1)[1].split("\n\t}\n", 1)[0]
+    assert "/guides" not in readable and "/compare" not in readable

@@ -18,6 +18,7 @@ import { SignIn } from "../shelf/SignIn";
 import { formatMinor } from "../ui/planFigures";
 import { PAGE_PATHS, type PublicPageName } from "./pages";
 import { PublicPage, ShownPlan, TITLES, forgetSite, knowSite } from "./PublicPage";
+import { escapeAttribute, frontStructuredData, headTags } from "./seo";
 import { planShown, type CatalogPlan, type PlanShown, type Site } from "./site";
 
 export const SLOTS = [
@@ -92,32 +93,30 @@ function once(text: string, part: string): void {
   if (at < 0 || text.indexOf(part, at + 1) >= 0) throw new Error(`index.html must hold ${part} once`);
 }
 
-const attribute = (text: string) =>
-  text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-
 /** The text of a page's first paragraph with this class, as the browser reads it (the markup
  * parsed by the document's own parser, not taken apart by hand), escaped for an attribute. */
 function textOf(markup: string, className: string): string | null {
   const holder = document.createElement("div");
   holder.innerHTML = markup;
   const text = holder.querySelector(`p.${className}`)?.textContent;
-  return text ? attribute(text.replace(/\s+/g, " ").trim()) : null;
+  return text ? escapeAttribute(text.replace(/\s+/g, " ").trim()) : null;
 }
 
-/** The built index.html with a page's markup in its root, and the page's own title, description
- * and address in its head. */
+/** The built index.html with a page's markup in its root, and the page's own title, description,
+ * absolute address, link-preview tags and (on the front page) structured data in its head
+ * (seo.ts). The front page keeps index.html's own title and description. */
 export function documentOf(shell: string, page: PageName, markup: string): string {
   const title = page === "front"
     ? /<title>([\s\S]*?)<\/title>/.exec(shell)![1]
     : `${TITLES[page]} · Mothli`;
-  const description = textOf(markup, page === "front" ? "ml-spread-lede" : "pp-lede")
-    ?? /<meta name="description" content="([^"]*)"/.exec(shell)![1];
-  const head = [
-    `<link rel="canonical" href="${page === "front" ? "/" : PAGE_PATHS[page]}" />`,
-    `<meta property="og:type" content="website" />`,
-    `<meta property="og:title" content="${title}" />`,
-    `<meta property="og:description" content="${description}" />`,
-  ].join("\n    ");
+  const shellDescription = /<meta name="description" content="([^"]*)"/.exec(shell)![1];
+  const description = page === "front" ? shellDescription : textOf(markup, "pp-lede") ?? shellDescription;
+  const head = headTags({
+    path: page === "front" ? "/" : PAGE_PATHS[page],
+    title,
+    description,
+    structured: page === "front" ? frontStructuredData() : [],
+  }).join("\n    ");
   // Replaced by functions, so a "$" in the words is never read as a pattern.
   return shell
     .replace(/<title>[\s\S]*?<\/title>/, () => `<title>${title}</title>`)

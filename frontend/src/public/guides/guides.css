@@ -1,0 +1,64 @@
+/* The guides and comparisons (guides/model.ts): the public pages' article (public.css) with a
+ * trail, a table, the questions and the related links. Colours and type from theme/mothli.css. */
+
+.gd-top-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font: 500 15px/1 var(--m-ui); }
+.gd-top-nav a { padding: 12px 0; color: var(--m-soft); text-decoration: none; }
+.gd-top-nav a:hover { color: var(--m-ink); }
+.gd-top-nav .gd-top-start { color: var(--m-accent); }
+
+.gd-crumbs { max-width: 44rem; margin: 20px auto 0; font: 400 14px/1.4 var(--m-ui); color: var(--m-soft); }
+.gd-crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 0; margin: 0; padding: 0; list-style: none; }
+.gd-crumbs li + li::before { content: "/"; margin: 0 8px; color: var(--m-line-strong); }
+.gd-crumbs a { color: var(--m-soft); text-underline-offset: 3px; }
+.gd-crumbs a:hover { color: var(--m-ink); }
+
+.gd-article { margin-top: 24px; }
+.gd-article h3 { margin: 20px 0 6px; font: 600 21px/1.25 var(--m-display); color: var(--m-ink); }
+
+.gd-table-wrap { margin: 16px 0 24px; overflow-x: auto; }
+.gd-table { width: 100%; border-collapse: collapse; font: 400 16px/1.45 var(--m-ui); }
+.gd-table caption { caption-side: bottom; padding-top: 8px; text-align: left; }
+.gd-table th,
+.gd-table td { padding: 12px 14px; border-bottom: 1px solid var(--m-line-strong); text-align: left; vertical-align: top; }
+.gd-table thead th { font: 600 17px/1.2 var(--m-display); color: var(--m-ink); border-bottom-width: 2px; }
+.gd-table tbody th { width: 34%; font-weight: 600; color: var(--m-ink); }
+.gd-table--vs td:nth-child(2) { background: var(--m-surface); }
+
+.gd-sr {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+
+.gd-question { margin-bottom: 8px; }
+.gd-question h3 { margin-top: 16px; }
+
+.gd-cta {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  margin: 40px 0 8px;
+  padding: 24px;
+  border: 1px solid var(--m-line-strong);
+  border-radius: 6px;
+  background: var(--m-surface);
+}
+/* The article's link colour must not reach the button's words. */
+.pp-article .gd-cta .ui-button,
+.pp-article .gd-cta .ui-button:hover { display: inline-flex; align-items: center; color: var(--m-on-cta); text-decoration: none; }
+.gd-cta .pp-quiet { margin: 0; }
+
+.gd-related { margin-top: 32px; }
+.gd-related ul { padding-left: 1.2em; }
+
+.gd-list { display: grid; gap: 8px; margin: 24px 0 0; padding: 0; list-style: none; }
+.gd-list li { padding: 16px 0; border-bottom: 1px solid var(--m-line-strong); }
+.gd-list h2 { margin: 0 0 6px; font-size: 24px; }
+.gd-list h2 a { color: var(--m-ink); text-decoration: none; }
+.gd-list h2 a:hover { color: var(--m-accent); text-decoration: underline; }
+.gd-list p { margin: 0; }
+
+@media (max-width: 720px) {
+  .gd-table { font-size: 15px; }
+  .gd-table th,
+  .gd-table td { padding: 10px 8px; }
+}
