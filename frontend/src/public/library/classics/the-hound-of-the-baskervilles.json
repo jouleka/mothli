@@ -133,6 +133,13 @@
    "label": "Chapter 3",
    "people": [
     {
+     "name": "Sir Henry Baskerville",
+     "also": [],
+     "line": "“By advising me as to what I should do with Sir Henry Baskerville, who arrives at Waterloo Station”—Dr. Mortimer looked at his watch—“in exactly one hour and a quarter.”",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
      "name": "Evil",
      "also": [],
      "line": "…he sprang upon the great table, flagons and trenchers flying before him, and he cried aloud before all the company that he would that very night render his body and soul to the Powers of Evil if he might but overtake the wench.",
@@ -167,10 +174,12 @@
    "people": [
     {
      "name": "Mr. Barrymore",
-     "also": [],
-     "line": "Very good, we will send a second wire to the postmaster, Grimpen: ‘Telegram to Mr. Barrymore to be delivered into his own hand.",
-     "from": 5,
-     "from_label": "Chapter 5"
+     "also": [
+      "Barrymore"
+     ],
+     "line": "In spite of his considerable wealth he was simple in his personal tastes, and his indoor servants at Baskerville Hall consisted of a married couple named Barrymore, the husband acting as butler and the wife as housekeeper.",
+     "from": 2,
+     "from_label": "Chapter 2"
     },
     {
      "name": "Mrs. Oldmore",

@@ -301,9 +301,25 @@
    "label": "Chapter XVI",
    "people": [
     {
+     "name": "Dr. Phillips",
+     "also": [
+      "Dr. Sidney Phillips"
+     ],
+     "line": "Dear Sir: I take the liberty of writing to you, for you are the only one I can find a trace of who was a friend of the late Dr. Sidney Phillips.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
      "name": "Judge Dalrymple",
      "also": [],
      "line": "Judge Dalrymple bought it on the train once, when he was going from Milwaukee to some little town in Wisconsin, and he got so absorbed in it that he never came to until the train pulled into St. Paul, hundreds of miles beyond his stop.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
+     "name": "Mr. Phillips",
+     "also": [],
+     "line": "“If they only bring Mr. Phillips back in time,” said Katherine, as if echoing the thing that lay in Sahwah’s thoughts.",
      "from": 16,
      "from_label": "Chapter XVI"
     }

@@ -186,9 +186,13 @@ def _found_in(sentence: str):
             continue
         before = sentence[:match.start()]
         at_start = not before.strip() or bool(_OPENING.search(before)) or before.rstrip().endswith((":", ";"))
+        written = title + ("." if match.group("dot") else "") if title else ""
+        if title and f"{written} {' '.join(words)}" not in _restore(sentence):
+            # "General Sir Talbot Moore": a name is only ever as the text writes it, so the outer
+            # title goes when a word between it and the name was dropped.
+            title = None
         if title:
             # A title at the start of a sentence still marks a name.
-            written = title + ("." if match.group("dot") else "")
             shown = f"{written} {' '.join(words)}"
             yield shown.lower().replace(".", ""), shown, title.lower(), words, False
         else:
@@ -272,6 +276,40 @@ def _compatible(a: _Name, b: _Name) -> bool:
     return not a.sex or not b.sex or a.sex == b.sex
 
 
+# Titles that say who someone is in society, by kind: "Mr. Cratchit" and "Mrs. Cratchit" are two
+# people, as are "Miss Summers" and "Mrs. Summers". Other titles (Aunt, Captain, Doctor) say less,
+# and only their sex is weighed.
+_SOCIAL = {
+    "mr": "mr", "mister": "mr", "m": "mr", "monsieur": "mr", "signor": "mr", "herr": "mr",
+    "mrs": "mrs", "madame": "mrs", "mme": "mrs", "madam": "mrs", "frau": "mrs",
+    "miss": "miss", "mademoiselle": "miss", "mlle": "miss", "ms": "miss",
+    "master": "master", "lady": "lady", "lord": "lord", "sir": "sir", "dame": "dame",
+}
+
+
+def title_kind(title: str) -> str:
+    """The kind a title marks ("mr", "mrs", "miss"…), or the title itself when it is not a social one."""
+    title = title.lower().rstrip(".")
+    return _SOCIAL.get(title, title)
+
+
+def titles_agree(a: str, b: str) -> bool:
+    """Whether two titles (either may be "") can be one person's: the same sex, and the same social
+    title when both are social titles (Mrs. and Miss are two people; Aunt and Miss may be one)."""
+    if not a or not b:
+        return True
+    sex_a = "m" if a.lower().rstrip(".") in _MEN else "f" if a.lower().rstrip(".") in _WOMEN else ""
+    sex_b = "m" if b.lower().rstrip(".") in _MEN else "f" if b.lower().rstrip(".") in _WOMEN else ""
+    if sex_a and sex_b and sex_a != sex_b:
+        return False
+    kind_a, kind_b = title_kind(a), title_kind(b)
+    return kind_a == kind_b or not (kind_a in _SOCIAL.values() and kind_b in _SOCIAL.values())
+
+
+def _agree(a: _Name, b: _Name) -> bool:
+    return titles_agree(a.title, b.title)
+
+
 def _families(names: dict[str, _Name]) -> tuple[_Families, set[str]]:
     """Which accepted names are one person, and which bare names are too ambiguous to list.
 
@@ -289,20 +327,29 @@ def _families(names: dict[str, _Name]) -> tuple[_Families, set[str]]:
     for group in by_words.values():
         if len(group[0].words) > 1:
             for other in group[1:]:
-                if _compatible(group[0], other):
+                if _agree(group[0], other):  # "Esther Summerson", "Miss Esther Summerson"
                     families.join(group[0].key, other.key)
     full = [name for name in accepted if len(name.words) > 1]
     for name in accepted:
         if len(name.words) != 1 or not name.title:
             continue
         word = name.words[0]
-        # "Mr. Holmes": a man's (or anyone's) full name ending in Holmes; "Miss Irene": one starting with Irene.
-        ending = {other.words for other in full if other.words[-1] == word and _compatible(name, other)}
-        starting = {other.words for other in full if other.words[0] == word and _compatible(name, other)}
-        match = ending if len(ending) == 1 and not starting else starting if len(starting) == 1 and not ending else set()
-        for other in full:
-            if other.words in match and _compatible(name, other):
-                families.join(other.key, name.key)
+        ending = [other for other in full if other.words[-1] == word]
+        starting = [other for other in full if other.words[0] == word]
+        if ending and not starting:
+            # A surname with a title ("Mrs. Cratchit") is only the full name with that same title
+            # ("Mrs. Rachel Lynde" for "Mrs. Lynde"): never "Bob Cratchit", who may be her husband.
+            match = {other.words for other in ending if other.title and title_kind(other.title) == title_kind(name.title)}
+        elif starting and not ending:
+            # A given name with a title ("Miss Betsey", "Aunt Josephine") is the full name with that
+            # given name and a title that agrees ("Betsey Trotwood", "Miss Josephine Barry").
+            match = {other.words for other in starting if _agree(name, other)}
+        else:
+            match = set()
+        if len(match) == 1:
+            for other in full:
+                if other.words in match and _agree(name, other):
+                    families.join(other.key, name.key)
     ambiguous = set()
     for name in accepted:
         if len(name.words) != 1 or name.title:
@@ -312,8 +359,11 @@ def _families(names: dict[str, _Name]) -> tuple[_Families, set[str]]:
         # only a plain full name ("Elizabeth" with "Elizabeth Bennet"), never a titled one, since
         # "Catherine" may be Kitty while "Lady Catherine" is someone else.
         first_name = any(other.words[0] == word for other in full)
+        # A surname alone is never a Mrs. or a Miss known by nothing else: "old Fezziwig" is not
+        # Mrs. Fezziwig.
         related = {families.find(other.key) for other in accepted if other is not name and (
-            (other.words[-1] == word and (len(other.words) > 1 or not first_name))
+            (other.words[-1] == word and (len(other.words) > 1 or not first_name)
+             and not (other.title and title_kind(other.title) in ("mrs", "miss") and len(other.words) == 1))
             or (other.words[0] == word and len(other.words) > 1 and not other.title))}
         if len(related) == 1:
             families.join(related.pop(), name.key)
@@ -427,14 +477,21 @@ def cast_by_chapter(chapters: list[dict]) -> list[dict]:
         listed = min(member.accepted for member in members)
         known = [member for member in members if member.first <= listed]
         main = _main_name(known)
-        forms = {member.shown for member in known}
-        lines = sorted({line for member in known for line in member.lines if line[0] <= listed})[:FIRST_LINES]
+        # The names shown together must read as one person's on their own: a titled full name first
+        # (it links "Mr. Harker" to "Jonathan Harker"), and none that would seem to name someone else.
+        shown = [main.shown]
+        for candidate in sorted({member.shown for member in known} - {main.shown},
+                                key=lambda form: (len(form.split()) < 3, -len(form), form)):
+            if len(shown) <= MAX_OTHER_NAMES and not conflicting([*shown, candidate]):
+                shown.append(candidate)
+        forms = set(shown)
+        lines = sorted({line for member in known for line in member.lines if line[0] <= listed
+                        and any(form in line[2] for form in forms)})[:FIRST_LINES]
         if not lines:
             continue
-        best = max(lines, key=lambda line: (max(_score(line[2], form) for form in forms if form in line[2])
-                                            if any(form in line[2] for form in forms) else -9, -line[1]))
+        best = max(lines, key=lambda line: (max(_score(line[2], form) for form in forms if form in line[2]), -line[1]))
         form = next((form for form in sorted(forms, key=lambda form: (-len(form), form)) if form in best[2]), main.shown)
-        also = sorted(forms - {main.shown}, key=lambda shown: (shown != form, -len(shown), shown))[:MAX_OTHER_NAMES]
+        also = shown[1:]
         by_chapter[listed].append({
             "name": main.shown,
             "also": also,
@@ -450,3 +507,36 @@ def cast_by_chapter(chapters: list[dict]) -> list[dict]:
             del person["_weight"]
         out.append({"chapter": ordinal, "label": labels.get(ordinal, f"Chapter {ordinal}"), "people": people})
     return out
+
+
+def conflicting(forms: list[str]) -> str:
+    """Why the names given for one person can't be one person ("Bob Cratchit" and "Mrs. Cratchit"),
+    or "" when they can. The build fails on any person with a reason here."""
+    parsed = []
+    for form in forms:
+        words = form.split()
+        title = words[0].rstrip(".") if len(words) > 1 and words[0].lower().rstrip(".") in HONORIFICS else ""
+        parsed.append((form, title, tuple(words[1:] if title else words)))
+    for index, (form, title, words) in enumerate(parsed):
+        for other, other_title, other_words in parsed[index + 1:]:
+            if not titles_agree(title, other_title):
+                return f"{form} and {other} have titles of two people"
+            if len(words) > 1 and len(other_words) > 1 and words[-1] == other_words[-1] and words[0] != other_words[0]:
+                return f"{form} and {other} have two given names"
+    # A surname alone beside a Mrs. or a Miss known by nothing fuller: "Fezziwig" and "Mrs. Fezziwig".
+    for form, title, words in parsed:
+        if not title and len(words) == 1:
+            women = [other for other, other_title, other_words in parsed
+                     if other_title and title_kind(other_title) in ("mrs", "miss") and other_words == words]
+            fuller = [other for other, _other_title, other_words in parsed if len(other_words) > 1 and other_words[-1] == words[0]]
+            if women and not fuller:
+                return f"{form} and {women[0]}: a surname alone is not a Mrs. or a Miss"
+    # A surname with a title beside a full name with none of that title: "Mrs. Cratchit" and "Bob Cratchit".
+    for form, title, words in parsed:
+        if title and len(words) == 1 and title_kind(title) in _SOCIAL.values():
+            fuller = [(other, other_title, other_words) for other, other_title, other_words in parsed
+                      if len(other_words) > 1 and other_words[-1] == words[0]]
+            if fuller and not any(other_title and title_kind(other_title) == title_kind(title)
+                                  for _other, other_title, _words in fuller):
+                return f"{form} and {fuller[0][0]}: the text never gives the title and the full name together"
+    return ""

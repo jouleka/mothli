@@ -100,6 +100,19 @@
    ]
   },
   {
+   "chapter": 8,
+   "label": "Chapter 8",
+   "people": [
+    {
+     "name": "Miss Flora",
+     "also": [],
+     "line": "Then I went on: “At all events, while he was with the man —— ” “Miss Flora was with the woman.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    }
+   ]
+  },
+  {
    "chapter": 10,
    "label": "Chapter 10",
    "people": [
@@ -117,12 +130,8 @@
    "label": "Chapter 25",
    "people": [
     {
-     "name": "Cora Prodmore",
-     "also": [
-      "Mr. Prodmore",
-      "Miss Prodmore",
-      "Cora"
-     ],
+     "name": "Mr. Prodmore",
+     "also": [],
      "line": "To admit Mr. Prodmore was anywhere and at any time, as you would immediately have recognised, an immense admission.",
      "from": 25,
      "from_label": "Chapter 25"
@@ -138,6 +147,22 @@
      "name": "Chivers",
      "also": [],
      "line": "It was many a day since such a voice had sounded in those empty chambers, and never perhaps, in all the years, for poor Chivers, had any voice at all launched a note so friendly and so free.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Miss Prodmore",
+     "also": [],
+     "line": "Attended by her trusty maid, Miss Prodmore, who happens to be on a week’s visit to her grandmother at Bellborough, was to take the 1.40 from that place.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Cora Prodmore",
+     "also": [
+      "Cora"
+     ],
+     "line": "Cora Prodmore, who had a great deal of colour in her cheeks and a great deal more—a bold variety of kinds—in the extremely high pitch of her new, smart clothes, meant, on the whole, it was easy to see, very little, and met this challenge…",
      "from": 25,
      "from_label": "Chapter 25"
     }

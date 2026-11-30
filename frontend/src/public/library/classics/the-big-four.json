@@ -43,6 +43,13 @@
    "label": "Chapter 1",
    "people": [
     {
+     "name": "Hastings",
+     "also": [],
+     "line": "\"No, my friend Hastings,\" he would say; \"we leave that to Giraud and his friends.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
      "name": "Hercule Poirot",
      "also": [
       "M. Hercule Poirot"
@@ -278,13 +285,6 @@
      "from_label": "Chapter 8"
     },
     {
-     "name": "Captain Hastings",
-     "also": [],
-     "line": "Seems he laid 'em a wager in the servants' hall that he could get taken for the old man by his nibs—that's you, Captain Hastings—and would hand him out a lot of spy stuff about a Big Four gang.\"",
-     "from": 8,
-     "from_label": "Chapter 8"
-    },
-    {
      "name": "Miss Martin",
      "also": [],
      "line": "Of Miss Martin, the stenographer, I saw rather more.",
@@ -312,10 +312,8 @@
    "label": "Chapter 9",
    "people": [
     {
-     "name": "Gerald Paynter",
-     "also": [
-      "Mr. Paynter"
-     ],
+     "name": "Mr. Paynter",
+     "also": [],
      "line": "\"I suppose our rushing off like this is a pretty clear sign that you consider Mr. Paynter's death to be murder—not suicide or the result of an accident?\"",
      "from": 9,
      "from_label": "Chapter 9"
@@ -324,6 +322,13 @@
      "name": "Dr. Quentin",
      "also": [],
      "line": "Dr. Bolitho had attended him for some time, but when Dr. Quentin first saw his patient, he was mystified by some of the symptoms.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Gerald Paynter",
+     "also": [],
+     "line": "His first action was to write to his only relative, a nephew, Gerald Paynter, the son of his younger brother, and to suggest to him that he should come and make his home at Croftlands (as the place is called) with his uncle.",
      "from": 9,
      "from_label": "Chapter 9"
     },
@@ -363,9 +368,7 @@
     },
     {
      "name": "Sonia Daviloff",
-     "also": [
-      "Mademoiselle Daviloff"
-     ],
+     "also": [],
      "line": "He is a semi-invalid, and seldom goes out, living alone with a niece, Sonia Daviloff, and a Russian man-servant in a flat down Westminster way.",
      "from": 11,
      "from_label": "Chapter 11"
@@ -381,6 +384,13 @@
      "name": "Madame Gospoja",
      "also": [],
      "line": "Left him by Madame Gospoja whose husband was a sugar profiteer under the old regime.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Mademoiselle Daviloff",
+     "also": [],
+     "line": "I took its fellow from the box of chessmen Mademoiselle Daviloff kindly permitted me to examine.",
      "from": 11,
      "from_label": "Chapter 11"
     },

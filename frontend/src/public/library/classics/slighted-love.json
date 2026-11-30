@@ -42,18 +42,16 @@
    "label": "Chapter I",
    "people": [
     {
-     "name": "Francis Murray",
-     "also": [
-      "Mr. Murray"
-     ],
-     "line": "She roused herself from a fanciful retrospection, and asked for Francis Murray, the master of the house.",
+     "name": "Mrs. Vale",
+     "also": [],
+     "line": "Mrs. Vale’s thin, blue-veined hand fell in tender caressing upon the dark curls.",
      "from": 1,
      "from_label": "Chapter I"
     },
     {
-     "name": "Mrs. Vale",
+     "name": "Mr. Murray",
      "also": [],
-     "line": "Mrs. Vale’s thin, blue-veined hand fell in tender caressing upon the dark curls.",
+     "line": "“Mr. Murray will see you, miss.”",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -70,6 +68,22 @@
    "chapter": 2,
    "label": "Chapter II",
    "people": [
+    {
+     "name": "Francis Murray",
+     "also": [
+      "Francis"
+     ],
+     "line": "She roused herself from a fanciful retrospection, and asked for Francis Murray, the master of the house.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Murray",
+     "also": [],
+     "line": "Soon she stood alone in the luxurious guest-chamber Mrs. Murray had assigned her after promising to have her small amount of luggage brought from the station at once.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
     {
      "name": "Miss Vale",
      "also": [],
@@ -106,19 +120,23 @@
    "label": "Chapter IV",
    "people": [
     {
-     "name": "Lawyer Gardner",
-     "also": [
-      "Mrs. Gardner",
-      "Mr. Gardner"
-     ],
-     "line": "The girl is our kinswoman; to Lawyer Gardner she is only the daughter of a woman who employed him to defend her against a charge of murder.",
-     "from": 3,
-     "from_label": "Chapter III"
+     "name": "Mr. Gardner",
+     "also": [],
+     "line": "“I—I wish to see Mr. Gardner,” she said timidly.",
+     "from": 4,
+     "from_label": "Chapter IV"
     },
     {
      "name": "Craig Severn",
      "also": [],
      "line": "“Certainly, certainly, miss”—he sprang to his feet with a courteous bow—“I am Craig Severn, his head clerk, and I will hand him your card, please, as our office-boy has gone.”",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Gardner",
+     "also": [],
+     "line": "“Mrs. Gardner, your husband’s friend, Miss Vale,” he said smoothly.",
      "from": 4,
      "from_label": "Chapter IV"
     }
@@ -129,15 +147,6 @@
    "label": "Chapter V",
    "people": [
     {
-     "name": "Percy Seabright",
-     "also": [
-      "Mr. Seabright"
-     ],
-     "line": "He took her into his arms and carried her into the porch, followed by Mr. Seabright, who exclaimed ruefully:",
-     "from": 5,
-     "from_label": "Chapter V"
-    },
-    {
      "name": "Alexie",
      "also": [],
      "line": "“We have some Boston friends staying in the house—the Misses Audenreid, Alys and Alexie, twin sisters, and their aunt, a young widow—also two young men, Ralph Allen and Emmett Harlow.",
@@ -147,13 +156,18 @@
     {
      "name": "Alys Audenreid",
      "also": [
-      "Alys",
-      "Miss Audenreid",
       "Miss Alys"
      ],
-     "line": "“We have some Boston friends staying in the house—the Misses Audenreid, Alys and Alexie, twin sisters, and their aunt, a young widow—also two young men, Ralph Allen and Emmett Harlow.",
+     "line": "She wished him to marry, and Alys Audenreid, only twenty years old, pretty, and with a neat fortune, seemed a very suitable match.",
      "from": 2,
      "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Seabright",
+     "also": [],
+     "line": "He took her into his arms and carried her into the porch, followed by Mr. Seabright, who exclaimed ruefully:",
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Aunt Ione",
@@ -163,9 +177,23 @@
      "from_label": "Chapter V"
     },
     {
+     "name": "Miss Audenreid",
+     "also": [],
+     "line": "He took the newspaper hastily from Miss Audenreid’s hands, exclaiming hoarsely:",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
      "name": "Doctor Barksdale",
      "also": [],
      "line": "Doctor Barksdale came promptly, but it required all the skill he was possessed of to restore the young girl to consciousness.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Severn",
+     "also": [],
+     "line": "The young wife of Mr. Severn, it was said, was almost frantic with grief, and feared foul play.",
      "from": 5,
      "from_label": "Chapter V"
     }
@@ -178,12 +206,25 @@
     {
      "name": "Emmett Harlow",
      "also": [
-      "Mr. Harlow",
       "Emmett"
      ],
      "line": "“We have some Boston friends staying in the house—the Misses Audenreid, Alys and Alexie, twin sisters, and their aunt, a young widow—also two young men, Ralph Allen and Emmett Harlow.",
      "from": 2,
      "from_label": "Chapter II"
+    },
+    {
+     "name": "Percy Seabright",
+     "also": [],
+     "line": "“Miss Vale, I hope you did not conceive an aversion for me the day you fainted so tragically at my feet,” said Percy Seabright.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Harlow",
+     "also": [],
+     "line": "“It was not a flirtation, Mr. Harlow,” she said gently.",
+     "from": 6,
+     "from_label": "Chapter VI"
     }
    ]
   },
@@ -199,11 +240,31 @@
      "from_label": "Chapter XII"
     },
     {
+     "name": "Mrs. Severn",
+     "also": [],
+     "line": "Miss Vale, my daughter, Mrs. Severn.”",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
      "name": "Isabel",
      "also": [],
      "line": "In the pretty parlor down-stairs was a lovely crayon of a young girl with dark hair and eyes, and a wilful, pouting mouth, and Mrs. Mays had told her one day that it was her daughter Isabel.",
      "from": 12,
      "from_label": "Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 15,
+   "label": "Chapter XV",
+   "people": [
+    {
+     "name": "Lawyer Gardner",
+     "also": [],
+     "line": "The girl is our kinswoman; to Lawyer Gardner she is only the daughter of a woman who employed him to defend her against a charge of murder.",
+     "from": 3,
+     "from_label": "Chapter III"
     }
    ]
   },
@@ -336,6 +397,26 @@
      "line": "“They were two beautiful young girls down South—let me see—yes, Memphis, Tennessee—and they loved each other devotedly and with such excess that Alice, the elder girl, declared she meant to marry the beautiful Freda that she loved so well.",
      "from": 25,
      "from_label": "Chapter XXV"
+    },
+    {
+     "name": "Mr. Allen",
+     "also": [],
+     "line": "“Read it, Mr. Allen.”",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "label": "Chapter XXVI",
+   "people": [
+    {
+     "name": "Mrs. Seabright",
+     "also": [],
+     "line": "Mrs. Seabright looked anxiously around for her husband.",
+     "from": 26,
+     "from_label": "Chapter XXVI"
     }
    ]
   },

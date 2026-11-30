@@ -65,6 +65,7 @@
      "name": "Stephen Smith",
      "also": [
       "Mr. Stephen Smith",
+      "Mr. Smith",
       "Stephen"
      ],
      "line": "Stephen Smith, who has hitherto been hidden from us by the darkness, was at this time of his life but a youth in appearance, and barely a man in years.",
@@ -79,10 +80,8 @@
      "from_label": "Chapter II"
     },
     {
-     "name": "Hedger Luxellian",
-     "also": [
-      "Lord Luxellian"
-     ],
+     "name": "Lord Luxellian",
+     "also": [],
      "line": "“That’s Endelstow House, Lord Luxellian’s,” said the driver.",
      "from": 2,
      "from_label": "Chapter II"
@@ -95,16 +94,16 @@
      "from_label": "Chapter II"
     },
     {
-     "name": "Mr. Smith",
+     "name": "King Charles",
      "also": [],
-     "line": "Mr. Smith replied, in a voice boyish by nature and manly by art, that he was very sorry to hear this news; but that as far as his reception was concerned, it did not matter in the least.",
+     "line": "But once in ancient times one of ’em, when he was at work, changed clothes with King Charles the Second, and saved the king’s life.",
      "from": 2,
      "from_label": "Chapter II"
     },
     {
-     "name": "King Charles",
+     "name": "Hedger Luxellian",
      "also": [],
-     "line": "But once in ancient times one of ’em, when he was at work, changed clothes with King Charles the Second, and saved the king’s life.",
+     "line": "‘I don’t mind if I do,’ said Hedger Luxellian; and they changed there and then.",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -183,6 +182,13 @@
    "label": "Chapter V",
    "people": [
     {
+     "name": "Lady Luxellian",
+     "also": [],
+     "line": "They were the only two children of Lord and Lady Luxellian, and, as it proved, had been left at home during their parents’ temporary absence, in the custody of nurse and governess.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
      "name": "Queen Anne",
      "also": [],
      "line": "A woman with a double chin and thick neck, like Queen Anne by Dahl, threw open the lodge gate, a little boy standing behind her.",
@@ -210,19 +216,14 @@
    "people": [
     {
      "name": "Henry Knight",
-     "also": [
-      "Mr. Knight",
-      "Knight"
-     ],
-     "line": "“I learnt from a book lent me by my friend Mr. Knight, the noblest man in the world.”",
+     "also": [],
+     "line": "Ah, Henry Knight is one in a thousand!",
      "from": 7,
      "from_label": "Chapter VII"
     },
     {
-     "name": "Miss Elfie",
-     "also": [
-      "Elfie"
-     ],
+     "name": "Elfie",
+     "also": [],
      "line": "“And shall nothing else affect us—shall nothing beyond my nature be a part of my quality in your eyes, Elfie?”",
      "from": 7,
      "from_label": "Chapter VII"
@@ -231,6 +232,13 @@
      "name": "Unity",
      "also": [],
      "line": "They have had such hairbreadth escapes, haven’t they, Unity?” she continued to the parlour-maid who was standing at the door.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Miss Elfie",
+     "also": [],
+     "line": "“He is a fine fellow, laugh as you will, Miss Elfie.”",
      "from": 7,
      "from_label": "Chapter VII"
     },
@@ -277,11 +285,9 @@
      "from_label": "Chapter IX"
     },
     {
-     "name": "Martin Cannister",
-     "also": [
-      "Mr. Cannister"
-     ],
-     "line": "Martin Cannister, the sexton, was rather a favourite with Elfride.",
+     "name": "Mr. Cannister",
+     "also": [],
+     "line": "Here Mr. Cannister held his walking-stick scrupulously vertical with his left hand, and struck a blow with great force on the knob of the stick with his right.",
      "from": 9,
      "from_label": "Chapter IX"
     }
@@ -404,6 +410,13 @@
    "label": "Chapter XVIII",
    "people": [
     {
+     "name": "Cousin Knight",
+     "also": [],
+     "line": "Cousin Knight, what were you thinking of? her tender brain won’t bear cudgelling like your great head.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
      "name": "Dr. Granson",
      "also": [],
      "line": "A man was straightway despatched on horseback to Castle Boterel, and the gentleman known as Dr. Granson came in the course of the afternoon.",
@@ -430,8 +443,19 @@
    "label": "Chapter XXIII",
    "people": [
     {
+     "name": "Martin Cannister",
+     "also": [
+      "Martin"
+     ],
+     "line": "Martin Cannister, the sexton, was rather a favourite with Elfride.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
      "name": "Mrs. Worm",
-     "also": [],
+     "also": [
+      "Mrs. Barbara Worm"
+     ],
      "line": "Mrs. Worm, who had been all this time engaged in closing her umbrella, corroborated this statement, and now, coming indoors, showed herself to be a wide-faced, comfortable-looking woman, with a wart upon her cheek, bearing a small tuft of…",
      "from": 23,
      "from_label": "Chapter XXIII"
@@ -455,18 +479,24 @@
      "from_label": "Chapter XXIII"
     },
     {
-     "name": "Mrs. Barbara Worm",
-     "also": [],
-     "line": "Mrs. Barbara Worm, not wishing to take any mean advantage of persons in a muddle by observing them, removed her bonnet and mantle with eyes fixed upon the flowers in the plot outside the door.",
-     "from": 23,
-     "from_label": "Chapter XXIII"
-    },
-    {
      "name": "Mr. Glim",
      "also": [],
      "line": "Mr. Glim, the curate, calls occasionally, but the Swancourts don’t come into the village now any more than to drive through it.",
      "from": 23,
      "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Jethway",
+     "also": [],
+     "line": "It was the bleak barren countenance of the widow Jethway, whom Elfride had not seen much of since the morning of her return with Stephen Smith.",
+     "from": 19,
+     "from_label": "Chapter XIX"
     }
    ]
   },
@@ -485,6 +515,13 @@
      "name": "Simeon",
      "also": [],
      "line": "Better move Lord George first, I suppose, Simeon?”",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Lady Elfride",
+     "also": [],
+     "line": "Lady Elfride said she didn’t think of wishing it; if he’d forgie her ’twas all she asked, and as for a living, she was content to play plays with her husband.",
      "from": 26,
      "from_label": "Chapter XXVI"
     },
@@ -601,6 +638,19 @@
      "line": "“Actually Mr. Trewen, the bank-manager, and his wife.”",
      "from": 36,
      "from_label": "Chapter XXXVI"
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "label": "Chapter XL",
+   "people": [
+    {
+     "name": "Baron Luxellian",
+     "also": [],
+     "line": "E L F R I D E, Wife of Spenser Hugo Luxellian, Fifteenth Baron Luxellian: Died February 10, 18—.",
+     "from": 40,
+     "from_label": "Chapter XL"
     }
    ]
   }

@@ -223,7 +223,6 @@
     {
      "name": "Bill Gorton",
      "also": [
-      "Mister Gorton",
       "Bill"
      ],
      "line": "The wire was a cable from Bill Gorton, saying he was arriving on the France .",
@@ -255,6 +254,13 @@
      "name": "Madame Lecomte",
      "also": [],
      "line": "We ate dinner at Madame Lecomte’s restaurant on the far side of the island.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Mister Gorton",
+     "also": [],
+     "line": "‘My God, Mister Gorton,’ said nigger, ‘I didn’t do nothing in there for forty minutes but try and let him stay.",
      "from": 8,
      "from_label": "Chapter 8"
     }

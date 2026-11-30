@@ -92,8 +92,8 @@
     {
      "name": "Lord Peter",
      "also": [
-      "Wimsey",
-      "Lord Peter Wimsey"
+      "Lord Peter Wimsey",
+      "Wimsey"
      ],
      "line": "“It’s very good of you,” replied the visitor, absently, taking his hat and stick from the man-servant, who had answered Wimsey’s ring.",
      "from": 2,
@@ -127,19 +127,23 @@
    "label": "Chapter III",
    "people": [
     {
-     "name": "Detective-Inspector Parker",
-     "also": [
-      "Mr. Parker",
-      "Parker"
-     ],
-     "line": "This is the real sleuth—my friend Detective-Inspector Parker of Scotland Yard.",
-     "from": 2,
-     "from_label": "Chapter II"
-    },
-    {
      "name": "Miss Climpson",
      "also": [],
      "line": "Miss Climpson promptly subdued this riot by carrying the tray bodily on to the landing.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Parker",
+     "also": [],
+     "line": "Mr. Parker agreed, and Lord Peter wandered away along the paths of literature, till the cab stopped before one of those tall, awkward mansions which, originally designed for a Victorian family with fatigue-proof servants, have lately been…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Detective-Inspector Parker",
+     "also": [],
+     "line": "This is my friend, Detective-Inspector Parker, whom I have mentioned to you.",
      "from": 3,
      "from_label": "Chapter III"
     },
@@ -178,9 +182,9 @@
      "from_label": "Chapter IV"
     },
     {
-     "name": "Miss Dawson",
+     "name": "Agatha Dawson",
      "also": [],
-     "line": "Mrs. Budge heartily agreed with me, and a little discreet questioning brought out the whole story of Miss Dawson’s illness and the ‘carryings-on’ (as she termed them) of Dr. Carr and the nurse !",
+     "line": "The Agatha Dawson certificate is the correct one, and the dreadful scandal about Dr. Carr is still very much alive, I am sorry to say for the sake of human nature .",
      "from": 4,
      "from_label": "Chapter IV"
     },
@@ -204,9 +208,7 @@
     },
     {
      "name": "Nurse Philliter",
-     "also": [
-      "Miss Philliter"
-     ],
+     "also": [],
      "line": "A sly, red-headed, baggage , and it’s my belief that all Dr. Carr’s fussing over Miss Dawson and his visits all day and every day were just to get love-making with Nurse Philliter.",
      "from": 4,
      "from_label": "Chapter IV"
@@ -215,6 +217,13 @@
      "name": "Mr. Tredgold",
      "also": [],
      "line": "I also made careful inquiries about the Vicar , Mr. Tredgold, and was much gratified to find that he teaches sound Catholic doctrine, so that I shall be able to attend the Church (S.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Philliter",
+     "also": [],
+     "line": "“Why in the world didn’t she like you, Miss Philliter?",
      "from": 4,
      "from_label": "Chapter IV"
     },
@@ -242,10 +251,8 @@
     },
     {
      "name": "Miss Findlater",
-     "also": [
-      "Mrs. Findlater"
-     ],
-     "line": "The form which the avenging Erinyes assumed was that of the youngest Miss Findlater—the gushing one—who came romping over to them, her hands filled with baby-linen, and plumped down on the end of the sofa beside Miss Whittaker.",
+     "also": [],
+     "line": "“Oh dear!” cried the youngest Miss Findlater, who was fair and bobbed and rather coltish, “I believe I’ve dropped a brick.",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -276,6 +283,13 @@
      "line": "Let me see—you are staying in Nelson Avenue, I think Mrs. Tredgold said?",
      "from": 5,
      "from_label": "Chapter V"
+    },
+    {
+     "name": "Mrs. Findlater",
+     "also": [],
+     "line": "He is discussing it now with Mrs. Findlater.",
+     "from": 5,
+     "from_label": "Chapter V"
     }
    ]
   },
@@ -300,21 +314,11 @@
     {
      "name": "Bertha Gotobed",
      "also": [
-      "Bertha",
       "Miss Bertha"
      ],
-     "line": "A funny one, or I shouldn’t remember it—Gotobed, that was it—Bertha and Evelyn Gotobed.",
-     "from": 4,
-     "from_label": "Chapter IV"
-    },
-    {
-     "name": "Agatha Dawson",
-     "also": [
-      "Miss Agatha Dawson"
-     ],
-     "line": "The Agatha Dawson certificate is the correct one, and the dreadful scandal about Dr. Carr is still very much alive, I am sorry to say for the sake of human nature .",
-     "from": 4,
-     "from_label": "Chapter IV"
+     "line": "“Did the landlady mention where Bertha Gotobed was employed?”",
+     "from": 6,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Mrs. Gulliver",
@@ -334,6 +338,13 @@
      "name": "Mrs. Merdle",
      "also": [],
      "line": "Little Dorrit . . . remember . . . call her Mrs. Merdle . . . for that reason . . . presently we’ll see what she can do.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Inspector Parker",
+     "also": [],
+     "line": "“We shall be in touch with Inspector Parker, my lord, of course.",
      "from": 6,
      "from_label": "Chapter VI"
     },
@@ -468,6 +479,20 @@
      "name": "Mother",
      "also": [],
      "line": "Only I don’t want you to delay me, for I’ve got to go straight on down to Mother.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mrs. Gotobed",
+     "also": [],
+     "line": "“We propose, if you will allow us, to accompany you to London, and to ask you a few questions on the way, and then—again with your permission—we should like to see you safely home to Mrs. Gotobed’s house, wherever that may be.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Miss Gotobed",
+     "also": [],
+     "line": "“I observe in to-day’s paper,” said Mr. Murbles, “that the local superintendent is now satisfied that Miss Gotobed came down alone for a quiet picnic and died of a heart attack.",
      "from": 10,
      "from_label": "Chapter X"
     }
@@ -657,8 +682,19 @@
     },
     {
      "name": "Mr. James Whittaker",
-     "also": [],
+     "also": [
+      "Mr. James"
+     ],
      "line": "That was when Miss Harriet was only three years old—her as afterwards married Mr. James Whittaker.",
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "Mr. Charles Whittaker",
+     "also": [
+      "Mr. Charles"
+     ],
+     "line": "She is Miss Harriet’s grand-daughter, Mr. Charles Whittaker’s only child.",
      "from": 12,
      "from_label": "Chapter XII"
     },
@@ -682,27 +718,6 @@
      "line": "…Agatha and Miss Harriet and Miss Clara Whittaker was all at the same school together, and Mrs. Whittaker asked the two young ladies to go and spend their holidays with Miss Clara, and that was when Mr. James fell in love with Miss Harriet.",
      "from": 12,
      "from_label": "Chapter XII"
-    },
-    {
-     "name": "Mr. James",
-     "also": [],
-     "line": "…Agatha and Miss Harriet and Miss Clara Whittaker was all at the same school together, and Mrs. Whittaker asked the two young ladies to go and spend their holidays with Miss Clara, and that was when Mr. James fell in love with Miss Harriet.",
-     "from": 12,
-     "from_label": "Chapter XII"
-    },
-    {
-     "name": "Mr. Charles Whittaker",
-     "also": [],
-     "line": "She is Miss Harriet’s grand-daughter, Mr. Charles Whittaker’s only child.",
-     "from": 12,
-     "from_label": "Chapter XII"
-    },
-    {
-     "name": "Mr. Charles",
-     "also": [],
-     "line": "Mr. Charles and his wife was killed in one of these dreadful motors—dear, dear—it seemed we was fated to have nothing but one tragedy after another.",
-     "from": 12,
-     "from_label": "Chapter XII"
     }
    ]
   },
@@ -723,13 +738,6 @@
      "line": "“Well, well—we’ll have a spot of lunch and write a letter to Mr. Probyn and another to my good friend Bishop Lambert of the Orinoco Mission to get a line on Cousin Hallelujah, Smile, smile, smile.",
      "from": 12,
      "from_label": "Chapter XII"
-    },
-    {
-     "name": "Mr. Dawson",
-     "also": [],
-     "line": "“I’ll tell Mr. Dawson you’re here,” said he, and vanished, with the volume of theology still clutched in his hand.",
-     "from": 13,
-     "from_label": "Chapter XIII"
     },
     {
      "name": "Father Paul",
@@ -824,6 +832,13 @@
      "line": "The Country Lawyer’s Story “ And he that gives us in these days new lords may give us new laws. ” Wither, Contented Man’s Morrice Letter from Mr. Probyn, retired Solicitor, of Villa Bianca, Fiesole, to Mr. Marbles, Solicitor, of Staple Inn.",
      "from": 17,
      "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Mrs. Parker",
+     "also": [],
+     "line": "“Well, now, the old lady has always been fond of my wife, don’t you see, and it has always been an understood thing that Mrs. Parker was to come into her money when she died.",
+     "from": 17,
+     "from_label": "Chapter XVII"
     }
    ]
   },
@@ -868,23 +883,18 @@
    "label": "Chapter XIX",
    "people": [
     {
+     "name": "Sir Charles",
+     "also": [
+      "Sir Charles Pillington"
+     ],
+     "line": "When you hear from her, you might say Sir Charles Pillington called with a friend.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
      "name": "Chief Constable",
      "also": [],
      "line": "Parker had brought another officer with him, and on the way they picked up the Chief Constable of the County, who appeared very dubiously disposed towards their errand.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Sir Charles",
-     "also": [],
-     "line": "The investigators took care not to arouse any alarm, and, leaving a trivial and polite message from Sir Charles, withdrew for a consultation.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Sir Charles Pillington",
-     "also": [],
-     "line": "When you hear from her, you might say Sir Charles Pillington called with a friend.",
      "from": 19,
      "from_label": "Chapter XIX"
     },

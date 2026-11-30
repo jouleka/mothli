@@ -121,6 +121,13 @@
      "from_label": "Chapter II"
     },
     {
+     "name": "Mr. Oglesby",
+     "also": [],
+     "line": "“I have, Mr. Oglesby, and I shall go down to Springfield on the Warrior , which will start in a short time.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
      "name": "Squire David Littleton",
      "also": [],
      "line": "One of these was Squire David Littleton, who owned and operated the line of stages running between Millville and Springfield, the metropolis of that section of country.",
@@ -133,13 +140,6 @@
    "chapter": 3,
    "label": "Chapter III",
    "people": [
-    {
-     "name": "Colonel Darringford",
-     "also": [],
-     "line": "Fuming over what he had heard from Tim Downey, no sooner had Colonel Darringford gained the boat than he ordered that the Warrior start without longer delay.",
-     "from": 3,
-     "from_label": "Chapter III"
-    },
     {
      "name": "Mr. Rodney Darrington",
      "also": [],
@@ -205,6 +205,13 @@
    "label": "Chapter VI",
    "people": [
     {
+     "name": "Captain Mercer",
+     "also": [],
+     "line": "I like your way of doing business, Captain Mercer.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
      "name": "Mr. Sewall",
      "also": [],
      "line": "I am Mr. Sewall, of the firm of Brown, Sewall and Company.",
@@ -245,6 +252,13 @@
      "from_label": "Chapter II"
     },
     {
+     "name": "Eva",
+     "also": [],
+     "line": "“This is the happiest day of my life,” declared Eva, timidly, as she advanced to offer her congratulations.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
      "name": "Manly",
      "also": [],
      "line": "With him were his wife and Evaline and Manly.",
@@ -252,9 +266,25 @@
      "from_label": "Chapter X"
     },
     {
+     "name": "Evaline Oglesby",
+     "also": [
+      "Evaline"
+     ],
+     "line": "While he was waiting for his friend to write the letter, Dean amused himself by looking through an album, which he knew from the name on the flyleaf belonged to Evaline Oglesby.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
      "name": "Mrs. Ellison",
      "also": [],
      "line": "Mrs. Ellison had not been worried over his non-appearance, as she would have been had she known the truth.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mrs. Oglesby",
+     "also": [],
+     "line": "Before more could be said, Mrs. Oglesby interrupted them by saying:",
      "from": 10,
      "from_label": "Chapter X"
     }
@@ -353,9 +383,7 @@
    "people": [
     {
      "name": "Justice Mullern",
-     "also": [
-      "Mullern"
-     ],
+     "also": [],
      "line": "Justice Mullern stared at Daley curiously.",
      "from": 15,
      "from_label": "Chapter XV"
@@ -370,15 +398,15 @@
    ]
   },
   {
-   "chapter": 22,
-   "label": "Chapter XXII",
+   "chapter": 21,
+   "label": "Chapter XXI",
    "people": [
     {
-     "name": "Squire Littleton",
+     "name": "Judge Mullern",
      "also": [],
-     "line": "It was one of the coaches owned by Squire Littleton, and ran to and from Springfield and Millville.",
-     "from": 22,
-     "from_label": "Chapter XXII"
+     "line": "“Are you Judge Mullern?”",
+     "from": 21,
+     "from_label": "Chapter XXI"
     }
    ]
   },
@@ -401,6 +429,19 @@
      "line": "Mr. Littleton and the colonel were coming through the woods, and at that moment sat down on a fallen tree.",
      "from": 23,
      "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "label": "Chapter XXV",
+   "people": [
+    {
+     "name": "Miss Oglesby",
+     "also": [],
+     "line": "Go ahead, Miss Oglesby, and tell me all you know of the unfortunate affair.”",
+     "from": 25,
+     "from_label": "Chapter XXV"
     }
    ]
   },
@@ -447,6 +488,13 @@
      "line": "The landlord told how one night recently Meg had secretly stolen into the tavern, visited the room of his two boys and gathered up all their school-books under her shawl to cart away, when the elder boy had discovered her.",
      "from": 27,
      "from_label": "Chapter XXVII"
+    },
+    {
+     "name": "Lawyer Montague",
+     "also": [],
+     "line": "In jail Ellison sent for Lawyer Montague, an old-time friend, and told him the truth.",
+     "from": 14,
+     "from_label": "Chapter XIV"
     }
    ]
   },

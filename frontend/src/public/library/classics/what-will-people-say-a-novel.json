@@ -96,8 +96,7 @@
     {
      "name": "Willie Enslee",
      "also": [
-      "Willie",
-      "Mr. Enslee"
+      "Willie"
      ],
      "line": "Willie gasped.",
      "from": 5,
@@ -116,6 +115,13 @@
      "line": "By the time he was in the open Ten Eyck had disappeared.",
      "from": 5,
      "from_label": "Chapter V"
+    },
+    {
+     "name": "Mr. Enslee",
+     "also": [],
+     "line": "A head waiter appeared, and, curt as he was with the rest of the mob, he was pitifully regretful at losing Mr. Enslee, who had failed to reserve a table and who would not wait.",
+     "from": 6,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Bob",
@@ -171,11 +177,23 @@
      "from_label": "Chapter XIII"
     },
     {
-     "name": "Mr. Webb",
-     "also": [
-      "Stowe"
-     ],
+     "name": "Stowe",
+     "also": [],
      "line": "Stowe!",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Mr. Webb",
+     "also": [],
+     "line": "Mr. Webb is as brave as a lion , but he runs away on my account.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Miss Neff",
+     "also": [],
+     "line": "I only wish you had hit it harder, Miss—\" \"Miss Neff,\" Persis prompted.",
      "from": 13,
      "from_label": "Chapter XIII"
     },
@@ -525,6 +543,19 @@
    ]
   },
   {
+   "chapter": 54,
+   "label": "Chapter LIV",
+   "people": [
+    {
+     "name": "Mrs. Mather Edgecumbe",
+     "also": [],
+     "line": "She had a widowed sister in Paris, Mrs. Mather Edgecumbe.",
+     "from": 54,
+     "from_label": "Chapter LIV"
+    }
+   ]
+  },
+  {
    "chapter": 55,
    "label": "Chapter LV",
    "people": [
@@ -534,19 +565,6 @@
      "line": "By the way, wasn't that tall fella in the uniform the same Lieutenant What's-his-name that was honeying around Mrs. Neff?",
      "from": 55,
      "from_label": "Chapter LV"
-    }
-   ]
-  },
-  {
-   "chapter": 57,
-   "label": "Chapter LVII",
-   "people": [
-    {
-     "name": "Captain Harvey Forbes",
-     "also": [],
-     "line": "Captain Harvey Forbes, U.",
-     "from": 57,
-     "from_label": "Chapter LVII"
     }
    ]
   },

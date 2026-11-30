@@ -191,8 +191,10 @@
    "people": [
     {
      "name": "Mr. Eltham",
-     "also": [],
-     "line": "Mr. Eltham's start of surprise was almost comical.",
+     "also": [
+      "Eltham"
+     ],
+     "line": "Eltham coughed nervously, and I turned, leaning my elbow upon the table, and studied the play of expression upon the refined, sensitive face of the clergyman.",
      "from": 7,
      "from_label": "Chapter VII"
     },
@@ -443,19 +445,6 @@
    ]
   },
   {
-   "chapter": 27,
-   "label": "Chapter XXVII",
-   "people": [
-    {
-     "name": "Mrs. Weymouth",
-     "also": [],
-     "line": "The news of that tragic happening out in the mist upon the Thames had prostrated poor Mrs. Weymouth.",
-     "from": 27,
-     "from_label": "Chapter XXVII"
-    }
-   ]
-  },
-  {
    "chapter": 28,
    "label": "Chapter XXVIII",
    "people": [
@@ -467,15 +456,6 @@
      "line": "\"Professor Jenner Monde,\" muttered my friend, \"has lived so long in China as almost to be a Chinaman.",
      "from": 28,
      "from_label": "Chapter XXVIII"
-    },
-    {
-     "name": "James Weymouth",
-     "also": [
-      "Mr. James Weymouth"
-     ],
-     "line": "James Weymouth smoked awhile in thoughtful silence.",
-     "from": 27,
-     "from_label": "Chapter XXVII"
     },
     {
      "name": "Mary",
@@ -490,19 +470,6 @@
      "line": "I thought\"—his voice shook—\"of poor Jack, lying somewhere amongst the slime of the river—and, oh, my God! it came to me that it was Jack who was knocking—and I dare not think what he—what it—would look like!\"",
      "from": 28,
      "from_label": "Chapter XXVIII"
-    }
-   ]
-  },
-  {
-   "chapter": 30,
-   "label": "Chapter XXX",
-   "people": [
-    {
-     "name": "Inspector John Weymouth",
-     "also": [],
-     "line": "They never learned that the object of their fear was Inspector John Weymouth.",
-     "from": 30,
-     "from_label": "Chapter XXX"
     }
    ]
   }

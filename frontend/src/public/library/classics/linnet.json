@@ -40,10 +40,15 @@
    "label": "Chapter III",
    "people": [
     {
-     "name": "Andreas Hausberger",
-     "also": [
-      "Herr Hausberger"
-     ],
+     "name": "Deverill",
+     "also": [],
+     "line": "Next morning early, aroused by the cloister bell, Will Deverill rose, and looked out of his window.",
+     "from": 1,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Herr Hausberger",
+     "also": [],
      "line": "Strange to find such finished vocalists in a mere peasant hamlet!⁠—⁠but, there, no doubt they were some of Herr Hausberger’s Transatlantic performers.",
      "from": 1,
      "from_label": "Chapter III"
@@ -65,6 +70,21 @@
      "name": "Linnet",
      "also": [],
      "line": "“Ah, you should just hear Linnet!” she cried, in unaffected self-depreciation.",
+     "from": 1,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Andreas Hausberger",
+     "also": [
+      "Andreas"
+     ],
+     "line": "This hut’s Andreas Hausberger’s, and so are that and that.",
      "from": 1,
      "from_label": "Chapter III"
     }
@@ -137,13 +157,6 @@
      "from_label": "Chapter X"
     },
     {
-     "name": "Mr Deverill",
-     "also": [],
-     "line": "The difficulty is⁠—⁠to produce, like Mr Deverill.",
-     "from": 8,
-     "from_label": "Chapter X"
-    },
-    {
      "name": "Vision",
      "also": [],
      "line": "The drawing-room door opened, and through its portal a Vision of Beauty in an evening dress floated, Hellenic goddess-wise, into the salle-à-manger .",
@@ -185,16 +198,18 @@
      "from_label": "Chapter XI"
     },
     {
-     "name": "Gwyn",
-     "also": [],
-     "line": "Ossian’s Tomb was her favourite⁠—⁠she knew that one by heart; but Khosru Khan was sweet too; and Sister Clare made her cry; and then Gwyn !⁠—⁠ah, that dear Gwyn was just too lovely for anything!",
+     "name": "Mr Palmer",
+     "also": [
+      "Palmer"
+     ],
+     "line": "She’s the widow of Palmer⁠—⁠the well-known Palmer⁠—⁠the notorious Palmer, who⁠—⁠but there!⁠—⁠you’ve been in the States; you must know all about him.",
      "from": 9,
      "from_label": "Chapter XI"
     },
     {
-     "name": "Mr Palmer",
+     "name": "Gwyn",
      "also": [],
-     "line": "…few days at Innsbruck, it began to dawn dimly upon Florian’s open mind that their American friend, though she knew not the Van Rensselaers, the Vanderbilts, and the Livingstones, must have been “comfortably left” by the late Mr Palmer.",
+     "line": "Ossian’s Tomb was her favourite⁠—⁠she knew that one by heart; but Khosru Khan was sweet too; and Sister Clare made her cry; and then Gwyn !⁠—⁠ah, that dear Gwyn was just too lovely for anything!",
      "from": 9,
      "from_label": "Chapter XI"
     },
@@ -467,6 +482,13 @@
      "from_label": "Chapter IV"
     },
     {
+     "name": "Frau Hausberger",
+     "also": [],
+     "line": "Zere are better girls in ze world, you and I have found out, zan Lina Telser⁠—⁠to-day Frau Hausberger.",
+     "from": 25,
+     "from_label": "Chapter XXVII"
+    },
+    {
      "name": "Signor Francesco",
      "also": [],
      "line": "If you look in ze music shops, you will see on ze covers, ‘Written expressly for Signor Francesco.",
@@ -549,9 +571,7 @@
    "people": [
     {
      "name": "Madame Casalmonte",
-     "also": [
-      "Casalmonte"
-     ],
+     "also": [],
      "line": "“Will you take that down for me, Mr Holmes?” she asked, with a little tremor, “and tell one of the waiting-girls to give it at once to Madame Casalmonte’s husband.",
      "from": 28,
      "from_label": "Chapter XXX"
@@ -658,6 +678,26 @@
      "line": "…of a wood-nymph after a new Dutch artist, very pure and precious⁠—⁠when Mr Barnes, that impeccable man-servant, opened the door with a flourish, and announced in his cut-and-dried official voice, “Signora Cazzlemonty; Mrs Theodore…",
      "from": 35,
      "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 36,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Mr Hausberger",
+     "also": [],
+     "line": "Mr Hausberger has no right to dictate to me here whom I may see or not in my own drawing-room.",
+     "from": 36,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mrs Hausberger",
+     "also": [],
+     "line": "“Oh yes, sir, I mind him well,” the girl answered, promptly “him as brought the bokay for Mrs Hausberger the morning you was going away to the Continent last October.",
+     "from": 36,
+     "from_label": "Chapter XXXVIII"
     }
    ]
   },
@@ -785,6 +825,19 @@
      "line": "The Herr Landrath, they said, had come to arrest the murderer.",
      "from": 49,
      "from_label": "Chapter LI"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "label": "Chapter LII",
+   "people": [
+    {
+     "name": "Casalmonte",
+     "also": [],
+     "line": "It’s a mere translation: Casalmonte⁠—⁠Hausberger: Carlotta⁠—⁠Carolina⁠—⁠Lina⁠—⁠Linnet; there you have it!",
+     "from": 26,
+     "from_label": "Chapter XXVIII"
     }
    ]
   }

@@ -53,22 +53,22 @@
    "label": "Chapter I",
    "people": [
     {
-     "name": "Washington Otis",
-     "also": [
-      "Mr. Otis",
-      "Washington",
-      "Mrs. Otis"
-     ],
+     "name": "Mr. Otis",
+     "also": [],
      "line": "Indeed, Lord Canterville himself, who was a man of the most punctilious honour, had felt it his duty to mention the fact to Mr. Otis when they came to discuss terms.",
      "from": 2,
      "from_label": "Chapter I"
     },
     {
+     "name": "Mrs. Otis",
+     "also": [],
+     "line": "Mrs. Otis, who, as Miss Lucretia R.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Lord Canterville",
-     "also": [
-      "Sir Simon de Canterville",
-      "Sir Simon"
-     ],
+     "also": [],
      "line": "Indeed, Lord Canterville himself, who was a man of the most punctilious honour, had felt it his duty to mention the fact to Mr. Otis when they came to discuss terms.",
      "from": 2,
      "from_label": "Chapter I"
@@ -77,6 +77,15 @@
      "name": "Minister",
      "also": [],
      "line": "OTIS A few weeks after this, the purchase was concluded, and at the close of the season the Minister and his family went down to Canterville Chase.",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Simon",
+     "also": [
+      "Sir Simon de Canterville"
+     ],
+     "line": "The old woman smiled, and answered in the same low, mysterious voice, \"It is the blood of Lady Eleanore de Canterville, who was murdered on that very spot by her own husband, Sir Simon de Canterville, in 1575.",
      "from": 2,
      "from_label": "Chapter I"
     },
@@ -109,6 +118,15 @@
    "chapter": 3,
    "label": "Chapter II",
    "people": [
+    {
+     "name": "Washington Otis",
+     "also": [
+      "Washington"
+     ],
+     "line": "Her eldest son, christened Washington by his parents in a moment of patriotism, which he never ceased to regret, was a fair-haired, rather good-looking young man, who had qualified himself for American diplomacy by leading the German at…",
+     "from": 2,
+     "from_label": "Chapter I"
+    },
     {
      "name": "Miss Fanny Devonport",
      "also": [],
@@ -233,6 +251,13 @@
       "Ghost"
      ],
      "line": "\"Well, I quite admit it,\" said the Ghost, petulantly, \"but it was a purely family matter, and concerned no one else.",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Virginia",
+     "also": [],
+     "line": "\"Please don't go, Miss Virginia,\" he cried; \"I am so lonely and so unhappy, and I really don't know what to do.",
      "from": 6,
      "from_label": "Chapter V"
     }

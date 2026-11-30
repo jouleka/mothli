@@ -51,20 +51,21 @@
      "from_label": "Chapter I"
     },
     {
+     "name": "Mr. Blowgrave",
+     "also": [
+      "Mr. James Blowgrave",
+      "Blowgrave"
+     ],
+     "line": "It was late in the afternoon when Mr. James Blowgrave arrived, by appointment, at our chambers, accompanied by his daughter, a rather strikingly pretty girl of about twenty-two; and when we had mutually introduced ourselves, the…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Uncle Reuben",
      "also": [
       "Reuben"
      ],
      "line": "It seems that he commanded a privateer, of which he and his brother Reuben were the joint owners, and that in the course of their last cruise, they acquired a very remarkable and valuable collection of jewels.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
-     "name": "Mr. Blowgrave",
-     "also": [
-      "Mr. James Blowgrave"
-     ],
-     "line": "It was late in the afternoon when Mr. James Blowgrave arrived, by appointment, at our chambers, accompanied by his daughter, a rather strikingly pretty girl of about twenty-two; and when we had mutually introduced ourselves, the…",
      "from": 1,
      "from_label": "Chapter I"
     },

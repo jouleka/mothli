@@ -70,10 +70,8 @@
      "from_label": "Chapter II"
     },
     {
-     "name": "Mrs. Taylor",
-     "also": [
-      "Taylor"
-     ],
+     "name": "Taylor",
+     "also": [],
      "line": "…this girl in the chorus of the show at the theater and had been attracted by her, and when his friend Taylor, who was friendly with the company, gave him the opportunity of meeting them off the stage, Ammar Baddan's delight was boundless.",
      "from": 2,
      "from_label": "Chapter II"
@@ -82,13 +80,6 @@
      "name": "Tamil",
      "also": [],
      "line": "Ammar Baddan was a Tamil, a native of southern India, one of the Dravidian races who are admitted to possess many good qualities such as frugality, patience, endurance, politeness.",
-     "from": 2,
-     "from_label": "Chapter II"
-    },
-    {
-     "name": "Judge States",
-     "also": [],
-     "line": "The Judge States His First Case May it please your authority [began the judge in his best legal manner as he turned over the pages of the minute-book and placed his finger on a page] the case I am about to put before you is one of quite…",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -103,6 +94,13 @@
      "name": "Howrah",
      "also": [],
      "line": "The Tamil asked all sorts of questions about it—how Taylor had come to possess it, who saw him buy it, who carried it to his flat in Howrah, who hung it on the wall of his bedroom.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Taylor",
+     "also": [],
+     "line": "This was asked in front of Mrs. Taylor, who happened to be a lady of strict views, and one can imagine that Taylor had to use considerable diplomacy in his answers.",
      "from": 2,
      "from_label": "Chapter II"
     }
@@ -246,19 +244,23 @@
    "label": "Chapter VII",
    "people": [
     {
+     "name": "Jelks",
+     "also": [],
+     "line": "One afternoon, when Jelks was engaged in polishing the silver in his kitchenette, Walter Seale called to him to come at once.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
      "name": "Walter Seale",
-     "also": [
-      "Mr. Seale",
-      "Seale"
-     ],
+     "also": [],
      "line": "Though you did not sentence Walter Seale to death [said the waiter], you will find his crime mentioned in your minute-book.",
      "from": 7,
      "from_label": "Chapter VII"
     },
     {
-     "name": "Jelks",
+     "name": "Mr. Seale",
      "also": [],
-     "line": "One afternoon, when Jelks was engaged in polishing the silver in his kitchenette, Walter Seale called to him to come at once.",
+     "line": "\"Mr. Seale, how dare you begin all that again!\"",
      "from": 7,
      "from_label": "Chapter VII"
     },

@@ -162,22 +162,6 @@
    "label": "Chapter VIII",
    "people": [
     {
-     "name": "Mrs. Otway",
-     "also": [],
-     "line": "“I am very glad to hear that you are married, Miss Vardon—or rather, I should say, Mrs. Otway—to a man of such very substantial means, if I am rightly informed.”",
-     "from": 8,
-     "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Lewis Otway",
-     "also": [
-      "Mrs. Lewis Otway"
-     ],
-     "line": "“I am, dear Miss Vardon, “Your obedient servant, “ Lewis Otway .",
-     "from": 3,
-     "from_label": "Chapter III"
-    },
-    {
      "name": "Mr. Jackson",
      "also": [],
      "line": "After lunch, I telephoned to the office, asking Mr. Jackson, my father’s managing clerk, to come and see me; and while I was waiting for him, I took down from the study shelves a treatise of the Law of Husband and Wife, and turned over…",
@@ -347,6 +331,13 @@
    "label": "Chapter XVI",
    "people": [
     {
+     "name": "Peggy",
+     "also": [],
+     "line": "“It is I, Peggy; Helen Otway,” I replied apologetically.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    },
+    {
      "name": "Mr. Polton",
      "also": [],
      "line": "I plied it modestly, and was immediately confronted by Mr. Polton, whose countenance, at the sight of me, became covered with a network of benevolent and amicable wrinkles.",
@@ -494,10 +485,15 @@
    "people": [
     {
      "name": "David Samuels",
-     "also": [
-      "Mr. Samuels"
-     ],
+     "also": [],
      "line": "Judith married a David Samuels, who traded under the name of Campbell as a dealer in works of art, especially goldsmith’s work and jewellery; and Morris Goldstein started as a dealer in antiques, with a shop in Hand Court, and some…",
+     "from": 26,
+     "from_label": "Chapter XXVI"
+    },
+    {
+     "name": "Mr. Samuels",
+     "also": [],
+     "line": "“It has been stated that you are a practical goldsmith, and that you have executed work for Mr. Samuels, or Campbell.",
      "from": 26,
      "from_label": "Chapter XXVI"
     },

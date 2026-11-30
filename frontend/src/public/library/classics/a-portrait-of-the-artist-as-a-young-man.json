@@ -50,9 +50,7 @@
     },
     {
      "name": "Mr Dedalus",
-     "also": [
-      "Mrs Dedalus"
-     ],
+     "also": [],
      "line": "Mr Casey tapped the gland of his neck and smiled at Stephen with sleepy eyes: and Mr Dedalus said to him:",
      "from": 1,
      "from_label": "Chapter I"
@@ -109,6 +107,13 @@
      "from_label": "Chapter I"
     },
     {
+     "name": "Mrs Dedalus",
+     "also": [],
+     "line": "Mrs Dedalus followed and the places were arranged.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Wells",
      "also": [],
      "line": "That was mean of Wells to shoulder him into the square ditch because he would not swop his little snuffbox for Wells’s seasoned hacking chestnut, the conqueror of forty.",
@@ -147,13 +152,6 @@
      "name": "Eileen",
      "also": [],
      "line": "And she did not like him to play with Eileen because Eileen was a protestant and when she was young she knew children that used to play with protestants and the protestants used to make fun of the litany of the Blessed Virgin.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
-     "name": "Corrigan",
-     "also": [],
-     "line": "—All are taking expulsion except Corrigan, Athy answered.",
      "from": 1,
      "from_label": "Chapter I"
     }
@@ -277,6 +275,13 @@
      "name": "Lord Macaulay",
      "also": [],
      "line": "—I believe that Lord Macaulay was a man who probably never committed a mortal sin in his life, that is to say, a deliberate mortal sin.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Reverend Stephen Dedalus",
+     "also": [],
+     "line": "The Reverend Stephen Dedalus, S.",
      "from": 4,
      "from_label": "Chapter IV"
     },

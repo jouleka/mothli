@@ -548,6 +548,19 @@
    ]
   },
   {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "Captain Nye",
+     "also": [],
+     "line": "Captain Nye was very ill indeed, with spasmodic rheumatism.",
+     "from": 41,
+     "from_label": "Chapter XLI"
+    }
+   ]
+  },
+  {
    "chapter": 42,
    "label": "Chapter XLII",
    "people": [
@@ -782,16 +795,16 @@
    "label": "Chapter LIV",
    "people": [
     {
-     "name": "Mr. Sing",
+     "name": "Mr. Burlingame",
      "also": [],
-     "line": "Mr. Sing had in his store a thousand articles of merchandise, curious to behold, impossible to imagine the uses of, and beyond our ability to describe.",
+     "line": "Mr. Burlingame said that herein lay China’s bitter opposition to railroads; a road could not be built anywhere in the empire without disturbing the graves of their ancestors or friends.",
      "from": 54,
      "from_label": "Chapter LIV"
     },
     {
-     "name": "Mr. Burlingame",
+     "name": "Mr. Sing",
      "also": [],
-     "line": "Mr. Burlingame said that herein lay China’s bitter opposition to railroads; a road could not be built anywhere in the empire without disturbing the graves of their ancestors or friends.",
+     "line": "Mr. Sing had in his store a thousand articles of merchandise, curious to behold, impossible to imagine the uses of, and beyond our ability to describe.",
      "from": 54,
      "from_label": "Chapter LIV"
     },

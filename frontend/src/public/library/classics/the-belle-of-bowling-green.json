@@ -49,7 +49,9 @@
     },
     {
      "name": "Mrs. Bloommaert",
-     "also": [],
+     "also": [
+      "Madame Bloommaert"
+     ],
      "line": "Mrs. Bloommaert spoke coldly.",
      "from": 1,
      "from_label": "Chapter One"
@@ -86,7 +88,9 @@
     },
     {
      "name": "Judge Bloommaert",
-     "also": [],
+     "also": [
+      "Judge Gerardus Bloommaert"
+     ],
      "line": "This information hurried the dinner a little, and Judge Bloommaert took his smoke very restlessly.",
      "from": 1,
      "from_label": "Chapter One"
@@ -102,13 +106,6 @@
      "name": "Kouba",
      "also": [],
      "line": "Kouba was not here to wait on your father when he left the house—why?",
-     "from": 1,
-     "from_label": "Chapter One"
-    },
-    {
-     "name": "Madame Bloommaert",
-     "also": [],
-     "line": "At every turn she was recognised and saluted, for Madame Bloommaert was part and parcel of the honour of the city, and her bright, handsome face with its coal-black eyes and eyebrows, and snow-white hair lying like mist upon its brown…",
      "from": 1,
      "from_label": "Chapter One"
     },
@@ -130,13 +127,6 @@
      "name": "Elsie",
      "also": [],
      "line": "It kept the silver posset pan that had made the baby’s food half a century ago; the christening cups of her son Gerardus and her daughter Elsie; and two beautiful lacquered tea-caddies from India and China.",
-     "from": 1,
-     "from_label": "Chapter One"
-    },
-    {
-     "name": "Judge Gerardus Bloommaert",
-     "also": [],
-     "line": "…there had been Bloommaerts living in the old Beaver Path, and in Bloommaert’s Valley, or Broad Street, and when Judge Gerardus Bloommaert, in 1790, built himself a handsome dwelling, he desired no finer site for it than the Bowling Green.",
      "from": 1,
      "from_label": "Chapter One"
     },
@@ -280,26 +270,23 @@
      "from_label": "Chapter Three"
     },
     {
-     "name": "General Hull",
-     "also": [
-      "Hull",
-      "Captain Hull"
-     ],
-     "line": "The American flag was flying on both sides of the Niagara River, and from the grandiloquent proclamation Hull had made the Canadians, and his first dispatches, it really appeared as if Canada had fallen.",
-     "from": 3,
-     "from_label": "Chapter Three"
-    },
-    {
-     "name": "Madame Jonaca Bloommaert",
-     "also": [],
-     "line": "Her daughter-in-law had many other cares and duties; but the war to Madame Jonaca Bloommaert was the pivot on which all her interests hung.",
-     "from": 3,
-     "from_label": "Chapter Three"
-    },
-    {
      "name": "General Bloomfield",
      "also": [],
      "line": "In some dim, undefined way, she came in a moment to the conclusion that this bit of military movement had been effected by General Bloomfield, in order to please his friend.",
+     "from": 3,
+     "from_label": "Chapter Three"
+    },
+    {
+     "name": "General Hull",
+     "also": [],
+     "line": "…of the people were in due season, however, turned into triumph; for if General Hull surrendered on the nineteenth of August, Captain Hull of the frigate Constitution on the tenth of August took the British man-of-war Guerrière on…",
+     "from": 3,
+     "from_label": "Chapter Three"
+    },
+    {
+     "name": "Captain Hull",
+     "also": [],
+     "line": "…into triumph; for if General Hull surrendered on the nineteenth of August, Captain Hull of the frigate Constitution on the tenth of August took the British man-of-war Guerrière on the coast of Newfoundland; and the news of this…",
      "from": 3,
      "from_label": "Chapter Three"
     },
@@ -333,13 +320,6 @@
      "from_label": "Chapter Four"
     },
     {
-     "name": "Mr. Murray",
-     "also": [],
-     "line": "And let me tell you, Sappha, I liked our Christopher’s song, and also I liked the music Mr. Murray wrote for it.",
-     "from": 4,
-     "from_label": "Chapter Four"
-    },
-    {
      "name": "Mr. Edward Livingston",
      "also": [],
      "line": "I was acquainted with Mr. Edward Livingston, a lawyer in New Orleans, and who himself had married a beautiful refugee from the great Haitian insurrection, and he advised me not to sell my plantation, as in view of the war I could not get…",
@@ -350,13 +330,6 @@
      "name": "Mrs. Skaats",
      "also": [],
      "line": "And in all New York no one is more respected; no one more interesting and lovable than Mr. and Mrs. Skaats.",
-     "from": 4,
-     "from_label": "Chapter Four"
-    },
-    {
-     "name": "Captain Christopher Bloommaert",
-     "also": [],
-     "line": "Then, in the midst of their distress, comes into port one day Captain Christopher Bloommaert.",
      "from": 4,
      "from_label": "Chapter Four"
     },
@@ -571,10 +544,8 @@
     },
     {
      "name": "Gouverneur Morris",
-     "also": [
-      "Mr. Morris"
-     ],
-     "line": "It is this: I can get you active employment with Gouverneur Morris, Simeon De Witt, and John Rutherford, who are busy yet in perfecting their plans for the streets of the future New York.",
+     "also": [],
+     "line": "On the Bowling Green there was a very respectable audience listening to Gouverneur Morris, who was speaking in such passionate accord with Achille’s sentiments that it was astonishing not to find Achille at his right hand.",
      "from": 7,
      "from_label": "Chapter Seven"
     },
@@ -582,6 +553,13 @@
      "name": "General Moreau",
      "also": [],
      "line": "Did you hear that General Moreau is going back to Europe to join the allies?",
+     "from": 7,
+     "from_label": "Chapter Seven"
+    },
+    {
+     "name": "Mr. Morris",
+     "also": [],
+     "line": "“Mr. Morris is the most eloquent speaker of the age,” said Leonard; “let us listen a few minutes to his words.",
      "from": 7,
      "from_label": "Chapter Seven"
     },
@@ -654,13 +632,6 @@
      "line": "And as they did so, they heard the embryo utterance of that remarkable “Bourbon speech” which he made a few days afterwards in Dr. Romeyn’s church in Cedar Street: “The Bourbons are restored.",
      "from": 7,
      "from_label": "Chapter Seven"
-    },
-    {
-     "name": "Miss Martin",
-     "also": [],
-     "line": "It is about Miss Martin.",
-     "from": 7,
-     "from_label": "Chapter Seven"
     }
    ]
   },
@@ -705,15 +676,6 @@
    "label": "Chapter Nine",
    "people": [
     {
-     "name": "Myron Hays",
-     "also": [
-      "Mr. Hays"
-     ],
-     "line": "He made all other arrangements for the duel, and Gilson promised that he and his friend Myron Hays would be on the ground at half-past seven the following morning.",
-     "from": 9,
-     "from_label": "Chapter Nine"
-    },
-    {
      "name": "De Singeron",
      "also": [],
      "line": "In spite of her complaints, he had lately spent all his days with De Singeron, who was now on the point of sailing for France; and the episode of Leonard’s duel had been specially aggravating, because she had not been taken into confidence…",
@@ -731,6 +693,20 @@
      "name": "General Jackson",
      "also": [],
      "line": "He himself had taken to the judge the information that Leonard was with General Jackson; and after this honourable certainty of her lover’s position he saw no reason for Sappha’s seclusion.",
+     "from": 9,
+     "from_label": "Chapter Nine"
+    },
+    {
+     "name": "Mr. Hays",
+     "also": [],
+     "line": "‘All is ready for it, he continued; ‘a boat waits for you and Mr. Hays at the foot of the garden, and another boat for Mr. Murray and myself will keep yours in sight.",
+     "from": 9,
+     "from_label": "Chapter Nine"
+    },
+    {
+     "name": "Myron Hays",
+     "also": [],
+     "line": "He made all other arrangements for the duel, and Gilson promised that he and his friend Myron Hays would be on the ground at half-past seven the following morning.",
      "from": 9,
      "from_label": "Chapter Nine"
     },
@@ -793,6 +769,13 @@
      "name": "Moray",
      "also": [],
      "line": "He went to the Earl of Moray, who had not been ‘out,’ and sold his estate to him on these conditions: To the third generation it was to be redeemable; but if not then ransomed it might be sold, though only to a purchaser bearing the name…",
+     "from": 10,
+     "from_label": "Chapter Ten"
+    },
+    {
+     "name": "Mrs. Morris",
+     "also": [],
+     "line": "Mr. and Mrs. Livingston, Mr. and Mrs. Morris, Annette and Achille, Peter and his betrothed, Josette Genaud, were the witnesses.",
      "from": 10,
      "from_label": "Chapter Ten"
     }

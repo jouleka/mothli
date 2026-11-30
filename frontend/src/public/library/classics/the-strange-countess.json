@@ -42,8 +42,10 @@
    "label": "Chapter 1",
    "people": [
     {
-     "name": "Lois",
-     "also": [],
+     "name": "Miss Reddle",
+     "also": [
+      "Lois"
+     ],
      "line": "Chapter One Lois Margeritta Reddle sat on the edge of her bed, a thick and heavy cup of pallid tea in one hand, a letter in the other.",
      "from": 1,
      "from_label": "Chapter 1"
@@ -52,13 +54,6 @@
      "name": "Lizzy",
      "also": [],
      "line": "The door was thrust open and the red and shining face of Lizzy was thrust in.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Miss Reddle",
-     "also": [],
-     "line": "The Countess of Moron is pleased to learn that Miss Reddle will take up her duties as resident secretary on Monday, the 17th.",
      "from": 1,
      "from_label": "Chapter 1"
     },
@@ -129,11 +124,9 @@
    "label": "Chapter 3",
    "people": [
     {
-     "name": "Mary Pinder",
-     "also": [
-      "Mrs. Pinder"
-     ],
-     "line": "“Mary Pinder,” he said briefly, and she saw that the book was open at the page which was headed by that name.",
+     "name": "Mrs. Pinder",
+     "also": [],
+     "line": "She was adopted by a woman who was a neighbour and always believed in Mrs. Pinder’s innocence.",
      "from": 3,
      "from_label": "Chapter 3"
     },
@@ -173,15 +166,10 @@
     },
     {
      "name": "Mrs. Reddle",
-     "also": [],
+     "also": [
+      "Mrs. Amelia Reddle"
+     ],
      "line": "“A kind neighbour took the child”—Mrs. Reddle was the kind neighbour, and had brought her up in ignorance of her origin.",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
-     "name": "Mrs. Amelia Reddle",
-     "also": [],
-     "line": "It was the name of a witness who had been called by the defence—Mrs. Amelia Reddle!",
      "from": 5,
      "from_label": "Chapter 5"
     }
@@ -399,6 +387,13 @@
      "from_label": "Chapter 29"
     },
     {
+     "name": "Lady Elizabetta",
+     "also": [],
+     "line": "“Tell him the Lady Elizabetta,” said Lizzy, and lolled languidly against the cork-lined ’phone box as she would have lolled had she been a person of title.",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
      "name": "Mr. Smith",
      "also": [],
      "line": "I’m going to call myself Mr. Smith——”",
@@ -443,6 +438,19 @@
      "line": "“Miss Elizabeth Smith.”",
      "from": 34,
      "from_label": "Chapter 34"
+    }
+   ]
+  },
+  {
+   "chapter": 35,
+   "label": "Chapter 35",
+   "people": [
+    {
+     "name": "Mary Pinder",
+     "also": [],
+     "line": "“Mary Pinder,” he said briefly, and she saw that the book was open at the page which was headed by that name.",
+     "from": 3,
+     "from_label": "Chapter 3"
     }
    ]
   },

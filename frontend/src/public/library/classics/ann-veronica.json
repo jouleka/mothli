@@ -108,6 +108,13 @@
    "label": "Chapter 5",
    "people": [
     {
+     "name": "Ramage",
+     "also": [],
+     "line": "It was Ramage, the occupant of the big house at the end of the Avenue.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
      "name": "Aunt Molly",
      "also": [],
      "line": "“It really seems as if we shall have to put down marigolds altogether next year,” Aunt Molly repeated three times, “and do away with marguerites.",
@@ -251,15 +258,6 @@
      "from_label": "Chapter 16"
     },
     {
-     "name": "Rev. Edward Bribble",
-     "also": [
-      "Mr. Bribble"
-     ],
-     "line": "Also she remembered very vividly the smell of orange blossom, and Alice, drooping and spiritless, mumbling responses, facing Doctor Ralph, while the Rev. Edward Bribble stood between them with an open book.",
-     "from": 16,
-     "from_label": "Chapter 16"
-    },
-    {
      "name": "Doctor Stickell",
      "also": [],
      "line": "It was Doctor Ralph, formerly the partner of Doctor Stickell in the Avenue, and now with a thriving practice of his own in Wamblesmith.",
@@ -270,6 +268,20 @@
      "name": "Mrs. Ralph",
      "also": [],
      "line": "Alice was going to be Mrs. Ralph.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Rev. Edward Bribble",
+     "also": [],
+     "line": "Also she remembered very vividly the smell of orange blossom, and Alice, drooping and spiritless, mumbling responses, facing Doctor Ralph, while the Rev. Edward Bribble stood between them with an open book.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Bribble",
+     "also": [],
+     "line": "Ann Veronica had got quite interested in Mr. Bribble’s rendering of the service—he had the sort of voice that brings out things—and was still teeming with ideas about it when finally a wild outburst from the organ made it clear that…",
      "from": 16,
      "from_label": "Chapter 16"
     }
@@ -285,19 +297,6 @@
      "line": "“You see, Vee,” said Mrs. Stanley, “Mr. Fortescue is an actor, and your father does not approve of the profession.”",
      "from": 17,
      "from_label": "Chapter 17"
-    }
-   ]
-  },
-  {
-   "chapter": 18,
-   "label": "Chapter 18",
-   "people": [
-    {
-     "name": "Mr. Ramage",
-     "also": [],
-     "line": "Mr. Ramage, that iron-gray man of the world, appeared dressed in a bowler hat and a suit of hard gray, astride of a black horse.",
-     "from": 18,
-     "from_label": "Chapter 18"
     }
    ]
   },
@@ -378,6 +377,15 @@
    "label": "Chapter 42",
    "people": [
     {
+     "name": "Mr. Goopes",
+     "also": [
+      "Goopes"
+     ],
+     "line": "Mr. Goopes, Ann Veronica gathered, was a mathematical tutor and visited schools, and his wife wrote a weekly column in New Ideas upon vegetarian cookery, vivisection, degeneration, the lacteal secretion, appendicitis, and the Higher…",
+     "from": 42,
+     "from_label": "Chapter 42"
+    },
+    {
      "name": "Alderman Dunstable",
      "also": [
       "Mrs. Alderman Dunstable",
@@ -392,13 +400,6 @@
      "name": "Mrs. Goopes",
      "also": [],
      "line": "They talked of a new substitute for dripping in vegetarian cookery that Mrs. Goopes was convinced exercised an exceptionally purifying influence on the mind.",
-     "from": 42,
-     "from_label": "Chapter 42"
-    },
-    {
-     "name": "Mr. Goopes",
-     "also": [],
-     "line": "Their very furniture had mysteriously a high-browed quality, and Mr. Goopes when at home dressed simply in a pajama-shaped suit of canvas sacking tied with brown ribbons, while his wife wore a purple djibbah with a richly embroidered yoke.",
      "from": 42,
      "from_label": "Chapter 42"
     }
@@ -419,6 +420,19 @@
      "name": "Miss Garvice",
      "also": [],
      "line": "And a custom had grown up of a general tea at four o’clock, under the auspices of a Miss Garvice, a tall and graceful girl of distinguished intellectual incompetence, in whom the hostess instinct seemed to be abnormally developed.",
+     "from": 48,
+     "from_label": "Chapter 48"
+    }
+   ]
+  },
+  {
+   "chapter": 56,
+   "label": "Chapter 56",
+   "people": [
+    {
+     "name": "Capes",
+     "also": [],
+     "line": "Capes was rather a discovery.",
      "from": 48,
      "from_label": "Chapter 48"
     }
@@ -451,19 +465,6 @@
    ]
   },
   {
-   "chapter": 64,
-   "label": "Chapter 64",
-   "people": [
-    {
-     "name": "Mr. Capes",
-     "also": [],
-     "line": "Have you ever tried to run and jump in petticoats, Mr. Capes?",
-     "from": 64,
-     "from_label": "Chapter 64"
-    }
-   ]
-  },
-  {
    "chapter": 65,
    "label": "Chapter 65",
    "people": [
@@ -473,6 +474,19 @@
      "line": "If it hadn’t been for Professor Russell standing up for him, they say he would have had to leave.”",
      "from": 65,
      "from_label": "Chapter 65"
+    }
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter 68",
+   "people": [
+    {
+     "name": "Miniver",
+     "also": [],
+     "line": "And all the talk of the Miniver people and the Widgett people seemed always to be like a ship in adverse weather on the lee shore of love.",
+     "from": 52,
+     "from_label": "Chapter 52"
     }
    ]
   },

@@ -43,10 +43,8 @@
    "label": "Chapter 1",
    "people": [
     {
-     "name": "Miss Aubrey",
-     "also": [
-      "Aubrey"
-     ],
+     "name": "Aubrey",
+     "also": [],
      "line": "About the same time, there came to London a young gentleman of the name of Aubrey: he was an orphan left with an only sister in the possession of great wealth, by parents who died while he was yet in childhood.",
      "from": 1,
      "from_label": "Chapter 1"
@@ -62,6 +60,13 @@
      "name": "Lord Byron",
      "also": [],
      "line": "You must have heard, or the Third Canto of Childe Harold will have informed you, that Lord Byron resided many months in this neighbourhood.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Aubrey",
+     "also": [],
+     "line": "He hastened to the house of his former companion, and, by constant attendance, and the pretence of great affection for the brother and interest in his fate, he gradually won the ear of Miss Aubrey.",
      "from": 1,
      "from_label": "Chapter 1"
     },

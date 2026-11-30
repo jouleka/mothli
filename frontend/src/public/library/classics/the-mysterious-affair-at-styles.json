@@ -42,11 +42,16 @@
    "label": "Chapter I",
    "people": [
     {
+     "name": "Mrs. Inglethorp",
+     "also": [],
+     "line": "There was the murmur of a man’s voice, and then Mrs. Inglethorp’s rose in reply:",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Alfred Inglethorp",
      "also": [
-      "Alfred",
-      "Mrs. Inglethorp",
-      "Mr. Inglethorp"
+      "Alfred"
      ],
      "line": "But you could have knocked us all down with a feather when, three months ago, she suddenly announced that she and Alfred were engaged!",
      "from": 1,
@@ -62,12 +67,16 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Evelyn Howard",
-     "also": [
-      "Miss Howard",
-      "Evelyn"
-     ],
+     "name": "Miss Howard",
+     "also": [],
      "line": "Miss Howard shook hands with a hearty, almost painful, grip.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Cynthia",
+     "also": [],
+     "line": "“No, Cynthia is a protégée of my mother’s, the daughter of an old schoolfellow of hers, who married a rascally solicitor.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -147,13 +156,6 @@
      "name": "Mrs. Crosbie",
      "also": [],
      "line": "In case of a refusal, Lady Tadminster might open it the first day, and Mrs. Crosbie the second.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
-     "name": "Lord Abbotsbury",
-     "also": [],
-     "line": "Lady Tadminster, our Member’s wife—she was the late Lord Abbotsbury’s daughter—does the same.",
      "from": 1,
      "from_label": "Chapter I"
     }
@@ -321,6 +323,21 @@
    ]
   },
   {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "Evelyn Howard",
+     "also": [
+      "Evelyn"
+     ],
+     "line": "Presently Mrs. Inglethorp turned to give some instructions about letters to Evelyn Howard, and her husband addressed me in his painstaking voice:",
+     "from": 1,
+     "from_label": "Chapter I"
+    }
+   ]
+  },
+  {
    "chapter": 9,
    "label": "Chapter IX",
    "people": [
@@ -330,6 +347,19 @@
      "line": "Sort of Madame Tussaud’s chamber of horrors business that can be seen for nothing.",
      "from": 9,
      "from_label": "Chapter IX"
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "label": "Chapter X",
+   "people": [
+    {
+     "name": "Mademoiselle Dorcas",
+     "also": [],
+     "line": "…I have no proof beyond my surmise, unless——” With sudden energy, he caught me by the arm, and whirled me down the hall, calling out in French in his excitement: “Mademoiselle Dorcas, Mademoiselle Dorcas, un moment, s’il vous plaît! ”",
+     "from": 10,
+     "from_label": "Chapter X"
     }
    ]
   },

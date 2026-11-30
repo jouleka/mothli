@@ -515,8 +515,6 @@
      "name": "Anthony Rockwall",
      "also": [
       "Brother Anthony",
-      "Mr. Rockwall",
-      "Rockwall",
       "Anthony"
      ],
      "line": "And then Anthony Rockwall, who never cared for bells, went to the door of his library and shouted “Mike!” in the same voice that had once chipped off pieces of the welkin on the Kansas prairies.",
@@ -562,6 +560,13 @@
      "name": "Father Time",
      "also": [],
      "line": "Well, of course, you can’t order eternity wrapped up and delivered at your residence for a price, but I’ve seen Father Time get pretty bad stone bruises on his heels when he walked through the gold diggings.”",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Mr. Rockwall",
+     "also": [],
+     "line": "But didn’t it work beautiful, Mr. Rockwall?",
      "from": 13,
      "from_label": "Chapter 13"
     }

@@ -42,13 +42,6 @@
    "label": "Chapter I",
    "people": [
     {
-     "name": "Hull",
-     "also": [],
-     "line": "He had been brought to the club by young Hull, the heir to an industrial concern worth millions, into which his father allowed him to dip freely.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Karstens",
      "also": [],
      "line": "He wore a suit of fashionable and well-cut clothes, however, and his scarf-pin was a single white pearl in a somewhat quaint setting, its dazzling purity recalling the whiteness of a lovely blonde’s shoulders, as Karstens remarked.",
@@ -85,15 +78,6 @@
    "label": "Chapter II",
    "people": [
     {
-     "name": "Herr von Wenk",
-     "also": [
-      "Wenk"
-     ],
-     "line": "His astonishment was all the greater, therefore, when a certain Herr von Wenk was announced and the story of that night’s escapade was brought up once more.",
-     "from": 2,
-     "from_label": "Chapter II"
-    },
-    {
      "name": "State Attorney",
      "also": [],
      "line": "Hull refused to discuss the matter, but the visitor told him he was a State Attorney and showed his credentials.",
@@ -110,6 +94,13 @@
      "name": "Basch",
      "also": [],
      "line": "With a quiet and drowsy movement Basch pushed the notes lying on the oval in front of him over to the stranger.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Herr Hull",
+     "also": [],
+     "line": "And as for you, Herr Hull, we shall henceforth have you under our special care, but you must endeavour to meet our wishes and be constantly on your guard.”",
      "from": 3,
      "from_label": "Chapter III"
     }
@@ -183,6 +174,13 @@
      "from_label": "Chapter VI"
     },
     {
+     "name": "Herr von Wenk",
+     "also": [],
+     "line": "His astonishment was all the greater, therefore, when a certain Herr von Wenk was announced and the story of that night’s escapade was brought up once more.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
      "name": "Countess Told",
      "also": [],
      "line": "Ask for Countess Told, at Tutzing.”",
@@ -196,11 +194,25 @@
    "label": "Chapter VII",
    "people": [
     {
+     "name": "Dr. Wenk",
+     "also": [],
+     "line": "She protested, and said she wanted to speak to Dr. Wenk, the State agent, at once, but the constable said she could do that later.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
      "name": "Eddie",
      "also": [],
      "line": "“Eddie, a game of cards in full swing—someone holding the bank—closed doors, and a State official looking on!",
      "from": 2,
      "from_label": "Chapter II"
+    },
+    {
+     "name": "Edgar Hull",
+     "also": [],
+     "line": "The voice at the other end spoke hastily: “The gentleman named Edgar Hull, who was under police protection ... has been murdered this night.",
+     "from": 7,
+     "from_label": "Chapter VII"
     },
     {
      "name": "Stamm",
@@ -213,6 +225,13 @@
      "name": "Herr Grube",
      "also": [],
      "line": "Au revoir, Herr Grube.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Herr Wenk",
+     "also": [],
+     "line": "She spoke quite calmly and said, ‘You have made a very serious mistake, my good man; but I hope to be able to set you right with Herr Wenk, for, after all, you are only doing what you conceive to be your duty.",
      "from": 7,
      "from_label": "Chapter VII"
     }
@@ -273,18 +292,16 @@
      "from_label": "Chapter X"
     },
     {
-     "name": "Privy Councillor Wendel",
-     "also": [
-      "Herr Wendel"
-     ],
-     "line": "Next evening Dr. Mabuse was invited to spend the evening at the house of Privy Councillor Wendel, who was interested in hypnotism.",
-     "from": 10,
-     "from_label": "Chapter X"
-    },
-    {
      "name": "Governor",
      "also": [],
      "line": "“The lady left here long before four o’clock,” said the Governor.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Herr Wendel",
+     "also": [],
+     "line": "Herr Wendel, will you join us, eh?”",
      "from": 11,
      "from_label": "Chapter XI"
     }
@@ -294,6 +311,13 @@
    "chapter": 12,
    "label": "Chapter XII",
    "people": [
+    {
+     "name": "Privy Councillor Wendel",
+     "also": [],
+     "line": "Next evening Dr. Mabuse was invited to spend the evening at the house of Privy Councillor Wendel, who was interested in hypnotism.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
     {
      "name": "Lucy",
      "also": [],

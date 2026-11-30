@@ -93,18 +93,14 @@
     },
     {
      "name": "Gerald Wade",
-     "also": [
-      "Mr. Wade"
-     ],
-     "line": "It was eleven thirty yesterday morning when Mr. Wade came down, m'lady.\"",
+     "also": [],
+     "line": "Lady Coote went sadly along the terrace just as Gerald Wade emerged from the breakfast-room.",
      "from": 1,
      "from_label": "Chapter I"
     },
     {
      "name": "Rupert Bateman",
-     "also": [
-      "Mr. Bateman"
-     ],
+     "also": [],
      "line": "Rupert Bateman, who was Sir Oswald's private secretary, went out the other way, through the window where Jimmy Thesiger was still lounging amiably.",
      "from": 1,
      "from_label": "Chapter I"
@@ -179,8 +175,10 @@
     },
     {
      "name": "Miss Wade",
-     "also": [],
-     "line": "\"Miss Wade,\" he said, \"I'm afraid—I mean, we've got bad news for you.\"",
+     "also": [
+      "Miss Loraine"
+     ],
+     "line": "Miss Loraine, the maid told them, was in the garden.",
      "from": 3,
      "from_label": "Chapter III"
     },
@@ -202,13 +200,6 @@
      "name": "Mrs. Coker",
      "also": [],
      "line": "Jimmy was eloquent that they did not want to see Mrs. Coker.",
-     "from": 3,
-     "from_label": "Chapter III"
-    },
-    {
-     "name": "Miss Loraine",
-     "also": [],
-     "line": "Miss Loraine, the maid told them, was in the garden.",
      "from": 3,
      "from_label": "Chapter III"
     }
@@ -370,19 +361,16 @@
      "from_label": "Chapter X"
     },
     {
-     "name": "George Lomax",
-     "also": [
-      "Mr. Lomax",
-      "George"
-     ],
-     "line": "For which, by the way, I hold George Lomax entirely to blame.\"",
-     "from": 4,
-     "from_label": "Chapter IV"
-    },
-    {
      "name": "Mr. Eversleigh",
      "also": [],
      "line": "\"You know Mr. Eversleigh, don't you?\"",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mr. Lomax",
+     "also": [],
+     "line": "\"Mr. Lomax, I understand, came to see you yesterday about a threatening letter he had had.\"",
      "from": 10,
      "from_label": "Chapter X"
     }
@@ -434,6 +422,15 @@
    "label": "Chapter XII",
    "people": [
     {
+     "name": "George Lomax",
+     "also": [
+      "George"
+     ],
+     "line": "For which, by the way, I hold George Lomax entirely to blame.\"",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
      "name": "Lady Caterham",
      "also": [],
      "line": "Lady Caterham was a large woman—large in every way.",
@@ -476,6 +473,13 @@
      "line": "…with that public-spirited Cabinet Minister, George Lomax, His Majesty's permanent Under Secretary of State for Foreign Affairs, who was shunned by many because of his inveterate habit of quoting from his public speeches in private.",
      "from": 6,
      "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Bundle",
+     "also": [],
+     "line": "She had no terrors for Bundle, whom, indeed, she always called Miss Bundle, a relic of the days when Bundle had stayed at Chimneys, a long-legged, impish child, before her father had succeeded to the title.",
+     "from": 12,
+     "from_label": "Chapter XII"
     },
     {
      "name": "Lord Mount Vernon",
@@ -609,15 +613,15 @@
    ]
   },
   {
-   "chapter": 29,
-   "label": "Chapter XXIX",
+   "chapter": 25,
+   "label": "Chapter XXV",
    "people": [
     {
-     "name": "Caterham",
+     "name": "Mr. Coote",
      "also": [],
-     "line": "Marcia, Marchioness of Caterham, the widow of his late brother Henry, was a very prominent personality.",
-     "from": 12,
-     "from_label": "Chapter XII"
+     "line": "When Sir Oswald was plain Mr. Coote.",
+     "from": 25,
+     "from_label": "Chapter XXV"
     }
    ]
   },
@@ -645,13 +649,6 @@
    "chapter": 33,
    "label": "Chapter XXXIII",
    "people": [
-    {
-     "name": "Mr. Devereux",
-     "also": [],
-     "line": "The first hint of it I had was when I heard what Mr. Devereux's last words had been.",
-     "from": 33,
-     "from_label": "Chapter XXXIII"
-    },
     {
      "name": "Maur",
      "also": [],

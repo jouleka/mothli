@@ -49,7 +49,9 @@
    "people": [
     {
      "name": "Mr. Bingley",
-     "also": [],
+     "also": [
+      "Bingley"
+     ],
      "line": "You and the girls may go—or you may send them by themselves, which perhaps will be still better; for as you are as handsome as any of them, Mr. Bingley might like you the best of the party.",
      "from": 1,
      "from_label": "Chapter I"
@@ -405,6 +407,19 @@
    ]
   },
   {
+   "chapter": 16,
+   "label": "Chapter XVI",
+   "people": [
+    {
+     "name": "Lady Anne Darcy",
+     "also": [],
+     "line": "“You know of course that Lady Catherine de Bourgh and Lady Anne Darcy were sisters; consequently that she is aunt to the present Mr. Darcy.",
+     "from": 16,
+     "from_label": "Chapter XVI"
+    }
+   ]
+  },
+  {
    "chapter": 18,
    "label": "Chapter XVIII",
    "people": [
@@ -427,6 +442,19 @@
      "line": "…(unasked too!) on this subject; and it was but the very Saturday night before I left Hunsford,—between our pools at quadrille, while Mrs. Jenkinson was arranging Miss De Bourgh’s footstool,—that she said, ‘Mr. Collins, you must marry.",
      "from": 19,
      "from_label": "Chapter XIX"
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "label": "Chapter XX",
+   "people": [
+    {
+     "name": "Miss Lizzy",
+     "also": [],
+     "line": "But I tell you what, Miss Lizzy, if you take it into your head to go on refusing every offer of marriage in this way, you will never get a husband at all—and I am sure I do not know who is to maintain you when your father is dead.",
+     "from": 20,
+     "from_label": "Chapter XX"
     }
    ]
   },
@@ -549,6 +577,13 @@
    "label": "Chapter XXXV",
    "people": [
     {
+     "name": "George Wickham",
+     "also": [],
+     "line": "…implicit confidence to all his assertions; for, as to Mr. Darcy’s using him ill, it is perfectly false: for, on the contrary, he has been always remarkably kind to him, though George Wickham has treated Mr. Darcy in a most infamous manner.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
      "name": "Mrs. Younge",
      "also": [],
      "line": "Regard for my sister’s credit and feelings prevented any public exposure; but I wrote to Mr. Wickham, who left the place immediately, and Mrs. Younge was of course removed from her charge.",
@@ -656,6 +691,19 @@
    ]
   },
   {
+   "chapter": 49,
+   "label": "Chapter XLIX",
+   "people": [
+    {
+     "name": "Mrs. Wickham",
+     "also": [],
+     "line": "Mrs. Wickham!",
+     "from": 49,
+     "from_label": "Chapter XLIX"
+    }
+   ]
+  },
+  {
    "chapter": 51,
    "label": "Chapter LI",
    "people": [
@@ -707,6 +755,13 @@
    "people": [
     {
      "name": "Mrs. Bingley",
+     "also": [],
+     "line": "With what delighted pride she afterwards visited Mrs. Bingley, and talked of Mrs. Darcy, may be guessed.",
+     "from": 61,
+     "from_label": "Chapter LXI"
+    },
+    {
+     "name": "Mrs. Darcy",
      "also": [],
      "line": "With what delighted pride she afterwards visited Mrs. Bingley, and talked of Mrs. Darcy, may be guessed.",
      "from": 61,

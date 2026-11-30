@@ -228,12 +228,10 @@
    "people": [
     {
      "name": "Mother Isis",
-     "also": [
-      "Isis"
-     ],
-     "line": "But he was the priest Amenemhat, sometime hierarch of the temple of Isis at Tanis by the mouth of Nile.",
-     "from": 7,
-     "from_label": "Chapter 5"
+     "also": [],
+     "line": "And this he did when I had sworn the great oath of an Egyptian priest, which oath bound me, till Mother Isis herself released me, as I shall narrate hereafter.",
+     "from": 9,
+     "from_label": "Chapter 7"
     }
    ]
   },
@@ -408,6 +406,19 @@
    ]
   },
   {
+   "chapter": 21,
+   "label": "Chapter 19",
+   "people": [
+    {
+     "name": "Queen Isis",
+     "also": [],
+     "line": "…for, when I was a liegeman of Victory queen of the stalwart stately Anglicans, and also when I was a priest of Queen Isis in the land of Khem, I had been oblivious of many great and wily deeds which I had done in the morning of the world.",
+     "from": 21,
+     "from_label": "Chapter 19"
+    }
+   ]
+  },
+  {
    "chapter": 22,
    "label": "Chapter 20",
    "people": [
@@ -482,10 +493,8 @@
    "people": [
     {
      "name": "Golden Helen",
-     "also": [
-      "Helen"
-     ],
-     "line": "For who was the golden goddess in the dark, but fair long-robed golden Helen daughter of Zeys the Swan, dwelling in the unlighted House of Hades?",
+     "also": [],
+     "line": "And for whom, but for Golden Helen, had innumerable warriors, my comrades and my enemies, contended during ten long years of war, and after?",
      "from": 21,
      "from_label": "Chapter 19"
     },
@@ -672,6 +681,13 @@
    "chapter": 32,
    "label": "Chapter 30",
    "people": [
+    {
+     "name": "Queen Helen",
+     "also": [],
+     "line": "In this manner was the Crown of All Wisdom confirmed to me, when, having been chaired in the college of immortals, I led Queen Helen, the Treasure of Hades, into sacred matrimony, in the presence of the gods of Olympos.",
+     "from": 32,
+     "from_label": "Chapter 30"
+    },
     {
      "name": "Herakles",
      "also": [],

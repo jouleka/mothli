@@ -297,6 +297,13 @@
      "line": "Lovely dances followed, in which the only other servant, Liza, was sometimes allowed to join.",
      "from": 1,
      "from_label": "Chapter I"
+    },
+    {
+     "name": "Captain Pan",
+     "also": [],
+     "line": "Captain Pan calculated, after consulting the ship’s chart, that if this weather lasted they should strike the Azores about the 21st of June, after which it would save time to fly.",
+     "from": 16,
+     "from_label": "Chapter XVI"
     }
    ]
   },

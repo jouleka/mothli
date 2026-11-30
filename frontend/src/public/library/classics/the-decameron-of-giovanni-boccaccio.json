@@ -640,10 +640,15 @@
      "from_label": "Chapter 20"
     },
     {
+     "name": "Ginevra",
+     "also": [],
+     "line": "…voice and masculine demeanour, said, 'My lord, I am the wretched misfortunate Ginevra, who have these six years gone wandering in man's disguise about the world, having been foully and wickedly aspersed by this traitor Am brogiuolo and…",
+     "from": 20,
+     "from_label": "Chapter 20"
+    },
+    {
      "name": "Madam Ginevra",
-     "also": [
-      "Ginevra"
-     ],
+     "also": [],
      "line": "I tell thee that Madam Ginevra thy wife hath under her left pap a pretty big mole, about which are maybe half a dozen little hairs as red as gold.",
      "from": 20,
      "from_label": "Chapter 20"
@@ -922,6 +927,13 @@
    "chapter": 33,
    "label": "Chapter 33",
    "people": [
+    {
+     "name": "Fra Alberto",
+     "also": [],
+     "line": "Fra Alberto incontinent perceived that she savoured of folly and himseeming she was a fit soil for his tools, he fell suddenly and beyond measure in love with her; but, reserving blandishments for a more convenient season, he proceeded…",
+     "from": 33,
+     "from_label": "Chapter 33"
+    },
     {
      "name": "Gabriel",
      "also": [],
@@ -1674,13 +1686,18 @@
    "label": "Chapter 64",
    "people": [
     {
-     "name": "Madam Agnesa",
-     "also": [
-      "Agnesa"
-     ],
+     "name": "Agnesa",
+     "also": [],
      "line": "…and making peace be tween the two young men, gave the girl, whose name was Agnesa, to Minghino to wife, to the great contentment of all their kinsfolk; whereupon Minghino, mightily rejoiced, made a great and goodly wedding and…",
      "from": 46,
      "from_label": "Chapter 46"
+    },
+    {
+     "name": "Madam Agnesa",
+     "also": [],
+     "line": "His offer was accepted and he being now become Madam Agnesa's gossip and having a somewhat more colourable excuse for speaking with her, he took courage and gave her in so many words to know that of his intent which she had indeed long…",
+     "from": 64,
+     "from_label": "Chapter 64"
     }
    ]
   },
@@ -1804,11 +1821,16 @@
      "from_label": "Chapter 70"
     },
     {
-     "name": "Madam Lydia",
-     "also": [
-      "Lydia"
-     ],
+     "name": "Lydia",
+     "also": [],
      "line": "…past time than great in itself, there was once a nobleman called Nicostratus, to whom, when already neighbouring on old age, fortune awarded a lady of great family to wife, whose name was Lydia and who was no less high-spirited than fair.",
+     "from": 70,
+     "from_label": "Chapter 70"
+    },
+    {
+     "name": "Madam Lydia",
+     "also": [],
+     "line": "…after, made, as he oftentimes used to do, a great dinner to certain gentlemen, Madam Lydia, whenas the tables were cleared away, came forth of her chamber, clad in green samite and richly bedecked, and entered the saloon where the guests…",
      "from": 70,
      "from_label": "Chapter 70"
     }

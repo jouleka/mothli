@@ -130,6 +130,61 @@ export function bookSearchTitle(book: Book): string {
   return book.short.length <= 60 ? book.short : `${book.short.slice(0, 57).replace(/\s+\S*$/, "")}…`;
 }
 
+// The titles that name who someone is (backend/app/book_cast.py `conflicting` reads them the same way).
+const MEN = new Set("mr mister sir lord monsieur m count prince king duke baron master father uncle brother signor herr squire".split(" "));
+const WOMEN = new Set("mrs miss ms lady madame mme madam mademoiselle mlle countess princess queen duchess baroness mistress aunt sister dame frau granny".split(" "));
+const SOCIAL: Record<string, string> = {
+  mr: "mr", mister: "mr", m: "mr", monsieur: "mr", signor: "mr", herr: "mr",
+  mrs: "mrs", madame: "mrs", mme: "mrs", madam: "mrs", frau: "mrs",
+  miss: "miss", mademoiselle: "miss", mlle: "miss", ms: "miss",
+  master: "master", lady: "lady", lord: "lord", sir: "sir", dame: "dame",
+};
+const TITLES = new Set([...MEN, ...WOMEN, ...Object.keys(SOCIAL), "dr", "doctor", "captain", "capt", "colonel", "col", "major",
+  "general", "lieutenant", "sergeant", "inspector", "professor", "prof", "reverend", "rev", "judge", "cousin"]);
+const kindOf = (title: string) => SOCIAL[title] ?? title;
+const sexOf = (title: string) => (MEN.has(title) ? "m" : WOMEN.has(title) ? "f" : "");
+const socialKinds = new Set(Object.values(SOCIAL));
+
+function titlesAgree(a: string, b: string): boolean {
+  if (!a || !b) return true;
+  if (sexOf(a) && sexOf(b) && sexOf(a) !== sexOf(b)) return false;
+  return kindOf(a) === kindOf(b) || !(socialKinds.has(kindOf(a)) && socialKinds.has(kindOf(b)));
+}
+
+/** Why the names given for one person ("Also called") can't be one person's: two people's titles
+ * ("Bob Cratchit" and "Mrs. Cratchit", "Madame Defarge" and "Monsieur Defarge"), two given names,
+ * or a titled surname beside a full name the text never gives with that title. "" when they can. */
+export function conflictingNames(forms: string[]): string {
+  const parsed = forms.map((form) => {
+    const words = form.split(/\s+/);
+    const head = words[0].toLowerCase().replace(/\.$/, "");
+    const title = words.length > 1 && TITLES.has(head) ? head : "";
+    return { form, title, words: title ? words.slice(1) : words };
+  });
+  for (const [index, a] of parsed.entries()) {
+    for (const b of parsed.slice(index + 1)) {
+      if (!titlesAgree(a.title, b.title)) return `${a.form} and ${b.form} have titles of two people`;
+      if (a.words.length > 1 && b.words.length > 1 && a.words.at(-1) === b.words.at(-1) && a.words[0] !== b.words[0]) {
+        return `${a.form} and ${b.form} have two given names`;
+      }
+    }
+  }
+  for (const a of parsed) {
+    if (a.title || a.words.length !== 1) continue;
+    const women = parsed.filter((b) => b.title && ["mrs", "miss"].includes(kindOf(b.title)) && b.words.join(" ") === a.words[0]);
+    const fuller = parsed.filter((b) => b.words.length > 1 && b.words.at(-1) === a.words[0]);
+    if (women.length && !fuller.length) return `${a.form} and ${women[0].form}: a surname alone is not a Mrs. or a Miss`;
+  }
+  for (const a of parsed) {
+    if (!a.title || a.words.length !== 1 || !socialKinds.has(kindOf(a.title))) continue;
+    const fuller = parsed.filter((b) => b.words.length > 1 && b.words.at(-1) === a.words[0]);
+    if (fuller.length && !fuller.some((b) => b.title && kindOf(b.title) === kindOf(a.title))) {
+      return `${a.form} and ${fuller[0].form}: the text never gives the title and the full name together`;
+    }
+  }
+  return "";
+}
+
 /** The checks a bad book file fails at build time: a bad or repeated address, a section out of
  * order, or a line from after the chapter it is shown under. */
 export function checkBooks(books: Book[] = BOOKS): void {
@@ -155,6 +210,8 @@ export function checkBooks(books: Book[] = BOOKS): void {
         } else if (!person.line.includes(person.name) && !person.also.some((name) => person.line.includes(name))) {
           throw new Error(`${book.slug}: ${person.name}'s line doesn't name them`);
         }
+        const conflict = conflictingNames([person.name, ...person.also]);
+        if (conflict) throw new Error(`${book.slug}: ${person.name} is given another person's name: ${conflict}`);
         if (person.role && person.role.length > 110) throw new Error(`${book.slug}: ${person.name}'s description is too long`);
       }
     }

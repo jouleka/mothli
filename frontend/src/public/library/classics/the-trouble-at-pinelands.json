@@ -37,6 +37,15 @@
    "label": "Chapter I",
    "people": [
     {
+     "name": "Aunt Mary",
+     "also": [
+      "Aunt Mary McGregor"
+     ],
+     "line": "But Dorothy was timid, as most young girls are; and her Aunt Mary, who was paralyzed, was highly nervous at the best and declared that she’d never close an eye without a man in the house.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Dorothy",
      "also": [],
      "line": "Dorothy, Peter’s sister, her invalid aunt, and the nurse, Miss Christie, were all here.",
@@ -49,15 +58,6 @@
       "Lewis"
      ],
      "line": "For my nephew, Lewis, Doctor C.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
-     "name": "Aunt Mary",
-     "also": [
-      "Aunt Mary McGregor"
-     ],
-     "line": "But Dorothy was timid, as most young girls are; and her Aunt Mary, who was paralyzed, was highly nervous at the best and declared that she’d never close an eye without a man in the house.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -85,13 +85,6 @@
      "line": "Uncle George, she is the sleepingest thing!",
      "from": 1,
      "from_label": "Chapter I"
-    },
-    {
-     "name": "Miss McGregor",
-     "also": [],
-     "line": "A yawn, a sleepy murmur, and then, when Aunt Mary had called once more: “Yes, Miss McGregor, I’m comin’!",
-     "from": 1,
-     "from_label": "Chapter I"
     }
    ]
   },
@@ -99,6 +92,13 @@
    "chapter": 2,
    "label": "Chapter II",
    "people": [
+    {
+     "name": "Doctor Parker",
+     "also": [],
+     "line": "Doctor Parker”—she never could be induced to call my nephew “Lewis”—“Doctor Parker, those birds drive me almost mad!",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
     {
      "name": "Miss Dor’thy",
      "also": [],
@@ -125,6 +125,13 @@
       "Gaskell"
      ],
      "line": "To my mind Gaskell was a fine chap.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Miss Dorothy",
+     "also": [],
+     "line": "He’s out back with Miss Dorothy.",
      "from": 3,
      "from_label": "Chapter III"
     },
@@ -157,8 +164,7 @@
     {
      "name": "Floyd Somers",
      "also": [
-      "Doctor Somers",
-      "Somers"
+      "Doctor Somers"
      ],
      "line": "“But really, honey, Floyd Somers is a fine old chap.",
      "from": 3,
@@ -185,6 +191,13 @@
      "line": "They talked together; Wakefield was accusing, Lewis apparently protesting; both were much agitated.",
      "from": 5,
      "from_label": "Chapter V"
+    },
+    {
+     "name": "Mrs. Gaskell",
+     "also": [],
+     "line": "Fortunately, Mrs. Gaskell was away, so we had not to break the dreadful news to her.",
+     "from": 6,
+     "from_label": "Chapter VI"
     }
    ]
   },
@@ -193,21 +206,25 @@
    "label": "Chapter VII",
    "people": [
     {
-     "name": "Sheriff Redden",
-     "also": [
-      "Redden",
-      "Mr. Redden"
-     ],
-     "line": "And, when Redden comes, you can turn my nephew right over to him.”",
-     "from": 6,
-     "from_label": "Chapter VI"
-    },
-    {
      "name": "Doctor Burgess",
      "also": [
       "Burgess"
      ],
      "line": "Doctor Burgess touched the dead man’s breast, moved an arm tentatively.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Redden",
+     "also": [],
+     "line": "This is Sheriff Redden; my aunt, Miss McGregor, Mr. Redden.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Sheriff Redden",
+     "also": [],
+     "line": "This is Sheriff Redden; my aunt, Miss McGregor, Mr. Redden.",
      "from": 7,
      "from_label": "Chapter VII"
     }
@@ -273,6 +290,19 @@
    ]
   },
   {
+   "chapter": 14,
+   "label": "Chapter XIV",
+   "people": [
+    {
+     "name": "Dr. Somers",
+     "also": [],
+     "line": "This is Doctor Somers, Aunt Mary; Dr. Somers, my aunt, Miss McGregor.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    }
+   ]
+  },
+  {
    "chapter": 17,
    "label": "Chapter XVII",
    "people": [
@@ -284,18 +314,23 @@
      "from_label": "Chapter II"
     },
     {
-     "name": "Reverend Percy Duncan",
-     "also": [
-      "Mr. Duncan"
-     ],
-     "line": "I could see myself explaining to the Reverend Percy Duncan that Miss McGregor’s wedding was to be solemnized after all—in the village lockup, and that he was invited to officiate.",
+     "name": "Cousin John",
+     "also": [],
+     "line": "I’ve been worried out of my life for weeks, just imagining what would happen if they should seat Cousin John beside Uncle Will Marshall.",
      "from": 17,
      "from_label": "Chapter XVII"
     },
     {
-     "name": "Cousin John",
+     "name": "Mr. Duncan",
      "also": [],
-     "line": "I’ve been worried out of my life for weeks, just imagining what would happen if they should seat Cousin John beside Uncle Will Marshall.",
+     "line": "Peter, I want you to go after Mr. Duncan.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Reverend Percy Duncan",
+     "also": [],
+     "line": "I could see myself explaining to the Reverend Percy Duncan that Miss McGregor’s wedding was to be solemnized after all—in the village lockup, and that he was invited to officiate.",
      "from": 17,
      "from_label": "Chapter XVII"
     }
@@ -311,6 +346,20 @@
      "line": "…what might be the history of this old mansion—for I was but newly come to Pinelands, a year ago—what dark deeds these walls had known in days long gone; what dreadful histories were bared in the self-communings of those ancient…",
      "from": 1,
      "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Parker",
+     "also": [],
+     "line": "“I am very sorry, Mrs. Parker.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. McGregor",
+     "also": [],
+     "line": "“Mr. McGregor, run down and get Rosina to make some coffee, very strong.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
     }
    ]
   },
@@ -348,12 +397,23 @@
    "people": [
     {
      "name": "Lafe Rutledge",
-     "also": [
-      "Rutledge"
-     ],
+     "also": [],
      "line": "“You tell ’em this word f’om me, f’om Lafe Rutledge, gyurl.",
      "from": 4,
      "from_label": "Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Mr. Rutledge",
+     "also": [],
+     "line": "“I begin to feel that I ought to have a bit of a chat with this Mr. Rutledge!”",
+     "from": 24,
+     "from_label": "Chapter XXIV"
     }
    ]
   },

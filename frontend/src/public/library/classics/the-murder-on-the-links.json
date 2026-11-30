@@ -41,18 +41,16 @@
    "label": "the opening pages",
    "people": [
     {
-     "name": "Jack Renauld",
-     "also": [
-      "Mrs. Renauld"
-     ],
-     "line": "5 Mrs. Renauld’s Story",
+     "name": "Madame Daubreuil",
+     "also": [],
+     "line": "7 The Mysterious Madame Daubreuil",
      "from": 2,
      "from_label": "the opening pages"
     },
     {
-     "name": "Madame Daubreuil",
+     "name": "Mrs. Renauld",
      "also": [],
-     "line": "7 The Mysterious Madame Daubreuil",
+     "line": "5 Mrs. Renauld’s Story",
      "from": 2,
      "from_label": "the opening pages"
     },
@@ -106,9 +104,26 @@
    "label": "Chapter 3",
    "people": [
     {
+     "name": "Jack Renauld",
+     "also": [
+      "M. Jack Renauld",
+      "M. Jack"
+     ],
+     "line": "Finally there are Madame Renauld and her son, M. Jack Renauld.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
      "name": "M. Hautet",
      "also": [],
      "line": "M. Hautet and his clerk were sitting at a big round table.",
+     "from": 5,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Madame Renauld",
+     "also": [],
+     "line": "Madame Renauld’s evidence, and that of the doctors goes to show that the death must have occurred about 2 a.m.",
      "from": 5,
      "from_label": "Chapter 3"
     },
@@ -187,6 +202,19 @@
      "line": "I saw at once that Giraud was prepared to be hostile.",
      "from": 8,
      "from_label": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Chapter 7",
+   "people": [
+    {
+     "name": "Mademoiselle Daubreuil",
+     "also": [],
+     "line": "“Mademoiselle Daubreuil,” said M. Hautet, sweeping off his hat, “we regret infinitely to disturb you, but the exigencies of the Law—you comprehend?",
+     "from": 9,
+     "from_label": "Chapter 7"
     }
    ]
   },
@@ -341,6 +369,13 @@
    "chapter": 24,
    "label": "Chapter 22",
    "people": [
+    {
+     "name": "Cinderella",
+     "also": [],
+     "line": "For it was my friend of the train, Cinderella!",
+     "from": 10,
+     "from_label": "Chapter 8"
+    },
     {
      "name": "Mr. Aarons",
      "also": [],

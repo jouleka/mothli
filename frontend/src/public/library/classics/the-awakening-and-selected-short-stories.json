@@ -45,10 +45,14 @@
    "people": [
     {
      "name": "Mrs. Pontellier",
-     "also": [
-      "Mr. Pontellier",
-      "Pontellier"
-     ],
+     "also": [],
+     "line": "Beneath its pink-lined shelter were his wife, Mrs. Pontellier, and young Robert Lebrun.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mr. Pontellier",
+     "also": [],
      "line": "Mr. Pontellier, unable to read his newspaper with any degree of comfort, arose with an expression and an exclamation of disgust.",
      "from": 1,
      "from_label": "Chapter 1"
@@ -134,6 +138,13 @@
      "line": "Her older sister, Margaret, was matronly and dignified, probably from having assumed matronly and housewifely responsibilities too early in life, their mother having died when they were quite young.",
      "from": 7,
      "from_label": "Chapter 7"
+    },
+    {
+     "name": "Monsieur Pontellier",
+     "also": [],
+     "line": "Add to this the violent opposition of her father and her sister Margaret to her marriage with a Catholic, and we need seek no further for the motives which led her to accept Monsieur Pontellier for her husband.",
+     "from": 7,
+     "from_label": "Chapter 7"
     }
    ]
   },
@@ -180,6 +191,21 @@
      "line": "Edna had prevailed upon Madame Ratignolle to leave the children behind, though she could not induce her to relinquish a diminutive roll of needlework, which Adèle begged to be allowed to slip into the depths of her pocket.",
      "from": 7,
      "from_label": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 12",
+   "people": [
+    {
+     "name": "Léonce Pontellier",
+     "also": [
+      "Léonce"
+     ],
+     "line": "“I see Léonce isn’t coming back,” she said, with a glance in the direction whence her husband had disappeared.",
+     "from": 2,
+     "from_label": "Chapter 2"
     }
    ]
   },
@@ -331,6 +357,13 @@
      "line": "XXII One morning on his way into town Mr. Pontellier stopped at the house of his old friend and family physician, Doctor Mandelet.",
      "from": 22,
      "from_label": "Chapter 22"
+    },
+    {
+     "name": "Madame Pontellier",
+     "also": [],
+     "line": "“Madame Pontellier not well,” marveled the Doctor.",
+     "from": 22,
+     "from_label": "Chapter 22"
     }
    ]
   },
@@ -364,6 +397,13 @@
      "name": "Mr. Highcamp",
      "also": [],
      "line": "Mr. Highcamp was a plain, bald-headed man, who only talked under compulsion.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
+     "name": "Miss Highcamp",
+     "also": [],
+     "line": "Miss Highcamp played some selections from Grieg upon the piano.",
      "from": 25,
      "from_label": "Chapter 25"
     }

@@ -72,8 +72,7 @@
     {
      "name": "Mrs. Frood",
      "also": [
-      "Angelina",
-      "Frood"
+      "Angelina"
      ],
      "line": "He thanked me and turned away, and I walked on, but no longer at a saunter, wondering who Mrs. Frood might be and keeping an eye on the numbers of the houses on the opposite side of the street.",
      "from": 2,
@@ -160,6 +159,13 @@
      "name": "Mrs. Gillow",
      "also": [],
      "line": "That’s Mrs. Gillow.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mr. Frood",
+     "also": [],
+     "line": "“Here is the doctor come to see you, Mr. Frood,” the matron said cheerfully, “and he is kind enough to say that, if you are well enough to travel, he will pay your fare to London.",
      "from": 4,
      "from_label": "Chapter IV"
     },

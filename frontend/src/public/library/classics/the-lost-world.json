@@ -66,7 +66,9 @@
    "people": [
     {
      "name": "Professor Challenger",
-     "also": [],
+     "also": [
+      "Challenger"
+     ],
      "line": "\"Professor Challenger, the famous zoologist!",
      "from": 2,
      "from_label": "Chapter II"
@@ -204,13 +206,6 @@
    "chapter": 6,
    "label": "Chapter VI",
    "people": [
-    {
-     "name": "Lord John",
-     "also": [],
-     "line": "Good-bye, Lord John.",
-     "from": 6,
-     "from_label": "Chapter VI"
-    },
     {
      "name": "Sir John Ballinger",
      "also": [],

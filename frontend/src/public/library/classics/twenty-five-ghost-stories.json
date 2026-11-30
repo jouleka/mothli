@@ -82,8 +82,10 @@
    "people": [
     {
      "name": "Professor Davenport",
-     "also": [],
-     "line": "He concluded that Professor Davenport had knocked Miss Ida down with a blow of his fist, or had kicked her as she approached him.",
+     "also": [
+      "Professor Benjamin Davenport"
+     ],
+     "line": "Professor Benjamin Davenport was a celebrity, but it was said that he owed his fame to somewhat questionable means.",
      "from": 5,
      "from_label": "Chapter 5"
     },
@@ -97,18 +99,16 @@
      "from_label": "Chapter 5"
     },
     {
-     "name": "Professor Benjamin Davenport",
-     "also": [
-      "Mr. Davenport"
-     ],
-     "line": "Professor Benjamin Davenport was a celebrity, but it was said that he owed his fame to somewhat questionable means.",
+     "name": "Mrs. Harding",
+     "also": [],
+     "line": "When the waiter had made his last visit—he did not go far—the following conversation took place in the room: “There is to be a seance this evening at the residence of Mrs. Harding,” began the medium.",
      "from": 5,
      "from_label": "Chapter 5"
     },
     {
-     "name": "Mrs. Harding",
+     "name": "Mr. Davenport",
      "also": [],
-     "line": "When the waiter had made his last visit—he did not go far—the following conversation took place in the room: “There is to be a seance this evening at the residence of Mrs. Harding,” began the medium.",
+     "line": "But in spite of these annoying rumors, Mr. Davenport, by virtue of his skill as a fraud and fakir, continued to exercise a great deal of influence upon certain plain and simple-minded folks, whom it was impossible to convince that they had…",
      "from": 5,
      "from_label": "Chapter 5"
     },
@@ -131,15 +131,6 @@
      "line": "After a pause, she asked: “Whose spirit are you going to control this evening, Benjamin?",
      "from": 5,
      "from_label": "Chapter 5"
-    },
-    {
-     "name": "Mrs. Arabella Davenport",
-     "also": [
-      "Mrs. Arabella"
-     ],
-     "line": "But the young woman, Mrs. Arabella, the real one, whom he so well remembered, she had come in response to his summons, and advanced in a direct line toward Benjamin, who in terror covered his eyes to shut out the ghastly sight, and with a…",
-     "from": 7,
-     "from_label": "Chapter 7"
     }
    ]
   },
@@ -168,11 +159,16 @@
    "label": "Chapter 9",
    "people": [
     {
-     "name": "Madame Albert",
-     "also": [
-      "Albert"
-     ],
+     "name": "Albert",
+     "also": [],
      "line": "Albert was an old companion of my youth, and I had been present at his wedding.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Madame Albert",
+     "also": [],
+     "line": "As soon as I had recovered my senses, I thought at first I would tell my friends all that had passed, but hesitated, and finally did not, fearing that my story would frighten Madame Albert, and feeling sure my friend would not believe me.",
      "from": 9,
      "from_label": "Chapter 9"
     }
@@ -333,8 +329,6 @@
     {
      "name": "George Carson",
      "also": [
-      "Mrs. Carson",
-      "Mr. Carson",
       "George"
      ],
      "line": "We nodded, and the doctor, taking a sip as an antidote to the shivers, began: “You remember George Carson, who played for the ‘Varsity some years ago; big chap, with a light mustache?",
@@ -347,6 +341,20 @@
      "line": "…party was a small one; besides George and his father and mother, there were only a couple of Misses Carson, who, being somewhere in the early teens, didn’t count, and Miss Stonor, who, of course, counted a good deal, and, lastly, myself.",
      "from": 16,
      "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mrs. Carson",
+     "also": [],
+     "line": "It was just after he became engaged to Miss Stonor, who is now Mrs. Carson, that he asked me to go down to a place which his people had taken in the country.",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Mr. Carson",
+     "also": [],
+     "line": "I assure you it is making me quite ill; and I didn’t like to mention it to Mr. Carson or to George.",
+     "from": 16,
+     "from_label": "Chapter 16"
     }
    ]
   },
@@ -357,7 +365,6 @@
     {
      "name": "Sir Francis",
      "also": [
-      "Colonel Lynton",
       "Sir Francis Lynton"
      ],
      "line": "Besides my hosts, there were their two daughters, Colonel Lynton, a brother of Sir Francis, the chaplain, and some others, whom I do not remember distinctly.",
@@ -368,6 +375,13 @@
      "name": "Lady Lynton",
      "also": [],
      "line": "After breakfast and the disposal of the newspapers, Lynton retired to his letters, and I asked Lady Lynton if one of her daughters might show me the house.",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
+     "name": "Colonel Lynton",
+     "also": [],
+     "line": "Besides my hosts, there were their two daughters, Colonel Lynton, a brother of Sir Francis, the chaplain, and some others, whom I do not remember distinctly.",
      "from": 17,
      "from_label": "Chapter 17"
     },

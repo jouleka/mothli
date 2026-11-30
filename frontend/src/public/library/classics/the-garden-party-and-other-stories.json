@@ -81,6 +81,15 @@
      "from_label": "Chapter 3"
     },
     {
+     "name": "Aunt Beryl",
+     "also": [
+      "Beryl"
+     ],
+     "line": "But even then Beryl didn’t help him; she pushed the basin across.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
      "name": "Linda",
      "also": [],
      "line": "Stanley dashed into the bedroom where Linda was lying.",
@@ -91,13 +100,6 @@
      "name": "Mrs. Fairfield",
      "also": [],
      "line": "Mrs. Fairfield was quite unruffled.",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Aunt Beryl",
-     "also": [],
-     "line": "“Me, Aunt Beryl?",
      "from": 3,
      "from_label": "Chapter 3"
     }
@@ -218,19 +220,15 @@
    "label": "Chapter 13",
    "people": [
     {
-     "name": "Miss Laura",
-     "also": [
-      "Laura"
-     ],
+     "name": "Laura",
+     "also": [],
      "line": "Laura wished now that she had not got the bread-and-butter, but there was nowhere to put it, and she couldn’t possibly throw it away.",
      "from": 13,
      "from_label": "Chapter 13"
     },
     {
-     "name": "Miss Jose",
-     "also": [
-      "Jose"
-     ],
+     "name": "Jose",
+     "also": [],
      "line": "Jose, the butterfly, always came down in a silk petticoat and a kimono jacket.",
      "from": 13,
      "from_label": "Chapter 13"
@@ -274,6 +272,20 @@
      "name": "Godber",
      "also": [],
      "line": "But the back door was blocked by cook, Sadie, Godber’s man and Hans.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Miss Laura",
+     "also": [],
+     "line": "“Tell mother and Miss Laura to come here at once.”",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Miss Jose",
+     "also": [],
+     "line": "“Very good, Miss Jose.”",
      "from": 13,
      "from_label": "Chapter 13"
     },
@@ -359,6 +371,13 @@
      "from_label": "Chapter 17"
     },
     {
+     "name": "Miss Constantia",
+     "also": [],
+     "line": "“I may arrange that—as your dear father’s old friend and yours, Miss Pinner—and Miss Constantia?”",
+     "from": 17,
+     "from_label": "Chapter 17"
+    },
+    {
      "name": "Mr. Knight",
      "also": [],
      "line": "“I’ll run round to our good friend Mr. Knight,” said Mr. Farolles soothingly.",
@@ -384,6 +403,26 @@
      "line": "“Is your dear father still so fond of meringues?” asked Auntie Con gently.",
      "from": 21,
      "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter 22",
+   "people": [
+    {
+     "name": "Grandfather Pinner",
+     "also": [],
+     "line": "Grandfather Pinner shot his eyes at Cyril in the way he was famous for.",
+     "from": 22,
+     "from_label": "Chapter 22"
+    },
+    {
+     "name": "Colonel Pinner",
+     "also": [],
+     "line": "Colonel Pinner heard that time, heard and brooded, looking Cyril up and down.",
+     "from": 22,
+     "from_label": "Chapter 22"
     }
    ]
   },
@@ -515,10 +554,15 @@
    "people": [
     {
      "name": "Ma Parker",
-     "also": [
-      "Mrs. Parker"
-     ],
+     "also": [],
      "line": "Life of Ma Parker When the literary gentleman, whose flat old Ma Parker cleaned every Tuesday, opened the door to her that morning, he asked after her grandson.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Mrs. Parker",
+     "also": [],
+     "line": "“A baker, Mrs. Parker!” the literary gentleman would say.",
      "from": 28,
      "from_label": "Chapter 28"
     },

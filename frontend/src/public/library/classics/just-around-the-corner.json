@@ -211,21 +211,8 @@
    "label": "Chapter 3",
    "people": [
     {
-     "name": "Marcus Gump",
-     "also": [
-      "Mrs. Gump",
-      "Mr. Gump",
-      "Marcus"
-     ],
-     "line": "I wonder what Marcus Gump would say if he knew how you treat your things?",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Miss Birdie",
-     "also": [
-      "Birdie"
-     ],
+     "name": "Birdie",
+     "also": [],
      "line": "Birdie pulled the comforter up closer about her ears, and the head on the rumpled pillow burrowed deeper.",
      "from": 3,
      "from_label": "Chapter 3"
@@ -238,9 +225,32 @@
      "from_label": "Chapter 3"
     },
     {
+     "name": "Marcus Gump",
+     "also": [
+      "Marcus"
+     ],
+     "line": "I wonder what Marcus Gump would say if he knew how you treat your things?",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
      "name": "Mr. Katzenstein",
      "also": [],
      "line": "But Mr. Katzenstein always said the new store was too big.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. Gump",
+     "also": [],
+     "line": "Here, Mrs. Weissenheimer, you sit here between Mrs. Gump and mamma.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mr. Gump",
+     "also": [],
+     "line": "Mr. Gump was seated in a remote corner, elbows on knees and face in hands, like a Marius mourning among the ruins of his Carthage.",
      "from": 3,
      "from_label": "Chapter 3"
     },
@@ -257,6 +267,13 @@
      "name": "Mrs. Silverman",
      "also": [],
      "line": "Mrs. Silverman deposited a large and elaborate muff on the table and unbuttoned her full-length fur coat.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Miss Birdie",
+     "also": [],
+     "line": "I'll start in Miss Birdie's room while you finish the breakfast dishes.",
      "from": 3,
      "from_label": "Chapter 3"
     },
@@ -308,27 +325,6 @@
      "line": "But with me it's like Aaron says—I keep him busy filling up my glass at the table.",
      "from": 3,
      "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mrs. Weissenheimer",
-     "also": [],
-     "line": "Here, Mrs. Weissenheimer, you sit here between Mrs. Gump and mamma.",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mrs. Cohen",
-     "also": [],
-     "line": "For why should I make Mrs. Cohen feel bad that we don't buy at their delicatessen?",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Doctor Lippman",
-     "also": [],
-     "line": "Doctor Lippman spoke so beautiful, and there was coffee in the Sunday-school rooms after.",
-     "from": 3,
-     "from_label": "Chapter 3"
     }
    ]
   },
@@ -351,18 +347,23 @@
      "from_label": "Chapter 4"
     },
     {
+     "name": "Mr. Myers",
+     "also": [],
+     "line": "\"Ain't it funny, Mr. Myers, my runnin' into you right off.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
      "name": "Mrs. Fallows",
-     "also": [
-      "Fallows"
-     ],
+     "also": [],
      "line": "I don't know what I'd 'a' done if Mrs. Fallows hadn't brought you up.",
      "from": 4,
      "from_label": "Chapter 4"
     },
     {
-     "name": "Mr. Myers",
+     "name": "Fallows",
      "also": [],
-     "line": "\"Ain't it funny, Mr. Myers, my runnin' into you right off.",
+     "line": "I don't see Fallows herself suffering from no growing-pains.",
      "from": 4,
      "from_label": "Chapter 4"
     },
@@ -401,21 +402,27 @@
      "from_label": "Chapter 5"
     },
     {
-     "name": "Mrs. Binswanger",
-     "also": [
-      "Miss Pearl Binswanger",
-      "Miss Binswanger"
-     ],
-     "line": "Mrs. Binswanger observed it across the family table one Saturday, and paused in the epic rite of ladling soup out of a tureen, a slight pucker on her large, soft-fleshed face.",
-     "from": 5,
-     "from_label": "Chapter 5"
-    },
-    {
      "name": "Mr. Binswanger",
      "also": [
       "Mr. Isadore Binswanger"
      ],
      "line": "Mr. Binswanger glanced up from his soup and regarded his wife above the bulging bib of his napkin.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mrs. Binswanger",
+     "also": [],
+     "line": "Mrs. Binswanger observed it across the family table one Saturday, and paused in the epic rite of ladling soup out of a tureen, a slight pucker on her large, soft-fleshed face.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Miss Binswanger",
+     "also": [
+      "Miss Pearl Binswanger"
+     ],
+     "line": "Miss Pearl Binswanger tugged a dainty bite out of a slice of bread, and showed the oval of her teeth against the clear, gold-olive of her skin.",
      "from": 5,
      "from_label": "Chapter 5"
     },
@@ -490,9 +497,9 @@
     {
      "name": "Essie Birdsong",
      "also": [
-      "Essie",
       "Miss Essie Birdsong",
-      "Miss Birdsong"
+      "Miss Birdsong",
+      "Essie"
      ],
      "line": "Geewhillikins, ma, if you'd burn half a dime's worth of gas till me and Essie get home from work nights we'd save it in wear and tear on our shins.",
      "from": 6,
@@ -540,10 +547,8 @@
    "label": "Chapter 8",
    "people": [
     {
-     "name": "Miss Angie",
-     "also": [
-      "Angie"
-     ],
+     "name": "Angie",
+     "also": [],
      "line": "I'll tell Angie you're writin' pink notes to Box 25, Evenin' News —Mr. Box 25!",
      "from": 8,
      "from_label": "Chapter 8"
@@ -575,6 +580,13 @@
       "Miss Tillie Prokes"
      ],
      "line": "Miss Tillie Prokes glanced up at the patch of daylight over the silk-counters—a light rain was driving against the window.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Angie",
+     "also": [],
+     "line": "After the first and second flights Miss Angie paused and leaned against the wall.",
      "from": 8,
      "from_label": "Chapter 8"
     },

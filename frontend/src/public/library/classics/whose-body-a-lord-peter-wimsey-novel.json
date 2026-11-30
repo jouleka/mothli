@@ -51,20 +51,21 @@
      "from_label": "Chapter I"
     },
     {
+     "name": "Mr. Thipps",
+     "also": [
+      "Mr. Alfred Thipps",
+      "Thipps"
+     ],
+     "line": "You know little Mr. Thipps?”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Sir Julian",
      "also": [
       "Sir Julian Freke"
      ],
      "line": "…and, connected with it by a covered way, the residence of the famous surgeon, Sir Julian Freke, who directed the surgical side of the great new hospital, and was, in addition, known in Harley Street as a distinguished neurologist with a…",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
-     "name": "Mr. Thipps",
-     "also": [
-      "Mr. Alfred Thipps"
-     ],
-     "line": "Mr. Alfred Thipps was a small, nervous man, whose flaxen hair was beginning to abandon the unequal struggle with destiny.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -199,6 +200,13 @@
      "from_label": "Chapter III"
     },
     {
+     "name": "Mr. Levy",
+     "also": [],
+     "line": "The family wanted her to marry Julian Freke, who did so well afterwards and was connected with the family, but she fell in love with this Mr. Levy and eloped with him.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
      "name": "Lord Beaconsfield",
      "also": [],
      "line": "Parker, indeed, they could not easily turn away, but Lord Peter found himself confronted with a surly manner and what Lord Beaconsfield described as a",
@@ -285,6 +293,13 @@
      "name": "Miss Rachel",
      "also": [],
      "line": "…the cook; “the meals he and her ladyship have when they’re by themselves with Miss Rachel—well, there now—if it wasn’t for the dinners, which is always good when there’s company, I’d be wastin’ my talents and education here, if you…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Rev. Constantine Throgmorton",
+     "also": [],
+     "line": "The vicar’s the right person—the Rev. Constantine Throgmorton, St. John-before-the-Latin-Gate Vicarage, Duke’s Denver, if you like to send it there.”",
      "from": 4,
      "from_label": "Chapter IV"
     },
@@ -398,7 +413,6 @@
     {
      "name": "Gladys Horrocks",
      "also": [
-      "Miss Horrocks",
       "Gladys"
      ],
      "line": "Then they pumped Gladys Horrocks, who let out he wasn’t back till after 11.45.",
@@ -416,6 +430,13 @@
      "name": "Mr. Williams",
      "also": [],
      "line": "The vicar of St. Mary’s would speak to her character and to Mr. Williams’s.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Miss Horrocks",
+     "also": [],
+     "line": "He was sorry that he had persuaded Miss Horrocks to come out with him when she didn’t",
      "from": 6,
      "from_label": "Chapter VI"
     }
@@ -495,8 +516,10 @@
    "people": [
     {
      "name": "Mr. Cummings",
-     "also": [],
-     "line": "Bunter : I know better than that, Mr. Cummings.",
+     "also": [
+      "Cummings"
+     ],
+     "line": "(Sunday) evening, and we dined with the man, whose name is John Cummings, and afterwards I invited Cummings to drinks and a cigar in the flat.",
      "from": 9,
      "from_label": "Chapter IX"
     },

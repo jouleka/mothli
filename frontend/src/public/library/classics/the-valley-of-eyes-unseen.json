@@ -65,8 +65,8 @@
     {
      "name": "Saunders Philipson",
      "also": [
-      "Philipson",
-      "Mr. Saunders Philipson"
+      "Mr. Saunders Philipson",
+      "Philipson"
      ],
      "line": "'Now,' said Philipson, waving me back to my settee and taking a chair himself.",
      "from": 2,
@@ -75,24 +75,16 @@
    ]
   },
   {
-   "chapter": 3,
-   "label": "Chapter III",
-   "people": [
-    {
-     "name": "Stephen Poyning",
-     "also": [
-      "Poyning"
-     ],
-     "line": "Poyning faced the landlady.",
-     "from": 3,
-     "from_label": "Chapter III"
-    }
-   ]
-  },
-  {
    "chapter": 4,
    "label": "Chapter IV",
    "people": [
+    {
+     "name": "Stephen Poyning",
+     "also": [],
+     "line": "'My name is Stephen Poyning, at your service'—and with this he fetched a rather grandiose sweep of the topee he was holding in his hand.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
     {
      "name": "Cathay",
      "also": [],
@@ -112,6 +104,13 @@
      "line": "The launch has been held ready day and night for the past week, and I have no doubt Ah Sing at least is glad matters have come to a head.",
      "from": 2,
      "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Poyning",
+     "also": [],
+     "line": "'I feared that Mr. Poyning would be followed back into Shanghai, so I followed him myself, all the way to the station.",
+     "from": 5,
+     "from_label": "Chapter V"
     }
    ]
   },
@@ -190,6 +189,13 @@
      "name": "Major Fetherston",
      "also": [],
      "line": "My father's last letter to me had mentioned that he was going up country to investigate native traditions, but in this letter to Major Fetherston he actually specified the tradition.",
+     "from": 13,
+     "from_label": "Chapter XIII"
+    },
+    {
+     "name": "Major Poyning",
+     "also": [],
+     "line": "His manner was very kind, but it was clear enough to me that he shared the common view that Major Poyning had committed what, in the case of a private soldier, would be called desertion.",
      "from": 13,
      "from_label": "Chapter XIII"
     },

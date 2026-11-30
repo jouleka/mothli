@@ -407,13 +407,6 @@
    "label": "Chapter 49",
    "people": [
     {
-     "name": "Monkey",
-     "also": [],
-     "line": "THE MONKEY AND THE CAMEL THE MONKEY AND THE CAMEL At a great celebration in honor of King Lion, the Monkey was asked to dance for the company.",
-     "from": 30,
-     "from_label": "Chapter 30"
-    },
-    {
      "name": "Dolphin",
      "also": [],
      "line": "The Monkey sat up, grave and dignified, on the Dolphin's back.",
@@ -430,6 +423,13 @@
      "name": "Mistress Cat",
      "also": [],
      "line": "Now the master came in, and away scampered the rascals, Mistress Cat with a burnt paw and no chestnuts.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Sir Monkey",
+     "also": [],
+     "line": "From that time on, they say, she contented herself with mice and rats and had little to do with Sir Monkey.",
      "from": 51,
      "from_label": "Chapter 51"
     }
@@ -671,6 +671,13 @@
      "line": "THE FOX AND THE MONKEY THE FOX AND THE MONKEY At a great meeting of the Animals, who had gathered to elect a new ruler, the Monkey was asked to dance.",
      "from": 108,
      "from_label": "Chapter 108"
+    },
+    {
+     "name": "King Monkey",
+     "also": [],
+     "line": "Hurrying to King Monkey, he told him he had found a rich treasure, which he had not touched because it belonged by right to his majesty the Monkey.",
+     "from": 108,
+     "from_label": "Chapter 108"
     }
    ]
   },
@@ -822,6 +829,19 @@
      "line": "THE CROW AND THE PITCHER THE CROW AND THE PITCHER In a spell of dry weather, when the Birds could find very little to drink, a thirsty Crow found a pitcher with a little water in it.",
      "from": 21,
      "from_label": "Chapter 21"
+    }
+   ]
+  },
+  {
+   "chapter": 127,
+   "label": "Chapter 127",
+   "people": [
+    {
+     "name": "Mother Monkey",
+     "also": [],
+     "line": "But none got there earlier than Mother Monkey.",
+     "from": 127,
+     "from_label": "Chapter 127"
     }
    ]
   },

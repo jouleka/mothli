@@ -46,7 +46,6 @@
     {
      "name": "Sylvia Pursell",
      "also": [
-      "Miss Pursell",
       "Sylvia"
      ],
      "line": "What did concern her was reaching her friend Sylvia Pursell as soon as possible.",
@@ -64,6 +63,13 @@
      "name": "Alice",
      "also": [],
      "line": "I'm not so sure when Alice will arrive.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Pursell",
+     "also": [],
+     "line": "\"Miss Pursell?\" she asked, and there was that in her voice which made the elevator boy look a second time; and he was not unused to seeing pretty girls and hearing them speak.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -109,6 +115,13 @@
      "from_label": "Chapter I"
     },
     {
+     "name": "Mrs. Pursell",
+     "also": [],
+     "line": "So much did they love her that when Sylvia had proposed the Adirondack tour, and a chaperon had been decreed by Mrs. Pursell as absolutely necessary, Aunt Theodora had been selected.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
      "name": "Miss Stevenson",
      "also": [],
      "line": "…came from an old Southern family, whose estate was in the vicinity of Baltimore, and Hazel Reed, of breezy Chicago, had been chums, roommates, classmates and various other sort of mates at the fashionable boarding school of Miss Stevenson.",
@@ -134,6 +147,13 @@
      "line": "\"Don't mind them,\" advised Sylvia, but at the mention of the name Roy a shadow seemed to pass over her face.",
      "from": 2,
      "from_label": "Chapter II"
+    },
+    {
+     "name": "Mr. Pursell",
+     "also": [],
+     "line": "The girls went to the play, and had supper at Sherry's afterward, Mr. Pursell allowing himself to be made a member of the merry little party, that attracted more than passing glances, for each of the four girls was distractingly pretty.",
+     "from": 3,
+     "from_label": "Chapter III"
     }
    ]
   },
@@ -144,12 +164,18 @@
     {
      "name": "Harry Montray",
      "also": [
-      "Mr. Montray",
       "Harry"
      ],
      "line": "So Roy went off with Harry Montray, and he was more than kind to my brother and all of us.\"",
      "from": 3,
      "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Montray",
+     "also": [],
+     "line": "Oh, it's you, Mr. Montray.",
+     "from": 4,
+     "from_label": "Chapter IV"
     },
     {
      "name": "Aunt Theodora-and-all-the-rest-of-it",

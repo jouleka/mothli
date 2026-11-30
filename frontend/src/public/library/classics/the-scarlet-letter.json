@@ -52,8 +52,8 @@
     {
      "name": "Hester Prynne",
      "also": [
-      "Hester",
-      "Mistress Prynne"
+      "Mistress Prynne",
+      "Hester"
      ],
      "line": "Hester at her Needle 90 VI.",
      "from": 2,
@@ -116,6 +116,13 @@
    "label": "Chapter 8",
    "people": [
     {
+     "name": "Mr. Dimmesdale",
+     "also": [],
+     "line": "“She will not speak!” murmured Mr. Dimmesdale, who, leaning over the balcony, with his hand upon his heart, had awaited the result of his appeal.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
      "name": "Governor Bellingham",
      "also": [],
      "line": "Here, to witness the scene which we are describing, sat Governor Bellingham himself, with four sergeants about his chair, bearing halberds, as a guard of honor.",
@@ -126,6 +133,27 @@
      "name": "Mr. Wilson",
      "also": [],
      "line": "“Speak to the woman, my brother,” said Mr. Wilson.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Master Dimmesdale",
+     "also": [],
+     "line": "She hath raised a great scandal, I promise you, in godly Master Dimmesdale’s church.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Master Prynne",
+     "also": [],
+     "line": "…woman has been a dweller here in Boston, no tidings have come of this learned gentleman, Master Prynne; and his young wife, look you, being left to her own misguidance—” “Ah!—aha!—I conceive you,” said the stranger, with a bitter smile.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Brother Dimmesdale",
+     "also": [],
+     "line": "What say you to it, once again, Brother Dimmesdale?",
      "from": 8,
      "from_label": "Chapter 8"
     }
@@ -176,6 +204,13 @@
    "label": "Chapter 13",
    "people": [
     {
+     "name": "Reverend Arthur Dimmesdale",
+     "also": [],
+     "line": "Behind the Governor and Mr. Wilson came two other guests: one the Reverend Arthur Dimmesdale, whom the reader may remember as having taken a brief and reluctant part in the scene of Hester Prynne’s disgrace; and, in close companionship…",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
      "name": "King James",
      "also": [],
      "line": "The wide circumference of an elaborate ruff, beneath his gray beard, in the antiquated fashion of King James’s reign, caused his head to look not a little like that of John the Baptist in a charger.",
@@ -186,6 +221,13 @@
      "name": "Master Wilson",
      "also": [],
      "line": "Good Master Wilson, I pray you, examine this Pearl,—since that is her name,—and see whether she hath had such Christian nurture as befits a child of her age.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Master Bellingham",
+     "also": [],
+     "line": "“What say you, worshipful Master Bellingham?",
      "from": 13,
      "from_label": "Chapter 13"
     }

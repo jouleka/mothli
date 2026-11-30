@@ -98,8 +98,8 @@
     {
      "name": "Miss Ward",
      "also": [
-      "Miss Maria",
-      "Miss Maria Ward"
+      "Miss Maria Ward",
+      "Miss Maria"
      ],
      "line": "She had two sisters to be benefited by her elevation; and such of their acquaintance as thought Miss Ward and Miss Frances quite as handsome as Miss Maria, did not scruple to predict their marrying with almost equal advantage.",
      "from": 1,
@@ -187,12 +187,8 @@
    "label": "Chapter IV",
    "people": [
     {
-     "name": "Henry Crawford",
-     "also": [
-      "Miss Crawford",
-      "Mrs. Crawford",
-      "Henry"
-     ],
+     "name": "Miss Crawford",
+     "also": [],
      "line": "…in the month of July; and Fanny had just reached her eighteenth year, when the society of the village received an addition in the brother and sister of Mrs. Grant, a Mr. and Miss Crawford, the children of her mother by a second marriage.",
      "from": 4,
      "from_label": "Chapter IV"
@@ -224,6 +220,13 @@
      "line": "She was delighted with each, but Mary was her dearest object; and having never been able to glory in beauty of her own, she thoroughly enjoyed the power of being proud of her sister’s.",
      "from": 4,
      "from_label": "Chapter IV"
+    },
+    {
+     "name": "Mrs. Crawford",
+     "also": [],
+     "line": "Admiral and Mrs. Crawford, though agreeing in nothing else, were united in affection for these children, or, at least, were no farther adverse in their feelings than that each had their favourite, to whom they showed the greatest fondness…",
+     "from": 4,
+     "from_label": "Chapter IV"
     }
    ]
   },
@@ -231,6 +234,13 @@
    "chapter": 5,
    "label": "Chapter V",
    "people": [
+    {
+     "name": "Mr. Crawford",
+     "also": [],
+     "line": "Mr. Crawford did not mean to be in any danger! the Miss Bertrams were worth pleasing, and were ready to be pleased; and he began with no object but of making them like him.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
     {
      "name": "Miss Price",
      "also": [],
@@ -287,16 +297,18 @@
      "from_label": "Chapter II"
     },
     {
+     "name": "Henry Crawford",
+     "also": [
+      "Henry"
+     ],
+     "line": "To anything like a permanence of abode, or limitation of society, Henry Crawford had, unluckily, a great dislike: he could not accommodate his sister in an article of such importance; but he escorted her, with the utmost kindness, into…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
      "name": "Mr. Repton",
      "also": [],
      "line": "“Your best friend upon such an occasion,” said Miss Bertram calmly, “would be Mr. Repton, I imagine.”",
-     "from": 6,
-     "from_label": "Chapter VI"
-    },
-    {
-     "name": "Miss Julia Bertram",
-     "also": [],
-     "line": "The subject of improving grounds, meanwhile, was still under consideration among the others; and Mrs. Grant could not help addressing her brother, though it was calling his attention from Miss Julia Bertram.",
      "from": 6,
      "from_label": "Chapter VI"
     },
@@ -473,13 +485,6 @@
    "label": "Chapter XV",
    "people": [
     {
-     "name": "Mr. Edmund Bertram",
-     "also": [],
-     "line": "Mr. Edmund Bertram, as you do not act yourself, you will be a disinterested adviser; and, therefore, I apply to you .",
-     "from": 15,
-     "from_label": "Chapter XV"
-    },
-    {
      "name": "Mr. Charles Maddox",
      "also": [
       "Mr. Maddox"
@@ -521,7 +526,28 @@
    "label": "Chapter XXII",
    "people": [
     {
+     "name": "Sir Edmund",
+     "also": [],
+     "line": "“I grant you the name is good in itself, and Lord Edmund or Sir Edmund sound delightfully; but sink it under the chill, the annihilation of a Mr., and Mr. Edmund is no more than Mr. John or Mr. Thomas.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Lord Edmund",
+     "also": [],
+     "line": "“I grant you the name is good in itself, and Lord Edmund or Sir Edmund sound delightfully; but sink it under the chill, the annihilation of a Mr., and Mr. Edmund is no more than Mr. John or Mr. Thomas.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
      "name": "Mr. John",
+     "also": [],
+     "line": "“I grant you the name is good in itself, and Lord Edmund or Sir Edmund sound delightfully; but sink it under the chill, the annihilation of a Mr., and Mr. Edmund is no more than Mr. John or Mr. Thomas.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Mr. Thomas",
      "also": [],
      "line": "“I grant you the name is good in itself, and Lord Edmund or Sir Edmund sound delightfully; but sink it under the chill, the annihilation of a Mr., and Mr. Edmund is no more than Mr. John or Mr. Thomas.",
      "from": 22,
@@ -533,6 +559,13 @@
    "chapter": 24,
    "label": "Chapter XXIV",
    "people": [
+    {
+     "name": "Miss Fanny",
+     "also": [],
+     "line": "Her brother gave only a smile to this accusation, and soon afterwards said, “I do not quite know what to make of Miss Fanny.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
     {
      "name": "Mrs. Brown",
      "also": [],
@@ -605,6 +638,13 @@
      "line": "Admiral and Mrs. Crawford, though agreeing in nothing else, were united in affection for these children, or, at least, were no farther adverse in their feelings than that each had their favourite, to whom they showed the greatest fondness…",
      "from": 4,
      "from_label": "Chapter IV"
+    },
+    {
+     "name": "Sir Charles",
+     "also": [],
+     "line": "…lordship had the very great happiness of attending to the recommendation of Sir Charles; that Sir Charles was much delighted in having such an opportunity of proving his regard for Admiral Crawford, and that the circumstance of Mr.…",
+     "from": 31,
+     "from_label": "Chapter XXXI"
     },
     {
      "name": "M. Sloop Thrush",

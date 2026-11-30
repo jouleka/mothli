@@ -50,16 +50,18 @@
    "label": "Chapter I",
    "people": [
     {
-     "name": "Mr. Syme",
-     "also": [],
-     "line": "“Mr. Syme,” she said, “do the people who talk like you and my brother often mean what they say?",
+     "name": "Mr. Lucian Gregory",
+     "also": [
+      "Gregory"
+     ],
+     "line": "And Mr. Lucian Gregory, the red-haired poet, was really (in some sense) a man worth listening to, even if one only laughed at the end of it.",
      "from": 1,
      "from_label": "Chapter I"
     },
     {
-     "name": "Mr. Lucian Gregory",
+     "name": "Mr. Syme",
      "also": [],
-     "line": "And Mr. Lucian Gregory, the red-haired poet, was really (in some sense) a man worth listening to, even if one only laughed at the end of it.",
+     "line": "“Mr. Syme,” she said, “do the people who talk like you and my brother often mean what they say?",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -122,16 +124,16 @@
      "from_label": "Chapter III"
     },
     {
-     "name": "Mr. Gabriel Syme",
+     "name": "Mr. Buttons",
      "also": [],
-     "line": "The roar rose like the sea, the hands rose like a forest, and three minutes afterwards Mr. Gabriel Syme, of the Secret Police Service, was elected to the post of Thursday on the General Council of the Anarchists of Europe.",
+     "line": "“The amendment will, as usual, be put first,” said Mr. Buttons, the chairman, with mechanical rapidity.",
      "from": 3,
      "from_label": "Chapter III"
     },
     {
-     "name": "Mr. Buttons",
+     "name": "General Council",
      "also": [],
-     "line": "“The amendment will, as usual, be put first,” said Mr. Buttons, the chairman, with mechanical rapidity.",
+     "line": "The roar rose like the sea, the hands rose like a forest, and three minutes afterwards Mr. Gabriel Syme, of the Secret Police Service, was elected to the post of Thursday on the General Council of the Anarchists of Europe.",
      "from": 3,
      "from_label": "Chapter III"
     },

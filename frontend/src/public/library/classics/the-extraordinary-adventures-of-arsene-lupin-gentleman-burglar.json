@@ -47,9 +47,7 @@
    "people": [
     {
      "name": "Arsène Lupin",
-     "also": [
-      "Lupin"
-     ],
+     "also": [],
      "line": "Of the name under which Arsène Lupin was concealing himself, we knew only the initial.",
      "from": 1,
      "from_label": "Chapter I"
@@ -313,6 +311,13 @@
      "line": "Madame Gervaise Imbert was a short plump woman, and very talkative.",
      "from": 7,
      "from_label": "Chapter VII"
+    },
+    {
+     "name": "Monsieur Lupin",
+     "also": [],
+     "line": "“Just think of it, Monsieur Lupin, the bonds are there, in my husband’s office, and if we detach a single coupon, we lose everything!",
+     "from": 7,
+     "from_label": "Chapter VII"
     }
    ]
   },
@@ -369,20 +374,10 @@
    "label": "Chapter IX",
    "people": [
     {
-     "name": "Horace Velmont",
-     "also": [
-      "Velmont",
-      "Monsieur Velmont"
-     ],
-     "line": "…dining-hall of the Château de Thibermesnil contained on this occasion, besides Velmont, the following guests: Father Gélis, the parish priest, and a dozen officers whose regiments were quartered in the vicinity and who had accepted the…",
-     "from": 9,
-     "from_label": "Chapter IX"
-    },
-    {
      "name": "Monsieur Devanne",
      "also": [
-      "Devanne",
-      "Monsieur Georges Devanne"
+      "Monsieur Georges Devanne",
+      "Devanne"
      ],
      "line": "“It is so striking,” persisted Devanne, “that if you had not been recommended to me by my cousin d’Estevan, and if you were not the celebrated artist whose beautiful marine views I so admire, I have no doubt I should have warned the police…",
      "from": 9,
@@ -412,6 +407,13 @@
      "from_label": "Chapter IX"
     },
     {
+     "name": "Horace Velmont",
+     "also": [],
+     "line": "Horace Velmont displayed some vexation.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
      "name": "Duke Rollo",
      "also": [],
      "line": "“There used to be a book there—a book of the sixteenth century entitled ‘Chronique de Thibermesnil,’ which contained the history of the castle since its construction by Duke Rollo on the site of a former feudal fortress.",
@@ -436,6 +438,13 @@
      "name": "Col. Beauvel",
      "also": [],
      "line": "Signed: Col. Beauvel.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Monsieur Velmont",
+     "also": [],
+     "line": "“Why, it was Monsieur Velmont.”",
      "from": 9,
      "from_label": "Chapter IX"
     }

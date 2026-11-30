@@ -160,12 +160,18 @@
     {
      "name": "Henry Clerval",
      "also": [
-      "Clerval",
       "Henry"
      ],
      "line": "Henry Clerval was the son of a merchant of Geneva.",
      "from": 6,
      "from_label": "Chapter 2"
+    },
+    {
+     "name": "Frankenstein",
+     "also": [],
+     "line": "So much has been done, exclaimed the soul of Frankenstein—more, far more, will I achieve; treading in the steps already marked, I will pioneer a new way, explore unknown powers, and unfold to the world the deepest mysteries of creation.",
+     "from": 7,
+     "from_label": "Chapter 3"
     }
    ]
   },
@@ -176,8 +182,6 @@
     {
      "name": "Justine Moritz",
      "also": [
-      "Madame Moritz",
-      "M. Moritz",
       "Justine"
      ],
      "line": "Madame Moritz, her mother, was a widow with four children, of whom Justine was the third.",
@@ -185,9 +189,23 @@
      "from_label": "Chapter 6"
     },
     {
-     "name": "M. Frankenstein",
+     "name": "Madame Moritz",
      "also": [],
-     "line": "…at the head of the university; and if he is not soon pulled down, we shall all be out of countenance.—Ay, ay,” continued he, observing my face expressive of suffering, “M. Frankenstein is modest; an excellent quality in a young man.",
+     "line": "Madame Moritz, her mother, was a widow with four children, of whom Justine was the third.",
+     "from": 10,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "M. Clerval",
+     "also": [],
+     "line": "“D—n the fellow!” cried he; “why, M. Clerval, I assure you he has outstript us all.",
+     "from": 10,
+     "from_label": "Chapter 6"
+    },
+    {
+     "name": "M. Moritz",
+     "also": [],
+     "line": "This girl had always been the favourite of her father, but through a strange perversity, her mother could not endure her, and after the death of M. Moritz, treated her very ill.",
      "from": 10,
      "from_label": "Chapter 6"
     },

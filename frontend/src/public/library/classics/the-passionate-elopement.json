@@ -48,16 +48,6 @@
      "from_label": "Chapter 1"
     },
     {
-     "name": "Mrs. Courteen",
-     "also": [
-      "Miss Courteen",
-      "Miss Phyllida Courteen"
-     ],
-     "line": "Miss Courteen was so much charmed by this loquacious dream that she began to compose an appropriate verse destined to be wrapped round the green stalks of the flowers.",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
      "name": "Mr. Ripple",
      "also": [],
      "line": "Mr. Ripple scorned the easy allurements of metre and, although in himself he summed up the profound artificiality of his age, he was wont to say that Verse as a form of composition possessed all the disadvantages of prose without any of…",
@@ -77,6 +67,29 @@
       "Mr. Francis Vernon"
      ],
      "line": "Further round the Crescent, Mrs. Choke let furnished apartments to valetudinarian bachelors, and in one of the brightest of these, Mr. Francis Vernon sat before his looking glass contemplatively combing his wig.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Mrs. Courteen",
+     "also": [],
+     "line": "Abovestairs all is confusion because Mrs. Courteen cannot make up her mind between yellow lutestring and orange silk.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Courteen",
+     "also": [
+      "Miss Phyllida Courteen"
+     ],
+     "line": "Miss Courteen was so much charmed by this loquacious dream that she began to compose an appropriate verse destined to be wrapped round the green stalks of the flowers.",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Betty",
+     "also": [],
+     "line": "Betty the maid, agrees with her young mistress, \"Sweet, pretty dear lamb,\" as she asseverates in Hampshire accents, \"Orange silk, say I, and God bless the gaulden sun.",
      "from": 1,
      "from_label": "Chapter 1"
     },
@@ -417,7 +430,6 @@
     {
      "name": "George Harthe-Brusshe",
      "also": [
-      "Mr. Harthe-Brusshe",
       "George"
      ],
      "line": "The Honourable George Harthe-Brusshe, his son, in a lighter shade of the same.",
@@ -432,9 +444,9 @@
      "from_label": "Chapter 7"
     },
     {
-     "name": "Sir Jeremy",
+     "name": "Mr. Harthe-Brusshe",
      "also": [],
-     "line": "…he had acquired over the counter, inserted two fleshy fingers into the dainty receptacle, withdrew them smeared with Rappee, sniffed the powder with avidity, sneezed four times, and said he saw Sir Jeremy alighting from his chair.",
+     "line": "Mr. Harthe-Brusshe, a lantern jawed young gentleman with a sincere devotion to turtle-soup, observing that Mr. Lovely was about to leave his portion, begged him to hand it over.",
      "from": 7,
      "from_label": "Chapter 7"
     },
@@ -603,13 +615,6 @@
      "from_label": "Chapter 7"
     },
     {
-     "name": "Mr. Chalkley",
-     "also": [],
-     "line": "\"Madam,\" said Mr. Lovely bowing very low indeed, \"if I might be so presumptuous, does the young lady wish for a Vis à Vis, for in that case I shall certainly present my friend Mr. Chalkley of the Foot.",
-     "from": 11,
-     "from_label": "Chapter 11"
-    },
-    {
      "name": "Beauty",
      "also": [],
      "line": "Long ago the gossamer stuff mouldered, long ago was Beauty herself a skeleton, but the wire cherished by Beauty's family may still be seen in a glass-topped table in the corner of a quiet library somewhere in the broad Midlands.",
@@ -646,9 +651,14 @@
     },
     {
      "name": "Mrs. Georgina Bean",
-     "also": [
-      "Captain Bean"
-     ],
+     "also": [],
+     "line": "Let me see, Lieutenant Blewforth, I have the very Vis à Vis you are looking for—Mrs. Georgina Bean, widow of the late Captain Bean, of your own Service.",
+     "from": 11,
+     "from_label": "Chapter 11"
+    },
+    {
+     "name": "Captain Bean",
+     "also": [],
      "line": "Let me see, Lieutenant Blewforth, I have the very Vis à Vis you are looking for—Mrs. Georgina Bean, widow of the late Captain Bean, of your own Service.",
      "from": 11,
      "from_label": "Chapter 11"
@@ -743,9 +753,7 @@
    "people": [
     {
      "name": "Squire Courteen",
-     "also": [
-      "Mr. Nicholas Courteen"
-     ],
+     "also": [],
      "line": "The late Squire Courteen, a-man of plethorick habit and a good seat, had broken his neck over a five-barred gate more than seven years ago.",
      "from": 15,
      "from_label": "Chapter 15"
@@ -786,6 +794,13 @@
      "from_label": "Chapter 15"
     },
     {
+     "name": "Mr. Nicholas Courteen",
+     "also": [],
+     "line": "…own way with her education, she would have led a life of Sundays; but the late Mr. Nicholas Courteen her father and my husband swore the child's intelligence was become like a Crusader's tomb, scrabbled over with pious nonsense…",
+     "from": 15,
+     "from_label": "Chapter 15"
+    },
+    {
      "name": "Madam Indecency",
      "also": [],
      "line": "\"Well, Madam Indecency!",
@@ -806,18 +821,23 @@
    "label": "Chapter 16",
    "people": [
     {
-     "name": "Miss Lettice Rambone",
-     "also": [
-      "Mrs. Rambone"
-     ],
-     "line": "…which the accounts were made up every evening in the little back parlour, and Miss Lettice Rambone politely cleared a corner of the counter and brought out a standish, while Phyllida put her swansdown muff on the chair because, though it…",
+     "name": "Mrs. Pinkle",
+     "also": [],
+     "line": "\"Then, Thomas, step down to the Western Colonnade, make my compliments to Miss Sukey Morton, say I hope she is better of her cold, and will she give Miss Phyllida Courteen the pleasure of her company to Mrs. Pinkle's Conversazione.",
      "from": 16,
      "from_label": "Chapter 16"
     },
     {
-     "name": "Mrs. Pinkle",
+     "name": "Mrs. Rambone",
      "also": [],
-     "line": "\"Then, Thomas, step down to the Western Colonnade, make my compliments to Miss Sukey Morton, say I hope she is better of her cold, and will she give Miss Phyllida Courteen the pleasure of her company to Mrs. Pinkle's Conversazione.",
+     "line": "Then she borrowed old Mrs. Rambone's crow-quill pen with which the accounts were made up every evening in the little back parlour, and Miss Lettice Rambone politely cleared a corner of the counter and brought out a standish, while Phyllida…",
+     "from": 16,
+     "from_label": "Chapter 16"
+    },
+    {
+     "name": "Miss Lettice Rambone",
+     "also": [],
+     "line": "…which the accounts were made up every evening in the little back parlour, and Miss Lettice Rambone politely cleared a corner of the counter and brought out a standish, while Phyllida put her swansdown muff on the chair because, though it…",
      "from": 16,
      "from_label": "Chapter 16"
     }
@@ -911,19 +931,6 @@
    ]
   },
   {
-   "chapter": 18,
-   "label": "Chapter 18",
-   "people": [
-    {
-     "name": "Mr. Horace Ripple",
-     "also": [],
-     "line": "I'll not have myself discussed by Mr. Horace Ripple.",
-     "from": 18,
-     "from_label": "Chapter 18"
-    }
-   ]
-  },
-  {
    "chapter": 19,
    "label": "Chapter 19",
    "people": [
@@ -940,13 +947,6 @@
      "line": "Let them be as Oriental as possible, I beg.",
      "from": 18,
      "from_label": "Chapter 18"
-    },
-    {
-     "name": "Mistress Betty",
-     "also": [],
-     "line": "To her virginal chamber, I shall presently take you in order to hear what Mistress Betty has to say about the ways of lovers.",
-     "from": 19,
-     "from_label": "Chapter 19"
     },
     {
      "name": "Mr. Balhatchett",
@@ -1493,6 +1493,13 @@
      "from_label": "Chapter 32"
     },
     {
+     "name": "Master Repington",
+     "also": [],
+     "line": "There, amid the chirping of many linnets, young Master Repington would swear eternal fidelity while the sun-dyed sleepy air coloured his dear one's lips as deep as rubies and enchanted with gold her soft brown hair.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
      "name": "Miss Jenny",
      "also": [],
      "line": "…Chalkley, compared her boldness with the more modest behaviour of a certain Miss Jenny West, who was the third daughter of a parson who lived four—no five miles from where they lived in Hampshire, jumped from the tale of Miss West to…",
@@ -1702,6 +1709,13 @@
      "line": "…and little Miss Bunch of the other flower-shop, and old Mrs. Tabby of the ribband shop, there was Mr. Filigree the Goldsmith, and Mr. Tree the bootmaker, and Mr. Buckle the saddler, and young Washball the barber's senior apprentice.",
      "from": 35,
      "from_label": "Chapter 35"
+    },
+    {
+     "name": "Mr. Wingfield",
+     "also": [],
+     "line": "\"L-listen,\" said Mr. Wingfield, standing on tip-toe and craning his little neck to hear Charles' views on the political situation.",
+     "from": 35,
+     "from_label": "Chapter 35"
     }
    ]
   },
@@ -1762,6 +1776,13 @@
    "chapter": 40,
    "label": "Chapter 40",
    "people": [
+    {
+     "name": "Sir Anthony Clare",
+     "also": [],
+     "line": "…his company, but word arriving that his cousin had died, he returned to Devonshire, and in the following year you might have read in the Gentleman's Magazine 'Sir Anthony Clare of Clare Court, Devon, to Miss Arabella Hopley with £10,000.",
+     "from": 40,
+     "from_label": "Chapter 40"
+    },
     {
      "name": "Miss Arabella Hopley",
      "also": [],

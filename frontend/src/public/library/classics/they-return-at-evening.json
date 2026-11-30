@@ -202,16 +202,18 @@
      "from_label": "Part Two"
     },
     {
-     "name": "Mary",
-     "also": [],
-     "line": "(Mary was one of the housemaids, sir, with whom, I found, this Peters had been too free.)",
+     "name": "Sir William",
+     "also": [
+      "Sir William Prowse"
+     ],
+     "line": "But they were pleasant people, as a matter of fact, the Local Knuts, I gathered, who owned the Manor House; Sir William Prowse and his lady and his daughter.",
      "from": 2,
      "from_label": "Part Two"
     },
     {
-     "name": "Sir William",
+     "name": "Mary",
      "also": [],
-     "line": "So anyone who rents the Red Lodge in future will receive a copy of this document as well as some uncomfortable words from Sir William, and that scoundrel Wilkes can take what action he pleases.",
+     "line": "(Mary was one of the housemaids, sir, with whom, I found, this Peters had been too free.)",
      "from": 2,
      "from_label": "Part Two"
     }

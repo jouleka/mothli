@@ -65,9 +65,12 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Mrs. Rachel",
-     "also": [],
-     "line": "…a little triangular peninsula jutting out into the Gulf of St. Lawrence, with water on two sides of it, anybody who went out of it or into it had to pass over that hill road and so run the unseen gauntlet of Mrs. Rachel’s all-seeing eye.",
+     "name": "Rachel Lynde",
+     "also": [
+      "Mrs. Rachel Lynde",
+      "Mrs. Rachel"
+     ],
+     "line": "…was a quiet, well-conducted little stream, for not even a brook could run past Mrs. Rachel Lynde’s door without due regard for decency and decorum; it probably was conscious that Mrs. Rachel was sitting at her window, keeping a sharp eye…",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -79,23 +82,6 @@
      "line": "Her cousin lives there and Mrs. Spencer has visited her and knows all about it.",
      "from": 1,
      "from_label": "Chapter I"
-    },
-    {
-     "name": "Rachel Lynde",
-     "also": [
-      "Mrs. Rachel Lynde",
-      "Rachel"
-     ],
-     "line": "Thomas Lynde—a meek little man whom Avonlea people called “Rachel Lynde’s husband”—was sowing his late turnip seed on the hill field beyond the barn; and Matthew Cuthbert ought to have been sowing his on the big red brook field away over…",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
-     "name": "Mrs. Rachel Lynde Is",
-     "also": [],
-     "line": "Mrs. Rachel Lynde Is Surprised",
-     "from": 1,
-     "from_label": "Chapter I"
     }
    ]
   },
@@ -105,9 +91,7 @@
    "people": [
     {
      "name": "Mr. Barry",
-     "also": [
-      "Diana"
-     ],
+     "also": [],
      "line": "“I reckon because Mr. Barry lives up there in that house.",
      "from": 2,
      "from_label": "Chapter II"
@@ -162,8 +146,8 @@
     {
      "name": "Mrs. Blewett",
      "also": [
-      "Mrs. Peter",
-      "Mrs. Peter Blewett"
+      "Mrs. Peter Blewett",
+      "Mrs. Peter"
      ],
      "line": "Mrs. Peter has a large family, you know, and she finds it hard to get help.",
      "from": 6,
@@ -204,13 +188,6 @@
      "line": "My name is the Lady Cordelia Fitzgerald.",
      "from": 8,
      "from_label": "Chapter VIII"
-    },
-    {
-     "name": "Aunt Marilla",
-     "also": [],
-     "line": "“I’d love to call you Aunt Marilla,” said Anne wistfully.",
-     "from": 8,
-     "from_label": "Chapter VIII"
     }
    ]
   },
@@ -239,6 +216,15 @@
    "label": "Chapter XII",
    "people": [
     {
+     "name": "Diana Barry",
+     "also": [
+      "Diana"
+     ],
+     "line": "But when Diana was born there was a schoolmaster boarding there and they gave him the naming of her and he called her Diana.”",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
      "name": "Mr. William Bell",
      "also": [],
      "line": "Diana and I are going to build a playhouse in Mr. William Bell’s birch grove tomorrow.",
@@ -264,19 +250,6 @@
      "line": "And Mrs. Superintendent Bell and Mrs. Rachel Lynde are going to make ice cream—think of it, Marilla— ice cream!",
      "from": 13,
      "from_label": "Chapter XIII"
-    }
-   ]
-  },
-  {
-   "chapter": 14,
-   "label": "Chapter XIV",
-   "people": [
-    {
-     "name": "Mr. Andrews",
-     "also": [],
-     "line": "She was leaning out to pick water lilies and if Mr. Andrews hadn’t caught her by her sash just in the nick of time she’d fallen in and prob’ly been drowned.",
-     "from": 14,
-     "from_label": "Chapter XIV"
     }
    ]
   },
@@ -369,6 +342,13 @@
      "line": "“I know that Dr. Blair went to town and I guess Dr. Spencer would go too.",
      "from": 18,
      "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Dr. Spencer",
+     "also": [],
+     "line": "“I know that Dr. Blair went to town and I guess Dr. Spencer would go too.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
     }
    ]
   },
@@ -378,15 +358,9 @@
    "people": [
     {
      "name": "Miss Barry",
-     "also": [],
-     "line": "Old Miss Barry was in a terrible temper when she got up this morning—and Josephine Barry’s temper is no joke, I can tell you that.",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Aunt Josephine",
      "also": [
-      "Miss Josephine Barry"
+      "Miss Josephine Barry",
+      "Aunt Josephine"
      ],
      "line": "“It was Aunt Josephine,” said Diana, gasping with laughter.",
      "from": 19,
@@ -541,6 +515,13 @@
      "from_label": "Chapter XXV"
     },
     {
+     "name": "William Blair",
+     "also": [],
+     "line": "But William Blair’s two daughters frequently waited on customers there and Matthew held them in absolute dread.",
+     "from": 25,
+     "from_label": "Chapter XXV"
+    },
+    {
      "name": "Mrs. Sloane",
      "also": [],
      "line": "“I saw old Mrs. Sloane wiping away tears when I sat down.",
@@ -639,6 +620,19 @@
    ]
   },
   {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Mr. Gillis",
+     "also": [],
+     "line": "Mr. Gillis measured me at Ruby’s party.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
+    }
+   ]
+  },
+  {
    "chapter": 33,
    "label": "Chapter XXXIII",
    "people": [
@@ -696,6 +690,13 @@
    "label": "Chapter XXXVI",
    "people": [
     {
+     "name": "Doctor Spencer",
+     "also": [],
+     "line": "Doctor Spencer’s been fussing with glasses, but they don’t do me any good.",
+     "from": 36,
+     "from_label": "Chapter XXXVI"
+    },
+    {
      "name": "Miss Ames",
      "also": [],
      "line": "I expect he’ll get the school here if Miss Ames decides to leave.”",
@@ -726,6 +727,13 @@
      "name": "Mr. Sadler",
      "also": [],
      "line": "“What did Mr. Sadler want, Marilla?”",
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
+    },
+    {
+     "name": "Mr. Blair",
+     "also": [],
+     "line": "But I can have the Carmody school—Mr. Blair told me so last night at the store.",
      "from": 38,
      "from_label": "Chapter XXXVIII"
     }

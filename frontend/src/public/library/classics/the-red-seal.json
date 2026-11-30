@@ -55,7 +55,6 @@
     {
      "name": "Benjamin Clymer",
      "also": [
-      "Mr. Clymer",
       "Clymer"
      ],
      "line": "“According to your testimony, Mr. Clymer, the prisoner, John Sylvester, was honest and reliable, and faithfully performed his duties as confidential clerk,” he stated.",
@@ -65,9 +64,7 @@
     {
      "name": "Dr. Stone",
      "also": [
-      "Dr. Amos Stone",
-      "Doctor Stone",
-      "Stone"
+      "Dr. Amos Stone"
      ],
      "line": "Barbara, sensitive to the concentrated regard which their entrance had attracted, drew closer to Dr. Amos Stone, their family physician, who had accompanied them at her particular request.",
      "from": 1,
@@ -116,6 +113,13 @@
      "name": "Colonel Charles McIntyre",
      "also": [],
      "line": "Colonel Charles McIntyre, a wealthy manufacturer, had, upon his retirement from active business, made the National Capital his home, and his name had become a household word for philanthropy, while his twin daughters were both popular in…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Doctor Stone",
+     "also": [],
+     "line": "“If it wasn't Doctor Stone I would say he was crazy,” he declared.",
      "from": 1,
      "from_label": "Chapter I"
     }
@@ -167,13 +171,6 @@
      "name": "Mrs. Brewster",
      "also": [],
      "line": "Mrs. Brewster welcomed her cousin with frank relief.",
-     "from": 3,
-     "from_label": "Chapter III"
-    },
-    {
-     "name": "Colonel McIntyre",
-     "also": [],
-     "line": "The handsome carved Venetian furniture, the rich hangings and valuable paintings on the walls gave evidence of Colonel McIntyre's artistic taste and appreciation of the beautiful.",
      "from": 3,
      "from_label": "Chapter III"
     },
@@ -273,6 +270,13 @@
      "line": "Parker drew out copy paper and a pencil, and waited for her reply.",
      "from": 6,
      "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mrs. Stone",
+     "also": [],
+     "line": "The friendship between the twins and Mrs. Brewster had been kept up through much correspondence, and the widow had finally promised to come to Washington for their debut, visiting her cousins, Dr. and Mrs. Stone.",
+     "from": 6,
+     "from_label": "Chapter VI"
     }
    ]
   },
@@ -280,6 +284,13 @@
    "chapter": 7,
    "label": "Chapter VII",
    "people": [
+    {
+     "name": "Sylvester",
+     "also": [],
+     "line": "“Sylvester was never in my employ,” corrected Benjamin Augustus Clymer.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
     {
      "name": "Babs",
      "also": [],
@@ -373,13 +384,6 @@
      "line": "“Do you not know Jimmie?” asked her sister.",
      "from": 2,
      "from_label": "Chapter II"
-    },
-    {
-     "name": "Mr. Sylvester",
-     "also": [],
-     "line": "I asked Mr. Sylvester who she was, and he told me.",
-     "from": 13,
-     "from_label": "Chapter XIII"
     },
     {
      "name": "Mr. Black",

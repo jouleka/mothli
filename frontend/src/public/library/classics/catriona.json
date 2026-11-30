@@ -360,6 +360,13 @@
    "label": "Chapter X",
    "people": [
     {
+     "name": "Catriona",
+     "also": [],
+     "line": "…but whether it was from shame or pride—whether it was for my own sake or Catriona’s—whether it was because I thought him no fit father for his daughter, or because I resented that grossness of immediate falsity that clung about the…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
      "name": "Prince Charlie",
      "also": [],
      "line": "She kissed my hand, as she had kissed Prince Charlie’s, with a higher passion than the common kind of clay has any sense of.",
@@ -443,18 +450,16 @@
      "from_label": "Chapter IX"
     },
     {
-     "name": "Mr. Dale",
-     "also": [
-      "Tam"
-     ],
-     "line": "Then there’ll be Tam Stobo; but I’m none so sure of Tam.",
-     "from": 2,
-     "from_label": "Chapter II"
-    },
-    {
      "name": "Captain Palliser",
      "also": [],
      "line": "…a remark upon the rigging of that ship by which I ever after knew it miles away; and this was a means (under Providence) of my averting from a friend a great calamity, and inflicting on Captain Palliser himself a sensible disappointment.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mr. Dale",
+     "also": [],
+     "line": "“Ay, you’re funny, Mr. Dale,” said I, “but perhaps if you’ll glance an eye upon that paper you may change your note.”",
      "from": 14,
      "from_label": "Chapter XIV"
     }
@@ -470,6 +475,15 @@
      "line": "And here is this son of trouble, Neil, son of Duncan, has lost my four-penny piece that was to buy that snuff, and James More must go wanting, and will think his daughter has forgotten him.”",
      "from": 1,
      "from_label": "Chapter I"
+    },
+    {
+     "name": "Tam Dale",
+     "also": [
+      "Tam"
+     ],
+     "line": "Then there’ll be Tam Stobo; but I’m none so sure of Tam.",
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "Sandie",
@@ -535,6 +549,15 @@
      "from_label": "Chapter XVII"
     },
     {
+     "name": "Mr. Thomas Miller",
+     "also": [
+      "Mr. Miller"
+     ],
+     "line": "Through all this Mr. Miller sat quiet.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
      "name": "Lord Ordinary",
      "also": [],
      "line": "Who that had only seen him at a counsel’s back before the Lord Ordinary or following a golf ball and laying down his clubs on Bruntsfield links, could have recognised for the same person this voluble and violent clansman?",
@@ -547,20 +570,26 @@
      "line": "The woman was still in durance; my friend Mr. Hope of Rankeillor did what was humanly possible; and how did he speed?",
      "from": 17,
      "from_label": "Chapter XVII"
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "label": "Chapter XVIII",
+   "people": [
+    {
+     "name": "Mistress Grant",
+     "also": [],
+     "line": "It would doubtless be unwise in Mistress Grant to go to her in prison; but for me, I think I would look like a half-hearted friend if I did not fly there instantly.”",
+     "from": 18,
+     "from_label": "Chapter XVIII"
     },
     {
-     "name": "Mr. Miller",
+     "name": "Mistress Katrine Drummond",
      "also": [],
-     "line": "Through all this Mr. Miller sat quiet.",
-     "from": 17,
-     "from_label": "Chapter XVII"
-    },
-    {
-     "name": "Mr. Thomas Miller",
-     "also": [],
-     "line": "“I might condescend, exempli gratia , upon a Mr. George Brown, a Mr. Thomas Miller, and a Mr. David Balfour.",
-     "from": 17,
-     "from_label": "Chapter XVII"
+     "line": "The Government of Scotland appears unable to proceed for Mistress Katrine Drummond, which was somewhat the case (no great while back) with a certain Mr. David Balfour.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
     }
    ]
   },

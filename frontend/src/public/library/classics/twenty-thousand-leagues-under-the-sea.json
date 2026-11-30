@@ -135,6 +135,39 @@
      "line": "Ned Land was a Canadian, with an uncommon quickness of hand, and who knew no equal in his dangerous occupation.",
      "from": 4,
      "from_label": "Part One, Chapter IV"
+    },
+    {
+     "name": "Captain Farragut",
+     "also": [],
+     "line": "Captain Farragut was a good seaman, worthy of the frigate he commanded.",
+     "from": 4,
+     "from_label": "Part One, Chapter IV"
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "label": "Part One, Chapter VIII",
+   "people": [
+    {
+     "name": "Professor Aronnax",
+     "also": [],
+     "line": "I announced our names and rank, introducing in person Professor Aronnax, his servant Conseil, and master Ned Land, the harpooner.",
+     "from": 8,
+     "from_label": "Part One, Chapter VIII"
+    }
+   ]
+  },
+  {
+   "chapter": 9,
+   "label": "Part One, Chapter IX",
+   "people": [
+    {
+     "name": "Master Land",
+     "also": [],
+     "line": "“Master Land, we must conform to the rules on board, and I suppose our appetites are in advance of the dinner hour.”",
+     "from": 9,
+     "from_label": "Part One, Chapter IX"
     }
    ]
   },

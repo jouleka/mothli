@@ -1749,10 +1749,8 @@
     },
     {
      "name": "Mr. Batchelor",
-     "also": [
-      "Rev. John Batchelor"
-     ],
-     "line": "Indeed our principal authority on Aino religion, the Rev. John Batchelor, frankly describes as worship the ceremonious respect which the Aino pay to the bear, and he affirms that the animal is undoubtedly one of their gods.",
+     "also": [],
+     "line": "One speech of this sort which Mr. Batchelor heard ran as follows: “O thou divine one, thou wast sent into the world for us to hunt.",
      "from": 161,
      "from_label": "Chapter 129"
     },
@@ -1776,6 +1774,13 @@
      "name": "Dr. Scheube",
      "also": [],
      "line": "Dr. Scheube had to do so also.",
+     "from": 161,
+     "from_label": "Chapter 129"
+    },
+    {
+     "name": "Rev. John Batchelor",
+     "also": [],
+     "line": "Indeed our principal authority on Aino religion, the Rev. John Batchelor, frankly describes as worship the ceremonious respect which the Aino pay to the bear, and he affirms that the animal is undoubtedly one of their gods.",
      "from": 161,
      "from_label": "Chapter 129"
     }

@@ -414,15 +414,6 @@
      "from_label": "Chapter VII"
     },
     {
-     "name": "Mr. Theopholos Hagan",
-     "also": [
-      "Captain Hagan"
-     ],
-     "line": "This was a Mrs. Hagan, the wife of Captain Hagan of the United States Secret Service.”",
-     "from": 7,
-     "from_label": "Chapter VII"
-    },
-    {
      "name": "Doctor Prinz",
      "also": [],
      "line": "“When you fixed this scheme with His Excellency the Councillor of State, Doctor Prinz, was it by writing?”",
@@ -437,6 +428,13 @@
      "from_label": "Chapter VII"
     },
     {
+     "name": "Mr. Theopholos Hagan",
+     "also": [],
+     "line": "On the Sunday following the Saturday I had seen Mr. Theopholos Hagan I was rung up on the telephone.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
      "name": "Herr Prinz",
      "also": [],
      "line": "Herr Prinz, however, had received a message from his father by some secret cipher to the effect that four times each month a submarine would come in-shore off the Scottish coast.",
@@ -447,6 +445,13 @@
      "name": "Herr Doctor Councillor",
      "also": [],
      "line": "This system would be put into operation the moment the Herr Doctor Councillor of State, Prinz, learnt from me that he was free.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Captain Hagan",
+     "also": [],
+     "line": "This was a Mrs. Hagan, the wife of Captain Hagan of the United States Secret Service.”",
      "from": 7,
      "from_label": "Chapter VII"
     }
@@ -501,16 +506,6 @@
      "from_label": "Chapter VIII"
     },
     {
-     "name": "General Stanley Magward",
-     "also": [
-      "Lord Magward",
-      "Sir Stanley Magward"
-     ],
-     "line": "It would not be well for my Lord Magward that the mighty War Office should know one of their trusted generals was borrowing money.",
-     "from": 8,
-     "from_label": "Chapter VIII"
-    },
-    {
      "name": "Dutchman",
      "also": [],
      "line": "“Sure, ’tis the little Dutchman, Mr. Heine,” she smiled.",
@@ -535,6 +530,20 @@
      "name": "General Reserve",
      "also": [],
      "line": "…division to which the 10th Blankshires were attached were being withdrawn to General Reserve, and the 19th Wessex were training for attack behind the lines and being taught by means of models the topography of the country to the east of…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Sir Stanley Magward",
+     "also": [],
+     "line": "“Sir Stanley Magward!”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Lord Magward",
+     "also": [],
+     "line": "It would not be well for my Lord Magward that the mighty War Office should know one of their trusted generals was borrowing money.",
      "from": 8,
      "from_label": "Chapter VIII"
     }
@@ -572,12 +581,18 @@
    "label": "Chapter X",
    "people": [
     {
-     "name": "Professor Zollernborn",
+     "name": "Herr Professor von Zollernborn",
      "also": [
-      "Herr Professor von Zollernborn",
       "Herr Professor"
      ],
      "line": "I claim, and I would like to know who would dare refute my claim, that I have rendered invaluable service to the Herr Professor von Zollernborn, the head of that department.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Professor Zollernborn",
+     "also": [],
+     "line": "He has a dozen aliases, but his real name is Professor Zollernborn.”",
      "from": 10,
      "from_label": "Chapter X"
     },

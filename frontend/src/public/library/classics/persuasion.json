@@ -47,11 +47,8 @@
    "people": [
     {
      "name": "Mr Elliot",
-     "also": [
-      "Sir Walter",
-      "Sir Walter Elliot"
-     ],
-     "line": "Precisely such had the paragraph originally stood from the printer’s hands; but Sir Walter had improved it by adding, for the information of himself and his family, these words, after the date of Mary’s birth—“Married, December 16, 1810…",
+     "also": [],
+     "line": "Mr Elliot had attempted no apology, and shewn himself as unsolicitous of being longer noticed by the family, as Sir Walter considered him unworthy of it: all acquaintance between them had ceased.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -59,6 +56,15 @@
      "name": "Lady Russell",
      "also": [],
      "line": "To Lady Russell, indeed, she was a most dear and highly valued god-daughter, favourite, and friend.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Sir Walter",
+     "also": [
+      "Sir Walter Elliot"
+     ],
+     "line": "Precisely such had the paragraph originally stood from the printer’s hands; but Sir Walter had improved it by adding, for the information of himself and his family, these words, after the date of Mary’s birth—“Married, December 16, 1810…",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -71,10 +77,8 @@
     },
     {
      "name": "Miss Elliot",
-     "also": [
-      "Lady Elliot"
-     ],
-     "line": "Lady Elliot had been an excellent woman, sensible and amiable; whose judgement and conduct, if they might be pardoned the youthful infatuation which made her Lady Elliot, had never required indulgence afterwards.",
+     "also": [],
+     "line": "It was so with Elizabeth, still the same handsome Miss Elliot that she had begun to be thirteen years ago, and Sir Walter might be excused, therefore, in forgetting her age, or, at least, be deemed only half a fool, for thinking himself…",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -91,6 +95,13 @@
       "Mrs Charles Musgrove"
      ],
      "line": "Mary had acquired a little artificial importance, by becoming Mrs Charles Musgrove; but Anne, with an elegance of mind and sweetness of character, which must have placed her high with any people of real understanding, was nobody with…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Lady Elliot",
+     "also": [],
+     "line": "Lady Elliot had been an excellent woman, sensible and amiable; whose judgement and conduct, if they might be pardoned the youthful infatuation which made her Lady Elliot, had never required indulgence afterwards.",
      "from": 1,
      "from_label": "Chapter I"
     }
@@ -123,10 +134,16 @@
     {
      "name": "Admiral Croft",
      "also": [
-      "Mrs Croft",
       "Admiral"
      ],
      "line": "By the report which he hastened over to Kellynch to make, Admiral Croft was a native of Somersetshire, who having acquired a very handsome fortune, was wishing to settle in his own country, and had come down to Taunton in order to look at…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs Croft",
+     "also": [],
+     "line": "Penelope, my dear, can you help me to the name of the gentleman who lived at Monkford: Mrs Croft’s brother?”",
      "from": 3,
      "from_label": "Chapter III"
     },
@@ -160,6 +177,15 @@
    "label": "Chapter IV",
    "people": [
     {
+     "name": "Captain Wentworth",
+     "also": [
+      "Captain Frederick Wentworth"
+     ],
+     "line": "…the former curate of Monkford, however suspicious appearances may be, but a Captain Frederick Wentworth, his brother, who being made commander in consequence of the action off St Domingo, and not immediately employed, had come into…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
      "name": "Mary",
      "also": [],
      "line": "Mary had acquired a little artificial importance, by becoming Mrs Charles Musgrove; but Anne, with an elegance of mind and sweetness of character, which must have placed her high with any people of real understanding, was nobody with…",
@@ -178,13 +204,6 @@
      "line": "There had been three alternatives, London, Bath, or another house in the country.",
      "from": 2,
      "from_label": "Chapter II"
-    },
-    {
-     "name": "Mrs Musgrove",
-     "also": [],
-     "line": "Mr and Mrs Musgrove took me, and we were so crowded!",
-     "from": 5,
-     "from_label": "Chapter V"
     },
     {
      "name": "Mr Musgrove",
@@ -289,6 +308,13 @@
      "line": "“If you had been a week later at Lisbon, last spring, Frederick, you would have been asked to give a passage to Lady Mary Grierson and her daughters.”",
      "from": 8,
      "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Captain Croft",
+     "also": [],
+     "line": "The only time I ever really suffered in body or mind, the only time that I ever fancied myself unwell, or had any ideas of danger, was the winter that I passed by myself at Deal, when the Admiral ( Captain Croft then) was in the North Seas.",
+     "from": 8,
+     "from_label": "Chapter VIII"
     }
    ]
   },
@@ -298,10 +324,7 @@
    "people": [
     {
      "name": "Charles Hayter",
-     "also": [
-      "Mrs Hayter",
-      "Mr Hayter"
-     ],
+     "also": [],
      "line": "Charles Hayter was the eldest of all the cousins, and a very amiable, pleasing young man, between whom and Henrietta there had been a considerable appearance of attachment previous to Captain Wentworth’s introduction.",
      "from": 9,
      "from_label": "Chapter IX"
@@ -319,6 +342,27 @@
      "line": "…felt how reasonable it was, that Mrs Croft should be thinking and speaking of Edward, and not of Frederick; and with shame at her own forgetfulness applied herself to the knowledge of their former neighbour’s present state with proper…",
      "from": 6,
      "from_label": "Chapter VI"
+    },
+    {
+     "name": "Lady Wentworth",
+     "also": [],
+     "line": "‘Lady Wentworth’ sounds very well.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mrs Hayter",
+     "also": [],
+     "line": "Mrs Musgrove and Mrs Hayter were sisters.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr Hayter",
+     "also": [],
+     "line": "Mr Hayter had some property of his own, but it was insignificant compared with Mr Musgrove’s; and while the Musgroves were in the first class of society in the country, the young Hayters would, from their parents’ inferior, retired, and…",
+     "from": 9,
+     "from_label": "Chapter IX"
     },
     {
      "name": "Cousin Charles",
@@ -344,10 +388,12 @@
     },
     {
      "name": "Captain Harville",
-     "also": [],
-     "line": "A letter from his friend, Captain Harville, having found him out at last, had brought intelligence of Captain Harville’s being settled with his family at Lyme for the winter; of their being therefore, quite unknowingly, within twenty miles…",
-     "from": 11,
-     "from_label": "Chapter XI"
+     "also": [
+      "Harville"
+     ],
+     "line": "I would assist any brother officer’s wife that I could, and I would bring anything of Harville’s from the world’s end, if he wanted it.",
+     "from": 8,
+     "from_label": "Chapter VIII"
     }
    ]
   },
@@ -382,13 +428,6 @@
    "chapter": 13,
    "label": "Chapter XIII",
    "people": [
-    {
-     "name": "Miss Louisa",
-     "also": [],
-     "line": "…after his brothers, was now living in her deserted nursery to mend stockings and dress all the blains and bruises she could get near her, and who, consequently, was only too happy in being allowed to go and help nurse dear Miss Louisa.",
-     "from": 13,
-     "from_label": "Chapter XIII"
-    },
     {
      "name": "Master Harry",
      "also": [],

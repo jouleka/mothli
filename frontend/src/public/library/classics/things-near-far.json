@@ -342,6 +342,13 @@
    "label": "Chapter VI",
    "people": [
     {
+     "name": "Mr. Machen",
+     "also": [],
+     "line": "“And if, Mr. Machen,” said Brother Charles, “if it strikes you that any of these plates are brilliant impressions—well, we have no objection to your saying so.”",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
      "name": "Brothers",
      "also": [],
      "line": "When I made my application, the Brothers—let us say—took me down to the place in the basement where my work would have to be done.",
@@ -373,6 +380,13 @@
      "name": "Brother Ned",
      "also": [],
      "line": "I mentioned the matter to Brother Ned as I entered.",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mr. Edward",
+     "also": [],
+     "line": "I said: “Certainly, Mr. Edward,” and began to translate without more ado.",
      "from": 6,
      "from_label": "Chapter VI"
     },

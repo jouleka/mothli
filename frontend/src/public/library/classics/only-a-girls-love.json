@@ -189,10 +189,9 @@
     {
      "name": "Jasper Adelstone",
      "also": [
-      "Mr. Adelstone",
       "Jasper"
      ],
-     "line": "\"Well, then there was a Mr. Adelstone, a young gentleman from London.",
+     "line": "Jasper Adelstone wandered round the room, taking up the canvases and examining them; Stella stood at the window humming softly.",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -292,6 +291,13 @@
      "name": "Mr. Brown",
      "also": [],
      "line": "You wish that I were plain Mr. Brown.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mr. Wyndward",
+     "also": [],
+     "line": "\"That I were a Mr. Wyndward——\" \"With no castle,\" she broke in.",
      "from": 18,
      "from_label": "Chapter XVIII"
     },
@@ -488,6 +494,13 @@
      "from_label": "Chapter XLII"
     },
     {
+     "name": "Lady Stella",
+     "also": [],
+     "line": "\"And,\" he would add, \"the man who could have the moral cheek to be anything but absurdly happy with such an angel as Lady Stella wouldn't be fit to be anywhere out of a lunatic asylum.",
+     "from": 42,
+     "from_label": "Chapter XLII"
+    },
+    {
      "name": "Lord Byron",
      "also": [],
      "line": "Like Lord Byron, she woke one morning to find herself famous; the world had pronounced her a beauty, and had elected her to one of its thrones.",
@@ -575,13 +588,6 @@
      "name": "Lady Aurelia",
      "also": [],
      "line": "More Bitter Than Death. 100—In Shallow Waters. 160—The Love of Lady Aurelia. 101—A Broken Wedding Ring. 161—His Great Temptation. 102—Dream Faces. 162—An Evil Heart. 103—Two Kisses, and The Fatal Lilies. 163—Gladys' Wedding Day. 105—A…",
-     "from": 42,
-     "from_label": "Chapter XLII"
-    },
-    {
-     "name": "Lord Elesmere",
-     "also": [],
-     "line": "…Vow. 172—A Purchased Love. 112—His Wedded Wife. 173—The Queen of His Soul. 113—Lord Elesmere's Wife. 174—A Pilgrim of Love. 114—A Woman's Vengeance. 175—The Girl of His Heart. 115—A Queen Amongst Women, 176—A Wife's Devotion. and An…",
      "from": 42,
      "from_label": "Chapter XLII"
     }

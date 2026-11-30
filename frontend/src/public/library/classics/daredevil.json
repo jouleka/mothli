@@ -63,21 +63,18 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Joe Blaythwayt",
-     "also": [
-      "Mr. Blaythwayt",
-      "Blaythwayt"
-     ],
-     "line": "Look here, Mr. Blaythwayt, will you wrap that letter up exactly as it came, envelope and all, and send it round at once by special messenger? ...",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Lord Hannassay",
      "also": [
       "Hannassay"
      ],
      "line": "Wherefore she went to Lord Hannassay, because he seemed to be the only friend of her father's who was in England.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Blaythwayt",
+     "also": [],
+     "line": "Look here, Mr. Blaythwayt, will you wrap that letter up exactly as it came, envelope and all, and send it round at once by special messenger? ...",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -109,19 +106,18 @@
      "from_label": "Chapter II"
     },
     {
-     "name": "Snooper",
-     "also": [],
-     "line": "Mr. Teal considered himself lucky to find him in residence, for Snooper was a man of erratic habits and rarely attended to his business in person.",
+     "name": "Joe Blaythwayt",
+     "also": [
+      "Joe"
+     ],
+     "line": "He concluded an unproductive round of investigations by spending the evening at a house in the Finchley Road, where dwelt Joe Blaythwayt, manager of the Lombard Street branch of the City and Continental Bank.",
      "from": 2,
      "from_label": "Chapter II"
     },
     {
-     "name": "Joan Sands",
-     "also": [
-      "Mister Sands",
-      "Joan"
-     ],
-     "line": "Mattock fell in with Joan Sands, Birdie's sister.",
+     "name": "Snooper",
+     "also": [],
+     "line": "Mr. Teal considered himself lucky to find him in residence, for Snooper was a man of erratic habits and rarely attended to his business in person.",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -154,6 +150,13 @@
      "line": "\"Don't know 'em,\" said Eddie.",
      "from": 2,
      "from_label": "Chapter II"
+    },
+    {
+     "name": "Mister Sands",
+     "also": [],
+     "line": "\"I have met a Mister Sands.",
+     "from": 2,
+     "from_label": "Chapter II"
     }
    ]
   },
@@ -174,6 +177,29 @@
      "name": "Captain Arden",
      "also": [],
      "line": "\"I'm Captain Arden, attached to the Special Branch at Scotland Yard.\"",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Joan Sands",
+     "also": [
+      "Joan"
+     ],
+     "line": "Mattock fell in with Joan Sands, Birdie's sister.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Sands",
+     "also": [],
+     "line": "\"And you can drop the high-and-mighty tone, Miss Sands.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mrs. Mattock",
+     "also": [],
+     "line": "James Mattock, returning that evening, was informed that \"Mrs. Mattock\" had left, and read the note that was waiting for him uneasily.",
      "from": 3,
      "from_label": "Chapter III"
     }
@@ -265,27 +291,9 @@
    "label": "Chapter VII",
    "people": [
     {
-     "name": "Bill Kennedy",
-     "also": [
-      "Bill",
-      "Mr. Kennedy",
-      "Kennedy"
-     ],
-     "line": "\"You can take it from me, Bill,\" he informed that gentleman, \"that Hannassay's new typist's all right.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
-     "name": "Captain Christopher Arden",
+     "name": "Mr. Kennedy",
      "also": [],
-     "line": "FURTHER BE IT KNOWN that the lives of those who set themselves to track down the Alpha Triangle are forfeit, and this sentence will be first carried out upon the persons of Captain Christopher Arden and Inspector Claud Eustace Teal.",
-     "from": 7,
-     "from_label": "Chapter VII"
-    },
-    {
-     "name": "Inspector Claud Eustace Teal",
-     "also": [],
-     "line": "FURTHER BE IT KNOWN that the lives of those who set themselves to track down the Alpha Triangle are forfeit, and this sentence will be first carried out upon the persons of Captain Christopher Arden and Inspector Claud Eustace Teal.",
+     "line": "\"Ask for Mr. Kennedy, who is my chief.",
      "from": 7,
      "from_label": "Chapter VII"
     }
@@ -295,6 +303,15 @@
    "chapter": 9,
    "label": "Chapter IX",
    "people": [
+    {
+     "name": "Bill Kennedy",
+     "also": [
+      "Bill"
+     ],
+     "line": "Bill Kennedy, the Assistant Commissioner, shook hands with Storm as he passed, although his usual cheeriness was singularly half-hearted.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
     {
      "name": "Home Secretary",
      "also": [],
@@ -323,16 +340,6 @@
    "label": "Chapter XI",
    "people": [
     {
-     "name": "Ezra Surcon",
-     "also": [
-      "Mr. Surcon",
-      "Surcon"
-     ],
-     "line": "There was a man named Ezra Surcon who owned much land in London.",
-     "from": 11,
-     "from_label": "Chapter XI"
-    },
-    {
      "name": "Chief",
      "also": [],
      "line": "Here's the report of the Chief of the Sûreté: 'Sans doute, quelqu'un a causé.... ' Sorry, you don't talk the lingo, do you?",
@@ -343,6 +350,13 @@
      "name": "Torino",
      "also": [],
      "line": "Accompanied by Torino, he retraced his steps laboriously, for the tunnel had a distinct upward gradient from the point where the engine was working.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Mr. Surcon",
+     "also": [],
+     "line": "They spoke in Italian, for Mr. Surcon was a linguist.",
      "from": 11,
      "from_label": "Chapter XI"
     }
@@ -387,6 +401,13 @@
      "line": "And Prester John hasn't cracked a crib for two months—and I know he was hard up two months ago.",
      "from": 1,
      "from_label": "Chapter I"
+    },
+    {
+     "name": "Ezra Surcon",
+     "also": [],
+     "line": "There was a man named Ezra Surcon who owned much land in London.",
+     "from": 11,
+     "from_label": "Chapter XI"
     },
     {
      "name": "Mr. John",
@@ -523,13 +544,6 @@
     },
     {
      "name": "Mr. Assistant Commissioner William",
-     "also": [],
-     "line": "Mr. Assistant Commissioner William Kennedy glared at Mr. Central Detective-Inspector Teal, and Mr. Teal stared sombrely back at Mr. Kennedy with sleepy eyes.",
-     "from": 30,
-     "from_label": "Chapter XXX"
-    },
-    {
-     "name": "Mr. Central Detective-Inspector Teal",
      "also": [],
      "line": "Mr. Assistant Commissioner William Kennedy glared at Mr. Central Detective-Inspector Teal, and Mr. Teal stared sombrely back at Mr. Kennedy with sleepy eyes.",
      "from": 30,

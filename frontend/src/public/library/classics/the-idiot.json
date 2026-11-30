@@ -40,9 +40,11 @@
    "label": "Part I, Chapter I",
    "people": [
     {
-     "name": "Lebedeff",
-     "also": [],
-     "line": "…after his father died, your excellency, and while he was knocking about—he’s in the debtor’s prison now—I was with him, and he couldn’t do a thing without Lebedeff; and I got to know Nastasia Philipovna and several people at that time.”",
+     "name": "Mr. Rogojin",
+     "also": [
+      "Rogojin"
+     ],
+     "line": "“Yes—those very ones,” interrupted Rogojin, impatiently, and with scant courtesy.",
      "from": 1,
      "from_label": "Part I, Chapter I"
     },
@@ -55,8 +57,10 @@
     },
     {
      "name": "Mrs. Epanchin",
-     "also": [],
-     "line": "I don’t know how Mrs. Epanchin comes into the Muishkin family, but she is descended from the Princess Muishkin, and she, too, is the last of her line.”",
+     "also": [
+      "Mrs. General Epanchin"
+     ],
+     "line": "I wrote to Mrs. General Epanchin at the time (she is a distant relative of mine), but she did not answer my letter.",
      "from": 1,
      "from_label": "Part I, Chapter I"
     },
@@ -105,13 +109,6 @@
      "from_label": "Part I, Chapter I"
     },
     {
-     "name": "Mrs. General Epanchin",
-     "also": [],
-     "line": "I wrote to Mrs. General Epanchin at the time (she is a distant relative of mine), but she did not answer my letter.",
-     "from": 1,
-     "from_label": "Part I, Chapter I"
-    },
-    {
      "name": "Prince Lef Nicolaievitch Muishkin",
      "also": [],
      "line": "“Prince Lef Nicolaievitch Muishkin,” replied the latter, with perfect readiness.",
@@ -131,13 +128,6 @@
      "line": "I don’t know how Mrs. Epanchin comes into the Muishkin family, but she is descended from the Princess Muishkin, and she, too, is the last of her line.”",
      "from": 1,
      "from_label": "Part I, Chapter I"
-    },
-    {
-     "name": "Mr. Rogojin",
-     "also": [],
-     "line": "“‘Thank your friend Mr. Rogojin for his kind attention,’ says she, and bowed and went off.",
-     "from": 1,
-     "from_label": "Part I, Chapter I"
     }
    ]
   },
@@ -149,13 +139,6 @@
      "name": "Gania",
      "also": [],
      "line": "A couple of minutes later the door opened again and the affable voice of Gania cried:",
-     "from": 2,
-     "from_label": "Part I, Chapter II"
-    },
-    {
-     "name": "Madame Epanchin",
-     "also": [],
-     "line": "But they are sure to receive me, I should think; Madame Epanchin will naturally be curious to see the only remaining representative of her family.",
      "from": 2,
      "from_label": "Part I, Chapter II"
     }
@@ -178,13 +161,6 @@
      "line": "“Oh, but you’re quite wrong in my particular instance,” said the Swiss patient, quietly.",
      "from": 1,
      "from_label": "Part I, Chapter I"
-    },
-    {
-     "name": "General Ivan Fedorovitch Epanchin",
-     "also": [],
-     "line": "General Ivan Fedorovitch Epanchin was standing in the middle of the room, and gazed with great curiosity at the prince as he entered.",
-     "from": 3,
-     "from_label": "Part I, Chapter III"
     },
     {
      "name": "Professor Schneider",
@@ -503,6 +479,13 @@
    "label": "Part II, Chapter II",
    "people": [
     {
+     "name": "Mr. Lebedeff",
+     "also": [],
+     "line": "The visitor asked if Mr. Lebedeff were at home.",
+     "from": 18,
+     "from_label": "Part II, Chapter II"
+    },
+    {
      "name": "Anisia",
      "also": [],
      "line": "He does not know—how should he, mocker that he is?—that when he came into the world it was I who washed him, and dressed him in his swathing-bands, for my sister Anisia had lost her husband, and was in great poverty.",
@@ -554,6 +537,13 @@
      "line": "Gavrila Ardalionovitch goes in without announcing.”",
      "from": 2,
      "from_label": "Part I, Chapter II"
+    },
+    {
+     "name": "Vera",
+     "also": [],
+     "line": "Lebedeff stamped his feet at his daughters and drove them away if they attempted to join the prince on the terrace; not even Vera was excepted.",
+     "from": 22,
+     "from_label": "Part II, Chapter VI"
     },
     {
      "name": "Luboff",

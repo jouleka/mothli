@@ -54,6 +54,13 @@
    "label": "Chapter 2",
    "people": [
     {
+     "name": "Miss Cunegonde",
+     "also": [],
+     "line": "He set sail with Miss Cunegonde, the old woman, two valets, and the two Andalusian horses, which had belonged to the grand Inquisitor of Portugal.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
      "name": "Grey Friar",
      "also": [],
      "line": "\"Alas!\" said the old woman, \"I have a shrewd suspicion of a reverend Grey Friar, who stayed last night in the same inn with us at Badajos.",

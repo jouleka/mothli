@@ -44,6 +44,13 @@
    "label": "Chapter 4",
    "people": [
     {
+     "name": "Sara",
+     "also": [],
+     "line": "If Sara had been a different kind of child, the life she led at Miss Minchin's Select Seminary for the next few years would not have been at all good for her.",
+     "from": 1,
+     "from_label": "Chapter 4"
+    },
+    {
      "name": "Miss Minchin",
      "also": [
       "Miss Amelia"
@@ -142,13 +149,6 @@
      "from_label": "Chapter 4"
     },
     {
-     "name": "Princess Sara",
-     "also": [],
-     "line": "After this, the girls who were jealous of her used to speak of her as \"Princess Sara\" whenever they wished to be particularly disdainful, and those who were fond of her gave her the name among themselves as a term of affection.",
-     "from": 3,
-     "from_label": "Chapter 6"
-    },
-    {
      "name": "Miss Sara",
      "also": [],
      "line": "…heavy it was, and whatsoever the temper of the cook, and the hardness of the work heaped upon her shoulders, she had always the chance of the afternoon to look forward to—the chance that Miss Sara would be able to be in her sitting room.",
@@ -190,10 +190,8 @@
    "people": [
     {
      "name": "Mrs. Melchisedec",
-     "also": [
-      "Melchisedec"
-     ],
-     "line": "Melchisedec",
+     "also": [],
+     "line": "One kind is the children's, and one is Mrs. Melchisedec's, and one is Melchisedec's own.\"",
      "from": 6,
      "from_label": "Chapter 9"
     }
@@ -203,6 +201,13 @@
    "chapter": 7,
    "label": "Chapter 10",
    "people": [
+    {
+     "name": "Melchisedec",
+     "also": [],
+     "line": "Melchisedec",
+     "from": 6,
+     "from_label": "Chapter 9"
+    },
     {
      "name": "Janet",
      "also": [],
@@ -244,18 +249,20 @@
    "label": "Chapter 12",
    "people": [
     {
+     "name": "Mr. Carmichael",
+     "also": [
+      "Carmichael"
+     ],
+     "line": "\"Carmichael,\" he said to the father of the Large Family, after he had heard this description, \"I wonder how many of the attics in this square are like that one, and how many wretched little servant girls sleep on such beds, while I toss on…",
+     "from": 9,
+     "from_label": "Chapter 12"
+    },
+    {
      "name": "Mr. Carrisford",
      "also": [
       "Carrisford"
      ],
      "line": "The Indian gentleman's real name was Mr. Carrisford, and Janet told Mr. Carrisford about the encounter with the little-girl-who-was-not-a-beggar.",
-     "from": 9,
-     "from_label": "Chapter 12"
-    },
-    {
-     "name": "Mr. Carmichael",
-     "also": [],
-     "line": "\"My dear fellow,\" Mr. Carmichael answered cheerily, \"the sooner you cease tormenting yourself the better it will be for you.",
      "from": 9,
      "from_label": "Chapter 12"
     },
@@ -305,6 +312,19 @@
      "line": "Ram Dass knew him as if he were his child, and Ram Dass he would sometimes obey, but not always.",
      "from": 8,
      "from_label": "Chapter 11"
+    }
+   ]
+  },
+  {
+   "chapter": 12,
+   "label": "Chapter 15",
+   "people": [
+    {
+     "name": "Miss Ermengarde",
+     "also": [],
+     "line": "\"Miss Ermengarde has asked you to come in,\" said Sara, \"because she is going to bring a box of good things up here to us.\"",
+     "from": 12,
+     "from_label": "Chapter 15"
     }
    ]
   },

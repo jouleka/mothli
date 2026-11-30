@@ -48,8 +48,8 @@
     {
      "name": "Barry Cumberland",
      "also": [
-      "Barry",
-      "Mr. Barry Cumberland"
+      "Mr. Barry Cumberland",
+      "Barry"
      ],
      "line": "Through a gap in the trees which had closely beset the path for some distance now, Barry looked down into the valley along which his route lay to the highroad and New York.",
      "from": 1,
@@ -495,6 +495,19 @@
      "line": "“This thing has knocked Barry sideways,” he told Robert Sakers.",
      "from": 30,
      "from_label": "Chapter XXX"
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "label": "Chapter XXXI",
+   "people": [
+    {
+     "name": "Madame Devina",
+     "also": [],
+     "line": "John Cumberland sometimes spoke of a Madame Devina, a once famous operatic soprano of the Metropolitan Opera; an idol of New York who had disappeared from the musical world at the height of her success.",
+     "from": 31,
+     "from_label": "Chapter XXXI"
     }
    ]
   },

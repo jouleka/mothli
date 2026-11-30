@@ -133,6 +133,13 @@
    "label": "Chapter 45",
    "people": [
     {
+     "name": "Professor Alexander Graham Bell",
+     "also": [],
+     "line": "WATSON IN 1874 The story of Professor Alexander Graham Bell’s wonderful invention is full of romantic interest and the early days of its exploitation were replete with dramatic incidents.",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
      "name": "Mr. Watson",
      "also": [],
      "line": "THE FIRST SOUND OVER A WIRE Mr. Watson has dramatically described the incident as follows: “On the afternoon of June 2, 1875, we were hard at work on the same old job, testing some modification of the instruments.",
@@ -145,6 +152,13 @@
    "chapter": 46,
    "label": "Chapter 46",
    "people": [
+    {
+     "name": "Mr. Bell",
+     "also": [],
+     "line": "I got more satisfaction from the experiment than Mr. Bell did, for shout my best I could not make him hear me, but I could hear his voice and almost catch the words.",
+     "from": 46,
+     "from_label": "Chapter 46"
+    },
     {
      "name": "Mr. Hubbard",
      "also": [],
@@ -300,6 +314,13 @@
      "name": "Mr. Wilbur Wright",
      "also": [],
      "line": "M. Herring to Mr. Chanute and by him transmitted to Mr. Wilbur Wright, finding expression in the Wright type of biplane.",
+     "from": 118,
+     "from_label": "Chapter 118"
+    },
+    {
+     "name": "Mrs. Bell",
+     "also": [],
+     "line": "Mrs. Bell financed the project, furnishing the sum of $35,000 for the experiments.",
      "from": 118,
      "from_label": "Chapter 118"
     },
@@ -652,6 +673,19 @@
      "line": "…born, and when his song changes—to destroy the nest and contents, you would at once find Mr. Nightingale return to his beautiful song of love to inspire his mate to help him build another nest and start all over again to raise a family.",
      "from": 454,
      "from_label": "Chapter 454"
+    }
+   ]
+  },
+  {
+   "chapter": 468,
+   "label": "Chapter 468",
+   "people": [
+    {
+     "name": "Sir William Watson",
+     "also": [],
+     "line": "Stephen Gray with his Leyden jars, which stored up a charge of electricity, inspired Sir William Watson to experiment, and he sent current from one jar to another two miles away.",
+     "from": 468,
+     "from_label": "Chapter 468"
     }
    ]
   },

@@ -146,15 +146,6 @@
      "from_label": "Chapter VIII"
     },
     {
-     "name": "Mrs. Betty",
-     "also": [
-      "Betty"
-     ],
-     "line": "Mrs. Betty told him he need not be uneasy: there were only three poor travellers, who, missing the road, had taken up their lodgings in the house, and were asleep long ago.",
-     "from": 8,
-     "from_label": "Chapter VIII"
-    },
-    {
      "name": "Rifle",
      "also": [],
      "line": "…ease in his mind, but on the contrary, so possessed with the dreadful idea of Rifle, that he solicited me strongly to follow our countryman’s example, and so elude the fatal resentment of that terrible adventurer, who would certainly…",
@@ -172,6 +163,13 @@
      "name": "Smack",
      "also": [],
      "line": "…to appease this exasperated robber, by saying he might be mistaken in Smack, who perhaps kept no correspondence with the other gentleman that robbed his coach; and that, if an accident had disappointed him to-day, he might soon…",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mrs. Betty",
+     "also": [],
+     "line": "Mrs. Betty told him he need not be uneasy: there were only three poor travellers, who, missing the road, had taken up their lodgings in the house, and were asleep long ago.",
      "from": 8,
      "from_label": "Chapter VIII"
     }
@@ -222,10 +220,17 @@
    "label": "Chapter XI",
    "people": [
     {
-     "name": "Miss Jenny",
+     "name": "Captain Weazel",
      "also": [
-      "Jenny"
+      "Weazel"
      ],
+     "line": "We were all assembled in the kitchen, when Captain Weazel (for that was his name) desired a room with a fire for himself and spouse, and told the landlord they would up by themselves.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Miss Jenny",
+     "also": [],
      "line": "This was no sooner said than all of us declared against the proposal, and Miss Jenny (our other female passenger), observed that, if Captain Weazel and his lady had a mind to sup by themselves, they might wait until we should have done.",
      "from": 11,
      "from_label": "Chapter XI"
@@ -234,13 +239,6 @@
      "name": "Scotchman",
      "also": [],
      "line": "That Scotchman who carries the knapsack shall not breathe this vital air another day, if my name be Weazel.",
-     "from": 11,
-     "from_label": "Chapter XI"
-    },
-    {
-     "name": "Captain Weazel",
-     "also": [],
-     "line": "We were all assembled in the kitchen, when Captain Weazel (for that was his name) desired a room with a fire for himself and spouse, and told the landlord they would up by themselves.",
      "from": 11,
      "from_label": "Chapter XI"
     },
@@ -282,6 +280,13 @@
      "name": "Isaac",
      "also": [],
      "line": "Well, Isaac, positively you shall never gain my favour till you turn over a new leaf, grow honest, and live like a gentleman.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Jenny",
+     "also": [],
+     "line": "Rape!” which Jenny pronounced with great vociferation.",
      "from": 11,
      "from_label": "Chapter XI"
     },
@@ -401,13 +406,11 @@
    "label": "Chapter XVI",
    "people": [
     {
-     "name": "Roderick Random",
-     "also": [
-      "Mr. Random"
-     ],
-     "line": "He’s new rigged, i’faith; his cloth don’t shake in the wind so much as it wont to do. ’Tis my nephew, d’y see, Roderick Random—your own flesh and blood, old gentleman.",
-     "from": 3,
-     "from_label": "Chapter III"
+     "name": "Mr. Random",
+     "also": [],
+     "line": "…he took his leave of the footman, and adjourned with me to an ale-house hard by, where, after shaking me by the hand again, he began thus: “I suppose you think me a sad dog, Mr. Random, and I do confess that appearances are against me.",
+     "from": 16,
+     "from_label": "Chapter XVI"
     },
     {
      "name": "Mr. Jackson",
@@ -790,6 +793,19 @@
    ]
   },
   {
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
+   "people": [
+    {
+     "name": "Betty",
+     "also": [],
+     "line": "Then, in a jovial manner, he put about the glass, mingling his discourse to Betty with caresses and familiarities, that spoke him very happy in his amours.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
    "chapter": 39,
    "label": "Chapter XXXIX",
    "people": [
@@ -829,6 +845,13 @@
    "chapter": 41,
    "label": "Chapter XLI",
    "people": [
+    {
+     "name": "Roderick Random",
+     "also": [],
+     "line": "He’s new rigged, i’faith; his cloth don’t shake in the wind so much as it wont to do. ’Tis my nephew, d’y see, Roderick Random—your own flesh and blood, old gentleman.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
     {
      "name": "Uncle Lieutenant Bowling",
      "also": [],
@@ -920,10 +943,8 @@
     },
     {
      "name": "Mr Chatter",
-     "also": [
-      "Master Billy Chatter"
-     ],
-     "line": "Sir John Shrug, and Master Billy Chatter, who is actually a very facetious young gentleman.",
+     "also": [],
+     "line": "…upon my word I protest I had no appetite; however, in compliance with her ladyship’s request, sir, I sat down, and the conversation turning on different subjects, among other things, Mr Chatter asked very earnestly when I saw Mr. Medlar.",
      "from": 45,
      "from_label": "Chapter XLV"
     },
@@ -985,6 +1006,13 @@
     },
     {
      "name": "Sir John Shrug",
+     "also": [],
+     "line": "Sir John Shrug, and Master Billy Chatter, who is actually a very facetious young gentleman.",
+     "from": 45,
+     "from_label": "Chapter XLV"
+    },
+    {
+     "name": "Master Billy Chatter",
      "also": [],
      "line": "Sir John Shrug, and Master Billy Chatter, who is actually a very facetious young gentleman.",
      "from": 45,
@@ -1396,9 +1424,7 @@
     },
     {
      "name": "Earl Sheerwit",
-     "also": [
-      "Lord Sheerwit"
-     ],
+     "also": [],
      "line": "…told me, she was well acquainted with the wife of a gentleman who was very well known to a lady, who had great interest with a person who was intimate with Earl Sheerwit: and that, if I pleased, she would use her influence in my behalf.",
      "from": 63,
      "from_label": "Chapter LXIII"
@@ -1407,6 +1433,13 @@
      "name": "Mr. Bellower",
      "also": [],
      "line": "…other house, which I eagerly accepting, he forthwith wrote a letter of recommendation to Mr. Bellower, actor and prime minister to Mr. Vandal, proprietor of that theatre, and desired me to deliver it with my tragedy, without loss of time.",
+     "from": 63,
+     "from_label": "Chapter LXIII"
+    },
+    {
+     "name": "Lord Sheerwit",
+     "also": [],
+     "line": "I was encouraged in this suspicion by being told that my Lord Sheerwit had spoken of his character with great contempt: and, in particular, resented his insolence in opposing his own taste to that of his lordship, concerning my tragedy.",
      "from": 63,
      "from_label": "Chapter LXIII"
     }
@@ -1463,6 +1496,13 @@
      "line": "Having spent the best part of the day with us, he took his leave, telling Captain Thoma, that he should hear from him in a short time.",
      "from": 66,
      "from_label": "Chapter LXVI"
+    },
+    {
+     "name": "Brother Random",
+     "also": [],
+     "line": "Albeit unused to the melting mood, he blubbered with great tenderness, and wringing my father’s hand, cried, “Brother Random, I’m rejoiced to see you—God be praised for this happy meeting!",
+     "from": 66,
+     "from_label": "Chapter LXVI"
     }
    ]
   },
@@ -1476,6 +1516,19 @@
      "line": "At these words he looked up again, and starting, cried, “As Cot is my—sure it cannot—yes, by my salfation, I pelieve it is my dear friend Mr. Rantom.",
      "from": 67,
      "from_label": "Chapter LXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 68,
+   "label": "Chapter LXVIII",
+   "people": [
+    {
+     "name": "Mrs. Random",
+     "also": [],
+     "line": "…whispered to her husband, and broke out into an affected giggle; but all her arts proved ineffectual, either to discompose Mrs. Random, or to conceal her own mortification, which at length forced her away long before the play was done.",
+     "from": 68,
+     "from_label": "Chapter LXVIII"
     }
    ]
   },

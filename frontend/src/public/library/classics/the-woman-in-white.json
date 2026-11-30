@@ -126,12 +126,9 @@
    "label": "Chapter 5",
    "people": [
     {
-     "name": "Marian Halcombe",
-     "also": [
-      "Mr. Halcombe",
-      "Miss Halcombe"
-     ],
-     "line": "My mother was twice married: the first time to Mr. Halcombe, my father; the second time to Mr. Fairlie, my half-sister’s father.",
+     "name": "Miss Halcombe",
+     "also": [],
+     "line": "“Wait in the hall,” said Miss Halcombe, answering the servant for me, in her quick, ready way.",
      "from": 5,
      "from_label": "Chapter 5"
     },
@@ -146,6 +143,13 @@
      "name": "Mrs. Vesey",
      "also": [],
      "line": "Mrs. Vesey is an excellent person, who possesses all the cardinal virtues, and counts for nothing; and Mr. Fairlie is too great an invalid to be a companion for anybody.",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Halcombe",
+     "also": [],
+     "line": "My mother was twice married: the first time to Mr. Halcombe, my father; the second time to Mr. Fairlie, my half-sister’s father.",
      "from": 5,
      "from_label": "Chapter 5"
     }
@@ -167,9 +171,15 @@
     {
      "name": "Anne Catherick",
      "also": [
-      "Mrs. Catherick",
       "Anne"
      ],
+     "line": "This poor little Anne Catherick is a sweet, affectionate, grateful girl, and says the quaintest, prettiest things (as you shall judge by an instance), in the most oddly sudden, surprised, half-frightened way.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
+     "name": "Mrs. Catherick",
+     "also": [],
      "line": "This sister comes all the way from Hampshire—her name is Mrs. Catherick.",
      "from": 7,
      "from_label": "Chapter 7"
@@ -202,6 +212,13 @@
      "line": "Sir —Sir Percival!",
      "from": 9,
      "from_label": "Chapter 9"
+    },
+    {
+     "name": "Marian Halcombe",
+     "also": [],
+     "line": "My name is Marian Halcombe; and I am as inaccurate as women usually are, in calling Mr. Fairlie my uncle, and Miss Fairlie my sister.",
+     "from": 5,
+     "from_label": "Chapter 5"
     },
     {
      "name": "Baronet",
@@ -282,19 +299,6 @@
      "line": "They both came back safe last night, after they left you, and they passed the first part of the evening with Mr. Todd’s family as usual.",
      "from": 13,
      "from_label": "Chapter 13"
-    }
-   ]
-  },
-  {
-   "chapter": 15,
-   "label": "Chapter 15",
-   "people": [
-    {
-     "name": "Mrs. Philip Fairlie",
-     "also": [],
-     "line": "The house was not what it used to be in the time of Mr. and Mrs. Philip Fairlie.",
-     "from": 15,
-     "from_label": "Chapter 15"
     }
    ]
   },
@@ -558,6 +562,13 @@
      "line": "I was instructed that this person’s name was Mrs. Rubelle.",
      "from": 32,
      "from_label": "Chapter 32"
+    },
+    {
+     "name": "Rev. Samuel Michelson",
+     "also": [],
+     "line": "It has also always been my precept and practice, as it was my dear husband’s precept and practice before me (see Sermon XXIX. in the Collection by the late Rev. Samuel Michelson, M.A.), to do as I would be done by.",
+     "from": 32,
+     "from_label": "Chapter 32"
     }
    ]
   },
@@ -663,6 +674,13 @@
      "name": "Major Donthorne",
      "also": [],
      "line": "“Did Mr. Catherick, or did any one else you knew, ever hear that Sir Percival was a friend of Major Donthorne’s, or ever see Sir Percival in the neighbourhood of Varneck Hall?”",
+     "from": 45,
+     "from_label": "Chapter 45"
+    },
+    {
+     "name": "Mr. Catherick",
+     "also": [],
+     "line": "My next questions were now directed to the one object of ascertaining whether Mr. Catherick had or had not arrived truly at the conviction of his wife’s misconduct.",
      "from": 45,
      "from_label": "Chapter 45"
     },

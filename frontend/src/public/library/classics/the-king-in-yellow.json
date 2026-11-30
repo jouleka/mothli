@@ -66,10 +66,8 @@
      "from_label": "Chapter 1"
     },
     {
-     "name": "Miss Constance",
-     "also": [
-      "Constance"
-     ],
+     "name": "Constance",
+     "also": [],
      "line": "Constance, his daughter, rose to meet me as I crossed the threshold, and held out her pretty hand, but I saw the blush of disappointment on her cheeks, and knew that it was another Castaigne she had expected, my cousin Louis.",
      "from": 1,
      "from_label": "Chapter 1"
@@ -120,6 +118,13 @@
      "name": "General Blount",
      "also": [],
      "line": "…Colonel Livingston, military aid to the President of the United States, General Blount, commanding at Governor’s Island, Major-General Hamilton, commanding the garrison of New York and Brooklyn, Admiral Buffby of the fleet in the…",
+     "from": 1,
+     "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Constance",
+     "also": [],
+     "line": "I asked pleasantly, “is it nonsense when Mr. Wilde continually speaks of you as the Marquis of Avonshire and of Miss Constance—” I did not finish, for Constance had started to her feet with terror written on every feature.",
      "from": 1,
      "from_label": "Chapter 1"
     }
@@ -192,13 +197,11 @@
    "label": "Chapter 5",
    "people": [
     {
-     "name": "Jack Scott",
-     "also": [
-      "Mr. Scott"
-     ],
-     "line": "And yet there were only two of us whom he addressed in the same familiar way—Jack Scott and myself.",
-     "from": 4,
-     "from_label": "Chapter 4"
+     "name": "Mr. Scott",
+     "also": [],
+     "line": "“I know,” she answered faintly, “Boris has gone to Ept with Mr. Scott.",
+     "from": 5,
+     "from_label": "Chapter 5"
     }
    ]
   },
@@ -210,6 +213,15 @@
      "name": "Geneviève",
      "also": [],
      "line": "He picked up an Easter lily which Geneviève had brought that morning from Notre Dame, and dropped it into the basin.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Jack Scott",
+     "also": [
+      "Jack"
+     ],
+     "line": "And yet there were only two of us whom he addressed in the same familiar way—Jack Scott and myself.",
      "from": 4,
      "from_label": "Chapter 4"
     }
@@ -430,19 +442,23 @@
      "from_label": "Chapter 25"
     },
     {
+     "name": "Thorne",
+     "also": [],
+     "line": "I have written to Thorne, and the Guernalecs will come with their cousin Odile.",
+     "from": 25,
+     "from_label": "Chapter 25"
+    },
+    {
      "name": "Marie Guernalec",
-     "also": [
-      "Monsieur Guernalec",
-      "Guernalec"
-     ],
+     "also": [],
      "line": "Marie Guernalec, who had been chattering with Colette, jumped up and took Thorne’s arm and Monsieur Guernalec drew Odile’s arm through his.",
      "from": 25,
      "from_label": "Chapter 25"
     },
     {
-     "name": "Thorne",
+     "name": "Monsieur Guernalec",
      "also": [],
-     "line": "I have written to Thorne, and the Guernalecs will come with their cousin Odile.",
+     "line": "Marie Guernalec, who had been chattering with Colette, jumped up and took Thorne’s arm and Monsieur Guernalec drew Odile’s arm through his.",
      "from": 25,
      "from_label": "Chapter 25"
     }
@@ -481,11 +497,8 @@
    "people": [
     {
      "name": "Dr. Byram",
-     "also": [
-      "Reverend Joel Byram",
-      "Reverend Byram"
-     ],
-     "line": "Perhaps the most respectable portion lies between the rue de la Grande Chaumière and the rue Vavin, at least this was the conclusion arrived at by the Reverend Joel Byram, as he rambled through it with Hastings in charge.",
+     "also": [],
+     "line": "We have at ze moment a family Americaine who learn of my husband Frainch—” Here the poodle growled at Dr. Byram and was promptly cuffed by his mistress.",
      "from": 28,
      "from_label": "Chapter 28"
     },
@@ -493,6 +506,15 @@
      "name": "Frainch",
      "also": [],
      "line": "My husband does spik Frainch wiss ze pensionnaires.",
+     "from": 28,
+     "from_label": "Chapter 28"
+    },
+    {
+     "name": "Reverend Joel Byram",
+     "also": [
+      "Reverend Byram"
+     ],
+     "line": "“Valentine,” thought Hastings, “what a quaint name;” and he started to follow the Reverend Joel Byram, who was shuffling towards the nearest tramway station.",
      "from": 28,
      "from_label": "Chapter 28"
     },
@@ -519,11 +541,17 @@
     {
      "name": "Miss Byng",
      "also": [
-      "Miss Susie",
       "Miss Susie Byng",
-      "Mrs. Byng"
+      "Miss Susie"
      ],
      "line": "In the course of events Miss Susie, forgetting to address herself exclusively to Mr. Bladen, and Hastings replying to her general question, the entente cordiale was established, and Susie and her mother extended a protectorate over what…",
+     "from": 29,
+     "from_label": "Chapter 29"
+    },
+    {
+     "name": "Mrs. Byng",
+     "also": [],
+     "line": "Hastings walked into the garden with Mrs. Byng and Susie, and, at their invitation, sat down in the shade before the iron gate.",
      "from": 29,
      "from_label": "Chapter 29"
     },

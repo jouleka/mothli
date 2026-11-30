@@ -72,9 +72,7 @@
    "people": [
     {
      "name": "Miss Ferguson",
-     "also": [
-      "Ferguson"
-     ],
+     "also": [],
      "line": "We went over toward Rinaldi and Miss Ferguson.",
      "from": 4,
      "from_label": "Chapter IV"
@@ -275,6 +273,13 @@
      "from_label": "Chapter XIX"
     },
     {
+     "name": "Meyers",
+     "also": [],
+     "line": "Outside the Gran Hotel I met old Meyers and his wife getting out of a carriage.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
      "name": "Simmons",
      "also": [],
      "line": "“I’ll sing at the Scala,” Simmons said.",
@@ -318,6 +323,13 @@
    "label": "Chapter XX",
    "people": [
     {
+     "name": "Ferguson",
+     "also": [],
+     "line": "I slept in the daytime and we wrote notes during the day when we were awake and sent them by Ferguson.",
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
      "name": "Italians",
      "also": [],
      "line": "But the Italians had crossed and spread out a little way on the far side to hold about a mile and a half on the Austrian side of the river.",
@@ -330,13 +342,19 @@
      "line": "The girls dressed to go after lunch while Crowell and I sat on the bed in his room and read the past performances of the horses and the predictions in the racing paper.",
      "from": 20,
      "from_label": "Chapter XX"
-    },
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
     {
-     "name": "Mr. Meyers",
+     "name": "Gage",
      "also": [],
-     "line": "Mr. Meyers was standing near the pari-mutual.",
-     "from": 20,
-     "from_label": "Chapter XX"
+     "line": "“Especially Ferguson and Gage and the other, what’s her name?",
+     "from": 16,
+     "from_label": "Chapter XVI"
     }
    ]
   },

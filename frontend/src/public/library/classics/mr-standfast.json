@@ -56,16 +56,6 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Launcelot Wake",
-     "also": [
-      "Mr Wake",
-      "Wake"
-     ],
-     "line": "“My cousin Launcelot Wake—Mr Brand.”",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Mr Brand",
      "also": [],
      "line": "“My cousin Launcelot Wake—Mr Brand.”",
@@ -78,15 +68,6 @@
       "Macgillivray"
      ],
      "line": "I had had the queerest interview with Bullivant and Macgillivray.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
-     "name": "General Hannay",
-     "also": [
-      "Hannay"
-     ],
-     "line": "You know both of us, Hannay, and you know we wouldn’t waste the time of a good man on folly.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -109,6 +90,13 @@
      "from_label": "Chapter I"
     },
     {
+     "name": "General Hannay",
+     "also": [],
+     "line": "I have something to say to you, General Hannay.”",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Miss Lamington",
      "also": [],
      "line": "Miss Lamington’s brows were slightly bent, as if in disapproval, and my own temper began to rise.",
@@ -121,6 +109,13 @@
       "Miss Claire Wymondham"
      ],
      "line": "Miss Claire Wymondham was shorter and plumper and had done her best by ill-applied cosmetics to make herself look like a foreign demi-mondaine .",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr Wake",
+     "also": [],
+     "line": "We nodded stiffly and Mr Wake’s hand went up to smooth his hair in a self-conscious gesture.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -140,7 +135,6 @@
     {
      "name": "Moxon Ivery",
      "also": [
-      "Mr Ivery",
       "Ivery"
      ],
      "line": "It belonged to a man called Moxon Ivery, who was a kind of academic pacificist and a great god in the place.",
@@ -148,16 +142,18 @@
      "from_label": "Chapter II"
     },
     {
+     "name": "Mr Blenkiron",
+     "also": [
+      "Blenkiron"
+     ],
+     "line": "I thought of Sandy far off in Mesopotamia, and old Blenkiron groaning with dyspepsia somewhere in America, and I considered that they were the kind of fellows who did their jobs without complaining.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Letchford",
      "also": [],
      "line": "An unwholesome youth was Aronson, the great novelist; a sturdy, bristling fellow with a fierce moustache was Letchford, the celebrated leader-writer of the Critic .",
-     "from": 2,
-     "from_label": "Chapter II"
-    },
-    {
-     "name": "Mr Blenkiron",
-     "also": [],
-     "line": "“I have now the privilege,” said the chairman, “of introducing to you the speaker whom we so warmly welcome, our fearless and indefatigable American friend, Mr Blenkiron.”",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -217,16 +213,16 @@
    "label": "Chapter III",
    "people": [
     {
-     "name": "Blenkiron",
-     "also": [],
-     "line": "I thought of Sandy far off in Mesopotamia, and old Blenkiron groaning with dyspepsia somewhere in America, and I considered that they were the kind of fellows who did their jobs without complaining.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Gresson",
      "also": [],
      "line": "This Gresson he discovered was the same as one Wrankester, who as a leader of the Industrial Workers of the World had been mixed up in some ugly cases of sabotage in Colorado.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Launcelot Wake",
+     "also": [],
+     "line": "There’s a man called Launcelot Wake, who came down to speak once.",
      "from": 3,
      "from_label": "Chapter III"
     },
@@ -433,6 +429,13 @@
      "line": "Much of it, I should have thought, was in stark defiance of the Defence of the Realm Acts, but if any wise Scotland Yard officer had listened to it he would probably have considered it harmless because of its contradictions.",
      "from": 2,
      "from_label": "Chapter II"
+    },
+    {
+     "name": "Brigadier-General Richard Hannay",
+     "also": [],
+     "line": "But that mattered nothing, for Cornelius Brand, the suspect, would presently disappear, and there was nothing against that rising soldier, Brigadier-General Richard Hannay, who would soon be on his way to France.",
+     "from": 10,
+     "from_label": "Chapter X"
     }
    ]
   },

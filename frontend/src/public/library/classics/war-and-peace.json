@@ -179,15 +179,6 @@
      "from_label": "Book One, Chapter IV"
     },
     {
-     "name": "General Kutúzov",
-     "also": [
-      "Kutúzov"
-     ],
-     "line": "You don’t know how Kutúzov is pestered since his appointment as Commander in Chief.",
-     "from": 4,
-     "from_label": "Book One, Chapter IV"
-    },
-    {
      "name": "Borís",
      "also": [],
      "line": "“How about my son Borís, Prince?” said she, hurrying after him into the anteroom.",
@@ -221,6 +212,13 @@
      "line": "Do tell us all about it, Vicomte,” said Anna Pávlovna, with a pleasant feeling that there was something à la Louis XV in the sound of that sentence: “Contez nous çela, Vicomte.”",
      "from": 3,
      "from_label": "Book One, Chapter III"
+    },
+    {
+     "name": "General Kutúzov",
+     "also": [],
+     "line": "“General Kutúzov,” said Bolkónski, speaking French and stressing the last syllable of the general’s name like a Frenchman, “has been pleased to take me as an aide-de-camp....”",
+     "from": 4,
+     "from_label": "Book One, Chapter IV"
     },
     {
      "name": "Prince Golítsyn",
@@ -366,6 +364,19 @@
      "line": "“Yes, I was brought up quite differently,” remarked the handsome elder daughter, Countess Véra, with a smile.",
      "from": 12,
      "from_label": "Book One, Chapter XII"
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "label": "Book One, Chapter XIII",
+   "people": [
+    {
+     "name": "Natásha",
+     "also": [],
+     "line": "Natásha, raising her face for a moment from her mother’s mantilla, glanced up at her through tears of laughter, and again hid her face.",
+     "from": 11,
+     "from_label": "Book One, Chapter XI"
     }
    ]
   },
@@ -647,6 +658,13 @@
      "line": "…turned round facing the singers, and flourishing his arm, began a long-drawn-out soldiers’ song, commencing with the words: “Morning dawned, the sun was rising,” and concluding: “On then, brothers, on to glory, led by Father Kámenski.",
      "from": 30,
      "from_label": "Book Two, Chapter II"
+    },
+    {
+     "name": "Father Kutúzov",
+     "also": [],
+     "line": "This song had been composed in the Turkish campaign and now being sung in Austria, the only change being that the words “Father Kámenski” were replaced by “Father Kutúzov.”",
+     "from": 30,
+     "from_label": "Book Two, Chapter II"
     }
    ]
   },
@@ -813,18 +831,16 @@
      "from_label": "Book Two, Chapter X"
     },
     {
-     "name": "Emperor Francis",
-     "also": [
-      "King Francis"
-     ],
-     "line": "So don’t be surprised if not only the Minister of War but also his Most August Majesty the Emperor and King Francis is not much delighted by your victory.",
+     "name": "Prince Auersperg",
+     "also": [],
+     "line": "What of the bridge and its celebrated bridgehead and Prince Auersperg?",
      "from": 38,
      "from_label": "Book Two, Chapter X"
     },
     {
-     "name": "Prince Auersperg",
+     "name": "King Francis",
      "also": [],
-     "line": "What of the bridge and its celebrated bridgehead and Prince Auersperg?",
+     "line": "So don’t be surprised if not only the Minister of War but also his Most August Majesty the Emperor and King Francis is not much delighted by your victory.",
      "from": 38,
      "from_label": "Book Two, Chapter X"
     },
@@ -1061,6 +1077,13 @@
    "label": "Book Three, Chapter V",
    "people": [
     {
+     "name": "Bourienne",
+     "also": [],
+     "line": "When he saw the pretty little Bourienne, Anatole came to the conclusion that he would not find Bald Hills dull either.",
+     "from": 53,
+     "from_label": "Book Three, Chapter IV"
+    },
+    {
      "name": "Marie",
      "also": [],
      "line": "“You know they’ve come, Marie?” said the little princess, waddling in, and sinking heavily into an armchair.",
@@ -1171,6 +1194,13 @@
      "name": "Prince Kurágin",
      "also": [],
      "line": "He has had a letter from Prince Kurágin about me.",
+     "from": 58,
+     "from_label": "Book Three, Chapter IX"
+    },
+    {
+     "name": "Lieutenant Drubetskóy",
+     "also": [],
+     "line": "…others knew in the regiment, there was another, more important, subordination, which made this tight-laced, purple-faced general wait respectfully while Captain Prince Andrew, for his own pleasure, chose to chat with Lieutenant Drubetskóy.",
      "from": 58,
      "from_label": "Book Three, Chapter IX"
     },
@@ -1299,6 +1329,13 @@
      "line": "England with her commercial spirit will not and cannot understand the Emperor Alexander’s loftiness of soul.",
      "from": 1,
      "from_label": "Book One, Chapter I"
+    },
+    {
+     "name": "Emperor Francis",
+     "also": [],
+     "line": "He again vividly recalled the details of the battle, no longer dim, but definite and in the concise form in which he imagined himself stating them to the Emperor Francis.",
+     "from": 37,
+     "from_label": "Book Two, Chapter IX"
     },
     {
      "name": "Novosíltsev",
@@ -2104,6 +2141,19 @@
    ]
   },
   {
+   "chapter": 144,
+   "label": "Book Seven, Chapter XII",
+   "people": [
+    {
+     "name": "Miss Sónya",
+     "also": [],
+     "line": "“Now, Miss Sónya is sure to see something,” whispered Dunyásha; “while you do nothing but laugh.”",
+     "from": 144,
+     "from_label": "Book Seven, Chapter XII"
+    }
+   ]
+  },
+  {
    "chapter": 146,
    "label": "Book Eight, Chapter I",
    "people": [
@@ -2516,13 +2566,6 @@
      "from_label": "Book Nine, Chapter IX"
     },
     {
-     "name": "Prince Peter Mikháylovich Volkónski",
-     "also": [],
-     "line": "He was followed by Prince Peter Mikháylovich Volkónski and Baron Stein, and the door closed behind them.",
-     "from": 178,
-     "from_label": "Book Nine, Chapter XI"
-    },
-    {
      "name": "Baron Stein",
      "also": [],
      "line": "He was followed by Prince Peter Mikháylovich Volkónski and Baron Stein, and the door closed behind them.",
@@ -2748,11 +2791,25 @@
    "label": "Book Ten, Chapter VI",
    "people": [
     {
+     "name": "Prince Kutúzov",
+     "also": [],
+     "line": "Prince Kutúzov is field marshal!",
+     "from": 196,
+     "from_label": "Book Ten, Chapter VI"
+    },
+    {
      "name": "Muscovites",
      "also": [],
      "line": "…by oath and which preached perpetual peace and the abolition of war, and secondly, by the fact that when he saw the great mass of Muscovites who had donned uniform and were talking patriotism, he somehow felt ashamed to take the step.",
      "from": 186,
      "from_label": "Book Nine, Chapter XIX"
+    },
+    {
+     "name": "Count Kutúzov",
+     "also": [],
+     "line": "“Now, is it suitable that Count Kutúzov, the oldest general in Russia, should preside at that tribunal?",
+     "from": 196,
+     "from_label": "Book Ten, Chapter VI"
     }
    ]
   },
@@ -2896,6 +2953,13 @@
      "name": "Kaysárov",
      "also": [],
      "line": "You see...” but Borís did not finish, for at that moment Kaysárov, Kutúzov’s adjutant, came up to Pierre.",
+     "from": 212,
+     "from_label": "Book Ten, Chapter XXII"
+    },
+    {
+     "name": "Prince Drubetskóy",
+     "also": [],
+     "line": "He had established himself with Count Bennigsen, who, like all on whom Borís had been in attendance, considered young Prince Drubetskóy an invaluable man.",
      "from": 212,
      "from_label": "Book Ten, Chapter XXII"
     }

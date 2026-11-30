@@ -68,9 +68,7 @@
     },
     {
      "name": "Miss Baker",
-     "also": [
-      "Jordan"
-     ],
+     "also": [],
      "line": "At any rate, Miss Baker’s lips fluttered, she nodded at me almost imperceptibly, and then quickly tipped her head back again—the object she was balancing had obviously tottered a little and given her something of a fright.",
      "from": 1,
      "from_label": "Chapter I"
@@ -98,11 +96,17 @@
     {
      "name": "Myrtle Wilson",
      "also": [
-      "Wilson",
-      "Mrs. Wilson",
-      "Myrtle"
+      "Myrtle",
+      "Wilson"
      ],
      "line": "Wilson.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Mrs. Wilson",
+     "also": [],
+     "line": "So Tom Buchanan and his girl and I went up together to New York—or not quite together, for Mrs. Wilson sat discreetly in another car.",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -147,6 +151,15 @@
    "chapter": 3,
    "label": "Chapter III",
    "people": [
+    {
+     "name": "Jordan Baker",
+     "also": [
+      "Jordan"
+     ],
+     "line": "I was on my way to get roaring drunk from sheer embarrassment when Jordan Baker came out of the house and stood at the head of the marble steps, leaning a little backward and looking with contemptuous interest down into the garden.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
     {
      "name": "Lucille",
      "also": [],
@@ -313,6 +326,13 @@
      "line": "Just why these inventions were a source of satisfaction to James Gatz of North Dakota, isn’t easy to say.",
      "from": 6,
      "from_label": "Chapter VI"
+    },
+    {
+     "name": "Mrs. Buchanan",
+     "also": [],
+     "line": "“Mrs. Buchanan… and Mr. Buchanan—” After an instant’s hesitation he added: “the polo player.”",
+     "from": 6,
+     "from_label": "Chapter VI"
     }
    ]
   },
@@ -324,13 +344,6 @@
      "name": "Michaelis",
      "also": [],
      "line": "The young Greek, Michaelis, who ran the coffee joint beside the ash-heaps was the principal witness at the inquest.",
-     "from": 7,
-     "from_label": "Chapter VII"
-    },
-    {
-     "name": "Mr. Thomas Buchanan",
-     "also": [],
-     "line": "“And Mr. Thomas Buchanan, the athlete?",
      "from": 7,
      "from_label": "Chapter VII"
     },
@@ -360,6 +373,13 @@
    "chapter": 9,
    "label": "Chapter IX",
    "people": [
+    {
+     "name": "Mr. Gatz",
+     "also": [],
+     "line": "After a little while Mr. Gatz opened the door and came out, his mouth ajar, his face flushed slightly, his eyes leaking isolated and unpunctual tears.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
     {
      "name": "General Resolves",
      "also": [],

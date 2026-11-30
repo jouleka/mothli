@@ -67,12 +67,9 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Janet Jane Baxter",
-     "also": [
-      "Mrs. Baxter",
-      "Baxter"
-     ],
-     "line": "Close on his majesty’s heels walked her majesty, Queen Guinevere, Janet Jane Baxter, resplendent in a long pink mother hubbard, one of Mrs. Baxter’s cast-off garments, made theatrical and queenly by the silver paper stars that were pinned…",
+     "name": "Mrs. Baxter",
+     "also": [],
+     "line": "…heels walked her majesty, Queen Guinevere, Janet Jane Baxter, resplendent in a long pink mother hubbard, one of Mrs. Baxter’s cast-off garments, made theatrical and queenly by the silver paper stars that were pinned around the hem.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -143,6 +140,13 @@
      "line": "Johnathan, I want you to meet Mr. Dwagon, the last dwagon in the whole, whole world.”",
      "from": 3,
      "from_label": "Chapter III"
+    },
+    {
+     "name": "Janet Jane Baxter",
+     "also": [],
+     "line": "Close on his majesty’s heels walked her majesty, Queen Guinevere, Janet Jane Baxter, resplendent in a long pink mother hubbard, one of Mrs. Baxter’s cast-off garments, made theatrical and queenly by the silver paper stars that were pinned…",
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
@@ -156,6 +160,19 @@
      "line": "“Oh, Grandma’s all right,” piped up Peter, pressing his cheek against the dragon’s other cheek.",
      "from": 3,
      "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "label": "Chapter V",
+   "people": [
+    {
+     "name": "Mr. Baxter",
+     "also": [],
+     "line": "The dragon’s tail was just disappearing around the corner of the front porch when Mr. Baxter, the tall, nice-looking father of Johnathan, Janet Jane and Peter, drove up in his own automobile, having just come from the city.",
+     "from": 5,
+     "from_label": "Chapter V"
     }
    ]
   },

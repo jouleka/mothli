@@ -110,13 +110,6 @@
    "label": "Chapter II",
    "people": [
     {
-     "name": "Alva",
-     "also": [],
-     "line": "…had been undergoing the tortures and burnings and flayings of Philip II. and Alva, his viceroy, for five long years; a night when the long-continued northwest gale blowing in from the German Ocean upon the unprotected dykes of Holland…",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Viceroy",
      "also": [],
      "line": "…from him, that the boat he has been piloting all this night is evidently a State galley, whose fittings and awnings are decorated in exquisite [ 27 ] art and ornamented with Spanish stamped leather bearing the arms of the Viceroy himself.",
@@ -188,18 +181,16 @@
      "from_label": "Chapter III"
     },
     {
-     "name": "Wiarda Schwartz",
-     "also": [
-      "Mademoiselle Schwartz"
-     ],
-     "line": "And this ruins Captain Guido Amati in the estimation of Wiarda Schwartz, maid in waiting to the ex-burgomaster’s daughter.",
+     "name": "Countess Mansfeld",
+     "also": [],
+     "line": "Remembering the Countess Mansfeld’s lackey’s slurring remarks about the daughter of an ex-burgomaster dancing in his highest priced silks for the entertainment of the company, it is difficult for Chester to fight down a chuckle.",
      "from": 3,
      "from_label": "Chapter III"
     },
     {
-     "name": "Countess Mansfeld",
+     "name": "Mademoiselle Schwartz",
      "also": [],
-     "line": "Remembering the Countess Mansfeld’s lackey’s slurring remarks about the daughter of an ex-burgomaster dancing in his highest priced silks for the entertainment of the company, it is difficult for Chester to fight down a chuckle.",
+     "line": "As Guy passes out of the house without information, he sees Mademoiselle Schwartz’s pert nose very much up in the air and Mademoiselle Schwartz’s red stockinged ankle and shapely foot patting the floor in jeering gesture.",
      "from": 3,
      "from_label": "Chapter III"
     },
@@ -300,6 +291,15 @@
      "from_label": "Chapter V"
     },
     {
+     "name": "Hermoine de Alva",
+     "also": [
+      "Countess Hermoine de Alva"
+     ],
+     "line": "“Yes, Hermoine de Alva is the Duke’s natural daughter.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
      "name": "Achille",
      "also": [],
      "line": "Achille is an active boy, if I had given him the money he would have been back in half an hour.",
@@ -312,6 +312,13 @@
      "line": "“Only what I heard last evening from little Marvedie, son of Touraine the barber.”",
      "from": 5,
      "from_label": "Chapter V"
+    },
+    {
+     "name": "Wiarda Schwartz",
+     "also": [],
+     "line": "And this ruins Captain Guido Amati in the estimation of Wiarda Schwartz, maid in waiting to the ex-burgomaster’s daughter.",
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "General Niorcarmesis",
@@ -482,13 +489,6 @@
      "from_label": "Chapter IV"
     },
     {
-     "name": "Master Chester",
-     "also": [],
-     "line": "And you, Master Chester, my robber of the sea, have you discovered another eight hundred thousand crowns of Alva’s money within my jurisdiction and government?”",
-     "from": 9,
-     "from_label": "Chapter IX"
-    },
-    {
      "name": "John Hawkins",
      "also": [],
      "line": "There’s old John Hawkins, who’ll steal blackamoors on the coast of Africa to sell them to the Dons and cut their throats while trading with them—all for the glory of England!",
@@ -611,6 +611,13 @@
      "name": "Mademoiselle Hermoine",
      "also": [],
      "line": "Mademoiselle Hermoine?” [ 138 ] “She is here—in Antwerp?” cries Guy excitedly, his heart beating wildly and a lover’s joy in his eye.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Duke Alva",
+     "also": [],
+     "line": "Duke Alva’s Briel was stolen away.’",
      "from": 11,
      "from_label": "Chapter XI"
     },
@@ -780,6 +787,13 @@
      "line": "“You may call me Doña Hermoine,” answers the fair one in a tone that indicates that she is sufficiently well known to be recognizable without any further description or attachment.",
      "from": 2,
      "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Alva",
+     "also": [],
+     "line": "As for Guy, he makes up for enforced absence and lost time in a way that makes Miss Alva blush and beam, then blush again and murmur: “You—you need not prove to me so often that you live.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
     },
     {
      "name": "Colonel Amati",

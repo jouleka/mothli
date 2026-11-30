@@ -47,10 +47,9 @@
     {
      "name": "Anne Beddingfeld",
      "also": [
-      "Professor Beddingfeld",
       "Anne"
      ],
-     "line": "My father, Professor Beddingfeld, was one of England’s greatest living authorities on Primitive Man.",
+     "line": "Anne Beddingfeld starts to narrate her adventures.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -72,6 +71,13 @@
      "name": "Emily",
      "also": [],
      "line": "Everybody has been at me, right and left, to write this story from the great (represented by Lord Nasby) to the small (represented by our late maid of all work, Emily, whom I saw when I was last in England.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Professor Beddingfeld",
+     "also": [],
+     "line": "My father, Professor Beddingfeld, was one of England’s greatest living authorities on Primitive Man.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -122,6 +128,13 @@
    "chapter": 4,
    "label": "Chapter IV",
    "people": [
+    {
+     "name": "Miss Beddingfeld",
+     "also": [],
+     "line": "“You are the Miss Beddingfeld who gave evidence at the inquest.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
     {
      "name": "Mrs. James",
      "also": [],
@@ -222,10 +235,14 @@
     },
     {
      "name": "Mr. Chichester",
-     "also": [
-      "Rev. Edward Chichester",
-      "Chichester"
-     ],
+     "also": [],
+     "line": "Mr. Chichester and Mr. Pagett.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Rev. Edward Chichester",
+     "also": [],
      "line": "It was my neighbor at lunch, the Rev. Edward Chichester.",
      "from": 9,
      "from_label": "Chapter IX"

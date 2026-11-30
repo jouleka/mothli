@@ -45,8 +45,10 @@
    "label": "Chapter 1",
    "people": [
     {
-     "name": "Nicholas",
-     "also": [],
+     "name": "Mrs. Nickleby",
+     "also": [
+      "Nicholas"
+     ],
      "line": "As for Nicholas, he lived a single man on the patrimonial estate until he grew tired of living alone, and then he took to wife the daughter of a neighbouring gentleman with a dower of one thousand pounds.",
      "from": 1,
      "from_label": "Chapter 1"
@@ -54,18 +56,10 @@
     {
      "name": "Ralph Nickleby",
      "also": [
-      "Ralph",
-      "Master Ralph Nickleby",
-      "Mr. Ralph Nickleby"
+      "Mr. Ralph Nickleby",
+      "Ralph"
      ],
      "line": "…the great world and attach himself to the quiet routine of a country life, Ralph, the elder, deduced from the often-repeated tale the two great morals that riches are the only true source of happiness and power, and that it is lawful…",
-     "from": 1,
-     "from_label": "Chapter 1"
-    },
-    {
-     "name": "Mrs. Nickleby",
-     "also": [],
-     "line": "At length, after five years, when Mrs. Nickleby had presented her husband with a couple of sons, and that embarrassed gentleman, impressed with the necessity of making some provision for his family, was seriously revolving in his mind a…",
      "from": 1,
      "from_label": "Chapter 1"
     },
@@ -82,6 +76,13 @@
      "line": "There once lived, in a sequestered part of the county of Devonshire, one Mr. Godfrey Nickleby: a worthy gentleman, who, taking it into his head rather late in life that he must get married, and not being young enough or rich enough to…",
      "from": 1,
      "from_label": "Chapter 1"
+    },
+    {
+     "name": "Master Ralph Nickleby",
+     "also": [],
+     "line": "Though Master Ralph Nickleby was not at that time aware of it, the class of gentlemen before alluded to, proceed on just the same principle in all their transactions.",
+     "from": 1,
+     "from_label": "Chapter 1"
     }
    ]
   },
@@ -92,8 +93,7 @@
     {
      "name": "Newman Noggs",
      "also": [
-      "Noggs",
-      "Mr Noggs"
+      "Noggs"
      ],
      "line": "‘Was that half-past twelve, Noggs?’ said Mr. Nickleby, in a sharp and grating voice.",
      "from": 2,
@@ -135,9 +135,7 @@
     },
     {
      "name": "Miss La Creevy",
-     "also": [
-      "Mrs. La"
-     ],
+     "also": [],
      "line": "Miss La Creevy was a mincing young lady of fifty, and Miss La Creevy’s apartment was the gilt frame downstairs on a larger scale and something dirtier.",
      "from": 3,
      "from_label": "Chapter 3"
@@ -146,6 +144,13 @@
      "name": "Miss Nickleby",
      "also": [],
      "line": "…in disliking him at first sight; and Mrs. Nickleby being at some pains to inform her daughter that she was sure he was a much more kindly disposed person than he seemed; which, Miss Nickleby dutifully remarked, he might very easily be.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
+     "name": "Mrs. La",
+     "also": [],
+     "line": "‘Here,’ said Ralph, walking in without more parley, ‘I beg your pardon; is that Mrs. La what’s-her-name?’",
      "from": 3,
      "from_label": "Chapter 3"
     }
@@ -296,9 +301,9 @@
     {
      "name": "John Browdie",
      "also": [
-      "John",
       "Mr. John Browdie",
-      "Mr. Browdie"
+      "Mr. Browdie",
+      "John"
      ],
      "line": "‘Oh!’ said Squeers: ‘Cobbey’s grandmother is dead, and his uncle John has took to drinking, which is all the news his sister sends, except eighteenpence, which will just pay for that broken square of glass.",
      "from": 8,
@@ -342,16 +347,18 @@
      "from_label": "Chapter 10"
     },
     {
-     "name": "Miss Knag",
-     "also": [],
-     "line": "‘If you’re ready to come,’ said Madame Mantalini, ‘you had better begin on Monday morning at nine exactly, and Miss Knag the forewoman shall then have directions to try you with some easy work at first.",
+     "name": "Mr. Mantalini",
+     "also": [
+      "Mantalini"
+     ],
+     "line": "‘The lady’s name,’ said Ralph, hastily striking in, ‘is Mantalini—Madame Mantalini.",
      "from": 10,
      "from_label": "Chapter 10"
     },
     {
-     "name": "Mr. Mantalini",
+     "name": "Miss Knag",
      "also": [],
-     "line": "‘My life,’ said Mr. Mantalini, ‘what a demd devil of a time you have been!’",
+     "line": "‘If you’re ready to come,’ said Madame Mantalini, ‘you had better begin on Monday morning at nine exactly, and Miss Knag the forewoman shall then have directions to try you with some easy work at first.",
      "from": 10,
      "from_label": "Chapter 10"
     }
@@ -396,9 +403,7 @@
    "people": [
     {
      "name": "Mrs. Kenwigs",
-     "also": [
-      "Miss Morleena Kenwigs"
-     ],
+     "also": [],
      "line": "Mrs. Kenwigs, too, was quite a lady in her manners, and of a very genteel family, having an uncle who collected a water-rate; besides which distinction, the two eldest of her little girls went twice a week to a dancing school in the…",
      "from": 14,
      "from_label": "Chapter 14"
@@ -430,6 +435,13 @@
       "Crowl"
      ],
      "line": "‘It doesn’t take much to wet you and me through, Mr. Crowl,’ said Newman, laying his hand upon the lappel of his threadbare coat.",
+     "from": 14,
+     "from_label": "Chapter 14"
+    },
+    {
+     "name": "Miss Morleena Kenwigs",
+     "also": [],
+     "line": "…Vitae , for anything that appeared to the contrary, was led playfully in by Miss Morleena Kenwigs, regarding whose uncommon Christian name it may be here remarked that it had been invented and composed by Mrs. Kenwigs previous to her…",
      "from": 14,
      "from_label": "Chapter 14"
     },
@@ -726,15 +738,10 @@
    "people": [
     {
      "name": "Mr. Crummles",
-     "also": [],
-     "line": "The two combatants went to work afresh, and chopped away until the swords emitted a shower of sparks: to the great satisfaction of Mr. Crummles, who appeared to consider this a very great point indeed.",
-     "from": 22,
-     "from_label": "Chapter 22"
-    },
-    {
-     "name": "Mr. Vincent Crummles",
-     "also": [],
-     "line": "0314m Original ‘Mr. Vincent Crummles,’ said the landlord with an air of great deference.",
+     "also": [
+      "Mr. Vincent Crummles"
+     ],
+     "line": "‘Lord love you,’ said the landlord, ‘it’s only Mr. Crummles; he isn’t particular.’",
      "from": 22,
      "from_label": "Chapter 22"
     }
@@ -753,8 +760,10 @@
     },
     {
      "name": "Mrs Crummles",
-     "also": [],
-     "line": "‘They are going through the Indian Savage and the Maiden,’ said Mrs Crummles.",
+     "also": [
+      "Mrs. Vincent Crummles"
+     ],
+     "line": "They passed a great many bills, pasted against the walls and displayed in windows, wherein the names of Mr. Vincent Crummles, Mrs. Vincent Crummles, Master Crummles, Master P.",
      "from": 23,
      "from_label": "Chapter 23"
     },
@@ -801,9 +810,11 @@
      "from_label": "Chapter 23"
     },
     {
-     "name": "Mrs. Vincent Crummles",
-     "also": [],
-     "line": "They passed a great many bills, pasted against the walls and displayed in windows, wherein the names of Mr. Vincent Crummles, Mrs. Vincent Crummles, Master Crummles, Master P.",
+     "name": "Miss Crummles",
+     "also": [
+      "Miss Ninetta Crummles"
+     ],
+     "line": "‘This, sir,’ said Mr. Vincent Crummles, bringing the maiden forward, ‘this is the infant phenomenon—Miss Ninetta Crummles.’",
      "from": 23,
      "from_label": "Chapter 23"
     },
@@ -811,13 +822,6 @@
      "name": "Tommy",
      "also": [],
      "line": "‘Well, Tommy,’ said this gentleman, making a thrust at his friend, who parried it dexterously with his slipper, ‘what’s the news?’",
-     "from": 23,
-     "from_label": "Chapter 23"
-    },
-    {
-     "name": "Miss Crummles",
-     "also": [],
-     "line": "‘Talent there, sir!’ said the savage, nodding towards Miss Crummles.",
      "from": 23,
      "from_label": "Chapter 23"
     },
@@ -836,13 +840,6 @@
      "from_label": "Chapter 23"
     },
     {
-     "name": "Miss Ninetta Crummles",
-     "also": [],
-     "line": "‘This, sir,’ said Mr. Vincent Crummles, bringing the maiden forward, ‘this is the infant phenomenon—Miss Ninetta Crummles.’",
-     "from": 23,
-     "from_label": "Chapter 23"
-    },
-    {
      "name": "Mr. Bulph",
      "also": [],
      "line": "The slave who attended upon Mr. Bulph’s lodgers, disappeared, and after a short interval reappeared with the festive banquet.",
@@ -853,6 +850,13 @@
      "name": "Lady Macbeth",
      "also": [],
      "line": "There was Miss Snevellicci—who could do anything, from a medley dance to Lady Macbeth, and also always played some part in blue silk knee-smalls at her benefit—glancing, from the depths of her coal-scuttle straw bonnet, at Nicholas, and…",
+     "from": 23,
+     "from_label": "Chapter 23"
+    },
+    {
+     "name": "Miss Gazingi",
+     "also": [],
+     "line": "…and veil, decidedly in that way in which she would wish to be if she truly loved Mr. Lenville; there was Miss Gazingi, with an imitation ermine boa tied in a loose knot round her neck, flogging Mr. Crummles, junior, with both ends, in fun.",
      "from": 23,
      "from_label": "Chapter 23"
     }
@@ -918,13 +922,6 @@
      "from_label": "Chapter 25"
     },
     {
-     "name": "Master Percy Crummles",
-     "also": [],
-     "line": "Almost immediately afterwards, Master Percy Crummles entered with a letter, which had arrived by the General Post, and was directed to his gracious mother; at sight of the superscription whereof, Mrs. Crummles exclaimed, ‘From Henrietta…",
-     "from": 25,
-     "from_label": "Chapter 25"
-    },
-    {
      "name": "Miss So-and-so",
      "also": [],
      "line": "‘Miss So-and-so, of the Theatre Royal, Drury Lane?’",
@@ -968,13 +965,6 @@
      "name": "Sir Dingleby Dabber",
      "also": [],
      "line": "Perhaps some one annual, of more comprehensive design than its fellows, might even contain a portrait of the mother of Lady Mulberry Hawk, with lines by the father of Sir Dingleby Dabber.",
-     "from": 27,
-     "from_label": "Chapter 27"
-    },
-    {
-     "name": "Mrs. Nicholas Nickleby",
-     "also": [],
-     "line": "‘Upon my word!’ cried Mrs. Nicholas Nickleby, ‘it sounds very well.’",
      "from": 27,
      "from_label": "Chapter 27"
     }
@@ -1409,7 +1399,6 @@
      "name": "Arthur Gride",
      "also": [
       "Mrs. Arthur Gride",
-      "Mr. Arthur Gride",
       "Arthur",
       "Gride"
      ],
@@ -1504,10 +1493,16 @@
     {
      "name": "Peg Sliderskew",
      "also": [
-      "Peg",
-      "Mrs Sliderskew"
+      "Peg"
      ],
      "line": "‘Me, Peg, me,’ said Arthur Gride, tapping himself on the breast to render the reply more intelligible.",
+     "from": 51,
+     "from_label": "Chapter 51"
+    },
+    {
+     "name": "Mrs Sliderskew",
+     "also": [],
+     "line": "‘Trust your old master not to be fooled by pretty faces, Peg; no, no, no—nor by ugly ones neither, Mrs Sliderskew,’ he softly added by way of soliloquy.",
      "from": 51,
      "from_label": "Chapter 51"
     },
@@ -1589,6 +1584,13 @@
    "chapter": 65,
    "label": "Chapter 65",
    "people": [
+    {
+     "name": "Mrs. Linkinwater",
+     "also": [],
+     "line": "…them to suspect that the other must be his wife, and emboldening them to say so without scruple, Mrs. Linkinwater grew very proud of these achievements in time, and considered them among the most successful likenesses she had ever painted.",
+     "from": 65,
+     "from_label": "Chapter 65"
+    },
     {
      "name": "Mrs Frank Cheeryble",
      "also": [],

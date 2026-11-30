@@ -169,18 +169,16 @@
      "from_label": "Chapter IX"
     },
     {
-     "name": "Madame Paillette",
-     "also": [
-      "Paillette"
-     ],
-     "line": "…was designed to represent Eve, not before nor after, but behind the fall\"; and Paillette, who was there, working up her \"Modes\" letter for Le Style , had answered—— Everybody at table was leaning forward and listening, as the Goblin…",
+     "name": "M. Spitz",
+     "also": [],
+     "line": "…to the now crowded restaurant, and a party of men, ceremoniously ushered by M. Spitz in person, passed up the central gangway between the rows of glittering tables, shielded by glass-panelled screens framed in oxidised silver, and…",
      "from": 6,
      "from_label": "Chapter IX"
     },
     {
-     "name": "M. Spitz",
+     "name": "Paillette",
      "also": [],
-     "line": "…to the now crowded restaurant, and a party of men, ceremoniously ushered by M. Spitz in person, passed up the central gangway between the rows of glittering tables, shielded by glass-panelled screens framed in oxidised silver, and…",
+     "line": "…was designed to represent Eve, not before nor after, but behind the fall\"; and Paillette, who was there, working up her \"Modes\" letter for Le Style , had answered—— Everybody at table was leaning forward and listening, as the Goblin…",
      "from": 6,
      "from_label": "Chapter IX"
     },
@@ -209,6 +207,13 @@
      "name": "Count Zeppelin",
      "also": [],
      "line": "He added: \"Count Zeppelin himself set the fashion of the uncut thumb-nail.",
+     "from": 6,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Madame Paillette",
+     "also": [],
+     "line": "Then, with an air of arrogant self-confidence peculiar to him, he said loudly, addressing the whole company: \"Madame Paillette certainly deserves the Croix d'Honneur for so excellent a bon-mot .",
      "from": 6,
      "from_label": "Chapter IX"
     }
@@ -257,6 +262,13 @@
      "name": "Queen Mary",
      "also": [],
      "line": "…drawling tones familiar to her friends: \"But, last fall, when King George and Queen Mary were allowing to spend the day with us at Foltlebarre Abbey, and see the Gobelins tapestries after Teniers that were restored by our great American…",
+     "from": 7,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Mrs. Sculpin",
+     "also": [],
+     "line": "Look in on us after the interment, when Mrs. Sculpin has had time to get accustomed to her mourning.",
      "from": 7,
      "from_label": "Chapter X"
     }
@@ -498,6 +510,15 @@
      "from_label": "Chapter XIX"
     },
     {
+     "name": "Cousin Pat",
+     "also": [
+      "Pat"
+     ],
+     "line": "Dada, so handsome and jolly, and nearly always kind to his rough little romping Pat.",
+     "from": 11,
+     "from_label": "Chapter XIV"
+    },
+    {
      "name": "Chief Scout",
      "also": [
       "Scout"
@@ -519,13 +540,6 @@
      "line": "And about the downy temples of the Child shone a slender ring of mystic brightness, and another, more faint, haloed the chastely beautiful head of the Mother bending above.",
      "from": 4,
      "from_label": "Chapter VII"
-    },
-    {
-     "name": "Cousin Pat",
-     "also": [],
-     "line": "The boy considered a moment before he looked up to answer: \"Cousin Pat, because she can keep a secret so tightly.",
-     "from": 16,
-     "from_label": "Chapter XIX"
     },
     {
      "name": "General Scout Badge",
@@ -557,13 +571,6 @@
      "name": "Lady Norwater",
      "also": [],
      "line": "\"Ask yourself, Lady Norwater, and do not forget to ask your husband: Will a healthy or a degenerate type of man or woman be eventually reared from an infant in whom the springs of Life have been deliberately poisoned with henbane and…",
-     "from": 18,
-     "from_label": "Chapter XXI"
-    },
-    {
-     "name": "Dr. Saxham",
-     "also": [],
-     "line": "No doubt Dr. Saxham was in sympathy with the pioneers of the New Crusade against Unnecessary Pain....",
      "from": 18,
      "from_label": "Chapter XXI"
     }
@@ -601,21 +608,15 @@
    "label": "Chapter XXIII",
    "people": [
     {
-     "name": "Cynthia Charterhouse",
-     "also": [
-      "Mrs. Charterhouse",
-      "Cynthia"
-     ],
-     "line": "…realised that he detested the Saxham girl, one of Margot's chosen Club intimates, more fervently than even Tota Stannus or Joan Delabrand; more thoroughly than Rhona Helvellyn; only little less heartily than he hated Cynthia Charterhouse.",
-     "from": 6,
-     "from_label": "Chapter IX"
+     "name": "Mrs. Charterhouse",
+     "also": [],
+     "line": "Mrs. Charterhouse laughed and gave him the Pekingese to hold.",
+     "from": 20,
+     "from_label": "Chapter XXIII"
     },
     {
-     "name": "Trixie Wastwood",
-     "also": [
-      "Lady Wastwood",
-      "Trixie"
-     ],
+     "name": "Lady Wastwood",
+     "also": [],
      "line": "Lady Wastwood, who sat near, answered, balancing her long, slim, fragile personality on the fender-stool before the hearth that was filled with tall ferns and flowering plants in pots: \"We were saying—what a wretched pity the process of…",
      "from": 20,
      "from_label": "Chapter XXIII"
@@ -968,9 +969,7 @@
    "people": [
     {
      "name": "Mrs. Keyse",
-     "also": [
-      "Keyse"
-     ],
+     "also": [],
      "line": "Please tell Mrs. Keyse and Janey to get a room ready.",
      "from": 38,
      "from_label": "Chapter XLI"
@@ -1015,6 +1014,13 @@
      "line": "What in the way of guerdon might not be lavished by a gratified All Highest upon the danger-braving and to-duty-fearlessly-devoted Flying Officer who should accomplish the Secret Mission, and lay the brown satchel at the Imperial feet.",
      "from": 31,
      "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Keyse",
+     "also": [],
+     "line": "Both Mrs. Keyse and Janey had been crying, for Keyse, who acted as the Doctor's chauffeur, had broken bad news in the kitchen-regions.",
+     "from": 39,
+     "from_label": "Chapter XLII"
     }
    ]
   },
@@ -1201,6 +1207,24 @@
    "label": "Chapter L",
    "people": [
     {
+     "name": "Cynthia Charterhouse",
+     "also": [
+      "Cynthia"
+     ],
+     "line": "…realised that he detested the Saxham girl, one of Margot's chosen Club intimates, more fervently than even Tota Stannus or Joan Delabrand; more thoroughly than Rhona Helvellyn; only little less heartily than he hated Cynthia Charterhouse.",
+     "from": 6,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Trixie Wastwood",
+     "also": [
+      "Trixie"
+     ],
+     "line": "Patrine, silent in her settee-corner, wondered whether Trixie Wastwood and Cynthia Charterhouse knew that he was insulting them?",
+     "from": 20,
+     "from_label": "Chapter XXIII"
+    },
+    {
      "name": "Alf",
      "also": [],
      "line": "And neither Alf, who subsequently took five Huns prisoner by the single hand, shepherding them back to the British lines with dunts of the gun-butt and sarcasms more pointed, nor Ted, who threw himself down over the exploding bomb, dying…",
@@ -1250,9 +1274,23 @@
      "from_label": "Chapter L"
     },
     {
+     "name": "Colonel Charterhouse",
+     "also": [],
+     "line": "Colonel Charterhouse would say it is because we eat too much rich food, walk too little, automobile too much, and want some useful work or other to occupy our minds!",
+     "from": 47,
+     "from_label": "Chapter L"
+    },
+    {
      "name": "Aunt Jeannette",
      "also": [],
      "line": "Please remember me to my—Aunt Jeannette.",
+     "from": 47,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "Mrs. Sherbrand",
+     "also": [],
+     "line": "But it sounded pleasantly to Mrs. Sherbrand's son.",
      "from": 47,
      "from_label": "Chapter L"
     },

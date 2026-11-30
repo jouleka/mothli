@@ -126,6 +126,13 @@
    "label": "Chapter 3",
    "people": [
     {
+     "name": "John",
+     "also": [],
+     "line": "Also telling how his band gathered around him, and of the merry adventure that gained him his good right hand man, the famous Little John. 003 (198K)",
+     "from": 1,
+     "from_label": "the opening pages"
+    },
+    {
      "name": "Queen Eleanor",
      "also": [],
      "line": "In London King Henry and his fair Queen Eleanor held their court, gay with ladies in silks and satins and velvets and cloth of gold, and also brave knights and gallant courtiers.",
@@ -459,8 +466,8 @@
     {
      "name": "Prior Vincent",
      "also": [
-      "Prior",
-      "Sir Prior"
+      "Sir Prior",
+      "Prior"
      ],
      "line": "Look, Prior, hither cometh our cousin Sir Stephen, and his ladylove.\"",
      "from": 14,
@@ -673,22 +680,10 @@
     },
     {
      "name": "Sir William Dale",
-     "also": [],
+     "also": [
+      "Sir William"
+     ],
      "line": "Now there was present at court a certain knight, Sir William Dale, as gallant a soldier as ever donned harness.",
-     "from": 23,
-     "from_label": "Chapter 22"
-    },
-    {
-     "name": "Sir William",
-     "also": [],
-     "line": "Likewise the King gave Sir William his signet ring to show to the Sheriff, that he might raise all his armed men to aid the others in their chase of Robin.",
-     "from": 23,
-     "from_label": "Chapter 22"
-    },
-    {
-     "name": "King John",
-     "also": [],
-     "line": "So he went straightway to King John and besought leave of him to visit Nottingham for a short season.",
      "from": 23,
      "from_label": "Chapter 22"
     }

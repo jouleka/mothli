@@ -169,8 +169,8 @@
     {
      "name": "Fir Tree",
      "also": [
-      "Fir",
-      "Tree"
+      "Tree",
+      "Fir"
      ],
      "line": "But the little Fir wanted so very much to be a grown-up tree.",
      "from": 2,
@@ -343,11 +343,23 @@
      "name": "Mother Snail",
      "also": [
       "Dame Mother Snail",
-      "Father Snail",
-      "Dame Snail",
-      "Miss Snail"
+      "Dame Snail"
      ],
      "line": "…would not grow, for he was of a common family; but the old ones, especially Dame Mother Snail, thought they could observe how he increased in size, and she begged father, if he could not see it, that he would at least feel the little…",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Father Snail",
+     "also": [],
+     "line": "“Hear how it beats like a drum on the dock-leaves!” said Father Snail.",
+     "from": 8,
+     "from_label": "Chapter 8"
+    },
+    {
+     "name": "Miss Snail",
+     "also": [],
+     "line": "And so they went and fetched little Miss Snail.",
      "from": 8,
      "from_label": "Chapter 8"
     }

@@ -196,19 +196,8 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Miss Wilson",
-     "also": [
-      "Wilson"
-     ],
-     "line": "I found that Mr. Thumbwood had been making excellent use of his time, even as his master had, for the little man was assisting a demure and well-looking maiden to collect luggage, who turned out to be Connie's maid, Wilson.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Sir Hercules",
-     "also": [
-      "General Hercules Nichelson"
-     ],
+     "also": [],
      "line": "\"It was your suggestion, Sir Hercules, and since it came from you, I do think it would be best.",
      "from": 4,
      "from_label": "Chapter IV"
@@ -238,6 +227,13 @@
      "name": "Mr. Greenwell",
      "also": [],
      "line": "Mr. Bootfeller, of the United States Senate, Mr. Greenwell, the well-known publisher, the Duke of Perth, and 'Walty Priest,' the cinema 'star,' were among the men, while in the list of ladies was Miss Constance Shepherd, a young actress…",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Miss Wilson",
+     "also": [],
+     "line": "Their evil work completed, the ruffians sought out Miss Constance Shepherd and her maid, Miss Wilson, from among the passengers.",
      "from": 4,
      "from_label": "Chapter IV"
     },
@@ -441,6 +437,13 @@
    "label": "Chapter XVI",
    "people": [
     {
+     "name": "Wilson",
+     "also": [],
+     "line": "I found that Mr. Thumbwood had been making excellent use of his time, even as his master had, for the little man was assisting a demure and well-looking maiden to collect luggage, who turned out to be Connie's maid, Wilson.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "John",
      "also": [],
      "line": "What lovely flowers you have got for me, John!",
@@ -466,6 +469,13 @@
      "line": "I said from the first that when the Chief brought those two women here we ran more risk than ever before.",
      "from": 12,
      "from_label": "Chapter XII"
+    },
+    {
+     "name": "Miss Connie",
+     "also": [],
+     "line": "\"Miss Connie will be quite safe with me,\" I said quickly, \"and I shall put you in charge of Charles Thumbwood.",
+     "from": 17,
+     "from_label": "Chapter XVII"
     }
    ]
   },
@@ -505,6 +515,13 @@
      "name": "Madame Albanesi",
      "also": [],
      "line": "Each volume bound and with a most attractive picture wrapper Drusilla's Point of View By Madame Albanesi A Question of Quality Madame Albanesi The Honey Pot Countess Barcynska The Youngest Miss Mowbray Mrs. B.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Inspector Johnson",
+     "also": [],
+     "line": "Inspector Johnson gave a quick gasp.",
      "from": 19,
      "from_label": "Chapter XIX"
     },
@@ -575,13 +592,6 @@
      "name": "M. Croker Red Bob",
      "also": [],
      "line": "M. Croker Red Bob of the Islands Beatrice Grimshaw Behold and See Lilith Hope Heart of Ice Fergus Hume The Hardy Norseman Edna Lyall Knight Errant Edna Lyall We Two Edna Lyall Won by Waiting Edna Lyall In the Golden Days Edna Lyall Donovan…",
-     "from": 19,
-     "from_label": "Chapter XIX"
-    },
-    {
-     "name": "Mrs. Baillie Reynolds Worlds",
-     "also": [],
-     "line": "Le Queux The Ides of March Mrs. Baillie Reynolds Worlds End Amelie Rives (Princess Troubetzkoy) Shadows of Flames Amelie Rives (Princess Troubetzkoy) Pan's Mountain Amelie Rives (Princess Troubetzkoy) The Long Lane's Turning Hallie Erminie…",
      "from": 19,
      "from_label": "Chapter XIX"
     }

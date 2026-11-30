@@ -263,7 +263,8 @@ def divisions(chapters: list[dict]) -> tuple[list[dict] | None, list[str]]:
         if restarts:
             context = _context(heading, every)
             label = f"{context}, {label}" if context else label
-        out.append({"ordinal": index, "label": label, "title": label, "part_label": "", "text": text[end:stop], "at": start})
+        out.append({"ordinal": index, "label": label, "title": label, "part_label": "",
+                    "text": _without_title(text[end:stop]), "at": start})
     # The check: no section holds the heading of the division after it.
     for (_start, _end, _number, heading), (begin, stop), section in zip(cuts, bounds, out):
         inside = [other for other in every if other["unit"] == heading["unit"] and begin <= other["at"] < stop
@@ -279,6 +280,42 @@ def divisions(chapters: list[dict]) -> tuple[list[dict] | None, list[str]]:
     if len(out) > 5 and max(words) > 0.4 * sum(words):
         problems.append(f"{out[words.index(max(words))]['label']} holds most of the book: a heading must have been missed")
     return out, problems
+
+
+_SMALL_WORDS = frozenset("a an and as at but by for from in into nor of on or the to with is was".split())
+
+
+def _titlelike(line: str) -> bool:
+    """"Mrs. Rachel Lynde Is Surprised", "The Period", "": a title (or nothing), not a line of prose."""
+    words = [word for word in re.findall(r"[^\W\d_][\w’'-]*", line)]
+    if not words:
+        return True
+    plain = re.sub(r"\b(Mr|Mrs|Ms|Dr|St|Mme|Mlle|Messrs|Capt|Col|Rev)\.", r"\1", line)
+    if len(line.strip()) > 90 or re.search(r"[,;]\s|[.!?]\s+\S", plain.strip(" .")):
+        return False
+    capital = [word for word in words if word[0].isupper()]
+    return len(capital) >= 0.7 * len([word for word in words if word.lower() not in _SMALL_WORDS] or words)
+
+
+def _without_title(text: str) -> str:
+    """A section's text without its heading's title ("Mrs. Rachel Lynde Is Surprised", "THE FIRST OF
+    THE THREE SPIRITS"): the rest of the heading's line, and a short line in capitals after it.
+    A title is never shown, and its words must not pass for a name or a line."""
+    rest, _newline, after = text.partition("\n")
+    if not _titlelike(rest):
+        return text  # the heading runs straight into prose ("CHAPTER IV. When Jane and Elizabeth…")
+    text = after
+    first, _newline, after = text.lstrip().partition("\n")
+    if first.strip() and (not rest.strip(" .:\t\u00a0") and _titlelike(first) or _capitals(first)):
+        text = after  # the title on the heading's next line: "Mrs. Rachel Lynde Is Surprised"
+    # A title in capitals run into the first line of prose: "MARLEY'S GHOST Marley was dead".
+    return re.sub(r"^(\s*)[A-Z][A-Z’'-]{2,}(?:[ \t\u00a0]+(?:[A-Z][A-Z’'-]{2,}|OF|A|AN|IN|TO|AT|ON|BY)){1,10}[.:]?[ \t\u00a0]+"
+                  r"(?=[A-Z][a-z])", r"\1", text, count=1)
+
+
+def _capitals(line: str) -> bool:
+    letters = [char for char in line if char.isalpha()]
+    return bool(letters) and len(line) <= 90 and sum(char.isupper() for char in letters) >= 0.8 * len(letters)
 
 
 def _roman(value: int) -> str:

@@ -52,15 +52,6 @@
      "from_label": "Volume I"
     },
     {
-     "name": "Madame Loiseau",
-     "also": [
-      "Loiseau"
-     ],
-     "line": "So well established was his character as a cheat that, in the mouths of the citizens of Rouen, the very name of Loiseau became a byword for sharp practice.",
-     "from": 1,
-     "from_label": "Volume I"
-    },
-    {
      "name": "Boule de Suif",
      "also": [],
      "line": "When he had finished Boule de Suif, with a spontaneous impulse, with an emotion they never forgot, filled with enthusiasm at this revelation, they all rose and, without superfluous words, acclaimed him as a master.",
@@ -73,6 +64,13 @@
       "Sauvage"
      ],
      "line": "Every Sunday he met in this very spot Monsieur Sauvage, a stout, jolly, little man, a draper in the Rue Notre Dame de Lorette, and also an ardent fisherman.",
+     "from": 1,
+     "from_label": "Volume I"
+    },
+    {
+     "name": "Loiseau",
+     "also": [],
+     "line": "So well established was his character as a cheat that, in the mouths of the citizens of Rouen, the very name of Loiseau became a byword for sharp practice.",
      "from": 1,
      "from_label": "Volume I"
     },
@@ -114,6 +112,15 @@
      "from_label": "Volume I"
     },
     {
+     "name": "Monsieur Carre-Lamadon",
+     "also": [
+      "Carre-Lamadon"
+     ],
+     "line": "Beside them, dignified in bearing, belonging to a superior caste, sat Monsieur Carre-Lamadon, a man of considerable importance, a king in the cotton trade, proprietor of three spinning-mills, officer of the Legion of Honor, and member of…",
+     "from": 1,
+     "from_label": "Volume I"
+    },
+    {
      "name": "Monsieur Follenvie",
      "also": [],
      "line": "They asked for Monsieur Follenvie, but the servant replied that on account of his asthma he never got up before ten o'clock.",
@@ -135,23 +142,16 @@
      "from_label": "Volume I"
     },
     {
+     "name": "Madame Loiseau",
+     "also": [],
+     "line": "But the sturdy Madame Loiseau, who had the soul of a gendarme, continued morose, speaking little and eating much.",
+     "from": 1,
+     "from_label": "Volume I"
+    },
+    {
      "name": "Piedelot",
      "also": [],
      "line": "We waited until evening, without seeing the uhlans; they had retreated after the first attack; but unfortunately we had not seen Piedelot, either.",
-     "from": 1,
-     "from_label": "Volume I"
-    },
-    {
-     "name": "Monsieur Carre-Lamadon",
-     "also": [],
-     "line": "Beside them, dignified in bearing, belonging to a superior caste, sat Monsieur Carre-Lamadon, a man of considerable importance, a king in the cotton trade, proprietor of three spinning-mills, officer of the Legion of Honor, and member of…",
-     "from": 1,
-     "from_label": "Volume I"
-    },
-    {
-     "name": "Monsieur Lavigne",
-     "also": [],
-     "line": "She conjured up a vision of him telling the story to Monsieur Lavigne, who grew pale with emotion, and rang for his servant to bring him his arms and uniform.",
      "from": 1,
      "from_label": "Volume I"
     }
@@ -183,19 +183,18 @@
      "from_label": "Volume I"
     },
     {
-     "name": "Marchas",
-     "also": [],
-     "line": "I halted and ordered Marchas—you know Pierre de Marchas, who afterward married little Martel-Auvelin, the daughter of the Marquis de Martel-Auvelin—to go alone into the village, and to report to me what he saw.",
+     "name": "Monsieur Caravan",
+     "also": [
+      "Caravan"
+     ],
+     "line": "The former spoke so slowly and hesitatingly that it occasionally almost seemed as if he stammered; he was Monsieur Caravan, chief clerk in the Admiralty.",
      "from": 2,
      "from_label": "Volume II"
     },
     {
-     "name": "Pere Piquedent",
-     "also": [
-      "Monsieur Piquedent",
-      "M. Piquedent"
-     ],
-     "line": "…day pupil to Robineau's—or, as we called it, Robinetto or Robinettino's—and made me take special private lessons from Pere Piquedent at the rate of five francs per hour, out of which the usher got two francs and the principal three francs.",
+     "name": "Marchas",
+     "also": [],
+     "line": "I halted and ordered Marchas—you know Pierre de Marchas, who afterward married little Martel-Auvelin, the daughter of the Marquis de Martel-Auvelin—to go alone into the village, and to report to me what he saw.",
      "from": 2,
      "from_label": "Volume II"
     },
@@ -221,6 +220,13 @@
      "from_label": "Volume II"
     },
     {
+     "name": "Pere Piquedent",
+     "also": [],
+     "line": "…day pupil to Robineau's—or, as we called it, Robinetto or Robinettino's—and made me take special private lessons from Pere Piquedent at the rate of five francs per hour, out of which the usher got two francs and the principal three francs.",
+     "from": 2,
+     "from_label": "Volume II"
+    },
+    {
      "name": "Republican",
      "also": [],
      "line": "…of the interview of the old iconoclast with a French politician, a doctrinaire Republican, who wanted to get a glimpse of this man, and found him in a noisy tavern, seated in the midst of his disciples, dry, wrinkled, laughing with an…",
@@ -228,18 +234,16 @@
      "from_label": "Volume II"
     },
     {
-     "name": "Madame Baptiste",
-     "also": [
-      "Baptiste"
-     ],
-     "line": "People scarcely greeted her; only a few men bowed to her, and the mothers pretended not to see her, while some young blackguards called her Madame Baptiste, after the name of the footman who had attacked her.",
+     "name": "Serval",
+     "also": [],
+     "line": "I returned there in the autumn to shoot with my friend Serval, who had at last rebuilt his chateau, which the Prussians had destroyed.",
      "from": 2,
      "from_label": "Volume II"
     },
     {
-     "name": "Serval",
+     "name": "Monsieur Piquedent",
      "also": [],
-     "line": "I returned there in the autumn to shoot with my friend Serval, who had at last rebuilt his chateau, which the Prussians had destroyed.",
+     "line": "“Why did you not take up some other line, Monsieur Piquedent?”",
      "from": 2,
      "from_label": "Volume II"
     },
@@ -270,13 +274,6 @@
      "line": "I have been talking to a Sister of Mercy, who is caring for four or five wounded men in an abandoned convent.”",
      "from": 2,
      "from_label": "Volume II"
-    },
-    {
-     "name": "Karl Massouligny",
-     "also": [],
-     "line": "The names of the six are: Garens, myself; Pierre de Marchas, Ludovic de Ponderel, Baron d'Streillis, Karl Massouligny, the painter's son, and Joseph Herbon, a young musician.",
-     "from": 2,
-     "from_label": "Volume II"
     }
    ]
   },
@@ -290,6 +287,15 @@
      "line": "When Celeste had gone out, he sat down and thought over the situation and the difficulties which he would have to surmount.",
      "from": 1,
      "from_label": "Volume I"
+    },
+    {
+     "name": "Monsieur Renardet",
+     "also": [
+      "Renardet"
+     ],
+     "line": "The wood, which belonged to Monsieur Renardet, the mayor of Carvelin and the largest landowner in the district, consisted of huge old trees, straight as pillars and extending for about half a league along the left bank of the stream which…",
+     "from": 3,
+     "from_label": "Volume III"
     },
     {
      "name": "Louise Roque",
@@ -315,9 +321,23 @@
      "from_label": "Volume III"
     },
     {
+     "name": "Brument",
+     "also": [],
+     "line": "The defendant Brument interrupted the witness hastily, saying:",
+     "from": 3,
+     "from_label": "Volume III"
+    },
+    {
      "name": "Labouise",
      "also": [],
      "line": "He continually kept his left eye closed, as if he were aiming at something or at somebody, and when people jokingly cried to him, “Open your eye, Labouise!” he would answer quietly: “Never fear, sister, I open it when there's cause to.”",
+     "from": 3,
+     "from_label": "Volume III"
+    },
+    {
+     "name": "Chicot",
+     "also": [],
+     "line": "His name was Labouise, but he was called Chicot, and was in partnership with Maillochon, commonly called Mailloche, to practice the doubtful and undefined profession of junk-gatherers along the shore.",
      "from": 3,
      "from_label": "Volume III"
     },
@@ -359,13 +379,6 @@
      "from_label": "Volume III"
     },
     {
-     "name": "Monsieur Renardet",
-     "also": [],
-     "line": "The wood, which belonged to Monsieur Renardet, the mayor of Carvelin and the largest landowner in the district, consisted of huge old trees, straight as pillars and extending for about half a league along the left bank of the stream which…",
-     "from": 3,
-     "from_label": "Volume III"
-    },
-    {
      "name": "Sapeur",
      "also": [],
      "line": "The table had been placed out of doors, under an apple tree, and from time to time Sapeur had gone to the cellar to draw a jug of cider, everybody was so thirsty.",
@@ -383,20 +396,6 @@
      "name": "Berthe",
      "also": [],
      "line": "As no one had much faith in his constancy, the test was prolonged through the winter, and Berthe's hand was not granted him until the spring.",
-     "from": 3,
-     "from_label": "Volume III"
-    },
-    {
-     "name": "Japanese",
-     "also": [],
-     "line": "After he had left her alone the young wife had waited, calmly enough at first, in the little Japanese boudoir.",
-     "from": 3,
-     "from_label": "Volume III"
-    },
-    {
-     "name": "Monsieur Putoin",
-     "also": [],
-     "line": "“To Monsieur Putoin, the magistrate—you know, my friend, Monsieur Putoin!”",
      "from": 3,
      "from_label": "Volume III"
     }
@@ -461,16 +460,6 @@
      "from_label": "Volume IV"
     },
     {
-     "name": "Jean Hauser",
-     "also": [
-      "Hauser",
-      "Madame Hauser"
-     ],
-     "line": "It was the day on which the Hauser family were going to return to Loeche, as winter was approaching, and the descent was becoming dangerous.",
-     "from": 4,
-     "from_label": "Volume IV"
-    },
-    {
      "name": "Ulrich",
      "also": [],
      "line": "Old Gaspard spent his afternoons in watching the eagles and other rare birds which ventured on those frozen heights, while Ulrich returned regularly to the Gemmi Pass to look at the village.",
@@ -478,11 +467,9 @@
      "from_label": "Volume IV"
     },
     {
-     "name": "Madame Melanie",
-     "also": [
-      "Melanie"
-     ],
-     "line": "“It had been decided first of all we should see Madame Melanie who had written the letter, and who was most likely the porter's wife, or my uncle's servant, and I dismounted, as an advance guard, in front of a seven-story house and went…",
+     "name": "Padoie",
+     "also": [],
+     "line": "His daughter had married Padoie, a former treasury clerk, who had just been appointed tax collector at Vannes.",
      "from": 4,
      "from_label": "Volume IV"
     },
@@ -501,6 +488,15 @@
      "from_label": "Volume IV"
     },
     {
+     "name": "Jean Hauser",
+     "also": [
+      "Hauser"
+     ],
+     "line": "It was the day on which the Hauser family were going to return to Loeche, as winter was approaching, and the descent was becoming dangerous.",
+     "from": 4,
+     "from_label": "Volume IV"
+    },
+    {
      "name": "Mathilde",
      "also": [],
      "line": "Mathilde suffered ceaselessly, feeling herself born to enjoy all delicacies and all luxuries.",
@@ -515,16 +511,16 @@
      "from_label": "Volume IV"
     },
     {
-     "name": "Mme. Padoie",
+     "name": "Melanie",
      "also": [],
-     "line": "It was not that he cared particularly for Mme. Padoie, a little moralist, a devotee, and always cross; but he needed money, needed it very badly, and he remembered that, of all his relations, the Padoies were the only ones whom he had…",
+     "line": "Melanie opened the door to me, and made me sit down in an ante-room, while she went to tell my uncle that I had come; then she came back and asked me to go in, while the abbe hid behind the door, so that he might appear at the first signal.",
      "from": 4,
      "from_label": "Volume IV"
     },
     {
-     "name": "Picardy",
+     "name": "Mme. Padoie",
      "also": [],
-     "line": "It was Jacques, one of the farm laborers, a tall fellow from Picardy, who had been making love to her for a long time.",
+     "line": "It was not that he cared particularly for Mme. Padoie, a little moralist, a devotee, and always cross; but he needed money, needed it very badly, and he remembered that, of all his relations, the Padoies were the only ones whom he had…",
      "from": 4,
      "from_label": "Volume IV"
     }
@@ -620,18 +616,25 @@
      "from_label": "Volume V"
     },
     {
-     "name": "Mme. Colombel",
-     "also": [
-      "Colombel"
-     ],
-     "line": "Colombel was the first to make up his mind, and, swaying from side to side like the mast of a ship, the iron ferule of his cane clattering on the paved hall, he entered.",
+     "name": "Monsieur Chantal",
+     "also": [],
+     "line": "Then I rushed to her husband, and, seizing him by the shoulders, I cried: “Monsieur Chantal, my friend Chantal, listen to me; your wife is calling; pull yourself together, we must go downstairs.”",
      "from": 5,
      "from_label": "Volume V"
     },
     {
-     "name": "Monsieur Chantal",
+     "name": "Baptiste",
      "also": [],
-     "line": "Then I rushed to her husband, and, seizing him by the shoulders, I cried: “Monsieur Chantal, my friend Chantal, listen to me; your wife is calling; pull yourself together, we must go downstairs.”",
+     "line": "My father and uncle were walking ahead with Baptiste, who was carrying a lantern.",
+     "from": 5,
+     "from_label": "Volume V"
+    },
+    {
+     "name": "M. Cimme",
+     "also": [
+      "Cimme"
+     ],
+     "line": "M. Cimme, a fat, puffing person, who always entered first everywhere, pushing aside everyone else, whether man or woman, when it was necessary, asked:",
      "from": 5,
      "from_label": "Volume V"
     },
@@ -648,13 +651,6 @@
      "line": "Mme. Cimme and Mme. Colombel immediately embraced each other, without saying a word.",
      "from": 5,
      "from_label": "Volume V"
-    },
-    {
-     "name": "Hercules",
-     "also": [],
-     "line": "It is we, you see, who should be taught politeness, and the task would be such a difficult one that Hercules himself would not be equal to it.",
-     "from": 3,
-     "from_label": "Volume III"
     }
    ]
   },
@@ -728,17 +724,6 @@
      "from_label": "Volume VI"
     },
     {
-     "name": "Madame Rondoli",
-     "also": [
-      "Mademoiselle Francesca Rondoli",
-      "Mademoiselle Francesca",
-      "Mademoiselle Rondoli"
-     ],
-     "line": "A bit of paper was fastened to the box, on which was written, Mademoiselle Francesca Rondoli, Genoa.",
-     "from": 6,
-     "from_label": "Volume VI"
-    },
-    {
      "name": "Madame Simon",
      "also": [],
      "line": "She was a charwoman, sixty-five years of age, named Madame Simon.",
@@ -767,18 +752,26 @@
      "from_label": "Volume VI"
     },
     {
-     "name": "Mme. Samoris",
-     "also": [
-      "Baroness Samoris"
-     ],
-     "line": "Mme. Samoris is a woman of the world who has a daughter, without anyone having known her husband.",
+     "name": "M. Bermutier",
+     "also": [],
+     "line": "All were crowding around M. Bermutier, the judge, who was giving his opinion about the Saint-Cloud mystery.",
      "from": 6,
      "from_label": "Volume VI"
     },
     {
-     "name": "M. Bermutier",
+     "name": "Mademoiselle Francesca Rondoli",
+     "also": [
+      "Mademoiselle Francesca",
+      "Mademoiselle Rondoli"
+     ],
+     "line": "A bit of paper was fastened to the box, on which was written, Mademoiselle Francesca Rondoli, Genoa.",
+     "from": 6,
+     "from_label": "Volume VI"
+    },
+    {
+     "name": "Madame Rondoli",
      "also": [],
-     "line": "All were crowding around M. Bermutier, the judge, who was giving his opinion about the Saint-Cloud mystery.",
+     "line": "One of these days I intend to return to Italy, and I cannot help remembering with a certain amount of uneasiness, mingled with hope, that Madame Rondoli has two more daughters.",
      "from": 6,
      "from_label": "Volume VI"
     }
@@ -792,6 +785,16 @@
      "name": "Madame Tellier",
      "also": [],
      "line": "Madame Tellier, who came of a respectable family of peasant proprietors in the Department of the Eure, had taken up her profession, just as she would have become a milliner or dressmaker.",
+     "from": 7,
+     "from_label": "Volume VII"
+    },
+    {
+     "name": "Monsieur Joseph Rivet",
+     "also": [
+      "Monsieur Rivet",
+      "Rivet"
+     ],
+     "line": "When she still kept the inn at Yvetot, she had stood godmother to that brother's daughter, who had received the name of Constance—Constance Rivet; she herself being a Rivet on her father's side.",
      "from": 7,
      "from_label": "Volume VII"
     },
@@ -894,13 +897,6 @@
      "line": "Monsieur Pinipesse went off furious, and soon another altercation arose between the ex-mayor, Monsieur Poulin, and Monsieur Dupuis, the insurance agent, on the subject of the tax collector's salary and the profits which he might make.",
      "from": 7,
      "from_label": "Volume VII"
-    },
-    {
-     "name": "Semillante",
-     "also": [],
-     "line": "One night, as Semillante began to howl, the mother suddenly got hold of an idea, a savage, vindictive, fierce idea.",
-     "from": 7,
-     "from_label": "Volume VII"
     }
    ]
   },
@@ -908,6 +904,13 @@
    "chapter": 8,
    "label": "Volume VIII",
    "people": [
+    {
+     "name": "Simon",
+     "also": [],
+     "line": "“During the month of May I was invited to the wedding of my cousin, Simon d'Erabel, in Normandy.",
+     "from": 7,
+     "from_label": "Volume VII"
+    },
     {
      "name": "Melie",
      "also": [],
@@ -944,6 +947,15 @@
      "from_label": "Volume VIII"
     },
     {
+     "name": "M. Caillard",
+     "also": [
+      "Caillard"
+     ],
+     "line": "Ever since he was a child, M. Caillard had only had one idea in his head —to wear the ribbon of an order.",
+     "from": 8,
+     "from_label": "Volume VIII"
+    },
+    {
      "name": "Madame Bondel",
      "also": [],
      "line": "Madame Bondel obstinately refused to say what she had heard about these neighbors, allowing things to be understood without saying exactly what they were.",
@@ -954,6 +966,15 @@
      "name": "Severin",
      "also": [],
      "line": "That shepherd Severin, a simpleton, a sort of brute who had been brought up and had grown up among his bleating flocks, and who knew scarcely anything besides them in the world, had nevertheless preserved the peasant's instinct for saving…",
+     "from": 8,
+     "from_label": "Volume VIII"
+    },
+    {
+     "name": "M. Antoine Leuillet",
+     "also": [
+      "Leuillet"
+     ],
+     "line": "Leuillet was very much attached to him, but thought he was somewhat of a simpleton.",
      "from": 8,
      "from_label": "Volume VIII"
     },
@@ -986,9 +1007,11 @@
      "from_label": "Volume VIII"
     },
     {
-     "name": "M. Caillard",
-     "also": [],
-     "line": "Ever since he was a child, M. Caillard had only had one idea in his head —to wear the ribbon of an order.",
+     "name": "M. Bondel",
+     "also": [
+      "Bondel"
+     ],
+     "line": "Bondel was a merchant who had retired from active business after saving enough to allow him to live quietly; he had rented a little house at Saint-Germain and lived there with his wife.",
      "from": 8,
      "from_label": "Volume VIII"
     },
@@ -998,27 +1021,6 @@
      "line": "He lent me a skirt belonging to his servant, for I was almost in a state of nature, and he went to fetch Maitre Chicot, the country watchman who went to Criquetot to fetch the police who came to my house with me.",
      "from": 3,
      "from_label": "Volume III"
-    },
-    {
-     "name": "Tancret",
-     "also": [],
-     "line": "Each time that he met Tancret, his friend would ask for news of Madame Bondel, and Bondel would answer: “She is still a little angry.",
-     "from": 8,
-     "from_label": "Volume VIII"
-    },
-    {
-     "name": "Lenient",
-     "also": [],
-     "line": "It was so quiet that the house seemed uninhabited; but Lenient, the gendarme, who had very quick ears, said that he heard somebody moving about inside, and then Senateur got angry.",
-     "from": 8,
-     "from_label": "Volume VIII"
-    },
-    {
-     "name": "M. Rosselin",
-     "also": [],
-     "line": "M. Rosselin, the deputy, seemed now to take a great interest in his success, and gave him a lot of excellent, practical advice.",
-     "from": 8,
-     "from_label": "Volume VIII"
     }
    ]
   },
@@ -1027,10 +1029,8 @@
    "label": "Volume IX",
    "people": [
     {
-     "name": "Madame Toine",
-     "also": [
-      "Toine"
-     ],
+     "name": "Toine",
+     "also": [],
      "line": "He was known for thirty miles round was father Toine—fat Toine, Toine-my-extra, Antoine Macheble, nicknamed Burnt-Brandy—the innkeeper of Tournevent.",
      "from": 9,
      "from_label": "Volume IX"
@@ -1082,15 +1082,6 @@
      "from_label": "Volume IX"
     },
     {
-     "name": "Madame Henri",
-     "also": [
-      "Henri"
-     ],
-     "line": "The Cimmes had no children; the Colombels had three: Henri, Pauline and Joseph.",
-     "from": 5,
-     "from_label": "Volume V"
-    },
-    {
      "name": "Father Amable",
      "also": [
       "Amable"
@@ -1130,6 +1121,16 @@
      "from_label": "Volume IX"
     },
     {
+     "name": "Madame Henriette",
+     "also": [
+      "Madame Henriette Letore",
+      "Madame Letore"
+     ],
+     "line": "Madame Julie Roubere was expecting her elder sister, Madame Henriette Letore, who had just returned from a trip to Switzerland.",
+     "from": 9,
+     "from_label": "Volume IX"
+    },
+    {
      "name": "Monsieur Perdrix",
      "also": [
       "Monsieur Antoine Perdrix",
@@ -1160,10 +1161,8 @@
    "label": "Volume X",
    "people": [
     {
-     "name": "Madame Morin",
-     "also": [
-      "Morin"
-     ],
+     "name": "Morin",
+     "also": [],
      "line": "“Here, my friend,” I said to Labarbe, “you have just repeated those five words, that pig of a Morin.",
      "from": 10,
      "from_label": "Volume X"
@@ -1176,20 +1175,18 @@
      "from_label": "Volume I"
     },
     {
-     "name": "Saint Anthony",
-     "also": [
-      "Father Anthony"
-     ],
-     "line": "They called him Saint Anthony, because his name was Anthony, and also, perhaps, because he was a good fellow, jovial, a lover of practical jokes, a tremendous eater and a heavy drinker and a gay fellow, although he was sixty years old.",
-     "from": 10,
-     "from_label": "Volume X"
-    },
-    {
      "name": "Father Matthew",
      "also": [
       "Matthew"
      ],
      "line": "Father Matthew is the handsomest Norman in the province and his chapel is one of the wonders of the world, nothing more nor less.",
+     "from": 10,
+     "from_label": "Volume X"
+    },
+    {
+     "name": "Saint Anthony",
+     "also": [],
+     "line": "They called him Saint Anthony, because his name was Anthony, and also, perhaps, because he was a good fellow, jovial, a lover of practical jokes, a tremendous eater and a heavy drinker and a gay fellow, although he was sixty years old.",
      "from": 10,
      "from_label": "Volume X"
     },
@@ -1224,6 +1221,15 @@
      "from_label": "Volume X"
     },
     {
+     "name": "Monsieur Chouquet",
+     "also": [
+      "Chouquet"
+     ],
+     "line": "You even know him; it is Monsieur Chouquet, the chemist.",
+     "from": 10,
+     "from_label": "Volume X"
+    },
+    {
      "name": "Gontran",
      "also": [],
      "line": "Gontran, who was keeping mum, was asked what he thought of it.",
@@ -1231,16 +1237,23 @@
      "from_label": "Volume VII"
     },
     {
-     "name": "Honore",
+     "name": "Rene",
      "also": [],
-     "line": "The doctor raised his voice and said: “Honore, you cannot leave your mother in this state; she may die at any moment.",
+     "line": "As I took a great liking to Rene we soon became intimate friends, and one evening, when I had been dining with him alone, I asked him, by chance: “Are you a son of the first or second marriage?",
      "from": 10,
      "from_label": "Volume X"
     },
     {
-     "name": "Rene",
+     "name": "Father Anthony",
      "also": [],
-     "line": "As I took a great liking to Rene we soon became intimate friends, and one evening, when I had been dining with him alone, I asked him, by chance: “Are you a son of the first or second marriage?",
+     "line": "Father Anthony, who had turned pale, looked at the Prussian.",
+     "from": 10,
+     "from_label": "Volume X"
+    },
+    {
+     "name": "Honore",
+     "also": [],
+     "line": "The doctor raised his voice and said: “Honore, you cannot leave your mother in this state; she may die at any moment.",
      "from": 10,
      "from_label": "Volume X"
     },
@@ -1259,25 +1272,11 @@
      "from_label": "Volume X"
     },
     {
-     "name": "Baron Rene",
+     "name": "Baron Rene du Treilles",
      "also": [
-      "Baron Rene du Treilles"
+      "Baron Rene"
      ],
      "line": "We alighted at a station called Almivare, and Baron Rene, pointing to a carryall drawn by a timid horse and driven by a big countryman with white hair, said:",
-     "from": 10,
-     "from_label": "Volume X"
-    },
-    {
-     "name": "Mother Bontemps",
-     "also": [],
-     "line": "Mother Bontemps confessed, received absolution and communion, and the priest took his departure, leaving the two women alone in the suffocating room, while La Rapet began to look at the dying woman, and to ask herself whether it could last…",
-     "from": 10,
-     "from_label": "Volume X"
-    },
-    {
-     "name": "Danton",
-     "also": [],
-     "line": "If it was not Danton it was Mirabeau, but that does not matter.",
      "from": 10,
      "from_label": "Volume X"
     }
@@ -1332,19 +1331,18 @@
      "from_label": "Volume XI"
     },
     {
-     "name": "Maitre Lebrument",
-     "also": [
-      "M. Lebrument",
-      "Madame Lebrument"
-     ],
-     "line": "Old Taille was a widower and a foreman in M. Lebrument's button manufactory.",
+     "name": "Belhomme",
+     "also": [],
+     "line": "Belhomme, tall and thin, came forward, his neck bent, his head hanging, a handkerchief held to his ear as if he were suffering from a terrible toothache.",
      "from": 11,
      "from_label": "Volume XI"
     },
     {
-     "name": "Belhomme",
-     "also": [],
-     "line": "Belhomme, tall and thin, came forward, his neck bent, his head hanging, a handkerchief held to his ear as if he were suffering from a terrible toothache.",
+     "name": "Father Touchard",
+     "also": [
+      "Touchard"
+     ],
+     "line": "One fine morning the son of Touchard, the cooper, at the other end of the street, came and asked him for the hand of Rose, the second girl.",
      "from": 11,
      "from_label": "Volume XI"
     },
@@ -1379,6 +1377,13 @@
      "from_label": "Volume XI"
     },
     {
+     "name": "Maitre Lebrument",
+     "also": [],
+     "line": "Maitre Lebrument had bought out the practice of Maitre Papillon; naturally, he had to have money to pay for it; and Mademoiselle Jeanne Cordier had three hundred thousand francs clear in currency, and in bonds payable to bearer.",
+     "from": 11,
+     "from_label": "Volume XI"
+    },
+    {
      "name": "Cesaire Horlaville",
      "also": [],
      "line": "The driver, Cesaire Horlaville, a little man with a big paunch, supple nevertheless, through his constant habit of climbing over the wheels to the top of the wagon, his face all aglow from exposure to the brisk air of the plains, to rain…",
@@ -1400,13 +1405,6 @@
      "line": "“The hairdresser, monsieur, the great hairdresser of the Opera, who had all the actresses for customers.",
      "from": 11,
      "from_label": "Volume XI"
-    },
-    {
-     "name": "Caniveau",
-     "also": [],
-     "line": "Caniveau was laughing.",
-     "from": 11,
-     "from_label": "Volume XI"
     }
    ]
   },
@@ -1422,15 +1420,6 @@
      "from_label": "Volume XII"
     },
     {
-     "name": "Madame Sandres",
-     "also": [
-      "Sandres"
-     ],
-     "line": "Yes, he had loved his old friend, Madame Sandres, the wife of his old companion, Sandres.",
-     "from": 12,
-     "from_label": "Volume XII"
-    },
-    {
      "name": "Monsieur Dufour",
      "also": [],
      "line": "When they reached the bridge of Neuilly, Monsieur Dufour said: “Here we are in the country at last!” and at that signal his wife grew sentimental about the beauties of nature.",
@@ -1438,18 +1427,30 @@
      "from_label": "Volume XII"
     },
     {
-     "name": "Mademoiselle Cocotte",
-     "also": [
-      "Cocotte"
-     ],
-     "line": "Come here, Cocotte, my beauty!” and slapping his thigh as one does when calling an animal.",
-     "from": 12,
-     "from_label": "Volume XII"
+     "name": "Henri",
+     "also": [],
+     "line": "The Cimmes had no children; the Colombels had three: Henri, Pauline and Joseph.",
+     "from": 5,
+     "from_label": "Volume V"
     },
     {
      "name": "Lucia",
      "also": [],
      "line": "“His father was killed in a quarrel by a young man of the district, it is said; and St. Lucia was left alone with his sister.",
+     "from": 12,
+     "from_label": "Volume XII"
+    },
+    {
+     "name": "Cocotte",
+     "also": [],
+     "line": "Come here, Cocotte, my beauty!” and slapping his thigh as one does when calling an animal.",
+     "from": 12,
+     "from_label": "Volume XII"
+    },
+    {
+     "name": "Sandres",
+     "also": [],
+     "line": "Yes, he had loved his old friend, Madame Sandres, the wife of his old companion, Sandres.",
      "from": 12,
      "from_label": "Volume XII"
     },
@@ -1475,15 +1476,6 @@
      "from_label": "Volume I"
     },
     {
-     "name": "Madame Margot",
-     "also": [
-      "Margot"
-     ],
-     "line": "Madame Margot barely smiled, and said in a low tone of voice:",
-     "from": 12,
-     "from_label": "Volume XII"
-    },
-    {
      "name": "Englishwoman",
      "also": [],
      "line": "“They had two sons, the kind of boys who play rough games with balls, bats or rackets from morning till night; then came two daughters, the elder a dry, shrivelled-up Englishwoman, the younger a dream of beauty, a heavenly blonde.",
@@ -1498,9 +1490,23 @@
      "from_label": "Volume XII"
     },
     {
+     "name": "Madame Sandres",
+     "also": [],
+     "line": "Yes, he had loved his old friend, Madame Sandres, the wife of his old companion, Sandres.",
+     "from": 12,
+     "from_label": "Volume XII"
+    },
+    {
      "name": "Sister Eulalie",
      "also": [],
      "line": "Kneeling beside the bed, her son, a magistrate with inflexible principles, and her daughter, Marguerite, known as Sister Eulalie, were weeping as though their hearts would break.",
+     "from": 12,
+     "from_label": "Volume XII"
+    },
+    {
+     "name": "Margot",
+     "also": [],
+     "line": "“Margot, my poor Margot, my little one!”",
      "from": 12,
      "from_label": "Volume XII"
     },
@@ -1514,24 +1520,10 @@
     {
      "name": "Monsieur Joseph Varambot",
      "also": [
-      "Monsieur Varambot",
-      "Mr. Joseph Varambot"
+      "Mr. Joseph Varambot",
+      "Monsieur Varambot"
      ],
      "line": "“It is Monsieur Joseph, Monsieur Varambot's nephew.”",
-     "from": 12,
-     "from_label": "Volume XII"
-    },
-    {
-     "name": "Madame Boudin",
-     "also": [],
-     "line": "She began to talk again: “When I realized my condition I went to see Madame Boudin, who is there to tell you, and I asked her how it would be, in case it should come if she were not there.",
-     "from": 12,
-     "from_label": "Volume XII"
-    },
-    {
-     "name": "M. Durefour",
-     "also": [],
-     "line": "Isn't he the living image of M. Durefour? just look at his nose and his eyes!",
      "from": 12,
      "from_label": "Volume XII"
     }
@@ -1561,6 +1553,15 @@
      "line": "I admired the statue of the Virgin, the patroness of butchers, and he told me an amusing story about this, which I will relate some other time, and then Dr. Bonnet said to me:",
      "from": 3,
      "from_label": "Volume III"
+    },
+    {
+     "name": "Father Boitelle",
+     "also": [
+      "Boitelle"
+     ],
+     "line": "Father Boitelle (Antoine) made a specialty of undertaking dirty jobs all through the countryside.",
+     "from": 13,
+     "from_label": "Volume XIII"
     },
     {
      "name": "Mathurin",
@@ -1612,20 +1613,6 @@
      "from_label": "Volume XIII"
     },
     {
-     "name": "Monsieur Chicot",
-     "also": [],
-     "line": "And how are you, Monsieur Chicot?”",
-     "from": 13,
-     "from_label": "Volume XIII"
-    },
-    {
-     "name": "Father Boitelle",
-     "also": [],
-     "line": "Father Boitelle (Antoine) made a specialty of undertaking dirty jobs all through the countryside.",
-     "from": 13,
-     "from_label": "Volume XIII"
-    },
-    {
      "name": "Madame Boitelle",
      "also": [],
      "line": "…to the hen house, taking on herself the hardest part of the work, repeating always: “Let me do it, Madame Boitelle,” so that, when night came on, the old woman, touched but inexorable, said to her son: “She is a good girl, all the same.",
@@ -1650,6 +1637,13 @@
      "name": "Monsieur Milial",
      "also": [],
      "line": "I asked him: “Do you know Monsieur Milial?”",
+     "from": 13,
+     "from_label": "Volume XIII"
+    },
+    {
+     "name": "M. Milial",
+     "also": [],
+     "line": "The door opened and M. Milial entered.",
      "from": 13,
      "from_label": "Volume XIII"
     }

@@ -188,8 +188,8 @@
     {
      "name": "Mister Aleck",
      "also": [
-      "Mr. Robertson",
-      "Mr. Aleck Robertson"
+      "Mr. Aleck Robertson",
+      "Mr. Robertson"
      ],
      "line": "\"He 's a pleasant fellow, Mr. Robertson,\" they agreed.",
      "from": 8,
@@ -643,9 +643,7 @@
    "people": [
     {
      "name": "Li Sin",
-     "also": [
-      "Mr. Sin"
-     ],
+     "also": [],
      "line": "It never occurred to them, either, that Li Sin was a Manchu duke, with a genealogy that extended back to the days of Tang.",
      "from": 54,
      "from_label": "Chapter 54"
@@ -700,6 +698,13 @@
      "name": "Mr. Rensselaer",
      "also": [],
      "line": "\"I 'm afraid you won't, Mr. Rensselaer,\" the Manchu answered blandly.",
+     "from": 54,
+     "from_label": "Chapter 54"
+    },
+    {
+     "name": "Mr. Sin",
+     "also": [],
+     "line": "He asked for Mr. Sin.",
      "from": 54,
      "from_label": "Chapter 54"
     }

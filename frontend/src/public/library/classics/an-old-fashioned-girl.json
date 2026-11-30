@@ -132,11 +132,9 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Miss Belle",
-     "also": [
-      "Belle"
-     ],
-     "line": "Polly had nothing to say to lively Miss Belle; but Fanny observed, “I like to read about such things; but it's so inconvenient to have it happen right here, because it makes it harder for us.",
+     "name": "Belle",
+     "also": [],
+     "line": "Oh, was n't she a sly minx?” cried Belle, as if she rather admired the trick.",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -164,6 +162,13 @@
      "from_label": "Chapter II"
     },
     {
+     "name": "Miss Belle",
+     "also": [],
+     "line": "Polly had nothing to say to lively Miss Belle; but Fanny observed, “I like to read about such things; but it's so inconvenient to have it happen right here, because it makes it harder for us.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
      "name": "Mr. Gus",
      "also": [],
      "line": "Before Polly could answer, Mr. Gus joined them as a matter of course, and Polly soon found herself trotting on behind, feeling that things were not “all right,” though she did n't know how to mend them.",
@@ -176,6 +181,13 @@
    "chapter": 3,
    "label": "Chapter III",
    "people": [
+    {
+     "name": "Miss Maud",
+     "also": [],
+     "line": "But Miss Maud was much absorbed in her own affairs, for she belonged to a “set” also; and these mites of five and six had their “musicals,” their parties, receptions, and promenades, as well as their elders; and, the chief idea of their…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
     {
      "name": "General Grant",
      "also": [],
@@ -286,6 +298,13 @@
      "from_label": "Chapter VI"
     },
     {
+     "name": "Miss Polly",
+     "also": [],
+     "line": "“No, I am admiring Miss Polly's fine manners,” he answered in a grave, respectful tone, which had impressed Fanny very much, for Mr. Sydney was considered by all the girls as a model of good breeding, and that indescribable something which…",
+     "from": 6,
+     "from_label": "Chapter VI"
+    },
+    {
      "name": "Governor",
      "also": [],
      "line": "Our Aunt Hancock lived in the Governor's house, on Beacon Hill, at that time.",
@@ -359,13 +378,6 @@
      "name": "Miss Priscilla",
      "also": [],
      "line": "Mr. John was very deaf, and Miss Priscilla very near-sighted, two convenient afflictions for the girls on some occasions, but once they proved quite the reverse, as you shall hear.",
-     "from": 6,
-     "from_label": "Chapter VI"
-    },
-    {
-     "name": "Mr. Cotton",
-     "also": [],
-     "line": "'Draw up the basket and then get me in, for I saw Mr. Cotton in the market, and ran all the way home, so that I might get in before he came.",
      "from": 6,
      "from_label": "Chapter VI"
     }
@@ -514,6 +526,13 @@
      "line": "Mrs. Finn told me she was poor, but a busy, honest, little thing, who did n't mix with the other folks, but lived and worked alone.",
      "from": 9,
      "from_label": "Chapter IX"
+    },
+    {
+     "name": "Miss Trix",
+     "also": [],
+     "line": "Miss Trix is equal to that sort of thing, but it is n't like Tom, for with all his foppery he is a good fellow at heart.”",
+     "from": 9,
+     "from_label": "Chapter IX"
     }
    ]
   },
@@ -538,6 +557,15 @@
      "name": "Miss Perkins",
      "also": [],
      "line": "Miss Perkins, a grave, cold-looking young lady, with an aristocratic nose, bowed politely, and then went on with her work, which displayed two diamond rings to great advantage.",
+     "from": 11,
+     "from_label": "Chapter XI"
+    },
+    {
+     "name": "Emma Davenport",
+     "also": [
+      "Emma"
+     ],
+     "line": "…but wishes us to pay them well, and economize in some other way, if we must,” said Emma Davenport, a quiet, bright-eyed girl, who was called “odd” among the young ladies, because she dressed simply, when her father was a millionaire.",
      "from": 11,
      "from_label": "Chapter XI"
     },

@@ -50,16 +50,6 @@
    "label": "Chapter I",
    "people": [
     {
-     "name": "Mrs. Shelby",
-     "also": [
-      "Mr. Shelby",
-      "Shelby"
-     ],
-     "line": "His companion, Mr. Shelby, had the appearance of a gentleman; and the arrangements of the house, and the general air of the housekeeping, indicated easy, and even opulent circumstances.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Mr. Haley",
      "also": [
       "Haley"
@@ -72,6 +62,20 @@
      "name": "Eliza",
      "also": [],
      "line": "Now, it had so happened that, in approaching the door, Eliza had caught enough of the conversation to know that a trader was making offers to her master for somebody.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mrs. Shelby",
+     "also": [],
+     "line": "Mrs. Shelby was a woman of a high class, both intellectually and morally.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mr. Shelby",
+     "also": [],
+     "line": "His companion, Mr. Shelby, had the appearance of a gentleman; and the arrangements of the house, and the general air of the housekeeping, indicated easy, and even opulent circumstances.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -131,8 +135,8 @@
     {
      "name": "Tom Loker",
      "also": [
-      "Tom",
-      "Uncle Tom"
+      "Uncle Tom",
+      "Tom"
      ],
      "line": "“Why, the fact is, Haley, Tom is an uncommon fellow; he is certainly worth that sum anywhere,—steady, honest, capable, manages my whole farm like a clock.”",
      "from": 1,
@@ -294,6 +298,13 @@
      "name": "Marks",
      "also": [],
      "line": "“You’ve got a friend here?” said Haley, looking doubtfully at Marks; “partner, perhaps?”",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    },
+    {
+     "name": "Mr. Loker",
+     "also": [],
+     "line": "I makes ’em as whist as fishes; and if one on ’em begins and gives a yelp, why,—” and Mr. Loker brought down his fist with a thump that fully explained the hiatus.",
      "from": 8,
      "from_label": "Chapter VIII"
     },
@@ -466,11 +477,16 @@
    "label": "Chapter XIV",
    "people": [
     {
-     "name": "Miss Eva",
-     "also": [
-      "Eva"
-     ],
+     "name": "Eva",
+     "also": [],
      "line": "“Evangeline St. Clare,” said the little one, “though papa and everybody else call me Eva.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Miss Eva",
+     "also": [],
+     "line": "“I don’t know, Miss Eva.”",
      "from": 14,
      "from_label": "Chapter XIV"
     },
@@ -518,6 +534,15 @@
      "from_label": "Chapter XV"
     },
     {
+     "name": "Cousin Vermont",
+     "also": [
+      "Vermont"
+     ],
+     "line": "Of two brothers, very similar in temperament and character, one had settled on a flourishing farm in Vermont, and the other became an opulent planter in Louisiana.",
+     "from": 15,
+     "from_label": "Chapter XV"
+    },
+    {
      "name": "Miss Vermont",
      "also": [],
      "line": "“My dear Miss Vermont, positively you mustn’t come the Green Mountains over us that way.",
@@ -542,13 +567,6 @@
      "name": "Squire Sinclare",
      "also": [],
      "line": "It was credibly ascertained that Squire Sinclare, as his name was commonly contracted in the neighborhood, had counted out fifty dollars, and given them to Miss Ophelia, and told her to buy any clothes she thought best; and that two new…",
-     "from": 15,
-     "from_label": "Chapter XV"
-    },
-    {
-     "name": "Cousin Vermont",
-     "also": [],
-     "line": "“Well, Cousin Vermont, I suppose you are all ready.”",
      "from": 15,
      "from_label": "Chapter XV"
     }
@@ -627,20 +645,30 @@
      "from_label": "Chapter XV"
     },
     {
-     "name": "Miss Rosa",
-     "also": [
-      "Rosa"
-     ],
+     "name": "Rosa",
+     "also": [],
      "line": "“What is it?” said Rosa, a bright, piquant little quadroon who came skipping down stairs at this moment.",
      "from": 18,
      "from_label": "Chapter XVIII"
     },
     {
-     "name": "Miss Jane",
-     "also": [
-      "Jane"
-     ],
+     "name": "Jane",
+     "also": [],
      "line": "“And serves you right,” said Jane, the pert chambermaid, “if you will take their money to get drunk on.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Miss Marie",
+     "also": [],
+     "line": "This had been a conceded point with her old mistress, Marie’s mother; and “Miss Marie,” as Dinah always called her young mistress, even after her marriage, found it easier to submit than contend; and so Dinah had ruled supreme.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Miss Rosa",
+     "also": [],
+     "line": "“On my honor,” said Adolph, “I’ll leave it to Miss Rosa now.”",
      "from": 18,
      "from_label": "Chapter XVIII"
     },
@@ -655,6 +683,13 @@
      "name": "Miss Phelia",
      "also": [],
      "line": "Miss Phelia; dat ar an’t no way for ladies to do.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Miss Jane",
+     "also": [],
+     "line": "“I think such low creatures ought not to be allowed to go round to genteel families,” said Miss Jane.",
      "from": 18,
      "from_label": "Chapter XVIII"
     }
@@ -677,6 +712,13 @@
      "line": "As Miss Ophelia was in the kitchen in the latter part of the afternoon, some of the sable children called out, “La, sakes! thar’s Prue a coming, grunting along like she allers does.”",
      "from": 18,
      "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Mary",
+     "also": [],
+     "line": "Mary!",
+     "from": 9,
+     "from_label": "Chapter IX"
     },
     {
      "name": "Quashy",
@@ -948,6 +990,21 @@
      "line": "Tom Loker we left groaning and touzling in a most immaculately clean Quaker bed, under the motherly supervision of Aunt Dorcas, who found him to the full as tractable a patient as a sick bison.",
      "from": 37,
      "from_label": "Chapter XXXVII"
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "label": "Chapter XLI",
+   "people": [
+    {
+     "name": "George Shelby",
+     "also": [
+      "Master George Shelby"
+     ],
+     "line": "Master George Shelby, who, in the interval, had changed from a boy to a tall young man, was her constant and faithful assistant, and her only reliance in superintending his father’s affairs.",
+     "from": 41,
+     "from_label": "Chapter XLI"
     }
    ]
   },

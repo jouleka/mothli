@@ -120,6 +120,13 @@
      "line": "…she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.",
      "from": 1,
      "from_label": "Chapter I"
+    },
+    {
+     "name": "Miss Alice",
+     "also": [],
+     "line": "And she began fancying the sort of thing that would happen: “‘Miss Alice!",
+     "from": 4,
+     "from_label": "Chapter IV"
     }
    ]
   },
@@ -224,7 +231,7 @@
     {
      "name": "Mock Turtle",
      "also": [],
-     "line": "The Mock Turtle’s Story",
+     "line": "Then the Queen left off, quite out of breath, and said to Alice, “Have you seen the Mock Turtle yet?”",
      "from": 9,
      "from_label": "Chapter IX"
     }
@@ -250,7 +257,7 @@
     {
      "name": "Bill",
      "also": [],
-     "line": "The Rabbit Sends in a Little Bill",
+     "line": "You do it!— That I won’t, then!—Bill’s to go down—Here, Bill! the master says you’re to go down the chimney!”",
      "from": 4,
      "from_label": "Chapter IV"
     },

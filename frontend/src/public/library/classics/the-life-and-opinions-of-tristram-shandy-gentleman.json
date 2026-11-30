@@ -75,15 +75,6 @@
      "from_label": "Volume the Second"
     },
     {
-     "name": "Mrs. Bridget",
-     "also": [
-      "Bridget"
-     ],
-     "line": "…Trim ’s case there was a concurrence of nothing in the world, but of him and Bridget in the kitchen;—though in truth, the love and veneration he bore his master was such, and so fond was he of imitating him in all he did, that had my…",
-     "from": 2,
-     "from_label": "Volume the Second"
-    },
-    {
      "name": "Eugenius",
      "also": [],
      "line": "…you tell me, Gastripheres , what is best to take out the fire?——Ask Eugenius , said Gastripheres. ——That greatly depends, said Eugenius , pretending ignorance of the adventure, upon the nature of the part——If it is a tender…",
@@ -92,8 +83,10 @@
     },
     {
      "name": "Mr. Shandy",
-     "also": [],
-     "line": "…question of baptism, was doubted by some, and denied by others——’twas thought proper to print the original of this excommunication; for the copy of which Mr. Shandy returns thanks to the chapter clerk of the dean and chapter of Rochester.",
+     "also": [
+      "Mr. Hammond Shandy"
+     ],
+     "line": "…will come in more properly when I mention the catastrophe of my great uncle Mr. Hammond Shandy ,—a little man,—but of high fancy:—he rushed into the duke of Monmouth ’s affair:——nor, secondly, in this place, do I mean that particular…",
      "from": 2,
      "from_label": "Volume the Second"
     },
@@ -101,6 +94,13 @@
      "name": "Tom",
      "also": [],
      "line": "…my uncle Toby .——I never think of his, continued Trim , and my poor brother Tom ’s misfortunes, for we were all three school-fellows, but I cry like a coward.——Tears are no proof of cowardice, Trim. —I drop them oft-times myself, cried…",
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
+    {
+     "name": "Mrs. Bridget",
+     "also": [],
+     "line": "…to Trim. —It was a mere misfortune, an’ please your honour;——I was shewing Mrs. Bridget our fortifications, and in going too near the edge of the fosse, I unfortunately slipp’d in——Very well, Trim! my father would cry——(smiling…",
      "from": 2,
      "from_label": "Volume the Second"
     },
@@ -289,6 +289,13 @@
    "label": "Volume the Fourth",
    "people": [
     {
+     "name": "Bridget",
+     "also": [],
+     "line": "…Trim ’s case there was a concurrence of nothing in the world, but of him and Bridget in the kitchen;—though in truth, the love and veneration he bore his master was such, and so fond was he of imitating him in all he did, that had my…",
+     "from": 2,
+     "from_label": "Volume the Second"
+    },
+    {
      "name": "Nature",
      "also": [],
      "line": "…vie; & son pere pour faire voir un essai de son experience, entreprit d’achever l’ouvrage de la Nature, & de travailler à la formation de l’Enfant avec le même artifice que celui dont on se sert pour faire écclorre les Poulets en Egypte.",
@@ -390,13 +397,6 @@
      "name": "Queen Anne",
      "also": [],
      "line": "Widow Wadman ’s night-shifts (as was the mode I suppose in King William ’s and Queen Anne ’s reigns) were cut however after this fashion; and if the fashion is changed (for in Italy they are come to nothing)——so much the worse for the…",
-     "from": 4,
-     "from_label": "Volume the Fourth"
-    },
-    {
-     "name": "King Alphonsus",
-     "also": [],
-     "line": "…providence brings good out of every thing—and he avers, in his chronicle of King Alphonsus , who reduced Toledo , That in the year 1343, which was full thirty-seven years before that time, the secret of powder was well known, and…",
      "from": 4,
      "from_label": "Volume the Fourth"
     }

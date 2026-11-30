@@ -46,15 +46,6 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Malcolm Reeves",
-     "also": [
-      "Reeves"
-     ],
-     "line": "Let me see, it’s about three weeks since Malcolm Reeves disappeared.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Professor Carmody",
      "also": [
       "Carmody"
@@ -75,6 +66,19 @@
      "line": "For the present, until we know each other better, it will have to be Miss Brown.",
      "from": 2,
      "from_label": "Chapter II"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "Mr. Reeves",
+     "also": [],
+     "line": "“Listen, Mr. Reeves,” he said sharply.",
+     "from": 4,
+     "from_label": "Chapter IV"
     }
    ]
   },
@@ -190,6 +194,13 @@
    "chapter": 20,
    "label": "Chapter XX",
    "people": [
+    {
+     "name": "Malcolm Reeves",
+     "also": [],
+     "line": "Let me see, it’s about three weeks since Malcolm Reeves disappeared.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
     {
      "name": "Uncle Sam",
      "also": [],

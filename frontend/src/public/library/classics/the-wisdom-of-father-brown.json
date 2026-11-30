@@ -171,11 +171,18 @@
      "from_label": "Chapter 2"
     },
     {
-     "name": "Miss Aurora",
+     "name": "Aurora",
+     "also": [],
+     "line": "It was a very short man in the black uniform of the Roman secular clergy, and looking (especially in such a presence as Bruno’s and Aurora’s) rather like the wooden Noah out of an ark.",
+     "from": 2,
+     "from_label": "Chapter 2"
+    },
+    {
+     "name": "Sir Walter Cowdray",
      "also": [
-      "Aurora"
+      "Sir Walter"
      ],
-     "line": "They both spoke to the dingy dresser by name, calling him Parkinson, and asking for the lady as Miss Aurora Rome.",
+     "line": "…worldly importance, the barristers were well balanced; the prosecutor for the Crown was Sir Walter Cowdray, a heavy, but weighty advocate of the sort that knows how to seem English and trustworthy, and how to be rhetorical with reluctance.",
      "from": 2,
      "from_label": "Chapter 2"
     },
@@ -189,16 +196,9 @@
      "from_label": "Chapter 2"
     },
     {
-     "name": "Sir Walter Cowdray",
+     "name": "Miss Aurora",
      "also": [],
-     "line": "The third, witness called by Sir Walter Cowdray was the little Catholic clergyman, so little, compared with the others, that his head seemed hardly to come above the box, so that it was like cross-examining a child.",
-     "from": 2,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Sir Walter",
-     "also": [],
-     "line": "But unfortunately Sir Walter had somehow got it into his head (mostly by some ramifications of his family’s religion) that Father Brown was on the side of the prisoner, because the prisoner was wicked and foreign and even partly black.",
+     "line": "They both spoke to the dingy dresser by name, calling him Parkinson, and asking for the lady as Miss Aurora Rome.",
      "from": 2,
      "from_label": "Chapter 2"
     },
@@ -244,19 +244,21 @@
      "from_label": "Chapter 3"
     },
     {
+     "name": "Mr Usher",
+     "also": [
+      "Mr Greenwood Usher"
+     ],
+     "line": "Mr Usher prided himself on having seen most of the roughest specimens in the State, but he thought he had never seen such a baboon dressed as a scarecrow as this.",
+     "from": 3,
+     "from_label": "Chapter 3"
+    },
+    {
      "name": "Ireton Todd",
      "also": [
       "Mr Ireton Todd",
       "Mr Todd"
      ],
      "line": "You will notice that these two cuttings have only one thing in common, which is the mention of Pilgrim’s Pond, the estate, as you know, of the millionaire Ireton Todd.",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr Usher",
-     "also": [],
-     "line": "Mr Usher prided himself on having seen most of the roughest specimens in the State, but he thought he had never seen such a baboon dressed as a scarecrow as this.",
      "from": 3,
      "from_label": "Chapter 3"
     },
@@ -278,13 +280,6 @@
      "name": "Mr Davis",
      "also": [],
      "line": "Mr Davis is innocent of that crime, at any rate.”",
-     "from": 3,
-     "from_label": "Chapter 3"
-    },
-    {
-     "name": "Mr Greenwood Usher",
-     "also": [],
-     "line": "Mr Greenwood Usher lifted his eyes, but Father Brown was gone.",
      "from": 3,
      "from_label": "Chapter 3"
     }
@@ -323,18 +318,23 @@
      "from_label": "Chapter 4"
     },
     {
-     "name": "Mr Arthur Carstairs",
-     "also": [
-      "Colonel Carstairs"
-     ],
+     "name": "Miss Carstairs",
+     "also": [],
+     "line": "“Miss Carstairs, will you be at home if we call at your Fulham place in an hour and a half hence?”",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Colonel Carstairs",
+     "also": [],
      "line": "Well, my name is Christabel Carstairs; and my father was that Colonel Carstairs you’ve probably heard of, who made the famous Carstairs Collection of Roman coins.",
      "from": 4,
      "from_label": "Chapter 4"
     },
     {
-     "name": "Miss Carstairs",
+     "name": "Mr Arthur Carstairs",
      "also": [],
-     "line": "“Miss Carstairs, will you be at home if we call at your Fulham place in an hour and a half hence?”",
+     "line": "“This man is Mr Arthur Carstairs,” said the priest positively, “and he is a coin-collector of a somewhat singular kind.”",
      "from": 4,
      "from_label": "Chapter 4"
     }
@@ -556,27 +556,24 @@
    "label": "Chapter 9",
    "people": [
     {
-     "name": "John Boulnois",
-     "also": [
-      "John",
-      "Mrs Boulnois",
-      "Mr Boulnois",
-      "Boulnois"
-     ],
-     "line": "He was just tall enough, or short enough, for his head alone to stick out of the hole in the broken wood, looking like St John the Baptist’s head on a charger.",
-     "from": 7,
-     "from_label": "Chapter 7"
-    },
-    {
      "name": "Calhoun Kidd",
      "also": [
-      "Kidd",
       "Mr Calhoun Kidd",
-      "Mr Kidd"
+      "Mr Kidd",
+      "Kidd"
      ],
      "line": "…his cynical negligence from the dapper dryness of the young American; but something in his pencil and open notebook, and perhaps in the expression of his alert blue eye, caused Kidd to guess, correctly, that he was a brother journalist.",
      "from": 9,
      "from_label": "Chapter 9"
+    },
+    {
+     "name": "John Boulnois",
+     "also": [
+      "John"
+     ],
+     "line": "He was just tall enough, or short enough, for his head alone to stick out of the hole in the broken wood, looking like St John the Baptist’s head on a charger.",
+     "from": 7,
+     "from_label": "Chapter 7"
     },
     {
      "name": "Sir Claude Champion",
@@ -584,6 +581,20 @@
       "Sir Claude"
      ],
      "line": "Sir Claude Champion was known to the readers of the Western Sun as well as Mr Boulnois.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mrs Boulnois",
+     "also": [],
+     "line": "“I’ve come to see Mrs Boulnois,” replied the other.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
+     "name": "Mr Boulnois",
+     "also": [],
+     "line": "But many American papers seized on the challenge as a great event; and the Sun threw the shadow of Mr Boulnois quite gigantically across its pages.",
      "from": 9,
      "from_label": "Chapter 9"
     },

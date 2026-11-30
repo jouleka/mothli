@@ -93,8 +93,8 @@
     {
      "name": "Mr. Neil O’Brien",
      "also": [
-      "O’Brien",
-      "Mr. O’Brien"
+      "Mr. O’Brien",
+      "O’Brien"
      ],
      "line": "So long as Lady Margaret did not take the arm of that adventurer O’Brien, her father was quite satisfied; and she had not done so, she had decorously gone in with Dr. Simon.",
      "from": 2,
@@ -257,16 +257,6 @@
      "from_label": "Chapter 4"
     },
     {
-     "name": "James Blount",
-     "also": [
-      "Mr. Blount",
-      "Blount"
-     ],
-     "line": "With him was his brother-in-law, lately come from Canada, a big and rather boisterous young gentleman-farmer, with a yellow beard, by name James Blount.",
-     "from": 4,
-     "from_label": "Chapter 4"
-    },
-    {
      "name": "Ruby",
      "also": [],
      "line": "“I think,” said Sir Leopold, with a supercilious smile, “that Ruby means a Socialist.”",
@@ -291,6 +281,20 @@
      "name": "Canadian",
      "also": [],
      "line": "The boisterous Canadian, Mr. Blount, was lifting his loud voice in applause, and the astonished financier his (in some considerable deprecation), when a knock sounded at the double front doors.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "Mr. Blount",
+     "also": [],
+     "line": "The boisterous Canadian, Mr. Blount, was lifting his loud voice in applause, and the astonished financier his (in some considerable deprecation), when a knock sounded at the double front doors.",
+     "from": 4,
+     "from_label": "Chapter 4"
+    },
+    {
+     "name": "James Blount",
+     "also": [],
+     "line": "With him was his brother-in-law, lately come from Canada, a big and rather boisterous young gentleman-farmer, with a yellow beard, by name James Blount.",
      "from": 4,
      "from_label": "Chapter 4"
     },
@@ -329,12 +333,11 @@
    "label": "Chapter 5",
    "people": [
     {
-     "name": "Isidore Smythe",
+     "name": "Mr. Angus",
      "also": [
-      "Mr. Smythe",
-      "Smythe"
+      "Angus"
      ],
-     "line": "His name was Isidore Smythe; and I can see him still, with his little dark face, just coming up to the counter, making a jumping kangaroo out of five cigars.",
+     "line": "“Don’t you think,” observed Angus, absently, “that it’s rather cruel to eat these halfpenny buns?",
      "from": 5,
      "from_label": "Chapter 5"
     },
@@ -355,9 +358,16 @@
      "from_label": "Chapter 5"
     },
     {
-     "name": "Mr. Angus",
+     "name": "Isidore Smythe",
      "also": [],
-     "line": "But I came to think of him through two or three little things in the tale Mr. Angus told us.",
+     "line": "…very nervous fingers, could be none other than the man just described to him: Isidore Smythe, who made dolls out of banana skins and match-boxes; Isidore Smythe, who made millions out of undrinking butlers and unflirting housemaids of…",
+     "from": 5,
+     "from_label": "Chapter 5"
+    },
+    {
+     "name": "Mr. Smythe",
+     "also": [],
+     "line": "If you’ll take my advice, Mr. Smythe, you’ll put this at once in the hands of some energetic inquiry man, private rather than public.",
      "from": 5,
      "from_label": "Chapter 5"
     },
@@ -416,6 +426,15 @@
    "label": "Chapter 7",
    "people": [
     {
+     "name": "Mr. Quinton",
+     "also": [
+      "Quinton"
+     ],
+     "line": "Quinton was a genius, if a morbid one; and even his morbidity appeared more in his life than in his work.",
+     "from": 7,
+     "from_label": "Chapter 7"
+    },
+    {
      "name": "Dr. Harris",
      "also": [],
      "line": "“In that case, Dr. Harris,” said Flambeau, “we might as well walk round at the back by the end of the conservatory.",
@@ -426,13 +445,6 @@
      "name": "Mrs. Quinton",
      "also": [],
      "line": "He’s a dirty little scamp, though he is Mrs. Quinton’s brother, and she’s as fine a woman as ever walked.”",
-     "from": 7,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Mr. Quinton",
-     "also": [],
-     "line": "The first of these two rooms was the study in which the celebrated Mr. Quinton wrote his wild Oriental poems and romances.",
      "from": 7,
      "from_label": "Chapter 7"
     },
@@ -458,18 +470,12 @@
    "people": [
     {
      "name": "Prince Saradine",
-     "also": [],
-     "line": "It was opened by a butler of the drearier type—long, lean, grey and listless—who murmured that Prince Saradine was from home at present, but was expected hourly; the house being kept ready for him and his guests.",
-     "from": 8,
-     "from_label": "Chapter 8"
-    },
-    {
-     "name": "Mr. Paul",
      "also": [
       "Prince Paul Saradine",
-      "Prince Paul"
+      "Prince Paul",
+      "Mr. Paul"
      ],
-     "line": "Mr. Paul, the butler, also had a faintly foreign air, but he was in tongue and training English, as are many of the most polished men-servants of the cosmopolitan nobility.",
+     "line": "It was opened by a butler of the drearier type—long, lean, grey and listless—who murmured that Prince Saradine was from home at present, but was expected hourly; the house being kept ready for him and his guests.",
      "from": 8,
      "from_label": "Chapter 8"
     },
@@ -532,6 +538,15 @@
      "from_label": "Chapter 9"
     },
     {
+     "name": "Colonel Bohun",
+     "also": [
+      "Colonel Norman Bohun"
+     ],
+     "line": "But in an instant Colonel Bohun had recovered his own cruel good humour and laughed, showing two dog-like front teeth under his yellow moustache.",
+     "from": 9,
+     "from_label": "Chapter 9"
+    },
+    {
      "name": "Mr. Bohun",
      "also": [],
      "line": "“Mr. Bohun,” said the doctor in a low voice, “metaphors literally fail me.",
@@ -544,13 +559,6 @@
      "line": "It was a ponderous, yellow face, at once sunken and swollen, with a hawk-like nose and heavy lids—a face of a wicked Roman emperor, with, perhaps, a distant touch of a Chinese emperor.",
      "from": 2,
      "from_label": "Chapter 2"
-    },
-    {
-     "name": "Colonel Bohun",
-     "also": [],
-     "line": "But in an instant Colonel Bohun had recovered his own cruel good humour and laughed, showing two dog-like front teeth under his yellow moustache.",
-     "from": 9,
-     "from_label": "Chapter 9"
     },
     {
      "name": "Joe",
@@ -593,13 +601,6 @@
      "line": "“I won’t ask you, Mr. Barnes,” he said, “whether you know anything about what has happened here.",
      "from": 9,
      "from_label": "Chapter 9"
-    },
-    {
-     "name": "Colonel Norman Bohun",
-     "also": [],
-     "line": "But I must go through the form of arresting you in the King’s name for the murder of Colonel Norman Bohun.”",
-     "from": 9,
-     "from_label": "Chapter 9"
     }
    ]
   },
@@ -624,8 +625,7 @@
     {
      "name": "Pauline Stacey",
      "also": [
-      "Miss Pauline",
-      "Pauline"
+      "Miss Pauline"
      ],
      "line": "For Pauline Stacey, the elder, was actually the heiress of a crest and half a county, as well as great wealth; she had been brought up in castles and gardens, before a frigid fierceness (peculiar to the modern woman) had driven her to what…",
      "from": 10,
@@ -634,6 +634,7 @@
     {
      "name": "Miss Joan Stacey",
      "also": [
+      "Miss Stacey",
       "Miss Joan"
      ],
      "line": "If Miss Joan Stacey was a criminal, she was a cool one.",
@@ -644,13 +645,6 @@
      "name": "Joan",
      "also": [],
      "line": "How far Joan, her sister and partner, shared this slightly prosaic idealism no one could be very sure.",
-     "from": 10,
-     "from_label": "Chapter 10"
-    },
-    {
-     "name": "Miss Stacey",
-     "also": [],
-     "line": "There was one thing about that will that I think nobody noticed: although it was unfinished and without signature, the other Miss Stacey and some servant of hers had already signed it as witnesses.",
      "from": 10,
      "from_label": "Chapter 10"
     }

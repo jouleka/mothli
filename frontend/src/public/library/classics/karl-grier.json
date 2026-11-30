@@ -56,6 +56,15 @@
      "from_label": "Chapter I"
     },
     {
+     "name": "Mr. Grier",
+     "also": [
+      "Grier"
+     ],
+     "line": "For, without further preamble be it said, my friend Grier was endowed with, or permitted by Providence to use, a sixth sense, which he and I, seeking its correct classification in after years, named telegnomy, or far-knowing.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Mrs. Hutchinson",
      "also": [],
      "line": "I heard Mr. Hutchinson tell Mrs. Hutchinson that their tea crop was not a good one, as the soil was too light, and he thought the Company had not chosen a good pitch.”",
@@ -70,25 +79,18 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Mr. Grier",
-     "also": [
-      "Master Karl"
-     ],
-     "line": "Some inkling of a tremendous fact stayed the remonstrance on Mr. Grier’s lips.",
-     "from": 1,
-     "from_label": "Chapter I"
-    },
-    {
      "name": "Mr. Hutchinson",
-     "also": [],
-     "line": "They said they were going to kill Mr. Hutchinson to-night, and steal his money.",
+     "also": [
+      "Mr. Frank Hutchinson"
+     ],
+     "line": "In a neighboring valley, two miles away, a London company had established a huge garden, employing nearly three thousand coolies, and the manager was a Mr. Frank Hutchinson.",
      "from": 1,
      "from_label": "Chapter I"
     },
     {
-     "name": "Mr. Frank Hutchinson",
+     "name": "Master Karl",
      "also": [],
-     "line": "In a neighboring valley, two miles away, a London company had established a huge garden, employing nearly three thousand coolies, and the manager was a Mr. Frank Hutchinson.",
+     "line": "Has Master Karl been out, Mathilde?” he inquired.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -107,10 +109,8 @@
    "people": [
     {
      "name": "Dr. Macpherson",
-     "also": [
-      "Macpherson"
-     ],
-     "line": "Luckily, Dr. Macpherson, time-expired and pensioned, was on board, and in him she had a sympathetic friend also who was a skilled observer.",
+     "also": [],
+     "line": "Mrs. Grier, fearful of the outcome, would have distracted his attention, but Dr. Macpherson, who had never seen the boy in the actual state of exaltation, besought her not to check him.",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -149,6 +149,13 @@
      "line": "Even as it was, he only understood the doctor to say that Constantine, the Armenian, could be found, and he gave permission in a dazed way for the man and the boy to be seated in the boat before it was lowered.",
      "from": 2,
      "from_label": "Chapter II"
+    },
+    {
+     "name": "Sir William Macpherson",
+     "also": [],
+     "line": "…when his father brought him to Oxford at the age of eighteen, young Grier was only a lively, intelligent, and muscular undergrad—exceptionally bright, perhaps, but in no wise the “phee-nomenon” Sir William Macpherson had dubbed him.",
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Miss Margaret",
@@ -207,18 +214,9 @@
    "label": "Chapter V",
    "people": [
     {
-     "name": "Hooper",
-     "also": [
-      "Frank"
-     ],
-     "line": "Hooper gave ready assurance, and Karl acquainted him with a good many, substantially all the main points, of the facts I have previously recorded.",
-     "from": 4,
-     "from_label": "Chapter IV"
-    },
-    {
-     "name": "Miss Hutchinson",
+     "name": "Frank",
      "also": [],
-     "line": "You fancy, and probably your belief is justified, that if I allow my mind to dwell on Miss Hutchinson’s appearance, such as I have recently discovered it to be, I shall wander off hopelessly across the ocean to find her.",
+     "line": "“Even if you are smugging at law, Frank,” he said, “you should spare your friends the tricks of counsel.",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -331,13 +329,6 @@
      "line": "He is engaged to the Honorable Nora Cazenove, daughter of Lord Sandilands.”",
      "from": 15,
      "from_label": "Chapter XV"
-    },
-    {
-     "name": "Mrs. Alice Holroyd Hutchinson",
-     "also": [],
-     "line": "…Bengal (an archaic description of Darjeeling), and at that present date residing with her mother, Mrs. Alice Holroyd Hutchinson, in the Pall Mall Hotel, London, England, “all the real and personal estate” of which he died possessed.",
-     "from": 15,
-     "from_label": "Chapter XV"
     }
    ]
   },
@@ -429,6 +420,26 @@
    ]
   },
   {
+   "chapter": 22,
+   "label": "Chapter XXII",
+   "people": [
+    {
+     "name": "Mr. Hooper",
+     "also": [],
+     "line": "We shall call for Mr. Hooper, drive to Richmond, pass some time at the show, and return here for tea.”",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Miss Nora",
+     "also": [],
+     "line": "At 6.35 P.M. he coolly telephoned to Miss Nora, and quite as coolly read her my letter of introduction over the wire.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    }
+   ]
+  },
+  {
    "chapter": 23,
    "label": "Chapter XXIII",
    "people": [
@@ -438,6 +449,19 @@
      "line": "I have encountered several well-born Italians who are warranted to get up a frantic passion in five minutes for any nice young lady dowered with great wealth.",
      "from": 23,
      "from_label": "Chapter XXIII"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "label": "Chapter XXIV",
+   "people": [
+    {
+     "name": "Mrs. Hooper",
+     "also": [],
+     "line": "…showed during that turbulent drive went a long way towards taming the impulsive nature of a very lovable and beautiful woman, for, queer whirligig of a world that it is, Nora is now Mrs. Hooper, and a very dear friend, indeed, of Maggie’s.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
     }
    ]
   }

@@ -358,9 +358,7 @@
    "people": [
     {
      "name": "John Shields",
-     "also": [
-      "Shields"
-     ],
+     "also": [],
      "line": "Nathaniel Pryor. (6) Privates. 19 George Gibson (7) 20 George Shannon (8) 21 John Shields (9) 22 John Collins 23 Joseph Whitehouse 24 Peter Wiser F 25 Peter Crusat & F 26 Francis Labuche",
      "from": 31,
      "from_label": "Chapter 30"
@@ -571,6 +569,19 @@
      "line": "…Pratz must have been badly informed as to the Cane opposd this place we have not Seen one Stalk of reed or cane on the Missouries, he States that the \"Indians that accompanied M De Bourgmont Crossed to the Canzes Village on floats of Cane\"",
      "from": 109,
      "from_label": "Chapter 108"
+    }
+   ]
+  },
+  {
+   "chapter": 116,
+   "label": "Chapter 115",
+   "people": [
+    {
+     "name": "M. Lewis Wm",
+     "also": [],
+     "line": "M. Lewis Wm.",
+     "from": 116,
+     "from_label": "Chapter 115"
     }
    ]
   },
@@ -1208,13 +1219,6 @@
    "label": "Chapter 298",
    "people": [
     {
-     "name": "Chief",
-     "also": [],
-     "line": "Paint & a med. or Contn a Small Corns. was delivered for the whole each Chief & principal man delivered a Speech acknowledging ther approbation to what they had heard and promised to prosue the good advice and Caustion, they were happy w…",
-     "from": 175,
-     "from_label": "Chapter 174"
-    },
-    {
      "name": "Mr. Evins",
      "also": [],
      "line": "…11/2 miles above off the mouth of a Small river about 70 yards wide Called by Mr. Evins the Little Mississou River, The Tribes of the Scouix Called the Teton, is Camped about 2 miles up on the N W Side and we Shall Call the River after…",
@@ -1418,18 +1422,16 @@
    "label": "Chapter 330",
    "people": [
     {
-     "name": "Sergeant Gass",
-     "also": [
-      "Gass"
-     ],
-     "line": "ordered a Vote of the men for a Sergeant of the three highest numbers a choice to be made Gass Bratton & Gibson—Gass is worth remark, that my Ink after Standing in the pot 3 or four days Soaks up & becons thick H2 anchor",
-     "from": 213,
-     "from_label": "Chapter 212"
-    },
-    {
      "name": "Mr. Gravellin",
      "also": [],
      "line": "…Several french men Came up with Capt Lewis in a Perogue, one of which is a Mr. Gravellin a man well versed in the language of this nation and gave us Some information relitive to the Countrey naton &c [Clark, October 8, 1804] Orders…",
+     "from": 331,
+     "from_label": "Chapter 330"
+    },
+    {
+     "name": "Sergeant Gass",
+     "also": [],
+     "line": "…October the 8th 1804 Robert Frazer being regularly inlisted and haveing become on of the Corps of Vollenteers for North Western Discovery, he is therefore to be viewed & respected accordingly; and will be anexed to Sergeant Gass's mess.",
      "from": 331,
      "from_label": "Chapter 330"
     }
@@ -1590,6 +1592,19 @@
      "line": "…them, but Could not eat, which did displease them a little, here I met with a Mr. Jessomme, who lived in this nation 13 years, I got him to interpet & he proceedd on with us we proceeded on to a Centeral point opposit the Knife River, &…",
      "from": 371,
      "from_label": "Chapter 370"
+    }
+   ]
+  },
+  {
+   "chapter": 373,
+   "label": "Chapter 372",
+   "people": [
+    {
+     "name": "M Chief",
+     "also": [],
+     "line": "We could not meet the Indians in Councils, those who visited us we Sent to the nearest village, Consulted the Black Cat M Chief about the Chiefs of the Different Villages, who gave his Oppinion to us.",
+     "from": 373,
+     "from_label": "Chapter 372"
     }
    ]
   },
@@ -2076,6 +2091,19 @@
    ]
   },
   {
+   "chapter": 510,
+   "label": "Chapter 509",
+   "people": [
+    {
+     "name": "Capt. Lewis Set",
+     "also": [],
+     "line": "…Came down, and Soon after one other Chief and Several men—The Chief observed that all the young men of the 2 Villages were out hunting, and but verry fiew guns were left,Capt. Lewis Set out at Sunrise with 24 men, to meet those Soues &c.",
+     "from": 510,
+     "from_label": "Chapter 509"
+    }
+   ]
+  },
+  {
    "chapter": 512,
    "label": "Chapter 511",
    "people": [
@@ -2085,6 +2113,21 @@
      "line": "17th of February Sunday 1805 this morning worm & a little Cloudy, the Coal & his Son visited me to day with about 30 w. of Drid Buffalow meat, & Some Tallow Mr. McKinsey one of the N W.",
      "from": 512,
      "from_label": "Chapter 511"
+    }
+   ]
+  },
+  {
+   "chapter": 516,
+   "label": "Chapter 515",
+   "people": [
+    {
+     "name": "Ricara Chief",
+     "also": [
+      "Ricara"
+     ],
+     "line": "Called Maropa 25 yards wide Chocked up with mud—our hunters discovered a Ricara village on an Island a fiew miles above we passed the 1s Ricara Village about the center of the Island, in presence of Great numbers of Spectators and Camped…",
+     "from": 330,
+     "from_label": "Chapter 329"
     }
    ]
   },
@@ -2596,6 +2639,19 @@
      "line": "…Satturday 1805 a fine morning, Capt Lewis my Self and all the party except a Sergeant Ordway Guterich and the Interpreter and his wife Sar car gah we a (who are left at Camp to take Care of the baggage left) across the portage with one…",
      "from": 728,
      "from_label": "Chapter 727"
+    }
+   ]
+  },
+  {
+   "chapter": 732,
+   "label": "Chapter 731",
+   "people": [
+    {
+     "name": "M Shields",
+     "also": [],
+     "line": "M Shields and Gass returned with but a small quantity of both bark and timber and informed me that it was all they could find on the Island; they had killed two Elk the skins of which and a part of the flesh they brought with them. in the…",
+     "from": 732,
+     "from_label": "Chapter 731"
     }
    ]
   },
@@ -3286,6 +3342,19 @@
    ]
   },
   {
+   "chapter": 1176,
+   "label": "Chapter 1175",
+   "people": [
+    {
+     "name": "M. Sergt Gass",
+     "also": [],
+     "line": "…the meat is will rob us of a part if not the whole of it. at half after 4 P.M. Sergt Gass returned with his party, they brought with them the flesh of four other Elk which the hunters had found, being a part of the ten which were…",
+     "from": 1176,
+     "from_label": "Chapter 1175"
+    }
+   ]
+  },
+  {
    "chapter": 1177,
    "label": "Chapter 1176",
    "people": [
@@ -3592,6 +3661,19 @@
      "line": "Those Indians are verry attentive to Strangers &c.",
      "from": 852,
      "from_label": "Chapter 851"
+    }
+   ]
+  },
+  {
+   "chapter": 1274,
+   "label": "Chapter 1273",
+   "people": [
+    {
+     "name": "M. Saw",
+     "also": [],
+     "line": "…we set out. they soon returned. we breakfasted and set out at 1/2 after 9 A.M. Saw a white woodpecker with a red head of the small kind common to the United States; this bird has but lately returned. they do not remain during the…",
+     "from": 1274,
+     "from_label": "Chapter 1273"
     }
    ]
   },
@@ -4157,6 +4239,19 @@
      "line": "…Mandans and thence to the British posts on the Assinniboin with a letter to Mr. Heney whom we wish to engage to prevail on the Sioux Chefs to join us on the Missouri, and accompany them with us to the seat of the general government.…",
      "from": 1480,
      "from_label": "Chapter 1479"
+    }
+   ]
+  },
+  {
+   "chapter": 1530,
+   "label": "Chapter 1529",
+   "people": [
+    {
+     "name": "Ms. Creek",
+     "also": [],
+     "line": "…the after part of the day we passed on the hill Side N of the Creek for 6 Ms. Creek and entered an extensive open Leavel plain in which the Indian trail Scattered in Such a manner that we Could not pursue it. the Indian woman wife to…",
+     "from": 1530,
+     "from_label": "Chapter 1529"
     }
    ]
   },

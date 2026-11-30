@@ -44,7 +44,6 @@
     {
      "name": "Sherlock Holmes",
      "also": [
-      "Mr. Holmes",
       "Holmes"
      ],
      "line": "So spoke Sherlock Holmes and turned back to the great scrapbook in which he was arranging and indexing some of his recent material.",
@@ -119,6 +118,15 @@
       "Smith"
      ],
      "line": "Mr. Culverton Smith is a well-known resident of Sumatra, now visiting London.",
+     "from": 2,
+     "from_label": "Part II"
+    },
+    {
+     "name": "Mr. Peters",
+     "also": [
+      "Peters"
+     ],
+     "line": "Peters, as I will now call him, started and stared hard at his formidable pursuer.",
      "from": 2,
      "from_label": "Part II"
     },
@@ -198,13 +206,6 @@
      "name": "Mrs. Lucca",
      "also": [],
      "line": "“Well, Mrs. Lucca,” said the prosaic Gregson, laying his hand upon the lady’s sleeve with as little sentiment as if she were a Notting Hill hooligan, “I am not very clear yet who you are or what you are; but you’ve said enough to make it…",
-     "from": 2,
-     "from_label": "Part II"
-    },
-    {
-     "name": "Signor Zamba",
-     "also": [],
-     "line": "Signor Zamba is an invalid, and our new friend Castalotte has all power within the firm, which employs more than three hundred men.",
      "from": 2,
      "from_label": "Part II"
     }

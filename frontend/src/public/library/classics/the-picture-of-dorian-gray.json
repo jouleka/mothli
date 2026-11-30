@@ -60,7 +60,9 @@
     },
     {
      "name": "Lord Henry",
-     "also": [],
+     "also": [
+      "Lord Henry Wotton"
+     ],
      "line": "Lord Henry elevated his eyebrows and looked at him in amazement through the thin blue wreaths of smoke that curled up in such fanciful whorls from his heavy, opium-tainted cigarette.",
      "from": 1,
      "from_label": "Chapter I"
@@ -68,8 +70,6 @@
     {
      "name": "Basil Hallward",
      "also": [
-      "Mr. Hallward",
-      "Hallward",
       "Basil"
      ],
      "line": "…beauty, and in front of it, some little distance away, was sitting the artist himself, Basil Hallward, whose sudden disappearance some years ago caused, at the time, such public excitement and gave rise to so many strange conjectures.",
@@ -84,16 +84,16 @@
      "from_label": "Chapter I"
     },
     {
-     "name": "Lord Henry Wotton",
+     "name": "Lady Brandon",
      "also": [],
-     "line": "…on which he was lying, smoking, as was his custom, innumerable cigarettes, Lord Henry Wotton could just catch the gleam of the honey-sweet and honey-coloured blossoms of a laburnum, whose tremulous branches seemed hardly able to bear…",
+     "line": "There, of course, I stumbled against Lady Brandon.",
      "from": 1,
      "from_label": "Chapter I"
     },
     {
-     "name": "Lady Brandon",
+     "name": "Mr. Hallward",
      "also": [],
-     "line": "There, of course, I stumbled against Lady Brandon.",
+     "line": "‘You are not going to run away so soon, Mr. Hallward?’ she screamed out.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -212,8 +212,7 @@
      "name": "Sibyl Vane",
      "also": [
       "Miss Sibyl Vane",
-      "Miss Sibyl",
-      "Sibyl"
+      "Miss Sibyl"
      ],
      "line": "Your voice and the voice of Sibyl Vane are two things that I shall never forget.",
      "from": 4,
@@ -286,19 +285,6 @@
      "line": "Lord Radley is sure to be furious.",
      "from": 6,
      "from_label": "Chapter VI"
-    }
-   ]
-  },
-  {
-   "chapter": 7,
-   "label": "Chapter VII",
-   "people": [
-    {
-     "name": "Miss Vane",
-     "also": [],
-     "line": "“My dear Dorian, I should think Miss Vane was ill,” interrupted Hallward.",
-     "from": 7,
-     "from_label": "Chapter VII"
     }
    ]
   },

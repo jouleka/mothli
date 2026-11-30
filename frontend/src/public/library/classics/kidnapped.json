@@ -118,8 +118,19 @@
    "label": "Chapter V",
    "people": [
     {
+     "name": "Captain Hoseason",
+     "also": [
+      "Hoseason"
+     ],
+     "line": "“You see, Davie,” resumed my uncle, as soon as he saw that I had done, “I have a venture with this man Hoseason, the captain of a trading brig, the Covenant , of Dysart.",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
      "name": "Mr. Rankeillor",
-     "also": [],
+     "also": [
+      "Rankeillor"
+     ],
      "line": "I will not seek to deny that I have had crosses with your doer, [4] Mr. Rankeillor; of which, if not speedily redd up, you may looke to see some losses follow.",
      "from": 5,
      "from_label": "Chapter V"
@@ -135,13 +146,6 @@
      "name": "Mr. Shuan",
      "also": [],
      "line": "“That’s Mr. Shuan that navigates the brig; he’s the finest seaman in the trade, only for drink; and I tell you I believe it!",
-     "from": 5,
-     "from_label": "Chapter V"
-    },
-    {
-     "name": "Captain Hoseason",
-     "also": [],
-     "line": "I asked him of the brig (which he declared was the finest ship that sailed) and of Captain Hoseason, in whose praises he was equally loud.",
      "from": 5,
      "from_label": "Chapter V"
     },

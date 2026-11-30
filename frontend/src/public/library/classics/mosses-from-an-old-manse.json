@@ -463,11 +463,16 @@
      "from_label": "Chapter 13"
     },
     {
-     "name": "Polly Gookin",
-     "also": [
-      "Master Gookin"
-     ],
+     "name": "Master Gookin",
+     "also": [],
      "line": "“The worshipful Master Gookin,” whispered she, “hath a comely maiden to his daughter.",
+     "from": 13,
+     "from_label": "Chapter 13"
+    },
+    {
+     "name": "Polly Gookin",
+     "also": [],
+     "line": "“It is, indeed,” said his companion; “and it will go near to dazzle pretty Polly Gookin, whom I see peeping at it out of the chamber window.”",
      "from": 13,
      "from_label": "Chapter 13"
     }
@@ -751,6 +756,13 @@
      "line": "“Now, my children,” cried Father Mathew, when they reached the verge of the fire, “one shove more, and the work is done.",
      "from": 21,
      "from_label": "Chapter 21"
+    },
+    {
+     "name": "Rev. Sydney Smith",
+     "also": [],
+     "line": "The Rev. Sydney Smith—having voyaged across the Atlantic for that sole purpose—came up to the bonfire with a bitter grin and threw in certain repudiated bonds, fortified though they were with the broad seal of a sovereign state.",
+     "from": 21,
+     "from_label": "Chapter 21"
     }
    ]
   },
@@ -852,10 +864,9 @@
     {
      "name": "Annie Hovenden",
      "also": [
-      "Annie",
       "Miss Annie"
      ],
-     "line": "So Peter Hovenden and his daughter Annie plodded on without further conversation, until in a by-street of the town they found themselves passing the open door of a blacksmith’s shop.",
+     "line": "From one of these fits of torpor he was aroused by the entrance of Annie Hovenden, who came into the shop with the freedom of a customer, and also with something of the familiarity of a childish friend.",
      "from": 25,
      "from_label": "Chapter 25"
     },

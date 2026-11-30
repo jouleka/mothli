@@ -520,10 +520,15 @@
    "label": "Chapter 25",
    "people": [
     {
+     "name": "Miss Austen",
+     "also": [],
+     "line": "To Miss Austen, eldest daughter of the Rev. George Austen, this work is inscribed with all due respect by",
+     "from": 28,
+     "from_label": "Chapter 25"
+    },
+    {
      "name": "Rev. George Austen",
-     "also": [
-      "Miss Austen"
-     ],
+     "also": [],
      "line": "To Miss Austen, eldest daughter of the Rev. George Austen, this work is inscribed with all due respect by",
      "from": 28,
      "from_label": "Chapter 25"
@@ -714,6 +719,13 @@
      "from_label": "Chapter 29"
     },
     {
+     "name": "Miss Jane",
+     "also": [],
+     "line": "Lady Bridget Darkwood and her sister-in-law, Miss Jane are expected on Friday; and Colonel Seaton’s family will be with us next week.",
+     "from": 32,
+     "from_label": "Chapter 29"
+    },
+    {
      "name": "Lady Bridget",
      "also": [
       "Lady Bridget Darkwood"
@@ -895,10 +907,8 @@
      "from_label": "Chapter 32"
     },
     {
-     "name": "Miss Henrietta",
-     "also": [
-      "Henrietta"
-     ],
+     "name": "Henrietta",
+     "also": [],
      "line": "It is a month to day since I first beheld my lovely Henrietta, and the sacred anniversary must and shall be kept in a manner becoming the day—by writing to her.",
      "from": 35,
      "from_label": "Chapter 32"
@@ -921,6 +931,13 @@
      "name": "Mr Musgrove",
      "also": [],
      "line": "Mr Musgrove is so far from being poor that he has an estate of several hundreds an year which is capable of great Improvement, and an excellent House, though at Present it is not quite in repair.”",
+     "from": 35,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Miss Henrietta",
+     "also": [],
+     "line": "Angelic Miss Henrietta Heaven is my witness how ardently I do hope for the death of your villanous Uncle and his abandoned Wife, since my fair one will not consent to be mine till their decease has placed her in affluence above what my…",
      "from": 35,
      "from_label": "Chapter 32"
     },
@@ -992,9 +1009,14 @@
    "people": [
     {
      "name": "Colonel Martin",
-     "also": [
-      "Sir John Martin"
-     ],
+     "also": [],
+     "line": "Colonel Martin is the second son of the late Sir John Martin who died immensely rich, but bequeathing only one hundred thousand pound apeice to his three younger Children, left the bulk of his fortune, about eight Million to the present…",
+     "from": 39,
+     "from_label": "Chapter 36"
+    },
+    {
+     "name": "Sir John Martin",
+     "also": [],
      "line": "Colonel Martin is the second son of the late Sir John Martin who died immensely rich, but bequeathing only one hundred thousand pound apeice to his three younger Children, left the bulk of his fortune, about eight Million to the present…",
      "from": 39,
      "from_label": "Chapter 36"

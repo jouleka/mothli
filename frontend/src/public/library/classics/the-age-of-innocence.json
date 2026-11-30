@@ -47,8 +47,8 @@
     {
      "name": "Newland Archer",
      "also": [
-      "Mrs. Archer",
-      "Mrs. Newland Archer"
+      "Mrs. Newland Archer",
+      "Mrs. Archer"
      ],
      "line": "…at seven, alone with his mother and sister, and had lingered afterward over a cigar in the Gothic library with glazed black-walnut bookcases and finial-topped chairs which was the only room in the house where Mrs. Archer allowed smoking.",
      "from": 1,
@@ -64,8 +64,8 @@
     {
      "name": "Sillerton Jackson",
      "also": [
-      "Mr. Jackson",
-      "Mr. Sillerton Jackson"
+      "Mr. Sillerton Jackson",
+      "Mr. Jackson"
      ],
      "line": "The whole of the club turned instinctively, waiting to hear what the old man had to say; for old Mr. Jackson was as great an authority on \"family\" as Lawrence Lefferts was on \"form.",
      "from": 1,
@@ -127,12 +127,30 @@
    "label": "Chapter II",
    "people": [
     {
+     "name": "Madame Olenska",
+     "also": [],
+     "line": "Madame Olenska's pale and serious face appealed to his fancy as suited to the occasion and to her unhappy situation; but the way her dress (which had no tucker) sloped away from her thin shoulders shocked and troubled him.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Countess Olenska",
+     "also": [],
+     "line": "\"You know my niece Countess Olenska?",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
      "name": "Ellen Olenska",
-     "also": [
-      "Countess Olenska",
-      "Madame Olenska"
-     ],
+     "also": [],
      "line": "But they had; they undoubtedly had; for the low-toned comments behind him left no doubt in Archer's mind that the young woman was May Welland's cousin, the cousin always referred to in the family as \"poor Ellen Olenska.",
+     "from": 2,
+     "from_label": "Chapter II"
+    },
+    {
+     "name": "Miss Welland",
+     "also": [],
+     "line": "As he entered the box his eyes met Miss Welland's, and he saw that she had instantly understood his motive, though the family dignity which both considered so high a virtue would not permit her to tell him so.",
      "from": 2,
      "from_label": "Chapter II"
     },
@@ -174,7 +192,9 @@
     },
     {
      "name": "Mrs. Beaufort",
-     "also": [],
+     "also": [
+      "Mrs. Julius Beaufort"
+     ],
      "line": "But folly is as often justified of her children as wisdom, and two years after young Mrs. Beaufort's marriage it was admitted that she had the most distinguished house in New York.",
      "from": 3,
      "from_label": "Chapter III"
@@ -192,13 +212,6 @@
      "line": "He was definitely afraid that the Mingotts might be going too far; that, in fact, they might have Granny Mingott's orders to bring the Countess Olenska to the ball.",
      "from": 3,
      "from_label": "Chapter III"
-    },
-    {
-     "name": "Mrs. Julius Beaufort",
-     "also": [],
-     "line": "Mrs. Julius Beaufort, on the night of her annual ball, never failed to appear at the Opera; indeed, she always gave her ball on an Opera night in order to emphasise her complete superiority to household cares, and her possession of a staff…",
-     "from": 3,
-     "from_label": "Chapter III"
     }
    ]
   },
@@ -206,6 +219,13 @@
    "chapter": 4,
    "label": "Chapter IV",
    "people": [
+    {
+     "name": "Mr. Archer",
+     "also": [],
+     "line": "But it's the hand that sets off the ring, isn't it, my dear Mr. Archer?\" and she waved one of her tiny hands, with small pointed nails and rolls of aged fat encircling the wrist like ivory bracelets.",
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
     {
      "name": "Mrs. Lemuel Struthers",
      "also": [],
@@ -251,6 +271,13 @@
      "name": "Miss Sophy Jackson",
      "also": [],
      "line": "…the patience of a collector and the science of a naturalist; and his sister, Miss Sophy Jackson, who lived with him, and was entertained by all the people who could not secure her much-sought-after brother, brought home bits of minor…",
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Miss Archer",
+     "also": [],
+     "line": "\"Janey!\" said her mother; and Miss Archer blushed and tried to look audacious.",
      "from": 5,
      "from_label": "Chapter V"
     },
@@ -309,18 +336,20 @@
      "from_label": "Chapter VI"
     },
     {
+     "name": "Mr. Henry",
+     "also": [
+      "Henry"
+     ],
+     "line": "The double doors had solemnly reopened and between them appeared Mr. Henry van der Luyden, tall, spare and frock-coated, with faded fair hair, a straight nose like his wife's and the same look of frozen gentleness in eyes that were merely…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
      "name": "Adeline",
      "also": [],
      "line": "Therefore when a friendly summons came from Mrs. Archer, Mr. Jackson, who was a true eclectic, would usually say to his sister: \"I've been a little gouty since my last dinner at the Lovell Mingotts'—it will do me good to diet at Adeline's.\"",
      "from": 5,
      "from_label": "Chapter V"
-    },
-    {
-     "name": "Mr. Henry",
-     "also": [],
-     "line": "The double doors had solemnly reopened and between them appeared Mr. Henry van der Luyden, tall, spare and frock-coated, with faded fair hair, a straight nose like his wife's and the same look of frozen gentleness in eyes that were merely…",
-     "from": 7,
-     "from_label": "Chapter VII"
     },
     {
      "name": "Egmont",
@@ -405,6 +434,13 @@
      "name": "Mr. Welland",
      "also": [],
      "line": "He knew that Mr. Welland, who was behaving \"very handsomely,\" already had his eye on a newly built house in East Thirty-ninth Street.",
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Aunt Welland",
+     "also": [],
+     "line": "Aunt Welland put it in those very words when I tried....",
      "from": 9,
      "from_label": "Chapter IX"
     }
@@ -492,13 +528,10 @@
    "people": [
     {
      "name": "Ned Winsett",
-     "also": [
-      "Winsett",
-      "Mrs. Winsett"
-     ],
-     "line": "…and further down the dishevelled street Archer recognised a dilapidated wooden house, at the end of a paved path, in which a writer and journalist called Winsett, whom he used to come across now and then, had mentioned that he lived.",
-     "from": 9,
-     "from_label": "Chapter IX"
+     "also": [],
+     "line": "As he came out into the lobby Archer ran across his friend Ned Winsett, the only one among what Janey called his \"clever people\" with whom he cared to probe into things a little deeper than the average level of club and chop-house banter.",
+     "from": 14,
+     "from_label": "Chapter XIV"
     },
     {
      "name": "M. Perrichon",
@@ -511,6 +544,13 @@
      "name": "Mrs. Reggie",
      "also": [],
      "line": "He knew that Mrs. Reggie didn't object to her visitors' suddenly changing their minds, and that there was always a room to spare in her elastic house.",
+     "from": 14,
+     "from_label": "Chapter XIV"
+    },
+    {
+     "name": "Mrs. Winsett",
+     "also": [],
+     "line": "But it was just like Ellen, he felt, to have rushed in bareheaded, carrying the boy in her arms, and to have dazzled poor Mrs. Winsett into forgetting to ask who she was.",
      "from": 14,
      "from_label": "Chapter XIV"
     }
@@ -568,6 +608,13 @@
      "line": "Nastasia brought the tea, with handleless Japanese cups and little covered dishes, placing the tray on a low table.",
      "from": 9,
      "from_label": "Chapter IX"
+    },
+    {
+     "name": "Mr. Winsett",
+     "also": [],
+     "line": "But I see you do know Mr. Winsett.\"",
+     "from": 17,
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Mrs. Manson",
@@ -764,13 +811,6 @@
      "from_label": "Chapter XXI"
     },
     {
-     "name": "Miss Jackson",
-     "also": [],
-     "line": "\"It was odd, though, to preach about it on Thanksgiving,\" Miss Jackson opined; and her hostess drily rejoined: \"Oh, he means us to give thanks for what's left.\"",
-     "from": 26,
-     "from_label": "Chapter XXVI"
-    },
-    {
      "name": "Dr. Ashmore",
      "also": [],
      "line": "Dr. Ashmore, the new Rector of St. Matthew's, had been chosen because he was very \"advanced\": his sermons were considered bold in thought and novel in language.",
@@ -850,6 +890,15 @@
      "name": "Bill",
      "also": [],
      "line": "…the future of the children: the studies of Dallas and his young brother Bill, Mary's incurable indifference to \"accomplishments,\" and passion for sport and philanthropy, and the vague leanings toward \"art\" which had finally landed…",
+     "from": 34,
+     "from_label": "Chapter XXXIV"
+    },
+    {
+     "name": "Fanny Beaufort",
+     "also": [
+      "Miss Fanny Beaufort"
+     ],
+     "line": "They would have lots of other \"times\" after Dallas's marriage, his father was sure; for the two were born comrades, and Fanny Beaufort, whatever one might think of her, did not seem likely to interfere with their intimacy.",
      "from": 34,
      "from_label": "Chapter XXXIV"
     },

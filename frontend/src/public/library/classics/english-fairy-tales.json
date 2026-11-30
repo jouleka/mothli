@@ -433,17 +433,6 @@
      "from_label": "Chapter 32"
     },
     {
-     "name": "Mr. Whittington",
-     "also": [
-      "Whittington",
-      "Sir Richard Whittington",
-      "Sir Richard"
-     ],
-     "line": "The captain jumped for joy; he remembered poor Whittington and his cat, and told the king he had a creature on board the ship that would despatch all these vermin immediately.",
-     "from": 32,
-     "from_label": "Chapter 32"
-    },
-    {
      "name": "Lord Mayor",
      "also": [],
      "line": "“Turn again, Whittington, Thrice Lord Mayor of London.”",
@@ -458,9 +447,25 @@
      "from_label": "Chapter 32"
     },
     {
+     "name": "Mr. Whittington",
+     "also": [],
+     "line": "As soon as the merchant heard this, he called out to his servants: “Go send him in, and tell him of his fame; Pray call him Mr. Whittington by name.”",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
      "name": "Miss Puss",
      "also": [],
      "line": "We must now follow Miss Puss to the coast of Africa.",
+     "from": 32,
+     "from_label": "Chapter 32"
+    },
+    {
+     "name": "Sir Richard Whittington",
+     "also": [
+      "Sir Richard"
+     ],
+     "line": "The figure of Sir Richard Whittington with his cat in his arms, carved in stone, was to be seen till the year 1780 over the archway of the old prison of Newgate, which he built for criminals.",
      "from": 32,
      "from_label": "Chapter 32"
     },

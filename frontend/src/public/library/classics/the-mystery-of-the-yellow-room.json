@@ -42,19 +42,21 @@
    "people": [
     {
      "name": "Mademoiselle Stangerson",
-     "also": [
-      "Professor Stangerson",
-      "Monsieur Stangerson"
-     ],
+     "also": [],
      "line": "On that night, while the master was working in his laboratory, an attempt was made to assassinate Mademoiselle Stangerson, who was sleeping in a chamber adjoining this laboratory.",
      "from": 1,
      "from_label": "Chapter I"
     },
     {
+     "name": "Monsieur Stangerson",
+     "also": [],
+     "line": "Mademoiselle Stangerson had worked with her father up to midnight; when the twelve strokes of midnight had sounded by the cuckoo-clock in the laboratory, she rose, kissed Monsieur Stangerson and bade him good-night.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
      "name": "Daddy Jacques",
-     "also": [
-      "Jacques"
-     ],
+     "also": [],
      "line": "We have, at least, been able to interview Daddy Jacques—as he is called in the country—an old servant in the Stangerson family.",
      "from": 1,
      "from_label": "Chapter I"
@@ -63,6 +65,13 @@
      "name": "de Marquet",
      "also": [],
      "line": "Finally, we have waited in a roadside inn, not far from the gate of the château, for the departure of Monsieur de Marquet, the magistrate of Corbeil.",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Professor Stangerson",
+     "also": [],
+     "line": "Already, at that time, the learned world was deeply interested in the labours of Professor Stangerson and his daughter.",
      "from": 1,
      "from_label": "Chapter I"
     },
@@ -121,6 +130,26 @@
      "line": "Having thus reassured his chief, Monsieur Maleine, with a discreet movement of the head, drew Monsieur de Marquet’s attention to us.",
      "from": 3,
      "from_label": "Chapter III"
+    },
+    {
+     "name": "Monsieur Marquet",
+     "also": [],
+     "line": "Monsieur Marquet was beginning to be a “noble old gentleman.",
+     "from": 3,
+     "from_label": "Chapter III"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "label": "Chapter IV",
+   "people": [
+    {
+     "name": "William Stangerson",
+     "also": [],
+     "line": "She was exceedingly pretty, having at once the Parisian grace of her mother, who had died in giving her birth, and all the splendour, all the riches of the young American blood of her parental grandfather, William Stangerson.",
+     "from": 4,
+     "from_label": "Chapter IV"
     }
    ]
   },
@@ -172,6 +201,13 @@
      "line": "“I ought not to allow anybody to enter, Monsieur Robert, but of course the order does not apply to you.",
      "from": 6,
      "from_label": "Chapter VI"
+    },
+    {
+     "name": "Monsieur Jacques",
+     "also": [],
+     "line": "“Excuse me, Monsieur Jacques, one question before anything else,” said Rouletabille.",
+     "from": 6,
+     "from_label": "Chapter VI"
     }
    ]
   },
@@ -189,14 +225,32 @@
    ]
   },
   {
+   "chapter": 8,
+   "label": "Chapter VIII",
+   "people": [
+    {
+     "name": "M. Stangerson",
+     "also": [],
+     "line": "“M. Stangerson.",
+     "from": 8,
+     "from_label": "Chapter VIII"
+    }
+   ]
+  },
+  {
    "chapter": 10,
    "label": "Chapter X",
    "people": [
     {
+     "name": "Madame Mathieu",
+     "also": [],
+     "line": "“How is Madame Mathieu?”",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
      "name": "Daddy Mathieu",
-     "also": [
-      "Madame Mathieu"
-     ],
+     "also": [],
      "line": "As the Green Man entered, Daddy Mathieu had started violently; but visibly mastering himself he said:—",
      "from": 10,
      "from_label": "Chapter X"
@@ -291,8 +345,8 @@
     {
      "name": "Arthur Rance",
      "also": [
-      "Mr. Arthur Rance",
-      "Monsieur Arthur Rance"
+      "Monsieur Arthur Rance",
+      "Mr. Arthur Rance"
      ],
      "line": "My young friend asked them at what hour Mr. Arthur Rance had arrived.",
      "from": 19,
@@ -304,6 +358,13 @@
    "chapter": 24,
    "label": "Chapter XXIV",
    "people": [
+    {
+     "name": "Daddy Bernier",
+     "also": [],
+     "line": "By its light we saw Daddy Bernier with his gun on the threshold of the donjon door.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
     {
      "name": "Monsieur Rance",
      "also": [],

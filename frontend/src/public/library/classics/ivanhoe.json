@@ -61,7 +61,6 @@
     {
      "name": "Dr Jonas Dryasdust",
      "also": [
-      "Miss Dryasdust",
       "Dr Dryasdust"
      ],
      "line": "…the contrary, I fear I shall incur the censure of presumption in placing the venerable name of Dr Jonas Dryasdust at the head of a publication, which the more grave antiquary will perhaps class with the idle novels and romances of the day.",
@@ -123,6 +122,13 @@
      "line": "They may be chiefly found in the singular Anglo-Norman MS., which Sir Arthur Wardour preserves with such jealous care in the third drawer of his oaken cabinet, scarcely allowing any one to touch it, and being himself not able to read one…",
      "from": 1,
      "from_label": "Chapter 1"
+    },
+    {
+     "name": "Miss Dryasdust",
+     "also": [],
+     "line": "My respectful compliments attend Miss Dryasdust; I endeavoured to match the spectacles agreeable to her commission, during my late journey to London, and hope she has received them safe, and found them satisfactory.",
+     "from": 1,
+     "from_label": "Chapter 1"
     }
    ]
   },
@@ -172,13 +178,6 @@
    "label": "Chapter II",
    "people": [
     {
-     "name": "Templar",
-     "also": [],
-     "line": "“Prior Aymer,” said the Templar, “you are a man of gallantry, learned in the study of beauty, and as expert as a troubadour in all matters concerning the ‘arrets’ of love; but I shall expect much beauty in this celebrated Rowena to…",
-     "from": 3,
-     "from_label": "Chapter II"
-    },
-    {
      "name": "Lady Rowena",
      "also": [
       "Rowena"
@@ -190,8 +189,7 @@
     {
      "name": "Prior Aymer",
      "also": [
-      "Prior",
-      "Aymer"
+      "Prior"
      ],
      "line": "The monk he instantly knew to be the Prior of Jorvaulx Abbey, well known for many miles around as a lover of the chase, of the banquet, and, if fame did him not wrong, of other worldly pleasures still more inconsistent with his monastic…",
      "from": 3,
@@ -247,6 +245,13 @@
      "from_label": "Chapter 2"
     },
     {
+     "name": "Sir Templar",
+     "also": [],
+     "line": "“Sir Templar,” said he, “the cheeks of our Saxon maidens have seen too little of the sun to enable them to bear the fixed glance of a crusader.”",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
      "name": "Oswald",
      "also": [],
      "line": "“The Prior Aymer!” repeated Cedric, looking to Oswald, “the brother, if I mistake not, of Giles de Mauleverer, now lord of Middleham?”",
@@ -288,6 +293,20 @@
      "name": "Pilgrim",
      "also": [],
      "line": "“Second to NONE,” said the Pilgrim, who had stood near enough to hear, and had listened to this conversation with marked impatience.",
+     "from": 6,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Knight Templar",
+     "also": [],
+     "line": "The appearance of the Knight Templar was also changed; and, though less studiously bedecked with ornament, his dress was as rich, and his appearance far more commanding, than that of his companion.",
+     "from": 5,
+     "from_label": "Chapter IV"
+    },
+    {
+     "name": "Father Aymer",
+     "also": [],
+     "line": "“Good Father Aymer,” said the Saxon, “be it known to you, I care not for those over-sea refinements, without which I can well enough take my pleasure in the woods.",
      "from": 6,
      "from_label": "Chapter V"
     },
@@ -1098,8 +1117,8 @@
     {
      "name": "Conrade Mont-Fitchet",
      "also": [
-      "Conrade",
-      "Mont-Fitchet"
+      "Mont-Fitchet",
+      "Conrade"
      ],
      "line": "“Conrade,” said the Grand Master, “dear companion of my battles and my toils, to thy faithful bosom alone I can confide my sorrows.",
      "from": 36,
@@ -1404,18 +1423,16 @@
    "label": "Chapter 50",
    "people": [
     {
-     "name": "Mr Allan",
-     "also": [
-      "Master Allan Stewart"
-     ],
-     "line": "“Master Allan Stewart, friend to Captain James Stewart of Cardonall, by means of the Queen’s corrupted court, obtained the Abbey of Crossraguel.",
+     "name": "Bargany",
+     "also": [],
+     "line": "The said Mr Allan being in company with the Laird of Bargany, (also a Kennedy,) was, by the Earl and his friends, enticed to leave the safeguard which he had with the Laird, and come to make good cheer with the said Earl.",
      "from": 50,
      "from_label": "Chapter 50"
     },
     {
-     "name": "Bargany",
+     "name": "Mr Allan",
      "also": [],
-     "line": "The said Mr Allan being in company with the Laird of Bargany, (also a Kennedy,) was, by the Earl and his friends, enticed to leave the safeguard which he had with the Laird, and come to make good cheer with the said Earl.",
+     "line": "…in Maybole with Thomas Kennedie, uncle to the said Earl; after which the said Mr Allan passed, with quiet company, to visit the place and bounds of Crossraguel, [his abbacy,] of which the said Earl being surely advertised, determined to…",
      "from": 50,
      "from_label": "Chapter 50"
     },
@@ -1432,6 +1449,13 @@
      "name": "Queen Mary",
      "also": [],
      "line": "But, in fact, an instance of similar barbarity is to be found nearer home, and occurs in the annals of Queen Mary’s time, containing so many other examples of atrocity.",
+     "from": 50,
+     "from_label": "Chapter 50"
+    },
+    {
+     "name": "Master Allan Stewart",
+     "also": [],
+     "line": "“Master Allan Stewart, friend to Captain James Stewart of Cardonall, by means of the Queen’s corrupted court, obtained the Abbey of Crossraguel.",
      "from": 50,
      "from_label": "Chapter 50"
     },
