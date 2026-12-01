@@ -441,6 +441,27 @@ def test_a_new_native_sign_in_revokes_the_token_it_presents(hosted: App) -> None
                           ).status_code == 200
 
 
+def test_a_token_of_another_account_presented_with_a_sign_in_is_ignored_not_ended(
+        hosted: App) -> None:
+    """A sign-in to account B that presents account A's token (an app bug, or a token copied
+    from elsewhere) must not sign A out: only the same account's presented token is ended."""
+    hosted.web("google-oauth2|made-up-a")
+    hosted.web("google-oauth2|made-up-b")
+    first, second = Native(hosted), Native(hosted)
+    assert first.sign_in("google-oauth2|made-up-a").status_code == 200
+    token_a = first.token
+    started = second.start()
+    signed_in = second.post_session(started, hosted.id_token(subject="google-oauth2|made-up-b",
+                                                             nonce=started["nonce"]),
+                                    Authorization="Bearer " + token_a)
+    assert signed_in.status_code == 200
+    owners = {name: first.client.get("/api/auth/session", headers=first.headers(token)).json()
+              ["user"]["id"] for name, token in (("a", token_a), ("b", signed_in.json()["token"]))}
+    assert owners["a"] != owners["b"]
+    assert _count(hosted.database, "SELECT count(*) FROM sessions WHERE revoked_at IS NULL "
+                  "AND client_kind = 'ios'") == 2
+
+
 def test_native_sessions_expire_when_idle_and_at_their_absolute_life(hosted: App) -> None:
     hosted.web("google-oauth2|made-up-8")
     idle, busy = Native(hosted), Native(hosted)
