@@ -5,6 +5,11 @@ import type {
   ReaderMark,
   ReaderMarkAnchor,
 } from "../api";
+import { browserStore } from "./browserStore";
+import type { KeyValueStore } from "./core/ports";
+import { randomUuid } from "./uuid";
+
+// Local mode's marks are kept in this browser's `localStorage` unless a host passes its own store.
 
 const key = (bookId: string) => `rc:reader-marks:${bookId}`;
 
@@ -15,23 +20,24 @@ export function visibleReaderMarks(marks: ReaderMark[], bookmark: number): Reade
 export function readLocalReaderMarks(
   bookId: string,
   bookmark = Number.MAX_SAFE_INTEGER,
+  store: KeyValueStore = browserStore,
 ): ReaderMark[] {
   try {
-    const value = JSON.parse(localStorage.getItem(key(bookId)) ?? "[]") as unknown;
+    const value = JSON.parse(store.getItem(key(bookId)) ?? "[]") as unknown;
     return Array.isArray(value) ? visibleReaderMarks(value as ReaderMark[], bookmark) : [];
   } catch {
     return [];
   }
 }
 
-export function writeLocalReaderMarks(bookId: string, marks: ReaderMark[]): void {
-  localStorage.setItem(key(bookId), JSON.stringify(marks));
+export function writeLocalReaderMarks(bookId: string, marks: ReaderMark[], store: KeyValueStore = browserStore): void {
+  store.setItem(key(bookId), JSON.stringify(marks));
 }
 
 function base(anchor: ReaderMarkAnchor) {
   const timestamp = new Date().toISOString();
   return {
-    id: crypto.randomUUID(),
+    id: randomUuid(),
     anchor,
     version: 1,
     created_at: timestamp,

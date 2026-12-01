@@ -1,4 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { browserStore } from "./browserStore";
+import type { KeyValueStore } from "./core/ports";
 
 export const WELCOME_BACK_GAP_MS = 4 * 60 * 60 * 1000; // ~4h — a return after a real break, not a blink
 
@@ -9,8 +11,10 @@ export type WelcomeBack = { lastChapter: number; awayMs: number };
  * framing; any interaction (a page turn = a bookmark change, or an explicit dismiss) steps it out of
  * the way and the flowing view resumes. Reuses the flowing recap — no new backend, a presentation
  * moment only. The gap is measured PER BOOK and re-armed when the book changes. Degrades silently
- * where localStorage is unavailable (private mode): it simply never fires. */
-export function useWelcomeBack(bookId: string, bookmark: number | null) {
+ * where localStorage is unavailable (private mode): it simply never fires. The store is this
+ * browser's `localStorage` unless a host passes its own (review R10); it is read when used, so pass
+ * the same store on every render. */
+export function useWelcomeBack(bookId: string, bookmark: number | null, store: KeyValueStore = browserStore) {
   const [welcomeBack, setWelcomeBack] = useState<WelcomeBack | null>(null);
   const decidedFor = useRef<string | null>(null); // the bookId we've already run the gap-check for
   const suppressNextWrite = useRef(false); // reset should remain a fresh local visit
@@ -22,7 +26,7 @@ export function useWelcomeBack(bookId: string, bookmark: number | null) {
       decidedFor.current = bookId;
       let prior: { t?: unknown } | null = null;
       try {
-        const raw = localStorage.getItem(key);
+        const raw = store.getItem(key);
         if (raw) prior = JSON.parse(raw);
       } catch {
         prior = null;
@@ -36,8 +40,8 @@ export function useWelcomeBack(bookId: string, bookmark: number | null) {
     try {
       if (suppressNextWrite.current) {
         suppressNextWrite.current = false;
-        localStorage.removeItem(key);
-      } else localStorage.setItem(key, JSON.stringify({ t: Date.now(), bm: bookmark }));
+        store.removeItem(key);
+      } else store.setItem(key, JSON.stringify({ t: Date.now(), bm: bookmark }));
     } catch {
       /* localStorage unavailable — welcome-back simply never fires */
     }
@@ -48,7 +52,7 @@ export function useWelcomeBack(bookId: string, bookmark: number | null) {
     suppressNextWrite.current = true;
     setWelcomeBack(null);
     try {
-      localStorage.removeItem(`rc:lastSeen:${bookId}`);
+      store.removeItem(`rc:lastSeen:${bookId}`);
     } catch {
       // localStorage unavailable
     }

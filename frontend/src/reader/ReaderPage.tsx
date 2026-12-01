@@ -7,10 +7,8 @@
 import { type CSSProperties, useCallback, useEffect, useRef, useState } from "react";
 import {
   api,
-  ApiError,
   type HighlightMark,
   type Manifest,
-  type Position,
   type PutPosition,
   type ReaderMark,
   type ReaderMarkAnchor,
@@ -30,44 +28,24 @@ import "./reader.css";
 import "./panels.css";
 import { keptPasses, keptReplyShown, readSavedReplies, writeSavedReplies, type SavedCompanionReply } from "./companionNotes";
 import "./simple-reader.css";
-import { admitRelocation, arrowPagingBlocked, jumpsAhead } from "./guard";
+import { arrowPagingBlocked } from "./guard";
 import { JumpNote } from "./JumpNote";
-import { PagesRead } from "./pagesRead";
 import { watchMemory } from "./memoryCatchUp";
 import { ImportOffer } from "./ImportOffer";
-import {
-  buildSectionAtomMap,
-  finalPageOffset,
-  normalizeHref,
-  offsetForAtom,
-} from "./offset";
-import { nextPositionClientSequence, positionClientId } from "./positionClient";
 import { ReaderControls } from "./ReaderControls";
 import { ReaderTTS } from "./ReaderTTS";
 import { ReaderNavigation } from "./BookNavigation";
 import { ReaderMarks, type ReaderSelection } from "./ReaderMarksPanel";
 import { SelectionAssistant } from "./SelectionAssistant";
+import type { ReaderTocItem } from "./readerNavigation";
 import {
-  mapReaderToc,
-  tocAtomForHref,
-  type EpubTocItem,
-  type ReaderSearchExcerpt,
-  type ReaderSearchResult,
-  type ReaderTocItem,
-} from "./readerNavigation";
-import {
-  applyReaderPreferences,
-  bindReaderMotion,
-  cacheReaderPreferences,
-  normalizeReaderPreferences,
   readCachedReaderPreferences,
-  ReaderPreferenceSaver,
   type PreferenceSaveStatus,
   type ReaderPreferences,
   withAppTheme,
 } from "./readerPreferences";
-import { PositionReporter, type PendingPosition, type PositionSyncState } from "./reporter";
-import { atomAtRange, pageAnchor, ReadFrontierReporter } from "./readFrontier";
+import type { PositionSyncState } from "./reporter";
+import type { pageAnchor } from "./readFrontier";
 import { chapterCount, chapterLine, chapterNumber, chaptersFinished, finishedNoteFor } from "./chapterPlace";
 import { StartOverNote } from "./StartOverNote";
 import { StartingPlace, type StartingChapter } from "./StartingPlace";
@@ -75,22 +53,12 @@ import { useWelcomeBack } from "./welcomeBack";
 import { useCompactReaderShell } from "./mobileShell";
 import { sceneCFI } from "./characterScene";
 import type { LocatedScene, SceneLookup } from "./LastScene";
-import { listenForReaderPress, reportReaderPagePress } from "./readerPagePress";
+import { listenForReaderPress } from "./readerPagePress";
 import { ScenePage } from "./ScenePage";
 import { NameCard } from "./NameCard";
-import { forgetLastPassage, minutesLeftLabel, saveLastPassage } from "./lastPassage";
-import { buildNameMatcher, markNames, nameAtPoint, rectInTopWindow, type NameIndex, type NameMatcher, type TapRect } from "./nameTaps";
+import { minutesLeftLabel } from "./lastPassage";
+import type { TapRect } from "./nameTaps";
 import type { EntityId, GraphNode } from "../api";
-import {
-  HIGHLIGHT_COLORS,
-  localAnnotation,
-  localBookmark,
-  localHighlight,
-  readLocalReaderMarks,
-  visibleReaderMarks,
-  writeLocalReaderMarks,
-} from "./readerMarks";
-import type { FoliateTTS } from "./tts";
 import { Icon } from "../ui/Icon";
 import { Button } from "../ui/Button";
 import { presentationFor } from "./bookProfile";
@@ -98,87 +66,16 @@ import {
   activeOfflineOwner,
   BOOK_GONE_EVENT,
   BOOK_REMOVED_KEY,
-  flushOfflineMutations,
   forgetBookOnDevice,
-  queuePosition,
 } from "../pwa/offline";
-
-type FoliateView = HTMLElement & {
-  open: (book: unknown) => Promise<void>;
-  goTo: (target: number | string) => Promise<void>;
-  select: (target: string) => Promise<void>;
-  getCFI: (index: number, range?: Range) => string;
-  addAnnotation: (annotation: {
-    value: string;
-    color: string;
-    note?: string;
-  }) => Promise<unknown>;
-  deleteAnnotation: (annotation: {
-    value: string;
-    color: string;
-    note?: string;
-  }) => Promise<unknown>;
-  deselect: () => void;
-  goToFraction: (f: number) => Promise<void>;
-  init: (opts: { lastLocation?: string }) => Promise<void>;
-  prev: () => Promise<void>;
-  next: () => Promise<void>;
-  initTTS: (
-    granularity?: "word" | "sentence",
-    highlight?: (range: Range) => void,
-  ) => Promise<void>;
-  tts: FoliateTTS | null;
-  search: (options: {
-    query: string;
-    index?: number;
-    draw?: () => SVGElement;
-  }) => AsyncGenerator<
-    | string
-    | {
-        cfi?: string;
-        excerpt?: ReaderSearchExcerpt;
-        progress?: number;
-        subitems?: { cfi: string; excerpt: ReaderSearchExcerpt }[];
-      }
-  >;
-  clearSearch: () => void;
-  getTOCItemOf: (target: string) => Promise<EpubTocItem | undefined>;
-  resolveNavigation: (target: string) => { index: number } | undefined;
-  history: {
-    back: () => void;
-    forward: () => void;
-    canGoBack: boolean;
-    canGoForward: boolean;
-    addEventListener: (name: "index-change", listener: () => void) => void;
-    removeEventListener: (name: "index-change", listener: () => void) => void;
-  };
-  renderer: {
-    pages?: number;
-    page?: number;
-    setStyles?: (styles: string) => void;
-    scrollToAnchor?: (range: Range, smooth?: boolean) => void;
-  } & HTMLElement;
-  book: { sections: { id: string; createDocument(): Promise<Document> }[]; toc?: EpubTocItem[] | null };
-};
+import { createReaderCore, startingPlaceKey, type OpeningStage, type ReaderCore, type ReaderUi } from "./core";
+import { webReaderPorts } from "./core/web";
 
 /** Said when the book is not on the reader's shelf: removed (here, in another tab, or on another
  * device), or a link to a book that was never theirs. Both modes. */
 export const BOOK_GONE_TITLE = "I can’t find this book on your shelf.";
 export const BOOK_GONE_LINE =
   "It may have been removed, here or on another device. Your other books are waiting for you.";
-
-/** Where this device remembers that the first-open question was answered for a book. */
-const startingPlaceKey = (bookId: string) => `rc:starting-place-asked:${bookId}`;
-
-/** The contents entry that opens exactly the piece at ``atom`` (0-based), if there is one. */
-function findTocHref(items: ReaderTocItem[], atom: number): string | null {
-  for (const item of items) {
-    if (item.atom === atom && item.href) return item.href;
-    const child = findTocHref(item.children, atom);
-    if (child) return child;
-  }
-  return null;
-}
 
 /** The name a saved book file gets: its title, as a file name every system accepts. */
 export function bookFileName(title: string): string {
@@ -214,7 +111,6 @@ export function ReaderPage({
 }) {
   const holder = useRef<HTMLDivElement>(null);
   const gridRef = useRef<HTMLDivElement>(null);
-  const viewRef = useRef<FoliateView | null>(null);
   const [manifest, setManifest] = useState<Manifest | null>(null);
   const [title, setTitle] = useState("");
   const [pos, setPos] = useState<PutPosition | null>(null);
@@ -266,8 +162,6 @@ export function ReaderPage({
   // again, and sees (quietly) which step it stopped at. A retry after a stall while finding the
   // saved page opens at the start of that chapter instead of the exact spot.
   const [stuck, setStuck] = useState<{ stage: OpeningStage; error: string | null } | null>(null);
-  const openingStageRef = useRef<OpeningStage>("fetching");
-  const fromChapterStartRef = useRef(false);
   const [sourceReturn, setSourceReturn] = useState<{cfi:string; destination:"mothli"|"notebook"} | null>(null);
   const [notebookOpenRequest, setNotebookOpenRequest] = useState(0);
   // Which part of the Notebook a request opens on: Mothli's kept replies, after keeping one.
@@ -348,20 +242,12 @@ export function ReaderPage({
     href: string;
     chapter: number;
   } | null>(null);
-  const reporterRef = useRef<PositionReporter | null>(null);
-  const preferenceSaverRef = useRef<ReaderPreferenceSaver | null>(null);
-  const preferencesRef = useRef(preferences);
-  const sectionAtomRef = useRef<number[]>([]);
-  const marksRef = useRef<ReaderMark[]>([]);
   // Tap a name in the text: the cast known up to the reader's frontier, and where it appears on
   // each loaded page. Kept outside the EPUB DOM so positions and highlights are untouched.
   const [cast, setCast] = useState<GraphNode[]>([]);
   const sourceFile = useRef<File | null>(null);
   const [scenePage, setScenePage] = useState<{ result: LocatedScene; scope: string } | null>(null);
   const [nameCard, setNameCard] = useState<{ person: GraphNode; anchor: TapRect; calledAs: string; before: ReturnType<typeof pageAnchor> } | null>(null);
-  const castRef = useRef<GraphNode[]>([]);
-  const nameMatcherRef = useRef<NameMatcher>(buildNameMatcher([]));
-  const nameDocsRef = useRef(new Map<Document, NameIndex>());
   const settingsMenu = useRef<HTMLDetailsElement>(null);
   useEffect(() => {
     const stopListening = listenForReaderPress((event) => {
@@ -400,34 +286,12 @@ export function ReaderPage({
       /* optional preference */
     }
   };
-  const localMarksRef = useRef<ReaderMark[]>([]);
-  const hostedMarksRef = useRef(true);
-  const lastAtomRef = useRef(0); // atom of the last accepted report (follows the reader backward)
-  const maxAtomRef = useRef(0); // furthest atom ever accepted (returning there is never a jump)
-  const allowJumpRef = useRef(false); // set by an explicit confirmation, spent by one relocation
-  // The chapter counter as the server last said it: how many pieces of the book are finished,
-  // so also the 0-based index of the first one that is not.
-  const finishedRef = useRef(0);
-  const manifestBmRef = useRef(0); // bookmark the current manifest labels were clamped at
-  const positionEpochRef = useRef(0); // invalidates delayed reports from an earlier reading pass
-  const positionVersionRef = useRef(0); // optimistic clock returned by the hosted merge protocol
-  const positionReportingPausedRef = useRef(false); // the reset decision freezes old relocations
-  const visibleRangeRef = useRef<Range | null>(null); // Foliate's exact current viewport anchor for TTS
   const [readFrontier, setReadFrontier] = useState<ReadFrontier | null>(null);
-  const readReporterRef = useRef<ReadFrontierReporter | null>(null);
-  const pagesReadRef = useRef<PagesRead | null>(null); // which pages Mothli may count as read
   const [mapped, setMapped] = useState(false); // the server keeps a read map for this book
-  const mappedRef = useRef(false); // the same, for the page-turn handler
   const [readShare, setReadShare] = useState<Record<number, number>>({}); // by 0-based chapter index
   const [readOffer, setReadOffer] = useState<ReadOffer | null>(null);
   // A book with nothing read in it, opened here for the first time: ask once where the reader is.
   const [askStart, setAskStart] = useState(false);
-  // The chapter counter as far as the reader's own word moved it ("I've read up to here", the
-  // first-open question, the contents list). Chapters counted that way are not celebrated: the
-  // "That's ... done!" and milestone notes are for reading. Infinity while such a word is on
-  // its way, so a page report that lands first is quiet too.
-  const toldThroughRef = useRef(-1);
-  const lastSeenBookmark = useRef<number | null>(null);
   const bookIdNow = useRef(bookId);
   bookIdNow.current = bookId;
   // The Notebook shows a kept reply only while what it was written from still counts as read,
@@ -445,129 +309,52 @@ export function ReaderPage({
   // Bumped whenever the reader changes what counts as read by hand. The server shows or hides
   // earlier turns of the conversation by what is read, so the chat panel asks for it again.
   const [readVersion, setReadVersion] = useState(0);
-  const refreshReadShare = useCallback(async () => {
-    setReadVersion((version) => version + 1);
-    try {
-      const map = await api.readMap?.(bookId);
-      if (map) setReadShare(Object.fromEntries(map.chapters.map((chapter) => [chapter.atom - 1, chapter.read])));
-      // What counts as read decides which chapter titles the contents list may show.
-      setManifest(await api.manifest(bookId));
-    } catch {
-      /* The contents list simply shows no read marks. */
-    }
-    try {
-      // Saying chapters were read moves the chapter counter without a page turn: take the new
-      // counter now, and refresh the cast and recap as those chapters are extracted.
-      const fresh = await api.position(bookId);
-      if (fresh.position_epoch === positionEpochRef.current) {
-        toldThroughRef.current = fresh.bookmark;
-        setPos((current) => (current ? { ...current, bookmark: fresh.bookmark,
-                                          ingest_progress: fresh.ingest_progress } : current));
+  // The reader core (reader/core, reader-webview.md 4.3): the book page's engine and the reading
+  // session, one pair per book (core/README.md, "Lifecycle"); the app also keys this page by book
+  // (main.tsx). It reaches this screen only through these setters and refs, which never change.
+  const coreRef = useRef<ReaderCore | null>(null);
+  if (coreRef.current?.session.bookId !== bookId) {
+    const ui: ReaderUi = {
+      setReaderReady, setFatal, setGone, setStuck,
+      keepSourceFile: (file) => { sourceFile.current = file as File; },
+      setTitle, setManifest, setPos, setReadFrontier, setSyncState, setPreferences, setPreferenceStatus,
+      setMarks, setMarksStatus, setToc, setCurrentAtom, setCurrentAnchor, setMinutesLeft, setFinishCandidate,
+      setHistoryState, setPendingJump, setSelection: setReaderSelection, setNameCard, setMapped, setReadShare,
+      setReadOffer, setAskStart,
+      reopen: () => setLoadAttempt((attempt) => attempt + 1),
+      readingDay: () => setStreak(recordReadingDay()),
+      readChanged: () => setReadVersion((version) => version + 1),
+      watchMemory: (book, bookmark) => {
         stopMemoryWatch.current?.();
-        stopMemoryWatch.current = watchMemory(bookId, fresh.bookmark, () => setMemoryRefresh((n) => n + 1));
-      }
-    } catch {
-      /* The views catch up at the next page turn. */
-    } finally {
-      // Never left waiting: whatever the counter says now came from the reader's word.
-      if (toldThroughRef.current === Infinity) toldThroughRef.current = lastSeenBookmark.current ?? -1;
-    }
-  }, [bookId]);
+        stopMemoryWatch.current = watchMemory(book, bookmark, () => setMemoryRefresh((n) => n + 1));
+      },
+      hideConversation: () => askSessionRef.current?.hide(),
+      pageKey: (event) => shortcutRef.current(event),
+    };
+    coreRef.current = createReaderCore(webReaderPorts(ui), bookId, preferences, () => holder.current);
+  }
+  const { session, engine } = coreRef.current;
+  const readingState = session.state;
+  const refreshReadShare = useCallback(() => session.refreshReadShare(), [session]);
   /** Say chapters were read, by the read map's own route. The counter it moves is not celebrated. */
-  const tellRead = useCallback(async (atoms: number[], source: "told" | "import" = "told") => {
-    toldThroughRef.current = Infinity;
-    try {
-      await api.readChapters?.(bookId, atoms, true, source);
-    } catch (error) {
-      toldThroughRef.current = lastSeenBookmark.current ?? -1;
-      throw error;
-    }
-  }, [bookId]);
-  const markRead = useCallback(async (atom: number, read: boolean) => {
-    // "I haven't read this": the conversation leaves the screen now, whether or not the chat
-    // panel is open, and comes back from the server with only the turns it still shows.
-    if (!read) askSessionRef.current?.hide();
-    // Kept replies about this chapter leave the Notebook now too, not once the map is back.
-    if (!read) setReadShare((shares) => (atom in shares ? { ...shares, [atom]: 0 } : shares));
-    try {
-      if (read) await tellRead([atom + 1]);
-      else await api.readChapters?.(bookId, [atom + 1], read);
-    } finally {
-      await refreshReadShare();
-    }
-  }, [bookId, refreshReadShare, tellRead]);
+  const tellRead = useCallback(
+    (atoms: number[], source: "told" | "import" = "told") => session.tellRead(atoms, source),
+    [session],
+  );
+  const markRead = useCallback((atom: number, read: boolean) => session.markRead(atom, read), [session]);
   const answerOffer = useCallback(async (accept: boolean) => {
     const offer = readOffer;
     setReadOffer(null);
     if (!offer) return;
-    try {
-      // Declining is remembered on this device; the offer also ends once anything is read here.
-      if (accept) await tellRead(offer.atoms, offer.kind === "skipped" ? "told" : "import");
-      else if (offer.kind === "skipped") {
-        // "I skipped them" is remembered for these chapters, so Mothli does not ask again.
-        const key = `rc:skipped-declined:${bookId}`;
-        const before: number[] = JSON.parse(localStorage.getItem(key) ?? "[]");
-        localStorage.setItem(key, JSON.stringify([...new Set([...before, ...offer.atoms])]));
-      } else localStorage.setItem(`rc:read-offer-declined:${bookId}`, "yes");
-    } catch {
-      /* Storage or the network failed; the reader can still use "I've read this" in contents. */
-    }
-    if (accept) await refreshReadShare();
-  }, [bookId, readOffer, refreshReadShare, tellRead]);
-  const readAnchorRef = useRef<((edge: "start" | "end") => ReturnType<typeof pageAnchor>) | null>(null);
-
-  const prepareReadContext = useCallback(async () => {
-    if (positionReportingPausedRef.current) throw new Error("Finish changing the reading pass first.");
-    await reporterRef.current?.flushAndWait();
-    const anchor = readAnchorRef.current?.("end");
-    if (anchor) readReporterRef.current?.schedule(anchor);
-    await readReporterRef.current?.flush();
-    try {
-      // The reader is asking about the page in front of them, so it counts as read now.
-      await pagesReadRef.current?.confirmCurrent();
-    } catch {
-      /* The page could not be placed in the book; Mothli answers from what it already has. */
-    }
-    try {
-      const point = await api.readFrontier(bookId);
-      if (point && point.position_epoch !== positionEpochRef.current)
-        throw new Error("Your reading pass changed. Reload before continuing.");
-      return point;
-    } catch (error) {
-      if (error instanceof ApiError && error.status === 404) return null;
-      throw error;
-    }
-  }, [bookId]);
-
-  const report = useCallback(
-    (cfi: string, offset: number, completedChapter: number) => {
-      if (!positionReportingPausedRef.current) {
-        reporterRef.current?.schedule(cfi, offset, completedChapter, positionEpochRef.current);
-      }
-    },
-    [],
-  );
+    await session.answerOffer(offer, accept);
+  }, [readOffer, session]);
+  /** The barrier before a question (reader-webview.md 3.5): the companion's `prepareReadContext`. */
+  const prepareReadContext = useCallback(() => session.prepareReadContext(), [session]);
 
   const changePreferences = useCallback(
-    (next: ReaderPreferences) => {
-      const normalized = normalizeReaderPreferences(next);
-      preferencesRef.current = normalized;
-      setPreferences(normalized);
-      cacheReaderPreferences(bookId, normalized);
-      if (viewRef.current)
-      {
-        applyReaderPreferences(viewRef.current.renderer, normalized);
-        viewRef.current.renderer.setAttribute("max-column-count", "2"); // a two-page spread whenever there is room
-      }
-      preferenceSaverRef.current?.schedule(normalized);
-    },
-    [bookId],
+    (next: ReaderPreferences) => session.changePreferences(next),
+    [session],
   );
-
-  const publishMarks = useCallback((next: ReaderMark[]) => {
-    marksRef.current = next;
-    setMarks(next);
-  }, []);
 
   // un-inert the .reader-grid children SYNCHRONOUSLY inside a full-screen leaf's close handler, before
   // it unmounts, so the leaf's focus-restore lands on the (now focusable) opener not <body> (a11y
@@ -586,761 +373,9 @@ export function ReaderPage({
     pos?.bookmark ?? null,
   );
 
-  useEffect(() => {
-    let dead = false;
-    const owner = activeOfflineOwner();
-    setReaderReady(false);
-    setFinishCandidate(null);
-    setFatal(null);
-    setStuck(null);
-    openingStageRef.current = "fetching";
-    let openingError: string | null = null;
-    const noteOpeningError = (event: ErrorEvent | PromiseRejectionEvent) => {
-      const reason = "reason" in event ? event.reason : event.error ?? event.message;
-      openingError = String(reason instanceof Error ? reason.message : reason ?? "").slice(0, 160) || null;
-    };
-    window.addEventListener("error", noteOpeningError);
-    window.addEventListener("unhandledrejection", noteOpeningError);
-    const stopWatching = () => {
-      window.clearTimeout(openingWatch);
-      window.removeEventListener("error", noteOpeningError);
-      window.removeEventListener("unhandledrejection", noteOpeningError);
-    };
-    const openingWatch = window.setTimeout(() => {
-      if (!dead) setStuck({ stage: openingStageRef.current, error: openingError });
-    }, OPENING_PATIENCE_MS);
-    setReadFrontier(null);
-    readAnchorRef.current = null;
-    let pageContextDisabled = false;
-    const publishFrontier = (point: ReadFrontier | null) => {
-      if (dead || !point || point.position_epoch !== positionEpochRef.current) return;
-      setReadFrontier((previous) => !previous || previous.position_epoch !== point.position_epoch
-        || point.atom > previous.atom || (point.atom === previous.atom && point.offset >= previous.offset)
-        ? point : previous);
-    };
-    const readReporter = new ReadFrontierReporter(async (anchor) => {
-      if (dead || pageContextDisabled || anchor.position_epoch !== positionEpochRef.current) return null;
-      try {
-        // The exact source endpoint deliberately rejects an anchor whose chapter has
-        // not been admitted by /position yet. Its debounce is shorter than position's.
-        await reporterRef.current?.flushAndWait();
-        if (dead || anchor.position_epoch !== positionEpochRef.current) return null;
-        const point = await api.readFrontier(bookId, anchor);
-        publishFrontier(point);
-        return point;
-      } catch (error) {
-        if (error instanceof ApiError && error.status === 404) { pageContextDisabled = true; return null; }
-        throw error;
-      }
-    });
-    readReporterRef.current = readReporter;
-    let mapOff = false;
-    const pagesRead = new PagesRead(async (start, end, skimmed) => {
-      // A page stayed on long enough to read is a reading day. Opening a book, turning pages
-      // quickly, or saying chapters were read elsewhere is not.
-      if (!dead && !skimmed) setStreak(recordReadingDay());
-      if (dead || mapOff || !api.readPage || start.position_epoch !== positionEpochRef.current) return;
-      try {
-        const point = await api.readPage(bookId, start, end, skimmed);
-        // The page now counts as read: its chapter is at least part read. The full map is asked
-        // for only when the reader changes what is read by hand; this keeps a reply kept from
-        // this page in the Notebook (and the contents list) without asking again per page.
-        if (!dead && !skimmed && point && start.position_epoch === positionEpochRef.current) {
-          setReadShare((shares) => {
-            const touched = [start.atom - 1, end.atom - 1].filter((index) => index in shares && !(shares[index] > 0));
-            return touched.length ? { ...shares, ...Object.fromEntries(touched.map((index) => [index, 0.0001])) } : shares;
-          });
-        }
-        // Settled on a page with chapters gone past before it: ask once whether they were read.
-        const skipped = point?.skipped;
-        if (!dead && skipped) {
-          let declined: number[] = [];
-          try {
-            declined = JSON.parse(localStorage.getItem(`rc:skipped-declined:${bookId}`) ?? "[]");
-          } catch {
-            /* no storage: ask */
-          }
-          const open = skipped.atoms.filter((atom) => !declined.includes(atom));
-          if (open.length === skipped.atoms.length) {
-            setReadOffer((current) => current ?? {
-              kind: "skipped", sources: [], finished_on: null, chapter: null,
-              atoms: skipped.atoms, chapters: skipped.chapters, skimmed: skipped.skimmed });
-          }
-        }
-      } catch (error) {
-        if (error instanceof ApiError && error.status === 404) mapOff = true;
-        else throw error;
-      }
-    });
-    pagesReadRef.current = pagesRead;
-    setMapped(false);
-    mappedRef.current = false;
-    setReadOffer(null);
-    setAskStart(false);
-    // Known before the book opens: with the map, landing where the reader left off is not a leap.
-    const mapProbe = api.readMap?.(bookId)?.then(async (map) => {
-      if (dead) return;
-      mappedRef.current = true;
-      setMapped(true);
-      setReadShare(Object.fromEntries(map.chapters.map((chapter) => [chapter.atom - 1, chapter.read])));
-      let declined = false;
-      let asked = false;
-      try {
-        declined = localStorage.getItem(`rc:read-offer-declined:${bookId}`) === "yes";
-        asked = localStorage.getItem(startingPlaceKey(bookId)) === "yes";
-      } catch { /* no storage */ }
-      let offer: ReadOffer | null = null;
-      // The hosted server keeps no reading history from other apps and has no route for the
-      // offer: nothing is asked, so no 404 on every book opened (L7 of the plan walk).
-      if (!declined && !hosted && api.readOffer) {
-        try {
-          offer = (await api.readOffer(bookId)).offer;
-        } catch {
-          /* No reading history here. */
-        }
-      }
-      if (dead) return;
-      if (offer) setReadOffer(offer);
-      // Nothing read here yet and never asked: has the reader started this book elsewhere? Once
-      // anything is read the map says so, on every device, and the question is not asked.
-      else if (!asked && map.chapters.every((chapter) => !(chapter.read > 0))) setAskStart(true);
-    }).catch(() => {});
-    let disposeHistory = () => {};
-    let disposeMotion = () => {};
-    const download = new AbortController();
-    let ownedView: FoliateView | null = null;
-    let ownedBook: { destroy?: () => void } | null = null;
-    let initializing = true;
-    const releaseBook = () => {
-      disposeHistory();
-      disposeMotion();
-      // A partially initialized paginator has no current document yet. Its destroy method may
-      // reject that state; removal and EPUB object-URL cleanup must still happen.
-      try {
-        (ownedView as { close?: () => void } | null)?.close?.();
-      } catch {
-        /* teardown only */
-      }
-      ownedView?.remove();
-      ownedView = null;
-      ownedBook?.destroy?.();
-      ownedBook = null;
-    };
-    const clientId = positionClientId();
-    const preferenceSaver = new ReaderPreferenceSaver(
-      async (pending) => {
-        try {
-          const { preference_version: _version, ...body } = pending;
-          const saved = normalizeReaderPreferences(
-            await api.putReaderPreferences(bookId, body),
-          );
-          if (!dead) {
-            preferencesRef.current = saved;
-            setPreferences(saved);
-            cacheReaderPreferences(bookId, saved);
-          }
-        } catch (error) {
-          // Local mode predates the hosted preference route; its constrained cache remains durable.
-          if (error instanceof ApiError && error.status === 404) return;
-          throw error;
-        }
-      },
-      350,
-      (status) => {
-        if (!dead) setPreferenceStatus(status);
-      },
-    );
-    preferenceSaverRef.current = preferenceSaver;
-    const normalizePosition = (saved: Position | PutPosition): PutPosition => ({
-      ...saved,
-      bookmark: saved.bookmark,
-      current_chapter:
-        "current_chapter" in saved ? saved.current_chapter : saved.bookmark + 1,
-      chapter_progress:
-        "chapter_progress" in saved ? saved.chapter_progress : 0,
-      position_epoch: saved.position_epoch,
-    });
-    type Delivered = "saved" | "kept" | "conflict" | "queued" | undefined;
-    const putReport = async (
-      cfi: string, offset: number, completedChapter: number, requestEpoch: number, again = true,
-    ): Promise<Delivered> => {
-        if (activeOfflineOwner() !== owner || requestEpoch !== positionEpochRef.current)
-          return "conflict";
-        const baseVersion = positionVersionRef.current;
-        try {
-          const p = await api.putPosition(
-            bookId,
-            cfi,
-            offset,
-            completedChapter,
-            requestEpoch,
-            baseVersion,
-            clientId,
-            nextPositionClientSequence(),
-          );
-          if (dead || activeOfflineOwner() !== owner || p.position_epoch !== positionEpochRef.current) return;
-          positionVersionRef.current = p.position_version ?? baseVersion + 1;
-          setPos((current) =>
-            normalizePosition(
-              p.queued && current
-                ? {
-                    ...p,
-                    bookmark: Math.max(current.bookmark, p.bookmark),
-                    completed_chapter: Math.max(
-                      current.completed_chapter ?? current.bookmark,
-                      p.completed_chapter ?? p.bookmark,
-                    ),
-                    high_water_offset: Math.max(
-                      current.high_water_offset ?? 0,
-                      p.high_water_offset ?? 0,
-                    ),
-                  }
-                : p,
-            ),
-          );
-          // labels are clamped server-side to bookmark+1: a newly completed chapter unlocks the
-          // next label, so refresh the manifest (structural fields never change). The ref advances
-          // only on SUCCESS — a failed refetch retries on the next PUT instead of skipping the unlock.
-          if (!p.queued && p.bookmark > manifestBmRef.current) {
-            const fresh = await api.manifest(bookId);
-            manifestBmRef.current = p.bookmark;
-            if (!dead) setManifest(fresh);
-            try {
-              const freshMarks = hostedMarksRef.current
-                ? (await api.readerMarks(bookId)).marks
-                : visibleReaderMarks(localMarksRef.current, p.bookmark);
-              if (!dead) publishMarks(freshMarks);
-            } catch {
-              if (!dead)
-                setMarksStatus(
-                  "marks will refresh when the service reconnects",
-                );
-            }
-          }
-          // Not applied: another device's newer progress was kept. It already covers this page
-          // (the server applies anything that advances), so the place is settled: asking about
-          // this page must not wait on it (M4 of the plan walk, 23 November 2026).
-          return p.queued
-            ? "queued"
-            : p.applied === false
-              ? "kept"
-              : "saved";
-        } catch (error) {
-          if (error instanceof ApiError && error.status === 409) {
-            if (dead || activeOfflineOwner() !== owner) return "conflict";
-            const canonical = await api.position(bookId);
-            if (!dead && activeOfflineOwner() === owner) {
-              if (canonical.position_epoch !== requestEpoch) {
-                reporter.cancel();
-                // A stale renderer belongs to the old pass. Reopen from canonical position before
-                // permitting a new epoch, rather than relabeling its queued old-page reports.
-                setLoadAttempt((attempt) => attempt + 1);
-              }
-              positionEpochRef.current = canonical.position_epoch;
-              positionVersionRef.current = canonical.position_version ?? 0;
-              setPos(normalizePosition(canonical));
-              // Same reading pass, the server's version taken: send this page again, once, by
-              // itself, so the reader is not left on a place only a reload would refresh.
-              if (again && canonical.position_epoch === requestEpoch)
-                return putReport(cfi, offset, completedChapter, requestEpoch, false);
-            }
-            return "conflict";
-          }
-          throw error;
-        }
-    };
-    const reporter = new PositionReporter(
-      (cfi, offset, completedChapter, requestEpoch) => putReport(cfi, offset, completedChapter, requestEpoch),
-      700,
-      (state) => {
-        if (!dead) setSyncState(state);
-      },
-      (error) =>
-        !(error instanceof ApiError) ||
-        error.status === 429 ||
-        error.status >= 500,
-    );
-    reporterRef.current = reporter;
-    const retainPosition = (pending: Readonly<PendingPosition>) => {
-      if (activeOfflineOwner() !== owner || pending.positionEpoch !== positionEpochRef.current) return;
-      queuePosition(bookId, `/api/books/${bookId}/position`, {
-        cfi: pending.cfi,
-        offset: pending.offset,
-        completed_chapter: pending.completedChapter,
-        position_epoch: pending.positionEpoch,
-        base_version: positionVersionRef.current,
-        client_id: clientId,
-        client_sequence: nextPositionClientSequence(),
-      });
-    };
-    const flush = () => {
-      reporter.retain(retainPosition);
-      reporter.flush();
-      preferenceSaver.flush();
-    };
-    const retry = () => {
-      reporter.retry();
-      preferenceSaver.retry();
-    };
-    const reconcileOffline = (event: Event) => {
-      const detail = (
-        event as CustomEvent<{ bookId?: string; failed?: boolean }>
-      ).detail;
-      if (detail?.bookId !== bookId) return;
-      void Promise.all([
-        api.position(bookId),
-        api.readerMarks(bookId),
-        api.manifest(bookId),
-      ])
-        .then(([fresh, readerMarks, freshManifest]) => {
-          if (dead || activeOfflineOwner() !== owner) return;
-          if (fresh.position_epoch !== positionEpochRef.current) {
-            reporter.cancel();
-            setLoadAttempt((attempt) => attempt + 1);
-          }
-          positionEpochRef.current = fresh.position_epoch;
-          positionVersionRef.current =
-            fresh.position_version ?? positionVersionRef.current;
-          setPos(normalizePosition(fresh));
-          publishMarks(readerMarks.marks);
-          manifestBmRef.current = fresh.bookmark;
-          setManifest(freshManifest);
-          setMarksStatus(
-            detail.failed
-              ? "an offline change could not be applied"
-              : "offline changes synced",
-          );
-        })
-        .catch(() => {});
-    };
-    window.addEventListener("pagehide", flush);
-    window.addEventListener("online", retry);
-    window.addEventListener("litlet:offline-sync", reconcileOffline);
-
-    (async () => {
-      try {
-        const [
-          loadedManifest,
-          books,
-          saved,
-          remotePreferences,
-          remoteMarks,
-          [{ makeBook }, { Overlayer }],
-          file,
-        ] = await Promise.all([
-          api.manifest(bookId),
-          api.books(),
-          api.position(bookId),
-          api.readerPreferences(bookId).catch((error) => {
-            if (error instanceof ApiError && error.status === 404)
-              return preferencesRef.current;
-            throw error;
-          }),
-          api.readerMarks(bookId).then(
-            (value) => ({ status: "fulfilled" as const, value }),
-            (reason: unknown) => ({ status: "rejected" as const, reason }),
-          ),
-          Promise.all([
-            import("../vendor/foliate-js/view.js"),
-            import("../vendor/foliate-js/overlayer.js"),
-          ]),
-          fetch(api.epubUrl(bookId), { signal: download.signal }).then(
-            async (response) => {
-              if (!response.ok)
-                throw new ApiError(
-                  "its pages didn’t arrive. Check your connection and try again.",
-                  response.status,
-                );
-              return new File([await response.blob()], "book.epub", {
-                type: "application/epub+zip",
-              });
-            },
-          ),
-        ]);
-        if (dead) return;
-        const m = {
-          ...loadedManifest,
-          atoms: loadedManifest.atoms.map((atom) =>
-            typeof atom.href === "string" ? atom : { ...atom, href: "" },
-          ),
-        };
-        // The book's own type and layout, in the app's light or dark (one choice for the whole app).
-        const loadedPreferences = withAppTheme(normalizeReaderPreferences(remotePreferences));
-        let loadedMarks: ReaderMark[];
-        if (remoteMarks.status === "fulfilled") {
-          loadedMarks = remoteMarks.value.marks;
-          hostedMarksRef.current = true;
-        } else {
-          const error = remoteMarks.reason;
-          if (error instanceof ApiError && error.status === 404) {
-            hostedMarksRef.current = false;
-            localMarksRef.current = readLocalReaderMarks(bookId);
-            loadedMarks = visibleReaderMarks(
-              localMarksRef.current,
-              saved.bookmark,
-            );
-          } else {
-            hostedMarksRef.current = true;
-            loadedMarks = [];
-            setMarksStatus("marks are temporarily unavailable");
-          }
-        }
-        publishMarks(loadedMarks);
-        preferencesRef.current = loadedPreferences;
-        setPreferences(loadedPreferences);
-        cacheReaderPreferences(bookId, loadedPreferences);
-        setManifest(m);
-        manifestBmRef.current = saved.bookmark;
-        positionEpochRef.current = saved.position_epoch ?? 0;
-        void api.readFrontier(bookId).then(publishFrontier).catch(() => {});
-        positionVersionRef.current = saved.position_version ?? 0;
-        setTitle(books.find((b) => b.book_id === bookId)?.title ?? bookId);
-        // seed the companion with the SAVED position so a resumed session shows the memory
-        // immediately (the ribbon/recap must not claim "nothing read" until the first page turn);
-        // the guard seeds the same way: the reader stands in atom[bookmark] (0-based)
-        setPos({
-          bookmark: saved.bookmark,
-          current_chapter: saved.bookmark + 1,
-          chapter_progress: 0,
-          position_epoch: saved.position_epoch ?? 0,
-        });
-        lastAtomRef.current = saved.bookmark;
-        maxAtomRef.current = saved.bookmark;
-        finishedRef.current = saved.bookmark;
-        setCurrentAtom(saved.bookmark);
-
-        openingStageRef.current = "unpacking";
-        sourceFile.current = file;
-        const book = await makeBook(file);
-        ownedBook = book as { destroy?: () => void };
-        if (dead) return;
-        const view = document.createElement("foliate-view") as FoliateView;
-        ownedView = view;
-        holder.current?.replaceChildren(view);
-
-        // one spine-wide mapping — per-relocate href guessing is how front matter could
-        // suffix-steal a late atom (see offset.ts)
-        const openedBook = book as {
-          sections: { id: string }[];
-          toc?: EpubTocItem[] | null;
-        };
-        const bookSections = openedBook.sections;
-        const sectionAtom = buildSectionAtomMap(
-          m.atoms,
-          bookSections.map((s) => s.id),
-        );
-        sectionAtomRef.current = sectionAtom;
-        setToc(
-          mapReaderToc(
-            openedBook.toc ?? [],
-            bookSections.map((s) => s.id),
-            sectionAtom,
-            m.atoms,
-          ),
-        );
-        const sectionIndexOf = (href: string) => {
-          const clean = normalizeHref(href);
-          return bookSections.findIndex((s) => normalizeHref(s.id) === clean);
-        };
-        const annotationFor = (mark: HighlightMark) => ({
-          value: mark.anchor.cfi,
-          color: HIGHLIGHT_COLORS[mark.color],
-        });
-
-        view.addEventListener("draw-annotation", (event) => {
-          const detail = (
-            event as CustomEvent<{
-              draw: (renderer: unknown, options: { color: string }) => void;
-              annotation: { color: string };
-            }>
-          ).detail;
-          detail.draw(Overlayer.highlight, { color: detail.annotation.color });
-        });
-        view.addEventListener("create-overlay", () => {
-          for (const mark of marksRef.current) {
-            if (mark.kind === "highlight")
-              void view.addAnnotation(annotationFor(mark));
-          }
-        });
-        view.addEventListener("load", (event) => {
-          const { doc, index } = (
-            event as CustomEvent<{ doc: Document; index: number }>
-          ).detail;
-          doc.addEventListener("pointerdown", () => {
-            if (!dead) reportReaderPagePress(view);
-          }, true);
-          const captureSelection = () => {
-            if (dead) return;
-            const selected = doc.getSelection();
-            if (!selected || selected.rangeCount !== 1 || selected.isCollapsed) {
-              setReaderSelection(null);
-              return;
-            }
-            const atom = sectionAtom[index] ?? -1;
-            if (atom < 0) return;
-            const text = selected
-              .toString()
-              .replace(/\s+/g, " ")
-              .trim()
-              .slice(0, 2000);
-            if (!text) return;
-            const cfi = view.getCFI(index, selected.getRangeAt(0).cloneRange());
-            setReaderSelection({
-              anchor: {
-                cfi,
-                atom: atom + 1,
-                quote: { exact: text, prefix: "", suffix: "" },
-              },
-              text,
-            });
-          };
-          doc.addEventListener("pointerup", captureSelection);
-          doc.addEventListener("keyup", (event) => {
-            if (event.key === "Shift" || event.shiftKey) captureSelection();
-          });
-          doc.addEventListener("keydown", (event) => {
-            if (dead) return;
-            if (event.key === "Escape") reportReaderPagePress(view);
-            shortcutRef.current(event);
-          });
-          for (const known of [...nameDocsRef.current.keys()])
-            if (!known.defaultView) nameDocsRef.current.delete(known);
-          nameDocsRef.current.set(doc, markNames(doc, nameMatcherRef.current));
-          doc.addEventListener("click", (event) => {
-            if (dead) return;
-            const selected = doc.getSelection();
-            if (selected && !selected.isCollapsed) return;
-            const names = nameDocsRef.current.get(doc);
-            if (!names) return;
-            const hit = nameAtPoint(doc, names, event.clientX, event.clientY);
-            const person = hit && castRef.current.find((item) => item.entity_id === hit.entityId);
-            if (!hit || !person) return;
-            event.preventDefault();
-            const atom = atomAtRange(m.atoms, bookSections[index]?.id ?? "", hit.range, "start") ?? sectionAtom[index];
-            const before = atom == null || atom < 0 ? null
-              : pageAnchor(hit.range, atom, view.getCFI(index, hit.range), positionEpochRef.current);
-            setReaderSelection(null);
-            setNameCard({ person, before, anchor: rectInTopWindow(hit.range), calledAs: hit.range.toString().replace(/\s+/g, " ").trim() });
-          });
-        });
-
-        let displayedCfi: string | undefined;
-        view.addEventListener("relocate", (e) => {
-          if (dead) return;
-          pagesRead.leave(); // the page that was on screen is gone, however the reader left it
-          setFinishCandidate(null);
-          const d = (e as CustomEvent).detail as {
-            cfi?: string;
-            range?: Range;
-            section?: { current: number };
-            time?: { section?: number };
-          };
-          // On touchend the paginator snaps to its current page and can announce the very
-          // same position again after the character card has opened.
-          if (d.cfi !== displayedCfi) setNameCard(null);
-          displayedCfi = d.cfi;
-          const idx = d.section?.current;
-          if (d.cfi == null || idx == null) return;
-          let atom = d.range ? atomAtRange(m.atoms, bookSections[idx]?.id ?? "", d.range, "start")
-            ?? sectionAtom[idx] ?? -1 : sectionAtom[idx] ?? -1;
-          // A chapter that begins partway down a page shares that page with the last lines of the
-          // one before. When that one is already finished, the page is where the next chapter
-          // starts, however often it is laid out again or the book reopened (2026-11-20: "take
-          // me to chapter 31" said "Chapter 30, about 11 minutes left"). It claims nothing new:
-          // the chapters before it are finished already.
-          const finished = finishedRef.current;
-          if (d.range && atom >= 0 && atom < finished) {
-            const end = atomAtRange(m.atoms, bookSections[idx]?.id ?? "", d.range, "end");
-            if (end != null && end >= finished) atom = finished;
-          }
-          // Front/back matter, in a file of its own or ahead of chapter one in that chapter's file:
-          // report nothing, never guess. It is not a place in the book, so the reader's place,
-          // the page the book reopens on and "where you stopped" stay with the last chapter page.
-          if (atom < 0) return;
-          visibleRangeRef.current = d.range?.cloneRange() ?? null;
-          const verdict = admitRelocation(
-            atom,
-            lastAtomRef.current,
-            maxAtomRef.current,
-            allowJumpRef.current,
-            mappedRef.current,
-          );
-          if (!verdict.admit) return; // a far landing without explicit confirmation never reports
-          if (verdict.spendToken) allowJumpRef.current = false;
-          lastAtomRef.current = atom;
-          maxAtomRef.current = Math.max(maxAtomRef.current, atom);
-          setCurrentAtom(atom);
-          setCurrentAnchor({ cfi: d.cfi, atom: atom + 1 });
-          setMinutesLeft(typeof d.time?.section === "number" ? d.time.section : null);
-          if (d.range) saveLastPassage(activeOfflineOwner(), bookId, d.range.toString());
-          if (d.range) {
-            const readRange = d.range.cloneRange();
-            const cfi = d.cfi;
-            readAnchorRef.current = (edge) => {
-              if (positionReportingPausedRef.current || dead) return null;
-              const exactAtom = atomAtRange(m.atoms, bookSections[idx]?.id ?? "", readRange, edge);
-              // A page of a piece in no chapter (a cover, Project Gutenberg's own page) reports
-              // nothing, like a page ahead of chapter one in that chapter's file (6ab).
-              return exactAtom === null || exactAtom < 0 || chapterNumber(m.atoms, exactAtom) === null ? null
-                : pageAnchor(readRange, exactAtom, cfi, positionEpochRef.current, edge);
-            };
-            const anchor = readAnchorRef.current("start");
-            if (anchor) readReporter.schedule(anchor);
-            const { page: shownPage, pages: shownPages } = view.renderer;
-            pagesRead.show(anchor, readAnchorRef.current("end"),
-              readRange.toString().split(/\s+/u).filter(Boolean).length,
-              typeof shownPage === "number" && typeof shownPages === "number"
-                ? { section: idx, page: shownPage, pages: shownPages } : null);
-          }
-          const r = view.renderer;
-          const page = r.page ?? 1;
-          const pages = r.pages ?? 1;
-          const finalOffset = finalPageOffset(
-            m.atoms,
-            m.mode,
-            atom,
-            page,
-            pages,
-          );
-          if (finalOffset !== null && !positionReportingPausedRef.current)
-            setFinishCandidate({ cfi: d.cfi, offset: finalOffset });
-          const offset = offsetForAtom(m.atoms, atom, page, pages);
-          // Entering atom N proves only atoms 0..N-1 complete. Even the last visible page remains
-          // inside its atom, so claiming atom+1 here could unlock spoilers before the next section.
-          if (offset != null) report(d.cfi, offset, atom);
-        });
-
-        // in-book links (the front-matter ToC links EVERY chapter): a leap past the next chapter
-        // must be a deliberate act, because the bookmark it would set cannot be lowered again
-        view.addEventListener("link", (e) => {
-          const le = e as CustomEvent<{ href: string }>;
-          const exact = m.atoms.findIndex((candidate) => candidate.href === le.detail.href);
-          const target = exact >= 0 ? exact : sectionAtom[sectionIndexOf(le.detail.href)] ?? -1;
-          if (jumpsAhead(target, lastAtomRef.current, maxAtomRef.current)) {
-            e.preventDefault();
-            setPendingJump({ href: le.detail.href, chapter: target + 1 });
-          }
-        });
-
-        openingStageRef.current = "opening";
-        await view.open(book);
-        if (dead) return;
-        disposeMotion = bindReaderMotion(view.renderer);
-        openingStageRef.current = "marks";
-        for (const mark of marksRef.current) {
-          if (mark.kind === "highlight")
-            await view.addAnnotation(annotationFor(mark));
-          if (dead) return;
-        }
-        const updateHistory = () =>
-          setHistoryState({
-            back: view.history.canGoBack,
-            forward: view.history.canGoForward,
-          });
-        view.history.addEventListener("index-change", updateHistory);
-        disposeHistory = () =>
-          view.history.removeEventListener("index-change", updateHistory);
-        // Set both iframe typography and paginator geometry before the first section is initialized,
-        // so remote preferences never cause a visible post-render reflow on resume.
-        applyReaderPreferences(view.renderer, loadedPreferences);
-        view.renderer.setAttribute("max-column-count", "2"); // a two-page spread whenever there is room
-        // The engine drops to one page whenever the book area is taller than wide, even on a big
-        // window. Spread by width instead: two pages once there is room for two readable columns.
-        const syncSpread = () => {
-          const width = holder.current?.clientWidth ?? 0;
-          view.renderer.setAttribute("max-column-count-portrait", width >= 900 ? "2" : "1");
-        };
-        syncSpread();
-        const spreadObserver = typeof ResizeObserver === "function" ? new ResizeObserver(syncSpread) : null;
-        if (holder.current) spreadObserver?.observe(holder.current);
-        const disposeReaderMotion = disposeMotion;
-        disposeMotion = () => {
-          disposeReaderMotion();
-          spreadObserver?.disconnect();
-        };
-        // Older imports may have a completed-chapter bookmark without a CFI. Resume at the next
-        // unread atom only when the whole-spine map validates its file; never guess a spine index.
-        // The map only decides whether to ask where the reader is up to; it never holds the book shut.
-        openingStageRef.current = "map";
-        await Promise.race([mapProbe, new Promise((resolve) => window.setTimeout(resolve, 5000))]);
-        openingStageRef.current = "placing";
-        const exactSpot = saved.cfi && !fromChapterStartRef.current ? saved.cfi : null;
-        fromChapterStartRef.current = false;
-        if (exactSpot) await view.init({ lastLocation: exactSpot });
-        else {
-          const atomIndex =
-            Number.isSafeInteger(saved.bookmark) && saved.bookmark > 0
-              ? Math.min(saved.bookmark, m.atoms.length - 1)
-              : -1;
-          const href = m.atoms[atomIndex]?.href;
-          const externalHref = /^(?:[a-z][a-z\d+.-]*:|\/\/)/i;
-          const section =
-            href && !externalHref.test(href)
-              ? sectionAtom.findIndex(
-                  (mappedAtom) =>
-                    mappedAtom >= 0 &&
-                    (mappedAtom === atomIndex ||
-                      (m.mode === "anchor-driven" &&
-                        normalizeHref(m.atoms[mappedAtom].href) ===
-                          normalizeHref(href))),
-                )
-              : -1;
-          const sectionHref = bookSections[section]?.id;
-          const fragment = href?.includes("#")
-            ? href.slice(href.indexOf("#"))
-            : "";
-          const target =
-            sectionHref && !externalHref.test(sectionHref)
-              ? `${sectionHref.split("#")[0]}${fragment}`
-              : 0;
-          await view.goTo(target);
-        }
-        if (dead) return;
-        viewRef.current = view;
-        stopWatching();
-        setStuck(null);
-        setReaderReady(true);
-        updateHistory();
-      } catch (e) {
-        stopWatching();
-        download.abort();
-        releaseBook();
-        // Not on this reader's shelf (removed, or never theirs): the kind line, not the error.
-        if (!dead && e instanceof ApiError && e.status === 404) setGone(true);
-        else if (!dead) setFatal(e instanceof Error ? e.message : String(e));
-      } finally {
-        initializing = false;
-        if (dead) releaseBook();
-      }
-    })();
-    return () => {
-      pagesRead.leave(); // closing the book: the page on screen counts if it was read
-      if (pagesReadRef.current === pagesRead) pagesReadRef.current = null;
-      dead = true;
-      readReporter.dispose();
-      if (readReporterRef.current === readReporter) readReporterRef.current = null;
-      readAnchorRef.current = null;
-      stopWatching();
-      download.abort();
-      window.removeEventListener("pagehide", flush);
-      window.removeEventListener("online", retry);
-      window.removeEventListener("litlet:offline-sync", reconcileOffline);
-      // Persist before disposal, including a Finish book affirmation waiting behind a live PUT.
-      // Replay follows that PUT's acknowledgment so the old request cannot overwrite a newer CFI.
-      void reporter.drainAndDispose(retainPosition).then(() => {
-        if (activeOfflineOwner() === owner) return flushOfflineMutations();
-      }).catch(() => {});
-      if (reporterRef.current === reporter) reporterRef.current = null;
-      preferenceSaver.drainAndDispose();
-      if (preferenceSaverRef.current === preferenceSaver) preferenceSaverRef.current = null;
-      const closingView = ownedView;
-      if (!initializing) releaseBook();
-      if (viewRef.current === closingView) {
-        viewRef.current = null; // the keyboard/page-nav handlers must never drive a dead book's view
-        visibleRangeRef.current = null;
-      }
-    };
-  }, [bookId, publishMarks, report, loadAttempt]);
+  // Open the book (and close it again): `ReaderSession.open`. Hosted mode is read when the book
+  // opens, as before.
+  useEffect(() => session.open(hosted), [session, loadAttempt]);
 
   // while a full-screen leaf (hero or graph) is open, mark everything behind the scrim inert — so
   // aria-modal is honest: the background is neither tabbable nor exposed to AT (belt to the focus trap)
@@ -1373,66 +408,24 @@ export function ReaderPage({
     if (startOverBusy) return;
     setStartOverBusy(true);
     setStartOverError(null);
-    reporterRef.current?.cancel();
     try {
-      const reset = fresh
-        ? await api.resetPosition(bookId, positionEpochRef.current, true)
-        : await api.resetPosition(bookId, positionEpochRef.current);
-      askSessionRef.current?.abandon(); // a new reading pass: a reply in flight is never shown
-      askSessionRef.current = null;
-      setSourceReturn(null);
-      setAskOpen(false);
-      setInitialAction(null);
-      positionEpochRef.current = reset.position_epoch;
-      // "Read it fresh" empties the read map, "read again" keeps it: until the server says which,
-      // nothing counts as read (replies kept earlier wait in the Notebook), then its map stands.
-      setReadShare((shares) => Object.fromEntries(Object.keys(shares).map((index) => [index, 0])));
-      void api.readMap?.(bookId)?.then((map) => {
-        if (positionEpochRef.current === reset.position_epoch)
-          setReadShare(Object.fromEntries(map.chapters.map((chapter) => [chapter.atom - 1, chapter.read])));
-      }).catch(() => {});
-      setReadFrontier(null);
-      readAnchorRef.current = null;
-      positionVersionRef.current =
-        reset.position_version ?? positionVersionRef.current + 1;
-      lastAtomRef.current = 0;
-      maxAtomRef.current = 0;
-      setCurrentAtom(0);
-      setReaderSelection(null);
-      manifestBmRef.current = 0;
-      allowJumpRef.current = false;
-      setPendingJump(null);
-      toldThroughRef.current = -1;
-      forget();
-      forgetLastPassage(activeOfflineOwner(), bookId);
-      setPos({
-        bookmark: 0,
-        current_chapter: 1,
-        chapter_progress: 0,
-        position_epoch: reset.position_epoch,
+      await session.startNewPass(fresh, {
+        onReset: () => {
+          askSessionRef.current?.abandon(); // a new reading pass: a reply in flight is never shown
+          askSessionRef.current = null;
+          setSourceReturn(null);
+          setAskOpen(false);
+          setInitialAction(null);
+        },
+        forgetWelcomeBack: forget,
+        onStarted: () => setStartOverOpen(false),
       });
-      const followups = await Promise.allSettled([
-        api.manifest(bookId).then(setManifest),
-        hostedMarksRef.current
-          ? api.readerMarks(bookId).then((value) => publishMarks(value.marks))
-          : Promise.resolve(
-              publishMarks(visibleReaderMarks(localMarksRef.current, 0)),
-            ),
-        viewRef.current?.goTo(0) ?? Promise.resolve(),
-      ]);
-      for (const result of followups) {
-        if (result.status === "rejected")
-          console.error("new-pass view refresh failed", result.reason);
-      }
-      positionReportingPausedRef.current = false;
-      setSyncState("saved");
-      setStartOverOpen(false);
     } catch (error) {
       setStartOverError(error instanceof Error ? error.message : String(error));
     } finally {
       setStartOverBusy(false);
     }
-  }, [bookId, forget, publishMarks, startOverBusy]);
+  }, [forget, session, startOverBusy]);
 
   const followJumpRead = async () => {
     // The reader's own word that everything before the chapter they are jumping to is read.
@@ -1467,235 +460,41 @@ export function ReaderPage({
     const before = Array.from({ length: choice.index }, (_, index) => index + 1);
     if (before.length) await tellRead(before);
     // Every chapter before the chosen one is finished now: known before the page lands.
-    finishedRef.current = Math.max(finishedRef.current, choice.index);
+    readingState.finished = Math.max(readingState.finished, choice.index);
     closeStartingPlace();
-    const view = viewRef.current;
-    const tocHref = findTocHref(toc, choice.index);
-    const section = sectionAtomRef.current.indexOf(choice.index);
-    const target = tocHref ?? (section >= 0 ? section : null);
-    if (view && target != null) {
-      allowJumpRef.current = true;
-      try {
-        await view.goTo(target);
-      } catch {
-        /* The chapters are counted; the reader can open the chapter from the contents. */
-      } finally {
-        allowJumpRef.current = false;
-      }
-    }
+    await engine.goToChapter(choice.index, toc);
     if (before.length) void refreshReadShare();
   };
 
-  const followJump = async () => {
-    if (!pendingJump || !viewRef.current) return;
-    allowJumpRef.current = true;
-    const { href } = pendingJump;
-    setPendingJump(null);
-    try {
-      await viewRef.current.goTo(href);
-    } finally {
-      // the landing relocate is dispatched inside the goTo promise chain; anything still unspent
-      // here is a leak (a failed goTo must not leave a token for an unrelated far drift)
-      allowJumpRef.current = false;
-    }
-  };
+  const followJump = () => engine.followJump(pendingJump);
 
-  const navigateToToc = useCallback((item: ReaderTocItem) => {
-    if (!item.href || !viewRef.current) return;
-    const target = item.atom ?? -1;
-    if (jumpsAhead(target, lastAtomRef.current, maxAtomRef.current)) {
-      setPendingJump({ href: item.href, chapter: target + 1 });
-      return;
-    }
-    void viewRef.current.goTo(item.href);
-  }, []);
+  const navigateToToc = useCallback((item: ReaderTocItem) => engine.navigateToToc(item), [engine]);
 
-  const searchGeneration = useRef(0);
   const searchReadPages = useCallback(
-    async (query: string): Promise<ReaderSearchResult[]> => {
-      const view = viewRef.current;
-      if (!view) return [];
-      const generation = ++searchGeneration.current;
-      const epoch = positionEpochRef.current;
-      const current = () =>
-        generation === searchGeneration.current &&
-        viewRef.current === view &&
-        positionEpochRef.current === epoch;
-      const completed = pos?.bookmark ?? 0;
-      const results: ReaderSearchResult[] = [];
-      const seen = new Set<string>();
-      const include = async (candidate: {
-        cfi: string;
-        excerpt: ReaderSearchExcerpt;
-      }) => {
-        const tocItem = await view.getTOCItemOf(candidate.cfi);
-        if (!current()) return;
-        const section = view.resolveNavigation(candidate.cfi)?.index ?? -1;
-        const tocAtom = tocAtomForHref(toc, tocItem?.href);
-        const atom =
-          tocAtom ??
-          (manifest?.mode === "anchor-driven"
-            ? -1
-            : (sectionAtomRef.current[section] ?? -1));
-        if (
-          atom >= 0 &&
-          atom < completed &&
-          results.length < 100 &&
-          !seen.has(candidate.cfi)
-        ) {
-          seen.add(candidate.cfi);
-          results.push({ ...candidate, atom });
-        }
-      };
-      try {
-        // Do not download, parse, and scan the unread spine just to discard its results. Shared-file
-        // (anchor-driven) chapters still use the per-result frontier check below.
-        for (let index = 0; index < sectionAtomRef.current.length; index += 1) {
-          const atom = sectionAtomRef.current[index];
-          if (atom < 0 || atom >= completed) continue;
-          if (!current() || results.length >= 100) break;
-          for await (const result of view.search({
-            query,
-            index,
-            // The results list owns highlighting. Suppress raw engine annotations, including matches
-            // in an unread fragment of an otherwise eligible shared-file chapter.
-            draw: () =>
-              document.createElementNS("http://www.w3.org/2000/svg", "g"),
-          })) {
-            if (!current()) break;
-            if (typeof result === "string") continue;
-            if (result.cfi && result.excerpt)
-              await include(
-                result as {
-                  cfi: string;
-                  excerpt: ReaderSearchExcerpt;
-                },
-              );
-            for (const candidate of result.subitems ?? [])
-              await include(candidate);
-            if (results.length >= 100) break;
-          }
-        }
-      } finally {
-        // A superseded search must not clear the current request's engine bookkeeping.
-        if (generation === searchGeneration.current) view.clearSearch();
-      }
-      return current() ? results : [];
-    },
-    [manifest?.mode, pos?.bookmark, toc],
+    (query: string) => engine.search(query, pos?.bookmark ?? 0, toc, manifest?.mode),
+    [engine, manifest?.mode, pos?.bookmark, toc],
   );
 
-  const appendReaderMark = useCallback(
-    (mark: ReaderMark) => {
-      if (!hostedMarksRef.current) {
-        localMarksRef.current = [...localMarksRef.current, mark];
-        writeLocalReaderMarks(bookId, localMarksRef.current);
-      }
-      publishMarks([...marksRef.current, mark]);
-    },
-    [bookId, publishMarks],
-  );
-
-  const clearReaderSelection = useCallback(() => {
-    viewRef.current?.deselect();
-    setReaderSelection(null);
-  }, []);
+  const clearReaderSelection = useCallback(() => session.clearSelection(), [session]);
 
   const saveHighlight = useCallback(
-    async (color: HighlightMark["color"]) => {
-      if (!readerSelection) return;
-      setMarksStatus("saving highlight…");
-      try {
-        const mark = hostedMarksRef.current
-          ? await api.createHighlight(bookId, {
-              anchor: readerSelection.anchor,
-              color,
-              selected_text: readerSelection.text,
-            })
-          : localHighlight(readerSelection.anchor, readerSelection.text, color);
-        appendReaderMark(mark);
-        await viewRef.current?.addAnnotation({
-          value: mark.anchor.cfi,
-          color: HIGHLIGHT_COLORS[mark.color],
-        });
-        clearReaderSelection();
-        setMarksStatus(
-          mark.pending ? "highlight queued for sync" : "highlight saved",
-        );
-      } catch {
-        setMarksStatus("highlight could not be saved");
-      }
-    },
-    [appendReaderMark, bookId, clearReaderSelection, readerSelection],
+    (color: HighlightMark["color"]) => session.saveHighlight(readerSelection, color),
+    [readerSelection, session],
   );
 
   const saveAnnotation = useCallback(
-    async (body: string) => {
-      if (!readerSelection) return;
-      setMarksStatus("saving note…");
-      try {
-        const mark = hostedMarksRef.current
-          ? await api.createAnnotation(bookId, {
-              anchor: readerSelection.anchor,
-              body,
-            })
-          : localAnnotation(readerSelection.anchor, body);
-        appendReaderMark(mark);
-        clearReaderSelection();
-        setMarksStatus(mark.pending ? "note queued for sync" : "note saved");
-      } catch {
-        setMarksStatus("note could not be saved");
-      }
-    },
-    [appendReaderMark, bookId, clearReaderSelection, readerSelection],
+    (body: string) => session.saveAnnotation(readerSelection, body),
+    [readerSelection, session],
   );
 
   const saveBookmark = useCallback(
-    async (label: string) => {
-      if (!currentAnchor) return;
-      setMarksStatus("saving bookmark…");
-      try {
-        const mark = hostedMarksRef.current
-          ? await api.createBookmark(bookId, {
-              anchor: currentAnchor,
-              ...(label ? { label } : {}),
-            })
-          : localBookmark(currentAnchor, label);
-        appendReaderMark(mark);
-        setMarksStatus(
-          mark.pending ? "bookmark queued for sync" : "bookmark saved",
-        );
-      } catch {
-        setMarksStatus("bookmark could not be saved");
-      }
-    },
-    [appendReaderMark, bookId, currentAnchor],
+    (label: string) => session.saveBookmark(currentAnchor, label),
+    [currentAnchor, session],
   );
 
   const deleteReaderMark = useCallback(
-    async (mark: ReaderMark) => {
-      setMarksStatus(`deleting ${mark.kind}…`);
-      try {
-        if (hostedMarksRef.current) await api.deleteReaderMark(bookId, mark);
-        else {
-          localMarksRef.current = localMarksRef.current.filter(
-            (item) => item.id !== mark.id,
-          );
-          writeLocalReaderMarks(bookId, localMarksRef.current);
-        }
-        publishMarks(marksRef.current.filter((item) => item.id !== mark.id));
-        if (mark.kind === "highlight") {
-          await viewRef.current?.deleteAnnotation({
-            value: mark.anchor.cfi,
-            color: HIGHLIGHT_COLORS[mark.color],
-          });
-        }
-        setMarksStatus(`${mark.kind} deleted`);
-      } catch {
-        setMarksStatus(`${mark.kind} could not be deleted`);
-      }
-    },
-    [bookId, publishMarks],
+    (mark: ReaderMark) => session.deleteMark(mark),
+    [session],
   );
 
   // The chapter on screen, by the page the reader is on (not the last position the server
@@ -1738,16 +537,16 @@ export function ReaderPage({
   }, []);
 
   useEffect(() => {
-    if (pos) finishedRef.current = pos.bookmark;
+    if (pos) readingState.finished = pos.bookmark;
   }, [pos]);
   useEffect(() => {
     const bookmark = pos?.bookmark;
     if (bookmark == null || !manifest) return;
-    const previous = lastSeenBookmark.current;
-    lastSeenBookmark.current = bookmark;
+    const previous = readingState.lastSeenBookmark;
+    readingState.lastSeenBookmark = bookmark;
     // Chapters the reader said they had read are counted, not celebrated: a reader who has just
     // told Mothli they are halfway gets no "a quarter of the way through" (2026-11-20).
-    if (bookmark <= toldThroughRef.current) return;
+    if (bookmark <= readingState.toldThrough) return;
     // The last chapter read (a page turned past it, or "Finish book"): a reader who pays gets one
     // note from Mothli about the book, an ordinary reply asked once and shown in the corner.
     if (hosted && chat && mothliStanding()?.state === "paying" &&
@@ -1837,7 +636,7 @@ export function ReaderPage({
     workspaceTriggerRef.current?.focus();
   };
   const returnToConversation = () => {
-    if (sourceReturn) void viewRef.current?.goTo(sourceReturn.cfi);
+    if (sourceReturn) void engine.goTo(sourceReturn.cfi);
     setInitialAction(null);
     if (sourceReturn?.destination === "notebook") setNotebookOpenRequest((value) => value + 1);
     else setAskOpen(true);
@@ -1869,8 +668,8 @@ export function ReaderPage({
   shortcutRef.current = (event) => {
     if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey) return;
     if (pendingJump || startOverOpen || modalOpen) return;
-    if (event.key === "ArrowRight") viewRef.current?.next();
-    else if (event.key === "ArrowLeft") viewRef.current?.prev();
+    if (event.key === "ArrowRight") engine.next();
+    else if (event.key === "ArrowLeft") engine.prev();
     else if (event.key === "/" && pos && chat) {
       event.preventDefault();
       if (!askOpen) openConversation();
@@ -1900,27 +699,27 @@ export function ReaderPage({
     };
   }, [bookId, readerBookmark, memoryRefresh, chat, mothliEnded]);
   useEffect(() => {
-    castRef.current = cast;
-    nameMatcherRef.current = buildNameMatcher(nameTapsOn ? cast : []);
-    for (const doc of [...nameDocsRef.current.keys()]) {
-      if (!doc.defaultView) nameDocsRef.current.delete(doc);
-      else nameDocsRef.current.set(doc, markNames(doc, nameMatcherRef.current));
-    }
-  }, [cast, nameTapsOn]);
+    engine.setNames(cast, nameTapsOn);
+  }, [cast, nameTapsOn, engine]);
 
+  // The web's engine answers at once (`AnchorSource`).
+  const pageAnchorNow = (edge: "start" | "end") => {
+    const asked = session.anchors?.(edge);
+    return asked instanceof Promise ? undefined : asked;
+  };
   const sceneScope = JSON.stringify([bookId, readingPass, currentAnchor?.cfi]);
   useEffect(() => { setScenePage(null); }, [sceneScope]);
   useEffect(() => {
     if (!scenePage) return;
-    const pages = pagesReadRef.current;
+    const pages = session.pagesRead;
     pages?.pause();
     return () => pages?.resume();
   }, [scenePage]);
   const sceneLookup: SceneLookup | undefined = currentAnchor && manifest && !mothliEnded ? {
     scope: JSON.stringify([sceneScope, readVersion]),
     find: async (person, signal, at) => {
-      const before = at ?? readAnchorRef.current?.("start");
-      const view = viewRef.current;
+      const before = at ?? pageAnchorNow("start");
+      const view = engine.view;
       if (!before || !view) throw new Error("Reading place unavailable");
       const { scene } = await api.lastScene(bookId, person, before, signal);
       if (!scene || signal.aborted) return null;
@@ -1988,12 +787,12 @@ export function ReaderPage({
               canGoBack={historyState.back}
               canGoForward={historyState.forward}
               searchableChapters={pos?.bookmark ?? 0}
-              onBack={() => viewRef.current?.history.back()}
-              onForward={() => viewRef.current?.history.forward()}
+              onBack={() => engine.view?.history.back()}
+              onForward={() => engine.view?.history.forward()}
               onNavigate={navigateToToc}
               onSearch={searchReadPages}
               onSearchNavigate={(result) => {
-                void viewRef.current?.select(result.cfi);
+                void engine.select(result.cfi);
               }}
               readShare={mapped ? readShare : undefined}
               onMarkRead={mapped ? (atom, read) => void markRead(atom, read) : undefined}
@@ -2003,7 +802,7 @@ export function ReaderPage({
               selection={readerSelection}
               currentAnchor={currentAnchor}
               exportUrl={
-                hostedMarksRef.current
+                readingState.hostedMarks
                   ? api.readerMarksExportUrl(bookId)
                   : `data:application/json;charset=utf-8,${encodeURIComponent(
                       JSON.stringify({
@@ -2030,7 +829,7 @@ export function ReaderPage({
                 void saveBookmark(label);
               }}
               onNavigate={(mark) => {
-                void viewRef.current?.goTo(mark.anchor.cfi);
+                void engine.goTo(mark.anchor.cfi);
               }}
               onDelete={(mark) => {
                 void deleteReaderMark(mark);
@@ -2046,7 +845,7 @@ export function ReaderPage({
               onTalkAboutSelection={passageHelp ? () => openConversation() : undefined}
               onNavigateReply={(reply) => {
                 const citation = reply.citations[0];
-                if (citation) void viewRef.current?.goTo(citation.cfi ?? citation.href);
+                if (citation) void engine.goTo(citation.cfi ?? citation.href);
               }}
               onDeleteReply={(id) => {
                 try {
@@ -2068,13 +867,13 @@ export function ReaderPage({
               </summary>
               <div className="reader-settings-body">
                 <ReaderControls preferences={preferences} onChange={changePreferences} status={preferenceStatus} nameTaps={nameTapsOn} onNameTapsChange={chat ? changeNameTaps : undefined} />
-                <ReaderTTS getView={() => viewRef.current} getVisibleRange={() => visibleRangeRef.current} inactive={modalOpen || startOverOpen} resetKey={bookId} />
+                <ReaderTTS getView={() => engine.view} getVisibleRange={() => engine.visibleRange} inactive={modalOpen || startOverOpen} resetKey={bookId} />
                 {pos && pos.bookmark > 0 && (
                   <button
                     className="plain reader-reset"
                     aria-label="Start over"
                     onClick={() => {
-                      positionReportingPausedRef.current = true;
+                      readingState.paused = true;
                       setStartOverError(null);
                       setStartOverOpen(true);
                     }}
@@ -2134,7 +933,7 @@ export function ReaderPage({
                 variant="primary"
                 icon="refresh"
                 onClick={() => {
-                  fromChapterStartRef.current = stuck.stage === "placing";
+                  readingState.fromChapterStart = stuck.stage === "placing";
                   setLoadAttempt((attempt) => attempt + 1);
                 }}
               >
@@ -2188,7 +987,7 @@ export function ReaderPage({
             onConfirm={() => void startNewPass()}
             onFresh={mapped ? () => void startNewPass(true) : undefined}
             onCancel={() => {
-              positionReportingPausedRef.current = false;
+              readingState.paused = false;
               setStartOverError(null);
               setStartOverOpen(false);
             }}
@@ -2200,7 +999,7 @@ export function ReaderPage({
             className="page-nav prev mr-turn"
             aria-label="Previous page"
             disabled={!readerReady || startOverOpen || !!pendingJump}
-            onClick={() => viewRef.current?.prev()}
+            onClick={() => engine.prev()}
           >
             <Icon name="arrowLeft" size={20} />
           </button>
@@ -2224,10 +1023,7 @@ export function ReaderPage({
                 variant="primary"
                 className="mr-finish"
                 disabled={syncState === "saving"}
-                onClick={() => {
-                  if (positionReportingPausedRef.current) return;
-                  reporterRef.current?.complete(finishCandidate.cfi, finishCandidate.offset, manifest.atoms.length, positionEpochRef.current);
-                }}
+                onClick={() => session.finishBook(finishCandidate, manifest.atoms.length)}
               >
                 Finish book
               </Button>
@@ -2236,7 +1032,7 @@ export function ReaderPage({
             className="page-nav next mr-turn mr-turn--next"
             aria-label="Next page"
             disabled={!readerReady || startOverOpen || !!pendingJump}
-            onClick={() => viewRef.current?.next()}
+            onClick={() => engine.next()}
           >
             <Icon name="arrowRight" size={20} />
           </button>
@@ -2325,7 +1121,7 @@ export function ReaderPage({
             setInitialAction(null);
             setSourceReturn(currentAnchor ? { cfi: currentAnchor.cfi, destination: "mothli" } : null);
             closeWorkspace();
-            void viewRef.current?.goTo(citation.cfi ?? citation.href);
+            void engine.goTo(citation.cfi ?? citation.href);
           }}
           onClose={closeWorkspace}
         />
@@ -2369,7 +1165,7 @@ export function ReaderPage({
           onNavigate={(cfi) => {
             unInertGrid();
             setSelectionAssist(null);
-            void viewRef.current?.select(cfi);
+            void engine.select(cfi);
           }}
           onClose={() => {
             unInertGrid();
@@ -2381,7 +1177,6 @@ export function ReaderPage({
   );
 }
 
-type OpeningStage = "fetching" | "unpacking" | "opening" | "marks" | "map" | "placing";
 /** Where an open that never finished stopped, in words a screenshot can carry back. */
 const OPENING_STAGES: Record<OpeningStage, string> = {
   fetching: "fetching the book",
@@ -2391,7 +1186,6 @@ const OPENING_STAGES: Record<OpeningStage, string> = {
   map: "checking what you’ve read",
   placing: "finding your page",
 };
-const OPENING_PATIENCE_MS = 20_000;
 
 const OPENING_LINES = ["Opening your book…", "Smoothing the pages flat…", "Finding your page…"];
 

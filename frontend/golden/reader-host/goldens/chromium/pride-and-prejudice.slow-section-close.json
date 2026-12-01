@@ -1,0 +1,62 @@
+{
+ "engine": "chromium",
+ "version": "159.0.8154.6",
+ "frame": {
+  "width": 384,
+  "height": 832
+ },
+ "fixture": {
+  "name": "pride-and-prejudice",
+  "sha256": "bc41e616c102d33c4c37b91baaa0c87af9c73838f32d4c75c600939b1c7ea587",
+  "atoms": 61
+ },
+ "script": "slow-section-close",
+ "sourceTree": "0313312b93d10128d7fa1a61d4aa10fde124db6d",
+ "requests": [
+  "GET /api/books/golden-book/read-map",
+  "GET /api/books/golden-book/manifest",
+  "GET /api/books",
+  "GET /api/books/golden-book/position",
+  "GET /api/books/golden-book/preferences",
+  "GET /api/books/golden-book/marks",
+  "GET /api/books/golden-book/read-offer",
+  "GET /api/books/golden-book/read-frontier",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/2,/8/5:74)\",\"offset\":4440,\"completed_chapter\":1,\"position_epoch\":0,\"base_version\":1,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":1}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":2,\"quote\":\"II\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/2,/8/5:74)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":2,\"quote\":\"II\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/2,/8/5:74)\",\"position_epoch\":0},\"end\":{\"atom\":2,\"quote\":\"Bingley likes,” said her mother resentfully, “since we are not to visit.”\",\"prefix\":\"Bingley likes,” said her mother resentfully, “since we are not to visit.”\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/2,/8/5:74)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/10,/24/1:38)\",\"offset\":4973,\"completed_chapter\":1,\"position_epoch\":0,\"base_version\":2,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":2}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":2,\"quote\":\"“But you forget, mama,” said Elizabeth, “that we shall meet him at the assemblies, and that\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/10,/24/1:38)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":2,\"quote\":\"“But you forget, mama,” said Elizabeth, “that we shall meet him at the assemblies, and that\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/10,/24/1:38)\",\"position_epoch\":0},\"end\":{\"atom\":2,\"quote\":\"“When is your next ball to be, Lizzy?”\",\"prefix\":\"“When is your next ball to be, Lizzy?”\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/10,/24/1:38)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/26,/34/5:155)\",\"offset\":5506,\"completed_chapter\":1,\"position_epoch\":0,\"base_version\":3,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":3}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":2,\"quote\":\"“Tomorrow fortnight.”\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/26,/34/5:155)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":2,\"quote\":\"“Tomorrow fortnight.”\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/26,/34/5:155)\",\"position_epoch\":0},\"end\":{\"atom\":2,\"quote\":\"er nieces must stand their chance; and therefore, as she will think it an act of kindness, if you decline the office, I will take it on myself.”\",\"prefix\":\"er nieces must stand their chance; and therefore, as she will think it an act of kindness, if you decline the office, I will take it on myself.”\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/26,/34/5:155)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/36,/46/3:139)\",\"offset\":6039,\"completed_chapter\":1,\"position_epoch\":0,\"base_version\":4,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":4}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":2,\"quote\":\"The girls stared at their father.\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/36,/46/3:139)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":2,\"quote\":\"The girls stared at their father.\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/36,/46/3:139)\",\"position_epoch\":0},\"end\":{\"atom\":2,\"quote\":\"; but why did not you tell me so before? If I had known as much this morning, I certainly would not have called on him. It is very unlucky; but as I have actually paid the visit, we cannot escape the acquaintance now.”\",\"prefix\":\"; but why did not you tell me so before? If I had known as much this morning, I certainly would not have called on him. It is very unlucky;\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/36,/46/3:139)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/46/3:139,/54/1:80)\",\"offset\":6572,\"completed_chapter\":1,\"position_epoch\":0,\"base_version\":5,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":5}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":2,\"quote\":\"; but why did not you tell me so before? If I had known as much this morning, I certainly would not have called on him. It is very unlucky; but as I have actually paid the visit, we cannot escape the acquaintance now.”\",\"prefix\":\"; but why did not you tell me so before? If I had known as much this morning, I certainly would not have called on him. It is very unlucky;\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/46/3:139,/54/1:80)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":2,\"quote\":\"; but why did not you tell me so before? If I had known as much this morning, I certainly would not have called on him. It is very unlucky; but as I have actually paid the visit, we cannot escape the acquaintance now.”\",\"prefix\":\"; but why did not you tell me so before? If I had known as much this morning, I certainly would not have called on him. It is very unlucky;\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/46/3:139,/54/1:80)\",\"position_epoch\":0},\"end\":{\"atom\":2,\"quote\":\"“What an excellent father you have, girls,” said she, when the door was shut. “I do not know how you will ever make him amends for his kindness; or me either, for that matter. At our time of life, it is not so pleasant, I ca\",\"prefix\":\"“What an excellent father you have, girls,” said she, when the door was shut. “I\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/46/3:139,/54/1:80)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/54/1:80,/58/3:68)\",\"offset\":7105,\"completed_chapter\":1,\"position_epoch\":0,\"base_version\":6,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":6}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":2,\"quote\":\"“What an excellent father you have, girls,” said she, when the door was shut. “I do not know how you will ever make him amends for his kindness; or me either, for that matter. At our time of life, it is not so pleasant, I ca\",\"prefix\":\"“What an excellent father you have, girls,” said she, when the door was shut. “I\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/54/1:80,/58/3:68)\",\"position_epoch\":0}"
+ ],
+ "events": [
+  "hello",
+  "opened sections=65 chapters=61",
+  "relocate epubcfi(/6/8!/4) atom=1 report=4440 page=0w",
+  "relocate epubcfi(/6/8!/4) atom=1 report=4440 page=0w",
+  "relocate epubcfi(/6/8!/4) atom=1 report=4440 page=0w",
+  "relocate epubcfi(/6/8!/4) atom=1 report=4440 page=0w",
+  "relocate epubcfi(/6/8!/4/2[chapter-2],/2,/6/3:30) atom=1 report=4440 page=79w",
+  "relocate epubcfi(/6/8!/4/2[chapter-2],/2,/6/3:30) atom=1 report=4440 page=79w",
+  "ready",
+  "relocate epubcfi(/6/8!/4/2[chapter-2],/2,/8/5:74) atom=1 report=4440 page=101w",
+  "relocate epubcfi(/6/8!/4/2[chapter-2],/2,/8/5:74) atom=1 report=4440 page=101w",
+  "relocate epubcfi(/6/8!/4/2[chapter-2],/2,/8/5:74) atom=1 report=4440 page=101w",
+  "relocate epubcfi(/6/8!/4/2[chapter-2],/10,/24/1:38) atom=1 report=4973 page=148w",
+  "relocate epubcfi(/6/8!/4/2[chapter-2],/26,/34/5:155) atom=1 report=5506 page=140w",
+  "relocate epubcfi(/6/8!/4/2[chapter-2],/36,/46/3:139) atom=1 report=6039 page=138w",
+  "relocate epubcfi(/6/8!/4/2[chapter-2],/46/3:139,/54/1:80) atom=1 report=6572 page=160w",
+  "relocate epubcfi(/6/8!/4/2[chapter-2],/54/1:80,/58/3:68) atom=1 report=7105 page=112w",
+  "relocate epubcfi(/6/8!/4) not admitted"
+ ]
+}
