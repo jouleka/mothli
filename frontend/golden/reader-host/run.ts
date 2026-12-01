@@ -25,6 +25,7 @@ import { ReaderHostClient } from "../../src/reader/host/client";
 import { DEFAULT_READER_PREFERENCES } from "../../src/reader/readerPreferenceState";
 import type { ReaderUi, SessionPorts } from "../../src/reader/core";
 import { goldenManifest, zipEntries } from "./epub";
+import { compare as compareCfi } from "../../src/vendor/foliate-js/epubcfi.js";
 import { CLIENT_ID_KEY, GOLDEN_CLIENT_ID, GoldenServer, type ServerConfig } from "./fakeServer";
 import { PROBE_SCRIPTS, SCRIPTS, type Script } from "./scripts";
 
@@ -57,7 +58,8 @@ type Fixture = { name: string; bytes: Buffer; atoms: ServerConfig["atoms"] };
 /** A page turn the script asked for, and whether foliate turned (it drops a turn asked for while the
  * previous one is still animating or loading the next section, `paginator.js:1077-1088`). */
 type TurnRecord = { t: number; dir: string; moved: boolean | null; ms: number | null };
-type RunResult = { requests: string[]; events: string[]; notes: string[]; turns: TurnRecord[]; relocations: { t: number; cfi: string | null }[] };
+type Shown = { t: number; cfi: string | null; page?: number; pages?: number; blank: boolean };
+type RunResult = { requests: string[]; events: string[]; notes: string[]; turns: TurnRecord[]; relocations: Shown[] };
 
 const hostHtml = readFileSync(options.hostHtml, "utf8");
 const hostManifest = JSON.parse(readFileSync(options.hostHtml.replace(/reader\.html$/, "reader.manifest.json"), "utf8"));
@@ -82,23 +84,44 @@ function serveRange(bytes: Buffer, range: string | undefined) {
   return { status: 206, headers: { ...base, "Content-Range": `bytes ${start}-${end}/${bytes.length}`, "Content-Length": String(body.length) }, body };
 }
 
+/** foliate's padding page, judged from the geometry alone (not the engine's flag under test). */
+const paddingPage = ({ page, pages }: { page?: number; pages?: number }) =>
+  typeof page === "number" && typeof pages === "number" && pages >= 3 && (page <= 0 || page >= pages - 1);
+
+/** Whether the page shown last is its section's first text page (the next turn back loads a section). */
+const firstTextPage = (shown: Shown[]) => shown.filter((r) => !r.blank).at(-1)?.page === 1;
+
 const collapse = (lines: string[]) => lines.filter((line, index) => line !== lines[index - 1]);
 
+const isFrontier = (line: string) => line.startsWith("PUT ") && line.includes("/read-frontier {");
+const body = (line: string) => JSON.parse(line.slice(line.indexOf("{")));
+
+/** The furthest read anchor a list sends: the server's frontier is the maximum it is told
+ * (`backend/app/catalog.py:272-287`), by chapter, then by place in the chapter (the anchor's CFI). */
+function furthestAnchor(lines: string[]): unknown {
+  let best: { atom: number; cfi: string } | null = null;
+  for (const line of lines.filter(isFrontier)) {
+    const anchor = body(line);
+    if (!best || anchor.atom > best.atom || (anchor.atom === best.atom && compareCfi(anchor.cfi, best.cfi) > 0)) best = anchor;
+  }
+  return best;
+}
+
 /** For a script whose turn races the barrier (3.5, 7.4). With the race gated, both paths show the
- * same pages and report the same positions; what can differ is how many read-frontier PUTs carry
- * them. The web's step 3 is synchronous, so the barrier's end anchor replaces a start anchor still
- * queued in the read-frontier reporter (one PUT); the host's step 3 is a round trip, during which
- * the reporter sends that queued start anchor (two PUTs). 3.5 says the count is timing. Equal when
- * every other request is identical, in order, and every question is asked after the same last
- * read anchor. */
-function barrierEquivalent(web: string[], host: string[], script: Script) {
-  const racing = script.steps.some((step) => "ask" in step && step.turnDuringFlush);
-  const others = (lines: string[]) => lines.filter((line) => !(line.startsWith("PUT ") && line.includes("/read-frontier {")));
-  const lastAnchors = (lines: string[]) => lines.map((line, index) => line === "POST ask"
-    ? lines.slice(0, index).filter((l) => l.startsWith("PUT ") && l.includes("/read-frontier {")).at(-1) ?? null : null).filter((x) => x !== null);
-  const sameOthers = JSON.stringify(collapse(others(web))) === JSON.stringify(collapse(others(host)));
-  const sameAnchors = JSON.stringify(lastAnchors(web)) === JSON.stringify(lastAnchors(host));
-  return { racing, sameOtherRequests: sameOthers, sameAnchorAtEachQuestion: sameAnchors, equivalent: racing && sameOthers && sameAnchors };
+ * same pages; what can differ is how many read-frontier PUTs carry them: the web's step 3 is
+ * synchronous, so the barrier's end anchor replaces a start anchor still queued in the read-frontier
+ * reporter (one PUT); the host's is a round trip, during which the reporter sends it (two PUTs).
+ * Equivalent only when every other request (every position, read page and question) is identical
+ * in order, both paths send the same furthest read anchor (so the server's frontier is the same),
+ * every read anchor the host sends is of a page the web reported, and both keep the barrier
+ * property. */
+function raceEquivalent(web: string[], host: string[]) {
+  const others = (lines: string[]) => lines.filter((line) => !isFrontier(line));
+  const sameOtherRequests = JSON.stringify(collapse(others(web))) === JSON.stringify(collapse(others(host)));
+  const sameFurthestAnchor = JSON.stringify(furthestAnchor(web)) === JSON.stringify(furthestAnchor(host));
+  const reportedPages = new Set(web.filter((line) => line.startsWith("PUT ") && line.includes("/position {")).map((line) => body(line).cfi));
+  const anchorsOfReportedPages = host.filter(isFrontier).every((line) => reportedPages.has(body(line).cfi));
+  return { sameOtherRequests, sameFurthestAnchor, anchorsOfReportedPages, equivalent: sameOtherRequests && sameFurthestAnchor && anchorsOfReportedPages };
 }
 
 /** The barrier property the specification requires (3.5): a question is asked only about a page
@@ -131,65 +154,40 @@ function dropped(run: RunResult): number {
   return Math.max(0, run.turns.length - changes);
 }
 
-/** The settled list (7.3, W0 A6): transients a slower load can expose to the 700 ms debounce on one
- * path, dropped with the read-frontier sent for their anchor:
- * - a position superseded by the next one with the same offset and chapter (layout settling);
- * - the blank page foliate shows at a section's end while the next section loads
- *   (`epubcfi(/6/N!/4)`, no range; 7.3 names it), superseded by a position in a later section.
- * Everything else stays, in order; when something was dropped, the remaining positions' server
- * version and client sequence are renumbered as if it had never been sent. Read anchors are
- * compared without their CFI (below). The exact comparison is always reported beside this one. */
-const BLANK_END_PAGE = /^epubcfi\(\/6\/(\d+)!\/4\)$/;
-function settled(lines: string[]): string[] {
-  const position = (line: string) => line.includes("/position {") && line.startsWith("PUT ") ? JSON.parse(line.slice(line.indexOf("{"))) : null;
-  const spine = (cfi: string) => Number(/^epubcfi\(\/6\/(\d+)/.exec(cfi)?.[1] ?? -1);
-  const drop = new Set<number>();
-  lines.forEach((line, index) => {
-    const here = position(line);
-    if (!here) return;
-    if (BLANK_END_PAGE.test(here.cfi)) {
-      const later = lines.slice(index + 1).map(position).find(Boolean);
-      if (later && spine(later.cfi) > spine(here.cfi)) {
-        drop.add(index);
-        lines.forEach((l, k) => { if (k > index && l.includes("/read-frontier {") && l.includes(JSON.stringify(here.cfi))) drop.add(k); });
-        return;
-      }
-    }
-    for (let next = index + 1; next < lines.length; next += 1) {
-      const later = position(lines[next]);
-      if (later) {
-        if (later.offset === here.offset && later.completed_chapter === here.completed_chapter && later.cfi !== here.cfi) {
-          drop.add(index);
-          for (let k = index + 1; k < next; k += 1)
-            if (lines[k].includes("/read-frontier {") && lines[k].includes(JSON.stringify(here.cfi))) drop.add(k);
-        }
-        return;
-      }
-      if (!lines[next].includes("/read-frontier {")) return;
-    }
-  });
-  // A read anchor is compared by what the server computes the frontier from (atom, quote, prefix,
-  // pass: `backend/app/read_frontier.py:38-44`), not its CFI, which names the relocation's range
-  // and so the layout moment it was taken at.
-  const anchors = (list: string[]) => list.map((line) => {
-    if (!(line.startsWith("PUT ") && line.includes("/read-frontier {"))) return line;
-    const { atom, quote, prefix, position_epoch } = JSON.parse(line.slice(line.indexOf("{")));
-    return `${line.slice(0, line.indexOf("{"))}${JSON.stringify({ atom, quote, prefix, position_epoch })}`;
-  }).filter((line, index, all) => line !== all[index - 1]);
-  if (!drop.size) return anchors(lines);
-  // A dropped report also took a server version and a client sequence number: renumber both for the
-  // positions that remain, from the first one's, as the server and the device would have.
-  let first: { base: number; sequence: number } | null = null;
-  let k = 0;
-  return anchors(lines.filter((_, index) => !drop.has(index)).map((line) => {
-    const body = position(line);
-    if (!body) return line;
-    first ??= { base: body.base_version, sequence: body.client_sequence };
-    const renumbered = { ...body, base_version: first.base + k, client_sequence: first.sequence + k };
-    k += 1;
-    return `${line.slice(0, line.indexOf("{"))}${JSON.stringify(renumbered)}`;
-  }));
+/** The blank pages a run showed (foliate's padding pages while a section loads), by CFI. */
+const blankCfis = (run: RunResult) => new Set(run.relocations.filter((r) => r.blank).map((r) => r.cfi));
+
+/** Review M1: no request names a blank page, and the last position saved is the last real page shown
+ * before the book closed. */
+function noBlankPlace(run: RunResult) {
+  const blanks = blankCfis(run);
+  const naming = run.requests.filter((line) => line.startsWith("PUT ") && [...blanks].some((cfi) => cfi && line.includes(JSON.stringify(cfi))));
+  const positions = run.requests.filter((line) => line.startsWith("PUT ") && line.includes("/position {")).map((line) => body(line).cfi);
+  const lastReal = run.relocations.filter((r) => !r.blank && r.cfi).at(-1)?.cfi ?? null;
+  return { ok: blanks.size > 0 && naming.length === 0 && positions.at(-1) === lastReal, blanksShown: blanks.size, naming, lastPosition: positions.at(-1) ?? null, lastRealPage: lastReal };
 }
+
+/** One script's verdict, the same in the stability runs and the golden run: non-racing scripts
+ * byte for byte (repeats of an identical request collapsed, 7.4), racing ones by `raceEquivalent`;
+ * every question by the barrier property; slow-section scripts by `noBlankPlace` on both paths. */
+function compareRuns(web: RunResult, host: RunResult, script: Script) {
+  const w = collapse(web.requests);
+  const h = collapse(host.requests);
+  const exact = JSON.stringify(w) === JSON.stringify(h);
+  const racing = script.steps.some((step) => "ask" in step && step.turnDuringFlush);
+  const asks = script.steps.some((step) => "ask" in step);
+  const race = racing ? raceEquivalent(w, h) : null;
+  const barrier = asks ? { web: barrierProperty(w), host: barrierProperty(h) } : null;
+  const slow = script.steps.some((step) => "slowSections" in step);
+  const blank = slow ? { web: noBlankPlace(web), host: noBlankPlace(host) } : null;
+  const ok = (racing ? !!race?.equivalent : exact)
+    && (!barrier || (barrier.web.ok && barrier.host.ok))
+    && (!blank || (blank.web.ok && blank.host.ok));
+  const at = w.findIndex((line, k) => line !== h[k]);
+  return { ok, exact, racing, race, barrier, blank, w, h,
+    firstDifference: exact ? null : { at, web: w[at]?.slice(0, 200) ?? null, host: h[at]?.slice(0, 200) ?? null } };
+}
+
 
 // ---------------------------------------------------------------------------------------------
 // The web path
@@ -223,8 +221,8 @@ async function webRun(browser: any, fixture: Fixture, script: Script): Promise<R
   }, label);
   const turns: TurnRecord[] = [];
   const t0 = Date.now();
-  const turnOnce = async (dir: "next" | "prev") => {
-    if (options.ungated) {
+  const turnOnce = async (dir: "next" | "prev", noWait = false) => {
+    if (options.ungated || noWait) {
       await click(dir === "next" ? "Next page" : "Previous page");
       turns.push({ t: Date.now() - t0, dir, moved: null, ms: null });
       return;
@@ -249,9 +247,23 @@ async function webRun(browser: any, fixture: Fixture, script: Script): Promise<R
       await sleep(Math.max(0, step.settle - (Date.now() - ready)));
     } else if ("turn" in step) {
       for (let i = 0; i < (step.times ?? 1); i += 1) {
-        await turnOnce(step.turn);
+        if (step.stayInSection) {
+          const shown: Shown[] = await page.evaluate(() => (window as any).__golden.relocations);
+          if (firstTextPage(shown)) break;
+        }
+        await turnOnce(step.turn, step.noWait);
         await sleep(step.gap);
       }
+    } else if ("toSectionEnd" in step) {
+      for (let i = 0; i < step.maxTurns; i += 1) {
+        const shown: Shown[] = await page.evaluate(() => (window as any).__golden.relocations);
+        const last = shown.filter((r) => !r.blank).at(-1);
+        if (last && typeof last.page === "number" && last.page === (last.pages ?? 0) - 2) break;
+        await turnOnce("next");
+        await sleep(400);
+      }
+    } else if ("slowSections" in step) {
+      await page.evaluate((ms: number) => (window as any).__golden.setReadDelay(ms), step.slowSections);
     } else if ("wait" in step) await sleep(step.wait);
     else if ("holdPosition" in step) {
       if (!options.ungated) await page.evaluate(() => (window as any).__golden.hold("putPosition"));
@@ -282,8 +294,8 @@ async function webRun(browser: any, fixture: Fixture, script: Script): Promise<R
     }
   }
   const requests: string[] = await page.evaluate(() => (window as any).__golden.server.log);
-  const relocations: { t: number; cfi: string | null }[] = (await page.evaluate(() => (window as any).__golden.relocations))
-    .map((r: { t: number; cfi: string | null }) => ({ t: r.t - t0, cfi: r.cfi }));
+  const relocations: Shown[] = (await page.evaluate(() => (window as any).__golden.relocations))
+    .map((r: Shown) => ({ ...r, t: r.t - t0 }));
   await context.close();
   return { requests, events: [], notes, turns, relocations };
 }
@@ -306,6 +318,7 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
   let client!: ReaderHostClient;
   let notMainFrame = 0;
   let pageOpened = false;
+  let readDelay = 0;
   await context.route("**/*", async (route: any) => {
     if (!/^https?:$/.test(new URL(route.request().url()).protocol)) return route.continue(); // blob:, data: (WebKit routes them)
     const request = route.request();
@@ -317,7 +330,8 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
     }
     if (url.origin === READER_ORIGIN && url.pathname === `/book/${token}` && ["GET", "HEAD"].includes(request.method())) {
       const answer = serveRange(fixture.bytes, request.headers().range);
-      if (options.sectionDelay && pageOpened) await sleep(options.sectionDelay);
+      const delay = readDelay || (pageOpened ? options.sectionDelay ?? 0 : 0);
+      if (delay) await sleep(delay);
       return route.fulfill(answer);
     }
     notes.push(`blocked ${request.method()} ${url.href.slice(0, 120)}`);
@@ -380,16 +394,18 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
   let close: (() => void) | null = null;
   let gate: { readonly arrived: boolean; release(): void } | null = null;
   const turns: TurnRecord[] = [];
-  const relocations: { t: number; cfi: string | null }[] = [];
+  const relocations: Shown[] = [];
   const t0 = Date.now();
-  client.on((type, payload: any) => { if (type === "relocate") relocations.push({ t: Date.now() - t0, cfi: payload.cfi }); });
+  client.on((type, payload: any) => {
+    if (type === "relocate") relocations.push({ t: Date.now() - t0, cfi: payload.cfi, page: payload.geometry?.page, pages: payload.geometry?.pages, blank: paddingPage(payload.geometry ?? {}) });
+  });
   /** A turn, acknowledged once foliate has finished it; the client processes the page's messages in
    * `seq` order, so its relocation has run in the session before the ack resolves. */
-  const turnOnce = async (dir: "next" | "prev") => {
+  const turnOnce = async (dir: "next" | "prev", noWait = false) => {
     const at = Date.now() - t0;
     const before = relocations.length;
     const was = relocations.at(-1)?.cfi ?? null;
-    if (options.ungated) {
+    if (options.ungated || noWait) {
       void client.command("turn", { direction: dir }).catch((error: Error) => notes.push(`turn ${error.message}`));
       turns.push({ t: at, dir, moved: null, ms: null });
       return;
@@ -406,10 +422,19 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
       await host.onPage?.(page, notes, client, seen);
     } else if ("turn" in step) {
       for (let i = 0; i < (step.times ?? 1); i += 1) {
-        await turnOnce(step.turn);
+        if (step.stayInSection && firstTextPage(relocations)) break;
+        await turnOnce(step.turn, step.noWait);
         await sleep(step.gap);
       }
-    } else if ("wait" in step) await sleep(step.wait);
+    } else if ("toSectionEnd" in step) {
+      for (let i = 0; i < step.maxTurns; i += 1) {
+        const last = relocations.filter((r) => !r.blank).at(-1);
+        if (last && typeof last.page === "number" && last.page === (last.pages ?? 0) - 2) break;
+        await turnOnce("next");
+        await sleep(400);
+      }
+    } else if ("slowSections" in step) readDelay = step.slowSections;
+    else if ("wait" in step) await sleep(step.wait);
     else if ("holdPosition" in step) {
       if (!options.ungated) gate = server.holdNext("putPosition");
     } else if ("ask" in step) {
@@ -697,25 +722,19 @@ async function main() {
           for (let i = 0; i < options.repeat; i += 1) {
             const web = await webRun(browser, fixture, script);
             const host = await hostRun(browser, fixture, script);
-            const w = collapse(web.requests);
-            const h = collapse(host.requests);
-            const exact = JSON.stringify(w) === JSON.stringify(h);
-            const settledEqual = JSON.stringify(settled(w)) === JSON.stringify(settled(h));
+            const verdict = compareRuns(web, host, script);
             const file = join(options.goldens, engine, `${key}.json`);
             const stored = !options.probe && existsSync(file) ? JSON.parse(readFileSync(file, "utf8")).requests : null;
-            const golden = stored === null ? "none" : JSON.stringify(settled(stored)) === JSON.stringify(settled(h)) ? "matches" : "DIFFERS";
-            const property = { web: barrierProperty(w), host: barrierProperty(h) };
-            const race = barrierEquivalent(settled(w), settled(h), script);
-            const positions = (lines: string[]) => lines.filter((l) => l.startsWith("PUT ") && l.includes("/position {")).map((l) => JSON.parse(l.slice(l.indexOf("{"))).cfi);
-            const samePositions = JSON.stringify(positions(w)) === JSON.stringify(positions(h));
-            const pass = (settledEqual || race.equivalent) && golden !== "DIFFERS" && property.web.ok && property.host.ok;
+            const golden = stored === null ? "none" : JSON.stringify(stored) === JSON.stringify(verdict.h) ? "matches" : "DIFFERS";
+            const pass = verdict.ok && golden !== "DIFFERS";
             if (pass) passes += 1;
-            const line = { i, pass, exact, settledEqual, race: race.equivalent, samePositions, golden, barrier: [property.web.ok, property.host.ok],
+            const line = { i, pass, exact: verdict.exact, race: verdict.race, barrier: verdict.barrier && [verdict.barrier.web.ok, verdict.barrier.host.ok],
+              blank: verdict.blank && { web: verdict.blank.web.ok, host: verdict.blank.host.ok }, golden,
               dropped: { web: dropped(web), host: dropped(host) },
-              ...(pass ? {} : { firstDifference: (() => { const at = w.findIndex((l, k) => l !== h[k]); return { at, web: w[at]?.slice(0, 160), host: h[at]?.slice(0, 160) }; })(),
-                webRequests: w, hostRequests: h, webTurns: web.turns, hostTurns: host.turns, webRelocations: web.relocations, hostRelocations: host.relocations }) };
+              ...(pass ? {} : { firstDifference: verdict.firstDifference, blankDetail: verdict.blank,
+                webRequests: verdict.w, hostRequests: verdict.h, webTurns: web.turns, hostTurns: host.turns, webRelocations: web.relocations, hostRelocations: host.relocations }) };
             runs.push(line);
-            console.log(`${engine} ${key} #${i + 1}: ${pass ? "pass" : "FAIL"} exact=${exact} settled=${settledEqual} race=${race.equivalent} samePositions=${samePositions} golden=${golden} barrier=${property.web.ok}/${property.host.ok} dropped web=${line.dropped.web} host=${line.dropped.host}`);
+            console.log(`${engine} ${key} #${i + 1}: ${pass ? "pass" : "FAIL"} exact=${verdict.exact} race=${verdict.race?.equivalent ?? "-"} barrier=${line.barrier ?? "-"} noBlankPlace=${line.blank ? `${line.blank.web}/${line.blank.host}` : "-"} golden=${golden} dropped web=${line.dropped.web} host=${line.dropped.host}`);
           }
           summary[`${engine} ${key}`] = { passes, runs: options.repeat, ungated: !!options.ungated, sectionDelay: options.sectionDelay ?? 0, details: runs };
           console.log(`${engine} ${key}: ${passes}/${options.repeat} passed`);
@@ -738,19 +757,9 @@ async function main() {
         const started = Date.now();
         const web = await webRun(browser, fixture, script);
         const host = await hostRun(browser, fixture, script);
-        const webRequests = collapse(web.requests);
-        const hostRequests = collapse(host.requests);
-        const equal = JSON.stringify(webRequests) === JSON.stringify(hostRequests);
-        const settledEqual = JSON.stringify(settled(webRequests)) === JSON.stringify(settled(hostRequests));
-        const barrier = barrierEquivalent(settled(webRequests), settled(hostRequests), script);
-        const property = { web: barrierProperty(webRequests), host: barrierProperty(hostRequests) };
-        if (!property.web.ok || !property.host.ok) failures += 1;
-        let firstDifference: unknown = null;
-        if (!equal) {
-          const at = webRequests.findIndex((line, index) => line !== hostRequests[index]);
-          firstDifference = { at, web: webRequests.slice(Math.max(0, at - 1), at + 3), host: hostRequests.slice(Math.max(0, at - 1), at + 3) };
-          if (!settledEqual && !barrier.equivalent) failures += 1;
-        }
+        const verdict = compareRuns(web, host, script);
+        const hostRequests = verdict.h;
+        if (!verdict.ok) failures += 1;
         const golden = {
           engine, version, frame: FRAME, fixture: { name: fixture.name, sha256: sha256(fixture.bytes), atoms: fixture.atoms.length },
           script: script.name, sourceTree: options.sourceTree, requests: hostRequests, events: host.events,
@@ -759,8 +768,7 @@ async function main() {
         let goldenMatch: string = "written";
         if (existsSync(file) && !options.update) {
           const stored = JSON.parse(readFileSync(file, "utf8"));
-          goldenMatch = JSON.stringify(stored.requests) === JSON.stringify(golden.requests) ? "matches"
-            : JSON.stringify(settled(stored.requests)) === JSON.stringify(settled(golden.requests)) ? "matches once settled" : "DIFFERS";
+          goldenMatch = JSON.stringify(stored.requests) === JSON.stringify(golden.requests) ? "matches" : "DIFFERS";
           if (goldenMatch === "DIFFERS") failures += 1;
         } else {
           mkdirSync(join(options.goldens, engine), { recursive: true });
@@ -772,13 +780,14 @@ async function main() {
           return count;
         }, {}));
         results[key] = {
-          equivalent: equal, settledEquivalent: settledEqual, barrierProperty: property, ...(equal || settledEqual ? {} : { raceRule: barrier }), golden: goldenMatch, requests: hostRequests.length, kinds: Object.fromEntries(kinds(hostRequests)),
+          ok: verdict.ok, exact: verdict.exact, race: verdict.race, barrierProperty: verdict.barrier, noBlankPlace: verdict.blank,
+          golden: goldenMatch, requests: hostRequests.length, kinds: Object.fromEntries(kinds(hostRequests)),
           relocations: host.events.filter((line) => line.startsWith("relocate")).length,
           webNotes: web.notes.filter((note) => !note.startsWith("other route")).slice(0, 5),
-          hostNotes: host.notes.slice(0, 5), firstDifference, seconds: Math.round((Date.now() - started) / 1000),
-          ...(equal ? {} : { web: webRequests, host: hostRequests }),
+          hostNotes: host.notes.slice(0, 5), firstDifference: verdict.firstDifference, seconds: Math.round((Date.now() - started) / 1000),
+          ...(verdict.exact ? {} : { web: verdict.w, host: verdict.h }),
         };
-        console.log(`${engine} ${key}: ${equal ? "host = web" : settledEqual ? "host = web once settled" : barrier.equivalent ? "race: host = web by the spec's barrier rule" : "HOST != WEB"}, golden ${goldenMatch}, ${hostRequests.length} requests, ${host.events.length} events`);
+        console.log(`${engine} ${key}: ${!verdict.ok ? "FAIL" : verdict.exact ? "host = web, byte for byte" : "race: host = web by the race rule"}${verdict.blank ? ` (no blank place: ${verdict.blank.web.ok}/${verdict.blank.host.ok})` : ""}, golden ${goldenMatch}, ${hostRequests.length} requests, ${host.events.length} events`);
       }
     }
     // A hostile book through the host page: with its CSP, and with no CSP at all (header off, meta

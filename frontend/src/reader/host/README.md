@@ -63,9 +63,11 @@ Native code imports `protocol.ts`, `client.ts` and `bridgedPage.ts` (with `core/
    list: the web's step 3 is synchronous, so its end anchor replaces a start anchor still queued
    in the read-frontier reporter (one PUT); the host's step 3 is a round trip, during which the
    reporter sends that start anchor (two PUTs). Same pages, same positions, same anchor at the
-   question. *Instead:* the runner gates the race on protocol events (below) and compares racing
-   scripts by every request but the read-frontier PUTs, in order, the anchor sent last before
-   each question, and the barrier property; the other scripts byte for byte.
+   question. *Instead:* the runner gates the race on protocol events (below) and compares a racing
+   script by every request but the read-frontier PUTs, byte for byte and in order (so every
+   position and every page counted as read is the web's), by the furthest read anchor each path
+   sends (the server's frontier is that maximum), by every host read anchor naming a page the web
+   reported, and by the barrier property. Every other script is compared byte for byte.
 5. **3.2: Start over has no session-side counterpart of `resetPass`.** The web session (moved
    unchanged, 4.3) writes the guard and asks its page for `goTo(0)`. *Instead:* `BridgedPage`
    turns a guard write followed by `goTo(0)` into `resetPass`.
@@ -73,28 +75,22 @@ Native code imports `protocol.ts`, `client.ts` and `bridgedPage.ts` (with `core/
 Also open: the 5 s `open` timeout (3.1 rule 6) covers unpacking and placing (W0: 0.4-2.1 s on
 simulators); the spec's number is used.
 
-## The racing-turn flake (resolved): the runner raced the reader
+## The racing-turn flake, and the blank page it exposed
 
-The golden runner used to drive the reader by wall-clock time (a click or `turn` command, then a
-sleep; the race as a 1500 ms hold on the server). Two things made the result depend on how long a
-section took to load, which differs by path (the host page reads the zip through HTTP Range, the
-web from a `File` in memory) and by engine:
+The golden runner used to drive the reader by wall-clock time. foliate drops a turn asked for while
+the previous one is still animating or loading the next section (`#turnPage` returns at once while
+`#locked`, `vendor/foliate-js/paginator.js:1077-1088`), so two paths that load sections at different
+speeds made different sessions of the same script. The runner now awaits every turn (the host's
+`turn` ack, the web's `view.next()`) and gates the race on events: the server holds the turn's
+`PUT position`, armed before that turn, until the runner has turned and, on the host, the turn's
+relocation has been processed. `--ungated` and `--section-delay` reproduce the old behaviour.
 
-* foliate drops a turn asked for while the previous one is still animating or loading the next
-  section (`#turnPage` returns at once while `#locked`, `vendor/foliate-js/paginator.js:1077-1088`);
-* while the next section loads, foliate shows the blank page at the end of the current one
-  (`epubcfi(/6/N!/4)`); shown longer than the 700 ms position debounce, it is reported.
-
-The racing turn in the golden script sits where Pride and Prejudice's short second chapter ends,
-so it crosses a section; in Frankenstein it does not. Reproduced in Chromium on that probe
-(`--repeat 30 --probe`): with `--ungated --section-delay 400` 30 of 30 runs fail with the original
-signature (the host reports the blank end page, its next turn is dropped, the web's is not). Not a
-defect of the bridge or the barrier: in every run of every experiment the pages shown on both
-paths gave the same positions, and both paths kept the barrier property.
-
-The runner now gates on events, not time: every turn is awaited (the host's `turn` ack, the web's
-`view.next()`, both resolving when foliate has finished); the race is gated by the server holding
-the turn's `PUT position` (armed before that turn, so it is held whether the debounce or the
-barrier's flush sends it), the runner turning once it has arrived and the turn is done (on the
-host, its relocation processed), then releasing it. Racing scripts are compared by rule 4 above
-plus the barrier property; the blank end page is a named settling transient (7.3).
+The same experiments showed foliate's blank page between two sections reaching the server as the
+reader's place. That was a defect of the reader, not of the runner (review M1): it is fixed in the
+core (`core/engine.ts` `isBlankPage`, `Relocation.blank`, `core/applyRelocation.ts`, and the barrier's
+wait in `core/session.ts`), and the runner no longer forgives it. The `slow-section-close` script
+slows every read of the book on both paths (the host's Range reads, the web's reads of its book in
+memory) and closes the book while the blank page is shown; it requires byte equality, no request
+naming a blank page (judged from the page geometry, not the engine's flag) and the last real page
+as the last position saved. Before the fix it failed on both paths in Chromium, each saving the
+chapter's root CFI as the place; after it, it passes.

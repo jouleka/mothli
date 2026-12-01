@@ -29,14 +29,29 @@ golden.ask = () => {
 };
 
 // Timing instrumentation: every relocation the web reader's view announces, with its time.
-const relocations: { t: number; cfi: string | null }[] = [];
+/** foliate's padding page, judged from the geometry alone (not the engine's flag under test). */
+const paddingPage = ({ page, pages }: { page?: number; pages?: number }) =>
+  typeof page === "number" && typeof pages === "number" && pages >= 3 && (page <= 0 || page >= pages - 1);
+// With the page geometry, and whether it is foliate's blank padding page (the engine's own rule).
+const relocations: { t: number; cfi: string | null; page?: number; pages?: number; blank: boolean }[] = [];
 golden.relocations = relocations;
 new MutationObserver(() => {
-  const view = document.querySelector("foliate-view") as (HTMLElement & { __golden?: boolean }) | null;
+  const view = document.querySelector("foliate-view") as (HTMLElement & { __golden?: boolean; renderer: { page?: number; pages?: number; scrolled?: boolean } }) | null;
   if (!view || view.__golden) return;
   view.__golden = true;
-  view.addEventListener("relocate", (event) => relocations.push({ t: Date.now(), cfi: (event as CustomEvent<{ cfi?: string }>).detail?.cfi ?? null }));
+  view.addEventListener("relocate", (event) => relocations.push({
+    t: Date.now(), cfi: (event as CustomEvent<{ cfi?: string }>).detail?.cfi ?? null,
+    page: view.renderer.page, pages: view.renderer.pages, blank: paddingPage(view.renderer),
+  }));
 }).observe(document.documentElement, { childList: true, subtree: true });
+// Slow section loads (review M1): every read of the book's bytes in memory waits this long first.
+let readDelay = 0;
+const arrayBuffer = Blob.prototype.arrayBuffer;
+Blob.prototype.arrayBuffer = async function (this: Blob) {
+  if (readDelay) await new Promise((resolve) => setTimeout(resolve, readDelay));
+  return arrayBuffer.call(this);
+};
+golden.setReadDelay = (ms: number) => { readDelay = ms; };
 // A page turn as the reader's "Next page" button makes it (`engine.next()` is `view.next()`),
 // awaited: it resolves once foliate has finished the turn (its paginator is unlocked again).
 golden.turn = async (direction: "next" | "prev") => {
