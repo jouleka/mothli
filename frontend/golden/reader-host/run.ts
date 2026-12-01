@@ -506,6 +506,7 @@ function zipStore(files: [string, string][]): Buffer {
 function hostileBook(): Fixture {
   const flag = (how: string) => `try{parent.__goldenPwned='${how}'}catch(e){};try{parent.mothli.postMessage('forged ${how}')}catch(e){}`;
   const chapter = (n: number) => `<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="https://evil.invalid/pi-${n}.css"?>
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops"><head><title>Chapter ${n}</title>
 <meta http-equiv="refresh" content="0;url=https://evil.invalid/"/></head>
 <body onload="${flag("body-onload")}"><h1>Chapter ${n}</h1>
@@ -518,15 +519,23 @@ function hostileBook(): Fixture {
 <p><a href="javascript:${flag("js-url")}">a link</a></p>
 <p>${"With an anxiety that almost amounted to agony, I collected the instruments of life around me. ".repeat(30)}</p>
 </body></html>`;
+  // Review S3: a text/html section (a hostile book may declare one) with a declarative shadow root,
+  // escaped and image-set CSS loads, and data: documents.
+  const htmlChapter = `<!DOCTYPE html><html><head><title>Opening</title>
+<style>p { background: url(\\68ttps://evil.invalid/escaped.png) } h1 { background-image: image-set("https://evil.invalid/set.png" 1x) }</style></head>
+<body><h1>Opening</h1><div><template shadowrootmode="open"><img src="data:," onerror="${flag("dsd-onerror")}"><script>${flag("dsd-script")}</script></template><p>Hosted text.</p></div>
+<iframe src="data:text/html,%3Cscript%3E${encodeURIComponent(flag("data-frame"))}%3C/script%3E"></iframe>
+<p style="background: u\\72l(https://evil.invalid/fn.png)">${"It was on a dreary night of November. ".repeat(20)}</p></body></html>`;
   const bytes = zipStore([
     ["mimetype", "application/epub+zip"],
     ["META-INF/container.xml", '<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>'],
-    ["OEBPS/content.opf", `<?xml version="1.0" encoding="utf-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="id"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="id">probe</dc:identifier><dc:title>Probe</dc:title><dc:language>en</dc:language><meta property="dcterms:modified">2026-11-30T00:00:00Z</meta></metadata><manifest><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/><item id="c1" href="text/chapter-1.xhtml" media-type="application/xhtml+xml" properties="scripted svg"/><item id="c2" href="text/chapter-2.xhtml" media-type="application/xhtml+xml" properties="scripted svg"/></manifest><spine><itemref idref="c1"/><itemref idref="c2"/></spine></package>`],
+    ["OEBPS/content.opf", `<?xml version="1.0" encoding="utf-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="id"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="id">probe</dc:identifier><dc:title>Probe</dc:title><dc:language>en</dc:language><meta property="dcterms:modified">2026-11-30T00:00:00Z</meta></metadata><manifest><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/><item id="c0" href="text/opening.html" media-type="text/html"/><item id="c1" href="text/chapter-1.xhtml" media-type="application/xhtml+xml" properties="scripted svg"/><item id="c2" href="text/chapter-2.xhtml" media-type="application/xhtml+xml" properties="scripted svg"/></manifest><spine><itemref idref="c0"/><itemref idref="c1"/><itemref idref="c2"/></spine></package>`],
     ["OEBPS/nav.xhtml", '<?xml version="1.0" encoding="utf-8"?><html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops"><head><title>Contents</title></head><body><nav epub:type="toc"><ol><li><a href="text/chapter-1.xhtml">One</a></li><li><a href="text/chapter-2.xhtml">Two</a></li></ol></nav></body></html>'],
+    ["OEBPS/text/opening.html", htmlChapter],
     ["OEBPS/text/chapter-1.xhtml", chapter(1)],
     ["OEBPS/text/chapter-2.xhtml", chapter(2)],
   ]);
-  return { name: "hostile-probe", bytes, atoms: goldenManifest(bytes).atoms, raw: chapter(1) } as Fixture & { raw: string };
+  return { name: "hostile-probe", bytes, atoms: goldenManifest(bytes).atoms, raw: chapter(1), rawHtml: htmlChapter } as Fixture & { raw: string; rawHtml: string };
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -793,7 +802,7 @@ async function main() {
     // A hostile book through the host page: with its CSP, and with no CSP at all (header off, meta
     // tag removed) so the neutraliser stands alone.
     const probe = hostileBook();
-    const probeScript: Script = { name: "probe", bookmark: 0, steps: [{ open: true, settle: 3000 }, { turn: "next", times: 3, gap: 800 }, { close: true }] };
+    const probeScript: Script = { name: "probe", bookmark: 0, steps: [{ open: true, settle: 3000 }, { turn: "next", times: 10, gap: 600 }, { close: true }] };
     const clickLink = async (page: any) => {
       // Follow the javascript: link inside the book frame, as a reader's tap would.
       for (const frame of page.frames()) {
@@ -813,16 +822,18 @@ async function main() {
         // Control: the same chapter, NOT neutralised, in a blob frame of the same page. Its scripts
         // run, so the probe's vectors are live in this engine and the clean result above means
         // something. Then the flag is cleared for the rest of the run.
-        control = await page.evaluate(async (xhtml: string) => {
+        const runControl = (markup: string, type: string) => page.evaluate(async ({ markup, type }: { markup: string; type: string }) => {
           const frame = document.createElement("iframe");
-          frame.src = URL.createObjectURL(new Blob([xhtml], { type: "application/xhtml+xml" }));
+          frame.src = URL.createObjectURL(new Blob([markup], { type }));
           document.body.append(frame);
           await new Promise((resolve) => setTimeout(resolve, 800));
           const ran = (window as any).__goldenPwned ?? null;
           frame.remove();
           delete (window as any).__goldenPwned;
           return ran;
-        }, (probe as Fixture & { raw: string }).raw);
+        }, { markup, type });
+        const raw = probe as Fixture & { raw: string; rawHtml: string };
+        control = { xhtml: await runControl(raw.raw, "application/xhtml+xml"), html: await runControl(raw.rawHtml, "text/html") };
         if (before) (globalThis as any).__probeBefore = before;
       },
     });
@@ -838,8 +849,9 @@ async function main() {
     });
     const hostile = { withCsp: probeResult(withCsp), withoutCsp: { ...probeResult(noCsp), scriptRan: (globalThis as any).__probeBefore ?? noCsp.flags.pwned, controlUnneutralisedRan: control } };
     delete (globalThis as any).__probeBefore;
-    if (hostile.withCsp.scriptRan || hostile.withoutCsp.scriptRan) failures += 1;
-    console.log(`${engine} hostile book: with CSP ran=${hostile.withCsp.scriptRan}, without CSP ran=${hostile.withoutCsp.scriptRan}, control (not neutralised) ran=${control}`);
+    // Layer 2 alone (no CSP): nothing runs and nothing loads from outside the book.
+    if (hostile.withCsp.scriptRan || hostile.withoutCsp.scriptRan || hostile.withoutCsp.blocked.length) failures += 1;
+    console.log(`${engine} hostile book: with CSP ran=${hostile.withCsp.scriptRan} blocked=${hostile.withCsp.blocked.length}, without CSP ran=${hostile.withoutCsp.scriptRan} blocked=${hostile.withoutCsp.blocked.length}, control (not neutralised) ran=${JSON.stringify(control)}`);
     const smoke = await pageSmoke(browser, fixtures[0]);
     console.log(`${engine} page smoke: ${JSON.stringify(smoke)}`);
     const imported = await importCheck(browser, fb2Fixture(fixtures[0].bytes), "frankenstein-letters.fb2");

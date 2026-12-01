@@ -16,8 +16,13 @@
  *   and `<style>` `url()`/`@import`, `background`, `<iframe srcdoc>`, `<meta http-equiv>`, `<base>`
  *   and form actions is removed;
  * - SVG animations that would set a link or a handler (`<set attributeName="href">`) lose their
- *   `attributeName`.
- * CSS files lose external `url()` and `@import`. Everything else (images and fonts as `Blob`s) is
+ *   `attributeName`;
+ * - the contents of every `<template>` are neutralised too (a `text/html` section's declarative
+ *   shadow root becomes live when the frame parses it), `data:` documents in frames, objects and
+ *   embeds are dropped, and external `xml-stylesheet` instructions point nowhere.
+ * CSS (files, `<style>`, `style`) is read with its escapes decoded: external `url()`, `@import`,
+ * `image-set()` and other strings point nowhere, and a stylesheet that still names another origin
+ * is dropped. Everything else (images and fonts as `Blob`s) is
  * passed through.
  *
  * Page-side half: it parses documents (`DOMParser`, `XMLSerializer`). CSP stays the first barrier
@@ -44,12 +49,40 @@ export function isExternalUrl(value: string): boolean {
   return /^(?:https?:|ftp:|file:|wss?:|\/\/|\\\\)/.test(compact);
 }
 
-const EXTERNAL_CSS_URL = /url\(\s*(["']?)\s*((?:https?:|ftp:|file:)?\/\/[^"')]*|(?:https?|ftp|file):[^"')]*)\1\s*\)/gi;
-const EXTERNAL_CSS_IMPORT = /@import\s+(?:url\()?\s*["']?\s*(?:(?:https?|ftp|file):|\/\/)[^;]*;?/gi;
+/** CSS escapes decoded (`\68 ttps` is `https`), as the CSS tokenizer reads them. */
+export function decodeCss(text: string): string {
+  return text.replace(/\\(?:([0-9a-fA-F]{1,6})[ \t\n\r\f]?|(\r\n|[\n\r\f])|([\s\S]))/g, (_, hex: string | undefined, newline: string | undefined, char: string | undefined) => {
+    if (hex) {
+      const code = parseInt(hex, 16);
+      return code === 0 || code > 0x10ffff || (code >= 0xd800 && code <= 0xdfff) ? "�" : String.fromCodePoint(code);
+    }
+    return newline ? "" : char ?? "";
+  });
+}
 
-/** CSS without anything that would load from outside the book. */
+const NAMESPACE_RULE = /@namespace\b[^;{}]*;/gi;
+const URL_TOKEN = /url\(\s*(?:"((?:\\[\s\S]|[^"\\])*)"|'((?:\\[\s\S]|[^'\\])*)'|((?:\\[\s\S]|[^)\\\s"'])*))\s*\)/gi;
+const STRING_TOKEN = /"((?:\\[\s\S]|[^"\\\n])*)"|'((?:\\[\s\S]|[^'\\\n])*)'/g;
+/** After the tokens: anything still naming another origin, however spelled (a function name
+ * written with escapes, say). */
+const EXTERNAL_ANYWHERE = /(?:https?|ftp|file|wss?)\s*:|(?:^|[\s(,"':=])(?:\/\/|\\\\)[^\s/*]/i;
+const loads = (value: string) => {
+  const decoded = decodeCss(value).trim();
+  return isExternalUrl(decoded) || isScriptUrl(decoded);
+};
+
+/** CSS without anything that would load from outside the book. Every `url()` and every string
+ * (`@import "…"`, `image-set("…" 1x)`) is read with its escapes decoded; one naming another
+ * origin becomes `about:invalid`. `@namespace` rules are names, not loads, and stay. If anything
+ * still names another origin after that, the whole stylesheet is dropped (fail closed). */
 export function neutraliseCss(css: string): string {
-  return css.replace(EXTERNAL_CSS_IMPORT, "").replace(EXTERNAL_CSS_URL, "url(\"about:invalid\")");
+  const kept: string[] = [];
+  const masked = css.replace(NAMESPACE_RULE, (rule) => { kept.push(rule); return `${kept.length - 1}`; });
+  const out = masked
+    .replace(URL_TOKEN, (match, a?: string, b?: string, c?: string) => (loads(a ?? b ?? c ?? "") ? 'url("about:invalid")' : match))
+    .replace(STRING_TOKEN, (match, a?: string, b?: string) => (loads(a ?? b ?? "") ? '"about:invalid"' : match));
+  if (EXTERNAL_ANYWHERE.test(decodeCss(out.replace(/\/\*[\s\S]*?\*\//g, "")))) return "";
+  return out.replace(/(\d+)/g, (_, index: string) => kept[Number(index)]);
 }
 
 /** Attributes that load a resource when present (the element's own fetch). */
@@ -58,10 +91,15 @@ const RESOURCE_ATTRIBUTES = new Set(["src", "poster", "data", "background", "low
 const LOADING_HREF = new Set(["link", "image", "use", "feimage", "script", "pattern", "filter", "lineargradient", "radialgradient", "textpath", "cursor", "tref", "font-face-uri", "color-profile"]);
 const ANIMATIONS = new Set(["set", "animate", "animatemotion", "animatetransform", "animatecolor"]);
 
+const EMBEDDING = new Set(["iframe", "frame", "object", "embed"]);
+
 function neutraliseElement(el: Element): void {
   const name = el.localName.toLowerCase();
   if (name === "script") el.setAttribute("type", INERT_SCRIPT_TYPE);
   if (name === "iframe" || name === "frame") el.removeAttribute("srcdoc");
+  // A book's own resources arrive as blob:; a data: document in a frame would run in its own origin.
+  if (EMBEDDING.has(name))
+    for (const attr of ["src", "data"]) if (/^\s*data:/i.test(el.getAttribute(attr) ?? "")) el.removeAttribute(attr);
   if (name === "meta") el.removeAttribute("http-equiv");
   if (name === "base") el.removeAttribute("href");
   if (ANIMATIONS.has(name)) {
@@ -105,9 +143,35 @@ function neutraliseElement(el: Element): void {
   }
 }
 
+/** Neutralise a document or a template's contents in place. Template contents are not children
+ * of the template, so a walk of the document misses them; but a text/html section's
+ * `<template shadowrootmode>` becomes a shadow root, live, when the frame parses it (review S3).
+ * The attribute stays (removing it would put the template into the light DOM and move every CFI
+ * after it); its contents are made inert like the rest. */
+function neutraliseTree(root: Document | DocumentFragment): void {
+  for (const el of Array.from(root.querySelectorAll("*"))) {
+    neutraliseElement(el);
+    const content = (el as HTMLTemplateElement).content;
+    if (el.localName.toLowerCase() === "template" && content && content.nodeType === 11) neutraliseTree(content);
+  }
+}
+
+/** `<?xml-stylesheet href="…"?>` naming another origin (review S3): its href becomes
+ * about:invalid. The instruction itself stays, so no node moves. */
+function neutraliseInstructions(doc: Document): void {
+  const walker = doc.createTreeWalker(doc, 0x40 /* NodeFilter.SHOW_PROCESSING_INSTRUCTION */);
+  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+    const instruction = node as ProcessingInstruction;
+    if (instruction.target.toLowerCase() !== "xml-stylesheet") continue;
+    instruction.data = instruction.data.replace(/(\bhref\s*=\s*)(["'])([^"']*)\2/gi,
+      (match, lead: string, quote: string, href: string) => (isExternalUrl(href) || isScriptUrl(href) ? `${lead}${quote}about:invalid${quote}` : match));
+  }
+}
+
 /** Neutralise one document in place. */
 export function neutraliseDocument(doc: Document): void {
-  for (const el of Array.from(doc.getElementsByTagName("*"))) neutraliseElement(el);
+  neutraliseTree(doc);
+  neutraliseInstructions(doc);
 }
 
 /** One (X)HTML, SVG or CSS resource, as the loader serialized it, neutralised. Anything else is

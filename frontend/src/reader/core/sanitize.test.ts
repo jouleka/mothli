@@ -5,7 +5,7 @@
  * whose web path does not, with equal request bodies. */
 import { describe, expect, test } from "vitest";
 import * as CFI from "../../vendor/foliate-js/epubcfi.js";
-import { INERT_SCRIPT_TYPE, isExternalUrl, isScriptUrl, neutraliseBook, neutraliseCss, neutraliseResource } from "./sanitize";
+import { INERT_SCRIPT_TYPE, decodeCss, isExternalUrl, isScriptUrl, neutraliseBook, neutraliseCss, neutraliseResource } from "./sanitize";
 
 const XHTML = "application/xhtml+xml";
 const HTML = "text/html";
@@ -116,8 +116,86 @@ describe("external resource loads", () => {
     expect(style).not.toMatch(/evil/);
     expect(style).toContain("h1 { color: red }");
     expect(neutraliseCss("a{background:url(blob:x)} b{background:url('https://e.x/y')} @import 'http://e.x/z.css';"))
-      .toBe('a{background:url(blob:x)} b{background:url("about:invalid")} ');
+      .toBe('a{background:url(blob:x)} b{background:url("about:invalid")} @import "about:invalid";');
     expect(neutraliseResource("p{color:red}", "text/css")).toBe("p{color:red}");
+  });
+});
+
+// Review S3: what the sanitizer missed, each blocked only by the CSP.
+const LATER_VECTORS_HTML = `<!DOCTYPE html><html><head><title>c</title>
+<style>p { background: url(\\68ttps://evil.example/a.png) } @import url("\\68ttps://evil.example/b.css");
+h1 { background-image: image-set("https://evil.example/c.png" 1x, url(blob:x) 2x) }</style></head>
+<body><h1>Chapter</h1>
+<div id="host"><template shadowrootmode="open"><img src="data:," onerror="parent.pwned=1"><script>parent.pwned=2</script><a href="javascript:parent.pwned=3">x</a></template><p>Light text after the shadow host.</p></div>
+<iframe src="data:text/html,&lt;script&gt;parent.pwned=4&lt;/script&gt;"></iframe>
+<object data="data:text/html,x"></object><embed src="data:image/svg+xml,&lt;svg onload=x&gt;">
+<p style="background: u\\72l(https://evil.example/d.png)">styled</p>
+<p>It was a dark and stormy night.</p></body></html>`;
+const LATER_VECTORS_XHTML = `<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="https://evil.example/s.css"?>
+<?xml-stylesheet type="text/css" href="blob:https://reader.mothli.invalid/own"?>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><title>c</title></head><body><p>One.</p><p>Two.</p></body></html>`;
+
+describe("vectors the review found (S3)", () => {
+  test("a declarative shadow root's contents are made inert, and the template stays where it is", () => {
+    const doc = clean(LATER_VECTORS_HTML, HTML);
+    const template = doc.querySelector("template")!;
+    expect(template.getAttribute("shadowrootmode")).toBe("open"); // structure kept: CFIs unchanged
+    const inside = template.content;
+    expect(inside.querySelector("img")!.hasAttribute("onerror")).toBe(false);
+    expect(inside.querySelector("script")!.getAttribute("type")).toBe(INERT_SCRIPT_TYPE);
+    expect(inside.querySelector("a")!.getAttribute("href")).toBe("#");
+  });
+
+  test("data: documents are not embedded", () => {
+    const doc = clean(LATER_VECTORS_HTML, HTML);
+    expect(doc.querySelector("iframe")!.hasAttribute("src")).toBe(false);
+    expect(doc.querySelector("object")!.hasAttribute("data")).toBe(false);
+    expect(doc.querySelector("embed")!.hasAttribute("src")).toBe(false);
+  });
+
+  test("CSS escapes, image-set and @import url() cannot reach another origin; a stylesheet that still could is dropped", () => {
+    expect(decodeCss("\\68ttps")).toBe("https");
+    const doc = clean(LATER_VECTORS_HTML, HTML);
+    const style = doc.querySelector("style")!.textContent!;
+    expect(decodeCss(style)).not.toMatch(/evil/);
+    expect(style).toContain("url(blob:x) 2x"); // the book's own image stays
+    expect(neutraliseCss('a{background:url("\\68ttps://e.x/a")}')).toBe('a{background:url("about:invalid")}');
+    expect(neutraliseCss("@import url('\\68ttps://e.x/b.css');")).toBe('@import url("about:invalid");');
+    expect(neutraliseCss('h1{background:image-set("https://e.x/c.png" 1x)}')).toBe('h1{background:image-set("about:invalid" 1x)}');
+    // An escaped function name hides the url() token from the rewrite: the whole stylesheet goes.
+    expect(neutraliseCss("p{background:u\\72l(https://e.x/d.png)}")).toBe("");
+    expect(doc.querySelectorAll("p")[1].getAttribute("style")).toBe("");
+    // A namespace is a name, not a load; Standard Ebooks' stylesheets declare one.
+    const se = '@namespace epub "http://www.idpf.org/2007/ops";\n[epub|type~="z3998:roman"]{ font-variant: small-caps }';
+    expect(neutraliseCss(se)).toBe(se);
+  });
+
+  test("an external xml-stylesheet instruction points nowhere; the book's own stays", () => {
+    const out = neutraliseResource(LATER_VECTORS_XHTML, XHTML);
+    expect(out).not.toMatch(/evil/);
+    expect(out).toContain('href="about:invalid"');
+    expect(out).toContain('href="blob:https://reader.mothli.invalid/own"');
+  });
+
+  test.each([
+    ["the review's text/html vectors", LATER_VECTORS_HTML, HTML],
+    ["an XHTML section with stylesheet instructions", LATER_VECTORS_XHTML, XHTML],
+  ])("CFIs are unchanged: %s", (_name, source, type) => {
+    const original = parse(new XMLSerializer().serializeToString(parse(source, type)), type);
+    const sanitized = clean(new XMLSerializer().serializeToString(parse(source, type)), type);
+    const cfis = (doc: Document) => {
+      const out: string[] = [];
+      const walker = doc.createTreeWalker(doc.body, 1 | 4);
+      for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+        const range = doc.createRange();
+        range.selectNodeContents(node);
+        out.push(CFI.fromRange(range));
+      }
+      return out;
+    };
+    expect(cfis(sanitized)).toEqual(cfis(original));
+    expect(cfis(original).length).toBeGreaterThan(3);
   });
 });
 
