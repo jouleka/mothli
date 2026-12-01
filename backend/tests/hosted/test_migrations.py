@@ -87,7 +87,8 @@ def test_applied_migration_checksum_and_history_are_immutable(database: str) -> 
 def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
     apply_migrations(database)
     service_tables = {"app_schema_migrations", "oidc_login_attempts",
-                      "platform_spend_days", "provider_pauses", "notes_account"}
+                      "platform_spend_days", "provider_pauses", "notes_account",
+                      "native_attempt_nonces", "pending_identities"}
     expected_tables = {
         "users",
         "external_identities",

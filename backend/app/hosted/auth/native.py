@@ -1,0 +1,382 @@
+"""Native sign-in for the iOS and Android apps (ADR 0047).
+
+Mounted only when ``OIDC_NATIVE_CLIENT_ID`` is set; otherwise none of these paths exists.
+
+1. ``POST /api/auth/native/start`` returns a signed, stateless attempt and its nonce. Nothing is
+   written: the attempt is ``base64url(payload) "." base64url(HMAC-SHA256(key, payload))``.
+   ``"max_age": 0`` marks a step-up: the app asks the provider for ``max_age=0`` and the ID token
+   must then carry an ``auth_time`` from within this attempt; only such a session (or one whose
+   token carried a recent ``auth_time`` anyway) counts as recently authenticated.
+2. The app signs in at the provider with its own public client and that nonce, and posts the ID
+   token with the attempt to ``POST /api/auth/native/session``. The ID token is verified by the
+   web's own ``OIDCClient`` (one issuer string, one JWKS) against the native client id; the
+   nonce is then recorded once, so a replay is refused; the identity ``(issuer, subject)`` is
+   resolved as the web resolves it, but never created here.
+3. A known identity gets a new opaque session token, stored as a digest in ``sessions`` with
+   ``client_kind`` ``ios`` or ``android``. An unknown one gets ``409 identity_unknown`` with a
+   15-minute single-use ticket, bound to the platform and install it was issued to, that can do
+   one thing: ``POST /api/auth/native/create`` from that same install, which creates the account
+   exactly as the web's first sign-in does. Mothli never links by email.
+
+Every refused sign-in is the same ``401 {"detail": {"code": "sign_in_failed"}}`` and one static
+log line naming the stage (``_NATIVE_FAILED``, checked by the ADR 0029 gate): never a token, a
+nonce, an attempt, a ticket, a subject or an address. The bodies of these unauthenticated routes
+are read with a cap before they are parsed (past it, 413); a malformed start is 422.
+"""
+
+from __future__ import annotations
+
+import base64
+import binascii
+import hashlib
+import hmac
+import json
+import logging
+import re
+import secrets
+import uuid
+from dataclasses import dataclass
+from datetime import UTC, datetime, timedelta
+from typing import Literal
+
+from fastapi import APIRouter, Request
+from fastapi.responses import JSONResponse
+from pydantic import BaseModel, ConfigDict, Field, ValidationError
+
+from app.hosted.auth.api import (
+    _NO_STORE,
+    BEARER_PREFIX,
+    CREDENTIALS_AMBIGUOUS,
+    SESSION_COOKIE,
+    _digest_bearer,
+    _now,
+)
+from app.hosted.auth.client import PLATFORMS, ClientInfo, parse_client_header
+from app.hosted.auth.models import IdentityClaims
+from app.hosted.auth.oidc import OIDCError
+from app.hosted.auth.repository import InactiveUserError
+from app.hosted.auth.tokens import digest_token, new_token
+
+router = APIRouter(prefix="/api/auth/native", tags=["authentication"])
+_LOG = logging.getLogger(__name__)
+
+# 30 minutes, the web's figure for time at the sign-in service (ADR 0020).
+ATTEMPT_SECONDS = 1800
+# A verified identity waits this long for "create a new account".
+PENDING_SECONDS = 900
+_START_MAX_BYTES = 8 * 1024
+_SESSION_MAX_BYTES = 80 * 1024
+_CREATE_MAX_BYTES = 8 * 1024
+_ATTEMPT_MAX = 1024
+_ATTEMPT_CONTEXT = b"mothli native attempt v1\n"
+_B64URL = re.compile(r"[A-Za-z0-9_-]+")
+_PROVIDER = re.compile(r"[a-z0-9][a-z0-9-]{0,31}")
+SIGN_IN_FAILED = "sign_in_failed"
+IDENTITY_UNKNOWN = "identity_unknown"
+
+# One static line per refused native sign-in (ADR 0029: the stage only).
+_NATIVE_FAILED = {
+    "client": "native sign-in refused: client header",
+    "body": "native sign-in refused: request body",
+    "attempt": "native sign-in refused: attempt",
+    "token": "native sign-in refused: id token",
+    "replay": "native sign-in refused: nonce already used",
+    "ticket": "native sign-in refused: create ticket",
+    "inactive": "native sign-in refused: account inactive",
+}
+# Stages anyone can trigger without getting anywhere: logged at debug, not as warnings.
+_QUIET = frozenset({"client", "body"})
+
+
+class StartIn(BaseModel):
+    model_config = ConfigDict(extra="forbid", strict=True)
+    platform: Literal["ios", "android"]
+    # "add_identity" (adding a way to sign in from a signed-in app) comes with ADR 0047's identity
+    # step; until then only a plain sign-in can be started.
+    intent: Literal["sign_in"]
+    # 0: a step-up (auth-and-api.md 4.4); the app sends max_age=0 to the provider.
+    max_age: Literal[0] | None = None
+
+
+class SessionIn(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    attempt: str = Field(min_length=1, max_length=_ATTEMPT_MAX)
+    id_token: str = Field(min_length=1, max_length=64 * 1024)
+    device_id: uuid.UUID
+
+
+class CreateIn(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    create_ticket: str = Field(min_length=43, max_length=43)
+    device_id: uuid.UUID
+
+
+@dataclass(frozen=True, slots=True)
+class Attempt:
+    nonce: str
+    platform: str
+    intent: str
+    iat: int
+    exp: int
+    max_age: int | None = None
+
+
+def _b64url(value: bytes) -> str:
+    return base64.urlsafe_b64encode(value).rstrip(b"=").decode("ascii")
+
+
+def _unb64url(value: str) -> bytes | None:
+    if not _B64URL.fullmatch(value):
+        return None
+    try:
+        return base64.urlsafe_b64decode(value + "=" * (-len(value) % 4))
+    except (binascii.Error, ValueError):
+        return None
+
+
+def _mac(key: bytes, encoded_payload: str) -> str:
+    return _b64url(hmac.new(key, _ATTEMPT_CONTEXT + encoded_payload.encode("ascii"),
+                            hashlib.sha256).digest())
+
+
+def sign_attempt(key: bytes, *, nonce: str, platform: str, now: datetime,
+                 max_age: int | None = None) -> str:
+    iat = int(now.timestamp())
+    payload = {"v": 1, "nonce": nonce, "platform": platform, "intent": "sign_in",
+               "session_id": None, "max_age": max_age, "iat": iat, "exp": iat + ATTEMPT_SECONDS}
+    encoded = _b64url(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode("ascii"))
+    return f"{encoded}.{_mac(key, encoded)}"
+
+
+def verify_attempt(key: bytes, attempt: str, *, platform: str, now: datetime,
+                   skew_seconds: int) -> Attempt | None:
+    """The attempt's claims if this server signed it, it has not expired, it is a sign-in and it
+    was made for ``platform``; else None. The MAC is compared in constant time before the
+    payload is read."""
+    if not isinstance(attempt, str) or len(attempt) > _ATTEMPT_MAX or attempt.count(".") != 1:
+        return None
+    encoded, mac = attempt.split(".")
+    if not encoded or not mac or not _B64URL.fullmatch(encoded) or not _B64URL.fullmatch(mac):
+        return None
+    if not secrets.compare_digest(mac.encode("ascii"), _mac(key, encoded).encode("ascii")):
+        return None
+    raw = _unb64url(encoded)
+    if raw is None:
+        return None
+    try:
+        payload = json.loads(raw)
+    except ValueError:
+        return None
+    if not isinstance(payload, dict) or set(payload) != {
+            "v", "nonce", "platform", "intent", "session_id", "max_age", "iat", "exp"}:
+        return None
+    if payload["max_age"] not in (None, 0) or type(payload["max_age"]) is bool:
+        return None
+    nonce, iat, exp = payload["nonce"], payload["iat"], payload["exp"]
+    if (payload["v"] != 1 or payload["intent"] != "sign_in" or payload["session_id"] is not None
+            or payload["platform"] not in PLATFORMS or payload["platform"] != platform
+            or not isinstance(nonce, str) or len(nonce) != 43
+            or type(iat) is not int or type(exp) is not int
+            or exp - iat != ATTEMPT_SECONDS):
+        return None
+    timestamp = now.timestamp()
+    if exp <= timestamp or iat > timestamp + skew_seconds:
+        return None
+    return Attempt(nonce=nonce, platform=payload["platform"], intent="sign_in", iat=iat, exp=exp,
+                   max_age=payload["max_age"])
+
+
+def _key(request: Request) -> bytes:
+    key = request.app.state.settings.native_attempt_key_bytes()
+    if key is None:  # refused by the settings already; never sign with nothing
+        raise RuntimeError("native sign-in is not configured")
+    return key
+
+
+def _failed(stage: str) -> JSONResponse:
+    if stage in _QUIET:
+        _LOG.debug(_NATIVE_FAILED[stage])
+    else:
+        _LOG.warning(_NATIVE_FAILED[stage])
+    return JSONResponse({"detail": {"code": SIGN_IN_FAILED}}, status_code=401, headers=_NO_STORE)
+
+
+def _too_large() -> JSONResponse:
+    return JSONResponse({"detail": "Request body too large"}, status_code=413, headers=_NO_STORE)
+
+
+def _ambiguous(request: Request) -> JSONResponse | None:
+    """One credential per request (ADR 0047, T3), here too: the browser's cookie and an
+    Authorization header together are refused before anything is read."""
+    if SESSION_COOKIE in request.cookies and request.headers.getlist("authorization"):
+        return JSONResponse({"detail": {"code": CREDENTIALS_AMBIGUOUS}}, status_code=401,
+                            headers=_NO_STORE)
+    return None
+
+
+async def _capped_body(request: Request, limit: int) -> bytes | None:
+    """The body as sent, or None past ``limit`` bytes (read no further than that)."""
+    declared = request.headers.get("content-length")
+    if declared is not None and (not declared.isdigit() or int(declared) > limit):
+        return None
+    body = bytearray()
+    async for chunk in request.stream():
+        body += chunk
+        if len(body) > limit:
+            return None
+    return bytes(body)
+
+
+def _provider(subject: str) -> str | None:
+    """The provider part of an Auth0 user id (``apple|...`` -> ``apple``), if it looks like one."""
+    head, separator, _rest = subject.partition("|")
+    return head if separator and _PROVIDER.fullmatch(head) else None
+
+
+@router.post("/start")
+async def start(request: Request) -> JSONResponse:
+    raw = await _capped_body(request, _START_MAX_BYTES)
+    if raw is None:
+        return _too_large()
+    try:
+        body = StartIn.model_validate_json(raw)
+    except ValidationError:
+        return JSONResponse({"detail": "Invalid sign-in request"}, status_code=422,
+                            headers=_NO_STORE)
+    nonce = new_token()
+    attempt = sign_attempt(_key(request), nonce=nonce, platform=body.platform, now=_now(request),
+                           max_age=body.max_age)
+    return JSONResponse({"attempt": attempt, "nonce": nonce, "expires_in": ATTEMPT_SECONDS},
+                        headers=_NO_STORE)
+
+
+@router.post("/session")
+async def session(request: Request) -> JSONResponse:
+    if (refused := _ambiguous(request)) is not None:
+        return refused
+    client = parse_client_header(request.headers)
+    if client is None:
+        return _failed("client")
+    raw = await _capped_body(request, _SESSION_MAX_BYTES)
+    if raw is None:
+        return _too_large()
+    try:
+        body = SessionIn.model_validate_json(raw)
+    except ValidationError:
+        return _failed("body")
+    settings = request.app.state.settings
+    now = _now(request)
+    attempt = verify_attempt(_key(request), body.attempt, platform=client.platform, now=now,
+                             skew_seconds=settings.oidc_clock_skew_seconds)
+    if attempt is None:
+        return _failed("attempt")
+    try:
+        claims = await request.app.state.oidc_client.validate_id_token(
+            body.id_token,
+            audience=settings.oidc_native_client_id,
+            nonce=attempt.nonce,
+            now=now,
+            not_before=attempt.iat,
+            fresh=attempt.max_age == 0,
+        )
+    except OIDCError:
+        return _failed("token")
+    repository = request.app.state.auth_repository
+    if not await repository.record_native_nonce(
+        nonce_digest=digest_token(attempt.nonce),
+        expires_at=datetime.fromtimestamp(attempt.exp, UTC),
+        now=now,
+    ):
+        return _failed("replay")
+    found = await repository.find_identity(claims, now=now)
+    if found is None:
+        ticket = new_token()
+        await repository.create_pending_identity(
+            digest=digest_token(ticket), claims=claims, now=now,
+            expires_at=now + timedelta(seconds=PENDING_SECONDS),
+            platform=client.platform, device_id=body.device_id,
+        )
+        return JSONResponse(
+            {"detail": {"code": IDENTITY_UNKNOWN, "provider": _provider(claims.subject),
+                        "create_ticket": ticket}},
+            status_code=409, headers=_NO_STORE)
+    owner_id, identity_id = found
+    # When the person last authenticated at the provider: the token's auth_time, never its iat
+    # (a silent sign-in mints a new iat). None is "not recent".
+    authenticated_at = (None if claims.authenticated_at is None
+                        else datetime.fromtimestamp(claims.authenticated_at, UTC))
+    return await _issue(request, client=client, owner_id=owner_id, identity_id=identity_id,
+                        device_id=body.device_id, claims=claims,
+                        authenticated_at=authenticated_at, now=now)
+
+
+@router.post("/create")
+async def create(request: Request) -> JSONResponse:
+    if (refused := _ambiguous(request)) is not None:
+        return refused
+    client = parse_client_header(request.headers)
+    if client is None:
+        return _failed("client")
+    raw = await _capped_body(request, _CREATE_MAX_BYTES)
+    if raw is None:
+        return _too_large()
+    try:
+        body = CreateIn.model_validate_json(raw)
+    except ValidationError:
+        return _failed("body")
+    now = _now(request)
+    repository = request.app.state.auth_repository
+    # Taken once whatever happens next: a ticket presented by another install or platform is
+    # spent and refused (the person signs in again for a new one).
+    pending = await repository.consume_pending_create(
+        digest=digest_token(body.create_ticket), issuer=request.app.state.settings.oidc_issuer,
+        now=now)
+    if (pending is None or pending.pop("platform") != client.platform
+            or pending.pop("device_id") != body.device_id):
+        return _failed("ticket")
+    claims = IdentityClaims(**pending)
+    owner_id, identity_id = await repository.create_identity_account(claims, now=now)
+    # The ID token's auth_time is not kept with the ticket, so this session is not "recent".
+    return await _issue(request, client=client, owner_id=owner_id, identity_id=identity_id,
+                        device_id=body.device_id, claims=claims, authenticated_at=None, now=now,
+                        created=True)
+
+
+async def _issue(request: Request, *, client: ClientInfo, owner_id: uuid.UUID,
+                 identity_id: uuid.UUID, device_id: uuid.UUID, claims: IdentityClaims,
+                 authenticated_at: datetime | None, now: datetime,
+                 created: bool = False) -> JSONResponse:
+    """A new native session. Its CSRF digest is of a token nobody is ever given, so the session
+    can never pass a cookie route's CSRF check, whatever carries it. A bearer token of the same
+    platform presented with the sign-in is revoked, as the web revokes its old cookie."""
+    settings = request.app.state.settings
+    token = new_token()
+    expires_at = now + timedelta(seconds=settings.native_session_absolute_ttl_seconds)
+    authorization = request.headers.getlist("authorization")
+    try:
+        await request.app.state.auth_repository.create_session(
+            owner_id=owner_id,
+            session_digest=digest_token(token),
+            csrf_digest=digest_token(new_token()),
+            issuer=claims.issuer,
+            old_session_digest=_digest_bearer(authorization) if authorization else None,
+            now=now,
+            expires_at=expires_at,
+            client_kind=client.platform,
+            device_id=device_id,
+            identity_id=identity_id,
+            authenticated_at=authenticated_at,
+            created=created,
+        )
+    except InactiveUserError:
+        return _failed("inactive")
+    return JSONResponse(
+        {
+            "token": BEARER_PREFIX + token,
+            "expires_at": expires_at.isoformat(),
+            "idle_ttl_seconds": settings.native_session_idle_ttl_seconds,
+            "user": {"id": str(owner_id), "display_name": claims.display_name,
+                     "email": claims.email},
+        },
+        headers=_NO_STORE,
+    )

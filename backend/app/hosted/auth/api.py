@@ -2,6 +2,12 @@
 
 Only opaque random values cross the cookie boundary. Authorization attempts, PKCE verifiers,
 identity mappings, sessions, expiry, and revocation remain server-side.
+
+Native clients (ADR 0047) present an opaque bearer token instead of the cookie, once native
+sign-in is configured. A request carries exactly one credential: a cookie and an Authorization
+header together are refused, and a bearer token that does not authenticate never falls back to
+the cookie. ``csrf_valid`` is unchanged (cookie and double-submit token only); ``write_allowed``
+also accepts a bearer session and is used only where a route's policy says so.
 """
 
 from __future__ import annotations
@@ -10,12 +16,14 @@ import logging
 import secrets
 from dataclasses import dataclass
 from datetime import UTC, datetime, timedelta
+from typing import Literal
 
 import psycopg
-from fastapi import APIRouter, Request
+from fastapi import APIRouter, HTTPException, Request
 from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import JSONResponse, RedirectResponse, Response
 
+from app.hosted.auth.client import parse_client_header
 from app.hosted.auth.models import Principal
 from app.hosted.auth.oidc import OIDCError
 from app.hosted.auth.repository import InactiveUserError
@@ -25,6 +33,10 @@ SESSION_COOKIE = "__Host-litlet-session"
 CSRF_COOKIE = "__Host-litlet-csrf"
 OIDC_COOKIE = "__Host-litlet-oidc"
 CSRF_HEADER = "X-CSRF-Token"
+# A native session token as the app holds it: this prefix (for secret scanners) and 43 base64url
+# characters; only the SHA-256 of the 43 characters is stored, as for the cookie.
+BEARER_PREFIX = "mth_"
+CREDENTIALS_AMBIGUOUS = "credentials_ambiguous"
 _NO_STORE = {"Cache-Control": "no-store", "Pragma": "no-cache"}
 # Where a return from the sign-in service that cannot become a session lands: the front page, with
 # one fixed marker the app turns into a kind line and a sign-in button. A literal, never built from
@@ -66,6 +78,8 @@ router = APIRouter(prefix="/api/auth", tags=["authentication"])
 class AuthenticatedSession:
     principal: Principal
     session_digest: bytes
+    # How the request authenticated: the browser's cookie, or a native app's bearer token.
+    via: Literal["cookie", "bearer"] = "cookie"
 
 
 def _now(request: Request) -> datetime:
@@ -235,18 +249,59 @@ async def callback(
     return response
 
 
+def _digest_bearer(values: list[str]) -> bytes | None:
+    """Exactly one ``Authorization: Bearer mth_<43 characters>``, digested; else None."""
+    if len(values) != 1:
+        return None
+    scheme, _, token = values[0].partition(" ")
+    if scheme != "Bearer" or not token.startswith(BEARER_PREFIX):
+        return None
+    return _digest_cookie(token.removeprefix(BEARER_PREFIX))
+
+
 async def authenticated_session(request: Request) -> AuthenticatedSession | None:
-    digest = _digest_cookie(request.cookies.get(SESSION_COOKIE))
+    settings = request.app.state.settings
+    cookie = request.cookies.get(SESSION_COOKIE)
+    # Until native sign-in is configured no bearer token can exist, and the header is ignored
+    # exactly as it always was.
+    if settings.native_sign_in():
+        authorization = request.headers.getlist("authorization")
+        if authorization:
+            if cookie is not None:
+                # Never both (ADR 0047, T3): which one was meant cannot be known.
+                raise HTTPException(401, {"code": CREDENTIALS_AMBIGUOUS}, headers=_NO_STORE)
+            return await _bearer_session(request, authorization)
+    digest = _digest_cookie(cookie)
     if digest is None:
         return None
     principal = await request.app.state.auth_repository.authenticate_session(
         session_digest=digest,
         now=_now(request),
-        idle_ttl=timedelta(seconds=request.app.state.settings.session_idle_ttl_seconds),
+        idle_ttl=timedelta(seconds=settings.session_idle_ttl_seconds),
     )
-    if principal is None:
+    # The repository finds web sessions only (its default); checked again here.
+    if principal is None or principal.client_kind != "web":
         return None
     return AuthenticatedSession(principal=principal, session_digest=digest)
+
+
+async def _bearer_session(request: Request, authorization: list[str]) -> AuthenticatedSession | None:
+    """A native app's session: a well-formed bearer token and a well-formed client header, and a
+    session of that header's platform only. Anything less is no session (never the cookie)."""
+    client = parse_client_header(request.headers)
+    digest = _digest_bearer(authorization)
+    if client is None or digest is None:
+        return None
+    settings = request.app.state.settings
+    principal = await request.app.state.auth_repository.authenticate_session(
+        session_digest=digest,
+        now=_now(request),
+        idle_ttl=timedelta(seconds=settings.native_session_idle_ttl_seconds),
+        client_kinds=(client.platform,),
+    )
+    if principal is None or principal.client_kind != client.platform:
+        return None
+    return AuthenticatedSession(principal=principal, session_digest=digest, via="bearer")
 
 
 def csrf_valid(request: Request, authenticated: AuthenticatedSession) -> bool:
@@ -263,6 +318,13 @@ def csrf_valid(request: Request, authenticated: AuthenticatedSession) -> bool:
         and header_digest is not None
         and secrets.compare_digest(header_digest, authenticated.principal.csrf_digest)
     )
+
+
+def write_allowed(request: Request, authenticated: AuthenticatedSession) -> bool:
+    """A write by a session: a native app's bearer token (which a browser cannot send across
+    origins, and Mothli allows no CORS), or the browser's cookie with its CSRF token, exactly as
+    ``csrf_valid``. Used only by the routes whose policy accepts both (ADR 0047)."""
+    return authenticated.via == "bearer" or csrf_valid(request, authenticated)
 
 
 PENDING_DELETION = "account_pending_deletion"
@@ -317,8 +379,15 @@ async def logout(request: Request):
     authenticated = await authenticated_session(request)
     if authenticated is None:
         return _error(401, "Authentication required")
-    if not csrf_valid(request, authenticated):
+    if not write_allowed(request, authenticated):
         return _error(403, "CSRF validation failed")
+    if authenticated.via == "bearer":
+        await request.app.state.auth_repository.revoke_session(
+            session_digest=authenticated.session_digest,
+            now=_now(request),
+            client_kinds=(authenticated.principal.client_kind,),
+        )
+        return Response(status_code=204, headers=_NO_STORE)
     await request.app.state.auth_repository.revoke_session(
         session_digest=authenticated.session_digest,
         now=_now(request),

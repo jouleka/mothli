@@ -1,9 +1,16 @@
-"""Strict OIDC Authorization Code + PKCE client for the hosted browser flow."""
+"""Strict OIDC Authorization Code + PKCE client for the hosted browser flow.
+
+The same client also verifies ID tokens that a native app obtained itself (ADR 0047): one
+configured issuer, one cached discovery document and JWKS, and the audience passed in by the
+caller, so the web callback checks the web client id and the native sign-in the native one.
+"""
 
 from __future__ import annotations
 
 import asyncio
 import secrets
+import time
+from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime
 from typing import Any
@@ -17,6 +24,13 @@ from joserfc.jwk import KeySet
 from app.hosted.auth.models import IdentityClaims
 
 _MAX_DOCUMENT_BYTES = 1024 * 1024
+_MAX_ID_TOKEN_BYTES = 64 * 1024
+# The provider's discovery document and JWKS are each fetched at most once in this many seconds,
+# whether the last attempt succeeded or failed: a token signed by a key the cached JWKS lacks (key
+# rotation) fetches it again only once the window has passed, and while the provider fails, no
+# request in between asks it again (the request is refused instead). So a stream of forged tokens
+# can never become a stream of requests to the provider, healthy or not (ADR 0047, threat T10).
+JWKS_REFETCH_SECONDS = 60.0
 
 
 class OIDCError(RuntimeError):
@@ -45,6 +59,8 @@ class OIDCClient:
         clock_skew_seconds: int,
         timeout_seconds: float,
         transport: httpx.AsyncBaseTransport | None = None,
+        jwks_refetch_seconds: float = JWKS_REFETCH_SECONDS,
+        monotonic: Callable[[], float] = time.monotonic,
     ) -> None:
         self.issuer = issuer
         self.client_id = client_id
@@ -60,6 +76,10 @@ class OIDCClient:
         )
         self._metadata: OIDCMetadata | None = None
         self._jwks: KeySet | None = None
+        self._jwks_attempted_at: float | None = None
+        self._metadata_attempted_at: float | None = None
+        self._jwks_refetch_seconds = jwks_refetch_seconds
+        self._monotonic = monotonic
         self._metadata_lock = asyncio.Lock()
         self._jwks_lock = asyncio.Lock()
 
@@ -72,6 +92,9 @@ class OIDCClient:
         async with self._metadata_lock:
             if self._metadata is not None:
                 return self._metadata
+            if self._recently(self._metadata_attempted_at):
+                raise OIDCError("OIDC discovery failed")
+            self._metadata_attempted_at = self._monotonic()
             # OpenID Connect Discovery 1.0 section 4: drop one trailing slash before the
             # well-known path; the issuer comparisons below stay exact.
             document = await self._get_json(
@@ -159,11 +182,44 @@ class OIDCClient:
             raise OIDCError("OIDC callback failed")
         token_response = self._response_json(response)
         id_token = token_response.get("id_token")
-        if not isinstance(id_token, str) or len(id_token) > 64 * 1024:
+        if not isinstance(id_token, str) or len(id_token) > _MAX_ID_TOKEN_BYTES:
             raise OIDCError("OIDC callback failed")
         claims = await self._decode_id_token(id_token, metadata)
-        self._validate_claims(claims, nonce=nonce, now=now)
+        self._validate_claims(claims, audience=self.client_id, nonce=nonce, now=now)
         return self._identity_claims(claims)
+
+    async def validate_id_token(
+        self,
+        id_token: str,
+        *,
+        audience: str,
+        nonce: str,
+        now: datetime,
+        not_before: float,
+        fresh: bool = False,
+    ) -> IdentityClaims:
+        """Verify an ID token this server did not exchange for itself (ADR 0047): a native app's,
+        obtained with its own public client. Every check of the web callback applies, against
+        this client's one configured issuer and the ``audience`` given (the native client id);
+        the token must also have been issued no earlier than ``not_before`` (the Unix time the
+        app's signed attempt was made) less the clock skew, so a token minted before the attempt
+        cannot be used with it. With ``fresh`` (a step-up: the app asked the provider for
+        ``max_age=0``), the token must also carry ``auth_time`` no earlier than ``not_before``
+        less the skew: a person who authenticated during this attempt, never a silent sign-in;
+        a token without ``auth_time`` is refused. Raises ``OIDCError`` with no detail."""
+        if not audience or not isinstance(id_token, str) or not id_token \
+                or len(id_token) > _MAX_ID_TOKEN_BYTES:
+            raise OIDCError("OIDC token refused")
+        metadata = await self.metadata()
+        claims = await self._decode_id_token(id_token, metadata)
+        self._validate_claims(claims, audience=audience, nonce=nonce, now=now)
+        if claims["iat"] < not_before - self.clock_skew_seconds:
+            raise OIDCError("OIDC token refused")
+        identity = self._identity_claims(claims)
+        if fresh and (identity.authenticated_at is None
+                      or identity.authenticated_at < not_before - self.clock_skew_seconds):
+            raise OIDCError("OIDC token refused")
+        return identity
 
     async def _decode_id_token(
         self, id_token: str, metadata: OIDCMetadata
@@ -172,6 +228,8 @@ class OIDCClient:
         try:
             token = jwt.decode(id_token, key_set, algorithms=metadata.signing_algorithms)
         except JoseError:
+            # Perhaps a rotated key: fetch the JWKS again, at most once per throttle window
+            # (otherwise the set already held, possibly just refreshed by another request).
             key_set = await self._key_set(metadata.jwks_uri, refresh=True)
             try:
                 token = jwt.decode(id_token, key_set, algorithms=metadata.signing_algorithms)
@@ -181,7 +239,9 @@ class OIDCClient:
             raise OIDCError("OIDC callback failed")
         return token.claims
 
-    def _validate_claims(self, claims: dict[str, Any], *, nonce: str, now: datetime) -> None:
+    def _validate_claims(
+        self, claims: dict[str, Any], *, audience: str, nonce: str, now: datetime
+    ) -> None:
         required = ("iss", "sub", "aud", "exp", "iat", "nonce")
         if any(name not in claims for name in required):
             raise OIDCError("OIDC callback failed")
@@ -190,17 +250,17 @@ class OIDCClient:
         subject = claims["sub"]
         if not isinstance(subject, str) or not subject or len(subject) > 255:
             raise OIDCError("OIDC callback failed")
-        audience = claims["aud"]
-        if isinstance(audience, str):
-            audiences = [audience]
-        elif isinstance(audience, list) and all(isinstance(item, str) for item in audience):
-            audiences = audience
+        claimed = claims["aud"]
+        if isinstance(claimed, str):
+            audiences = [claimed]
+        elif isinstance(claimed, list) and all(isinstance(item, str) for item in claimed):
+            audiences = claimed
         else:
             raise OIDCError("OIDC callback failed")
-        if self.client_id not in audiences:
+        if audience not in audiences:
             raise OIDCError("OIDC callback failed")
         authorized_party = claims.get("azp")
-        if (len(audiences) > 1 or authorized_party is not None) and authorized_party != self.client_id:
+        if (len(audiences) > 1 or authorized_party is not None) and authorized_party != audience:
             raise OIDCError("OIDC callback failed")
         if not isinstance(claims["nonce"], str) or not secrets.compare_digest(
             claims["nonce"], nonce
@@ -239,12 +299,21 @@ class OIDCClient:
             claims["sub"],
         )
         display = "".join(ch for ch in display if ord(ch) >= 32)[:200] or "Reader"
+        # OIDC Core 2: auth_time is when the person authenticated. Auth0 includes it only when the
+        # authorization asked for max_age or prompt=login. Absent or malformed (never refused here,
+        # so the web callback behaves as before) it is unknown: never the token's iat, which a
+        # silent sign-in mints as freshly as a real one.
+        auth_time = claims.get("auth_time")
+        if isinstance(auth_time, bool) or not isinstance(auth_time, (int, float)) \
+                or auth_time > claims["iat"] + self.clock_skew_seconds:
+            auth_time = None
         return IdentityClaims(
             issuer=self.issuer,
             subject=claims["sub"],
             display_name=display,
             email=email,
             email_verified=claims.get("email_verified") is True,
+            authenticated_at=None if auth_time is None else int(auth_time),
         )
 
     async def _key_set(self, uri: str, *, refresh: bool) -> KeySet:
@@ -253,6 +322,14 @@ class OIDCClient:
         async with self._jwks_lock:
             if self._jwks is not None and not refresh:
                 return self._jwks
+            if self._recently(self._jwks_attempted_at):
+                # Fetched (or tried) within the window: the set held, possibly just refreshed by
+                # another request, or a refusal while there is none.
+                if self._jwks is None:
+                    raise OIDCError("OIDC key discovery failed")
+                return self._jwks
+            # Stamped before the request, so a failing provider is asked once per window too.
+            self._jwks_attempted_at = self._monotonic()
             document = await self._get_json(uri)
             keys = document.get("keys")
             if not isinstance(keys, list) or not keys or len(keys) > 20:
@@ -262,6 +339,10 @@ class OIDCClient:
             except (TypeError, ValueError) as exc:
                 raise OIDCError("OIDC key discovery failed") from exc
             return self._jwks
+
+    def _recently(self, attempted_at: float | None) -> bool:
+        return (attempted_at is not None
+                and self._monotonic() - attempted_at < self._jwks_refetch_seconds)
 
     async def _get_json(self, url: str) -> dict[str, Any]:
         try:

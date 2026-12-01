@@ -44,13 +44,18 @@ from app.hosted.tenant.grants import (  # noqa: E402
     purge_table_privileges,
 )
 
-# ADR 0020: the sign-in role (app/hosted/auth/repository.py check_runtime_role).
+# ADR 0020: the sign-in role (app/hosted/auth/repository.py check_runtime_role). ADR 0047
+# (migration 0045): native sign-in's nonces and pending identities. The web process requires those
+# only once native sign-in is configured; ``verify`` below requires them always. Managing
+# identities (removing one, the notices) is granted with the code that does it, not before.
 AUTH_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "users": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
     "external_identities": frozenset({"SELECT", "INSERT", "UPDATE"}),
     "sessions": frozenset({"SELECT", "INSERT", "UPDATE"}),
     "oidc_login_attempts": frozenset({"SELECT", "INSERT", "DELETE"}),
     "audit_events": frozenset({"INSERT"}),
+    "native_attempt_nonces": frozenset({"SELECT", "INSERT", "DELETE"}),
+    "pending_identities": frozenset({"SELECT", "INSERT", "DELETE"}),
 }
 
 # ADR 0029: reads and expires the audit log (python -m app.hosted.audit). Never in web or worker.
@@ -278,7 +283,8 @@ def verify(admin_dsn: str, env: dict[str, str], prefix: str) -> None:
     from app.hosted.tenant.repository import PostgresTenantRepository
 
     roles = {role.key: role for role in RUNTIME_ROLES}
-    asyncio.run(PostgresAuthRepository(role_dsn(env, prefix, roles["auth"])).check_runtime_role())
+    asyncio.run(PostgresAuthRepository(role_dsn(env, prefix, roles["auth"]),
+                                       native_sign_in=True).check_runtime_role())
     asyncio.run(
         PostgresTenantRepository(role_dsn(env, prefix, roles["tenant"])).check_runtime_role())
     PostgresWorkerRepository(role_dsn(env, prefix, roles["worker"])).check_runtime_role()

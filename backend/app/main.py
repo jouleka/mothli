@@ -15,7 +15,7 @@ from urllib.parse import urlsplit
 
 import psycopg
 from fastapi import FastAPI
-from starlette.datastructures import MutableHeaders
+from starlette.datastructures import Headers, MutableHeaders
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 from starlette.responses import JSONResponse
 from starlette.staticfiles import StaticFiles
@@ -26,6 +26,8 @@ from app.config import Settings
 from app.ingest.worker import IngestWorker
 from app.hosted.auth import account as account_api
 from app.hosted.auth import api as auth_api
+from app.hosted.auth import native as native_auth
+from app.hosted.auth.client import client_header_present, parse_client_header
 from app.hosted.auth.oidc import OIDCClient
 from app.hosted import billing as hosted_billing
 from app.hosted import public_pages as hosted_public_pages
@@ -354,6 +356,61 @@ class _HostedNoStore:
         await self.app(scope, receive, no_store_send)
 
 
+class _ClientVersionGate:
+    """Old app builds are told to update (ADR 0047): an ``/api/`` request carrying
+    ``X-Mothli-Client`` whose build is below its platform's ``MOBILE_MIN_BUILD_*``, or whose Expo
+    update id is in ``MOBILE_BLOCKED_UPDATES``, is answered ``426`` with the code
+    ``client_update_required`` before authentication, the request limit or the body is read.
+
+    A request without the header (every browser request) passes untouched, and so does one whose
+    header is not in the grammar (``app/hosted/auth/client.py``; such a request cannot use a
+    bearer token either). The routes an old build still needs are never refused: health, this
+    gate's own configuration, the session and sign-out, the account's export, deletion and keep,
+    and the plan's ending (deletion must stay possible in every build, App Store 5.1.1(v)); and
+    signing in (start and session), since deleting from the app needs a fresh sign-in. Creating
+    an account is not exempt: an old build is told to update first."""
+
+    EXEMPT_PREFIXES = ("/api/health/", "/api/account/")
+    EXEMPT_PATHS = frozenset({"/api/client/config", "/api/auth/session", "/api/auth/logout",
+                              "/api/billing/ending", "/api/auth/native/start",
+                              "/api/auth/native/session"})
+
+    def __init__(self, app, *, min_builds: dict[str, int], blocked_updates: frozenset[str]):
+        self.app = app
+        self.min_builds = dict(min_builds)
+        self.blocked_updates = blocked_updates
+
+    def _refusal(self, path: str, headers: Headers) -> dict | None:
+        if (not path.startswith("/api/") or path in self.EXEMPT_PATHS
+                or path.startswith(self.EXEMPT_PREFIXES) or not client_header_present(headers)):
+            return None
+        client = parse_client_header(headers)
+        if client is None:
+            return None
+        minimum = self.min_builds.get(client.platform, 0)
+        if client.build < minimum:
+            reason = "build"
+        elif client.update is not None and client.update in self.blocked_updates:
+            reason = "update"
+        else:
+            return None
+        return {"code": "client_update_required", "platform": client.platform,
+                "min_build": minimum, "reason": reason}
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] == "http":
+            refusal = self._refusal(scope.get("path", ""), Headers(scope=scope))
+            if refusal is not None:
+                await JSONResponse({"detail": refusal}, status_code=426)(scope, receive, send)
+                return
+        await self.app(scope, receive, send)
+
+
+# The API's compatibility level, told to the apps by GET /api/client/config (ADR 0047): raised
+# only when a change the apps must know about ships; paths themselves change additively only.
+API_COMPAT = 1
+
+
 def create_app(
     settings: Settings | None = None,
     ingest_executor=None,
@@ -376,7 +433,8 @@ def create_app(
     async def lifespan(app: FastAPI):
         if settings.deployment_mode == "hosted":
             repository = auth_repository or PostgresAuthRepository(
-                settings.hosted_auth_dsn.get_secret_value()
+                settings.hosted_auth_dsn.get_secret_value(),
+                native_sign_in=settings.native_sign_in(),
             )
             tenant = tenant_repository or PostgresTenantRepository(
                 settings.hosted_tenant_dsn.get_secret_value()
@@ -540,6 +598,28 @@ def create_app(
                                 status_code=200 if ready else 503)
 
         app.include_router(auth_api.router)
+        # The native apps (ADR 0047): their sign-in and their launch-time configuration exist
+        # only once the native client is configured.
+        if settings.native_sign_in():
+            app.include_router(native_auth.router)
+
+            @app.get("/api/client/config", tags=["client"])
+            def client_config():
+                """What the apps ask once per launch: the oldest build each platform may still
+                use, the newest, where to get it, and the largest EPUB that gets through."""
+                return {
+                    "ios": {"min_build": settings.mobile_min_build_ios,
+                            "latest_build": settings.mobile_latest_build_ios,
+                            "store_url": settings.mobile_store_url_ios or None},
+                    "android": {"min_build": settings.mobile_min_build_android,
+                                "latest_build": settings.mobile_latest_build_android,
+                                "store_url": settings.mobile_store_url_android or None},
+                    "api_compat": API_COMPAT,
+                    # The edge limits the whole request; the file travels in a multipart body.
+                    "max_upload_bytes": min(
+                        settings.epub_max_upload_bytes,
+                        settings.edge_max_upload_bytes - _MULTIPART_OVERHEAD_BYTES),
+                }
         app.include_router(account_api.router)
         app.include_router(tenant_api.router)
         app.include_router(companion_routes.router)
@@ -561,6 +641,12 @@ def create_app(
         if settings.paddle_api_key is not None:
             app.include_router(hosted_subscribe.router)
         app.add_middleware(_EpubUploadBodyLimit, max_file_bytes=settings.epub_max_upload_bytes)
+        app.add_middleware(
+            _ClientVersionGate,
+            min_builds={"ios": settings.mobile_min_build_ios,
+                        "android": settings.mobile_min_build_android},
+            blocked_updates=settings.mobile_blocked_update_values(),
+        )
         app.add_middleware(_HostedNoStore)
     else:
         app.add_middleware(_ReadingToolTiming)

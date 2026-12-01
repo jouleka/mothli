@@ -1,4 +1,17 @@
-"""Session-derived hosted tenant API. Client-supplied owner identity is never accepted."""
+"""Session-derived hosted tenant API. Client-supplied owner identity is never accepted.
+
+Credential policy (ADR 0047): every route takes its reader through exactly one of the
+dependencies below, and that choice is the route's policy, checked for every mounted route by
+``tests/hosted/test_credential_policy.py``.
+
+- ``_owner``: reads; the cookie or a native bearer token.
+- ``_writer_owner``: writes; the cookie with its CSRF token, or a bearer token.
+- ``_cookie_csrf_owner``: writes for the browser only (Paddle's); a bearer token is ``web_only``.
+- ``_bearer_owner`` / ``_bearer_owner_any_state``: the apps only (store billing); a cookie is
+  ``app_only``.
+- ``_recent_bearer_writer_owner``: as ``_writer_owner``, and a bearer session must have
+  authenticated recently (deleting the account from the app).
+"""
 
 from __future__ import annotations
 
@@ -8,6 +21,7 @@ import io
 import json
 import logging
 import uuid
+from datetime import timedelta
 from typing import Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response, UploadFile
@@ -16,9 +30,11 @@ from pydantic import BaseModel, ConfigDict, Field, StrictInt, field_validator
 
 from app.hosted.auth.api import (
     AuthenticatedSession,
+    _now,
     authenticated_session,
     csrf_valid,
     pending_deletion_detail,
+    write_allowed,
 )
 from app.hosted.limits import LimitExceededError
 from app.hosted.runtime import CacheNamespace, ResourceKind, TenantCacheKey, TenantResourceKey
@@ -199,6 +215,15 @@ async def _owner(
     session: AuthenticatedSession = Depends(_session),
     _guard: None = Depends(_owner_input_guard),
 ) -> OwnerId:
+    return await _limited(request, session)
+
+
+WEB_ONLY = "web_only"
+APP_ONLY = "app_only"
+REAUTH_REQUIRED = "reauth_required"
+
+
+async def _limited(request: Request, session: AuthenticatedSession) -> OwnerId:
     owner_id = OwnerId(session.principal.owner_id)
     try:
         await request.app.state.tenant_repository.consume_request_limit(owner_id)
@@ -207,19 +232,76 @@ async def _owner(
     return owner_id
 
 
-async def _csrf_owner(
+async def _cookie_csrf_owner(
     request: Request,
     session: AuthenticatedSession = Depends(_session),
     _guard: None = Depends(_owner_input_guard),
 ) -> OwnerId:
+    """A write the browser alone may make (Paddle's checkout, cancel, keep and portal): the
+    cookie and its CSRF token, exactly as every write was before ADR 0047. A native bearer token
+    is told ``web_only`` before anything else. The default for a route that names no other."""
+    if session.via != "cookie":
+        raise HTTPException(403, {"code": WEB_ONLY})
     if not csrf_valid(request, session):
         raise HTTPException(403, "CSRF validation failed")
-    owner_id = OwnerId(session.principal.owner_id)
-    try:
-        await request.app.state.tenant_repository.consume_request_limit(owner_id)
-    except LimitExceededError as exc:
-        raise _limit_failure(exc) from exc
-    return owner_id
+    return await _limited(request, session)
+
+
+async def _writer_owner(
+    request: Request,
+    session: AuthenticatedSession = Depends(_session),
+    _guard: None = Depends(_owner_input_guard),
+) -> OwnerId:
+    """A write the browser and the apps may both make: the cookie with its CSRF token, or a
+    native bearer token (ADR 0047). Everything after is the same for both."""
+    if not write_allowed(request, session):
+        raise HTTPException(403, "CSRF validation failed")
+    return await _limited(request, session)
+
+
+async def _recent_bearer_writer_owner(
+    request: Request,
+    session: AuthenticatedSession = Depends(_session),
+    _guard: None = Depends(_owner_input_guard),
+) -> OwnerId:
+    """As ``_writer_owner``; a bearer session must also have authenticated at the provider within
+    RECENT_AUTH_SECONDS, else ``reauth_required`` and the app signs in again first (ADR 0047:
+    a token taken from a phone cannot delete the account). The browser's cookie is unchanged."""
+    if not write_allowed(request, session):
+        raise HTTPException(403, "CSRF validation failed")
+    if session.via == "bearer":
+        at = session.principal.authenticated_at
+        window = timedelta(seconds=request.app.state.settings.recent_auth_seconds)
+        if at is None or _now(request) - at > window:
+            raise HTTPException(403, {"code": REAUTH_REQUIRED})
+    return await _limited(request, session)
+
+
+async def _bearer_owner(
+    request: Request,
+    session: AuthenticatedSession = Depends(_session),
+    _guard: None = Depends(_owner_input_guard),
+) -> OwnerId:
+    """A route for the apps alone (store purchases): a native bearer token; the browser's cookie
+    is told ``app_only``. A reader waiting to be erased is refused by ``_session``."""
+    if session.via != "bearer":
+        raise HTTPException(403, {"code": APP_ONLY})
+    return await _limited(request, session)
+
+
+async def _bearer_owner_any_state(
+    request: Request,
+    _guard: None = Depends(_owner_input_guard),
+) -> OwnerId:
+    """As ``_bearer_owner``, for a reader in any state, one waiting to be erased included (as
+    ``/api/account/export`` is): store purchase verification must record a purchase whatever
+    the account's state."""
+    session = await authenticated_session(request)
+    if session is None:
+        raise HTTPException(401, "Authentication required")
+    if session.via != "bearer":
+        raise HTTPException(403, {"code": APP_ONLY})
+    return await _limited(request, session)
 
 
 def _private(response: Response) -> None:
@@ -265,7 +347,7 @@ async def upload_book(
     file: UploadFile,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     _private(response)
     form = await request.form()
@@ -517,7 +599,7 @@ async def stream_epub(
 async def delete_book(
     book_id: uuid.UUID,
     request: Request,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     resource = _resource(owner_id, ResourceKind.BOOK, book_id)
     async with request.app.state.hosted_runtime.serialized(resource):
@@ -670,7 +752,7 @@ async def create_highlight(
     body: HighlightIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     return await _create_reader_mark(
         kind="highlight", body=body, book_id=book_id, request=request,
@@ -684,7 +766,7 @@ async def create_annotation(
     body: AnnotationIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     return await _create_reader_mark(
         kind="annotation", body=body, book_id=book_id, request=request,
@@ -698,7 +780,7 @@ async def create_bookmark(
     body: BookmarkIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     return await _create_reader_mark(
         kind="bookmark", body=body, book_id=book_id, request=request,
@@ -734,7 +816,7 @@ async def update_highlight(
     body: HighlightUpdateIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     return await _update_reader_mark(
         kind="highlight", value=body.color, book_id=book_id, mark_id=mark_id,
@@ -749,7 +831,7 @@ async def update_annotation(
     body: AnnotationUpdateIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     return await _update_reader_mark(
         kind="annotation", value=body.body, book_id=book_id, mark_id=mark_id,
@@ -764,7 +846,7 @@ async def update_bookmark(
     body: BookmarkUpdateIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     return await _update_reader_mark(
         kind="bookmark", value=body.label, book_id=book_id, mark_id=mark_id,
@@ -795,7 +877,7 @@ async def delete_highlight(
     book_id: uuid.UUID,
     mark_id: uuid.UUID,
     request: Request,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     return await _delete_reader_mark(
         kind="highlight", book_id=book_id, mark_id=mark_id,
@@ -808,7 +890,7 @@ async def delete_annotation(
     book_id: uuid.UUID,
     mark_id: uuid.UUID,
     request: Request,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     return await _delete_reader_mark(
         kind="annotation", book_id=book_id, mark_id=mark_id,
@@ -821,7 +903,7 @@ async def delete_bookmark(
     book_id: uuid.UUID,
     mark_id: uuid.UUID,
     request: Request,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     return await _delete_reader_mark(
         kind="bookmark", book_id=book_id, mark_id=mark_id,
@@ -835,7 +917,7 @@ async def put_reader_preferences(
     preferences: ReaderPreferencesIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     _private(response)
     key = _resource(owner_id, ResourceKind.BOOK, book_id)
@@ -856,7 +938,7 @@ async def update_position(
     update: PositionUpdateIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     _private(response)
     key = _resource(owner_id, ResourceKind.BOOK, book_id)
@@ -898,7 +980,7 @@ async def reset_position(
     reset: PositionResetIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_csrf_owner),
+    owner_id: OwnerId = Depends(_writer_owner),
 ):
     _private(response)
     key = _resource(owner_id, ResourceKind.BOOK, book_id)

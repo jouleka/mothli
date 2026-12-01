@@ -72,6 +72,15 @@ APPROVED_SECURITY_LOG_MESSAGES = frozenset(
         "sign-in return failed: account inactive",
         # The sign-in service could not be reached to start a sign-in (the same table).
         "sign-in start failed: provider unreachable",
+        # A refused native sign-in (app/hosted/auth/native.py ``_NATIVE_FAILED``, ADR 0047): the
+        # stage only, never a token, nonce, attempt, ticket, subject or address.
+        "native sign-in refused: client header",
+        "native sign-in refused: request body",
+        "native sign-in refused: attempt",
+        "native sign-in refused: id token",
+        "native sign-in refused: nonce already used",
+        "native sign-in refused: create ticket",
+        "native sign-in refused: account inactive",
     }
 )
 
