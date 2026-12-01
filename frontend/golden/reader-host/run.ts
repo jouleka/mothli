@@ -618,6 +618,8 @@ function fb2Fixture(frankenstein: Buffer, count = 2): Buffer {
 }
 /** The page's other commands in a real engine: appearance, highlights, search, a selection, read
  * aloud through the speech shim, the jump guard, anchors and interactivity. */
+/** What the page smoke found wrong (it otherwise only reports). */
+const smokeFailures: string[] = [];
 async function pageSmoke(browser: any, fixture: Fixture) {
   const out: Record<string, unknown> = {};
   const script: Script = { name: "smoke", bookmark: 3, steps: [{ open: true, settle: 2500 }, { close: true }] };
@@ -726,6 +728,35 @@ async function pageSmoke(browser: any, fixture: Fixture) {
         const kept = await section.evaluate(() => (window as any).__pointerupsKept);
         await cdp.send("Emulation.setTouchEmulationEnabled", { enabled: false });
         return { pointerupsKeptFromPage: kept, longPress, adjusted, cleared };
+      });
+      await attempt("touchCancel", async () => {
+        // A swipe the system takes over (Android's back gesture): foliate follows the finger, then
+        // gets touchcancel, not touchend (review of the reader-view module, finding (g)).
+        if (browser.browserType().name() !== "chromium") return "not possible: Playwright WebKit has no touch input but tap";
+        const cdp = await page.context().newCDPSession(page);
+        await cdp.send("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 5 });
+        const position = () => page.evaluate(() => {
+          const renderer = (document.querySelector("foliate-view") as any)?.renderer;
+          return renderer ? { page: renderer.page, start: Math.round(renderer.start), size: Math.round(renderer.size) } : null;
+        });
+        await sleep(500);
+        const before = await position();
+        if (!before) return "no paginator";
+        const y = Math.round(FRAME.height / 2);
+        const x0 = Math.round(FRAME.width * 0.7);
+        await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: x0, y }] });
+        for (let i = 1; i <= 8; i += 1) {
+          await cdp.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x: x0 - Math.round((before.size * 0.4 * i) / 8), y }] });
+          await sleep(16);
+        }
+        const during = await position();
+        await cdp.send("Input.dispatchTouchEvent", { type: "touchCancel", touchPoints: [] });
+        await sleep(1200);
+        const after = await position();
+        await cdp.send("Emulation.setTouchEmulationEnabled", { enabled: false });
+        const back = !!after && after.start === before.start;
+        if (!back) smokeFailures.push("touchCancel: the page did not snap back");
+        return { before, during, after, back };
       });
       await attempt("readAloud", async () => {
         const from = seen.length;
@@ -970,6 +1001,7 @@ async function main() {
     if (hostile.withCsp.scriptRan || hostile.withoutCsp.scriptRan || hostile.withoutCsp.blocked.length) failures += 1;
     console.log(`${engine} hostile book: with CSP ran=${hostile.withCsp.scriptRan} blocked=${hostile.withCsp.blocked.length}, without CSP ran=${hostile.withoutCsp.scriptRan} blocked=${hostile.withoutCsp.blocked.length}, control (not neutralised) ran=${JSON.stringify(control)}`);
     const smoke = await pageSmoke(browser, fixtures[0]);
+    if (smokeFailures.length) { failures += 1; console.log(`${engine} page smoke failed: ${smokeFailures.splice(0).join("; ")}`); }
     console.log(`${engine} page smoke: ${JSON.stringify(smoke)}`);
     // The import host against the web's converter: a small FB2, the whole of Frankenstein as FB2
     // (several `converted` chunks, review N5) and a self-made MOBI.

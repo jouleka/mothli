@@ -33,6 +33,7 @@ import { applyRelocation, type PageAnchors } from "./applyRelocation";
 import type { ResumeTarget } from "./placing";
 import { admitInto, pageReport, sharedPageAtom, type GuardState } from "./relocation";
 import { watchSelection, type SelectionReading } from "./selectionWatch";
+import { sectionIsRtl, snapBackOnTouchCancel, type SnapRenderer } from "./touchCancel";
 
 export type FoliateView = HTMLElement & {
   open: (book: unknown) => Promise<void>;
@@ -291,10 +292,16 @@ export class ReaderEngine {
           void view.addAnnotation(annotationFor(mark));
       }
     });
+    // A swipe the system takes over snaps back to its page (touchCancel.ts): on every section and,
+    // once the book is open, on the paginator itself.
+    let shownDoc: Document | null = null;
+    const watchTouches = snapBackOnTouchCancel(() => view.renderer as unknown as SnapRenderer, () => sectionIsRtl(shownDoc));
     view.addEventListener("load", (event) => {
       const { doc, index } = (
         event as CustomEvent<{ doc: Document; index: number }>
       ).detail;
+      shownDoc = doc;
+      watchTouches(doc);
       doc.addEventListener("pointerdown", () => {
         if (!dead()) reportReaderPagePress(view);
       }, true);
@@ -448,6 +455,7 @@ export class ReaderEngine {
     await view.open(book);
     if (dead()) return false;
     opened.disposeMotion = bindReaderMotion(view.renderer);
+    watchTouches(view.renderer);
     onStage("marks");
     for (const mark of state.marks) {
       if (mark.kind === "highlight")
