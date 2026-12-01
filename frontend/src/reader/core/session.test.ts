@@ -647,10 +647,9 @@ describe("one session per book", () => {
   });
 });
 
-// KNOWN BUGS at 1624976, reproduced in the reader core review (S5) and left for the owner to
-// decide. These tests pin today's behaviour so that a fix has one obvious place to change: each
-// asserts the bug, and must be inverted by the change that fixes it.
-describe("KNOWN BUGS at 1624976 (pinned, not fixed)", () => {
+// Bugs found at 1624976 and reproduced in the reader core review (S5), pinned here as known bugs
+// until the owner decided to fix them; each test now asserts the fixed behaviour.
+describe("bugs found at 1624976, now fixed", () => {
   // FIXED (bug 1): after "read it fresh" on another device, the old view's page could claim a
   // chapter complete in the new pass (the reviewer reproduced `completed_chapter: 1,
   // position_epoch: 1` reaching the server). The session now retires the open before it takes the
@@ -683,13 +682,15 @@ describe("KNOWN BUGS at 1624976 (pinned, not fixed)", () => {
       .toEqual(["PUT position {\"cfi\":\"epubcfi(/6/6!/4/2/1:0)\",\"offset\":1000,\"completed\":1,\"epoch\":0,\"base\":3}"]);
   });
 
-  // Fix: give readerMarks.ts the fallback positionClient.ts has.
-  test("BUG 3: local-mode marks cannot be saved where crypto.randomUUID is missing (an insecure context)", async () => {
+  // FIXED (bug 3): readerMarks.ts now uses the fallback positionClient.ts always had (uuid.ts).
+  test("BUG 3 (fixed): local-mode marks are saved where crypto.randomUUID is missing (an insecure context)", async () => {
     failures.set("GET marks", new Failure("no marks route", 404));
     await openSession();
     vi.stubGlobal("crypto", {});
     await session.saveBookmark({ cfi: "epubcfi(/6/4!/4/2/1:0)", atom: 1 }, "");
-    expect(uiCalls.setMarksStatus?.at(-1)).toBe("bookmark could not be saved");
+    expect(uiCalls.setMarksStatus?.at(-1)).toBe("bookmark saved");
+    const kept = JSON.parse(stored.get("rc:reader-marks:b") ?? "[]");
+    expect(kept.map((mark: { id: string }) => mark.id)).toEqual([expect.stringMatching(/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/)]);
   });
 });
 

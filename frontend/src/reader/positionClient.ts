@@ -2,6 +2,7 @@
  * `localStorage` unless a host passes its own (reader-webview.md 4.1, review R10). */
 import { browserStore } from "./browserStore";
 import type { KeyValueStore } from "./core/ports";
+import { randomUuid as newClientId } from "./uuid";
 
 const CLIENT_ID_KEY = "litlet.position.client-id";
 const CLIENT_SEQUENCE_KEY = "litlet.position.client-sequence";
@@ -9,17 +10,6 @@ const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0
 
 let memoryClientId: string | null = null;
 let memorySequence = 0;
-
-function newClientId(): string {
-  if (globalThis.crypto?.randomUUID) return globalThis.crypto.randomUUID();
-  const bytes = new Uint8Array(16);
-  globalThis.crypto?.getRandomValues?.(bytes);
-  if (!bytes.some(Boolean)) for (let index = 0; index < bytes.length; index += 1) bytes[index] = Math.random() * 256;
-  bytes[6] = (bytes[6] & 0x0f) | 0x40;
-  bytes[8] = (bytes[8] & 0x3f) | 0x80;
-  const hex = Array.from(bytes, (value) => value.toString(16).padStart(2, "0")).join("");
-  return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`;
-}
 
 export function positionClientId(store: KeyValueStore = browserStore): string {
   try {

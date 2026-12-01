@@ -199,10 +199,10 @@ bridge protocol of `reader-webview.md` section 3.
 * `KeyValueStore` is declared here and in `companion/ports.ts` with the same shape (review N3).
   Keep one after both branches land.
 
-## Known bugs at `1624976` (pinned, not fixed)
+## Bugs found at `1624976`, now fixed
 
-These are pinned in `session.test.ts` under "KNOWN BUGS at 1624976". Each test asserts today's
-behaviour; the fix inverts it.
+Pinned in `session.test.ts` (now "bugs found at 1624976, now fixed") until the owner decided to fix
+them; each test there now asserts the fixed behaviour.
 
 1. **Fixed: a 409 from a new reading pass set the new pass before the old view was torn down.** The
    old view's next page was then reported under the new pass (the reviewer reproduced
@@ -217,5 +217,7 @@ behaviour; the fix inverts it.
    server refuses: the Finish book affirmation, the newest page, and a write that was in flight if
    it failed (decided when it settles). Host-side (`reporter.ts`, `session.ts`). Tests: "a reset
    the server refuses" in `session.test.ts`, and a golden scenario.
-3. **Local-mode marks call `crypto.randomUUID` with no fallback.** Saving fails in an insecure
-   context.
+3. **Fixed: local-mode marks called `crypto.randomUUID` with no fallback**, so saving failed in an
+   insecure context (and would in Hermes). `readerMarks.ts` now uses `uuid.ts`, the fallback
+   `positionClient.ts` always had, moved there unchanged. Host-side. Still open, the same flaw
+   outside the core: `api.ts`'s offline optimistic marks (`optimisticBase`).

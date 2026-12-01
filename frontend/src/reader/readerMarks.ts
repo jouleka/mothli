@@ -7,6 +7,7 @@ import type {
 } from "../api";
 import { browserStore } from "./browserStore";
 import type { KeyValueStore } from "./core/ports";
+import { randomUuid } from "./uuid";
 
 // Local mode's marks are kept in this browser's `localStorage` unless a host passes its own store.
 
@@ -36,7 +37,7 @@ export function writeLocalReaderMarks(bookId: string, marks: ReaderMark[], store
 function base(anchor: ReaderMarkAnchor) {
   const timestamp = new Date().toISOString();
   return {
-    id: crypto.randomUUID(),
+    id: randomUuid(),
     anchor,
     version: 1,
     created_at: timestamp,
