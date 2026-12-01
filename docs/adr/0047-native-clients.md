@@ -149,6 +149,47 @@ at startup only once native sign-in is configured. DELETE on `external_identitie
 to sign in) and anything on `identity_notices` are granted with the identity step's code (R7),
 not before (least privilege; auth-and-api.md 3.4 had listed them here).
 
+### 7. AI consent: migration 0046, consent before the plan
+
+The apps must ask before a reader's reading and questions go to the AI companies that write and
+check Mothli's words (App Store guideline 5.1.2(i)). One answer per account, append-only in
+`ai_consents (owner_id, id, consent_version, decision, decided_at, client_kind)`: `granted`,
+`declined` or `withdrawn`, for the version of the text and company list the reader saw
+(`AI_CONSENT_VERSION`); the latest row holds. Forced RLS; the tenant role may SELECT and INSERT,
+never change or remove an answer; the worker may SELECT. In the reader's copy (`your answers about
+AI.json`) and erased by the purge. The migration writes no row: every existing account starts with
+no answer.
+
+`GET /api/consent/ai` gives `{required_version, current, processors}` (the writer and the checker,
+named from the same settings as the privacy page). `PUT /api/consent/ai {version, decision}` (cookie
+with CSRF, or bearer; `version` at most the current one) keeps a new answer unless it is the one
+that holds, with a content-free audit line (`consent.grant`, `consent.decline`, `consent.withdraw`,
+reason the client kind); a "no" also cancels the reader's waiting companion jobs and asks running
+ones to stop, in the same transaction. Both refuse a reader waiting to be erased. `GET
+/api/auth/session` gains `ai_consent {required_version, granted_version, decision}`, `client_kind`
+and `authenticated_at`.
+
+Two rules (`app/hosted/consent.py`). **Mothli** (every route behind the plan gate): a "no" is
+refused everywhere; no yes to the current version is refused for a bearer request, and for the
+browser only once `AI_CONSENT_REQUIRED_ON_WEB` is on. The check runs before the plan, so the
+answer is `403 {"detail": {"code": "ai_consent_required", "version": N}}` before `402
+mothli_plan`. **Background work** (the routes' queueing and the worker's claim): a "no" stops it;
+no current yes stops it only once `AI_CONSENT_REQUIRED_ON_WEB` is on. It never depends on which
+device turned the page. `AI_CONSENT_REQUIRED_ON_WEB` stays off until the web's consent screen
+ships, so deploying this changes nothing for a web reader who was never asked.
+
+### 8. The API document the apps are built from
+
+`backend/scripts/export_openapi.py` builds the hosted app with every switchable router mounted and
+placeholder settings, and writes `backend/contract/openapi.hosted.json` (keys sorted, docstrings
+left out: they are maintainers' notes, and Python 3.13 dedents them differently from 3.12). It is
+never served. CI fails when the committed file is not the API as built, and refuses a pull request
+that removes an operation or newly requires a request body, field or parameter, compared with the
+base branch's file (label `api-break-approved` for a deliberate break once no supported build uses
+the old shape). Paths stay unversioned and changes additive. The native sign-in routes, which read
+their own bodies, describe them in the document; the consent routes describe their answer. Other
+routes do not describe their answers yet.
+
 ## Amendments
 
 - **ADR 0020.** Sessions are no longer cookie-only: opaque bearer sessions for native clients live
@@ -175,11 +216,13 @@ not before (least privilege; auth-and-api.md 3.4 had listed them here).
 
 ## What is built, and what comes later
 
-Built (R1 to R4): parts 1 to 6. Not yet: identity listing, adding (with web `max_age=0` step-up and
+Built (R1 to R4): parts 1 to 6; (R6) part 7; (R5) part 8. Not yet: identity listing, adding (with web `max_age=0` step-up and
 `intent` on the web attempt), removing (and its grants), notices in `/api/auth/session` and "sign out everywhere"
 (R7, gated on the staging test that the web and native clients receive the same `sub`; Plan B is a
-signed `https://mothli.com/user_id` claim); AI consent (R6, migration 0046); store billing (R8,
-ADR 0048); the OpenAPI snapshot (R5). `POST /api/auth/native/start` accepts only `sign_in` until R7.
+signed `https://mothli.com/user_id` claim); the web's consent screen, then
+`AI_CONSENT_REQUIRED_ON_WEB=true` (R6b), with Paddle's checkout refusing without consent from then
+on; store billing (R8, ADR 0048), whose `store/prepare` refuses without consent; response
+descriptions for the routes that have none. `POST /api/auth/native/start` accepts only `sign_in` until R7.
 
 ## Configuration
 
@@ -188,6 +231,8 @@ as before), `NATIVE_ATTEMPT_KEY` (32 random bytes, base64), `NATIVE_SESSION_ABSO
 `NATIVE_SESSION_IDLE_TTL_SECONDS`, `RECENT_AUTH_SECONDS`, `MOBILE_MIN_BUILD_IOS`,
 `MOBILE_MIN_BUILD_ANDROID`, `MOBILE_BLOCKED_UPDATES`, `MOBILE_LATEST_BUILD_*`,
 `MOBILE_STORE_URL_*`, `EDGE_MAX_UPLOAD_BYTES`. Defaults keep the feature off and refuse no build.
+`AI_CONSENT_VERSION` (default 1) and `AI_CONSENT_REQUIRED_ON_WEB` (default false), read by the web
+and the worker.
 The Cloudflare rate-limiting rule for sign-in covers `/api/auth/native/` (runbook).
 
 ## Rollout and rollback
@@ -228,4 +273,9 @@ deleting its account,
 forged attempts cost the provider nothing, kinds, logout, expiry, step-up deletion, the
 pending-deletion walk with a bearer token, unknown identities, RLS across a web and a native reader,
 nothing secret logged, startup role check) and `test_native_sessions_migration_postgres.py`
-(no rewrite of live tables, rollback round trip).
+(no rewrite of live tables, rollback round trip). Part 7: `test_mothli_gate.py` (consent before the
+plan, the web unchanged until it asks, an unreadable answer serves nothing),
+`test_ai_consent_postgres.py` (the routes, history and audit, isolation by RLS, 403 before 402 for
+the app on every gated route, versions, background work stopped at the queue and the claim, the
+copy), `test_ai_consent_migration_postgres.py` (no answer for existing readers, rollback round
+trip), and the export, purge and pending-deletion walks. Part 8: `tests/contract/test_mobile_contract.py`.
