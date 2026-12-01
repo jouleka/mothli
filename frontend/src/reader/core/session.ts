@@ -58,6 +58,10 @@ import type {
 
 /** How long a book may take to open before the reader hears it is stuck. */
 export const OPENING_PATIENCE_MS = 20_000;
+/** How long the barrier before a question waits for the page to replace the blank page foliate shows
+ * while a section loads (`engine.ts` `isBlankPage`): past it, no question is sent. W0 measured
+ * section loads of 1.6-2.9 s on an Android emulator. */
+export const BLANK_PAGE_PATIENCE_MS = 10_000;
 
 /** Everything the session reaches outside itself. */
 export type SessionPorts = {
@@ -119,6 +123,9 @@ export class ReaderSession {
   engine!: ReaderPagePort;
   /** Whether a book is open (between `open` and the function it returns). */
   private opened = false;
+  /** The page on screen is foliate's blank page while a section loads (not a place). */
+  private blank = false;
+  private placedWaiters: (() => void)[] = [];
 
   /** A session reads one book: `bookId` is fixed for its life, and every call is about that book.
    * The next book gets a new session (README.md, "Lifecycle"): the reading state here (pass,
@@ -140,6 +147,7 @@ export class ReaderSession {
     // One open at a time: the web closes before it opens again (a retry, a 409 from another pass).
     if (this.opened) throw new Error(`The reader session for ${this.bookId} is already open; close it first.`);
     this.opened = true;
+    this.blank = false;
     const { api, isApiFailure, store, outbox, lifecycle, timers, download: downloadBook, ui } = this.ports;
     const { state, engine, bookId } = this;
     let dead = false;
@@ -535,6 +543,7 @@ export class ReaderSession {
           pagesRead,
           readReporter,
           setAnchors: (anchors) => { this.anchors = anchors; },
+          setBlank: (blank) => { if (!dead && !retired) this.setBlank(blank); },
           report: (cfi, offset, completedChapter) => { if (!retired) this.report(cfi, offset, completedChapter); },
           owner: () => outbox.owner(),
         }, loadedPreferences, (stage) => { this.stage = stage; });
@@ -599,6 +608,10 @@ export class ReaderSession {
     const { bookId } = this;
     if (this.state.paused) throw new Error("Finish changing the reading pass first.");
     await this.reporter?.flushAndWait();
+    // While foliate shows its blank page during a section load, the reader is between pages: wait
+    // for the real one (whose position the read anchor's delivery flushes first), or send nothing.
+    // No await otherwise, so the web's order of effects is unchanged.
+    while (this.blank) await this.realPage();
     // The web's engine answers at once (no await, so nothing can come between): the page in
     // front of the reader now. A host whose page answers later also waits for the page's earlier
     // relocations to be scheduled before going on.
@@ -626,6 +639,27 @@ export class ReaderSession {
       if (isApiFailure(error) && error.status === 404) return null;
       throw error;
     }
+  }
+
+  private setBlank(blank: boolean): void {
+    this.blank = blank;
+    if (blank) return;
+    const waiters = this.placedWaiters;
+    this.placedWaiters = [];
+    for (const placed of waiters) placed();
+  }
+
+  /** Resolves when the page shows a real page again; rejects (no question) past the patience. */
+  private realPage(): Promise<void> {
+    const { timers } = this.ports;
+    return new Promise((resolve, reject) => {
+      const placed = () => { timers.clearTimeout(timer); resolve(); };
+      const timer = timers.setTimeout(() => {
+        this.placedWaiters = this.placedWaiters.filter((waiter) => waiter !== placed);
+        reject(new Error("The page is still loading. Ask again in a moment."));
+      }, BLANK_PAGE_PATIENCE_MS);
+      this.placedWaiters.push(placed);
+    });
   }
 
   /** A position to report, unless a reading-pass change is being decided. */

@@ -36,6 +36,9 @@ export function applyRelocation(r: Relocation, anchors: PageAnchors | AnchorSour
   // again after the character card has opened.
   if (r.cfi !== fx.displayed.cfi) ui.setNameCard(null);
   fx.displayed.cfi = r.cfi;
+  reporting.setBlank?.(r.blank);
+  // A blank page while a section loads is not a place: nothing reported, anchored or counted.
+  if (r.blank) return;
   const a = r.admitted;
   // Not admitted: front matter, a far landing without confirmation, or no place at all. Nothing is
   // reported, anchored or remembered.

@@ -58,6 +58,7 @@ let state: EngineState;
 let ui: Record<string, unknown[]>;
 let anchors: ((edge: "start" | "end") => ReadAnchor | null) | null;
 let reported: unknown[];
+let blanks: boolean[];
 let shown: unknown[];
 let scheduled: unknown[];
 let engine: ReaderEngine;
@@ -81,6 +82,7 @@ async function openEngine(mode = "file-driven", numbered = false) {
     setAnchors: (source) => { anchors = source; },
     report: (cfi, offset, completed) => reported.push({ cfi, offset, completed }),
     owner: () => "local",
+    setBlank: (blank) => blanks.push(blank),
   };
   const opened = engine.begin();
   await engine.open(opened, new Blob(), modules, reporting, { ...DEFAULT_READER_PREFERENCES }, () => {});
@@ -100,11 +102,43 @@ beforeEach(() => {
   ui = {};
   anchors = null;
   reported = [];
+  blanks = [];
   shown = [];
   scheduled = [];
 });
 
 describe("relocations", () => {
+  // Review M1 (reader-host-review.md): foliate shows a section's blank padding page while the next
+  // section loads. Its range clamps to the section's first text, so it was reported as the start
+  // of the chapter just finished: the position the book reopens at, and the page counted as read.
+  test.each([
+    ["the blank page after a section's last page (turning on)", 4, 5],
+    ["the blank page before a section's first page (turning back)", 0, 5],
+  ])("%s is not a place: nothing reported, anchored or counted", async (_name, page, pages) => {
+    await openEngine();
+    relocate(2, { page: 2, pages: 5 }); // a text page of chapter 2
+    reported.length = 0; scheduled.length = 0; shown.length = 0;
+    const before = anchors;
+    relocate(2, { page, pages });
+    expect(reported).toEqual([]);
+    expect(scheduled).toEqual([]);
+    expect(shown).toEqual([]);
+    expect(anchors).toBe(before); // the barrier still has the last real page's anchors
+    expect(blanks.at(-1)).toBe(true);
+    expect((ui.setCurrentAnchor ?? []).at(-1)).toMatchObject({ cfi: cfiOf(2, 2) });
+    relocate(3, { page: 1, pages: 5 }); // the next section, laid out
+    expect(blanks.at(-1)).toBe(false);
+    expect(reported).toEqual([{ cfi: cfiOf(3, 1), offset: 2000, completed: 2 }]);
+  });
+
+  test("a section's text pages are places, its first and last included", async () => {
+    await openEngine();
+    relocate(2, { page: 1, pages: 5 });
+    relocate(2, { page: 3, pages: 5 });
+    expect(reported).toHaveLength(2);
+    expect(blanks).toEqual([false, false]);
+  });
+
   test("a page is anchored and reported as the chapter it is in", async () => {
     await openEngine();
     relocate(2);

@@ -218,6 +218,10 @@ export type Relocation = {
   cfi: string | null;
   section: number | null;
   geometry: PageAt | null;
+  /** foliate's blank padding page (the first or last page of a section's layout), shown only while
+   * the next section loads: never a place. Nothing is reported, anchored or counted for it, and the
+   * barrier before a question waits for the real page (`core/engine.ts`, `core/session.ts`). */
+  blank: boolean;
   admitted: null | {
     /** After the shared-page rule (`relocation.ts` `sharedPageAtom`). */
     atom: number;
@@ -460,6 +464,7 @@ const relocation: Check<Relocation> = obj({
   cfi: nullable(cfiShape),
   section: nullable(int(0, LIMITS.sections)),
   geometry: nullable(pageAt),
+  blank: bool,
   admitted: nullable(obj({
     atom: int(0, LIMITS.atoms),
     currentAnchor: obj({ cfi: cfiShape, atom: int(1, LIMITS.atoms) }),

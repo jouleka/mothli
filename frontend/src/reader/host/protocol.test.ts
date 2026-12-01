@@ -35,7 +35,7 @@ const anchor = { atom: 2, quote: "It was on a dreary night", prefix: "It was ", 
 const prefs = { font_size: "book", line_height: "comfortable", measure: "balanced", theme: "paper", margins: "balanced", typeface: "publisher", preference_version: 1 };
 const scene = { atom: 1, quote: "q", prefix: "", name: "n", href: "c1.xhtml", files: ["c1.xhtml"], full_page: false, before: "", after: "" };
 const relocation = {
-  cfi: "epubcfi(/6/8!/4/2/1:0)", section: 3, geometry: { section: 3, page: 1, pages: 9 },
+  cfi: "epubcfi(/6/8!/4/2/1:0)", section: 3, geometry: { section: 3, page: 1, pages: 9 }, blank: false,
   admitted: {
     atom: 1, currentAnchor: { cfi: "epubcfi(/6/8!/4/2/1:0)", atom: 2 },
     report: { cfi: "epubcfi(/6/8!/4/2/1:0)", offset: 1200, completedChapter: 1 }, finishCandidate: null,

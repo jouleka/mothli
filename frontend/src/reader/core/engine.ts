@@ -85,6 +85,7 @@ export type FoliateView = HTMLElement & {
   renderer: {
     pages?: number;
     page?: number;
+    scrolled?: boolean;
     setStyles?: (styles: string) => void;
     scrollToAnchor?: (range: Range, smooth?: boolean) => void;
   } & HTMLElement;
@@ -153,6 +154,8 @@ export type PageReporting = {
   report(cfi: string, offset: number, completedChapter: number): void;
   /** Who is signed in on this device. */
   owner(): string;
+  /** Whether the page on screen is a blank page while a section loads (the barrier waits). */
+  setBlank?(blank: boolean): void;
 };
 
 /** What one open's relocations go to on a page whose session is elsewhere (the mobile host page,
@@ -163,6 +166,14 @@ export type PageSink = {
   isDead(): boolean;
   relocate(relocation: Relocation, anchors: PageAnchors | null): void;
 };
+
+/** Whether the paginator is showing one of a section's two blank padding pages (paginated layout
+ * only; a scrolled layout has none). */
+export function isBlankPage(renderer: { page?: number; pages?: number; scrolled?: boolean }): boolean {
+  const { page, pages } = renderer;
+  if (renderer.scrolled || typeof page !== "number" || typeof pages !== "number" || pages < 3) return false;
+  return page <= 0 || page >= pages - 1;
+}
 
 /** The contents entry that opens exactly the piece at ``atom`` (0-based), if there is one. */
 export function findTocHref(items: ReaderTocItem[], atom: number): string | null {
@@ -359,9 +370,19 @@ export class ReaderEngine {
         section: idx ?? null,
         geometry: idx != null && typeof shownPage === "number" && typeof shownPages === "number"
           ? { section: idx, page: shownPage, pages: shownPages } : null,
+        blank: false,
         admitted: null,
       };
       if (d.cfi == null || idx == null) return deliver(relocation, null);
+      // foliate lays a section out with a blank page at each end (text pages are 1..pages-2:
+      // paginator.js #afterScroll, fraction (page-1)/(pages-2)). It scrolls onto one only on the
+      // way to the next or previous section, and shows it while that section loads (#turnPage,
+      // snap); anchors and placing land on text pages. Its range clamps to the section's first
+      // text, so it would otherwise report the chapter's start as the reader's place. Not a place.
+      if (isBlankPage(view.renderer)) {
+        relocation.blank = true;
+        return deliver(relocation, null);
+      }
       const range = d.range;
       let atom = range ? atomAtRange(m.atoms, bookSections[idx]?.id ?? "", range, "start")
         ?? sectionAtom[idx] ?? -1 : sectionAtom[idx] ?? -1;

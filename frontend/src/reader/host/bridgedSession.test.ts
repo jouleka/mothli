@@ -39,7 +39,7 @@ function relocationOf(page: number, state: PageState): { relocation: Relocation;
   return {
     anchors,
     relocation: {
-      cfi: cfiOf(page), section: atom + 1, geometry: { section: atom + 1, page: inChapter + 1, pages: PAGES_PER_CHAPTER + 2 },
+      cfi: cfiOf(page), section: atom + 1, geometry: { section: atom + 1, page: inChapter + 1, pages: PAGES_PER_CHAPTER + 2 }, blank: false,
       admitted: {
         atom, currentAnchor: { cfi: cfiOf(page), atom: atom + 1 },
         report: { cfi: cfiOf(page), offset: atom * 4000 + inChapter * 1000, completedChapter: atom },

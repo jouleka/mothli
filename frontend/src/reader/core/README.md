@@ -131,6 +131,13 @@ The two halves now meet only at protocol-shaped seams (`../host/README.md`):
   `createReaderCore`, which still shares one `ReadingState` object, the thin in-process adapter), or
   `BridgedPage` over the protocol (mobile), which mirrors the state writes as `setReadingState`,
   `setHighlights` and `resetPass`.
+* **foliate's blank page is not a place** (review M1). A section is laid out with a blank page at
+  each end, and foliate shows one while the next section loads. The engine flags that relocation
+  (`isBlankPage`, `Relocation.blank`); `applyRelocation` reports, anchors and counts nothing for it,
+  and `prepareReadContext` waits for the real page (`BLANK_PAGE_PATIENCE_MS`) or sends nothing.
+  The web loads sections from memory and rarely shows it for long; the phones read them through
+  the scheme handler, where a close or a question during a slow load saved or answered for the
+  start of the chapter just finished.
 * **Anchors** answer at once on the web and through the `anchors` request on mobile, waiting while
   the page navigates (`host/page.ts`).
 * **`sanitize.ts`** neutralises scripts in the section loader, without moving a node. The mobile

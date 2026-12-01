@@ -220,7 +220,8 @@ export class ReaderHostPage {
           this.anchors = anchors;
           this.relocationSeq = seq;
         }
-        this.setNavigating(false);
+        // A blank page while the next section loads: still on the way there.
+        this.setNavigating(relocation.blank);
       },
     };
     try {

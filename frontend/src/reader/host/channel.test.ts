@@ -63,7 +63,7 @@ function scriptedPage(): { handler: CommandHandler; relocations: number; attach(
         setTimeout(() => {
           page += 1;
           self.relocations += 1;
-          lastAnchorSeq = channel.event("relocate", { cfi: `epubcfi(/6/4!/4/${2 * page}/1:0)`, section: 1, geometry: null, admitted: null });
+          lastAnchorSeq = channel.event("relocate", { cfi: `epubcfi(/6/4!/4/${2 * page}/1:0)`, section: 1, geometry: null, blank: false, admitted: null });
           reply.ok();
         }, 5);
         return;
