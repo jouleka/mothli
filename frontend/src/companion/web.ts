@@ -4,6 +4,7 @@
  * recognise its `ApiError`, are made in `ui/companionPause.ts`. This file is web-only; the core in
  * this folder never imports it. */
 import { activeOfflineOwner } from "../pwa/offline";
+import { randomUuid } from "../reader/uuid";
 import type { Clock, Ids, KeyValueStore, Owner } from "./ports";
 
 export const browserStore: KeyValueStore = {
@@ -18,6 +19,6 @@ export const browserStorageKeys = () => Array.from({ length: localStorage.length
 
 export const browserClock: Clock = { now: () => Date.now() };
 
-export const browserIds: Ids = { uuid: () => crypto.randomUUID() };
+export const browserIds: Ids = { uuid: () => randomUuid() };
 
 export const browserOwner: Owner = () => activeOfflineOwner();
