@@ -17,7 +17,7 @@
  * reach the parent's globals but not a closure", is not enough on its own: see `host/README.md`.) */
 import {
   COMMAND_REPLY, ERROR_CODES, INSTANCE_BYTES, KEY_BYTES, LIMITS, PROTOCOL_V, READER_PROTOCOL, REQUEST_REPLIES, SEQUENCING,
-  base64url, checkNativeMessage,
+  base64url, checkNativeMessage, parsePageMessage, replyPayload,
   type CommandPayload, type CommandType, type EventPayload, type EventType, type Features, type NativeMessage,
   type PageRequest, type PageRequestReply, type WireError,
 } from "./protocol";
@@ -57,6 +57,10 @@ export type ChannelDeps = {
   stringify: (value: unknown) => string;
   commit: string;
   features: Features;
+  /** Development and test builds only: check every outgoing message against the protocol's own
+   * validators (native's checks), and send a named `error` (or a failed reply) in its place when it
+   * fails, so the goldens and tests catch a message native would refuse before a device does. */
+  checkOutgoing?: boolean;
 };
 
 /** How a command is answered: `ok` with the reply payload, or `fail`; the watermark is the `seq`
@@ -82,6 +86,8 @@ export class PageChannel {
   duplicates = 0;
   /** Messages over `LIMITS.pageMessageChars`, sent as a short error instead. */
   oversized = 0;
+  /** With `checkOutgoing`: messages native would refuse, sent as a named error instead. */
+  invalidOutgoing = 0;
   readonly #pageKey: string;
   #nativeKey: string | null = null;
   #seq = 0;
@@ -259,12 +265,12 @@ export class PageChannel {
       ok: (payload: unknown = {}) => {
         if (done || !answered || !id) return;
         done = true;
-        this.#emit({ kind: "reply", id, watermark, ok: true, payload });
+        this.#emit({ kind: "reply", id, watermark, ok: true, payload }, type);
       },
       okNow: (payload: unknown = {}) => {
         if (done || !answered || !id) return;
         done = true;
-        this.#emit({ kind: "reply", id, watermark: this.#seq, ok: true, payload });
+        this.#emit({ kind: "reply", id, watermark: this.#seq, ok: true, payload }, type);
       },
       fail: (code: string, message: string) => {
         if (done || !answered || !id) return;
@@ -293,8 +299,14 @@ export class PageChannel {
   #tooLarge(body: Record<string, unknown>, chars: number): Record<string, unknown> {
     const what = body.kind === "reply" ? `the reply to ${String(body.id)}` : `the ${String(body.type)} ${body.kind}`;
     const message = `${what} is ${chars} characters, over the page message limit of ${LIMITS.pageMessageChars}, and was not sent`;
+    return this.#standIn(body, message, ERROR_CODES.tooLarge, body.type === "opened");
+  }
+
+  /** What is sent under a message's seq in its place: a failed reply for a reply, otherwise an
+   * `error` event (scope `bridge`) saying why; a page request fails here too. */
+  #standIn(body: Record<string, unknown>, message: string, code: string, fatal: boolean): Record<string, unknown> {
     if (body.kind === "reply") {
-      const error: WireError = { code: ERROR_CODES.tooLarge, message };
+      const error: WireError = { code, message };
       return { kind: "reply", id: body.id, watermark: body.watermark, ok: false, error };
     }
     if (body.kind === "request") {
@@ -302,7 +314,22 @@ export class PageChannel {
       this.#requests.delete(String(body.id));
       waiting?.reject(new Error(message));
     }
-    return { kind: "event", type: "error", payload: { scope: "bridge", message, fatal: body.type === "opened" } };
+    return { kind: "event", type: "error", payload: { scope: "bridge", message: message.slice(0, LIMITS.text), fatal } };
+  }
+
+  /** Why native would refuse this message (`checkOutgoing`), or null. A reply's payload is checked
+   * against the command it answers, as the client checks it. */
+  #outgoingProblem(text: string, body: Record<string, unknown>, replyTo: CommandType | undefined): string | null {
+    const parsed = parsePageMessage(text);
+    if (!parsed.ok) return parsed.reason;
+    if (body.kind === "reply" && body.ok === true && replyTo) {
+      try {
+        replyPayload(replyTo)(parseJson(this.#deps.stringify(body.payload ?? {})), "$.payload");
+      } catch (error) {
+        return (error as Error).message;
+      }
+    }
+    return null;
   }
 
   /** `ackThrough` (forget what native has) and `replay` (post again from a seq). */
@@ -325,7 +352,7 @@ export class PageChannel {
     }
   }
 
-  #emit(body: Record<string, unknown>): number {
+  #emit(body: Record<string, unknown>, replyTo?: CommandType): number {
     const seq = ++this.#seq;
     let text = this.#envelope(seq, body);
     if (text.length > LIMITS.pageMessageChars) {
@@ -333,6 +360,13 @@ export class PageChannel {
       // (review of the reader-view module, S4). The same seq carries a short message saying so.
       this.oversized += 1;
       text = this.#envelope(seq, this.#tooLarge(body, text.length));
+    } else if (this.#deps.checkOutgoing) {
+      const problem = this.#outgoingProblem(text, body, replyTo);
+      if (problem !== null) {
+        this.invalidOutgoing += 1;
+        const what = body.kind === "reply" ? `reply to ${String(replyTo ?? body.id)}` : `${String(body.type)} ${String(body.kind)}`;
+        text = this.#envelope(seq, this.#standIn(body, `invalid outgoing ${what}: ${problem}`, ERROR_CODES.invalidMessage, false));
+      }
     }
     this.#ring[seq] = text;
     this.#postedAt[seq] = this.#tick;

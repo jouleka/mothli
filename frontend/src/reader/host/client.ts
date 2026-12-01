@@ -18,7 +18,7 @@
 import {
   COMMAND_REPLY, ERROR_CODES, KEY_BYTES, LIMITS, PageUnavailable, PROTOCOL_V, READER_PROTOCOL,
   REQUEST_REPLIES, SEQUENCING, TIMEOUTS, base64url, parsePageMessage, replyPayload, sameKey,
-  type CommandPayload, type CommandType, type EventPayload, type EventType, type NativeRefusal, type PageMessage, type PageRequest,
+  type CommandPayload, type CommandType, type EventPayload, type EventType, type NativeRefusal, type PageEnvelope, type PageMessage, type PageRequest,
   type PageRequestReply, type ReadAnchor, type ReplyPayload,
 } from "./protocol";
 
@@ -53,7 +53,25 @@ export type ClientOptions = {
   onReadBytes?: (payload: PageRequest["payload"]) => Promise<PageRequestReply["readBytes"]>;
   /** A rejected page message (counted; the reason is for logs). */
   onRejected?: (reason: string) => void;
+  /** A message of the live page, in its place in `seq` order, whose content failed the schema: it
+   * is dropped (see `INDISPENSABLE`). The reason names the path that failed. */
+  onInvalid?: (notice: InvalidNotice) => void;
 };
+
+export type InvalidNotice = { seq: number; kind: "event" | "request" | "reply"; type: string | null; reason: string };
+/** A numbered page message whose content failed the schema, held in its place in `seq` order. */
+type InvalidMessage = { kind: "invalid"; seq: number; of: PageEnvelope["kind"]; type: string | null; id: string | null; reason: string };
+
+/** Events the reading session cannot go on without: an invalid one breaks the instance at once,
+ * with its cause (the host remounts the page and restores the book). Any other invalid event is
+ * dropped and reported (`onInvalid`): a later one of its kind supersedes it (a relocation, a
+ * selection), or it only informs (a log). */
+const INDISPENSABLE: ReadonlySet<string> = new Set<EventType>([
+  "opened", // the section map and contents: the book cannot be placed or reported without them
+  "ready", // the open waits for it
+  "converted", // a chunk of the book being imported
+  "resend", // the page's request to repair native's commands
+]);
 
 export type Ack<T extends CommandType> = { watermark: number; seq: number; payload: T extends keyof ReplyPayload ? ReplyPayload[T] : Record<string, never> };
 
@@ -78,12 +96,12 @@ export class ReaderHostClient {
   state: ClientState = "waiting";
   instance: string | null = null;
   /** Counters for tests and logs. */
-  readonly stats = { received: 0, processed: 0, duplicates: 0, rejected: 0, replays: 0, maxBuffered: 0, resent: 0, reboots: 0 };
+  readonly stats = { received: 0, processed: 0, duplicates: 0, rejected: 0, invalid: 0, replays: 0, maxBuffered: 0, resent: 0, reboots: 0 };
   private pageKey: string | null = null;
   private nativeKey: string | null = null;
   private cseq = 0;
   private nextSeq = 1;
-  private readonly buffer = new Map<number, PageMessage>();
+  private readonly buffer = new Map<number, PageMessage | InvalidMessage>();
   private readonly pending = new Map<string, Pending>();
   /** cseq -> the command as sent, for `resend` (review S1). */
   private readonly sent = new Map<number, string>();
@@ -123,7 +141,10 @@ export class ReaderHostClient {
       return;
     }
     const parsed = parsePageMessage(raw);
-    if (!parsed.ok) return this.reject(parsed.reason);
+    if (!parsed.ok) {
+      if ("envelope" in parsed && this.takeInvalid(parsed.envelope, parsed.reason)) return;
+      return this.reject(parsed.reason);
+    }
     const m = parsed.message;
     if (m.instance !== this.instance) {
       // A new instance: only its hello (seq 1). While one is live, a page that reloaded without
@@ -249,6 +270,45 @@ export class ReaderHostClient {
     );
   }
 
+  /** A message whose envelope names the live page, with its key, and whose content failed the
+   * schema: its seq counts as received, so it never leaves a gap (replaying it would only bring the
+   * same invalid message). It is still a rejected message for the flood limit. Anything else that
+   * fails (no key, wrong key, another instance, no sound envelope) is dropped and counted, as before. */
+  private takeInvalid(envelope: PageEnvelope, reason: string): boolean {
+    if (envelope.instance !== this.instance || this.state !== "live" || !this.pageKey || !sameKey(envelope.key, this.pageKey)) return false;
+    this.reject(`invalid ${envelope.type ?? envelope.kind} at seq ${envelope.seq}: ${reason}`);
+    if (this.state !== "live") return true;
+    this.stats.received += 1;
+    if (envelope.seq < this.nextSeq || this.buffer.has(envelope.seq)) {
+      this.stats.duplicates += 1;
+      return true;
+    }
+    this.buffer.set(envelope.seq, { kind: "invalid", seq: envelope.seq, of: envelope.kind, type: envelope.type, id: envelope.id, reason });
+    this.stats.maxBuffered = Math.max(this.stats.maxBuffered, this.buffer.size);
+    this.drain();
+    return true;
+  }
+
+  /** Its turn in `seq` order: a reply fails its command, a request is refused, an event is reported,
+   * and an indispensable event breaks the instance with its cause. */
+  private dispatchInvalid(m: InvalidMessage): void {
+    this.stats.invalid += 1;
+    this.options.onInvalid?.({ seq: m.seq, kind: m.of, type: m.type, reason: m.reason });
+    if (m.of === "reply") {
+      const pending = m.id ? this.pending.get(m.id) : undefined;
+      if (!pending || !m.id) return;
+      this.pending.delete(m.id);
+      this.clock.clearTimeout(pending.timer);
+      pending.reject(Object.assign(new Error(`the page's reply to ${pending.type} was invalid: ${m.reason}`), { code: ERROR_CODES.invalidMessage }));
+      return;
+    }
+    if (m.of === "request") {
+      if (m.id) this.post({ kind: "reply", id: m.id, ok: false, error: { code: ERROR_CODES.invalid, message: m.reason.slice(0, 400) } });
+      return;
+    }
+    if (m.type && INDISPENSABLE.has(m.type)) this.breakInstance(`the page sent an invalid ${m.type} (seq ${m.seq}): ${m.reason}`);
+  }
+
   /** Send again every kept command from `fromCseq` on, the same strings: the page drops what it
    * already applied (`cseq` order) and fills its gap with the rest. */
   private resend(fromCseq: number): void {
@@ -350,7 +410,8 @@ export class ReaderHostClient {
     if (this.state === "live") this.post({ kind: "command", type: "ackThrough", payload: { seq: this.nextSeq - 1 } });
   }
 
-  private dispatch(m: PageMessage): void {
+  private dispatch(m: PageMessage | InvalidMessage): void {
+    if (m.kind === "invalid") return this.dispatchInvalid(m);
     if (m.kind === "reply") {
       const pending = this.pending.get(m.id);
       if (!pending) return; // answered after its timeout: nothing waits for it any more
@@ -364,8 +425,13 @@ export class ReaderHostClient {
         const payload = replyPayload(pending.type)(m.payload, "$.payload");
         pending.resolve({ watermark: m.watermark, seq: m.seq, payload });
       } catch (error) {
-        this.reject(`reply to ${pending.type}: ${(error as Error).message}`);
-        pending.reject(new PageUnavailable(`invalid reply to ${pending.type}`));
+        // Its seq is processed (no gap); the command fails with the path, as an invalid message
+        // with a sound envelope does (`dispatchInvalid`).
+        const reason = (error as Error).message;
+        this.reject(`reply to ${pending.type}: ${reason}`);
+        this.stats.invalid += 1;
+        this.options.onInvalid?.({ seq: m.seq, kind: "reply", type: null, reason });
+        pending.reject(Object.assign(new Error(`the page's reply to ${pending.type} was invalid: ${reason}`), { code: ERROR_CODES.invalidMessage }));
       }
       return;
     }

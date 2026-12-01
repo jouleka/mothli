@@ -64,6 +64,29 @@ Spec 3.1 repairs only page-to-native loss. Here:
   with `client.nativeRefused({ reason, chars })` (`NativeRefusal` in `protocol.ts`). A main-frame
   message too long breaks the instance at once with that cause, which the page should never
   cause; the others count as rejected messages. `oversize.test.ts` covers each of these.
+* **A page message with the right key and a sound envelope but invalid content** (the reader-view
+  device re-run: a `relocate` whose `geometry.page` was `null`) no longer leaves a gap. The client
+  used to drop it like any rejected message, every replay brought the same bytes again, and the
+  instance broke 2 s later with no cause.
+  * Now its seq counts as received, and the message is dropped with its validation path
+    (`onInvalid`, `stats.invalid`; it still counts as a rejected message).
+  * A reply fails its command with `InvalidPageMessage`, and a page request is refused.
+  * An event the session cannot go on without (`opened`, `ready`, `converted`, `resend`) breaks
+    the instance at once, with that cause. Any other is dropped: a later one supersedes it, or it
+    only informs.
+  * The envelope is the version, the instance, `seq`, the key, and the kind with its type or id.
+    A message without the live page's key, from another instance, or without a sound envelope is
+    still simply dropped and counted, and takes no seq. `invalid.test.ts` covers this, including
+    forged copies that arrive first.
+  * The cause on the device was foliate's paginator with no size yet. Its `page` and `pages` were
+    `NaN` or `Infinity` (`floor` and `round` give whole numbers otherwise, never a fraction). The
+    engine now treats them as not known (`shownGeometry`, `zeroSize.test.ts`).
+* **The page checks its own messages in test builds.** `build-reader-host.mjs --check-outgoing`
+  makes the page validate each message it sends with native's validators, and each reply against
+  its command. One that fails is sent as a named `error` (or a failed reply) under its seq. The
+  golden runner builds the page this way, into `build/golden-reader-host`, and fails on any such
+  message. Shipped builds (`build/reader-host`, no flag) do not check; a test build's manifest
+  says it is one (`testBuild`).
 
 `lossy.test.ts` runs 200 fixed seeds with 2% loss, 2% duplication and reordering both ways, and
 pages that reload unannounced: none wedges.

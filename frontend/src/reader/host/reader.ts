@@ -10,12 +10,16 @@ import { REQUIRED_FEATURES } from "./protocol";
 removeWebRtc(window); // review S5: before any book is opened (frameGuard.ts)
 
 declare const __MOTHLI_COMMIT__: string;
+/** True only in a test build (`build-reader-host.mjs --check-outgoing`, the golden runner's). */
+declare const __MOTHLI_CHECK_OUTGOING__: boolean;
 
 const holder = document.getElementById("holder")!;
 const page = new ReaderHostPage({ holder, origin: location.origin });
 const channel = installBridge(
   typeof __MOTHLI_COMMIT__ === "string" ? __MOTHLI_COMMIT__ : "dev",
   (type, payload, reply) => page.handle(type, payload, reply),
+  globalThis,
+  { checkOutgoing: typeof __MOTHLI_CHECK_OUTGOING__ === "boolean" && __MOTHLI_CHECK_OUTGOING__ },
 );
 
 if (!channel) {
@@ -23,6 +27,9 @@ if (!channel) {
   console.error("Mothli reader host: no native channel.");
 } else {
   page.attach(channel);
+  // A test build reports how many messages it would have sent invalid (the golden runner fails on any).
+  if (typeof __MOTHLI_CHECK_OUTGOING__ === "boolean" && __MOTHLI_CHECK_OUTGOING__)
+    Object.defineProperty(window, "__mothliInvalidOutgoing", { get: () => channel.invalidOutgoing });
   const features = channel.features;
   const missing = REQUIRED_FEATURES.filter((name) => !features[name]);
   // 3.1 rule 9: without these the book cannot open; native shows the update screen.

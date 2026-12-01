@@ -319,6 +319,8 @@ export const ERROR_CODES = {
   /** A reply the page could not send: over `LIMITS.pageMessageChars` (review of the reader-view
    * module, S4). */
   tooLarge: "MessageTooLarge",
+  /** A page message with a sound envelope whose content failed the schema (`PageEnvelope`). */
+  invalidMessage: "InvalidPageMessage",
 } as const;
 
 /** Native's notice that it refused something the page posted before the client saw it (the
@@ -581,6 +583,13 @@ const has = (table: object, type: unknown): type is string =>
 
 export type Parsed<T> = { ok: true; message: T } | { ok: false; reason: string };
 
+/** A page message whose envelope is sound (version, instance, seq, key, kind, and its type or id)
+ * while the rest is not. Native can still tell which numbered message of which page it was, so its
+ * seq is taken as received and the message is dropped with a named cause, rather than left as a gap
+ * no replay can fill: the page would only send the same invalid message again (`client.ts`). */
+export type PageEnvelope = { instance: string; seq: number; key: string; kind: "event" | "request" | "reply"; type: string | null; id: string | null };
+export type ParsedPage = Parsed<PageMessage> | { ok: false; reason: string; envelope: PageEnvelope };
+
 function parseJson(raw: unknown, maxChars: number): Record<string, unknown> {
   if (typeof raw !== "string") return fail("$", "not a string");
   if (raw.length > maxChars) return fail("$", `longer than ${maxChars} characters`);
@@ -596,10 +605,12 @@ function parseJson(raw: unknown, maxChars: number): Record<string, unknown> {
 
 /** Native's check of everything the page sends (1.8 layer 5). The payload of a `reply` is checked
  * against the command it answers by the client, which knows that command (`replyPayload`). */
-export function parsePageMessage(raw: unknown): Parsed<PageMessage> {
+export function parsePageMessage(raw: unknown): ParsedPage {
+  let envelope: PageEnvelope | null = null;
   try {
     const m = parseJson(raw, LIMITS.pageMessageChars);
     const head = { v: oneOf(PROTOCOL_V), instance, seq: int(1), key };
+    envelope = pageEnvelope(m, head);
     if (m.kind === "event") {
       const message = obj({ ...head, kind: oneOf("event"), type: oneOf(...(Object.keys(EVENT_PAYLOADS) as EventType[])), payload: passThrough })(m, "$");
       return { ok: true, message: { ...message, payload: EVENT_PAYLOADS[message.type](m.payload, "$.payload") } as PageMessage };
@@ -616,7 +627,23 @@ export function parsePageMessage(raw: unknown): Parsed<PageMessage> {
     }
     return fail("$.kind", "not event, request or reply");
   } catch (error) {
-    return { ok: false, reason: error instanceof ProtocolError ? error.message : String(error) };
+    const reason = error instanceof ProtocolError ? error.message : String(error);
+    return envelope ? { ok: false, reason, envelope } : { ok: false, reason };
+  }
+}
+
+/** The envelope alone, or null when even that is not sound (then the message is simply dropped). */
+function pageEnvelope(m: Record<string, unknown>, head: Record<string, Check<unknown>>): PageEnvelope | null {
+  try {
+    const kind = oneOf("event", "request", "reply")(m.kind, "$.kind");
+    const picked = { v: m.v, instance: m.instance, seq: m.seq, key: m.key, kind };
+    const checked = obj({ ...head, kind: passThrough })(picked, "$") as unknown as { instance: string; seq: number; key: string };
+    const type = kind === "event" ? oneOf(...(Object.keys(EVENT_PAYLOADS) as EventType[]))(m.type, "$.type")
+      : kind === "request" ? oneOf("readBytes")(m.type, "$.type") : null;
+    const id = kind === "event" ? null : str(LIMITS.id, 1)(m.id, "$.id");
+    return { instance: checked.instance, seq: checked.seq, key: checked.key, kind, type, id };
+  } catch {
+    return null;
   }
 }
 

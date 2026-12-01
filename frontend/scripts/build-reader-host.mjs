@@ -28,6 +28,9 @@ const args = process.argv.slice(2);
 const outArg = args.indexOf("--out");
 const out = resolve(frontend, outArg >= 0 ? args[outArg + 1] : "build/reader-host");
 const quiet = args.includes("--quiet");
+// A test build (the golden runner's): the page checks every message it sends against native's
+// validators and names any it would have sent invalid. Never shipped: the manifest says so.
+const checkOutgoing = args.includes("--check-outgoing");
 
 // The protocol's constants, from the very file both sides import.
 const protocolModule = await esbuild({
@@ -72,7 +75,7 @@ async function buildPage(entry, name, title, stubNonEpub, extraScripts = []) {
       configFile: false,
       publicDir: false,
       logLevel: quiet ? "silent" : "warn",
-      define: { __MOTHLI_COMMIT__: JSON.stringify(commit) },
+      define: { __MOTHLI_COMMIT__: JSON.stringify(commit), __MOTHLI_CHECK_OUTGOING__: JSON.stringify(checkOutgoing) },
       plugins: stubNonEpub ? [{
         name: "mothli-reader-host-stub-non-epub",
         enforce: "pre",
@@ -185,6 +188,7 @@ const importer = await buildPage("src/reader/host/import.ts", "import", "Mothli 
       scriptHash: `sha256-${importer.scriptHash}`,
       csp: { meta: importer.meta, header: importer.header },
     },
+    ...(checkOutgoing ? { testBuild: "checks its outgoing messages (--check-outgoing): not for shipping" } : {}),
     builtAt: null, // left out on purpose: the same commit builds the same bytes
   };
   writeFileSync(join(out, "reader.manifest.json"), `${JSON.stringify(manifest, null, 2)}\n`);

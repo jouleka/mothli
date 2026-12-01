@@ -9,7 +9,8 @@
 // scripts; --ungated restores the old wall-clock turns and race and --section-delay slows the host
 // path's book reads, both to reproduce the race the gated runner removes.
 //
-// 1. builds the host page (scripts/build-reader-host.mjs, into build/reader-host);
+// 1. builds a test build of the host page (scripts/build-reader-host.mjs --check-outgoing, into
+//    build/golden-reader-host);
 // 2. builds the web harness (golden/reader-host/web-harness: the real ReaderPage) into
 //    build/golden-web-harness, with its own Vite run (no app config, nothing under dist/);
 // 3. bundles golden/reader-host/run.ts with esbuild for Node (the native half of the reader with it:
@@ -34,9 +35,11 @@ if (!playwright || !existsSync(playwright)) {
   process.exit(2);
 }
 
-const hostOut = join(frontend, "build/reader-host");
+// A test build of the host page (it checks what it sends: --check-outgoing), in a directory of its
+// own so build/reader-host keeps the shippable build and its manifest.
+const hostOut = join(frontend, "build/golden-reader-host");
 if (!args.includes("--no-build"))
-  execFileSync(process.execPath, [join(frontend, "scripts/build-reader-host.mjs"), "--out", hostOut, "--quiet"], { stdio: "inherit" });
+  execFileSync(process.execPath, [join(frontend, "scripts/build-reader-host.mjs"), "--out", hostOut, "--quiet", "--check-outgoing"], { stdio: "inherit" });
 
 const harnessRoot = join(frontend, "golden/reader-host/web-harness");
 const harnessOut = join(frontend, "build/golden-web-harness");

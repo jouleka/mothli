@@ -48,7 +48,7 @@ export function probeFeatures(scope: typeof globalThis = globalThis): Features {
 }
 
 /** Install the channel: capture what it needs, freeze the delivery function, say hello. */
-export function installBridge(commit: string, handler: CommandHandler, scope: typeof globalThis = globalThis): PageChannel | null {
+export function installBridge(commit: string, handler: CommandHandler, scope: typeof globalThis = globalThis, { checkOutgoing = false } = {}): PageChannel | null {
   const post = captureNativePost(scope);
   if (!post) return null;
   const json = scope.JSON;
@@ -62,6 +62,7 @@ export function installBridge(commit: string, handler: CommandHandler, scope: ty
     randomBytes: (length) => apply(getRandomValues, crypto, [new Uint8Array(length)]) as Uint8Array,
     commit,
     features: probeFeatures(scope),
+    checkOutgoing,
   });
   const deliver = (json: unknown) => channel.deliver(json);
   Object.defineProperty(scope, "__mothliDeliver", { value: Object.freeze(deliver), writable: false, configurable: false, enumerable: false });

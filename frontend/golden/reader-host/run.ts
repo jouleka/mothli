@@ -464,7 +464,10 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
       await sleep(1500);
     }
   }
-  const flags = await page.evaluate(() => ({ pwned: (window as any).__goldenPwned ?? null, deliverWritable: Object.getOwnPropertyDescriptor(window, "__mothliDeliver")?.writable ?? null }));
+  const flags = await page.evaluate(() => ({ pwned: (window as any).__goldenPwned ?? null, deliverWritable: Object.getOwnPropertyDescriptor(window, "__mothliDeliver")?.writable ?? null, invalidOutgoing: (window as any).__mothliInvalidOutgoing ?? null }));
+  // The page checks what it sends (a --check-outgoing build): any message native would refuse fails the run.
+  if (flags.invalidOutgoing) invalidOutgoing.push(`${fixture.name}.${script.name}: ${flags.invalidOutgoing} (${events.filter((line) => line.includes("invalid outgoing")).join("; ").slice(0, 400)})`);
+  if (flags.invalidOutgoing === null) invalidOutgoing.push(`${fixture.name}.${script.name}: the host page is not a --check-outgoing build`);
   await context.close();
   if (notMainFrame) notes.push(`messages from book frames refused: ${notMainFrame}`);
   return { requests: server.log, events, notes, client, flags, turns, relocations };
@@ -622,6 +625,8 @@ function fb2Fixture(frankenstein: Buffer, count = 2): Buffer {
 }
 /** The page's other commands in a real engine: appearance, highlights, search, a selection, read
  * aloud through the speech shim, the jump guard, anchors and interactivity. */
+/** Messages the host page found it would have sent invalid (a --check-outgoing build), per run. */
+const invalidOutgoing: string[] = [];
 /** What the page smoke found wrong (it otherwise only reports). */
 const smokeFailures: string[] = [];
 async function pageSmoke(browser: any, fixture: Fixture) {
@@ -903,6 +908,8 @@ async function main() {
       }
       await browser.close();
     }
+    if (invalidOutgoing.length) { console.log(`invalid outgoing page messages: ${invalidOutgoing.join(" | ")}`); process.exitCode = 1; }
+    summary.invalidOutgoing = invalidOutgoing;
     writeFileSync(options.report, `${JSON.stringify(summary, null, 1)}\n`);
     console.log(`report: ${options.report}`);
     return;
@@ -1063,6 +1070,8 @@ async function main() {
     (report.engines as Record<string, unknown>)[engine] = { version, frame: FRAME, results, hostile, smoke, import: imported };
     await browser.close();
   }
+  if (invalidOutgoing.length) { failures += 1; console.log(`invalid outgoing page messages: ${invalidOutgoing.join(" | ")}`); }
+  report.invalidOutgoing = invalidOutgoing;
   report.failures = failures;
   writeFileSync(options.report, `${JSON.stringify(report, null, 1)}\n`);
   console.log(`report: ${options.report}; failures: ${failures}`);
