@@ -546,13 +546,14 @@ export function AskTheBook({
         if (askInstead) void send(`What did you notice in ${seed.label.replace(/^After /, "")}?`, true);
       });
   }, [seed?.id]);
-  // The reader is on the plan (they just joined, or joined elsewhere before opening this book):
-  // the question kept for them is sent, once, exactly as if they had just asked it. It is taken
+  // The reader is on the plan (they just joined, or joined elsewhere before opening this book) and
+  // Mothli is open to them (their OK about AI companies too, ADR 0047): the question kept for them
+  // is sent, once, exactly as if they had just asked it. It is taken
   // out of keeping in the same step, so nothing sends it again; removed, there is nothing to take.
   // Where the server told nothing, it waits.
   useEffect(() => {
-    sendKeptQuestion(bookChatPorts, ask, standing?.state === "paying");
-  }, [standing?.state, session]);
+    sendKeptQuestion(bookChatPorts, ask, standing?.state === "paying" && !closed);
+  }, [standing?.state, session, closed]);
 
   const askAbout = (prompt: string) => {
     setTab("talk");

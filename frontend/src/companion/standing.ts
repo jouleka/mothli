@@ -16,6 +16,10 @@ export type MothliStanding = {
 
 /** The code every gated route answers a reader who does not pay with. */
 export const MOTHLI_PLAN = "mothli_plan";
+/** The code every gated route answers, before the plan, a reader whose answer about sending their
+ * reading to Mothli's AI companies does not allow it (ADR 0047 part 7): a no, or a yes to an
+ * older version of the question. Mothli is closed to them until they say yes to the current one. */
+export const AI_CONSENT_REQUIRED = "ai_consent_required";
 
 const STATES = new Set(["new", "paying", "ended"]);
 

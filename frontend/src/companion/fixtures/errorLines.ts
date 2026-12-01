@@ -23,6 +23,7 @@ export const BOOK_ERROR_ROWS: {
   knownBug?: KnownBugId;
 }[] = [
   { name: "402 mothli_plan: the invitation, no line", error: { api: { status: 402, message: "plan", code: "mothli_plan" } }, plan: true, line: null, retry: null },
+  { name: "403 ai_consent_required: the consent step, no line", error: { api: { status: 403, message: "consent", code: "ai_consent_required" } }, plan: true, line: null, retry: null },
   { name: "allowance_reached with the server's message", error: { api: { status: 429, message: ALLOWANCE_MONTH, code: "allowance_reached" } }, line: ALLOWANCE_MONTH, retry: false },
   { name: "allowance_reached without a message", error: { api: { status: 429, message: "", code: "allowance_reached" } }, line: ALLOWANCE_DAY, retry: false },
   { name: "allowance_reached on a 413: the fixed line", error: { api: { status: 413, message: "ceiling", code: "allowance_reached" } }, line: ALLOWANCE_DAY, retry: false },
@@ -49,6 +50,7 @@ export const BOOK_ERROR_ROWS: {
 /** In the home chat: a calm pause, an error line, or the plan's invitation (no line). */
 export const HOME_ERROR_ROWS: { name: string; error: ErrorFixture; outcome: { plan: true } | { pause: string } | { error: string } }[] = [
   { name: "402 mothli_plan", error: { api: { status: 402, message: "plan", code: "mothli_plan" } }, outcome: { plan: true } },
+  { name: "403 ai_consent_required", error: { api: { status: 403, message: "consent", code: "ai_consent_required" } }, outcome: { plan: true } },
   { name: "allowance, book wording becomes the shelf's", error: { api: { status: 429, message: ALLOWANCE_DAY, code: "allowance_reached" } },
     outcome: { pause: "We’ve talked a lot today — let’s pick this up tomorrow. Your books and your place in each are right here." } },
   { name: "allowance without a message", error: { api: { status: 413, message: "", code: "allowance_reached" } },

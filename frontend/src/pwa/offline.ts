@@ -24,6 +24,10 @@ export type OfflineSession = {
   /** Hosted: where the reader stands with Mothli (ADR 0045), or null where the server cannot say.
    * Never saved for opening offline: offline, the app behaves as it did before. */
   mothli?: unknown;
+  /** Hosted: the reader's answer about sending their reading to AI companies, against the version
+   * asked for now (ADR 0047), or null where the server cannot say. Never saved for opening
+   * offline. */
+  ai_consent?: unknown;
 };
 
 /** Whether the app offers Mothli's chat: always in local mode (no session); in hosted mode

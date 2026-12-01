@@ -11,6 +11,7 @@ import {
   SIGNED_OUT_EVENT,
 } from "./pwa/offline";
 import { mothliStanding, setMothliStanding } from "./ui/mothliStanding";
+import { aiConsentNeed, setAiConsent } from "./ui/aiConsent";
 
 afterEach(() => {
   vi.restoreAllMocks();
@@ -405,6 +406,31 @@ describe("Hosted writes", () => {
     await expect(api.askHome("Who?", () => {})).rejects.toMatchObject({ status: 402, code: "mothli_plan" });
     expect(mothliStanding()).toEqual({ state: "new", why: null });
     setMothliStanding(null);
+  });
+
+  // Catches (ADR 0047): a reader whose answer about AI companies stops Mothli meeting ordinary
+  // error lines because the app did not learn the server's answer; or another 403 taken for it.
+  test("a 403 ai_consent_required, as an answer or mid-stream, tells the app; nothing else does", async () => {
+    const point = { id: "a".repeat(64), atom: 2, offset: 120, position_epoch: 0, available_chapter: 2 };
+    const json = (status: number, detail: unknown) =>
+      new Response(JSON.stringify({ detail }), { status, headers: { "content-type": "application/json" } });
+    const stream = (event: unknown) => new Response(`data: ${JSON.stringify(event)}\n\n`,
+      { status: 200, headers: { "content-type": "text/event-stream" } });
+    vi.spyOn(globalThis, "fetch")
+      .mockResolvedValueOnce(json(403, "CSRF validation failed"))
+      .mockResolvedValueOnce(json(403, { code: "web_only" }))
+      .mockResolvedValueOnce(json(403, { code: "ai_consent_required", version: 2 }))
+      .mockResolvedValueOnce(stream({ type: "error", status: 403, code: "ai_consent_required", message: "consent" }));
+    setAiConsent(null);
+    await expect(api.graph("book", 2)).rejects.toMatchObject({ status: 403 });
+    await expect(api.notes("book", 2)).rejects.toMatchObject({ status: 403, code: "web_only" });
+    expect(aiConsentNeed()).toBeNull();
+    await expect(api.homeConversation()).rejects.toMatchObject({ status: 403, code: "ai_consent_required" });
+    expect(aiConsentNeed()).toBe("asked");
+    setAiConsent(null);
+    await expect(api.askBookStream("book", "Who?", 2, point, () => {})).rejects.toMatchObject({ status: 403, code: "ai_consent_required" });
+    expect(aiConsentNeed()).toBe("asked");
+    setAiConsent(null);
   });
 
   // Catches (ADR 0046): anything left of the free weeks' start call.

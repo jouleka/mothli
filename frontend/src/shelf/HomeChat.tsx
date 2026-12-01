@@ -180,7 +180,7 @@ export function HomeChat({ onShelfChanged, shelfEmpty = false, invitedElsewhere 
     const question = takeHomeKeptQuestion(keptQuestions,
       { paying: standing?.state === "paying", closed, loaded, conversationShown: turns !== null, busy });
     if (question) void sendRef.current?.(question, false);
-  }, [standing?.state, loaded]);
+  }, [standing?.state, loaded, closed]);
   const thinkingLine = useCycle(THINKING_LINES, 2600, waiting);
 
   useEffect(() => {

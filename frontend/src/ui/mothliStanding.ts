@@ -3,6 +3,7 @@
  * with its React hooks. */
 import { useSyncExternalStore } from "react";
 import { closedIn, createStandingStore } from "../companion/standing";
+import { aiConsentNeed, aiConsentNeeded, type ConsentNeed, subscribeAiConsent } from "./aiConsent";
 
 export { MOTHLI_PLAN, standingOf, type MothliStanding } from "../companion/standing";
 
@@ -16,14 +17,21 @@ export const mothliEmail = store.email;
 export const noteMothliPlan = store.notePlan;
 /** The plan sheet says the reader is on the plan. */
 export const noteMothliJoined = store.noteJoined;
-/** Whether Mothli is closed to the reader (new or ended): the invitation stands in place of each
- * Mothli panel. Null (the server told nothing) and paying show Mothli. */
-export const mothliClosed = store.closed;
+/** Whether Mothli is closed to the reader: new or ended (the invitation stands in place of each
+ * Mothli panel), or waiting for their OK about AI companies (the consent step stands there,
+ * `ui/aiConsent.ts`). Null (the server told nothing) and paying show Mothli. */
+export const mothliClosed = () => store.closed() || aiConsentNeeded();
 
 export function useMothliStanding() {
   return useSyncExternalStore(store.subscribe, mothliStanding, mothliStanding);
 }
 
 export function useMothliClosed(): boolean {
-  return closedIn(useMothliStanding()?.state);
+  const consent = useAiConsentNeed();
+  return closedIn(useMothliStanding()?.state) || consent !== null;
+}
+
+/** Whether, and why, Mothli waits for the reader's OK about AI companies (`ui/aiConsent.ts`). */
+export function useAiConsentNeed(): ConsentNeed | null {
+  return useSyncExternalStore(subscribeAiConsent, aiConsentNeed, aiConsentNeed);
 }

@@ -14,12 +14,14 @@ import { api } from "../api";
 import { PLAN_TITLE_NEW, PlanSheet } from "../shelf/PlanSheet";
 import { Button } from "./Button";
 import { Moth } from "./Moth";
+import { MothliConsent } from "./MothliConsent";
 import {
   mothliClosed,
   mothliEmail,
   type MothliStanding,
   noteMothliJoined,
   setMothliStanding,
+  useAiConsentNeed,
 } from "./mothliStanding";
 import "./mothli-plan.css";
 
@@ -121,6 +123,9 @@ export function MothliInvitation({
   const textRef = useRef<HTMLParagraphElement>(null);
   const { buttonRef, open, sheet } = usePlanSheet();
   useReadOut(textRef, replaced, scope);
+  // The server asks about AI companies before the plan (ADR 0047): so does every panel.
+  const consentNeed = useAiConsentNeed();
+  if (consentNeed) return <MothliConsent need={consentNeed} home={home} />;
 
   const ended = why === "plan";
   return (
@@ -169,9 +174,36 @@ export function KeptQuestion({
   const { buttonRef, open, sheet } = usePlanSheet(() => setWaiting(true));
   // Only when a dialog panel just opened on it: a question just asked leaves focus in the box.
   useReadOut(textRef, false, scope);
+  const consentNeed = useAiConsentNeed();
 
   const ended = why === "plan";
   const line = keptInvitation(why, book);
+  const editOrRemove = (
+    <div className="mothli-kept-edit">
+      <button type="button" onClick={onEdit}>Edit my question</button>
+      <button type="button" onClick={onRemove}>Remove it</button>
+    </div>
+  );
+  // Mothli waits for the reader's OK about AI companies (ADR 0047): the consent step under their
+  // question, which is sent once they agree (and, without the plan, the invitation after that).
+  if (consentNeed) {
+    const step = <MothliConsent need={consentNeed} home={home} asking>{editOrRemove}</MothliConsent>;
+    return home ? (
+      <div className="ml-hc-thread mothli-kept" role="region" aria-label="Your question, kept">
+        <ol className="ml-hc-turns">
+          <li className="ml-hc-exchange" data-latest>
+            <p className="ml-hc-you"><span className="sr-only">You: </span>{question}</p>
+            {step}
+          </li>
+        </ol>
+      </div>
+    ) : (
+      <section className="mothli-exchange lp-exchange mothli-kept" aria-label="Your question, kept" data-latest-exchange>
+        <p className="mothli-question lp-you">{question}</p>
+        <div className="mothli-reply lp-reply"><div className="lp-reply-body">{step}</div></div>
+      </section>
+    );
+  }
   const actions = (
     <div className="mothli-kept-actions">
       <div>
@@ -180,10 +212,7 @@ export function KeptQuestion({
         </Button>
       </div>
       {waiting && <p className="mothli-kept-note">{KEPT_FOR_YOU}</p>}
-      <div className="mothli-kept-edit">
-        <button type="button" onClick={onEdit}>Edit my question</button>
-        <button type="button" onClick={onRemove}>Remove it</button>
-      </div>
+      {editOrRemove}
       {sheet}
     </div>
   );

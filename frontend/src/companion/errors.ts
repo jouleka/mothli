@@ -31,7 +31,7 @@ import {
 } from "./lines";
 import { ReplyRejected } from "./checks";
 import type { IsApiFailure } from "./ports";
-import { MOTHLI_PLAN } from "./standing";
+import { AI_CONSENT_REQUIRED, MOTHLI_PLAN } from "./standing";
 
 export type CompanionErrors = {
   /** Whether a failure is the server's answer (the web: `instanceof ApiError`). */
@@ -40,7 +40,8 @@ export type CompanionErrors = {
    * the line to show, and whether asking again now could help (it cannot at the allowance).
    * `shelf`: said in the home chat, so it speaks of the books rather than one book. */
   companionPause: (reason: unknown, options?: { shelf?: boolean }) => { line: string; final: boolean } | null;
-  /** Mothli needs the plan (ADR 0045): no line at all; the panel shows its invitation. */
+  /** Mothli needs the plan (ADR 0045), or the reader's OK about AI companies first (ADR 0047): no
+   * line at all; the panel shows its invitation, or the consent step. */
   needsPlan: (reason: unknown) => boolean;
   /** A line shown at the allowance: no "Retry" beside it, since asking again now cannot work. */
   isAllowanceLine: (line: string) => boolean;
@@ -74,7 +75,10 @@ export function createCompanionErrors(isApiFailure: IsApiFailure): CompanionErro
     if (reason.code === "companion_busy") return { line: BUSY_LINE, final: false };
     return null;
   };
-  const needsPlan = (reason: unknown) => isApiFailure(reason) && reason.code === MOTHLI_PLAN;
+  // Mothli is closed to the reader, for the plan or (checked first by the server) for consent: the
+  // question is kept and the panel shows what opens Mothli again, never an error line.
+  const needsPlan = (reason: unknown) =>
+    isApiFailure(reason) && (reason.code === MOTHLI_PLAN || reason.code === AI_CONSENT_REQUIRED);
   const isAllowanceLine = (line: string) => finalLines.has(line);
 
   return {
