@@ -5,7 +5,7 @@
  * whose web path does not, with equal request bodies. */
 import { describe, expect, test } from "vitest";
 import * as CFI from "../../vendor/foliate-js/epubcfi.js";
-import { FRAME_GUARD, removeWebRtc } from "../host/frameGuard";
+import { FRAME_GUARD, NAVIGATOR_NAMES, WINDOW_NAMES, removeOutsideReach } from "../host/frameGuard";
 import { INERT_SCRIPT_TYPE, decodeCss, isExternalUrl, isScriptUrl, neutraliseBook, neutraliseCss, neutraliseResource } from "./sanitize";
 
 const XHTML = "application/xhtml+xml";
@@ -291,7 +291,7 @@ describe("the loader hook", () => {
   });
 });
 
-describe("the host page's prelude: the WebRTC guard first in every section (review S5)", () => {
+describe("the host page's prelude: the guard first in every section (review S5, F2)", () => {
   /** What the frame does: run the prelude, which removes itself. */
   const runPrelude = (doc: Document) => doc.head?.querySelector("script:not([type])")?.remove();
 
@@ -326,12 +326,19 @@ describe("the host page's prelude: the WebRTC guard first in every section (revi
     expect(await detail.data).toContain(FRAME_GUARD);
   });
 
-  test("removeWebRtc pins the names to undefined on a window", () => {
-    const fake = { RTCPeerConnection: class {}, webkitRTCPeerConnection: class {}, RTCDataChannel: class {} } as unknown as Window;
-    removeWebRtc(fake);
-    for (const name of ["RTCPeerConnection", "webkitRTCPeerConnection", "RTCDataChannel"]) {
-      expect((fake as unknown as Record<string, unknown>)[name]).toBeUndefined();
-      expect(() => { (fake as unknown as Record<string, unknown>)[name] = class {}; }).toThrow();
+  test("removeOutsideReach pins the constructors and navigator's sendBeacon and serviceWorker to undefined", () => {
+    class FakeNavigator { sendBeacon() { return true; } get serviceWorker() { return {}; } }
+    const fake = Object.fromEntries(WINDOW_NAMES.map((name) => [name, class {}])) as Record<string, unknown>;
+    fake.Navigator = FakeNavigator;
+    fake.navigator = new FakeNavigator();
+    removeOutsideReach(fake as unknown as Window);
+    for (const name of WINDOW_NAMES) {
+      expect(fake[name]).toBeUndefined();
+      expect(() => { fake[name] = class {}; }).toThrow();
+    }
+    for (const name of NAVIGATOR_NAMES) {
+      expect((fake.navigator as Record<string, unknown>)[name]).toBeUndefined();
+      expect(name in FakeNavigator.prototype).toBe(false);
     }
   });
 });

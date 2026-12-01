@@ -61,9 +61,16 @@ Spec 3.1 repairs only page-to-native loss. Here:
   verse-level contents, an encyclopedia) cannot be opened on the phones until `opened` is split
   (open). A `relocate` is at most about 80 Ki characters, `speak` 64 Ki, and search results are
   near 20 Ki in practice; `converted` chunks are sized to fit. Native reports its own refusals
-  with `client.nativeRefused({ reason, chars })` (`NativeRefusal` in `protocol.ts`). A main-frame
-  message too long breaks the instance at once with that cause, which the page should never
-  cause; the others count as rejected messages. `oversize.test.ts` covers each of these.
+  with `client.nativeRefused({ reason, chars })` (`NativeRefusal` in `protocol.ts`).
+  * None of them comes from the page's own code. The page posts only strings, only from the main
+    frame, and never a message over the limit.
+  * A script in a book frame, however, can post through the main frame's handler, which native
+    counts as the main frame (reader-view module review, F1).
+  * So no refusal breaks the instance at once. `notMainFrame` is only recorded
+    (`stats.refused`), because a frame posting through its own handler reaches nothing.
+    `notString` and `tooLong` count as rejected messages toward the per-minute limit, like any junk
+    posted through the main frame's handler.
+  * `oversize.test.ts` covers each of these.
 * **A page message with the right key and a sound envelope but invalid content** (the reader-view
   device re-run: a `relocate` whose `geometry.page` was `null`) no longer leaves a gap. The client
   used to drop it like any rejected message, every replay brought the same bytes again, and the
@@ -118,13 +125,40 @@ pages that reload unannounced: none wedges.
 * `converted` chunks are 180 KiB of EPUB (240 KiB base64), not 1 MiB, so they fit the 256 KiB page
   message cap (see below).
 
-## WebRTC and file inputs (reader-view module review S5, S6)
+## A script in the book that does run (reader-view module review S5, S6, F1, F2)
 
-* **WebRTC.** Neither platform's network blocking nor the CSP governs `RTCPeerConnection`. A peer
-  connection's STUN request can name any host, so a book script that got past the neutraliser
-  and the CSP could reach the network through it. Defence in depth, `frameGuard.ts`:
-  `RTCPeerConnection`, `webkitRTCPeerConnection` and `RTCDataChannel` are deleted and pinned to
-  `undefined` (non-writable, non-configurable).
+The neutraliser lets none of a book's script run, and the CSP would stop what it missed. The rest
+of this section is for a script that gets past both. **The goal is precise: such a script can send
+no data out of the device, can reach no native function, and can silently corrupt nothing the
+reader stores** (a forged message still needs the page key, which no frame can reach). **It is not
+"cannot break the reader".** A running script can always make the reader unusable in ways no
+bridge rule prevents: an endless loop, a frame over the page, exhausted memory, or junk posted
+until the client's rejection or flood limit remounts the page. That is a denial of service to
+the one reader who opened that book, and it ends when the book is closed.
+
+* **The native handler** is taken off the page's window as soon as the post function is captured
+  (`bridge.ts` `hideNativeHandler`). A book frame calling `parent.mothli.postMessage` (Android) or
+  `parent.webkit.messageHandlers.mothli.postMessage` (iOS) is attributed to the main frame on both
+  platforms, so the module's main-frame check did not stop it (review F1).
+  * Each name is deleted. If deleting does not take, it is pinned to `undefined` on the window.
+  * The page sends native what happened in a `log` event at boot:
+    `native handler on the page's window: mothli deleted, webkit absent` (in jsdom and Playwright).
+  * What WKWebView and Android WebView actually allow is for the device run. If either defines the
+    name on a prototype, the result says "prototype getter remains": a frame could still call that
+    getter on its parent. If either makes it non-configurable and non-writable, it says "kept".
+  * The keys hold either way (`bridge.test.ts` posts through a handler kept from before boot).
+* **Outside reach without a request native sees.** Neither platform's network blocking governs
+  `RTCPeerConnection` (a STUN request can name any host). On Android it does not govern
+  `WebSocket` either: the module's probe opened a public `wss` connection under the test page's
+  relaxed CSP, while iOS's content rules did block it. Defence in depth, `frameGuard.ts`:
+  * `RTCPeerConnection`, `webkitRTCPeerConnection`, `RTCDataChannel`, `WebSocket`,
+    `WebSocketStream`, `WebTransport`, `EventSource`, `Worker` and `SharedWorker` are deleted and
+    pinned to `undefined` (non-writable, non-configurable).
+  * `navigator.sendBeacon` and `navigator.serviceWorker` are deleted from `Navigator.prototype` and
+    pinned on `navigator`.
+  * A beacon or an event stream is a request native's interception should see. The custom scheme
+    has no service workers, and the policy says `worker-src 'none'`. But the reader uses none of
+    these: books are read with `fetch` from the reader's origin, and zip.js runs on the main thread.
   * On the host page's window, at boot (`reader.ts`, `import.ts`).
   * In every (X)HTML section, before any of its content runs. The neutraliser puts a tiny script
     first in the section's `<head>`. It runs as the parser reaches it and then removes itself, so
@@ -132,12 +166,13 @@ pages that reload unannounced: none wedges.
     its hash (`frameGuardHash` in the manifest). Pinning the names on the iframe's initial
     `about:blank` window does not carry over: both engines give the section a new window.
   * The golden runner's hostile book checks it in Chromium and WebKit, with and without the CSP,
-    in the `text/html` opening and an XHTML chapter. The names are `undefined` in the page and in
-    every section frame, assignment cannot restore them, and the guard is gone from the DOM.
+    in the `text/html` opening and an XHTML chapter. Every name is `undefined` in the page and in
+    every section frame, assignment cannot restore them, the guard is gone from the DOM, and
+    `parent.mothli` is `undefined` from the section.
   * **Residual (for the design doc's table):** this removes only the obvious path.
     - A script that runs in a section can make a new frame (`about:blank` needs no `frame-src`) and
-      take a working `RTCPeerConnection` from it. The hostile book's own `<iframe>`, left
-      `about:blank` once its `data:` source is removed, shows this.
+      take a working `RTCPeerConnection` or `WebSocket` from it. The hostile book's own `<iframe>`,
+      left `about:blank` once its `data:` source is removed, shows this.
     - A section without a `<head>` gets no guard, because adding one would move the body's CFIs.
     - The barriers remain the neutraliser (nothing runs) and the CSP.
 * **File inputs.** `<input type="file">` opens the system picker: photos, camera and files. On iOS

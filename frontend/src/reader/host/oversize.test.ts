@@ -82,13 +82,18 @@ test("a reply over the limit fails its command with MessageTooLarge, and the rea
   expect(breaks).toEqual([]);
 });
 
-test("native's refusal of a too-long main-frame message breaks the instance at once, with its cause", async () => {
+test("native's refusals are recorded; none breaks the instance, and only main-frame ones count toward the limit (review F1)", async () => {
   const { client, breaks } = await pair();
+  const rejected = client.stats.rejected;
+  client.nativeRefused({ reason: "notMainFrame", chars: 10 });
   client.nativeRefused({ reason: "notMainFrame", chars: 10 });
   client.nativeRefused({ reason: "notString", chars: 0 });
-  expect(client.state).toBe("live");
-  expect(client.stats.rejected).toBe(2);
   client.nativeRefused({ reason: "tooLong", chars: 300_000 });
-  expect(client.state).toBe("broken");
-  expect(breaks).toEqual(["native refused a page message of 300000 characters (the limit is 262144)"]);
+  expect(client.stats.refused).toEqual({ notMainFrame: 2, notString: 1, tooLong: 1 });
+  expect(client.stats.rejected - rejected).toBe(2);
+  expect(client.state).toBe("live");
+  expect(breaks).toEqual([]);
+  // Any number of posts through a frame's own handler never break the reader.
+  for (let i = 0; i < 100; i += 1) client.nativeRefused({ reason: "notMainFrame", chars: 1 });
+  expect(client.state).toBe("live");
 });

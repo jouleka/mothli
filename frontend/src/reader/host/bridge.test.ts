@@ -16,6 +16,10 @@ let parentOf: Hostile; // what `parent` is to the book
 let client: ReaderHostClient;
 let handled: string[];
 let posted: string[];
+/** The handler object as it was before boot: what a frame would hold on a platform where the page
+ * cannot take it off its window (`hideNativeHandler` reports "kept"). The keys must hold then too. */
+let reachable: { postMessage: (m: string) => void };
+let hiding: string[] = [];
 let channel: ReturnType<typeof installBridge>;
 /** While set, what the page posts waits here instead of reaching native (a separate runtime). */
 let nativeQueue: string[] | null = null;
@@ -42,6 +46,8 @@ beforeAll(async () => {
     init: { platform: "android", reducedMotion: false, mode: "reader" },
   });
   const handler: CommandHandler = (type, _payload, reply) => { handled.push(type); reply.ok({}); };
+  reachable = scope.mothli;
+  client.on((type, payload) => { if (type === "log") hiding.push((payload as { message: string }).message); });
   channel = installBridge("test", handler, scope);
   await new Promise((resolve) => setTimeout(resolve, 0));
 });
@@ -58,6 +64,15 @@ afterEach(() => {
 });
 
 describe("a book frame against the bridge", () => {
+  test("cannot reach the native handler through its parent: the page took it off its window at boot (review F1)", () => {
+    expect(parentOf.mothli).toBeUndefined();
+    expect("mothli" in parentOf).toBe(false);
+    expect(hiding).toContain("native handler on the page's window: mothli deleted, webkit absent");
+    // The page still posts (the captured function keeps its handler): its hello, init's reply and
+    // this log all reached the client.
+    expect(posted.length).toBeGreaterThanOrEqual(3);
+  });
+
   test("the channel is up, and the frame sees the parent's globals", async () => {
     expect(channel).not.toBeNull();
     expect(client.state).toBe("live");
@@ -96,9 +111,9 @@ describe("a book frame against the bridge", () => {
     const rejected = client.stats.rejected;
     const forged = JSON.stringify({ v: 2, instance: channel!.instance, seq: 99, key: "C".repeat(43), kind: "event", type: "relocate",
       payload: { cfi: "epubcfi(/6/40!/4/2/1:0)", section: 19, geometry: null, admitted: null } });
-    parentOf.mothli.postMessage(forged);
+    reachable.postMessage(forged);
     // A hello for a new instance while the real one is live is refused too.
-    parentOf.mothli.postMessage(JSON.stringify({ v: 2, instance: "D".repeat(22), seq: 1, key: "D".repeat(43), kind: "event", type: "hello",
+    reachable.postMessage(JSON.stringify({ v: 2, instance: "D".repeat(22), seq: 1, key: "D".repeat(43), kind: "event", type: "hello",
       payload: { protocol: { major: 2, minor: 0 }, commit: "x", features: { groupBy: true, segmenter: true, privateFields: true, containerQueries: true, highlightApi: true, caretFromPoint: true } } }));
     await new Promise((resolve) => setTimeout(resolve, 20)); // the live page answers the client's ping
     expect(client.stats.rejected - rejected).toBe(2);
@@ -110,10 +125,10 @@ describe("a book frame against the bridge", () => {
     const seen: unknown[] = [];
     const stringify = parentOf.JSON.stringify;
     const reflect = parentOf.Reflect.apply;
-    const post = parentOf.mothli.postMessage;
+    const post = reachable.postMessage;
     parentOf.JSON.stringify = ((value: unknown) => { seen.push(value); return stringify(value); }) as typeof JSON.stringify;
     parentOf.Reflect.apply = ((...args: Parameters<typeof Reflect.apply>) => { seen.push(args); return reflect(...args); }) as typeof Reflect.apply;
-    parentOf.mothli.postMessage = (message: string) => { seen.push(message); };
+    reachable.postMessage = (message: string) => { seen.push(message); };
     try {
       const sent = posted.length;
       channel!.event("pagePress", {});
@@ -122,7 +137,7 @@ describe("a book frame against the bridge", () => {
     } finally {
       parentOf.JSON.stringify = stringify;
       parentOf.Reflect.apply = reflect;
-      parentOf.mothli.postMessage = post;
+      reachable.postMessage = post;
     }
   });
 

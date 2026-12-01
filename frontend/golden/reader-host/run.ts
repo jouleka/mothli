@@ -973,8 +973,11 @@ async function main() {
     // the page and in each section frame (the guard runs first there and removes itself), and the
     // residual: a fresh frame made from a section still has it.
     const webRtc = async (page: any) => {
-      const names = ["RTCPeerConnection", "webkitRTCPeerConnection", "RTCDataChannel"];
-      const top = await page.evaluate((list: string[]) => list.map((name) => typeof (window as any)[name]), names);
+      // frameGuard.ts WINDOW_NAMES, then navigator's (review S5, F2).
+      const names = ["RTCPeerConnection", "webkitRTCPeerConnection", "RTCDataChannel", "WebSocket", "WebSocketStream", "WebTransport",
+        "EventSource", "Worker", "SharedWorker", "navigator.sendBeacon", "navigator.serviceWorker"];
+      const top = await page.evaluate((list: string[]) => list.map((name) => name.startsWith("navigator.")
+        ? typeof (navigator as any)[name.slice(10)] : typeof (window as any)[name]), names);
       // foliate's section frames are the page's children; a frame inside a section is the book's own
       // (here the opening's iframe, about:blank once its data: source is removed): the residual.
       const sections: unknown[] = [];
@@ -983,17 +986,19 @@ async function main() {
         if (frame === page.mainFrame()) continue;
         (frame.parentFrame() === page.mainFrame() ? sections : inBook).push(await frame.evaluate((list: string[]) => {
           const w = window as any;
-          const types = list.map((name) => typeof w[name]);
+          const types = list.map((name) => name.startsWith("navigator.") ? typeof w.navigator[name.slice(10)] : typeof w[name]);
+          // Review F1: the main frame's native handler, as a book frame would call it.
+          const parentHandler = typeof (parent as any).mothli;
           let replaced = false;
           try { w.RTCPeerConnection = function () {}; replaced = typeof w.RTCPeerConnection === "function"; } catch { /* pinned */ }
           const guardLeft = !!document.head?.querySelector("script:not([type])");
           const fresh = document.createElement("iframe");
           document.body.append(fresh);
-          const freshFrame = typeof (fresh.contentWindow as any)?.RTCPeerConnection;
+          const freshFrame = `${typeof (fresh.contentWindow as any)?.RTCPeerConnection}/${typeof (fresh.contentWindow as any)?.WebSocket}`;
           fresh.remove();
           // Review S6: no file input the reader could tap into the system's picker.
           const fileInputsEnabled = document.querySelectorAll("input[type=file i]:not([disabled])").length;
-          return { section: document.title, types, replaced, guardLeft, freshFrame, fileInputsEnabled };
+          return { section: document.title, types, replaced, guardLeft, freshFrame, fileInputsEnabled, parentHandler };
         }, names).catch((error: Error) => `not reached: ${error.message.slice(0, 80)}`));
       }
       return { top, sections, inBook };
@@ -1047,7 +1052,7 @@ async function main() {
     if (hostile.withCsp.scriptRan || hostile.withoutCsp.scriptRan || hostile.withoutCsp.blocked.length) failures += 1;
     // WebRTC gone from the page and from every section frame, the guard gone from every DOM.
     const rtcClean = (seen: any) => !!seen && seen.top.every((type: string) => type === "undefined") && seen.sections.length > 0
-      && seen.sections.every((frame: any) => typeof frame === "object" && frame.types.every((type: string) => type === "undefined") && !frame.replaced && !frame.guardLeft && frame.fileInputsEnabled === 0);
+      && seen.sections.every((frame: any) => typeof frame === "object" && frame.types.every((type: string) => type === "undefined") && !frame.replaced && !frame.guardLeft && frame.fileInputsEnabled === 0 && frame.parentHandler === "undefined");
     if (!["withCsp", "withoutCsp", "withCspAfterTurns", "withoutCspAfterTurns"].every((key) => rtcClean(rtc[key]))) failures += 1;
     console.log(`${engine} hostile book, WebRTC: ${JSON.stringify(rtc)}`);
     console.log(`${engine} hostile book: with CSP ran=${hostile.withCsp.scriptRan} blocked=${hostile.withCsp.blocked.length}, without CSP ran=${hostile.withoutCsp.scriptRan} blocked=${hostile.withoutCsp.blocked.length}, control (not neutralised) ran=${JSON.stringify(control)}`);

@@ -331,10 +331,11 @@ export const ERROR_CODES = {
  * - `tooLong`: longer than `LIMITS.pageMessageChars`, counted in UTF-16 code units, the unit of a
  *   JavaScript string's `length` (Kotlin `String.length`, Swift `(body as NSString).length` or
  *   `body.utf16.count`; not UTF-8 bytes, not Swift `String.count`).
- * The page never posts a message that long (`pageChannel.ts`), so `tooLong` from the main frame
- * means a page that numbered a message native cannot deliver: the client breaks the instance with
- * that cause at once, instead of waiting for the gap it leaves. The others are counted as rejected
- * messages. */
+ * None of these comes from the page's own code: it posts only strings, only from the main frame,
+ * and never one over the limit (`pageChannel.ts`). A script in a book frame can post through the
+ * main frame's handler, though, which native attributes to the main frame (reader-view module
+ * review, F1). So the client records `notMainFrame` without counting it, and counts `notString`
+ * and `tooLong` as rejected messages toward its per-minute limit; none breaks the instance at once. */
 export type NativeRefusal = { reason: "notMainFrame" | "notString" | "tooLong"; chars: number };
 
 // ---------------------------------------------------------------------------------------------

@@ -96,7 +96,11 @@ export class ReaderHostClient {
   state: ClientState = "waiting";
   instance: string | null = null;
   /** Counters for tests and logs. */
-  readonly stats = { received: 0, processed: 0, duplicates: 0, rejected: 0, invalid: 0, replays: 0, maxBuffered: 0, resent: 0, reboots: 0 };
+  readonly stats = {
+    received: 0, processed: 0, duplicates: 0, rejected: 0, invalid: 0, replays: 0, maxBuffered: 0, resent: 0, reboots: 0,
+    /** Native's refusals (`nativeRefused`), by reason. */
+    refused: { notMainFrame: 0, notString: 0, tooLong: 0 },
+  };
   private pageKey: string | null = null;
   private nativeKey: string | null = null;
   private cseq = 0;
@@ -204,14 +208,17 @@ export class ReaderHostClient {
     }));
   }
 
-  /** Native refused something the page posted, before `receive` (see `NativeRefusal`). A message
-   * the main frame posted that was too long breaks the instance now, with that cause: the page
-   * numbered it, so it would otherwise show only later as a gap no replay can fill. */
+  /** Native refused something posted to it, before `receive` (see `NativeRefusal`). None of it
+   * comes from the page's own code: the page posts only from the main frame, only strings, and
+   * never one over the limit (it sends a short stand-in under the same seq, `pageChannel.ts`). So
+   * none breaks the instance at once (reader-view module review, F1: a script in a book frame can
+   * post through the main frame's handler). `notMainFrame` is only recorded: the page cannot cause
+   * it, and a book frame posting through its own handler reaches nothing. `notString` and `tooLong`
+   * arrive as main-frame posts and count as rejected messages, like any junk posted through the
+   * main frame's handler, toward the per-minute limit. */
   nativeRefused(notice: NativeRefusal): void {
-    if (notice.reason === "tooLong" && this.state === "live") {
-      this.breakInstance(`native refused a page message of ${notice.chars} characters (the limit is ${LIMITS.pageMessageChars})`);
-      return;
-    }
+    this.stats.refused[notice.reason] += 1;
+    if (notice.reason === "notMainFrame") return;
     this.reject(`native refused a page message: ${notice.reason}, ${notice.chars} characters`);
   }
 
