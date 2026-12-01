@@ -379,7 +379,7 @@ class _Copy:
         with self._catalog._transaction() as conn:
             rows = conn.execute(
                 "SELECT decision, consent_version, decided_at, client_kind"
-                " FROM public.ai_consents WHERE owner_id=%s ORDER BY decided_at, id",
+                " FROM public.ai_consents WHERE owner_id=%s ORDER BY seq",
                 (self._owner.value,)).fetchall()
         return {"answers": [{"answer": self._SAID[row["decision"]],
                              "version_of_the_question": row["consent_version"],

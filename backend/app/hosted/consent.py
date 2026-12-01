@@ -57,7 +57,7 @@ _LATEST = """
 SELECT decision, consent_version, decided_at, client_kind
 FROM public.ai_consents
 WHERE owner_id=%s
-ORDER BY decided_at DESC, id DESC
+ORDER BY seq DESC
 LIMIT 1
 """
 
@@ -169,7 +169,8 @@ class ConsentStore(OwnerBoundAdapter):
         if decision not in DECISIONS or client_kind not in CLIENT_KINDS:
             raise ValueError("not a consent answer")
         with self._transaction() as conn:
-            # One answer at a time per reader, so the latest by time is the latest written.
+            # One answer at a time per reader, so the latest seq is the latest answer given
+            # (the order never depends on the clock: decided_at only says when).
             self._lock_book(conn, "ai-consent")
             held = latest_answer(conn, self._owner.value)
             if (held.decision, held.version) == (decision, version):

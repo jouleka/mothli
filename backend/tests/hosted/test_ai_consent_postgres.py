@@ -183,7 +183,7 @@ def rows(dsn: str, query: str, *params) -> list[dict]:
 
 def answers_of(dsn: str, owner: uuid.UUID) -> list[tuple]:
     return [(row["decision"], row["consent_version"], row["client_kind"]) for row in rows(
-        dsn, "SELECT * FROM ai_consents WHERE owner_id=%s ORDER BY decided_at, id", owner)]
+        dsn, "SELECT * FROM ai_consents WHERE owner_id=%s ORDER BY seq", owner)]
 
 
 def jobs_of(dsn: str, owner: uuid.UUID) -> list[tuple[str, str]]:
@@ -290,6 +290,39 @@ def test_one_readers_consent_is_never_read_or_written_for_another(
                 conn.execute("INSERT INTO ai_consents (owner_id, consent_version, decision,"
                              " client_kind) VALUES (%s, 1, 'withdrawn', 'web')", (a.owner,))
     assert answers_of(database, a.owner) == [("granted", 1, "ios")]
+
+
+def test_the_answer_that_holds_is_the_last_one_given_even_if_the_clock_ran_backwards(
+        make, readers, database, worker_dsn, monkeypatch) -> None:
+    """The break it catches: a withdrawal losing to an earlier yes because the server's clock was
+    stepped back between them (NTP, a paused machine), so Mothli and its background work go on
+    for a reader who said no. The order is the order the answers were written in."""
+    app, people = make(reader_story_notes=True)
+    a = people["a"]
+    pay(database, a.owner, "gift")
+    book = a.shelve()
+    point = a.point(book)
+    a.answer("granted")
+    with psycopg.connect(database) as conn:
+        # Written after the yes, stamped an hour before it.
+        conn.execute("INSERT INTO ai_consents (owner_id, consent_version, decision, client_kind,"
+                     " decided_at) VALUES (%s, 1, 'withdrawn', 'web', now() - interval '1 hour')",
+                     (a.owner,))
+    assert a.in_app("GET", "/api/consent/ai").json()["current"]["decision"] == "withdrawn"
+    assert a.in_app("GET", "/api/auth/session").json()["ai_consent"]["decision"] == "withdrawn"
+    assert statuses(a, book, point, in_app=True) == [(403, refused())] * len(PAST_THE_GATE)
+    # Background work stops at the worker's claim (the job part 1 asked for still waits, since
+    # this "no" did not come through the route) and at the queue.
+    assert jobs_of(database, a.owner) == [("chapter_notes", "pending")]
+    NotesModels(app.state.platform_client, monkeypatch)
+    assert notes_gate.drain(notes_gate.worker(app, worker_dsn)) == 0
+    assert jobs_of(database, a.owner) == [("chapter_notes", "cancelled")]
+    a.mark(book, [2])
+    assert jobs_of(database, a.owner) == [("chapter_notes", "cancelled")]
+    # And the copy lists the answers in the order they were given.
+    archive = zipfile.ZipFile(io.BytesIO(a.in_app("GET", "/api/account/export").content))
+    answers = json.loads(archive.read("your answers about AI.json"))["answers"]
+    assert [item["answer"] for item in answers] == ["yes", "no longer"]
 
 
 # ---- consent before the plan -------------------------------------------------------------------------
