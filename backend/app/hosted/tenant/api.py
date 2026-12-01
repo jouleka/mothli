@@ -105,6 +105,21 @@ class AIConsentOut(BaseModel):
     processors: list[AIConsentProcessorOut]
 
 
+# The PUT's 422 (documentation only): ``{"detail": {"code": "ai_consent_version", "version":
+# <the current one>}}`` for a version it cannot record (a yes to any version but the current one,
+# or any answer to a version above it), or FastAPI's usual validation error for a body that is
+# not an answer.
+_AI_CONSENT_PUT_422 = {
+    "description": "A version that cannot be recorded, or a body that is not an answer",
+    "content": {"application/json": {"schema": {"anyOf": [
+        {"title": "AIConsentVersionRefusal", "type": "object", "required": ["detail"],
+         "properties": {"detail": {
+             "type": "object", "required": ["code", "version"],
+             "properties": {"code": {"const": "ai_consent_version", "type": "string"},
+                            "version": {"type": "integer"}}}}},
+        {"$ref": "#/components/schemas/HTTPValidationError"}]}}}}
+
+
 class PositionResetIn(BaseModel):
     model_config = ConfigDict(extra="forbid")
     position_epoch: StrictInt = Field(ge=0, le=2**63 - 1)
@@ -1086,18 +1101,22 @@ async def get_ai_consent(request: Request, response: Response,
     return _consent_payload(request, answer)
 
 
-@router.put("/consent/ai", responses={200: {"model": AIConsentOut}})
+@router.put("/consent/ai", responses={200: {"model": AIConsentOut}, 422: _AI_CONSENT_PUT_422})
 async def put_ai_consent(body: AIConsentIn, request: Request, response: Response,
                          owner_id: OwnerId = Depends(_writer_owner),
                          session: AuthenticatedSession = Depends(_session)):
-    """Give, refuse or withdraw consent, for the text and companies of ``version`` (one this
-    server has asked about: the current one or an earlier one). Kept as a new answer in the
-    reader's history, with where it was given; the same answer twice is kept once. A "no" stops
-    the reader's waiting and running background work at once (``ConsentStore.record``). The
-    answer: the same as ``GET``."""
+    """Give, refuse or withdraw consent for the text and companies of ``version``. A yes is
+    recorded only for the version asked about now (a yes to an older text would unlock nothing,
+    and the history would show a yes given after that text was replaced); a no or a withdrawal,
+    for any version this server has asked about. Anything else is ``422`` with the code
+    ``ai_consent_version`` and the current version, so the app fetches the current text and asks
+    again. Kept as a new answer in the reader's history, with where it was given; the same answer
+    twice is kept once. A "no" stops the reader's waiting and running background work at once
+    (``ConsentStore.record``). The answer: the same as ``GET``."""
     _private(response)
-    if body.version > request.app.state.settings.ai_consent_version:
-        raise HTTPException(422, "that consent version has not been asked about here")
+    required = request.app.state.settings.ai_consent_version
+    if body.version > required or (body.decision == consent.GRANTED and body.version != required):
+        raise HTTPException(422, {"code": "ai_consent_version", "version": required})
     store = consent.ConsentStore(request.app.state.companion_dsn, owner_id)
     try:
         answer, _changed = await run_in_threadpool(

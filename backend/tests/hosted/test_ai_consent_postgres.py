@@ -252,6 +252,8 @@ def test_the_routes_read_give_and_withdraw_an_answer_and_keep_every_one(
         assert a.in_app("PUT", "/api/consent/ai", body).status_code == 422, body
 
     assert answers_of(database, a.owner) == [("granted", 1, "ios"), ("withdrawn", 1, "web")]
+    assert a.in_app("PUT", "/api/consent/ai", {"version": 2, "decision": "withdrawn"}).json() == {
+        "detail": {"code": "ai_consent_version", "version": 1}}
     assert [(row["action"], row["target_kind"], row["target_id"], row["metadata"]) for row in rows(
         database, "SELECT * FROM audit_events WHERE owner_id=%s AND action LIKE 'consent.%%'"
                   " ORDER BY occurred_at, action", a.owner)] == [
@@ -266,6 +268,27 @@ def test_the_routes_read_give_and_withdraw_an_answer_and_keep_every_one(
                 with conn.transaction():
                     conn.execute(statement)
     assert answers_of(database, a.owner) == [("granted", 1, "ios"), ("withdrawn", 1, "web")]
+
+
+def test_a_yes_is_recorded_only_for_the_version_asked_about_now(make, readers, database) -> None:
+    """The break it catches: an app holding an old consent text recording a yes to it (which
+    unlocks nothing, yet answers 200, so the app may not ask again, and the history shows a yes
+    given after that text was replaced); or a no or a withdrawal refused for being about an
+    older text, or accepted for a text never shown."""
+    _app, people = make(ai_consent_version=3)
+    a = people["a"]
+    stale = {"detail": {"code": "ai_consent_version", "version": 3}}
+    for body in ({"version": 1, "decision": "granted"}, {"version": 2, "decision": "granted"},
+                 {"version": 4, "decision": "granted"}, {"version": 4, "decision": "declined"},
+                 {"version": 4, "decision": "withdrawn"}):
+        response = a.in_app("PUT", "/api/consent/ai", body)
+        assert (response.status_code, response.json()) == (422, stale), body
+    assert answers_of(database, a.owner) == []
+    assert a.answer("declined", version=1)["current"]["version"] == 1
+    assert a.answer("withdrawn", version=2)["current"]["version"] == 2
+    assert a.answer("granted", version=3)["current"]["decision"] == "granted"
+    assert answers_of(database, a.owner) == [("declined", 1, "ios"), ("withdrawn", 2, "ios"),
+                                             ("granted", 3, "ios")]
 
 
 def test_one_readers_consent_is_never_read_or_written_for_another(

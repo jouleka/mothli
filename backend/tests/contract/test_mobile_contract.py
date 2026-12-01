@@ -57,6 +57,16 @@ def test_the_document_holds_every_route_a_first_app_build_needs(built) -> None:
     session = paths["/api/auth/native/session"]["post"]["requestBody"]["content"]
     assert set(session["application/json"]["schema"]["required"]) == {
         "attempt", "id_token", "device_id"}
+    # Every reference in the document leads somewhere (a generator stops at one that does not).
+    def refs(node):
+        if isinstance(node, dict):
+            for key, value in node.items():
+                yield from ([value] if key == "$ref" else refs(value))
+        elif isinstance(node, list):
+            for value in node:
+                yield from refs(value)
+    assert not [ref for ref in refs(built)
+                if ref.rsplit("/", 1)[1] not in built["components"]["schemas"]]
     # The public pages are HTML for browsers, never part of the apps' API.
     assert not [path for path in paths if not path.startswith("/api/")]
     # Docstrings are for maintainers: editing one is no API change (and Python 3.12 and 3.13
