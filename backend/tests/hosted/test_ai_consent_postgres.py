@@ -32,6 +32,7 @@ from app.hosted.auth.models import Principal
 from app.hosted.auth.tokens import digest_token, new_token
 from app.hosted.storage import EPUB_MEDIA_TYPE
 from app.hosted.tenant.api import AIConsentOut
+from app.hosted.tenant.models import OwnerId
 from app.main import create_app
 from tests.hosted import test_companion_notes_postgres as notes_gate
 from tests.hosted import test_companion_read_map_postgres as read_map_gate
@@ -41,6 +42,7 @@ from tests.hosted.test_companion_notes_postgres import NotesModels
 from tests.hosted.test_companion_recollections_postgres import HomeModels
 from tests.hosted.test_companion_stream_postgres import (  # noqa: F401  (autouse fixture)
     CHAT,
+    QUESTION,
     events_of,
     restore_caps,
 )
@@ -429,6 +431,39 @@ def test_raising_the_version_asks_again_and_a_stale_yes_stops_everything_on_ever
     # A reader who never answered is asked on the web too, before the plan.
     book_b = b.shelve()
     assert statuses(b, book_b, b.point(book_b), in_app=False) == [(403, refused(2))] * gated
+
+
+def test_a_reply_already_under_way_when_the_reader_withdraws_finishes_and_the_next_is_refused(
+        make, readers, database, monkeypatch) -> None:
+    """ADR 0047 part 7, stated: consent is checked once per request, before the reply starts. A
+    withdrawal recorded while a reply streams does not cut it (it ends within the reply's own
+    time limit, as a background job already claimed finishes); every later request is refused.
+    The break it catches: the next question after a withdrawal reaching a model, or a reply under
+    way failing half-written."""
+    app, people = make()
+    a = people["a"]
+    pay(database, a.owner, "gift")
+    book = a.shelve()
+    point = a.point(book)
+    a.answer("granted")
+
+    def withdrawn_meanwhile():
+        if models.writes == 1:
+            consent.ConsentStore(app.state.companion_dsn, OwnerId(a.owner)).record(
+                decision="withdrawn", version=1, client_kind="web")
+
+    models = HomeModels(app.state.platform_client, monkeypatch, reply=line(1, 2),
+                        write_hook=withdrawn_meanwhile)
+    streamed = a.in_app("POST", f"/api/books/{book}/ask/stream",
+                        {"question": QUESTION, "read_frontier": point})
+    assert streamed.status_code == 200
+    assert events_of(streamed)[-1]["type"] == "done"
+    assert answers_of(database, a.owner)[-1] == ("withdrawn", 1, "web")
+    writes = models.writes
+    again = a.in_app("POST", f"/api/books/{book}/ask/stream",
+                     {"question": QUESTION, "read_frontier": point})
+    assert (again.status_code, again.json()) == (403, refused())
+    assert models.writes == writes
 
 
 # ---- background work ---------------------------------------------------------------------------------
