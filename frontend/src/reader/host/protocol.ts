@@ -75,9 +75,13 @@ export const SEQUENCING = {
   /** Native acknowledges every 250 ms or 32 messages. */
   ackEveryMs: 250,
   ackEveryMessages: 32,
-  /** A gap open this long asks for a replay; one the ring cannot fill in 2 s breaks the instance. */
+  /** A gap open this long asks for a replay; one the ring cannot fill within 2 s of the first replay
+   * request breaks the instance. */
   gapReplayMs: 300,
   gapBreakMs: 2000,
+  /** A gap timer firing this much later than it was due shows the client's own thread stalled: the
+   * time is not counted against the page, once per gap. */
+  stallMs: 1000,
   /** The page sends a message again once native has left it unacknowledged this long: four
    * acknowledgement intervals, so a message merely waiting for the next `ackThrough` is never
    * sent twice (reader-view device run: re-sending at 500 ms whatever was unacknowledged added about

@@ -41,6 +41,16 @@ Spec 3.1 repairs only page-to-native loss. Here:
   (`onInstance`; the host restores the book into it). Native should still call `pageGone()` on
   every process loss it sees; this covers the reloads it does not see.
 
+* **A gap at the client** breaks the instance only 2 s after the client's first `replay` request,
+  not 2 s after the gap was seen. A gap timer firing a second or more late shows the client's own
+  thread stalled; the deadline then starts again, once per gap. Until then, a stall alone broke the
+  instance before any replay had been asked for. The break message gives the number of replay
+  requests, and whether a stall was forgiven.
+* **A message lost each way at once** no longer waits for the tail resend. The page applies
+  `replay` and `ackThrough` when they arrive, even behind a missing command, because both are
+  idempotent. Held in `cseq` order, native's replay waited for native's lost command, whose `resend`
+  waited behind the very page message native was asking for. `gap.test.ts` covers this and the stall.
+
 `lossy.test.ts` runs 200 fixed seeds with 2% loss, 2% duplication and reordering both ways, and
 pages that reload unannounced: none wedges.
 

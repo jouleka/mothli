@@ -88,6 +88,8 @@ export class PageChannel {
   #ringOldest = 1;
   #nextCseq = 1;
   readonly #waiting = new Map<number, NativeMessage>();
+  /** Control commands applied on arrival ahead of their turn, skipped when their turn comes. */
+  readonly #early = new Set<number>();
   readonly #requests = new Map<string, { resolve: (value: unknown) => void; reject: (error: Error) => void }>();
   #requestCount = 0;
   #handler: CommandHandler | null = null;
@@ -165,12 +167,21 @@ export class PageChannel {
       return;
     }
     if (this.#waiting.size >= SEQUENCING.ring) return this.#reject();
+    // `replay` and `ackThrough` act on arrival, even behind a missing command: held in `cseq` order,
+    // a replay native asks for while a command of its own is lost waits for that command, whose
+    // `resend` waits behind the very page message native is asking for (each direction holds the
+    // other's repair). Both are idempotent; they keep their place in the order, applied once.
+    const control = m.kind === "command" && (m.type === "replay" || m.type === "ackThrough");
+    if (control && m.cseq !== this.#nextCseq) {
+      this.#control(m);
+      this.#early.add(m.cseq);
+    }
     this.#waiting.set(m.cseq, m);
     while (this.#waiting.has(this.#nextCseq)) {
       const next = this.#waiting.get(this.#nextCseq)!;
       this.#waiting.delete(this.#nextCseq);
       this.#nextCseq += 1;
-      this.#apply(next);
+      if (!this.#early.delete(next.cseq)) this.#apply(next);
     }
     this.#watchGap();
   }
@@ -235,22 +246,7 @@ export class PageChannel {
       return;
     }
     const type = m.type;
-    if (type === "ackThrough") {
-      const through = Math.min((m.payload as CommandPayload<"ackThrough">).seq, this.#seq);
-      this.#acked = Math.max(this.#acked, through);
-      for (; this.#ringOldest <= through; this.#ringOldest += 1) this.#forget(this.#ringOldest);
-      return;
-    }
-    if (type === "replay") {
-      const from = (m.payload as CommandPayload<"replay">).fromSeq;
-      for (let seq = Math.max(from, this.#ringOldest); seq <= this.#seq; seq += 1) {
-        const kept = this.#ring[seq];
-        if (kept === undefined) continue;
-        this.#postedAt[seq] = this.#tick;
-        this.#deps.post(kept);
-      }
-      return;
-    }
+    if (type === "ackThrough" || type === "replay") return this.#control(m);
     const answered = COMMAND_REPLY[type] !== "none";
     const id = m.id;
     let done = false;
@@ -279,6 +275,26 @@ export class PageChannel {
       this.#handler?.(type, m.payload as never, reply);
     } catch (error) {
       reply.fail(ERROR_CODES.failed, String((error as Error)?.message ?? error));
+    }
+  }
+
+  /** `ackThrough` (forget what native has) and `replay` (post again from a seq). */
+  #control(m: NativeMessage): void {
+    if (m.kind !== "command") return;
+    if (m.type === "ackThrough") {
+      const through = Math.min((m.payload as CommandPayload<"ackThrough">).seq, this.#seq);
+      this.#acked = Math.max(this.#acked, through);
+      for (; this.#ringOldest <= through; this.#ringOldest += 1) this.#forget(this.#ringOldest);
+      return;
+    }
+    if (m.type === "replay") {
+      const from = (m.payload as CommandPayload<"replay">).fromSeq;
+      for (let seq = Math.max(from, this.#ringOldest); seq <= this.#seq; seq += 1) {
+        const kept = this.#ring[seq];
+        if (kept === undefined) continue;
+        this.#postedAt[seq] = this.#tick;
+        this.#deps.post(kept);
+      }
     }
   }
 

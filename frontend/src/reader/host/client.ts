@@ -6,7 +6,7 @@
  *   instance on a flood (more than 500 messages a second) or on 20 rejected messages in a minute;
  * - processes page messages strictly in `seq` order through a reorder buffer, acknowledges them
  *   (`ackThrough` every 250 ms or 32 messages), asks for a `replay` when a gap stays open 300 ms,
- *   and breaks the instance when the page's ring cannot fill it within 2 s;
+ *   and breaks the instance when the page's ring cannot fill it within 2 s of that first request;
  * - numbers every command (`cseq`), awaits acknowledgements and replies with timeouts (3 s
  *   `anchors`, 10 s `sceneCfi`, 5 s others: a timeout rejects with `PageUnavailable` and leaves the
  *   instance alone), and rejects everything pending with `PageUnavailable` when the instance breaks
@@ -91,7 +91,9 @@ export class ReaderHostClient {
   private rebootCandidate: { instance: string; key: string; hello: HelloPayload } | null = null;
   private drainWaiters: { through: number; resolve: () => void; reject: (error: Error) => void }[] = [];
   private gapTimer: unknown = null;
-  private gapSince = 0;
+  /** The open gap: when its timer was due, when its first replay was asked for (null until then),
+   * how many replays were asked, and whether a stall of this thread has been forgiven. */
+  private gap = { due: 0, firstReplay: null as number | null, replays: 0, stallForgiven: false };
   private ackTimer: unknown = null;
   private sinceAck = 0;
   private second = { start: 0, count: 0 };
@@ -292,7 +294,7 @@ export class ReaderHostClient {
     this.drainWaiters = this.drainWaiters.filter((waiter) => waiter.through > through);
     for (const waiter of ready) waiter.resolve();
     if (this.buffer.size && this.gapTimer === null) {
-      this.gapSince = this.clock.now();
+      this.gap = { due: this.clock.now() + SEQUENCING.gapReplayMs, firstReplay: null, replays: 0, stallForgiven: false };
       this.gapTimer = this.clock.setTimeout(() => this.onGap(), SEQUENCING.gapReplayMs);
     } else if (!this.buffer.size && this.gapTimer !== null) {
       this.clock.clearTimeout(this.gapTimer);
@@ -302,15 +304,29 @@ export class ReaderHostClient {
       this.ackTimer = this.clock.setTimeout(() => { this.ackTimer = null; this.ack(); }, SEQUENCING.ackEveryMs);
   }
 
+  /** The deadline counts from the first replay request, not from when the gap was seen: until the
+   * client has asked, the page has had no chance to fill it. A timer that fires `stallMs` or more
+   * after it was due shows this thread stalled (a busy JS thread, a debugger, a dev reload); the
+   * deadline then starts again, once per gap, so a stall alone never breaks the instance (review of
+   * the reader-view module, finding (c), cause (i)). */
   private onGap(): void {
     this.gapTimer = null;
     if (!this.buffer.size || this.state !== "live") return;
-    if (this.clock.now() - this.gapSince >= SEQUENCING.gapBreakMs) {
-      this.breakInstance(`gap at seq ${this.nextSeq} not repaired in ${SEQUENCING.gapBreakMs} ms`);
+    const now = this.clock.now();
+    if (now - this.gap.due >= SEQUENCING.stallMs && !this.gap.stallForgiven) {
+      this.gap.stallForgiven = true;
+      this.gap.firstReplay = null;
+    }
+    if (this.gap.firstReplay !== null && now - this.gap.firstReplay >= SEQUENCING.gapBreakMs) {
+      this.breakInstance(`gap at seq ${this.nextSeq} not repaired in ${SEQUENCING.gapBreakMs} ms `
+        + `(${this.gap.replays} replay requests${this.gap.stallForgiven ? "; a stall of the client's thread was forgiven" : ""})`);
       return;
     }
+    this.gap.firstReplay ??= now;
+    this.gap.replays += 1;
     this.stats.replays += 1;
     this.post({ kind: "command", type: "replay", payload: { fromSeq: this.nextSeq } });
+    this.gap.due = now + SEQUENCING.gapReplayMs;
     this.gapTimer = this.clock.setTimeout(() => this.onGap(), SEQUENCING.gapReplayMs);
   }
 
