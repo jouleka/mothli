@@ -6,7 +6,7 @@ reader code as the web (`reader-webview.md` revision 3, sections 1-3, 7). The co
 
 | File | Side | What it is |
 |---|---|---|
-| `protocol.ts` | both | Every message as types and runtime validators, `READER_PROTOCOL` 2.0. No imports, no DOM types: Metro imports this very file. |
+| `protocol.ts` | both | Every message as types and runtime validators, `READER_PROTOCOL` 2.1 (2.1 added `Relocation.blank` and `resend`). No imports, no DOM types: Metro imports this very file. |
 | `client.ts` | native | `ReaderHostClient`: handshake and keys, validation, `seq` reorder buffer, acks, replay requests, broken instances, command timeouts, `drainThrough`, the `anchors` source of the barrier. The app supplies a `ReaderTransport`. |
 | `bridgedPage.ts` | native | `BridgedPage`: the session's `ReaderPagePort` over the client; `createBridgedReaderSession`; `hostedBookFile`. |
 | `pageChannel.ts` | page | `PageChannel`: instance id, `pageKey`, `seq`, the 512-message ring, `cseq` order, the one `init`, watermarks. |
@@ -56,19 +56,29 @@ pages that reload unannounced: none wedges.
   with the page's spine). The session waits for the read-map probe before the page is asked to
   open (3.4), so the probe's 5 s budget starts after the data arrives, not after unpacking as on the
   web; a slower probe ends as the web's does, with `mapped` false.
-* A book whose loader cannot be hooked by the neutraliser is refused (`core/sanitize.ts`).
+* A book whose loader cannot be hooked by the neutraliser is refused (`core/sanitize.ts`). The
+  neutraliser is meant to hold without the CSP: the golden runner's hostile book (scripts, handlers,
+  `javascript:` URLs, a declarative shadow root in a `text/html` section, escaped and `image-set`
+  CSS loads, stylesheet instructions, `data:` frames) runs nothing and loads nothing from outside
+  the book with the policy removed, in Chromium and WebKit. CSP inheritance into `blob:` frames on
+  WKWebView and Android WebView is for the device runs.
 * The meta-tag CSP leaves out `frame-ancestors` (browsers ignore it there); the header has it.
 * `converted` chunks are 180 KiB of EPUB (240 KiB base64), not 1 MiB, so they fit the 256 KiB page
   message cap (see below).
 
 ## The five places revision 3 is wrong, and what was done instead
 
+The independent review (`mothli-mobile` `docs/reviews/reader-host-review.md`, section 8) agreed
+with all five, with the caveats noted.
+
 1. **1.5: `frame-ancestors 'none'` keeps every book from opening in WebKit.** WebKit applies the
    page's `frame-ancestors` to foliate's own `blob:` section frames; with `'none'` the page cannot
    reach them and `open` fails (Playwright WebKit 27.2, header delivered). The web learned this
-   already (`vite.config.ts:10-12`, which 1.1 cites). *Instead:* the header says `'self'`.
+   already (`vite.config.ts:10-12`, which 1.1 cites). *Instead:* the header says `'self'`, which
+   costs nothing for a top-level page. *Caveat:* Playwright WebKit is not WKWebView; re-check there.
 2. **1.7 against 1.8: `converted` in 1 MiB base64 chunks cannot fit the 256 KiB page message
-   cap.** *Instead:* 180 KiB chunks (240 KiB base64), the cap kept (fail closed).
+   cap.** *Instead:* 180 KiB chunks (240 KiB base64), the cap kept (fail closed). A 3-chunk book
+   reassembles to the web converter's bytes in both engines.
 3. **1.8 layer 4: "a book frame can reach the parent's globals but not a closure" does not keep
    the keys safe.** A same-origin frame can replace shared prototypes and builtins
    (`Object.keys`, `RegExp.prototype.test`, `String.prototype.charCodeAt`, a `toJSON` getter on
@@ -76,24 +86,50 @@ pages that reload unannounced: none wedges.
    messages, and read the key from their arguments. *Instead:* `pageChannel.ts` compares and
    strips the native key with intrinsics captured at load, before any validation; envelopes have
    no prototype and go through the captured `JSON.stringify`; the ring is a prototype-less object.
-   `bridge.test.ts` patches 14 builtins in both realms and finds no key. Any new code on the key
-   path must keep to captured intrinsics.
+   `bridge.test.ts` patches 14 builtins in both realms and finds no key; the review's real-browser
+   tampering found none from the page's code. *Caveat:* the native side must not undo this (below,
+   "The transport").
 4. **7.4 suite 2 (identical request lists for every script) against 3.5 step 3 (anchors wait while
    the page navigates).** For a turn that races the barrier the two paths cannot send the same
    list: the web's step 3 is synchronous, so its end anchor replaces a start anchor still queued
    in the read-frontier reporter (one PUT); the host's step 3 is a round trip, during which the
-   reporter sends that start anchor (two PUTs). Same pages, same positions, same anchor at the
-   question. *Instead:* the runner gates the race on protocol events (below) and compares a racing
-   script by every request but the read-frontier PUTs, byte for byte and in order (so every
-   position and every page counted as read is the web's), by the furthest read anchor each path
-   sends (the server's frontier is that maximum), by every host read anchor naming a page the web
-   reported, and by the barrier property. Every other script is compared byte for byte.
+   reporter sends that start anchor (two PUTs). *Instead:* the runner gates the race on protocol
+   events and compares a racing script by every request but the read-frontier PUTs, byte for byte
+   and in order (so every position and every page counted as read is the web's), by the furthest
+   read anchor each path sends (the server's frontier is that maximum), by every host read anchor
+   naming a page the web reported, and by the barrier property. *Caveat (review S4):* that rule
+   applies to racing scripts only; every other script is compared byte for byte.
 5. **3.2: Start over has no session-side counterpart of `resetPass`.** The web session (moved
-   unchanged, 4.3) writes the guard and asks its page for `goTo(0)`. *Instead:* `BridgedPage`
-   turns a guard write followed by `goTo(0)` into `resetPass`.
+   unchanged, 4.3) wrote the guard and asked its page for `goTo(0)`. *Instead (review S5):*
+   `ReaderPagePort.resetPass(epoch)`, called by `startNewPass`; the web's engine implements it as
+   `goTo(0)`, `BridgedPage` as the protocol's `resetPass`.
+
+For section 1.8's table of what a hostile book could still do (review N1): a page that holds its
+key is trusted, so a compromised page could send any well-formed `relocate`, any
+`completedChapter` included, and the session would report it. The server's own checks
+(`read_frontier.py`, `read_map.py`) bound what that can claim.
 
 Also open: the 5 s `open` timeout (3.1 rule 6) covers unpacking and placing (W0: 0.4-2.1 s on
-simulators); the spec's number is used.
+simulators); the spec's number is used. And foliate's backward section crossing: it places a
+previous section's last page from a provisional layout and re-anchors, announcing intermediate
+relocations whose number varies run to run; the read-frontier reporter keeps the furthest anchor
+among them (always inside the page shown). Harmless, but timing-dependent on both paths.
+
+## The transport (review S6)
+
+The keys are safe from a book frame only while nothing on the page side touches them through
+replaceable JavaScript. The review's real-browser tampering found every captured key in the test
+runner's own plumbing (`page.evaluate`, and a JavaScript wrapper standing in for
+`webkit.messageHandlers`), none in the page's code. So the native module must:
+
+* deliver to `__mothliDeliver` by evaluating it directly, with the message as a string literal in
+  the evaluated source (or as a native argument), and no page-side JavaScript shim in between;
+* expose the page-to-native function as the platform's own message handler object
+  (`WKScriptMessageHandler` `mothli`, or Android's `addWebMessageListener` object), never a
+  JavaScript wrapper around one (react-native-webview's iOS `postMessage` wrapper, for one, calls
+  `String()` on the message);
+* accept page messages from the main frame only (1.3), and call `pageGone()` on every process loss
+  it sees.
 
 ## The racing-turn flake, and the blank page it exposed
 

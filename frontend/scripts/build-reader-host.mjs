@@ -47,7 +47,10 @@ function git(...command) {
 }
 const head = git("rev-parse", "HEAD") || "unknown";
 // Uncommitted changes under frontend/ make the build unreproducible from the commit alone: say so.
-const dirty = git("status", "--porcelain", "--", ".") !== "";
+// A symlinked node_modules is untracked to git (the ignore pattern `node_modules/` matches only a
+// directory) but is not source: it does not make the build dirty (review N3).
+const dirty = git("status", "--porcelain", "--", ".").split("\n")
+  .filter((line) => line && !/^\?\? (?:frontend\/)?node_modules$/.test(line)).length > 0;
 const commit = dirty ? `${head}-dirty` : head;
 
 const STUB = "\0mothli-reader-host-stub";
@@ -106,7 +109,7 @@ async function buildPage(entry, name, title, stubNonEpub) {
     const policy = (connect, header) => [
       "default-src 'none'", `script-src 'sha256-${scriptHash}'`, "style-src 'unsafe-inline' blob:",
       "img-src blob: data:", "font-src data: blob:", "media-src blob:", "frame-src blob:",
-      `connect-src ${connect}`, "base-uri 'none'", "form-action 'none'", "object-src 'none'",
+      `connect-src ${connect}`, "worker-src 'none'", "base-uri 'none'", "form-action 'none'", "object-src 'none'",
       ...(header ? ["frame-ancestors 'self'"] : []),
     ].join("; ");
     const meta = policy("'self'", false);
@@ -153,6 +156,9 @@ const importer = await buildPage("src/reader/host/import.ts", "import", "Mothli 
       why: "foliate's epub.js calls Object.groupBy / Map.groupBy unguarded (vendor/foliate-js/epub.js:178, 200, 204, 206, 258)",
     },
     stubbed: ["pdf.js", "mobi.js", "fb2.js", "comic-book.js", "vendor/fflate.js"],
+    // zip.js runs on the page's main thread (foliate configures useWebWorkers: false, view.js:33);
+    // the bundle still holds its worker paths, which worker-src 'none' refuses (review N4).
+    workers: "none",
     import: {
       file: "import.html",
       sha256: createHash("sha256").update(importer.html).digest("hex"),

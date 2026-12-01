@@ -22,7 +22,7 @@ import { listenForReaderPress } from "../readerPagePress";
 import { READER_THEME_COLORS, normalizeReaderPreferences, type ReaderPreferences } from "../readerPreferences";
 import { BrowserTTSController, type TTSView } from "../tts";
 import { sceneCFI } from "../characterScene";
-import { ReaderEngine, type EngineState, type FoliateModules, type FoliateView, type OpenedBook, type PageSink } from "../core/engine";
+import { ReaderEngine, selectionOf, type EngineState, type FoliateModules, type FoliateView, type OpenedBook, type PageSink } from "../core/engine";
 import type { PageAnchors } from "../core/applyRelocation";
 import type { KeyValueStore, ReaderUi } from "../core/ports";
 import { resumeTarget } from "../core/placing";
@@ -438,7 +438,7 @@ export class ReaderHostPage {
   private selectionRect() {
     const contents = (this.engine?.view?.renderer as unknown as { getContents?: () => { doc: Document }[] } | undefined)?.getContents?.() ?? [];
     for (const { doc } of contents) {
-      const selection = doc.getSelection();
+      const selection = selectionOf(doc);
       if (selection && selection.rangeCount && !selection.isCollapsed) return rectInTopWindow(selection.getRangeAt(0));
     }
     return null;
@@ -451,7 +451,7 @@ export class ReaderHostPage {
       doc.addEventListener("touchmove", () => { if (this.interactive && !dead()) this.setNavigating(true); }, { passive: true });
       doc.addEventListener("click", (click) => {
         if (dead() || click.defaultPrevented) return;
-        const selected = doc.getSelection();
+        const selected = selectionOf(doc);
         if (selected && !selected.isCollapsed) return;
         const frame = doc.defaultView?.frameElement?.getBoundingClientRect();
         this.emit("tap", {

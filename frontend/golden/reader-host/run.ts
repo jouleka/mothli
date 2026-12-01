@@ -542,9 +542,69 @@ function hostileBook(): Fixture {
 // The import host (R14): the built import.html converts a book through the protocol; the web's
 // converter converts the same bytes in the web harness; the EPUBs must be byte for byte equal.
 
-/** A small FB2 book made from the Frankenstein fixture's first two letters (public domain). */
-function fb2Fixture(frankenstein: Buffer): Buffer {
-  const atoms = goldenManifest(frankenstein).atoms.slice(0, 2);
+/** The text of the Frankenstein fixture's first `count` letters and chapters (public domain), as
+ * paragraphs per part. */
+function frankensteinParts(frankenstein: Buffer, count: number) {
+  const files = zipEntries(frankenstein);
+  return goldenManifest(frankenstein).atoms.slice(0, count).map((atom) => {
+    const body = files.get(atom.href)?.toString("utf8") ?? "";
+    const paragraphs = [...body.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((m) => m[1].replace(/<[^>]+>/g, "").replace(/&(?!amp;|lt;|gt;|quot;|apos;|#)/g, "&amp;").trim()).filter(Boolean);
+    return { title: atom.title.replace(/&/g, "&amp;").replace(/</g, "&lt;"), paragraphs };
+  });
+}
+
+/** A self-made MOBI book (old-style, uncompressed PalmDOC text records of 4096 bytes and one
+ * picture), as `src/import/mobiToEpub.test.ts` builds them, here with as many text records as the
+ * text needs. No Kindle file of a published book is needed or used. */
+function makeMobi(html: string, title: string): Buffer {
+  const text = Buffer.from(html, "utf8");
+  const records: Buffer[] = [];
+  for (let at = 0; at < text.length; at += 4096) records.push(text.subarray(at, at + 4096));
+  const titleBytes = Buffer.from(title, "utf8");
+  const record0 = Buffer.alloc(248 + titleBytes.length);
+  record0.writeUInt16BE(1, 0); // no compression
+  record0.writeUInt32BE(text.length, 4);
+  record0.writeUInt16BE(records.length, 8);
+  record0.writeUInt16BE(4096, 10);
+  record0.writeUInt16BE(0, 12); // not encrypted
+  record0.write("MOBI", 16, "latin1");
+  record0.writeUInt32BE(232, 20);
+  record0.writeUInt32BE(2, 24);
+  record0.writeUInt32BE(65001, 28); // UTF-8
+  record0.writeUInt32BE(12345, 32);
+  record0.writeUInt32BE(6, 36);
+  record0.writeUInt32BE(248, 84);
+  record0.writeUInt32BE(titleBytes.length, 88);
+  record0.writeUInt8(9, 95); // English
+  record0.writeUInt32BE(1 + records.length, 108); // first resource record
+  record0.writeUInt32BE(0xffffffff, 244); // no index
+  titleBytes.copy(record0, 248);
+  const png = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 1, 2, 3, 4]);
+  const all = [record0, ...records, png];
+  const headerSize = 78 + all.length * 8 + 2;
+  const file = Buffer.alloc(headerSize + all.reduce((sum, record) => sum + record.length, 0));
+  file.write(title.replace(/\W+/g, "_").slice(0, 31), 0, "latin1");
+  file.write("BOOKMOBI", 60, "latin1");
+  file.writeUInt16BE(all.length, 76);
+  let offset = headerSize;
+  all.forEach((record, index) => {
+    file.writeUInt32BE(offset, 78 + index * 8);
+    record.copy(file, offset);
+    offset += record.length;
+  });
+  return file;
+}
+
+function mobiFixture(frankenstein: Buffer): Buffer {
+  const parts = frankensteinParts(frankenstein, 3);
+  const html = `<html><head><guide></guide></head><body>${parts.map((part) =>
+    `<h1>${part.title}</h1>${part.paragraphs.map((p) => `<p>${p}</p>`).join("")}`).join("<mbp:pagebreak/>")}<img recindex="1" alt="A plate"/></body></html>`;
+  return makeMobi(html, "Frankenstein");
+}
+
+/** An FB2 book made from the Frankenstein fixture's first `count` letters and chapters. */
+function fb2Fixture(frankenstein: Buffer, count = 2): Buffer {
+  const atoms = goldenManifest(frankenstein).atoms.slice(0, count);
   const files = zipEntries(frankenstein);
   const sections = atoms.map((atom) => {
     const body = files.get(atom.href)?.toString("utf8") ?? "";
@@ -854,9 +914,19 @@ async function main() {
     console.log(`${engine} hostile book: with CSP ran=${hostile.withCsp.scriptRan} blocked=${hostile.withCsp.blocked.length}, without CSP ran=${hostile.withoutCsp.scriptRan} blocked=${hostile.withoutCsp.blocked.length}, control (not neutralised) ran=${JSON.stringify(control)}`);
     const smoke = await pageSmoke(browser, fixtures[0]);
     console.log(`${engine} page smoke: ${JSON.stringify(smoke)}`);
-    const imported = await importCheck(browser, fb2Fixture(fixtures[0].bytes), "frankenstein-letters.fb2");
-    if (!imported.equal) failures += 1;
-    console.log(`${engine} import host: ${imported.equal ? "EPUB bytes = web converter's" : "EPUB BYTES DIFFER"} (${imported.host.bytes} bytes, ${imported.host.chunks} chunks)`);
+    // The import host against the web's converter: a small FB2, the whole of Frankenstein as FB2
+    // (several `converted` chunks, review N5) and a self-made MOBI.
+    const imported = [];
+    for (const [file, name] of [
+      [fb2Fixture(fixtures[0].bytes), "frankenstein-letters.fb2"],
+      [fb2Fixture(fixtures[0].bytes, 28), "frankenstein-whole.fb2"],
+      [mobiFixture(fixtures[0].bytes), "frankenstein-letters.mobi"],
+    ] as [Buffer, string][]) {
+      const result = await importCheck(browser, file, name);
+      imported.push(result);
+      if (!result.equal) failures += 1;
+      console.log(`${engine} import host, ${name}: ${result.equal ? "EPUB bytes = web converter's" : "EPUB BYTES DIFFER"} (${result.host.bytes} bytes, ${result.host.chunks} chunks)`);
+    }
     (report.engines as Record<string, unknown>)[engine] = { version, frame: FRAME, results, hostile, smoke, import: imported };
     await browser.close();
   }

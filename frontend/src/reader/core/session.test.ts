@@ -127,6 +127,7 @@ function fakeEngine(): ReaderEngine {
     close: () => log.push("engine.close"),
     applyPreferences: () => log.push("engine.applyPreferences"),
     goTo: async (target: unknown) => { log.push(`engine.goTo ${JSON.stringify(target)}`); },
+    resetPass: async (epoch: number) => { log.push(`engine.resetPass ${epoch}`); },
     deselect: () => {},
     addHighlight: async () => {},
     deleteHighlight: async () => {},
@@ -399,7 +400,7 @@ describe("start over and finish", () => {
       "store.remove mothli.lastPassage:local:b",
       "GET manifest",
       "GET marks",
-      "engine.goTo 0",
+      "engine.resetPass 1",
       "ui.setSyncState \"saved\"",
       "hook.onStarted",
     ]);

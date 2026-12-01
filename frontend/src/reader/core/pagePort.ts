@@ -39,6 +39,10 @@ export interface ReaderPagePort {
   ready(opened: OpenedPage): void;
   close(opened: OpenedPage, initializing: boolean): void;
   goTo(target: number | string): Promise<void> | undefined;
+  /** Start over (review S5): the page forgets the jump guard's memory, takes the new reading pass
+   * and shows the book's first page. The web's engine shares the session's state, so for it this
+   * is `goTo(0)`; across the bridge it is the protocol's `resetPass`. */
+  resetPass(epoch: number): Promise<void> | undefined;
   deselect(): void;
   addHighlight(mark: HighlightMark): Promise<unknown> | undefined;
   deleteHighlight(mark: HighlightMark): Promise<unknown> | undefined;

@@ -143,6 +143,7 @@ function inProcess(): Driver {
     place: async () => { page = 1; show(); },
     ready: () => {}, close: () => {}, deselect: () => {}, applyPreferences: () => {},
     goTo: async (target) => { page = Number(target); show(); },
+    resetPass: async () => { page = 0; show(); },
     addHighlight: async () => {}, deleteHighlight: async () => {},
   };
   session.engine = engine;

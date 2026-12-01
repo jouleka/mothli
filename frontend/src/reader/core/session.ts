@@ -832,7 +832,7 @@ export class ReaderSession {
         : Promise.resolve(
             this.publishMarks(visibleReaderMarks(state.localMarks, 0)),
           ),
-      this.engine.goTo(0) ?? Promise.resolve(),
+      this.engine.resetPass(reset.position_epoch) ?? Promise.resolve(),
     ]);
     for (const result of followups) {
       if (result.status === "rejected")

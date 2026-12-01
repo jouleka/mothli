@@ -167,6 +167,12 @@ export type PageSink = {
   relocate(relocation: Relocation, anchors: PageAnchors | null): void;
 };
 
+/** A section's selection. Through the prototype: in a text/html section an element named
+ * `getSelection` shadows the document's own method (review N2). */
+export function selectionOf(doc: Document): Selection | null {
+  return Document.prototype.getSelection.call(doc);
+}
+
 /** Whether the paginator is showing one of a section's two blank padding pages (paginated layout
  * only; a scrolled layout has none). */
 export function isBlankPage(renderer: { page?: number; pages?: number; scrolled?: boolean }): boolean {
@@ -293,7 +299,7 @@ export class ReaderEngine {
       }, true);
       const captureSelection = () => {
         if (dead()) return;
-        const selected = doc.getSelection();
+        const selected = selectionOf(doc);
         if (!selected || selected.rangeCount !== 1 || selected.isCollapsed) {
           ui.setSelection(null);
           return;
@@ -330,7 +336,7 @@ export class ReaderEngine {
       this.nameDocs.set(doc, markNames(doc, this.nameMatcher));
       doc.addEventListener("click", (event) => {
         if (dead()) return;
-        const selected = doc.getSelection();
+        const selected = selectionOf(doc);
         if (selected && !selected.isCollapsed) return;
         const names = this.nameDocs.get(doc);
         if (!names) return;
@@ -514,6 +520,10 @@ export class ReaderEngine {
   }
   select(target: string) {
     return this.view?.select(target);
+  }
+  /** Start over: the session has already reset the shared state; show the book's first page. */
+  resetPass(_epoch: number) {
+    return this.view?.goTo(0);
   }
   deselect() {
     this.view?.deselect();

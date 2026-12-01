@@ -9,6 +9,11 @@
  * `readerPreferenceState.ts`) are restated here structurally; `protocol.test.ts` checks at compile
  * time that each one is the same as the web's, so they cannot drift apart.
  *
+ * Transport contract (review S6): native delivers each command by evaluating the page's frozen
+ * `__mothliDeliver` with the message as a string, and receives through the platform's own message
+ * handler, with no page-side JavaScript shim either way: the page keeps its keys away from code a
+ * book frame can replace (`pageChannel.ts`), and a shim would hand them back.
+ *
  * Choices where revision 3 is silent (each the fail-closed one; listed in `host/README.md`):
  * - `Relocation.cfi` and `.section` may be null: foliate can announce a relocation without them,
  *   and the web still runs part of its pipeline for it (`ReaderPage.tsx:1130-1134`).

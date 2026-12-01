@@ -79,7 +79,7 @@ beforeEach(async () => {
     loadFoliate: async () => [{ makeBook: async () => ({}) }, { Overlayer: { highlight: null } }],
     open: async (_opened, _file, _modules, context) => { reporting = context; return true; },
     place: async () => {}, ready: () => {}, close: () => {}, deselect: () => {}, applyPreferences: () => {},
-    goTo: async () => {}, addHighlight: async () => {}, deleteHighlight: async () => {},
+    goTo: async () => {}, resetPass: async () => {}, addHighlight: async () => {}, deleteHighlight: async () => {},
   };
   session = new ReaderSession({
     api: api(), isApiFailure: (_reason): _reason is never => false,

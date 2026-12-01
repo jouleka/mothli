@@ -4,8 +4,8 @@
  * requests, the same barrier, fed by the page's events in `seq` order.
  *
  * - The session's reading state is mirrored to the page: writes to `epoch`, `finished`, `mapped`
- *   and `paused` send `setReadingState`; writes to `marks` send `setHighlights`; the guard reset of
- *   Start over (the session writes the guard, then asks for the first page) is `resetPass` (3.2).
+ *   and `paused` send `setReadingState`; writes to `marks` send `setHighlights`; Start over is the
+ *   port's own `resetPass` call (3.2; review S5).
  * - `relocate` events run `applyRelocation` (`core/applyRelocation.ts`), the very function the web
  *   runs in the engine's handler, with the page's anchors as an `AnchorSource` that answers through
  *   `anchors` and resolves once every earlier page message is processed (3.5 steps 3, 3a).
@@ -67,8 +67,6 @@ export class BridgedPage implements ReaderPagePort {
   private history = { back: false, forward: false };
   private people: GraphNode[] = [];
   private namesOn = false;
-  /** The session wrote the guard (Start over): its next `goTo(0)` is `resetPass`. */
-  private guardWritten = false;
   private readonly stop: () => void;
   /** The page's anchors, for the session's barrier and the scene lookup. */
   readonly anchors: AnchorSource;
@@ -126,7 +124,6 @@ export class BridgedPage implements ReaderPagePort {
     if (!book) throw new Error("The book file is not one the page can read.");
     const { manifest } = current.reporting;
     current.sent = true;
-    this.guardWritten = false;
     const reply = await this.client.command("open", {
       book,
       manifest: { mode: manifest.mode, atoms: manifest.atoms },
@@ -148,15 +145,15 @@ export class BridgedPage implements ReaderPagePort {
   }
 
   goTo(target: number | string): Promise<void> {
-    if (this.guardWritten && target === 0) {
-      // Start over: the session has reset the guard and asks for the first page (session.ts
-      // startNewPass); the page resets its guard and acknowledges once that page settles.
-      this.guardWritten = false;
-      return this.client.command("resetPass", { epoch: this.state.epoch }).then(() => undefined);
-    }
     const goal = typeof target === "number" ? { section: target }
       : /^epubcfi\(/.test(target) ? { cfi: target } : { href: target };
     return this.client.command("goTo", { target: goal, confirmed: false }).then(() => undefined);
+  }
+
+  /** Start over: the page resets its guard, takes the new pass and shows the first page; it
+   * acknowledges once that page settles (3.2). */
+  resetPass(epoch: number): Promise<void> {
+    return this.client.command("resetPass", { epoch }).then(() => undefined);
   }
 
   deselect(): void {
@@ -236,8 +233,6 @@ export class BridgedPage implements ReaderPagePort {
     };
     for (const key of ["epoch", "finished", "mapped", "paused"]) watch(key, sendState);
     watch("marks", () => { void this.sendHighlights().catch(() => {}); });
-    // Any write of the guard by the session counts, even of the value it already has.
-    for (const key of ["lastAtom", "maxAtom", "allowJump"]) watch(key, () => { this.guardWritten = true; }, true);
   }
 
   private handle<T extends EventType>(type: T, payload: EventPayload<T>, seq: number): void {
