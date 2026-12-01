@@ -78,6 +78,11 @@ export const SEQUENCING = {
   /** A gap open this long asks for a replay; one the ring cannot fill in 2 s breaks the instance. */
   gapReplayMs: 300,
   gapBreakMs: 2000,
+  /** The page sends a message again once native has left it unacknowledged this long: four
+   * acknowledgement intervals, so a message merely waiting for the next `ackThrough` is never
+   * sent twice (reader-view device run: re-sending at 500 ms whatever was unacknowledged added about
+   * 50% duplicate traffic). The page checks every `ackEveryMs`. */
+  tailResendMs: 1000,
   /** The page answers `anchors` once it is not navigating, waiting at most this long. */
   anchorsNavigationWaitMs: 1000,
 } as const;

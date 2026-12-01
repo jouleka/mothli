@@ -28,8 +28,13 @@ Spec 3.1 repairs only page-to-native loss. Here:
   and sends them again, the same strings, which the page applies once. A command still unanswered
   at its deadline is sent again with every later one and given the same time; unanswered then, the
   client rejects it and breaks the instance (`onBroken`: remount the page and restore the book).
-* **A lost last page message** has no later message to reveal it: the page sends its
-  unacknowledged tail again every 500 ms until native acknowledges it.
+* **A lost last page message** has no later message to reveal it: the page sends a message again
+  once native has left it unacknowledged for 1 s (`SEQUENCING.tailResendMs`, four acknowledgement
+  intervals), and again after each further second, until native acknowledges it. A message only
+  waiting for the next `ackThrough` is not sent twice. Re-sending the whole unacknowledged tail every
+  500 ms, as at first, made about 50% more page traffic on the Android emulator (reader-view device
+  run, 1,000 turns), all dropped by the client as duplicates. `traffic.test.ts`: 584 duplicates in
+  1,000 lossless turns before, 0 after.
 * **A page that reloaded without native noticing** says hello as a new instance while the old one
   is live. The client pings the old one: if it answers, the newcomer is refused (it could be
   forged); if it is silent for 1.5 s, the old one is gone and the newcomer is adopted

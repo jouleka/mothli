@@ -95,6 +95,10 @@ export class PageChannel {
   /** The last message native acknowledged, and the timer that sends an unacknowledged tail again. */
   #acked = 0;
   #tailTimer: ReturnType<typeof setTimeout> | null = null;
+  /** The tail timer's ticks (every `ackEveryMs`), and the tick each kept message was last posted at:
+   * a count, not a clock, so nothing a book frame can reach (`Date.now`) decides what is sent. */
+  #tick = 0;
+  readonly #postedAt: Record<number, number> = createObject(null) as Record<number, number>;
   readonly #deps: ChannelDeps;
 
   constructor(deps: ChannelDeps) {
@@ -172,19 +176,25 @@ export class PageChannel {
   }
 
   /** A lost last message has no later one to show native the gap (review S1): while native has not
-   * acknowledged everything sent, send the unacknowledged tail again every 500 ms (native drops what
-   * it already has, and acknowledges). */
+   * acknowledged everything sent, send again each message it has left unacknowledged for
+   * `tailResendMs` (and again after as long), checking every `ackEveryMs`. Native drops what it
+   * already has, and acknowledges. A message only waiting for the next acknowledgement is not sent
+   * again. */
   #watchTail(): void {
     if (this.#tailTimer !== null) return;
     this.#tailTimer = setTimeout(() => {
       this.#tailTimer = null;
       if (this.#acked >= this.#seq) return;
+      this.#tick += 1;
+      const suspect = this.#tick - SEQUENCING.tailResendMs / SEQUENCING.ackEveryMs;
       for (let seq = Math.max(this.#acked + 1, this.#ringOldest); seq <= this.#seq; seq += 1) {
         const kept = this.#ring[seq];
-        if (kept !== undefined) this.#deps.post(kept);
+        if (kept === undefined || this.#postedAt[seq] > suspect) continue;
+        this.#postedAt[seq] = this.#tick;
+        this.#deps.post(kept);
       }
       this.#watchTail();
-    }, 500);
+    }, SEQUENCING.ackEveryMs);
   }
 
   /** A command that never arrived holds every later one (review S1): once a gap has stood 300 ms,
@@ -228,14 +238,16 @@ export class PageChannel {
     if (type === "ackThrough") {
       const through = Math.min((m.payload as CommandPayload<"ackThrough">).seq, this.#seq);
       this.#acked = Math.max(this.#acked, through);
-      for (; this.#ringOldest <= through; this.#ringOldest += 1) delete this.#ring[this.#ringOldest];
+      for (; this.#ringOldest <= through; this.#ringOldest += 1) this.#forget(this.#ringOldest);
       return;
     }
     if (type === "replay") {
       const from = (m.payload as CommandPayload<"replay">).fromSeq;
       for (let seq = Math.max(from, this.#ringOldest); seq <= this.#seq; seq += 1) {
         const kept = this.#ring[seq];
-        if (kept !== undefined) this.#deps.post(kept);
+        if (kept === undefined) continue;
+        this.#postedAt[seq] = this.#tick;
+        this.#deps.post(kept);
       }
       return;
     }
@@ -278,9 +290,15 @@ export class PageChannel {
     const envelope = setPrototypeOf({ v: PROTOCOL_V, instance: this.instance, seq, key: this.#pageKey, ...body }, null);
     const text = this.#deps.stringify(envelope);
     this.#ring[seq] = text;
-    for (; this.#ringOldest <= seq - SEQUENCING.ring; this.#ringOldest += 1) delete this.#ring[this.#ringOldest];
+    this.#postedAt[seq] = this.#tick;
+    for (; this.#ringOldest <= seq - SEQUENCING.ring; this.#ringOldest += 1) this.#forget(this.#ringOldest);
     this.#deps.post(text);
     this.#watchTail();
     return seq;
+  }
+
+  #forget(seq: number): void {
+    delete this.#ring[seq];
+    delete this.#postedAt[seq];
   }
 }
