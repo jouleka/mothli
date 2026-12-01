@@ -809,7 +809,13 @@ worker:
   chapter notes, story memory or recollections are made for them.
 
 A reader who says no (in an app, today) gets no Mothli on the web either, and their waiting
-background work stops at once. Restart the web and the worker after changing either setting.
+background work stops at once; the web shows them a short consent step in place of Mothli, where
+they can say yes again. Raising `AI_CONSENT_VERSION` does the same for every reader who said yes to
+the older version: Mothli and their background work stop until they say yes to the new one, in an
+app or on that step. After changing either setting, restart the web and the worker **together**
+(`docker compose -f deploy/compose.yaml up -d --wait`, which recreates every container that reads
+`deploy/app.env`): the worker reads them only at startup, and until both have restarted they
+disagree.
 
 To go back to code from before 0046, run `backend/scripts/rollback_0046_ai_consent.sql` the same
 way as the 0045 script above, before it if going back further (newest first). Every reader's
