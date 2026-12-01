@@ -975,7 +975,9 @@ async function main() {
     const probeScript: Script = { name: "probe", bookmark: 0, steps: [{ open: true, settle: 3000 }, { turn: "next", times: 10, gap: 600 }, { close: true }] };
     const clickLink = async (page: any) => {
       // A data: document posts to the page (it has an opaque origin): any such post is a script that ran.
+      // Only from a document of the book: one of the page's origin, or an opaque one (a data: document).
       await page.evaluate(() => addEventListener("message", (event) => {
+        if (event.origin !== location.origin && event.origin !== "null") return;
         if (String(event.data).startsWith("pwned")) (window as any).__goldenPwned = String(event.data);
       }));
       // Follow the javascript: link, then the data: links, inside the book frame, as a reader's tap would.
@@ -1040,7 +1042,10 @@ async function main() {
         // something. Then the flag is cleared for the rest of the run.
         const runControl = (markup: string, type: string) => page.evaluate(async ({ markup, type }: { markup: string; type: string }) => {
           const posted: string[] = [];
-          const listen = (event: MessageEvent) => { if (String(event.data).startsWith("pwned")) posted.push(String(event.data).slice(6)); };
+          const listen = (event: MessageEvent) => {
+            if (event.origin !== location.origin && event.origin !== "null") return; // the control frame's documents only
+            if (String(event.data).startsWith("pwned")) posted.push(String(event.data).slice(6));
+          };
           addEventListener("message", listen);
           const frame = document.createElement("iframe");
           frame.src = URL.createObjectURL(new Blob([markup], { type }));

@@ -352,6 +352,12 @@ export type Check<T> = (value: unknown, path: string) => T;
 const fail = (path: string, problem: string): never => { throw new ProtocolError(path, problem); };
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null && !Array.isArray(value);
+/** An own property: `in` also finds what `Object.prototype` has (`constructor`, `toString`,
+ * `__proto__`), so an object with such a key passed the unexpected-key check. Captured at load,
+ * before any book frame could replace `hasOwnProperty`. */
+const hasOwnProperty = Object.prototype.hasOwnProperty;
+const applyFunction = Reflect.apply;
+const own = (object: object, key: string): boolean => applyFunction(hasOwnProperty, object, [key]) as boolean;
 
 export const str = (max: number, min = 0): Check<string> => (value, path) =>
   typeof value !== "string" ? fail(path, "not a string")
@@ -380,14 +386,14 @@ export function obj<R extends Record<string, Check<unknown>>, O extends Record<s
     if (!isRecord(value)) return fail(path, "not an object");
     const out: Record<string, unknown> = {};
     for (const key of Object.keys(value)) {
-      if (!(key in required) && !(optional && key in optional)) fail(`${path}.${key}`, "unexpected key");
+      if (!own(required, key) && !(optional && own(optional, key))) fail(`${path}.${key}`, "unexpected key");
     }
     for (const [key, check] of Object.entries(required)) {
-      if (!(key in value)) fail(`${path}.${key}`, "missing");
+      if (!own(value, key)) fail(`${path}.${key}`, "missing");
       out[key] = check(value[key], `${path}.${key}`);
     }
     for (const [key, check] of Object.entries(optional ?? {})) {
-      if (key in value && value[key] !== undefined) out[key] = check(value[key], `${path}.${key}`);
+      if (own(value, key) && value[key] !== undefined) out[key] = check(value[key], `${path}.${key}`);
     }
     return out as never;
   };

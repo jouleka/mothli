@@ -171,6 +171,17 @@ describe("protocol", () => {
     if (!parsed.ok) expect(parsed.reason).toMatch(reason);
   });
 
+  // A key Object.prototype has passed the unexpected-key check while it was `key in schema`.
+  test.each(["constructor", "toString", "__proto__", "hasOwnProperty"])("an unexpected %s key is refused, in a payload and in the envelope", (name) => {
+    const inPayload = command("turn", { direction: "next" }).replace('"direction":"next"', `"direction":"next","${name}":{"polluted":true}`);
+    const inEnvelope = event("pagePress", {}).replace('"kind":"event"', `"kind":"event","${name}":{"polluted":true}`);
+    for (const parsed of [parseNativeMessage(inPayload), parsePageMessage(inEnvelope)]) {
+      expect(parsed.ok).toBe(false);
+      if (!parsed.ok) expect(parsed.reason).toMatch(new RegExp(`\\.${name}: unexpected key`));
+    }
+    expect(({} as Record<string, unknown>).polluted).toBeUndefined();
+  });
+
   test("replies are checked against the command they answer", () => {
     expect(() => REPLY_PAYLOADS.anchors!({ anchor, relocationSeq: 4 }, "$")).not.toThrow();
     expect(() => REPLY_PAYLOADS.anchors!({ anchor: { ...anchor, cfi: "javascript:x" }, relocationSeq: 4 }, "$")).toThrow(/epubcfi/);
