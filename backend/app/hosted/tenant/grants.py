@@ -46,6 +46,9 @@ TENANT_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     # ADR 0045 (migration 0037), ADR 0046: the reader's plan. Read only: a reader's session
     # never writes it.
     "reader_plans": frozenset({"SELECT"}),
+    # ADR 0047 (migration 0046): the reader's answers about AI consent. Append-only: a new
+    # answer is a new row, and none is ever changed or removed by a reader's session.
+    "ai_consents": frozenset({"SELECT", "INSERT"}),
 }
 
 # A book's story memory (ADR 0042, ADR 0044): the tables the door reads (the first nine), what a
@@ -106,6 +109,9 @@ WORKER_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     # The claim reads it with ``reader_plan_state`` (below), which runs as its caller and reads
     # the reader's row here and their spend in the ledger and reservations above. Read only.
     "reader_plans": frozenset({"SELECT"}),
+    # ADR 0047 (migration 0046): the claim reads the reader's latest answer about AI consent
+    # before any companion job of theirs starts (``consent.background_stopped_for``). Read only.
+    "ai_consents": frozenset({"SELECT"}),
 }
 
 # ADR 0045 step 6: and when the reader signed up, for a new reader's warm-up (within so many days

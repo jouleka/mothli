@@ -126,6 +126,7 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
         "reader_plans",
         "paddle_events",
         "paddle_checkouts",
+        "ai_consents",
     }
 
     with psycopg.connect(database) as conn:

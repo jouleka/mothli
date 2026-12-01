@@ -119,7 +119,9 @@ def test_a_copy_holds_the_readers_own_data_and_nothing_the_app_would_hide(
 
     assert sorted(files) == ["READ ME.txt", "books/01 The Lamp Book.json", "home chat.json",
                              "shelf.json", "what Mothli remembers.json", "you.json",
-                             "your plan.json"]
+                             "your answers about AI.json", "your plan.json"]
+    # Never asked about AI consent: no answers (test_ai_consent_postgres.py fills them).
+    assert json.loads(files["your answers about AI.json"]) == {"answers": []}
     assert 'press Notebook, and choose "Download the book"' in " ".join(
         files["READ ME.txt"].split())
     assert json.loads(files["you.json"]) == {"name": "Reader A", "email": None,
