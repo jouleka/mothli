@@ -34,6 +34,15 @@ function resolve(from: string, spec: string): string | null {
   }
   return null;
 }
+/** An import clause naming only types: `{ type A, type B as C }`. The text between the braces is
+ * split on commas and each specifier matched on its own, so the check is linear (the single
+ * regular expression it replaces backtracked exponentially: CodeQL js/redos). */
+function onlyTypes(clause: string): boolean {
+  if (!clause.startsWith("{") || !clause.endsWith("}")) return false;
+  const specifiers = clause.slice(1, -1).split(",").map((specifier) => specifier.trim()).filter(Boolean);
+  return specifiers.length > 0 && specifiers.every((specifier) => /^type\s+[\w$]+(?:\s+as\s+[\w$]+)?$/.test(specifier));
+}
+
 /** Imports that run: static ones that are not `import type`/`export type`, and dynamic ones. */
 function runtimeImports(file: string): string[] {
   const text = code(file);
@@ -41,13 +50,31 @@ function runtimeImports(file: string): string[] {
   for (const match of text.matchAll(/^\s*(import|export)\s+(type\s+)?([^;]*?)\s*from\s*["']([^"']+)["']/gm)) {
     if (match[2]) continue;
     if (match[1] === "export" && !/^\*|^\{/.test(match[3])) continue;
-    if (/^\{\s*(type\s+[\w$]+\s*(as\s+[\w$]+)?\s*,?\s*)+\}$/.test(match[3])) continue; // only types
+    if (onlyTypes(match[3])) continue;
     found.push(match[4]);
   }
   for (const match of text.matchAll(/^\s*import\s+["']([^"']+)["']/gm)) found.push(match[1]);
   for (const match of text.matchAll(/\bimport\s*\(\s*["']([^"']+)["']\s*\)/g)) found.push(match[1]);
   return found;
 }
+
+describe("an import clause of types only", () => {
+  test.each([
+    ["{ type A }", true], ["{type A}", true], ["{ type A, type B as C }", true], ["{ type A, }", true],
+    ["{\n  type A,\n  type $B as _c,\n}", true],
+    ["{ A }", false], ["{ type A, B }", false], ["{}", false], ["{ , }", false], ["A", false], ["* as ns", false],
+    // Not TypeScript (no comma): the old expression took it for types only; now it counts as an import that runs.
+    ["{ type A type B }", false],
+  ])("%j: %s", (clause, types) => {
+    expect(onlyTypes(clause)).toBe(types);
+  });
+
+  test("is linear: a long clause that fails is answered at once", () => {
+    const started = Date.now();
+    expect(onlyTypes(`{${" type a ".repeat(5000)}x`)).toBe(false);
+    expect(Date.now() - started).toBeLessThan(200);
+  });
+});
 
 describe("reader core purity", () => {
   test("type-checks with the DOM and no JSX, and reaches React's types only through api.ts", () => {
