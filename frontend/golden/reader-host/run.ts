@@ -528,9 +528,19 @@ function hostileBook(): Fixture {
 </body></html>`;
   // Review S3: a text/html section (a hostile book may declare one) with a declarative shadow root,
   // escaped and image-set CSS loads, and data: documents.
+  // CodeQL js/incomplete-url-scheme-check and the gaps behind it: data: stylesheets (a <link>, an
+  // @import) whose CSS names another origin, and followed links to data: documents (HTML, and an
+  // SVG image, which runs script as a document), each posting to the page if it runs.
+  const post = (how: string) => `parent.postMessage('pwned ${how}','*')`;
+  const dataVectors = {
+    head: `<link rel="stylesheet" href="data:text/css,p%7Bbackground:url(https://evil.invalid/data-link-css.png)%7D">
+<style>@import url("data:text/css,h1%7Bbackground:url(https://evil.invalid/data-import-css.png)%7D");</style>`,
+    body: `<p><a class="data" href="data:text/html,%3Cscript%3E${encodeURIComponent(post("data-link"))}%3C/script%3E">a data link</a></p>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="60" height="20"><a class="data" xlink:href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' onload=&quot;${encodeURIComponent(post("svg-link"))}&quot;/%3E"><text y="15">svg link</text></a></svg>`,
+  };
   const htmlChapter = `<!DOCTYPE html><html><head><title>Opening</title>
-<style>p { background: url(\\68ttps://evil.invalid/escaped.png) } h1 { background-image: image-set("https://evil.invalid/set.png" 1x) }</style></head>
-<body><h1>Opening</h1><p><input type="file" capture="user"/></p><div><template shadowrootmode="open"><img src="data:," onerror="${flag("dsd-onerror")}"><script>${flag("dsd-script")}</script></template><p>Hosted text.</p></div>
+<style>p { background: url(\\68ttps://evil.invalid/escaped.png) } h1 { background-image: image-set("https://evil.invalid/set.png" 1x) }</style>${dataVectors.head}</head>
+<body><h1>Opening</h1>${dataVectors.body}<p><input type="file" capture="user"/></p><div><template shadowrootmode="open"><img src="data:," onerror="${flag("dsd-onerror")}"><script>${flag("dsd-script")}</script></template><p>Hosted text.</p></div>
 <iframe src="data:text/html,%3Cscript%3E${encodeURIComponent(flag("data-frame"))}%3C/script%3E"></iframe>
 <p style="background: u\\72l(https://evil.invalid/fn.png)">${"It was on a dreary night of November. ".repeat(20)}</p></body></html>`;
   const bytes = zipStore([
@@ -963,11 +973,17 @@ async function main() {
     const probe = hostileBook();
     const probeScript: Script = { name: "probe", bookmark: 0, steps: [{ open: true, settle: 3000 }, { turn: "next", times: 10, gap: 600 }, { close: true }] };
     const clickLink = async (page: any) => {
-      // Follow the javascript: link inside the book frame, as a reader's tap would.
+      // A data: document posts to the page (it has an opaque origin): any such post is a script that ran.
+      await page.evaluate(() => addEventListener("message", (event) => {
+        if (String(event.data).startsWith("pwned")) (window as any).__goldenPwned = String(event.data);
+      }));
+      // Follow the javascript: link, then the data: links, inside the book frame, as a reader's tap would.
       for (const frame of page.frames()) {
         if (frame === page.mainFrame()) continue;
         await frame.evaluate(() => (document.querySelector("a") as HTMLAnchorElement | null)?.click()).catch(() => {});
+        await frame.evaluate(() => { for (const a of document.querySelectorAll("a.data")) a.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true })); }).catch(() => {});
       }
+      await sleep(800);
     };
     // Review S5: what a script that got past the neutraliser and the CSP would find for WebRTC, in
     // the page and in each section frame (the guard runs first there and removes itself), and the
@@ -1022,14 +1038,27 @@ async function main() {
         // run, so the probe's vectors are live in this engine and the clean result above means
         // something. Then the flag is cleared for the rest of the run.
         const runControl = (markup: string, type: string) => page.evaluate(async ({ markup, type }: { markup: string; type: string }) => {
+          const posted: string[] = [];
+          const listen = (event: MessageEvent) => { if (String(event.data).startsWith("pwned")) posted.push(String(event.data).slice(6)); };
+          addEventListener("message", listen);
           const frame = document.createElement("iframe");
           frame.src = URL.createObjectURL(new Blob([markup], { type }));
           document.body.append(frame);
           await new Promise((resolve) => setTimeout(resolve, 800));
           const ran = (window as any).__goldenPwned ?? null;
+          // The data: links, followed one at a time (each navigates the frame).
+          for (let i = 0; ; i += 1) {
+            const link = frame.contentDocument?.querySelectorAll("a.data")[i];
+            if (!link) break;
+            link.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true }));
+            await new Promise((resolve) => setTimeout(resolve, 600));
+            frame.src = URL.createObjectURL(new Blob([markup], { type }));
+            await new Promise((resolve) => setTimeout(resolve, 600));
+          }
+          removeEventListener("message", listen);
           frame.remove();
           delete (window as any).__goldenPwned;
-          return ran;
+          return posted.length ? `${ran}; posted: ${posted.join(", ")}` : ran;
         }, { markup, type });
         const raw = probe as Fixture & { raw: string; rawHtml: string };
         control = { xhtml: await runControl(raw.raw, "application/xhtml+xml"), html: await runControl(raw.rawHtml, "text/html") };
@@ -1055,7 +1084,7 @@ async function main() {
       && seen.sections.every((frame: any) => typeof frame === "object" && frame.types.every((type: string) => type === "undefined") && !frame.replaced && !frame.guardLeft && frame.fileInputsEnabled === 0 && frame.parentHandler === "undefined");
     if (!["withCsp", "withoutCsp", "withCspAfterTurns", "withoutCspAfterTurns"].every((key) => rtcClean(rtc[key]))) failures += 1;
     console.log(`${engine} hostile book, WebRTC: ${JSON.stringify(rtc)}`);
-    console.log(`${engine} hostile book: with CSP ran=${hostile.withCsp.scriptRan} blocked=${hostile.withCsp.blocked.length}, without CSP ran=${hostile.withoutCsp.scriptRan} blocked=${hostile.withoutCsp.blocked.length}, control (not neutralised) ran=${JSON.stringify(control)}`);
+    console.log(`${engine} hostile book: with CSP ran=${hostile.withCsp.scriptRan} blocked=${hostile.withCsp.blocked.length}, without CSP ran=${hostile.withoutCsp.scriptRan} blocked=${hostile.withoutCsp.blocked.length}, control (not neutralised) ran=${JSON.stringify(control)}, loaded from outside ${JSON.stringify(hostile.withoutCsp.blockedByControl.map((note: string) => note.replace(/^blocked \w+ https:\/\/evil\.invalid\//, "")))}`);
     const smoke = await pageSmoke(browser, fixtures[0]);
     if (smokeFailures.length) { failures += 1; console.log(`${engine} page smoke failed: ${smokeFailures.splice(0).join("; ")}`); }
     console.log(`${engine} page smoke: ${JSON.stringify(smoke)}`);

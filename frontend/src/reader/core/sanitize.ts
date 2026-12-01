@@ -10,7 +10,11 @@
  * text offsets) is the original's and saved marks, positions and read anchors stay valid:
  * - every `<script>` (HTML or SVG) keeps its place and text but gets `type="application/x-mothli-inert"`;
  * - every `on*` attribute is removed;
- * - every `javascript:`/`vbscript:` URL becomes `#`;
+ * - every `javascript:`/`vbscript:` URL becomes `#`, and so does a followed link (`<a>`, `<area>`, SVG
+ *   `<a>`) to any `data:` URL;
+ * - a `data:` URL that could be read as a document, stylesheet or script (any type but an image,
+ *   font or media file, `isRiskyDataUrl`) is removed wherever a URL is loaded (attributes, CSS,
+ *   `srcset`, `<link>`, `@import`, `xml-stylesheet`); `data:` images, fonts and media stay;
  * - every resource that would load from outside the book (`http(s):`, `//host`, `file:`, `ftp:`) in
  *   `src`, `srcset`, `poster`, `data`, `href` of `<link>`/SVG `<image>`/`<use>`/`<feImage>`, `style`
  *   and `<style>` `url()`/`@import`, `background`, `<iframe srcdoc>`, `<meta http-equiv>`, `<base>`
@@ -33,20 +37,58 @@ export const INERT_SCRIPT_TYPE = "application/x-mothli-inert";
 const MARKUP_TYPES = new Set(["application/xhtml+xml", "text/html", "image/svg+xml"]);
 const CSS_TYPE = "text/css";
 
-/** A URL that runs script when followed or loaded. Browsers ignore ASCII whitespace and control
- * characters inside the scheme, so they are dropped before the test. */
+/** A URL value as a browser reads its scheme: ASCII whitespace and control characters dropped
+ * (browsers ignore them inside the scheme), lower case. */
+// eslint-disable-next-line no-control-regex
+const compactUrl = (value: string) => value.replace(/[\u0000- \u007f-\u009f]+/g, "").toLowerCase();
+
+/** A URL that runs script, or brings a document, stylesheet or script with it, when followed or
+ * loaded: `javascript:`, `vbscript:`, and a `data:` URL of any type but an image, font or media
+ * file (`isRiskyDataUrl`). */
 export function isScriptUrl(value: string): boolean {
-  // eslint-disable-next-line no-control-regex
-  const compact = value.replace(/[\u0000- \u007f-\u009f]+/g, "").toLowerCase();
-  return compact.startsWith("javascript:") || compact.startsWith("vbscript:");
+  const compact = compactUrl(value);
+  return compact.startsWith("javascript:") || compact.startsWith("vbscript:")
+    || (compact.startsWith("data:") && isRiskyDataUrl(compact));
 }
 
 /** A URL that loads from outside the book: an absolute URL with a network or file scheme, or a
  * scheme-relative one. Book resources are `blob:` (rewritten by the loader) or `data:`. */
 export function isExternalUrl(value: string): boolean {
-  // eslint-disable-next-line no-control-regex
-  const compact = value.replace(/[\u0000- \u007f-\u009f]+/g, "").toLowerCase();
-  return /^(?:https?:|ftp:|file:|wss?:|\/\/|\\\\)/.test(compact);
+  return /^(?:https?:|ftp:|file:|wss?:|\/\/|\\\\)/.test(compactUrl(value));
+}
+
+/** A `data:` URL's media type, lower case (`text/plain` when it names none), or null when the value
+ * is not a `data:` URL. Whitespace and control characters are dropped first, as for the scheme
+ * tests above (a browser ignores them in the scheme); a value without a comma is not a URL. */
+export function dataUrlType(value: string): string | null {
+  const compact = compactUrl(value);
+  if (!compact.startsWith("data:")) return null;
+  const comma = compact.indexOf(",");
+  if (comma < 0) return null;
+  const type = compact.slice(5, comma).split(";")[0];
+  return type || "text/plain";
+}
+
+/** Media types a `data:` URL may have where it is loaded as a resource: images (SVG included: as an
+ * image it runs nothing), fonts (also under their legacy and generic types, common in real EPUBs),
+ * audio, video and WebVTT. Never a document, stylesheet or script. */
+function inertDataType(type: string): boolean {
+  return /^(?:image|font|audio|video)\//.test(type)
+    || /^application\/(?:x-)?font-[\w.+-]+$/.test(type)
+    || ["application/vnd.ms-fontobject", "application/octet-stream", "application/x-truetype-font", "text/vtt"].includes(type);
+}
+
+/** A `data:` URL of an image, font or media file. */
+function inertDataUrl(value: string): boolean {
+  const type = dataUrlType(value.trim());
+  return type !== null && inertDataType(type);
+}
+
+/** A `data:` URL that could be read as a document, a stylesheet or a script (any type but an inert
+ * one; no type is `text/plain`, which a frame shows as a document). */
+export function isRiskyDataUrl(value: string): boolean {
+  const type = dataUrlType(value);
+  return type !== null && !inertDataType(type);
 }
 
 /** CSS escapes decoded (`\68 ttps` is `https`), as the CSS tokenizer reads them. */
@@ -61,6 +103,8 @@ export function decodeCss(text: string): string {
 }
 
 const NAMESPACE_RULE = /@namespace\b[^;{}]*;/gi;
+/** The end of a text that is `@import` and then only whitespace or comments (read decoded). */
+const IMPORT_BEFORE = /@import(?:\s|\/\*[^*]*\*+(?:[^/*][^*]*\*+)*\/)*$/i;
 const URL_TOKEN = /url\(\s*(?:"((?:\\[\s\S]|[^"\\])*)"|'((?:\\[\s\S]|[^'\\])*)'|((?:\\[\s\S]|[^)\\\s"'])*))\s*\)/gi;
 const STRING_TOKEN = /"((?:\\[\s\S]|[^"\\\n])*)"|'((?:\\[\s\S]|[^'\\\n])*)'/g;
 /** After the tokens: anything still naming another origin, however spelled (a function name
@@ -68,7 +112,15 @@ const STRING_TOKEN = /"((?:\\[\s\S]|[^"\\\n])*)"|'((?:\\[\s\S]|[^'\\\n])*)'/g;
 const EXTERNAL_ANYWHERE = /(?:https?|ftp|file|wss?)\s*:|(?:^|[\s(,"':=])(?:\/\/|\\\\)[^\s/*]/i;
 const loads = (value: string) => {
   const decoded = decodeCss(value).trim();
-  return isExternalUrl(decoded) || isScriptUrl(decoded);
+  // A `data:` stylesheet (`@import url(data:text/css,…)`) would never pass through here.
+  return isExternalUrl(decoded) || isScriptUrl(decoded) || isRiskyDataUrl(decoded);
+};
+/** A `data:` URL that is not an image, font or media file anywhere in a text (what is left of a
+ * stylesheet after its tokens; a `srcset`). The media type is bounded, so the scan stays linear. */
+const RISKY_DATA_ANYWHERE = /data:[^,]{0,256},/g;
+const riskyDataAnywhere = (text: string) => {
+  for (const match of compactUrl(text).matchAll(RISKY_DATA_ANYWHERE)) if (isRiskyDataUrl(match[0])) return true;
+  return false;
 };
 
 /** CSS without anything that would load from outside the book. Every `url()` and every string
@@ -78,10 +130,22 @@ const loads = (value: string) => {
 export function neutraliseCss(css: string): string {
   const kept: string[] = [];
   const masked = css.replace(NAMESPACE_RULE, (rule) => { kept.push(rule); return `${kept.length - 1}`; });
-  const out = masked
-    .replace(URL_TOKEN, (match, a?: string, b?: string, c?: string) => (loads(a ?? b ?? c ?? "") ? 'url("about:invalid")' : match))
-    .replace(STRING_TOKEN, (match, a?: string, b?: string) => (loads(a ?? b ?? "") ? '"about:invalid"' : match));
-  if (EXTERNAL_ANYWHERE.test(decodeCss(out.replace(/\/\*[\s\S]*?\*\//g, "")))) return "";
+  // What an `@import` names is a stylesheet, whatever its declared type (a quirks-mode text/html
+  // section may take one of another type): any data: URL there points nowhere.
+  const imports = (text: string, offset: number, value: string) =>
+    dataUrlType(decodeCss(value).trim()) !== null && IMPORT_BEFORE.test(decodeCss(text.slice(Math.max(0, offset - 64), offset)));
+  const urlsDone = masked.replace(URL_TOKEN, (match, a: string | undefined, b: string | undefined, c: string | undefined, offset: number) =>
+    (loads(a ?? b ?? c ?? "") || imports(masked, offset, a ?? b ?? c ?? "") ? 'url("about:invalid")' : match));
+  const out = urlsDone.replace(STRING_TOKEN, (match, a: string | undefined, b: string | undefined, offset: number) =>
+    (loads(a ?? b ?? "") || imports(urlsDone, offset, a ?? b ?? "") ? '"about:invalid"' : match));
+  // An image, font or media file from a data: URL loads nothing else (an SVG image is sandboxed),
+  // so its contents are not checked: an inline SVG's xmlns="http://www.w3.org/2000/svg" is a name,
+  // and used to drop the whole stylesheet.
+  const inertMasked = out
+    .replace(URL_TOKEN, (match, a?: string, b?: string, c?: string) => (inertDataUrl(decodeCss(a ?? b ?? c ?? "")) ? "url()" : match))
+    .replace(STRING_TOKEN, (match, a?: string, b?: string) => (inertDataUrl(decodeCss(a ?? b ?? "")) ? '""' : match));
+  const rest = decodeCss(inertMasked.replace(/\/\*[\s\S]*?\*\//g, ""));
+  if (EXTERNAL_ANYWHERE.test(rest) || riskyDataAnywhere(rest)) return "";
   return out.replace(/(\d+)/g, (_, index: string) => kept[Number(index)]);
 }
 
@@ -90,6 +154,12 @@ const RESOURCE_ATTRIBUTES = new Set(["src", "poster", "data", "background", "low
 /** Elements whose `href` loads a resource (rather than being a link the reader follows). */
 const LOADING_HREF = new Set(["link", "image", "use", "feimage", "script", "pattern", "filter", "lineargradient", "radialgradient", "textpath", "cursor", "tref", "font-face-uri", "color-profile"]);
 const ANIMATIONS = new Set(["set", "animate", "animatemotion", "animatetransform", "animatecolor"]);
+/** Elements whose `href` the reader follows (HTML `<a>`, `<area>`; SVG `<a>`, either namespace). */
+const FOLLOWED = new Set(["a", "area"]);
+/** Attributes that navigate to their URL (a form's target). */
+const NAVIGATING = new Set(["action", "formaction"]);
+/** Attributes whose value is a URL that is loaded or followed. */
+const URL_ATTRIBUTES = new Set([...RESOURCE_ATTRIBUTES, "href", "srcset", "imagesrcset"]);
 
 const EMBEDDING = new Set(["iframe", "frame", "object", "embed"]);
 
@@ -99,7 +169,7 @@ function neutraliseElement(el: Element): void {
   if (name === "iframe" || name === "frame") el.removeAttribute("srcdoc");
   // A book's own resources arrive as blob:; a data: document in a frame would run in its own origin.
   if (EMBEDDING.has(name))
-    for (const attr of ["src", "data"]) if (/^\s*data:/i.test(el.getAttribute(attr) ?? "")) el.removeAttribute(attr);
+    for (const attr of ["src", "data"]) if (compactUrl(el.getAttribute(attr) ?? "").startsWith("data:")) el.removeAttribute(attr);
   // A file input opens the system's photo, camera and file picker; on iOS nothing native can stop
   // it, and choosing the camera would end the app, which has no camera usage description (review
   // of the reader-view module, S6). Disabled, it is drawn as before (no layout, and no CFI, moves)
@@ -121,8 +191,20 @@ function neutraliseElement(el: Element): void {
       el.removeAttributeNode(attr);
       continue;
     }
+    // A followed link to a data: URL opens a document in the frame, which runs script whatever its
+    // type (an SVG image too); a form would submit to one. Neither is ever a book's own resource.
+    if ((local === "href" && FOLLOWED.has(name)) || NAVIGATING.has(local)) {
+      if (dataUrlType(value) !== null) {
+        if (local === "href") attr.value = "#";
+        else el.removeAttributeNode(attr);
+        continue;
+      }
+    }
     if (isScriptUrl(value)) {
-      attr.value = "#";
+      if (dataUrlType(value) === null) attr.value = "#"; // javascript:, vbscript:, in any attribute
+      // A data: document, stylesheet or script where a resource is loaded goes; elsewhere (alt,
+      // title) it is text, and stays.
+      else if (URL_ATTRIBUTES.has(local)) el.removeAttributeNode(attr);
       continue;
     }
     if (local === "style") {
@@ -131,7 +213,8 @@ function neutraliseElement(el: Element): void {
       continue;
     }
     if (local === "srcset" || local === "imagesrcset") {
-      if (value.split(",").some((candidate) => isExternalUrl(candidate.trim()))) el.removeAttributeNode(attr);
+      // A data: candidate has commas of its own, so it is looked for in the whole value.
+      if (value.split(",").some((candidate) => isExternalUrl(candidate.trim())) || riskyDataAnywhere(value)) el.removeAttributeNode(attr);
       continue;
     }
     if (local === "href" && (LOADING_HREF.has(name) || attr.namespaceURI === "http://www.w3.org/1999/xlink" && name !== "a")) {
@@ -164,15 +247,21 @@ function neutraliseTree(root: Document | DocumentFragment): void {
   }
 }
 
-/** `<?xml-stylesheet href="…"?>` naming another origin (review S3): its href becomes
- * about:invalid. The instruction itself stays, so no node moves. */
+/** `<?xml-stylesheet href="…"?>` (review S3) pointing at another origin, at a `data:` URL (a
+ * stylesheet that would never pass through `neutraliseCss`), or of a type other than CSS (an XSLT
+ * transform, which can write script into an XHTML section): its href becomes about:invalid. The
+ * instruction itself stays, so no node moves. One with no `type` is CSS to the browser and keeps
+ * its book-internal href. */
 function neutraliseInstructions(doc: Document): void {
   const walker = doc.createTreeWalker(doc, 0x40 /* NodeFilter.SHOW_PROCESSING_INSTRUCTION */);
   for (let node = walker.nextNode(); node; node = walker.nextNode()) {
     const instruction = node as ProcessingInstruction;
     if (instruction.target.toLowerCase() !== "xml-stylesheet") continue;
+    const type = /\btype\s*=\s*(["'])([^"']*)\1/i.exec(instruction.data)?.[2].trim().toLowerCase();
+    const notCss = type !== undefined && type !== "text/css";
     instruction.data = instruction.data.replace(/(\bhref\s*=\s*)(["'])([^"']*)\2/gi,
-      (match, lead: string, quote: string, href: string) => (isExternalUrl(href) || isScriptUrl(href) ? `${lead}${quote}about:invalid${quote}` : match));
+      (match, lead: string, quote: string, href: string) => (notCss || isExternalUrl(href) || isScriptUrl(href) || dataUrlType(href) !== null
+        ? `${lead}${quote}about:invalid${quote}` : match));
   }
 }
 

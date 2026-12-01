@@ -374,3 +374,72 @@ describe("file inputs (review of the reader-view module, S6)", () => {
     expect(last(sanitized)).toBe(last(original));
   });
 });
+
+describe("data: URLs (CodeQL js/incomplete-url-scheme-check, and the gaps behind it)", () => {
+  const HTML_DOC = "data:text/html,%3Cscript%3Eparent.pwned=1%3C/script%3E";
+  const SVG_DOC = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' onload='parent.pwned=1'/%3E";
+  const CSS_OUT = "data:text/css,p%7Bbackground:url(https://evil.invalid/a.png)%7D";
+
+  test("a followed link to any data: URL becomes # (a document there would run script, an SVG image too)", () => {
+    const doc = clean(page(`<p><a id="a1" href="${HTML_DOC}">a</a><a id="a2" href=" da\nta:text/html,x">b</a>
+<a id="a3" href="${SVG_DOC}">c</a><a id="a4" href="data:image/png;base64,AAAA">d</a></p>
+<p><img usemap="#m" src="data:image/png;base64,AAAA" alt=""/><map name="m"><area id="ar" href="${HTML_DOC}" alt="x"/></map></p>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><a id="s1" xlink:href="${SVG_DOC}"><text>x</text></a><a id="s2" href="${HTML_DOC}"><text>y</text></a></svg>`));
+    for (const id of ["a1", "a2", "a3", "a4", "ar"]) expect(doc.getElementById(id)!.getAttribute("href")).toBe("#");
+    expect(doc.getElementById("s1")!.getAttributeNS("http://www.w3.org/1999/xlink", "href")).toBe("#");
+    expect(doc.getElementById("s2")!.getAttribute("href")).toBe("#");
+  });
+
+  test("a data: stylesheet never loads: <link>, @import in every spelling, xml-stylesheet", () => {
+    const doc = clean(page(`<p>x</p>`, `<link id="l" rel="stylesheet" href="${CSS_OUT}"/>
+<style id="s1">@import url(${CSS_OUT}); p { color: red }</style>
+<style id="s2">@import "${CSS_OUT}"; p { color: red }</style>
+<style id="s3">@import url("d\\61ta:text/css,p{}"); p { color: red }</style>
+<style id="s4">@import u\\72l(data:text/css,p{}); p { color: red }</style>`));
+    expect(doc.getElementById("l")!.hasAttribute("href")).toBe(false);
+    for (const id of ["s1", "s2", "s3"]) {
+      expect(doc.getElementById(id)!.textContent).not.toMatch(/text\/css/);
+      expect(doc.getElementById(id)!.textContent).toMatch(/about:invalid/);
+    }
+    expect(doc.getElementById("s4")!.textContent).toBe(""); // an escaped url( is dropped whole (fail closed)
+    // An @import of a data: URL of any type, however the at-rule is spelled.
+    for (const css of ["@import url(data:image/svg+xml,x);", '@import/* c */"data:image/png;base64,AA";', '@\\69mport "data:font/woff2;base64,AA";'])
+      expect(neutraliseCss(css)).toMatch(/about:invalid/);
+    const pi = neutraliseResource(`<?xml version="1.0"?><?xml-stylesheet type="text/css" href="${CSS_OUT}"?><?xml-stylesheet type="text/xsl" href="../style/t.xsl"?><?xml-stylesheet type="text/css" href="../style/book.css"?>${page("<p>x</p>").replace(/^<\?xml[^>]*\?>/, "")}`, XHTML);
+    expect(pi).toContain('<?xml-stylesheet type="text/css" href="about:invalid"?>');
+    expect(pi).toContain('<?xml-stylesheet type="text/xsl" href="about:invalid"?>'); // XSLT could write script
+    expect(pi).toContain('<?xml-stylesheet type="text/css" href="../style/book.css"?>');
+  });
+
+  test("a data: document or script where a resource loads is removed: src, srcset, form actions", () => {
+    const doc = clean(page(`<p><img id="i" src="${HTML_DOC}" alt=""/><img id="ss" srcset="data:image/png;base64,AA 1x, ${HTML_DOC} 2x" alt=""/>
+<script id="sc" src="data:text/javascript,parent.pwned=1"></script><video id="v" poster="data:text/html,x"></video></p>
+<form id="f" action="data:text/html,x"><button id="b" formaction="data:image/png;base64,AA">go</button></form>`));
+    expect(doc.getElementById("i")!.hasAttribute("src")).toBe(false);
+    expect(doc.getElementById("ss")!.hasAttribute("srcset")).toBe(false);
+    expect(doc.getElementById("sc")!.hasAttribute("src")).toBe(false);
+    expect(doc.getElementById("v")!.hasAttribute("poster")).toBe(false);
+    expect(doc.getElementById("f")!.hasAttribute("action")).toBe(false);
+    expect(doc.getElementById("b")!.hasAttribute("formaction")).toBe(false);
+    expect(isScriptUrl("data:text/html,x")).toBe(true);
+    expect(isScriptUrl("DATA:,plain text")).toBe(true); // no type is text/plain: a document in a frame
+    expect(isScriptUrl("data:image/png;base64,AA")).toBe(false);
+  });
+
+  test("ordinary books' data: images, fonts and media, and data:-looking text, come out unchanged", () => {
+    const ordinary = page(`<h2>II</h2><p>Before <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==" alt="data:, a figure"/> after.</p>
+<p><img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'/%3E" alt=""/>
+<img srcset="data:image/png;base64,AAAA 1x, data:image/png;base64,BBBB 2x" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""/></p>
+<p><audio src="data:audio/mpeg;base64,SUQz"></audio><video poster="data:image/jpeg;base64,/9j/" src="data:video/mp4;base64,AAAA"></video></p>
+<p title="data:text/html,just words"><a href="#note-1">1</a> <a href="chapter-2.xhtml#start">on</a> <span style="background:url(data:image/png;base64,AAAA)">x</span></p>`,
+    `<style>@font-face { font-family: "A"; src: url(data:application/font-woff;base64,d09GRgABAAAA) format("woff"), url("data:font/woff2;base64,d09GMgABAAAA") format("woff2"); }
+@font-face { font-family: "B"; src: url(data:application/octet-stream;base64,AAEAAAAL); }
+@font-face { font-family: "C"; src: url('data:application/x-font-ttf;charset=utf-8;base64,AAEAAAAL'); }
+@font-face { font-family: "D"; src: url(data:application/vnd.ms-fontobject;base64,AAAA); }
+p::before { content: "Data: none"; } h2 { background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E"); }</style>`);
+    const parsed = new XMLSerializer().serializeToString(parse(ordinary));
+    expect(neutraliseResource(ordinary, XHTML)).toBe(parsed);
+    const css = "@font-face{src:url(data:font/ttf;base64,AAEAAAAL)} p{background:url(data:image/png;base64,AA)}";
+    expect(neutraliseCss(css)).toBe(css);
+  });
+});
