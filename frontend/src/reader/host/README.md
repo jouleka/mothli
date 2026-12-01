@@ -150,3 +150,16 @@ memory) and closes the book while the blank page is shown; it requires byte equa
 naming a blank page (judged from the page geometry, not the engine's flag) and the last real page
 as the last position saved. Before the fix it failed on both paths in Chromium, each saving the
 chapter's root CFI as the place; after it, it passes.
+
+Open: in WebKit, about 1 run in 10 of `slow-section-close` (5 of 60 at `45f2bb7`: Frankenstein
+27/30, Pride and Prejudice 28/30; Chromium 60/60) is not byte-equal, always at the same request:
+the opening `PUT read-frontier`. The web path then lays the opening section out once at `pages: 2`
+before its real 13- and 12-page layouts, about 20 ms apart. `ReadFrontierReporter`
+(`../readFrontier.ts`) keeps the furthest anchor offered within its 350 ms debounce, and that
+provisional range ends further on (`…/4/6/1:848`) than the real first page (`…/4/6/1:148`), so the
+web sends it. The host page never showed the provisional layout. Atom, quote and prefix are equal, and
+those are all the server's `anchor_offset` reads (`read_frontier.py:38-44`), so the frontier stored
+is the same; the host's goldens matched in all 60 runs, and no blank page was a place on either path.
+It is a property of the web reader in WebKit, not of the host. Fixing it would change what the web
+reports, so it is left for the web, where a fix belongs; inlining the fonts in the harness, as the
+host page does, did not remove it.
