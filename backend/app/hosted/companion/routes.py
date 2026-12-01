@@ -98,8 +98,8 @@ def _notes_queue(request: Request, owner_id: OwnerId) -> ChapterNotesQueue:
 def _going(request: Request, catalog, owner_id: OwnerId) -> bool:
     """Whether to ask for this reader's background work at all (ADR 0045 section 5, ADR 0046):
     not once a plan they had has stopped (``ended``), and not while their answer about AI consent
-    stops it (ADR 0047: a "no", or no current yes once the web asks too; never which device
-    asked). A new reader is asked for as everyone is; the claim holds them to the warm-up. A
+    stops it (ADR 0047: a "no" or a yes to an older version; no answer at all only once the web
+    asks too; never which device asked). A new reader is asked for as everyone is; the claim holds them to the warm-up. A
     database that cannot be reached asks for nothing, as a queue that cannot be reached adds
     nothing: the next page or question asks again. Nothing here is told to the reader."""
     settings = request.app.state.settings

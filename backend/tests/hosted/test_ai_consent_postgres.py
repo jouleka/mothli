@@ -366,34 +366,43 @@ def test_an_app_reader_is_asked_about_consent_before_the_plan_on_every_gated_rou
         a.answer("granted", on_web=not on_web)
 
 
-def test_raising_the_version_asks_again_and_the_web_is_asked_once_it_requires_it(
-        make, readers, database, monkeypatch) -> None:
-    """The break it catches: a yes to an old text counting after the text or the companies
-    changed (AI_CONSENT_VERSION raised); the web refused for it before AI_CONSENT_REQUIRED_ON_WEB;
-    or, once it is on, a web reader without a yes to the current version reaching Mothli."""
-    app, people = make()
+def test_raising_the_version_asks_again_and_a_stale_yes_stops_everything_on_every_client(
+        make, readers, database, worker_dsn, monkeypatch) -> None:
+    """AI_CONSENT_VERSION raised (the text or the companies changed). The break it catches: a yes
+    to the old list still counting anywhere: the app's or the web's Mothli, chapter notes asked
+    for, or a waiting job run by the worker, so a reader's chapters go to a company they were
+    never asked about; a new yes not letting everything back; or, once AI_CONSENT_REQUIRED_ON_WEB
+    is on, a web reader who never answered reaching Mothli."""
+    app, people = make(reader_story_notes=True)
     a = people["a"]
-    book = a.shelve()
-    point = a.point(book)
     pay(database, a.owner, "gift")
+    book = a.shelve()                                     # part 1's notes asked for
+    point = a.point(book)
     a.answer("granted")
     gated = len(PAST_THE_GATE)
+    assert jobs_of(database, a.owner) == [("chapter_notes", "pending")]
 
-    app, people = make(ai_consent_version=2)
+    app, people = make(ai_consent_version=2, reader_story_notes=True)
     a = people["a"]
-    HomeModels(app.state.platform_client, monkeypatch, reply=line(1, 2))
+    models = HomeModels(app.state.platform_client, monkeypatch, reply=line(1, 2))
     assert a.in_app("GET", "/api/auth/session").json()["ai_consent"] == {
         "required_version": 2, "granted_version": 1, "decision": "granted"}
     assert statuses(a, book, point, in_app=True) == [(403, refused(2))] * gated
-    assert [status for status, _ in statuses(a, book, point, in_app=False)] == PAST_THE_GATE
-
-    app, people = make(ai_consent_version=2, ai_consent_required_on_web=True)
-    a, b = people["a"], people["b"]
-    HomeModels(app.state.platform_client, monkeypatch, reply=line(1, 2))
     assert statuses(a, book, point, in_app=False) == [(403, refused(2))] * gated
+    assert models.writes == 0
+    a.mark(book, [2])                                     # nothing new asked for
+    consent.set_consent_policy(required_version=2, required_on_web=False)
+    assert notes_gate.drain(notes_gate.worker(app, worker_dsn)) == 0
+    assert jobs_of(database, a.owner) == [("chapter_notes", "cancelled")]
+
     a.answer("granted", version=2, on_web=True)
     assert [status for status, _ in statuses(a, book, point, in_app=False)] == PAST_THE_GATE
     assert [status for status, _ in statuses(a, book, point, in_app=True)] == PAST_THE_GATE
+    a.mark(book, [2])
+    assert ("chapter_notes", "pending") in jobs_of(database, a.owner)
+
+    app, people = make(ai_consent_version=2, ai_consent_required_on_web=True)
+    b = people["b"]
     # A reader who never answered is asked on the web too, before the plan.
     book_b = b.shelve()
     assert statuses(b, book_b, b.point(book_b), in_app=False) == [(403, refused(2))] * gated

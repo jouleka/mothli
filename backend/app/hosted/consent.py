@@ -7,20 +7,24 @@ reader saw (``AI_CONSENT_VERSION``); a yes counts only for the version the serve
 a later one, so raising the version asks every reader again.
 
 Two rules decide what an answer allows, and both live here so the routes, the session, the
-background queues and the worker cannot disagree:
+background queues and the worker cannot disagree. A reader's answer is in one of four states:
+none (never answered), a current yes, a stale yes (a yes to a version older than the one asked
+for now: the text or the companies have changed since), or a no (``declined`` or ``withdrawn``).
 
 - ``refuses_mothli``, for a request to Mothli (the chats, the last scene, and every other route
-  behind the plan gate): a "no" (``declined`` or ``withdrawn``) is refused everywhere; no current
-  yes is refused for an app's request (a bearer session), and for the browser's only once
+  behind the plan gate): a no and a stale yes are refused on every client; no answer at all is
+  refused for an app's request (a bearer session), and for the browser's only once
   ``AI_CONSENT_REQUIRED_ON_WEB`` is on. Checked before the plan, so a reader without either is
   told about consent (403) before being asked to pay (402).
 - ``stops_background``, for work no request is waiting on (chapter notes, recollections, story
-  memory): a "no" stops it; no current yes stops it only once ``AI_CONSENT_REQUIRED_ON_WEB`` is on.
-  It never depends on which device turned the page, so whether notes exist is the same on every
-  device (consistency review C7).
+  memory): a no and a stale yes stop it; no answer stops it only once
+  ``AI_CONSENT_REQUIRED_ON_WEB`` is on. It never depends on which device turned the page, so
+  whether notes exist is the same on every device (consistency review C7).
 
-Until ``AI_CONSENT_REQUIRED_ON_WEB`` is on, nothing changes for a reader who has never answered
-on any device: the web goes on exactly as before this module existed.
+A stale yes is treated as a refusal everywhere, flag or not: the reader answered, for a list of
+companies that is no longer the list, and nothing of theirs may go to a company they were never
+asked about. Only a reader who has never answered anywhere is left as before while the web does
+not ask: until ``AI_CONSENT_REQUIRED_ON_WEB`` is on, nothing changes for them.
 """
 
 from __future__ import annotations
@@ -96,18 +100,20 @@ def is_current(answer: Answer, required_version: int) -> bool:
 def refuses_mothli(answer: Answer, *, required_version: int, bearer: bool,
                    required_on_web: bool) -> bool:
     """Whether a request to Mothli is refused for consent (the module's first rule)."""
-    if answer.decision in NO:
-        return True
     if is_current(answer, required_version):
         return False
+    if answer.decision is not None:                 # a no, or a stale yes
+        return True
     return bearer or required_on_web
 
 
 def stops_background(answer: Answer, *, required_version: int, required_on_web: bool) -> bool:
     """Whether Mothli's background work for this reader stops for consent (the second rule)."""
-    if answer.decision in NO:
+    if is_current(answer, required_version):
+        return False
+    if answer.decision is not None:                 # a no, or a stale yes
         return True
-    return required_on_web and not is_current(answer, required_version)
+    return required_on_web
 
 
 def refusal(required_version: int) -> HTTPException:

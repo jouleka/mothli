@@ -415,6 +415,46 @@ def test_once_the_web_asks_too_a_browser_reader_needs_a_yes_to_the_current_versi
         assert response.status_code == 402, path
 
 
+def test_a_yes_to_an_older_version_is_refused_on_the_web_even_before_the_web_asks(
+        signed_in, monkeypatch, answers) -> None:
+    """The version was raised (the text or the companies changed): a browser reader who said yes
+    to the old one has answered, for a list that is no longer the list, so their questions must
+    not go to the new one. Refused before the plan, with the version to ask about, whatever
+    AI_CONSENT_REQUIRED_ON_WEB says; a reader who never answered still goes on to the plan."""
+    client, reader = signed_in(ai_consent_version=2)
+    answers.answer = said("granted", 1)
+    asked = stand(monkeypatch, {"state": "paying", "why": None})
+    for method, path, body in requests_for():
+        response = client.request(method, path, json=body, headers={CSRF_HEADER: reader.csrf})
+        assert (response.status_code, response.json()) == (403, _consent_refusal(2)), path
+    assert asked == []
+    answers.answer = consent.NONE
+    stand(monkeypatch, NEW)
+    for method, path, body in requests_for():
+        response = client.request(method, path, json=body, headers={CSRF_HEADER: reader.csrf})
+        assert response.status_code == 402, path
+
+
+@pytest.mark.parametrize(("answer", "flag", "routes", "background"), [
+    # (answer, AI_CONSENT_REQUIRED_ON_WEB) -> (refused for the browser, for an app), background
+    (None, False, (False, True), False),
+    (None, True, (True, True), True),
+    (("granted", 2), False, (False, False), False),
+    (("granted", 2), True, (False, False), False),
+    (("granted", 1), False, (True, True), True),
+    (("granted", 1), True, (True, True), True),
+    (("declined", 2), False, (True, True), True),
+    (("withdrawn", 1), True, (True, True), True),
+])
+def test_the_two_rules_are_the_truth_table_of_adr_0047(answer, flag, routes, background) -> None:
+    """ADR 0047 part 7's table, cell by cell, with version 2 asked for now."""
+    held = said(*answer) if answer else consent.NONE
+    assert tuple(consent.refuses_mothli(held, required_version=2, bearer=bearer,
+                                        required_on_web=flag)
+                 for bearer in (False, True)) == routes
+    assert consent.stops_background(held, required_version=2, required_on_web=flag) == background
+
+
 def test_an_answer_that_cannot_be_read_serves_nothing(signed_in, monkeypatch, answers) -> None:
     """The break it catches: a database that cannot be reached letting a request past the
     consent check, or on to the plan."""
