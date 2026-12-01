@@ -143,6 +143,8 @@ export class ReaderSession {
     const { api, isApiFailure, store, outbox, lifecycle, timers, download: downloadBook, ui } = this.ports;
     const { state, engine, bookId } = this;
     let dead = false;
+    // Set when the server says this open's view belongs to an earlier reading pass (`retire`).
+    let retired = false;
     const owner = outbox.owner();
     ui.setReaderReady(false);
     ui.setFinishCandidate(null);
@@ -170,12 +172,12 @@ export class ReaderSession {
         ? point : previous);
     };
     const readReporter = new ReadFrontierReporter(async (anchor) => {
-      if (dead || pageContextDisabled || anchor.position_epoch !== state.epoch) return null;
+      if (dead || retired || pageContextDisabled || anchor.position_epoch !== state.epoch) return null;
       try {
         // The exact source endpoint deliberately rejects an anchor whose chapter has
         // not been admitted by /position yet. Its debounce is shorter than position's.
         await this.reporter?.flushAndWait();
-        if (dead || anchor.position_epoch !== state.epoch) return null;
+        if (dead || retired || anchor.position_epoch !== state.epoch) return null;
         const point = await api.readFrontier(bookId, anchor);
         publishFrontier(point);
         return point;
@@ -190,7 +192,7 @@ export class ReaderSession {
       // A page stayed on long enough to read is a reading day. Opening a book, turning pages
       // quickly, or saying chapters were read elsewhere is not.
       if (!dead && !skimmed) ui.readingDay();
-      if (dead || mapOff || !api.readPage || start.position_epoch !== state.epoch) return;
+      if (dead || retired || mapOff || !api.readPage || start.position_epoch !== state.epoch) return;
       try {
         const point = await api.readPage(bookId, start, end, skimmed);
         // The page now counts as read: its chapter is at least part read. The full map is asked
@@ -284,10 +286,27 @@ export class ReaderSession {
       },
     );
     this.preferenceSaver = preferenceSaver;
+    // A stale renderer belongs to the old pass (ADR 0031: a reset invalidates every delayed write
+    // from the prior pass). Once the server says the pass changed under this open, nothing of its
+    // view is reported, anchored, counted as read or kept for later, whatever the view does before
+    // the reopen tears it down: its relocations are dropped (`isDead`, by the web's engine and the
+    // mobile page alike), its reporters stop, and only then does the session take the new pass.
+    const retire = () => {
+      retired = true;
+      reporter.cancel();
+      if (this.reporter === reporter) this.reporter = null;
+      readReporter.dispose();
+      if (this.readReporter === readReporter) this.readReporter = null;
+      if (this.pagesRead === pagesRead) this.pagesRead = null;
+      this.anchors = null;
+      // Reopen from canonical position before permitting a new epoch, rather than relabeling its
+      // queued old-page reports.
+      ui.reopen();
+    };
     const putReport = async (
       cfi: string, offset: number, completedChapter: number, requestEpoch: number, again = true,
     ): Promise<Delivered> => {
-        if (outbox.owner() !== owner || requestEpoch !== state.epoch)
+        if (retired || outbox.owner() !== owner || requestEpoch !== state.epoch)
           return "conflict";
         const baseVersion = state.version;
         try {
@@ -353,12 +372,7 @@ export class ReaderSession {
             if (dead || outbox.owner() !== owner) return "conflict";
             const canonical = await api.position(bookId);
             if (!dead && outbox.owner() === owner) {
-              if (canonical.position_epoch !== requestEpoch) {
-                reporter.cancel();
-                // A stale renderer belongs to the old pass. Reopen from canonical position before
-                // permitting a new epoch, rather than relabeling its queued old-page reports.
-                ui.reopen();
-              }
+              if (canonical.position_epoch !== requestEpoch) retire();
               state.epoch = canonical.position_epoch;
               state.version = canonical.position_version ?? 0;
               ui.setPos(normalizePosition(canonical));
@@ -385,7 +399,7 @@ export class ReaderSession {
     );
     this.reporter = reporter;
     const retainPosition = (pending: Readonly<PendingPosition>) => {
-      if (outbox.owner() !== owner || pending.positionEpoch !== state.epoch) return;
+      if (retired || outbox.owner() !== owner || pending.positionEpoch !== state.epoch) return;
       outbox.queuePosition(bookId, `/api/books/${bookId}/position`, {
         cfi: pending.cfi,
         offset: pending.offset,
@@ -414,10 +428,7 @@ export class ReaderSession {
       ])
         .then(([fresh, readerMarks, freshManifest]) => {
           if (dead || outbox.owner() !== owner) return;
-          if (fresh.position_epoch !== state.epoch) {
-            reporter.cancel();
-            ui.reopen();
-          }
+          if (fresh.position_epoch !== state.epoch) retire();
           state.epoch = fresh.position_epoch;
           state.version =
             fresh.position_version ?? state.version;
@@ -520,11 +531,11 @@ export class ReaderSession {
         const live = await engine.open(opened, file, modules, {
           bookId,
           manifest: m,
-          isDead: () => dead,
+          isDead: () => dead || retired,
           pagesRead,
           readReporter,
           setAnchors: (anchors) => { this.anchors = anchors; },
-          report: (cfi, offset, completedChapter) => this.report(cfi, offset, completedChapter),
+          report: (cfi, offset, completedChapter) => { if (!retired) this.report(cfi, offset, completedChapter); },
           owner: () => outbox.owner(),
         }, loadedPreferences, (stage) => { this.stage = stage; });
         if (!live) return;

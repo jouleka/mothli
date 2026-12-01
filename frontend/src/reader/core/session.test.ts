@@ -37,6 +37,7 @@ let log: string[];
 let server: { bookmark: number; epoch: number; version: number; frontier: boolean; map: number[]; skipped: { atoms: number[]; chapters: string } | null;
   frontierEpoch?: number };
 let owner: string;
+let lifecycle: { pageHide?: () => void; offlineSync?: (detail: { bookId?: string; failed?: boolean } | undefined) => void };
 let uiCalls: Record<string, unknown[]>;
 let holds: Map<string, Deferred<void>>;
 let failures: Map<string, unknown>;
@@ -135,6 +136,8 @@ function fakeEngine(): ReaderEngine {
 /** What the real engine does on an admitted relocation (engine.ts), with a page's anchors (or,
  * `anchors: false`, a relocation without a range: only the position is reported). */
 function relocate(atom: number, { offset = atom * 1000, words = 400, anchors: withAnchors = true } = {}) {
+  // Both pages drop a relocation once the open is dead (engine.ts; host/bridgedPage.ts).
+  if (reporting.isDead()) return;
   reporting.pagesRead.leave();
   if (!withAnchors) {
     reporting.report(`epubcfi(/6/${2 * atom + 4}!/4/2/1:0)`, offset, atom);
@@ -154,7 +157,12 @@ async function openSession(ports: Partial<SessionPorts> = {}, { hosted = false, 
   session = new ReaderSession({
     api: fakeApi(), isApiFailure, store: recordingStore(),
     outbox: { owner: () => owner, queuePosition: (_book, url, body) => log.push(`outbox.queue ${url} ${JSON.stringify(body)}`), flush: async () => { log.push("outbox.flush"); } },
-    lifecycle: { onPageHide: () => () => {}, onOnline: () => () => {}, onOfflineSync: () => () => {}, onUncaughtError: () => () => {} },
+    lifecycle: {
+      onPageHide: (listener) => { lifecycle.pageHide = listener; return () => {}; },
+      onOnline: () => () => {},
+      onOfflineSync: (listener) => { lifecycle.offlineSync = listener; return () => {}; },
+      onUncaughtError: () => () => {},
+    },
     timers: { setTimeout: (callback, ms) => setTimeout(callback, ms), clearTimeout: (handle) => clearTimeout(handle as never) },
     download: async () => { log.push("download"); return new Blob(["epub"]); },
     ui: recordingUi(),
@@ -172,6 +180,7 @@ beforeEach(() => {
   log = [];
   server = { bookmark: 1, epoch: 0, version: 3, frontier: true, map: [1, 0, 0], skipped: null };
   owner = "local";
+  lifecycle = {};
   uiCalls = {};
   holds = new Map();
   failures = new Map();
@@ -642,22 +651,22 @@ describe("one session per book", () => {
 // decide. These tests pin today's behaviour so that a fix has one obvious place to change: each
 // asserts the bug, and must be inverted by the change that fixes it.
 describe("KNOWN BUGS at 1624976 (pinned, not fixed)", () => {
-  // The most serious: after "read it fresh" on another device, the old view's page can claim a
+  // FIXED (bug 1): after "read it fresh" on another device, the old view's page could claim a
   // chapter complete in the new pass (the reviewer reproduced `completed_chapter: 1,
-  // position_epoch: 1` reaching the server). Fix: stamp the pass when the relocation is admitted,
-  // or freeze reporting until the reopen.
-  test("BUG 1: after a 409 from a new pass, the old view's next page is reported under the new pass", async () => {
+  // position_epoch: 1` reaching the server). The session now retires the open before it takes the
+  // new pass; "a pass changed under the open view" below covers every interleaving.
+  test("BUG 1 (fixed): after a 409 from a new pass, the old view's next page is not reported", async () => {
     await openSession();
     failures.set("PUT position", new Failure("old pass", 409));
     server.epoch = 1;
     relocate(1, { anchors: false });
     await vi.advanceTimersByTimeAsync(700);
     expect(log).toContain("ui.reopen");
-    // The old view is still live until the reopen is committed; a relocation there is reported.
+    // The old view is still live until the reopen is committed; a relocation there reports nothing.
+    log.length = 0;
     relocate(1, { anchors: false });
     await vi.advanceTimersByTimeAsync(700);
-    expect(log.filter((entry) => entry.startsWith("PUT position")).at(-1))
-      .toBe("PUT position {\"cfi\":\"epubcfi(/6/6!/4/2/1:0)\",\"offset\":1000,\"completed\":1,\"epoch\":1,\"base\":3}");
+    expect(log.filter((entry) => entry.startsWith("PUT position"))).toEqual([]);
   });
 
   // Fix: cancel the pending position only once the server has said yes, or retain it on failure.
@@ -714,5 +723,113 @@ describe("opening and closing", () => {
     expect(log.filter((entry) => entry.startsWith("PUT position"))).toEqual([]);
     await vi.advanceTimersByTimeAsync(300);
     expect(log.filter((entry) => entry.startsWith("PUT position"))).toHaveLength(1);
+  });
+});
+
+// Bug 1, every way the old view could still reach the server once the pass changed under it: the
+// 409 path and the offline-sync path (another device started over), the turn that races the
+// handling, writes already queued, the barrier, Finish book and the page going away. Whatever the
+// view does before the reopen tears it down, nothing of it is sent or kept.
+describe("a pass changed under the open view", () => {
+  /** Everything of the old view that could reach the server or the device's outbox. */
+  const sent = () => log.filter((entry) => /^(PUT (position|read-frontier|read-page)|outbox\.queue)/.test(entry));
+  async function passChangesBy409() {
+    failures.set("PUT position", new Failure("old pass", 409));
+    server.epoch = 1;
+    relocate(1, { anchors: false, offset: 1100 });
+    await vi.advanceTimersByTimeAsync(700);
+    expect(log).toContain("ui.reopen");
+    expect(session.state.epoch).toBe(1);
+    log.length = 0;
+  }
+
+  test("a page turned, read and asked about before the reopen sends nothing", async () => {
+    await openSession();
+    await passChangesBy409();
+    relocate(2, { words: 20 });               // a turn in the gap, with anchors
+    await vi.advanceTimersByTimeAsync(2000);  // its debounces, and long enough to have been read
+    session.finishBook({ cfi: "epubcfi(/6/8!/4/2/1:0)", offset: 3000 }, 3);
+    await expect(session.prepareReadContext()).resolves.toMatchObject({ position_epoch: 1 });
+    await vi.advanceTimersByTimeAsync(2000);
+    close();                                  // the reopen tears the view down
+    close = () => {};
+    await vi.advanceTimersByTimeAsync(0);
+    expect(sent()).toEqual([]);
+  });
+
+  test("nothing a page hands the session directly is sent either", async () => {
+    await openSession();
+    await passChangesBy409();
+    expect(reporting.isDead()).toBe(true);
+    const page = anchor(3, "a page of the old view", 1);
+    reporting.report("epubcfi(/6/8!/4/2/1:0)", 2000, 2);
+    reporting.readReporter.schedule(page);
+    reporting.pagesRead.show(page, page, 20);
+    reporting.setAnchors(() => page);
+    await vi.advanceTimersByTimeAsync(2000);
+    reporting.pagesRead.leave();
+    await vi.advanceTimersByTimeAsync(0);
+    expect(sent()).toEqual([]);
+  });
+
+  test("a turn while the 409 is being handled is not sent under the new pass", async () => {
+    await openSession();
+    failures.set("PUT position", new Failure("old pass", 409));
+    server.epoch = 1;
+    const canonical = deferred<void>();
+    holds.set("GET position", canonical);
+    relocate(1, { anchors: false, offset: 1100 });
+    await vi.advanceTimersByTimeAsync(700);    // the PUT is refused; the canonical position is held
+    relocate(2, { offset: 2000 });              // the reader turns meanwhile
+    await vi.advanceTimersByTimeAsync(100);
+    canonical.resolve();
+    await vi.advanceTimersByTimeAsync(3000);
+    close();
+    close = () => {};
+    await vi.advanceTimersByTimeAsync(0);
+    expect(sent().filter((entry) => entry.includes("\"epoch\":1") || !entry.startsWith("PUT position"))).toEqual([]);
+    expect(log.filter((entry) => entry.startsWith("PUT position")).map((entry) => JSON.parse(entry.slice(13)).epoch))
+      .toEqual([0]);
+  });
+
+  test("another device's Start over, heard from the outbox, retires the view and its queued writes", async () => {
+    await openSession();
+    relocate(1, { offset: 1100 });             // its anchor and position are queued
+    server.epoch = 1;
+    lifecycle.offlineSync?.({ bookId: "b", failed: true });
+    await vi.advanceTimersByTimeAsync(0);
+    expect(log).toContain("ui.reopen");
+    expect(session.state.epoch).toBe(1);
+    log.length = 0;
+    await vi.advanceTimersByTimeAsync(2000);   // the queued anchor and position come due
+    relocate(2);
+    await session.prepareReadContext();
+    lifecycle.pageHide?.();
+    close();
+    close = () => {};
+    await vi.advanceTimersByTimeAsync(0);
+    expect(sent()).toEqual([]);
+  });
+
+  test("the page going away before the reopen keeps nothing of the old view (pagehide)", async () => {
+    await openSession();
+    await passChangesBy409();
+    relocate(2, { anchors: false });
+    lifecycle.pageHide?.();
+    await vi.advanceTimersByTimeAsync(2000);
+    expect(sent()).toEqual([]);
+  });
+
+  test("a 409 in the same pass still resends the page, once, and keeps the view", async () => {
+    await openSession();
+    failures.set("PUT position", new Failure("version is ahead", 409));
+    server.version = 9;
+    relocate(1, { anchors: false, offset: 1300 });
+    await vi.advanceTimersByTimeAsync(700);
+    expect(log).not.toContain("ui.reopen");
+    expect(reporting.isDead()).toBe(false);
+    relocate(2, { anchors: false });
+    await vi.advanceTimersByTimeAsync(700);
+    expect(log.filter((entry) => entry.startsWith("PUT position"))).toHaveLength(3);
   });
 });

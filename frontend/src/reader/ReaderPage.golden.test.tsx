@@ -489,6 +489,10 @@ function select(section: number, pageIndex: number, from: number, to: number) {
 // Scenarios
 
 type Scenario = { name: string; run: () => Promise<void> };
+/** "Start over" on another device: what the server's reset does (ADR 0031). */
+function anotherDeviceStartsOver() {
+  server.epoch += 1; server.version += 1; server.bookmark = 0; server.cfi = null; server.frontier = null;
+}
 const scenarios: Scenario[] = [
   {
     name: "open at a saved position, read on and leave",
@@ -961,6 +965,53 @@ const scenarios: Scenario[] = [
       await turn("next", 2, 2000);
       await wait(1000);
       checkpoint("reading without chat");
+    },
+  },
+  {
+    // Bug 1 at 1624976 (core review S5): the old view, still mounted until React commits the
+    // reopen, turned a page that was then reported under the new pass, and kept on pagehide.
+    name: "a 409 from a new pass, and the old view turns and the page goes away before the reopen",
+    run: async () => {
+      await open();
+      anotherDeviceStartsOver();
+      await act(async () => {
+        void view().next();
+        for (let round = 0; round < 10; round += 1) await vi.advanceTimersByTimeAsync(100);
+        record("the pass changed; the old view is still mounted");
+        await view().next();
+        window.dispatchEvent(new Event("pagehide"));
+        await vi.advanceTimersByTimeAsync(2000);
+      });
+      await wait(1000);
+      await wait(6000);
+      checkpoint("reopened in the new pass");
+    },
+  },
+  {
+    // Bug 1's neighbour: the outbox keeps an offline page of pass 0; another device starts over;
+    // back online, the outbox replays it (stamped with its own pass, so the server refuses it) and
+    // the reader learns of the new pass from that sync, while the old view turns once more.
+    name: "offline, another device starts over, and the outbox replays the old pass's page",
+    run: async () => {
+      await open();
+      server.online = false;
+      setOnline(false);
+      await turn("next");
+      await wait(1000);
+      anotherDeviceStartsOver();
+      server.online = true;
+      setOnline(true);
+      await act(async () => {
+        window.dispatchEvent(new Event("online"));
+        for (let round = 0; round < 20; round += 1) await vi.advanceTimersByTimeAsync(0);
+        record("synced; the old view is still mounted");
+        await view().next();
+        window.dispatchEvent(new Event("pagehide"));
+        await vi.advanceTimersByTimeAsync(2000);
+      });
+      await wait(1000);
+      await wait(6000);
+      checkpoint("reopened in the new pass");
     },
   },
 ];

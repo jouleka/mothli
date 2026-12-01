@@ -204,10 +204,13 @@ bridge protocol of `reader-webview.md` section 3.
 These are pinned in `session.test.ts` under "KNOWN BUGS at 1624976". Each test asserts today's
 behaviour; the fix inverts it.
 
-1. **A 409 from a new reading pass sets the new pass before the old view is torn down.** The old
-   view's next page is then reported under the new pass. The reviewer reproduced
-   `completed_chapter: 1, position_epoch: 1` reaching the server. This is the most serious of the
-   three.
+1. **Fixed: a 409 from a new reading pass set the new pass before the old view was torn down.** The
+   old view's next page was then reported under the new pass (the reviewer reproduced
+   `completed_chapter: 1, position_epoch: 1` reaching the server). Now the session retires the open
+   first (`retire` in `session.ts`): its relocations are dropped, its reporters stop and its anchors
+   are forgotten before the new pass is taken, on the 409 path and on the offline-sync path alike.
+   Host-side, so the mobile session has it too. Tests: "a pass changed under the open view" in
+   `session.test.ts`, and two golden scenarios that drive the interleaving through `ReaderPage`.
 2. **Start over cancels the pending position before the reset.** If the reset fails, that page is
    lost.
 3. **Local-mode marks call `crypto.randomUUID` with no fallback.** Saving fails in an insecure

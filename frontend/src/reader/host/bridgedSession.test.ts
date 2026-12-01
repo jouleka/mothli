@@ -11,7 +11,7 @@ import { DEFAULT_READER_PREFERENCES } from "../readerPreferenceState";
 import { applyRelocation, type PageAnchors } from "../core/applyRelocation";
 import type { PageReporting } from "../core/engine";
 import type { ReaderPagePort } from "../core/pagePort";
-import type { KeyValueStore, ReaderApi, ReaderUi } from "../core/ports";
+import type { ApiFailure, KeyValueStore, ReaderApi, ReaderUi } from "../core/ports";
 import { ReaderSession, type ReadingState, type SessionPorts } from "../core/session";
 import { createBridgedReaderSession, hostedBookFile } from "./bridgedPage";
 import { ReaderHostClient } from "./client";
@@ -59,6 +59,9 @@ const deferred = (): Deferred => { let resolve!: () => void; const promise = new
 let log: string[];
 let holds: Map<string, Deferred>;
 let server: { bookmark: number; epoch: number; version: number };
+/** Set to refuse the next position PUT with a 409 from a pass another device started. */
+let anotherPassNext = false;
+class Conflict extends Error { readonly status = 409; }
 
 async function answer<T>(call: string, value: () => T): Promise<T> {
   log.push(call);
@@ -82,6 +85,11 @@ function fakeApi(): ReaderApi {
     deleteReaderMark: () => { throw new Error("not used"); },
     putPosition: (_id, cfi, offset, completed, epoch, base) =>
       answer(`PUT position ${JSON.stringify({ cfi, offset, completed, epoch, base })}`, () => {
+        if (anotherPassNext) {
+          anotherPassNext = false;
+          server.epoch += 1; server.version += 1; server.bookmark = 0;
+          throw new Conflict("the reading pass changed");
+        }
         server.version += 1;
         server.bookmark = Math.max(server.bookmark, completed);
         return { bookmark: server.bookmark, position_epoch: server.epoch, position_version: server.version } as PutPosition;
@@ -101,7 +109,7 @@ function fakeApi(): ReaderApi {
 }
 const store = (): KeyValueStore => { const kept = new Map<string, string>(); return { getItem: (k) => kept.get(k) ?? null, setItem: (k, v) => { kept.set(k, v); }, removeItem: (k) => { kept.delete(k); } }; };
 const quietUi = () => new Proxy({} as ReaderUi, { get: () => () => {} });
-function ports(): SessionPorts {
+function ports(over: Partial<SessionPorts> = {}): SessionPorts {
   return {
     api: fakeApi(), isApiFailure: (_reason): _reason is never => false, store: store(),
     outbox: { owner: () => "local", queuePosition: () => {}, flush: async () => {} },
@@ -109,6 +117,7 @@ function ports(): SessionPorts {
     timers: { setTimeout: (callback, ms) => setTimeout(callback, ms), clearTimeout: (handle) => clearTimeout(handle as never) },
     download: async () => hostedBookFile({ url: "https://reader.mothli.invalid/book/AAAAAAAAAAAAAAAAAAAAAA", size: 1000, name: "book.epub" }),
     ui: quietUi(),
+    ...over,
   };
 }
 
@@ -146,7 +155,7 @@ function inProcess(): Driver {
 
 /** Mobile: the page is a `PageChannel` (the host page's bridge) with a scripted engine; native is
  * the client, `BridgedPage` and the same session. Messages cross asynchronously, as in a WebView. */
-function bridged(): Driver {
+function bridged(over: Partial<SessionPorts> = {}): Driver {
   const commands: string[] = [];
   let page = 0;
   const pageState: PageState & { finished: number; mapped: boolean } = { epoch: 0, paused: false, finished: 0, mapped: false };
@@ -201,7 +210,7 @@ function bridged(): Driver {
     features: { groupBy: true, segmenter: true, privateFields: true, containerQueries: true, highlightApi: true, caretFromPoint: true },
   });
   channel.start(handler);
-  const { session } = createBridgedReaderSession(ports(), "b", { ...DEFAULT_READER_PREFERENCES }, client);
+  const { session } = createBridgedReaderSession(ports(over), "b", { ...DEFAULT_READER_PREFERENCES }, client);
   return {
     session, commands,
     turn: () => client.command("turn", { direction: "next" }).then(() => undefined),
@@ -215,6 +224,7 @@ beforeEach(() => {
   log = [];
   holds = new Map();
   server = { bookmark: 0, epoch: 0, version: 1 };
+  anotherPassNext = false;
 });
 afterEach(() => {
   close?.();
@@ -345,5 +355,33 @@ describe("the reading state is mirrored to the page (3.2)", () => {
     await turn(driver);
     await vi.advanceTimersByTimeAsync(2000);
     expect(log.filter((entry) => entry.startsWith("PUT position")).at(-1)).toContain('"epoch":1');
+  });
+});
+
+// Bug 1 at 1624976, fixed host-side (core/session.ts, `retire`): the page learns the new pass at
+// once (`setReadingState`) and goes on stamping its anchors with it, so only the session can keep
+// the old view's pages from being reported under the new pass.
+describe("a pass changed under the open page, across the bridge", () => {
+  test("after a 409 from a new pass, nothing the old page still sends is reported or read", async () => {
+    const driver = bridged({ isApiFailure: (reason: unknown): reason is ApiFailure => reason instanceof Conflict });
+    await open(driver);
+    await turn(driver);
+    await vi.advanceTimersByTimeAsync(2000);
+    anotherPassNext = true;
+    await turn(driver);
+    await vi.advanceTimersByTimeAsync(800); // its position is refused; the session learns pass 1
+    expect(driver.session.state.epoch).toBe(1);
+    expect(driver.commands.some((entry) => entry.startsWith("setReadingState") && entry.includes('"epoch":1'))).toBe(true);
+    const from = log.length;
+    for (let i = 0; i < 2; i += 1) {   // the page, not yet torn down, turns on, under its new stamp
+      await turn(driver);
+      await vi.advanceTimersByTimeAsync(2000);
+    }
+    const asked = driver.session.prepareReadContext();
+    await vi.advanceTimersByTimeAsync(3000); // the barrier's round trips across the bridge
+    await asked;
+    close?.(); close = null;
+    await vi.advanceTimersByTimeAsync(1000);
+    expect(log.slice(from).filter((entry) => /^PUT (position|read-frontier|read-page)/.test(entry))).toEqual([]);
   });
 });
