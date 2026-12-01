@@ -1,6 +1,7 @@
 /** The backend client (ADR 0007 D-A11 routes). The client NEVER computes the spoiler frontier —
  * it reports (cfi, offset) and renders whatever the clamped server routes return. */
 
+import { randomUuid } from "./reader/uuid";
 import {
   acknowledgePosition,
   activeOfflineOwner,
@@ -399,7 +400,7 @@ function offlineFailure(error: unknown): boolean {
 function optimisticBase(anchor: ReaderMarkAnchor) {
   const timestamp = new Date().toISOString();
   return {
-    id: `offline-${crypto.randomUUID()}`,
+    id: `offline-${randomUuid()}`,
     anchor,
     version: 1,
     created_at: timestamp,

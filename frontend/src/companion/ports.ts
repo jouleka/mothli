@@ -40,7 +40,7 @@ export interface Clock {
   now(): number;
 }
 
-/** A fresh unique id for an exchange on screen (the web: `crypto.randomUUID()`). */
+/** A fresh unique id for an exchange on screen (the web: `randomUuid()` in `reader/uuid.ts`). */
 export interface Ids {
   uuid(): string;
 }

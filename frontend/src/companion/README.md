@@ -21,7 +21,7 @@ type-checks with `tsconfig.companion.json` (ES2022 only, no DOM or Node types), 
 | `KeyValueStore` | `getItem`, `setItem`, `removeItem`; synchronous; any may throw | `localStorage` (`web.ts`) |
 | `dropLegacyConversations` (optional, on `BookChatPorts`) | run as each new book session is created, before its draft is read | drops whole conversations older web versions kept in `localStorage`; a host that never had them leaves it out |
 | `Clock` | `now()` in ms | `Date.now()` |
-| `Ids` | `uuid()` for an exchange on screen | `crypto.randomUUID()` |
+| `Ids` | `uuid()` for an exchange on screen | `randomUuid()` (`reader/uuid.ts`: `crypto.randomUUID()` where there is one) |
 | `Owner` | who is signed in on this device, asked each time | `activeOfflineOwner()` |
 | `IsApiFailure` | tells a server failure (`status`, `code`, `message`) from any other error | `instanceof ApiError` (`ui/companionPause.ts`) |
 | `PrepareReadContext` | the reader's pre-question barrier: resolves the read frontier, `null` when the read map is off, or throws | `ReaderPage`'s `prepareReadContext`; mobile `readerSession.prepareReadContext` (reader-webview.md 3.5) |

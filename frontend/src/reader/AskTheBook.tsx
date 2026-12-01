@@ -41,6 +41,7 @@ import { keepTabFocusInside } from "./focusTrap";
 import type { ReaderSelection } from "./ReaderMarksPanel";
 import { useCycle } from "../ui/useCycle";
 import { CountAsRead } from "./CountAsRead";
+import { randomUuid } from "./uuid";
 import { untilNotesReady } from "./closeoutWait";
 import { PanelResizeHandle } from "./PanelResize";
 import "./mothli-conversation.css";
@@ -528,7 +529,7 @@ export function AskTheBook({
         session.update({
           exchanges: [
             ...session.getSnapshot().exchanges,
-            { id: crypto.randomUUID(), question: seed.label, answer: result, fromMothli: true, at: Date.now() },
+            { id: randomUuid(), question: seed.label, answer: result, fromMothli: true, at: Date.now() },
           ].slice(-EXCHANGE_CAP),
         });
       })
