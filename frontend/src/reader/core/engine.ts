@@ -175,12 +175,24 @@ export function selectionOf(doc: Document): Selection | null {
   return Document.prototype.getSelection.call(doc);
 }
 
-/** Whether the paginator is showing one of a section's two blank padding pages (paginated layout
- * only; a scrolled layout has none). */
-export function isBlankPage(renderer: { page?: number; pages?: number; scrolled?: boolean }): boolean {
+/** The page the paginator shows and its page count, when they are known: whole numbers. foliate
+ * computes them from its size (`page` = floor(middle / size), `pages` = round(viewSize / size),
+ * paginator.js:810-815); before it has one (just after the page reloads, or laid out at zero size)
+ * they are NaN or Infinity, which pass `typeof`, become `null` in JSON and fail the protocol's
+ * schema (reader-view device re-run, Android, after a page kill). Not known, then: no geometry, not
+ * a blank page, and the offset of the page's chapter start (what NaN gave `pageReport` before). */
+export function shownGeometry(renderer: { page?: number; pages?: number }): { page: number; pages: number } | null {
   const { page, pages } = renderer;
-  if (renderer.scrolled || typeof page !== "number" || typeof pages !== "number" || pages < 3) return false;
-  return page <= 0 || page >= pages - 1;
+  return Number.isSafeInteger(page) && Number.isSafeInteger(pages) && page! >= 0 && pages! >= 1
+    ? { page: page!, pages: pages! } : null;
+}
+
+/** Whether the paginator is showing one of a section's two blank padding pages (paginated layout
+ * only; a scrolled layout has none; not when the geometry is not known). */
+export function isBlankPage(renderer: { page?: number; pages?: number; scrolled?: boolean }): boolean {
+  const shown = shownGeometry(renderer);
+  if (renderer.scrolled || !shown || shown.pages < 3) return false;
+  return shown.page <= 0 || shown.page >= shown.pages - 1;
 }
 
 /** The contents entry that opens exactly the piece at ``atom`` (0-based), if there is one. */
@@ -376,12 +388,11 @@ export class ReaderEngine {
         time?: { section?: number };
       };
       const idx = d.section?.current;
-      const { page: shownPage, pages: shownPages } = view.renderer;
+      const shown = shownGeometry(view.renderer);
       const relocation: Relocation = {
         cfi: d.cfi ?? null,
         section: idx ?? null,
-        geometry: idx != null && typeof shownPage === "number" && typeof shownPages === "number"
-          ? { section: idx, page: shownPage, pages: shownPages } : null,
+        geometry: idx != null && shown ? { section: idx, ...shown } : null,
         blank: false,
         admitted: null,
       };
@@ -426,7 +437,7 @@ export class ReaderEngine {
           words: readRange.toString().split(/\s+/u).filter(Boolean).length,
         };
       }
-      const { finalOffset, offset } = pageReport(m.atoms, m.mode, atom, shownPage ?? 1, shownPages ?? 1);
+      const { finalOffset, offset } = pageReport(m.atoms, m.mode, atom, shown?.page ?? 1, shown?.pages ?? 1);
       relocation.admitted = {
         atom,
         currentAnchor: { cfi: d.cfi, atom: atom + 1 },
