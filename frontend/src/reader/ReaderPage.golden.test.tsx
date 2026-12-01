@@ -1014,6 +1014,29 @@ const scenarios: Scenario[] = [
       checkpoint("reopened in the new pass");
     },
   },
+  {
+    // Bug 2 at 1624976 (core review S5): Start over set the unsent page aside before the reset, and
+    // a reset the server refused lost it.
+    name: "start over whose reset the server refuses keeps the last page",
+    run: async () => {
+      await open();
+      await turn("next");
+      server.overrides.push((method, path) => (method === "POST" && path.endsWith("/position/reset")
+        ? json({ detail: "the server is busy" }, 503) : undefined));
+      fireEvent.click(screen.getByLabelText("Reading settings"));
+      fireEvent.click(screen.getByRole("button", { name: "Start over" }));
+      await settle();
+      fireEvent.click(screen.getByRole("button", { name: "start again" }));
+      await settle();
+      checkpoint("refused");
+      await wait(1000);
+      checkpoint("the page is saved all the same");
+      fireEvent.click(screen.getByRole("button", { name: "keep my place" }));
+      await turn("next");
+      await wait(1000);
+      checkpoint("reading on in the same pass");
+    },
+  },
 ];
 
 // ---------------------------------------------------------------------------------------------

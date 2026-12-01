@@ -669,15 +669,18 @@ describe("KNOWN BUGS at 1624976 (pinned, not fixed)", () => {
     expect(log.filter((entry) => entry.startsWith("PUT position"))).toEqual([]);
   });
 
-  // Fix: cancel the pending position only once the server has said yes, or retain it on failure.
-  test("BUG 2: Start over whose reset fails loses the last unsent page", async () => {
+  // FIXED (bug 2): the pending position is still set aside before the reset (nothing of the old
+  // pass may race it), but a reset the server refuses hands it back. "a reset the server refuses"
+  // below covers the rest.
+  test("BUG 2 (fixed): Start over whose reset fails keeps the last unsent page", async () => {
     await openSession();
     relocate(1, { anchors: false });
     failures.set("POST reset", new Failure("server error", 500));
     await expect(session.startNewPass(false, { onReset: () => {}, forgetWelcomeBack: () => {}, onStarted: () => {} }))
       .rejects.toThrow("server error");
     await vi.advanceTimersByTimeAsync(5000);
-    expect(log.filter((entry) => entry.startsWith("PUT position"))).toEqual([]);
+    expect(log.filter((entry) => entry.startsWith("PUT position")))
+      .toEqual(["PUT position {\"cfi\":\"epubcfi(/6/6!/4/2/1:0)\",\"offset\":1000,\"completed\":1,\"epoch\":0,\"base\":3}"]);
   });
 
   // Fix: give readerMarks.ts the fallback positionClient.ts has.
@@ -831,5 +834,78 @@ describe("a pass changed under the open view", () => {
     relocate(2, { anchors: false });
     await vi.advanceTimersByTimeAsync(700);
     expect(log.filter((entry) => entry.startsWith("PUT position"))).toHaveLength(3);
+  });
+});
+
+// Bug 2: a reset the server refuses leaves the reader exactly where they were, nothing lost; a
+// reset it accepts discards the old pass's unsent work, as it always did.
+describe("a reset the server refuses", () => {
+  const hooks = () => ({ onReset: () => log.push("hook.onReset"), forgetWelcomeBack: () => log.push("hook.forget"), onStarted: () => log.push("hook.started") });
+  const positions = () => log.filter((entry) => entry.startsWith("PUT position")).map((entry) => JSON.parse(entry.slice(13)));
+
+  test("changes nothing: same pass, same guard, the page still sent, no screen reset", async () => {
+    await openSession();
+    relocate(1, { anchors: false });
+    session.state.paused = true; // the Start over note is open
+    const before = { ...session.state };
+    log.length = 0;
+    failures.set("POST reset", new Failure("server error", 500));
+    await expect(session.startNewPass(true, hooks())).rejects.toThrow("server error");
+    expect(log.filter((entry) => entry.startsWith("hook."))).toEqual([]);
+    expect(session.state).toMatchObject({ epoch: before.epoch, version: before.version, lastAtom: before.lastAtom, maxAtom: before.maxAtom, paused: true });
+    expect(log.filter((entry) => entry.startsWith("ui.setSyncState"))).toEqual(["ui.setSyncState \"idle\"", "ui.setSyncState \"pending\""]);
+    await vi.advanceTimersByTimeAsync(700);
+    expect(positions()).toMatchObject([{ offset: 1000, completed: 1, epoch: 0 }]);
+  });
+
+  test("keeps a Finish book affirmation set aside, and sends it before the newer page", async () => {
+    await openSession();
+    const held = deferred<void>();
+    holds.set("PUT position", held);           // the affirmation is in flight
+    session.finishBook({ cfi: "epubcfi(/6/8!/4/2/1:0)", offset: 3000 }, 3);
+    await vi.advanceTimersByTimeAsync(0);
+    relocate(2, { anchors: false });
+    failures.set("POST reset", new Failure("server error", 500));
+    await expect(session.startNewPass(false, hooks())).rejects.toThrow("server error");
+    failures.set("PUT position", new Failure("network", 503));
+    held.resolve();                             // and fails, set aside
+    await vi.advanceTimersByTimeAsync(1000);
+    expect(positions().map((sent) => sent.completed)).toEqual([3, 3, 2]); // held, resent, then the page
+  });
+
+  test("resends a write that failed while it was set aside, and not one the server answered", async () => {
+    await openSession();
+    const held = deferred<void>();
+    holds.set("PUT position", held);
+    relocate(1, { anchors: false });
+    await vi.advanceTimersByTimeAsync(700);    // in flight
+    failures.set("POST reset", new Failure("server error", 500));
+    const refused = expect(session.startNewPass(false, hooks())).rejects.toThrow("server error");
+    failures.set("PUT position", new Failure("network", 503));
+    held.resolve();                             // the write in flight fails meanwhile
+    await refused;
+    await vi.advanceTimersByTimeAsync(1000);
+    expect(positions().map((sent) => sent.offset)).toEqual([1000, 1000]);
+
+    log.length = 0;
+    const answered = deferred<void>();
+    holds.set("PUT position", answered);
+    relocate(2, { anchors: false });
+    await vi.advanceTimersByTimeAsync(700);
+    failures.set("POST reset", new Failure("server error", 500));
+    const refusedAgain = expect(session.startNewPass(false, hooks())).rejects.toThrow("server error");
+    answered.resolve();                         // this time the server answers it
+    await refusedAgain;
+    await vi.advanceTimersByTimeAsync(1000);
+    expect(positions().map((sent) => sent.offset)).toEqual([2000]);
+  });
+
+  test("a reset the server accepts still discards the old pass's unsent page", async () => {
+    await openSession();
+    relocate(1, { anchors: false });
+    await session.startNewPass(false, hooks());
+    await vi.advanceTimersByTimeAsync(2000);
+    expect(positions()).toEqual([]);
+    expect(log).toContain("hook.started");
   });
 });

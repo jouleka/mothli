@@ -748,10 +748,20 @@ export class ReaderSession {
   ): Promise<void> {
     const { api, ui, store, outbox } = this.ports;
     const { state, bookId } = this;
-    this.reporter?.cancel();
-    const reset = fresh
-      ? await api.resetPosition(bookId, state.epoch, true)
-      : await api.resetPosition(bookId, state.epoch);
+    // Nothing of the old pass may race the reset (a PUT it refuses would reopen the book), so the
+    // pending position is set aside first; a reset the server refuses changes nothing, so the
+    // reader then has it back, exactly where they were (ADR 0031: failures are retained).
+    const reporter = this.reporter;
+    const setAside = reporter?.cancel();
+    let reset: Awaited<ReturnType<typeof api.resetPosition>>;
+    try {
+      reset = fresh
+        ? await api.resetPosition(bookId, state.epoch, true)
+        : await api.resetPosition(bookId, state.epoch);
+    } catch (error) {
+      if (reporter && setAside && this.reporter === reporter) reporter.restore(setAside);
+      throw error;
+    }
     hooks.onReset();
     state.epoch = reset.position_epoch;
     // "Read it fresh" empties the read map, "read again" keeps it: until the server says which,

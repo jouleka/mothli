@@ -211,7 +211,11 @@ behaviour; the fix inverts it.
    are forgotten before the new pass is taken, on the 409 path and on the offline-sync path alike.
    Host-side, so the mobile session has it too. Tests: "a pass changed under the open view" in
    `session.test.ts`, and two golden scenarios that drive the interleaving through `ReaderPage`.
-2. **Start over cancels the pending position before the reset.** If the reset fails, that page is
-   lost.
+2. **Fixed: Start over cancelled the pending position before the reset, so a refused reset lost
+   that page.** The position is still set aside first (nothing of the old pass may race the reset),
+   but `PositionReporter.cancel` now returns what it set aside and `restore` hands it back when the
+   server refuses: the Finish book affirmation, the newest page, and a write that was in flight if
+   it failed (decided when it settles). Host-side (`reporter.ts`, `session.ts`). Tests: "a reset
+   the server refuses" in `session.test.ts`, and a golden scenario.
 3. **Local-mode marks call `crypto.randomUUID` with no fallback.** Saving fails in an insecure
    context.
