@@ -231,6 +231,10 @@ provisional range ends further on (`â€¦/4/6/1:848`) than the real first page (`â
 web sends it. The host page never showed the provisional layout. Atom, quote and prefix are equal, and
 those are all the server's `anchor_offset` reads (`read_frontier.py:38-44`), so the frontier stored
 is the same; the host's goldens matched in all 60 runs, and no blank page was a place on either path.
-It is a property of the web reader in WebKit, not of the host. Fixing it would change what the web
+Once, in a full run at `ab19c6e` under heavy machine load, it showed in another request: the web's
+read-page for the opening page lacked `"skimmed": true`. Its range was the host's; what the web
+judged was how long a page of how many words had been on screen, and the provisional layout gives
+other words. This is likely the same cause, but its relocations were not captured. The next 10
+runs all passed. It is a property of the web reader in WebKit, not of the host. Fixing it would change what the web
 reports, so it is left for the web, where a fix belongs; inlining the fonts in the harness, as the
 host page does, did not remove it.
