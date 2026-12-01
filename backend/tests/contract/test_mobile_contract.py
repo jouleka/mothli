@@ -3,8 +3,9 @@
 The break it catches: a route added, removed or changed without the committed document
 (``backend/contract/openapi.hosted.json``) following, so the apps' types silently drift from the
 server; an export that differs from run to run (so the check could never pass), or that depends on
-the environment; a breaking change (an operation removed, a request field or parameter newly
-required) that the compatibility check lets through, or an additive one it refuses.
+the environment; a breaking change the compatibility check lets through (each kind it knows is
+tested on its own: a request made invalid, an answer losing a field or changing its type), or an
+additive one it refuses.
 """
 
 from __future__ import annotations
@@ -83,53 +84,164 @@ def _with_operation(document: dict, path: str, method: str, operation: dict) -> 
     return changed
 
 
-def _body(required: list[str], properties: dict) -> dict:
-    return {"requestBody": {"required": True, "content": {"application/json": {
-        "schema": {"$ref": "#/components/schemas/In"}}}},
-            "components": {"In": {"type": "object", "required": required,
-                                  "properties": properties}}}
+THING = "PUT /api/thing:"
+BODY = "request application/json body"
+ANSWER = "answer 200 application/json"
+_DELETE = object()
+
+IN = {"type": "object", "additionalProperties": False, "required": ["version"],
+      "properties": {
+          "version": {"type": "integer", "minimum": 1, "maximum": 100},
+          "decision": {"type": "string", "enum": ["granted", "declined", "withdrawn"]},
+          "note": {"anyOf": [{"type": "string", "maxLength": 50}, {"type": "null"}]},
+          "nested": {"$ref": "#/components/schemas/Nested"},
+          "tags": {"type": "array", "items": {"type": "string"}}}}
+NESTED = {"type": "object", "required": [], "properties": {"x": {"type": "string"}}}
+OUT = {"type": "object", "required": ["state", "count"],
+       "properties": {"state": {"type": "string", "enum": ["new", "paying"]},
+                      "count": {"type": "integer"},
+                      "current": {"anyOf": [{"$ref": "#/components/schemas/Nested"},
+                                            {"type": "null"}]}}}
+PAGE = {"in": "query", "name": "page", "required": False,
+        "schema": {"type": "integer", "minimum": 0}}
 
 
-def _document(required: list[str], properties: dict, parameters=()) -> dict:
-    shape = _body(required, properties)
-    return {"paths": {"/api/thing": {"put": {"requestBody": shape["requestBody"],
-                                             "parameters": list(parameters)}}},
-            "components": {"schemas": shape["components"]}}
+def _old() -> dict:
+    """One operation as FastAPI writes them: its body and answer behind references, a
+    parameter, and a nested model used by both."""
+    operation = {"requestBody": {"required": True, "content": {"application/json": {
+        "schema": {"$ref": "#/components/schemas/In"}}}}, "parameters": [copy.deepcopy(PAGE)],
+        "responses": {"200": {"description": "ok", "content": {"application/json": {
+            "schema": {"$ref": "#/components/schemas/Out"}}}}}}
+    return {"paths": {"/api/thing": {"put": operation}},
+            "components": {"schemas": {"In": copy.deepcopy(IN), "Out": copy.deepcopy(OUT),
+                                       "Nested": copy.deepcopy(NESTED)}}}
 
 
-def test_a_breaking_change_is_found_and_an_additive_one_is_not() -> None:
-    old = _document(["name"], {"name": {"type": "string"},
-                               "nested": {"$ref": "#/components/schemas/Nested"}})
-    old["components"]["schemas"]["Nested"] = {"type": "object", "required": [],
-                                              "properties": {"x": {"type": "string"}}}
-    assert export_openapi.breaking_changes(old, old) == []
+def _changed(change) -> list[str]:
+    old = _old()
+    new = copy.deepcopy(old)
+    change(new["components"]["schemas"], new["paths"]["/api/thing"]["put"])
+    return export_openapi.breaking_changes(old, new)
 
-    # Additive: a new optional field, a new operation, a parameter that stays optional.
-    grown = copy.deepcopy(old)
-    grown["components"]["schemas"]["In"]["properties"]["colour"] = {"type": "string"}
-    grown = _with_operation(grown, "/api/new", "get", {"responses": {}})
-    grown["paths"]["/api/thing"]["put"]["parameters"] = [
-        {"in": "query", "name": "page", "required": False}]
-    assert export_openapi.breaking_changes(old, grown) == []
 
-    # Breaking: a field newly required (top level and nested), a parameter newly required, a
-    # media type no longer taken, an operation removed.
-    stricter = copy.deepcopy(old)
-    stricter["components"]["schemas"]["In"]["required"] = ["name", "colour", "nested"]
-    stricter["components"]["schemas"]["Nested"]["required"] = ["x"]
-    stricter["paths"]["/api/thing"]["put"]["parameters"] = [
-        {"in": "query", "name": "page", "required": True}]
-    assert export_openapi.breaking_changes(old, stricter) == [
-        "PUT /api/thing: application/json field colour is now required",
-        "PUT /api/thing: application/json field nested is now required",
-        "PUT /api/thing: application/json field nested.x is now required",
-        "PUT /api/thing: parameter query:page is now required"]
-    moved = copy.deepcopy(old)
-    content = moved["paths"]["/api/thing"]["put"]["requestBody"]["content"]
+def _set(path: str, value):
+    """A change: set (or, with ``_DELETE``, remove) a dotted path under the schemas."""
+    def change(schemas, _operation):
+        *parents, last = path.split(".")
+        node = schemas
+        for part in parents:
+            node = node[int(part)] if isinstance(node, list) else node[part]
+        if value is _DELETE:
+            del node[last]
+        else:
+            node[last] = value
+    return change
+
+
+def _parameter(**change):
+    return lambda _schemas, operation: operation["parameters"][0]["schema"].update(change)
+
+
+def _media(_schemas, operation):
+    content = operation["requestBody"]["content"]
     content["multipart/form-data"] = content.pop("application/json")
-    assert export_openapi.breaking_changes(old, moved) == [
-        "PUT /api/thing: application/json is no longer accepted"]
+
+
+@pytest.mark.parametrize(("change", "expected"), [
+    # Requests: anything that makes a request valid before invalid now.
+    (_set("In.properties.decision.enum", ["granted", "declined"]),
+     f"{THING} {BODY}.decision no longer accepts ['\"withdrawn\"']"),
+    (_set("In.properties.version.type", "string"),
+     f"{THING} {BODY}.version type is now ['string'] (was ['integer'])"),
+    (_set("In.properties.version.maximum", 1),
+     f"{THING} {BODY}.version maximum is now 1 (was 100)"),
+    (_set("In.properties.version.minimum", 2),
+     f"{THING} {BODY}.version minimum is now 2 (was 1)"),
+    (_set("In.properties.tags.items.maxLength", 10),
+     f"{THING} {BODY}.tags[] maxLength is now 10 (was None)"),
+    (_set("In.properties.note.anyOf.0.maxLength", 20),
+     f"{THING} {BODY}.note maxLength is now 20 (was 50)"),
+    (_set("In.properties.note.anyOf", [{"type": "string"}]),
+     f"{THING} {BODY}.note type is now ['string'] (was ['null', 'string'])"),
+    (_set("In.properties.decision.pattern", "^g"),
+     f"{THING} {BODY}.decision pattern is now '^g' (was None)"),
+    (_set("Nested.properties.x.format", "uuid"),
+     f"{THING} {BODY}.nested.x format is now 'uuid' (was None)"),
+    (_set("In.properties.version", _DELETE),
+     f"{THING} {BODY}.version was removed and is now refused"),
+    (_set("In.required", ["version", "decision"]), f"{THING} {BODY}.decision is now required"),
+    (_set("Nested.required", ["x"]), f"{THING} {BODY}.nested.x is now required"),
+    (_set("Nested.additionalProperties", False),
+     f"{THING} {BODY}.nested no longer accepts fields it does not name"),
+    (_set("In.properties.version.multipleOf", 2),
+     f"{THING} {BODY}.version multipleOf is now 2 (was None)"),
+    (_set("In.properties.tags.uniqueItems", True), f"{THING} {BODY}.tags items must now be unique"),
+    (_parameter(maximum=5), f"{THING} parameter query:page maximum is now 5 (was None)"),
+    (_parameter(type="string"),
+     f"{THING} parameter query:page type is now ['string'] (was ['integer'])"),
+    (lambda _schemas, operation: operation["parameters"][0].update(required=True),
+     f"{THING} parameter query:page is now required"),
+    (_media, f"{THING} application/json is no longer accepted"),
+    # Answers: anything an app could have relied on, removed or in another type.
+    (_set("Out.properties.count", _DELETE), f"{THING} {ANSWER}.count was removed"),
+    (_set("Out.properties.count.type", "string"),
+     f"{THING} {ANSWER}.count type is now ['string'] (was ['integer'])"),
+    (_set("Out.properties.count.type", ["integer", "null"]),
+     f"{THING} {ANSWER}.count type is now ['integer', 'null'] (was ['integer'])"),
+    (_set("Out.required", ["state"]), f"{THING} {ANSWER}.count may now be missing"),
+    (_set("Nested.properties", {}), f"{THING} {ANSWER}.current.x was removed"),
+    (lambda _schemas, operation: operation["responses"].pop("200"),
+     f"{THING} answer 200 application/json was removed"),
+])
+def test_each_kind_of_breaking_change_is_found(change, expected) -> None:
+    found = _changed(change)
+    assert expected in found, found
+
+
+@pytest.mark.parametrize("change", [
+    _set("In.properties.decision.enum", ["granted", "declined", "withdrawn", "maybe"]),
+    _set("In.properties.version.maximum", 1000),
+    _set("In.properties.version.minimum", 0),
+    _set("In.properties.version.type", ["integer", "string"]),
+    _set("In.properties.version.type", "number"),
+    _set("In.properties.colour", {"type": "string"}),
+    _set("In.additionalProperties", True),
+    _set("In.properties.note.anyOf.0.maxLength", 500),
+    _set("Out.properties.extra", {"type": "string"}),
+    _set("Out.properties.state.enum", ["new", "paying", "ended"]),
+    _set("Out.required", ["state", "count", "current"]),
+    lambda _schemas, operation: operation["parameters"].append(
+        {"in": "query", "name": "sort", "required": False, "schema": {"type": "string"}}),
+])
+def test_an_additive_change_is_not_a_break(change) -> None:
+    assert _changed(change) == []
+
+
+def test_removing_an_operation_is_a_break_and_adding_one_is_not() -> None:
+    old = _old()
     assert export_openapi.breaking_changes(old, {"paths": {}}) == ["PUT /api/thing: removed"]
+    assert export_openapi.breaking_changes(
+        old, _with_operation(old, "/api/new", "get", {"responses": {}})) == []
+
+
+def test_the_api_as_built_catches_the_reviewed_probes(built) -> None:
+    """The four changes to PUT /api/consent/ai's body the first version of the check let
+    through, made to the document as built."""
+    for edit, expected in (
+            (lambda body: body["properties"]["decision"].update(enum=["granted", "declined"]),
+             "decision no longer accepts"),
+            (lambda body: body["properties"]["version"].update(type="string"),
+             "version type is now ['string']"),
+            (lambda body: body["properties"]["version"].update(maximum=1),
+             "version maximum is now 1"),
+            (lambda body: body["properties"].pop("version"), "version was removed")):
+        new = copy.deepcopy(built)
+        edit(new["components"]["schemas"]["AIConsentIn"])
+        found = export_openapi.breaking_changes(built, new)
+        assert [line for line in found if line.startswith("PUT /api/consent/ai:")
+                and expected in line], found
+    assert export_openapi.breaking_changes(built, built) == []
 
 
 def test_the_command_checks_the_committed_document_and_compatibility(

@@ -91,6 +91,16 @@ def render(document: dict) -> str:
 
 
 # ---- what a released app relies on -----------------------------------------------------------
+#
+# An app is built against one document and stays installed for months. A change breaks it when a
+# request it sends would now be refused, or an answer it reads may now lack something it relied
+# on or carry it in another type. Request models refuse unknown fields (``extra="forbid"``), so
+# on the request side even removing an optional field breaks an app that still sends it.
+
+_LOWER_BOUNDS = ("minimum", "exclusiveMinimum", "minLength", "minItems", "minProperties")
+_UPPER_BOUNDS = ("maximum", "exclusiveMaximum", "maxLength", "maxItems", "maxProperties")
+_JSON_TYPES = {bool: "boolean", int: "integer", float: "number", str: "string",
+               type(None): "null", list: "array", dict: "object"}
 
 
 def _resolve(document: dict, schema: dict | None) -> dict:
@@ -105,19 +115,148 @@ def _resolve(document: dict, schema: dict | None) -> dict:
     return schema if isinstance(schema, dict) else {}
 
 
-def _required_fields(document: dict, schema: dict | None, prefix: str = "",
-                     depth: int = 0) -> set[str]:
-    """Every field a request must carry, as dotted paths, through nested objects."""
+def _alternatives(document: dict, schema: dict) -> list[dict]:
+    return [_resolve(document, item) for item in schema.get("anyOf", schema.get("oneOf", []))]
+
+
+def _types(document: dict, schema: dict | None) -> frozenset[str] | None:
+    """The JSON types a schema allows, or None for any type."""
     schema = _resolve(document, schema)
-    found = set()
-    if depth > 8:
-        return found
-    for name in schema.get("required", []):
-        path = f"{prefix}{name}"
-        found.add(path)
-        found |= _required_fields(document, schema.get("properties", {}).get(name),
-                                  path + ".", depth + 1)
+    alternatives = _alternatives(document, schema)
+    if alternatives:
+        found: set[str] = set()
+        for item in alternatives:
+            types = _types(document, item)
+            if types is None:
+                return None
+            found |= types
+        return frozenset(found)
+    if "type" in schema:
+        value = schema["type"]
+        types = set(value if isinstance(value, list) else [value])
+        return frozenset(types)
+    values = _values(schema)
+    if values is not None:
+        return frozenset(_JSON_TYPES.get(type(value), "object") for value in values)
+    if "properties" in schema:
+        return frozenset({"object"})
+    return None
+
+
+def _values(schema: dict) -> set | None:
+    """The values an ``enum`` or ``const`` allows (as JSON text), or None if not limited."""
+    if "const" in schema:
+        return {json.dumps(schema["const"], sort_keys=True)}
+    if "enum" in schema:
+        return {json.dumps(value, sort_keys=True) for value in schema["enum"]}
+    return None
+
+
+def _all_values(document: dict, schema: dict) -> set | None:
+    """``_values`` across alternatives: None as soon as one alternative is not limited."""
+    alternatives = _alternatives(document, schema)
+    if not alternatives:
+        return _values(schema)
+    found: set = set()
+    for item in alternatives:
+        values = _all_values(document, item)
+        if values is None:
+            return None
+        found |= values
     return found
+
+
+def _pair_alternatives(document_old, old, document_new, new):
+    """Alternatives to compare one by one: by index when both have the same number, else the one
+    non-null alternative of each (``X | None``)."""
+    before, after = _alternatives(document_old, old), _alternatives(document_new, new)
+    if before and len(before) == len(after):
+        return list(zip(before, after))
+
+    def single(items, schema):
+        if not items:
+            return schema
+        kept = [item for item in items if item.get("type") != "null"]
+        return kept[0] if len(kept) == 1 else None
+
+    one, two = single(before, old), single(after, new)
+    return [] if one is None or two is None or (one is old and two is new) else [(one, two)]
+
+
+def _request_breaks(old_doc: dict, old: dict | None, new_doc: dict, new: dict | None,
+                    where: str, depth: int = 0) -> list[str]:
+    """What makes a request valid under ``old`` invalid under ``new``."""
+    old, new = _resolve(old_doc, old), _resolve(new_doc, new)
+    found: list[str] = []
+    if depth > 12:
+        return found
+    before, after = _types(old_doc, old), _types(new_doc, new)
+    if after is not None and (before is None or not before <= after
+                              and not (before == {"integer"} and "number" in after)):
+        found.append(f"{where} type is now {sorted(after)} (was {sorted(before or ['any'])})")
+    was, now = _all_values(old_doc, old), _all_values(new_doc, new)
+    if now is not None:
+        if was is None:
+            found.append(f"{where} is now limited to {sorted(now)}")
+        elif was - now:
+            found.append(f"{where} no longer accepts {sorted(was - now)}")
+    for key in _LOWER_BOUNDS:
+        if key in new and (key not in old or new[key] > old[key]):
+            found.append(f"{where} {key} is now {new[key]} (was {old.get(key)})")
+    for key in _UPPER_BOUNDS:
+        if key in new and (key not in old or new[key] < old[key]):
+            found.append(f"{where} {key} is now {new[key]} (was {old.get(key)})")
+    for key in ("pattern", "format", "multipleOf"):
+        if key in new and new.get(key) != old.get(key):
+            found.append(f"{where} {key} is now {new[key]!r} (was {old.get(key)!r})")
+    if new.get("uniqueItems") is True and old.get("uniqueItems") is not True:
+        found.append(f"{where} items must now be unique")
+    if new.get("additionalProperties") is False and old.get("additionalProperties") is not False:
+        found.append(f"{where} no longer accepts fields it does not name")
+    for name in sorted(set(new.get("required", [])) - set(old.get("required", []))):
+        found.append(f"{where}.{name} is now required")
+    old_properties, new_properties = old.get("properties", {}), new.get("properties", {})
+    for name in sorted(old_properties):
+        if name in new_properties:
+            found += _request_breaks(old_doc, old_properties[name], new_doc,
+                                     new_properties[name], f"{where}.{name}", depth + 1)
+        elif new.get("additionalProperties") is False:
+            found.append(f"{where}.{name} was removed and is now refused")
+    if "items" in old and "items" in new:
+        found += _request_breaks(old_doc, old["items"], new_doc, new["items"], f"{where}[]",
+                                 depth + 1)
+    for one, two in _pair_alternatives(old_doc, old, new_doc, new):
+        found += _request_breaks(old_doc, one, new_doc, two, where, depth + 1)
+    return list(dict.fromkeys(found))
+
+
+def _response_breaks(old_doc: dict, old: dict | None, new_doc: dict, new: dict | None,
+                     where: str, depth: int = 0) -> list[str]:
+    """What an app reading an answer under ``old`` may no longer find, or find in another type,
+    under ``new``. New fields, and new values of an enum, are not counted."""
+    old, new = _resolve(old_doc, old), _resolve(new_doc, new)
+    found: list[str] = []
+    if depth > 12:
+        return found
+    before, after = _types(old_doc, old), _types(new_doc, new)
+    if before is not None and (after is None or not after <= before):
+        found.append(f"{where} type is now {sorted(after or ['any'])} (was {sorted(before)})")
+    old_properties, new_properties = old.get("properties", {}), new.get("properties", {})
+    for name in sorted(set(old.get("required", [])) - set(new.get("required", []))):
+        if name in new_properties:
+            found.append(f"{where}.{name} may now be missing")
+    for name in sorted(old_properties):
+        if name not in new_properties:
+            found.append(f"{where}.{name} was removed")
+        else:
+            found += _response_breaks(old_doc, old_properties[name], new_doc,
+                                      new_properties[name], f"{where}.{name}", depth + 1)
+    if "items" in old and "items" in new:
+        found += _response_breaks(old_doc, old["items"], new_doc, new["items"], f"{where}[]",
+                                  depth + 1)
+    for one, two in _pair_alternatives(old_doc, old, new_doc, new):
+        found += _response_breaks(old_doc, one, new_doc, two, where, depth + 1)
+    return list(dict.fromkeys(found))
 
 
 def _operations(document: dict) -> dict[tuple[str, str], dict]:
@@ -126,22 +265,32 @@ def _operations(document: dict) -> dict[tuple[str, str], dict]:
             for method, operation in item.items() if method in _HTTP_METHODS}
 
 
-def _request(document: dict, operation: dict) -> tuple[bool, dict[str, set[str]], set[str]]:
-    """(whether a body is required, each body media type's required fields, the required
-    parameters as ``in:name``)."""
-    body = operation.get("requestBody") or {}
-    fields = {media: _required_fields(document, content.get("schema"))
-              for media, content in body.get("content", {}).items()}
-    parameters = {f"{item.get('in')}:{item.get('name')}"
-                  for item in operation.get("parameters", []) if item.get("required")}
-    return bool(body.get("required")), fields, parameters
+def _parameters(operation: dict) -> dict[str, dict]:
+    return {f"{item.get('in')}:{item.get('name')}": item
+            for item in operation.get("parameters", [])}
+
+
+def _successes(operation: dict) -> dict[str, dict]:
+    """Each 2xx answer's content, by ``status media``."""
+    return {f"{status} {media}": content
+            for status, answer in operation.get("responses", {}).items()
+            if str(status).startswith("2")
+            for media, content in (answer.get("content") or {}).items()}
 
 
 def breaking_changes(old: dict, new: dict) -> list[str]:
-    """What in ``new`` would break a client built against ``old`` (ADR 0047 part 8: paths
-    are unversioned and changes are additive only): an operation removed, a request body
-    newly required or a media type no longer taken, and a request field or parameter newly
-    required. Responses are not described by the routes yet, so they are not compared."""
+    """What in ``new`` would break an app built against ``old`` (ADR 0047 part 8: paths are
+    unversioned and changes are additive only).
+
+    Requests: an operation removed; a body newly required or a media type no longer taken; a
+    field or parameter newly required; a field removed where unknown fields are refused; a type
+    narrowed or changed; enum values removed (or a field newly limited to some); a bound added or
+    tightened (minimum, maximum and their exclusive forms, lengths, item and property counts); a
+    pattern, format or multipleOf added or changed; items newly required to be unique; unknown
+    fields newly refused. Answers (2xx, as far as the
+    routes describe them): an answer or media type removed; a field removed or no longer always
+    there; a type changed or widened (null included). Compared through objects, arrays and
+    ``X | None`` alternatives, by name."""
     found = []
     before, after = _operations(old), _operations(new)
     for key in sorted(before):
@@ -149,18 +298,35 @@ def breaking_changes(old: dict, new: dict) -> list[str]:
         if key not in after:
             found.append(f"{method} {path}: removed")
             continue
-        was_required, was_fields, was_parameters = _request(old, before[key])
-        is_required, is_fields, is_parameters = _request(new, after[key])
-        if is_required and not was_required:
-            found.append(f"{method} {path}: a request body is now required")
-        for media, fields in sorted(was_fields.items()):
-            if media not in is_fields:
-                found.append(f"{method} {path}: {media} is no longer accepted")
+        here = f"{method} {path}:"
+        was, now = before[key], after[key]
+        was_body, now_body = was.get("requestBody") or {}, now.get("requestBody") or {}
+        if now_body.get("required") and not was_body.get("required"):
+            found.append(f"{here} a request body is now required")
+        now_content = now_body.get("content", {})
+        for media, content in sorted(was_body.get("content", {}).items()):
+            if media not in now_content:
+                found.append(f"{here} {media} is no longer accepted")
                 continue
-            for field in sorted(is_fields[media] - fields):
-                found.append(f"{method} {path}: {media} field {field} is now required")
-        for parameter in sorted(is_parameters - was_parameters):
-            found.append(f"{method} {path}: parameter {parameter} is now required")
+            found += [f"{here} {line}" for line in _request_breaks(
+                old, content.get("schema"), new, now_content[media].get("schema"),
+                f"request {media} body")]
+        was_parameters, now_parameters = _parameters(was), _parameters(now)
+        for name, parameter in sorted(now_parameters.items()):
+            if parameter.get("required") and not was_parameters.get(name, {}).get("required"):
+                found.append(f"{here} parameter {name} is now required")
+            if name in was_parameters:
+                found += [f"{here} {line}" for line in _request_breaks(
+                    old, was_parameters[name].get("schema"), new, parameter.get("schema"),
+                    f"parameter {name}")]
+        was_answers, now_answers = _successes(was), _successes(now)
+        for answer, content in sorted(was_answers.items()):
+            if answer not in now_answers:
+                found.append(f"{here} answer {answer} was removed")
+                continue
+            found += [f"{here} {line}" for line in _response_breaks(
+                old, content.get("schema"), new, now_answers[answer].get("schema"),
+                f"answer {answer}")]
     return found
 
 
