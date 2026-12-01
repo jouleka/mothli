@@ -100,7 +100,8 @@ GATED = {"mobile_min_build_ios": 10, "mobile_min_build_android": 20,
          "mobile_blocked_updates": "bad-update-1,bad-update-2"}
 EXEMPT = ["/api/health/live", "/api/health/ready", "/api/client/config", "/api/auth/session",
           "/api/auth/logout", "/api/account/export", "/api/account/delete", "/api/account/keep",
-          "/api/billing/ending", "/api/auth/native/start", "/api/auth/native/session"]
+          "/api/billing/ending", "/api/auth/native/start", "/api/auth/native/session",
+          "/api/consent/ai"]
 
 
 def test_a_request_without_the_header_is_never_refused_by_the_gate() -> None:
@@ -165,6 +166,19 @@ def test_an_old_build_can_still_reach_what_it_needs_to_leave(path) -> None:
                                     "/api/auth/native/session") else "GET"
         assert client.request(method, path, headers={"X-Mothli-Client": OLD_IOS}
                               ).status_code != 426
+
+
+def test_an_old_build_can_still_withdraw_ai_consent() -> None:
+    """Withdrawing consent must be as easy as giving it: an old build reads and answers
+    /api/consent/ai, both methods, without being told to update first."""
+    app, _ = _app(**GATED)
+    with _client(app) as client:
+        for method in ("GET", "PUT"):
+            response = client.request(method, "/api/consent/ai", headers={
+                "X-Mothli-Client": OLD_IOS}, json={"version": 1, "decision": "withdrawn"})
+            assert response.status_code != 426, method
+        # The next route over is still gated.
+        assert client.get("/api/books", headers={"X-Mothli-Client": OLD_IOS}).status_code == 426
 
 
 def test_a_header_outside_the_grammar_is_not_refused_by_the_gate_but_cannot_use_a_token() -> None:
