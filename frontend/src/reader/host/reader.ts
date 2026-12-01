@@ -3,8 +3,11 @@
  * function captured before anything else runs, 1.8 layer 4), then the page, then reports errors
  * and console warnings through the protocol. */
 import { installBridge } from "./bridge";
+import { removeWebRtc } from "./frameGuard";
 import { ReaderHostPage } from "./page";
 import { REQUIRED_FEATURES } from "./protocol";
+
+removeWebRtc(window); // review S5: before any book is opened (frameGuard.ts)
 
 declare const __MOTHLI_COMMIT__: string;
 

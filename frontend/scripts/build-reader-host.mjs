@@ -37,6 +37,14 @@ const protocolModule = await esbuild({
 const { READER_PROTOCOL, REQUIRED_FEATURES } = await import(
   `data:text/javascript;base64,${Buffer.from(protocolModule.outputFiles[0].text).toString("base64")}`
 );
+// The section frames' WebRTC guard (frameGuard.ts, review S5), from the file the page imports: the
+// reader page's policy allows exactly this script by its hash.
+const guardModule = await esbuild({
+  entryPoints: [join(frontend, "src/reader/host/frameGuard.ts")],
+  bundle: true, format: "esm", platform: "neutral", write: false, logLevel: "silent",
+});
+const { FRAME_GUARD } = await import(`data:text/javascript;base64,${Buffer.from(guardModule.outputFiles[0].text).toString("base64")}`);
+const guardHash = createHash("sha256").update(FRAME_GUARD).digest("base64");
 
 function git(...command) {
   try {
@@ -56,7 +64,7 @@ const commit = dirty ? `${head}-dirty` : head;
 const STUB = "\0mothli-reader-host-stub";
 const STUBBED = /(?:^|\/)(pdf|mobi|fb2|comic-book|vendor\/fflate)\.js$/;
 /** One page: its entry built by Vite into one inline script, under its hash-pinned policy. */
-async function buildPage(entry, name, title, stubNonEpub) {
+async function buildPage(entry, name, title, stubNonEpub, extraScripts = []) {
   const scratch = mkdtempSync(join(tmpdir(), "mothli-reader-host-"));
   try {
     await build({
@@ -111,7 +119,7 @@ async function buildPage(entry, name, title, stubNonEpub) {
     // does not match 'self'), and opens with the origin named (mothli-mobile reader-view device run,
     // 1 December 2026, A1). Android's https origin opens with 'self' (same run), which is kept.
     const policy = (connect, ancestors) => [
-      "default-src 'none'", `script-src 'sha256-${scriptHash}'`, "style-src 'unsafe-inline' blob:",
+      "default-src 'none'", ["script-src", ...[scriptHash, ...extraScripts].map((hash) => `'sha256-${hash}'`)].join(" "), "style-src 'unsafe-inline' blob:",
       "img-src blob: data:", "font-src data: blob:", "media-src blob:", "frame-src blob:",
       `connect-src ${connect}`, "worker-src 'none'", "base-uri 'none'", "form-action 'none'", "object-src 'none'",
       ...(ancestors ? [`frame-ancestors ${ancestors}`] : []),
@@ -137,7 +145,7 @@ async function buildPage(entry, name, title, stubNonEpub) {
   }
 }
 
-const reader = await buildPage("src/reader/host/reader.ts", "reader", "Mothli reader", true);
+const reader = await buildPage("src/reader/host/reader.ts", "reader", "Mothli reader", true, [guardHash]);
 const importer = await buildPage("src/reader/host/import.ts", "import", "Mothli import", false);
 {
   const { html } = reader;
@@ -154,6 +162,9 @@ const importer = await buildPage("src/reader/host/import.ts", "import", "Mothli 
     bytes: Buffer.byteLength(html),
     gzipBytes: gzipSync(html).length,
     scriptHash: `sha256-${reader.scriptHash}`,
+    // Allowed in the policy too: the first script of every (X)HTML section, which removes WebRTC
+    // from the section's window and then itself (frameGuard.ts, review S5).
+    frameGuardHash: `sha256-${guardHash}`,
     csp: { meta: reader.meta, header: reader.header },
     // 3.1 rule 9 and 5.13: what the page must have; `hello.features` reports them at run time.
     features: {

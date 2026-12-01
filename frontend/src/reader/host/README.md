@@ -95,6 +95,39 @@ pages that reload unannounced: none wedges.
 * `converted` chunks are 180 KiB of EPUB (240 KiB base64), not 1 MiB, so they fit the 256 KiB page
   message cap (see below).
 
+## WebRTC and file inputs (reader-view module review S5, S6)
+
+* **WebRTC.** Neither platform's network blocking nor the CSP governs `RTCPeerConnection`. A peer
+  connection's STUN request can name any host, so a book script that got past the neutraliser
+  and the CSP could reach the network through it. Defence in depth, `frameGuard.ts`:
+  `RTCPeerConnection`, `webkitRTCPeerConnection` and `RTCDataChannel` are deleted and pinned to
+  `undefined` (non-writable, non-configurable).
+  * On the host page's window, at boot (`reader.ts`, `import.ts`).
+  * In every (X)HTML section, before any of its content runs. The neutraliser puts a tiny script
+    first in the section's `<head>`. It runs as the parser reaches it and then removes itself, so
+    the DOM after parsing is the book's and no CFI moves. The reader page's policy allows it by
+    its hash (`frameGuardHash` in the manifest). Pinning the names on the iframe's initial
+    `about:blank` window does not carry over: both engines give the section a new window.
+  * The golden runner's hostile book checks it in Chromium and WebKit, with and without the CSP,
+    in the `text/html` opening and an XHTML chapter. The names are `undefined` in the page and in
+    every section frame, assignment cannot restore them, and the guard is gone from the DOM.
+  * **Residual (for the design doc's table):** this removes only the obvious path.
+    - A script that runs in a section can make a new frame (`about:blank` needs no `frame-src`) and
+      take a working `RTCPeerConnection` from it. The hostile book's own `<iframe>`, left
+      `about:blank` once its `data:` source is removed, shows this.
+    - A section without a `<head>` gets no guard, because adding one would move the body's CFIs.
+    - The barriers remain the neutraliser (nothing runs) and the CSP.
+* **File inputs.** `<input type="file">` opens the system picker: photos, camera and files. On iOS
+  nothing native can stop it, and choosing the camera would end the app, which has no camera usage
+  description. The neutraliser now disables every file input and removes `capture`. Attributes
+  only: the control is drawn as before, so neither layout nor CFIs move, and the web, which does not
+  run the neutraliser, still pages the same. A `<label>` pointing at it opens nothing either.
+  * Other form controls are left alone. Text fields, `textarea`, `select`, and the date and colour
+    pickers open only the keyboard or a system picker that reveals nothing. Under foliate's
+    sandbox (`allow-same-origin allow-scripts`, no `allow-forms`) no form can submit.
+  * `contenteditable` is the one worth a follow-up. A reader could type into the book's text, and
+    every position after the edit would then be off until the section reloads.
+
 ## The five places revision 3 is wrong, and what was done instead
 
 The independent review (`mothli-mobile` `docs/reviews/reader-host-review.md`, section 8) agreed

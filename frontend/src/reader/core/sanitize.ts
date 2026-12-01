@@ -100,6 +100,14 @@ function neutraliseElement(el: Element): void {
   // A book's own resources arrive as blob:; a data: document in a frame would run in its own origin.
   if (EMBEDDING.has(name))
     for (const attr of ["src", "data"]) if (/^\s*data:/i.test(el.getAttribute(attr) ?? "")) el.removeAttribute(attr);
+  // A file input opens the system's photo, camera and file picker; on iOS nothing native can stop
+  // it, and choosing the camera would end the app, which has no camera usage description (review
+  // of the reader-view module, S6). Disabled, it is drawn as before (no layout, and no CFI, moves)
+  // and neither it nor a label pointing at it opens anything.
+  if (name === "input" && (el.getAttribute("type") ?? "").trim().toLowerCase() === "file") {
+    el.setAttribute("disabled", "");
+    el.removeAttribute("capture");
+  }
   if (name === "meta") el.removeAttribute("http-equiv");
   if (name === "base") el.removeAttribute("href");
   if (ANIMATIONS.has(name)) {
@@ -177,7 +185,7 @@ export function neutraliseDocument(doc: Document): void {
 /** One (X)HTML, SVG or CSS resource, as the loader serialized it, neutralised. Anything else is
  * returned unchanged. A document that does not parse is replaced by an empty one of its type
  * (fail closed: a section that cannot be checked is not shown). */
-export function neutraliseResource(data: string, type: string): string {
+export function neutraliseResource(data: string, type: string, { prelude }: NeutraliseOptions = {}): string {
   if (type === CSS_TYPE) return neutraliseCss(data);
   if (!MARKUP_TYPES.has(type)) return data;
   const doc = new DOMParser().parseFromString(data, type as DOMParserSupportedType);
@@ -187,14 +195,29 @@ export function neutraliseResource(data: string, type: string): string {
       : '<html xmlns="http://www.w3.org/1999/xhtml"><head></head><body></body></html>';
   }
   neutraliseDocument(doc);
+  if (prelude && type !== "image/svg+xml") addPrelude(doc, prelude);
   return new XMLSerializer().serializeToString(doc);
+}
+
+/** `prelude`: a script the host page runs first in every (X)HTML section (`host/frameGuard.ts`),
+ * added after neutralising so it stays live. It must remove itself as it runs: it is put first in
+ * the `<head>`, which moves no node of the body; a section without a `<head>` gets none (a new
+ * head would move every body CFI). */
+export type NeutraliseOptions = { prelude?: string };
+
+function addPrelude(doc: Document, source: string): void {
+  const head = doc.head ?? doc.documentElement?.querySelector(":scope > head");
+  if (!head) return;
+  const script = doc.createElementNS(head.namespaceURI ?? "http://www.w3.org/1999/xhtml", "script");
+  script.textContent = source;
+  head.insertBefore(script, head.firstChild);
 }
 
 type DataEvent = Event & { detail: { data: unknown; type: unknown } };
 
 /** Attach the neutraliser to a book opened by foliate's `makeBook`. Returns false when the book has
  * no loader hook (a non-EPUB adapter): the caller must then refuse it (fail closed). */
-export function neutraliseBook(book: unknown): boolean {
+export function neutraliseBook(book: unknown, options: NeutraliseOptions = {}): boolean {
   const target = (book as { transformTarget?: EventTarget } | null)?.transformTarget;
   if (!target || typeof target.addEventListener !== "function") return false;
   target.addEventListener("data", (event) => {
@@ -203,7 +226,7 @@ export function neutraliseBook(book: unknown): boolean {
     const type = detail.type;
     detail.data = Promise.resolve(data).then(async (value) => {
       const kind = String(await type);
-      return typeof value === "string" ? neutraliseResource(value, kind) : value;
+      return typeof value === "string" ? neutraliseResource(value, kind, options) : value;
     });
   });
   return true;

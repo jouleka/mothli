@@ -306,6 +306,8 @@ async function webRun(browser: any, fixture: Fixture, script: Script): Promise<R
 type HostOptions = {
   html?: string; withCspHeader?: boolean;
   onPage?: (page: any, notes: string[], client: ReaderHostClient, seen: { type: string; payload: any }[]) => Promise<void>;
+  /** Run with the book still open, just before the script's close step. */
+  beforeClose?: (page: any) => Promise<void>;
 };
 
 async function hostRun(browser: any, fixture: Fixture, script: Script, host: HostOptions = {}): Promise<RunResult & { client: ReaderHostClient; flags: Record<string, unknown> }> {
@@ -456,6 +458,7 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
       await asked;
       await sleep(step.settle);
     } else if ("close" in step) {
+      await host.beforeClose?.(page);
       close?.();
       close = null;
       await sleep(1500);
@@ -517,13 +520,14 @@ function hostileBook(): Fixture {
 <img src="data:," onerror="${flag("onerror")}" alt="x"/>
 <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" onload="${flag("svg-onload")}"><script>${flag("svg-script")}</script></svg>
 <p><a href="javascript:${flag("js-url")}">a link</a></p>
+<p><label for="photo-${n}">A photo</label><input id="photo-${n}" type="file" accept="image/*" capture="environment"/></p>
 <p>${"With an anxiety that almost amounted to agony, I collected the instruments of life around me. ".repeat(30)}</p>
 </body></html>`;
   // Review S3: a text/html section (a hostile book may declare one) with a declarative shadow root,
   // escaped and image-set CSS loads, and data: documents.
   const htmlChapter = `<!DOCTYPE html><html><head><title>Opening</title>
 <style>p { background: url(\\68ttps://evil.invalid/escaped.png) } h1 { background-image: image-set("https://evil.invalid/set.png" 1x) }</style></head>
-<body><h1>Opening</h1><div><template shadowrootmode="open"><img src="data:," onerror="${flag("dsd-onerror")}"><script>${flag("dsd-script")}</script></template><p>Hosted text.</p></div>
+<body><h1>Opening</h1><p><input type="file" capture="user"/></p><div><template shadowrootmode="open"><img src="data:," onerror="${flag("dsd-onerror")}"><script>${flag("dsd-script")}</script></template><p>Hosted text.</p></div>
 <iframe src="data:text/html,%3Cscript%3E${encodeURIComponent(flag("data-frame"))}%3C/script%3E"></iframe>
 <p style="background: u\\72l(https://evil.invalid/fn.png)">${"It was on a dreary night of November. ".repeat(20)}</p></body></html>`;
   const bytes = zipStore([
@@ -958,13 +962,48 @@ async function main() {
         await frame.evaluate(() => (document.querySelector("a") as HTMLAnchorElement | null)?.click()).catch(() => {});
       }
     };
-    const withCsp = await hostRun(browser, probe, probeScript, { onPage: clickLink });
+    // Review S5: what a script that got past the neutraliser and the CSP would find for WebRTC, in
+    // the page and in each section frame (the guard runs first there and removes itself), and the
+    // residual: a fresh frame made from a section still has it.
+    const webRtc = async (page: any) => {
+      const names = ["RTCPeerConnection", "webkitRTCPeerConnection", "RTCDataChannel"];
+      const top = await page.evaluate((list: string[]) => list.map((name) => typeof (window as any)[name]), names);
+      // foliate's section frames are the page's children; a frame inside a section is the book's own
+      // (here the opening's iframe, about:blank once its data: source is removed): the residual.
+      const sections: unknown[] = [];
+      const inBook: unknown[] = [];
+      for (const frame of page.frames()) {
+        if (frame === page.mainFrame()) continue;
+        (frame.parentFrame() === page.mainFrame() ? sections : inBook).push(await frame.evaluate((list: string[]) => {
+          const w = window as any;
+          const types = list.map((name) => typeof w[name]);
+          let replaced = false;
+          try { w.RTCPeerConnection = function () {}; replaced = typeof w.RTCPeerConnection === "function"; } catch { /* pinned */ }
+          const guardLeft = !!document.head?.querySelector("script:not([type])");
+          const fresh = document.createElement("iframe");
+          document.body.append(fresh);
+          const freshFrame = typeof (fresh.contentWindow as any)?.RTCPeerConnection;
+          fresh.remove();
+          // Review S6: no file input the reader could tap into the system's picker.
+          const fileInputsEnabled = document.querySelectorAll("input[type=file i]:not([disabled])").length;
+          return { section: document.title, types, replaced, guardLeft, freshFrame, fileInputsEnabled };
+        }, names).catch((error: Error) => `not reached: ${error.message.slice(0, 80)}`));
+      }
+      return { top, sections, inBook };
+    };
+    const rtc: Record<string, unknown> = {};
+    const withCsp = await hostRun(browser, probe, probeScript, {
+      onPage: async (page) => { await clickLink(page); rtc.withCsp = await webRtc(page); },
+      beforeClose: async (page) => { rtc.withCspAfterTurns = await webRtc(page); }, // an XHTML chapter by then
+    });
     const noCspHtml = hostHtml.replace(/<meta http-equiv="Content-Security-Policy"[^>]*>/, "");
     let control: unknown = null;
     const noCsp = await hostRun(browser, probe, probeScript, {
       html: noCspHtml, withCspHeader: false,
+      beforeClose: async (page) => { rtc.withoutCspAfterTurns = await webRtc(page); },
       onPage: async (page, notes) => {
         await clickLink(page);
+        rtc.withoutCsp = await webRtc(page);
         notes.push("control start");
         const before = await page.evaluate(() => (window as any).__goldenPwned ?? null);
         // Control: the same chapter, NOT neutralised, in a blob frame of the same page. Its scripts
@@ -995,10 +1034,15 @@ async function main() {
       relocations: run.events.filter((line) => line.startsWith("relocate")).length,
       logs: run.events.filter((line) => line.startsWith("log") || line.startsWith("error")).slice(0, 6),
     });
-    const hostile = { withCsp: probeResult(withCsp), withoutCsp: { ...probeResult(noCsp), scriptRan: (globalThis as any).__probeBefore ?? noCsp.flags.pwned, controlUnneutralisedRan: control } };
+    const hostile = { withCsp: probeResult(withCsp), withoutCsp: { ...probeResult(noCsp), scriptRan: (globalThis as any).__probeBefore ?? noCsp.flags.pwned, controlUnneutralisedRan: control }, webRtc: rtc };
     delete (globalThis as any).__probeBefore;
     // Layer 2 alone (no CSP): nothing runs and nothing loads from outside the book.
     if (hostile.withCsp.scriptRan || hostile.withoutCsp.scriptRan || hostile.withoutCsp.blocked.length) failures += 1;
+    // WebRTC gone from the page and from every section frame, the guard gone from every DOM.
+    const rtcClean = (seen: any) => !!seen && seen.top.every((type: string) => type === "undefined") && seen.sections.length > 0
+      && seen.sections.every((frame: any) => typeof frame === "object" && frame.types.every((type: string) => type === "undefined") && !frame.replaced && !frame.guardLeft && frame.fileInputsEnabled === 0);
+    if (!["withCsp", "withoutCsp", "withCspAfterTurns", "withoutCspAfterTurns"].every((key) => rtcClean(rtc[key]))) failures += 1;
+    console.log(`${engine} hostile book, WebRTC: ${JSON.stringify(rtc)}`);
     console.log(`${engine} hostile book: with CSP ran=${hostile.withCsp.scriptRan} blocked=${hostile.withCsp.blocked.length}, without CSP ran=${hostile.withoutCsp.scriptRan} blocked=${hostile.withoutCsp.blocked.length}, control (not neutralised) ran=${JSON.stringify(control)}`);
     const smoke = await pageSmoke(browser, fixtures[0]);
     if (smokeFailures.length) { failures += 1; console.log(`${engine} page smoke failed: ${smokeFailures.splice(0).join("; ")}`); }

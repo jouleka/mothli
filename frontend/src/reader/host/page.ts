@@ -27,6 +27,7 @@ import type { PageAnchors } from "../core/applyRelocation";
 import type { KeyValueStore, ReaderUi } from "../core/ports";
 import { resumeTarget } from "../core/placing";
 import { neutraliseBook } from "../core/sanitize";
+import { FRAME_GUARD } from "./frameGuard";
 import type { Replier } from "./pageChannel";
 import {
   ERROR_CODES, SEQUENCING,
@@ -231,7 +232,8 @@ export class ReaderHostPage {
           const opened = await makeBook(file);
           // 1.8 layer 2: every section through the neutraliser; a book whose loader cannot be
           // hooked is not opened (fail closed).
-          if (!neutraliseBook(opened)) {
+          // Every (X)HTML section starts with the WebRTC guard (frameGuard.ts, review S5).
+          if (!neutraliseBook(opened, { prelude: FRAME_GUARD })) {
             (opened as { destroy?: () => void } | null)?.destroy?.();
             throw new Error("This book cannot be opened safely.");
           }
