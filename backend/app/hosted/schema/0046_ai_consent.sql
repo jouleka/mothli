@@ -17,7 +17,7 @@ CREATE TABLE ai_consents (
   id               UUID NOT NULL DEFAULT gen_random_uuid(),
   -- The order answers were written in, from a sequence (each reader's answers are written one at
   -- a time, under a lock), so it is the order the reader gave them whatever the clock says.
-  seq              BIGINT GENERATED ALWAYS AS IDENTITY UNIQUE,
+  seq              BIGINT GENERATED ALWAYS AS IDENTITY,
   consent_version  INTEGER NOT NULL CHECK (consent_version BETWEEN 1 AND 1000000),
   decision         TEXT NOT NULL CHECK (decision IN ('granted', 'declined', 'withdrawn')),
   decided_at       TIMESTAMPTZ NOT NULL DEFAULT clock_timestamp(),
