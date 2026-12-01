@@ -11,6 +11,9 @@ dependencies below, and that choice is the route's policy, checked for every mou
   ``app_only``.
 - ``_recent_bearer_writer_owner``: as ``_writer_owner``, and a bearer session must have
   authenticated recently (deleting the account from the app).
+
+AI consent (ADR 0047, ``app.hosted.consent``) is read and answered here, at
+``/api/consent/ai``, by the browser and the apps alike.
 """
 
 from __future__ import annotations
@@ -24,7 +27,9 @@ import uuid
 from datetime import timedelta
 from typing import Literal
 
+import psycopg
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response, UploadFile
+from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, ConfigDict, Field, StrictInt, field_validator
 
@@ -36,6 +41,8 @@ from app.hosted.auth.api import (
     pending_deletion_detail,
     write_allowed,
 )
+from app.hosted import consent
+from app.hosted.companion import CompanionDatabaseBusy
 from app.hosted.limits import LimitExceededError
 from app.hosted.runtime import CacheNamespace, ResourceKind, TenantCacheKey, TenantResourceKey
 from app.hosted.storage import (
@@ -62,6 +69,40 @@ from app.ingest.segmentation.epub_segmenter import EpubDrmError
 
 router = APIRouter(prefix="/api", tags=["hosted-library"])
 _LOG = logging.getLogger(__name__)
+
+
+class AIConsentIn(BaseModel):
+    """The reader's answer to the consent text of ``version``: yes, no, or no longer."""
+
+    model_config = ConfigDict(extra="forbid")
+    version: StrictInt = Field(ge=1, le=1_000_000)
+    decision: Literal["granted", "declined", "withdrawn"]
+
+
+class AIConsentAnswerOut(BaseModel):
+    """The reader's latest answer (documentation of ``GET``/``PUT /api/consent/ai`` only)."""
+
+    decision: Literal["granted", "declined", "withdrawn"]
+    version: int
+    decided_at: str
+    client_kind: Literal["web", "ios", "android"]
+
+
+class AIConsentProcessorOut(BaseModel):
+    """A company that would receive the reader's reading and questions, and what it does."""
+
+    name: str
+    role: Literal["writer", "checker"]
+    does: str
+
+
+class AIConsentOut(BaseModel):
+    """What ``GET`` and ``PUT /api/consent/ai`` answer. Documentation only: the routes build
+    the answer themselves, and a test checks it against this model."""
+
+    required_version: int
+    current: AIConsentAnswerOut | None
+    processors: list[AIConsentProcessorOut]
 
 
 class PositionResetIn(BaseModel):
@@ -1012,3 +1053,56 @@ async def list_costs(
         if costs is None:
             raise HTTPException(404, "unknown book")
         return costs
+
+
+# ---- AI consent (ADR 0047, migration 0046) ------------------------------------------------------
+
+
+def _consent_payload(request: Request, answer: consent.Answer) -> dict:
+    """What the consent screens are given: the version to ask about, the reader's latest answer
+    (or null), and the companies that would receive their reading, named by the server."""
+    settings = request.app.state.settings
+    return {"required_version": settings.ai_consent_version,
+            "current": consent.current_view(answer),
+            "processors": consent.processors(settings)}
+
+
+def _consent_busy() -> HTTPException:
+    return HTTPException(503, "the reading service is busy; try again shortly")
+
+
+@router.get("/consent/ai", responses={200: {"model": AIConsentOut}})
+async def get_ai_consent(request: Request, response: Response,
+                         owner_id: OwnerId = Depends(_owner)):
+    """The reader's answer about sending their reading and questions to the AI companies, and
+    what they would be asked. A reader waiting to be erased is refused, as on every reader
+    route."""
+    _private(response)
+    try:
+        answer = await run_in_threadpool(consent.answer_of, request.app.state.companion_dsn,
+                                         owner_id)
+    except (CompanionDatabaseBusy, psycopg.OperationalError) as exc:
+        raise _consent_busy() from exc
+    return _consent_payload(request, answer)
+
+
+@router.put("/consent/ai", responses={200: {"model": AIConsentOut}})
+async def put_ai_consent(body: AIConsentIn, request: Request, response: Response,
+                         owner_id: OwnerId = Depends(_writer_owner),
+                         session: AuthenticatedSession = Depends(_session)):
+    """Give, refuse or withdraw consent, for the text and companies of ``version`` (one this
+    server has asked about: the current one or an earlier one). Kept as a new answer in the
+    reader's history, with where it was given; the same answer twice is kept once. A "no" stops
+    the reader's waiting and running background work at once (``ConsentStore.record``). The
+    answer: the same as ``GET``."""
+    _private(response)
+    if body.version > request.app.state.settings.ai_consent_version:
+        raise HTTPException(422, "that consent version has not been asked about here")
+    store = consent.ConsentStore(request.app.state.companion_dsn, owner_id)
+    try:
+        answer, _changed = await run_in_threadpool(
+            lambda: store.record(decision=body.decision, version=body.version,
+                                 client_kind=session.principal.client_kind))
+    except (CompanionDatabaseBusy, psycopg.OperationalError) as exc:
+        raise _consent_busy() from exc
+    return _consent_payload(request, answer)

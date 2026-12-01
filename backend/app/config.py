@@ -183,6 +183,14 @@ class Settings(BaseSettings):
     mobile_latest_build_android: int = Field(default=0, ge=0, le=2**31 - 1)
     mobile_store_url_ios: str = ""
     mobile_store_url_android: str = ""
+    # AI consent (ADR 0047, migration 0046). The version of the consent text and of the list of
+    # AI companies it names: raise it whenever either changes (a new writer included), and every
+    # reader is asked again. An app's request to Mothli needs the reader's yes to this version.
+    ai_consent_version: int = Field(default=1, ge=1, le=1_000_000)
+    # Off until the web's own consent screen ships: until then a web reader who has never been
+    # asked goes on as before, and only a "no" (given in an app) stops Mothli for them. On, a
+    # reader without a yes to the current version gets no Mothli and no background work anywhere.
+    ai_consent_required_on_web: bool = False
     # The largest request body the edge in front of the server lets through (Cloudflare's free
     # and pro plans: 100 MB), so the apps refuse a bigger EPUB before uploading it.
     edge_max_upload_bytes: int = Field(default=100_000_000, ge=1024 * 1024, lt=2**63)

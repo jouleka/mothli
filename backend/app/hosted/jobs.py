@@ -148,10 +148,15 @@ def background_held(conn: psycopg.Connection, owner_id: uuid.UUID) -> bool:
     0046): a plan they had has stopped (``ended``), or they have never had a plan or a gift
     (``new``) and are past the warm-up: more than ``HOSTED_WARMUP_DAYS`` since sign-up,
     ``HOSTED_WARMUP_NOTES_USD`` of chapter notes, or ``HOSTED_WARMUP_NEW_CHAPTERS`` chapters of
-    story memory their reading was the first to build. While they pay, never. Read on the caller's connection (rows as dicts); it writes nothing and is told to no
-    reader."""
+    story memory their reading was the first to build. While they pay, never. Before any of
+    that, their answer about AI consent (ADR 0047, ``consent.stops_background``): a "no" holds
+    every companion job, and so does no current yes once the web asks too. Read on the caller's
+    connection (rows as dicts); it writes nothing and is told to no reader."""
     from app.hosted.companion.spend import spend_limits
+    from app.hosted.consent import background_stopped_for
 
+    if background_stopped_for(conn, owner_id):
+        return True
     limits = spend_limits()
     row = conn.execute(_STANDING, {"owner": owner_id, "days": limits.warmup_days}).fetchone()
     if row["state"] == "ended":

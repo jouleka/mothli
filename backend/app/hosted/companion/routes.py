@@ -24,6 +24,12 @@ reader who is not paying (``new`` or ``ended``, ADR 0046) ``402 mothli_plan`` be
 body runs. Reading is never gated: the read map, page reports (taken in every state, so the place is right when Mothli is used again), "I've
 read this", clearing a conversation, the profile and what Mothli remembers (the reader's own data,
 to read and to forget).
+
+AI consent (ADR 0047, ``app.hosted.consent``) is checked by the same dependencies, before the plan:
+a reader refused for consent is answered ``403 ai_consent_required`` with the version to ask about,
+never ``402``, so nobody is asked to pay before being asked whether Mothli may send their reading
+to its AI companies. Asking for background work (``_going``) follows the consent rule for
+background work too, which never depends on the device.
 """
 
 from __future__ import annotations
@@ -39,12 +45,14 @@ from app.api.profile import reader_profile
 from app.api.reading import ReadChapters, ReadPage
 from app.ask import AskRequest
 from app.home_conversation import HomeAsk, home_turns, read_maps, shelf_books, stream_home
+from app.hosted import consent
+from app.hosted.auth.api import AuthenticatedSession
 from app.hosted.companion import CompanionDatabaseBusy, gate
 from app.hosted.companion.jobs import ChapterNotesQueue, RecollectQueue, StoryMemoryQueue
 from app.hosted.companion.memory import ContentSnapshot, HostedBookStore, StoryMemoryUnavailable
 from app.hosted.companion.source import HostedBookSource
 from app.hosted.companion.store import HostedCompanionCatalog, ReplyCatalog
-from app.hosted.tenant.api import _owner, _writer_owner
+from app.hosted.tenant.api import _owner, _session, _writer_owner
 from app.hosted.tenant.models import OwnerId
 from app.ingest.manifest import AtomSetMismatch
 from app.memory_views import (
@@ -87,13 +95,19 @@ def _notes_queue(request: Request, owner_id: OwnerId) -> ChapterNotesQueue:
     return ChapterNotesQueue(request.app.state.companion_dsn, owner_id)
 
 
-def _going(catalog) -> bool:
+def _going(request: Request, catalog, owner_id: OwnerId) -> bool:
     """Whether to ask for this reader's background work at all (ADR 0045 section 5, ADR 0046):
-    not once a plan they had has stopped (``ended``). A new reader is asked for as everyone is;
-    the claim holds them to the warm-up. A database that cannot be reached asks
-    for nothing, as a queue that cannot be reached adds nothing: the next page or question asks
-    again. Nothing here is told to the reader."""
+    not once a plan they had has stopped (``ended``), and not while their answer about AI consent
+    stops it (ADR 0047: a "no", or no current yes once the web asks too; never which device
+    asked). A new reader is asked for as everyone is; the claim holds them to the warm-up. A
+    database that cannot be reached asks for nothing, as a queue that cannot be reached adds
+    nothing: the next page or question asks again. Nothing here is told to the reader."""
+    settings = request.app.state.settings
     try:
+        answer = consent.answer_of(request.app.state.companion_dsn, owner_id)
+        if consent.stops_background(answer, required_version=settings.ai_consent_version,
+                                    required_on_web=settings.ai_consent_required_on_web):
+            return False
         return catalog.plan()["state"] != "ended"
     except (psycopg.Error, CompanionDatabaseBusy):
         return False
@@ -108,26 +122,47 @@ def _standing(request: Request, owner_id: OwnerId) -> dict:
         raise HTTPException(503, "the reading service is busy; try again shortly") from exc
 
 
-def _gate(request: Request, owner_id: OwnerId) -> OwnerId:
-    """The gate (ADR 0045 step 5, ADR 0046): a reader who is not paying, new or ended, is
-    answered ``402 mothli_plan`` with why; a paying reader goes on exactly as before. It reads
-    the reader's plan alone."""
+def _consented(request: Request, owner_id: OwnerId, session: AuthenticatedSession) -> None:
+    """AI consent, before the plan (ADR 0047): a reader refused by ``consent.refuses_mothli`` is
+    answered ``403 ai_consent_required`` with the version to ask about. It reads the reader's
+    own answer alone; one that cannot be read is the busy answer, so nothing is served without
+    it."""
+    settings = request.app.state.settings
+    try:
+        answer = consent.answer_of(request.app.state.companion_dsn, owner_id)
+    except (CompanionDatabaseBusy, psycopg.OperationalError) as exc:
+        raise HTTPException(503, "the reading service is busy; try again shortly") from exc
+    if consent.refuses_mothli(answer, required_version=settings.ai_consent_version,
+                              bearer=session.via == "bearer",
+                              required_on_web=settings.ai_consent_required_on_web):
+        raise consent.refusal(settings.ai_consent_version)
+
+
+def _gate(request: Request, owner_id: OwnerId, session: AuthenticatedSession) -> OwnerId:
+    """The gate (ADR 0045 step 5, ADR 0046, ADR 0047): first AI consent (``_consented``), then
+    the plan: a reader who is not paying, new or ended, is answered ``402 mothli_plan`` with
+    why; a paying reader who has consented goes on exactly as before. It reads the reader's own
+    answer and plan alone."""
+    _consented(request, owner_id, session)
     standing = _standing(request, owner_id)
     if standing["state"] != "paying":
         raise gate.refusal(standing["why"])
     return owner_id
 
 
-def _mothli(request: Request, owner_id: OwnerId = Depends(_owner)) -> OwnerId:
+def _mothli(request: Request, owner_id: OwnerId = Depends(_owner),
+            session: AuthenticatedSession = Depends(_session)) -> OwnerId:
     """The signed-in reader of a route that serves Mothli, through the gate. As a dependency it
-    runs before the route's body, so nothing of the reader's is opened for a reader who is not
-    paying."""
-    return _gate(request, owner_id)
+    runs before the route's body, so nothing of the reader's is opened for a reader who has not
+    consented or is not paying. (``_session`` is the one ``_owner`` already resolved: FastAPI
+    resolves a dependency once per request.)"""
+    return _gate(request, owner_id, session)
 
 
-def _writer_mothli(request: Request, owner_id: OwnerId = Depends(_writer_owner)) -> OwnerId:
+def _writer_mothli(request: Request, owner_id: OwnerId = Depends(_writer_owner),
+                   session: AuthenticatedSession = Depends(_session)) -> OwnerId:
     """As ``_mothli``, for a route that writes (a cookie session's CSRF token checked first)."""
-    return _gate(request, owner_id)
+    return _gate(request, owner_id, session)
 
 
 def _story_memory(request: Request, owner_id: OwnerId, book: str) -> None:
@@ -210,7 +245,7 @@ def put_read_page(book_id: uuid.UUID, body: ReadPage, request: Request,
         raise HTTPException(422, "page could not be verified against the source") from exc
     # The page is recorded above in every state; only asking for Mothli's background work
     # follows where the reader stands (ADR 0045 section 5).
-    if (finished or first) and _going(catalog):
+    if (finished or first) and _going(request, catalog, owner_id):
         if finished:
             _finished(request, owner_id, book)
         else:
@@ -234,7 +269,7 @@ def put_read_chapters(book_id: uuid.UUID, body: ReadChapters, request: Request,
         raise HTTPException(404, "unknown book") from exc
     except ValueError as exc:
         raise HTTPException(422, "chapters could not be verified against the source") from exc
-    if body.read and _going(catalog):
+    if body.read and _going(request, catalog, owner_id):
         _finished(request, owner_id, book)
     return point
 
