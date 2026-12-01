@@ -103,16 +103,20 @@ async function buildPage(entry, name, title, stubNonEpub) {
     const scriptHash = createHash("sha256").update(js).digest("base64");
     // 1.5. The handler sends the policy as a header with its exact origin; the meta tag repeats it
     // with 'self' (one file for both platforms). `frame-ancestors` is header-only: browsers ignore it
-    // in a meta tag (and say so in the console). It is 'self', not the spec's 'none': WebKit applies
-    // the page's frame-ancestors to foliate's own blob: section frames, and with 'none' no book opens
-    // (seen in Playwright WebKit; the web's policy says the same, vite.config.ts:10-12).
-    const policy = (connect, header) => [
+    // in a meta tag (and say so in the console). It is not the spec's 'none': WebKit applies the
+    // page's frame-ancestors to foliate's own blob: section frames, and with 'none' no book opens
+    // (seen in Playwright WebKit; the web's policy says the same, vite.config.ts:10-12). Each
+    // platform names its own origin, the narrowest form that lets those frames load: on iOS 26.5,
+    // WKWebView under mothli-reader://reader opens no book with 'self' (the custom scheme's origin
+    // does not match 'self'), and opens with the origin named (mothli-mobile reader-view device run,
+    // 1 December 2026, A1). Android's https origin opens with 'self' (same run), which is kept.
+    const policy = (connect, ancestors) => [
       "default-src 'none'", `script-src 'sha256-${scriptHash}'`, "style-src 'unsafe-inline' blob:",
       "img-src blob: data:", "font-src data: blob:", "media-src blob:", "frame-src blob:",
       `connect-src ${connect}`, "worker-src 'none'", "base-uri 'none'", "form-action 'none'", "object-src 'none'",
-      ...(header ? ["frame-ancestors 'self'"] : []),
+      ...(ancestors ? [`frame-ancestors ${ancestors}`] : []),
     ].join("; ");
-    const meta = policy("'self'", false);
+    const meta = policy("'self'", null);
     const html = `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="${meta}">
@@ -123,7 +127,10 @@ async function buildPage(entry, name, title, stubNonEpub) {
 `;
     return {
       html, map: readFileSync(join(scratch, `${name}.js.map`)), scriptHash, meta,
-      header: { ios: policy("mothli-reader://reader/book/", true), android: policy("https://reader.mothli.invalid/book/", true) },
+      header: {
+        ios: policy("mothli-reader://reader/book/", "mothli-reader://reader"),
+        android: policy("https://reader.mothli.invalid/book/", "'self'"),
+      },
     };
   } finally {
     rmSync(scratch, { recursive: true, force: true });

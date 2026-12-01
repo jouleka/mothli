@@ -74,8 +74,17 @@ with all five, with the caveats noted.
 1. **1.5: `frame-ancestors 'none'` keeps every book from opening in WebKit.** WebKit applies the
    page's `frame-ancestors` to foliate's own `blob:` section frames; with `'none'` the page cannot
    reach them and `open` fails (Playwright WebKit 27.2, header delivered). The web learned this
-   already (`vite.config.ts:10-12`, which 1.1 cites). *Instead:* the header says `'self'`, which
-   costs nothing for a top-level page. *Caveat:* Playwright WebKit is not WKWebView; re-check there.
+   already (`vite.config.ts:10-12`, which 1.1 cites). *Instead:* each platform's header names its
+   own origin. On iOS that is `frame-ancestors mothli-reader://reader`. The `'self'` this item first
+   chose failed in WKWebView: on the iOS 26.5 simulator, under `mothli-reader://reader`, no book
+   opened (foliate could not reach its section frame; `open` went unanswered and the instance broke).
+   The reader-view module's device run (`mothli-moth-captures/reader-view/ios/a1-frame-ancestors.*`,
+   1 December 2026) tried four forms. `'self'` opened nothing. The origin, the scheme alone
+   (`mothli-reader:`) and no directive at all each opened the book. The origin is the narrowest of
+   the three: it admits only the reader's own origin, where the scheme admits any host under it and
+   no directive admits anyone. `'none'` is ruled out above, so nothing narrower can work. Android's
+   header keeps `'self'`, which matches its `https://reader.mothli.invalid` origin and opened as
+   built on the API 35 emulator (System WebView 124) in the same run.
 2. **1.7 against 1.8: `converted` in 1 MiB base64 chunks cannot fit the 256 KiB page message
    cap.** *Instead:* 180 KiB chunks (240 KiB base64), the cap kept (fail closed). A 3-chunk book
    reassembles to the web converter's bytes in both engines.
