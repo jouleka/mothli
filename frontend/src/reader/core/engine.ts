@@ -28,10 +28,11 @@ import {
 import { reportReaderPagePress } from "../readerPagePress";
 import { applyReaderPreferences, bindReaderMotion, type ReaderPreferences } from "../readerPreferences";
 import type { FoliateTTS } from "../tts";
-import type { KeyValueStore, OpeningStage, PendingJump, ReaderUi } from "./ports";
+import type { KeyValueStore, OpeningStage, PendingJump, PickedText, ReaderUi } from "./ports";
 import { applyRelocation, type PageAnchors } from "./applyRelocation";
 import type { ResumeTarget } from "./placing";
 import { admitInto, pageReport, sharedPageAtom, type GuardState } from "./relocation";
+import { watchSelection, type SelectionReading } from "./selectionWatch";
 
 export type FoliateView = HTMLElement & {
   open: (book: unknown) => Promise<void>;
@@ -297,35 +298,33 @@ export class ReaderEngine {
       doc.addEventListener("pointerdown", () => {
         if (!dead()) reportReaderPagePress(view);
       }, true);
-      const captureSelection = () => {
-        if (dead()) return;
+      // Reported when a mouse selection ends (pointerup, Shift keyup) and when any selection,
+      // a touch one too, settles (selectionWatch.ts).
+      const readSelection = (): SelectionReading<PickedText> => {
         const selected = selectionOf(doc);
-        if (!selected || selected.rangeCount !== 1 || selected.isCollapsed) {
-          ui.setSelection(null);
-          return;
-        }
+        if (!selected || selected.rangeCount !== 1 || selected.isCollapsed) return null;
         const atom = sectionAtom[index] ?? -1;
-        if (atom < 0) return;
+        if (atom < 0) return undefined;
         const text = selected
           .toString()
           .replace(/\s+/g, " ")
           .trim()
           .slice(0, 2000);
-        if (!text) return;
+        if (!text) return undefined;
         const cfi = view.getCFI(index, selected.getRangeAt(0).cloneRange());
-        ui.setSelection({
-          anchor: {
-            cfi,
-            atom: atom + 1,
-            quote: { exact: text, prefix: "", suffix: "" },
+        return {
+          key: `${cfi}\u0000${text}`,
+          value: {
+            anchor: {
+              cfi,
+              atom: atom + 1,
+              quote: { exact: text, prefix: "", suffix: "" },
+            },
+            text,
           },
-          text,
-        });
+        };
       };
-      doc.addEventListener("pointerup", captureSelection);
-      doc.addEventListener("keyup", (event) => {
-        if (event.key === "Shift" || event.shiftKey) captureSelection();
-      });
+      watchSelection(doc, readSelection, (selection) => ui.setSelection(selection), { isDead: dead });
       doc.addEventListener("keydown", (event) => {
         if (dead()) return;
         if (event.key === "Escape") reportReaderPagePress(view);

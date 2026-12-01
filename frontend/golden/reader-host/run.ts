@@ -670,6 +670,63 @@ async function pageSmoke(browser: any, fixture: Fixture) {
         await client.command("clearSelection", {});
         return picked ? { text: picked.payload.selection.text.slice(0, 30), cfi: picked.payload.selection.anchor.cfi.slice(0, 40), rect: !!picked.payload.rect } : "none";
       });
+      await attempt("touchSelection", async () => {
+        // A touch selection as Android WebView makes one (reader-view device run): a long press that
+        // the page never sees end in pointerup. Chromium makes the long press itself (Blink selects
+        // the word under a long-press gesture); the section's pointerup is then kept from the page's
+        // listeners, as on the device. Playwright's WebKit has only tap(), which selects nothing.
+        if (browser.browserType().name() !== "chromium") return "not possible: Playwright WebKit has no long press";
+        const cdp = await page.context().newCDPSession(page);
+        await cdp.send("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 5 });
+        let section: any = null;
+        let point: { x: number; y: number } | null = null;
+        for (const frame of page.frames()) {
+          if (frame === page.mainFrame()) continue;
+          const box = await (await frame.frameElement()).boundingBox();
+          if (!box) continue;
+          // A word on the page shown: the first text under a point in the left half of the frame.
+          const local = await frame.evaluate(({ left, top, width, height }: { left: number; top: number; width: number; height: number }) => {
+            for (let y = top + 80; y < top + height - 80; y += 23) {
+              const x = left + width / 4;
+              const caret = (document as any).caretRangeFromPoint?.(x, y) as Range | null;
+              const node = caret?.startContainer;
+              if (node?.nodeType === Node.TEXT_NODE && /\w{4}/.test((node.textContent ?? "").slice(caret!.startOffset, caret!.startOffset + 6))) return { x, y };
+            }
+            return null;
+          }, { left: -box.x, top: -box.y, width: FRAME.width, height: FRAME.height }).catch(() => null);
+          if (local) { section = frame; point = { x: box.x + local.x, y: box.y + local.y }; break; }
+        }
+        if (!section || !point) return "no text on the page shown";
+        await section.evaluate(() => {
+          (window as any).__pointerupsKept = 0;
+          window.addEventListener("pointerup", (event) => { event.stopImmediatePropagation(); (window as any).__pointerupsKept += 1; }, true);
+        });
+        const picked = (from: number) => after("selection", from).map((event) => event.payload.selection?.text ?? null);
+        await sleep(800); // the previous step's clearSelection settles (and is reported) first
+        const from = seen.length;
+        await cdp.send("Input.synthesizeTapGesture", { x: point.x, y: point.y, duration: 1200, tapCount: 1, gestureSourceType: "touch" });
+        await wait("selection", from);
+        await sleep(800); // a second report would come within this
+        const longPress = picked(from);
+        // A handle drag: the selection's end moved word by word, 40 ms apart (closer than the settle
+        // time), with no pointer events, as the browser's handles move it.
+        const dragFrom = seen.length;
+        for (let i = 0; i < 5; i += 1) {
+          await section.evaluate(() => document.getSelection()!.modify("extend", "forward", "word"));
+          await sleep(40);
+        }
+        await wait("selection", dragFrom);
+        await sleep(800);
+        const adjusted = picked(dragFrom);
+        const clearFrom = seen.length;
+        await client.command("clearSelection", {});
+        await wait("selection", clearFrom);
+        await sleep(800);
+        const cleared = picked(clearFrom);
+        const kept = await section.evaluate(() => (window as any).__pointerupsKept);
+        await cdp.send("Emulation.setTouchEmulationEnabled", { enabled: false });
+        return { pointerupsKeptFromPage: kept, longPress, adjusted, cleared };
+      });
       await attempt("readAloud", async () => {
         const from = seen.length;
         await client.command("tts", { action: "play", rate: 1.2, voice: "Daniel" });
