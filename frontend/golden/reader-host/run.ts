@@ -28,6 +28,7 @@ import { goldenManifest, zipEntries } from "./epub";
 import { compare as compareCfi } from "../../src/vendor/foliate-js/epubcfi.js";
 import { CLIENT_ID_KEY, GOLDEN_CLIENT_ID, GoldenServer, type ServerConfig } from "./fakeServer";
 import { PROBE_SCRIPTS, SCRIPTS, type Script } from "./scripts";
+import { withoutTags } from "./text";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Options = {
@@ -565,7 +566,7 @@ function frankensteinParts(frankenstein: Buffer, count: number) {
   const files = zipEntries(frankenstein);
   return goldenManifest(frankenstein).atoms.slice(0, count).map((atom) => {
     const body = files.get(atom.href)?.toString("utf8") ?? "";
-    const paragraphs = [...body.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((m) => m[1].replace(/<[^>]+>/g, "").replace(/&(?!amp;|lt;|gt;|quot;|apos;|#)/g, "&amp;").trim()).filter(Boolean);
+    const paragraphs = [...body.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((m) => withoutTags(m[1]).replace(/&(?!amp;|lt;|gt;|quot;|apos;|#)/g, "&amp;").trim()).filter(Boolean);
     return { title: atom.title.replace(/&/g, "&amp;").replace(/</g, "&lt;"), paragraphs };
   });
 }
@@ -625,7 +626,7 @@ function fb2Fixture(frankenstein: Buffer, count = 2): Buffer {
   const files = zipEntries(frankenstein);
   const sections = atoms.map((atom) => {
     const body = files.get(atom.href)?.toString("utf8") ?? "";
-    const paragraphs = [...body.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((m) => m[1].replace(/<[^>]+>/g, "").replace(/&(?!amp;|lt;|gt;|quot;|apos;|#)/g, "&amp;").trim()).filter(Boolean);
+    const paragraphs = [...body.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((m) => withoutTags(m[1]).replace(/&(?!amp;|lt;|gt;|quot;|apos;|#)/g, "&amp;").trim()).filter(Boolean);
     return `<section><title><p>${atom.title.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</p></title>${paragraphs.map((p) => `<p>${p}</p>`).join("\n")}</section>`;
   });
   return Buffer.from(`<?xml version="1.0" encoding="utf-8"?>
