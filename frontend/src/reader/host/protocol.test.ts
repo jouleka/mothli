@@ -110,8 +110,8 @@ const event = (type: string, payload: unknown, extra: Record<string, unknown> = 
   JSON.stringify({ v: PROTOCOL_V, instance: INSTANCE, seq: 1, key: KEY, kind: "event", type, payload, ...extra });
 
 describe("protocol", () => {
-  test("version 2.1, and the shapes restated here are the web's", () => {
-    expect(READER_PROTOCOL).toEqual({ major: 2, minor: 1 });
+  test("version 2.2, and the shapes restated here are the web's", () => {
+    expect(READER_PROTOCOL).toEqual({ major: 2, minor: 2 });
     expect(same.every(Boolean)).toBe(true);
     expect(Object.keys(COMMAND_PAYLOADS)).toHaveLength(25);
     expect(Object.keys(EVENT_PAYLOADS)).toHaveLength(22);

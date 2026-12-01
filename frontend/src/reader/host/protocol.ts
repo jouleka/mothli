@@ -30,8 +30,11 @@
 // ---------------------------------------------------------------------------------------------
 // Version, limits
 
-/** 2.1 (review S1): `resend`, the page asking native for commands it never received. */
-export const READER_PROTOCOL = { major: 2, minor: 1 } as const;
+/** 2.1 (review S1): `resend`, the page asking native for commands it never received.
+ * 2.2 (review of the reader-view module, S4): the `MessageTooLarge` reply error, and an `error`
+ * event in place of an event over `LIMITS.pageMessageChars`; `replay` and `ackThrough` act on
+ * arrival. A 2.1 client reads all of it (an unknown error code is an error like any other). */
+export const READER_PROTOCOL = { major: 2, minor: 2 } as const;
 /** The envelope's `v`: the protocol major. */
 export const PROTOCOL_V = 2 as const;
 
@@ -313,7 +316,24 @@ export const ERROR_CODES = {
   failed: "Failed",
   unsupported: "Unsupported",
   notOpen: "NotOpen",
+  /** A reply the page could not send: over `LIMITS.pageMessageChars` (review of the reader-view
+   * module, S4). */
+  tooLarge: "MessageTooLarge",
 } as const;
+
+/** Native's notice that it refused something the page posted before the client saw it (the
+ * module's own checks, 1.8 layer 5). Not a wire message: the module calls
+ * `ReaderHostClient.nativeRefused(notice)`. The module checks in this order and stops at the first:
+ * - `notMainFrame`: posted from a frame other than the main frame (any length);
+ * - `notString`: the body is not a string (`chars` 0);
+ * - `tooLong`: longer than `LIMITS.pageMessageChars`, counted in UTF-16 code units, the unit of a
+ *   JavaScript string's `length` (Kotlin `String.length`, Swift `(body as NSString).length` or
+ *   `body.utf16.count`; not UTF-8 bytes, not Swift `String.count`).
+ * The page never posts a message that long (`pageChannel.ts`), so `tooLong` from the main frame
+ * means a page that numbered a message native cannot deliver: the client breaks the instance with
+ * that cause at once, instead of waiting for the gap it leaves. The others are counted as rejected
+ * messages. */
+export type NativeRefusal = { reason: "notMainFrame" | "notString" | "tooLong"; chars: number };
 
 // ---------------------------------------------------------------------------------------------
 // Validators: plain functions that throw `ProtocolError` with the path of the first problem.

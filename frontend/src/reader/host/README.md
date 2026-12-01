@@ -19,7 +19,7 @@ reader code as the web (`reader-webview.md` revision 3, sections 1-3, 7). The co
 Native code imports `protocol.ts`, `client.ts` and `bridgedPage.ts` (with `core/session.ts`);
 `bundle.test.ts` bundles them with esbuild for a neutral platform with no loaders.
 
-## Loss and reload in both directions (review S1, S2; protocol 2.1)
+## Loss and reload in both directions (review S1, S2; protocol 2.1, 2.2)
 
 Spec 3.1 repairs only page-to-native loss. Here:
 
@@ -50,6 +50,20 @@ Spec 3.1 repairs only page-to-native loss. Here:
   `replay` and `ackThrough` when they arrive, even behind a missing command, because both are
   idempotent. Held in `cseq` order, native's replay waited for native's lost command, whose `resend`
   waited behind the very page message native was asking for. `gap.test.ts` covers this and the stall.
+
+* **A page message over 256 Ki characters** (`LIMITS.pageMessageChars`, counted as a JavaScript
+  string's `length`) is never posted (protocol 2.2; reader-view module review S4). Native drops one
+  that long, silently, so the page used to leave a hole in its numbering that no replay could fill.
+  The same seq now carries a short message instead. A reply becomes a failed reply with
+  `MessageTooLarge`; an event becomes an `error` event (scope `bridge`) naming it, fatal for
+  `opened`. Of the real messages, only `opened` can reach that length: its contents table runs to
+  about 87 characters an entry, so a book with about 3,000 contents entries or more (a Bible with
+  verse-level contents, an encyclopedia) cannot be opened on the phones until `opened` is split
+  (open). A `relocate` is at most about 80 Ki characters, `speak` 64 Ki, and search results are
+  near 20 Ki in practice; `converted` chunks are sized to fit. Native reports its own refusals
+  with `client.nativeRefused({ reason, chars })` (`NativeRefusal` in `protocol.ts`). A main-frame
+  message too long breaks the instance at once with that cause, which the page should never
+  cause; the others count as rejected messages. `oversize.test.ts` covers each of these.
 
 `lossy.test.ts` runs 200 fixed seeds with 2% loss, 2% duplication and reordering both ways, and
 pages that reload unannounced: none wedges.

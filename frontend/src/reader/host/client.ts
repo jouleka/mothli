@@ -18,7 +18,7 @@
 import {
   COMMAND_REPLY, ERROR_CODES, KEY_BYTES, LIMITS, PageUnavailable, PROTOCOL_V, READER_PROTOCOL,
   REQUEST_REPLIES, SEQUENCING, TIMEOUTS, base64url, parsePageMessage, replyPayload, sameKey,
-  type CommandPayload, type CommandType, type EventPayload, type EventType, type PageMessage, type PageRequest,
+  type CommandPayload, type CommandType, type EventPayload, type EventType, type NativeRefusal, type PageMessage, type PageRequest,
   type PageRequestReply, type ReadAnchor, type ReplyPayload,
 } from "./protocol";
 
@@ -181,6 +181,17 @@ export class ReaderHostClient {
       anchor: reply.payload.anchor,
       drained: this.drainThrough(reply.watermark),
     }));
+  }
+
+  /** Native refused something the page posted, before `receive` (see `NativeRefusal`). A message
+   * the main frame posted that was too long breaks the instance now, with that cause: the page
+   * numbered it, so it would otherwise show only later as a gap no replay can fill. */
+  nativeRefused(notice: NativeRefusal): void {
+    if (notice.reason === "tooLong" && this.state === "live") {
+      this.breakInstance(`native refused a page message of ${notice.chars} characters (the limit is ${LIMITS.pageMessageChars})`);
+      return;
+    }
+    this.reject(`native refused a page message: ${notice.reason}, ${notice.chars} characters`);
   }
 
   /** The page's process is gone (`onProcessGone`), or native gave up on it. */

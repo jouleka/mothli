@@ -80,6 +80,8 @@ export class PageChannel {
   /** Rejected native messages (bad shape, wrong key, wrong instance, a second init). */
   rejected = 0;
   duplicates = 0;
+  /** Messages over `LIMITS.pageMessageChars`, sent as a short error instead. */
+  oversized = 0;
   readonly #pageKey: string;
   #nativeKey: string | null = null;
   #seq = 0;
@@ -278,6 +280,31 @@ export class PageChannel {
     }
   }
 
+  #envelope(seq: number, body: Record<string, unknown>): string {
+    // `body` is built here, never from a payload. `key` is the page key on every message, including
+    // hello, which announces it.
+    // A prototype-less envelope: no `toJSON` getter on `Object.prototype` is consulted for it.
+    return this.#deps.stringify(setPrototypeOf({ v: PROTOCOL_V, instance: this.instance, seq, key: this.#pageKey, ...body }, null));
+  }
+
+  /** What is sent in place of a message over the limit: a failed reply (`MessageTooLarge`) for a
+   * reply, and otherwise an `error` event naming the message (fatal for `opened`: native has no
+   * contents or section map without it); a page request that was too long also fails here. */
+  #tooLarge(body: Record<string, unknown>, chars: number): Record<string, unknown> {
+    const what = body.kind === "reply" ? `the reply to ${String(body.id)}` : `the ${String(body.type)} ${body.kind}`;
+    const message = `${what} is ${chars} characters, over the page message limit of ${LIMITS.pageMessageChars}, and was not sent`;
+    if (body.kind === "reply") {
+      const error: WireError = { code: ERROR_CODES.tooLarge, message };
+      return { kind: "reply", id: body.id, watermark: body.watermark, ok: false, error };
+    }
+    if (body.kind === "request") {
+      const waiting = this.#requests.get(String(body.id));
+      this.#requests.delete(String(body.id));
+      waiting?.reject(new Error(message));
+    }
+    return { kind: "event", type: "error", payload: { scope: "bridge", message, fatal: body.type === "opened" } };
+  }
+
   /** `ackThrough` (forget what native has) and `replay` (post again from a seq). */
   #control(m: NativeMessage): void {
     if (m.kind !== "command") return;
@@ -300,11 +327,13 @@ export class PageChannel {
 
   #emit(body: Record<string, unknown>): number {
     const seq = ++this.#seq;
-    // `body` is built here, never from a payload. `key` is the page key on every message, including
-    // hello, which announces it.
-    // A prototype-less envelope: no `toJSON` getter on `Object.prototype` is consulted for it.
-    const envelope = setPrototypeOf({ v: PROTOCOL_V, instance: this.instance, seq, key: this.#pageKey, ...body }, null);
-    const text = this.#deps.stringify(envelope);
+    let text = this.#envelope(seq, body);
+    if (text.length > LIMITS.pageMessageChars) {
+      // Native drops a message this long, and a numbered one would leave a gap no replay can fill
+      // (review of the reader-view module, S4). The same seq carries a short message saying so.
+      this.oversized += 1;
+      text = this.#envelope(seq, this.#tooLarge(body, text.length));
+    }
     this.#ring[seq] = text;
     this.#postedAt[seq] = this.#tick;
     for (; this.#ringOldest <= seq - SEQUENCING.ring; this.#ringOldest += 1) this.#forget(this.#ringOldest);
