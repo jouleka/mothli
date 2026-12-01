@@ -11,7 +11,7 @@
   "atoms": 61
  },
  "script": "read-skim-and-ask",
- "sourceTree": "6a271ec25c34362b2ae971a24968ebed4616807e",
+ "sourceTree": "0313312b93d10128d7fa1a61d4aa10fde124db6d",
  "requests": [
   "GET /api/books/golden-book/read-map",
   "GET /api/books/golden-book/manifest",
@@ -42,7 +42,6 @@
   "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":2,\"quote\":\"“What an excellent father you have, girls,” said she, when the door was shut. “I do not know how you will ever make him amends for his kindness; or me either, for that matter. At our time of life, it is not so pleasant, I ca\",\"prefix\":\"“What an excellent father you have, girls,” said she, when the door was shut. “I\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/54/1:80,/58/3:68)\",\"position_epoch\":0},\"end\":{\"atom\":2,\"quote\":\"Bennet’s visit, and determining when they should ask him to dinner.\",\"prefix\":\"Bennet’s visit, and determining when they should ask him to dinner.\",\"cfi\":\"epubcfi(/6/8!/4/2[chapter-2],/54/1:80,/58/3:68)\",\"position_epoch\":0}}",
   "GET /api/books/golden-book/read-frontier",
   "POST ask",
-  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":2,\"quote\":\"II\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/8!/4)\",\"position_epoch\":0},\"end\":{\"atom\":2,\"quote\":\"II\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/8!/4)\",\"position_epoch\":0},\"skimmed\":true}",
   "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/10!/4/2[chapter-3],/2,/4/5:437)\",\"offset\":8705,\"completed_chapter\":2,\"position_epoch\":0,\"base_version\":7,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":7}",
   "GET /api/books/golden-book/manifest",
   "GET /api/books/golden-book/marks",
@@ -65,7 +64,7 @@
   "relocate epubcfi(/6/8!/4/2[chapter-2],/36,/46/3:139) atom=1 report=6039 page=138w",
   "relocate epubcfi(/6/8!/4/2[chapter-2],/46/3:139,/54/1:80) atom=1 report=6572 page=160w",
   "relocate epubcfi(/6/8!/4/2[chapter-2],/54/1:80,/58/3:68) atom=1 report=7105 page=112w",
-  "relocate epubcfi(/6/8!/4) atom=1 report=7638 page=0w",
+  "relocate epubcfi(/6/8!/4) not admitted",
   "relocate epubcfi(/6/10!/4/2[chapter-3],/2,/4/5:437) atom=2 report=8705 page=101w",
   "relocate epubcfi(/6/10!/4/2[chapter-3],/2,/4/5:437) atom=2 report=8705 page=101w",
   "relocate epubcfi(/6/10!/4/2[chapter-3],/2,/4/5:437) atom=2 report=8705 page=101w",
