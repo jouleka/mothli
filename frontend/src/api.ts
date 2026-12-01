@@ -20,6 +20,14 @@ import {
   trackPositionDelivery,
 } from "./pwa/offline";
 import { MOTHLI_PLAN, noteMothliPlan } from "./ui/mothliStanding";
+import type {
+  AskAnswer, BookTurn, ConversationMessage, HomeTurn, ReadFrontier, SelectionAction, SelectionAssistAnswer,
+} from "./companion/wire";
+
+// The companion's wire shapes live with the companion core (companion/wire.ts), unchanged.
+export type {
+  AskAnswer, AskCitation, AskClaim, AskCost, BookTurn, ConversationMessage, HomeTurn, ReadFrontier, ReadSkipped, SelectionAction, SelectionAssistAnswer, SuggestedBook,
+} from "./companion/wire";
 
 export type Book = { book_id: string; title: string; author: string | null; source?: string };
 /** A public-domain book from the curated catalogue; `book_id` is set once it is on the shelf. */
@@ -140,7 +148,6 @@ export type CatchMeUp = {
   recap: string | null; now: string | null; as_of_chapter: number;
   cast_size: number; open_threads: number; cast: CastMember[]; cached: boolean;
 };
-export type ConversationMessage = { role: "user" | "assistant"; content: string; as_of_chapter: number };
 export type CharacterScene = {
   atom: number; quote: string; prefix: string; name: string; href: string; files: string[];
   full_page: boolean; before: string; after: string;
@@ -158,8 +165,6 @@ export type ReadOffer = {
 };
 /** Chapters before the reader's place not read in full here, and which of them were skimmed. */
 export type SkippedChapters = { atoms: number[]; chapters: string; skimmed?: number[] };
-/** One message of the home conversation, which runs across all the reader's books. */
-export type HomeTurn = { role: "user" | "assistant"; content: string; created_at?: string };
 /** One thing Mothli remembers about the reader, from something the reader said. ``book`` is set
  * when it is about one book; ``message`` is the reader's own words, when the server may show them. */
 export type Recollection = {
@@ -172,21 +177,7 @@ export type Recollection = {
   message: string | null;
 };
 export type RecollectionList = { recollections: Recollection[]; hidden: number };
-/** One message of the conversation inside a book that the server may show now. `atom` is the
- * chapter the reader was in when it was written. */
-export type BookTurn = { role: "user" | "assistant"; content: string; atom: number; reaction?: boolean; created_at?: string };
-export type ReadFrontier = { id: string; atom: number; offset: number; position_epoch: number; available_chapter: number };
 export type ReadAnchor = { atom: number; quote: string; prefix: string; cfi: string; position_epoch: number };
-export type AskClaim = { text: string; citation_ids: number[] };
-export type AskCitation = {
-  id: number; ordinal: number; chapter_key: string; href: string; title: string; excerpt: string; cfi?: string;
-};
-export type AskCost = {
-  currency: "USD"; usd: string; input_tokens: number; output_tokens: number;
-  pricing_known: boolean;
-  calls: { provider: string; model: string; usd: string }[];
-  payer: string;
-};
 export const ASK_TIMEOUT_MS = 60_000;
 // null until the server has answered once: whether it offers replies sentence by sentence.
 let streamedReplies: boolean | null = null;
@@ -213,35 +204,6 @@ function askController(signal?: AbortSignal) {
     },
   };
 }
-/** Chapters the reader went past without reading them here; Mothli may offer to count them. */
-export type ReadSkipped = { book_id: string; title: string; atoms: number[]; chapters: string };
-/** A book from the free library, not on the shelf, that a sentence of Mothli's reply named. */
-export type SuggestedBook = { classic_id: string; title: string; author: string };
-export type AskAnswer = {
-  as_of_chapter: number; insufficient_evidence: boolean; claims: AskClaim[];
-  citations: AskCitation[]; cost: AskCost | null;
-  /** Present only when the reply said Mothli was not with the reader for some chapters. */
-  offers?: ReadSkipped[];
-  /** Home conversation only: books the reply suggested that the reader can add to the shelf. */
-  suggested?: SuggestedBook[];
-  answer_type?: "recap" | "conversation";
-  // "prose": the claims are the sentences of one spoken reply, shown as a single paragraph.
-  style?: "prose";
-  closing?: string;
-  calculation?: string;
-  message?: string;
-  acknowledgment?: string | null;
-  recap?: string | null;
-  status?: "ready" | "preparing" | "preparation_failed" | "not_started" | "paratext_only" | "ahead";
-  read_frontier?: ReadFrontier;
-};
-export type SelectionAction = "explain" | "define" | "translate";
-export type SelectionAssistAnswer = {
-  message?: string | null;
-  action: SelectionAction; as_of_chapter: number; insufficient_evidence: boolean;
-  acknowledgment?: string | null;
-  text: string | null; citation: (AskCitation & { cfi: string }) | null; cost: AskCost;
-};
 export type ChapterCloseout = AskAnswer & { chapter: number };
 // a character's tie to another entity, phrased by `direction` relative to the queried character (LIT-30)
 export type Tie = { entity_id: EntityId; name: string; rel_type: string; label: string; direction: "in" | "out" };

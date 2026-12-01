@@ -238,8 +238,18 @@ describe("Mothli conversation", () => {
     mocks.askBook.mockResolvedValue({...answer, read_frontier:{...point,id:"b".repeat(64)}});
     submit("And then?");
     await act(async () => confirm(point));
-    await screen.findByText("I couldn’t get a reply. Try again?");
+    await screen.findByText("I couldn’t check that reply against your read pages. Try again?");
     expect(screen.getAllByText(answer.claims[0].text)).toHaveLength(1);
+  });
+  // Catches: a reply refused by its checks reported as if no reply had come (known bug B1).
+  test("says a passage reply could not be checked when it cites another place", async () => {
+    mocks.selectionAction.mockResolvedValue({ action: "explain", as_of_chapter: 2, insufficient_evidence: false,
+      text: "Elsewhere.", citation: { ...answer.citations[0], cfi: "epubcfi(/6/8)" }, cost: null });
+    render(<AskTheBook {...props} selection={{ text: "What is it, Kolya?", anchor: { atom: 2, cfi: "epubcfi(/6/4)" } }} />);
+    submit("Who is Kolya?");
+    await screen.findByText("I couldn’t check that passage. Please select it again.");
+    expect(screen.queryByText("Elsewhere.")).toBeNull();
+    expect(screen.queryByText("I couldn’t get a reply. Try again?")).toBeNull();
   });
   test("keeps this sitting's conversation while the book is open, and only the unsent draft in the browser", async () => {
     const sessionRef = { current: null as AskSession | null };
