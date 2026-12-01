@@ -58,6 +58,8 @@ export type ClientOptions = {
 export type Ack<T extends CommandType> = { watermark: number; seq: number; payload: T extends keyof ReplyPayload ? ReplyPayload[T] : Record<string, never> };
 
 type Pending = { type: CommandType; resolve: (reply: { watermark: number; seq: number; payload: unknown }) => void; reject: (error: Error) => void; timer: unknown };
+/** Commands kept to send again when the page reports a gap (the page keeps 512 messages too). */
+const SENT_KEPT = 512;
 
 const realClock: ClientClock = {
   now: () => Date.now(),
@@ -76,13 +78,17 @@ export class ReaderHostClient {
   state: ClientState = "waiting";
   instance: string | null = null;
   /** Counters for tests and logs. */
-  readonly stats = { received: 0, processed: 0, duplicates: 0, rejected: 0, replays: 0, maxBuffered: 0 };
+  readonly stats = { received: 0, processed: 0, duplicates: 0, rejected: 0, replays: 0, maxBuffered: 0, resent: 0, reboots: 0 };
   private pageKey: string | null = null;
   private nativeKey: string | null = null;
   private cseq = 0;
   private nextSeq = 1;
   private readonly buffer = new Map<number, PageMessage>();
   private readonly pending = new Map<string, Pending>();
+  /** cseq -> the command as sent, for `resend` (review S1). */
+  private readonly sent = new Map<number, string>();
+  /** A new page's hello waiting on whether the live page still answers (review S2). */
+  private rebootCandidate: { instance: string; key: string; hello: HelloPayload } | null = null;
   private drainWaiters: { through: number; resolve: () => void; reject: (error: Error) => void }[] = [];
   private gapTimer: unknown = null;
   private gapSince = 0;
@@ -118,10 +124,13 @@ export class ReaderHostClient {
     if (!parsed.ok) return this.reject(parsed.reason);
     const m = parsed.message;
     if (m.instance !== this.instance) {
-      // A new instance: only its hello (seq 1), and only when none is live (one hello per
-      // instance; a second page claiming to be the reader while one is live is refused).
-      if (this.state === "live" || this.state === "incompatible") return this.reject(`message from another instance ${m.instance}`);
+      // A new instance: only its hello (seq 1). While one is live, a page that reloaded without
+      // native noticing (review S2) and a forged second page look the same; the live one is asked
+      // (`ping`): if it answers, the newcomer is refused, and if it does not, it is gone and the
+      // newcomer is the reader's page.
       if (m.kind !== "event" || m.type !== "hello" || m.seq !== 1) return this.reject("first message is not hello");
+      if (this.state === "live") return this.considerReboot(m.instance, m.key, m.payload as HelloPayload);
+      if (this.state === "incompatible") return this.reject(`message from another instance ${m.instance}`);
       this.adopt(m.instance, m.key, m.payload as HelloPayload);
       return;
     }
@@ -129,6 +138,8 @@ export class ReaderHostClient {
     this.stats.received += 1;
     if (m.seq < this.nextSeq || this.buffer.has(m.seq)) {
       this.stats.duplicates += 1;
+      // The page sends what it thinks native lacks; say again how far native is.
+      if (this.ackTimer === null) this.ackTimer = this.clock.setTimeout(() => { this.ackTimer = null; this.ack(); }, SEQUENCING.ackEveryMs);
       return;
     }
     this.buffer.set(m.seq, m);
@@ -202,7 +213,48 @@ export class ReaderHostClient {
     this.emitEvent("hello", hello, 1);
   }
 
+  private considerReboot(instance: string, key: string, hello: HelloPayload): void {
+    const probing = this.rebootCandidate !== null;
+    this.rebootCandidate = { instance, key, hello };
+    if (probing) return;
+    this.send("ping", {}, TIMEOUTS.rebootProbe, false).then(
+      () => {
+        this.rebootCandidate = null;
+        this.reject(`a second page (${instance}) said hello while the reader's page answers`);
+      },
+      () => {
+        const candidate = this.rebootCandidate;
+        this.rebootCandidate = null;
+        // Not `onBroken`: the host learns of the new page through `onInstance` and restores the
+        // book into it; nothing is to be remounted.
+        if (this.state === "live") this.breakInstance("the page reloaded without notice", false);
+        if (candidate && this.state === "broken") {
+          this.stats.reboots += 1;
+          this.adopt(candidate.instance, candidate.key, candidate.hello);
+        }
+      },
+    );
+  }
+
+  /** Send again every kept command from `fromCseq` on, the same strings: the page drops what it
+   * already applied (`cseq` order) and fills its gap with the rest. */
+  private resend(fromCseq: number): void {
+    if (this.state !== "live") return;
+    if (!this.sent.has(fromCseq)) {
+      if (fromCseq > this.cseq) return;
+      this.breakInstance(`command ${fromCseq} was lost and is no longer kept`);
+      return;
+    }
+    for (let cseq = fromCseq; cseq <= this.cseq; cseq += 1) {
+      const json = this.sent.get(cseq);
+      if (json === undefined) continue;
+      this.stats.resent += 1;
+      this.options.transport.send(json);
+    }
+  }
+
   private reset(): void {
+    this.sent.clear();
     this.clearTimers();
     this.buffer.clear();
     this.drainWaiters = [];
@@ -302,6 +354,7 @@ export class ReaderHostClient {
       );
       return;
     }
+    if (m.type === "resend") this.resend((m.payload as EventPayload<"resend">).fromCseq);
     this.emitEvent(m.type, m.payload, m.seq);
   }
 
@@ -310,15 +363,29 @@ export class ReaderHostClient {
     for (const listener of [...this.listeners]) listener(type, payload as never, seq);
   }
 
-  private send(type: CommandType, payload: unknown, timeoutMs: number): Promise<{ watermark: number; seq: number; payload: unknown }> {
+  /** Every answered command has a deadline. At the first, the command (and every later one) is
+   * sent again and given the same time; at the second, the page is taken to be wedged or gone: the
+   * command rejects and the instance breaks, so the host remounts the page and restores the book
+   * (review S1; rule 6's "timeout without breaking" left a lost command wedging every later one). */
+  private send(type: CommandType, payload: unknown, timeoutMs: number, retry = true): Promise<{ watermark: number; seq: number; payload: unknown }> {
     if (COMMAND_REPLY[type] === "none") return Promise.reject(new Error(`${type} is not answered: use notify.`));
     if (this.state !== "live") return Promise.reject(new PageUnavailable(this.brokenWhy ?? "no page"));
-    const id = `n${this.cseq + 1}`;
+    const cseq = this.cseq + 1;
+    const id = `n${cseq}`;
     return new Promise((resolve, reject) => {
-      const timer = this.clock.setTimeout(() => {
+      const expire = (again: boolean) => () => {
+        const entry = this.pending.get(id);
+        if (!entry) return;
+        if (again && this.state === "live") {
+          this.resend(cseq);
+          entry.timer = this.clock.setTimeout(expire(false), timeoutMs);
+          return;
+        }
         this.pending.delete(id);
-        reject(new PageUnavailable(`${type} timed out after ${timeoutMs} ms`));
-      }, timeoutMs);
+        reject(new PageUnavailable(`${type} unanswered after ${retry ? `${timeoutMs} ms, twice` : `${timeoutMs} ms`}`));
+        if (retry && this.state === "live") this.breakInstance(`${type} (command ${cseq}) unanswered after it was sent again`);
+      };
+      const timer = this.clock.setTimeout(expire(retry), timeoutMs);
       this.pending.set(id, { type, resolve, reject, timer });
       this.post({ kind: "command", id, type, payload });
     });
@@ -327,7 +394,10 @@ export class ReaderHostClient {
   private post(body: Record<string, unknown>): void {
     if (!this.instance || !this.nativeKey) return;
     this.cseq += 1;
-    this.options.transport.send(JSON.stringify({ v: PROTOCOL_V, instance: this.instance, cseq: this.cseq, key: this.nativeKey, ...body }));
+    const json = JSON.stringify({ v: PROTOCOL_V, instance: this.instance, cseq: this.cseq, key: this.nativeKey, ...body });
+    this.sent.set(this.cseq, json);
+    this.sent.delete(this.cseq - SENT_KEPT);
+    this.options.transport.send(json);
   }
 
   private clearTimers(): void {
@@ -339,7 +409,7 @@ export class ReaderHostClient {
 
   /** Process death or an unrepairable gap: everything pending rejects, buffered messages after the
    * gap are discarded, and the next instance's hello is accepted (5.10). */
-  private breakInstance(why: string): void {
+  private breakInstance(why: string, notify = true): void {
     if (this.state === "broken") return;
     this.state = "broken";
     this.brokenWhy = why;
@@ -354,7 +424,7 @@ export class ReaderHostClient {
     const waiters = this.drainWaiters;
     this.drainWaiters = [];
     for (const waiter of waiters) waiter.reject(new PageUnavailable(why));
-    this.options.onBroken?.(why);
+    if (notify) this.options.onBroken?.(why);
   }
 }
 

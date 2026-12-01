@@ -7,7 +7,7 @@ import { randomBytes as nodeRandom } from "node:crypto";
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { ReaderHostClient } from "./client";
 import { PageChannel, type CommandHandler } from "./pageChannel";
-import { PageUnavailable, SEQUENCING, type Features } from "./protocol";
+import { PageUnavailable, SEQUENCING, TIMEOUTS, type Features } from "./protocol";
 
 const FEATURES: Features = { groupBy: true, segmenter: true, privateFields: true, containerQueries: true, highlightApi: true, caretFromPoint: true };
 const random = (n: number) => new Uint8Array(nodeRandom(n));
@@ -109,15 +109,39 @@ describe("the handshake (1.8 layer 4)", () => {
     expect(client.state).toBe("incompatible");
   });
 
-  test("one hello per instance: a second page claiming the reader while one is live is refused", async () => {
+  test("one hello per instance: a second page claiming the reader while the live one answers is refused", async () => {
     const page = scriptedPage();
     const w = wire(page.handler);
     page.attach(w.page);
     await settle();
     const intruder = new PageChannel({ post: (json) => w.client.receive(json), randomBytes: random, stringify: JSON.stringify, commit: "x", features: FEATURES });
     intruder.start(() => {});
+    await settle(10); // the live page answers the client's ping
     expect(w.client.instance).toBe(w.page.instance);
+    expect(w.client.state).toBe("live");
     expect(w.client.stats.rejected).toBe(1);
+  });
+
+  test("a page that reloaded without native noticing (review S2) is adopted once the old one stays silent", async () => {
+    const page = scriptedPage();
+    const w = wire(page.handler);
+    page.attach(w.page);
+    await settle();
+    const first = w.client.instance;
+    // The old page is gone (its document replaced); native was not told.
+    w.page.deliver = () => {};
+    const reborn = scriptedPage();
+    const fresh = new PageChannel({ post: (json) => queueMicrotask(() => w.client.receive(json)), randomBytes: random, stringify: JSON.stringify, commit: "test", features: FEATURES });
+    reborn.attach(fresh);
+    w.client["options"].transport.send = (json: string) => queueMicrotask(() => fresh.deliver(json));
+    fresh.start(reborn.handler);
+    await settle(TIMEOUTS.rebootProbe + 50);
+    expect(w.broken).toEqual([]); // not a remount: the host restores into the page that said hello
+    expect(w.client.stats.reboots).toBe(1);
+    expect(w.client.instance).toBe(fresh.instance);
+    expect(w.client.instance).not.toBe(first);
+    expect(w.client.state).toBe("live");
+    await expect(w.client.request("ping", {})).resolves.toBeTruthy();
   });
 });
 
@@ -165,7 +189,9 @@ describe("ordering, loss, duplication (3.1 rules 2-3)", () => {
     await settle(SEQUENCING.gapReplayMs + 1);
     w.pump();
     expect(order(w)).toEqual(Array.from({ length: 10 }, (_, i) => `m${i}`));
-    expect(w.client.stats.replays).toBe(1);
+    // Repaired by native's replay request or by the page sending its unacknowledged tail again,
+    // whichever comes first.
+    expect(w.client.stats.replays + w.client.stats.duplicates).toBeGreaterThan(0);
     expect(w.client.state).toBe("live");
   });
 
@@ -266,14 +292,22 @@ describe("a command racing a page turn (3.5, W0 B2)", () => {
     expect(page.relocations).toBe(1);
   });
 
-  test("a timed-out request rejects PageUnavailable without breaking the instance (rule 6)", async () => {
+  test("an unanswered command is sent again once at its deadline, then breaks the instance (review S1)", async () => {
     const w = wire(() => {}); // a page that never answers
     await settle();
+    const sends: string[] = [];
+    const send = w.client["options"].transport.send;
+    w.client["options"].transport.send = (json: string) => { sends.push(JSON.parse(json).type); send(json); };
     const ping = w.client.request("ping", {}, 50).catch((error) => error);
     await settle(60);
-    expect(await ping).toBeInstanceOf(PageUnavailable);
+    expect(sends.filter((type) => type === "ping")).toHaveLength(2); // sent, then sent again
     expect(w.client.state).toBe("live");
+    await settle(60);
+    expect(await ping).toBeInstanceOf(PageUnavailable);
+    expect(w.client.state).toBe("broken");
+    expect(w.broken[0]).toMatch(/ping \(command \d+\) unanswered after it was sent again/);
   });
+
 });
 
 describe("hostile traffic (1.8 layers 4-5)", () => {

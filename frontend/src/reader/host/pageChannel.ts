@@ -91,6 +91,10 @@ export class PageChannel {
   readonly #requests = new Map<string, { resolve: (value: unknown) => void; reject: (error: Error) => void }>();
   #requestCount = 0;
   #handler: CommandHandler | null = null;
+  #gapTimer: ReturnType<typeof setTimeout> | null = null;
+  /** The last message native acknowledged, and the timer that sends an unacknowledged tail again. */
+  #acked = 0;
+  #tailTimer: ReturnType<typeof setTimeout> | null = null;
   readonly #deps: ChannelDeps;
 
   constructor(deps: ChannelDeps) {
@@ -164,6 +168,40 @@ export class PageChannel {
       this.#nextCseq += 1;
       this.#apply(next);
     }
+    this.#watchGap();
+  }
+
+  /** A lost last message has no later one to show native the gap (review S1): while native has not
+   * acknowledged everything sent, send the unacknowledged tail again every 500 ms (native drops what
+   * it already has, and acknowledges). */
+  #watchTail(): void {
+    if (this.#tailTimer !== null) return;
+    this.#tailTimer = setTimeout(() => {
+      this.#tailTimer = null;
+      if (this.#acked >= this.#seq) return;
+      for (let seq = Math.max(this.#acked + 1, this.#ringOldest); seq <= this.#seq; seq += 1) {
+        const kept = this.#ring[seq];
+        if (kept !== undefined) this.#deps.post(kept);
+      }
+      this.#watchTail();
+    }, 500);
+  }
+
+  /** A command that never arrived holds every later one (review S1): once a gap has stood 300 ms,
+   * ask native to send again from it, and again every 300 ms while it stands. */
+  #watchGap(): void {
+    if (!this.#waiting.size) {
+      if (this.#gapTimer !== null) clearTimeout(this.#gapTimer);
+      this.#gapTimer = null;
+      return;
+    }
+    if (this.#gapTimer !== null) return;
+    this.#gapTimer = setTimeout(() => {
+      this.#gapTimer = null;
+      if (!this.#waiting.size) return;
+      this.event("resend", { fromCseq: this.#nextCseq });
+      this.#watchGap();
+    }, SEQUENCING.gapReplayMs);
   }
 
   #reject(): void {
@@ -189,6 +227,7 @@ export class PageChannel {
     const type = m.type;
     if (type === "ackThrough") {
       const through = Math.min((m.payload as CommandPayload<"ackThrough">).seq, this.#seq);
+      this.#acked = Math.max(this.#acked, through);
       for (; this.#ringOldest <= through; this.#ringOldest += 1) delete this.#ring[this.#ringOldest];
       return;
     }
@@ -241,6 +280,7 @@ export class PageChannel {
     this.#ring[seq] = text;
     for (; this.#ringOldest <= seq - SEQUENCING.ring; this.#ringOldest += 1) delete this.#ring[this.#ringOldest];
     this.#deps.post(text);
+    this.#watchTail();
     return seq;
   }
 }

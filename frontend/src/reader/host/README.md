@@ -19,6 +19,26 @@ reader code as the web (`reader-webview.md` revision 3, sections 1-3, 7). The co
 Native code imports `protocol.ts`, `client.ts` and `bridgedPage.ts` (with `core/session.ts`);
 `bundle.test.ts` bundles them with esbuild for a neutral platform with no loaders.
 
+## Loss and reload in both directions (review S1, S2; protocol 2.1)
+
+Spec 3.1 repairs only page-to-native loss. Here:
+
+* **A lost command** stops every later one at the page (it applies them in `cseq` order). The page
+  asks for it again (`resend`, once a gap has stood 300 ms); the client keeps its last 512 commands
+  and sends them again, the same strings, which the page applies once. A command still unanswered
+  at its deadline is sent again with every later one and given the same time; unanswered then, the
+  client rejects it and breaks the instance (`onBroken`: remount the page and restore the book).
+* **A lost last page message** has no later message to reveal it: the page sends its
+  unacknowledged tail again every 500 ms until native acknowledges it.
+* **A page that reloaded without native noticing** says hello as a new instance while the old one
+  is live. The client pings the old one: if it answers, the newcomer is refused (it could be
+  forged); if it is silent for 1.5 s, the old one is gone and the newcomer is adopted
+  (`onInstance`; the host restores the book into it). Native should still call `pageGone()` on
+  every process loss it sees; this covers the reloads it does not see.
+
+`lossy.test.ts` runs 200 fixed seeds with 2% loss, 2% duplication and reordering both ways, and
+pages that reload unannounced: none wedges.
+
 ## Choices where revision 3 is silent (each the fail-closed one)
 
 * `Relocation.cfi` and `.section` may be null (foliate can relocate without them).

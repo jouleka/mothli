@@ -25,7 +25,8 @@
 // ---------------------------------------------------------------------------------------------
 // Version, limits
 
-export const READER_PROTOCOL = { major: 2, minor: 0 } as const;
+/** 2.1 (review S1): `resend`, the page asking native for commands it never received. */
+export const READER_PROTOCOL = { major: 2, minor: 1 } as const;
 /** The envelope's `v`: the protocol major. */
 export const PROTOCOL_V = 2 as const;
 
@@ -76,8 +77,10 @@ export const SEQUENCING = {
   anchorsNavigationWaitMs: 1000,
 } as const;
 
-/** Rule 6: request timeouts. */
-export const TIMEOUTS = { anchors: 3000, sceneCfi: 10_000, default: 5000 } as const;
+/** Rule 6: request timeouts. A command unanswered at its deadline is sent again once (with every
+ * later one) and given the same time again; unanswered then, the instance is broken (review S1).
+ * `rebootProbe`: how long a live page has to answer before a new page's hello replaces it (S2). */
+export const TIMEOUTS = { anchors: 3000, sceneCfi: 10_000, default: 5000, rebootProbe: 1500 } as const;
 
 // ---------------------------------------------------------------------------------------------
 // Shared wire shapes (each equal to the web type named; checked in protocol.test.ts)
@@ -265,7 +268,10 @@ export type ReaderEvent =
   | { type: "speechControl"; payload: { action: "cancel" | "pause" | "resume" } }
   | { type: "converted"; payload: { id: string; index: number; last: boolean; base64: string; name?: string } }
   | { type: "error"; payload: { scope: ErrorScope; message: string; fatal: boolean } }
-  | { type: "log"; payload: { level: "debug" | "info" | "warn" | "error"; message: string } };
+  | { type: "log"; payload: { level: "debug" | "info" | "warn" | "error"; message: string } }
+  /** Commands from `fromCseq` on never arrived (a gap held 300 ms): native sends them again, the
+   * same strings (2.1; review S1: spec 3.1 had no repair from native to page). */
+  | { type: "resend"; payload: { fromCseq: number } };
 export type EventType = ReaderEvent["type"];
 export type EventPayload<T extends EventType> = Extract<ReaderEvent, { type: T }>["payload"];
 
@@ -504,6 +510,7 @@ export const EVENT_PAYLOADS: { [K in EventType]: Check<EventPayload<K>> } = {
   converted: obj({ id: str(LIMITS.id, 1), index: int(0), last: bool, base64: str(LIMITS.pageMessageChars - 1024) }, { name: str(LIMITS.text) }),
   error: obj({ scope: oneOf("open", "place", "annotation", "search", "tts", "bridge", "convert"), message: str(LIMITS.text), fatal: bool }),
   log: obj({ level: oneOf("debug", "info", "warn", "error"), message: str(LIMITS.text) }),
+  resend: obj({ fromCseq: int(1) }),
 } as never;
 
 export const REQUEST_PAYLOADS: { [K in PageRequest["type"]]: Check<Extract<PageRequest, { type: K }>["payload"]> } = {

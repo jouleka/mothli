@@ -101,6 +101,7 @@ const EVENTS: Record<EventType, unknown> = {
   converted: { id: "c1", index: 0, last: true, base64: "UEsDBA==" },
   error: { scope: "open", message: "no", fatal: false },
   log: { level: "warn", message: "Invalid XHTML" },
+  resend: { fromCseq: 7 },
 };
 
 const command = (type: string, payload: unknown, extra: Record<string, unknown> = {}) =>
@@ -109,11 +110,11 @@ const event = (type: string, payload: unknown, extra: Record<string, unknown> = 
   JSON.stringify({ v: PROTOCOL_V, instance: INSTANCE, seq: 1, key: KEY, kind: "event", type, payload, ...extra });
 
 describe("protocol", () => {
-  test("version 2.0, and the shapes restated here are the web's", () => {
-    expect(READER_PROTOCOL).toEqual({ major: 2, minor: 0 });
+  test("version 2.1, and the shapes restated here are the web's", () => {
+    expect(READER_PROTOCOL).toEqual({ major: 2, minor: 1 });
     expect(same.every(Boolean)).toBe(true);
     expect(Object.keys(COMMAND_PAYLOADS)).toHaveLength(25);
-    expect(Object.keys(EVENT_PAYLOADS)).toHaveLength(21);
+    expect(Object.keys(EVENT_PAYLOADS)).toHaveLength(22);
   });
 
   test.each(Object.entries(COMMANDS))("command %s with a good payload passes", (type, payload) => {

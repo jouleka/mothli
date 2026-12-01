@@ -100,8 +100,10 @@ describe("a book frame against the bridge", () => {
     // A hello for a new instance while the real one is live is refused too.
     parentOf.mothli.postMessage(JSON.stringify({ v: 2, instance: "D".repeat(22), seq: 1, key: "D".repeat(43), kind: "event", type: "hello",
       payload: { protocol: { major: 2, minor: 0 }, commit: "x", features: { groupBy: true, segmenter: true, privateFields: true, containerQueries: true, highlightApi: true, caretFromPoint: true } } }));
+    await new Promise((resolve) => setTimeout(resolve, 20)); // the live page answers the client's ping
     expect(client.stats.rejected - rejected).toBe(2);
     expect(client.instance).toBe(channel!.instance);
+    expect(client.state).toBe("live");
   });
 
   test("replacing the parent's JSON, postMessage or Reflect after boot diverts nothing", async () => {
