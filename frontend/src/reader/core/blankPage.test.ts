@@ -240,3 +240,20 @@ describe("the same place after something changed is reported afresh (only a repe
     expect(reports()).toEqual(SENT[name]);
   });
 });
+
+describe("the reading pass in the key, where nothing else tells two passes apart", () => {
+  // A page in no chapter (a cover, an interlude) is admitted with no anchors, so its relocation is
+  // the same in both passes: only the pass the session is in tells them apart. In the new pass its
+  // place is reported again, as 76eb6de reports it.
+  test("the same page in a new pass, with no anchors, is reported again", async () => {
+    const cover = page("epubcfi(/6/2!/4/2)", "", { atom: 0 });
+    cover.relocation.admitted!.page = { start: null, end: null, words: 0 };
+    show(cover);
+    await vi.advanceTimersByTimeAsync(3000);
+    log.length = 0;
+    session.state.epoch = 1; // a new pass, the page unchanged
+    show({ anchors: cover.anchors, relocation: structuredClone(cover.relocation) });
+    await vi.advanceTimersByTimeAsync(3000);
+    expect(log.filter((line) => line.startsWith("PUT position"))).toEqual(["PUT position epubcfi(/6/2!/4/2) 1600 0"]);
+  });
+});
