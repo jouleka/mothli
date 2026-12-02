@@ -27,7 +27,7 @@ import type { ReaderUi, SessionPorts } from "../../src/reader/core";
 import { goldenManifest, zipEntries } from "./epub";
 import { compare as compareCfi } from "../../src/vendor/foliate-js/epubcfi.js";
 import { CLIENT_ID_KEY, GOLDEN_CLIENT_ID, GoldenServer, type ServerConfig } from "./fakeServer";
-import { PROBE_SCRIPTS, SCRIPTS, type Script } from "./scripts";
+import { PROBE_SCRIPTS, SCRIPTS, type Frame, type Script } from "./scripts";
 import { withoutTags } from "./text";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -46,6 +46,7 @@ type Options = {
   sectionDelay?: number;
   /** Use the probe scripts instead of the golden ones. */
   probe?: boolean;
+  touchLab?: boolean;
 };
 const options: Options = JSON.parse(process.env.GOLDEN_OPTIONS ?? "{}");
 const FRAME = { width: 384, height: 832 }; // 7.3: the Android frame in whole device pixels
@@ -175,7 +176,7 @@ function compareRuns(web: RunResult, host: RunResult, script: Script) {
   const w = collapse(web.requests);
   const h = collapse(host.requests);
   const exact = JSON.stringify(w) === JSON.stringify(h);
-  const racing = script.steps.some((step) => "ask" in step && step.turnDuringFlush);
+  const racing = script.steps.some((step) => "ask" in step && step.turnDuringFlush) || !!script.frontierByRace;
   const asks = script.steps.some((step) => "ask" in step);
   const race = racing ? raceEquivalent(w, h) : null;
   const barrier = asks ? { web: barrierProperty(w), host: barrierProperty(h) } : null;
@@ -195,9 +196,10 @@ function compareRuns(web: RunResult, host: RunResult, script: Script) {
 
 async function webRun(browser: any, fixture: Fixture, script: Script): Promise<RunResult> {
   const config: ServerConfig = { bookId: BOOK_ID, title: fixture.name, atoms: fixture.atoms, bookmark: script.bookmark, cfi: null };
-  const context = await browser.newContext({ viewport: { width: 1100, height: 900 }, deviceScaleFactor: 1, serviceWorkers: "block" });
+  const frame: Frame = script.frame ?? { ...FRAME, scale: 1 };
+  const context = await browser.newContext({ viewport: { width: 1100, height: 900 }, deviceScaleFactor: frame.scale, hasTouch: !!script.frame, serviceWorkers: "block" });
   const notes: string[] = [];
-  await context.addInitScript((golden: unknown) => { (window as any).__golden = golden; }, { config, frame: FRAME });
+  await context.addInitScript((golden: unknown) => { (window as any).__golden = golden; }, { config, frame: { width: frame.width, height: frame.height } });
   await context.route("**/*", async (route: any) => {
     if (!/^https?:$/.test(new URL(route.request().url()).protocol)) return route.continue(); // blob:, data: (WebKit routes them)
     const url = new URL(route.request().url());
@@ -289,6 +291,16 @@ async function webRun(browser: any, fixture: Fixture, script: Script): Promise<R
       await page.waitForFunction(() => !!(window as any).__golden.asked);
       await page.evaluate(() => (window as any).__golden.asked);
       await sleep(step.settle);
+    } else if ("touch" in step) {
+      await touchPage(page, Math.round(frame.width / 2), Math.round(frame.height / 2));
+    } else if ("turnWithTouch" in step) {
+      for (let i = 0; i < (step.times ?? 1); i += 1) {
+        const at = Date.now() - t0;
+        const turn = page.evaluate((d: string) => (window as any).__golden.turn(d), step.turnWithTouch);
+        await touchPage(page, Math.round(frame.width * (step.turnWithTouch === "next" ? 0.85 : 0.15)), Math.round(frame.height / 2));
+        turns.push({ t: at, dir: step.turnWithTouch, ...(await turn) });
+        await sleep(step.gap);
+      }
     } else if ("close" in step) {
       await page.evaluate(() => (window as any).__golden.close());
       await sleep(1500);
@@ -304,16 +316,38 @@ async function webRun(browser: any, fixture: Fixture, script: Script): Promise<R
 // ---------------------------------------------------------------------------------------------
 // The host path
 
+/** A phone's screen as the page sees it: CSS pixels and device pixel ratio. */
+type Device = { name: string; width: number; height: number; scale: number };
+const DEVICES: Device[] = [
+  { name: "iPhone 17 Pro", width: 402, height: 874, scale: 3 },
+  { name: "Android 1080x2400 at 420 dpi", width: 411, height: 914, scale: 2.625 },
+];
+
 type HostOptions = {
   html?: string; withCspHeader?: boolean;
+  /** The reader's saved place, as the server has it: the book reopens there (a restore). */
+  savedCfi?: string;
+  /** While `on`, every read of the book fails (a section whose load rejects). */
+  failBookReads?: { on: boolean };
+  /** Lay the page out on this phone's screen, with touch input. */
+  device?: Device;
+  /** What native does with the page's `tap` (the app's tap zones): the left third turns back, the
+   * right third turns on, the middle does nothing here. */
+  tapZones?: boolean;
   onPage?: (page: any, notes: string[], client: ReaderHostClient, seen: { type: string; payload: any }[]) => Promise<void>;
   /** Run with the book still open, just before the script's close step. */
   beforeClose?: (page: any) => Promise<void>;
 };
 
 async function hostRun(browser: any, fixture: Fixture, script: Script, host: HostOptions = {}): Promise<RunResult & { client: ReaderHostClient; flags: Record<string, unknown> }> {
-  const config: ServerConfig = { bookId: BOOK_ID, title: fixture.name, atoms: fixture.atoms, bookmark: script.bookmark, cfi: null };
-  const context = await browser.newContext({ viewport: FRAME, deviceScaleFactor: 1, serviceWorkers: "block" });
+  const config: ServerConfig = { bookId: BOOK_ID, title: fixture.name, atoms: fixture.atoms, bookmark: script.bookmark, cfi: host.savedCfi ?? null };
+  const context = await browser.newContext(host.device
+    ? { viewport: { width: host.device.width, height: host.device.height }, deviceScaleFactor: host.device.scale, hasTouch: true,
+      isMobile: browser.browserType().name() === "chromium", serviceWorkers: "block" }
+    : script.frame
+      ? { viewport: { width: script.frame.width, height: script.frame.height }, deviceScaleFactor: script.frame.scale, hasTouch: true, serviceWorkers: "block" }
+      : { viewport: FRAME, deviceScaleFactor: 1, serviceWorkers: "block" });
+  const frame: Frame = script.frame ?? { ...FRAME, scale: 1 };
   const token = randomBytes(16).toString("base64url");
   const notes: string[] = [];
   const events: string[] = [];
@@ -332,6 +366,7 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
       return route.fulfill({ status: 200, headers, body: host.html ?? hostHtml });
     }
     if (url.origin === READER_ORIGIN && url.pathname === `/book/${token}` && ["GET", "HEAD"].includes(request.method())) {
+      if (host.failBookReads?.on) return route.fulfill({ status: 500, body: "" }); // a read the native handler could not answer
       const answer = serveRange(fixture.bytes, request.headers().range);
       const delay = readDelay || (pageOpened ? options.sectionDelay ?? 0 : 0);
       if (delay) await sleep(delay);
@@ -401,6 +436,11 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
   const t0 = Date.now();
   client.on((type, payload: any) => {
     if (type === "relocate") relocations.push({ t: Date.now() - t0, cfi: payload.cfi, page: payload.geometry?.page, pages: payload.geometry?.pages, blank: paddingPage(payload.geometry ?? {}) });
+    if (type === "tap" && host.tapZones) {
+      const zone = payload.x < payload.width / 3 ? "prev" : payload.x > (payload.width * 2) / 3 ? "next" : null;
+      notes.push(`tap at ${Math.round(payload.x)},${Math.round(payload.y)}${zone ? `: turn ${zone}` : ""}`);
+      if (zone) void client.command("turn", { direction: zone }).catch((error: Error) => notes.push(`turn ${error.message}`));
+    }
   });
   /** A turn, acknowledged once foliate has finished it; the client processes the page's messages in
    * `seq` order, so its relocation has run in the session before the ack resolves. */
@@ -458,6 +498,19 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
       } else asked = session.prepareReadContext().then(() => server.note("POST ask"), (error: Error) => server.note(`NO ASK ${error.message}`));
       await asked;
       await sleep(step.settle);
+    } else if ("touch" in step) {
+      await touchPage(page, Math.round(frame.width / 2), Math.round(frame.height / 2));
+    } else if ("turnWithTouch" in step) {
+      for (let i = 0; i < (step.times ?? 1); i += 1) {
+        const at = Date.now() - t0;
+        const before = relocations.length;
+        const was = relocations.at(-1)?.cfi ?? null;
+        const turn = client.command("turn", { direction: step.turnWithTouch }).catch((error: Error) => notes.push(`turn ${error.message}`));
+        await touchPage(page, Math.round(frame.width * (step.turnWithTouch === "next" ? 0.85 : 0.15)), Math.round(frame.height / 2));
+        await turn;
+        turns.push({ t: at, dir: step.turnWithTouch, moved: relocations.slice(before).some((r) => r.cfi !== was), ms: Date.now() - t0 - at });
+        await sleep(step.gap);
+      }
     } else if ("close" in step) {
       await host.beforeClose?.(page);
       close?.();
@@ -874,9 +927,251 @@ async function importCheck(browser: any, file: Buffer, name: string) {
 
 // ---------------------------------------------------------------------------------------------
 
+/** A finger on the page and off it again, as fast as the engine allows: the touch events foliate
+ * listens for (Chromium's DevTools touch input, WebKit's touchscreen). */
+async function touchPage(page: any, x: number, y: number) {
+  if (page.context().browser().browserType().name() === "chromium") {
+    const cdp = await page.context().newCDPSession(page);
+    await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] });
+    await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+    await cdp.detach();
+  } else await page.touchscreen.tap(x, y);
+}
+
+/** A tap as a finger makes one: touch events, then the click the page reports as `tap`. */
+async function touchTap(page: any, x: number, y: number) {
+  if (page.context().browser().browserType().name() === "chromium") {
+    const cdp = await page.context().newCDPSession(page);
+    await cdp.send("Input.synthesizeTapGesture", { x, y, duration: 40, tapCount: 1, gestureSourceType: "touch" });
+    await cdp.detach();
+  } else await page.touchscreen.tap(x, y);
+}
+const paginatorState = (page: any) => page.evaluate(() => {
+  const r = (document.querySelector("foliate-view") as any)?.renderer;
+  return r ? { page: r.page, pages: r.pages, start: r.start, end: r.end, size: r.size, viewSize: r.viewSize } : null;
+});
+
+/** Names on the page shown, in the top window's coordinates, from the section frames. */
+async function namesOnScreen(page: any, device: Device) {
+  const found: { name: string; left: number; right: number; top: number; bottom: number }[] = [];
+  for (const frame of page.frames()) {
+    if (frame === page.mainFrame()) continue;
+    const box = await (await frame.frameElement()).boundingBox();
+    if (!box) continue;
+    const rects = await frame.evaluate(() => {
+      const out: { name: string; left: number; right: number; top: number; bottom: number }[] = [];
+      const walker = document.createTreeWalker(document.body, 4);
+      for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+        for (const match of (node.nodeValue ?? "").matchAll(/Margaret|Elizabeth|Walton|Victor/g)) {
+          const range = document.createRange();
+          range.setStart(node, match.index!);
+          range.setEnd(node, match.index! + match[0].length);
+          for (const r of range.getClientRects()) out.push({ name: match[0], left: r.left, right: r.right, top: r.top, bottom: r.bottom });
+        }
+      }
+      return out;
+    }).catch(() => []);
+    for (const r of rects) {
+      const shifted = { ...r, left: r.left + box.x, right: r.right + box.x, top: r.top + box.y, bottom: r.bottom + box.y };
+      if (shifted.left >= 0 && shifted.right <= device.width && shifted.top >= 0 && shifted.bottom <= device.height) found.push(shifted);
+    }
+  }
+  return found;
+}
+
+async function touchLab(launchers: Record<string, any>) {
+  const bytes = readFileSync(join(options.fixtures, "frankenstein.epub"));
+  const fixture: Fixture = { name: "frankenstein", bytes, atoms: goldenManifest(bytes).atoms };
+  for (const engine of options.engines) {
+    const browser = await launchers[engine].launch({ headless: true });
+    for (const device of DEVICES) {
+      const log = (line: string) => console.log(`${engine} ${device.name}: ${line}`);
+      if (process.env.TOUCH_LAB_RESTORE !== undefined) {
+        // Read a few pages, then reopen at that place as a restore does, and watch what the page
+        // announces and what is sent.
+        let saved = "";
+        const first = await hostRun(browser, fixture, { name: "restore-before", bookmark: 5, steps: [{ open: true, settle: 3000 }, { turn: "next", times: 3, gap: 800 }, { wait: 1500 }, { close: true }] }, { device });
+        saved = first.relocations.filter((r) => !r.blank).at(-1)?.cfi ?? "";
+        const run = await hostRun(browser, fixture, { name: "restore", bookmark: 5, steps: [{ open: true, settle: 5000 }, { close: true }] }, { device, savedCfi: saved });
+        log(`saved ${saved.replace(/^epubcfi\(\/6\/\d+!\/4\/2\[[^\]]+\]/, "…")}`);
+        log(`restore relocations: ${run.relocations.map((r) => `${r.t}ms ${r.page}/${r.pages} ${String(r.cfi).replace(/^epubcfi\(\/6\/\d+!\/4\/2\[[^\]]+\]/, "…")}`).join(" | ")}`);
+        log(`restore requests: ${run.requests.filter((line) => /PUT|POST/.test(line)).map((line) => line.slice(0, 140)).join(" || ")}`);
+        continue;
+      }
+      if (process.env.TOUCH_LAB_NAMES !== undefined) {
+        await hostRun(browser, fixture, { name: "touch-lab-names", bookmark: 1, steps: [{ open: true, settle: 3000 }, { close: true }] }, {
+          device,
+          onPage: async (page, _notes, client, seen) => {
+            await client.command("setNames", { enabled: true, people: ["Margaret", "Elizabeth", "Walton", "Victor"].map((name, i) => ({ entity_id: i + 1, canonical_name: name, type: "character" })) });
+            for (let turn = 0; turn < 6; turn += 1) {
+              const names = await namesOnScreen(page, device);
+              for (const name of names) {
+                for (const [where, x] of [["left", name.left + 5], ["middle", (name.left + name.right) / 2], ["right", name.right - 5]] as const) {
+                  const from = seen.length;
+                  await touchTap(page, Math.round(x), Math.round((name.top + name.bottom) / 2));
+                  await sleep(500);
+                  const got = seen.slice(from).filter((e) => e.type === "nameTap" || e.type === "tap").map((e) => e.type === "nameTap" ? `card ${e.payload.calledAs}` : `tap at ${Math.round(e.payload.x)}`);
+                  log(`${name.name} at x ${Math.round(name.left)}-${Math.round(name.right)}, y ${Math.round(name.top)}: ${where} (x ${Math.round(x)}): ${got.join(", ") || "nothing"}`);
+                }
+              }
+              await client.command("turn", { direction: "next" });
+              await sleep(800);
+            }
+          },
+        });
+        continue;
+      }
+      const failReads = { on: false };
+      await hostRun(browser, fixture, { name: "touch-lab", bookmark: 5, steps: [{ open: true, settle: 3000 }, { close: true }] }, {
+        device, tapZones: true, failBookReads: failReads,
+        onPage: async (page, notes, _client, seen) => {
+          const relocs = () => seen.filter((event) => event.type === "relocate").map((event) => event.payload);
+          const fmt = (r: any) => `s${r.section} ${r.geometry ? `${r.geometry.page}/${r.geometry.pages}` : "-"}${r.blank ? " blank" : ""} ${String(r.cfi).replace(/^epubcfi\(\/6\/\d+!\/4\/2\[[^\]]+\]/, "…")}`;
+          const right = { x: Math.round(device.width * 0.85), y: Math.round(device.height * 0.5) };
+          if (process.env.TOUCH_LAB_JITTER !== undefined) {
+            // A tap whose finger moves a few pixels in a few milliseconds (Chromium only: WebKit's
+            // touchscreen can only tap).
+            if (page.context().browser().browserType().name() !== "chromium") return;
+            for (let k = 1; k <= 3; k += 1) {
+              const from = seen.length;
+              const cdp = await page.context().newCDPSession(page);
+              const x = Math.round(device.width / 2);
+              const y = Math.round(device.height / 2);
+              await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] });
+              await cdp.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x: x - 4, y }] });
+              await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+              await cdp.detach();
+              await sleep(1200);
+              log(`jittery tap ${k}: ${seen.slice(from).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ") || "no relocation"}; paginator page ${(await paginatorState(page))?.page}`);
+            }
+            return;
+          }
+          if (process.env.TOUCH_LAB_LOCK !== undefined) {
+            // Can foliate's #locked stick? A turn crossing into the next section, whose load is slow,
+            // and the snap a touch makes while that load is pending.
+            for (let i = 0; i < 40; i += 1) {
+              const g = relocs().at(-1)?.geometry;
+              if (g && g.page === g.pages - 2) break;
+              await page.evaluate(() => (document.querySelector("foliate-view") as any).renderer.next());
+              await sleep(300);
+            }
+            log(`at ${fmt(relocs().at(-1))}`);
+            const delay = Number(process.env.TOUCH_LAB_LOCK || 350);
+            await page.evaluate(({ ms, raw }: { ms: number; raw: boolean }) => {
+              const r = (document.querySelector("foliate-view") as any).renderer;
+              (window as any).__turn = "pending";
+              void Promise.resolve(r.next()).then(() => { (window as any).__turn = "settled"; }, () => { (window as any).__turn = "rejected"; });
+              // raw: foliate's own snap, past the engine's guard (touchCancel.ts)
+              setTimeout(() => (raw ? Object.getPrototypeOf(r).snap.call(r, 0, undefined) : r.snap(0, undefined)), ms);
+            }, { ms: delay, raw: !!process.env.TOUCH_LAB_RAW });
+            await sleep(3000);
+            log(`turn ${await page.evaluate(() => (window as any).__turn)}; after the crossing: ${relocs().slice(-4).map(fmt).join(" | ")}`);
+            for (let k = 1; k <= 3; k += 1) {
+              const before = relocs().length;
+              await page.evaluate(() => { void (document.querySelector("foliate-view") as any).renderer.next(); });
+              await sleep(1200);
+              log(`next() ${k}: ${relocs().slice(before).map(fmt).join(" | ") || "nothing moved"}`);
+            }
+            return;
+          }
+          if (process.env.TOUCH_LAB_MID !== undefined) {
+            // Mid-section: next() as native's turn calls it, and the snap a tap's touchend schedules
+            // for the next frame, in either order.
+            for (const order of ["snap-first", "next-first"]) {
+              await page.evaluate((first: string) => {
+                const r = (document.querySelector("foliate-view") as any).renderer;
+                if (first === "snap-first") { requestAnimationFrame(() => r.snap(0, undefined)); setTimeout(() => void r.next(), 20); }
+                else { void r.next(); requestAnimationFrame(() => r.snap(0, undefined)); }
+              }, order);
+              await sleep(1200);
+              log(`mid ${order}: ${relocs().slice(-3).map(fmt).join(" | ")}; paginator ${JSON.stringify(await paginatorState(page))}`);
+            }
+            return;
+          }
+          for (let i = 0; i < 40; i += 1) {
+            const g = relocs().at(-1)?.geometry;
+            if (g && g.page === g.pages - 2) break;
+            await touchTap(page, right.x, right.y);
+            await sleep(700);
+          }
+          log(`at ${fmt(relocs().at(-1))}; paginator ${JSON.stringify(await paginatorState(page))}`);
+          if (process.env.TOUCH_LAB_FAIL !== undefined) {
+            // A tap on the last page while the next section's load fails; then reads work again.
+            failReads.on = true;
+            const before = seen.length;
+            await touchTap(page, right.x, right.y);
+            await sleep(2000);
+            failReads.on = false;
+            log(`tap with the next section failing to load: ${seen.slice(before).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ") || "no relocation"}; ${notes.slice(-3).join("; ")}`);
+            let stuck = 0;
+            for (let k = 1; k <= 3; k += 1) {
+              const from = seen.length;
+              const was = relocs().at(-1)?.cfi;
+              await touchTap(page, right.x, right.y);
+              await sleep(1500);
+              const moved = seen.slice(from).some((e) => e.type === "relocate" && e.payload.cfi !== was);
+              if (!moved) stuck += 1;
+              log(`then tap ${k}: ${moved ? "turned" : "DID NOT TURN"} ${seen.slice(from).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ")}`);
+            }
+            const swipeFrom = seen.length;
+            await page.evaluate(() => { const r = (document.querySelector("foliate-view") as any).renderer; Object.getPrototypeOf(r).snap.call(r, 3, 3); });
+            await sleep(1500);
+            log(`then a swipe's snap: ${seen.slice(swipeFrom).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ") || "nothing"}`);
+            log(`RESULT failed load: ${stuck ? `stuck (${stuck}/3 taps did not turn)` : "taps turn"}`);
+            return;
+          }
+          if (process.env.TOUCH_LAB_DOUBLE !== undefined) {
+            // Two taps on the last page, a short gap apart, as the section after it loads slowly
+            // (--section-delay); then: do taps still turn?
+            const gap = Number(process.env.TOUCH_LAB_DOUBLE || 150);
+            const before = seen.length;
+            const second = sleep(gap).then(() => touchTap(page, right.x, right.y));
+            await touchTap(page, right.x, right.y);
+            await second;
+            await sleep(Number(process.env.TOUCH_LAB_SETTLE || 3000));
+            log(`two taps ${gap} ms apart: ${seen.slice(before).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ")}`);
+            let stuck = 0;
+            for (let k = 1; k <= 3; k += 1) {
+              const from = seen.length;
+              const was = relocs().at(-1)?.cfi;
+              await touchTap(page, right.x, right.y);
+              await sleep(1500);
+              const moved = seen.slice(from).some((e) => e.type === "relocate" && e.payload.cfi !== was);
+              if (!moved) stuck += 1;
+              log(`then tap ${k}: ${moved ? "turned" : "DID NOT TURN"} ${seen.slice(from).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ")}`);
+            }
+            log(`RESULT gap ${gap}: ${stuck ? `stuck (${stuck}/3 taps did not turn)` : "taps turn"}`);
+            return;
+          }
+          if (process.env.TOUCH_LAB_RACE) {
+            // next() as native's turn calls it, then the snap foliate's touchend schedules, after a delay.
+            const delay = Number(process.env.TOUCH_LAB_RACE);
+            await page.evaluate((ms: number) => {
+              const r = (document.querySelector("foliate-view") as any).renderer;
+              void r.next();
+              setTimeout(() => requestAnimationFrame(() => r.snap(0, undefined)), ms);
+            }, delay);
+            await sleep(1500);
+            log(`race (snap ${delay} ms after next): ${relocs().slice(-6).map(fmt).join(" | ")}; paginator ${JSON.stringify(await paginatorState(page))}`);
+          }
+          for (let k = 1; k <= 4; k += 1) {
+            const from = seen.length;
+            const noteFrom = notes.length;
+            await touchTap(page, right.x, right.y);
+            await sleep(1500);
+            log(`tap ${k}: ${seen.slice(from).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ") || "no relocation"}; ${notes.slice(noteFrom).join("; ")}; paginator ${JSON.stringify(await paginatorState(page))}`);
+          }
+        },
+      });
+    }
+    await browser.close();
+  }
+}
+
 async function main() {
   const { chromium, webkit } = await import(options.playwright);
   const launchers: Record<string, any> = { chromium, webkit };
+  if (options.touchLab) return touchLab(launchers);
   const fixtures: Fixture[] = ["frankenstein", "pride-and-prejudice"].map((name) => {
     const bytes = readFileSync(join(options.fixtures, `${name}.epub`));
     return { name, bytes, atoms: goldenManifest(bytes).atoms };

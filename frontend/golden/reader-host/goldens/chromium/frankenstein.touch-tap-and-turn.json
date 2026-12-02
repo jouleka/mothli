@@ -1,0 +1,54 @@
+{
+ "engine": "chromium",
+ "version": "159.0.8154.6",
+ "frame": {
+  "width": 384,
+  "height": 832
+ },
+ "fixture": {
+  "name": "frankenstein",
+  "sha256": "429b916f452f578062656bb75a3330f600a77a7c4bc81896b8306f06fb8b2124",
+  "atoms": 28
+ },
+ "script": "touch-tap-and-turn",
+ "sourceTree": "64ff718445856a04767ca6bfaeb31fcb46d402c5",
+ "requests": [
+  "GET /api/books/golden-book/read-map",
+  "GET /api/books/golden-book/manifest",
+  "GET /api/books",
+  "GET /api/books/golden-book/position",
+  "GET /api/books/golden-book/preferences",
+  "GET /api/books/golden-book/marks",
+  "GET /api/books/golden-book/read-offer",
+  "GET /api/books/golden-book/read-frontier",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:676)\",\"offset\":41343,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":1,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":1}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"Chapter\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:676)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"Chapter\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:676)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"s of the poets; and in the majestic and wondrous scenes which surrounded our Swiss home —the sublime shapes of the mountains; the changes of the seasons; tempest and calm; the silence of winter, and the life and turbulence of our Alpine summers —she found ample scope for admiration and d\",\"prefix\":\"s of the poets; and in the majestic and wondrous scenes which surrounded our Swiss home —the sublime shapes of the mountains; the changes of the\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:676)\",\"position_epoch\":0}}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/4/1:676,/6/3:245)\",\"offset\":42139,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":2,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":2}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"s of the poets; and in the majestic and wondrous scenes which surrounded our Swiss home —the sublime shapes of the mountains; the changes of the seasons; tempest and calm; the silence of winter, and the life and turbulence of our Alpine summers —she found ample scope for admiration and d\",\"prefix\":\"s of the poets; and in the majestic and wondrous scenes which surrounded our Swiss home —the sublime shapes of the mountains; the changes of the\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/4/1:676,/6/3:245)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"s of the poets; and in the majestic and wondrous scenes which surrounded our Swiss home —the sublime shapes of the mountains; the changes of the seasons; tempest and calm; the silence of winter, and the life and turbulence of our Alpine summers —she found ample scope for admiration and d\",\"prefix\":\"s of the poets; and in the majestic and wondrous scenes which surrounded our Swiss home —the sublime shapes of the mountains; the changes of the\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/4/1:676,/6/3:245)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"ity. We resided principally in the latter, and the lives of my parents were passed in considerable seclusion. It was my temper to avoid a crowd, and to attach myself fervently to a few. I was indifferent, therefore, to my schoolfellows in general; but I united myself in the bonds of the\",\"prefix\":\"ity. We resided principally in the latter, and the lives of my parents were passed in considerable seclusion. It was my temper to avoid a crowd,\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/4/1:676,/6/3:245)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/6/3:245,/8/1:212)\",\"offset\":42935,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":3,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":3}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"ity. We resided principally in the latter, and the lives of my parents were passed in considerable seclusion. It was my temper to avoid a crowd, and to attach myself fervently to a few. I was indifferent, therefore, to my schoolfellows in general; but I united myself in the bonds of the\",\"prefix\":\"ity. We resided principally in the latter, and the lives of my parents were passed in considerable seclusion. It was my temper to avoid a crowd,\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/6/3:245,/8/1:212)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"ity. We resided principally in the latter, and the lives of my parents were passed in considerable seclusion. It was my temper to avoid a crowd, and to attach myself fervently to a few. I was indifferent, therefore, to my schoolfellows in general; but I united myself in the bonds of the\",\"prefix\":\"ity. We resided principally in the latter, and the lives of my parents were passed in considerable seclusion. It was my temper to avoid a crowd,\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/6/3:245,/8/1:212)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"parents were possessed by the very spirit of kindness and indulgence. We felt that they were not the tyrants to rule our lot according to their caprice, but the agents and creators of all the many delights which we enjoyed. When I mingled with other families, I distinctly discerned how\",\"prefix\":\"parents were possessed by the very spirit of kindness and indulgence. We felt that they were not the tyrants to rule our lot according to their\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/6/3:245,/8/1:212)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/8/1:212,/10/1:676)\",\"offset\":43731,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":4,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":4}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"parents were possessed by the very spirit of kindness and indulgence. We felt that they were not the tyrants to rule our lot according to their caprice, but the agents and creators of all the many delights which we enjoyed. When I mingled with other families, I distinctly discerned how\",\"prefix\":\"parents were possessed by the very spirit of kindness and indulgence. We felt that they were not the tyrants to rule our lot according to their\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/8/1:212,/10/1:676)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"parents were possessed by the very spirit of kindness and indulgence. We felt that they were not the tyrants to rule our lot according to their caprice, but the agents and creators of all the many delights which we enjoyed. When I mingled with other families, I distinctly discerned how\",\"prefix\":\"parents were possessed by the very spirit of kindness and indulgence. We felt that they were not the tyrants to rule our lot according to their\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/8/1:212,/10/1:676)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"soul of man that occupied me, still my enquiries were directed to the metaphysical, or, in its highest sense, the physical secrets of the world.\",\"prefix\":\"soul of man that occupied me, still my enquiries were directed to the metaphysical, or, in its highest sense, the physical secrets of the world.\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/8/1:212,/10/1:676)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2]/12,/1:0,/1:994)\",\"offset\":44528,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":5,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":5}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"Meanwhile Clerval occupied himself, so to speak, with the moral relations of things. The busy stage of life, the virtues of heroes, and the acti\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2]/12,/1:0,/1:994)\",\"position_epoch\":0}"
+ ],
+ "events": [
+  "hello",
+  "log {\"level\":\"info\",\"message\":\"native handler on the page's window: mothli deleted, webkit absent\"}",
+  "opened sections=38 chapters=28",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:608) atom=5 report=41343 page=106w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:608) atom=5 report=41343 page=106w",
+  "ready",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:676) atom=5 report=41343 page=118w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:676) atom=5 report=41343 page=118w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:676) atom=5 report=41343 page=118w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/4/1:676,/6/3:245) atom=5 report=42139 page=167w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/6/3:245,/8/1:212) atom=5 report=42935 page=175w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/8/1:212,/10/1:676) atom=5 report=43731 page=153w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2]/12,/1:0,/1:994) atom=5 report=44528 page=177w"
+ ]
+}

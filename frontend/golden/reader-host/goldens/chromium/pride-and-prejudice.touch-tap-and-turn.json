@@ -1,0 +1,55 @@
+{
+ "engine": "chromium",
+ "version": "159.0.8154.6",
+ "frame": {
+  "width": 384,
+  "height": 832
+ },
+ "fixture": {
+  "name": "pride-and-prejudice",
+  "sha256": "bc41e616c102d33c4c37b91baaa0c87af9c73838f32d4c75c600939b1c7ea587",
+  "atoms": 61
+ },
+ "script": "touch-tap-and-turn",
+ "sourceTree": "64ff718445856a04767ca6bfaeb31fcb46d402c5",
+ "requests": [
+  "GET /api/books/golden-book/read-map",
+  "GET /api/books/golden-book/manifest",
+  "GET /api/books",
+  "GET /api/books/golden-book/position",
+  "GET /api/books/golden-book/preferences",
+  "GET /api/books/golden-book/marks",
+  "GET /api/books/golden-book/read-offer",
+  "GET /api/books/golden-book/read-frontier",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:366)\",\"offset\":29344,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":1,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":1}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"VI\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:366)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"VI\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:366)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"ot like them; though their kindness to Jane, such as it was, had a value as arising in all probability from the influence of their brother’s admiration. It was generally evident whenever they met, that he\",\"prefix\":\"ot like them; though their kindness to Jane, such as it was, had a value as arising in all probability from the influence of their brother’s adm\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:366)\",\"position_epoch\":0}}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/4/5:366,/6/1:426)\",\"offset\":30105,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":2,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":2}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"ot like them; though their kindness to Jane, such as it was, had a value as arising in all probability from the influence of their brother’s admiration. It was generally evident whenever they met, that he\",\"prefix\":\"ot like them; though their kindness to Jane, such as it was, had a value as arising in all probability from the influence of their brother’s adm\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/4/5:366,/6/1:426)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"ot like them; though their kindness to Jane, such as it was, had a value as arising in all probability from the influence of their brother’s admiration. It was generally evident whenever they met, that he\",\"prefix\":\"ot like them; though their kindness to Jane, such as it was, had a value as arising in all probability from the influence of their brother’s adm\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/4/5:366,/6/1:426)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"d it will then be but poor consolation to believe the world equally in the dark. There is so much of gratitude or vanity in almost every attachment, that it is not safe to leave any to itself. We can all\",\"prefix\":\"d it will then be but poor consolation to believe the world equally in the dark. There is so much of gratitude or vanity in almost every attachm\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/4/5:366,/6/1:426)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/6/1:426,/14/1:210)\",\"offset\":30866,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":3,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":3}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"d it will then be but poor consolation to believe the world equally in the dark. There is so much of gratitude or vanity in almost every attachment, that it is not safe to leave any to itself. We can all\",\"prefix\":\"d it will then be but poor consolation to believe the world equally in the dark. There is so much of gratitude or vanity in almost every attachm\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/6/1:426,/14/1:210)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"d it will then be but poor consolation to believe the world equally in the dark. There is so much of gratitude or vanity in almost every attachment, that it is not safe to leave any to itself. We can all\",\"prefix\":\"d it will then be but poor consolation to believe the world equally in the dark. There is so much of gratitude or vanity in almost every attachm\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/6/1:426,/14/1:210)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"Jane meet tolerably often, it is never for many hours together; and as they always see each other in large mixed parties, it is impossible that every moment should be employed in conversing together. Jane should therefore make the most of every half hour in which she can command his att\",\"prefix\":\"Jane meet tolerably often, it is never for many hours together; and as they always see each other in large mixed parties, it is impossible that\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/6/1:426,/14/1:210)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/14/1:210,/18/3:35)\",\"offset\":31627,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":4,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":4}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"Jane meet tolerably often, it is never for many hours together; and as they always see each other in large mixed parties, it is impossible that every moment should be employed in conversing together. Jane should therefore make the most of every half hour in which she can command his att\",\"prefix\":\"Jane meet tolerably often, it is never for many hours together; and as they always see each other in large mixed parties, it is impossible that\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/14/1:210,/18/3:35)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"Jane meet tolerably often, it is never for many hours together; and as they always see each other in large mixed parties, it is impossible that every moment should be employed in conversing together. Jane should therefore make the most of every half hour in which she can command his att\",\"prefix\":\"Jane meet tolerably often, it is never for many hours together; and as they always see each other in large mixed parties, it is impossible that\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/14/1:210,/18/3:35)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"with him, she might only have discovered whether he had a good appetite; but you must remember that four evenings have been also spent together —and four evenings may do a great\",\"prefix\":\"with him, she might only have disc\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/14/1:210,/18/3:35)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/18/3:35,/22/1:572)\",\"offset\":32388,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":5,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":5}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"with him, she might only have discovered whether he had a good appetite; but you must remember that four evenings have been also spent together —and four evenings may do a great\",\"prefix\":\"with him, she might only have disc\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/18/3:35,/22/1:572)\",\"position_epoch\":0}"
+ ],
+ "events": [
+  "hello",
+  "log {\"level\":\"info\",\"message\":\"native handler on the page's window: mothli deleted, webkit absent\"}",
+  "opened sections=65 chapters=61",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:297) atom=5 report=29344 page=107w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:297) atom=5 report=29344 page=107w",
+  "ready",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:297) atom=5 report=29344 page=107w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:366) atom=5 report=29344 page=118w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:366) atom=5 report=29344 page=118w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:366) atom=5 report=29344 page=118w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/4/5:366,/6/1:426) atom=5 report=30105 page=184w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/6/1:426,/14/1:210) atom=5 report=30866 page=181w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/14/1:210,/18/3:35) atom=5 report=31627 page=175w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/18/3:35,/22/1:572) atom=5 report=32388 page=165w"
+ ]
+}
