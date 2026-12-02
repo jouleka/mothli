@@ -50,6 +50,9 @@ type Options = {
 };
 const options: Options = JSON.parse(process.env.GOLDEN_OPTIONS ?? "{}");
 const FRAME = { width: 384, height: 832 }; // 7.3: the Android frame in whole device pixels
+/** How long either path may take to open the book before the run is given up as not ready. */
+const READY_WITHIN_MS = 60_000;
+const NOT_READY = `NOT READY: the reader was not ready within ${READY_WITHIN_MS / 1000} s (the machine's load; the run stops here)`;
 const READER_ORIGIN = "https://reader.mothli.invalid";
 const WEB_ORIGIN = "https://web.golden.invalid";
 const BOOK_ID = "golden-book";
@@ -204,11 +207,12 @@ function compareRuns(web: RunResult, host: RunResult, script: Script, engine: st
   const barrier = asks ? { web: barrierProperty(w), host: barrierProperty(h) } : null;
   const slow = script.steps.some((step) => "slowSections" in step);
   const blank = slow ? { web: noBlankPlace(web), host: noBlankPlace(host) } : null;
-  const ok = (racing ? !!race?.equivalent : exact)
+  const notReady = [...web.notes, ...host.notes].includes(NOT_READY);
+  const ok = !notReady && (racing ? !!race?.equivalent : exact)
     && (!barrier || (barrier.web.ok && barrier.host.ok))
     && (!blank || (blank.web.ok && blank.host.ok));
   const at = cw.findIndex((line, k) => line !== ch[k]);
-  return { ok, exact, loose, racing, race, barrier, blank, w, h,
+  return { ok, exact, loose, notReady, racing, race, barrier, blank, w, h,
     firstDifference: exact ? null : { at, web: cw[at]?.slice(0, 200) ?? null, host: ch[at]?.slice(0, 200) ?? null } };
 }
 
@@ -259,10 +263,14 @@ async function webRun(browser: any, fixture: Fixture, script: Script): Promise<R
   for (const step of script.steps) {
     if ("open" in step) {
       // The clock starts when the reader is ready (the page placed), as on the host path.
-      await page.waitForFunction(() => {
+      const opened = await page.waitForFunction(() => {
         const next = document.querySelector('[aria-label="Next page"]') as HTMLButtonElement | null;
         return !!next && !next.disabled;
-      }, undefined, { timeout: 30_000 });
+      }, undefined, { timeout: READY_WITHIN_MS }).then(() => true, () => false);
+      if (!opened) {
+        notes.push(NOT_READY);
+        break;
+      }
       // The chat panel (here, the stub that hands over the barrier) is opened now, not at the
       // question: opening it takes a click and a render, which would let the position debounce
       // fire before the barrier on this path only.
@@ -481,7 +489,13 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
   for (const step of script.steps) {
     if ("open" in step) {
       close = session.open(false);
-      await Promise.race([readerReady, sleep(30_000)]);
+      const ready = await Promise.race([readerReady.then(() => true), sleep(READY_WITHIN_MS).then(() => false)]);
+      if (!ready) {
+        // Under heavy load the book can take longer to open than the runner waits; the run then
+        // stops here, marked, rather than going on with turns the page cannot make yet.
+        notes.push(NOT_READY);
+        break;
+      }
       pageOpened = true;
       await sleep(step.settle);
       await host.onPage?.(page, notes, client, seen);
@@ -1228,7 +1242,7 @@ async function main() {
               ...(pass ? {} : { firstDifference: verdict.firstDifference, blankDetail: verdict.blank,
                 webRequests: verdict.w, hostRequests: verdict.h, webTurns: web.turns, hostTurns: host.turns, webRelocations: web.relocations, hostRelocations: host.relocations }) };
             runs.push(line);
-            console.log(`${engine} ${key} #${i + 1}: ${pass ? "pass" : "FAIL"} exact=${verdict.exact} race=${verdict.race?.equivalent ?? "-"} barrier=${line.barrier ?? "-"} noBlankPlace=${line.blank ? `${line.blank.web}/${line.blank.host}` : "-"} golden=${golden} dropped web=${line.dropped.web} host=${line.dropped.host}`);
+            console.log(`${engine} ${key} #${i + 1}: ${pass ? "pass" : verdict.notReady ? "FAIL, NOT READY (runner timeout under load)" : "FAIL"} requests web=${verdict.w.length} host=${verdict.h.length} exact=${verdict.exact} race=${verdict.race?.equivalent ?? "-"} barrier=${line.barrier ?? "-"} noBlankPlace=${line.blank ? `${line.blank.web}/${line.blank.host}` : "-"} golden=${golden} dropped web=${line.dropped.web} host=${line.dropped.host}`);
           }
           summary[`${engine} ${key}`] = { passes, runs: options.repeat, ungated: !!options.ungated, sectionDelay: options.sectionDelay ?? 0, details: runs };
           console.log(`${engine} ${key}: ${passes}/${options.repeat} passed`);
@@ -1283,7 +1297,7 @@ async function main() {
           hostNotes: host.notes.slice(0, 5), firstDifference: verdict.firstDifference, seconds: Math.round((Date.now() - started) / 1000),
           ...(verdict.exact ? {} : { web: verdict.w, host: verdict.h }),
         };
-        console.log(`${engine} ${key}: ${!verdict.ok ? "FAIL" : verdict.exact ? (verdict.loose && JSON.stringify(verdict.w) !== JSON.stringify(verdict.h) ? "host = web but the opening layout's two fields" : "host = web, byte for byte") : "race: host = web by the race rule"}${verdict.blank ? ` (no blank place: ${verdict.blank.web.ok}/${verdict.blank.host.ok})` : ""}, golden ${goldenMatch}, ${hostRequests.length} requests, ${host.events.length} events`);
+        console.log(`${engine} ${key}: ${verdict.notReady ? "FAIL, NOT READY (runner timeout under load)" : !verdict.ok ? "FAIL" : verdict.exact ? (verdict.loose && JSON.stringify(verdict.w) !== JSON.stringify(verdict.h) ? "host = web but the opening layout's two fields" : "host = web, byte for byte") : "race: host = web by the race rule"}${verdict.blank ? ` (no blank place: ${verdict.blank.web.ok}/${verdict.blank.host.ok})` : ""}, golden ${goldenMatch}, ${hostRequests.length} requests, ${host.events.length} events`);
       }
     }
     // A hostile book through the host page: with its CSP, and with no CSP at all (header off, meta
@@ -1437,5 +1451,6 @@ async function main() {
 
 void main().catch((error) => {
   console.error(error);
-  process.exitCode = 2;
+  // Open browsers would keep the process alive: a runner that failed must end.
+  process.exit(2);
 });
