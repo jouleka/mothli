@@ -111,6 +111,14 @@ class CreateIn(BaseModel):
     device_id: uuid.UUID
 
 
+def _documented(model: type[BaseModel]) -> dict:
+    """The body a route reads itself (capped, then parsed strictly with ``model``), described in
+    the OpenAPI document the apps generate their types from (``scripts/export_openapi.py``).
+    Documentation only: FastAPI neither reads nor checks it."""
+    return {"requestBody": {"required": True, "content": {
+        "application/json": {"schema": model.model_json_schema()}}}}
+
+
 @dataclass(frozen=True, slots=True)
 class Attempt:
     nonce: str
@@ -233,7 +241,7 @@ def _provider(subject: str) -> str | None:
     return head if separator and _PROVIDER.fullmatch(head) else None
 
 
-@router.post("/start")
+@router.post("/start", openapi_extra=_documented(StartIn))
 async def start(request: Request) -> JSONResponse:
     raw = await _capped_body(request, _START_MAX_BYTES)
     if raw is None:
@@ -250,7 +258,7 @@ async def start(request: Request) -> JSONResponse:
                         headers=_NO_STORE)
 
 
-@router.post("/session")
+@router.post("/session", openapi_extra=_documented(SessionIn))
 async def session(request: Request) -> JSONResponse:
     if (refused := _ambiguous(request)) is not None:
         return refused
@@ -310,7 +318,7 @@ async def session(request: Request) -> JSONResponse:
                         authenticated_at=authenticated_at, now=now)
 
 
-@router.post("/create")
+@router.post("/create", openapi_extra=_documented(CreateIn))
 async def create(request: Request) -> JSONResponse:
     if (refused := _ambiguous(request)) is not None:
         return refused

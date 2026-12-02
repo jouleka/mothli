@@ -367,13 +367,14 @@ class _ClientVersionGate:
     bearer token either). The routes an old build still needs are never refused: health, this
     gate's own configuration, the session and sign-out, the account's export, deletion and keep,
     and the plan's ending (deletion must stay possible in every build, App Store 5.1.1(v)); and
-    signing in (start and session), since deleting from the app needs a fresh sign-in. Creating
-    an account is not exempt: an old build is told to update first."""
+    signing in (start and session), since deleting from the app needs a fresh sign-in; and AI
+    consent, read and answered, so withdrawing it never waits for an update (it must be as easy
+    as giving it). Creating an account is not exempt: an old build is told to update first."""
 
     EXEMPT_PREFIXES = ("/api/health/", "/api/account/")
     EXEMPT_PATHS = frozenset({"/api/client/config", "/api/auth/session", "/api/auth/logout",
                               "/api/billing/ending", "/api/auth/native/start",
-                              "/api/auth/native/session"})
+                              "/api/auth/native/session", "/api/consent/ai"})
 
     def __init__(self, app, *, min_builds: dict[str, int], blocked_updates: frozenset[str]):
         self.app = app

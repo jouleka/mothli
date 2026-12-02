@@ -153,7 +153,8 @@ def test_the_rollback_script_restores_the_schema_before_0045_and_ends_native_ses
     with psycopg.connect(database) as conn:
         owner, _session = _seed(conn)
         before = _shape(conn)
-    apply_migrations(database)
+    # Up to 0045 only: a later migration has its own rollback, run before this one (newest first).
+    _apply_before(database, NATIVE_SESSIONS + 1, monkeypatch)
     with psycopg.connect(database) as conn:
         native = uuid.uuid4()
         conn.execute(

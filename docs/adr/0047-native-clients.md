@@ -149,6 +149,100 @@ at startup only once native sign-in is configured. DELETE on `external_identitie
 to sign in) and anything on `identity_notices` are granted with the identity step's code (R7),
 not before (least privilege; auth-and-api.md 3.4 had listed them here).
 
+### 7. AI consent: migration 0046, consent before the plan
+
+The apps must ask before a reader's reading and questions go to the AI companies that write and
+check Mothli's words (App Store guideline 5.1.2(i)). One answer per account, append-only in
+`ai_consents (owner_id, id, seq, consent_version, decision, decided_at, client_kind)`: `granted`,
+`declined` or `withdrawn`, for the version of the text and company list the reader saw
+(`AI_CONSENT_VERSION`). The answer that holds is the one with the highest `seq`, an identity
+column; each reader's answers are written one at a time under a lock, so `seq` is the order they
+were given, and a clock stepped back can never make an earlier yes outrank a later no
+(`decided_at` only says when). Forced RLS; the tenant role may SELECT and INSERT, never change or
+remove an answer; the worker may SELECT. In the reader's copy (`your answers about AI.json`) and
+erased by the purge. The migration writes no row: every existing account starts with no answer.
+
+`GET /api/consent/ai` gives `{required_version, current, processors}` (the writer and the checker,
+named from the same settings as the privacy page). `PUT /api/consent/ai {version, decision}` (cookie
+with CSRF, or bearer) records `granted` only for the current version, and `declined` or `withdrawn`
+for any version up to it; anything else is `422 {"detail": {"code": "ai_consent_version",
+"version": <current>}}`. The same answer twice is kept once; each new one writes a content-free
+audit line (`consent.grant`, `consent.decline`, `consent.withdraw`, reason the client kind), and a
+"no" also cancels the reader's waiting companion jobs and asks running ones to stop, in the same
+transaction. Both refuse a reader waiting to be erased, and both are exempt from the 426 update
+gate (part 5), so an old build can always withdraw. `GET /api/auth/session` gains `ai_consent
+{required_version, granted_version, decision}`, `client_kind` and `authenticated_at`.
+
+**The rules** (`app/hosted/consent.py`), checked before the plan, so a refused reader is answered
+`403 {"detail": {"code": "ai_consent_required", "version": N}}` before `402 mothli_plan`. A
+reader's answer is in one of four states: none, a current yes (to `AI_CONSENT_VERSION` or later),
+a stale yes (to an older version: the text or the companies changed since), or a no (`declined`
+or `withdrawn`). "Gated routes" are every route behind the plan gate (both chats, the last scene,
+the stored conversations, the cast, a person's card, the story so far and its progress);
+"background work" is chapter notes, recollections and story memory, stopped both where the
+routes ask for it and at the worker's claim, and never depending on the device.
+
+| Answer | Client | `AI_CONSENT_REQUIRED_ON_WEB` | Gated routes | Background work |
+|---|---|---|---|---|
+| none | web (cookie) | off | the plan decides, as before | runs, as before |
+| none | web (cookie) | on | 403 | stops |
+| none | app (bearer) | off | 403 | runs |
+| none | app (bearer) | on | 403 | stops |
+| current yes | any | any | the plan decides | runs |
+| stale yes | any | any | 403 | stops |
+| no | any | any | 403 | stops |
+
+Background work has no client: its row depends on the answer and the flag alone ("none, flag
+off: runs" whichever device turned the page). A stale yes is a refusal everywhere, flag or not:
+the reader answered, for a list of companies that is no longer the list, and nothing of theirs may
+go to a company they were never asked about. Only a reader who has never answered anywhere is left
+as before while the web does not ask. Residual, as accepted: before any answer, an app-only
+reader's page turns can queue chapter notes and story memory (chapter text, nothing the reader
+wrote: chapter notes read only a position from the conversation).
+
+**A reply already under way finishes.** Consent is checked once per request, before the reply
+starts. A withdrawal recorded while a reply streams does not cut it; it ends within the reply's
+own time limit, as a background job already claimed finishes. Re-checking between sentences would
+stop little: the writer is one call that produces the whole reply, and the calls after it check
+sentences already written. Every request after the withdrawal is refused before any model is
+called.
+
+**The web.** `AI_CONSENT_REQUIRED_ON_WEB` stays off until the web asks every reader. Until then
+the web shows a consent step only to a reader whose answer is a no or a stale yes (given in an
+app), and wherever a Mothli route answers `403 ai_consent_required`: in place of each Mothli
+panel, what is sent and to whom (the server's list) and "Agree". A reader who has never answered
+sees the web exactly as before. Withdrawing on the web, and asking readers who never answered,
+come with the web's full consent screen.
+
+### 8. The API document the apps are built from
+
+`backend/scripts/export_openapi.py` builds the hosted app with every switchable router mounted and
+placeholder settings, and writes `backend/contract/openapi.hosted.json` (keys sorted, docstrings
+left out: they are maintainers' notes, and Python 3.13 dedents them differently from 3.12). It is
+never served. CI fails when the committed file is not the API as built, and on a pull request
+compares the API with the base branch's file and refuses what would break an installed app. Paths
+stay unversioned and changes additive.
+
+Request models refuse unknown fields, so on the request side the check refuses anything that
+makes a request valid before invalid now: an operation removed; a body, field or parameter newly
+required; a media type no longer taken; a field removed; a type narrowed or changed; enum values
+removed, or a field newly limited to some; a bound added or tightened (minimum, maximum, their
+exclusive forms, lengths, item and property counts); a pattern, format or multipleOf added or
+changed; items newly required to be unique; unknown fields newly refused. On the answer side,
+wherever a route describes its answer: a 2xx answer or media type removed, a field removed or no
+longer always present, a type changed or widened (null included). It compares through objects,
+arrays and `X | None` alternatives, by name.
+
+What it does not catch: answers the routes do not describe (most, today: their document says only
+"some JSON"); new values of an enum in an answer (counted as additive); alternatives other than
+`X | None` whose number changes; `allOf`, `not` and conditional schemas; header and cookie
+parameters removed; error answers (4xx shapes); and any change in behaviour behind an unchanged
+shape. Two ways round it are inherent and accepted: the checker runs from the pull request's own
+tree, so a pull request can weaken it (review `scripts/export_openapi.py` as code that guards
+releases); and anyone who can add the label `api-break-approved` skips it, which needs triage
+rights on the repository. The native sign-in routes, which read their own bodies, describe them in
+the document; the consent routes describe their answer and their 422.
+
 ## Amendments
 
 - **ADR 0020.** Sessions are no longer cookie-only: opaque bearer sessions for native clients live
@@ -175,11 +269,13 @@ not before (least privilege; auth-and-api.md 3.4 had listed them here).
 
 ## What is built, and what comes later
 
-Built (R1 to R4): parts 1 to 6. Not yet: identity listing, adding (with web `max_age=0` step-up and
+Built (R1 to R4): parts 1 to 6; (R6) part 7; (R5) part 8. Not yet: identity listing, adding (with web `max_age=0` step-up and
 `intent` on the web attempt), removing (and its grants), notices in `/api/auth/session` and "sign out everywhere"
 (R7, gated on the staging test that the web and native clients receive the same `sub`; Plan B is a
-signed `https://mothli.com/user_id` claim); AI consent (R6, migration 0046); store billing (R8,
-ADR 0048); the OpenAPI snapshot (R5). `POST /api/auth/native/start` accepts only `sign_in` until R7.
+signed `https://mothli.com/user_id` claim); the web's consent screen, then
+`AI_CONSENT_REQUIRED_ON_WEB=true` (R6b), with Paddle's checkout refusing without consent from then
+on; store billing (R8, ADR 0048), whose `store/prepare` refuses without consent; response
+descriptions for the routes that have none. `POST /api/auth/native/start` accepts only `sign_in` until R7.
 
 ## Configuration
 
@@ -188,6 +284,8 @@ as before), `NATIVE_ATTEMPT_KEY` (32 random bytes, base64), `NATIVE_SESSION_ABSO
 `NATIVE_SESSION_IDLE_TTL_SECONDS`, `RECENT_AUTH_SECONDS`, `MOBILE_MIN_BUILD_IOS`,
 `MOBILE_MIN_BUILD_ANDROID`, `MOBILE_BLOCKED_UPDATES`, `MOBILE_LATEST_BUILD_*`,
 `MOBILE_STORE_URL_*`, `EDGE_MAX_UPLOAD_BYTES`. Defaults keep the feature off and refuse no build.
+`AI_CONSENT_VERSION` (default 1) and `AI_CONSENT_REQUIRED_ON_WEB` (default false), read by the web
+and the worker.
 The Cloudflare rate-limiting rule for sign-in covers `/api/auth/native/` (runbook).
 
 ## Rollout and rollback
@@ -228,4 +326,9 @@ deleting its account,
 forged attempts cost the provider nothing, kinds, logout, expiry, step-up deletion, the
 pending-deletion walk with a bearer token, unknown identities, RLS across a web and a native reader,
 nothing secret logged, startup role check) and `test_native_sessions_migration_postgres.py`
-(no rewrite of live tables, rollback round trip).
+(no rewrite of live tables, rollback round trip). Part 7: `test_mothli_gate.py` (consent before the
+plan, the web unchanged until it asks, an unreadable answer serves nothing),
+`test_ai_consent_postgres.py` (the routes, history and audit, isolation by RLS, 403 before 402 for
+the app on every gated route, versions, background work stopped at the queue and the claim, the
+copy), `test_ai_consent_migration_postgres.py` (no answer for existing readers, rollback round
+trip), and the export, purge and pending-deletion walks. Part 8: `tests/contract/test_mobile_contract.py`.

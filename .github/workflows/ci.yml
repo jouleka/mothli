@@ -34,6 +34,29 @@ jobs:
       - name: Lint
         working-directory: backend
         run: uv run ruff check .
+      # The iOS and Android apps generate their API types from backend/contract/openapi.hosted.json
+      # (ADR 0047): a route change must come with the file regenerated.
+      - name: Check the API document the apps are built from
+        working-directory: backend
+        run: uv run python scripts/export_openapi.py --check
+      # Paths are unversioned and changes additive only (ADR 0047 part 8): a pull request may not
+      # remove an operation or newly require a request field or parameter. A deliberate break,
+      # once no supported app build uses the old shape, is labelled api-break-approved.
+      - name: Refuse API changes that break released apps
+        if: >-
+          github.event_name == 'pull_request'
+          && !contains(github.event.pull_request.labels.*.name, 'api-break-approved')
+        working-directory: backend
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git fetch --no-tags --depth=1 origin "$BASE_REF"
+          if git cat-file -e "FETCH_HEAD:backend/contract/openapi.hosted.json" 2>/dev/null; then
+            git show "FETCH_HEAD:backend/contract/openapi.hosted.json" > "$RUNNER_TEMP/openapi.base.json"
+            uv run python scripts/export_openapi.py --compatible-with "$RUNNER_TEMP/openapi.base.json"
+          else
+            echo "The base branch has no API document yet: nothing to compare."
+          fi
       # The public pages the backend fills in are written by the frontend's build.
       - name: Set up Node.js
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0

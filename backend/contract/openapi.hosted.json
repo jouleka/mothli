@@ -1,0 +1,3736 @@
+{
+  "components": {
+    "schemas": {
+      "AIConsentAnswerOut": {
+        "properties": {
+          "client_kind": {
+            "enum": [
+              "web",
+              "ios",
+              "android"
+            ],
+            "title": "Client Kind",
+            "type": "string"
+          },
+          "decided_at": {
+            "title": "Decided At",
+            "type": "string"
+          },
+          "decision": {
+            "enum": [
+              "granted",
+              "declined",
+              "withdrawn"
+            ],
+            "title": "Decision",
+            "type": "string"
+          },
+          "version": {
+            "title": "Version",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "decision",
+          "version",
+          "decided_at",
+          "client_kind"
+        ],
+        "title": "AIConsentAnswerOut",
+        "type": "object"
+      },
+      "AIConsentIn": {
+        "additionalProperties": false,
+        "properties": {
+          "decision": {
+            "enum": [
+              "granted",
+              "declined",
+              "withdrawn"
+            ],
+            "title": "Decision",
+            "type": "string"
+          },
+          "version": {
+            "maximum": 1000000.0,
+            "minimum": 1.0,
+            "title": "Version",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "version",
+          "decision"
+        ],
+        "title": "AIConsentIn",
+        "type": "object"
+      },
+      "AIConsentOut": {
+        "properties": {
+          "current": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AIConsentAnswerOut"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "processors": {
+            "items": {
+              "$ref": "#/components/schemas/AIConsentProcessorOut"
+            },
+            "title": "Processors",
+            "type": "array"
+          },
+          "required_version": {
+            "title": "Required Version",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "required_version",
+          "current",
+          "processors"
+        ],
+        "title": "AIConsentOut",
+        "type": "object"
+      },
+      "AIConsentProcessorOut": {
+        "properties": {
+          "does": {
+            "title": "Does",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "writer",
+              "checker"
+            ],
+            "title": "Role",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "role",
+          "does"
+        ],
+        "title": "AIConsentProcessorOut",
+        "type": "object"
+      },
+      "AnnotationIn": {
+        "additionalProperties": false,
+        "properties": {
+          "anchor": {
+            "$ref": "#/components/schemas/ReaderMarkAnchor"
+          },
+          "body": {
+            "maxLength": 10000,
+            "minLength": 1,
+            "title": "Body",
+            "type": "string"
+          },
+          "highlight_id": {
+            "anyOf": [
+              {
+                "format": "uuid",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Highlight Id"
+          }
+        },
+        "required": [
+          "anchor",
+          "body"
+        ],
+        "title": "AnnotationIn",
+        "type": "object"
+      },
+      "AnnotationUpdateIn": {
+        "additionalProperties": false,
+        "properties": {
+          "body": {
+            "maxLength": 10000,
+            "minLength": 1,
+            "title": "Body",
+            "type": "string"
+          }
+        },
+        "required": [
+          "body"
+        ],
+        "title": "AnnotationUpdateIn",
+        "type": "object"
+      },
+      "AskRequest": {
+        "additionalProperties": false,
+        "properties": {
+          "bookmark": {
+            "anyOf": [
+              {
+                "maximum": 2147483647.0,
+                "minimum": 0.0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bookmark"
+          },
+          "history": {
+            "items": {
+              "$ref": "#/components/schemas/ConversationMessage"
+            },
+            "maxItems": 8,
+            "title": "History",
+            "type": "array"
+          },
+          "question": {
+            "maxLength": 500,
+            "minLength": 2,
+            "title": "Question",
+            "type": "string"
+          },
+          "read_frontier": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ReadBoundary"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "question"
+        ],
+        "title": "AskRequest",
+        "type": "object"
+      },
+      "Body_upload_book_api_books_post": {
+        "properties": {
+          "file": {
+            "contentMediaType": "application/octet-stream",
+            "title": "File",
+            "type": "string"
+          }
+        },
+        "required": [
+          "file"
+        ],
+        "title": "Body_upload_book_api_books_post",
+        "type": "object"
+      },
+      "BookmarkIn": {
+        "additionalProperties": false,
+        "properties": {
+          "anchor": {
+            "$ref": "#/components/schemas/ReaderMarkAnchor"
+          },
+          "label": {
+            "anyOf": [
+              {
+                "maxLength": 500,
+                "minLength": 1,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Label"
+          }
+        },
+        "required": [
+          "anchor"
+        ],
+        "title": "BookmarkIn",
+        "type": "object"
+      },
+      "BookmarkUpdateIn": {
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Label",
+            "type": "string"
+          }
+        },
+        "required": [
+          "label"
+        ],
+        "title": "BookmarkUpdateIn",
+        "type": "object"
+      },
+      "CheckoutIn": {
+        "additionalProperties": false,
+        "properties": {
+          "plan": {
+            "enum": [
+              "monthly",
+              "yearly"
+            ],
+            "title": "Plan",
+            "type": "string"
+          }
+        },
+        "required": [
+          "plan"
+        ],
+        "title": "CheckoutIn",
+        "type": "object"
+      },
+      "ConversationMessage": {
+        "additionalProperties": false,
+        "properties": {
+          "as_of_chapter": {
+            "maximum": 2147483647.0,
+            "minimum": 0.0,
+            "title": "As Of Chapter",
+            "type": "integer"
+          },
+          "content": {
+            "maxLength": 2000,
+            "minLength": 1,
+            "title": "Content",
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "user",
+              "assistant"
+            ],
+            "title": "Role",
+            "type": "string"
+          }
+        },
+        "required": [
+          "role",
+          "content",
+          "as_of_chapter"
+        ],
+        "title": "ConversationMessage",
+        "type": "object"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "title": "Detail",
+            "type": "array"
+          }
+        },
+        "title": "HTTPValidationError",
+        "type": "object"
+      },
+      "HighlightIn": {
+        "additionalProperties": false,
+        "properties": {
+          "anchor": {
+            "$ref": "#/components/schemas/ReaderMarkAnchor"
+          },
+          "color": {
+            "default": "yellow",
+            "enum": [
+              "yellow",
+              "green",
+              "blue",
+              "pink"
+            ],
+            "title": "Color",
+            "type": "string"
+          },
+          "selected_text": {
+            "maxLength": 2000,
+            "minLength": 1,
+            "title": "Selected Text",
+            "type": "string"
+          }
+        },
+        "required": [
+          "anchor",
+          "selected_text"
+        ],
+        "title": "HighlightIn",
+        "type": "object"
+      },
+      "HighlightUpdateIn": {
+        "additionalProperties": false,
+        "properties": {
+          "color": {
+            "enum": [
+              "yellow",
+              "green",
+              "blue",
+              "pink"
+            ],
+            "title": "Color",
+            "type": "string"
+          }
+        },
+        "required": [
+          "color"
+        ],
+        "title": "HighlightUpdateIn",
+        "type": "object"
+      },
+      "HomeAsk": {
+        "additionalProperties": false,
+        "properties": {
+          "question": {
+            "maxLength": 500,
+            "minLength": 2,
+            "title": "Question",
+            "type": "string"
+          }
+        },
+        "required": [
+          "question"
+        ],
+        "title": "HomeAsk",
+        "type": "object"
+      },
+      "PositionResetIn": {
+        "additionalProperties": false,
+        "properties": {
+          "position_epoch": {
+            "maximum": 9.223372036854776e+18,
+            "minimum": 0.0,
+            "title": "Position Epoch",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "position_epoch"
+        ],
+        "title": "PositionResetIn",
+        "type": "object"
+      },
+      "PositionUpdateIn": {
+        "additionalProperties": false,
+        "properties": {
+          "base_version": {
+            "maximum": 9.223372036854776e+18,
+            "minimum": 0.0,
+            "title": "Base Version",
+            "type": "integer"
+          },
+          "cfi": {
+            "maxLength": 4096,
+            "minLength": 1,
+            "title": "Cfi",
+            "type": "string"
+          },
+          "client_id": {
+            "format": "uuid",
+            "title": "Client Id",
+            "type": "string"
+          },
+          "client_sequence": {
+            "maximum": 9.223372036854776e+18,
+            "minimum": 1.0,
+            "title": "Client Sequence",
+            "type": "integer"
+          },
+          "completed_chapter": {
+            "maximum": 2147483647.0,
+            "minimum": 0.0,
+            "title": "Completed Chapter",
+            "type": "integer"
+          },
+          "offset": {
+            "maximum": 9.223372036854776e+18,
+            "minimum": 0.0,
+            "title": "Offset",
+            "type": "integer"
+          },
+          "position_epoch": {
+            "maximum": 9.223372036854776e+18,
+            "minimum": 0.0,
+            "title": "Position Epoch",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "cfi",
+          "offset",
+          "completed_chapter",
+          "position_epoch",
+          "base_version",
+          "client_id",
+          "client_sequence"
+        ],
+        "title": "PositionUpdateIn",
+        "type": "object"
+      },
+      "ReadAnchor": {
+        "additionalProperties": false,
+        "properties": {
+          "atom": {
+            "maximum": 2147483647.0,
+            "minimum": 1.0,
+            "title": "Atom",
+            "type": "integer"
+          },
+          "cfi": {
+            "maxLength": 4096,
+            "minLength": 1,
+            "title": "Cfi",
+            "type": "string"
+          },
+          "position_epoch": {
+            "maximum": 9.223372036854776e+18,
+            "minimum": 0.0,
+            "title": "Position Epoch",
+            "type": "integer"
+          },
+          "prefix": {
+            "maxLength": 192,
+            "title": "Prefix",
+            "type": "string"
+          },
+          "quote": {
+            "maxLength": 384,
+            "minLength": 1,
+            "title": "Quote",
+            "type": "string"
+          }
+        },
+        "required": [
+          "atom",
+          "quote",
+          "prefix",
+          "cfi",
+          "position_epoch"
+        ],
+        "title": "ReadAnchor",
+        "type": "object"
+      },
+      "ReadBoundary": {
+        "additionalProperties": false,
+        "properties": {
+          "atom": {
+            "maximum": 2147483647.0,
+            "minimum": 0.0,
+            "title": "Atom",
+            "type": "integer"
+          },
+          "available_chapter": {
+            "maximum": 2147483647.0,
+            "minimum": 0.0,
+            "title": "Available Chapter",
+            "type": "integer"
+          },
+          "id": {
+            "pattern": "^[a-f0-9]{64}$",
+            "title": "Id",
+            "type": "string"
+          },
+          "offset": {
+            "maximum": 2147483647.0,
+            "minimum": 0.0,
+            "title": "Offset",
+            "type": "integer"
+          },
+          "position_epoch": {
+            "maximum": 9.223372036854776e+18,
+            "minimum": 0.0,
+            "title": "Position Epoch",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "atom",
+          "offset",
+          "position_epoch",
+          "available_chapter"
+        ],
+        "title": "ReadBoundary",
+        "type": "object"
+      },
+      "ReadChapters": {
+        "additionalProperties": false,
+        "properties": {
+          "atoms": {
+            "items": {
+              "type": "integer"
+            },
+            "maxItems": 2000,
+            "minItems": 1,
+            "title": "Atoms",
+            "type": "array"
+          },
+          "read": {
+            "title": "Read",
+            "type": "boolean"
+          },
+          "source": {
+            "default": "told",
+            "enum": [
+              "told",
+              "import"
+            ],
+            "title": "Source",
+            "type": "string"
+          }
+        },
+        "required": [
+          "atoms",
+          "read"
+        ],
+        "title": "ReadChapters",
+        "type": "object"
+      },
+      "ReadPage": {
+        "additionalProperties": false,
+        "properties": {
+          "end": {
+            "$ref": "#/components/schemas/ReadAnchor"
+          },
+          "skimmed": {
+            "default": false,
+            "title": "Skimmed",
+            "type": "boolean"
+          },
+          "start": {
+            "$ref": "#/components/schemas/ReadAnchor"
+          }
+        },
+        "required": [
+          "start",
+          "end"
+        ],
+        "title": "ReadPage",
+        "type": "object"
+      },
+      "ReaderMarkAnchor": {
+        "additionalProperties": false,
+        "properties": {
+          "atom": {
+            "maximum": 2147483647.0,
+            "minimum": 1.0,
+            "title": "Atom",
+            "type": "integer"
+          },
+          "cfi": {
+            "maxLength": 4096,
+            "minLength": 1,
+            "pattern": "^epubcfi\\(.+\\)$",
+            "title": "Cfi",
+            "type": "string"
+          },
+          "quote": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TextQuoteAnchor"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "cfi",
+          "atom"
+        ],
+        "title": "ReaderMarkAnchor",
+        "type": "object"
+      },
+      "ReaderPreferencesIn": {
+        "additionalProperties": false,
+        "properties": {
+          "font_size": {
+            "enum": [
+              "small",
+              "book",
+              "large",
+              "x-large"
+            ],
+            "title": "Font Size",
+            "type": "string"
+          },
+          "line_height": {
+            "enum": [
+              "compact",
+              "comfortable",
+              "relaxed"
+            ],
+            "title": "Line Height",
+            "type": "string"
+          },
+          "margins": {
+            "enum": [
+              "compact",
+              "balanced",
+              "generous"
+            ],
+            "title": "Margins",
+            "type": "string"
+          },
+          "measure": {
+            "enum": [
+              "narrow",
+              "balanced",
+              "wide"
+            ],
+            "title": "Measure",
+            "type": "string"
+          },
+          "theme": {
+            "enum": [
+              "paper",
+              "sepia",
+              "night",
+              "system"
+            ],
+            "title": "Theme",
+            "type": "string"
+          },
+          "typeface": {
+            "enum": [
+              "publisher",
+              "serif",
+              "sans"
+            ],
+            "title": "Typeface",
+            "type": "string"
+          }
+        },
+        "required": [
+          "font_size",
+          "line_height",
+          "measure",
+          "theme",
+          "margins",
+          "typeface"
+        ],
+        "title": "ReaderPreferencesIn",
+        "type": "object"
+      },
+      "TextQuoteAnchor": {
+        "additionalProperties": false,
+        "properties": {
+          "exact": {
+            "maxLength": 2000,
+            "minLength": 1,
+            "title": "Exact",
+            "type": "string"
+          },
+          "prefix": {
+            "default": "",
+            "maxLength": 200,
+            "title": "Prefix",
+            "type": "string"
+          },
+          "suffix": {
+            "default": "",
+            "maxLength": 200,
+            "title": "Suffix",
+            "type": "string"
+          }
+        },
+        "required": [
+          "exact"
+        ],
+        "title": "TextQuoteAnchor",
+        "type": "object"
+      },
+      "ValidationError": {
+        "properties": {
+          "ctx": {
+            "title": "Context",
+            "type": "object"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "title": "Location",
+            "type": "array"
+          },
+          "msg": {
+            "title": "Message",
+            "type": "string"
+          },
+          "type": {
+            "title": "Error Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError",
+        "type": "object"
+      }
+    }
+  },
+  "info": {
+    "title": "Mothli",
+    "version": "0.1.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/api/account/delete": {
+      "post": {
+        "operationId": "delete_account_api_account_delete_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Delete Account",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/account/export": {
+      "get": {
+        "operationId": "export_account_api_account_export_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Export Account",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/account/keep": {
+      "post": {
+        "operationId": "keep_account_api_account_keep_post",
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Keep Account",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/auth/callback": {
+      "get": {
+        "operationId": "callback_api_auth_callback_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "state",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "State"
+            }
+          },
+          {
+            "in": "query",
+            "name": "code",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Code"
+            }
+          },
+          {
+            "in": "query",
+            "name": "error",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Error"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Callback",
+        "tags": [
+          "authentication"
+        ]
+      }
+    },
+    "/api/auth/login": {
+      "get": {
+        "operationId": "login_api_auth_login_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "return_to",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Return To"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Login",
+        "tags": [
+          "authentication"
+        ]
+      }
+    },
+    "/api/auth/logout": {
+      "post": {
+        "operationId": "logout_api_auth_logout_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Logout",
+        "tags": [
+          "authentication"
+        ]
+      }
+    },
+    "/api/auth/native/create": {
+      "post": {
+        "operationId": "create_api_auth_native_create_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "additionalProperties": false,
+                "properties": {
+                  "create_ticket": {
+                    "maxLength": 43,
+                    "minLength": 43,
+                    "title": "Create Ticket",
+                    "type": "string"
+                  },
+                  "device_id": {
+                    "format": "uuid",
+                    "title": "Device Id",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "create_ticket",
+                  "device_id"
+                ],
+                "title": "CreateIn",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Create",
+        "tags": [
+          "authentication"
+        ]
+      }
+    },
+    "/api/auth/native/session": {
+      "post": {
+        "operationId": "session_api_auth_native_session_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "additionalProperties": false,
+                "properties": {
+                  "attempt": {
+                    "maxLength": 1024,
+                    "minLength": 1,
+                    "title": "Attempt",
+                    "type": "string"
+                  },
+                  "device_id": {
+                    "format": "uuid",
+                    "title": "Device Id",
+                    "type": "string"
+                  },
+                  "id_token": {
+                    "maxLength": 65536,
+                    "minLength": 1,
+                    "title": "Id Token",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "attempt",
+                  "id_token",
+                  "device_id"
+                ],
+                "title": "SessionIn",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Session",
+        "tags": [
+          "authentication"
+        ]
+      }
+    },
+    "/api/auth/native/start": {
+      "post": {
+        "operationId": "start_api_auth_native_start_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "additionalProperties": false,
+                "properties": {
+                  "intent": {
+                    "const": "sign_in",
+                    "title": "Intent",
+                    "type": "string"
+                  },
+                  "max_age": {
+                    "anyOf": [
+                      {
+                        "const": 0,
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "title": "Max Age"
+                  },
+                  "platform": {
+                    "enum": [
+                      "ios",
+                      "android"
+                    ],
+                    "title": "Platform",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "platform",
+                  "intent"
+                ],
+                "title": "StartIn",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Start",
+        "tags": [
+          "authentication"
+        ]
+      }
+    },
+    "/api/auth/session": {
+      "get": {
+        "operationId": "session_api_auth_session_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Session",
+        "tags": [
+          "authentication"
+        ]
+      }
+    },
+    "/api/billing/cancel": {
+      "post": {
+        "operationId": "cancel_api_billing_cancel_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Cancel",
+        "tags": [
+          "hosted-billing"
+        ]
+      }
+    },
+    "/api/billing/checkout": {
+      "post": {
+        "operationId": "checkout_api_billing_checkout_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CheckoutIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Checkout",
+        "tags": [
+          "hosted-billing"
+        ]
+      }
+    },
+    "/api/billing/ending": {
+      "get": {
+        "operationId": "ending_api_billing_ending_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Ending",
+        "tags": [
+          "hosted-billing"
+        ]
+      }
+    },
+    "/api/billing/keep": {
+      "post": {
+        "operationId": "keep_api_billing_keep_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Keep",
+        "tags": [
+          "hosted-billing"
+        ]
+      }
+    },
+    "/api/billing/payment-link": {
+      "get": {
+        "operationId": "payment_link_api_billing_payment_link_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Payment Link",
+        "tags": [
+          "hosted-billing"
+        ]
+      }
+    },
+    "/api/billing/plan": {
+      "get": {
+        "operationId": "plan_api_billing_plan_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Plan",
+        "tags": [
+          "hosted-billing"
+        ]
+      }
+    },
+    "/api/billing/portal": {
+      "post": {
+        "operationId": "portal_api_billing_portal_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Portal",
+        "tags": [
+          "hosted-billing"
+        ]
+      }
+    },
+    "/api/books": {
+      "get": {
+        "operationId": "list_books_api_books_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "List Books",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "post": {
+        "operationId": "upload_book_api_books_post",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_upload_book_api_books_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Upload Book",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}": {
+      "delete": {
+        "operationId": "delete_book_api_books__book_id__delete",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Delete Book",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "get": {
+        "operationId": "get_book_api_books__book_id__get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Book",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/annotations": {
+      "post": {
+        "operationId": "create_annotation_api_books__book_id__annotations_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AnnotationIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Create Annotation",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/annotations/{mark_id}": {
+      "delete": {
+        "operationId": "delete_annotation_api_books__book_id__annotations__mark_id__delete",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "mark_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Mark Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Delete Annotation",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "patch": {
+        "operationId": "update_annotation_api_books__book_id__annotations__mark_id__patch",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "mark_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Mark Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AnnotationUpdateIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Update Annotation",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/ask/stream": {
+      "post": {
+        "operationId": "ask_the_book_stream_api_books__book_id__ask_stream_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AskRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Ask The Book Stream",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/bookmarks": {
+      "post": {
+        "operationId": "create_bookmark_api_books__book_id__bookmarks_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BookmarkIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Create Bookmark",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/bookmarks/{mark_id}": {
+      "delete": {
+        "operationId": "delete_bookmark_api_books__book_id__bookmarks__mark_id__delete",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "mark_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Mark Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Delete Bookmark",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "patch": {
+        "operationId": "update_bookmark_api_books__book_id__bookmarks__mark_id__patch",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "mark_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Mark Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BookmarkUpdateIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Update Bookmark",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/character/{entity_id}": {
+      "get": {
+        "operationId": "story_character_api_books__book_id__character__entity_id__get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "entity_id",
+            "required": true,
+            "schema": {
+              "title": "Entity Id",
+              "type": "string"
+            }
+          },
+          {
+            "description": "explicit bookmark; clamped to the reader's place",
+            "in": "query",
+            "name": "bookmark",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "explicit bookmark; clamped to the reader's place",
+              "title": "Bookmark"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Story Character",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/character/{entity_id}/last-scene": {
+      "post": {
+        "operationId": "story_character_last_scene_api_books__book_id__character__entity_id__last_scene_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "entity_id",
+            "required": true,
+            "schema": {
+              "title": "Entity Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReadAnchor"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Story Character Last Scene",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/conversation": {
+      "delete": {
+        "operationId": "clear_conversation_api_books__book_id__conversation_delete",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Clear Conversation",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "get": {
+        "operationId": "stored_conversation_api_books__book_id__conversation_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Stored Conversation",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/cover": {
+      "get": {
+        "operationId": "book_cover_api_books__book_id__cover_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Book Cover",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/epub": {
+      "get": {
+        "operationId": "stream_epub_api_books__book_id__epub_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Stream Epub",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/graph": {
+      "get": {
+        "operationId": "story_graph_api_books__book_id__graph_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "description": "explicit bookmark; clamped to the reader's place",
+            "in": "query",
+            "name": "bookmark",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "explicit bookmark; clamped to the reader's place",
+              "title": "Bookmark"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Story Graph",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/highlights": {
+      "post": {
+        "operationId": "create_highlight_api_books__book_id__highlights_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HighlightIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Create Highlight",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/highlights/{mark_id}": {
+      "delete": {
+        "operationId": "delete_highlight_api_books__book_id__highlights__mark_id__delete",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "mark_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Mark Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Delete Highlight",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "patch": {
+        "operationId": "update_highlight_api_books__book_id__highlights__mark_id__patch",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "path",
+            "name": "mark_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Mark Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HighlightUpdateIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Update Highlight",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/ingest": {
+      "get": {
+        "operationId": "story_progress_api_books__book_id__ingest_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Story Progress",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/manifest": {
+      "get": {
+        "operationId": "get_book_manifest_api_books__book_id__manifest_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Book Manifest",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/marks": {
+      "get": {
+        "operationId": "list_reader_marks_api_books__book_id__marks_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "List Reader Marks",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/marks/export": {
+      "get": {
+        "operationId": "export_reader_marks_api_books__book_id__marks_export_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Export Reader Marks",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/notes": {
+      "get": {
+        "operationId": "story_notes_api_books__book_id__notes_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "description": "explicit bookmark; clamped to the reader's place",
+            "in": "query",
+            "name": "bookmark",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "explicit bookmark; clamped to the reader's place",
+              "title": "Bookmark"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Story Notes",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/position": {
+      "get": {
+        "operationId": "get_position_api_books__book_id__position_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Position",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "put": {
+        "operationId": "update_position_api_books__book_id__position_put",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PositionUpdateIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Update Position",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/position/reset": {
+      "post": {
+        "operationId": "reset_position_api_books__book_id__position_reset_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PositionResetIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Reset Position",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/preferences": {
+      "get": {
+        "operationId": "get_reader_preferences_api_books__book_id__preferences_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Reader Preferences",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "put": {
+        "operationId": "put_reader_preferences_api_books__book_id__preferences_put",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReaderPreferencesIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Put Reader Preferences",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/read-chapters": {
+      "put": {
+        "operationId": "put_read_chapters_api_books__book_id__read_chapters_put",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReadChapters"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Put Read Chapters",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/read-frontier": {
+      "get": {
+        "operationId": "get_read_frontier_api_books__book_id__read_frontier_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Read Frontier",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "put": {
+        "operationId": "put_read_frontier_api_books__book_id__read_frontier_put",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReadAnchor"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Put Read Frontier",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/read-map": {
+      "get": {
+        "operationId": "get_read_map_api_books__book_id__read_map_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Read Map",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/read-page": {
+      "put": {
+        "operationId": "put_read_page_api_books__book_id__read_page_put",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReadPage"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Put Read Page",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/books/{book_id}/search": {
+      "get": {
+        "operationId": "search_book_api_books__book_id__search_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "book_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Book Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "q",
+            "required": true,
+            "schema": {
+              "maxLength": 200,
+              "minLength": 2,
+              "title": "Q",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "default": 20,
+              "maximum": 50,
+              "minimum": 1,
+              "title": "Limit",
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Search Book",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/classics": {
+      "get": {
+        "operationId": "list_classics_api_classics_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "q",
+            "required": false,
+            "schema": {
+              "default": "",
+              "maxLength": 120,
+              "title": "Q",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "language",
+            "required": false,
+            "schema": {
+              "default": "",
+              "maxLength": 12,
+              "pattern": "^[a-z-]*$",
+              "title": "Language",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "genre",
+            "required": false,
+            "schema": {
+              "default": "",
+              "maxLength": 24,
+              "pattern": "^[a-z]*$",
+              "title": "Genre",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "mood",
+            "required": false,
+            "schema": {
+              "default": "",
+              "maxLength": 24,
+              "pattern": "^[a-z]*$",
+              "title": "Mood",
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "offset",
+            "required": false,
+            "schema": {
+              "default": 0,
+              "maximum": 200000,
+              "minimum": 0,
+              "title": "Offset",
+              "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "default": 40,
+              "maximum": 60,
+              "minimum": 1,
+              "title": "Limit",
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "List Classics",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/classics/front": {
+      "get": {
+        "operationId": "classics_front_page_api_classics_front_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "language",
+            "required": false,
+            "schema": {
+              "default": "",
+              "maxLength": 12,
+              "pattern": "^[a-z-]*$",
+              "title": "Language",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Classics Front Page",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/classics/{classic_id}": {
+      "get": {
+        "operationId": "classic_detail_api_classics__classic_id__get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "classic_id",
+            "required": true,
+            "schema": {
+              "title": "Classic Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Classic Detail",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "post": {
+        "operationId": "add_classic_api_classics__classic_id__post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "classic_id",
+            "required": true,
+            "schema": {
+              "title": "Classic Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Add Classic",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/classics/{classic_id}/cover": {
+      "get": {
+        "operationId": "classic_cover_api_classics__classic_id__cover_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "classic_id",
+            "required": true,
+            "schema": {
+              "title": "Classic Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Classic Cover",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/client/config": {
+      "get": {
+        "operationId": "client_config_api_client_config_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Client Config",
+        "tags": [
+          "client"
+        ]
+      }
+    },
+    "/api/consent/ai": {
+      "get": {
+        "operationId": "get_ai_consent_api_consent_ai_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AIConsentOut"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Get Ai Consent",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "put": {
+        "operationId": "put_ai_consent_api_consent_ai_put",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AIConsentIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AIConsentOut"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "anyOf": [
+                    {
+                      "properties": {
+                        "detail": {
+                          "properties": {
+                            "code": {
+                              "const": "ai_consent_version",
+                              "type": "string"
+                            },
+                            "version": {
+                              "type": "integer"
+                            }
+                          },
+                          "required": [
+                            "code",
+                            "version"
+                          ],
+                          "type": "object"
+                        }
+                      },
+                      "required": [
+                        "detail"
+                      ],
+                      "title": "AIConsentVersionRefusal",
+                      "type": "object"
+                    },
+                    {
+                      "$ref": "#/components/schemas/HTTPValidationError"
+                    }
+                  ]
+                }
+              }
+            },
+            "description": "A version that cannot be recorded, or a body that is not an answer"
+          }
+        },
+        "summary": "Put Ai Consent",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/costs": {
+      "get": {
+        "operationId": "list_costs_api_costs_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "book_id",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "format": "uuid",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Book Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "List Costs",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/health/live": {
+      "get": {
+        "operationId": "hosted_live_api_health_live_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Hosted Live",
+        "tags": [
+          "health"
+        ]
+      }
+    },
+    "/api/health/ready": {
+      "get": {
+        "operationId": "hosted_ready_api_health_ready_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Hosted Ready",
+        "tags": [
+          "health"
+        ]
+      }
+    },
+    "/api/limits": {
+      "get": {
+        "operationId": "get_limits_api_limits_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Get Limits",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/reader/ask/stream": {
+      "post": {
+        "operationId": "ask_home_api_reader_ask_stream_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HomeAsk"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Ask Home",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/reader/conversation": {
+      "delete": {
+        "operationId": "clear_home_conversation_api_reader_conversation_delete",
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Clear Home Conversation",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "get": {
+        "operationId": "home_conversation_api_reader_conversation_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Home Conversation",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/reader/profile": {
+      "get": {
+        "operationId": "profile_api_reader_profile_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Profile",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/reader/recollections": {
+      "delete": {
+        "operationId": "forget_recollections_api_reader_recollections_delete",
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Forget Recollections",
+        "tags": [
+          "hosted-library"
+        ]
+      },
+      "get": {
+        "operationId": "recollections_api_reader_recollections_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Recollections",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/reader/recollections/{public_id}": {
+      "delete": {
+        "operationId": "forget_recollection_api_reader_recollections__public_id__delete",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "public_id",
+            "required": true,
+            "schema": {
+              "title": "Public Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Forget Recollection",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/site": {
+      "get": {
+        "operationId": "site_api_site_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Site",
+        "tags": [
+          "hosted-site"
+        ]
+      }
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "required_surface_classes": [
     "list",
     "get",
@@ -349,6 +349,22 @@
       "repository_method": "export.build_copy",
       "cross_tenant_test": "test_each_readers_copy_holds_only_their_own_data",
       "while_pending_deletion": "allowed"
+    },
+    {
+      "method": "GET",
+      "path": "/api/consent/ai",
+      "surface": "get",
+      "access": "ai-consent-read",
+      "repository_method": "ConsentStore.latest",
+      "cross_tenant_test": "test_one_readers_consent_is_never_read_or_written_for_another"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/consent/ai",
+      "surface": "mutate",
+      "access": "ai-consent-write",
+      "repository_method": "ConsentStore.record",
+      "cross_tenant_test": "test_one_readers_consent_is_never_read_or_written_for_another"
     },
     {
       "method": "POST",

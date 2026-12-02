@@ -130,6 +130,9 @@ POLICY: dict[tuple[str, str], str] = {
     ("GET", "/api/classics/{classic_id}/cover"): READ,
     ("GET", "/api/classics/{classic_id}"): READ,
     ("POST", "/api/classics/{classic_id}"): WRITE,
+    # ADR 0047: AI consent, read and answered by the browser and the apps alike.
+    ("GET", "/api/consent/ai"): READ,
+    ("PUT", "/api/consent/ai"): WRITE,
 }
 
 # The only routes that change state without the credential dependencies, each reviewed (S3). A

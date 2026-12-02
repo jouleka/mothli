@@ -368,7 +368,11 @@ class PostgresAuthRepository:
     ) -> uuid.UUID:
         """A new session of ``client_kind``. The session presented with the sign-in, if any, is
         revoked first, but only when it is of the same kind (a sign-in never ends a session of
-        another client)."""
+        another client), and, for an app, only when it is the same account's: an app's token is
+        sent by the app's own code, so one presented with a sign-in to another account is ignored,
+        never ended. The browser's cookie is always that browser's own session and is replaced in
+        the same answer, so it is ended whoever signs in (no session is left alive that no browser
+        holds)."""
         if client_kind != "web" and client_kind not in NATIVE_KINDS:
             raise ValueError("unknown session client kind")
         session_id = uuid.uuid4()
@@ -376,8 +380,9 @@ class PostgresAuthRepository:
             if old_session_digest is not None:
                 await conn.execute(
                     "UPDATE public.sessions SET revoked_at = %s WHERE session_digest = %s "
-                    "AND revoked_at IS NULL AND client_kind = %s",
-                    (now, old_session_digest, client_kind),
+                    "AND revoked_at IS NULL AND client_kind = %s "
+                    "AND (client_kind = 'web' OR owner_id = %s)",
+                    (now, old_session_digest, client_kind, owner_id),
                 )
             row = await (
                 await conn.execute(

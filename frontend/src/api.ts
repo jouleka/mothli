@@ -21,6 +21,7 @@ import {
   trackPositionDelivery,
 } from "./pwa/offline";
 import { MOTHLI_PLAN, noteMothliPlan } from "./ui/mothliStanding";
+import { AI_CONSENT_REQUIRED, noteAiConsentRequired } from "./ui/aiConsent";
 import type {
   AskAnswer, BookTurn, ConversationMessage, HomeTurn, ReadFrontier, SelectionAction, SelectionAssistAnswer,
 } from "./companion/wire";
@@ -294,6 +295,13 @@ export type Plan = {
   /** Null where this server opens no checkout. */
   checkout: PlanCheckout | null;
 };
+/** Hosted: what `GET` and `PUT /api/consent/ai` answer (ADR 0047). */
+export type AiConsent = {
+  required_version: number;
+  current: { decision: "granted" | "declined" | "withdrawn"; version: number; decided_at: string; client_kind: string } | null;
+  /** Who would receive the reader's reading, by name, and what each does. */
+  processors: { name: string; role: "writer" | "checker"; does: string }[];
+};
 /** What every hosted route answers while the reader's account waits to be erased. */
 export const PENDING_DELETION = "account_pending_deletion";
 
@@ -338,6 +346,9 @@ async function j<T>(res: Response): Promise<T> {
           announcePendingDeletion(structured.erase_after);
         // Hosted mode: Mothli needs the plan. Every panel shows its invitation (ADR 0045).
         if (res.status === 402 && code === MOTHLI_PLAN) noteMothliPlan((detail as { why?: unknown }).why);
+        // Hosted mode: Mothli needs the reader's OK about AI companies first (ADR 0047). Every
+        // panel shows the consent step.
+        if (res.status === 403 && code === AI_CONSENT_REQUIRED) noteAiConsentRequired();
       }
     } catch {
       if (text) msg = text;
@@ -353,6 +364,7 @@ async function j<T>(res: Response): Promise<T> {
 type StreamError = { type: "error"; status: number; message: string; code?: string; why?: unknown };
 function streamFailure(event: StreamError): ApiError {
   if (event.status === 402 && event.code === MOTHLI_PLAN) noteMothliPlan(event.why);
+  if (event.status === 403 && event.code === AI_CONSENT_REQUIRED) noteAiConsentRequired();
   return new ApiError(event.message, event.status, event.code ?? null);
 }
 
@@ -921,6 +933,16 @@ export const api = {
     fetch("/api/account/keep", { method: "POST", headers: csrfHeaders() }).then((r) => j<void>(r)),
   /** Hosted: the reader's plan (ADR 0045). */
   plan: () => fetch("/api/billing/plan", { cache: "no-store" }).then((r) => j<Plan>(r)),
+  /** Hosted: the reader's answer about AI companies, the version asked about now, and who would
+   * receive their reading (ADR 0047). */
+  aiConsent: () => fetch("/api/consent/ai", { cache: "no-store" }).then((r) => j<AiConsent>(r)),
+  /** Hosted: the reader's answer to the question of `version`; answers as `aiConsent`. */
+  answerAiConsent: (version: number, decision: "granted" | "declined" | "withdrawn") =>
+    fetch("/api/consent/ai", {
+      method: "PUT",
+      headers: { "content-type": "application/json", ...csrfHeaders() },
+      body: JSON.stringify({ version, decision }),
+    }).then((r) => j<AiConsent>(r)),
   /** Hosted, signed in or not: Paddle's environment and public client token, for the payment-link
    * page (`/?_ptxn=…`), and nothing else. */
   paymentLink: () =>

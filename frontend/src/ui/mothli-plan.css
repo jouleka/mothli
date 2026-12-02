@@ -21,3 +21,34 @@
   cursor: pointer;
 }
 .mothli-kept .ml-hc-reply + .mothli-kept-actions { margin-top: 16px; }
+
+/* The consent step (ADR 0047): in place of a panel's content, read top to bottom, so it is set
+   left and plain (the panel's UI type), with only Mothli's own line in its hand. Its own rules
+   rather than the invitation's centred ones: lists and a link read badly centred. */
+.mothli-consent {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  padding: 8px 2px 16px;
+  text-align: left;
+}
+.mothli-consent--home { padding: 0; max-width: 640px; }
+.mothli-consent > p,
+.mothli-consent li {
+  margin: 0;
+  max-width: 52ch;
+  font: 400 14.5px/1.45 var(--m-ui);
+  color: var(--m-body);
+  overflow-wrap: anywhere;
+}
+.mothli-consent strong { font-weight: 700; color: var(--m-ink); }
+.mothli-consent-title { margin: 0; font: 700 17px/1.3 var(--m-ui); color: var(--m-ink); }
+.mothli-consent > .mothli-consent-lead {
+  font: 500 21px/1.2 var(--m-hand);
+  color: var(--m-mothli-ink);
+}
+.mothli-consent-list { margin: -4px 0 0; padding-left: 1.2em; display: grid; gap: 1px; }
+.mothli-consent a { color: var(--m-ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.mothli-consent > .mothli-consent-failed { font-weight: 600; color: var(--m-ink); }
+.mothli-consent-actions { display: grid; gap: 10px; justify-items: start; margin-top: 4px; }
+.mothli-kept .mothli-consent { padding: 4px 0 0; }

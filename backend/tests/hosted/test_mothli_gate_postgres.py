@@ -556,7 +556,8 @@ def test_the_session_tells_the_screens_where_the_reader_stands(
         someone.become()
         answer = someone.client.get("/api/auth/session")
         assert answer.status_code == 200
-        assert set(answer.json()) == {"user", "expires_at", "chat", "mothli"}
+        assert set(answer.json()) == {"user", "expires_at", "chat", "mothli", "ai_consent",
+                                      "client_kind", "authenticated_at"}
         return answer.json()["mothli"]
 
     assert mothli(a) == {"state": "new", "why": None}

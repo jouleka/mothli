@@ -390,6 +390,7 @@ class CompanionJobs:
         from app.hosted.companion import set_connection_limit
         from app.hosted.companion.source import SourceParseCache
         from app.hosted.companion.spend import set_spend_limits
+        from app.hosted.consent import set_consent_policy
         from app.hosted.storage import build_object_storage
         from app.hosted.tenant.repository import PostgresTenantRepository
         from app.llm.factory import build_extraction_client, build_platform_clients
@@ -419,6 +420,9 @@ class CompanionJobs:
                          warmup_days=settings.hosted_warmup_days,
                          warmup_new_chapters=settings.hosted_warmup_new_chapters,
                          warmup_notes_usd=settings.hosted_warmup_notes_usd)
+        # AI consent (ADR 0047): the claim holds the work of a reader whose answer stops it.
+        set_consent_policy(required_version=settings.ai_consent_version,
+                           required_on_web=settings.ai_consent_required_on_web)
         client = build_platform_clients(settings)
         extraction_client = build_extraction_client(settings) if "story_memory" in kinds else None
         # This process's clients serve background work only, which nobody waits on: they ask for

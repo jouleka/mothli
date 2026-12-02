@@ -191,6 +191,9 @@ def _seed(world: World, label: str) -> uuid.UUID:
     assert client.put(f"/api/books/{book}/preferences", headers=csrf, json={
         "font_size": "book", "line_height": "comfortable", "measure": "balanced",
         "theme": "paper", "margins": "balanced", "typeface": "publisher"}).status_code == 200
+    # An answer about AI consent (ADR 0047), so the purge is seen to erase it.
+    assert client.put("/api/consent/ai", headers=csrf,
+                      json={"version": 1, "decision": "granted"}).status_code == 200
     with psycopg.connect(world.database) as conn:
         incarnation = conn.execute("SELECT incarnation FROM books WHERE owner_id=%s AND id=%s",
                                    (owner, book)).fetchone()[0]
@@ -476,7 +479,7 @@ def test_purge_erases_one_reader_entirely_and_leaves_the_other_untouched(world: 
         seeded = {table for table, rows in _rows(conn, a["owner"]).items() if rows}
     assert {"books", "source_objects", "highlights", "conversation_turns", "chapter_notes",
             "read_ranges", "entities", "jobs", "cost_ledger", "sessions",
-            "external_identities", "owner_limits", "audit_events"} <= seeded
+            "external_identities", "owner_limits", "audit_events", "ai_consents"} <= seeded
     _ask_to_delete(world, "a")
     _past_due(world, a["owner"])
     with psycopg.connect(world.database) as conn:

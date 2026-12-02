@@ -34,7 +34,7 @@ import { Icon } from "../ui/Icon";
 import { Moth, type MothMood } from "../ui/Moth";
 import { KEPT_SAID, KeptQuestion, MothliInvitation } from "../ui/MothliPlan";
 import { dropKeptQuestion, keptQuestions, useKeptQuestion } from "../ui/keptQuestion";
-import { mothliClosed, useMothliClosed, useMothliStanding } from "../ui/mothliStanding";
+import { mothliClosed, useAiConsentNeed, useMothliClosed, useMothliStanding } from "../ui/mothliStanding";
 import { type ChapterName, PeoplePanel, StoryPanel } from "./StoryMemory";
 import { activeOfflineOwner } from "../pwa/offline";
 import { keepTabFocusInside } from "./focusTrap";
@@ -227,6 +227,9 @@ export function AskTheBook({
   // the notes is asked for or shown.
   const standing = useMothliStanding();
   const closed = useMothliClosed();
+  // Waiting for the reader's OK about AI companies (ADR 0047): the consent step needs the panel's
+  // height for what it says, so the shortcuts wait until the reader has agreed.
+  const consentNeed = useAiConsentNeed();
   const wasClosed = useRef(closed);
   // A question asked without the plan is kept for this book on this device, and sent once the
   // reader joins (ui/keptQuestion.ts).
@@ -547,13 +550,14 @@ export function AskTheBook({
         if (askInstead) void send(`What did you notice in ${seed.label.replace(/^After /, "")}?`, true);
       });
   }, [seed?.id]);
-  // The reader is on the plan (they just joined, or joined elsewhere before opening this book):
-  // the question kept for them is sent, once, exactly as if they had just asked it. It is taken
+  // The reader is on the plan (they just joined, or joined elsewhere before opening this book) and
+  // Mothli is open to them (their OK about AI companies too, ADR 0047): the question kept for them
+  // is sent, once, exactly as if they had just asked it. It is taken
   // out of keeping in the same step, so nothing sends it again; removed, there is nothing to take.
   // Where the server told nothing, it waits.
   useEffect(() => {
-    sendKeptQuestion(bookChatPorts, ask, standing?.state === "paying");
-  }, [standing?.state, session]);
+    sendKeptQuestion(bookChatPorts, ask, standing?.state === "paying" && !closed);
+  }, [standing?.state, session, closed]);
 
   const askAbout = (prompt: string) => {
     setTab("talk");
@@ -710,7 +714,7 @@ export function AskTheBook({
             )}
           </div>
           <div className="mothli-bottom lp-bottom">
-            {!kept && !selection && chips.length > 0 && (
+            {!kept && !selection && !consentNeed && chips.length > 0 && (
               <div className="mothli-shortcuts lp-starters" aria-label="Conversation shortcuts">
                 {chips.map((prompt) => (
                   <button key={prompt} type="button" className="lp-chip" onClick={() => void send(prompt)}>

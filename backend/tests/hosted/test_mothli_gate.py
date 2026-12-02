@@ -4,7 +4,9 @@ Which hosted routes are behind the gate and which are reading (and so never gate
 against every route the hosted app has, so a new route has to be placed on one side; the gate's
 answer to a new or an ended reader on every gated route, given before anything of the reader's
 is opened; and the session's ``mothli``. Where the reader stands is stood in for
-(``gate.standing``), so no database and no model is needed. The same rules on real PostgreSQL,
+(``gate.standing``), and so is their answer about AI consent (``consent.answer_of``, never
+answered unless a test says otherwise), so no database and no model is needed. AI consent before
+the plan (ADR 0047): a browser reader's "no" is answered 403 before the plan is read. The same rules on real PostgreSQL,
 from the plan's own row, are in ``test_mothli_gate_postgres.py``.
 """
 
@@ -20,6 +22,7 @@ from fastapi.routing import APIRoute
 from fastapi.testclient import TestClient
 
 from app import stream_conversation
+from app.hosted import consent
 from app.hosted.auth.api import CSRF_COOKIE, CSRF_HEADER, SESSION_COOKIE
 from app.hosted.auth.models import Principal
 from app.hosted.auth.tokens import digest_token, new_token
@@ -83,6 +86,8 @@ NOT_GATED = {
     ("GET", "/api/site"),
     ("GET", "/api/auth/login"), ("GET", "/api/auth/callback"), ("GET", "/api/auth/session"),
     ("POST", "/api/auth/logout"),
+    # AI consent itself (ADR 0047): reading and answering it must never need it.
+    ("GET", "/api/consent/ai"), ("PUT", "/api/consent/ai"),
 }
 _THE_GATE = (routes._mothli, routes._writer_mothli)
 
@@ -113,6 +118,32 @@ class _Tenant:
 
     async def consume_request_limit(self, owner_id) -> None:
         return None
+
+
+class Answers:
+    """The reader's answer about AI consent, as the database would give it; every read kept."""
+
+    def __init__(self) -> None:
+        self.answer, self.asked = consent.NONE, []
+
+    def __call__(self, dsn, owner_id):
+        self.asked.append(owner_id.value)
+        if isinstance(self.answer, Exception):
+            raise self.answer
+        return self.answer
+
+
+@pytest.fixture(autouse=True)
+def answers(monkeypatch) -> Answers:
+    held = Answers()
+    monkeypatch.setattr(consent, "answer_of", held)
+    return held
+
+
+def said(decision: str | None, version: int = 1) -> consent.Answer:
+    if decision is None:
+        return consent.NONE
+    return consent.Answer(decision, version, datetime(2026, 7, 15, tzinfo=UTC), "ios")
 
 
 @pytest.fixture()
@@ -304,7 +335,8 @@ def test_the_session_says_where_the_reader_stands_and_nothing_more(signed_in, mo
         session = client.get("/api/auth/session")
         assert session.status_code == 200
         assert session.json()["mothli"] == standing and asked == [reader.owner]
-        assert set(session.json()) == {"user", "expires_at", "chat", "mothli"}
+        assert set(session.json()) == {"user", "expires_at", "chat", "mothli", "ai_consent",
+                                       "client_kind", "authenticated_at"}
 
     def down(dsn, owner_id):
         raise psycopg.OperationalError("down")
@@ -323,3 +355,149 @@ def test_without_the_chat_there_is_no_mothli_in_the_session(signed_in, monkeypat
     session = client.get("/api/auth/session").json()
     assert session["chat"] is False and session["mothli"] is None
     assert asked == []
+
+
+# ---- AI consent, before the plan (ADR 0047) --------------------------------------------------------
+
+def _consent_refusal(version: int = 1) -> dict:
+    return {"detail": {"code": "ai_consent_required", "version": version}}
+
+
+@pytest.mark.parametrize("standing", [NEW, ENDED, {"state": "paying", "why": None}])
+@pytest.mark.parametrize("decision", ["declined", "withdrawn"])
+def test_a_browser_readers_no_is_answered_403_before_the_plan_on_every_gated_route(
+        signed_in, monkeypatch, answers, standing, decision) -> None:
+    """The break it catches: a reader who said no (in an app, since the web does not ask yet)
+    reaching Mothli on the web, or being asked to pay (402) before being told about consent;
+    the plan, the catalog, a source, a model or a queue reached before the refusal."""
+    client, reader = signed_in()
+    answers.answer = said(decision)
+    asked = stand(monkeypatch, standing)
+    touched = Touched(monkeypatch)
+    for method, path, body in requests_for():
+        response = client.request(method, path, json=body, headers={CSRF_HEADER: reader.csrf})
+        assert (response.status_code, response.json()) == (403, _consent_refusal()), path
+    assert asked == [] and touched.seen == []
+    assert answers.asked == [reader.owner] * len(GATED)
+
+
+@pytest.mark.parametrize("answer", [None, ("granted", 1)])
+def test_with_the_web_not_asking_yet_a_browser_reader_without_a_no_goes_on_to_the_plan(
+        signed_in, monkeypatch, answers, answer) -> None:
+    """The break it catches: deploying consent changing anything for a web reader who was never
+    asked: they must get exactly the plan's answer they got before, and nothing else."""
+    client, reader = signed_in()
+    answers.answer = said(*answer) if answer else consent.NONE
+    asked = stand(monkeypatch, NEW)
+    for method, path, body in requests_for():
+        response = client.request(method, path, json=body, headers={CSRF_HEADER: reader.csrf})
+        assert (response.status_code, response.json()) == (
+            402, {"detail": {"code": "mothli_plan", "why": None}}), path
+    assert asked == [reader.owner] * len(GATED)
+
+
+@pytest.mark.parametrize("answer", [None, ("granted", 1), ("granted", 2)])
+def test_once_the_web_asks_too_a_browser_reader_needs_a_yes_to_the_current_version(
+        signed_in, monkeypatch, answers, answer) -> None:
+    """AI_CONSENT_REQUIRED_ON_WEB on and the version raised to 3: no answer, or a yes to an older
+    text, is refused with the version to ask about, before the plan. (A yes to the current
+    version goes on: the PostgreSQL tests.)"""
+    client, reader = signed_in(ai_consent_required_on_web=True, ai_consent_version=3)
+    answers.answer = said(*answer) if answer else consent.NONE
+    asked = stand(monkeypatch, NEW)
+    for method, path, body in requests_for():
+        response = client.request(method, path, json=body, headers={CSRF_HEADER: reader.csrf})
+        assert (response.status_code, response.json()) == (403, _consent_refusal(3)), path
+    assert asked == []
+    answers.answer = said("granted", 3)
+    for method, path, body in requests_for():
+        response = client.request(method, path, json=body, headers={CSRF_HEADER: reader.csrf})
+        assert response.status_code == 402, path
+
+
+def test_a_yes_to_an_older_version_is_refused_on_the_web_even_before_the_web_asks(
+        signed_in, monkeypatch, answers) -> None:
+    """The version was raised (the text or the companies changed): a browser reader who said yes
+    to the old one has answered, for a list that is no longer the list, so their questions must
+    not go to the new one. Refused before the plan, with the version to ask about, whatever
+    AI_CONSENT_REQUIRED_ON_WEB says; a reader who never answered still goes on to the plan."""
+    client, reader = signed_in(ai_consent_version=2)
+    answers.answer = said("granted", 1)
+    asked = stand(monkeypatch, {"state": "paying", "why": None})
+    for method, path, body in requests_for():
+        response = client.request(method, path, json=body, headers={CSRF_HEADER: reader.csrf})
+        assert (response.status_code, response.json()) == (403, _consent_refusal(2)), path
+    assert asked == []
+    answers.answer = consent.NONE
+    stand(monkeypatch, NEW)
+    for method, path, body in requests_for():
+        response = client.request(method, path, json=body, headers={CSRF_HEADER: reader.csrf})
+        assert response.status_code == 402, path
+
+
+@pytest.mark.parametrize(("answer", "flag", "routes", "background"), [
+    # (answer, AI_CONSENT_REQUIRED_ON_WEB) -> (refused for the browser, for an app), background
+    (None, False, (False, True), False),
+    (None, True, (True, True), True),
+    (("granted", 2), False, (False, False), False),
+    (("granted", 2), True, (False, False), False),
+    (("granted", 1), False, (True, True), True),
+    (("granted", 1), True, (True, True), True),
+    (("declined", 2), False, (True, True), True),
+    (("withdrawn", 1), True, (True, True), True),
+])
+def test_the_two_rules_are_the_truth_table_of_adr_0047(answer, flag, routes, background) -> None:
+    """ADR 0047 part 7's table, cell by cell, with version 2 asked for now."""
+    held = said(*answer) if answer else consent.NONE
+    assert tuple(consent.refuses_mothli(held, required_version=2, bearer=bearer,
+                                        required_on_web=flag)
+                 for bearer in (False, True)) == routes
+    assert consent.stops_background(held, required_version=2, required_on_web=flag) == background
+
+
+def test_an_answer_that_cannot_be_read_serves_nothing(signed_in, monkeypatch, answers) -> None:
+    """The break it catches: a database that cannot be reached letting a request past the
+    consent check, or on to the plan."""
+    client, reader = signed_in()
+    answers.answer = psycopg.OperationalError("down")
+    asked = stand(monkeypatch, {"state": "paying", "why": None})
+    touched = Touched(monkeypatch)
+    for method, path, body in requests_for():
+        response = client.request(method, path, json=body, headers={CSRF_HEADER: reader.csrf})
+        assert response.status_code == 503, path
+    assert asked == [] and touched.seen == []
+
+
+def test_a_gated_write_checks_the_csrf_token_before_consent(signed_in, answers) -> None:
+    """The break it catches: a cross-site page learning a reader's answer from the refusal."""
+    client, _reader = signed_in()
+    answers.answer = said("withdrawn")
+    for path in ("/api/reader/ask/stream", f"/api/books/{BOOK}/ask/stream"):
+        response = client.post(path, json={"question": "Hi"})
+        assert (response.status_code, response.json()) == (
+            403, {"detail": "CSRF validation failed"})
+    assert answers.asked == []
+
+
+def test_the_session_carries_the_answer_against_the_version_asked_for(
+        signed_in, monkeypatch, answers) -> None:
+    """The break it catches: the app unable to tell at launch whether to ask (granted_version
+    below required_version), a "no" reported as a yes, or a session that fails because the
+    answer cannot be read."""
+    client, _reader = signed_in(ai_consent_version=2)
+    stand(monkeypatch, NEW)
+    for answer, expected in (
+            (None, {"required_version": 2, "granted_version": None, "decision": None}),
+            (("granted", 1), {"required_version": 2, "granted_version": 1,
+                              "decision": "granted"}),
+            (("granted", 2), {"required_version": 2, "granted_version": 2,
+                              "decision": "granted"}),
+            (("withdrawn", 2), {"required_version": 2, "granted_version": None,
+                                "decision": "withdrawn"})):
+        answers.answer = said(*answer) if answer else consent.NONE
+        body = client.get("/api/auth/session").json()
+        assert body["ai_consent"] == expected
+        assert (body["client_kind"], body["authenticated_at"]) == ("web", None)
+    answers.answer = psycopg.OperationalError("down")
+    response = client.get("/api/auth/session")
+    assert response.status_code == 200 and response.json()["ai_consent"] is None

@@ -59,6 +59,7 @@ IN_THE_COPY = {
     "recollections": "what Mothli remembers.json",
     "reader_plans": ("your plan.json: any gift, and your plan's kind, status and dates "
                      "(Paddle's ids for it are left out)"),
+    "ai_consents": "your answers about AI.json: every answer you gave, and where",
 }
 LEFT_OUT = {
     "users": "you.json holds your name, email and when you joined; the rest is account state",
@@ -126,6 +127,11 @@ your plan.json
     Any gift of Mothli, and your plan: monthly or yearly, its status as Paddle
     gave it, and its dates. Paddle sells the plan and keeps its own records of
     your payments.
+your answers about AI.json
+    Each time you said yes or no to Mothli sending your reading and your
+    questions to its AI companies, which version of that question you answered,
+    when, and whether on the web or in an app. The last one is the one that
+    counts.
 
 What isn't here
 ---------------
@@ -322,6 +328,7 @@ class _Copy:
                 put(name, entry)
             put("shelf.json", {"books": shelf})
             put("your plan.json", self._plan())
+            put("your answers about AI.json", self._consents())
             if (settings.reader_conversation_stream and self._reading_on()):
                 turns = home_turns(self._look, read, limit=EVERYTHING)
                 stored = self._look.get_turns(None, incarnation=HOME)
@@ -362,6 +369,22 @@ class _Copy:
         return {"gift": gift_said, "plan": plan,
                 "not_to_renew_since_you_asked_to_delete_your_account":
                     _when(row.get("cancel_owed_since"))}
+
+    _SAID = {"granted": "yes", "declined": "no", "withdrawn": "no longer"}
+    _WHERE = {"web": "on the web", "ios": "in the iPhone app", "android": "in the Android app"}
+
+    def _consents(self) -> dict:
+        """Every answer the reader gave about AI consent, oldest first (``ai_consents``), in
+        words; the last one is the one that holds."""
+        with self._catalog._transaction() as conn:
+            rows = conn.execute(
+                "SELECT decision, consent_version, decided_at, client_kind"
+                " FROM public.ai_consents WHERE owner_id=%s ORDER BY seq",
+                (self._owner.value,)).fetchall()
+        return {"answers": [{"answer": self._SAID[row["decision"]],
+                             "version_of_the_question": row["consent_version"],
+                             "when": _when(row["decided_at"]),
+                             "where": self._WHERE[row["client_kind"]]} for row in rows]}
 
     def _reading(self, book: dict, read: dict) -> dict:
         """Where the reader is in one book, their chat in it and Mothli's chapter notes, through

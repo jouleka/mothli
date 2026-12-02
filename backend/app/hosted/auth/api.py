@@ -351,6 +351,21 @@ def _mothli(request: Request, owner) -> dict | None:
         return None
 
 
+def _ai_consent(request: Request, owner) -> dict | None:
+    """The reader's answer about AI consent and the version asked for now (ADR 0047), read with
+    the tenant role as ``_mothli`` reads the plan (the sign-in role reads no tenant table); None
+    where it cannot be read just now (every Mothli route still checks it itself)."""
+    from app.hosted import consent
+    from app.hosted.companion import CompanionDatabaseBusy
+    from app.hosted.tenant.models import OwnerId
+
+    try:
+        answer = consent.answer_of(request.app.state.companion_dsn, OwnerId(owner))
+    except (CompanionDatabaseBusy, psycopg.Error):
+        return None
+    return consent.session_view(answer, request.app.state.settings.ai_consent_version)
+
+
 @router.get("/session")
 async def session(request: Request):
     authenticated = await authenticated_session(request)
@@ -368,6 +383,14 @@ async def session(request: Request):
         "chat": request.app.state.settings.companion_chat(),
         # Where the reader stands with Mothli; the plan's kind and dates are /api/billing/plan's.
         "mothli": await run_in_threadpool(_mothli, request, principal.owner_id),
+        # ADR 0047: the reader's answer about sending their reading to the AI companies, against
+        # the version asked for now; the app asks when granted_version is below required_version.
+        "ai_consent": await run_in_threadpool(_ai_consent, request, principal.owner_id),
+        # Which client this session was issued to, and when its sign-in last authenticated at
+        # the provider (null: not known, never "recent").
+        "client_kind": principal.client_kind,
+        "authenticated_at": (None if principal.authenticated_at is None
+                             else principal.authenticated_at.astimezone(UTC).isoformat()),
     }
     if principal.erase_after is not None:
         payload["erase_after"] = principal.erase_after.astimezone(UTC).isoformat()

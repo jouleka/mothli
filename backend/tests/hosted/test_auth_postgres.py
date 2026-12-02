@@ -453,6 +453,23 @@ def test_session_rotation_and_idle_expiry_revoke_access(auth_app) -> None:
     assert client.get("/api/auth/session").status_code == 401
 
 
+def test_a_web_sign_in_ends_the_browsers_own_session_whoever_signs_in(auth_app) -> None:
+    """The browser's cookie is that browser's own session, replaced in the same answer: switching
+    accounts in one browser ends the old account's session there, so no session is left alive
+    that no browser holds (unlike an app's token, which is ended only for the same account)."""
+    client, provider, _clock = auth_app
+    provider.subject = "google-oauth2|made-up-first"
+    _login(client, provider)
+    first = client.cookies.get(SESSION_COOKIE)
+    first_owner = client.get("/api/auth/session").json()["user"]["id"]
+    provider.subject = "google-oauth2|made-up-second"
+    _login(client, provider)
+    assert client.get("/api/auth/session").json()["user"]["id"] != first_owner
+    old_client = TestClient(client.app, base_url="https://reader.example")
+    old_client.cookies.set(SESSION_COOKIE, first, domain="reader.example", path="/")
+    assert old_client.get("/api/auth/session").status_code == 401
+
+
 def test_absolute_expiry_wins_even_when_idle_activity_is_fresh(auth_app) -> None:
     client, provider, clock = auth_app
     _login(client, provider)

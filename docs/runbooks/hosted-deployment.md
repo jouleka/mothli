@@ -793,6 +793,34 @@ It ends every app session first (older code cannot tell them from browser sessio
 the new tables and columns; no row of a browser session changes. Run the script from the newer
 checkout (the older one does not have it). Make a backup (step 4) before.
 
+**AI consent (migration 0046).** The apps ask every reader, after their first sign-in on a device,
+whether Mothli may send their reading and questions to its AI companies; an app's request to
+Mothli without a yes is answered `403 ai_consent_required`, before the plan is checked. The
+answers are each reader's (`ai_consents`), in their copy of their data and erased with their
+account. Deploying it changes nothing for a web reader: nobody has an answer yet, and the web does
+not ask until its own screen ships. Two settings in `deploy/app.env`, read by the web and the
+worker:
+
+- `AI_CONSENT_VERSION` (default 1). Raise it whenever the consent text or the companies it names
+  change, a new writer (`ANTHROPIC_API_KEY` in place of `OPENAI_API_KEY`, say) included. Every
+  reader is asked again; until they say yes to the new version, the apps get no Mothli.
+- `AI_CONSENT_REQUIRED_ON_WEB` (default false). Leave it off until the web's consent screen
+  ships. Turned on, a reader without a yes to the current version gets no Mothli anywhere, and no
+  chapter notes, story memory or recollections are made for them.
+
+A reader who says no (in an app, today) gets no Mothli on the web either, and their waiting
+background work stops at once; the web shows them a short consent step in place of Mothli, where
+they can say yes again. Raising `AI_CONSENT_VERSION` does the same for every reader who said yes to
+the older version: Mothli and their background work stop until they say yes to the new one, in an
+app or on that step. After changing either setting, restart the web and the worker **together**
+(`docker compose -f deploy/compose.yaml up -d --wait`, which recreates every container that reads
+`deploy/app.env`): the worker reads them only at startup, and until both have restarted they
+disagree.
+
+To go back to code from before 0046, run `backend/scripts/rollback_0046_ai_consent.sql` the same
+way as the 0045 script above, before it if going back further (newest first). Every reader's
+answers are lost with it; the apps ask again once the newer code is back.
+
 ## 5. Restoring
 
 ### 5.1 Test a backup (once a month, on the live server)
