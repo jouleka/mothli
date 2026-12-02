@@ -6,8 +6,9 @@
  *   with `touchmove` and snaps to a page on `touchend`, but has no `touchcancel` handler: when the
  *   system takes a touch over (Android's back gesture, iOS's edge swipe, an incoming call), the page
  *   stayed where the finger left it, part of one page and part of the next.
- * - A touch that did not move the page does not snap. foliate snaps at the end of every touch, a
- *   tap included. Its page offsets are fractional on a phone (a 373.875 px page), the scroll
+ * - A touch that did not move the page does not snap, and one that moved it less than a tap's slop
+ *   settles where it is, never a page on. foliate snaps at the end of every touch, a tap included,
+ *   with the touch's velocity. Its page offsets are fractional on a phone (a 373.875 px page), the scroll
  *   position is not, so the snap animates for 300 ms back onto the page it is on and then announces
  *   that page again: every tap re-sent the place, the read frontier and the page as read.
  * - No snap while a turn is under way. A tap the app turns the page for ends in a snap of the page
@@ -28,6 +29,9 @@ export type SnapRenderer = {
   next?(distance?: number): Promise<void> | void;
   prev?(distance?: number): Promise<void> | void;
 };
+
+/** How far a finger may move the page and still be a tap (CSS px; Android's touch slop is 8 dp). */
+export const TAP_SLOP_PX = 12;
 
 export type TouchGestures = {
   /** Listen on one target (a section document, the paginator element). */
@@ -89,7 +93,12 @@ export function touchGestures(
       if (typeof snap === "function") {
         own.snap = function (this: SnapRenderer, vx: number, vy: number) {
           if (turning > 0) return;
-          if (startedAt !== null && Math.abs(paginator.start - startedAt) < 0.5) return; // the page did not move
+          const moved = startedAt === null ? Infinity : Math.abs(paginator.start - startedAt);
+          if (moved < 0.5) return; // the page did not move: nothing to settle, nothing to announce
+          // A finger's tap still moves a little, and foliate's page follows it; the velocity of a
+          // few pixels in a few milliseconds is enough to snap a whole page on (a tap turned one
+          // page and its snap another). Within a tap's slop the page settles where it is.
+          if (moved < TAP_SLOP_PX) return snap.call(this, 0, 0);
           return snap.call(this, vx, vy);
         };
       }

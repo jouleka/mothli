@@ -105,6 +105,17 @@ describe("foliate's snap at the end of a touch, guarded", () => {
     expect(paginator.snaps).toEqual([]);
   });
 
+  test("a tap whose finger moved a little settles on its page, however fast it moved", () => {
+    const paginator = new Paginator(373.875, 5);
+    const doc = guarded(paginator);
+    doc.dispatchEvent(touch("touchstart", 1));
+    paginator.start += 4; // foliate's page follows the finger's jitter
+    doc.dispatchEvent(touch("touchmove", 1));
+    doc.dispatchEvent(touch("touchend", 0));
+    paginator.snap(2, 2); // 4 px in 2 ms: foliate's velocity would snap a page on
+    expect(paginator.snaps).toEqual([5]);
+  });
+
   test("a swipe, which moved the page, snaps as foliate means it to", () => {
     const paginator = new Paginator(373.875, 5);
     const doc = guarded(paginator);
