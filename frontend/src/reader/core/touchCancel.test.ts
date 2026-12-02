@@ -3,8 +3,8 @@
  * reader-view module, finding (g)). The renderer here does what foliate's paginator does with
  * `scrollBy` and `snap` (paginator.js:816-845): a page is `size` wide, `page` is the one whose middle
  * is on screen. */
-import { describe, expect, test } from "vitest";
-import { touchGestures, type SnapRenderer } from "./touchCancel";
+import { describe, expect, test, vi } from "vitest";
+import { TURN_HOLD_MAX_MS, touchGestures, type SnapRenderer } from "./touchCancel";
 
 class Paginator implements SnapRenderer {
   scrolled = false;
@@ -141,11 +141,55 @@ describe("foliate's snap at the end of a touch, guarded", () => {
     expect(paginator.snaps).toEqual([]);
     finish();
     await turn;
+    expect(paginator.snaps).toEqual([5]); // the page the finger moved is put on a whole page now
     doc.dispatchEvent(touch("touchstart", 1));
     paginator.start += 200;
     doc.dispatchEvent(touch("touchend", 0));
     foliateSnaps(paginator);
-    expect(paginator.snaps).toHaveLength(1); // after the turn, snaps again
+    expect(paginator.snaps).toHaveLength(2); // after the turn, snaps again
+  });
+
+  test("a swipe ending in a turn's last 100 ms leaves the page on a whole page once the turn ends", async () => {
+    let finish!: () => void;
+    const paginator = Object.assign(new Paginator(373.875, 5), {
+      next: () => new Promise<void>((resolve) => { finish = resolve; }),
+    });
+    const doc = guarded(paginator);
+    const turn = paginator.next();
+    paginator.start = Math.round(6 * 373.875); // the turn's animation is done (#turnPage still waits)
+    doc.dispatchEvent(touch("touchstart", 1));
+    paginator.start += 90; // a swipe starts and ends inside the wait
+    doc.dispatchEvent(touch("touchmove", 1));
+    doc.dispatchEvent(touch("touchend", 0));
+    foliateSnaps(paginator);
+    expect(paginator.snaps).toEqual([]);
+    finish();
+    await turn;
+    expect(paginator.snaps).toEqual([6]);
+    expect(paginator.start).toBe(6 * 373.875);
+  });
+
+  test("a turn that never settles holds snaps back no longer than TURN_HOLD_MAX_MS", async () => {
+    vi.useFakeTimers();
+    try {
+      const paginator = Object.assign(new Paginator(373.875, 5), { next: () => new Promise<void>(() => {}) });
+      const doc = guarded(paginator);
+      void paginator.next();
+      const swipe = () => {
+        doc.dispatchEvent(touch("touchstart", 1));
+        paginator.start += 200;
+        doc.dispatchEvent(touch("touchend", 0));
+        foliateSnaps(paginator);
+      };
+      swipe();
+      expect(paginator.snaps).toEqual([]);
+      await vi.advanceTimersByTimeAsync(TURN_HOLD_MAX_MS);
+      expect(paginator.snaps).toHaveLength(1); // the held-back snap, once the hold ends
+      swipe();
+      expect(paginator.snaps).toHaveLength(2); // and snaps work again
+    } finally {
+      vi.useRealTimers();
+    }
   });
 
   test("a turn that fails still ends: the snap is not held back for good", async () => {

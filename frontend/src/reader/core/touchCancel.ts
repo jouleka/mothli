@@ -11,7 +11,8 @@
  *   with the touch's velocity. Its page offsets are fractional on a phone (a 373.875 px page), the scroll
  *   position is not, so the snap animates for 300 ms back onto the page it is on and then announces
  *   that page again: every tap re-sent the place, the read frontier and the page as read.
- * - No snap while a turn is under way. A tap the app turns the page for ends in a snap of the page
+ * - No snap while a turn is under way (at most `TURN_HOLD_MAX_MS`); a page the finger moved meanwhile
+ *   is put on a whole page when the turn ends. A tap the app turns the page for ends in a snap of the page
  *   the tap began on; when the turn starts first, the snap's animation writes after the turn's in
  *   every frame and ends last, so the page went back to where it was and the tap only re-announced
  *   it (`animate` writes absolute positions, `paginator.js:19-37`). At a section's end a snap seeing
@@ -32,6 +33,9 @@ export type SnapRenderer = {
 
 /** How far a finger may move the page and still be a tap (CSS px; Android's touch slop is 8 dp). */
 export const TAP_SLOP_PX = 12;
+/** The longest a turn holds snaps back: a turn is a 300 ms animation and, at a section's end, the
+ * next section's load; foliate's own lock is released however the turn ends. */
+export const TURN_HOLD_MAX_MS = 4000;
 
 export type TouchGestures = {
   /** Listen on one target (a section document, the paginator element). */
@@ -90,10 +94,24 @@ export function touchGestures(
       guarded.add(paginator);
       const own = paginator as SnapRenderer & Record<string, unknown>;
       const snap = paginator.snap;
+      /** A snap held back during a turn after the finger moved the page: done when the turns end. */
+      let heldBack = false;
+      const settle = () => {
+        if (turning > 0 || !heldBack) return;
+        heldBack = false;
+        if (typeof snap !== "function" || paginator.scrolled || !paginator.size) return;
+        // The turn has landed on a whole page; a finger that moved the page during its last
+        // 100 ms (#turnPage's wait) or after its animation left it between two. Onto the nearest.
+        const off = paginator.start % paginator.size;
+        if (Math.min(off, paginator.size - off) > 1) snap.call(paginator, 0, 0);
+      };
       if (typeof snap === "function") {
         own.snap = function (this: SnapRenderer, vx: number, vy: number) {
-          if (turning > 0) return;
           const moved = startedAt === null ? Infinity : Math.abs(paginator.start - startedAt);
+          if (turning > 0) {
+            if (moved >= 0.5) heldBack = true;
+            return;
+          }
           if (moved < 0.5) return; // the page did not move: nothing to settle, nothing to announce
           // A finger's tap still moves a little, and foliate's page follows it; the velocity of a
           // few pixels in a few milliseconds is enough to snap a whole page on (a tap turned one
@@ -107,14 +125,25 @@ export function touchGestures(
         if (typeof turn !== "function") continue;
         own[name] = function (this: SnapRenderer, distance?: number) {
           turning += 1;
+          // A turn holds snaps back until it ends, and no longer than TURN_HOLD_MAX_MS: one that
+          // never settles (a load that never ends) must not disable them for the rest of the view.
+          let held = true;
+          const release = () => {
+            if (!held) return;
+            held = false;
+            clearTimeout(cap);
+            turning -= 1;
+            settle();
+          };
+          const cap = setTimeout(release, TURN_HOLD_MAX_MS);
           let result: unknown;
           try {
             result = turn.call(this, distance);
           } catch (error) {
-            turning -= 1;
+            release();
             throw error;
           }
-          return Promise.resolve(result).finally(() => { turning -= 1; }) as Promise<void>;
+          return Promise.resolve(result).finally(release) as Promise<void>;
         };
       }
     },
