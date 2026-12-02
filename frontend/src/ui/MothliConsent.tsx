@@ -10,7 +10,6 @@ import { type ReactNode, useEffect, useRef, useState } from "react";
 import { type AiConsent, api } from "../api";
 import { type ConsentNeed, noteAiConsentGiven } from "./aiConsent";
 import { Button } from "./Button";
-import { Moth } from "./Moth";
 import "./mothli-plan.css";
 
 export const CONSENT_TITLE = "Before we talk";
@@ -91,14 +90,9 @@ export function MothliConsent({
 
   const lead = CONSENT_LEADS[need];
   return (
-    <div
-      className={home ? "ml-hc-hello mothli-invite mothli-invite--home mothli-consent" : "memory-state mothli-invite mothli-consent"}
-      role="region"
-      aria-label={CONSENT_TITLE}
-    >
-      {!home && !asking && <Moth mood="curious" size={64} />}
+    <div className={home ? "mothli-consent mothli-consent--home" : "mothli-consent"} role="region" aria-label={CONSENT_TITLE}>
       <h3 className="mothli-consent-title">{CONSENT_TITLE}</h3>
-      {lead && <p className={home ? "ml-hc-hand" : "lp-voice"}>{lead}</p>}
+      {lead && <p className="mothli-consent-lead">{lead}</p>}
       <p>{CONSENT_IS_AI}</p>
       <ul className="mothli-consent-list">
         {CONSENT_SENT.map((item) => <li key={item}>{item}</li>)}
@@ -113,19 +107,16 @@ export function MothliConsent({
           </ul>
         </>
       )}
-      <p>{CONSENT_NEVER}</p>
-      <p><a href="/privacy" target="_blank" rel="noopener">{CONSENT_PRIVACY}</a></p>
-      {(loadFailed || agreeFailed) && <p role="alert" className="mothli-kept-note">{CONSENT_FAILED}</p>}
-      <div className="mothli-kept-actions">
-        <div>
-          {consent ? (
-            <Button variant="primary" disabled={busy} onClick={() => void agree()}>
-              {asking ? CONSENT_AGREE_AND_ASK : CONSENT_AGREE}
-            </Button>
-          ) : loadFailed ? (
-            <Button variant="secondary" onClick={() => setAttempt((value) => value + 1)}>{CONSENT_RETRY}</Button>
-          ) : null}
-        </div>
+      <p>{CONSENT_NEVER} <a href="/privacy" target="_blank" rel="noopener">{CONSENT_PRIVACY}</a></p>
+      {(loadFailed || agreeFailed) && <p role="alert" className="mothli-consent-failed">{CONSENT_FAILED}</p>}
+      <div className="mothli-consent-actions">
+        {consent ? (
+          <Button variant="primary" disabled={busy} onClick={() => void agree()}>
+            {asking ? CONSENT_AGREE_AND_ASK : CONSENT_AGREE}
+          </Button>
+        ) : loadFailed ? (
+          <Button variant="secondary" onClick={() => setAttempt((value) => value + 1)}>{CONSENT_RETRY}</Button>
+        ) : null}
         {children}
       </div>
     </div>

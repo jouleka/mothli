@@ -23,6 +23,7 @@ const mocks = vi.hoisted(() => ({
   ingest: vi.fn(),
   catchMeUp: vi.fn(),
   epubUrl: vi.fn(() => "/api/books/b/epub"),
+  aiConsent: vi.fn(),
 }));
 vi.mock("../api", () => ({
   api: mocks,
@@ -39,6 +40,7 @@ vi.mock("../api", () => ({
 vi.mock("../vendor/foliate-js/view.js", () => ({ makeBook: vi.fn(async () => ({ sections: [] })) }));
 
 import { ReaderPage } from "./ReaderPage";
+import { setAiConsent } from "../ui/aiConsent";
 
 const atoms = [
   { ordinal: 1, href: "c1.html", title: "Chapter I", part_label: "", char_len: 1000 },
@@ -67,6 +69,7 @@ beforeEach(() => {
   global.fetch = vi.fn(async () => new Response(new Blob(["x"]), { status: 200 })) as unknown as typeof fetch;
 });
 afterEach(() => {
+  setAiConsent(null);
   vi.clearAllMocks();
   vi.unstubAllGlobals();
 });
@@ -106,6 +109,25 @@ describe("ReaderPage a11y shell", () => {
     expect(container.querySelector("main")).toBe(book);
     expect(book?.inert).toBe(true);
     expect(screen.getByRole("dialog", {name:/Mothli/i})).toBeTruthy();
+  });
+
+  test("Mothli's consent step (ADR 0047) in the panel: reachable by keyboard, no axe violations", async () => {
+    vi.stubGlobal("matchMedia", vi.fn(() => ({ matches: true, media: "(max-width: 900px)", addEventListener: vi.fn(), removeEventListener: vi.fn() })));
+    mocks.aiConsent.mockResolvedValue({
+      required_version: 1, current: { decision: "withdrawn", version: 1, decided_at: "2026-12-01T10:00:00+00:00", client_kind: "ios" },
+      processors: [{ name: "OpenAI", role: "writer", does: "Its AI model writes Mothli’s replies and notes." }],
+    });
+    setAiConsent({ required_version: 1, granted_version: null, decision: "withdrawn" });
+    const { container } = render(<ReaderPage bookId="b" onBack={() => {}} />);
+    await screen.findByRole("heading", { level: 1, name: /the test book/i });
+    fireEvent.click(screen.getByRole("button", { name: "Talk to Mothli" }));
+    const dialog = screen.getByRole("dialog", { name: /Mothli/i });
+    expect(await screen.findByRole("heading", { name: "Before we talk" })).toBeTruthy();
+    const agree = await screen.findByRole("button", { name: "Agree" });
+    expect(dialog.contains(agree)).toBe(true);
+    expect(agree.tabIndex).toBe(0);
+    expect(screen.getByRole("link", { name: "Your privacy" })).toBeTruthy();
+    expect(await axeAA(container)).toHaveNoViolations();
   });
 
   test("applies appearance presets immediately and syncs the whole preference object", async () => {

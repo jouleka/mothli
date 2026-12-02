@@ -220,7 +220,7 @@ def test_the_routes_read_give_and_withdraw_an_answer_and_keep_every_one(
         "required_version": 1, "current": None,
         "processors": [
             {"name": "OpenAI", "role": "writer",
-             "does": "Its AI model writes Mothli's replies and notes."},
+             "does": "Its AI model writes Mothli’s replies and notes."},
             {"name": "TypeSafe", "role": "checker",
              "does": "Checks every sentence Mothli writes against what you have read, before "
                      "you see it."}]}

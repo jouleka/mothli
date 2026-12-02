@@ -34,7 +34,7 @@ import { Icon } from "../ui/Icon";
 import { Moth, type MothMood } from "../ui/Moth";
 import { KEPT_SAID, KeptQuestion, MothliInvitation } from "../ui/MothliPlan";
 import { dropKeptQuestion, keptQuestions, useKeptQuestion } from "../ui/keptQuestion";
-import { mothliClosed, useMothliClosed, useMothliStanding } from "../ui/mothliStanding";
+import { mothliClosed, useAiConsentNeed, useMothliClosed, useMothliStanding } from "../ui/mothliStanding";
 import { type ChapterName, PeoplePanel, StoryPanel } from "./StoryMemory";
 import { activeOfflineOwner } from "../pwa/offline";
 import { keepTabFocusInside } from "./focusTrap";
@@ -226,6 +226,9 @@ export function AskTheBook({
   // the notes is asked for or shown.
   const standing = useMothliStanding();
   const closed = useMothliClosed();
+  // Waiting for the reader's OK about AI companies (ADR 0047): the consent step needs the panel's
+  // height for what it says, so the shortcuts wait until the reader has agreed.
+  const consentNeed = useAiConsentNeed();
   const wasClosed = useRef(closed);
   // A question asked without the plan is kept for this book on this device, and sent once the
   // reader joins (ui/keptQuestion.ts).
@@ -710,7 +713,7 @@ export function AskTheBook({
             )}
           </div>
           <div className="mothli-bottom lp-bottom">
-            {!kept && !selection && chips.length > 0 && (
+            {!kept && !selection && !consentNeed && chips.length > 0 && (
               <div className="mothli-shortcuts lp-starters" aria-label="Conversation shortcuts">
                 {chips.map((prompt) => (
                   <button key={prompt} type="button" className="lp-chip" onClick={() => void send(prompt)}>

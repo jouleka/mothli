@@ -53,7 +53,7 @@ _BACKGROUND_KINDS = ("chapter_notes", "recollect", "story_memory")
 # The checker's name is fixed: Jev is TypeSafe's service (``app/llm/jev.py``). The writer is the
 # company this server's chat uses (``app.hosted.site.writer``).
 CHECKER = "TypeSafe"
-_WRITER_DOES = "Its AI model writes Mothli's replies and notes."
+_WRITER_DOES = "Its AI model writes Mothli’s replies and notes."
 _CHECKER_DOES = ("Checks every sentence Mothli writes against what you have read, before you "
                  "see it.")
 

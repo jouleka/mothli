@@ -56,7 +56,7 @@ const book = {
   prepareReadContext: async () => point,
 };
 const PROCESSORS = [
-  { name: "OpenAI", role: "writer", does: "Its AI model writes Mothli's replies and notes." },
+  { name: "OpenAI", role: "writer", does: "Its AI model writes Mothli’s replies and notes." },
   { name: "TypeSafe", role: "checker", does: "Checks every sentence Mothli writes against what you have read, before you see it." },
 ];
 const consentOf = (decision: string | null, version = 2) => ({
