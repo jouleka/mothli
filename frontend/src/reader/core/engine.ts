@@ -378,7 +378,7 @@ export class ReaderEngine {
     const deliver = "relocate" in reporting
       ? (relocation: Relocation, anchors: PageAnchors | null) => reporting.relocate(relocation, anchors)
       : (relocation: Relocation, anchors: PageAnchors | null) => applyRelocation(relocation, anchors, {
-          reporting, ui, store: this.store, paused: () => state.paused, displayed,
+          reporting, ui, store: this.store, paused: () => state.paused, epoch: () => state.epoch, displayed,
         });
     view.addEventListener("relocate", (e) => {
       if (dead()) return;

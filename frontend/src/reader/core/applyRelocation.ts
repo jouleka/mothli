@@ -24,17 +24,31 @@ export type RelocationEffects = {
   store: KeyValueStore;
   /** Whether a reading-pass change is being decided, read when the effect runs. */
   paused(): boolean;
-  /** `shown`: the page on screen, its CFI and text, to tell a re-announcement of it. */
+  /** The reading pass (`position_epoch`) the session is in, read when the effect runs. */
+  epoch(): number;
+  /** `shown`: the last relocation applied and everything it was applied with (`appliedKey`), to
+   * tell the same page announced again with nothing else changed. A new open starts a new one;
+   * the host's `place` starts one for every page it opens the book in (a restore included). */
   displayed: { cfi: string | null; shown?: string };
 };
+
+/** A relocation as it was applied: the whole relocation (its place, geometry, admission, report,
+ * anchors and their reading pass, text) with the session's reading pass, whether reporting is
+ * paused, who is signed in and the book. Equal only when the page is announced again and nothing
+ * else changed: a new pass, a held jump allowed, a new layout (a preference change: the place is
+ * then sent again, as before), a page in between or another reader all make it differ. */
+function appliedKey(r: Relocation, fx: RelocationEffects): string {
+  return JSON.stringify([fx.epoch(), fx.paused(), fx.reporting.owner(), fx.reporting.bookId, r]);
+}
 
 /** Run one relocation's effects, in the web's order (`ReaderPage.tsx:1130-1210`). */
 export function applyRelocation(r: Relocation, anchors: PageAnchors | AnchorSource | null, fx: RelocationEffects): void {
   const { reporting, ui } = fx;
-  // The page on screen announced again (foliate's snap at the end of a touch, a layout that lands on
-  // the same range): the reader has not left it. Nothing is left, counted or sent again, so the page
-  // is not reported read and then, at the next turn, skimmed; nor its place sent twice.
-  const shown = `${r.cfi}\u0000${r.admitted?.lastPassageText ?? ""}`;
+  // The page on screen announced again with nothing else changed (foliate's snap at the end of a
+  // touch): the reader has not left it. Nothing is left, counted or sent again, so the page is not
+  // reported read and then, at the next turn, skimmed; nor its place sent twice. Anything else that
+  // changed (`appliedKey`) applies the relocation as before.
+  const shown = appliedKey(r, fx);
   if (r.cfi !== null && !r.blank && shown === fx.displayed.shown) return;
   fx.displayed.shown = shown;
   reporting.pagesRead.leave(); // the page that was on screen is gone, however the reader left it

@@ -22,7 +22,11 @@ const manifest = {
   atoms: [1, 2, 3].map((ordinal) => ({ ordinal, href: `c${ordinal}.xhtml`, title: `Chapter ${ordinal}`, part_label: "", char_len: 4000 })),
 } as Manifest;
 let log: string[];
-const frontier = (atom = 1) => ({ id: "f", atom, offset: 1, position_epoch: 0, available_chapter: 3 });
+const frontier = (atom = 1, epoch = 0) => ({ id: "f", atom, offset: 1, position_epoch: epoch, available_chapter: 3 });
+/** Who is signed in on this device (the session's `owner()`). */
+let owner = "local";
+/** What the page shows when the session asks it for the new pass's first page (`resetPass`). */
+let onResetPass: (() => void) | null = null;
 function api(): ReaderApi {
   const answer = async <T>(line: string, value: T) => { log.push(line); return value; };
   return {
@@ -37,8 +41,10 @@ function api(): ReaderApi {
     createBookmark: () => { throw new Error("not used"); },
     deleteReaderMark: () => { throw new Error("not used"); },
     putPosition: (_id, cfi, offset, completed) => answer(`PUT position ${cfi} ${offset} ${completed}`, { bookmark: completed, position_epoch: 0, position_version: 2 } as PutPosition),
-    resetPosition: () => { throw new Error("not used"); },
-    readFrontier: (_id, sent?: ReadAnchor) => sent ? answer(`PUT read-frontier ${sent.quote}`, frontier(sent.atom)) : answer("GET read-frontier", frontier()),
+    resetPosition: (_id, epoch, fresh) => answer(`POST reset ${fresh ? "fresh" : "again"}`, { bookmark: 0, cfi: null, position_epoch: epoch + 1, position_version: 3 } as never),
+    readFrontier: (_id, sent?: ReadAnchor) => sent
+      ? answer(`PUT read-frontier ${sent.quote} (pass ${sent.position_epoch})`, frontier(sent.atom, sent.position_epoch))
+      : answer("GET read-frontier", frontier()),
     readMap: () => answer("GET read-map", { chapters: [1, 2, 3].map((atom) => ({ atom, read: 0 })) }),
     readPage: (_id, start, end, skimmed) => answer(`PUT read-page ${start.quote}..${end.quote}${skimmed ? " skimmed" : ""}`, { ...frontier(), skipped: null }),
     readChapters: () => answer("PUT read-chapters", frontier()),
@@ -47,8 +53,8 @@ function api(): ReaderApi {
 }
 
 /** A page of chapter 2 (`page` of 5, with 1..3 the text pages), as the engine computes it. */
-function page(cfi: string, quote: string, { blank = false, atom = 1 } = {}): { relocation: Relocation; anchors: PageAnchors } {
-  const anchors: PageAnchors = (edge) => ({ atom: atom + 1, quote: `${quote} ${edge}`, prefix: "", cfi, position_epoch: 0 });
+function page(cfi: string, quote: string, { blank = false, atom = 1, epoch = 0 } = {}): { relocation: Relocation; anchors: PageAnchors } {
+  const anchors: PageAnchors = (edge) => ({ atom: atom + 1, quote: `${quote} ${edge}`, prefix: "", cfi, position_epoch: epoch });
   return {
     anchors,
     relocation: {
@@ -72,6 +78,8 @@ let show: (p: { relocation: Relocation; anchors: PageAnchors }) => void;
 beforeEach(async () => {
   vi.useFakeTimers({ now: new Date("2026-12-01T09:00:00Z") });
   log = [];
+  owner = "local";
+  onResetPass = null;
   let reporting!: PageReporting;
   const displayed = { cfi: null as string | null };
   const port: ReaderPagePort = {
@@ -79,12 +87,12 @@ beforeEach(async () => {
     loadFoliate: async () => [{ makeBook: async () => ({}) }, { Overlayer: { highlight: null } }],
     open: async (_opened, _file, _modules, context) => { reporting = context; return true; },
     place: async () => {}, ready: () => {}, close: () => {}, deselect: () => {}, applyPreferences: () => {},
-    goTo: async () => {}, resetPass: async () => {}, addHighlight: async () => {}, deleteHighlight: async () => {},
+    goTo: async () => {}, resetPass: async () => { onResetPass?.(); }, addHighlight: async () => {}, deleteHighlight: async () => {},
   };
   session = new ReaderSession({
     api: api(), isApiFailure: (_reason): _reason is never => false,
     store: { getItem: () => null, setItem: () => {}, removeItem: () => {} },
-    outbox: { owner: () => "local", queuePosition: () => {}, flush: async () => {} },
+    outbox: { owner: () => owner, queuePosition: () => {}, flush: async () => {} },
     lifecycle: { onPageHide: () => () => {}, onOnline: () => () => {}, onOfflineSync: () => () => {}, onUncaughtError: () => () => {} },
     timers: { setTimeout: (callback, ms) => setTimeout(callback, ms), clearTimeout: (handle) => clearTimeout(handle as never) },
     download: async () => new Blob(["epub"]),
@@ -94,7 +102,7 @@ beforeEach(async () => {
   close = session.open(false);
   await vi.advanceTimersByTimeAsync(6000);
   show = (p) => applyRelocation(p.relocation, p.anchors, {
-    reporting, ui: session.ports.ui, store: session.ports.store, paused: () => session.state.paused, displayed,
+    reporting, ui: session.ports.ui, store: session.ports.store, paused: () => session.state.paused, epoch: () => session.state.epoch, displayed,
   });
   show(TEXT_PAGE);
   await vi.advanceTimersByTimeAsync(3000); // its position and anchor are delivered
@@ -130,7 +138,7 @@ describe("foliate's blank page while the next section loads", () => {
     const sent = log.filter((line) => line.startsWith("PUT position") || line.startsWith("PUT read-frontier") || line === "GET read-frontier");
     expect(sent).toEqual([
       "PUT position epubcfi(/6/8!/4/2,/2,/4/1:90) 9600 2",
-      "PUT read-frontier chapter 3 begins end",
+      "PUT read-frontier chapter 3 begins end (pass 0)",
       "GET read-frontier",
     ]);
   });
@@ -163,5 +171,72 @@ describe("the page on screen announced again", () => {
       "PUT read-page the last text page of chapter 2 start..the last text page of chapter 2 end",
     ]);
     expect(log.filter((line) => line.startsWith("PUT position"))).toEqual(["PUT position epubcfi(/6/6!/4/2,/12/1:80,/14/1:40) 5600 1"]);
+  });
+});
+
+/** The requests that carry the reader's place, read pages and frontier, in order. */
+const reports = () => log.filter((line) => /^(PUT position|PUT read-frontier|PUT read-page|POST reset)/.test(line));
+
+describe("the same place after something changed is reported afresh (only a repeat with nothing changed is dropped)", () => {
+  // Each scenario's requests are the ones 76eb6de sends (no repeat is dropped there): its tests pass
+  // with that version of applyRelocation too, except the last, the repeat this change drops.
+  const SCENARIOS: Record<string, () => Promise<void>> = {
+    "Start over, read again, on the page the reader is on": async () => {
+      session.state.paused = true; // the Start over decision
+      onResetPass = () => show(page(TEXT_PAGE.relocation.cfi!, "the last text page of chapter 2", { epoch: 1 }));
+      await session.startNewPass(false, { onReset() {}, forgetWelcomeBack() {}, onStarted() {} });
+      await vi.advanceTimersByTimeAsync(3000);
+    },
+    "Start over, read it fresh, on the page the reader is on": async () => {
+      session.state.paused = true;
+      onResetPass = () => show(page(TEXT_PAGE.relocation.cfi!, "the last text page of chapter 2", { epoch: 1 }));
+      await session.startNewPass(true, { onReset() {}, forgetWelcomeBack() {}, onStarted() {} });
+      await vi.advanceTimersByTimeAsync(3000);
+    },
+    "a held far jump allowed, landing on a page with no text (an image)": async () => {
+      const image = page("epubcfi(/6/8!/4/2/2)", "", { atom: 2 });
+      show({ anchors: image.anchors, relocation: { ...image.relocation, admitted: null } }); // held
+      await vi.advanceTimersByTimeAsync(1000);
+      show(image); // allowed: the same place, now admitted
+      await vi.advanceTimersByTimeAsync(3000);
+    },
+    "the same page laid out again with other type (a preference change)": async () => {
+      await vi.advanceTimersByTimeAsync(10_000);
+      show({ anchors: TEXT_PAGE.anchors, relocation: { ...structuredClone(TEXT_PAGE.relocation), geometry: { section: 2, page: 3, pages: 7 } } });
+      await vi.advanceTimersByTimeAsync(3000);
+    },
+    "the same page after another reader signed in on this device": async () => {
+      owner = "someone-else";
+      show({ anchors: TEXT_PAGE.anchors, relocation: structuredClone(TEXT_PAGE.relocation) });
+      await vi.advanceTimersByTimeAsync(3000);
+    },
+    "the same page while the Start over decision is pending, and once it is not": async () => {
+      session.state.paused = true;
+      show({ anchors: TEXT_PAGE.anchors, relocation: structuredClone(TEXT_PAGE.relocation) });
+      await vi.advanceTimersByTimeAsync(1000);
+      session.state.paused = false;
+      show({ anchors: TEXT_PAGE.anchors, relocation: structuredClone(TEXT_PAGE.relocation) });
+      await vi.advanceTimersByTimeAsync(3000);
+    },
+    "the page on screen announced again with nothing changed (a touch's snap)": async () => {
+      show({ anchors: TEXT_PAGE.anchors, relocation: structuredClone(TEXT_PAGE.relocation) });
+      await vi.advanceTimersByTimeAsync(3000);
+    },
+  };
+  /** What 76eb6de sends in each, but the last: there it sent the page as read, its place and its
+   * frontier again, for a page the reader had not left. */
+  const SENT: Record<string, string[]> = {
+    "Start over, read again, on the page the reader is on": ["POST reset again", "PUT read-frontier the last text page of chapter 2 start (pass 1)"],
+    "Start over, read it fresh, on the page the reader is on": ["POST reset fresh", "PUT read-frontier the last text page of chapter 2 start (pass 1)"],
+    "a held far jump allowed, landing on a page with no text (an image)": ["PUT read-page the last text page of chapter 2 start..the last text page of chapter 2 end", "PUT position epubcfi(/6/8!/4/2/2) 9600 2", "PUT read-frontier  start (pass 0)"],
+    "the same page laid out again with other type (a preference change)": ["PUT read-page the last text page of chapter 2 start..the last text page of chapter 2 end", "PUT position epubcfi(/6/6!/4/2,/10/1:0,/12/1:80) 5600 1", "PUT read-frontier the last text page of chapter 2 start (pass 0)"],
+    "the same page after another reader signed in on this device": ["PUT read-page the last text page of chapter 2 start..the last text page of chapter 2 end"],
+    "the same page while the Start over decision is pending, and once it is not": ["PUT read-page the last text page of chapter 2 start..the last text page of chapter 2 end", "PUT read-frontier the last text page of chapter 2 start (pass 0)", "PUT position epubcfi(/6/6!/4/2,/10/1:0,/12/1:80) 5600 1", "PUT read-frontier the last text page of chapter 2 start (pass 0)"],
+    "the page on screen announced again with nothing changed (a touch's snap)": [],
+  };
+  test.each(Object.keys(SCENARIOS))("%s", async (name) => {
+    log.length = 0;
+    await SCENARIOS[name]();
+    expect(reports()).toEqual(SENT[name]);
   });
 });
