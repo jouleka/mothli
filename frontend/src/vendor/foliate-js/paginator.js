@@ -1001,6 +1001,17 @@ export class Paginator extends HTMLElement {
     }
     async #display(promise) {
         const { index, src, anchor, onLoad, select } = await promise
+        // Mothli: the section did not load (#goTo caught the error and passed nothing on). The
+        // section shown stays the current one, off its blank padding page; the index used to become
+        // undefined and no turn or swipe could leave the page again
+        if (index === undefined) {
+            if (this.#view && !this.scrolled) {
+                const { page, pages } = this
+                if (page >= pages - 1) await this.#scrollToPage(pages - 2, 'page')
+                else if (page <= 0) await this.#scrollToPage(1, 'page')
+            }
+            return
+        }
         this.#index = index
         const hasFocus = this.#view?.document?.hasFocus()
         if (src) {
