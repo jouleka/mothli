@@ -26,6 +26,11 @@ export type Step =
   | { holdPosition: true }
   /** A finger's tap on the middle of the page that turns nothing: touch events in the book. */
   | { touch: true }
+  /** A tap whose finger moves the page a few pixels (4 px, within the tap's slop), as a finger on a
+   * phone usually does: foliate's snap then runs and announces the page on screen again, which
+   * must send nothing. Chromium only: the page is moved through the paginator's public scrollBy
+   * between the DevTools touch events; Playwright's WebKit has only an atomic tap. */
+  | { jitterTouch: true }
   /** A page turn the app makes for a tap: the turn starts (native answers the page's `tap` within a
    * frame) and the tap's touch ends on the page at once, so foliate's touch-end snap lands while
    * the turn is under way. On the web, the turn and a finger on the page at the same moment. */
@@ -39,7 +44,8 @@ export const PHONE: Frame = { width: 402, height: 874, scale: 3 }; // iPhone 17 
 export type Script = {
   name: string; bookmark: number; steps: Step[]; frame?: Frame;
   /** In this engine only, the opening page's first `PUT position` and first `PUT read-frontier`
-   * are compared between the paths without their CFI (and the position's offset, computed from the
+   * (sent before that page is left, the first `PUT read-page`) are compared between the paths
+   * without their CFI (and the position's offset, computed from the
    * same layout). At a phone's frame WebKit's web path lays the opening page out provisionally
    * first, and either report can carry that layout's range: the read frontier keeps the furthest
    * anchor it was offered, the position the last one before its debounce. Every other request,
@@ -62,6 +68,7 @@ export const SCRIPTS: Script[] = [
       { wait: 12_000 }, // long enough to count as read
       { touch: true },
       { wait: 300 },
+      { jitterTouch: true },
       { turn: "next", gap: 1500 },
       { turnWithTouch: "next", times: 3, gap: 1500 },
       { close: true },

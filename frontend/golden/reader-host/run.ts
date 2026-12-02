@@ -179,10 +179,12 @@ function noBlankPlace(run: RunResult) {
  * layout decides (`Script.openingLayout`); every other line as it is. */
 function withoutOpeningLayout(lines: string[]): string[] {
   const seen = new Set<string>();
-  return lines.map((line) => {
+  // The opening page's reports: those sent before it is left (its read-page).
+  const left = lines.findIndex((line) => line.startsWith("PUT ") && line.includes("/read-page {"));
+  return lines.map((line, index) => {
     const kind = line.startsWith("PUT ") && line.includes("/position {") ? "position"
       : line.startsWith("PUT ") && line.includes("/read-frontier {") ? "frontier" : null;
-    if (!kind || seen.has(kind)) return line;
+    if (!kind || seen.has(kind) || (left >= 0 && index > left)) return line;
     seen.add(kind);
     const at = line.indexOf("{");
     const fields = JSON.parse(line.slice(at));
@@ -321,6 +323,8 @@ async function webRun(browser: any, fixture: Fixture, script: Script): Promise<R
       await page.waitForFunction(() => !!(window as any).__golden.asked);
       await page.evaluate(() => (window as any).__golden.asked);
       await sleep(step.settle);
+    } else if ("jitterTouch" in step) {
+      await jitterTouch(page, frame);
     } else if ("touch" in step) {
       await touchPage(page, Math.round(frame.width / 2), Math.round(frame.height / 2));
     } else if ("turnWithTouch" in step) {
@@ -534,6 +538,8 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
       } else asked = session.prepareReadContext().then(() => server.note("POST ask"), (error: Error) => server.note(`NO ASK ${error.message}`));
       await asked;
       await sleep(step.settle);
+    } else if ("jitterTouch" in step) {
+      await jitterTouch(page, frame);
     } else if ("touch" in step) {
       await touchPage(page, Math.round(frame.width / 2), Math.round(frame.height / 2));
     } else if ("turnWithTouch" in step) {
@@ -972,6 +978,20 @@ async function touchPage(page: any, x: number, y: number) {
     await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
     await cdp.detach();
   } else await page.touchscreen.tap(x, y);
+}
+
+/** A finger down, the page moved 4 px as a finger moves it, the finger up: foliate's snap then
+ * runs with the page off its whole page (Chromium only; a no-op in WebKit, see `jitterTouch`). */
+async function jitterTouch(page: any, frame: Frame) {
+  if (page.context().browser().browserType().name() !== "chromium") return;
+  const x = Math.round(frame.width / 2);
+  const y = Math.round(frame.height / 2);
+  const cdp = await page.context().newCDPSession(page);
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] });
+  await page.evaluate(() => (document.querySelector("foliate-view") as any).renderer.scrollBy(4, 0));
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+  await cdp.detach();
+  await sleep(800); // the snap's 300 ms animation and its announcement
 }
 
 /** A tap as a finger makes one: touch events, then the click the page reports as `tap`. */
