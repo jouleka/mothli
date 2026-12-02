@@ -4,7 +4,7 @@
  * `scrollBy` and `snap` (paginator.js:816-845): a page is `size` wide, `page` is the one whose middle
  * is on screen. */
 import { describe, expect, test } from "vitest";
-import { snapBackOnTouchCancel, type SnapRenderer } from "./touchCancel";
+import { touchGestures, type SnapRenderer } from "./touchCancel";
 
 class Paginator implements SnapRenderer {
   scrolled = false;
@@ -30,7 +30,7 @@ const touch = (type: string, remaining: number) => {
 };
 function setUp(paginator: Paginator) {
   const doc = new EventTarget();
-  snapBackOnTouchCancel(() => paginator, () => paginator.rtl)(doc);
+  touchGestures(() => paginator, () => paginator.rtl).watch(doc);
   return {
     swipe(by: number, end: "touchend" | "touchcancel") {
       doc.dispatchEvent(touch("touchstart", 1));
@@ -81,5 +81,72 @@ describe("a cancelled swipe", () => {
     paginator.scrolled = true;
     setUp(paginator).swipe(200, "touchcancel");
     expect(paginator.snaps).toEqual([]);
+  });
+});
+
+describe("foliate's snap at the end of a touch, guarded", () => {
+  /** What foliate's touchend does a frame later (`paginator.js` #onTouchEnd): snap with the
+   * touch's velocity, through the element's `snap`. */
+  const foliateSnaps = (paginator: Paginator) => paginator.snap(0, 0);
+  function guarded(paginator: Paginator & { next?: () => Promise<void> }) {
+    const doc = new EventTarget();
+    const gestures = touchGestures(() => paginator, () => false);
+    gestures.watch(doc);
+    gestures.guard();
+    return doc;
+  }
+
+  test("a tap, which did not move the page, does not snap: no animation back onto it, no announcement", () => {
+    const paginator = new Paginator(373.875, 5);
+    const doc = guarded(paginator);
+    doc.dispatchEvent(touch("touchstart", 1));
+    doc.dispatchEvent(touch("touchend", 0));
+    foliateSnaps(paginator);
+    expect(paginator.snaps).toEqual([]);
+  });
+
+  test("a swipe, which moved the page, snaps as foliate means it to", () => {
+    const paginator = new Paginator(373.875, 5);
+    const doc = guarded(paginator);
+    doc.dispatchEvent(touch("touchstart", 1));
+    paginator.start += 200;
+    doc.dispatchEvent(touch("touchmove", 1));
+    doc.dispatchEvent(touch("touchend", 0));
+    foliateSnaps(paginator);
+    expect(paginator.snaps).toEqual([6]);
+  });
+
+  test("no snap while a turn is under way; the turn lands on its page itself", async () => {
+    let finish!: () => void;
+    const paginator = Object.assign(new Paginator(373.875, 5), {
+      next: () => new Promise<void>((resolve) => { finish = resolve; }),
+    });
+    const doc = guarded(paginator);
+    const turn = paginator.next();
+    doc.dispatchEvent(touch("touchstart", 1));
+    paginator.start += 120; // the turn's animation under way
+    doc.dispatchEvent(touch("touchend", 0));
+    foliateSnaps(paginator); // would have animated back to page 5 and ended after the turn
+    expect(paginator.snaps).toEqual([]);
+    finish();
+    await turn;
+    doc.dispatchEvent(touch("touchstart", 1));
+    paginator.start += 200;
+    doc.dispatchEvent(touch("touchend", 0));
+    foliateSnaps(paginator);
+    expect(paginator.snaps).toHaveLength(1); // after the turn, snaps again
+  });
+
+  test("a turn that fails still ends: the snap is not held back for good", async () => {
+    const paginator = Object.assign(new Paginator(373.875, 5), {
+      next: () => Promise.reject(new Error("the section did not load")),
+    });
+    const doc = guarded(paginator);
+    await expect(paginator.next()).rejects.toThrow("the section did not load");
+    doc.dispatchEvent(touch("touchstart", 1));
+    paginator.start += 200;
+    doc.dispatchEvent(touch("touchend", 0));
+    foliateSnaps(paginator);
+    expect(paginator.snaps).toHaveLength(1);
   });
 });

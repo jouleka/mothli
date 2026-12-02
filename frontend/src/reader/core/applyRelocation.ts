@@ -24,12 +24,19 @@ export type RelocationEffects = {
   store: KeyValueStore;
   /** Whether a reading-pass change is being decided, read when the effect runs. */
   paused(): boolean;
-  displayed: { cfi: string | null };
+  /** `shown`: the page on screen, its CFI and text, to tell a re-announcement of it. */
+  displayed: { cfi: string | null; shown?: string };
 };
 
 /** Run one relocation's effects, in the web's order (`ReaderPage.tsx:1130-1210`). */
 export function applyRelocation(r: Relocation, anchors: PageAnchors | AnchorSource | null, fx: RelocationEffects): void {
   const { reporting, ui } = fx;
+  // The page on screen announced again (foliate's snap at the end of a touch, a layout that lands on
+  // the same range): the reader has not left it. Nothing is left, counted or sent again, so the page
+  // is not reported read and then, at the next turn, skimmed; nor its place sent twice.
+  const shown = `${r.cfi}\u0000${r.admitted?.lastPassageText ?? ""}`;
+  if (r.cfi !== null && !r.blank && shown === fx.displayed.shown) return;
+  fx.displayed.shown = shown;
   reporting.pagesRead.leave(); // the page that was on screen is gone, however the reader left it
   ui.setFinishCandidate(null);
   // On touchend the paginator snaps to its current page and can announce the very same position

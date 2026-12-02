@@ -144,3 +144,24 @@ describe("foliate's blank page while the next section loads", () => {
     expect(log.filter((line) => line.includes("epubcfi(/6/6!/4)"))).toEqual([]);
   });
 });
+
+describe("the page on screen announced again", () => {
+  // foliate snaps at the end of every touch and announces the page it lands on; after a tap that is
+  // the page already on screen. The phones' first full run: the page was reported read at the tap
+  // and then, at the turn a moment later, skimmed.
+  const FOLLOWING = page("epubcfi(/6/6!/4/2,/12/1:80,/14/1:40)", "the page after it");
+  FOLLOWING.relocation.geometry = { section: 2, page: 3, pages: 5 };
+
+  test("is one visit: the page is reported read once, never skimmed, and its place is not sent again", async () => {
+    await vi.advanceTimersByTimeAsync(10_000); // on screen long enough to be read
+    log.length = 0;
+    show({ anchors: TEXT_PAGE.anchors, relocation: structuredClone(TEXT_PAGE.relocation) }); // the snap after a tap
+    await vi.advanceTimersByTimeAsync(40);
+    show(FOLLOWING); // the turn the tap asked for
+    await vi.advanceTimersByTimeAsync(3000);
+    expect(log.filter((line) => line.startsWith("PUT read-page the last text page"))).toEqual([
+      "PUT read-page the last text page of chapter 2 start..the last text page of chapter 2 end",
+    ]);
+    expect(log.filter((line) => line.startsWith("PUT position"))).toEqual(["PUT position epubcfi(/6/6!/4/2,/12/1:80,/14/1:40) 5600 1"]);
+  });
+});

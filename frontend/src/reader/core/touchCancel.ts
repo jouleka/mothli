@@ -1,16 +1,23 @@
-/** A swipe the system takes over snaps back to the page it started on (review of the reader-view
- * module, finding (g)).
+/** What a touch does to foliate's paginated page, beside foliate's own touch handlers
+ * (`vendor/foliate-js/paginator.js:846-887`). The vendored paginator is not changed: everything here
+ * goes through its public `snap`, `next` and `prev`.
  *
- * foliate's paginator follows a finger with `touchmove` and snaps to a page on `touchend`
- * (`vendor/foliate-js/paginator.js:846-887`), but has no `touchcancel` handler. When the system
- * takes a touch over (Android's back gesture, iOS's edge swipe, an incoming call), the browser sends
- * `touchcancel` instead of `touchend`, and the page stays where the finger left it, part of one page
- * and part of the next, with no relocation. This listens beside foliate's own handlers, on the
- * section documents and on the paginator element, and on `touchcancel` after a move asks the
- * paginator to snap to the page the touch began on, through its public `snap`. The vendored
- * paginator is not changed. */
+ * - A swipe the system takes over snaps back to the page it started on. foliate follows a finger
+ *   with `touchmove` and snaps to a page on `touchend`, but has no `touchcancel` handler: when the
+ *   system takes a touch over (Android's back gesture, iOS's edge swipe, an incoming call), the page
+ *   stayed where the finger left it, part of one page and part of the next.
+ * - A touch that did not move the page does not snap. foliate snaps at the end of every touch, a
+ *   tap included. Its page offsets are fractional on a phone (a 373.875 px page), the scroll
+ *   position is not, so the snap animates for 300 ms back onto the page it is on and then announces
+ *   that page again: every tap re-sent the place, the read frontier and the page as read.
+ * - No snap while a turn is under way. A tap the app turns the page for ends in a snap of the page
+ *   the tap began on; when the turn starts first, the snap's animation writes after the turn's in
+ *   every frame and ends last, so the page went back to where it was and the tap only re-announced
+ *   it (`animate` writes absolute positions, `paginator.js:19-37`). At a section's end a snap seeing
+ *   the blank page mid-turn crossed into the next section a second time, skipping a chapter. A turn
+ *   lands on a whole page itself, so the snap has nothing to do. */
 
-/** The paginator's public surface used here (`paginator.js:785-845`). */
+/** The paginator's public surface used here (`paginator.js:785-845`, `1089-1094`). */
 export type SnapRenderer = {
   readonly scrolled?: boolean;
   readonly start: number;
@@ -18,20 +25,34 @@ export type SnapRenderer = {
   readonly size: number;
   readonly page: number;
   snap(vx: number, vy: number): void;
+  next?(distance?: number): Promise<void> | void;
+  prev?(distance?: number): Promise<void> | void;
 };
 
-/** Returns `watch(target)`, which listens on one target (a section document, the paginator). */
-export function snapBackOnTouchCancel(
+export type TouchGestures = {
+  /** Listen on one target (a section document, the paginator element). */
+  watch(target: EventTarget): void;
+  /** Once the paginator exists: its snap waits for a touch that moved the page and for no turn
+   * under way, and its turns are counted. Idempotent. */
+  guard(): void;
+};
+
+export function touchGestures(
   renderer: () => SnapRenderer | null | undefined,
   isRtl: () => boolean,
-): (target: EventTarget) => void {
+): TouchGestures {
   let from: number | null = null;
   let moved = false;
+  /** Where the page was scrolled when the touch began; a snap is needed only if it moved. */
+  let startedAt: number | null = null;
+  let turning = 0;
   const touches = (event: Event) => (event as TouchEvent).touches?.length ?? 0;
   const onStart = (event: Event) => {
     if (touches(event) > 1) return; // a second finger: the first one's start stands
     const paginator = renderer();
-    from = paginator && typeof paginator.snap === "function" && !paginator.scrolled ? paginator.page : null;
+    const paged = !!paginator && typeof paginator.snap === "function" && !paginator.scrolled;
+    from = paged ? paginator!.page : null;
+    startedAt = paged ? paginator!.start : null;
     moved = false;
   };
   const onMove = () => {
@@ -51,11 +72,43 @@ export function snapBackOnTouchCancel(
     const velocity = (isRtl() ? -offset : offset) / paginator.size;
     paginator.snap(velocity, velocity);
   };
-  return (target) => {
-    target.addEventListener("touchstart", onStart, { capture: true, passive: true });
-    target.addEventListener("touchmove", onMove, { capture: true, passive: true });
-    target.addEventListener("touchend", onEnd, { capture: true, passive: true });
-    target.addEventListener("touchcancel", onCancel, { capture: true, passive: true });
+  const guarded = new WeakSet<object>();
+  return {
+    watch(target) {
+      target.addEventListener("touchstart", onStart, { capture: true, passive: true });
+      target.addEventListener("touchmove", onMove, { capture: true, passive: true });
+      target.addEventListener("touchend", onEnd, { capture: true, passive: true });
+      target.addEventListener("touchcancel", onCancel, { capture: true, passive: true });
+    },
+    guard() {
+      const paginator = renderer();
+      if (!paginator || guarded.has(paginator)) return;
+      guarded.add(paginator);
+      const own = paginator as SnapRenderer & Record<string, unknown>;
+      const snap = paginator.snap;
+      if (typeof snap === "function") {
+        own.snap = function (this: SnapRenderer, vx: number, vy: number) {
+          if (turning > 0) return;
+          if (startedAt !== null && Math.abs(paginator.start - startedAt) < 0.5) return; // the page did not move
+          return snap.call(this, vx, vy);
+        };
+      }
+      for (const name of ["next", "prev"] as const) {
+        const turn = paginator[name];
+        if (typeof turn !== "function") continue;
+        own[name] = function (this: SnapRenderer, distance?: number) {
+          turning += 1;
+          let result: unknown;
+          try {
+            result = turn.call(this, distance);
+          } catch (error) {
+            turning -= 1;
+            throw error;
+          }
+          return Promise.resolve(result).finally(() => { turning -= 1; }) as Promise<void>;
+        };
+      }
+    },
   };
 }
 

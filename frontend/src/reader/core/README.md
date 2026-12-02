@@ -21,7 +21,7 @@ to that:
 | `placing.ts` | host | Pure: where a book opens (`resumeTarget`). |
 | `engine.ts` | page | `ReaderEngine`: everything on foliate's `<foliate-view>` and the book's documents. It opens and lays out the book, turns relocations into anchors, guards links and contents, draws highlights, applies preferences, searches and marks names. |
 | `selectionWatch.ts` | page | When a section's selection is reported: at a mouse's `pointerup`, and when any selection, a touch one too, settles (`selectionchange`). |
-| `touchCancel.ts` | page | A swipe the system takes over (`touchcancel`) snaps back to the page it began on, through the paginator's public `snap`. |
+| `touchCancel.ts` | page | What a touch does to foliate's page: a swipe the system takes over (`touchcancel`) snaps back to the page it began on; a touch that did not move the page does not snap (a tap re-announced the page); no snap runs while a turn is under way (it undid the turn). Through the paginator's public `snap`, `next` and `prev`. |
 | `applyRelocation.ts` | host | A relocation's effects, from the plain `Relocation` the page computed (R11). |
 | `pagePort.ts` | both | `ReaderPagePort`: the page as the session drives it. Types only (R11). |
 | `sanitize.ts` | page | Script neutralisation on foliate's loader hook (spec 1.8 layer 2, R11). |
