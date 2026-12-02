@@ -8,13 +8,9 @@
 //    needed).
 import { spawnSync } from "node:child_process";
 
-const ALLOWED = {
-  // picomatch <= 4.0.7, the newest published version on 2026-11-17: a slow pattern match
-  // (ReDoS) on crafted glob patterns. It comes in only through vite and vitest, which run on
-  // the build machine with our own patterns; it is not in what ships (`npm audit --omit=dev`
-  // is clean). The only "fix" offered is a breaking downgrade of vite and vitest.
-  "GHSA-fc5q-39xc-vjpf": "picomatch ReDoS, tooling only, no fixed version published",
-};
+// None at present. An entry reads: "GHSA-xxxx-xxxx-xxxx": "what it is, why it cannot reach a
+// reader, and that no fixed version is published".
+const ALLOWED = {};
 
 function audit(...args) {
   const run = spawnSync("npm", ["audit", "--json", ...args], { encoding: "utf8", shell: true });
