@@ -267,10 +267,15 @@ class View {
     get document() {
         return this.#iframe.contentDocument
     }
+    // Mothli: a view destroyed before its frame loaded (another section was displayed over it)
+    // settles its load, so whatever awaited it (a page turn holding the paginator's lock) goes on
+    #settleLoad = null
     async load(src, afterLoad, beforeRender) {
         if (typeof src !== 'string') throw new Error(`${src} is not string`)
         return new Promise(resolve => {
+            this.#settleLoad = resolve
             this.#iframe.addEventListener('load', () => {
+                this.#settleLoad = null
                 const doc = this.document
                 afterLoad?.(doc)
 
@@ -434,6 +439,9 @@ class View {
     }
     destroy() {
         if (this.document) this.#observer.unobserve(this.document.body)
+        // Mothli: see #settleLoad
+        this.#settleLoad?.()
+        this.#settleLoad = null
     }
 }
 
@@ -1003,6 +1011,8 @@ export class Paginator extends HTMLElement {
             }
             const beforeRender = this.#beforeRender.bind(this)
             await view.load(src, afterLoad, beforeRender)
+            // Mothli: another section was displayed over this one while it loaded; it is not shown
+            if (this.#view !== view) return
             this.dispatchEvent(new CustomEvent('create-overlayer', {
                 detail: {
                     doc: view.document, index,
@@ -1077,14 +1087,19 @@ export class Paginator extends HTMLElement {
     async #turnPage(dir, distance) {
         if (this.#locked) return
         this.#locked = true
-        const prev = dir === -1
-        const shouldGo = await (prev ? this.#scrollPrev(distance) : this.#scrollNext(distance))
-        if (shouldGo) await this.#goTo({
-            index: this.#adjacentIndex(dir),
-            anchor: prev ? () => 1 : () => 0,
-        })
-        if (shouldGo || !this.hasAttribute('animated')) await wait(100)
-        this.#locked = false
+        // Mothli: the lock is released however the turn ends; a turn that failed or was overtaken
+        // used to leave it held, and every later turn was ignored while a swipe still crossed
+        try {
+            const prev = dir === -1
+            const shouldGo = await (prev ? this.#scrollPrev(distance) : this.#scrollNext(distance))
+            if (shouldGo) await this.#goTo({
+                index: this.#adjacentIndex(dir),
+                anchor: prev ? () => 1 : () => 0,
+            })
+            if (shouldGo || !this.hasAttribute('animated')) await wait(100)
+        } finally {
+            this.#locked = false
+        }
     }
     prev(distance) {
         return this.#turnPage(-1, distance)
