@@ -11,8 +11,9 @@
  *   with the touch's velocity. Its page offsets are fractional on a phone (a 373.875 px page), the scroll
  *   position is not, so the snap animates for 300 ms back onto the page it is on and then announces
  *   that page again: every tap re-sent the place, the read frontier and the page as read.
- * - No snap while a turn is under way (at most `TURN_HOLD_MAX_MS`); a page the finger moved meanwhile
- *   is put on a whole page when the turn ends. A tap the app turns the page for ends in a snap of the page
+ * - No snap while a turn is under way (at most `TURN_HOLD_MAX_MS`), and never on the blank page of a
+ *   crossing still under way however long it takes; a page the finger moved meanwhile is put on a
+ *   whole page once the turn has settled. A tap the app turns the page for ends in a snap of the page
  *   the tap began on; when the turn starts first, the snap's animation writes after the turn's in
  *   every frame and ends last, so the page went back to where it was and the tap only re-announced
  *   it (`animate` writes absolute positions, `paginator.js:19-37`). At a section's end a snap seeing
@@ -96,8 +97,19 @@ export function touchGestures(
       const snap = paginator.snap;
       /** A snap held back during a turn after the finger moved the page: done when the turns end. */
       let heldBack = false;
+      /** Turns started and not yet settled, however long they take (the hold above is capped). */
+      let underWay = 0;
+      /** foliate's blank page at a section's end or start, shown while a crossing loads. A snap
+       * there sends foliate to the adjacent section (`paginator.js` snap): during a crossing that
+       * would be a second one, a section further on. */
+      const onBlankPage = () => {
+        const { page, pages } = paginator as SnapRenderer & { pages?: number };
+        return typeof pages === "number" && pages >= 3 && (page <= 0 || page >= pages - 1);
+      };
       const settle = () => {
-        if (turning > 0 || !heldBack) return;
+        // Only once every turn has settled: a turn the cap stopped holding for may still be
+        // crossing, its page the blank one, the next section still loading.
+        if (turning > 0 || underWay > 0 || !heldBack) return;
         heldBack = false;
         if (typeof snap !== "function" || paginator.scrolled || !paginator.size) return;
         // The turn has landed on a whole page; a finger that moved the page during its last
@@ -108,7 +120,7 @@ export function touchGestures(
       if (typeof snap === "function") {
         own.snap = function (this: SnapRenderer, vx: number, vy: number) {
           const moved = startedAt === null ? Infinity : Math.abs(paginator.start - startedAt);
-          if (turning > 0) {
+          if (turning > 0 || (underWay > 0 && onBlankPage())) {
             if (moved >= 0.5) heldBack = true;
             return;
           }
@@ -125,8 +137,11 @@ export function touchGestures(
         if (typeof turn !== "function") continue;
         own[name] = function (this: SnapRenderer, distance?: number) {
           turning += 1;
+          underWay += 1;
           // A turn holds snaps back until it ends, and no longer than TURN_HOLD_MAX_MS: one that
           // never settles (a load that never ends) must not disable them for the rest of the view.
+          // Past the cap, snaps run again, except on the blank page of a crossing still under way,
+          // and a held-back snap waits for the turn to settle.
           let held = true;
           const release = () => {
             if (!held) return;
@@ -135,15 +150,23 @@ export function touchGestures(
             turning -= 1;
             settle();
           };
+          let open = true;
+          const settled = () => {
+            if (!open) return;
+            open = false;
+            underWay -= 1;
+            release();
+            settle();
+          };
           const cap = setTimeout(release, TURN_HOLD_MAX_MS);
           let result: unknown;
           try {
             result = turn.call(this, distance);
           } catch (error) {
-            release();
+            settled();
             throw error;
           }
-          return Promise.resolve(result).finally(release) as Promise<void>;
+          return Promise.resolve(result).finally(settled) as Promise<void>;
         };
       }
     },

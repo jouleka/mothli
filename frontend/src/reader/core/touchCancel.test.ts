@@ -184,9 +184,9 @@ describe("foliate's snap at the end of a touch, guarded", () => {
       swipe();
       expect(paginator.snaps).toEqual([]);
       await vi.advanceTimersByTimeAsync(TURN_HOLD_MAX_MS);
-      expect(paginator.snaps).toHaveLength(1); // the held-back snap, once the hold ends
+      expect(paginator.snaps).toEqual([]); // the held-back snap waits for the turn to settle
       swipe();
-      expect(paginator.snaps).toHaveLength(2); // and snaps work again
+      expect(paginator.snaps).toHaveLength(1); // but snaps work again
     } finally {
       vi.useRealTimers();
     }
@@ -203,5 +203,50 @@ describe("foliate's snap at the end of a touch, guarded", () => {
     doc.dispatchEvent(touch("touchend", 0));
     foliateSnaps(paginator);
     expect(paginator.snaps).toHaveLength(1);
+  });
+});
+
+describe("a crossing whose section loads for longer than the hold (re-review S5)", () => {
+  test("no snap on its blank page while it loads, however long; a moved page lands once it has settled", async () => {
+    vi.useFakeTimers();
+    try {
+      // foliate at a section's end: the turn scrolls onto the blank page (page 6 of 7) and loads the
+      // next section for 5 s. A snap on that blank page would send foliate on to the section after
+      // the one loading (paginator.js snap).
+      let land!: () => void;
+      const crossings: number[] = [];
+      const paginator = Object.assign(new Paginator(373.875, 5), {
+        pages: 7,
+        next() {
+          paginator.start = 6 * paginator.size;
+          return new Promise<void>((resolve) => { land = () => { paginator.start = 1 * paginator.size; resolve(); }; });
+        },
+      });
+      const snap = paginator.snap.bind(paginator);
+      paginator.snap = (vx: number, vy: number) => {
+        if (paginator.page >= paginator.pages - 1) crossings.push(paginator.page); // foliate's #goTo
+        snap(vx, vy);
+      };
+      const doc = new EventTarget();
+      const gestures = touchGestures(() => paginator, () => false);
+      gestures.watch(doc);
+      gestures.guard();
+      const turn = paginator.next();
+      await vi.advanceTimersByTimeAsync(TURN_HOLD_MAX_MS + 500); // past the hold, still loading
+      doc.dispatchEvent(touch("touchstart", 1));
+      paginator.start += 60; // a swipe on the blank page
+      doc.dispatchEvent(touch("touchmove", 1));
+      doc.dispatchEvent(touch("touchend", 0));
+      paginator.snap(1, 1);
+      expect(crossings).toEqual([]);
+      expect(paginator.snaps).toEqual([]);
+      setTimeout(land, 500); // the section has loaded: page 1 of the next section
+      await vi.advanceTimersByTimeAsync(600);
+      await turn;
+      expect(crossings).toEqual([]);
+      expect(paginator.page).toBe(1);
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });
