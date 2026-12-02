@@ -172,11 +172,33 @@ function noBlankPlace(run: RunResult) {
 /** One script's verdict, the same in the stability runs and the golden run: non-racing scripts
  * byte for byte (repeats of an identical request collapsed, 7.4), racing ones by `raceEquivalent`;
  * every question by the barrier property; slow-section scripts by `noBlankPlace` on both paths. */
-function compareRuns(web: RunResult, host: RunResult, script: Script) {
+/** The opening page's first position and first read frontier without the fields a provisional
+ * layout decides (`Script.openingLayout`); every other line as it is. */
+function withoutOpeningLayout(lines: string[]): string[] {
+  const seen = new Set<string>();
+  return lines.map((line) => {
+    const kind = line.startsWith("PUT ") && line.includes("/position {") ? "position"
+      : line.startsWith("PUT ") && line.includes("/read-frontier {") ? "frontier" : null;
+    if (!kind || seen.has(kind)) return line;
+    seen.add(kind);
+    const at = line.indexOf("{");
+    const fields = JSON.parse(line.slice(at));
+    delete fields.cfi;
+    if (kind === "position") delete fields.offset;
+    return `${line.slice(0, at)}${JSON.stringify(fields)} (opening layout)`;
+  });
+}
+
+function compareRuns(web: RunResult, host: RunResult, script: Script, engine: string) {
+  // `w` and `h` are the requests as sent (the goldens are written and checked from `h`); the paths
+  // are compared on `cw` and `ch`, the opening layout's two fields left out where the script says.
   const w = collapse(web.requests);
   const h = collapse(host.requests);
-  const exact = JSON.stringify(w) === JSON.stringify(h);
-  const racing = script.steps.some((step) => "ask" in step && step.turnDuringFlush) || !!script.frontierByRace;
+  const loose = script.openingLayout === engine;
+  const cw = loose ? withoutOpeningLayout(w) : w;
+  const ch = loose ? withoutOpeningLayout(h) : h;
+  const exact = JSON.stringify(cw) === JSON.stringify(ch);
+  const racing = script.steps.some((step) => "ask" in step && step.turnDuringFlush);
   const asks = script.steps.some((step) => "ask" in step);
   const race = racing ? raceEquivalent(w, h) : null;
   const barrier = asks ? { web: barrierProperty(w), host: barrierProperty(h) } : null;
@@ -185,9 +207,9 @@ function compareRuns(web: RunResult, host: RunResult, script: Script) {
   const ok = (racing ? !!race?.equivalent : exact)
     && (!barrier || (barrier.web.ok && barrier.host.ok))
     && (!blank || (blank.web.ok && blank.host.ok));
-  const at = w.findIndex((line, k) => line !== h[k]);
-  return { ok, exact, racing, race, barrier, blank, w, h,
-    firstDifference: exact ? null : { at, web: w[at]?.slice(0, 200) ?? null, host: h[at]?.slice(0, 200) ?? null } };
+  const at = cw.findIndex((line, k) => line !== ch[k]);
+  return { ok, exact, loose, racing, race, barrier, blank, w, h,
+    firstDifference: exact ? null : { at, web: cw[at]?.slice(0, 200) ?? null, host: ch[at]?.slice(0, 200) ?? null } };
 }
 
 
@@ -1194,7 +1216,7 @@ async function main() {
           for (let i = 0; i < options.repeat; i += 1) {
             const web = await webRun(browser, fixture, script);
             const host = await hostRun(browser, fixture, script);
-            const verdict = compareRuns(web, host, script);
+            const verdict = compareRuns(web, host, script, engine);
             const file = join(options.goldens, engine, `${key}.json`);
             const stored = !options.probe && existsSync(file) ? JSON.parse(readFileSync(file, "utf8")).requests : null;
             const golden = stored === null ? "none" : JSON.stringify(stored) === JSON.stringify(verdict.h) ? "matches" : "DIFFERS";
@@ -1231,7 +1253,7 @@ async function main() {
         const started = Date.now();
         const web = await webRun(browser, fixture, script);
         const host = await hostRun(browser, fixture, script);
-        const verdict = compareRuns(web, host, script);
+        const verdict = compareRuns(web, host, script, engine);
         const hostRequests = verdict.h;
         if (!verdict.ok) failures += 1;
         const golden = {
@@ -1261,7 +1283,7 @@ async function main() {
           hostNotes: host.notes.slice(0, 5), firstDifference: verdict.firstDifference, seconds: Math.round((Date.now() - started) / 1000),
           ...(verdict.exact ? {} : { web: verdict.w, host: verdict.h }),
         };
-        console.log(`${engine} ${key}: ${!verdict.ok ? "FAIL" : verdict.exact ? "host = web, byte for byte" : "race: host = web by the race rule"}${verdict.blank ? ` (no blank place: ${verdict.blank.web.ok}/${verdict.blank.host.ok})` : ""}, golden ${goldenMatch}, ${hostRequests.length} requests, ${host.events.length} events`);
+        console.log(`${engine} ${key}: ${!verdict.ok ? "FAIL" : verdict.exact ? (verdict.loose && JSON.stringify(verdict.w) !== JSON.stringify(verdict.h) ? "host = web but the opening layout's two fields" : "host = web, byte for byte") : "race: host = web by the race rule"}${verdict.blank ? ` (no blank place: ${verdict.blank.web.ok}/${verdict.blank.host.ok})` : ""}, golden ${goldenMatch}, ${hostRequests.length} requests, ${host.events.length} events`);
       }
     }
     // A hostile book through the host page: with its CSP, and with no CSP at all (header off, meta

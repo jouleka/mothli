@@ -38,11 +38,13 @@ export const PHONE: Frame = { width: 402, height: 874, scale: 3 }; // iPhone 17 
 
 export type Script = {
   name: string; bookmark: number; steps: Step[]; frame?: Frame;
-  /** Compare the two paths' read frontiers by the race rule (`raceEquivalent`): at a phone's
-   * frame WebKit's web path lays the opening page out provisionally first, and its frontier keeps
-   * that range's end (same quote). Every other request, and the host against its golden, stay byte
-   * for byte. */
-  frontierByRace?: true;
+  /** In this engine only, the opening page's first `PUT position` and first `PUT read-frontier`
+   * are compared between the paths without their CFI (and the position's offset, computed from the
+   * same layout). At a phone's frame WebKit's web path lays the opening page out provisionally
+   * first, and either report can carry that layout's range: the read frontier keeps the furthest
+   * anchor it was offered, the position the last one before its debounce. Every other request,
+   * those two reports' other fields, and each path against its golden stay byte for byte. */
+  openingLayout?: "webkit";
 };
 
 export const SCRIPTS: Script[] = [
@@ -54,7 +56,7 @@ export const SCRIPTS: Script[] = [
     name: "touch-tap-and-turn",
     bookmark: 5,
     frame: PHONE,
-    frontierByRace: true,
+    openingLayout: "webkit",
     steps: [
       { open: true, settle: 3000 },
       { wait: 12_000 }, // long enough to count as read
