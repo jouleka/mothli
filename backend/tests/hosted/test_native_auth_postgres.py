@@ -105,7 +105,9 @@ def _settings(auth_dsn: str, tenant_dsn: str, tmp_path, **overrides) -> Settings
         session_absolute_ttl_seconds=3600, session_idle_ttl_seconds=3000,
         oidc_native_client_id=NATIVE_ID, native_attempt_key=ATTEMPT_KEY,
         native_session_absolute_ttl_seconds=3600, native_session_idle_ttl_seconds=600,
-        classics_enabled=False)
+        # Apple open too: these tests sign in new identities as Apple ones (ADR 0050 refuses a
+        # way of signing in the server has not opened; test_sign_in_methods_postgres.py).
+        sign_in_methods="google,apple", classics_enabled=False)
     values.update(overrides)
     return Settings(**values)
 

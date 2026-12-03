@@ -159,9 +159,9 @@ def world(database: str, admin_dsn: str, tmp_path):
                          auth_clock=clock)
         with TestClient(app, base_url="https://reader.example") as first:
             readers = {
-                "a": {"client": first, "subject": "made-up-subject-a"},
+                "a": {"client": first, "subject": "google-oauth2|made-up-subject-a"},
                 "b": {"client": TestClient(app, base_url="https://reader.example"),
-                      "subject": "made-up-subject-b"},
+                      "subject": "google-oauth2|made-up-subject-b"},
             }
             world = World(app, provider, database, purge_dsn, app.state.object_storage, readers)
             for label, reader in readers.items():

@@ -195,9 +195,9 @@ def test_a_dump_restores_every_row_and_every_right_and_the_app_starts_on_it(serv
     books_root = tmp_path / "books"
     app = _app(live_roles, books_root, provider, clock)
     with TestClient(app, base_url="https://reader.example") as first:
-        readers = {"a": {"client": first, "subject": "made-up-subject-a"},
+        readers = {"a": {"client": first, "subject": "google-oauth2|made-up-subject-a"},
                    "b": {"client": TestClient(app, base_url="https://reader.example"),
-                         "subject": "made-up-subject-b"}}
+                         "subject": "google-oauth2|made-up-subject-b"}}
         world = World(app, provider, live, live_roles["purge"], app.state.object_storage, readers)
         for label, reader in readers.items():
             assert world.sign_in(label).status_code == 303

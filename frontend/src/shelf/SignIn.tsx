@@ -1,6 +1,8 @@
 /** Hosted mode only: the welcome a reader sees before signing in, and again if they are signed
  * out while the app is open (a request answered 401). One button hands them to the sign-in
- * service, which offers its own ways in; Mothli never sees a password. After signing in they come
+ * service, which offers its own ways in; Mothli never sees a password. Once the server opens more
+ * than Google (SIGN_IN_METHODS, ADR 0050), Mothli draws its own button for each way, and each
+ * goes straight to it. After signing in they come
  * back to the page they were on (`return_to`, a path inside this app only). Local mode has no
  * sign-in: the gate there renders the app untouched. */
 import { type ReactNode, useEffect, useRef, useState } from "react";
@@ -12,6 +14,7 @@ import { MothliMark } from "../ui/MothliMark";
 import { noteMothliJoined } from "../ui/mothliStanding";
 import { readerDay } from "../ui/readerDay";
 import { AboutMothli, SiteFooter, useSite } from "../public/PublicPage";
+import type { Site, SignInMethod } from "../public/site";
 import { Landing } from "../public/landing/Landing";
 import { forgetPaymentLink, paymentLinkTransaction } from "./paddle";
 import { PaymentLink } from "./PaymentLink";
@@ -158,11 +161,29 @@ export function erasureDay(eraseAfter: string, now = new Date(), timeZone?: stri
 
 /** The sign-in service's door, asked to bring the reader back to `path` (this app's own path and
  * query only, as the server also insists; anything else comes back to the shelf). */
-export function signInHref(path = `${window.location.pathname}${withoutMarker(window.location.search)}`): string {
+export function signInHref(
+  path = `${window.location.pathname}${withoutMarker(window.location.search)}`,
+  method?: SignInMethod,
+): string {
   const safe = path.startsWith("/") && !path.startsWith("//") && !path.includes("\\") && path.length <= 1024
     ? path
     : "/";
-  return `/api/auth/login?return_to=${encodeURIComponent(safe)}`;
+  return `/api/auth/login?return_to=${encodeURIComponent(safe)}${method ? `&method=${method}` : ""}`;
+}
+
+/** Mothli's own button for each way of signing in (ADR 0050), in the screens' order. */
+export const SIGN_IN_LABELS: Record<SignInMethod, string> = {
+  apple: "Sign in with Apple",
+  google: "Continue with Google",
+  email: "Continue with email",
+};
+
+/** The ways of signing in to draw a button for, or null for today's one door: while Google alone
+ * is open (or the server said nothing), the welcome is exactly as it was. */
+export function ownDoors(site: Site | null): SignInMethod[] | null {
+  const methods = site?.sign_in_methods;
+  if (!methods || (methods.length === 1 && methods[0] === "google")) return null;
+  return methods;
 }
 
 export function SignIn({ ended = false, paymentLink = null, again = false }: {
@@ -190,15 +211,32 @@ export function SignIn({ ended = false, paymentLink = null, again = false }: {
   }, []);
 
   // The way in: on the welcome, and again beside the prices further down the front page.
-  const door = (
+  const back = paymentLink ? (returnLink ? `/?_ptxn=${returnLink}` : "/") : undefined;
+  const opened = () => {
+    noteAttempt();
+    forgetDeleted();
+  };
+  const doors = ownDoors(site);
+  const door = doors ? (
+    <div className="ml-welcome-doors">
+      {doors.map((method) => (
+        <a
+          key={method}
+          className="ui-button ui-button--primary ml-spread-cta ml-welcome-cta"
+          href={signInHref(back, method)}
+          aria-describedby="welcome-door"
+          onClick={opened}
+        >
+          {SIGN_IN_LABELS[method]}
+        </a>
+      ))}
+    </div>
+  ) : (
     <a
       className="ui-button ui-button--primary ml-spread-cta ml-welcome-cta"
-      href={paymentLink ? signInHref(returnLink ? `/?_ptxn=${returnLink}` : "/") : signInHref()}
+      href={signInHref(back)}
       aria-describedby="welcome-door"
-      onClick={() => {
-        noteAttempt();
-        forgetDeleted();
-      }}
+      onClick={opened}
     >
       {ended ? "Sign in again" : "Sign in to start reading"}
     </a>

@@ -25,6 +25,11 @@ class IdentityClaims:
     # When the person last authenticated at the provider, as Unix seconds: the ID token's
     # ``auth_time`` (ADR 0047). None when the token has none: never its ``iat``.
     authenticated_at: int | None = None
+    # ADR 0050: whether the token carried a real name (Apple sends one on the first authorization
+    # only; ``display_name`` is then "Reader", which must never replace a name already kept), and
+    # whether the address is Apple's private relay (the claim, or the relay's domain).
+    name_given: bool = True
+    is_private_email: bool = False
 
 
 @dataclass(frozen=True, slots=True)

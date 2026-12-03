@@ -142,6 +142,11 @@ class Settings(BaseSettings):
     oidc_client_secret: SecretStr | None = None
     oidc_redirect_uri: str | None = None
     oidc_scopes: str = "openid profile email"
+    # The ways of signing in this server accepts, by method (ADR 0050): any of google, apple and
+    # email, separated by commas. An ID token from any other connection at the provider is refused
+    # before the identity is looked up, on the web and in the apps. Only google until the owner
+    # opens the others.
+    sign_in_methods: str = "google"
     oidc_signing_algorithms: str = "RS256"
     oidc_request_timeout_seconds: float = Field(default=10.0, gt=0, le=30)
     oidc_clock_skew_seconds: int = Field(default=60, ge=0, le=300)
@@ -542,6 +547,7 @@ class Settings(BaseSettings):
         if self.session_idle_ttl_seconds > self.session_absolute_ttl_seconds:
             raise ValueError("SESSION_IDLE_TTL_SECONDS may not exceed absolute session lifetime")
         self._check_native_clients()
+        self._check_sign_in_methods()
         if self.hosted_storage_backend == "filesystem":
             if not self.hosted_storage_filesystem_root or self.hosted_storage_filesystem_key is None:
                 raise ValueError(
@@ -609,6 +615,24 @@ class Settings(BaseSettings):
         if self.native_attempt_key_bytes() is None:
             raise ValueError("NATIVE_ATTEMPT_KEY must be 32 random bytes, base64 "
                              "(openssl rand -base64 32)")
+
+    def _check_sign_in_methods(self) -> None:
+        """ADR 0050: SIGN_IN_METHODS names known methods only, at least one."""
+        from app.hosted.auth.addresses import METHOD_CONNECTIONS
+
+        items = _items(self.sign_in_methods)
+        if not items:
+            raise ValueError("SIGN_IN_METHODS must name at least one way of signing in")
+        unknown = [item for item in items if item not in METHOD_CONNECTIONS]
+        if unknown:
+            raise ValueError("SIGN_IN_METHODS may name only " + ", ".join(METHOD_CONNECTIONS))
+
+    def sign_in_method_values(self) -> tuple[str, ...]:
+        """The open methods, in the order the sign-in screens show them (Google, Apple, email)."""
+        from app.hosted.auth.addresses import METHOD_CONNECTIONS
+
+        named = set(_items(self.sign_in_methods))
+        return tuple(method for method in METHOD_CONNECTIONS if method in named)
 
     def native_attempt_key_bytes(self) -> bytes | None:
         """NATIVE_ATTEMPT_KEY decoded, or None when it is not exactly 32 bytes of base64."""

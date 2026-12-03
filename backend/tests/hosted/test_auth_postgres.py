@@ -125,7 +125,7 @@ class SignedOIDCProvider:
         self.key = RSAKey.generate_key(auto_kid=True)
         self.nonce: str | None = None
         self.challenge: str | None = None
-        self.subject = "provider-subject-1"
+        self.subject = "google-oauth2|provider-subject-1"
         self.email = "reader@example.test"
         self.claim_overrides: dict = {}
         self.tamper_signature = False
@@ -324,7 +324,7 @@ def test_email_does_not_link_distinct_oidc_subjects(auth_app, database: str) -> 
     client, provider, _clock = auth_app
     _login(client, provider)
     first = client.get("/api/auth/session").json()["user"]["id"]
-    provider.subject = "provider-subject-2"
+    provider.subject = "google-oauth2|provider-subject-2"
     _login(client, provider)
     second = client.get("/api/auth/session").json()["user"]["id"]
     assert second != first

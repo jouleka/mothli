@@ -51,6 +51,7 @@ from app.hosted.auth.api import (
     _digest_bearer,
     _now,
 )
+from app.hosted.auth.addresses import method_open
 from app.hosted.auth.client import PLATFORMS, ClientInfo, parse_client_header
 from app.hosted.auth.models import IdentityClaims
 from app.hosted.auth.oidc import OIDCError
@@ -73,6 +74,8 @@ _B64URL = re.compile(r"[A-Za-z0-9_-]+")
 _PROVIDER = re.compile(r"[a-z0-9][a-z0-9-]{0,31}")
 SIGN_IN_FAILED = "sign_in_failed"
 IDENTITY_UNKNOWN = "identity_unknown"
+# ADR 0050: a valid ID token from a way of signing in this server does not accept (yet).
+METHOD_CLOSED = "method_closed"
 
 # One static line per refused native sign-in (ADR 0029: the stage only).
 _NATIVE_FAILED = {
@@ -83,6 +86,7 @@ _NATIVE_FAILED = {
     "replay": "native sign-in refused: nonce already used",
     "ticket": "native sign-in refused: create ticket",
     "inactive": "native sign-in refused: account inactive",
+    "closed": "native sign-in refused: method closed",
 }
 # Stages anyone can trigger without getting anywhere: logged at debug, not as warnings.
 _QUIET = frozenset({"client", "body"})
@@ -209,6 +213,13 @@ def _failed(stage: str) -> JSONResponse:
     return JSONResponse({"detail": {"code": SIGN_IN_FAILED}}, status_code=401, headers=_NO_STORE)
 
 
+def _closed() -> JSONResponse:
+    """A valid ID token from a connection outside SIGN_IN_METHODS (ADR 0050): the app says this
+    way of signing in is not available yet. Told apart from every other refusal, which are one."""
+    _LOG.warning(_NATIVE_FAILED["closed"])
+    return JSONResponse({"detail": {"code": METHOD_CLOSED}}, status_code=403, headers=_NO_STORE)
+
+
 def _too_large() -> JSONResponse:
     return JSONResponse({"detail": "Request body too large"}, status_code=413, headers=_NO_STORE)
 
@@ -289,6 +300,9 @@ async def session(request: Request) -> JSONResponse:
         )
     except OIDCError:
         return _failed("token")
+    # Before anything is recorded or looked up: a way of signing in this server does not accept.
+    if not method_open(claims.subject, settings.sign_in_method_values()):
+        return _closed()
     repository = request.app.state.auth_repository
     if not await repository.record_native_nonce(
         nonce_digest=digest_token(attempt.nonce),
@@ -343,6 +357,9 @@ async def create(request: Request) -> JSONResponse:
             or pending.pop("device_id") != body.device_id):
         return _failed("ticket")
     claims = IdentityClaims(**pending)
+    # A ticket made while its method was open, presented after it closed.
+    if not method_open(claims.subject, request.app.state.settings.sign_in_method_values()):
+        return _closed()
     owner_id, identity_id = await repository.create_identity_account(claims, now=now)
     # The ID token's auth_time is not kept with the ticket, so this session is not "recent".
     return await _issue(request, client=client, owner_id=owner_id, identity_id=identity_id,

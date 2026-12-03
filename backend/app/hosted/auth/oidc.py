@@ -21,6 +21,7 @@ from joserfc import jwt
 from joserfc.errors import JoseError
 from joserfc.jwk import KeySet
 
+from app.hosted.auth.addresses import is_private, is_true, looks_like_address
 from app.hosted.auth.models import IdentityClaims
 
 _MAX_DOCUMENT_BYTES = 1024 * 1024
@@ -135,21 +136,25 @@ class OIDCClient:
             return self._metadata
 
     async def authorization_url(
-        self, *, state: str, nonce: str, code_challenge: str
+        self, *, state: str, nonce: str, code_challenge: str, connection: str | None = None
     ) -> str:
+        """The provider's authorization address. With ``connection`` (ADR 0050: a method the
+        reader chose on Mothli's own sign-in screen, mapped by the server's allow-list) the
+        provider goes straight to that connection; without it, its own page, as before."""
         metadata = await self.metadata()
-        query = urlencode(
-            {
-                "client_id": self.client_id,
-                "redirect_uri": self.redirect_uri,
-                "response_type": "code",
-                "scope": self.scopes,
-                "state": state,
-                "nonce": nonce,
-                "code_challenge": code_challenge,
-                "code_challenge_method": "S256",
-            }
-        )
+        parameters = {
+            "client_id": self.client_id,
+            "redirect_uri": self.redirect_uri,
+            "response_type": "code",
+            "scope": self.scopes,
+            "state": state,
+            "nonce": nonce,
+            "code_challenge": code_challenge,
+            "code_challenge_method": "S256",
+        }
+        if connection is not None:
+            parameters["connection"] = connection
+        query = urlencode(parameters)
         separator = "&" if urlsplit(metadata.authorization_endpoint).query else "?"
         return metadata.authorization_endpoint + separator + query
 
@@ -290,15 +295,19 @@ class OIDCClient:
         email = email_value.strip() if isinstance(email_value, str) else None
         if email is not None and (not email or len(email) > 320 or any(ord(ch) < 32 for ch in email)):
             email = None
-        display = next(
+        # ADR 0050: the name the token gives, never an email address (a provider may put one in
+        # name), else "Reader"; never the subject either.
+        given = next(
             (
-                value.strip()
-                for value in (claims.get("name"), claims.get("preferred_username"), email)
-                if isinstance(value, str) and value.strip()
+                cleaned
+                for value in (claims.get("name"), claims.get("preferred_username"))
+                if isinstance(value, str)
+                and (cleaned := "".join(ch for ch in value.strip() if ord(ch) >= 32)[:200])
+                and not looks_like_address(cleaned)
             ),
-            claims["sub"],
+            None,
         )
-        display = "".join(ch for ch in display if ord(ch) >= 32)[:200] or "Reader"
+        display = given or "Reader"
         # OIDC Core 2: auth_time is when the person authenticated. Auth0 includes it only when the
         # authorization asked for max_age or prompt=login. Absent or malformed (never refused here,
         # so the web callback behaves as before) it is unknown: never the token's iat, which a
@@ -312,8 +321,11 @@ class OIDCClient:
             subject=claims["sub"],
             display_name=display,
             email=email,
-            email_verified=claims.get("email_verified") is True,
+            # Apple may send these as the strings "true" and "false" (ADR 0050).
+            email_verified=is_true(claims.get("email_verified")),
             authenticated_at=None if auth_time is None else int(auth_time),
+            name_given=given is not None,
+            is_private_email=is_private(email, claims.get("is_private_email")),
         )
 
     async def _key_set(self, uri: str, *, refresh: bool) -> KeySet:

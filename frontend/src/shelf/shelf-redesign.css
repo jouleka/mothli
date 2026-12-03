@@ -523,3 +523,8 @@
 @media (prefers-reduced-motion: reduce) {
   .ml-note-text--writing p { clip-path: none; animation: none; }
 }
+
+/* Mothli's own sign-in buttons, one per open way of signing in (ADR 0050): one column, each the
+   same size (no way is drawn smaller than another). */
+.ml-welcome-doors { display: grid; gap: 10px; width: min(100%, 340px); }
+.ml-welcome-doors .ml-welcome-cta { justify-content: center; text-align: center; }

@@ -616,6 +616,9 @@ def create_app(
                                 "latest_build": settings.mobile_latest_build_android,
                                 "store_url": settings.mobile_store_url_android or None},
                     "api_compat": API_COMPAT,
+                    # ADR 0050: the ways of signing in open here, in the order the screens show
+                    # them; the apps show a button for each.
+                    "sign_in_methods": list(settings.sign_in_method_values()),
                     # The edge limits the whole request; the file travels in a multipart body.
                     "max_upload_bytes": min(
                         settings.epub_max_upload_bytes,
