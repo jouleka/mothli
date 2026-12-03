@@ -892,7 +892,8 @@ added stay.
 
 **Connecting new ways automatically.** `AUTO_LINK` (`off`, `preview`, `on`) and
 `AUTO_LINK_EXISTING` (`ask`, `on`, `off`) only decide what the account's setting says and whether
-readers are asked about it; nothing connects anything by address until a later step is built.
+readers are asked about it; nothing connects anything by address until a later step is built, and
+until then the web refuses to start with `AUTO_LINK=on`.
 
 **The sign-in role** needs `DELETE` on `external_identities` and `SELECT, INSERT, UPDATE` on
 `identity_notices`; the one-shot migrate service grants them on deploy, and the web refuses to
@@ -900,10 +901,29 @@ start without them.
 
 **Ending one way's sessions for everyone** (for example after closing it): the SQL in 4f.
 
+To go back to code from before migration 0049, run `backend/scripts/rollback_0049_notice_sources.sql`
+(which sessions made changes and which ways notices are about are lost), before the 0048 script.
 To go back to code from before migration 0048, run `backend/scripts/rollback_0048_ways_to_sign_in.sql`
 as the 0045 script above shows, before the 0047 script if going back further (newest first). Ways
 already added stay, as ordinary identities; how each joined, the accounts' answers and the notices'
 acknowledgements are lost.
+
+## 4h. New ways of signing in: confirmation and probation (ADR 0052)
+
+A way of signing in added after an account was made is unconfirmed until "Yes, this was me" is
+said for it from a recent session of an older way on another device (or after signing in again
+with that way). Until then its sessions may read, chat, add marks and keep their place, and
+nothing else, and no older way can be removed. A session made through a way linked automatically
+(only the later linking step makes those) is held the same way for `AUTO_LINK_PROBATION_DAYS` (7)
+from its acceptance, or until the owner answers the notice when they have used an older device
+since. The refusal's code is `new_sign_in_method`. There is no override: the owner confirms it,
+or removes it.
+
+Requiring every session to record its way (migration 0051) is a change of its own, merged only
+once this code is serving; its section below says how to deploy it.
+
+To go back to code from before 0050, run `backend/scripts/rollback_0050_probation.sql`, as the
+0045 script above shows, before the 0049 script if going back further (newest first).
 
 ## 5. Restoring
 

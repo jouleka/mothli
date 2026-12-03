@@ -62,12 +62,17 @@ checks.
    who can sign in with it will see the reader's books and conversations. Everything is checked
    again under the locks of part 7: the identity is inserted (`linked_via` `added`), audited as
    `identity.link` with reason `added_<method>_<client>`, and a notice is written. `POST
-   /api/auth/identities/cancel` drops it.
+   /api/auth/identities/cancel` drops it. A retry after this session's own confirmation
+   succeeded answers `already_linked`; an identity a sign-in created in the same moment for
+   another account, `identity_in_use`. Held ways past their 15 minutes are deleted whenever ways
+   are next read or held, so no address or name lingers.
 
 ### 4. Removing a way, ending sessions
 
 - `DELETE /api/auth/identities/{id}` (recent): never the account's last way (`409
-  last_identity`). Every session that way signed in ends, the caller's included when it did.
+  last_identity`). Every session that way signed in ends, the caller's included when it did; for
+  the Google way, so do sessions made before sessions recorded their way (all of them Google
+  ones). The web asks once more before removing, naming the way and who will be signed out.
   Audited `identity.unlink` (reason `removed`), with a notice. The identity at the provider stays;
   a later sign-in with it is unknown to Mothli.
 - `GET /api/auth/sessions` lists the account's live sessions: kind, a device label (`Web`,
@@ -83,8 +88,12 @@ checks.
 ### 5. Notices, kept until seen
 
 Each change of part 3 and 4 writes an `identity_notices` row (kind, provider, the kind of client
-it was made from). An account's unacknowledged notices are in `/api/auth/session` on every device
-until the reader acknowledges one (`POST /api/auth/notices/{id}/ack`), which hides it everywhere.
+it was made from, the session that made it, and the way of signing in it is about, if one). An
+account's unacknowledged notices are in `/api/auth/session` on every device until the reader
+acknowledges one (`POST /api/auth/notices/{id}/ack`), which hides it everywhere. Whoever made a
+change may not be the owner, so the session that made it, and any session made through the way it
+is about, neither see it nor may acknowledge it (`409 own_change`): the owner's other devices
+still do (migration 0049).
 Emailing them, and asking "was this you?" about an added way, are later steps (the columns
 `automatic` and `mailed_at` exist for them).
 
@@ -103,7 +112,12 @@ at all; nothing links by address yet (part 8). New accounts made while `AUTO_LIN
 
 `PUT /api/auth/identities/auto-link {"state": "on" | "off"}` records the reader's choice (audited
 `account.auto_link`, reason `on` or `off`), and is `404 auto_link_closed` where the setting does
-not apply. `/api/auth/session` says `{state, effective, offered, ask, notice}`; a later step acts
+not apply. Turning it on widens who may later reach the account, so it needs a recent sign-in
+(`reauth_required`); turning it off is an ordinary write.
+
+Until linking by address exists, `AUTO_LINK=on` is refused at startup: it would tell every reader
+that new ways now connect when nothing does, and spend the one notice they need when it is true.
+`preview` stays, for the preview accounts. `/api/auth/session` says `{state, effective, offered, ask, notice}`; a later step acts
 on `effective` alone.
 
 ### 7. Locks

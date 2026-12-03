@@ -5,6 +5,7 @@ import { randomUuid } from "./reader/uuid";
 import {
   acknowledgePosition,
   activeOfflineOwner,
+  announceNewSignInMethod,
   announcePendingDeletion,
   announceSignedOut,
   BOOK_GONE_EVENT,
@@ -313,6 +314,8 @@ export type WayOfSigningIn = {
   linked_via: "created" | "added" | "auto" | "confirmed_code";
   /** The way this session signed in with. */
   current: boolean;
+  /** ADR 0052: joined without the reader's word and not confirmed yet ("Yes, this was me"). */
+  new?: boolean;
 };
 /** Hosted (ADR 0051): a way of signing in this session proved, waiting for the reader's yes. */
 export type PendingWay = {
@@ -349,7 +352,13 @@ export type IdentityNotice = {
   client_kind: "web" | "ios" | "android" | null;
   automatic: boolean;
   at: string;
+  /** ADR 0052: the way of signing in it is about, and whether it is answered ("Yes, this was
+   * me" / "No, remove it") rather than acknowledged. */
+  identity_id?: string | null;
+  answer?: boolean;
 };
+/** What a session on probation is told where probation shuts the door (ADR 0052). */
+export const NEW_SIGN_IN_METHOD = "new_sign_in_method";
 /** What a change that needs a fresh sign-in answers when this session's is not. */
 export const REAUTH_REQUIRED = "reauth_required";
 
@@ -395,6 +404,11 @@ async function j<T>(res: Response): Promise<T> {
         // Hosted mode: the account waits to be erased. The app shows the choice to keep it.
         if (res.status === 403 && code === PENDING_DELETION && typeof structured.erase_after === "string")
           announcePendingDeletion(structured.erase_after);
+        // Hosted mode: this session's way of signing in is new and on probation (ADR 0052).
+        if (res.status === 403 && code === NEW_SIGN_IN_METHOD) {
+          const until = (detail as { until?: unknown }).until;
+          announceNewSignInMethod(typeof until === "string" ? until : null);
+        }
         // Hosted mode: Mothli needs the plan. Every panel shows its invitation (ADR 0045).
         if (res.status === 402 && code === MOTHLI_PLAN) noteMothliPlan((detail as { why?: unknown }).why);
         // Hosted mode: Mothli needs the reader's OK about AI companies first (ADR 0047). Every
@@ -1057,6 +1071,14 @@ export const api = {
       await purgeOfflineTenant();
     }
   },
+  /** ADR 0052: "Yes, this was me", from a device the reader already uses. */
+  confirmNewWay: (id: string) =>
+    fetch(`/api/auth/identities/${encodeURIComponent(id)}/confirm`, { method: "POST", headers: csrfHeaders() })
+      .then((r) => j<{ status: "confirmed" }>(r)),
+  /** ADR 0052: "This isn't my account", from the new way's own session; signs it out. */
+  notMine: (id: string) =>
+    fetch(`/api/auth/identities/${encodeURIComponent(id)}/not-mine`, { method: "POST", headers: csrfHeaders() })
+      .then((r) => j<{ status: "removed" }>(r)),
   acknowledgeNotice: (id: string) =>
     fetch(`/api/auth/notices/${encodeURIComponent(id)}/ack`, { method: "POST", headers: csrfHeaders() })
       .then((r) => j<void>(r)),

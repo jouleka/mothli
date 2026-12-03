@@ -228,8 +228,9 @@ async def login(request: Request, return_to: str | None = None,
             return (_ways_return("closed") if intent == "add_identity"
                     else _sign_in_again("method closed"))
         if intent == "add_identity":
+            # ADR 0052: a way of signing in on probation never adds another.
             if method is None or current.principal.erase_after is not None \
-                    or not settings.ways_open_for(owner_id):
+                    or current.principal.probation or not settings.ways_open_for(owner_id):
                 return _ways_return("failed", "not allowed")
             if not is_recent(request, current.principal):
                 return _ways_return("reauth")
@@ -386,7 +387,7 @@ async def _add_identity_return(request: Request, attempt, claims, now: datetime)
     account may add this way, and the identity is no account's yet."""
     current = await _browser_session(request)
     if current is None or current.principal.session_id != attempt.session_id \
-            or current.principal.erase_after is not None:
+            or current.principal.erase_after is not None or current.principal.probation:
         return _ways_return("failed", "session changed")
     if not is_recent(request, current.principal):
         return _ways_return("reauth")
@@ -544,11 +545,18 @@ async def session(request: Request):
     }
     if principal.erase_after is not None:
         payload["erase_after"] = principal.erase_after.astimezone(UTC).isoformat()
+    # ADR 0052: null for a settled session; for one made through a way joined automatically and
+    # on probation, its method and until when (null: until the reader answers from an older
+    # way). The app greys out what is shut.
+    until = principal.probation_until
+    payload["probation"] = None if not principal.probation else {
+        "method": principal.probation_method,
+        "until": None if until is None else until.astimezone(UTC).isoformat()}
     # ADR 0051: for an account with Ways to sign in only (none with the defaults), the ways open
     # to it, its unacknowledged notices and its setting for connecting new ways automatically.
     from app.hosted.auth.identities import session_extras
 
-    payload.update(await session_extras(request, principal.owner_id))
+    payload.update(await session_extras(request, principal))
     return JSONResponse(payload, headers=_NO_STORE)
 
 

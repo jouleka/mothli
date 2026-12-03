@@ -24,7 +24,7 @@ import io
 import json
 import logging
 import uuid
-from datetime import timedelta
+from datetime import UTC, timedelta
 from typing import Literal
 
 import psycopg
@@ -43,6 +43,7 @@ from app.hosted.auth.api import (
     write_allowed,
 )
 from app.hosted import consent
+from app.hosted.auth.probation import NEW_SIGN_IN_METHOD
 from app.hosted.companion import CompanionDatabaseBusy
 from app.hosted.limits import LimitExceededError
 from app.hosted.runtime import CacheNamespace, ResourceKind, TenantCacheKey, TenantResourceKey
@@ -280,6 +281,22 @@ APP_ONLY = "app_only"
 REAUTH_REQUIRED = "reauth_required"
 
 
+def probation_refusal(session: AuthenticatedSession) -> HTTPException:
+    """ADR 0052: what a session made through a new way of signing in is told where probation
+    shuts the door, with when it ends (null: when the reader answers from an older way)."""
+    until = session.principal.probation_until
+    return HTTPException(403, {"code": NEW_SIGN_IN_METHOD,
+                               "until": None if until is None else until.astimezone(UTC).isoformat()})
+
+
+def require_settled(session: AuthenticatedSession) -> None:
+    """Refuse a session on probation (ADR 0052). Every write dependency below calls it, so a
+    write is refused on probation unless its route takes ``_probation_open_writer_owner``; a
+    route that checks the session in its body calls it itself where the list says so."""
+    if session.principal.probation:
+        raise probation_refusal(session)
+
+
 async def _limited(request: Request, session: AuthenticatedSession) -> OwnerId:
     owner_id = OwnerId(session.principal.owner_id)
     try:
@@ -301,6 +318,7 @@ async def _cookie_csrf_owner(
         raise HTTPException(403, {"code": WEB_ONLY})
     if not csrf_valid(request, session):
         raise HTTPException(403, "CSRF validation failed")
+    require_settled(session)
     return await _limited(request, session)
 
 
@@ -310,7 +328,21 @@ async def _writer_owner(
     _guard: None = Depends(_owner_input_guard),
 ) -> OwnerId:
     """A write the browser and the apps may both make: the cookie with its CSRF token, or a
-    native bearer token (ADR 0047). Everything after is the same for both."""
+    native bearer token (ADR 0047). Everything after is the same for both. Refused on probation
+    (ADR 0052)."""
+    if not write_allowed(request, session):
+        raise HTTPException(403, "CSRF validation failed")
+    require_settled(session)
+    return await _limited(request, session)
+
+
+async def _probation_open_writer_owner(
+    request: Request,
+    session: AuthenticatedSession = Depends(_session),
+    _guard: None = Depends(_owner_input_guard),
+) -> OwnerId:
+    """As ``_writer_owner``, and open to a session on probation (ADR 0052): only the writes the
+    list opens, reading's own (the place, marks added, uploads, chat), use it."""
     if not write_allowed(request, session):
         raise HTTPException(403, "CSRF validation failed")
     return await _limited(request, session)
@@ -331,6 +363,7 @@ async def _recent_bearer_writer_owner(
         window = timedelta(seconds=request.app.state.settings.recent_auth_seconds)
         if at is None or _now(request) - at > window:
             raise HTTPException(403, {"code": REAUTH_REQUIRED})
+    require_settled(session)
     return await _limited(request, session)
 
 
@@ -346,6 +379,7 @@ async def _recent_writer_owner(
         raise HTTPException(403, "CSRF validation failed")
     if not is_recent(request, session.principal):
         raise HTTPException(403, {"code": REAUTH_REQUIRED})
+    require_settled(session)
     return await _limited(request, session)
 
 
@@ -360,6 +394,7 @@ async def _recent_bearer_owner(
         raise HTTPException(403, {"code": APP_ONLY})
     if not is_recent(request, session.principal):
         raise HTTPException(403, {"code": REAUTH_REQUIRED})
+    require_settled(session)
     return await _limited(request, session)
 
 
@@ -369,9 +404,11 @@ async def _bearer_owner(
     _guard: None = Depends(_owner_input_guard),
 ) -> OwnerId:
     """A route for the apps alone (store purchases): a native bearer token; the browser's cookie
-    is told ``app_only``. A reader waiting to be erased is refused by ``_session``."""
+    is told ``app_only``. A reader waiting to be erased is refused by ``_session``, and one on
+    probation here (store purchase management, ADR 0052)."""
     if session.via != "bearer":
         raise HTTPException(403, {"code": APP_ONLY})
+    require_settled(session)
     return await _limited(request, session)
 
 
@@ -433,7 +470,7 @@ async def upload_book(
     file: UploadFile,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_writer_owner),
+    owner_id: OwnerId = Depends(_probation_open_writer_owner),
 ):
     _private(response)
     form = await request.form()
@@ -838,7 +875,7 @@ async def create_highlight(
     body: HighlightIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_writer_owner),
+    owner_id: OwnerId = Depends(_probation_open_writer_owner),
 ):
     return await _create_reader_mark(
         kind="highlight", body=body, book_id=book_id, request=request,
@@ -852,7 +889,7 @@ async def create_annotation(
     body: AnnotationIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_writer_owner),
+    owner_id: OwnerId = Depends(_probation_open_writer_owner),
 ):
     return await _create_reader_mark(
         kind="annotation", body=body, book_id=book_id, request=request,
@@ -866,7 +903,7 @@ async def create_bookmark(
     body: BookmarkIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_writer_owner),
+    owner_id: OwnerId = Depends(_probation_open_writer_owner),
 ):
     return await _create_reader_mark(
         kind="bookmark", body=body, book_id=book_id, request=request,
@@ -1003,7 +1040,7 @@ async def put_reader_preferences(
     preferences: ReaderPreferencesIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_writer_owner),
+    owner_id: OwnerId = Depends(_probation_open_writer_owner),
 ):
     _private(response)
     key = _resource(owner_id, ResourceKind.BOOK, book_id)
@@ -1024,7 +1061,7 @@ async def update_position(
     update: PositionUpdateIn,
     request: Request,
     response: Response,
-    owner_id: OwnerId = Depends(_writer_owner),
+    owner_id: OwnerId = Depends(_probation_open_writer_owner),
 ):
     _private(response)
     key = _resource(owner_id, ResourceKind.BOOK, book_id)
@@ -1133,7 +1170,7 @@ async def get_ai_consent(request: Request, response: Response,
 
 @router.put("/consent/ai", responses={200: {"model": AIConsentOut}, 422: _AI_CONSENT_PUT_422})
 async def put_ai_consent(body: AIConsentIn, request: Request, response: Response,
-                         owner_id: OwnerId = Depends(_writer_owner),
+                         owner_id: OwnerId = Depends(_probation_open_writer_owner),
                          session: AuthenticatedSession = Depends(_session)):
     """Give, refuse or withdraw consent for the text and companies of ``version``. A yes is
     recorded only for the version asked about now (a yes to an older text would unlock nothing,
@@ -1144,6 +1181,9 @@ async def put_ai_consent(body: AIConsentIn, request: Request, response: Response
     twice is kept once. A "no" stops the reader's waiting and running background work at once
     (``ConsentStore.record``). The answer: the same as ``GET``."""
     _private(response)
+    # ADR 0052: a "yes" is never given by a way of signing in still on probation; a "no" may be.
+    if body.decision == consent.GRANTED:
+        require_settled(session)
     required = request.app.state.settings.ai_consent_version
     if body.version > required or (body.decision == consent.GRANTED and body.version != required):
         raise HTTPException(422, {"code": "ai_consent_version", "version": required})

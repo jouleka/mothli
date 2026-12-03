@@ -103,7 +103,8 @@ def test_0045_changes_only_the_catalogue_of_the_live_tables_and_keeps_every_sess
             "('sessions', 'oidc_login_attempts') ORDER BY 1").fetchall()
         kept = conn.execute("SELECT session_digest, csrf_digest, expires_at FROM sessions"
                             ).fetchall()
-    apply_migrations(database)
+    # (0051 later gives every session its way of signing in; this seed has none to give.)
+    _apply_before(database, NATIVE_SESSIONS + 1, monkeypatch)
     with psycopg.connect(database) as conn:
         # Same files on disk: PostgreSQL did not rewrite either table.
         assert conn.execute(

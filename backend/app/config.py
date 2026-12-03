@@ -158,6 +158,9 @@ class Settings(BaseSettings):
     # How an account that has not been asked behaves once AUTO_LINK is not off: ask (asked once,
     # off until the reader answers), on (on, with a one-time notice), or off (never asked).
     auto_link_existing: Literal["ask", "on", "off"] = "ask"
+    # ADR 0052: how long a way of signing in joined without the reader's own confirmation (by a
+    # later step's automatic link) stays on probation, unless confirmed from an older one.
+    auto_link_probation_days: int = Field(default=7, ge=1, le=90)
     oidc_signing_algorithms: str = "RS256"
     oidc_request_timeout_seconds: float = Field(default=10.0, gt=0, le=30)
     oidc_clock_skew_seconds: int = Field(default=60, ge=0, le=300)
@@ -645,6 +648,12 @@ class Settings(BaseSettings):
         except ValueError:
             raise ValueError("SIGN_IN_PREVIEW_OWNERS must be account ids separated by commas") \
                 from None
+        # ADR 0051: nothing links by address in this version, so AUTO_LINK=on would only tell
+        # every reader something untrue (and spend the one notice they need when it is true).
+        # The step that builds linking lifts this; `preview` stays for the preview accounts.
+        if self.auto_link == "on":
+            raise ValueError("AUTO_LINK=on needs linking by address, which this version does "
+                             "not have; use off or preview")
 
     def sign_in_preview_method_values(self) -> tuple[str, ...]:
         return tuple(_items(self.sign_in_preview_methods))

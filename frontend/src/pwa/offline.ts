@@ -34,6 +34,10 @@ export type OfflineSession = {
   sign_in_methods?: unknown;
   notices?: unknown;
   auto_link?: unknown;
+  /** Hosted (ADR 0052): null for a settled session; while this session's way of signing in
+   * was linked automatically and is on probation, its method and until when (null: until
+   * confirmed from a device the reader already uses). */
+  probation?: { method: string | null; until: string | null } | null;
 };
 
 /** Whether the app offers Mothli's chat: always in local mode (no session); in hosted mode
@@ -82,6 +86,15 @@ export const PENDING_DELETION_EVENT = "mothli:account-pending-deletion";
 
 export function announcePendingDeletion(eraseAfter: string): void {
   globalThis.dispatchEvent(new CustomEvent(PENDING_DELETION_EVENT, { detail: eraseAfter }));
+}
+
+/** Fired when the server refuses something because this session signed in through a new way
+ * of signing in still on probation (code `new_sign_in_method`, ADR 0052), with when it ends as
+ * `detail` (null: when the reader confirms it from a device they already use). */
+export const NEW_SIGN_IN_METHOD_EVENT = "mothli:new-sign-in-method";
+
+export function announceNewSignInMethod(until: string | null): void {
+  globalThis.dispatchEvent(new CustomEvent(NEW_SIGN_IN_METHOD_EVENT, { detail: until }));
 }
 
 let flushPromise: Promise<void> | null = null;

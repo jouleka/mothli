@@ -433,6 +433,20 @@
         "title": "CheckoutIn",
         "type": "object"
       },
+      "ConfirmedOut": {
+        "properties": {
+          "status": {
+            "const": "confirmed",
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status"
+        ],
+        "title": "ConfirmedOut",
+        "type": "object"
+      },
       "ConversationMessage": {
         "additionalProperties": false,
         "properties": {
@@ -596,6 +610,11 @@
             "title": "Linked Via",
             "type": "string"
           },
+          "new": {
+            "description": "Joined after the account was made and not confirmed yet (\"Yes, this was me\" from an older way).",
+            "title": "New",
+            "type": "boolean"
+          },
           "provider": {
             "description": "The provider part of the identity: google-oauth2, apple or email.",
             "title": "Provider",
@@ -609,7 +628,8 @@
           "linked_at",
           "last_login_at",
           "linked_via",
-          "current"
+          "current",
+          "new"
         ],
         "title": "IdentityOut",
         "type": "object"
@@ -637,6 +657,20 @@
           "email_hint"
         ],
         "title": "NewIdentityHint",
+        "type": "object"
+      },
+      "NotMineOut": {
+        "properties": {
+          "status": {
+            "const": "removed",
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status"
+        ],
+        "title": "NotMineOut",
         "type": "object"
       },
       "PendingOut": {
@@ -1538,6 +1572,92 @@
           }
         },
         "summary": "Remove Identity",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/auth/identities/{identity_id}/confirm": {
+      "post": {
+        "operationId": "confirm_new_identity_api_auth_identities__identity_id__confirm_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "identity_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Identity Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConfirmedOut"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Confirm New Identity",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/auth/identities/{identity_id}/not-mine": {
+      "post": {
+        "operationId": "not_mine_api_auth_identities__identity_id__not_mine_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "identity_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Identity Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NotMineOut"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Not Mine",
         "tags": [
           "hosted-library"
         ]

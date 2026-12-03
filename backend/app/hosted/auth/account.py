@@ -29,7 +29,12 @@ from app.hosted.auth.api import (
 )
 from app.hosted.companion import CompanionDatabaseBusy
 from app.hosted.limits import LimitExceededError
-from app.hosted.tenant.api import _limit_failure, _owner_input_guard, _recent_bearer_writer_owner
+from app.hosted.tenant.api import (
+    _limit_failure,
+    _owner_input_guard,
+    _recent_bearer_writer_owner,
+    require_settled,
+)
 from app.hosted.tenant.export import ExportGate, ExportRefused, make_copy, stream
 from app.hosted.tenant.models import OwnerId
 
@@ -50,6 +55,8 @@ async def export_account(request: Request, _guard: None = Depends(_owner_input_g
     authenticated = await authenticated_session(request)
     if authenticated is None:
         raise HTTPException(401, "Authentication required")
+    # ADR 0052: a way of signing in on probation takes no copy of everything.
+    require_settled(authenticated)
     principal = authenticated.principal
     owner_id = OwnerId(principal.owner_id)
     tenant = request.app.state.tenant_repository
@@ -150,6 +157,8 @@ async def keep_account(request: Request, _guard: None = Depends(_owner_input_gua
         raise HTTPException(401, "Authentication required")
     if not write_allowed(request, authenticated):
         raise HTTPException(403, "CSRF validation failed")
+    # ADR 0052: a way of signing in on probation never undoes the owner's request to delete.
+    require_settled(authenticated)
     if authenticated.principal.erase_after is not None:
         restored = await request.app.state.auth_repository.restore_account(
             owner_id=authenticated.principal.owner_id

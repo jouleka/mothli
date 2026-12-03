@@ -55,3 +55,8 @@ class Principal:
     client_kind: str = "web"
     identity_id: uuid.UUID | None = None
     authenticated_at: datetime | None = None
+    # ADR 0052: whether the way of signing in behind this session is on probation, and until
+    # when (None while on probation: until the reader answers from an older way).
+    probation: bool = False
+    probation_until: datetime | None = None
+    probation_method: str | None = None

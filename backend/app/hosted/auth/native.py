@@ -281,6 +281,7 @@ async def _adding_refused(request: Request, platform: str) -> JSONResponse | uui
 
     from app.hosted.auth.api import is_recent, pending_deletion_detail
     from app.hosted.auth.identities import ways_refusal
+    from app.hosted.tenant.api import probation_refusal
 
     try:
         current = await authenticated_session(request)
@@ -295,6 +296,10 @@ async def _adding_refused(request: Request, platform: str) -> JSONResponse | uui
     if current.principal.erase_after is not None:
         return JSONResponse({"detail": pending_deletion_detail(current.principal.erase_after)},
                             status_code=403, headers=_NO_STORE)
+    if current.principal.probation:
+        # ADR 0052: a way of signing in on probation never adds another.
+        refusal = probation_refusal(current)
+        return JSONResponse({"detail": refusal.detail}, status_code=403, headers=_NO_STORE)
     if (closed := ways_refusal(request, current.principal.owner_id)) is not None:
         return closed
     if not is_recent(request, current.principal):

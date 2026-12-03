@@ -43,6 +43,7 @@ from app.hosted.auth.api import (
     AuthenticatedSession,
     _clear_cookie,
     _now,
+    is_recent,
 )
 from app.hosted.auth.oidc import OIDCError
 from app.hosted.auth.tokens import digest_token, new_token
@@ -53,7 +54,9 @@ from app.hosted.auth.ways import (
     auto_link_view,
 )
 from app.hosted.tenant.api import (
+    REAUTH_REQUIRED,
     _owner,
+    _probation_open_writer_owner,
     _recent_bearer_owner,
     _recent_writer_owner,
     _session,
@@ -114,6 +117,9 @@ def _identity_view(identity: dict, current: uuid.UUID | None) -> dict:
         "last_login_at": _at(identity["last_login_at"]),
         "linked_via": identity["linked_via"],
         "current": identity["id"] == current,
+        # ADR 0052: joined after the account was made and not confirmed yet: "Yes, this was me"
+        # or "No, remove it" from an older way; meanwhile no older way can be removed.
+        "new": identity["linked_via"] != "created" and identity["confirmed_at"] is None,
     }
 
 
@@ -134,13 +140,20 @@ def notice_view(notice: dict) -> dict:
         "client_kind": notice["client_kind"],
         "automatic": notice["automatic"],
         "at": _at(notice["created_at"]),
+        # ADR 0052: the way of signing in it is about, and whether it asks "Yes, this was me" /
+        # "No, remove it" (a way still new) rather than being acknowledged.
+        "identity_id": None if notice["identity_id"] is None else str(notice["identity_id"]),
+        "answer": notice["answer"],
     }
 
 
-async def session_extras(request: Request, owner_id: uuid.UUID) -> dict:
+async def session_extras(request: Request, principal) -> dict:
     """What ``/api/auth/session`` adds for an account with Ways to sign in (ADR 0051), and
-    nothing for any other: the ways of signing in open to it, its unacknowledged notices, and
-    its setting for connecting new ways automatically."""
+    nothing for any other: the ways of signing in open to it, its unacknowledged notices (not
+    those this session made, nor those about the way it signed in with, and none for a session
+    on probation: they are for the reader's other devices, ADR 0052), and its setting for
+    connecting new ways automatically."""
+    owner_id = principal.owner_id
     settings = request.app.state.settings
     if not settings.ways_open_for(owner_id):
         return {}
@@ -148,8 +161,10 @@ async def session_extras(request: Request, owner_id: uuid.UUID) -> dict:
     state, answered_at = await repository.auto_link(owner_id=owner_id)
     return {
         "sign_in_methods": list(settings.sign_in_methods_for(owner_id)),
-        "notices": [notice_view(notice)
-                    for notice in await repository.notices(owner_id=owner_id)],
+        "notices": [] if principal.probation else [
+            notice_view(notice) for notice in await repository.notices(
+                owner_id=owner_id, session_id=principal.session_id,
+                identity_id=principal.identity_id)],
         "auto_link": auto_link_view(settings, owner_id, state, answered_at),
     }
 
@@ -173,6 +188,16 @@ class IdentityOut(BaseModel):
     last_login_at: datetime | None
     linked_via: Literal["created", "added", "auto", "confirmed_code"]
     current: bool = Field(description="The identity this session signed in with.")
+    new: bool = Field(description="Joined after the account was made and not confirmed yet "
+                                  "(\"Yes, this was me\" from an older way).")
+
+
+class ConfirmedOut(BaseModel):
+    status: Literal["confirmed"]
+
+
+class NotMineOut(BaseModel):
+    status: Literal["removed"]
 
 
 class AccountHint(BaseModel):
@@ -248,7 +273,7 @@ async def list_identities(request: Request, account: OwnerId = Depends(_owner),
     owner = account.value
     if (closed := ways_refusal(request, owner)) is not None:
         return closed
-    identities = await _repository(request).list_identities(owner_id=owner)
+    identities = await _repository(request).list_identities(owner_id=owner, now=_now(request))
     return _json([_identity_view(identity, session.principal.identity_id)
                   for identity in identities])
 
@@ -356,11 +381,16 @@ async def cancel_identity(request: Request, account: OwnerId = Depends(_writer_o
 
 @router.put("/identities/auto-link", response_model=AutoLinkOut)
 async def set_auto_link(body: AutoLinkIn, request: Request,
-                        account: OwnerId = Depends(_writer_owner)):
+                        account: OwnerId = Depends(_writer_owner),
+                        session: AuthenticatedSession = Depends(_session)):
     """The reader's answer to "Connect new ways to sign in automatically?": "Turn on" is
     ``on``, "Not now" is ``off``; the same setting in Ways to sign in. ``404
-    auto_link_closed`` where connecting automatically does not apply to this account."""
+    auto_link_closed`` where connecting automatically does not apply to this account. Turning
+    it on widens who may later reach the account, so it needs a recent sign-in
+    (``reauth_required``); turning it off is an ordinary write."""
     owner = account.value
+    if body.state == "on" and not is_recent(request, session.principal):
+        return _code(403, REAUTH_REQUIRED)
     if (closed := ways_refusal(request, owner)) is not None:
         return closed
     settings = request.app.state.settings
@@ -388,18 +418,24 @@ async def auto_link_seen(request: Request, account: OwnerId = Depends(_writer_ow
 
 @router.delete("/identities/{identity_id}", response_model=RemovedOut)
 async def remove_identity(identity_id: uuid.UUID, request: Request,
-                          account: OwnerId = Depends(_recent_writer_owner),
+                          account: OwnerId = Depends(_writer_owner),
                           session: AuthenticatedSession = Depends(_session)):
-    """Remove a way of signing in (recent authentication): never the last (409
-    ``last_identity``). Every session it signed in ends, this one included when it did."""
+    """Remove a way of signing in: never the last (409 ``last_identity``), never an older one
+    while a newer one is unconfirmed (409 ``confirm_newer_first``). A confirmed way needs a
+    recent sign-in (``reauth_required``); an unconfirmed one ("No, remove it") does not, since
+    removing it only takes access away (ADR 0052). Every session it signed in ends, this one
+    included when it did."""
     owner = account.value
     if (closed := ways_refusal(request, owner)) is not None:
         return closed
     outcome = await _repository(request).remove_identity(
-        owner_id=owner, identity_id=identity_id, client_kind=session.principal.client_kind,
-        now=_now(request))
-    if outcome == "last_identity":
-        return _code(409, "last_identity")
+        owner_id=owner, identity_id=identity_id, session_id=session.principal.session_id,
+        client_kind=session.principal.client_kind, now=_now(request),
+        recent=is_recent(request, session.principal))
+    if outcome == REAUTH_REQUIRED:
+        return _code(403, REAUTH_REQUIRED)
+    if outcome in ("last_identity", "confirm_newer_first"):
+        return _code(409, outcome)
     if outcome != "removed":
         return _code(404, "unknown_identity")
     ended = session.principal.identity_id == identity_id
@@ -462,7 +498,8 @@ async def sign_out_everywhere(request: Request, account: OwnerId = Depends(_writ
     if (closed := ways_refusal(request, owner)) is not None:
         return closed
     ended = await _repository(request).sign_out_everywhere(
-        owner_id=owner, client_kind=session.principal.client_kind, now=_now(request))
+        owner_id=owner, client_kind=session.principal.client_kind, now=_now(request),
+        session_id=session.principal.session_id)
     response = _json({"ended": ended})
     _signed_out(response, session)
     return response
@@ -473,12 +510,69 @@ async def sign_out_everywhere(request: Request, account: OwnerId = Depends(_writ
 
 @router.post("/notices/{notice_id}/ack", status_code=204)
 async def acknowledge_notice(notice_id: uuid.UUID, request: Request,
-                             account: OwnerId = Depends(_writer_owner)):
-    """The reader has seen a notice: it is no longer shown on any device."""
+                             account: OwnerId = Depends(_writer_owner),
+                             session: AuthenticatedSession = Depends(_session)):
+    """The reader has seen a notice: it is no longer shown on any device. Never from the
+    session that made the change, nor from one made through the way it is about (``409
+    own_change``): whoever made a change may not be the owner, and the owner's other devices
+    must still see it. A notice about a way of signing in not yet confirmed is answered instead
+    (``409 answer_required``, ADR 0052)."""
     owner = account.value
     if (closed := ways_refusal(request, owner)) is not None:
         return closed
-    if not await _repository(request).acknowledge_notice(owner_id=owner, notice_id=notice_id,
-                                                         now=_now(request)):
+    outcome = await _repository(request).acknowledge_notice(
+        owner_id=owner, notice_id=notice_id, session_id=session.principal.session_id,
+        identity_id=session.principal.identity_id, now=_now(request))
+    if outcome in ("own_change", "answer_required"):
+        return _code(409, outcome)
+    if outcome != "acknowledged":
         return _code(404, "unknown_notice")
     return Response(status_code=204, headers=_NO_STORE)
+
+
+# ---- answering a new way of signing in (ADR 0052) -------------------------------------------
+
+
+@router.post("/identities/{identity_id}/confirm", response_model=ConfirmedOut)
+async def confirm_new_identity(identity_id: uuid.UUID, request: Request,
+                               account: OwnerId = Depends(_recent_writer_owner),
+                               session: AuthenticatedSession = Depends(_session)):
+    """"Yes, this was me" for a way not yet confirmed (ADR 0052): from a recent session (it
+    widens access: the way stays, and older ways may be removed again) of an older, confirmed
+    way, not on probation, that did not make the change. Its sessions leave probation and its
+    notices are answered on every device. ``409``: ``not_new`` (nothing to confirm);
+    ``confirm_elsewhere`` (this session made the change, or its way is not older: the reader
+    signs in again the way they used before, then answers here). Not behind ``ways_closed``: a
+    new way is answered whatever the settings say now."""
+    owner = account.value
+    outcome = await _repository(request).confirm_identity(
+        owner_id=owner, identity_id=identity_id, session_id=session.principal.session_id,
+        by_identity=session.principal.identity_id, now=_now(request))
+    if outcome == "confirmed":
+        return _json({"status": "confirmed"})
+    if outcome == "unknown":
+        return _code(404, "unknown_identity")
+    if outcome in ("own_change", "not_older", "own_identity"):
+        return _code(409, "confirm_elsewhere")
+    return _code(409, outcome)
+
+
+@router.post("/identities/{identity_id}/not-mine", response_model=NotMineOut)
+async def not_mine(identity_id: uuid.UUID, request: Request,
+                   account: OwnerId = Depends(_probation_open_writer_owner),
+                   session: AuthenticatedSession = Depends(_session)):
+    """"This isn't my account": from the new way's own session (open on probation), within 15
+    minutes of its joining. The way leaves the account and every session it made ends, this one
+    included; the account's owner is told on every device. ``409 not_own_identity`` from any
+    other session; ``409 not_new``, ``409 too_late``."""
+    owner = account.value
+    if session.principal.identity_id != identity_id:
+        return _code(409, "not_own_identity")
+    outcome = await _repository(request).not_mine(
+        owner_id=owner, identity_id=identity_id, session_id=session.principal.session_id,
+        client_kind=session.principal.client_kind, now=_now(request))
+    if outcome != "removed":
+        return _code(404 if outcome == "unknown" else 409, outcome)
+    response = _json({"status": "removed"})
+    _signed_out(response, session)
+    return response

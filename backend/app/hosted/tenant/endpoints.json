@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "required_surface_classes": [
     "list",
     "get",
@@ -557,6 +557,22 @@
       "access": "notices-ack",
       "repository_method": "PostgresAuthRepository.acknowledge_notice",
       "cross_tenant_test": "test_one_reader_never_sees_or_changes_anothers_ways_to_sign_in"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/identities/{identity_id}/confirm",
+      "surface": "mutate",
+      "access": "ways-confirm-new",
+      "repository_method": "PostgresAuthRepository.confirm_identity",
+      "cross_tenant_test": "test_one_reader_never_answers_anothers_new_way_of_signing_in"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/identities/{identity_id}/not-mine",
+      "surface": "delete",
+      "access": "ways-not-mine",
+      "repository_method": "PostgresAuthRepository.not_mine",
+      "cross_tenant_test": "test_one_reader_never_answers_anothers_new_way_of_signing_in"
     }
   ],
   "background": [

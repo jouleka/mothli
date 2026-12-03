@@ -91,10 +91,13 @@ export function forgetWaysMarker(): void {
 }
 
 /** What each marker other than "confirm" and "open" says. */
+/** The markers are plain addresses anyone could link to, so none of these lines asks the reader
+ * to do anything that matters: why a way was not added is said only in neutral words. */
+const NOT_ADDED = "That way of signing in couldn’t be added here.";
 export const MARKER_LINES: Partial<Record<WaysMarker, string>> = {
   already: "That way of signing in is already one of yours here.",
-  "in-use": "That one already signs in to another Mothli account. Accounts are never joined: to use it here, delete that other account first.",
-  limit: "This account has five ways to sign in, the most it can have. Remove one first.",
+  "in-use": NOT_ADDED,
+  limit: NOT_ADDED,
   closed: "This way of signing in isn’t available yet.",
   reauth: "For your safety, sign in again first. Then add it.",
   failed: "I couldn’t add that just now. Try again in a moment.",
