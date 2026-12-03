@@ -68,6 +68,8 @@ part in no match.
 - The local part lowercased if it is ASCII; otherwise no form.
 - Nothing else is folded: dots and `+tags` are kept, `googlemail.com` is not `gmail.com`, and a
   trailing dot gives another string.
+- Quoted local parts, comments and domain literals (any of `"()[]\,;:<>`) have no form: each
+  would be a second form of one mailbox.
 
 Worth: `strong` when the person signing in can read that mailbox now, as far as Mothli can tell;
 `weak` when the address was verified once but may have changed hands; `none` otherwise.
@@ -110,7 +112,8 @@ requiring one is a later step's.
 
 Linking a new way of signing in to an existing account by a proven address, the reader's setting
 for it, a probation for newly linked ways, adding and removing ways of signing in, and notices of
-each, each with its own record. They will read what part 3 records.
+each, each with its own record. They will read what part 3 records. (Adding and removing, the
+setting and the notices: ADR 0051.)
 
 ## Amendments
 

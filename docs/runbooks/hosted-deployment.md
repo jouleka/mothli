@@ -868,6 +868,43 @@ To go back to code from before migration 0047, run `backend/scripts/rollback_004
 as the 0045 script above shows, before the 0046 and 0045 scripts if going back further (newest
 first). Only the recorded addresses' worth is lost; it is recorded again at the next sign-in.
 
+## 4g. Ways to sign in, managed by the reader (ADR 0051)
+
+With the defaults nothing here exists for anyone. An account has "Ways to sign in" (in its account
+sheet, and in the apps) once a way besides Google is open to it, or `AUTO_LINK` applies to it: it
+lists the ways the account signs in with, adds one (a fresh sign-in with it, then a plain
+confirmation), removes one (never the last; its sessions end), shows where the account is signed
+in, and signs out everywhere. Each change is shown on every device until the reader says they
+have seen it.
+
+**Trying a new way on the live service with your own account first.** Enable its connection at the
+provider, then in `deploy/app.env`:
+
+```
+SIGN_IN_PREVIEW_OWNERS=<your account id>
+SIGN_IN_PREVIEW_METHODS=apple
+```
+
+and restart the web. Your account id is `user.id` in `/api/auth/session` when you are signed in.
+Then add Apple from Ways to sign in. Everyone else still has Google only: an Apple sign-in that is
+not already yours is refused ("method closed"). Remove both settings to end the preview; ways you
+added stay.
+
+**Connecting new ways automatically.** `AUTO_LINK` (`off`, `preview`, `on`) and
+`AUTO_LINK_EXISTING` (`ask`, `on`, `off`) only decide what the account's setting says and whether
+readers are asked about it; nothing connects anything by address until a later step is built.
+
+**The sign-in role** needs `DELETE` on `external_identities` and `SELECT, INSERT, UPDATE` on
+`identity_notices`; the one-shot migrate service grants them on deploy, and the web refuses to
+start without them.
+
+**Ending one way's sessions for everyone** (for example after closing it): the SQL in 4f.
+
+To go back to code from before migration 0048, run `backend/scripts/rollback_0048_ways_to_sign_in.sql`
+as the 0045 script above shows, before the 0047 script if going back further (newest first). Ways
+already added stay, as ordinary identities; how each joined, the accounts' answers and the notices'
+acknowledgements are lost.
+
 ## 5. Restoring
 
 ### 5.1 Test a backup (once a month, on the live server)
