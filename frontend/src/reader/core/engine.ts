@@ -33,7 +33,7 @@ import { applyRelocation, type PageAnchors } from "./applyRelocation";
 import type { ResumeTarget } from "./placing";
 import { admitInto, pageReport, sharedPageAtom, type GuardState } from "./relocation";
 import { watchSelection, type SelectionReading } from "./selectionWatch";
-import { sectionIsRtl, snapBackOnTouchCancel, type SnapRenderer } from "./touchCancel";
+import { sectionIsRtl, touchGestures, type SnapRenderer } from "./touchCancel";
 
 export type FoliateView = HTMLElement & {
   open: (book: unknown) => Promise<void>;
@@ -307,7 +307,8 @@ export class ReaderEngine {
     // A swipe the system takes over snaps back to its page (touchCancel.ts): on every section and,
     // once the book is open, on the paginator itself.
     let shownDoc: Document | null = null;
-    const watchTouches = snapBackOnTouchCancel(() => view.renderer as unknown as SnapRenderer, () => sectionIsRtl(shownDoc));
+    const gestures = touchGestures(() => view.renderer as unknown as SnapRenderer, () => sectionIsRtl(shownDoc));
+    const watchTouches = gestures.watch;
     view.addEventListener("load", (event) => {
       const { doc, index } = (
         event as CustomEvent<{ doc: Document; index: number }>
@@ -377,7 +378,7 @@ export class ReaderEngine {
     const deliver = "relocate" in reporting
       ? (relocation: Relocation, anchors: PageAnchors | null) => reporting.relocate(relocation, anchors)
       : (relocation: Relocation, anchors: PageAnchors | null) => applyRelocation(relocation, anchors, {
-          reporting, ui, store: this.store, paused: () => state.paused, displayed,
+          reporting, ui, store: this.store, paused: () => state.paused, epoch: () => state.epoch, displayed,
         });
     view.addEventListener("relocate", (e) => {
       if (dead()) return;
@@ -467,6 +468,7 @@ export class ReaderEngine {
     if (dead()) return false;
     opened.disposeMotion = bindReaderMotion(view.renderer);
     watchTouches(view.renderer);
+    gestures.guard(); // a tap does not snap, nor any touch while a turn is under way (touchCancel.ts)
     onStage("marks");
     for (const mark of state.marks) {
       if (mark.kind === "highlight")

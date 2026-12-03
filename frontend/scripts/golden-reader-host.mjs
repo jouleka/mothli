@@ -9,6 +9,15 @@
 // scripts; --ungated restores the old wall-clock turns and race and --section-delay slows the host
 // path's book reads, both to reproduce the race the gated runner removes.
 //
+// --touch-lab drives the host page alone at two phones' screens with touch input (iPhone 17 Pro
+// 402x874 at 3x; an Android 1080x2400 at 420 dpi), the app's tap zones standing in for native, and
+// logs every relocation: taps to a section's end and across it by default. Its environment
+// variables pick another experiment: TOUCH_LAB_MID (a turn and a touch's snap in either order),
+// TOUCH_LAB_LOCK=<ms> (a crossing turn, a slow section load and a snap <ms> later; with
+// TOUCH_LAB_RAW=1 foliate's own snap, past the engine's guard), TOUCH_LAB_NAMES (taps on names at
+// their left, middle and right), TOUCH_LAB_RESTORE (what a reopened book announces and sends).
+// --runner-only rebuilds the runner alone (the host page and the web harness as last built).
+//
 // 1. builds a test build of the host page (scripts/build-reader-host.mjs --check-outgoing, into
 //    build/golden-reader-host);
 // 2. builds the web harness (golden/reader-host/web-harness: the real ReaderPage) into
@@ -38,13 +47,15 @@ if (!playwright || !existsSync(playwright)) {
 // A test build of the host page (it checks what it sends: --check-outgoing), in a directory of its
 // own so build/reader-host keeps the shippable build and its manifest.
 const hostOut = join(frontend, "build/golden-reader-host");
-if (!args.includes("--no-build"))
+// --runner-only: rebuild the runner alone (the host page and the web harness as last built).
+const buildPages = !args.includes("--no-build") && !args.includes("--runner-only");
+if (buildPages)
   execFileSync(process.execPath, [join(frontend, "scripts/build-reader-host.mjs"), "--out", hostOut, "--quiet", "--check-outgoing"], { stdio: "inherit" });
 
 const harnessRoot = join(frontend, "golden/reader-host/web-harness");
 const harnessOut = join(frontend, "build/golden-web-harness");
 const realAsk = join(frontend, "src/reader/AskTheBook");
-if (!args.includes("--no-build")) await build({
+if (buildPages) await build({
   root: harnessRoot,
   configFile: false,
   publicDir: false,
@@ -105,5 +116,6 @@ process.env.GOLDEN_OPTIONS = JSON.stringify({
   update: args.includes("--update"),
   engines: value("--engines", "chromium,webkit").split(","),
   only: value("--only", undefined),
+  touchLab: args.includes("--touch-lab"),
 });
 await import(pathToFileURL(join(runnerOut, "run.mjs")).href);

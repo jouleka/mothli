@@ -23,11 +23,57 @@ export type Step =
   | { close: true }
   /** Hold the next `PUT position` (the race's gate): armed before the turn whose position the
    * barrier will flush, so it is held whether the debounce or the barrier sends it. */
-  | { holdPosition: true };
+  | { holdPosition: true }
+  /** A finger's tap on the middle of the page that turns nothing: touch events in the book. */
+  | { touch: true }
+  /** A tap whose finger moves the page a few pixels (4 px, within the tap's slop), as a finger on a
+   * phone usually does: foliate's snap then runs and announces the page on screen again, which
+   * must send nothing. Chromium only: the page is moved through the paginator's public scrollBy
+   * between the DevTools touch events; Playwright's WebKit has only an atomic tap. */
+  | { jitterTouch: true }
+  /** A page turn the app makes for a tap: the turn starts (native answers the page's `tap` within a
+   * frame) and the tap's touch ends on the page at once, so foliate's touch-end snap lands while
+   * the turn is under way. On the web, the turn and a finger on the page at the same moment. */
+  | { turnWithTouch: "next" | "prev"; times?: number; gap: number };
 
-export type Script = { name: string; bookmark: number; steps: Step[] };
+/** A phone's screen, for scripts that touch the page: both paths lay the book out at this size,
+ * with touch input. Its pages are a fractional number of pixels wide, as on the phones. */
+export type Frame = { width: number; height: number; scale: number };
+export const PHONE: Frame = { width: 402, height: 874, scale: 3 }; // iPhone 17 Pro
+
+export type Script = {
+  name: string; bookmark: number; steps: Step[]; frame?: Frame;
+  /** In this engine only, the opening page's first `PUT position` and first `PUT read-frontier`
+   * (sent before that page is left, the first `PUT read-page`) are compared between the paths
+   * without their CFI (and the position's offset, computed from the
+   * same layout). At a phone's frame WebKit's web path lays the opening page out provisionally
+   * first, and either report can carry that layout's range: the read frontier keeps the furthest
+   * anchor it was offered, the position the last one before its debounce. Every other request,
+   * those two reports' other fields, and each path against its golden stay byte for byte. */
+  openingLayout?: "webkit";
+};
 
 export const SCRIPTS: Script[] = [
+  {
+    // The phones' first full run: every tap on the page re-announced the page on screen (its place
+    // and read frontier sent again, the page reported read and then skimmed), and a tap the app
+    // turned the page for could leave the page where it was. Read the opening page, tap it, turn,
+    // then turn three times as the app does for taps.
+    name: "touch-tap-and-turn",
+    bookmark: 5,
+    frame: PHONE,
+    openingLayout: "webkit",
+    steps: [
+      { open: true, settle: 3000 },
+      { wait: 12_000 }, // long enough to count as read
+      { touch: true },
+      { wait: 300 },
+      { jitterTouch: true },
+      { turn: "next", gap: 1500 },
+      { turnWithTouch: "next", times: 3, gap: 1500 },
+      { close: true },
+    ],
+  },
   {
     // Review M1: the reader turns past a chapter's last page, the next chapter loads slowly, and the
     // book is closed while foliate still shows its blank page. The last place saved must be the

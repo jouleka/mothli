@@ -109,7 +109,7 @@ export class BridgedPage implements ReaderPagePort {
   ): Promise<boolean> {
     this.current = {
       opened: opened as BridgedOpened, file, reporting, preferences, onStage, sent: false, closed: false,
-      effects: { reporting, ui: this.ui, store: this.store, paused: () => this.state.paused, displayed: { cfi: null } },
+      effects: { reporting, ui: this.ui, store: this.store, paused: () => this.state.paused, epoch: () => this.state.epoch, displayed: { cfi: null } },
     };
     return Promise.resolve(!reporting.isDead());
   }
@@ -124,6 +124,9 @@ export class BridgedPage implements ReaderPagePort {
     if (!book) throw new Error("The book file is not one the page can read.");
     const { manifest } = current.reporting;
     current.sent = true;
+    // Every page the book is opened in (a restore into a new page included) reports its place
+    // afresh: its first relocation is never taken for a repeat of the last page's.
+    current.effects.displayed = { cfi: null };
     const reply = await this.client.command("open", {
       book,
       manifest: { mode: manifest.mode, atoms: manifest.atoms },

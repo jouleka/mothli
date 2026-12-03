@@ -1,0 +1,55 @@
+{
+ "engine": "webkit",
+ "version": "27.2",
+ "frame": {
+  "width": 384,
+  "height": 832
+ },
+ "fixture": {
+  "name": "pride-and-prejudice",
+  "sha256": "bc41e616c102d33c4c37b91baaa0c87af9c73838f32d4c75c600939b1c7ea587",
+  "atoms": 61
+ },
+ "script": "touch-tap-and-turn",
+ "sourceTree": "64ff718445856a04767ca6bfaeb31fcb46d402c5",
+ "requests": [
+  "GET /api/books/golden-book/read-map",
+  "GET /api/books/golden-book/manifest",
+  "GET /api/books",
+  "GET /api/books/golden-book/position",
+  "GET /api/books/golden-book/preferences",
+  "GET /api/books/golden-book/marks",
+  "GET /api/books/golden-book/read-offer",
+  "GET /api/books/golden-book/read-frontier",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:306)\",\"offset\":29344,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":1,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":1}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"VI\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:306)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"VI\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:306)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"of everybody, hardly excepting even her sister, and could not like them; though their kindness to Jane, such as it was, had a value as arising in all probability from the influence of their brother’s admiration. It was generally evident whenever they met, that he\",\"prefix\":\"of everybody, hardly excepting even her sister, and could not like them; though their kindness to Jane, such as it was, had a value as arising\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:306)\",\"position_epoch\":0}}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/4/5:306,/6/1:287)\",\"offset\":30062,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":2,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":2}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"of everybody, hardly excepting even her sister, and could not like them; though their kindness to Jane, such as it was, had a value as arising in all probability from the influence of their brother’s admiration. It was generally evident whenever they met, that he\",\"prefix\":\"of everybody, hardly excepting even her sister, and could not like them; though their kindness to Jane, such as it was, had a value as arising\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/4/5:306,/6/1:287)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"of everybody, hardly excepting even her sister, and could not like them; though their kindness to Jane, such as it was, had a value as arising in all probability from the influence of their brother’s admiration. It was generally evident whenever they met, that he\",\"prefix\":\"of everybody, hardly excepting even her sister, and could not like them; though their kindness to Jane, such as it was, had a value as arising\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/4/5:306,/6/1:287)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"o very guarded. If a woman conceals her affection with the same skill from the object of it, she may lose the opportunity of fixing him; and it will then be but poor consolation to believe the world equally in the dark. There is so much of gratitude or vanity in almost every attachment,\",\"prefix\":\"o very guarded. If a woman conceals her affection with the same skill from the object of it, she may lose the opportunity of fixing him; and it\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/4/5:306,/6/1:287)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/6/1:287,/12/1:96)\",\"offset\":30781,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":3,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":3}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"o very guarded. If a woman conceals her affection with the same skill from the object of it, she may lose the opportunity of fixing him; and it will then be but poor consolation to believe the world equally in the dark. There is so much of gratitude or vanity in almost every attachment,\",\"prefix\":\"o very guarded. If a woman conceals her affection with the same skill from the object of it, she may lose the opportunity of fixing him; and it\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/6/1:287,/12/1:96)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"o very guarded. If a woman conceals her affection with the same skill from the object of it, she may lose the opportunity of fixing him; and it will then be but poor consolation to believe the world equally in the dark. There is so much of gratitude or vanity in almost every attachment,\",\"prefix\":\"o very guarded. If a woman conceals her affection with the same skill from the object of it, she may lose the opportunity of fixing him; and it\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/6/1:287,/12/1:96)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"“But if a woman is partial to a man, and does not endeavour to conceal it, he must find it out.”\",\"prefix\":\"“But if a woman is partial to a man, and does not endeavour to conceal it, he must find it out.”\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/6/1:287,/12/1:96)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/14,/16/1:451)\",\"offset\":31500,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":4,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":4}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"“Perhaps he must, if he sees enough of her. But though Bingley and Jane meet tolerably often, it is never for many hours together; and as they a\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/14,/16/1:451)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"“Perhaps he must, if he sees enough of her. But though Bingley and Jane meet tolerably often, it is never for many hours together; and as they a\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/14,/16/1:451)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"of the degree of her own regard, nor of its reasonableness. She has known him only a fortnight. She danced four dances with him at Meryton; she saw him one morning at his own house, and has since dined in company with him four times. This is not quite enough to make her understand his ch\",\"prefix\":\"of the degree of her own regard, nor of its reasonableness. She has known him only a fortnight. She danced four dances with him at Meryton; she\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/14,/16/1:451)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/16/1:451,/22/1:315)\",\"offset\":32218,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":5,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":5}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"of the degree of her own regard, nor of its reasonableness. She has known him only a fortnight. She danced four dances with him at Meryton; she saw him one morning at his own house, and has since dined in company with him four times. This is not quite enough to make her understand his ch\",\"prefix\":\"of the degree of her own regard, nor of its reasonableness. She has known him only a fortnight. She danced four dances with him at Meryton; she\",\"cfi\":\"epubcfi(/6/16!/4/2[chapter-6],/16/1:451,/22/1:315)\",\"position_epoch\":0}"
+ ],
+ "events": [
+  "hello",
+  "log {\"level\":\"info\",\"message\":\"native handler on the page's window: mothli deleted, webkit absent\"}",
+  "opened sections=65 chapters=61",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:272) atom=5 report=29344 page=100w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:272) atom=5 report=29344 page=100w",
+  "ready",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:272) atom=5 report=29344 page=100w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:306) atom=5 report=29344 page=108w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:306) atom=5 report=29344 page=108w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/2,/4/5:306) atom=5 report=29344 page=108w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/4/5:306,/6/1:287) atom=5 report=30062 page=167w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/6/1:287,/12/1:96) atom=5 report=30781 page=167w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/14,/16/1:451) atom=5 report=31500 page=169w",
+  "relocate epubcfi(/6/16!/4/2[chapter-6],/16/1:451,/22/1:315) atom=5 report=32218 page=163w"
+ ]
+}

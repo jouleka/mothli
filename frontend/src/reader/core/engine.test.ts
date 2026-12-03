@@ -17,7 +17,22 @@ const sectionOf = (cfi: string) => Number(/^epubcfi\(\/6\/(\d+)/.exec(cfi)![1]) 
 let calls: string[];
 let goToFails: boolean;
 class FakeView extends HTMLElement {
-  renderer = Object.assign(document.createElement("div"), { page: 1, pages: 5, setStyles: () => {} });
+  /** The section last shown, for the paginator's snap to announce a page of. */
+  section = 1;
+  /** How many snaps reached foliate's own snap. */
+  snaps = 0;
+  /** A paginator whose pages are a fractional number of pixels wide, as on a phone; its `snap` is
+   * foliate's (paginator.js 835-853): the page whose middle is on screen, plus the velocity. */
+  renderer = Object.defineProperty(Object.assign(document.createElement("div"), {
+    page: 1, pages: 5, setStyles: () => {}, start: 373.875, size: 373.875, end: 0,
+    snap: (vx: number) => {
+      this.snaps += 1;
+      const r = this.renderer;
+      const page = Math.floor((r.start + r.end) / 2 / r.size + vx);
+      Object.assign(r, { page, start: page * r.size });
+      this.dispatchEvent(new CustomEvent("relocate", { detail: { cfi: cfiOf(this.section, page), range: pageRange(), section: { current: this.section } } }));
+    },
+  }), "end", { get(this: { start: number; size: number }) { return this.start + this.size; } });
   history = Object.assign(new EventTarget(), { canGoBack: false, canGoForward: false });
   async open() {}
   async addAnnotation() {}
@@ -90,7 +105,8 @@ async function openEngine(mode = "file-driven", numbered = false) {
   view = opened.view as unknown as FakeView;
 }
 function relocate(section: number, { page = 1, pages = 5, range = pageRange() as Range | undefined } = {}) {
-  Object.assign(view.renderer, { page, pages });
+  Object.assign(view.renderer, { page, pages, start: page * view.renderer.size });
+  view.section = section;
   view.dispatchEvent(new CustomEvent("relocate", { detail: { cfi: cfiOf(section, page), range, section: { current: section } } }));
 }
 
@@ -290,5 +306,50 @@ describe("selection", () => {
     expect((ui.setSelection ?? []).filter(Boolean)).toEqual([]);
     pick(1); // chapter one: offered, as the chapter it is in
     expect((ui.setSelection ?? []).filter(Boolean)).toMatchObject([{ anchor: { atom: 1 } }]);
+  });
+});
+
+describe("a touch on the page, through the engine (a second line after touchCancel.test.ts and blankPage.test.ts)", () => {
+  const touch = (type: string, remaining: number) => {
+    const event = new Event(type);
+    Object.defineProperty(event, "touches", { value: { length: remaining } });
+    view.renderer.dispatchEvent(event);
+  };
+  /** A finger on the page and off it, the page following it `by` px, then foliate's snap with the
+   * touch's velocity (`paginator.js` #onTouchEnd). */
+  const tap = (by: number, velocity: number) => {
+    touch("touchstart", 1);
+    view.renderer.start += by;
+    if (by) touch("touchmove", 1);
+    touch("touchend", 0);
+    view.renderer.snap(velocity);
+  };
+
+  test("a tap that did not move the page announces nothing, so nothing is reported again", async () => {
+    await openEngine();
+    relocate(2, { page: 2 });
+    reported.length = 0;
+    tap(0, 0);
+    expect(view.snaps).toBe(0); // foliate's snap did not run: no animation, no announcement
+    expect(reported).toEqual([]);
+    expect(view.renderer.page).toBe(2);
+  });
+
+  test("a tap whose finger moved the page a little settles on that page, however fast, and is not reported again", async () => {
+    await openEngine();
+    relocate(2, { page: 2 });
+    reported.length = 0;
+    tap(4, 2); // 4 px in 2 ms: foliate's velocity would snap two pages on
+    expect(view.renderer.page).toBe(2);
+    expect(reported).toEqual([]); // the same page announced again, nothing else changed
+  });
+
+  test("a swipe still turns the page, and the page it lands on is reported", async () => {
+    await openEngine();
+    relocate(2, { page: 2 });
+    reported.length = 0;
+    tap(200, 0.5);
+    expect(view.renderer.page).toBe(3);
+    expect(reported).toEqual([{ cfi: cfiOf(2, 3), offset: expect.any(Number), completed: 1 }]);
   });
 });

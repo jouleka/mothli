@@ -1,0 +1,55 @@
+{
+ "engine": "webkit",
+ "version": "27.2",
+ "frame": {
+  "width": 384,
+  "height": 832
+ },
+ "fixture": {
+  "name": "frankenstein",
+  "sha256": "429b916f452f578062656bb75a3330f600a77a7c4bc81896b8306f06fb8b2124",
+  "atoms": 28
+ },
+ "script": "touch-tap-and-turn",
+ "sourceTree": "64ff718445856a04767ca6bfaeb31fcb46d402c5",
+ "requests": [
+  "GET /api/books/golden-book/read-map",
+  "GET /api/books/golden-book/manifest",
+  "GET /api/books",
+  "GET /api/books/golden-book/position",
+  "GET /api/books/golden-book/preferences",
+  "GET /api/books/golden-book/marks",
+  "GET /api/books/golden-book/read-offer",
+  "GET /api/books/golden-book/read-frontier",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:640)\",\"offset\":41343,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":1,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":1}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"Chapter\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:640)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"Chapter\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:640)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"f with following the aerial creations of the poets; and in the majestic and wondrous scenes which surrounded our Swiss home —the sublime shapes of the mountains; the changes of the seasons; tempest and calm; the silence of winter, and the life and turbulence of our Alpine summers —she fo\",\"prefix\":\"f with following the aerial creations of the poets; and in the majestic and wondrous scenes which surrounded our Swiss home —the sublime shapes\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:640)\",\"position_epoch\":0}}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/4/1:640,/6/3:117)\",\"offset\":42092,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":2,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":2}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"f with following the aerial creations of the poets; and in the majestic and wondrous scenes which surrounded our Swiss home —the sublime shapes of the mountains; the changes of the seasons; tempest and calm; the silence of winter, and the life and turbulence of our Alpine summers —she fo\",\"prefix\":\"f with following the aerial creations of the poets; and in the majestic and wondrous scenes which surrounded our Swiss home —the sublime shapes\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/4/1:640,/6/3:117)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"f with following the aerial creations of the poets; and in the majestic and wondrous scenes which surrounded our Swiss home —the sublime shapes of the mountains; the changes of the seasons; tempest and calm; the silence of winter, and the life and turbulence of our Alpine summers —she fo\",\"prefix\":\"f with following the aerial creations of the poets; and in the majestic and wondrous scenes which surrounded our Swiss home —the sublime shapes\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/4/1:640,/6/3:117)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"on Bellerive, the eastern shore of the lake, at the distance of rather more than a league from the city. We resided principally in the latter, and the lives of my parents were passed in considerable seclusion. It was my temper to avoid a crowd, and to attach m\",\"prefix\":\"on Bellerive, the eastern shore of the lake, at the distance of rather more than a league from the city. We resided\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/4/1:640,/6/3:117)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2]/6,/3:117,/3:1007)\",\"offset\":42841,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":3,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":3}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"on Bellerive, the eastern shore of the lake, at the distance of rather more than a league from the city. We resided principally in the latter, and the lives of my parents were passed in considerable seclusion. It was my temper to avoid a crowd, and to attach m\",\"prefix\":\"on Bellerive, the eastern shore of the lake, at the distance of rather more than a league from the city. We resided\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2]/6,/3:117,/3:1007)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"on Bellerive, the eastern shore of the lake, at the distance of rather more than a league from the city. We resided principally in the latter, and the lives of my parents were passed in considerable seclusion. It was my temper to avoid a crowd, and to attach m\",\"prefix\":\"on Bellerive, the eastern shore of the lake, at the distance of rather more than a league from the city. We resided\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2]/6,/3:117,/3:1007)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"s, of the Round Table of King Arthur, and the chivalrous train who shed their blood to redeem the holy sepulchre from the hands of the infidels.\",\"prefix\":\"s, of the Round Table of King Arthur, and the chivalrous train who shed their blood to redeem the holy sepulchre from the hands of the infidels.\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2]/6,/3:117,/3:1007)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/8,/10/1:483)\",\"offset\":43591,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":4,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":4}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"No human being could have passed a happier childhood than myself. My parents were possessed by the very spirit of kindness and indulgence. We fe\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/8,/10/1:483)\",\"position_epoch\":0}",
+  "PUT /api/books/golden-book/read-page {\"start\":{\"atom\":6,\"quote\":\"No human being could have passed a happier childhood than myself. My parents were possessed by the very spirit of kindness and indulgence. We fe\",\"prefix\":\"\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/8,/10/1:483)\",\"position_epoch\":0},\"end\":{\"atom\":6,\"quote\":\"ssessed attractions for me. It was the secrets of heaven and earth that I desired to learn; and whether it was the outward substance of things, or the inner spirit of nature and the mysterious soul of man that occupied me, still my enquiries were directed to the metaphysical, or, in its\",\"prefix\":\"ssessed attractions for me. It was the secrets of heaven and earth that I desired to learn; and whether it was the outward substance of things,\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/8,/10/1:483)\",\"position_epoch\":0},\"skimmed\":true}",
+  "PUT /api/books/golden-book/position {\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/10/1:483,/12/1:716)\",\"offset\":44340,\"completed_chapter\":5,\"position_epoch\":0,\"base_version\":5,\"client_id\":\"00000000-0000-4000-8000-00000000c0de\",\"client_sequence\":5}",
+  "PUT /api/books/golden-book/read-frontier {\"atom\":6,\"quote\":\"ssessed attractions for me. It was the secrets of heaven and earth that I desired to learn; and whether it was the outward substance of things, or the inner spirit of nature and the mysterious soul of man that occupied me, still my enquiries were directed to the metaphysical, or, in its\",\"prefix\":\"ssessed attractions for me. It was the secrets of heaven and earth that I desired to learn; and whether it was the outward substance of things,\",\"cfi\":\"epubcfi(/6/26!/4/2[chapter-2],/10/1:483,/12/1:716)\",\"position_epoch\":0}"
+ ],
+ "events": [
+  "hello",
+  "log {\"level\":\"info\",\"message\":\"native handler on the page's window: mothli deleted, webkit absent\"}",
+  "opened sections=38 chapters=28",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:594) atom=5 report=41343 page=104w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:594) atom=5 report=41343 page=104w",
+  "ready",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:594) atom=5 report=41343 page=104w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:640) atom=5 report=41343 page=111w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:640) atom=5 report=41343 page=111w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/2,/4/1:640) atom=5 report=41343 page=111w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/4/1:640,/6/3:117) atom=5 report=42092 page=151w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2]/6,/3:117,/3:1007) atom=5 report=42841 page=160w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/8,/10/1:483) atom=5 report=43591 page=157w",
+  "relocate epubcfi(/6/26!/4/2[chapter-2],/10/1:483,/12/1:716) atom=5 report=44340 page=164w"
+ ]
+}

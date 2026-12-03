@@ -27,7 +27,7 @@ import type { ReaderUi, SessionPorts } from "../../src/reader/core";
 import { goldenManifest, zipEntries } from "./epub";
 import { compare as compareCfi } from "../../src/vendor/foliate-js/epubcfi.js";
 import { CLIENT_ID_KEY, GOLDEN_CLIENT_ID, GoldenServer, type ServerConfig } from "./fakeServer";
-import { PROBE_SCRIPTS, SCRIPTS, type Script } from "./scripts";
+import { PROBE_SCRIPTS, SCRIPTS, type Frame, type Script } from "./scripts";
 import { withoutTags } from "./text";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -46,9 +46,13 @@ type Options = {
   sectionDelay?: number;
   /** Use the probe scripts instead of the golden ones. */
   probe?: boolean;
+  touchLab?: boolean;
 };
 const options: Options = JSON.parse(process.env.GOLDEN_OPTIONS ?? "{}");
 const FRAME = { width: 384, height: 832 }; // 7.3: the Android frame in whole device pixels
+/** How long either path may take to open the book before the run is given up as not ready. */
+const READY_WITHIN_MS = 60_000;
+const NOT_READY = `NOT READY: the reader was not ready within ${READY_WITHIN_MS / 1000} s (the machine's load; the run stops here)`;
 const READER_ORIGIN = "https://reader.mothli.invalid";
 const WEB_ORIGIN = "https://web.golden.invalid";
 const BOOK_ID = "golden-book";
@@ -171,22 +175,47 @@ function noBlankPlace(run: RunResult) {
 /** One script's verdict, the same in the stability runs and the golden run: non-racing scripts
  * byte for byte (repeats of an identical request collapsed, 7.4), racing ones by `raceEquivalent`;
  * every question by the barrier property; slow-section scripts by `noBlankPlace` on both paths. */
-function compareRuns(web: RunResult, host: RunResult, script: Script) {
+/** The opening page's first position and first read frontier without the fields a provisional
+ * layout decides (`Script.openingLayout`); every other line as it is. */
+function withoutOpeningLayout(lines: string[]): string[] {
+  const seen = new Set<string>();
+  // The opening page's reports: those sent before it is left (its read-page).
+  const left = lines.findIndex((line) => line.startsWith("PUT ") && line.includes("/read-page {"));
+  return lines.map((line, index) => {
+    const kind = line.startsWith("PUT ") && line.includes("/position {") ? "position"
+      : line.startsWith("PUT ") && line.includes("/read-frontier {") ? "frontier" : null;
+    if (!kind || seen.has(kind) || (left >= 0 && index > left)) return line;
+    seen.add(kind);
+    const at = line.indexOf("{");
+    const fields = JSON.parse(line.slice(at));
+    delete fields.cfi;
+    if (kind === "position") delete fields.offset;
+    return `${line.slice(0, at)}${JSON.stringify(fields)} (opening layout)`;
+  });
+}
+
+function compareRuns(web: RunResult, host: RunResult, script: Script, engine: string) {
+  // `w` and `h` are the requests as sent (the goldens are written and checked from `h`); the paths
+  // are compared on `cw` and `ch`, the opening layout's two fields left out where the script says.
   const w = collapse(web.requests);
   const h = collapse(host.requests);
-  const exact = JSON.stringify(w) === JSON.stringify(h);
+  const loose = script.openingLayout === engine;
+  const cw = loose ? withoutOpeningLayout(w) : w;
+  const ch = loose ? withoutOpeningLayout(h) : h;
+  const exact = JSON.stringify(cw) === JSON.stringify(ch);
   const racing = script.steps.some((step) => "ask" in step && step.turnDuringFlush);
   const asks = script.steps.some((step) => "ask" in step);
   const race = racing ? raceEquivalent(w, h) : null;
   const barrier = asks ? { web: barrierProperty(w), host: barrierProperty(h) } : null;
   const slow = script.steps.some((step) => "slowSections" in step);
   const blank = slow ? { web: noBlankPlace(web), host: noBlankPlace(host) } : null;
-  const ok = (racing ? !!race?.equivalent : exact)
+  const notReady = [...web.notes, ...host.notes].includes(NOT_READY);
+  const ok = !notReady && (racing ? !!race?.equivalent : exact)
     && (!barrier || (barrier.web.ok && barrier.host.ok))
     && (!blank || (blank.web.ok && blank.host.ok));
-  const at = w.findIndex((line, k) => line !== h[k]);
-  return { ok, exact, racing, race, barrier, blank, w, h,
-    firstDifference: exact ? null : { at, web: w[at]?.slice(0, 200) ?? null, host: h[at]?.slice(0, 200) ?? null } };
+  const at = cw.findIndex((line, k) => line !== ch[k]);
+  return { ok, exact, loose, notReady, racing, race, barrier, blank, w, h,
+    firstDifference: exact ? null : { at, web: cw[at]?.slice(0, 200) ?? null, host: ch[at]?.slice(0, 200) ?? null } };
 }
 
 
@@ -195,9 +224,10 @@ function compareRuns(web: RunResult, host: RunResult, script: Script) {
 
 async function webRun(browser: any, fixture: Fixture, script: Script): Promise<RunResult> {
   const config: ServerConfig = { bookId: BOOK_ID, title: fixture.name, atoms: fixture.atoms, bookmark: script.bookmark, cfi: null };
-  const context = await browser.newContext({ viewport: { width: 1100, height: 900 }, deviceScaleFactor: 1, serviceWorkers: "block" });
+  const frame: Frame = script.frame ?? { ...FRAME, scale: 1 };
+  const context = await browser.newContext({ viewport: { width: 1100, height: 900 }, deviceScaleFactor: frame.scale, hasTouch: !!script.frame, serviceWorkers: "block" });
   const notes: string[] = [];
-  await context.addInitScript((golden: unknown) => { (window as any).__golden = golden; }, { config, frame: FRAME });
+  await context.addInitScript((golden: unknown) => { (window as any).__golden = golden; }, { config, frame: { width: frame.width, height: frame.height } });
   await context.route("**/*", async (route: any) => {
     if (!/^https?:$/.test(new URL(route.request().url()).protocol)) return route.continue(); // blob:, data: (WebKit routes them)
     const url = new URL(route.request().url());
@@ -235,10 +265,14 @@ async function webRun(browser: any, fixture: Fixture, script: Script): Promise<R
   for (const step of script.steps) {
     if ("open" in step) {
       // The clock starts when the reader is ready (the page placed), as on the host path.
-      await page.waitForFunction(() => {
+      const opened = await page.waitForFunction(() => {
         const next = document.querySelector('[aria-label="Next page"]') as HTMLButtonElement | null;
         return !!next && !next.disabled;
-      }, undefined, { timeout: 30_000 });
+      }, undefined, { timeout: READY_WITHIN_MS }).then(() => true, () => false);
+      if (!opened) {
+        notes.push(NOT_READY);
+        break;
+      }
       // The chat panel (here, the stub that hands over the barrier) is opened now, not at the
       // question: opening it takes a click and a render, which would let the position debounce
       // fire before the barrier on this path only.
@@ -289,6 +323,18 @@ async function webRun(browser: any, fixture: Fixture, script: Script): Promise<R
       await page.waitForFunction(() => !!(window as any).__golden.asked);
       await page.evaluate(() => (window as any).__golden.asked);
       await sleep(step.settle);
+    } else if ("jitterTouch" in step) {
+      await jitterTouch(page, frame);
+    } else if ("touch" in step) {
+      await touchPage(page, Math.round(frame.width / 2), Math.round(frame.height / 2));
+    } else if ("turnWithTouch" in step) {
+      for (let i = 0; i < (step.times ?? 1); i += 1) {
+        const at = Date.now() - t0;
+        const turn = page.evaluate((d: string) => (window as any).__golden.turn(d), step.turnWithTouch);
+        await touchPage(page, Math.round(frame.width * (step.turnWithTouch === "next" ? 0.85 : 0.15)), Math.round(frame.height / 2));
+        turns.push({ t: at, dir: step.turnWithTouch, ...(await turn) });
+        await sleep(step.gap);
+      }
     } else if ("close" in step) {
       await page.evaluate(() => (window as any).__golden.close());
       await sleep(1500);
@@ -304,16 +350,38 @@ async function webRun(browser: any, fixture: Fixture, script: Script): Promise<R
 // ---------------------------------------------------------------------------------------------
 // The host path
 
+/** A phone's screen as the page sees it: CSS pixels and device pixel ratio. */
+type Device = { name: string; width: number; height: number; scale: number };
+const DEVICES: Device[] = [
+  { name: "iPhone 17 Pro", width: 402, height: 874, scale: 3 },
+  { name: "Android 1080x2400 at 420 dpi", width: 411, height: 914, scale: 2.625 },
+];
+
 type HostOptions = {
   html?: string; withCspHeader?: boolean;
+  /** The reader's saved place, as the server has it: the book reopens there (a restore). */
+  savedCfi?: string;
+  /** While `on`, every read of the book fails (a section whose load rejects). */
+  failBookReads?: { on: boolean };
+  /** Lay the page out on this phone's screen, with touch input. */
+  device?: Device;
+  /** What native does with the page's `tap` (the app's tap zones): the left third turns back, the
+   * right third turns on, the middle does nothing here. */
+  tapZones?: boolean;
   onPage?: (page: any, notes: string[], client: ReaderHostClient, seen: { type: string; payload: any }[]) => Promise<void>;
   /** Run with the book still open, just before the script's close step. */
   beforeClose?: (page: any) => Promise<void>;
 };
 
 async function hostRun(browser: any, fixture: Fixture, script: Script, host: HostOptions = {}): Promise<RunResult & { client: ReaderHostClient; flags: Record<string, unknown> }> {
-  const config: ServerConfig = { bookId: BOOK_ID, title: fixture.name, atoms: fixture.atoms, bookmark: script.bookmark, cfi: null };
-  const context = await browser.newContext({ viewport: FRAME, deviceScaleFactor: 1, serviceWorkers: "block" });
+  const config: ServerConfig = { bookId: BOOK_ID, title: fixture.name, atoms: fixture.atoms, bookmark: script.bookmark, cfi: host.savedCfi ?? null };
+  const context = await browser.newContext(host.device
+    ? { viewport: { width: host.device.width, height: host.device.height }, deviceScaleFactor: host.device.scale, hasTouch: true,
+      isMobile: browser.browserType().name() === "chromium", serviceWorkers: "block" }
+    : script.frame
+      ? { viewport: { width: script.frame.width, height: script.frame.height }, deviceScaleFactor: script.frame.scale, hasTouch: true, serviceWorkers: "block" }
+      : { viewport: FRAME, deviceScaleFactor: 1, serviceWorkers: "block" });
+  const frame: Frame = script.frame ?? { ...FRAME, scale: 1 };
   const token = randomBytes(16).toString("base64url");
   const notes: string[] = [];
   const events: string[] = [];
@@ -332,6 +400,7 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
       return route.fulfill({ status: 200, headers, body: host.html ?? hostHtml });
     }
     if (url.origin === READER_ORIGIN && url.pathname === `/book/${token}` && ["GET", "HEAD"].includes(request.method())) {
+      if (host.failBookReads?.on) return route.fulfill({ status: 500, body: "" }); // a read the native handler could not answer
       const answer = serveRange(fixture.bytes, request.headers().range);
       const delay = readDelay || (pageOpened ? options.sectionDelay ?? 0 : 0);
       if (delay) await sleep(delay);
@@ -401,6 +470,11 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
   const t0 = Date.now();
   client.on((type, payload: any) => {
     if (type === "relocate") relocations.push({ t: Date.now() - t0, cfi: payload.cfi, page: payload.geometry?.page, pages: payload.geometry?.pages, blank: paddingPage(payload.geometry ?? {}) });
+    if (type === "tap" && host.tapZones) {
+      const zone = payload.x < payload.width / 3 ? "prev" : payload.x > (payload.width * 2) / 3 ? "next" : null;
+      notes.push(`tap at ${Math.round(payload.x)},${Math.round(payload.y)}${zone ? `: turn ${zone}` : ""}`);
+      if (zone) void client.command("turn", { direction: zone }).catch((error: Error) => notes.push(`turn ${error.message}`));
+    }
   });
   /** A turn, acknowledged once foliate has finished it; the client processes the page's messages in
    * `seq` order, so its relocation has run in the session before the ack resolves. */
@@ -419,7 +493,13 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
   for (const step of script.steps) {
     if ("open" in step) {
       close = session.open(false);
-      await Promise.race([readerReady, sleep(30_000)]);
+      const ready = await Promise.race([readerReady.then(() => true), sleep(READY_WITHIN_MS).then(() => false)]);
+      if (!ready) {
+        // Under heavy load the book can take longer to open than the runner waits; the run then
+        // stops here, marked, rather than going on with turns the page cannot make yet.
+        notes.push(NOT_READY);
+        break;
+      }
       pageOpened = true;
       await sleep(step.settle);
       await host.onPage?.(page, notes, client, seen);
@@ -458,6 +538,21 @@ async function hostRun(browser: any, fixture: Fixture, script: Script, host: Hos
       } else asked = session.prepareReadContext().then(() => server.note("POST ask"), (error: Error) => server.note(`NO ASK ${error.message}`));
       await asked;
       await sleep(step.settle);
+    } else if ("jitterTouch" in step) {
+      await jitterTouch(page, frame);
+    } else if ("touch" in step) {
+      await touchPage(page, Math.round(frame.width / 2), Math.round(frame.height / 2));
+    } else if ("turnWithTouch" in step) {
+      for (let i = 0; i < (step.times ?? 1); i += 1) {
+        const at = Date.now() - t0;
+        const before = relocations.length;
+        const was = relocations.at(-1)?.cfi ?? null;
+        const turn = client.command("turn", { direction: step.turnWithTouch }).catch((error: Error) => notes.push(`turn ${error.message}`));
+        await touchPage(page, Math.round(frame.width * (step.turnWithTouch === "next" ? 0.85 : 0.15)), Math.round(frame.height / 2));
+        await turn;
+        turns.push({ t: at, dir: step.turnWithTouch, moved: relocations.slice(before).some((r) => r.cfi !== was), ms: Date.now() - t0 - at });
+        await sleep(step.gap);
+      }
     } else if ("close" in step) {
       await host.beforeClose?.(page);
       close?.();
@@ -874,9 +969,265 @@ async function importCheck(browser: any, file: Buffer, name: string) {
 
 // ---------------------------------------------------------------------------------------------
 
+/** A finger on the page and off it again, as fast as the engine allows: the touch events foliate
+ * listens for (Chromium's DevTools touch input, WebKit's touchscreen). */
+async function touchPage(page: any, x: number, y: number) {
+  if (page.context().browser().browserType().name() === "chromium") {
+    const cdp = await page.context().newCDPSession(page);
+    await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] });
+    await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+    await cdp.detach();
+  } else await page.touchscreen.tap(x, y);
+}
+
+/** A finger down, the page moved 4 px as a finger moves it, the finger up: foliate's snap then
+ * runs with the page off its whole page (Chromium only; a no-op in WebKit, see `jitterTouch`). */
+async function jitterTouch(page: any, frame: Frame) {
+  if (page.context().browser().browserType().name() !== "chromium") return;
+  const x = Math.round(frame.width / 2);
+  const y = Math.round(frame.height / 2);
+  const cdp = await page.context().newCDPSession(page);
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] });
+  await page.evaluate(() => (document.querySelector("foliate-view") as any).renderer.scrollBy(4, 0));
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+  await cdp.detach();
+  await sleep(800); // the snap's 300 ms animation and its announcement
+}
+
+/** A tap as a finger makes one: touch events, then the click the page reports as `tap`. */
+async function touchTap(page: any, x: number, y: number) {
+  if (page.context().browser().browserType().name() === "chromium") {
+    const cdp = await page.context().newCDPSession(page);
+    await cdp.send("Input.synthesizeTapGesture", { x, y, duration: 40, tapCount: 1, gestureSourceType: "touch" });
+    await cdp.detach();
+  } else await page.touchscreen.tap(x, y);
+}
+const paginatorState = (page: any) => page.evaluate(() => {
+  const r = (document.querySelector("foliate-view") as any)?.renderer;
+  return r ? { page: r.page, pages: r.pages, start: r.start, end: r.end, size: r.size, viewSize: r.viewSize } : null;
+});
+
+/** Names on the page shown, in the top window's coordinates, from the section frames. */
+async function namesOnScreen(page: any, device: Device) {
+  const found: { name: string; left: number; right: number; top: number; bottom: number }[] = [];
+  for (const frame of page.frames()) {
+    if (frame === page.mainFrame()) continue;
+    const box = await (await frame.frameElement()).boundingBox();
+    if (!box) continue;
+    const rects = await frame.evaluate(() => {
+      const out: { name: string; left: number; right: number; top: number; bottom: number }[] = [];
+      const walker = document.createTreeWalker(document.body, 4);
+      for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+        for (const match of (node.nodeValue ?? "").matchAll(/Margaret|Elizabeth|Walton|Victor/g)) {
+          const range = document.createRange();
+          range.setStart(node, match.index!);
+          range.setEnd(node, match.index! + match[0].length);
+          for (const r of range.getClientRects()) out.push({ name: match[0], left: r.left, right: r.right, top: r.top, bottom: r.bottom });
+        }
+      }
+      return out;
+    }).catch(() => []);
+    for (const r of rects) {
+      const shifted = { ...r, left: r.left + box.x, right: r.right + box.x, top: r.top + box.y, bottom: r.bottom + box.y };
+      if (shifted.left >= 0 && shifted.right <= device.width && shifted.top >= 0 && shifted.bottom <= device.height) found.push(shifted);
+    }
+  }
+  return found;
+}
+
+async function touchLab(launchers: Record<string, any>) {
+  const bytes = readFileSync(join(options.fixtures, "frankenstein.epub"));
+  const fixture: Fixture = { name: "frankenstein", bytes, atoms: goldenManifest(bytes).atoms };
+  for (const engine of options.engines) {
+    const browser = await launchers[engine].launch({ headless: true });
+    for (const device of DEVICES) {
+      const log = (line: string) => console.log(`${engine} ${device.name}: ${line}`);
+      if (process.env.TOUCH_LAB_RESTORE !== undefined) {
+        // Read a few pages, then reopen at that place as a restore does, and watch what the page
+        // announces and what is sent.
+        let saved = "";
+        const first = await hostRun(browser, fixture, { name: "restore-before", bookmark: 5, steps: [{ open: true, settle: 3000 }, { turn: "next", times: 3, gap: 800 }, { wait: 1500 }, { close: true }] }, { device });
+        saved = first.relocations.filter((r) => !r.blank).at(-1)?.cfi ?? "";
+        const run = await hostRun(browser, fixture, { name: "restore", bookmark: 5, steps: [{ open: true, settle: 5000 }, { close: true }] }, { device, savedCfi: saved });
+        log(`saved ${saved.replace(/^epubcfi\(\/6\/\d+!\/4\/2\[[^\]]+\]/, "…")}`);
+        log(`restore relocations: ${run.relocations.map((r) => `${r.t}ms ${r.page}/${r.pages} ${String(r.cfi).replace(/^epubcfi\(\/6\/\d+!\/4\/2\[[^\]]+\]/, "…")}`).join(" | ")}`);
+        log(`restore requests: ${run.requests.filter((line) => /PUT|POST/.test(line)).map((line) => line.slice(0, 140)).join(" || ")}`);
+        continue;
+      }
+      if (process.env.TOUCH_LAB_NAMES !== undefined) {
+        await hostRun(browser, fixture, { name: "touch-lab-names", bookmark: 1, steps: [{ open: true, settle: 3000 }, { close: true }] }, {
+          device,
+          onPage: async (page, _notes, client, seen) => {
+            await client.command("setNames", { enabled: true, people: ["Margaret", "Elizabeth", "Walton", "Victor"].map((name, i) => ({ entity_id: i + 1, canonical_name: name, type: "character" })) });
+            for (let turn = 0; turn < 6; turn += 1) {
+              const names = await namesOnScreen(page, device);
+              for (const name of names) {
+                for (const [where, x] of [["left", name.left + 5], ["middle", (name.left + name.right) / 2], ["right", name.right - 5]] as const) {
+                  const from = seen.length;
+                  await touchTap(page, Math.round(x), Math.round((name.top + name.bottom) / 2));
+                  await sleep(500);
+                  const got = seen.slice(from).filter((e) => e.type === "nameTap" || e.type === "tap").map((e) => e.type === "nameTap" ? `card ${e.payload.calledAs}` : `tap at ${Math.round(e.payload.x)}`);
+                  log(`${name.name} at x ${Math.round(name.left)}-${Math.round(name.right)}, y ${Math.round(name.top)}: ${where} (x ${Math.round(x)}): ${got.join(", ") || "nothing"}`);
+                }
+              }
+              await client.command("turn", { direction: "next" });
+              await sleep(800);
+            }
+          },
+        });
+        continue;
+      }
+      const failReads = { on: false };
+      await hostRun(browser, fixture, { name: "touch-lab", bookmark: 5, steps: [{ open: true, settle: 3000 }, { close: true }] }, {
+        device, tapZones: true, failBookReads: failReads,
+        onPage: async (page, notes, _client, seen) => {
+          const relocs = () => seen.filter((event) => event.type === "relocate").map((event) => event.payload);
+          const fmt = (r: any) => `s${r.section} ${r.geometry ? `${r.geometry.page}/${r.geometry.pages}` : "-"}${r.blank ? " blank" : ""} ${String(r.cfi).replace(/^epubcfi\(\/6\/\d+!\/4\/2\[[^\]]+\]/, "…")}`;
+          const right = { x: Math.round(device.width * 0.85), y: Math.round(device.height * 0.5) };
+          if (process.env.TOUCH_LAB_JITTER !== undefined) {
+            // A tap whose finger moves a few pixels in a few milliseconds (Chromium only: WebKit's
+            // touchscreen can only tap).
+            if (page.context().browser().browserType().name() !== "chromium") return;
+            for (let k = 1; k <= 3; k += 1) {
+              const from = seen.length;
+              const cdp = await page.context().newCDPSession(page);
+              const x = Math.round(device.width / 2);
+              const y = Math.round(device.height / 2);
+              await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] });
+              await cdp.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x: x - 4, y }] });
+              await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+              await cdp.detach();
+              await sleep(1200);
+              log(`jittery tap ${k}: ${seen.slice(from).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ") || "no relocation"}; paginator page ${(await paginatorState(page))?.page}`);
+            }
+            return;
+          }
+          if (process.env.TOUCH_LAB_LOCK !== undefined) {
+            // Can foliate's #locked stick? A turn crossing into the next section, whose load is slow,
+            // and the snap a touch makes while that load is pending.
+            for (let i = 0; i < 40; i += 1) {
+              const g = relocs().at(-1)?.geometry;
+              if (g && g.page === g.pages - 2) break;
+              await page.evaluate(() => (document.querySelector("foliate-view") as any).renderer.next());
+              await sleep(300);
+            }
+            log(`at ${fmt(relocs().at(-1))}`);
+            const delay = Number(process.env.TOUCH_LAB_LOCK || 350);
+            await page.evaluate(({ ms, raw }: { ms: number; raw: boolean }) => {
+              const r = (document.querySelector("foliate-view") as any).renderer;
+              (window as any).__turn = "pending";
+              void Promise.resolve(r.next()).then(() => { (window as any).__turn = "settled"; }, () => { (window as any).__turn = "rejected"; });
+              // raw: foliate's own snap, past the engine's guard (touchCancel.ts)
+              setTimeout(() => (raw ? Object.getPrototypeOf(r).snap.call(r, 0, undefined) : r.snap(0, undefined)), ms);
+            }, { ms: delay, raw: !!process.env.TOUCH_LAB_RAW });
+            await sleep(3000);
+            log(`turn ${await page.evaluate(() => (window as any).__turn)}; after the crossing: ${relocs().slice(-4).map(fmt).join(" | ")}`);
+            for (let k = 1; k <= 3; k += 1) {
+              const before = relocs().length;
+              await page.evaluate(() => { void (document.querySelector("foliate-view") as any).renderer.next(); });
+              await sleep(1200);
+              log(`next() ${k}: ${relocs().slice(before).map(fmt).join(" | ") || "nothing moved"}`);
+            }
+            return;
+          }
+          if (process.env.TOUCH_LAB_MID !== undefined) {
+            // Mid-section: next() as native's turn calls it, and the snap a tap's touchend schedules
+            // for the next frame, in either order.
+            for (const order of ["snap-first", "next-first"]) {
+              await page.evaluate((first: string) => {
+                const r = (document.querySelector("foliate-view") as any).renderer;
+                if (first === "snap-first") { requestAnimationFrame(() => r.snap(0, undefined)); setTimeout(() => void r.next(), 20); }
+                else { void r.next(); requestAnimationFrame(() => r.snap(0, undefined)); }
+              }, order);
+              await sleep(1200);
+              log(`mid ${order}: ${relocs().slice(-3).map(fmt).join(" | ")}; paginator ${JSON.stringify(await paginatorState(page))}`);
+            }
+            return;
+          }
+          for (let i = 0; i < 40; i += 1) {
+            const g = relocs().at(-1)?.geometry;
+            if (g && g.page === g.pages - 2) break;
+            await touchTap(page, right.x, right.y);
+            await sleep(700);
+          }
+          log(`at ${fmt(relocs().at(-1))}; paginator ${JSON.stringify(await paginatorState(page))}`);
+          if (process.env.TOUCH_LAB_FAIL !== undefined) {
+            // A tap on the last page while the next section's load fails; then reads work again.
+            failReads.on = true;
+            const before = seen.length;
+            await touchTap(page, right.x, right.y);
+            await sleep(2000);
+            failReads.on = false;
+            log(`tap with the next section failing to load: ${seen.slice(before).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ") || "no relocation"}; ${notes.slice(-3).join("; ")}`);
+            let stuck = 0;
+            for (let k = 1; k <= 3; k += 1) {
+              const from = seen.length;
+              const was = relocs().at(-1)?.cfi;
+              await touchTap(page, right.x, right.y);
+              await sleep(1500);
+              const moved = seen.slice(from).some((e) => e.type === "relocate" && e.payload.cfi !== was);
+              if (!moved) stuck += 1;
+              log(`then tap ${k}: ${moved ? "turned" : "DID NOT TURN"} ${seen.slice(from).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ")}`);
+            }
+            const swipeFrom = seen.length;
+            await page.evaluate(() => { const r = (document.querySelector("foliate-view") as any).renderer; Object.getPrototypeOf(r).snap.call(r, 3, 3); });
+            await sleep(1500);
+            log(`then a swipe's snap: ${seen.slice(swipeFrom).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ") || "nothing"}`);
+            log(`RESULT failed load: ${stuck ? `stuck (${stuck}/3 taps did not turn)` : "taps turn"}`);
+            return;
+          }
+          if (process.env.TOUCH_LAB_DOUBLE !== undefined) {
+            // Two taps on the last page, a short gap apart, as the section after it loads slowly
+            // (--section-delay); then: do taps still turn?
+            const gap = Number(process.env.TOUCH_LAB_DOUBLE || 150);
+            const before = seen.length;
+            const second = sleep(gap).then(() => touchTap(page, right.x, right.y));
+            await touchTap(page, right.x, right.y);
+            await second;
+            await sleep(Number(process.env.TOUCH_LAB_SETTLE || 3000));
+            log(`two taps ${gap} ms apart: ${seen.slice(before).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ")}`);
+            let stuck = 0;
+            for (let k = 1; k <= 3; k += 1) {
+              const from = seen.length;
+              const was = relocs().at(-1)?.cfi;
+              await touchTap(page, right.x, right.y);
+              await sleep(1500);
+              const moved = seen.slice(from).some((e) => e.type === "relocate" && e.payload.cfi !== was);
+              if (!moved) stuck += 1;
+              log(`then tap ${k}: ${moved ? "turned" : "DID NOT TURN"} ${seen.slice(from).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ")}`);
+            }
+            log(`RESULT gap ${gap}: ${stuck ? `stuck (${stuck}/3 taps did not turn)` : "taps turn"}`);
+            return;
+          }
+          if (process.env.TOUCH_LAB_RACE) {
+            // next() as native's turn calls it, then the snap foliate's touchend schedules, after a delay.
+            const delay = Number(process.env.TOUCH_LAB_RACE);
+            await page.evaluate((ms: number) => {
+              const r = (document.querySelector("foliate-view") as any).renderer;
+              void r.next();
+              setTimeout(() => requestAnimationFrame(() => r.snap(0, undefined)), ms);
+            }, delay);
+            await sleep(1500);
+            log(`race (snap ${delay} ms after next): ${relocs().slice(-6).map(fmt).join(" | ")}; paginator ${JSON.stringify(await paginatorState(page))}`);
+          }
+          for (let k = 1; k <= 4; k += 1) {
+            const from = seen.length;
+            const noteFrom = notes.length;
+            await touchTap(page, right.x, right.y);
+            await sleep(1500);
+            log(`tap ${k}: ${seen.slice(from).filter((e) => e.type === "relocate").map((e) => fmt(e.payload)).join(" | ") || "no relocation"}; ${notes.slice(noteFrom).join("; ")}; paginator ${JSON.stringify(await paginatorState(page))}`);
+          }
+        },
+      });
+    }
+    await browser.close();
+  }
+}
+
 async function main() {
   const { chromium, webkit } = await import(options.playwright);
   const launchers: Record<string, any> = { chromium, webkit };
+  if (options.touchLab) return touchLab(launchers);
   const fixtures: Fixture[] = ["frankenstein", "pride-and-prejudice"].map((name) => {
     const bytes = readFileSync(join(options.fixtures, `${name}.epub`));
     return { name, bytes, atoms: goldenManifest(bytes).atoms };
@@ -899,7 +1250,7 @@ async function main() {
           for (let i = 0; i < options.repeat; i += 1) {
             const web = await webRun(browser, fixture, script);
             const host = await hostRun(browser, fixture, script);
-            const verdict = compareRuns(web, host, script);
+            const verdict = compareRuns(web, host, script, engine);
             const file = join(options.goldens, engine, `${key}.json`);
             const stored = !options.probe && existsSync(file) ? JSON.parse(readFileSync(file, "utf8")).requests : null;
             const golden = stored === null ? "none" : JSON.stringify(stored) === JSON.stringify(verdict.h) ? "matches" : "DIFFERS";
@@ -911,7 +1262,7 @@ async function main() {
               ...(pass ? {} : { firstDifference: verdict.firstDifference, blankDetail: verdict.blank,
                 webRequests: verdict.w, hostRequests: verdict.h, webTurns: web.turns, hostTurns: host.turns, webRelocations: web.relocations, hostRelocations: host.relocations }) };
             runs.push(line);
-            console.log(`${engine} ${key} #${i + 1}: ${pass ? "pass" : "FAIL"} exact=${verdict.exact} race=${verdict.race?.equivalent ?? "-"} barrier=${line.barrier ?? "-"} noBlankPlace=${line.blank ? `${line.blank.web}/${line.blank.host}` : "-"} golden=${golden} dropped web=${line.dropped.web} host=${line.dropped.host}`);
+            console.log(`${engine} ${key} #${i + 1}: ${pass ? "pass" : verdict.notReady ? "FAIL, NOT READY (runner timeout under load)" : "FAIL"} requests web=${verdict.w.length} host=${verdict.h.length} exact=${verdict.exact} race=${verdict.race?.equivalent ?? "-"} barrier=${line.barrier ?? "-"} noBlankPlace=${line.blank ? `${line.blank.web}/${line.blank.host}` : "-"} golden=${golden} dropped web=${line.dropped.web} host=${line.dropped.host}`);
           }
           summary[`${engine} ${key}`] = { passes, runs: options.repeat, ungated: !!options.ungated, sectionDelay: options.sectionDelay ?? 0, details: runs };
           console.log(`${engine} ${key}: ${passes}/${options.repeat} passed`);
@@ -936,7 +1287,7 @@ async function main() {
         const started = Date.now();
         const web = await webRun(browser, fixture, script);
         const host = await hostRun(browser, fixture, script);
-        const verdict = compareRuns(web, host, script);
+        const verdict = compareRuns(web, host, script, engine);
         const hostRequests = verdict.h;
         if (!verdict.ok) failures += 1;
         const golden = {
@@ -966,7 +1317,7 @@ async function main() {
           hostNotes: host.notes.slice(0, 5), firstDifference: verdict.firstDifference, seconds: Math.round((Date.now() - started) / 1000),
           ...(verdict.exact ? {} : { web: verdict.w, host: verdict.h }),
         };
-        console.log(`${engine} ${key}: ${!verdict.ok ? "FAIL" : verdict.exact ? "host = web, byte for byte" : "race: host = web by the race rule"}${verdict.blank ? ` (no blank place: ${verdict.blank.web.ok}/${verdict.blank.host.ok})` : ""}, golden ${goldenMatch}, ${hostRequests.length} requests, ${host.events.length} events`);
+        console.log(`${engine} ${key}: ${verdict.notReady ? "FAIL, NOT READY (runner timeout under load)" : !verdict.ok ? "FAIL" : verdict.exact ? (verdict.loose && JSON.stringify(verdict.w) !== JSON.stringify(verdict.h) ? "host = web but the opening layout's two fields" : "host = web, byte for byte") : "race: host = web by the race rule"}${verdict.blank ? ` (no blank place: ${verdict.blank.web.ok}/${verdict.blank.host.ok})` : ""}, golden ${goldenMatch}, ${hostRequests.length} requests, ${host.events.length} events`);
       }
     }
     // A hostile book through the host page: with its CSP, and with no CSP at all (header off, meta
@@ -1120,5 +1471,6 @@ async function main() {
 
 void main().catch((error) => {
   console.error(error);
-  process.exitCode = 2;
+  // Open browsers would keep the process alive: a runner that failed must end.
+  process.exit(2);
 });

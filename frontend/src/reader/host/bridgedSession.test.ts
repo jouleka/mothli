@@ -134,7 +134,7 @@ function inProcess(): Driver {
   const displayed = { cfi: null as string | null };
   const show = () => {
     const { relocation, anchors } = relocationOf(page, session.state);
-    applyRelocation(relocation, anchors, { reporting, ui: session.ports.ui, store: session.ports.store, paused: () => session.state.paused, displayed });
+    applyRelocation(relocation, anchors, { reporting, ui: session.ports.ui, store: session.ports.store, paused: () => session.state.paused, epoch: () => session.state.epoch, displayed });
   };
   const engine: ReaderPagePort = {
     begin: () => ({ sectionIds: [], sectionAtom: [], release: () => {}, updateHistory: () => {} }),
@@ -384,5 +384,25 @@ describe("a pass changed under the open page, across the bridge", () => {
     close?.(); close = null;
     await vi.advanceTimersByTimeAsync(1000);
     expect(log.slice(from).filter((entry) => /^PUT (position|read-frontier|read-page)/.test(entry))).toEqual([]);
+  });
+});
+
+describe("a restore into a new page, across the bridge", () => {
+  // The app restores a page whose process was killed by opening the book in a new page
+  // (`BridgedPage.place`). That page's first relocation is its own report of the place, never a
+  // repeat of the old page's last one: it is applied as 76eb6de applied it. A repeat on the same
+  // page with nothing changed is still dropped.
+  test("the new page's first relocation, on the same page, reports the place again", async () => {
+    server.bookmark = 0;
+    const driver = bridged();
+    await open(driver); // the book opens on page 1 (cfiOf(1))
+    await vi.advanceTimersByTimeAsync(3000);
+    const engine = driver.session.engine as unknown as { place(opened: unknown, target: unknown): Promise<void>; current: { opened: unknown } };
+    const positions = () => log.filter((entry) => entry.startsWith("PUT position"));
+    const before = positions().length;
+    const placed = engine.place(engine.current.opened, { exact: cfiOf(1) }); // the restore's open
+    await vi.advanceTimersByTimeAsync(3000);
+    await placed;
+    expect(positions().slice(before).map((entry) => JSON.parse(entry.slice(entry.indexOf("{"))).cfi)).toEqual([cfiOf(1)]);
   });
 });
