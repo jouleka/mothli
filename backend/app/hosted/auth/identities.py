@@ -43,6 +43,7 @@ from app.hosted.auth.api import (
     AuthenticatedSession,
     _clear_cookie,
     _now,
+    _set_cookie,
     is_recent,
 )
 from app.hosted.auth.oidc import OIDCError
@@ -144,6 +145,9 @@ def notice_view(notice: dict) -> dict:
         # "No, remove it" (a way still new) rather than being acknowledged.
         "identity_id": None if notice["identity_id"] is None else str(notice["identity_id"]),
         "answer": notice["answer"],
+        # ADR 0054: why a way was removed, and the masked address it was used with.
+        "reason": notice.get("reason"),
+        "email_hint": notice.get("email_hint"),
     }
 
 
@@ -198,6 +202,8 @@ class ConfirmedOut(BaseModel):
 
 class NotMineOut(BaseModel):
     status: Literal["removed"]
+    create_ticket: str | None = Field(default=None, description="The apps only: for \"Create "
+                                      "a new account\" with the way just removed.")
 
 
 class AccountHint(BaseModel):
@@ -561,18 +567,39 @@ async def confirm_new_identity(identity_id: uuid.UUID, request: Request,
 async def not_mine(identity_id: uuid.UUID, request: Request,
                    account: OwnerId = Depends(_probation_open_writer_owner),
                    session: AuthenticatedSession = Depends(_session)):
-    """"This isn't my account": from the new way's own session (open on probation), within 15
-    minutes of its joining. The way leaves the account and every session it made ends, this one
-    included; the account's owner is told on every device. ``409 not_own_identity`` from any
-    other session; ``409 not_new``, ``409 too_late``."""
+    """"This isn't my account" (ADR 0054), from the session an automatic link made, while it
+    waits for "Welcome back": only that way leaves the account, only its sessions end (this one
+    with them), and the owner is told. The answer carries "Create a new account" for that
+    identity alone: a ``create_ticket`` for the app's install, or the browser's create cookie.
+    ``409 not_pending`` from any other session."""
+    from app.hosted.auth.entry import NEW_COOKIE
+    from app.hosted.auth.linking import PENDING_ENTRY_SECONDS
+    from app.hosted.auth.models import IdentityClaims
+    from app.hosted.auth.tokens import digest_token, new_token
+
     owner = account.value
-    if session.principal.identity_id != identity_id:
-        return _code(409, "not_own_identity")
-    outcome = await _repository(request).not_mine(
-        owner_id=owner, identity_id=identity_id, session_id=session.principal.session_id,
-        client_kind=session.principal.client_kind, now=_now(request))
-    if outcome != "removed":
-        return _code(404 if outcome == "unknown" else 409, outcome)
+    principal = session.principal
+    if not principal.entry_pending or principal.identity_id != identity_id:
+        return _code(409, "not_pending")
+    now = _now(request)
+    repository = _repository(request)
+    removed = await repository.not_mine(
+        owner_id=owner, identity_id=identity_id, session_id=principal.session_id,
+        client_kind=principal.client_kind, now=now)
+    if isinstance(removed, str):
+        return _code(404 if removed == "unknown" else 409, removed)
+    claims = IdentityClaims(issuer=removed["issuer"], subject=removed["subject"],
+                            display_name="Reader", email=removed["email"],
+                            email_verified=removed["email_verified"], name_given=False)
+    ticket = new_token()
+    native = principal.client_kind != "web"
+    await repository.hold_identity(
+        kind="create", digest=digest_token(ticket), claims=claims, now=now,
+        platform=principal.client_kind if native else None,
+        device_id=removed["device_id"] if native else None)
+    if native:
+        return _json({"status": "removed", "create_ticket": ticket})
     response = _json({"status": "removed"})
     _signed_out(response, session)
+    _set_cookie(response, NEW_COOKIE, ticket, http_only=True, max_age=PENDING_ENTRY_SECONDS)
     return response

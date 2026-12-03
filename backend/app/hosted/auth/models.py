@@ -60,3 +60,6 @@ class Principal:
     probation: bool = False
     probation_until: datetime | None = None
     probation_method: str | None = None
+    # ADR 0054: made by an automatic link and waiting for "Welcome back": it may only read
+    # itself, accept, say "This isn't my account" or sign out.
+    entry_pending: bool = False

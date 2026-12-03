@@ -89,6 +89,11 @@ def auth_dsn(database: str, admin_dsn: str):
         conn.execute(
             sql.SQL("GRANT DELETE ON external_identities TO {}").format(sql.Identifier(role))
         )
+        # ADR 0054: the per-address cap on automatic links.
+        conn.execute(
+            sql.SQL("GRANT SELECT, INSERT, DELETE ON address_link_events TO {}").format(
+                sql.Identifier(role))
+        )
         conn.execute(
             sql.SQL("GRANT SELECT, INSERT, UPDATE ON identity_notices TO {}").format(
                 sql.Identifier(role)

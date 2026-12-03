@@ -231,7 +231,8 @@ def _sign_in_again(stage: str) -> RedirectResponse:
 @router.get("/login")
 async def login(request: Request, return_to: str | None = None,
                 method: Literal["google", "apple", "email"] | None = None,
-                intent: Literal["sign_in", "reauth", "add_identity"] = "sign_in"):
+                intent: Literal["sign_in", "reauth", "add_identity"] = "sign_in",
+                confirm: bool = False):
     """Start a web sign-in. ``method`` (ADR 0050), from Mothli's own sign-in buttons, sends the
     reader straight to that way of signing in, if this server accepts it (open, closed to new
     readers, or a preview method, which the return then allows for their own identities only;
@@ -275,6 +276,16 @@ async def login(request: Request, return_to: str | None = None,
             if not is_recent(request, current.principal):
                 return _ways_return("reauth")
         session_id = current.principal.session_id
+    # ADR 0054: confirming a weak address by a fresh emailed code, to the address this
+    # browser's confirm ticket holds.
+    login_hint = None
+    if confirm and intent == "sign_in":
+        held = _digest_cookie(request.cookies.get("__Host-litlet-confirm"))
+        login_hint = None if held is None else await repository.peek_confirm(
+            digest=held, issuer=settings.oidc_issuer, now=_now(request))
+        if login_hint is None or settings.method_state("email") != "open":
+            return _sign_in_again("attempt missing or expired")
+        method = "email"
     # ADR 0053: without a method, Google's connection, never the provider's own list.
     connection = METHOD_CONNECTIONS[method or "google"]
     now = _now(request)
@@ -289,6 +300,7 @@ async def login(request: Request, return_to: str | None = None,
             code_challenge=pkce_challenge(verifier),
             connection=connection,
             **({} if intent == "sign_in" else {"max_age": 0}),
+            **({} if login_hint is None else {"login_hint": login_hint}),
         )
         await repository.create_login_attempt(
             state_digest=digest_token(state),
@@ -379,6 +391,14 @@ async def callback(
                                                        subject=claims.subject)
             if owner != current.principal.owner_id:
                 return _sign_in_again("another account")
+        if attempt.intent == "sign_in":
+            # ADR 0054: confirming by code, links nobody accepted, and the decision for an
+            # unknown identity, when linking applies; otherwise on exactly as before.
+            from app.hosted.auth.entry import web_sign_in
+
+            answered = await web_sign_in(request, claims, return_to=attempt.return_to, now=now)
+            if answered is not None:
+                return answered
         owner_id, identity_id = await repository.resolve_identity(claims, now=now)
         session_token = new_token()
         csrf_token = new_token()
@@ -405,6 +425,9 @@ async def callback(
 
     response = RedirectResponse(attempt.return_to, status_code=303, headers=_NO_STORE)
     _clear_cookie(response, OIDC_COOKIE, http_only=True)
+    if "__Host-litlet-confirm" in request.cookies:
+        # A confirm ticket this sign-in did not complete is spent (ADR 0054).
+        _clear_cookie(response, "__Host-litlet-confirm", http_only=True)
     _set_cookie(
         response,
         SESSION_COOKIE,
@@ -451,7 +474,29 @@ def _digest_bearer(values: list[str]) -> bytes | None:
     return _digest_cookie(token.removeprefix(BEARER_PREFIX))
 
 
+# ADR 0054: the only routes a session waiting for "Welcome back" may use (method, route).
+ENTRY_PENDING_ROUTES = frozenset({
+    ("GET", "/api/auth/session"),
+    ("POST", "/api/auth/entry/accept"),
+    ("POST", "/api/auth/identities/{identity_id}/not-mine"),
+    ("POST", "/api/auth/logout"),
+})
+
+
 async def authenticated_session(request: Request) -> AuthenticatedSession | None:
+    """The request's session, if any. A session made by an automatic link and still waiting for
+    "Welcome back" is refused here, before any route sees it, with ``403 entry_pending``,
+    except on the four routes of ``ENTRY_PENDING_ROUTES`` (ADR 0054): so every route, those
+    that check the session in their own code included, is shut to it."""
+    found = await _authenticated_session(request)
+    if found is not None and found.principal.entry_pending:
+        route = request.scope.get("route")
+        if (request.method, getattr(route, "path", None)) not in ENTRY_PENDING_ROUTES:
+            raise HTTPException(403, {"code": "entry_pending"}, headers=_NO_STORE)
+    return found
+
+
+async def _authenticated_session(request: Request) -> AuthenticatedSession | None:
     settings = request.app.state.settings
     cookie = request.cookies.get(SESSION_COOKIE)
     # Until native sign-in is configured no bearer token can exist, and the header is ignored
@@ -564,6 +609,19 @@ async def session(request: Request):
     if authenticated is None:
         return _error(401, "Authentication required")
     principal = authenticated.principal
+    settings = request.app.state.settings
+    if principal.entry_pending:
+        # ADR 0054: "Welcome back", and nothing of the account beyond it.
+        from app.hosted.auth.entry import welcome_back
+
+        return JSONResponse({"entry": "pending",
+                             "expires_at": principal.expires_at.isoformat(),
+                             "linked": await welcome_back(request, principal)},
+                            headers=_NO_STORE)
+    if settings.auto_link != "off":
+        # ADR 0054: links into this account that nobody accepted in time go now.
+        await request.app.state.auth_repository.remove_expired_links(
+            now=_now(request), owner_id=principal.owner_id)
     payload = {
         "user": {
             "id": str(principal.owner_id),
@@ -593,9 +651,10 @@ async def session(request: Request):
     payload["probation"] = None if not principal.probation else {
         "method": principal.probation_method,
         "until": None if until is None else until.astimezone(UTC).isoformat()}
+    # ADR 0054: entered (a session waiting for "Welcome back" is answered above).
+    payload["entry"] = None
     # ADR 0053: the account's own ways a step-up may use (deleting offers only these), and, for
     # a preview account only, the preview methods its devices show on the sign-in screen.
-    settings = request.app.state.settings
     payload["methods"] = await request.app.state.auth_repository.account_methods(
         owner_id=principal.owner_id, stopped=settings.stopped_connections())
     if previews := settings.preview_methods_for(principal.owner_id):

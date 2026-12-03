@@ -98,6 +98,9 @@ NOT_GATED = {
     ("POST", "/api/auth/sessions/revoke-all"), ("POST", "/api/auth/notices/{notice_id}/ack"),
     ("POST", "/api/auth/identities/{identity_id}/confirm"),
     ("POST", "/api/auth/identities/{identity_id}/not-mine"),
+    # Linking by address (ADR 0054): before or at the entry into an account.
+    ("GET", "/api/auth/pending-sign-in"), ("POST", "/api/auth/pending-sign-in/cancel"),
+    ("POST", "/api/auth/create"), ("POST", "/api/auth/entry/accept"),
 }
 _THE_GATE = (routes._mothli, routes._writer_mothli)
 
@@ -350,7 +353,7 @@ def test_the_session_says_where_the_reader_stands_and_nothing_more(signed_in, mo
         assert session.json()["mothli"] == standing and asked == [reader.owner]
         assert set(session.json()) == {"user", "expires_at", "chat", "mothli", "ai_consent",
                                        "client_kind", "authenticated_at",
-                                       "probation", "methods"}  # ADR 0052, 0053
+                                       "probation", "methods", "entry"}  # ADR 0052-0054
 
     def down(dsn, owner_id):
         raise psycopg.OperationalError("down")

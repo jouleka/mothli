@@ -661,6 +661,18 @@
       },
       "NotMineOut": {
         "properties": {
+          "create_ticket": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "The apps only: for \"Create a new account\" with the way just removed.",
+            "title": "Create Ticket"
+          },
           "status": {
             "const": "removed",
             "title": "Status",
@@ -1333,6 +1345,39 @@
         ]
       }
     },
+    "/api/auth/create": {
+      "post": {
+        "operationId": "create_account_api_auth_create_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Create Account",
+        "tags": [
+          "authentication"
+        ]
+      }
+    },
+    "/api/auth/entry/accept": {
+      "post": {
+        "operationId": "accept_entry_api_auth_entry_accept_post",
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Accept Entry",
+        "tags": [
+          "authentication"
+        ]
+      }
+    },
     "/api/auth/identities": {
       "get": {
         "operationId": "list_identities_api_auth_identities_get",
@@ -1718,6 +1763,16 @@
               "title": "Intent",
               "type": "string"
             }
+          },
+          {
+            "in": "query",
+            "name": "confirm",
+            "required": false,
+            "schema": {
+              "default": false,
+              "title": "Confirm",
+              "type": "boolean"
+            }
           }
         ],
         "responses": {
@@ -1827,6 +1882,19 @@
                     "minLength": 1,
                     "title": "Attempt",
                     "type": "string"
+                  },
+                  "confirm_ticket": {
+                    "anyOf": [
+                      {
+                        "maxLength": 43,
+                        "minLength": 43,
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "title": "Confirm Ticket"
                   },
                   "device_id": {
                     "format": "uuid",
@@ -1966,6 +2034,44 @@
         "summary": "Acknowledge Notice",
         "tags": [
           "hosted-library"
+        ]
+      }
+    },
+    "/api/auth/pending-sign-in": {
+      "get": {
+        "operationId": "pending_sign_in_api_auth_pending_sign_in_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Pending Sign In",
+        "tags": [
+          "authentication"
+        ]
+      }
+    },
+    "/api/auth/pending-sign-in/cancel": {
+      "post": {
+        "operationId": "cancel_pending_sign_in_api_auth_pending_sign_in_cancel_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Cancel Pending Sign In",
+        "tags": [
+          "authentication"
         ]
       }
     },

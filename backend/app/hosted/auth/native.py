@@ -109,6 +109,9 @@ class SessionIn(BaseModel):
     attempt: str = Field(min_length=1, max_length=_ATTEMPT_MAX)
     id_token: str = Field(min_length=1, max_length=64 * 1024)
     device_id: uuid.UUID
+    # ADR 0054: the ticket of a weak address waiting for a fresh emailed code; this sign-in,
+    # an emailed-code one to that very address, completes it.
+    confirm_ticket: str | None = Field(default=None, min_length=43, max_length=43)
 
 
 class CreateIn(BaseModel):
@@ -378,6 +381,11 @@ async def session(request: Request) -> JSONResponse:
         now=now,
     ):
         return _failed("replay")
+    # ADR 0054: a confirm ticket completed by this sign-in's fresh code, a link nobody accepted
+    # in time removed, then the decision for an unknown identity when linking applies.
+    linked = await _linking(request, body, client, claims, now)
+    if linked is not None:
+        return linked
     found = await repository.find_identity(claims, now=now)
     if found is None:
         ticket = new_token()
@@ -398,6 +406,114 @@ async def session(request: Request) -> JSONResponse:
     return await _issue(request, client=client, owner_id=owner_id, identity_id=identity_id,
                         device_id=body.device_id, claims=claims,
                         authenticated_at=authenticated_at, now=now)
+
+
+def _spec(request: Request, client: ClientInfo, device_id: uuid.UUID, claims: IdentityClaims,
+          token: str, now: datetime):
+    from app.hosted.auth.linking import SessionSpec
+
+    settings = request.app.state.settings
+    authorization = request.headers.getlist("authorization")
+    return SessionSpec(
+        session_digest=digest_token(token), csrf_digest=digest_token(new_token()),
+        issuer=claims.issuer, client_kind=client.platform,
+        expires_at=now + timedelta(seconds=settings.native_session_absolute_ttl_seconds),
+        old_session_digest=_digest_bearer(authorization) if authorization else None,
+        device_id=device_id,
+        authenticated_at=(None if claims.authenticated_at is None
+                          else datetime.fromtimestamp(claims.authenticated_at, UTC)))
+
+
+async def _linking(request: Request, body, client: ClientInfo, claims: IdentityClaims,
+                   now: datetime) -> JSONResponse | None:
+    """ADR 0054 in the apps. None: go on exactly as before."""
+    from app.hosted.auth.ways import email_hint
+
+    settings = request.app.state.settings
+    repository = request.app.state.auth_repository
+    token = new_token()
+    spec = _spec(request, client, body.device_id, claims, token, now)
+    held = claims
+    outcome = None
+    if body.confirm_ticket is not None:
+        ticket = await repository.take_confirm(digest=digest_token(body.confirm_ticket),
+                                               issuer=claims.issuer, now=now)
+        if ticket is not None and ticket["platform"] == client.platform \
+                and ticket["device_id"] == body.device_id:
+            outcome = await repository.complete_confirm(ticket=ticket, proof=claims,
+                                                        settings=settings, spec=spec, now=now)
+            if outcome.kind in ("mismatch", "known"):
+                outcome = None
+            else:
+                held = ticket["claims"]
+    if outcome is None:
+        # Whatever the settings say now: a link nobody accepted counts as absent, and one still
+        # waiting gets only another session waiting for "Welcome back".
+        await repository.remove_expired_links(now=now, issuer=claims.issuer,
+                                              subject=claims.subject)
+        outcome = await repository.resume_pending(claims, spec=spec, now=now)
+    if outcome is None:
+        if settings.auto_link == "off" or await repository.owner_of_identity(
+                issuer=claims.issuer, subject=claims.subject):
+            return None
+        outcome = await repository.decide_link(claims, settings=settings, spec=spec, now=now)
+    if outcome.kind in ("create", "link"):
+        return await _issued(request, token=token, expires_at=spec.expires_at,
+                             owner_id=outcome.owner_id, claims=held,
+                             pending=outcome.kind == "link", identity_id=outcome.identity_id,
+                             now=now)
+    if outcome.kind == "choice":
+        ticket = new_token()
+        await repository.hold_identity(kind="create", digest=digest_token(ticket), claims=held,
+                                       now=now, platform=client.platform,
+                                       device_id=body.device_id)
+        detail = {"code": IDENTITY_UNKNOWN, "provider": _provider(held.subject),
+                  "create_ticket": ticket}
+        if outcome.hint:
+            detail["hint"] = outcome.hint
+        return JSONResponse({"detail": detail}, status_code=409, headers=_NO_STORE)
+    if outcome.kind == "confirm":
+        ticket = new_token()
+        await repository.hold_identity(kind="confirm", digest=digest_token(ticket), claims=held,
+                                       now=now, platform=client.platform,
+                                       device_id=body.device_id, target_owner=outcome.owner_id)
+        return JSONResponse({"detail": {
+            "code": "confirm_email", "provider": _provider(held.subject),
+            "email_hint": email_hint(held.email), "email": held.email,
+            "confirm_ticket": ticket}}, status_code=409, headers=_NO_STORE)
+    if outcome.kind == "deleting":
+        return JSONResponse({"detail": {
+            "code": "account_deleting", "email_hint": outcome.hint,
+            "erase_after": outcome.erase_after.astimezone(UTC).isoformat()}},
+            status_code=403, headers=_NO_STORE)
+    return None
+
+
+async def _issued(request: Request, *, token: str, expires_at: datetime, owner_id: uuid.UUID,
+                  claims: IdentityClaims, pending: bool, identity_id: uuid.UUID,
+                  now: datetime) -> JSONResponse:
+    """The answer for a session made by the decision: an ordinary one for a new account, or
+    one waiting for "Welcome back" with what that screen shows (``entry`` and ``linked``)."""
+    from app.hosted.auth.entry import welcome_back
+    from app.hosted.auth.models import Principal
+
+    settings = request.app.state.settings
+    profile = await request.app.state.auth_repository.account_profile(owner_id=owner_id)
+    display_name, email = profile if profile is not None else (claims.display_name, claims.email)
+    payload = {
+        "token": BEARER_PREFIX + token,
+        "expires_at": (now + timedelta(seconds=PENDING_SECONDS) if pending
+                       else expires_at).isoformat(),
+        "idle_ttl_seconds": settings.native_session_idle_ttl_seconds,
+        "user": {"id": str(owner_id), "display_name": display_name, "email": email},
+    }
+    if pending:
+        principal = Principal(owner_id=owner_id, session_id=uuid.uuid4(), display_name="",
+                              email=None, csrf_digest=b"", expires_at=expires_at,
+                              identity_id=identity_id)
+        payload["entry"] = "pending"
+        payload["linked"] = await welcome_back(request, principal)
+    return JSONResponse(payload, headers=_NO_STORE)
 
 
 @router.post("/create", openapi_extra=_documented(CreateIn))

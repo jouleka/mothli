@@ -248,16 +248,19 @@ def test_probation_shuts_destruction_money_persistence_and_the_ways_and_leaves_r
 # ---- when it ends ---------------------------------------------------------------------------------
 
 
-def test_a_link_not_yet_accepted_is_held_with_no_end(world: App) -> None:
-    """Probation counts from acceptance, never from the link: until the reader accepts it
-    (the later linking step), its sessions are held, whatever the days say."""
+def test_a_link_not_yet_accepted_waits_for_welcome_back_and_then_goes(world: App) -> None:
+    """Probation counts from acceptance, never from the link (ADR 0054): a sign-in through a
+    link nobody has accepted gets only a session waiting for "Welcome back"; after its 15
+    minutes the link is gone, and the identity is unknown again."""
     owner_web = _reader(world, "google-oauth2|made-up-unaccepted")
     _join(world, _owner(owner_web), "apple|001.unaccepted", accepted=False)
-    world.clock.value += timedelta(days=30)
     phone = Native(world)
-    assert phone.sign_in("apple|001.unaccepted").status_code == 200
-    assert phone.request("GET", "/api/auth/session").json()["probation"] == {
-        "method": "apple", "until": None}
+    answered = phone.sign_in("apple|001.unaccepted")
+    assert answered.status_code == 200
+    assert phone.request("GET", "/api/auth/session").json()["entry"] == "pending"
+    world.clock.value += timedelta(days=30)
+    assert Native(world).sign_in("apple|001.unaccepted").json()["detail"]["code"] == \
+        "identity_unknown"
 
 
 def test_seven_quiet_days_end_probation(world: App) -> None:
@@ -331,29 +334,16 @@ def test_only_a_settled_session_of_another_way_confirms(world: App) -> None:
     assert listed == {"google-oauth2": False, "apple": True}
 
 
-def test_this_isnt_my_account_from_the_new_ways_own_session_within_15_minutes(
+def test_this_isnt_my_account_only_from_a_session_waiting_for_welcome_back(
         world: App, database: str) -> None:
+    """ADR 0054: once a link is accepted, "This isn't my account" is no longer the way out; the
+    owner removes it ("No, remove it"). The pending case is test_linking_postgres.py's."""
     owner, identity, owner_web, young_web, phone = _owner_and_new_way(world, "g")
-    from_owner = owner_web.post(f"/api/auth/identities/{identity}/not-mine",
-                                headers=_csrf(owner_web))
-    assert from_owner.json() == {"detail": {"code": "not_own_identity"}}
-    gone = young_web.post(f"/api/auth/identities/{identity}/not-mine", headers=_csrf(young_web))
-    assert gone.json() == {"status": "removed"}
-    assert young_web.get("/api/auth/session").status_code == 401
-    assert phone.request("GET", "/api/auth/session").status_code == 401
-    assert owner_web.get("/api/auth/session").status_code == 200
+    for client in (owner_web, young_web):
+        answer = client.post(f"/api/auth/identities/{identity}/not-mine", headers=_csrf(client))
+        assert answer.json() == {"detail": {"code": "not_pending"}}
     assert _rows(database, "SELECT count(*) FROM external_identities WHERE id = %s",
-                 identity)[0][0] == 0
-    assert _rows(database, "SELECT metadata FROM audit_events WHERE owner_id = %s"
-                           " AND action = 'identity.unlink'", owner) == [({"reason_code": "not_mine"},)]
-    assert [n["kind"] for n in owner_web.get("/api/auth/session").json()["notices"]] == [
-        "identity_removed"]
-    # Later than 15 minutes after joining, the new way can only be removed by the owner.
-    owner2, identity2, _web2, young2, _phone2 = _owner_and_new_way(world, "h")
-    world.clock.value += timedelta(minutes=16)
-    young2 = _reader(world, "apple|001.h", client=young2)
-    late = young2.post(f"/api/auth/identities/{identity2}/not-mine", headers=_csrf(young2))
-    assert late.json() == {"detail": {"code": "too_late"}}
+                 identity)[0][0] == 1
 
 
 def test_one_reader_never_answers_anothers_new_way_of_signing_in(

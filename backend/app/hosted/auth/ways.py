@@ -121,14 +121,19 @@ def email_hint(email: str | None) -> str | None:
 
 async def _notice(conn, *, owner_id: uuid.UUID, kind: str, provider: str | None,
                   client_kind: str | None, now: datetime, made_by_session: uuid.UUID | None,
-                  identity_id: uuid.UUID | None = None) -> None:
+                  identity_id: uuid.UUID | None = None, reason: str | None = None,
+                  email_hint: str | None = None, automatic: bool = False) -> None:
     """A notice for every device: which session made the change, and which way of signing in
-    it is about, if one. Neither that session nor one of that way may clear it."""
+    it is about, if one. Neither that session nor one of that way may clear it. ADR 0054: why a
+    way was removed (``removed``, ``not_mine``, ``not_accepted``) and the masked address it was
+    used with, for "Someone signed in with Apple using j•••@gmail.com and didn't continue"."""
     await conn.execute(
         "INSERT INTO public.identity_notices"
-        " (owner_id, kind, provider, client_kind, created_at, made_by_session, identity_id)"
-        " VALUES (%s, %s, %s, %s, %s, %s, %s)",
-        (owner_id, kind, provider, client_kind, now, made_by_session, identity_id),
+        " (owner_id, kind, provider, client_kind, created_at, made_by_session, identity_id,"
+        "  reason, email_hint, automatic)"
+        " VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
+        (owner_id, kind, provider, client_kind, now, made_by_session, identity_id, reason,
+         email_hint, automatic),
     )
 
 
@@ -456,7 +461,7 @@ class IdentityRepository:
                 " AND identity_id = %s AND acknowledged_at IS NULL", (now, owner_id, identity_id))
             await _notice(conn, owner_id=owner_id, kind="identity_removed", provider=method,
                           client_kind=client_kind, now=now, made_by_session=session_id,
-                          identity_id=identity_id)
+                          identity_id=identity_id, reason="removed")
         return "removed"
 
     # ---- sessions ------------------------------------------------------------------------
@@ -566,7 +571,7 @@ class IdentityRepository:
                 await conn.execute(
                     "SELECT n.id, n.kind, n.provider, n.client_kind, n.automatic, n.created_at,"
                     " n.identity_id, n.kind = 'identity_added' AND e.id IS NOT NULL"
-                    f" AND {unconfirmed('e')}"
+                    f" AND {unconfirmed('e')}, n.reason, n.email_hint"
                     " FROM public.identity_notices AS n"
                     " LEFT JOIN public.external_identities AS e"
                     "   ON e.owner_id = n.owner_id AND e.id = n.identity_id"
@@ -580,7 +585,7 @@ class IdentityRepository:
         return [
             {"id": row[0], "kind": row[1], "provider": row[2], "client_kind": row[3],
              "automatic": row[4], "created_at": row[5], "identity_id": row[6],
-             "answer": bool(row[7])}
+             "answer": bool(row[7]), "reason": row[8], "email_hint": row[9]}
             for row in rows
         ]
 
