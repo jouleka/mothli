@@ -1,9 +1,9 @@
 # ADR 0052 — New ways of signing in: confirmation and probation
 
 **Status:** Accepted in part (2026-12-03). Parts 1 to 7 are built. Nothing links a way of signing
-in automatically yet (a later step does), so no session is on probation today; what changes now
-is part 2, for ways a reader adds. Part 6's schema check is its own migration (0051), for a
-deployment after the code. Amends ADR 0047 and ADR 0051.
+in automatically yet (a later step does); what changes now is for ways a reader adds (parts 1 to
+3). Part 6's schema check is its own migration (0051), in a change of its own merged only once
+the code here is serving. Amends ADR 0047 and ADR 0051.
 
 ## Context
 
@@ -28,36 +28,42 @@ the owner's, and end with an account only it can enter.
 Every way of signing in that joined an account after it was made (added by the reader, or linked
 automatically) is **unconfirmed** until "Yes, this was me" is said for it (`confirmed_at`). It is
 said:
-- from a session of an **older** way that is itself confirmed (or the account's first way; a
-  session made before sessions recorded their way counts as that one);
-- never from a session of the way itself (`409 own_identity`), from a newer or unconfirmed way
-  (`409 not_older`), or from the session that made the change (`409 own_change`): whoever added a
-  way cannot vouch for it, and two new ways cannot vouch for each other;
-- never on probation (part 3).
+- from a **recent** session (`reauth_required` otherwise): confirming widens access, since the
+  way stays and older ways may be removed again, so two taken sessions, one of them stale,
+  cannot do it;
+- of an **older** way that is itself confirmed (or the account's first way; a session made before
+  sessions recorded their way counts as that one), not on probation;
+- never from the session that made the change: whoever added a way cannot vouch for it, and two
+  new ways cannot vouch for each other. The answer is `409 confirm_elsewhere`, which tells the
+  reader to sign in again the way they used before (a new session), then answer: on a single
+  device that is the honest reader's way through.
 
 `POST /api/auth/identities/{id}/confirm` sets `confirmed_at`, is audited `identity.confirm`, and
 answers the way's notices on every device (`409 not_new` for a way with nothing to confirm).
 
 ### 2. While a way is unconfirmed
 
-- **No older way may be removed** (`409 confirm_newer_first`). The newer way itself may be
-  ("No, remove it"). So a session taken after a step-up can add a way but never remove the
-  owner's: the owner's next session sees the notice and answers it.
+- **Its sessions are on probation** (part 3): a way the reader added, with no time-out, until it
+  is confirmed. A session taken after a step-up could otherwise add its own way and then use it,
+  long after the taken session is revoked, for everything the owner's ways can do.
+- **No older way may be removed** (`409 confirm_newer_first`). The newer way itself may be ("No,
+  remove it"), and without a recent sign-in, since that only takes access away; removing a
+  confirmed way still needs one.
+- Acknowledging notices is refused to it with the rest of probation, so it cannot silence the
+  notice of a change it did not make either.
 - **Its notice is answered, not acknowledged:** "{Apple} was added as a way to sign in on {3 Dec},
   on {an iPhone}." with "Yes, this was me" and "No, remove it"; acknowledging it is
   `409 answer_required`. As ADR 0051 (amended) has it, the session that made the change and the
   way's own sessions never see the notice.
 
-A way the reader added is **not on probation** (part 3): it was proved twice and confirmed by the
-account's own recent session, which is what probation would otherwise ask for. The removal rule
-above is what keeps a taken session from turning an added way into a lock-out; probation for
-added ways would also restrict every honest reader's new phone for a week, for no further gain
-against that attack (the taken session already has everything probation would deny the new way).
+An honest reader who adds Apple can read, chat and add marks through it at once, and confirms it
+from their other device, or after signing in again with their older way on the same one.
 
-### 3. Probation: ways linked automatically
+### 3. Probation
 
-A session made through a way linked automatically (`linked_via` `auto` or `confirmed_code`) and
-unconfirmed is on probation. Probation counts from **acceptance** (`accepted_at`, set by the later
+A session made through an unconfirmed way is on probation. For a way the reader added, until it is
+confirmed (`until` null). For a way linked automatically (`linked_via` `auto` or
+`confirmed_code`), probation counts from **acceptance** (`accepted_at`, set by the later
 linking step at "Yes, that's mine"), never from when the link was made, and lasts while either
 holds:
 - it was accepted less than `AUTO_LINK_PROBATION_DAYS` (default 7) ago; or

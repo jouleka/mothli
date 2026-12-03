@@ -418,16 +418,22 @@ async def auto_link_seen(request: Request, account: OwnerId = Depends(_writer_ow
 
 @router.delete("/identities/{identity_id}", response_model=RemovedOut)
 async def remove_identity(identity_id: uuid.UUID, request: Request,
-                          account: OwnerId = Depends(_recent_writer_owner),
+                          account: OwnerId = Depends(_writer_owner),
                           session: AuthenticatedSession = Depends(_session)):
-    """Remove a way of signing in (recent authentication): never the last (409
-    ``last_identity``). Every session it signed in ends, this one included when it did."""
+    """Remove a way of signing in: never the last (409 ``last_identity``), never an older one
+    while a newer one is unconfirmed (409 ``confirm_newer_first``). A confirmed way needs a
+    recent sign-in (``reauth_required``); an unconfirmed one ("No, remove it") does not, since
+    removing it only takes access away (ADR 0052). Every session it signed in ends, this one
+    included when it did."""
     owner = account.value
     if (closed := ways_refusal(request, owner)) is not None:
         return closed
     outcome = await _repository(request).remove_identity(
         owner_id=owner, identity_id=identity_id, session_id=session.principal.session_id,
-        client_kind=session.principal.client_kind, now=_now(request))
+        client_kind=session.principal.client_kind, now=_now(request),
+        recent=is_recent(request, session.principal))
+    if outcome == REAUTH_REQUIRED:
+        return _code(403, REAUTH_REQUIRED)
     if outcome in ("last_identity", "confirm_newer_first"):
         return _code(409, outcome)
     if outcome != "removed":
@@ -529,15 +535,15 @@ async def acknowledge_notice(notice_id: uuid.UUID, request: Request,
 
 @router.post("/identities/{identity_id}/confirm", response_model=ConfirmedOut)
 async def confirm_new_identity(identity_id: uuid.UUID, request: Request,
-                               account: OwnerId = Depends(_writer_owner),
+                               account: OwnerId = Depends(_recent_writer_owner),
                                session: AuthenticatedSession = Depends(_session)):
-    """"Yes, this was me" for a way not yet confirmed (ADR 0052): from a session (not on
-    probation: ``_writer_owner`` refuses one) of an older, confirmed way that did not make the
-    change. Its sessions leave probation, older ways may be removed again, and its notices are
-    answered on every device. ``409``: ``not_new`` (nothing to confirm), ``own_identity`` (the
-    way's own session), ``not_older`` (a newer or unconfirmed way), ``own_change`` (the session
-    that added it). Not behind ``ways_closed``: a new way is answered whatever the settings say
-    now."""
+    """"Yes, this was me" for a way not yet confirmed (ADR 0052): from a recent session (it
+    widens access: the way stays, and older ways may be removed again) of an older, confirmed
+    way, not on probation, that did not make the change. Its sessions leave probation and its
+    notices are answered on every device. ``409``: ``not_new`` (nothing to confirm);
+    ``confirm_elsewhere`` (this session made the change, or its way is not older: the reader
+    signs in again the way they used before, then answers here). Not behind ``ways_closed``: a
+    new way is answered whatever the settings say now."""
     owner = account.value
     outcome = await _repository(request).confirm_identity(
         owner_id=owner, identity_id=identity_id, session_id=session.principal.session_id,
@@ -546,6 +552,8 @@ async def confirm_new_identity(identity_id: uuid.UUID, request: Request,
         return _json({"status": "confirmed"})
     if outcome == "unknown":
         return _code(404, "unknown_identity")
+    if outcome in ("own_change", "not_older", "own_identity"):
+        return _code(409, "confirm_elsewhere")
     return _code(409, outcome)
 
 

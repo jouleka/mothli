@@ -72,8 +72,13 @@ export function WaysOnArrival({ session }: { session: OfflineSession }) {
     try {
       await api.confirmNewWay(notice.identity_id as string);
       answered(notice);
-    } catch {
-      setProblem(ANSWER_FAILED);
+    } catch (reason) {
+      // A "yes" needs a fresh sign-in, from a session other than the one that added the way:
+      // the sheet offers signing in again (ADR 0052).
+      if (reason instanceof ApiError && (reason.code === REAUTH_REQUIRED || reason.code === "confirm_elsewhere")) {
+        setOpening({ stepUp: true });
+        setOpen(true);
+      } else setProblem(ANSWER_FAILED);
     }
   };
   // "No, remove it": the new way leaves the account and its sessions end; then the sheet, with

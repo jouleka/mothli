@@ -4,28 +4,30 @@ Two things are kept apart here.
 
 **Unconfirmed.** Every way of signing in that joined an account after it was made (``linked_via``
 other than ``created``: added by the reader, ADR 0051, or linked automatically by a later step)
-is unconfirmed until "Yes, this was me" is said for it from a session of an older, confirmed way
-that did not make the change (``confirmed_at``). While a way is unconfirmed:
+is unconfirmed until "Yes, this was me" is said for it (``confirmed_at``): from a recent session
+of an older, confirmed way that did not make the change. While a way is unconfirmed:
 
+- its sessions are on probation (below);
 - its notice asks "Yes, this was me" / "No, remove it" and cannot merely be acknowledged;
-- no older way may be removed (``409 confirm_newer_first``). A session taken within the ten
-  minutes after a step-up could otherwise add its own way and then remove the owner's, and keep
-  the account to itself; it can do neither now, since it cannot confirm what it added.
+- no older way may be removed (``409 confirm_newer_first``).
 
-**Probation.** Only a way joined automatically (``linked_via`` ``auto`` or ``confirmed_code``)
-puts its sessions on probation; a way the reader added was proved twice by a recent session of
-the account and the reader's own confirmation from it. Probation counts from the moment the
-reader accepted the link (``accepted_at``, set by the later linking step at "Yes, that's mine"),
-never from when it was made, and lasts while either holds:
+A session taken within the ten minutes after a step-up could otherwise add its own way, use it
+for everything, and remove the owner's; now the way it adds can only read until the owner says
+yes from another session.
 
-- it was accepted less than ``AUTO_LINK_PROBATION_DAYS`` (7) ago; or
-- a **settled** session of the account has been used since it was accepted: then until the owner
-  answers, however long that takes. Only if the older ways have gone quiet does the time-out end
-  it.
+**Probation.** The sessions of an unconfirmed way are on probation:
 
-A settled session is one whose way is not on probation (one made before sessions recorded their
-way counts as the account's Google one). A link not yet accepted is pending, which the later
-linking step handles itself; until it does, its sessions are held on probation with no end.
+- a way the reader added: until it is confirmed, with no time-out (the honest reader confirms it
+  from another session of their older way, or after signing in with it again);
+- a way linked automatically (``auto``, ``confirmed_code``): counted from the moment the reader
+  accepted the link (``accepted_at``, set by the later linking step at "Yes, that's mine"), never
+  from when it was made, while it was accepted less than ``AUTO_LINK_PROBATION_DAYS`` (7) ago,
+  or a **settled** session of the account has been used since (then until the owner answers,
+  however long that takes). A link not yet accepted is held with no end until the linking step
+  settles it.
+
+A settled session is one whose way is confirmed (or the account's first; one made before
+sessions recorded their way counts as its Google one).
 
 On probation a session may read, chat, add marks and keep its place; every other write is refused
 with ``403 {"detail": {"code": "new_sign_in_method", "until": <ISO time> | null}}``
@@ -60,25 +62,27 @@ def unconfirmed(alias: str) -> str:
 
 
 _PROBATION_SQL = f"""
-SELECT e.accepted_at, e.subject,
+SELECT e.accepted_at, e.subject, {automatic("e")},
        EXISTS (
          SELECT 1 FROM public.sessions AS o
          LEFT JOIN public.external_identities AS oi
            ON oi.owner_id = o.owner_id AND oi.id = o.identity_id
          WHERE o.owner_id = e.owner_id AND e.accepted_at IS NOT NULL
            AND o.last_seen_at > e.accepted_at
-           AND (o.identity_id IS NULL OR (oi.id IS NOT NULL AND NOT ({automatic("oi")})))
+           AND (o.identity_id IS NULL OR (oi.id IS NOT NULL AND NOT ({unconfirmed("oi")})))
        )
 FROM public.external_identities AS e
-WHERE e.owner_id = %s AND e.id = %s AND {automatic("e")}
+WHERE e.owner_id = %s AND e.id = %s AND {unconfirmed("e")}
 """
 
 
 def probation_from(accepted_at: datetime | None, settled_since: bool, *, now: datetime,
-                   days: int) -> tuple[bool, datetime | None]:
-    """Whether an automatically joined way's sessions are on probation, and until when (None:
-    until answered, or, not yet accepted, until the linking step settles it)."""
-    if accepted_at is None or settled_since:
+                   days: int, linked: bool = True) -> tuple[bool, datetime | None]:
+    """Whether an unconfirmed way's sessions are on probation, and until when (None: until
+    answered). A way the reader added (``linked`` false) has no time-out: it is held until "Yes,
+    this was me" from an older, confirmed way. A way linked automatically counts from its
+    acceptance (none yet: held until the linking step settles it)."""
+    if not linked or accepted_at is None or settled_since:
         return True, None
     until = accepted_at + timedelta(days=days)
     return (True, until) if now < until else (False, None)
@@ -94,7 +98,7 @@ async def probation_of(conn: psycopg.AsyncConnection, *, owner_id: uuid.UUID,
     row = await (await conn.execute(_PROBATION_SQL, (owner_id, identity_id))).fetchone()
     if row is None:
         return False, None, None
-    on, until = probation_from(row[0], row[2], now=now, days=days)
+    on, until = probation_from(row[0], row[3], now=now, days=days, linked=row[2])
     return on, until, (method_of(row[1]) if on else None)
 
 
@@ -119,8 +123,6 @@ class ProbationRepository:
         (the confirming way is newer, or unconfirmed itself); ``own_change``; ``unknown``."""
         from app.hosted.auth.ways import lock_owner
 
-        if by_identity == identity_id:
-            return "own_identity"
         async with await self._connect() as conn:
             if await lock_owner(conn, owner_id) is None:
                 return "unknown"
@@ -131,6 +133,8 @@ class ProbationRepository:
                 return "unknown"
             if not target[1]:
                 return "not_new"
+            if by_identity == identity_id:
+                return "own_identity"
             if by_identity is None:
                 voucher = await (await conn.execute(
                     "SELECT linked_at, false FROM public.external_identities"

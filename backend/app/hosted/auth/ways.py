@@ -383,20 +383,21 @@ class IdentityRepository:
 
     async def remove_identity(
         self, *, owner_id: uuid.UUID, identity_id: uuid.UUID, session_id: uuid.UUID,
-        client_kind: str, now: datetime,
+        client_kind: str, now: datetime, recent: bool = True,
     ) -> str:
         """Remove one way of signing in, never the account's last; every session it signed in
         ends, the caller's included when it is one (and, for the Google way, the sessions made
         before sessions recorded their way, all of which are Google ones). ``removed``,
-        ``last_identity``, ``confirm_newer_first`` (a newer way is not confirmed yet, ADR 0052)
-        or ``unknown``."""
+        ``last_identity``, ``confirm_newer_first`` (a newer way is not confirmed yet, ADR 0052),
+        ``reauth_required`` (a confirmed way, and the caller's sign-in is not ``recent``; an
+        unconfirmed way needs none) or ``unknown``."""
         async with await self._connect() as conn:
             if await lock_owner(conn, owner_id) is None:
                 return "unknown"
             row = await (
                 await conn.execute(
-                    "SELECT subject, linked_at FROM public.external_identities"
-                    " WHERE owner_id = %s AND id = %s",
+                    f"SELECT e.subject, e.linked_at, {unconfirmed('e')}"
+                    " FROM public.external_identities AS e WHERE e.owner_id = %s AND e.id = %s",
                     (owner_id, identity_id),
                 )
             ).fetchone()
@@ -404,6 +405,8 @@ class IdentityRepository:
                 return "unknown"
             if await _identity_count(conn, owner_id) <= 1:
                 return "last_identity"
+            if not row[2] and not recent:
+                return "reauth_required"
             # ADR 0052: no older way leaves while a newer one is unconfirmed, so a session that
             # added a way cannot then remove the owner's and keep the account to itself.
             newer = await (await conn.execute(

@@ -128,17 +128,26 @@ describe("the sheet", () => {
   // or to let the session that added a way vouch for it, shown as a bare failure.
   test("says why an older way cannot go yet, and why this device cannot vouch", async () => {
     mocks.removeWay.mockRejectedValue(new ApiError("newer", 409, "confirm_newer_first"));
-    mocks.confirmNewWay.mockRejectedValue(new ApiError("own", 409, "own_change"));
+    mocks.confirmNewWay.mockRejectedValue(new ApiError("elsewhere", 409, "confirm_elsewhere"));
     render(<WaysToSignIn methods={["google", "apple"]} autoLink={AUTO_OFF} onClose={() => {}} />);
     fireEvent.click(await screen.findByRole("button", { name: "Remove Google (w•••@gmail.com)" }));
     fireEvent.click(within(screen.getByRole("group", { name: /^Remove Google/ })).getByRole("button", { name: "Remove" }));
     expect((await screen.findByRole("alert")).textContent).toContain("hasn’t been confirmed yet");
     fireEvent.click(screen.getByRole("button", { name: "Yes, Apple was me" }));
-    await waitFor(() => expect(screen.getByRole("alert").textContent).toContain("not from the one that added it"));
+    expect((await screen.findAllByText(/after signing in again with Google/)).length).toBeGreaterThan(0);
+    expect(screen.getByRole("link", { name: "Sign in again" })).toBeTruthy();
   });
 
   // Catches: a session on probation offered changes the server refuses (add, remove, the
   // setting, signing others out), or not offered the one thing it may do.
+  test("a “yes” that needs a fresh sign-in offers one", async () => {
+    mocks.confirmNewWay.mockRejectedValue(new ApiError("reauth", 403, "reauth_required"));
+    render(<WaysOnArrival session={{ ...session, notices: [asking] }} />);
+    fireEvent.click(screen.getByRole("button", { name: "Yes, this was me" }));
+    const sheet = await screen.findByRole("dialog", { name: "Ways to sign in" });
+    expect(await within(sheet).findByRole("link", { name: "Sign in again" })).toBeTruthy();
+  });
+
   test("on probation offers only “This isn’t my account”", async () => {
     mocks.waysToSignIn.mockResolvedValue([{ ...google, current: false }, { ...apple, current: true }]);
     mocks.notMine.mockResolvedValue({ status: "removed" });

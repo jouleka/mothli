@@ -911,30 +911,19 @@ acknowledgements are lost.
 ## 4h. New ways of signing in: confirmation and probation (ADR 0052)
 
 A way of signing in added after an account was made is unconfirmed until "Yes, this was me" is
-said for it from another device of an older way; until then no older way can be removed. A
-session made through a way linked automatically (only the later linking step makes those) may
-read, chat, add marks and keep its place, and nothing else, for `AUTO_LINK_PROBATION_DAYS` (7)
+said for it from a recent session of an older way on another device (or after signing in again
+with that way). Until then its sessions may read, chat, add marks and keep their place, and
+nothing else, and no older way can be removed. A session made through a way linked automatically
+(only the later linking step makes those) is held the same way for `AUTO_LINK_PROBATION_DAYS` (7)
 from its acceptance, or until the owner answers the notice when they have used an older device
 since. The refusal's code is `new_sign_in_method`. There is no override: the owner confirms it,
 or removes it.
 
-**Migration 0051 (every session records its way of signing in) goes in its own deployment, after
-the code.** Before deploying it, check that the code serving records the way on every new session
-(any session made in the last hour should have one):
+Requiring every session to record its way (migration 0051) is a change of its own, merged only
+once this code is serving; its section below says how to deploy it.
 
-```
-docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
-  "SELECT count(*) FILTER (WHERE identity_id IS NULL) AS without, count(*) AS made
-   FROM sessions WHERE created_at > now() - interval '1 hour'"
-```
-
-`without` must be 0. Then deploy. It gives older sessions their account's one way of signing in,
-deletes any session it cannot (none is expected; that reader signs in again), and requires a way
-on every session from then on. Linking by address must not be switched on before 0051 is in.
-
-To go back to code from before 0050, run `backend/scripts/rollback_0051_session_identities.sql`
-(if 0051 is in) and then `backend/scripts/rollback_0050_probation.sql`, as the 0045 script above
-shows, before the 0049 script if going back further (newest first).
+To go back to code from before 0050, run `backend/scripts/rollback_0050_probation.sql`, as the
+0045 script above shows, before the 0049 script if going back further (newest first).
 
 ## 5. Restoring
 

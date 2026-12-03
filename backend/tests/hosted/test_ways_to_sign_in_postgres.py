@@ -228,8 +228,10 @@ def test_the_web_adds_apple_after_a_fresh_sign_in_and_the_readers_confirmation(
     apple = _reader(ways, "apple|001.made-up-a", client=ways.client())
     assert _owner(apple) == owner
     assert apple.get("/api/auth/session").json()["notices"] == []
+    # (Its sessions are held until it is confirmed, ADR 0052.)
     assert apple.post(f"/api/auth/notices/{notices[0]['id']}/ack",
-                      headers=_csrf(apple)).json() == {"detail": {"code": "own_change"}}
+                      headers=_csrf(apple)).json() == {
+        "detail": {"code": "new_sign_in_method", "until": None}}
     # A way the reader added is unconfirmed until another session of an older way says yes
     # (ADR 0052): its notice is answered, not acknowledged.
     assert other.post(f"/api/auth/notices/{notices[0]['id']}/ack",
@@ -494,11 +496,10 @@ def test_removing_a_way_ends_its_sessions_and_never_the_last_way(
     apple, google = (
         _rows(database, "SELECT id FROM external_identities WHERE subject = %s", subject)[0][0]
         for subject in ("apple|001.made-up-o", "google-oauth2|made-up-o"))
-    # Not recent: refused before anything.
+    # An unconfirmed way goes without a recent sign-in ("No, remove it" only takes access
+    # away); a confirmed one would need one (test_removing_a_confirmed_way_needs_a_recent_sign_in).
     ways.clock.value += timedelta(seconds=601)
-    assert web.delete(f"/api/auth/identities/{apple}", headers=_csrf(web)).json() == {
-        "detail": {"code": "reauth_required"}}
-    _reader(ways, "google-oauth2|made-up-o", client=web)
+    _reader(ways, "google-oauth2|made-up-o", client=web, recent=False)
     phone = Native(ways)
     assert phone.sign_in("apple|001.made-up-o").status_code == 200
     removed = web.delete(f"/api/auth/identities/{apple}", headers=_csrf(web))
@@ -1051,3 +1052,15 @@ def test_an_expired_held_way_is_purged_when_ways_are_next_read(ways: App, databa
     other = _reader(ways, "google-oauth2|made-up-purge-other", client=ways.client())
     assert other.get("/api/auth/identities").status_code == 200
     assert _rows(database, "SELECT count(*) FROM pending_identities")[0][0] == 0
+
+
+def test_removing_a_confirmed_way_needs_a_recent_sign_in(ways: App, database: str) -> None:
+    web = _reader(ways, "google-oauth2|made-up-cw")
+    _add_on_web(ways, web, "apple", "apple|001.cw")
+    web.post("/api/auth/identities/confirm", headers=_csrf(web))
+    _vouch(ways, database, "google-oauth2|made-up-cw", "apple|001.cw")
+    apple = _rows(database, "SELECT id FROM external_identities WHERE subject = %s",
+                  "apple|001.cw")[0][0]
+    stale = _reader(ways, "google-oauth2|made-up-cw", client=ways.client(), recent=False)
+    assert stale.delete(f"/api/auth/identities/{apple}", headers=_csrf(stale)).json() == {
+        "detail": {"code": "reauth_required"}}

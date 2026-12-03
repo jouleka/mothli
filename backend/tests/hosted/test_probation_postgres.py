@@ -109,42 +109,60 @@ def test_a_session_through_a_new_way_is_on_probation_on_the_web_and_in_the_apps(
                                               " identity_id = %s", identity)} == {"web", "ios"}
 
 
-def test_a_way_the_reader_added_themselves_is_never_on_probation_but_is_unconfirmed(
+def test_a_way_the_reader_added_is_held_like_a_linked_one_until_confirmed(
         world: App, database: str) -> None:
-    """Proved twice and confirmed by the session that added it, it is not on probation. But no
-    older way may be removed until it is confirmed from another session of an older way: a
-    session taken just after a step-up could otherwise add its own way, remove the owner's and
-    keep the account."""
+    """M1: a way added from a session taken just after a step-up must not be able to do what
+    the owner's own ways do. Until "Yes, this was me" from another, recent session of an older,
+    confirmed way, its sessions get only what probation leaves open, with no time-out; and no
+    older way can be removed meanwhile."""
     web = _reader(world, "google-oauth2|made-up-added")
     assert _add_on_web(world, web, "apple", "apple|001.added").headers["location"] == \
         "/?ways=confirm"
     assert web.post("/api/auth/identities/confirm", headers=_csrf(web)).json()["status"] == "added"
     apple = _reader(world, "apple|001.added", client=world.client())
-    assert apple.get("/api/auth/session").json()["probation"] is None
-    assert apple.delete(f"/api/books/{uuid.uuid4()}", headers=_csrf(apple)).status_code == 404
-    ways = {item["provider"]: item for item in web.get("/api/auth/identities").json()}
+    phone = Native(world)
+    assert phone.sign_in("apple|001.added").status_code == 200
+    assert apple.get("/api/auth/session").json()["probation"] == {"method": "apple",
+                                                                  "until": None}
+    for send in (lambda m, p: apple.request(m, p, headers=_csrf(apple)),
+                 lambda m, p: phone.request(m, p)):
+        for method, path in (("GET", "/api/account/export"), ("POST", "/api/account/delete"),
+                             ("POST", "/api/auth/sessions/revoke-all"),
+                             ("DELETE", f"/api/books/{uuid.uuid4()}")):
+            assert _refused(send(method, path)), (method, path)
+        assert send("GET", "/api/books").status_code == 200
+    assert _refused(apple.post("/api/billing/cancel", headers=_csrf(apple))) or \
+        apple.post("/api/billing/cancel", headers=_csrf(apple)).status_code == 404
+    world.clock.value += timedelta(days=30)
+    apple = _reader(world, "apple|001.added", client=apple)
+    assert apple.get("/api/auth/session").json()["probation"] == {"method": "apple",
+                                                                  "until": None}
+    ways = {item["provider"]: item for item in apple.get("/api/auth/identities").json()}
     assert (ways["google-oauth2"]["new"], ways["apple"]["new"]) == (False, True)
     google, added = ways["google-oauth2"]["id"], ways["apple"]["id"]
-    # Neither the session that added it nor the new way can remove the older one, or vouch.
-    for client in (web, apple):
-        refused = client.delete(f"/api/auth/identities/{google}", headers=_csrf(client))
-        assert refused.json() == {"detail": {"code": "confirm_newer_first"}}
+    # The session that added it cannot vouch for it, recent or not; it is told to sign in again.
+    web = _reader(world, "google-oauth2|made-up-added", client=web, recent=False)
     assert web.post(f"/api/auth/identities/{added}/confirm", headers=_csrf(web)).json() == {
-        "detail": {"code": "own_change"}}
-    assert apple.post(f"/api/auth/identities/{added}/confirm", headers=_csrf(apple)).json() == {
-        "detail": {"code": "own_identity"}}
-    assert apple.post(f"/api/auth/identities/{google}/confirm", headers=_csrf(apple)).json() == {
-        "detail": {"code": "not_new"}}
-    # Its notice asks yes or no, on the owner's other devices only.
-    other = _reader(world, "google-oauth2|made-up-added", client=world.client())
+        "detail": {"code": "reauth_required"}}
+    # Nor can the new way, or remove the older one.
+    assert _refused(apple.post(f"/api/auth/identities/{added}/confirm", headers=_csrf(apple)))
+    assert _refused(apple.delete(f"/api/auth/identities/{google}", headers=_csrf(apple)))
+    assert web.delete(f"/api/auth/identities/{google}", headers=_csrf(web)).json() in (
+        {"detail": {"code": "confirm_newer_first"}}, {"detail": {"code": "reauth_required"}})
+    # Its notice asks yes or no, on the owner's other devices only; yes needs a recent sign-in.
+    other = _reader(world, "google-oauth2|made-up-added", client=world.client(), recent=False)
     notice = other.get("/api/auth/session").json()["notices"][0]
     assert (notice["answer"], notice["identity_id"]) == (True, added)
     assert other.post(f"/api/auth/notices/{notice['id']}/ack", headers=_csrf(other)).json() == {
         "detail": {"code": "answer_required"}}
-    # Another session of the older way says yes: then the older way may go.
+    assert other.post(f"/api/auth/identities/{added}/confirm", headers=_csrf(other)).json() == {
+        "detail": {"code": "reauth_required"}}
+    other = _reader(world, "google-oauth2|made-up-added", client=other)
     assert other.post(f"/api/auth/identities/{added}/confirm",
                       headers=_csrf(other)).json() == {"status": "confirmed"}
     assert other.get("/api/auth/session").json()["notices"] == []
+    assert apple.get("/api/auth/session").json()["probation"] is None
+    apple = _reader(world, "apple|001.added", client=apple)
     assert apple.delete(f"/api/auth/identities/{google}",
                         headers=_csrf(apple)).json()["status"] == "removed"
     assert _rows(database, "SELECT linked_via FROM external_identities WHERE id = %s",
@@ -308,7 +326,7 @@ def test_only_a_settled_session_of_another_way_confirms(world: App) -> None:
     google = next(item["id"] for item in owner_web.get("/api/auth/identities").json()
                   if item["provider"] == "google-oauth2")
     assert owner_web.post(f"/api/auth/identities/{google}/confirm",
-                          headers=_csrf(owner_web)).json() == {"detail": {"code": "own_identity"}}
+                          headers=_csrf(owner_web)).json() == {"detail": {"code": "not_new"}}
     listed = {item["provider"]: item["new"] for item in owner_web.get("/api/auth/identities").json()}
     assert listed == {"google-oauth2": False, "apple": True}
 
@@ -366,3 +384,41 @@ def test_the_open_list_is_what_a_reader_on_probation_can_reach(world: App) -> No
     assert client.post(f"/api/auth/identities/{identity}/not-mine").status_code == 401
     assert young_web.get("/api/auth/identities").status_code == 200
     assert young_web.get("/api/auth/sessions").status_code == 200
+
+
+def test_the_session_that_added_a_way_is_told_to_confirm_it_elsewhere(world: App) -> None:
+    """S2: the honest single-device reader. "Yes" from the session that added it says how to
+    go on: sign in again the way used before (a new session), then answer."""
+    web = _reader(world, "google-oauth2|made-up-single")
+    _add_on_web(world, web, "apple", "apple|001.single")
+    web.post("/api/auth/identities/confirm", headers=_csrf(web))
+    added = next(item["id"] for item in web.get("/api/auth/identities").json()
+                 if item["provider"] == "apple")
+    assert web.post(f"/api/auth/identities/{added}/confirm", headers=_csrf(web)).json() == {
+        "detail": {"code": "confirm_elsewhere"}}
+    web = _reader(world, "google-oauth2|made-up-single", client=web)     # signed in again
+    assert web.post(f"/api/auth/identities/{added}/confirm",
+                    headers=_csrf(web)).json() == {"status": "confirmed"}
+
+
+def test_a_newer_way_never_silences_a_notice_it_did_not_make(world: App, database: str) -> None:
+    """S1: a taken session removes the owner's second way, then adds its own; that way's
+    session cannot acknowledge "removed", so the owner's devices still show it."""
+    owner_web = _reader(world, "google-oauth2|made-up-s1")
+    _add_on_web(world, owner_web, "apple", "apple|001.s1b")
+    owner_web.post("/api/auth/identities/confirm", headers=_csrf(owner_web))
+    from tests.hosted.test_ways_to_sign_in_postgres import _vouch
+    _vouch(world, database, "google-oauth2|made-up-s1", "apple|001.s1b")
+    taken = _reader(world, "google-oauth2|made-up-s1", client=world.client())
+    second = _rows(database, "SELECT id FROM external_identities WHERE subject = %s",
+                   "apple|001.s1b")[0][0]
+    assert taken.delete(f"/api/auth/identities/{second}",
+                        headers=_csrf(taken)).json()["status"] == "removed"
+    _add_on_web(world, taken, "apple", "apple|001.s1x")
+    taken.post("/api/auth/identities/confirm", headers=_csrf(taken))
+    theirs = _reader(world, "apple|001.s1x", client=world.client())
+    removed = _rows(database, "SELECT id FROM identity_notices WHERE identity_id = %s"
+                              " AND kind = 'identity_removed'", second)[0][0]
+    assert _refused(theirs.post(f"/api/auth/notices/{removed}/ack", headers=_csrf(theirs)))
+    seen = {n["kind"] for n in owner_web.get("/api/auth/session").json()["notices"]}
+    assert "identity_removed" in seen

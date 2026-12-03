@@ -26,7 +26,9 @@ const LOAD_FAILED = "I couldn’t look up your ways to sign in just now. Try aga
 const CHANGE_FAILED = "I couldn’t do that just now. Check your connection and try again.";
 const LAST_WAY = "This is your only way to sign in, so it stays. Add another first.";
 const GONE = "That has already gone. Add it again if you still want it.";
-const NOT_FROM_HERE = "This has to be confirmed from another device you use, not from the one that added it.";
+/** "Yes, this was me" from the session that added the way: how to go on (S2). */
+const confirmElsewhere = (older: string) =>
+  `Waiting for you to confirm it from another device, or after signing in again with ${older}.`;
 const NEWER_FIRST = "A newer way to sign in hasn’t been confirmed yet. Confirm it (“Yes, this was me”) from another device you use, or remove it, first.";
 
 type Props = {
@@ -115,7 +117,10 @@ export function WaysToSignIn({
   const failed = (reason: unknown, otherwise = CHANGE_FAILED) => {
     if (reason instanceof ApiError && reason.code === REAUTH_REQUIRED) setStepUp(true);
     else if (reason instanceof ApiError && reason.code === "last_identity") setProblem(LAST_WAY);
-    else if (reason instanceof ApiError && reason.code === "own_change") setProblem(NOT_FROM_HERE);
+    else if (reason instanceof ApiError && reason.code === "confirm_elsewhere") {
+      setNote(confirmElsewhere(providerName(current?.provider ?? "google-oauth2")));
+      setStepUp(true);
+    }
     else if (reason instanceof ApiError && reason.code === "confirm_newer_first") setProblem(NEWER_FIRST);
     else if (reason instanceof ApiError && reason.code === "link_expired") {
       setPending(null);
@@ -202,7 +207,7 @@ export function WaysToSignIn({
           {note && <p className="ml-mem-quiet" role="status">{note}</p>}
           {stepUp && (
             <div className="ml-account-part" role="status">
-              <p className="ml-mem-quiet">For your safety, this needs you to have signed in in the last few minutes.</p>
+              <p className="ml-mem-quiet">For your safety, this needs you to have signed in again just now.</p>
               <a className="ui-button ui-button--secondary" href={stepUpTo}>Sign in again</a>
             </div>
           )}
@@ -219,6 +224,11 @@ export function WaysToSignIn({
                     {" · "}added {shortDay(way.linked_at)}
                     {way.current && <span className="ml-ways-here"> (you signed in with this here)</span>}
                     {way.new && <span className="ml-ways-here"> (new, not confirmed yet)</span>}
+                    {settled && way.new && (
+                      <span className="ml-ways-here">
+                        {" "}{confirmElsewhere(providerName(current?.provider ?? "google-oauth2"))}
+                      </span>
+                    )}
                   </span>
                   {settled && way.new && !way.current && (
                     <button
@@ -231,7 +241,8 @@ export function WaysToSignIn({
                       Yes, this was me
                     </button>
                   )}
-                  {!settled && way.current && way.new && (
+                  {!settled && way.current && way.new
+                    && (way.linked_via === "auto" || way.linked_via === "confirmed_code") && (
                     <button type="button" className="ml-hc-link" disabled={busy} onClick={() => void notMine(way)}>
                       This isn’t my account
                     </button>

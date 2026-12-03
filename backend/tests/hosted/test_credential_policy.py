@@ -146,14 +146,16 @@ POLICY: dict[tuple[str, str], str] = {
     ("POST", "/api/auth/identities/cancel"): WRITE,
     ("PUT", "/api/auth/identities/auto-link"): WRITE,
     ("POST", "/api/auth/identities/auto-link/seen"): WRITE,
-    ("DELETE", "/api/auth/identities/{identity_id}"): RECENT_WRITE,
+    # Removing a confirmed way needs a recent sign-in (checked in the body); an unconfirmed one
+    # ("No, remove it") does not (ADR 0052).
+    ("DELETE", "/api/auth/identities/{identity_id}"): WRITE,
     ("GET", "/api/auth/sessions"): READ,
     ("DELETE", "/api/auth/sessions/{session_id}"): WRITE,
     ("POST", "/api/auth/sessions/revoke-all"): WRITE,
     ("POST", "/api/auth/notices/{notice_id}/ack"): WRITE,
     # ADR 0052: answering a new way of signing in. "Yes" from a settled session of another way;
     # "This isn't my account" from the new way's own session, open on probation.
-    ("POST", "/api/auth/identities/{identity_id}/confirm"): WRITE,
+    ("POST", "/api/auth/identities/{identity_id}/confirm"): RECENT_WRITE,
     ("POST", "/api/auth/identities/{identity_id}/not-mine"): WRITE,
 }
 
