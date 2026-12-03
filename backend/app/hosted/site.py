@@ -144,8 +144,8 @@ class PlanFigures:
 
 
 async def site_answer(request: Request) -> dict:
-    """The operator's details, the plan's two prices and the chat's AI company, each or None:
-    what ``GET /api/site`` answers and what the public pages' HTML is filled with
+    """The operator's details, the plan's two prices and the chat's AI company, each or None, and
+    the ways of signing in open here: what ``GET /api/site`` answers and what the public pages' HTML is filled with
     (``public_pages``), from the same prices kept."""
     settings = request.app.state.settings
     plan = None
@@ -155,7 +155,9 @@ async def site_answer(request: Request) -> dict:
         if figures is None:
             figures = request.app.state.plan_figures = PlanFigures()
         plan = await run_in_threadpool(figures.get, ids, lambda: paddle_api(request))
-    return {"operator": operator(settings), "plan": plan, "writer": writer(settings)}
+    return {"operator": operator(settings), "plan": plan, "writer": writer(settings),
+            # ADR 0050: the ways of signing in open here, in the order the screens show them.
+            "sign_in_methods": list(settings.sign_in_method_values())}
 
 
 @router.get("/site")

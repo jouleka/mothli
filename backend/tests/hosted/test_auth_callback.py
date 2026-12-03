@@ -24,7 +24,7 @@ from app.main import create_app
 ISSUER = "https://idp.example"
 CODE = "a-provider-code-that-must-not-be-logged"
 EMAIL = "reader-who-must-not-be-logged@example.test"
-SUBJECT = "subject-that-must-not-be-logged"
+SUBJECT = "google-oauth2|subject-that-must-not-be-logged"
 
 
 class Clock:
@@ -57,8 +57,8 @@ class Repository:
             return None
         return found[0]
 
-    async def resolve_identity(self, claims, *, now) -> uuid.UUID:
-        return uuid.uuid4()
+    async def resolve_identity(self, claims, *, now) -> tuple[uuid.UUID, uuid.UUID]:
+        return uuid.uuid4(), uuid.uuid4()
 
     async def create_session(self, **_values) -> uuid.UUID:
         if self.inactive:

@@ -23,6 +23,7 @@ from fastapi import APIRouter, HTTPException, Request
 from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import JSONResponse, RedirectResponse, Response
 
+from app.hosted.auth.addresses import METHOD_CONNECTIONS, method_open
 from app.hosted.auth.client import parse_client_header
 from app.hosted.auth.models import Principal
 from app.hosted.auth.oidc import OIDCError
@@ -67,6 +68,8 @@ _RETURN_FAILED = {
     "no code": "sign-in return failed: no code",
     "exchange or validation failed": "sign-in return failed: exchange or validation failed",
     "account inactive": "sign-in return failed: account inactive",
+    # ADR 0050: a valid ID token from a way of signing in this server does not accept (yet).
+    "method closed": "sign-in return failed: method closed",
     # Before the sign-in service is reached: the sign-in button's own navigation lands the same.
     "provider unreachable": "sign-in start failed: provider unreachable",
 }
@@ -134,10 +137,17 @@ def _sign_in_again(stage: str) -> RedirectResponse:
 
 
 @router.get("/login")
-async def login(request: Request, return_to: str | None = None):
+async def login(request: Request, return_to: str | None = None,
+                method: Literal["google", "apple", "email"] | None = None):
+    """Start a web sign-in. ``method`` (ADR 0050), from Mothli's own sign-in buttons, sends the
+    reader straight to that way of signing in, if this server accepts it (SIGN_IN_METHODS);
+    without it, to the provider's own page, as before."""
     settings = request.app.state.settings
     repository = request.app.state.auth_repository
     oidc = request.app.state.oidc_client
+    if method is not None and method not in settings.sign_in_method_values():
+        return _sign_in_again("method closed")
+    connection = None if method is None else METHOD_CONNECTIONS[method]
     now = _now(request)
     state = new_token()
     browser = new_token()
@@ -148,6 +158,7 @@ async def login(request: Request, return_to: str | None = None):
             state=state,
             nonce=nonce,
             code_challenge=pkce_challenge(verifier),
+            **({} if connection is None else {"connection": connection}),
         )
         await repository.create_login_attempt(
             state_digest=digest_token(state),
@@ -212,7 +223,10 @@ async def callback(
             nonce=attempt.nonce,
             now=now,
         )
-        owner_id = await repository.resolve_identity(claims, now=now)
+        # Before the identity is looked up: a way of signing in this server does not accept.
+        if not method_open(claims.subject, settings.sign_in_method_values()):
+            return _sign_in_again("method closed")
+        owner_id, identity_id = await repository.resolve_identity(claims, now=now)
         session_token = new_token()
         csrf_token = new_token()
         old_session_digest = _digest_cookie(request.cookies.get(SESSION_COOKIE))
@@ -224,6 +238,8 @@ async def callback(
             old_session_digest=old_session_digest,
             now=now,
             expires_at=now + timedelta(seconds=settings.session_absolute_ttl_seconds),
+            # The identity this session was made through, as the apps' sessions carry it.
+            identity_id=identity_id,
         )
     except OIDCError:
         return _sign_in_again("exchange or validation failed")

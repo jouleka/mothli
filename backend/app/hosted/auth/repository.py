@@ -20,6 +20,7 @@ from typing import Protocol, TypedDict
 import psycopg
 
 from app.hosted.audit import record_event_async
+from app.hosted.auth.addresses import email_strength, is_private, normalize_email
 from app.hosted.auth.models import IdentityClaims, LoginAttempt, Principal
 
 
@@ -82,7 +83,9 @@ class AuthRepository(Protocol):
         self, *, state_digest: bytes, browser_digest: bytes, issuer: str, now: datetime
     ) -> LoginAttempt | None: ...
 
-    async def resolve_identity(self, claims: IdentityClaims, *, now: datetime) -> uuid.UUID: ...
+    async def resolve_identity(
+        self, claims: IdentityClaims, *, now: datetime
+    ) -> tuple[uuid.UUID, uuid.UUID]: ...
 
     async def create_session(
         self,
@@ -247,11 +250,16 @@ class PostgresAuthRepository:
             ).fetchone()
         return LoginAttempt(*row) if row else None
 
-    async def resolve_identity(self, claims: IdentityClaims, *, now: datetime) -> uuid.UUID:
+    async def resolve_identity(
+        self, claims: IdentityClaims, *, now: datetime
+    ) -> tuple[uuid.UUID, uuid.UUID]:
+        """The web's sign-in: the owner and external identity of ``(issuer, subject)``, the
+        account made for it if Mothli does not know it. The identity is the one the session is
+        made through (ADR 0050: every new session carries it)."""
         async with await self._connect() as conn:
-            owner_id, _identity_id = await self._resolve(conn, claims, now=now, create=True)
-        assert owner_id is not None
-        return owner_id
+            owner_id, identity_id = await self._resolve(conn, claims, now=now, create=True)
+        assert owner_id is not None and identity_id is not None
+        return owner_id, identity_id
 
     async def find_identity(
         self, claims: IdentityClaims, *, now: datetime
@@ -325,17 +333,26 @@ class PostgresAuthRepository:
             if owner_id != candidate:
                 await conn.execute("DELETE FROM public.users WHERE id = %s", (candidate,))
 
+        # ADR 0050: what this identity's address is worth, recorded at every sign-in.
+        normalized = normalize_email(claims.email)
+        strength = email_strength(
+            claims.subject, normalized, verified=claims.email_verified,
+            private=claims.is_private_email or is_private(claims.email, None))
         identity = await (
             await conn.execute(
                 """
                 UPDATE public.external_identities
-                SET email = %s, email_verified = %s, last_login_at = %s
+                SET email = %s, email_verified = %s, last_login_at = %s,
+                    email_normalized = %s, email_strength = %s, email_checked_at = %s
                 WHERE owner_id = %s AND issuer = %s AND subject = %s
-                RETURNING id
+                RETURNING id, linked_at
                 """,
                 (
                     claims.email,
                     claims.email_verified,
+                    now,
+                    normalized,
+                    strength,
                     now,
                     owner_id,
                     claims.issuer,
@@ -343,11 +360,23 @@ class PostgresAuthRepository:
                 ),
             )
         ).fetchone()
-        await conn.execute(
-            "UPDATE public.users SET display_name = %s, email = %s, updated_at = %s "
-            "WHERE id = %s",
-            (claims.display_name, claims.email, now, owner_id),
-        )
+        if identity is not None:
+            # ADR 0050, the profile rule: the account shows the name and email of its earliest
+            # identity only, so a later way of signing in (an Apple relay address, say) never
+            # flips them; and a name only when the token carries one (Apple sends it once, on
+            # the first authorization), so a later sign-in never replaces it with "Reader".
+            await conn.execute(
+                """
+                UPDATE public.users
+                SET display_name = CASE WHEN %s THEN %s ELSE display_name END,
+                    email = %s, updated_at = %s
+                WHERE id = %s AND NOT EXISTS (
+                  SELECT 1 FROM public.external_identities AS older
+                  WHERE older.owner_id = %s AND (older.linked_at, older.id) < (%s, %s))
+                """,
+                (claims.name_given, claims.display_name, claims.email, now, owner_id,
+                 owner_id, identity[1], identity[0]),
+            )
         return owner_id, None if identity is None else identity[0]
 
     async def create_session(
