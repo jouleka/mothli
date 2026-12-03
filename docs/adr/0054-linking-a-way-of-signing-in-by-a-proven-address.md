@@ -1,0 +1,148 @@
+# ADR 0054 — Linking a new way of signing in by a proven address
+
+**Status:** Accepted in part (2026-12-03). The decision, its locks, pending entry ("Welcome
+back"), confirming by a fresh emailed code and the web's screens are built. With the default
+settings (`AUTO_LINK=off`) nothing links and every sign-in is answered exactly as before.
+`AUTO_LINK=on` stays refused at startup until three things exist: the check that every session
+records its way of signing in (the session-identities migration), the notices' mail, and the hourly
+sweep of links nobody accepted. `preview` exercises it for the preview accounts. The operator's
+commands (list and revoke automatic links, the sweep, deletion and restore on request) are a later
+step. Amends ADR 0020, 0047, 0050, 0051, 0052.
+
+## Context
+
+A reader who signs in with Apple or an emailed code on a new device, using an address their
+Mothli account already proved, should reach that account, not a second one. Linking by address is
+also how an account is taken over: whoever reads the address's inbox, or pre-registers it, gets
+in. So a link happens only when both sides prove the address now, into exactly one account that
+allows it, and the person must say "Yes, that's mine" before anything of the account is shown;
+the account's owner is told, and the new way is on probation (ADR 0052).
+
+## Decision
+
+### 1. When the decision runs
+
+Only when linking applies to the sign-in: `AUTO_LINK=on`, or `preview` and a preview account is
+among the matching accounts. In every other case an identity Mothli does not know is answered as
+before: on the web an account is made at once; in the apps, `409 identity_unknown` with a create
+ticket and nothing more.
+
+### 2. The decision
+
+For an identity Mothli does not know, on the web's return and in `/api/auth/native/session`,
+after the method checks of ADR 0053. An account **matches** when one of its identities recorded the
+same canonical address (ADR 0050) as verified (strong or weak), through a way that is not
+stopped, and that identity is not itself a link waiting for "Welcome back". The first row that
+holds decides:
+
+| # | Condition | Outcome |
+|---|---|---|
+| 1 | the address was linked 3 times in the last day | choice |
+| 2 | no usable address (missing, unverified, private, no canonical form) | choice, no hint |
+| 3 | no account matches | an account at once |
+| 4 | more than one account matches | choice, with the hint |
+| 5 | the one account's matching identity is weak | choice, with the hint |
+| 6 | the account is waiting to be erased | refused, `account_deleting` with the day |
+| 7 | its setting is not effectively on (ADR 0051), it is suspended, or it holds 5 ways | choice, with the hint |
+| 8 | one of its strong matching identities is an emailed-code one made less than 30 days ago | choice, with the hint |
+| 9 | the new address is weak | confirm by a fresh emailed code |
+| 10 | the new address is strong | link, pending "Welcome back" |
+
+An emailed-code sign-in in the apps (row 10), and confirming by code in the apps (row 9), give the
+choice screen unless `AUTO_LINK_NATIVE_EMAIL` is on (an owner decision: a look-alike app could
+relay a code). Accounts are never merged; nothing links into an ambiguous, weak, deleting,
+opted-out, suspended or full account.
+
+"Choice" is today's create path: in the apps `identity_unknown` with its create ticket (now with
+`hint`, the masked address, when an account may exist); on the web a create page: the identity is
+held for 15 minutes behind an HttpOnly `__Host-litlet-new` cookie, `/?signin=new` (or `new-match`)
+offers "Create a new account" (`POST /api/auth/create`, same origin, for that identity only) or "I
+already use Mothli" (sign in the usual way, then add the way in Ways to sign in).
+
+### 3. Confirming by a fresh emailed code (row 9)
+
+The identity is held as a `confirm` ticket for 15 minutes (bound to the install in the apps, to an
+HttpOnly `__Host-litlet-confirm` cookie on the web), with the account it would join. The person
+then signs in with an emailed code: the apps post the code's ID token with `confirm_ticket`; the web
+starts it with `/api/auth/login?confirm=1`, which asks the provider for the email connection with
+the address as `login_hint`. Only an emailed-code identity whose canonical address is the held
+identity's, and strong, completes it: the held identity (not the code's, which is proof only and
+never stored) then links with `linked_via` `confirmed_code`, rows 4 to 8 decided again under the
+locks. Any other sign-in that arrives with a ticket spends it and goes on as an ordinary sign-in.
+
+### 4. A link waits for "Welcome back"
+
+A link inserts the identity with `accepted_at` NULL and makes a session in **pending entry**
+(`sessions.entry_pending`, expiring in 15 minutes), in the same transaction. Such a session is
+refused with `403 {"detail": {"code": "entry_pending"}}` in `authenticated_session` itself, before
+any route runs, except on four routes: `GET /api/auth/session` (which answers only
+`{"entry": "pending", "expires_at", "linked": {...}}`), `POST /api/auth/entry/accept`,
+`POST /api/auth/identities/{id}/not-mine` and `POST /api/auth/logout`. The route-policy walk sends
+a real request with such a session to every route, by cookie and by bearer.
+
+`linked` is what "Welcome back" shows: the way that linked and the masked address it matched, when
+the account was started, its books and conversations (read through the tenant role), its other
+ways by name only, and how many devices are signed in.
+
+- **"Yes, that's mine"** (`entry/accept`) sets `accepted_at` (probation counts from it, ADR 0052),
+  clears pending entry and gives the session its ordinary lifetime.
+- **"This isn't my account"** (`not-mine`, from that session only) removes only the way that just
+  linked and ends only its sessions; the account's setting, other ways and other sessions are not
+  touched. `identity.unlink` with `not_mine`, and the owner is told. The answer carries "Create a
+  new account" for that identity alone (a create ticket for the app's install, or the browser's
+  create cookie), which makes an ordinary new account through the existing create path.
+- **Not answered in 15 minutes:** the link is removed (identity, sessions, `identity.unlink` with
+  `not_accepted`, the owner told), at the next sign-in through it or the owner's next session
+  load (and by the hourly sweep, a later step). Until then a sign-in through it gets only another
+  session waiting for "Welcome back".
+
+The owner's notice of the link (`identity_added`, `automatic`) is written with it, naming its way
+and the session that made it; when the link is removed it is answered and replaced by "Someone
+signed in with Apple using j•••@gmail.com on 3 Dec and didn't continue" (or "…said this isn't
+their account"). Nothing of the address beyond its mask is kept with a notice.
+
+### 5. Locks
+
+The address lock, then the matching accounts' rows in id order, then rows, in one transaction
+that also makes the session (ADR 0051's order). Every identity insert takes the address lock,
+the web's account-making sign-in of ADR 0050 included; a known identity whose address changed
+takes both addresses' locks and its account's row. So two sign-ins with one address make one
+account, an identity racing itself makes one row, and a link decided after deletion was asked,
+or after the setting was turned off, does not land.
+
+### 6. The cap, and its key
+
+Each link (automatic or by code) writes `address_link_events`: an HMAC-SHA-256 of the canonical
+address under `LINK_ADDRESS_KEY` (a new server secret, made by `deploy/setup.sh`; an address is
+guessable, so never a bare hash) and the time, nothing else; rows older than a day are deleted.
+A fourth link to one address within a day gets the choice screen; removed links still count.
+
+### 7. Recorded addresses
+
+Identities that have not signed in since ADR 0050 have no recorded address. The deployment's
+migrate step fills them (`app/hosted/address_backfill.py`), with the very functions a sign-in
+uses; a row never checked is worth nothing to the decision.
+
+## Schema (migration 0051, link decision)
+
+`sessions.entry_pending`; the `confirm` kind of `pending_identities`; `identity_notices.reason`
+and `email_hint`; `address_link_events`; a partial index on `external_identities.email_normalized`.
+The sign-in role gains SELECT, INSERT and DELETE on `address_link_events`. (Migration numbers stay
+contiguous on main: whichever of this and the session-identities migration merges second takes
+the next number.)
+
+## Configuration
+
+`AUTO_LINK` (`off`; `preview`; `on` refused for now), `AUTO_LINK_NATIVE_EMAIL` (false),
+`LINK_ADDRESS_KEY` (required while `AUTO_LINK` is not off).
+
+## Verification
+
+`test_linking_postgres.py` (the defaults pinned for both clients, with and without a usable
+address and with a match; under preview, a match into another account answered as before; a link
+on the web and in the apps, "Welcome back", the four routes, accepting; every choice row; the
+deleting account; confirming by code on the web and a code to another address; "This isn't my
+account"; a link nobody accepted; the decision with linking on; two identities with one address;
+an identity racing itself; a link against deletion and against the setting turned off; the
+backfill), `test_link_decision_migration_postgres.py`, `test_credential_policy.py` (every route
+with a pending session, cookie and bearer), `Linking.test.tsx` (the web).
