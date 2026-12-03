@@ -458,3 +458,55 @@ describe("Mothli's own sign-in buttons", () => {
     expect(signInHref("/")).toBe("/api/auth/login?return_to=%2F");
   });
 });
+
+describe("the states of the ways of signing in (ADR 0053)", () => {
+  const site = (extra: Partial<Site> = {}): Site => ({ operator: null, plan: null, writer: null, ...extra });
+  afterEach(() => {
+    forgetSite();
+    localStorage.clear();
+  });
+
+  // Catches: a reader of a way closed to new readers left with no way to reach it.
+  test("a way kept for its readers is offered under More ways to sign in", async () => {
+    knowSite(site({ sign_in_methods: ["google"], sign_in_methods_existing: ["apple"] }));
+    const { container } = render(<SignInGate session={null}>{theApp()}</SignInGate>);
+    const more = container.querySelector(".ml-welcome-more")!;
+    expect(more.textContent).toContain("More ways to sign in:");
+    expect(more.querySelector("a")!.getAttribute("href")).toBe("/api/auth/login?return_to=%2F&method=apple");
+    expect(await axeAA(container)).toHaveNoViolations();
+  });
+
+  test("with the defaults there is no such line", () => {
+    knowSite(site({ sign_in_methods: ["google"] }));
+    const { container } = render(<SignInGate session={null}>{theApp()}</SignInGate>);
+    expect(container.querySelector(".ml-welcome-more")).toBeNull();
+  });
+
+  test.each([
+    ["not-open", "This way of signing in isn’t available yet."],
+    ["existing-only", "This way of signing in is only for readers who already use it. Choose another way to start your account."],
+    ["stopped&way=apple", "Signing in with Apple is switched off for now. Sign in another way, or write to hello@reader.example if this was your only way in."],
+  ])("the refusal %s is said in its own words, once", (marker, line) => {
+    knowSite(site({ operator: { legal_name: "Example", country: "Ireland", contact_email: "hello@reader.example" } }));
+    history.replaceState(null, "", `/?signin=${marker}`);
+    render(<SignInGate session={null}>{theApp()}</SignInGate>);
+    expect(screen.getAllByText(line).length).toBeGreaterThan(0);
+    expect(window.location.search).toBe("");
+  });
+
+  // Catches: a preview account's devices never offering its preview way, or every other device
+  // offering it; or the button kept after the preview ended.
+  test("a preview account's preview ways are kept on its device, marked, and dropped when gone", () => {
+    knowSite(site({ sign_in_methods: ["google"] }));
+    const { unmount } = render(
+      <SignInGate session={{ ...signedIn, preview_methods: ["apple"] }}>{theApp()}</SignInGate>);
+    unmount();
+    const { container, unmount: done } = render(<SignInGate session={null}>{theApp()}</SignInGate>);
+    expect(container.querySelector(".ml-welcome-more")!.textContent).toContain("Apple (Preview)");
+    done();
+    render(<SignInGate session={signedIn}>{theApp()}</SignInGate>);
+    cleanup();
+    const after = render(<SignInGate session={null}>{theApp()}</SignInGate>);
+    expect(after.container.querySelector(".ml-welcome-more")).toBeNull();
+  });
+});

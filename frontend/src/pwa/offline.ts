@@ -38,6 +38,10 @@ export type OfflineSession = {
    * was linked automatically and is on probation, its method and until when (null: until
    * confirmed from a device the reader already uses). */
   probation?: { method: string | null; until: string | null } | null;
+  /** Hosted (ADR 0053): the methods of the account's own ways a step-up may use, and, for a
+   * preview account only, its preview methods. Never saved for opening offline. */
+  methods?: unknown;
+  preview_methods?: unknown;
 };
 
 /** Whether the app offers Mothli's chat: always in local mode (no session); in hosted mode

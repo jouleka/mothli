@@ -19,6 +19,7 @@ import { MothliRemembers } from "./MothliRemembers";
 import { PlanSheet } from "./PlanSheet";
 import { PAGE_PATHS } from "../public/pages";
 import { TakeACopy } from "./TakeACopy";
+import { forgetPreviewMethods } from "./signInMethods";
 import { hasWays } from "./WaysOnArrival";
 import { WaysToSignIn } from "./WaysToSignIn";
 import { knownMethods } from "./waysWords";
@@ -154,6 +155,7 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
     setProblem(null);
     try {
       const { erase_after } = await api.deleteAccount();
+      forgetPreviewMethods();
       // Signed out everywhere: back to the welcome, which says it is done and names the day.
       noteAccountDeleted(erase_after);
       window.location.assign("/");

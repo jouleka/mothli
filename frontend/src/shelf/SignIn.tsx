@@ -23,6 +23,8 @@ import { TakeACopy } from "./TakeACopy";
 import { ACCOUNT_PLAN_LINES, planDay, waitingPlanLine } from "./YourPlan";
 import { ProbationNotice } from "./ProbationNotice";
 import { WaysOnArrival } from "./WaysOnArrival";
+import { METHOD_NAMES } from "./waysWords";
+import { methodRefusal, previewMethods, refusalLine, rememberPreviewMethods, type MethodRefusal } from "./signInMethods";
 import "./shelf-redesign.css";
 import "./account.css";
 
@@ -74,6 +76,7 @@ function withoutMarker(search: string): string {
   const params = new URLSearchParams(search);
   if (!params.has(AGAIN_PARAM)) return search;
   params.delete(AGAIN_PARAM);
+  params.delete("way");
   const rest = params.toString();
   return rest ? `?${rest}` : "";
 }
@@ -188,11 +191,13 @@ export function ownDoors(site: Site | null): SignInMethod[] | null {
   return methods;
 }
 
-export function SignIn({ ended = false, paymentLink = null, again = false }: {
+export function SignIn({ ended = false, paymentLink = null, again = false, refused = null }: {
   ended?: boolean;
   paymentLink?: string | null;
   /** Back from the sign-in service without being signed in (the server's marker). */
   again?: boolean;
+  /** ADR 0053: refused for its way of signing in (the server's marker), and why. */
+  refused?: MethodRefusal | null;
 }) {
   const [retried] = useState(recentAttempt);
   const [deleted] = useState(deletedNote);
@@ -219,6 +224,26 @@ export function SignIn({ ended = false, paymentLink = null, again = false }: {
     forgetDeleted();
   };
   const doors = ownDoors(site);
+  // ADR 0053: ways kept for the readers who already use them, and this device's preview ways
+  // (a preview account's own), each a quiet link under the door.
+  const previews = previewMethods().filter((method) => !(doors ?? ["google"]).includes(method));
+  const kept = (site?.sign_in_methods_existing ?? []).filter((method) => !previews.includes(method));
+  const more = kept.length + previews.length > 0 ? (
+    <p className="ml-welcome-more">
+      <span>More ways to sign in:</span>{" "}
+      {[...kept, ...previews].map((method, at) => (
+        <span key={method}>
+          {at > 0 && " · "}
+          <a href={signInHref(back, method)} onClick={opened}>
+            {METHOD_NAMES[method]}{previews.includes(method) ? " (Preview)" : ""}
+          </a>
+        </span>
+      ))}
+    </p>
+  ) : null;
+  const refusedNote = refused && !offline ? (
+    <p className="ml-welcome-note" role="status">{refusalLine(refused, site?.operator?.contact_email ?? null)}</p>
+  ) : null;
   const door = doors ? (
     <div className="ml-welcome-doors">
       {doors.map((method) => (
@@ -248,10 +273,11 @@ export function SignIn({ ended = false, paymentLink = null, again = false }: {
   if (!ended && !paymentLink && !deleted) {
     const notes = (
       <>
+        {refusedNote}
         {again && !offline && (
           <p className="ml-welcome-note" role="status">{SIGN_IN_AGAIN_LINE}</p>
         )}
-        {retried && !again && !offline && (
+        {retried && !again && !refused && !offline && (
           <p className="ml-welcome-note" role="status">
             Hmm, that didn’t quite work. Let’s try once more.
           </p>
@@ -263,7 +289,7 @@ export function SignIn({ ended = false, paymentLink = null, again = false }: {
         )}
       </>
     );
-    return <Landing door={door} notes={notes} site={site} />;
+    return <Landing door={<>{door}{more}</>} notes={notes} site={site} />;
   }
 
   return (
@@ -293,10 +319,11 @@ export function SignIn({ ended = false, paymentLink = null, again = false }: {
                   {erasureDay(deleted)} unless you sign in again before then.
                 </p>
               )}
+              {!deleted && refusedNote}
               {again && !offline && !deleted && (
                 <p className="ml-welcome-note" role="status">{SIGN_IN_AGAIN_LINE}</p>
               )}
-              {retried && !again && !offline && !deleted && (
+              {retried && !again && !refused && !offline && !deleted && (
                 <p className="ml-welcome-note" role="status">
                   Hmm, that didn’t quite work. Let’s try once more.
                 </p>
@@ -308,6 +335,7 @@ export function SignIn({ ended = false, paymentLink = null, again = false }: {
               )}
               {paymentLink && <PaymentLink transaction={paymentLink} onPaid={() => setReturnLink(null)} />}
               {door}
+              {more}
               <p id="welcome-door" className="ml-progress-where">
                 You’ll sign in on a secure page of its own. Mothli never sees your password.
               </p>
@@ -497,9 +525,10 @@ export function SignInGate({ session, children }: { session?: OfflineSession | n
   // The server's "sign in again" marker: read once, then taken out of the address so a reload
   // does not say it again. Said only to a reader who is still signed out.
   const [again] = useState(() => hosted && signInAgainMarked());
+  const [refused] = useState(() => (hosted ? methodRefusal() : null));
   useEffect(() => {
-    if (again) forgetSignInAgain();
-  }, [again]);
+    if (again || refused) forgetSignInAgain();
+  }, [again, refused]);
   useEffect(() => {
     if (!hosted) return;
     const signedOut = () => setEnded(true);
@@ -518,10 +547,12 @@ export function SignInGate({ session, children }: { session?: OfflineSession | n
     if (session) {
       forgetAttempt();
       forgetDeleted();
+      // ADR 0053: a preview account's preview ways, kept on this device for its sign-in screen.
+      if (!session.erase_after) rememberPreviewMethods(session);
     }
   }, [session]);
   if (!hosted) return <>{children}</>;
-  if (session === null) return <SignIn paymentLink={paymentLink} again={again} />;
+  if (session === null) return <SignIn paymentLink={paymentLink} again={again} refused={refused} />;
   if (ended) return <SignIn ended />;
   const eraseAfter = session.erase_after ?? pending;
   if (eraseAfter) return <PendingDeletion eraseAfter={eraseAfter} />;
