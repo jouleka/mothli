@@ -67,6 +67,13 @@ export function noticeLine(notice: IdentityNotice, now = new Date()): string {
   const from = device ? `, on ${device}` : "";
   const name = providerName(notice.provider);
   if (notice.kind === "identity_added") return `${name} was added as a way to sign in${on}${from}.`;
+  if (notice.kind === "identity_removed" && (notice.reason === "not_accepted" || notice.reason === "not_mine")) {
+    // Wording 16 (ADR 0054): a link that was never entered, or that its person disowned.
+    const using = notice.email_hint ? ` using ${notice.email_hint}` : "";
+    const how = notice.reason === "not_mine" ? "said this isn’t their account" : "didn’t continue";
+    return `Someone signed in with ${name}${using}${on} and ${how}. Nothing changed. If this wasn’t you, ` +
+      "you can turn off connecting new ways to sign in automatically in Ways to sign in.";
+  }
   if (notice.kind === "identity_removed") return `${name} was removed as a way to sign in${on}${from}.`;
   return `You signed out everywhere${on}${from}. Your ways to sign in are as they were.`;
 }
