@@ -258,7 +258,10 @@ class PostgresAuthRepository:
         made through (ADR 0050: every new session carries it)."""
         async with await self._connect() as conn:
             owner_id, identity_id = await self._resolve(conn, claims, now=now, create=True)
-        assert owner_id is not None and identity_id is not None
+        if owner_id is None or identity_id is None:
+            # The identity went between its insert and its update: an erasure raced this
+            # sign-in. Refused as an inactive account is, never a session without its identity.
+            raise InactiveUserError("identity no longer exists")
         return owner_id, identity_id
 
     async def find_identity(
@@ -280,7 +283,10 @@ class PostgresAuthRepository:
         creates one; an identity that some other request created meanwhile resolves to it."""
         async with await self._connect() as conn:
             owner_id, identity_id = await self._resolve(conn, claims, now=now, create=True)
-        assert owner_id is not None and identity_id is not None
+        if owner_id is None or identity_id is None:
+            # The identity went between its insert and its update: an erasure raced this
+            # sign-in. Refused as an inactive account is, never a session without its identity.
+            raise InactiveUserError("identity no longer exists")
         return owner_id, identity_id
 
     async def _resolve(
@@ -646,6 +652,17 @@ class PostgresAuthRepository:
                 result="succeeded",
             )
         return row[0]
+
+    async def account_profile(self, *, owner_id: uuid.UUID) -> tuple[str, str | None] | None:
+        """The account's own name and address, as ``/api/auth/session`` shows them (ADR 0050:
+        kept from its earliest way of signing in, not from whichever token signed in last)."""
+        async with await self._connect() as conn:
+            row = await (
+                await conn.execute(
+                    "SELECT display_name, email FROM public.users WHERE id = %s", (owner_id,)
+                )
+            ).fetchone()
+        return None if row is None else (row[0], row[1])
 
     async def account_joined(self, *, owner_id: uuid.UUID) -> datetime | None:
         """When this reader's account was made, for their copy of their data; None once it is

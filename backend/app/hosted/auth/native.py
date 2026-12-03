@@ -395,13 +395,16 @@ async def _issue(request: Request, *, client: ClientInfo, owner_id: uuid.UUID,
         )
     except InactiveUserError:
         return _failed("inactive")
+    # The account's name and address, as /api/auth/session shows them: a returning Apple
+    # reader's token carries no name, and a later way of signing in may carry another address.
+    profile = await request.app.state.auth_repository.account_profile(owner_id=owner_id)
+    display_name, email = profile if profile is not None else (claims.display_name, claims.email)
     return JSONResponse(
         {
             "token": BEARER_PREFIX + token,
             "expires_at": expires_at.isoformat(),
             "idle_ttl_seconds": settings.native_session_idle_ttl_seconds,
-            "user": {"id": str(owner_id), "display_name": claims.display_name,
-                     "email": claims.email},
+            "user": {"id": str(owner_id), "display_name": display_name, "email": email},
         },
         headers=_NO_STORE,
     )

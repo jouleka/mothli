@@ -845,6 +845,21 @@ service's own page. Once another way is open, the welcome shows Mothli's own but
 way (`/api/auth/login?method=…`), and the apps show the same list (`/api/client/config`). Open a way
 only after it exists and is enabled at the provider; restart the web after changing the setting.
 
+**Closing a way does not sign anyone out.** Taking a way out of `SIGN_IN_METHODS` refuses every
+new sign-in through it, but sessions already made through it, on the web and in the apps, keep
+working until they end by themselves (up to 30 days; 14 without use). To end them at once as well,
+name the way's connection (`apple` or `email`; Google's is `google-oauth2`):
+
+```
+docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
+  "UPDATE sessions s SET revoked_at = now() FROM external_identities i
+   WHERE s.owner_id = i.owner_id AND s.identity_id = i.id
+     AND split_part(i.subject, '|', 1) = 'apple' AND s.revoked_at IS NULL"
+```
+
+Each session made since this change records the identity it signed in with; older ones record
+none, and were all made through Google.
+
 Every sign-in also records, on that identity, its email address in one canonical form and what it
 proves (`strong`, `weak` or `none`); nothing uses these yet. The account's name and email follow
 its earliest way of signing in, and a name is never replaced by "Reader" or by an address.

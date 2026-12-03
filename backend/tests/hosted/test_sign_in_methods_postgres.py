@@ -11,9 +11,10 @@ of signing in, or a name replaced by "Reader" or by an address.
 
 from __future__ import annotations
 
+import asyncio
 import logging
 import uuid
-from datetime import timedelta
+from datetime import UTC, datetime, timedelta
 from urllib.parse import parse_qs, urlsplit
 
 import httpx
@@ -22,6 +23,8 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app.hosted.auth.api import SIGN_IN_AGAIN
+from app.hosted.auth.models import IdentityClaims
+from app.hosted.auth.repository import InactiveUserError, PostgresAuthRepository
 from app.main import create_app
 from tests.hosted import test_auth_postgres as web_gate
 from tests.hosted import test_native_auth_postgres as native_gate
@@ -257,3 +260,31 @@ def test_a_web_session_carries_the_identity_it_was_made_through(auth_dsn, databa
                            " JOIN external_identities AS e ON e.owner_id = s.owner_id"
                            " ORDER BY s.created_at")
     assert [carried for carried, _live in rows] == [True, True]
+
+
+def test_an_identity_gone_before_its_session_is_refused_as_an_inactive_account(
+        auth_dsn, monkeypatch) -> None:
+    """An erasure racing a sign-in: no 500, and never a session without its identity; the web
+    callback turns the refusal into "sign in again"."""
+    async def gone(self, conn, claims, *, now, create):
+        return None, None
+
+    monkeypatch.setattr(PostgresAuthRepository, "_resolve", gone)
+    repository = PostgresAuthRepository(auth_dsn)
+    claims = IdentityClaims(issuer=web_gate.ISSUER, subject="google-oauth2|gone",
+                            display_name="Reader", email=None, email_verified=False)
+    for call in (repository.resolve_identity, repository.create_identity_account):
+        with pytest.raises(InactiveUserError):
+            asyncio.run(call(claims, now=datetime.now(UTC)))
+
+
+def test_the_apps_are_greeted_with_the_accounts_name_and_address(native: App) -> None:
+    """A returning Apple reader's token carries no name: the app is told the account's, exactly
+    as /api/auth/session tells it, never "Reader"."""
+    native.web("google-oauth2|made-up-greet")
+    phone = Native(native)
+    signed_in = phone.sign_in("google-oauth2|made-up-greet", name=None)
+    assert signed_in.status_code == 200, signed_in.text
+    user = signed_in.json()["user"]
+    assert user["display_name"] == "Test Reader"
+    assert user == phone.request("GET", "/api/auth/session").json()["user"]
