@@ -200,17 +200,20 @@ class IdentityRepository:
         return [_identity(row) for row in rows]
 
     async def account_methods(self, *, owner_id: uuid.UUID,
-                              stopped: frozenset[str] = frozenset()) -> list[str]:
+                              methods: frozenset[str] = frozenset()) -> list[str]:
         """ADR 0053: the methods of the account's own ways of signing in that a step-up may use
-        (deleting the account offers only these): not a stopped one, nor an unconfirmed one
-        (its sessions are on probation, ADR 0052). In the screens' order, each once."""
+        (deleting the account offers only these): only those of ``methods``, the ones a step-up
+        accepts for this account now (open, closed to new readers, or preview for a preview
+        account: never a stopped one, nor one no longer open at all, such as a former preview
+        way), and never an unconfirmed one (its sessions are on probation, ADR 0052). In the
+        screens' order, each once."""
         from app.hosted.auth.addresses import METHOD_CONNECTIONS
 
         async with await self._connect() as conn:
             rows = await (await conn.execute(
                 f"SELECT e.subject FROM public.external_identities AS e WHERE e.owner_id = %s"
                 f" AND NOT ({unconfirmed('e')})", (owner_id,))).fetchall()
-        named = {method_of(row[0]) for row in rows if connection_of(row[0]) not in stopped}
+        named = {method_of(row[0]) for row in rows} & methods
         return [method for method in METHOD_CONNECTIONS if method in named]
 
     async def prepare_link(
@@ -402,14 +405,15 @@ class IdentityRepository:
 
     async def remove_identity(
         self, *, owner_id: uuid.UUID, identity_id: uuid.UUID, session_id: uuid.UUID,
-        client_kind: str, now: datetime, recent: bool = True,
+        client_kind: str, now: datetime, recent: bool, unconfirmed_only: bool = False,
     ) -> str:
         """Remove one way of signing in, never the account's last; every session it signed in
         ends, the caller's included when it is one (and, for the Google way, the sessions made
         before sessions recorded their way, all of which are Google ones). ``removed``,
         ``last_identity``, ``confirm_newer_first`` (a newer way is not confirmed yet, ADR 0052),
         ``reauth_required`` (a confirmed way, and the caller's sign-in is not ``recent``; an
-        unconfirmed way needs none) or ``unknown``."""
+        unconfirmed way needs none), ``confirmed`` (with ``unconfirmed_only``: where Ways to sign
+        in is closed, only "No, remove it" for an unconfirmed way is answered) or ``unknown``."""
         async with await self._connect() as conn:
             if await lock_owner(conn, owner_id) is None:
                 return "unknown"
@@ -422,6 +426,8 @@ class IdentityRepository:
             ).fetchone()
             if row is None:
                 return "unknown"
+            if unconfirmed_only and not row[2]:
+                return "confirmed"
             if await _identity_count(conn, owner_id) <= 1:
                 return "last_identity"
             if not row[2] and not recent:

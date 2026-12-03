@@ -865,7 +865,8 @@ def test_two_removals_at_once_never_leave_an_account_without_a_way_in(
                                              " WHERE owner_id = %s", owner)]
     results = asyncio.run(_together(*(
         repository.remove_identity(owner_id=owner, identity_id=identity, client_kind="web",
-                                   session_id=uuid.uuid4(), now=NOW) for identity in ids)))
+                                   session_id=uuid.uuid4(), now=NOW, recent=True)
+        for identity in ids)))
     assert sorted(results) == ["last_identity", "removed"]
     assert _rows(database, "SELECT count(*) FROM external_identities WHERE owner_id = %s",
                  owner)[0][0] == 1
@@ -930,7 +931,7 @@ def test_every_change_to_an_account_waits_for_its_row(database: str, roles, oper
     calls = {
         "remove": lambda: repository.remove_identity(owner_id=owner, identity_id=apple,
                                                      client_kind="web", session_id=session,
-                                                     now=NOW),
+                                                     now=NOW, recent=True),
         "auto_link": lambda: repository.set_auto_link(owner_id=owner, state="on", now=NOW),
         "sign_out_everywhere": lambda: repository.sign_out_everywhere(
             owner_id=owner, client_kind="web", now=NOW),

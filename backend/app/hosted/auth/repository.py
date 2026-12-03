@@ -290,13 +290,19 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
             raise InactiveUserError("identity no longer exists")
         return owner_id, identity_id
 
-    async def owner_of_identity(self, *, issuer: str, subject: str) -> uuid.UUID | None:
-        """The account an identity belongs to, read only (nothing is recorded or refreshed)."""
+    async def owner_of_identity(self, *, issuer: str, subject: str,
+                                settled_only: bool = False) -> uuid.UUID | None:
+        """The account an identity belongs to, read only (nothing is recorded or refreshed).
+        With ``settled_only``, not when the identity is a link still waiting for "Welcome back"
+        (ADR 0054)."""
+        from app.hosted.auth.linking import pending_link
+
+        extra = f" AND NOT ({pending_link('e')})" if settled_only else ""
         async with await self._connect() as conn:
             row = await (
                 await conn.execute(
-                    "SELECT owner_id FROM public.external_identities "
-                    "WHERE issuer = %s AND subject = %s", (issuer, subject))
+                    "SELECT e.owner_id FROM public.external_identities AS e "
+                    "WHERE e.issuer = %s AND e.subject = %s" + extra, (issuer, subject))
             ).fetchone()
         return None if row is None else row[0]
 

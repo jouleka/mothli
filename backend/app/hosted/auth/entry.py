@@ -285,7 +285,8 @@ async def welcome_back(request: Request, principal) -> dict:
 async def accept_entry(request: Request):
     """"Yes, that's mine": the way that linked is accepted (its probation counts from now) and
     this session is entered, with its ordinary lifetime. Only from a session waiting for it
-    (``409 not_pending`` otherwise); a cookie needs its CSRF token."""
+    (``409 not_pending`` otherwise); a cookie needs its CSRF token. ``403 method_closed`` with
+    the way's ``reason`` when the way that linked has since closed or stopped."""
     session = await authenticated_session(request)
     if session is None:
         raise HTTPException(401, "Authentication required")
@@ -301,8 +302,13 @@ async def accept_entry(request: Request):
                else settings.native_session_absolute_ttl_seconds)
     accepted = await request.app.state.auth_repository.accept_entry(
         owner_id=principal.owner_id, session_id=principal.session_id,
-        identity_id=principal.identity_id, expires_at=now + timedelta(seconds=seconds), now=now)
-    if not accepted:
+        identity_id=principal.identity_id, expires_at=now + timedelta(seconds=seconds), now=now,
+        settings=settings)
+    if accepted in ("stopped", "existing_only", "not_open"):
+        # ADR 0053: a link is completed only through a way still open to new readers.
+        return JSONResponse({"detail": {"code": "method_closed", "reason": accepted}},
+                            status_code=403, headers=_NO_STORE)
+    if accepted != "accepted":
         return JSONResponse({"detail": {"code": "not_pending"}}, status_code=409,
                             headers=_NO_STORE)
     return Response(status_code=204, headers=_NO_STORE)

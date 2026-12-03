@@ -478,3 +478,57 @@ def test_the_backfill_records_what_a_sign_in_would(database, tmp_path) -> None:
     assert _rows(database, "SELECT email_normalized, email_strength FROM external_identities"
                            " WHERE subject = 'google-oauth2|old'") == [("old@gmail.com", "strong")]
     assert backfill_addresses(database) == 0
+
+
+# ---- the states of a way of signing in (ADR 0053) at the decision --------------------------------
+
+
+def test_only_a_way_open_to_new_readers_links_and_only_live_ways_are_candidates(
+        database, roles, tmp_path) -> None:
+    """The new identity's way is checked as every candidate's is: a way closed to new readers
+    (or stopped) never makes a link, and an identity of a way its account can no longer sign in
+    with (stopped, or a former preview way) is no candidate."""
+    owner = _owner_account(database, roles, tmp_path)
+    app = App(database, roles, tmp_path, sign_in_methods="google,email",
+              sign_in_methods_existing="apple", link_address_key=KEY, auto_link="preview",
+              sign_in_preview_owners=str(owner))
+    repository = PostgresAuthRepository(roles[0])
+    now = app.clock()
+    closed = asyncio.run(repository.decide_link(_claims("apple|001.closed", "owner@gmail.com"),
+                                                settings=_on(app), spec=_spec(now), now=now))
+    assert closed.kind == "not_applicable"
+    # The owner's only matching identity becomes a former preview way's: no candidate, so the
+    # same address now makes a new account rather than a link.
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE external_identities SET subject = 'apple|001.owner' WHERE owner_id"
+                     " = %s", (owner,))
+    later = App(database, roles, tmp_path, sign_in_methods="google,email", link_address_key=KEY,
+                auto_link="preview", sign_in_preview_owners=str(uuid.uuid4()),
+                sign_in_preview_methods="apple")
+    made = asyncio.run(repository.decide_link(_claims("email|after", "owner@gmail.com"),
+                                              settings=_on(later), spec=_spec(now), now=now))
+    assert made.kind == "create" and made.owner_id != owner
+
+
+def test_a_link_waiting_for_welcome_back_is_not_completed_once_its_way_closes(
+        database, roles, tmp_path) -> None:
+    owner = _owner_account(database, roles, tmp_path)
+    app = _linking(database, roles, tmp_path, owner)
+    with app.client():
+        client, callback = _web(app, "email|waits", "owner@gmail.com")
+        assert callback.headers["location"] == "/?signin=linked"
+    closed = App(database, roles, tmp_path, sign_in_methods="google,apple",
+                 sign_in_methods_existing="email", auto_link="preview",
+                 sign_in_preview_owners=str(owner), link_address_key=KEY)
+    with closed.client():
+        same = closed.client()
+        same.cookies = client.cookies
+        refused = same.post("/api/auth/entry/accept", headers=_csrf(same))
+        assert (refused.status_code, refused.json()) == (
+            403, {"detail": {"code": "method_closed", "reason": "existing_only"}})
+        # Nor is it resumed by signing in through it again: it is no existing way.
+        again = Native(closed).sign_in("email|waits", email="owner@gmail.com")
+        assert again.json() == {"detail": {"code": "method_closed", "reason": "existing_only"}}
+        _client, back = _web(closed, "email|waits", "owner@gmail.com")
+        assert back.headers["location"] == "/?signin=existing-only"
+    assert _identities(database, owner)[-1] == ("email|waits", "auto", False)

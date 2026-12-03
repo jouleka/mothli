@@ -23,7 +23,7 @@ from fastapi import APIRouter, HTTPException, Request
 from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import JSONResponse, RedirectResponse, Response
 
-from app.hosted.auth.addresses import METHOD_CONNECTIONS, method_of
+from app.hosted.auth.addresses import METHOD_CONNECTIONS, STEP_UP_STATES, method_of
 from app.hosted.auth.client import parse_client_header
 from app.hosted.auth.models import Principal
 from app.hosted.auth.oidc import OIDCError
@@ -165,11 +165,20 @@ async def method_refusal(request: Request, claims) -> str | None:
     state = settings.method_state(method)
     if method is None or state in ("stopped", "open"):
         return None if state == "open" else ("stopped" if state == "stopped" else "not_open")
+    # ADR 0054: a link still waiting for "Welcome back" is no existing way: closed means no new
+    # links, so it is not completed (nor resumed) through a way that is no longer open.
     owner = await request.app.state.auth_repository.owner_of_identity(
-        issuer=claims.issuer, subject=claims.subject)
-    if owner is not None and settings.method_state(method, owner) in ("existing_only", "preview"):
+        issuer=claims.issuer, subject=claims.subject, settled_only=True)
+    if owner is not None and settings.method_state(method, owner) in STEP_UP_STATES[1:]:
         return None
     return "existing_only" if state == "existing_only" else "not_open"
+
+
+def step_up_methods(settings, owner_id) -> frozenset[str]:
+    """ADR 0053: the methods a step-up of this account is accepted through now: open, closed to
+    new readers, or preview for a preview account (never stopped, never not open)."""
+    return frozenset(method for method in METHOD_CONNECTIONS
+                     if settings.method_state(method, owner_id) in STEP_UP_STATES)
 
 
 # ADR 0053: where a sign-in refused for its way of signing in lands: the front page with one
@@ -656,7 +665,7 @@ async def session(request: Request):
     # ADR 0053: the account's own ways a step-up may use (deleting offers only these), and, for
     # a preview account only, the preview methods its devices show on the sign-in screen.
     payload["methods"] = await request.app.state.auth_repository.account_methods(
-        owner_id=principal.owner_id, stopped=settings.stopped_connections())
+        owner_id=principal.owner_id, methods=step_up_methods(settings, principal.owner_id))
     if previews := settings.preview_methods_for(principal.owner_id):
         payload["preview_methods"] = list(previews)
     # ADR 0051: for an account with Ways to sign in only (none with the defaults), the ways open

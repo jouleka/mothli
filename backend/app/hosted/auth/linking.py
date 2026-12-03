@@ -22,7 +22,8 @@ row locks (ADR 0051's order), in one transaction that also makes the session:
 | 10 | the new address is strong | link, pending "Welcome back" |
 
 An account matches when one of its identities recorded the same canonical address and it is
-verified (strong or weak), through a way that is not stopped, and that identity is not a link
+verified (strong or weak), through a way its account may still sign in with (never a stopped
+way, nor one no longer open at all), and that identity is not a link
 still waiting for "Welcome back". Accounts are never merged, and nothing links into an account
 that is ambiguous, waiting to be erased or opted out. An emailed-code sign-in started in the apps
 gets the choice screen instead of a link unless ``AUTO_LINK_NATIVE_EMAIL`` is on (rows 9 and 10).
@@ -46,6 +47,7 @@ import psycopg
 
 from app.hosted.audit import record_event_async
 from app.hosted.auth.addresses import (
+    STEP_UP_STATES,
     connection_of,
     email_strength,
     is_private,
@@ -140,6 +142,15 @@ async def insert_session(conn, *, owner_id: uuid.UUID, identity_id: uuid.UUID,
     return session_id
 
 
+def candidates(settings, rows):
+    """ADR 0053: the matching identities that may be link candidates, each through a way its
+    own account may still sign in with (open, closed to new readers, or preview for a preview
+    account): never a stopped way's, nor a way no longer open at all. ``rows`` are
+    ``(owner_id, subject, ...)``."""
+    return [row for row in rows
+            if settings.method_state(method_of(row[1]), row[0]) in STEP_UP_STATES]
+
+
 def link_applies(settings, owner_ids) -> bool:
     """Whether linking applies to a sign-in whose matching accounts are ``owner_ids``: always
     with ``AUTO_LINK=on``; with ``preview`` only when a preview account is among them."""
@@ -170,12 +181,15 @@ class LinkingRepository:
 
         if settings.auto_link == "off":
             return Outcome("not_applicable")
+        # ADR 0053: only a way open to new readers makes a new link (the entry points refuse
+        # any other before this; this keeps it so whoever calls).
+        if settings.method_state(method_of(claims.subject)) != "open":
+            return Outcome("not_applicable")
         normalized = normalize_email(claims.email)
         private = claims.is_private_email or is_private(claims.email, None)
         strength = email_strength(claims.subject, normalized, verified=claims.email_verified,
                                   private=private)
         usable = normalized is not None and strength != "none"
-        stopped = settings.stopped_connections()
         async with await self._connect() as conn:
             await lock_address(conn, claims.email if usable else None)
             known = await (await conn.execute(
@@ -196,7 +210,7 @@ class LinkingRepository:
                       AND NOT ({pending_link('e')})
                     ORDER BY e.owner_id
                     """, (normalized,))).fetchall()
-                rows = [row for row in rows if connection_of(row[1]) not in stopped]
+                rows = candidates(settings, rows)
             owners = sorted({row[0] for row in rows})
             if not (link_applies(settings, owners) or (not usable and settings.auto_link == "on")):
                 return Outcome("not_applicable")
@@ -383,8 +397,10 @@ class LinkingRepository:
         if (connection_of(proof.subject) != "email" or address is None
                 or proof_address != address or proof_strength != "strong"):
             return Outcome("mismatch")
-        stopped = settings.stopped_connections()
-        if "email" in stopped or settings.method_state("email") != "open":
+        # ADR 0053: neither the proof's way nor the held one may be stopped or closed: a ticket
+        # completes only a new link, and only ways open to new readers make those.
+        if settings.method_state("email") != "open" \
+                or settings.method_state(method_of(held.subject)) != "open":
             return Outcome("mismatch")
         owner = ticket["target_owner"]
         hint = email_hint(held.email)
@@ -406,7 +422,7 @@ class LinkingRepository:
                   AND NOT ({pending_link('e')})
                 ORDER BY e.owner_id
                 """, (address,))).fetchall()
-            rows = [row for row in rows if connection_of(row[1]) not in stopped]
+            rows = candidates(settings, rows)
             owners = sorted({row[0] for row in rows})
             key = address_key(settings.link_address_key_bytes(), address)
             count = (await (await conn.execute(
@@ -461,19 +477,31 @@ class LinkingRepository:
         return Outcome("link", owner_id=row[0], identity_id=row[1], session_id=session)
 
     async def accept_entry(self, *, owner_id: uuid.UUID, session_id: uuid.UUID,
-                           identity_id: uuid.UUID, expires_at: datetime, now: datetime) -> bool:
+                           identity_id: uuid.UUID, expires_at: datetime, now: datetime,
+                           settings) -> str:
         """"Yes, that's mine": the pending link is accepted (``accepted_at``, from which its
-        probation counts) and this session is entered, with its ordinary lifetime."""
+        probation counts) and this session is entered, with its ordinary lifetime.
+        ``accepted``; ``not_pending``; or, when the way that linked is no longer open to new
+        readers (closed means no new links, ADR 0053), its state's reason (``stopped``,
+        ``existing_only``, ``not_open``) and nothing changes."""
         async with await self._connect() as conn:
             if await lock_owner(conn, owner_id) is None:
-                return False
+                return "not_pending"
+            way = await (await conn.execute(
+                "SELECT subject FROM public.external_identities WHERE owner_id = %s AND id = %s",
+                (owner_id, identity_id))).fetchone()
+            if way is None:
+                return "not_pending"
+            state = settings.method_state(method_of(way[0]))
+            if state != "open":
+                return state
             session = await (await conn.execute(
                 "UPDATE public.sessions SET entry_pending = false, expires_at = %s"
                 " WHERE owner_id = %s AND id = %s AND identity_id = %s AND entry_pending"
                 " AND revoked_at IS NULL AND expires_at > %s RETURNING id",
                 (expires_at, owner_id, session_id, identity_id, now))).fetchone()
             if session is None:
-                return False
+                return "not_pending"
             await conn.execute(
                 f"UPDATE public.external_identities AS e SET accepted_at = %s"
                 f" WHERE e.owner_id = %s AND e.id = %s AND {pending_link('e')}",
@@ -481,7 +509,7 @@ class LinkingRepository:
             await record_event_async(
                 conn, owner_id=owner_id, actor_kind="owner", action="identity.accept",
                 target_kind="identity", target_id=identity_id, result="succeeded")
-        return True
+        return "accepted"
 
     async def remove_expired_links(self, *, now: datetime, owner_id: uuid.UUID | None = None,
                                    issuer: str | None = None,

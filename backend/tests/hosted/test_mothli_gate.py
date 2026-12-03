@@ -124,7 +124,7 @@ class _Reader:
                          email=None, csrf_digest=digest_token(self.csrf),
                          expires_at=datetime(2026, 7, 17, tzinfo=UTC))
 
-    async def account_methods(self, *, owner_id, stopped=frozenset()):
+    async def account_methods(self, *, owner_id, methods=frozenset()):
         return ["google"]
 
 

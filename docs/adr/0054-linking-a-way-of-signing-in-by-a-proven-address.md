@@ -31,9 +31,12 @@ ticket and nothing more.
 
 For an identity Mothli does not know, on the web's return and in `/api/auth/native/session`,
 after the method checks of ADR 0053. An account **matches** when one of its identities recorded the
-same canonical address (ADR 0050) as verified (strong or weak), through a way that is not
-stopped, and that identity is not itself a link waiting for "Welcome back". The first row that
-holds decides:
+same canonical address (ADR 0050) as verified (strong or weak), through a way its account may
+still sign in with (ADR 0053's open, closed to new readers, or preview for that account: never a
+stopped way, nor a former preview way), and that identity is not itself a link waiting for
+"Welcome back". The new identity's own way must be open to new readers: no other way makes a link,
+and a confirm ticket completes only while both the held way and email are open. The first row
+that holds decides:
 
 | # | Condition | Outcome |
 |---|---|---|
@@ -95,6 +98,10 @@ ways by name only, and how many devices are signed in.
   `not_accepted`, the owner told), at the next sign-in through it or the owner's next session
   load (and by the hourly sweep, a later step). Until then a sign-in through it gets only another
   session waiting for "Welcome back".
+- **Its way closes or stops meanwhile:** the link is not completed. A link waiting for "Welcome
+  back" is no existing way, so a sign-in through a way closed to new readers is refused with that
+  way's reason (ADR 0053's read-only lookup ignores such links), and `entry/accept` answers
+  `403 method_closed` with the reason; "This isn't my account" and signing out stay open.
 
 The owner's notice of the link (`identity_added`, `automatic`) is written with it, naming its way
 and the session that made it; when the link is removed it is answered and replaced by "Someone

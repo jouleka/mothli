@@ -277,7 +277,7 @@ class Sessions:
             return None
         return principal
 
-    async def account_methods(self, *, owner_id, stopped=frozenset()):
+    async def account_methods(self, *, owner_id, methods=frozenset()):
         return ["google"]
 
     async def revoke_session(self, *, session_digest, now, client_kinds=("web",)):

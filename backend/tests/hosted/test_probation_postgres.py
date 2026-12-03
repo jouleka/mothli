@@ -179,7 +179,7 @@ def test_only_an_older_confirmed_way_vouches(world: App, roles) -> None:
     def confirm(target, by):
         return asyncio.run(repository.confirm_identity(
             owner_id=owner, identity_id=target, session_id=uuid.uuid4(), by_identity=by,
-            now=world.clock()))
+            now=world.clock(), stopped=frozenset()))
 
     assert confirm(identity, later) == "not_older"
     assert confirm(later, identity) == "not_older"         # apple is unconfirmed itself
@@ -269,6 +269,18 @@ def test_seven_quiet_days_end_probation(world: App) -> None:
     # (The apps' sessions are idle after ten minutes: sign in again, the same young way.)
     assert phone.sign_in("apple|001.c").status_code == 200
     assert phone.request("GET", "/api/auth/session").json()["probation"] is None
+
+
+def test_a_way_the_reader_added_never_times_out_even_with_an_acceptance(world: App) -> None:
+    """An added way is held until answered whatever else its row says: should a later change
+    give it an ``accepted_at``, seven quiet days still do not settle it."""
+    owner_web = _reader(world, "google-oauth2|made-up-noclock")
+    _join(world, _owner(owner_web), "apple|001.noclock", via="added", notice=False)
+    world.clock.value += timedelta(days=30)
+    phone = Native(world)
+    assert phone.sign_in("apple|001.noclock").status_code == 200
+    assert phone.request("GET", "/api/auth/session").json()["probation"] == {
+        "method": "apple", "until": None}
 
 
 def test_while_the_owner_is_around_probation_lasts_until_answered(

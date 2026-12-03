@@ -104,7 +104,7 @@ class Sessions:
     async def check_runtime_role(self) -> None:
         return None
 
-    async def account_methods(self, *, owner_id, stopped=frozenset()):
+    async def account_methods(self, *, owner_id, methods=frozenset()):
         return ["google"]
 
     async def authenticate_session(self, *, session_digest, now, idle_ttl, client_kinds=("web",)):

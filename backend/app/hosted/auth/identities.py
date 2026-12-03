@@ -430,14 +430,17 @@ async def remove_identity(identity_id: uuid.UUID, request: Request,
     while a newer one is unconfirmed (409 ``confirm_newer_first``). A confirmed way needs a
     recent sign-in (``reauth_required``); an unconfirmed one ("No, remove it") does not, since
     removing it only takes access away (ADR 0052). Every session it signed in ends, this one
-    included when it did."""
+    included when it did. Where Ways to sign in is closed (as when the only way besides Google
+    is stopped), "No, remove it" for an unconfirmed way is still answered (ADR 0053); anything
+    else is ``404 ways_closed``."""
     owner = account.value
-    if (closed := ways_refusal(request, owner)) is not None:
-        return closed
+    closed = ways_refusal(request, owner)
     outcome = await _repository(request).remove_identity(
         owner_id=owner, identity_id=identity_id, session_id=session.principal.session_id,
         client_kind=session.principal.client_kind, now=_now(request),
-        recent=is_recent(request, session.principal))
+        recent=is_recent(request, session.principal), unconfirmed_only=closed is not None)
+    if closed is not None and outcome in ("confirmed", "unknown"):
+        return closed
     if outcome == REAUTH_REQUIRED:
         return _code(403, REAUTH_REQUIRED)
     if outcome in ("last_identity", "confirm_newer_first"):
@@ -548,18 +551,23 @@ async def confirm_new_identity(identity_id: uuid.UUID, request: Request,
     way, not on probation, that did not make the change. Its sessions leave probation and its
     notices are answered on every device. ``409``: ``not_new`` (nothing to confirm);
     ``confirm_elsewhere`` (this session made the change, or its way is not older: the reader
-    signs in again the way they used before, then answers here). Not behind ``ways_closed``: a
-    new way is answered whatever the settings say now."""
+    signs in again the way they used before, then answers here); ``method_closed`` with
+    ``reason: "stopped"`` while the way's method is stopped (ADR 0053). Not behind
+    ``ways_closed``: a new way is answered whatever the settings say now."""
     owner = account.value
     outcome = await _repository(request).confirm_identity(
         owner_id=owner, identity_id=identity_id, session_id=session.principal.session_id,
-        by_identity=session.principal.identity_id, now=_now(request))
+        by_identity=session.principal.identity_id, now=_now(request),
+        stopped=request.app.state.settings.stopped_connections())
     if outcome == "confirmed":
         return _json({"status": "confirmed"})
     if outcome == "unknown":
         return _code(404, "unknown_identity")
     if outcome in ("own_change", "not_older", "own_identity"):
         return _code(409, "confirm_elsewhere")
+    if outcome == "stopped":
+        # ADR 0053: a way of a stopped method is not made permanent while the stop is on.
+        return _json({"detail": {"code": "method_closed", "reason": "stopped"}}, 409)
     return _code(409, outcome)
 
 

@@ -66,14 +66,26 @@ an account.
   revives nothing someone else may hold.
 - Its identities are never candidates for linking by address (the later step that links reads
   `Settings.method_state`).
+- A way of a stopped method is not confirmed ("Yes, this was me") while the stop is on, whoever
+  asks: `409 {"detail": {"code": "method_closed", "reason": "stopped"}}`. A way joined while its
+  method may have been compromised never becomes permanent, nor gains the power to remove older
+  ways, during the stop. "No, remove it" stays open.
+
+**A stop is visible to anyone.** `GET /api/auth/login?method=apple` lands an anonymous caller on
+`/?signin=stopped&way=apple`, so the stop is public as soon as it is set. That is kept: the public
+configuration already shows the same thing (the way leaves `sign_in_methods` the moment it stops),
+and the landing is what lets a reader whose only way it is read "switched off for now ... write to
+us", where "isn't available yet" would mislead them. Answering `not_open` to callers without a
+session would hide nothing the configuration does not already show.
 
 ### 4. What the screens are told
 
 - `GET /api/client/config` and `GET /api/site` gain `sign_in_methods_existing` (the ways closed to
   new readers, less stopped ones); `sign_in_methods` already leaves stopped ones out.
-- `/api/auth/session` gains `methods`: the methods of the account's own ways a step-up may use
-  (never a stopped way, nor an unconfirmed way). Deleting the account
-  offers a step-up only through these. For a preview account only, it also gains
+- `/api/auth/session` gains `methods`: the methods of the account's own ways a step-up will
+  actually accept now (open, closed to new readers, or preview for a preview account: never a
+  stopped way, never a way no longer open at all, such as a former preview way, and never an
+  unconfirmed way). Deleting the account offers a step-up only through these. For a preview account only, it also gains
   `preview_methods`: the preview ways not open to everyone, less stopped ones.
 - The web shows Mothli's buttons for the open ways as before, and a quiet "More ways to sign in"
   line with the ways closed to new readers and this device's preview ways (marked "Preview"). A
@@ -108,5 +120,7 @@ known-or-unknown difference shown only for a valid token; a stopped way refusing
 step-ups, sessions by cookie and bearer and a held addition, while the account's other ways go on;
 sessions that record no way stopped with Google; the runbook's clean-up; a connection that is no
 way refused before any lookup; preview methods told to preview accounts only; the account's own
-ways; the startup checks), `test_sign_in_methods_postgres.py` (reasons and the default
+ways, without an unconfirmed one; a stopped way's identity not confirmed; a former preview
+account's preview way neither signing in nor offered; a connection that is no way never looked up;
+the startup checks), `test_sign_in_methods_postgres.py` (reasons and the default
 connection), `SignIn.test.tsx` (the web).
