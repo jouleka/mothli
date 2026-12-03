@@ -19,6 +19,10 @@ import { MothliRemembers } from "./MothliRemembers";
 import { PlanSheet } from "./PlanSheet";
 import { PAGE_PATHS } from "../public/pages";
 import { TakeACopy } from "./TakeACopy";
+import { hasWays } from "./WaysOnArrival";
+import { WaysToSignIn } from "./WaysToSignIn";
+import { knownMethods } from "./waysWords";
+import type { AutoLink } from "../api";
 import { noteAccountDeleted } from "./SignIn";
 import { deletingPlanLine, YourPlan } from "./YourPlan";
 import "../library/free-library.css";
@@ -35,6 +39,10 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
   // The reader's plan; null where the server has none to tell (404).
   const [plan, setPlan] = useState<Plan | "loading" | "failed" | null>("loading");
   const [seeingPlan, setSeeingPlan] = useState(false);
+  // ADR 0051: "Ways to sign in", for an account that has it (none with the server's defaults).
+  const [seeingWays, setSeeingWays] = useState(false);
+  const waysRef = useRef<HTMLButtonElement>(null);
+  const returnToWays = useRef(false);
   const [signingOut, setSigningOut] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
   // Deleting: the second step, the reader's "I understand", and the request on its way.
@@ -98,7 +106,7 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
   // A modal: the page behind is inert, Escape closes it, Tab stays inside. While "What Mothli
   // remembers" or the plan sheet is open on top, that sheet owns the keyboard instead.
   useEffect(() => {
-    if (remembering || seeingPlan) return;
+    if (remembering || seeingPlan || seeingWays) return;
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     const siblings = Array.from(document.body.children)
@@ -108,6 +116,9 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
     if (returnToRemember.current) {
       returnToRemember.current = false;
       rememberRef.current?.focus();
+    } else if (returnToWays.current) {
+      returnToWays.current = false;
+      waysRef.current?.focus();
     } else if (returnToPlan.current && seePlanRef.current) seePlanRef.current.focus();
     else closeRef.current?.focus();
     returnToPlan.current = false;
@@ -123,7 +134,7 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
       document.body.style.overflow = previousOverflow;
       for (const { element, inert } of siblings) element.inert = inert;
     };
-  }, [remembering, seeingPlan]);
+  }, [remembering, seeingPlan, seeingWays]);
 
   const signOut = async () => {
     setSigningOut(true);
@@ -173,6 +184,18 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
           returnToPlan.current = true;
           setSeeingPlan(false);
           void readPlan(true);
+        }}
+      />
+    );
+
+  if (seeingWays)
+    return (
+      <WaysToSignIn
+        methods={knownMethods(session.sign_in_methods)}
+        autoLink={(session.auto_link as AutoLink | undefined) ?? null}
+        onClose={() => {
+          returnToWays.current = true;
+          setSeeingWays(false);
         }}
       />
     );
@@ -265,6 +288,21 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
                   What Mothli remembers
                 </button>
                 <p className="ml-mem-quiet">The little things you’ve told Mothli about yourself. Forget any of them whenever you like.</p>
+              </div>
+            )}
+
+            {hasWays(session) && (
+              <div className="ml-account-part">
+                <button
+                  ref={waysRef}
+                  type="button"
+                  className="ml-hc-link ml-account-remember"
+                  aria-haspopup="dialog"
+                  onClick={() => setSeeingWays(true)}
+                >
+                  Ways to sign in
+                </button>
+                <p className="ml-mem-quiet">How you sign in, where you’re signed in, and signing out everywhere.</p>
               </div>
             )}
 
