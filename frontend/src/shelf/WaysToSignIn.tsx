@@ -18,6 +18,7 @@ import {
   addHref, confirmLine, MARKER_LINES, METHOD_NAMES, methodOf, providerName, shortDay, stepUpHref,
   type WaysMarker,
 } from "./waysWords";
+import { forgetPreviewMethods } from "./signInMethods";
 import "../library/free-library.css";
 import "./home-chat.css";
 import "./account.css";
@@ -166,6 +167,7 @@ export function WaysToSignIn({
   });
   const signOutEverywhere = () => run(async () => {
     await api.signOutEverywhere();
+    forgetPreviewMethods();
     window.location.assign("/");
   });
   const changeAutoLink = (on: boolean) => run(async () => {

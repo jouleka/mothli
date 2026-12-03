@@ -137,3 +137,7 @@
 }
 .ml-ways-notice-actions { display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .ml-ways-notice-actions .ml-hc-link { padding-inline: 0; min-height: 44px; }
+
+/* ---------- more ways to sign in (ADR 0053) ---------- */
+.ml-welcome-more { margin: 4px 0 0; font: 400 15px/1.5 var(--m-ui); color: var(--m-soft); }
+.ml-welcome-more a { display: inline-block; min-height: 44px; line-height: 44px; color: var(--m-ink); }

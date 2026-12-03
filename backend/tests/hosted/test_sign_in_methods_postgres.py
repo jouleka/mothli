@@ -22,7 +22,6 @@ import psycopg
 import pytest
 from fastapi.testclient import TestClient
 
-from app.hosted.auth.api import SIGN_IN_AGAIN
 from app.hosted.auth.models import IdentityClaims
 from app.hosted.auth.repository import InactiveUserError, PostgresAuthRepository
 from app.main import create_app
@@ -78,7 +77,8 @@ def test_the_web_refuses_a_valid_token_from_a_way_it_has_not_opened(
     with TestClient(app, base_url="https://reader.example") as client, \
             caplog.at_level(logging.WARNING):
         refused = _sign_in(client, provider, subject)
-        assert (refused.status_code, refused.headers["location"]) == (303, SIGN_IN_AGAIN)
+        # ADR 0053: the landing names the method's reason (not open here).
+        assert (refused.status_code, refused.headers["location"]) == (303, "/?signin=not-open")
         assert client.get("/api/auth/session").status_code == 401
     assert _rows(database, "SELECT count(*) FROM users WHERE id NOT IN (SELECT account_id FROM notes_account)")[0][0] == 0
     assert _rows(database, "SELECT count(*) FROM sessions")[0][0] == 0
@@ -93,7 +93,8 @@ def test_the_web_accepts_google_today_and_each_way_once_it_is_opened(auth_dsn, d
             assert _sign_in(client, provider, subject).headers["location"] == "/"
             assert client.get("/api/auth/session").status_code == 200
         # The provider's database connection is never a way in, whatever is open.
-        assert _sign_in(client, provider, "auth0|made-up").headers["location"] == SIGN_IN_AGAIN
+        assert _sign_in(client, provider, "auth0|made-up").headers["location"] == \
+            "/?signin=not-open"
     assert _rows(database, "SELECT count(*) FROM users WHERE id NOT IN (SELECT account_id FROM notes_account)")[0][0] == 3
 
 
@@ -102,7 +103,10 @@ def test_login_names_the_connection_of_an_open_method_and_only_an_open_one(
     app, provider, _clock = _web(auth_dsn, sign_in_methods="google,email")
     with TestClient(app, base_url="https://reader.example") as client:
         plain = client.get("/api/auth/login", follow_redirects=False)
-        assert "connection" not in parse_qs(urlsplit(plain.headers["location"]).query)
+        # ADR 0053: without a method, Google, so the provider's own page never lists a way
+        # that is enabled there but not open here.
+        assert parse_qs(urlsplit(plain.headers["location"]).query)["connection"] == [
+            "google-oauth2"]
         for method, connection in (("google", "google-oauth2"), ("email", "email")):
             started = client.get("/api/auth/login", params={"method": method},
                                  follow_redirects=False)
@@ -111,7 +115,7 @@ def test_login_names_the_connection_of_an_open_method_and_only_an_open_one(
             assert query["connection"] == connection
         before = _rows(database, "SELECT count(*) FROM oidc_login_attempts")[0][0]
         closed = client.get("/api/auth/login", params={"method": "apple"}, follow_redirects=False)
-        assert (closed.status_code, closed.headers["location"]) == (303, SIGN_IN_AGAIN)
+        assert (closed.status_code, closed.headers["location"]) == (303, "/?signin=not-open")
         assert _rows(database, "SELECT count(*) FROM oidc_login_attempts")[0][0] == before
         assert client.get("/api/auth/login", params={"method": "password"},
                           follow_redirects=False).status_code == 422
@@ -129,7 +133,7 @@ def test_the_apps_are_told_method_closed_and_nothing_is_recorded(native: App, da
     for subject in ("apple|001.made-up", "email|made-up", "auth0|made-up"):
         refused = phone.sign_in(subject)
         assert (refused.status_code, refused.json()) == (
-            403, {"detail": {"code": "method_closed"}}), subject
+            403, {"detail": {"code": "method_closed", "reason": "not_open"}}), subject
     assert _rows(database, "SELECT count(*) FROM native_attempt_nonces")[0][0] == 0
     assert _rows(database, "SELECT count(*) FROM pending_identities")[0][0] == 0
     assert _rows(database, "SELECT count(*) FROM users WHERE id NOT IN (SELECT account_id FROM notes_account)")[0][0] == 0
@@ -149,7 +153,8 @@ def test_a_create_ticket_from_a_method_closed_since_creates_nothing(
         refused = phone.client.post("/api/auth/native/create",
                                     json={"create_ticket": ticket, "device_id": phone.device},
                                     headers={"X-Mothli-Client": phone.header})
-    assert (refused.status_code, refused.json()) == (403, {"detail": {"code": "method_closed"}})
+    assert (refused.status_code, refused.json()) == (
+        403, {"detail": {"code": "method_closed", "reason": "not_open"}})
     assert _rows(database, "SELECT count(*) FROM users WHERE id NOT IN (SELECT account_id FROM notes_account)")[0][0] == 0
 
 

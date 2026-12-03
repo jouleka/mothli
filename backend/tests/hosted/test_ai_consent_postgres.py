@@ -104,6 +104,9 @@ class Sessions:
     async def check_runtime_role(self) -> None:
         return None
 
+    async def account_methods(self, *, owner_id, stopped=frozenset()):
+        return ["google"]
+
     async def authenticate_session(self, *, session_digest, now, idle_ttl, client_kinds=("web",)):
         principal = self.rows.get(session_digest)
         return principal if principal is not None and principal.client_kind in client_kinds else None

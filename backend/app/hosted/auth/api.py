@@ -23,7 +23,7 @@ from fastapi import APIRouter, HTTPException, Request
 from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import JSONResponse, RedirectResponse, Response
 
-from app.hosted.auth.addresses import METHOD_CONNECTIONS, method_of, method_open
+from app.hosted.auth.addresses import METHOD_CONNECTIONS, method_of
 from app.hosted.auth.client import parse_client_header
 from app.hosted.auth.models import Principal
 from app.hosted.auth.oidc import OIDCError
@@ -145,21 +145,52 @@ def _error(status_code: int, detail: str) -> JSONResponse:
     return JSONResponse({"detail": detail}, status_code=status_code, headers=_NO_STORE)
 
 
-async def method_allowed(request: Request, claims) -> bool:
-    """Whether a verified identity's way of signing in is open (ADR 0050, ADR 0051): open to
-    everyone (SIGN_IN_METHODS), or a preview method and the identity is already a preview
-    account's. Looked up without changing anything; an unknown identity of a preview method is
-    refused, since no account is known for it."""
+async def method_refusal(request: Request, claims) -> str | None:
+    """Why a verified identity may not sign in through its way of signing in (ADR 0050, 0051,
+    0053), or None when it may. In this order, at every entry point:
+
+    1. a connection that is no method at all (``auth0|`` and any other): ``not_open``, before
+       any lookup;
+    2. a stopped method: ``stopped``, before any lookup;
+    3. an open method: None (an unknown identity goes on as before);
+    4. otherwise the read-only lookup decides, never the web's account-making resolve: a known
+       identity of a method closed to new readers, or of a preview method for a preview account,
+       may sign in; anything else is refused with the method's reason (``existing_only`` or
+       ``not_open``).
+
+    The reason belongs to the method, not the person; whether the identity is known shows only
+    to whoever holds its valid ID token."""
     settings = request.app.state.settings
-    if method_open(claims.subject, settings.sign_in_method_values()):
-        return True
     method = method_of(claims.subject)
-    if method is None or not settings.sign_in_preview_owners \
-            or method not in settings.sign_in_preview_method_values():
-        return False
+    state = settings.method_state(method)
+    if method is None or state in ("stopped", "open"):
+        return None if state == "open" else ("stopped" if state == "stopped" else "not_open")
     owner = await request.app.state.auth_repository.owner_of_identity(
         issuer=claims.issuer, subject=claims.subject)
-    return owner is not None and method in settings.sign_in_methods_for(owner)
+    if owner is not None and settings.method_state(method, owner) in ("existing_only", "preview"):
+        return None
+    return "existing_only" if state == "existing_only" else "not_open"
+
+
+# ADR 0053: where a sign-in refused for its way of signing in lands: the front page with one
+# fixed marker per reason, which the app turns into the wording for it.
+METHOD_REFUSED = {
+    "not_open": "/?signin=not-open",
+    "existing_only": "/?signin=existing-only",
+    "stopped": "/?signin=stopped",
+}
+
+
+def _method_refused(reason: str, method: str | None = None) -> RedirectResponse:
+    """The landing for ``reason``; a stopped one also names the way (``&way=apple``), so the
+    screen can say which is switched off."""
+    _LOG.warning(_RETURN_FAILED["method closed"])
+    target = METHOD_REFUSED[reason]
+    if reason == "stopped" and method in METHOD_CONNECTIONS:
+        target += f"&way={method}"
+    response = RedirectResponse(target, status_code=303, headers=_NO_STORE)
+    _clear_cookie(response, OIDC_COOKIE, http_only=True)
+    return response
 
 
 def is_recent(request: Request, principal: Principal) -> bool:
@@ -202,9 +233,10 @@ async def login(request: Request, return_to: str | None = None,
                 method: Literal["google", "apple", "email"] | None = None,
                 intent: Literal["sign_in", "reauth", "add_identity"] = "sign_in"):
     """Start a web sign-in. ``method`` (ADR 0050), from Mothli's own sign-in buttons, sends the
-    reader straight to that way of signing in, if this server accepts it (SIGN_IN_METHODS, or a
-    preview method, which the return then allows for a preview account only); without it, to the
-    provider's own page, as before.
+    reader straight to that way of signing in, if this server accepts it (open, closed to new
+    readers, or a preview method, which the return then allows for their own identities only;
+    ADR 0053); without it, to Google, so the provider's own page never lists a way that is
+    enabled there but not open here.
 
     ``intent`` (ADR 0051), from a signed-in browser only: ``reauth`` is a fresh sign-in
     (``max_age=0``) with a way already of this account, so the session becomes recent;
@@ -216,17 +248,25 @@ async def login(request: Request, return_to: str | None = None,
     oidc = request.app.state.oidc_client
     session_id = None
     if intent == "sign_in":
-        if method is not None and method not in settings.sign_in_method_values() \
+        if method is not None and settings.method_state(method) not in ("open", "existing_only") \
                 and method not in settings.sign_in_preview_method_values():
-            return _sign_in_again("method closed")
+            return _method_refused("stopped" if settings.method_state(method) == "stopped"
+                                   else "not_open", method)
     else:
         current = await _browser_session(request)
         if current is None:
             return _sign_in_again("session changed")
         owner_id = current.principal.owner_id
-        if method is not None and method not in settings.sign_in_methods_for(owner_id):
-            return (_ways_return("closed") if intent == "add_identity"
-                    else _sign_in_again("method closed"))
+        # Adding takes a way open to this account for new ways; a step-up, any way its own
+        # identities may still sign in with (ADR 0053: closed to new readers included).
+        usable = (method in settings.sign_in_methods_for(owner_id) if intent == "add_identity"
+                  else settings.method_state(method, owner_id) in ("open", "existing_only",
+                                                                    "preview"))
+        if method is not None and not usable:
+            if intent == "add_identity":
+                return _ways_return("closed")
+            state = settings.method_state(method, owner_id)
+            return _method_refused("stopped" if state == "stopped" else "not_open", method)
         if intent == "add_identity":
             # ADR 0052: a way of signing in on probation never adds another.
             if method is None or current.principal.erase_after is not None \
@@ -235,7 +275,8 @@ async def login(request: Request, return_to: str | None = None,
             if not is_recent(request, current.principal):
                 return _ways_return("reauth")
         session_id = current.principal.session_id
-    connection = None if method is None else METHOD_CONNECTIONS[method]
+    # ADR 0053: without a method, Google's connection, never the provider's own list.
+    connection = METHOD_CONNECTIONS[method or "google"]
     now = _now(request)
     state = new_token()
     browser = new_token()
@@ -246,7 +287,7 @@ async def login(request: Request, return_to: str | None = None,
             state=state,
             nonce=nonce,
             code_challenge=pkce_challenge(verifier),
-            **({} if connection is None else {"connection": connection}),
+            connection=connection,
             **({} if intent == "sign_in" else {"max_age": 0}),
         )
         await repository.create_login_attempt(
@@ -326,9 +367,9 @@ async def callback(
         )
         if adding:
             return await _add_identity_return(request, attempt, claims, now)
-        # Before the identity is looked up: a way of signing in this server does not accept.
-        if not await method_allowed(request, claims):
-            return _sign_in_again("method closed")
+        # A way of signing in this server does not accept here (ADR 0053's order).
+        if (reason := await method_refusal(request, claims)) is not None:
+            return _method_refused(reason, method_of(claims.subject))
         if attempt.intent == "reauth":
             # A step-up proves a way of signing in already of this session's account.
             current = await _browser_session(request)
@@ -552,6 +593,13 @@ async def session(request: Request):
     payload["probation"] = None if not principal.probation else {
         "method": principal.probation_method,
         "until": None if until is None else until.astimezone(UTC).isoformat()}
+    # ADR 0053: the account's own ways a step-up may use (deleting offers only these), and, for
+    # a preview account only, the preview methods its devices show on the sign-in screen.
+    settings = request.app.state.settings
+    payload["methods"] = await request.app.state.auth_repository.account_methods(
+        owner_id=principal.owner_id, stopped=settings.stopped_connections())
+    if previews := settings.preview_methods_for(principal.owner_id):
+        payload["preview_methods"] = list(previews)
     # ADR 0051: for an account with Ways to sign in only (none with the defaults), the ways open
     # to it, its unacknowledged notices and its setting for connecting new ways automatically.
     from app.hosted.auth.identities import session_extras

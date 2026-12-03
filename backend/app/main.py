@@ -441,6 +441,7 @@ def create_app(
                 # says so); otherwise "unasked".
                 new_accounts_auto_link="on" if settings.auto_link == "on" else "unasked",
                 probation_days=settings.auto_link_probation_days,
+                stopped_connections=settings.stopped_connections(),
             )
             tenant = tenant_repository or PostgresTenantRepository(
                 settings.hosted_tenant_dsn.get_secret_value()
@@ -626,6 +627,9 @@ def create_app(
                     # ADR 0050: the ways of signing in open here, in the order the screens show
                     # them; the apps show a button for each.
                     "sign_in_methods": list(settings.sign_in_method_values()),
+                    # ADR 0053: ways kept for the readers who already use them, shown under
+                    # "More ways to sign in".
+                    "sign_in_methods_existing": list(settings.sign_in_existing_values()),
                     # The edge limits the whole request; the file travels in a multipart body.
                     "max_upload_bytes": min(
                         settings.epub_max_upload_bytes,

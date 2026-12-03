@@ -20,6 +20,8 @@ export type Site = {
   /** The ways of signing in open here, in the order the screens show them; absent (an older
    * server, the built pages) means Google alone, as before. */
   sign_in_methods?: SignInMethod[];
+  /** ADR 0053: ways kept for the readers who already use them, under "More ways to sign in". */
+  sign_in_methods_existing?: SignInMethod[];
 };
 
 const WHOLE = /^[1-9]\d{0,14}$/;
@@ -43,11 +45,18 @@ function readPlan(value: unknown): CatalogPlan | null {
 export async function fetchSite(): Promise<Site> {
   const response = await fetch("/api/site", { credentials: "same-origin", headers: { Accept: "application/json" } });
   if (!response.ok) throw new Error(`site ${response.status}`);
-  const body = (await response.json()) as { operator?: unknown; plan?: unknown; writer?: unknown; sign_in_methods?: unknown };
+  const body = (await response.json()) as {
+    operator?: unknown; plan?: unknown; writer?: unknown; sign_in_methods?: unknown; sign_in_methods_existing?: unknown;
+  };
   const named = body?.writer;
   const writer = TEXT(named) && named.length <= 100 ? named : null;
   const methods = readMethods(body?.sign_in_methods);
-  return { operator: readOperator(body?.operator), plan: readPlan(body?.plan), writer, ...(methods ? { sign_in_methods: methods } : {}) };
+  const existing = readMethods(body?.sign_in_methods_existing);
+  return {
+    operator: readOperator(body?.operator), plan: readPlan(body?.plan), writer,
+    ...(methods ? { sign_in_methods: methods } : {}),
+    ...(existing ? { sign_in_methods_existing: existing } : {}),
+  };
 }
 
 /** The open methods the server names, known ones only and in the screens' order; none known is
