@@ -52,7 +52,13 @@ from app.hosted.companion.jobs import ChapterNotesQueue, RecollectQueue, StoryMe
 from app.hosted.companion.memory import ContentSnapshot, HostedBookStore, StoryMemoryUnavailable
 from app.hosted.companion.source import HostedBookSource
 from app.hosted.companion.store import HostedCompanionCatalog, ReplyCatalog
-from app.hosted.tenant.api import _owner, _session, _writer_owner
+from app.hosted.tenant.api import (
+    _owner,
+    _probation_open_writer_owner,
+    _session,
+    _writer_owner,
+    require_settled,
+)
 from app.hosted.tenant.models import OwnerId
 from app.ingest.manifest import AtomSetMismatch
 from app.memory_views import (
@@ -159,9 +165,10 @@ def _mothli(request: Request, owner_id: OwnerId = Depends(_owner),
     return _gate(request, owner_id, session)
 
 
-def _writer_mothli(request: Request, owner_id: OwnerId = Depends(_writer_owner),
+def _writer_mothli(request: Request, owner_id: OwnerId = Depends(_probation_open_writer_owner),
                    session: AuthenticatedSession = Depends(_session)) -> OwnerId:
-    """As ``_mothli``, for a route that writes (a cookie session's CSRF token checked first)."""
+    """As ``_mothli``, for a route that writes (a cookie session's CSRF token checked first).
+    Its routes (asking Mothli, the last scene) are open on probation (ADR 0052)."""
     return _gate(request, owner_id, session)
 
 
@@ -213,7 +220,7 @@ def get_read_map(book_id: uuid.UUID, request: Request, owner_id: OwnerId = Depen
 
 @router.put("/read-page")
 def put_read_page(book_id: uuid.UUID, body: ReadPage, request: Request,
-                  owner_id: OwnerId = Depends(_writer_owner)):
+                  owner_id: OwnerId = Depends(_probation_open_writer_owner)):
     """The reader has read one page: both ends are checked against the source before it counts.
 
     A skimmed page is checked the same way and only remembered. A page in no chapter (a cover,
@@ -255,8 +262,12 @@ def put_read_page(book_id: uuid.UUID, body: ReadPage, request: Request,
 
 @router.put("/read-chapters")
 def put_read_chapters(book_id: uuid.UUID, body: ReadChapters, request: Request,
-                      owner_id: OwnerId = Depends(_writer_owner)):
-    """The reader's own word: "I've read this" or "I haven't read this" for whole chapters."""
+                      owner_id: OwnerId = Depends(_probation_open_writer_owner),
+                      session: AuthenticatedSession = Depends(_session)):
+    """The reader's own word: "I've read this" or "I haven't read this" for whole chapters. On
+    probation (ADR 0052) only the first: "I haven't read this" undoes the owner's reading."""
+    if not body.read:
+        require_settled(session)
     catalog, source, settings = _bound(request, owner_id)
     book = str(book_id)
     try:
@@ -291,7 +302,7 @@ def get_read_frontier(book_id: uuid.UUID, request: Request,
 
 @router.put("/read-frontier")
 def put_read_frontier(book_id: uuid.UUID, body: ReadAnchor, request: Request,
-                      owner_id: OwnerId = Depends(_writer_owner)):
+                      owner_id: OwnerId = Depends(_probation_open_writer_owner)):
     """With the read map a page counts when it is read, not when it is reached: the anchor moves
     nothing, and the answer is the map's point, as locally."""
     catalog, source, settings = _bound(request, owner_id)

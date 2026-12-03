@@ -440,6 +440,7 @@ def create_app(
                 # ADR 0051: accounts made while AUTO_LINK is on start "on" (the sign-in screen
                 # says so); otherwise "unasked".
                 new_accounts_auto_link="on" if settings.auto_link == "on" else "unasked",
+                probation_days=settings.auto_link_probation_days,
             )
             tenant = tenant_repository or PostgresTenantRepository(
                 settings.hosted_tenant_dsn.get_secret_value()

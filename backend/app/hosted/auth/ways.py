@@ -34,6 +34,7 @@ from app.hosted.auth.addresses import (
     normalize_email,
 )
 from app.hosted.auth.models import IdentityClaims
+from app.hosted.auth.probation import unconfirmed
 
 PENDING_LINK_SECONDS = 15 * 60
 # Ways of signing in one account may hold.
@@ -387,13 +388,14 @@ class IdentityRepository:
         """Remove one way of signing in, never the account's last; every session it signed in
         ends, the caller's included when it is one (and, for the Google way, the sessions made
         before sessions recorded their way, all of which are Google ones). ``removed``,
-        ``last_identity`` or ``unknown``."""
+        ``last_identity``, ``confirm_newer_first`` (a newer way is not confirmed yet, ADR 0052)
+        or ``unknown``."""
         async with await self._connect() as conn:
             if await lock_owner(conn, owner_id) is None:
                 return "unknown"
             row = await (
                 await conn.execute(
-                    "SELECT subject FROM public.external_identities"
+                    "SELECT subject, linked_at FROM public.external_identities"
                     " WHERE owner_id = %s AND id = %s",
                     (owner_id, identity_id),
                 )
@@ -402,6 +404,14 @@ class IdentityRepository:
                 return "unknown"
             if await _identity_count(conn, owner_id) <= 1:
                 return "last_identity"
+            # ADR 0052: no older way leaves while a newer one is unconfirmed, so a session that
+            # added a way cannot then remove the owner's and keep the account to itself.
+            newer = await (await conn.execute(
+                "SELECT 1 FROM public.external_identities AS e"
+                " WHERE e.owner_id = %s AND e.id <> %s AND e.linked_at > %s"
+                f" AND {unconfirmed('e')} LIMIT 1", (owner_id, identity_id, row[1]))).fetchone()
+            if newer is not None:
+                return "confirm_newer_first"
             await conn.execute(
                 "DELETE FROM public.external_identities WHERE owner_id = %s AND id = %s",
                 (owner_id, identity_id),
@@ -423,6 +433,10 @@ class IdentityRepository:
                 result="succeeded",
                 reason_code="removed",
             )
+            # A notice that asked about this way is answered by its removal ("No, remove it").
+            await conn.execute(
+                "UPDATE public.identity_notices SET acknowledged_at = %s WHERE owner_id = %s"
+                " AND identity_id = %s AND acknowledged_at IS NULL", (now, owner_id, identity_id))
             await _notice(conn, owner_id=owner_id, kind="identity_removed", provider=method,
                           client_kind=client_kind, now=now, made_by_session=session_id,
                           identity_id=identity_id)
@@ -527,22 +541,29 @@ class IdentityRepository:
     async def notices(self, *, owner_id: uuid.UUID, session_id: uuid.UUID | None = None,
                       identity_id: uuid.UUID | None = None) -> list[dict]:
         """The account's notices not yet acknowledged, newest first; for a session, not those
-        it made nor those about the way it signed in with (it may not clear them)."""
+        it made nor those about the way it signed in with (it may not clear them). ``answer``:
+        the notice is about a way of signing in not yet confirmed (ADR 0052), so it asks "Yes,
+        this was me" or "No, remove it" rather than being acknowledged."""
         async with await self._connect() as conn:
             rows = await (
                 await conn.execute(
-                    "SELECT id, kind, provider, client_kind, automatic, created_at"
-                    " FROM public.identity_notices"
-                    " WHERE owner_id = %s AND acknowledged_at IS NULL"
-                    " AND made_by_session IS DISTINCT FROM %s::uuid"
-                    " AND (identity_id IS NULL OR identity_id IS DISTINCT FROM %s::uuid)"
-                    " ORDER BY created_at DESC, id LIMIT %s",
+                    "SELECT n.id, n.kind, n.provider, n.client_kind, n.automatic, n.created_at,"
+                    " n.identity_id, n.kind = 'identity_added' AND e.id IS NOT NULL"
+                    f" AND {unconfirmed('e')}"
+                    " FROM public.identity_notices AS n"
+                    " LEFT JOIN public.external_identities AS e"
+                    "   ON e.owner_id = n.owner_id AND e.id = n.identity_id"
+                    " WHERE n.owner_id = %s AND n.acknowledged_at IS NULL"
+                    " AND n.made_by_session IS DISTINCT FROM %s::uuid"
+                    " AND (n.identity_id IS NULL OR n.identity_id IS DISTINCT FROM %s::uuid)"
+                    " ORDER BY n.created_at DESC, n.id LIMIT %s",
                     (owner_id, session_id, identity_id, MAX_NOTICES),
                 )
             ).fetchall()
         return [
             {"id": row[0], "kind": row[1], "provider": row[2], "client_kind": row[3],
-             "automatic": row[4], "created_at": row[5]}
+             "automatic": row[4], "created_at": row[5], "identity_id": row[6],
+             "answer": bool(row[7])}
             for row in rows
         ]
 
@@ -550,14 +571,20 @@ class IdentityRepository:
         self, *, owner_id: uuid.UUID, notice_id: uuid.UUID, session_id: uuid.UUID,
         identity_id: uuid.UUID | None, now: datetime,
     ) -> str:
-        """``acknowledged``, ``unknown``, or ``own_change``: the session that made the change,
-        or one made through the way of signing in it is about, never clears it from every device
-        (whoever made a change may not be the owner)."""
+        """``acknowledged``, ``unknown``; ``own_change``: the session that made the change, or
+        one made through the way of signing in it is about, never clears it from every device
+        (whoever made a change may not be the owner); ``answer_required`` for a notice about a
+        way not yet confirmed (ADR 0052), which only "Yes, this was me" or "No, remove it"
+        answers."""
         async with await self._connect() as conn:
             row = await (
                 await conn.execute(
-                    "SELECT made_by_session, identity_id FROM public.identity_notices"
-                    " WHERE owner_id = %s AND id = %s AND acknowledged_at IS NULL",
+                    "SELECT n.made_by_session, n.identity_id,"
+                    " n.kind = 'identity_added' AND e.id IS NOT NULL"
+                    f" AND {unconfirmed('e')} FROM public.identity_notices AS n"
+                    " LEFT JOIN public.external_identities AS e"
+                    "   ON e.owner_id = n.owner_id AND e.id = n.identity_id"
+                    " WHERE n.owner_id = %s AND n.id = %s AND n.acknowledged_at IS NULL",
                     (owner_id, notice_id),
                 )
             ).fetchone()
@@ -565,6 +592,8 @@ class IdentityRepository:
                 return "unknown"
             if row[0] == session_id or (row[1] is not None and row[1] == identity_id):
                 return "own_change"
+            if row[2]:
+                return "answer_required"
             await conn.execute(
                 "UPDATE public.identity_notices SET acknowledged_at = %s"
                 " WHERE owner_id = %s AND id = %s", (now, owner_id, notice_id))

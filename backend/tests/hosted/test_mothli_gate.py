@@ -96,6 +96,8 @@ NOT_GATED = {
     ("DELETE", "/api/auth/identities/{identity_id}"),
     ("GET", "/api/auth/sessions"), ("DELETE", "/api/auth/sessions/{session_id}"),
     ("POST", "/api/auth/sessions/revoke-all"), ("POST", "/api/auth/notices/{notice_id}/ack"),
+    ("POST", "/api/auth/identities/{identity_id}/confirm"),
+    ("POST", "/api/auth/identities/{identity_id}/not-mine"),
 }
 _THE_GATE = (routes._mothli, routes._writer_mothli)
 
@@ -344,7 +346,8 @@ def test_the_session_says_where_the_reader_stands_and_nothing_more(signed_in, mo
         assert session.status_code == 200
         assert session.json()["mothli"] == standing and asked == [reader.owner]
         assert set(session.json()) == {"user", "expires_at", "chat", "mothli", "ai_consent",
-                                       "client_kind", "authenticated_at"}
+                                       "client_kind", "authenticated_at",
+                                       "probation"}  # ADR 0052: null unless on probation
 
     def down(dsn, owner_id):
         raise psycopg.OperationalError("down")

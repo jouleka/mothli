@@ -151,7 +151,35 @@ POLICY: dict[tuple[str, str], str] = {
     ("DELETE", "/api/auth/sessions/{session_id}"): WRITE,
     ("POST", "/api/auth/sessions/revoke-all"): WRITE,
     ("POST", "/api/auth/notices/{notice_id}/ack"): WRITE,
+    # ADR 0052: answering a new way of signing in. "Yes" from a settled session of another way;
+    # "This isn't my account" from the new way's own session, open on probation.
+    ("POST", "/api/auth/identities/{identity_id}/confirm"): WRITE,
+    ("POST", "/api/auth/identities/{identity_id}/not-mine"): WRITE,
 }
+
+# ADR 0052: the writes open to a session made through a new way of signing in, on probation.
+# Every other write is refused with new_sign_in_method, and so is GET /api/account/export; every
+# other GET and HEAD is open. A new route is refused until it is added here (an allow-list).
+PROBATION_OPEN = frozenset({
+    ("PUT", "/api/books/{book_id}/position"),
+    ("PUT", "/api/books/{book_id}/read-page"),
+    ("PUT", "/api/books/{book_id}/read-frontier"),
+    ("PUT", "/api/books/{book_id}/read-chapters"),          # "I've read this" only
+    *(("POST", f"/api/books/{{book_id}}/{kind}") for kind in ("highlights", "annotations",
+                                                              "bookmarks")),
+    ("PUT", "/api/books/{book_id}/preferences"),
+    ("POST", "/api/books"),
+    ("POST", "/api/classics/{classic_id}"),
+    ("POST", "/api/books/{book_id}/ask/stream"),
+    ("POST", "/api/reader/ask/stream"),
+    ("POST", "/api/books/{book_id}/character/{entity_id}/last-scene"),
+    ("PUT", "/api/consent/ai"),                              # "no" only, never "yes"
+    ("POST", "/api/auth/logout"),
+    ("POST", "/api/auth/identities/{identity_id}/not-mine"),  # its own way only
+})
+PROBATION_REFUSED_READS = frozenset({("GET", "/api/account/export")})
+# The open writes that check the session in their body instead of taking the open dependency.
+PROBATION_OPEN_IN_BODY = frozenset({("POST", "/api/auth/logout")})
 
 # The only routes that change state without the credential dependencies, each reviewed (S3). A
 # write declared PUBLIC must be one of these (it takes no session at all); a write declared
@@ -172,7 +200,7 @@ _DECIDING = (
     (RECENT_BEARER, (tenant_api._recent_bearer_owner,)),
     (RECENT_WRITE, (tenant_api._recent_writer_owner,)),
     (WRITE_RECENT, (tenant_api._recent_bearer_writer_owner,)),
-    (WRITE, (tenant_api._writer_owner,)),
+    (WRITE, (tenant_api._writer_owner, tenant_api._probation_open_writer_owner)),
     (READ, (tenant_api._owner,)),
 )
 _CREDENTIAL_DEPENDENCIES = {call for _policy, calls in _DECIDING for call in calls}
@@ -213,13 +241,15 @@ class Sessions:
         self.revoked: list[bytes] = []
 
     def add(self, kind: str, *, csrf: str | None = None, recent: bool = True,
-            erase_after: datetime | None = None) -> str:
+            erase_after: datetime | None = None, probation: datetime | bool = False) -> str:
         token = new_token()
         self.rows[digest_token(token)] = Principal(
             owner_id=uuid.uuid4(), session_id=uuid.uuid4(), display_name="Made Up",
             email=None, csrf_digest=digest_token(csrf or new_token()),
             expires_at=NOW + timedelta(days=1), erase_after=erase_after, client_kind=kind,
-            authenticated_at=NOW - timedelta(seconds=30 if recent else 3600))
+            authenticated_at=NOW - timedelta(seconds=30 if recent else 3600),
+            identity_id=uuid.uuid4(), probation=probation is not False,
+            probation_until=probation if isinstance(probation, datetime) else None)
         return token
 
     async def check_runtime_role(self) -> None:
@@ -427,6 +457,77 @@ def test_a_public_route_answers_a_signed_in_cookie_exactly_as_no_cookie(
     signed_in.cookies.set(SESSION_COOKIE, hosted.web, domain="reader.example", path="/")
     one, two = plain.request(method, path), signed_in.request(method, path)
     assert (one.status_code, one.content) == (two.status_code, two.content), (method, path)
+
+
+# ---- probation (ADR 0052) --------------------------------------------------------------------
+
+
+def test_probation_is_an_allow_list_that_names_only_routes_that_exist_and_write(hosted) -> None:
+    """The open list names real writes; every route taking the open dependency is on it, and
+    every write on it takes the open dependency (or checks the session in its body)."""
+    assert PROBATION_OPEN <= set(POLICY)
+    assert not {key for key in PROBATION_OPEN if key[0] in SAFE_METHODS}
+    mounted = {(method, route.path): route for route in _api_routes(hosted.app)
+               for method in route.methods}
+    taking_open = {key for key, route in mounted.items()
+                   if tenant_api._probation_open_writer_owner in _calls(route)}
+    assert taking_open == PROBATION_OPEN - PROBATION_OPEN_IN_BODY
+
+
+def _probation_refused(response) -> bool:
+    detail = _detail(response)
+    return response.status_code == 403 and isinstance(detail, dict) \
+        and detail.get("code") == "new_sign_in_method"
+
+
+@pytest.mark.parametrize(("method", "template"), _session_routes())
+@pytest.mark.parametrize("credential", ["cookie", "bearer"])
+def test_a_session_on_probation_is_refused_everywhere_but_the_open_list(
+        hosted, method, template, credential) -> None:
+    """R1, R3: a session made through a new way of signing in, on the web as in the apps, is
+    refused every write not on the open list (every delete, every edit, keep, export, billing,
+    the ways and sessions routes), and nothing on the list or any other read."""
+    until = NOW + timedelta(days=3)
+    if credential == "cookie":
+        csrf = new_token()
+        token = hosted.sessions.add("web", csrf=csrf, probation=until)
+        hosted.csrf, kept = csrf, hosted.csrf
+        try:
+            response = _send(hosted, method, template, cookie=token, csrf=True)
+        finally:
+            hosted.csrf = kept
+    else:
+        token = hosted.sessions.add("ios", probation=until)
+        response = _send(hosted, method, template, bearer=token)
+    key = (method, template)
+    if credential == "cookie" and POLICY[key] in (BEARER_ONLY, RECENT_BEARER):
+        return                                           # app_only first, as for any cookie
+    if credential == "bearer" and POLICY[key] == COOKIE_ONLY:
+        return                                           # web_only first, as for any bearer
+    refused = key in PROBATION_REFUSED_READS or (
+        method not in SAFE_METHODS and key not in PROBATION_OPEN)
+    assert _probation_refused(response) == refused, (method, template, response.text)
+    if refused:
+        assert _detail(response) == {"code": "new_sign_in_method", "until": until.isoformat()}
+
+
+@pytest.mark.parametrize(("template", "body"), [
+    ("/api/consent/ai", {"version": 1, "decision": "granted"}),
+    ("/api/books/{book_id}/read-chapters", {"atoms": [1], "read": False}),
+])
+def test_on_probation_the_open_routes_refuse_what_their_value_would_undo(
+        hosted, template, body) -> None:
+    """A "yes" to the AI companies is never given on probation, and "I haven't read this" is
+    refused; a "no", and "I've read this", are not."""
+    token = hosted.sessions.add("ios", probation=True)
+    client = TestClient(hosted.app, base_url="https://reader.example",
+                        raise_server_exceptions=False)
+    headers = {"Authorization": "Bearer mth_" + token, "X-Mothli-Client": IOS}
+    refused = client.put(_path(template), json=body, headers=headers)
+    assert (refused.status_code, _detail(refused)) == (
+        403, {"code": "new_sign_in_method", "until": None})
+    other = dict(body, **({"decision": "declined"} if "decision" in body else {"read": True}))
+    assert not _probation_refused(client.put(_path(template), json=other, headers=headers))
 
 
 def test_the_sign_in_role_holds_exactly_the_identity_management_privileges_it_uses() -> None:

@@ -22,6 +22,7 @@ import psycopg
 from app.hosted.audit import record_event_async
 from app.hosted.auth.addresses import email_strength, is_private, normalize_email
 from app.hosted.auth.models import IdentityClaims, LoginAttempt, Principal
+from app.hosted.auth.probation import ProbationRepository, probation_of
 from app.hosted.auth.ways import IdentityRepository
 
 
@@ -98,6 +99,7 @@ class AuthRepository(Protocol):
         old_session_digest: bytes | None,
         now: datetime,
         expires_at: datetime,
+        identity_id: uuid.UUID,
     ) -> uuid.UUID: ...
 
     async def authenticate_session(
@@ -130,13 +132,15 @@ ERASE_AFTER_SQL = (
 
 
 @dataclass(slots=True)
-class PostgresAuthRepository(IdentityRepository):
+class PostgresAuthRepository(IdentityRepository, ProbationRepository):
     _dsn: str = field(repr=False)
     # Whether native sign-in (OIDC_NATIVE_CLIENT_ID) is configured, so its tables' privileges
     # are required at startup (``NATIVE_SIGN_IN_PRIVILEGES``).
     native_sign_in: bool = False
     # ADR 0051: the setting a new account starts with ("on" while AUTO_LINK is on).
     new_accounts_auto_link: str = "unasked"
+    # ADR 0052: AUTO_LINK_PROBATION_DAYS.
+    probation_days: int = 7
 
     async def _connect(self) -> psycopg.AsyncConnection:
         return await psycopg.AsyncConnection.connect(self._dsn)
@@ -416,9 +420,9 @@ class PostgresAuthRepository(IdentityRepository):
         old_session_digest: bytes | None,
         now: datetime,
         expires_at: datetime,
+        identity_id: uuid.UUID,
         client_kind: str = "web",
         device_id: uuid.UUID | None = None,
-        identity_id: uuid.UUID | None = None,
         authenticated_at: datetime | None = None,
         created: bool = False,
     ) -> uuid.UUID:
@@ -532,6 +536,9 @@ class PostgresAuthRepository(IdentityRepository):
                 "UPDATE public.sessions SET last_seen_at = %s WHERE owner_id = %s AND id = %s",
                 (now, row[0], row[1]),
             )
+            # ADR 0052: a session made through a new way of signing in may be on probation.
+            probation, probation_until, probation_method = await probation_of(
+                conn, owner_id=row[0], identity_id=row[12], now=now, days=self.probation_days)
         return Principal(
             owner_id=row[0],
             session_id=row[1],
@@ -543,6 +550,9 @@ class PostgresAuthRepository(IdentityRepository):
             client_kind=row[11],
             identity_id=row[12],
             authenticated_at=row[13],
+            probation=probation,
+            probation_until=probation_until,
+            probation_method=probation_method,
         )
 
     async def revoke_session(

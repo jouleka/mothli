@@ -1,0 +1,368 @@
+"""Probation for a new way of signing in (ADR 0052) against a real PostgreSQL, through the real
+routes and the sign-in role exactly as the deployment grants it. Made-up identities only.
+
+Nothing links a way of signing in automatically yet (a later step does): each test makes the new
+way as that step will, an identity row with ``linked_via`` ``auto`` joined now, and then signs in
+with it through the real sign-in routes, on the web and in the apps.
+
+The break it catches: a session made through a new way, web or app, able to destroy, export, pay,
+keep a deleted account, add or remove ways, sign anyone out or say yes to the AI companies; one
+unable to read, chat, add marks or keep its place; probation ending by the clock while the owner
+is still around, or not ending once they answer; a way the reader added themselves put on
+probation; "This isn't my account" from any session but the new way's own; a notice about a new
+way acknowledged without being answered; or one reader answering another's.
+"""
+
+from __future__ import annotations
+
+import asyncio
+import uuid
+from datetime import timedelta
+
+import psycopg
+import pytest
+from fastapi.testclient import TestClient
+
+from app.hosted.auth.repository import PostgresAuthRepository
+from tests.hosted import test_native_auth_postgres as native_gate
+from tests.hosted.test_auth_postgres import ISSUER
+from tests.hosted.test_native_auth_postgres import App, Native, _upload
+from tests.hosted.test_ways_to_sign_in_postgres import _add_on_web, _csrf, _owner, _reader, _rows
+
+pytestmark = pytest.mark.postgres
+
+admin_dsn = native_gate.admin_dsn
+database = native_gate.database
+roles = native_gate.roles
+
+NEW = "new_sign_in_method"
+
+
+@pytest.fixture()
+def world(database: str, roles, tmp_path):
+    """Apple open to everyone; probation of 7 days."""
+    app = App(database, roles, tmp_path, sign_in_methods="google,apple")
+    with app.client():
+        yield app
+
+
+def _join(app: App, owner: uuid.UUID, subject: str, *, via: str = "auto",
+          notice: bool = True, accepted: bool = True) -> uuid.UUID:
+    """A way of signing in joined now, as the later automatic link will join one (and accepted
+    at once with "Yes, that's mine", unless ``accepted`` is false), with the notice it will
+    write."""
+    app.clock.value += timedelta(seconds=1)
+    with psycopg.connect(app.database) as conn:
+        identity = conn.execute(
+            "INSERT INTO external_identities (owner_id, issuer, subject, email, email_verified,"
+            " linked_at, linked_via, accepted_at) VALUES (%s, %s, %s, %s, true, %s, %s, %s)"
+            " RETURNING id",
+            (owner, ISSUER, subject, f"{subject.partition('|')[2]}@icloud.com", app.clock(),
+             via, app.clock() if accepted else None)).fetchone()[0]
+        if notice:
+            conn.execute("INSERT INTO identity_notices (owner_id, kind, provider, client_kind,"
+                         " automatic, created_at, identity_id) VALUES (%s, 'identity_added',"
+                         " 'apple', 'ios', true, %s, %s)", (owner, app.clock(), identity))
+    app.clock.value += timedelta(seconds=1)
+    return identity
+
+
+def _owner_and_new_way(app: App, name: str):
+    """The owner signed in on the web with Google; a new Apple way joined after; a browser and
+    an app signed in through it."""
+    owner_web = _reader(app, f"google-oauth2|{name}")
+    owner = _owner(owner_web)
+    identity = _join(app, owner, f"apple|001.{name}")
+    young_web = _reader(app, f"apple|001.{name}", client=app.client())
+    phone = Native(app)
+    assert phone.sign_in(f"apple|001.{name}").status_code == 200
+    return owner, identity, owner_web, young_web, phone
+
+
+def _refused(response, until=...) -> bool:
+    try:
+        detail = response.json().get("detail")
+    except ValueError:
+        return False
+    if response.status_code != 403 or not isinstance(detail, dict) or detail.get("code") != NEW:
+        return False
+    return until is ... or detail.get("until") == until
+
+
+# ---- who is on probation ---------------------------------------------------------------------
+
+
+def test_a_session_through_a_new_way_is_on_probation_on_the_web_and_in_the_apps(
+        world: App, database: str) -> None:
+    owner, identity, owner_web, young_web, phone = _owner_and_new_way(world, "a")
+    accepted_at = _rows(database, "SELECT accepted_at FROM external_identities WHERE id = %s",
+                        identity)[0][0]
+    until = (accepted_at + timedelta(days=7)).isoformat()
+    for session in (young_web.get("/api/auth/session").json(),
+                    phone.request("GET", "/api/auth/session").json()):
+        assert session["probation"] == {"method": "apple", "until": until}
+        # The notices are for the older devices, not for the new way.
+        assert session["notices"] == []
+    assert owner_web.get("/api/auth/session").json()["probation"] is None
+    # Every session made through it records it, the web's too.
+    assert {row[0] for row in _rows(database, "SELECT client_kind FROM sessions WHERE"
+                                              " identity_id = %s", identity)} == {"web", "ios"}
+
+
+def test_a_way_the_reader_added_themselves_is_never_on_probation_but_is_unconfirmed(
+        world: App, database: str) -> None:
+    """Proved twice and confirmed by the session that added it, it is not on probation. But no
+    older way may be removed until it is confirmed from another session of an older way: a
+    session taken just after a step-up could otherwise add its own way, remove the owner's and
+    keep the account."""
+    web = _reader(world, "google-oauth2|made-up-added")
+    assert _add_on_web(world, web, "apple", "apple|001.added").headers["location"] == \
+        "/?ways=confirm"
+    assert web.post("/api/auth/identities/confirm", headers=_csrf(web)).json()["status"] == "added"
+    apple = _reader(world, "apple|001.added", client=world.client())
+    assert apple.get("/api/auth/session").json()["probation"] is None
+    assert apple.delete(f"/api/books/{uuid.uuid4()}", headers=_csrf(apple)).status_code == 404
+    ways = {item["provider"]: item for item in web.get("/api/auth/identities").json()}
+    assert (ways["google-oauth2"]["new"], ways["apple"]["new"]) == (False, True)
+    google, added = ways["google-oauth2"]["id"], ways["apple"]["id"]
+    # Neither the session that added it nor the new way can remove the older one, or vouch.
+    for client in (web, apple):
+        refused = client.delete(f"/api/auth/identities/{google}", headers=_csrf(client))
+        assert refused.json() == {"detail": {"code": "confirm_newer_first"}}
+    assert web.post(f"/api/auth/identities/{added}/confirm", headers=_csrf(web)).json() == {
+        "detail": {"code": "own_change"}}
+    assert apple.post(f"/api/auth/identities/{added}/confirm", headers=_csrf(apple)).json() == {
+        "detail": {"code": "own_identity"}}
+    assert apple.post(f"/api/auth/identities/{google}/confirm", headers=_csrf(apple)).json() == {
+        "detail": {"code": "not_new"}}
+    # Its notice asks yes or no, on the owner's other devices only.
+    other = _reader(world, "google-oauth2|made-up-added", client=world.client())
+    notice = other.get("/api/auth/session").json()["notices"][0]
+    assert (notice["answer"], notice["identity_id"]) == (True, added)
+    assert other.post(f"/api/auth/notices/{notice['id']}/ack", headers=_csrf(other)).json() == {
+        "detail": {"code": "answer_required"}}
+    # Another session of the older way says yes: then the older way may go.
+    assert other.post(f"/api/auth/identities/{added}/confirm",
+                      headers=_csrf(other)).json() == {"status": "confirmed"}
+    assert other.get("/api/auth/session").json()["notices"] == []
+    assert apple.delete(f"/api/auth/identities/{google}",
+                        headers=_csrf(apple)).json()["status"] == "removed"
+    assert _rows(database, "SELECT linked_via FROM external_identities WHERE id = %s",
+                 added) == [("added",)]
+
+
+def test_only_an_older_confirmed_way_vouches(world: App, roles) -> None:
+    """A way joined later, even confirmed, never vouches for an older one; nor does an
+    unconfirmed one (two new ways cannot confirm each other)."""
+    owner, identity, owner_web, young_web, phone = _owner_and_new_way(world, "k")
+    later = _join(world, owner, "email|k", notice=False)
+    repository = PostgresAuthRepository(roles[0])
+
+    def confirm(target, by):
+        return asyncio.run(repository.confirm_identity(
+            owner_id=owner, identity_id=target, session_id=uuid.uuid4(), by_identity=by,
+            now=world.clock()))
+
+    assert confirm(identity, later) == "not_older"
+    assert confirm(later, identity) == "not_older"         # apple is unconfirmed itself
+    with psycopg.connect(world.database) as conn:
+        conn.execute("UPDATE external_identities SET confirmed_at = now() WHERE id = %s",
+                     (later,))
+    assert confirm(identity, later) == "not_older"         # confirmed, but newer
+    assert confirm(identity, None) == "confirmed"          # a session from before ways were kept
+
+
+def test_with_the_defaults_no_session_is_on_probation(database: str, roles, tmp_path) -> None:
+    app = App(database, roles, tmp_path, sign_in_methods="google")
+    with app.client():
+        web = _reader(app, "google-oauth2|made-up-default")
+        assert web.get("/api/auth/session").json()["probation"] is None
+
+
+# ---- what probation shuts, and what it leaves open ----------------------------------------------
+
+
+def test_probation_shuts_destruction_money_persistence_and_the_ways_and_leaves_reading(
+        world: App, database: str) -> None:
+    owner, identity, owner_web, young_web, phone = _owner_and_new_way(world, "b")
+    book = _upload(lambda method, path, **kw: owner_web.request(
+        method, path, headers=_csrf(owner_web), **kw), "The owner's book")
+    for send in (lambda m, p, **kw: young_web.request(m, p, headers=_csrf(young_web), **kw),
+                 lambda m, p, **kw: phone.request(m, p, **kw)):
+        # Reading, the shelf, the place, marks added, uploads and a "no" stay open.
+        assert send("GET", "/api/books").status_code == 200
+        assert send("GET", f"/api/books/{book}/marks").status_code == 200
+        assert not _refused(send("PUT", f"/api/books/{book}/preferences", json={
+            "font_size": "book", "line_height": "comfortable", "measure": "balanced",
+            "theme": "paper", "margins": "balanced", "typeface": "publisher"}))
+        assert not _refused(send("PUT", "/api/consent/ai",
+                                 json={"version": 1, "decision": "declined"}))
+        assert _upload(send, "The new way's own book")
+        # Destruction, export, a "yes", and every way and session change are refused.
+        for method, path, body in (
+                ("DELETE", f"/api/books/{book}", None),
+                ("GET", "/api/account/export", None),
+                ("POST", "/api/account/keep", None),
+                ("POST", "/api/account/delete", None),
+                ("PUT", "/api/consent/ai", {"version": 1, "decision": "granted"}),
+                ("POST", "/api/auth/sessions/revoke-all", None),
+                ("PUT", "/api/auth/identities/auto-link", {"state": "off"}),
+                ("POST", f"/api/auth/identities/{identity}/confirm", None),
+                ("DELETE", f"/api/auth/identities/{identity}", None),
+                ("POST", f"/api/books/{book}/position/reset", None)):
+            response = send(method, path, json=body)
+            assert _refused(response), (method, path, response.status_code, response.text)
+    # Adding a way of signing in is refused too, on the web and in the apps.
+    started = young_web.get("/api/auth/login", params={"intent": "add_identity",
+                                                       "method": "apple"},
+                            follow_redirects=False)
+    assert started.headers["location"] == "/?ways=failed"
+    adding = phone.client.post("/api/auth/native/start",
+                               json={"platform": "ios", "intent": "add_identity"},
+                               headers=phone.headers())
+    assert adding.status_code == 403 and adding.json()["detail"]["code"] == NEW
+    # The owner's book and ways are as they were; every session still stands.
+    assert [item["id"] for item in owner_web.get("/api/books").json()].count(book) == 1
+    assert _rows(database, "SELECT count(*) FROM sessions WHERE owner_id = %s"
+                           " AND revoked_at IS NULL", owner)[0][0] == 3
+
+
+# ---- when it ends ---------------------------------------------------------------------------------
+
+
+def test_a_link_not_yet_accepted_is_held_with_no_end(world: App) -> None:
+    """Probation counts from acceptance, never from the link: until the reader accepts it
+    (the later linking step), its sessions are held, whatever the days say."""
+    owner_web = _reader(world, "google-oauth2|made-up-unaccepted")
+    _join(world, _owner(owner_web), "apple|001.unaccepted", accepted=False)
+    world.clock.value += timedelta(days=30)
+    phone = Native(world)
+    assert phone.sign_in("apple|001.unaccepted").status_code == 200
+    assert phone.request("GET", "/api/auth/session").json()["probation"] == {
+        "method": "apple", "until": None}
+
+
+def test_seven_quiet_days_end_probation(world: App) -> None:
+    owner, identity, owner_web, young_web, phone = _owner_and_new_way(world, "c")
+    world.clock.value += timedelta(days=7)
+    # (The apps' sessions are idle after ten minutes: sign in again, the same young way.)
+    assert phone.sign_in("apple|001.c").status_code == 200
+    assert phone.request("GET", "/api/auth/session").json()["probation"] is None
+
+
+def test_while_the_owner_is_around_probation_lasts_until_answered(
+        world: App, database: str) -> None:
+    owner, identity, owner_web, young_web, phone = _owner_and_new_way(world, "d")
+    # The owner uses an older session after the link: the banner was in front of them.
+    world.clock.value += timedelta(seconds=5)
+    session = owner_web.get("/api/auth/session").json()
+    assert [(n["kind"], n["answer"], n["identity_id"]) for n in session["notices"]] == [
+        ("identity_added", True, str(identity))]
+    assert phone.request("GET", "/api/auth/session").json()["probation"] == {
+        "method": "apple", "until": None}
+    world.clock.value += timedelta(days=30)
+    assert phone.sign_in("apple|001.d").status_code == 200
+    assert phone.request("GET", "/api/auth/session").json()["probation"] == {
+        "method": "apple", "until": None}
+    # A notice about a new way is answered, not acknowledged.
+    owner_web = _reader(world, "google-oauth2|d", client=owner_web)
+    notice = owner_web.get("/api/auth/session").json()["notices"][0]["id"]
+    acked = owner_web.post(f"/api/auth/notices/{notice}/ack", headers=_csrf(owner_web))
+    assert (acked.status_code, acked.json()) == (409, {"detail": {"code": "answer_required"}})
+    # "Yes, this was me", from the older way: probation ends at once, the notice is answered.
+    confirmed = owner_web.post(f"/api/auth/identities/{identity}/confirm",
+                               headers=_csrf(owner_web))
+    assert confirmed.json() == {"status": "confirmed"}
+    assert phone.request("GET", "/api/auth/session").json()["probation"] is None
+    assert owner_web.get("/api/auth/session").json()["notices"] == []
+    assert _rows(database, "SELECT confirmed_at IS NOT NULL FROM external_identities"
+                           " WHERE id = %s", identity) == [(True,)]
+    assert _rows(database, "SELECT count(*) FROM audit_events WHERE owner_id = %s"
+                           " AND action = 'identity.confirm' AND target_id = %s",
+                 owner, identity)[0][0] == 1
+    again = owner_web.post(f"/api/auth/identities/{identity}/confirm", headers=_csrf(owner_web))
+    assert (again.status_code, again.json()) == (409, {"detail": {"code": "not_new"}})
+
+
+def test_no_remove_it_from_an_older_way_ends_the_new_ways_sessions(
+        world: App, database: str) -> None:
+    owner, identity, owner_web, young_web, phone = _owner_and_new_way(world, "e")
+    removed = owner_web.delete(f"/api/auth/identities/{identity}", headers=_csrf(owner_web))
+    assert removed.json() == {"status": "removed", "this_session_ended": False}
+    assert young_web.get("/api/auth/session").status_code == 401
+    assert phone.request("GET", "/api/auth/session").status_code == 401
+    # The notice that asked is answered by the removal; the removal tells every other device.
+    assert owner_web.get("/api/auth/session").json()["notices"] == []
+    elsewhere = _reader(world, "google-oauth2|e", client=world.client())
+    assert [n["kind"] for n in elsewhere.get("/api/auth/session").json()["notices"]] == [
+        "identity_removed"]
+
+
+def test_only_a_settled_session_of_another_way_confirms(world: App) -> None:
+    owner, identity, owner_web, young_web, phone = _owner_and_new_way(world, "f")
+    # The new way's own session: refused by probation itself.
+    assert _refused(phone.request("POST", f"/api/auth/identities/{identity}/confirm"))
+    assert _refused(young_web.post(f"/api/auth/identities/{identity}/confirm",
+                                   headers=_csrf(young_web)))
+    # Nor does a session confirm its own way.
+    google = next(item["id"] for item in owner_web.get("/api/auth/identities").json()
+                  if item["provider"] == "google-oauth2")
+    assert owner_web.post(f"/api/auth/identities/{google}/confirm",
+                          headers=_csrf(owner_web)).json() == {"detail": {"code": "own_identity"}}
+    listed = {item["provider"]: item["new"] for item in owner_web.get("/api/auth/identities").json()}
+    assert listed == {"google-oauth2": False, "apple": True}
+
+
+def test_this_isnt_my_account_from_the_new_ways_own_session_within_15_minutes(
+        world: App, database: str) -> None:
+    owner, identity, owner_web, young_web, phone = _owner_and_new_way(world, "g")
+    from_owner = owner_web.post(f"/api/auth/identities/{identity}/not-mine",
+                                headers=_csrf(owner_web))
+    assert from_owner.json() == {"detail": {"code": "not_own_identity"}}
+    gone = young_web.post(f"/api/auth/identities/{identity}/not-mine", headers=_csrf(young_web))
+    assert gone.json() == {"status": "removed"}
+    assert young_web.get("/api/auth/session").status_code == 401
+    assert phone.request("GET", "/api/auth/session").status_code == 401
+    assert owner_web.get("/api/auth/session").status_code == 200
+    assert _rows(database, "SELECT count(*) FROM external_identities WHERE id = %s",
+                 identity)[0][0] == 0
+    assert _rows(database, "SELECT metadata FROM audit_events WHERE owner_id = %s"
+                           " AND action = 'identity.unlink'", owner) == [({"reason_code": "not_mine"},)]
+    assert [n["kind"] for n in owner_web.get("/api/auth/session").json()["notices"]] == [
+        "identity_removed"]
+    # Later than 15 minutes after joining, the new way can only be removed by the owner.
+    owner2, identity2, _web2, young2, _phone2 = _owner_and_new_way(world, "h")
+    world.clock.value += timedelta(minutes=16)
+    young2 = _reader(world, "apple|001.h", client=young2)
+    late = young2.post(f"/api/auth/identities/{identity2}/not-mine", headers=_csrf(young2))
+    assert late.json() == {"detail": {"code": "too_late"}}
+
+
+def test_one_reader_never_answers_anothers_new_way_of_signing_in(
+        world: App, database: str) -> None:
+    owner, identity, owner_web, young_web, phone = _owner_and_new_way(world, "i")
+    stranger = _reader(world, "google-oauth2|stranger", client=world.client())
+    for path in (f"/api/auth/identities/{identity}/confirm",
+                 f"/api/auth/identities/{identity}/not-mine"):
+        response = stranger.post(path, headers=_csrf(stranger))
+        assert response.status_code in (404, 409), (path, response.text)
+    stranger_notice = _rows(database, "SELECT id FROM identity_notices WHERE identity_id = %s",
+                            identity)[0][0]
+    assert stranger.post(f"/api/auth/notices/{stranger_notice}/ack",
+                         headers=_csrf(stranger)).status_code == 404
+    assert _rows(database, "SELECT confirmed_at FROM external_identities WHERE id = %s",
+                 identity) == [(None,)]
+    assert phone.request("GET", "/api/auth/session").json()["probation"]
+
+
+# ---- the schema --------------------------------------------------------------------------------
+
+
+def test_the_open_list_is_what_a_reader_on_probation_can_reach(world: App) -> None:
+    """The apps learn it from the session; the web greys out the rest. Answering a new way is
+    the one ways-route the new way itself may use."""
+    _owner_id, identity, _owner_web, young_web, _phone = _owner_and_new_way(world, "j")
+    client = TestClient(world.app, base_url="https://reader.example")
+    assert client.post(f"/api/auth/identities/{identity}/not-mine").status_code == 401
+    assert young_web.get("/api/auth/identities").status_code == 200
+    assert young_web.get("/api/auth/sessions").status_code == 200

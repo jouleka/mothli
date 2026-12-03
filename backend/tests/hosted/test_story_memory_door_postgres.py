@@ -893,15 +893,16 @@ def test_the_edition_tells_no_reader_anything_of_another_and_its_account_is_nobo
         asyncio.run(auth.create_session(owner_id=account, session_digest=b"s" * 32,
                                         csrf_digest=b"c" * 32, issuer="https://idp.example",
                                         old_session_digest=None, now=now,
-                                        expires_at=now + timedelta(hours=1)))
+                                        expires_at=now + timedelta(hours=1),
+                                        identity_id=uuid.uuid4()))
     with psycopg.connect(database) as conn:
         assert conn.execute("SELECT count(*) FROM external_identities WHERE owner_id=%s",
                             (account,)).fetchone()[0] == 0
         conn.execute("""INSERT INTO sessions (owner_id,id,session_digest,csrf_digest,oidc_issuer,
-                                              created_at,last_seen_at,expires_at)
+                                              created_at,last_seen_at,expires_at,identity_id)
                         VALUES (%s,%s,%s,%s,'https://idp.example',now(),now(),
-                                now()+interval '1 hour')""",
-                     (account, uuid.uuid4(), b"p" * 32, b"q" * 32))
+                                now()+interval '1 hour',%s)""",
+                     (account, uuid.uuid4(), b"p" * 32, b"q" * 32, uuid.uuid4()))
     assert asyncio.run(auth.authenticate_session(session_digest=b"p" * 32, now=now,
                                                  idle_ttl=timedelta(hours=1))) is None
     edition_book = str(_edition_book(tenant_dsn, account))
@@ -1407,7 +1408,8 @@ def test_a_removed_upload_an_account_pending_deletion_and_the_notes_account_get_
         asyncio.run(auth.create_session(owner_id=account, session_digest=b"n" * 32,
                                         csrf_digest=b"m" * 32, issuer="https://idp.example",
                                         old_session_digest=None, now=now,
-                                        expires_at=now + timedelta(hours=1)))
+                                        expires_at=now + timedelta(hours=1),
+                                        identity_id=uuid.uuid4()))
 
 
 def test_the_doors_answer_at_place_0_is_the_same_byte_for_byte_with_and_without_an_edition(

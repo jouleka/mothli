@@ -230,8 +230,13 @@ def test_the_web_adds_apple_after_a_fresh_sign_in_and_the_readers_confirmation(
     assert apple.get("/api/auth/session").json()["notices"] == []
     assert apple.post(f"/api/auth/notices/{notices[0]['id']}/ack",
                       headers=_csrf(apple)).json() == {"detail": {"code": "own_change"}}
+    # A way the reader added is unconfirmed until another session of an older way says yes
+    # (ADR 0052): its notice is answered, not acknowledged.
     assert other.post(f"/api/auth/notices/{notices[0]['id']}/ack",
-                      headers=_csrf(other)).status_code == 204
+                      headers=_csrf(other)).json() == {"detail": {"code": "answer_required"}}
+    assert other.post(f"/api/auth/identities/{notices[0]['identity_id']}/confirm",
+                      headers=_csrf(other)).json() == {"status": "confirmed"}
+    assert other.get("/api/auth/session").json()["notices"] == []
     # A retry of the confirmation that succeeded says so (not "it has gone").
     assert web.post("/api/auth/identities/confirm", headers=_csrf(web)).json() == {
         "status": "already_linked"}
@@ -514,6 +519,7 @@ def test_removing_the_way_this_session_signed_in_with_signs_it_out(
     web = _reader(ways, "google-oauth2|made-up-p")
     _add_on_web(ways, web, "apple", "apple|001.made-up-p")
     web.post("/api/auth/identities/confirm", headers=_csrf(web))
+    _vouch(ways, database, "google-oauth2|made-up-p", "apple|001.made-up-p")
     google = _rows(database, "SELECT id FROM external_identities WHERE subject = %s",
                    "google-oauth2|made-up-p")[0][0]
     removed = web.delete(f"/api/auth/identities/{google}", headers=_csrf(web))
@@ -969,13 +975,13 @@ def test_a_way_closed_since_it_was_held_is_not_added(database: str, roles) -> No
 def test_signing_out_everywhere_can_end_only_one_connections_sessions(
         database: str, roles) -> None:
     """For an operator closing a way of signing in: the sessions of that connection end, the
-    rest stay; a session that records no identity is a Google one."""
+    rest stay."""
     repository = PostgresAuthRepository(roles[0])
     owner = _account(database, "google-oauth2|by", "apple|001.by")
     google, apple = (_rows(database, "SELECT id FROM external_identities WHERE subject = %s",
                            subject)[0][0] for subject in ("google-oauth2|by", "apple|001.by"))
     with psycopg.connect(database) as conn:
-        for identity in (google, apple, None):
+        for identity in (google, apple, google):
             conn.execute("INSERT INTO sessions (owner_id, session_digest, csrf_digest,"
                          " expires_at, identity_id)"
                          " VALUES (%s, %s, %s, now() + interval '1 day', %s)",
@@ -988,7 +994,7 @@ def test_signing_out_everywhere_can_end_only_one_connections_sessions(
 
     assert asyncio.run(repository.sign_out_everywhere(
         owner_id=owner, client_kind="web", now=NOW, connection="apple")) == 1
-    assert live() == sorted([str(google), "None"])
+    assert live() == sorted([str(google), str(google)])
     assert asyncio.run(repository.sign_out_everywhere(
         owner_id=owner, client_kind="web", now=NOW, connection="google-oauth2")) == 2
     assert live() == []
@@ -1004,14 +1010,29 @@ def test_removing_the_google_way_ends_sessions_made_before_sessions_recorded_the
     apple_web = _reader(ways, "apple|001.old", client=ways.client())
     old = _reader(ways, "google-oauth2|made-up-old", client=ways.client())
     with psycopg.connect(database) as conn:
+        # As before migration 0051, when such sessions could still exist.
+        conn.execute("ALTER TABLE sessions DROP CONSTRAINT IF EXISTS ck_sessions_identity")
         conn.execute("UPDATE sessions SET identity_id = NULL WHERE owner_id = %s AND id = %s",
                      (owner, _session_id(conn, old)))
+    added = _rows(database, "SELECT id FROM external_identities WHERE subject = %s",
+                  "apple|001.old")[0][0]
+    # Such a session counts as the account's first way: it may say "Yes, this was me".
+    assert old.post(f"/api/auth/identities/{added}/confirm",
+                    headers=_csrf(old)).json() == {"status": "confirmed"}
     google = _rows(database, "SELECT id FROM external_identities WHERE subject = %s",
                    "google-oauth2|made-up-old")[0][0]
     assert apple_web.delete(f"/api/auth/identities/{google}",
                             headers=_csrf(apple_web)).json()["status"] == "removed"
     assert old.get("/api/auth/session").status_code == 401
     assert apple_web.get("/api/auth/session").status_code == 200
+
+
+def _vouch(app: App, database: str, older: str, newer: str) -> None:
+    """"Yes, this was me" for ``newer`` from a new session of ``older`` (ADR 0052)."""
+    voucher = _reader(app, older, client=app.client())
+    added = _rows(database, "SELECT id FROM external_identities WHERE subject = %s", newer)[0][0]
+    assert voucher.post(f"/api/auth/identities/{added}/confirm",
+                        headers=_csrf(voucher)).json() == {"status": "confirmed"}
 
 
 def _session_id(conn, client: TestClient) -> uuid.UUID:
