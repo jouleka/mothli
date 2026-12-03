@@ -45,6 +45,10 @@ def database(admin_dsn: str):
             admin.execute(sql.SQL("DROP DATABASE {}").format(sql.Identifier(name)))
 
 NATIVE_SESSIONS = 45
+# Migration 0052 refuses while sessions record no way of signing in (as this seed's do: older
+# code still serving); the earlier migrations' tests apply everything before it. Its own tests
+# cover it.
+SESSION_IDENTITIES = 52
 ROLLBACK = Path(__file__).parents[2] / "scripts" / "rollback_0045_native_sessions.sql"
 
 
@@ -103,7 +107,7 @@ def test_0045_changes_only_the_catalogue_of_the_live_tables_and_keeps_every_sess
             "('sessions', 'oidc_login_attempts') ORDER BY 1").fetchall()
         kept = conn.execute("SELECT session_digest, csrf_digest, expires_at FROM sessions"
                             ).fetchall()
-    # (0051 later gives every session its way of signing in; this seed has none to give.)
+    # (0052 later gives every session its way of signing in; this seed has none to give.)
     _apply_before(database, NATIVE_SESSIONS + 1, monkeypatch)
     with psycopg.connect(database) as conn:
         # Same files on disk: PostgreSQL did not rewrite either table.
@@ -173,8 +177,10 @@ def test_the_rollback_script_restores_the_schema_before_0045_and_ends_native_ses
                             (native,)).fetchone() == (True,)
         assert conn.execute("SELECT count(*) FROM sessions WHERE revoked_at IS NULL"
                             ).fetchone()[0] == 1
-    # And the migration applies again on top, as on the next deployment of the newer code.
-    apply_migrations(database)
+    # And the migration applies again on top, as on the next deployment of the newer code (up
+    # to 0051: 0052 refuses while sessions made within the hour record no way of signing in,
+    # as these seeded ones do; its own test covers it).
+    _apply_before(database, SESSION_IDENTITIES, monkeypatch)
     with psycopg.connect(database) as conn:
         assert conn.execute("SELECT max(version) FROM app_schema_migrations").fetchone()[0] == \
-            discover_migrations()[-1].version
+            SESSION_IDENTITIES - 1
