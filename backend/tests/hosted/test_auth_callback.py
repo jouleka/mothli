@@ -72,7 +72,7 @@ class Provider:
         self.refuse = False
         self.unreachable = False
 
-    async def authorization_url(self, *, state, nonce, code_challenge) -> str:
+    async def authorization_url(self, *, state, nonce, code_challenge, connection=None) -> str:
         if self.unreachable:
             raise OIDCError("discovery failed")
         return f"{ISSUER}/authorize?state={state}"

@@ -51,9 +51,9 @@ from app.hosted.auth.api import (
     _digest_bearer,
     _now,
     authenticated_session,
-    method_allowed,
+    method_refusal,
 )
-from app.hosted.auth.addresses import method_open
+from app.hosted.auth.addresses import method_of
 from app.hosted.auth.client import PLATFORMS, ClientInfo, parse_client_header
 from app.hosted.auth.models import IdentityClaims
 from app.hosted.auth.oidc import OIDCError
@@ -233,11 +233,14 @@ def _failed(stage: str) -> JSONResponse:
     return JSONResponse({"detail": {"code": SIGN_IN_FAILED}}, status_code=401, headers=_NO_STORE)
 
 
-def _closed() -> JSONResponse:
-    """A valid ID token from a connection outside SIGN_IN_METHODS (ADR 0050): the app says this
-    way of signing in is not available yet. Told apart from every other refusal, which are one."""
+def _closed(reason: str) -> JSONResponse:
+    """A valid ID token through a way of signing in this server does not accept here (ADR 0050,
+    0053), with why: ``not_open``, ``existing_only`` (only for readers who already use it) or
+    ``stopped`` (switched off for now). The app picks its words by the reason. Told apart from
+    every other refusal, which are one."""
     _LOG.warning(_NATIVE_FAILED["closed"])
-    return JSONResponse({"detail": {"code": METHOD_CLOSED}}, status_code=403, headers=_NO_STORE)
+    return JSONResponse({"detail": {"code": METHOD_CLOSED, "reason": reason}}, status_code=403,
+                        headers=_NO_STORE)
 
 
 def _too_large() -> JSONResponse:
@@ -364,9 +367,10 @@ async def session(request: Request) -> JSONResponse:
         )
     except OIDCError:
         return _failed("token")
-    # Before anything is recorded or looked up: a way of signing in this server does not accept.
-    if not await method_allowed(request, claims):
-        return _closed()
+    # Before anything is recorded: a way of signing in this server does not accept here (ADR
+    # 0053's order: no method or stopped before any lookup, then the read-only lookup).
+    if (reason := await method_refusal(request, claims)) is not None:
+        return _closed(reason)
     repository = request.app.state.auth_repository
     if not await repository.record_native_nonce(
         nonce_digest=digest_token(attempt.nonce),
@@ -421,9 +425,12 @@ async def create(request: Request) -> JSONResponse:
             or pending.pop("device_id") != body.device_id):
         return _failed("ticket")
     claims = IdentityClaims(**pending)
-    # A ticket made while its method was open, presented after it closed.
-    if not method_open(claims.subject, request.app.state.settings.sign_in_method_values()):
-        return _closed()
+    # A new account only through an open method (ADR 0053): a ticket made while its method was
+    # open, presented after it closed or stopped, makes none.
+    state = request.app.state.settings.method_state(method_of(claims.subject))
+    if state != "open":
+        return _closed("stopped" if state == "stopped"
+                       else "existing_only" if state == "existing_only" else "not_open")
     owner_id, identity_id = await repository.create_identity_account(claims, now=now)
     # The ID token's auth_time is not kept with the ticket, so this session is not "recent".
     return await _issue(request, client=client, owner_id=owner_id, identity_id=identity_id,

@@ -267,6 +267,9 @@ class SessionRepository:
     def __init__(self, sessions: dict[bytes, Principal]) -> None:
         self.sessions = sessions
 
+    async def account_methods(self, *, owner_id, stopped=frozenset()):
+        return ["google"]
+
     async def check_runtime_role(self) -> None:
         return None
 

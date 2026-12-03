@@ -263,6 +263,9 @@ class Sessions:
             return None
         return principal
 
+    async def account_methods(self, *, owner_id, stopped=frozenset()):
+        return ["google"]
+
     async def revoke_session(self, *, session_digest, now, client_kinds=("web",)):
         principal = self.rows.get(session_digest)
         if principal is None or principal.client_kind not in client_kinds:

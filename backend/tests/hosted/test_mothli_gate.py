@@ -121,6 +121,9 @@ class _Reader:
                          email=None, csrf_digest=digest_token(self.csrf),
                          expires_at=datetime(2026, 7, 17, tzinfo=UTC))
 
+    async def account_methods(self, *, owner_id, stopped=frozenset()):
+        return ["google"]
+
 
 class _Tenant:
     async def check_runtime_role(self) -> None:
@@ -347,7 +350,7 @@ def test_the_session_says_where_the_reader_stands_and_nothing_more(signed_in, mo
         assert session.json()["mothli"] == standing and asked == [reader.owner]
         assert set(session.json()) == {"user", "expires_at", "chat", "mothli", "ai_consent",
                                        "client_kind", "authenticated_at",
-                                       "probation"}  # ADR 0052: null unless on probation
+                                       "probation", "methods"}  # ADR 0052, 0053
 
     def down(dsn, owner_id):
         raise psycopg.OperationalError("down")

@@ -148,6 +148,12 @@ class Settings(BaseSettings):
     # before the identity is looked up, on the web and in the apps. Only google until the owner
     # opens the others.
     sign_in_methods: str = "google"
+    # ADR 0053: methods closed to new readers (no new accounts, links or additions; their
+    # identities keep signing in), set by the owner when closing a method readers use; and methods
+    # stopped in an emergency (everything through them refused at once, sessions included), which
+    # wins over every other setting.
+    sign_in_methods_existing: str = ""
+    sign_in_stopped: str = ""
     # ADR 0051: further ways of signing in for named accounts only (their own tests on the live
     # service): account ids, comma separated, and the methods open to them besides the above.
     sign_in_preview_owners: str = ""
@@ -640,9 +646,21 @@ class Settings(BaseSettings):
         unknown = [item for item in items if item not in METHOD_CONNECTIONS]
         if unknown:
             raise ValueError("SIGN_IN_METHODS may name only " + ", ".join(METHOD_CONNECTIONS))
-        if any(item not in METHOD_CONNECTIONS for item in _items(self.sign_in_preview_methods)):
-            raise ValueError("SIGN_IN_PREVIEW_METHODS may name only "
-                             + ", ".join(METHOD_CONNECTIONS))
+        named = {"SIGN_IN_METHODS": set(items)}
+        for name, value in (("SIGN_IN_PREVIEW_METHODS", self.sign_in_preview_methods),
+                            ("SIGN_IN_METHODS_EXISTING", self.sign_in_methods_existing),
+                            ("SIGN_IN_STOPPED", self.sign_in_stopped)):
+            values = _items(value)
+            if any(item not in METHOD_CONNECTIONS for item in values):
+                raise ValueError(f"{name} may name only " + ", ".join(METHOD_CONNECTIONS))
+            named[name] = set(values)
+        # ADR 0053: a method is in one state; only SIGN_IN_STOPPED may name any of them (it wins).
+        states = ("SIGN_IN_METHODS", "SIGN_IN_METHODS_EXISTING", "SIGN_IN_PREVIEW_METHODS")
+        for index, first in enumerate(states):
+            for second in states[index + 1:]:
+                if named[first] & named[second]:
+                    raise ValueError(f"{first} and {second} may not name the same method: "
+                                     + ", ".join(sorted(named[first] & named[second])))
         try:
             self.sign_in_preview_owner_values()
         except ValueError:
@@ -655,21 +673,73 @@ class Settings(BaseSettings):
             raise ValueError("AUTO_LINK=on needs linking by address, which this version does "
                              "not have; use off or preview")
 
+    def _ordered(self, value: str, *, stopped: bool = True) -> tuple[str, ...]:
+        """The methods named in ``value`` in the screens' order, less the stopped ones."""
+        from app.hosted.auth.addresses import METHOD_CONNECTIONS
+
+        named = set(_items(value))
+        if stopped:
+            named -= set(_items(self.sign_in_stopped))
+        return tuple(method for method in METHOD_CONNECTIONS if method in named)
+
     def sign_in_preview_method_values(self) -> tuple[str, ...]:
-        return tuple(_items(self.sign_in_preview_methods))
+        """Preview methods, less the stopped ones."""
+        return self._ordered(self.sign_in_preview_methods)
+
+    def sign_in_existing_values(self) -> tuple[str, ...]:
+        """ADR 0053: methods closed to new readers, less the stopped ones."""
+        return self._ordered(self.sign_in_methods_existing)
+
+    def sign_in_stopped_values(self) -> tuple[str, ...]:
+        return self._ordered(self.sign_in_stopped, stopped=False)
+
+    def stopped_connections(self) -> frozenset[str]:
+        """The provider connections of the stopped methods (``apple``, ``google-oauth2``…)."""
+        from app.hosted.auth.addresses import METHOD_CONNECTIONS
+
+        return frozenset(METHOD_CONNECTIONS[method] for method in self.sign_in_stopped_values())
+
+    def method_state(self, method: str | None, owner_id: uuid.UUID | None = None) -> str:
+        """ADR 0053: a method's state, for one account when ``owner_id`` is given: ``stopped``,
+        ``open``, ``existing_only``, ``preview`` (a preview method, for a preview account) or
+        ``not_open`` (anything else, a connection that is no method included). Stopped wins,
+        then open, then closed to new readers, then preview."""
+        from app.hosted.auth.addresses import METHOD_CONNECTIONS
+
+        if method not in METHOD_CONNECTIONS:
+            return "not_open"
+        if method in self.sign_in_stopped_values():
+            return "stopped"
+        if method in self.sign_in_method_values():
+            return "open"
+        if method in self.sign_in_existing_values():
+            return "existing_only"
+        if method in self.sign_in_preview_method_values() and owner_id is not None \
+                and owner_id in self.sign_in_preview_owner_values():
+            return "preview"
+        return "not_open"
 
     def sign_in_preview_owner_values(self) -> frozenset[uuid.UUID]:
         return frozenset(uuid.UUID(item) for item in _items(self.sign_in_preview_owners))
 
     def sign_in_methods_for(self, owner_id: uuid.UUID | None) -> tuple[str, ...]:
-        """The methods open to one account (ADR 0051): everyone's, and for a preview account the
-        preview methods too, in the screens' order. ``None``: before the account is known."""
+        """The methods open to one account for new ways in (ADR 0051): everyone's, and for a
+        preview account the preview methods too, in the screens' order, never a stopped one or
+        one closed to new readers (ADR 0053). ``None``: before the account is known."""
         from app.hosted.auth.addresses import METHOD_CONNECTIONS
 
         named = set(self.sign_in_method_values())
         if owner_id is not None and owner_id in self.sign_in_preview_owner_values():
-            named |= set(_items(self.sign_in_preview_methods))
+            named |= set(self.sign_in_preview_method_values())
         return tuple(method for method in METHOD_CONNECTIONS if method in named)
+
+    def preview_methods_for(self, owner_id: uuid.UUID) -> tuple[str, ...]:
+        """ADR 0053: for a preview account only, the preview methods not open to everyone (its
+        devices show them on the sign-in screen, marked "Preview"); none for anyone else."""
+        if owner_id not in self.sign_in_preview_owner_values():
+            return ()
+        return tuple(method for method in self.sign_in_preview_method_values()
+                     if method not in self.sign_in_method_values())
 
     def ways_open_for(self, owner_id: uuid.UUID) -> bool:
         """Whether the account's "Ways to sign in" exists (ADR 0051): a way besides Google is open
@@ -683,11 +753,9 @@ class Settings(BaseSettings):
             self.auto_link == "preview" and owner_id in self.sign_in_preview_owner_values())
 
     def sign_in_method_values(self) -> tuple[str, ...]:
-        """The open methods, in the order the sign-in screens show them (Google, Apple, email)."""
-        from app.hosted.auth.addresses import METHOD_CONNECTIONS
-
-        named = set(_items(self.sign_in_methods))
-        return tuple(method for method in METHOD_CONNECTIONS if method in named)
+        """The open methods, in the order the sign-in screens show them (Google, Apple, email),
+        less the stopped ones (ADR 0053)."""
+        return self._ordered(self.sign_in_methods)
 
     def native_attempt_key_bytes(self) -> bytes | None:
         """NATIVE_ATTEMPT_KEY decoded, or None when it is not exactly 32 bytes of base64."""

@@ -423,6 +423,9 @@ class _SignedIn:
                          email=None, csrf_digest=b"c" * 32,
                          expires_at=datetime(2026, 7, 17, tzinfo=UTC))
 
+    async def account_methods(self, *, owner_id, stopped=frozenset()):
+        return ["google"]
+
 
 @pytest.mark.parametrize("values, chat", [({}, False), (SWITCHES, False), (CHAT, True)],
                          ids=["nothing-set", "switches-without-keys", "chat"])

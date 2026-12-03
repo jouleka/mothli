@@ -157,7 +157,9 @@ async def site_answer(request: Request) -> dict:
         plan = await run_in_threadpool(figures.get, ids, lambda: paddle_api(request))
     return {"operator": operator(settings), "plan": plan, "writer": writer(settings),
             # ADR 0050: the ways of signing in open here, in the order the screens show them.
-            "sign_in_methods": list(settings.sign_in_method_values())}
+            "sign_in_methods": list(settings.sign_in_method_values()),
+            # ADR 0053: ways kept for the readers who already use them ("More ways to sign in").
+            "sign_in_methods_existing": list(settings.sign_in_existing_values())}
 
 
 @router.get("/site")

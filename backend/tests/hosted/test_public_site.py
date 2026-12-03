@@ -255,7 +255,7 @@ def test_the_public_read_gives_the_operator_and_the_prices_signed_out(tmp_path) 
             "operator": {"legal_name": "Example Reading Ltd", "country": "Ireland",
                          "contact_email": "hello@reader.example"},
             "plan": {"currency": "USD", "monthly": "1299", "yearly": "7999"}, "writer": None,
-            "sign_in_methods": ["google"]}
+            "sign_in_methods": ["google"], "sign_in_methods_existing": []}
         assert "no-store" in response.headers["cache-control"]
         for secret in (KEY, SECRET, BILLING_DSN, "unused.invalid", "apikey", "ntfset", MONTHLY,
                        YEARLY_NEW, YEARLY, "test_", CHECKOUT_URL):
@@ -271,7 +271,8 @@ def test_without_paddle_or_without_the_operator_the_read_says_so_and_calls_nothi
     for values in ({}, PADDLE):
         responses, recorder = site_answer(tmp_path, **values)
         assert responses[0].json() == {"operator": None, "plan": None, "writer": None,
-                                       "sign_in_methods": ["google"]}, values
+                                       "sign_in_methods": ["google"],
+                                       "sign_in_methods_existing": []}, values
         assert recorder.requests == []
     responses, recorder = site_answer(tmp_path, **OPERATOR)
     assert responses[0].json()["operator"]["legal_name"] == "Example Reading Ltd"

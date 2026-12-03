@@ -212,6 +212,7 @@ def test_the_launch_configuration_says_builds_store_addresses_and_the_upload_lim
         "android": {"min_build": 20, "latest_build": 0, "store_url": None},
         "api_compat": API_COMPAT,
         "sign_in_methods": ["google"],
+        "sign_in_methods_existing": [],
         # The edge's limit is the smaller one, less the multipart envelope around the file.
         "max_upload_bytes": 100_000_000 - 64 * 1024,
     }

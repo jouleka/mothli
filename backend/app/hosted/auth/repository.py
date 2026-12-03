@@ -20,7 +20,7 @@ from typing import Protocol, TypedDict
 import psycopg
 
 from app.hosted.audit import record_event_async
-from app.hosted.auth.addresses import email_strength, is_private, normalize_email
+from app.hosted.auth.addresses import connection_of, email_strength, is_private, normalize_email
 from app.hosted.auth.models import IdentityClaims, LoginAttempt, Principal
 from app.hosted.auth.probation import ProbationRepository, probation_of
 from app.hosted.auth.ways import IdentityRepository
@@ -141,6 +141,9 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository):
     new_accounts_auto_link: str = "unasked"
     # ADR 0052: AUTO_LINK_PROBATION_DAYS.
     probation_days: int = 7
+    # ADR 0053: the provider connections of the stopped methods (SIGN_IN_STOPPED): a session
+    # made through one is refused on every request, cookie and bearer alike.
+    stopped_connections: frozenset[str] = frozenset()
 
     async def _connect(self) -> psycopg.AsyncConnection:
         return await psycopg.AsyncConnection.connect(self._dsn)
@@ -505,9 +508,12 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository):
                     """
                     SELECT s.owner_id, s.id, u.display_name, u.email, s.csrf_digest,
                            s.expires_at, s.last_seen_at, s.revoked_at, u.status, u.deleted_at,
-                           u.erase_after, s.client_kind, s.identity_id, s.authenticated_at
+                           u.erase_after, s.client_kind, s.identity_id, s.authenticated_at,
+                           i.subject
                     FROM public.sessions AS s
                     JOIN public.users AS u ON u.id = s.owner_id
+                    LEFT JOIN public.external_identities AS i
+                      ON i.owner_id = s.owner_id AND i.id = s.identity_id
                     WHERE s.session_digest = %s AND s.client_kind = ANY(%s)
                     """,
                     (session_digest, list(client_kinds)),
@@ -524,6 +530,13 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository):
                 or row[8] not in ("active", "deleting")
                 or row[9] is not None
             )
+            # ADR 0053: a session made through a stopped method is refused on every request
+            # (one that records no way of signing in was made through Google, before sessions
+            # recorded it). Not revoked here: the runbook ends them, so a lifted stop revives
+            # nothing an attacker may hold only once that is done.
+            connection = "google-oauth2" if row[12] is None else connection_of(row[14] or "")
+            if not invalid and connection in self.stopped_connections:
+                return None
             if invalid:
                 if row[7] is None:
                     await conn.execute(

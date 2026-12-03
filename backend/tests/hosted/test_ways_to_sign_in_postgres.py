@@ -761,7 +761,7 @@ def test_preview_methods_open_to_the_named_accounts_only(database: str, roles, t
         assert phone.sign_in("apple|001.preview").json()["user"]["id"] == str(owner)
         # Anyone else's Apple ID is still refused before anything is recorded.
         assert Native(app).sign_in("apple|001.someone").json() == {
-            "detail": {"code": "method_closed"}}
+            "detail": {"code": "method_closed", "reason": "not_open"}}
         started = app.client().get("/api/auth/login", params={"method": "apple"},
                                    follow_redirects=False)
         assert started.status_code == 302                        # the return decides
