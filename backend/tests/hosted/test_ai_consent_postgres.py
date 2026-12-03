@@ -110,6 +110,9 @@ class Sessions:
     async def remove_expired_links(self, **_unused):
         return 0
 
+    async def session_ended_reason(self, **_unused):
+        return None
+
     async def authenticate_session(self, *, session_digest, now, idle_ttl, client_kinds=("web",)):
         principal = self.rows.get(session_digest)
         return principal if principal is not None and principal.client_kind in client_kinds else None

@@ -52,6 +52,7 @@ from app.hosted.auth.api import (
     _now,
     authenticated_session,
     method_refusal,
+    unauthenticated,
 )
 from app.hosted.auth.addresses import method_of
 from app.hosted.auth.client import PLATFORMS, ClientInfo, parse_client_header
@@ -294,7 +295,9 @@ async def _adding_refused(request: Request, platform: str) -> JSONResponse | uui
     except HTTPException as exc:
         return JSONResponse({"detail": exc.detail}, status_code=exc.status_code,
                             headers=_NO_STORE)
-    if current is None or (current.via == "bearer" and current.principal.client_kind != platform):
+    if current is None:
+        return unauthenticated(request)
+    if current.via == "bearer" and current.principal.client_kind != platform:
         return JSONResponse({"detail": "Authentication required"}, status_code=401,
                             headers=_NO_STORE)
     if current.via != "bearer":

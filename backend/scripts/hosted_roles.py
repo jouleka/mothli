@@ -32,6 +32,7 @@ from psycopg import conninfo, sql
 # Run as a file (python scripts/hosted_roles.py), the app package is one folder up.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from app.hosted.identities import IDENTITY_OPS_TABLE_PRIVILEGES  # noqa: E402
 from app.hosted.tenant.grants import (  # noqa: E402
     BILLING_FUNCTION_PRIVILEGES,
     BILLING_TABLE_PRIVILEGES,
@@ -60,6 +61,8 @@ AUTH_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "pending_identities": frozenset({"SELECT", "INSERT", "DELETE"}),
     # ADR 0054: the per-address cap on automatic links (keyed digests and times only).
     "address_link_events": frozenset({"SELECT", "INSERT", "DELETE"}),
+    # ADR 0055: the operator's emailed challenge before deleting or restoring an account.
+    "account_challenges": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
 }
 
 # ADR 0029: reads and expires the audit log (python -m app.hosted.audit). Never in web or worker.
@@ -123,6 +126,10 @@ RUNTIME_ROLES: tuple[Role, ...] = (
     # Paddle message route only). Row-level security enforced, like the tenant role.
     Role("billing", "MOTHLI_DB_BILLING_PASSWORD", False, BILLING_TABLE_PRIVILEGES,
          BILLING_FUNCTION_PRIVILEGES),
+    # ADR 0055: lists and removes automatic links, and sweeps those nobody accepted
+    # (python -m app.hosted.identities, in its own one-shot container). Never in web or worker.
+    Role("identity_ops", "MOTHLI_DB_IDENTITY_OPS_PASSWORD", True, IDENTITY_OPS_TABLE_PRIVILEGES,
+         {}),
 )
 ALL_ROLES: tuple[Role, ...] = (OWNER, *RUNTIME_ROLES)
 # Roles of tools that are gone, dropped with every privilege they hold where an earlier
@@ -288,6 +295,7 @@ def mark(admin_dsn: str) -> str:
 def verify(admin_dsn: str, env: dict[str, str], prefix: str) -> None:
     """Run the app's own startup checks against the roles just granted."""
     from app.hosted.auth.repository import PostgresAuthRepository
+    from app.hosted.identities import IdentityOps
     from app.hosted.jobs import PostgresWorkerRepository
     from app.hosted.purge import PostgresAccountPurge
     from app.hosted.tenant.repository import PostgresTenantRepository
@@ -299,6 +307,7 @@ def verify(admin_dsn: str, env: dict[str, str], prefix: str) -> None:
         PostgresTenantRepository(role_dsn(env, prefix, roles["tenant"])).check_runtime_role())
     PostgresWorkerRepository(role_dsn(env, prefix, roles["worker"])).check_runtime_role()
     PostgresAccountPurge(role_dsn(env, prefix, roles["purge"])).check_runtime_role()
+    IdentityOps(role_dsn(env, prefix, roles["identity_ops"])).check_runtime_role()
     # The startup checks read tables only: every role's functions are checked here, both ways
     # (held by the role, not by PUBLIC). The billing role has no startup check of its own (the
     # web process uses it only for Paddle's messages), so its table rights are checked here too:

@@ -32,7 +32,7 @@ A link is a **pending** identity (``accepted_at`` NULL) and a session in **pendi
 15 minutes it may read itself, say "Yes, that's mine" (``accept_entry``) or "This isn't my
 account" (``not_mine``), or sign out. A link nobody accepted in time is removed
 (``remove_expired_links``), at the next sign-in through it, when the account's owner next loads
-their session, and by the hourly sweep (a later step).
+their session, and by the hourly sweep (``python -m app.hosted.identities sweep-pending``).
 """
 
 from __future__ import annotations

@@ -584,6 +584,23 @@ def create_app(
         openapi_url=openapi_url,
     )
 
+    if settings.deployment_mode == "hosted":
+        from fastapi.exception_handlers import http_exception_handler
+        from starlette.exceptions import HTTPException as StarletteHTTPException
+
+        from app.hosted.auth.api import session_ended_detail
+
+        @app.exception_handler(StarletteHTTPException)
+        async def ended_session(request, exc: StarletteHTTPException):
+            # ADR 0055: a plain "Authentication required" for a session ended for a reason
+            # its holder is told carries that reason; every other answer is FastAPI's own.
+            if exc.status_code == 401 and isinstance(exc.detail, str):
+                detail = session_ended_detail(request)
+                if detail is not None:
+                    return JSONResponse({"detail": detail}, status_code=401,
+                                        headers=getattr(exc, "headers", None))
+            return await http_exception_handler(request, exc)
+
     @app.exception_handler(ProviderUnavailable)
     async def provider_unavailable(_request, exc: ProviderUnavailable):
         return JSONResponse({"detail": exc.public_detail()}, status_code=503)

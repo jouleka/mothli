@@ -4,10 +4,10 @@
 back"), confirming by a fresh emailed code and the web's screens are built. With the default
 settings (`AUTO_LINK=off`) nothing links and every sign-in is answered exactly as before.
 `AUTO_LINK=on` stays refused at startup until three things exist: the check that every session
-records its way of signing in (the session-identities migration), the notices' mail, and the hourly
-sweep of links nobody accepted. `preview` exercises it for the preview accounts. The operator's
-commands (list and revoke automatic links, the sweep, deletion and restore on request) are a later
-step. Amends ADR 0020, 0047, 0050, 0051, 0052.
+records its way of signing in (migration 0052, `ck_sessions_identity`), the notices' mail, and the
+hourly sweep of links nobody accepted (ADR 0055). `preview` exercises it for the preview accounts.
+The operator's commands (list and revoke automatic links, the sweep, deletion and restore on
+request) are ADR 0055's. Amends ADR 0020, 0047, 0050, 0051, 0052.
 
 ## Context
 
@@ -110,7 +110,7 @@ answer has no `user` while pending; they read the session after "Yes, that's min
   answer is `409 {"detail": {"code": "identity_known"}}` and the person signs in again.
 - **Not answered in 15 minutes:** the link is removed (identity, sessions, `identity.unlink` with
   `not_accepted`, the owner told), at the next sign-in through it or the owner's next session
-  load, whatever `AUTO_LINK` says now (and by the hourly sweep, a later step). Until then a
+  load, whatever `AUTO_LINK` says now (and by the hourly sweep, ADR 0055). Until then a
   sign-in through it gets only another session waiting for "Welcome back", ending with the
   link's own 15 minutes, and it counts as absent everywhere: not a way toward the five, not a
   newer way that blocks removing an older one.
@@ -163,9 +163,8 @@ uses; a row never checked is worth nothing to the decision.
 
 `sessions.entry_pending`; the `confirm` kind of `pending_identities`; `identity_notices.reason`
 and `email_hint`; `address_link_events`; a partial index on `external_identities.email_normalized`.
-The sign-in role gains SELECT, INSERT and DELETE on `address_link_events`. (Migration numbers stay
-contiguous on main: whichever of this and the session-identities migration merges second takes
-the next number.)
+The sign-in role gains SELECT, INSERT and DELETE on `address_link_events`. The session-identities
+migration of ADR 0052 follows it as 0052.
 
 ## Configuration
 

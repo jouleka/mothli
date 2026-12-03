@@ -120,6 +120,9 @@ class _Reader:
     async def remove_expired_links(self, **_unused):
         return 0
 
+    async def session_ended_reason(self, **_unused):
+        return None
+
     async def authenticate_session(self, *, session_digest, now, idle_ttl):
         if session_digest != digest_token(self.session):
             return None

@@ -98,12 +98,52 @@ async def export_account(request: Request, _guard: None = Depends(_owner_input_g
                  "Content-Disposition": f'attachment; filename="mothli-my-data-{day}.zip"'})
 
 
-def _billing(request: Request) -> str | None:
+def _billing(settings) -> str | None:
     """The billing role's address where this server manages Paddle plans, else None."""
-    settings = request.app.state.settings
     if settings.paddle_api_key is None or settings.hosted_billing_dsn is None:
         return None
     return settings.hosted_billing_dsn.get_secret_value()
+
+
+class AccountBusy(RuntimeError):
+    """Nothing has happened yet: the database could not record the owed cancel."""
+
+
+async def delete_owner_account(state, owner_id: OwnerId, *, now, operator: bool = False):
+    """Ask for an account's erasure: the one code path of the reader's own "Delete my account"
+    (``POST /api/account/delete``) and of the operator's ``request-deletion`` at the reader's
+    emailed request (ADR 0055, ``operator`` true, audited as such). ``state`` holds the web
+    process's settings and repositories. The moment it will be erased, or None when the account
+    was not active; ``AccountBusy`` when nothing could be done yet.
+
+    A paying reader is never charged again (ADR 0045 step 7): before the account is marked, the
+    cancel of their plan at the end of the period paid for is recorded as owed to them, and once
+    it is marked that cancel is asked of Paddle through the code "Cancel my plan" runs. Paddle
+    unreachable, slow or refusing changes nothing here: the owed mark stays and the regular check
+    asks again every hour until Paddle's answer brings the scheduled end. A reader with no live
+    plan (a gift only, new, ended, or already cancelled) costs no call."""
+    settings = state.settings
+    tenant = state.tenant_repository
+    billing = _billing(settings)
+    if billing is not None:
+        try:
+            await run_in_threadpool(subscribe.owe_cancel, billing, owner_id.value)
+        except psycopg.Error:
+            raise AccountBusy("the owed cancel could not be recorded") from None
+    # Background work stops before the account is marked, so nothing it starts in between can
+    # outlive the request, and again after, for a job added by a request that was already past
+    # the sign-in check when this one began.
+    await tenant.cancel_owner_jobs(owner_id)
+    erase_after = await state.auth_repository.request_deletion(
+        owner_id=owner_id.value, now=now, operator=operator)
+    if erase_after is None:
+        # Asked to be deleted by another request meanwhile: its owed cancel stands.
+        return None
+    await tenant.cancel_owner_jobs(owner_id)
+    if billing is not None:
+        await run_in_threadpool(subscribe.cancel_owed, billing, subscribe.paddle_api_for(state),
+                                settings.paddle_prices(), owner_id.value)
+    return erase_after
 
 
 @router.post("/delete")
@@ -111,36 +151,15 @@ async def delete_account(request: Request,
                          owner_id: OwnerId = Depends(_recent_bearer_writer_owner)):
     """Signed in, with the CSRF token (the browser) or a bearer token that authenticated within
     the last few minutes (the apps, ADR 0047: else ``reauth_required``), and only from an ordinary
-    account (the dependency refuses one already waiting to be erased).
-
-    A paying reader is never charged again (ADR 0045 step 7): before the account is marked, the
-    cancel of their plan at the end of the period paid for is recorded as owed to them, and once
-    it is marked that cancel is asked of Paddle through the code "Cancel my plan" runs. Paddle
-    unreachable, slow or refusing changes nothing for the request: the owed mark stays and the
-    regular check asks again every hour until Paddle's answer brings the scheduled end. A reader
-    with no live plan (a gift only, new, ended, or already cancelled) costs no call."""
-    tenant = request.app.state.tenant_repository
-    billing = _billing(request)
-    if billing is not None:
-        try:
-            await run_in_threadpool(subscribe.owe_cancel, billing, owner_id.value)
-        except psycopg.Error:
-            # Nothing has happened yet: the reader is told to try again.
-            raise HTTPException(503, {"code": "account_busy"}) from None
-    # Background work stops before the account is marked, so nothing it starts in between can
-    # outlive the request, and again after, for a job added by a request that was already past
-    # the sign-in check when this one began.
-    await tenant.cancel_owner_jobs(owner_id)
-    erase_after = await request.app.state.auth_repository.request_deletion(
-        owner_id=owner_id.value, now=_now(request)
-    )
+    account (the dependency refuses one already waiting to be erased). ``delete_owner_account``
+    does the rest, as the operator's command does."""
+    try:
+        erase_after = await delete_owner_account(request.app.state, owner_id, now=_now(request))
+    except AccountBusy:
+        # Nothing has happened yet: the reader is told to try again.
+        raise HTTPException(503, {"code": "account_busy"}) from None
     if erase_after is None:
-        # Asked to be deleted by another request meanwhile: its owed cancel stands.
         raise HTTPException(409, {"code": "account_not_active"})
-    await tenant.cancel_owner_jobs(owner_id)
-    if billing is not None:
-        await run_in_threadpool(subscribe.cancel_owed, billing, subscribe.paddle_api(request),
-                                request.app.state.settings.paddle_prices(), owner_id.value)
     response = JSONResponse({"erase_after": erase_after.isoformat()}, headers=_NO_STORE)
     # Every session of this reader has ended, this one included.
     _clear_cookie(response, SESSION_COOKIE, http_only=True)

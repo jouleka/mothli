@@ -241,13 +241,17 @@ def cron_lines(checkout: Path) -> list[str]:
     return [line for line in run(checkout, "cron", "--show").stdout.splitlines() if line]
 
 
-def test_cron_show_prints_the_three_lines_with_this_checkouts_path(checkout: Path) -> None:
+def test_cron_show_prints_the_four_lines_with_this_checkouts_path(checkout: Path) -> None:
     lines = cron_lines(checkout)
-    assert len(lines) == 3
+    assert len(lines) == 4
     assert lines[0].startswith("0 3 * * * cd '") and "deploy/backup.sh" in lines[0]
     assert lines[1].startswith("0 4 * * * cd '") and "run --rm purge" in lines[1]
     assert lines[2].startswith("30 * * * * cd '") and "app.hosted.paddle_check" in lines[2]
-    for line, job in zip(lines, ("backup", "purge", "paddle-check"), strict=True):
+    # ADR 0055: the hourly sweep of links nobody accepted, in its own container and role.
+    assert lines[3].startswith("15 * * * * cd '") and \
+        "run --rm identity-ops python -m app.hosted.identities sweep-pending" in lines[3]
+    for line, job in zip(lines, ("backup", "purge", "paddle-check", "sweep-pending"),
+                         strict=True):
         assert line.endswith(f"# mothli-setup:{job}")
         assert "~/mothli" not in line and checkout.name in line
         # Each job runs through report.sh, and its output still goes to its own log.

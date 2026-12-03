@@ -95,10 +95,15 @@ def _refused(status: int, code: str, message: str) -> JSONResponse:
 
 def paddle_api(request: Request) -> PaddleApi:
     """The app's Paddle client, made once (tests put a stand-in in its place)."""
-    api = getattr(request.app.state, "paddle_api", None)
+    return paddle_api_for(request.app.state)
+
+
+def paddle_api_for(state) -> PaddleApi:
+    """The Paddle client kept on ``state`` (the app's, or an operator command's), made once."""
+    api = getattr(state, "paddle_api", None)
     if api is None:
-        settings = request.app.state.settings
-        api = request.app.state.paddle_api = PaddleApi(
+        settings = state.settings
+        api = state.paddle_api = PaddleApi(
             settings.paddle_api_key.get_secret_value(), settings.paddle_environment)
     return api
 

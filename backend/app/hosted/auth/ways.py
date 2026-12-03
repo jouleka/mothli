@@ -450,7 +450,7 @@ class IdentityRepository:
                 (owner_id, identity_id),
             )
             await conn.execute(
-                "UPDATE public.sessions SET revoked_at = %s"
+                "UPDATE public.sessions SET revoked_at = %s, ended_reason = 'identity_removed'"
                 " WHERE owner_id = %s AND revoked_at IS NULL"
                 " AND (identity_id = %s OR (identity_id IS NULL AND %s))",
                 (now, owner_id, identity_id, connection_of(row[0]) == "google-oauth2"),
@@ -501,7 +501,8 @@ class IdentityRepository:
         async with await self._connect() as conn:
             row = await (
                 await conn.execute(
-                    "UPDATE public.sessions SET revoked_at = %s"
+                    "UPDATE public.sessions SET revoked_at = %s,"
+                    " ended_reason = 'signed_out_remotely'"
                     " WHERE owner_id = %s AND id = %s AND revoked_at IS NULL RETURNING id",
                     (now, owner_id, session_id),
                 )
@@ -535,7 +536,8 @@ class IdentityRepository:
                 return 0
             if connection is None:
                 cursor = await conn.execute(
-                    "UPDATE public.sessions SET revoked_at = %s"
+                    "UPDATE public.sessions SET revoked_at = %s,"
+                    " ended_reason = 'signed_out_everywhere'"
                     " WHERE owner_id = %s AND revoked_at IS NULL",
                     (now, owner_id),
                 )

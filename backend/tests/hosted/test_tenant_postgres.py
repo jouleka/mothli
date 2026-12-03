@@ -276,6 +276,9 @@ class SessionRepository:
     async def remove_expired_links(self, **_unused):
         return 0
 
+    async def session_ended_reason(self, **_unused):
+        return None
+
     async def authenticate_session(self, *, session_digest, now, idle_ttl):
         return self.sessions.get(session_digest)
 

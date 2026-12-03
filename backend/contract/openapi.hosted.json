@@ -1064,6 +1064,37 @@
         "title": "RevokeAllOut",
         "type": "object"
       },
+      "SessionEndedDetail": {
+        "properties": {
+          "code": {
+            "const": "session_ended",
+            "title": "Code",
+            "type": "string"
+          },
+          "message": {
+            "title": "Message",
+            "type": "string"
+          },
+          "reason": {
+            "enum": [
+              "signed_out_everywhere",
+              "identity_removed",
+              "link_revoked",
+              "signed_out_remotely",
+              "method_stopped"
+            ],
+            "title": "Reason",
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "reason",
+          "message"
+        ],
+        "title": "SessionEndedDetail",
+        "type": "object"
+      },
       "SessionOut": {
         "properties": {
           "created_at": {
@@ -1141,6 +1172,26 @@
           "exact"
         ],
         "title": "TextQuoteAnchor",
+        "type": "object"
+      },
+      "Unauthenticated": {
+        "properties": {
+          "detail": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/SessionEndedDetail"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Detail"
+          }
+        },
+        "required": [
+          "detail"
+        ],
+        "title": "Unauthenticated",
         "type": "object"
       },
       "ValidationError": {
@@ -2086,6 +2137,16 @@
               }
             },
             "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Unauthenticated"
+                }
+              }
+            },
+            "description": "Unauthorized"
           }
         },
         "summary": "Session",

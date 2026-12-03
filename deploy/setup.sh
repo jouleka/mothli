@@ -7,12 +7,12 @@
 #   deploy/setup.sh set NAME [--replace]  paste one value (input hidden) into the right file
 #   deploy/setup.sh check                 name what is still to fill in, and who fills it in
 #   deploy/setup.sh backup-key            make the backup key with Mothli's own image (once, ever)
-#   deploy/setup.sh cron [--show]         put the three scheduled lines in this user's crontab
+#   deploy/setup.sh cron [--show]         put the four scheduled lines in this user's crontab
 #   deploy/setup.sh worker on|off         turn the job worker on or off (COMPOSE_PROFILES=worker)
 #
 # It never prints a value, a part of one or its length, and never replaces a value that is
 # already there unless `set` is told to. Running it twice changes nothing. It touches only the two
-# settings files, this user's crontab (its own three marked lines) and, for backup-key, Mothli's
+# settings files, this user's crontab (its own four marked lines) and, for backup-key, Mothli's
 # own compose project: no other container, network, project or tunnel on this machine.
 set -Eeuo pipefail
 umask 077
@@ -28,7 +28,8 @@ COMPOSE=${MOTHLI_COMPOSE:-docker compose -f deploy/compose.yaml}
 
 PASSWORDS="POSTGRES_PASSWORD MOTHLI_DB_OWNER_PASSWORD MOTHLI_DB_AUTH_PASSWORD
 MOTHLI_DB_TENANT_PASSWORD MOTHLI_DB_WORKER_PASSWORD MOTHLI_DB_AUDIT_PASSWORD
-MOTHLI_DB_OPERATOR_PASSWORD MOTHLI_DB_PURGE_PASSWORD MOTHLI_DB_BILLING_PASSWORD"
+MOTHLI_DB_OPERATOR_PASSWORD MOTHLI_DB_PURGE_PASSWORD MOTHLI_DB_BILLING_PASSWORD
+MOTHLI_DB_IDENTITY_OPS_PASSWORD"
 
 say() { printf '%s\n' "$*"; }
 fail() { printf 'setup: %s\n' "$*" >&2; exit 1; }
@@ -665,7 +666,7 @@ cmd_backup_key() {
   say "Copy deploy/.env to your offline place again now: it holds the backup key."
 }
 
-# ---- cron: the three scheduled lines, marked as this script's own -------------------------------
+# ---- cron: the four scheduled lines, marked as this script's own -------------------------------
 
 MARK="# mothli-setup:"
 
@@ -679,6 +680,7 @@ cron_lines() {
   say "0 3 * * * cd '$ROOT' && deploy/report.sh backup -- deploy/backup.sh >> deploy/backups/backup.log 2>&1 ${MARK}backup"
   say "0 4 * * * cd '$ROOT' && deploy/report.sh purge -- $compose run --rm purge >> deploy/backups/purge.log 2>&1 ${MARK}purge"
   say "30 * * * * cd '$ROOT' && deploy/report.sh paddle-check -- $compose exec -T web python -m app.hosted.paddle_check >> deploy/backups/paddle-check.log 2>&1 ${MARK}paddle-check"
+  say "15 * * * * cd '$ROOT' && deploy/report.sh sweep-pending -- $compose run --rm identity-ops python -m app.hosted.identities sweep-pending >> deploy/backups/sweep-pending.log 2>&1 ${MARK}sweep-pending"
 }
 
 cmd_cron() {
@@ -697,9 +699,9 @@ cmd_cron() {
     if [ -n "$current" ]; then printf '%s\n' "$current" | grep -vF "$MARK" || true; fi
     printf '%s\n' "$new"
   } | crontab -
-  say "the crontab has Mothli's three lines (backup 03:00, erasing 04:00, Paddle check every hour at :30)"
+  say "the crontab has Mothli's four lines (backup 03:00, erasing 04:00, Paddle check every hour at :30, sweep of unaccepted links every hour at :15)"
   if printf '%s\n' "$current" | grep -vF "$MARK" \
-      | grep -Eq 'deploy/backup\.sh|run --rm purge|app\.hosted\.paddle_check'; then
+      | grep -Eq 'deploy/backup\.sh|run --rm purge|app\.hosted\.paddle_check|app\.hosted\.identities'; then
     say "note: the crontab also has an older Mothli line written by hand; remove it with crontab -e so nothing runs twice"
   fi
 }
