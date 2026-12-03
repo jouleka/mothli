@@ -54,6 +54,11 @@ def test_an_address_has_one_canonical_form(address, normalized) -> None:
     "a@x..com", "a@.x.com",         # empty labels
     "a b@gmail.com", "a@gm ail.com", "a\t@gmail.com", "a@gmail.com\x00",
     "x" * 320 + "@gmail.com",       # longer than any address
+    # RFC 5322's quoted local parts, comments and domain literals: each would be a second form
+    # of one mailbox, so none has a form.
+    '"victim"@gmail.com', 'vic"tim@gmail.com', "victim(c)@gmail.com", "(c)victim@gmail.com",
+    "victim@[127.0.0.1]", "victim@[IPv6:::1]", "vic\\tim@gmail.com", "a,b@gmail.com",
+    "a;b@gmail.com", "a:b@gmail.com", "<victim>@gmail.com", "victim@gmail.com>",
     12,
 ])
 def test_anything_without_one_form_has_none(address) -> None:
@@ -87,6 +92,13 @@ def test_what_an_address_is_worth_by_who_asserted_it(subject, address, verified,
                                                      strength) -> None:
     assert email_strength(subject, normalize_email(address), verified=verified,
                           private=private) == strength
+
+
+@pytest.mark.parametrize("subject", ["google-oauth2|1", "email|abc"])
+def test_a_quoted_or_commented_gmail_address_is_never_strong(subject) -> None:
+    for address in ('"victim"@gmail.com', "victim(c)@gmail.com", "victim@[127.0.0.1]"):
+        assert email_strength(subject, normalize_email(address), verified=True,
+                              private=False) == NONE
 
 
 def test_an_address_without_a_canonical_form_is_worth_nothing() -> None:

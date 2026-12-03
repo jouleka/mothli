@@ -52,6 +52,10 @@ WRITE = "write"                    # _writer_owner: cookie + CSRF, or bearer
 WRITE_RECENT = "write_recent"      # _recent_bearer_writer_owner: as WRITE, bearer must be recent
 COOKIE_ONLY = "cookie_only"        # _cookie_csrf_owner: cookie + CSRF; bearer is web_only
 BEARER_ONLY = "bearer_only"        # _bearer_owner(_any_state): bearer; cookie is app_only
+# ADR 0051: as WRITE, and either credential must be recent (_recent_writer_owner).
+RECENT_WRITE = "recent_write"
+# ADR 0051: bearer only, and recent (_recent_bearer_owner); the cookie is app_only.
+RECENT_BEARER = "recent_bearer"
 # Routes that check the session in their own body, so a reader waiting to be erased can use
 # them: they take either credential; a write among them takes write_allowed.
 ANY_STATE_READ = "any_state_read"
@@ -133,6 +137,20 @@ POLICY: dict[tuple[str, str], str] = {
     # ADR 0047: AI consent, read and answered by the browser and the apps alike.
     ("GET", "/api/consent/ai"): READ,
     ("PUT", "/api/consent/ai"): WRITE,
+    # ADR 0051: ways to sign in, sessions and notices. Confirming or removing a way needs recent
+    # authentication with either credential; the apps' verify step is theirs alone.
+    ("GET", "/api/auth/identities"): READ,
+    ("POST", "/api/auth/identities/verify"): RECENT_BEARER,
+    ("GET", "/api/auth/identities/pending"): READ,
+    ("POST", "/api/auth/identities/confirm"): RECENT_WRITE,
+    ("POST", "/api/auth/identities/cancel"): WRITE,
+    ("PUT", "/api/auth/identities/auto-link"): WRITE,
+    ("POST", "/api/auth/identities/auto-link/seen"): WRITE,
+    ("DELETE", "/api/auth/identities/{identity_id}"): RECENT_WRITE,
+    ("GET", "/api/auth/sessions"): READ,
+    ("DELETE", "/api/auth/sessions/{session_id}"): WRITE,
+    ("POST", "/api/auth/sessions/revoke-all"): WRITE,
+    ("POST", "/api/auth/notices/{notice_id}/ack"): WRITE,
 }
 
 # The only routes that change state without the credential dependencies, each reviewed (S3). A
@@ -151,6 +169,8 @@ SAFE_METHODS = frozenset({"GET", "HEAD"})
 _DECIDING = (
     (COOKIE_ONLY, (tenant_api._cookie_csrf_owner,)),
     (BEARER_ONLY, (tenant_api._bearer_owner, tenant_api._bearer_owner_any_state)),
+    (RECENT_BEARER, (tenant_api._recent_bearer_owner,)),
+    (RECENT_WRITE, (tenant_api._recent_writer_owner,)),
     (WRITE_RECENT, (tenant_api._recent_bearer_writer_owner,)),
     (WRITE, (tenant_api._writer_owner,)),
     (READ, (tenant_api._owner,)),
@@ -261,6 +281,9 @@ def _path(template: str) -> str:
             .replace("{mark_id}", str(uuid.uuid4()))
             .replace("{entity_id}", str(uuid.uuid4()))
             .replace("{public_id}", str(uuid.uuid4()))
+            .replace("{identity_id}", str(uuid.uuid4()))
+            .replace("{session_id}", str(uuid.uuid4()))
+            .replace("{notice_id}", str(uuid.uuid4()))
             .replace("{classic_id}", "0"))
 
 
@@ -374,8 +397,12 @@ def test_the_cookie_only_routes_are_exactly_paddles_four_writes_and_no_route_is_
     assert {key for key, policy in POLICY.items() if policy == COOKIE_ONLY} == {
         ("POST", "/api/billing/checkout"), ("POST", "/api/billing/cancel"),
         ("POST", "/api/billing/keep"), ("POST", "/api/billing/portal")}
-    # Store billing's routes (billing.md) are the only bearer-only ones; none exists yet.
+    # Store billing's routes are the only plain bearer-only ones; none exists yet. The one other
+    # route a cookie is refused is the apps' step of adding a way to sign in (ADR 0051; the web
+    # adds one through its own sign-in return).
     assert not {key for key, policy in POLICY.items() if policy == BEARER_ONLY}
+    assert {key for key, policy in POLICY.items() if policy == RECENT_BEARER} == {
+        ("POST", "/api/auth/identities/verify")}
     # The old name is gone, so nothing can copy it by accident; and no CORS is ever added.
     assert not hasattr(tenant_api, "_csrf_owner")
     assert not [m for m in hosted.app.user_middleware if "CORS" in getattr(m.cls, "__name__", "")]
@@ -402,14 +429,15 @@ def test_a_public_route_answers_a_signed_in_cookie_exactly_as_no_cookie(
     assert (one.status_code, one.content) == (two.status_code, two.content), (method, path)
 
 
-def test_the_sign_in_role_holds_no_identity_management_privilege() -> None:
-    """S6: removing a way to sign in, and the notices of it, are granted with the code that does
-    it (ADR 0047's identity step), never before."""
+def test_the_sign_in_role_holds_exactly_the_identity_management_privileges_it_uses() -> None:
+    """S6: removing a way to sign in, and the notices of each change, are granted with the code
+    that does it (ADR 0051), and nothing more: the notices are never deleted by the sign-in role
+    (they go with the account)."""
     from tests.hosted.test_deploy import load_roles
 
     privileges = load_roles().AUTH_TABLE_PRIVILEGES
-    assert "DELETE" not in privileges["external_identities"]
-    assert "identity_notices" not in privileges
+    assert privileges["external_identities"] == {"SELECT", "INSERT", "UPDATE", "DELETE"}
+    assert privileges["identity_notices"] == {"SELECT", "INSERT", "UPDATE"}
     assert privileges["native_attempt_nonces"] == {"SELECT", "INSERT", "DELETE"}
     assert privileges["pending_identities"] == {"SELECT", "INSERT", "DELETE"}
 
@@ -425,7 +453,7 @@ def test_no_credential_is_401_and_both_credentials_are_refused_as_ambiguous(
 
 @pytest.mark.parametrize(("method", "template"), [
     key for key in _session_routes() if POLICY[key] in (WRITE, WRITE_RECENT, COOKIE_ONLY,
-                                                        ANY_STATE_WRITE)])
+                                                        ANY_STATE_WRITE, RECENT_WRITE)])
 def test_every_cookie_write_still_needs_its_csrf_token(hosted, method, template) -> None:
     """T4: the browser's protection is unchanged on every write it can make."""
     refused = _send(hosted, method, template, cookie=hosted.web)
@@ -452,6 +480,31 @@ def test_a_bearer_token_on_paddles_routes_is_told_web_only(hosted, method, templ
 def test_a_bearer_token_passes_every_route_that_accepts_both(hosted, method, template) -> None:
     response = _send(hosted, method, template, bearer=hosted.ios)
     assert response.status_code not in (401, 403), (method, template, response.text)
+
+
+@pytest.mark.parametrize(("method", "template"), [
+    key for key in _session_routes() if POLICY[key] in (RECENT_WRITE, RECENT_BEARER)])
+def test_confirming_or_removing_a_way_to_sign_in_needs_recent_authentication(
+        hosted, method, template) -> None:
+    """ADR 0051: a session that has not signed in at the provider lately (a stolen token, a
+    browser left signed in) is told to sign in again first, with either credential; a recent
+    one gets past the check. A cookie on the apps' verify step is told app_only."""
+    stale_web_csrf = new_token()
+    stale_web = hosted.sessions.add("web", csrf=stale_web_csrf, recent=False)
+    stale = _send(hosted, method, template, bearer=hosted.stale_ios)
+    assert (stale.status_code, _detail(stale)) == (403, {"code": "reauth_required"})
+    fresh = _send(hosted, method, template, bearer=hosted.ios)
+    assert fresh.status_code not in (401, 403), fresh.text
+    if POLICY[(method, template)] == RECENT_BEARER:
+        cookie = _send(hosted, method, template, cookie=hosted.web, csrf=True)
+        assert (cookie.status_code, _detail(cookie)) == (403, {"code": "app_only"})
+        return
+    hosted.csrf, kept = stale_web_csrf, hosted.csrf
+    try:
+        stale = _send(hosted, method, template, cookie=stale_web, csrf=True)
+    finally:
+        hosted.csrf = kept
+    assert (stale.status_code, _detail(stale)) == (403, {"code": "reauth_required"})
 
 
 def test_deleting_the_account_with_a_bearer_token_needs_recent_authentication(hosted) -> None:

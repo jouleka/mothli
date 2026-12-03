@@ -21,6 +21,7 @@ import { PaymentLink } from "./PaymentLink";
 import { PlanSheet } from "./PlanSheet";
 import { TakeACopy } from "./TakeACopy";
 import { ACCOUNT_PLAN_LINES, planDay, waitingPlanLine } from "./YourPlan";
+import { WaysOnArrival } from "./WaysOnArrival";
 import "./shelf-redesign.css";
 import "./account.css";
 
@@ -526,6 +527,8 @@ export function SignInGate({ session, children }: { session?: OfflineSession | n
   return (
     <>
       {children}
+      {/* ADR 0051: only for an account with Ways to sign in; nothing with the defaults. */}
+      <WaysOnArrival session={session} />
       {paymentLink && (
         <PlanSheet
           transaction={paymentLink}

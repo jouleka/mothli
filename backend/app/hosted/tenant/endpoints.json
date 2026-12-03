@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "required_surface_classes": [
     "list",
     "get",
@@ -461,6 +461,102 @@
       "access": "import",
       "repository_method": "create_uploaded_book",
       "cross_tenant_test": "test_two_readers_adding_the_same_classic_each_get_their_own_book"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/identities",
+      "surface": "list",
+      "access": "ways-list",
+      "repository_method": "PostgresAuthRepository.list_identities",
+      "cross_tenant_test": "test_one_reader_never_sees_or_changes_anothers_ways_to_sign_in"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/identities/verify",
+      "surface": "mutate",
+      "access": "ways-verify",
+      "repository_method": "PostgresAuthRepository.prepare_link",
+      "cross_tenant_test": "test_one_reader_never_sees_or_changes_anothers_ways_to_sign_in"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/identities/pending",
+      "surface": "get",
+      "access": "ways-pending",
+      "repository_method": "PostgresAuthRepository.pending_link",
+      "cross_tenant_test": "test_one_reader_never_sees_or_changes_anothers_ways_to_sign_in"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/identities/confirm",
+      "surface": "mutate",
+      "access": "ways-confirm",
+      "repository_method": "PostgresAuthRepository.confirm_link",
+      "cross_tenant_test": "test_one_reader_never_sees_or_changes_anothers_ways_to_sign_in"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/identities/cancel",
+      "surface": "mutate",
+      "access": "ways-cancel",
+      "repository_method": "PostgresAuthRepository.cancel_link",
+      "cross_tenant_test": "test_one_reader_never_sees_or_changes_anothers_ways_to_sign_in"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/auth/identities/auto-link",
+      "surface": "mutate",
+      "access": "ways-auto-link",
+      "repository_method": "PostgresAuthRepository.set_auto_link",
+      "cross_tenant_test": "test_one_reader_never_sees_or_changes_anothers_ways_to_sign_in"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/identities/auto-link/seen",
+      "surface": "mutate",
+      "access": "ways-auto-link-seen",
+      "repository_method": "PostgresAuthRepository.acknowledge_auto_link",
+      "cross_tenant_test": "test_one_reader_never_sees_or_changes_anothers_ways_to_sign_in"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/auth/identities/{identity_id}",
+      "surface": "delete",
+      "access": "ways-remove",
+      "repository_method": "PostgresAuthRepository.remove_identity",
+      "cross_tenant_test": "test_one_reader_never_sees_or_changes_anothers_ways_to_sign_in"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/sessions",
+      "surface": "list",
+      "access": "sessions-list",
+      "repository_method": "PostgresAuthRepository.list_sessions",
+      "cross_tenant_test": "test_one_reader_never_sees_or_changes_anothers_ways_to_sign_in"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/auth/sessions/{session_id}",
+      "surface": "delete",
+      "access": "sessions-end",
+      "repository_method": "PostgresAuthRepository.end_session",
+      "cross_tenant_test": "test_one_reader_never_sees_or_changes_anothers_ways_to_sign_in"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/sessions/revoke-all",
+      "surface": "mutate",
+      "access": "sessions-end-all",
+      "repository_method": "PostgresAuthRepository.sign_out_everywhere",
+      "cross_tenant_test": "test_one_reader_never_sees_or_changes_anothers_ways_to_sign_in"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/notices/{notice_id}/ack",
+      "surface": "mutate",
+      "access": "notices-ack",
+      "repository_method": "PostgresAuthRepository.acknowledge_notice",
+      "cross_tenant_test": "test_one_reader_never_sees_or_changes_anothers_ways_to_sign_in"
     }
   ],
   "background": [

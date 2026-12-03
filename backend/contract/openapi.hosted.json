@@ -124,6 +124,82 @@
         "title": "AIConsentProcessorOut",
         "type": "object"
       },
+      "AccountHint": {
+        "properties": {
+          "email_hint": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email Hint"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name"
+          },
+          "provider": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Provider"
+          }
+        },
+        "required": [
+          "name",
+          "provider",
+          "email_hint"
+        ],
+        "title": "AccountHint",
+        "type": "object"
+      },
+      "AddedOut": {
+        "properties": {
+          "identity": {
+            "$ref": "#/components/schemas/IdentityOut"
+          },
+          "status": {
+            "const": "added",
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "identity"
+        ],
+        "title": "AddedOut",
+        "type": "object"
+      },
+      "AlreadyOut": {
+        "properties": {
+          "status": {
+            "const": "already_linked",
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status"
+        ],
+        "title": "AlreadyOut",
+        "type": "object"
+      },
       "AnnotationIn": {
         "additionalProperties": false,
         "properties": {
@@ -217,6 +293,70 @@
           "question"
         ],
         "title": "AskRequest",
+        "type": "object"
+      },
+      "AutoLinkIn": {
+        "additionalProperties": false,
+        "properties": {
+          "state": {
+            "enum": [
+              "on",
+              "off"
+            ],
+            "title": "State",
+            "type": "string"
+          }
+        },
+        "required": [
+          "state"
+        ],
+        "title": "AutoLinkIn",
+        "type": "object"
+      },
+      "AutoLinkOut": {
+        "properties": {
+          "ask": {
+            "description": "Ask the one-time question now.",
+            "title": "Ask",
+            "type": "boolean"
+          },
+          "effective": {
+            "description": "What applies now.",
+            "enum": [
+              "on",
+              "off"
+            ],
+            "title": "Effective",
+            "type": "string"
+          },
+          "notice": {
+            "description": "Show the one-time notice now.",
+            "title": "Notice",
+            "type": "boolean"
+          },
+          "offered": {
+            "description": "Whether the setting exists for this account.",
+            "title": "Offered",
+            "type": "boolean"
+          },
+          "state": {
+            "enum": [
+              "on",
+              "off",
+              "unasked"
+            ],
+            "title": "State",
+            "type": "string"
+          }
+        },
+        "required": [
+          "state",
+          "effective",
+          "offered",
+          "ask",
+          "notice"
+        ],
+        "title": "AutoLinkOut",
         "type": "object"
       },
       "Body_upload_book_api_books_post": {
@@ -403,6 +543,128 @@
           "question"
         ],
         "title": "HomeAsk",
+        "type": "object"
+      },
+      "IdentityOut": {
+        "properties": {
+          "current": {
+            "description": "The identity this session signed in with.",
+            "title": "Current",
+            "type": "boolean"
+          },
+          "email_hint": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "First character, three dots, the domain.",
+            "title": "Email Hint"
+          },
+          "id": {
+            "format": "uuid",
+            "title": "Id",
+            "type": "string"
+          },
+          "last_login_at": {
+            "anyOf": [
+              {
+                "format": "date-time",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last Login At"
+          },
+          "linked_at": {
+            "format": "date-time",
+            "title": "Linked At",
+            "type": "string"
+          },
+          "linked_via": {
+            "enum": [
+              "created",
+              "added",
+              "auto",
+              "confirmed_code"
+            ],
+            "title": "Linked Via",
+            "type": "string"
+          },
+          "provider": {
+            "description": "The provider part of the identity: google-oauth2, apple or email.",
+            "title": "Provider",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "provider",
+          "email_hint",
+          "linked_at",
+          "last_login_at",
+          "linked_via",
+          "current"
+        ],
+        "title": "IdentityOut",
+        "type": "object"
+      },
+      "NewIdentityHint": {
+        "properties": {
+          "email_hint": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email Hint"
+          },
+          "provider": {
+            "title": "Provider",
+            "type": "string"
+          }
+        },
+        "required": [
+          "provider",
+          "email_hint"
+        ],
+        "title": "NewIdentityHint",
+        "type": "object"
+      },
+      "PendingOut": {
+        "properties": {
+          "account": {
+            "$ref": "#/components/schemas/AccountHint"
+          },
+          "expires_at": {
+            "format": "date-time",
+            "title": "Expires At",
+            "type": "string"
+          },
+          "new_identity": {
+            "$ref": "#/components/schemas/NewIdentityHint"
+          },
+          "status": {
+            "const": "pending",
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "account",
+          "new_identity",
+          "expires_at"
+        ],
+        "title": "PendingOut",
         "type": "object"
       },
       "PositionResetIn": {
@@ -724,6 +986,89 @@
         "title": "ReaderPreferencesIn",
         "type": "object"
       },
+      "RemovedOut": {
+        "properties": {
+          "status": {
+            "const": "removed",
+            "title": "Status",
+            "type": "string"
+          },
+          "this_session_ended": {
+            "title": "This Session Ended",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "status",
+          "this_session_ended"
+        ],
+        "title": "RemovedOut",
+        "type": "object"
+      },
+      "RevokeAllOut": {
+        "properties": {
+          "ended": {
+            "title": "Ended",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "ended"
+        ],
+        "title": "RevokeAllOut",
+        "type": "object"
+      },
+      "SessionOut": {
+        "properties": {
+          "created_at": {
+            "format": "date-time",
+            "title": "Created At",
+            "type": "string"
+          },
+          "current": {
+            "title": "Current",
+            "type": "boolean"
+          },
+          "device_label": {
+            "enum": [
+              "Web",
+              "iPhone",
+              "Android"
+            ],
+            "title": "Device Label",
+            "type": "string"
+          },
+          "id": {
+            "format": "uuid",
+            "title": "Id",
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "web",
+              "ios",
+              "android"
+            ],
+            "title": "Kind",
+            "type": "string"
+          },
+          "last_seen_at": {
+            "format": "date-time",
+            "title": "Last Seen At",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "device_label",
+          "created_at",
+          "last_seen_at",
+          "current"
+        ],
+        "title": "SessionOut",
+        "type": "object"
+      },
       "TextQuoteAnchor": {
         "additionalProperties": false,
         "properties": {
@@ -790,6 +1135,29 @@
           "type"
         ],
         "title": "ValidationError",
+        "type": "object"
+      },
+      "VerifyIn": {
+        "additionalProperties": false,
+        "properties": {
+          "attempt": {
+            "maxLength": 1024,
+            "minLength": 1,
+            "title": "Attempt",
+            "type": "string"
+          },
+          "id_token": {
+            "maxLength": 65536,
+            "minLength": 1,
+            "title": "Id Token",
+            "type": "string"
+          }
+        },
+        "required": [
+          "attempt",
+          "id_token"
+        ],
+        "title": "VerifyIn",
         "type": "object"
       }
     }
@@ -931,6 +1299,250 @@
         ]
       }
     },
+    "/api/auth/identities": {
+      "get": {
+        "operationId": "list_identities_api_auth_identities_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/IdentityOut"
+                  },
+                  "title": "Response List Identities Api Auth Identities Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "List Identities",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/auth/identities/auto-link": {
+      "put": {
+        "operationId": "set_auto_link_api_auth_identities_auto_link_put",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AutoLinkIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AutoLinkOut"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Set Auto Link",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/auth/identities/auto-link/seen": {
+      "post": {
+        "operationId": "auto_link_seen_api_auth_identities_auto_link_seen_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AutoLinkOut"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Auto Link Seen",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/auth/identities/cancel": {
+      "post": {
+        "operationId": "cancel_identity_api_auth_identities_cancel_post",
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Cancel Identity",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/auth/identities/confirm": {
+      "post": {
+        "operationId": "confirm_identity_api_auth_identities_confirm_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AddedOut",
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/AddedOut"
+                    },
+                    {
+                      "$ref": "#/components/schemas/AlreadyOut"
+                    }
+                  ],
+                  "title": "Response 200 Confirm Identity Api Auth Identities Confirm Post"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Confirm Identity",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/auth/identities/pending": {
+      "get": {
+        "operationId": "pending_identity_api_auth_identities_pending_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PendingOut"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Pending Identity",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/auth/identities/verify": {
+      "post": {
+        "operationId": "verify_identity_api_auth_identities_verify_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/VerifyIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/PendingOut"
+                    },
+                    {
+                      "$ref": "#/components/schemas/AlreadyOut"
+                    }
+                  ],
+                  "title": "Response 200 Verify Identity Api Auth Identities Verify Post"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Verify Identity",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/auth/identities/{identity_id}": {
+      "delete": {
+        "operationId": "remove_identity_api_auth_identities__identity_id__delete",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "identity_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Identity Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RemovedOut"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Remove Identity",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
     "/api/auth/login": {
       "get": {
         "operationId": "login_api_auth_login_get",
@@ -970,6 +1582,21 @@
                 }
               ],
               "title": "Method"
+            }
+          },
+          {
+            "in": "query",
+            "name": "intent",
+            "required": false,
+            "schema": {
+              "default": "sign_in",
+              "enum": [
+                "sign_in",
+                "reauth",
+                "add_identity"
+              ],
+              "title": "Intent",
+              "type": "string"
             }
           }
         ],
@@ -1131,7 +1758,10 @@
                 "additionalProperties": false,
                 "properties": {
                   "intent": {
-                    "const": "sign_in",
+                    "enum": [
+                      "sign_in",
+                      "add_identity"
+                    ],
                     "title": "Intent",
                     "type": "string"
                   },
@@ -1183,6 +1813,42 @@
         ]
       }
     },
+    "/api/auth/notices/{notice_id}/ack": {
+      "post": {
+        "operationId": "acknowledge_notice_api_auth_notices__notice_id__ack_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "notice_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Notice Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Acknowledge Notice",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
     "/api/auth/session": {
       "get": {
         "operationId": "session_api_auth_session_get",
@@ -1199,6 +1865,88 @@
         "summary": "Session",
         "tags": [
           "authentication"
+        ]
+      }
+    },
+    "/api/auth/sessions": {
+      "get": {
+        "operationId": "list_sessions_api_auth_sessions_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/SessionOut"
+                  },
+                  "title": "Response List Sessions Api Auth Sessions Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "List Sessions",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/auth/sessions/revoke-all": {
+      "post": {
+        "operationId": "sign_out_everywhere_api_auth_sessions_revoke_all_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RevokeAllOut"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Sign Out Everywhere",
+        "tags": [
+          "hosted-library"
+        ]
+      }
+    },
+    "/api/auth/sessions/{session_id}": {
+      "delete": {
+        "operationId": "end_session_api_auth_sessions__session_id__delete",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "session_id",
+            "required": true,
+            "schema": {
+              "format": "uuid",
+              "title": "Session Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "End Session",
+        "tags": [
+          "hosted-library"
         ]
       }
     },

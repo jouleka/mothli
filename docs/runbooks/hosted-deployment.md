@@ -845,6 +845,21 @@ service's own page. Once another way is open, the welcome shows Mothli's own but
 way (`/api/auth/login?method=…`), and the apps show the same list (`/api/client/config`). Open a way
 only after it exists and is enabled at the provider; restart the web after changing the setting.
 
+**Closing a way does not sign anyone out.** Taking a way out of `SIGN_IN_METHODS` refuses every
+new sign-in through it, but sessions already made through it, on the web and in the apps, keep
+working until they end by themselves (up to 30 days; 14 without use). To end them at once as well,
+name the way's connection (`apple` or `email`; Google's is `google-oauth2`):
+
+```
+docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
+  "UPDATE sessions s SET revoked_at = now() FROM external_identities i
+   WHERE s.owner_id = i.owner_id AND s.identity_id = i.id
+     AND split_part(i.subject, '|', 1) = 'apple' AND s.revoked_at IS NULL"
+```
+
+Each session made since this change records the identity it signed in with; older ones record
+none, and were all made through Google.
+
 Every sign-in also records, on that identity, its email address in one canonical form and what it
 proves (`strong`, `weak` or `none`); nothing uses these yet. The account's name and email follow
 its earliest way of signing in, and a name is never replaced by "Reader" or by an address.
@@ -852,6 +867,43 @@ its earliest way of signing in, and a name is never replaced by "Reader" or by a
 To go back to code from before migration 0047, run `backend/scripts/rollback_0047_identity_addresses.sql`
 as the 0045 script above shows, before the 0046 and 0045 scripts if going back further (newest
 first). Only the recorded addresses' worth is lost; it is recorded again at the next sign-in.
+
+## 4g. Ways to sign in, managed by the reader (ADR 0051)
+
+With the defaults nothing here exists for anyone. An account has "Ways to sign in" (in its account
+sheet, and in the apps) once a way besides Google is open to it, or `AUTO_LINK` applies to it: it
+lists the ways the account signs in with, adds one (a fresh sign-in with it, then a plain
+confirmation), removes one (never the last; its sessions end), shows where the account is signed
+in, and signs out everywhere. Each change is shown on every device until the reader says they
+have seen it.
+
+**Trying a new way on the live service with your own account first.** Enable its connection at the
+provider, then in `deploy/app.env`:
+
+```
+SIGN_IN_PREVIEW_OWNERS=<your account id>
+SIGN_IN_PREVIEW_METHODS=apple
+```
+
+and restart the web. Your account id is `user.id` in `/api/auth/session` when you are signed in.
+Then add Apple from Ways to sign in. Everyone else still has Google only: an Apple sign-in that is
+not already yours is refused ("method closed"). Remove both settings to end the preview; ways you
+added stay.
+
+**Connecting new ways automatically.** `AUTO_LINK` (`off`, `preview`, `on`) and
+`AUTO_LINK_EXISTING` (`ask`, `on`, `off`) only decide what the account's setting says and whether
+readers are asked about it; nothing connects anything by address until a later step is built.
+
+**The sign-in role** needs `DELETE` on `external_identities` and `SELECT, INSERT, UPDATE` on
+`identity_notices`; the one-shot migrate service grants them on deploy, and the web refuses to
+start without them.
+
+**Ending one way's sessions for everyone** (for example after closing it): the SQL in 4f.
+
+To go back to code from before migration 0048, run `backend/scripts/rollback_0048_ways_to_sign_in.sql`
+as the 0045 script above shows, before the 0047 script if going back further (newest first). Ways
+already added stay, as ordinary identities; how each joined, the accounts' answers and the notices'
+acknowledgements are lost.
 
 ## 5. Restoring
 

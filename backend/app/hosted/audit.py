@@ -72,6 +72,10 @@ APPROVED_SECURITY_LOG_MESSAGES = frozenset(
         "sign-in return failed: account inactive",
         # ADR 0050: a way of signing in this server does not accept (yet).
         "sign-in return failed: method closed",
+        # ADR 0051: a fresh sign-in or an added way returned to another session or account.
+        "sign-in return failed: session changed",
+        "sign-in return failed: step-up for another account",
+        "sign-in start refused: adding a way to sign in not allowed",
         # The sign-in service could not be reached to start a sign-in (the same table).
         "sign-in start failed: provider unreachable",
         # A refused native sign-in (app/hosted/auth/native.py ``_NATIVE_FAILED``, ADR 0047): the
@@ -84,6 +88,11 @@ APPROVED_SECURITY_LOG_MESSAGES = frozenset(
         "native sign-in refused: create ticket",
         "native sign-in refused: account inactive",
         "native sign-in refused: method closed",
+        # ADR 0051: a way of signing in an app proved that could not be held for confirmation
+        # (app/hosted/auth/identities.py ``_VERIFY_FAILED``): the stage only.
+        "adding a way to sign in refused: attempt",
+        "adding a way to sign in refused: id token",
+        "adding a way to sign in refused: nonce already used",
     }
 )
 

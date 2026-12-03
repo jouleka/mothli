@@ -28,6 +28,12 @@ export type OfflineSession = {
    * asked for now (ADR 0047), or null where the server cannot say. Never saved for opening
    * offline. */
   ai_consent?: unknown;
+  /** Hosted, only for an account with "Ways to sign in" (ADR 0051): the ways open to it, its
+   * notices not yet acknowledged, and its setting for connecting new ways automatically. Never
+   * saved for opening offline. */
+  sign_in_methods?: unknown;
+  notices?: unknown;
+  auto_link?: unknown;
 };
 
 /** Whether the app offers Mothli's chat: always in local mode (no session); in hosted mode

@@ -85,6 +85,15 @@ def auth_dsn(database: str, admin_dsn: str):
                 sql.Identifier(role)
             )
         )
+        # ADR 0051: removing a way of signing in, and the notices of each change.
+        conn.execute(
+            sql.SQL("GRANT DELETE ON external_identities TO {}").format(sql.Identifier(role))
+        )
+        conn.execute(
+            sql.SQL("GRANT SELECT, INSERT, UPDATE ON identity_notices TO {}").format(
+                sql.Identifier(role)
+            )
+        )
         conn.execute(
             sql.SQL("GRANT SELECT, INSERT, DELETE ON oidc_login_attempts TO {}").format(
                 sql.Identifier(role)

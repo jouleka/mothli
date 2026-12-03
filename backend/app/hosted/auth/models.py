@@ -13,6 +13,12 @@ class LoginAttempt:
     code_verifier: str
     nonce: str
     return_to: str
+    # ADR 0051: a plain sign-in, a fresh sign-in (``reauth``) or adding a way of signing in to the
+    # account of ``session_id`` (``add_identity``); the last two asked the provider for
+    # ``max_age=0``, so their token must carry an ``auth_time`` from after ``created_at``.
+    intent: str = "sign_in"
+    session_id: uuid.UUID | None = None
+    created_at: datetime | None = None
 
 
 @dataclass(frozen=True, slots=True)

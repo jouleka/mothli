@@ -50,6 +50,8 @@ from app.hosted.auth.api import (
     SESSION_COOKIE,
     _digest_bearer,
     _now,
+    authenticated_session,
+    method_allowed,
 )
 from app.hosted.auth.addresses import method_open
 from app.hosted.auth.client import PLATFORMS, ClientInfo, parse_client_header
@@ -95,9 +97,9 @@ _QUIET = frozenset({"client", "body"})
 class StartIn(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True)
     platform: Literal["ios", "android"]
-    # "add_identity" (adding a way to sign in from a signed-in app) comes with ADR 0047's identity
-    # step; until then only a plain sign-in can be started.
-    intent: Literal["sign_in"]
+    # "add_identity" (ADR 0051): adding a way to sign in from a signed-in app, with that app's
+    # recent bearer session; the attempt is bound to the session and is always a fresh sign-in.
+    intent: Literal["sign_in", "add_identity"]
     # 0: a step-up (auth-and-api.md 4.4); the app sends max_age=0 to the provider.
     max_age: Literal[0] | None = None
 
@@ -131,6 +133,8 @@ class Attempt:
     iat: int
     exp: int
     max_age: int | None = None
+    # ADR 0051: the session an ``add_identity`` attempt was made for.
+    session_id: uuid.UUID | None = None
 
 
 def _b64url(value: bytes) -> str:
@@ -152,19 +156,25 @@ def _mac(key: bytes, encoded_payload: str) -> str:
 
 
 def sign_attempt(key: bytes, *, nonce: str, platform: str, now: datetime,
-                 max_age: int | None = None) -> str:
+                 max_age: int | None = None, session_id: uuid.UUID | None = None) -> str:
+    """A signed attempt: a sign-in, or (with ``session_id``, ADR 0051) adding a way of signing
+    in to that session's account, which is always a fresh sign-in (``max_age`` 0)."""
     iat = int(now.timestamp())
-    payload = {"v": 1, "nonce": nonce, "platform": platform, "intent": "sign_in",
-               "session_id": None, "max_age": max_age, "iat": iat, "exp": iat + ATTEMPT_SECONDS}
+    intent = "sign_in" if session_id is None else "add_identity"
+    payload = {"v": 1, "nonce": nonce, "platform": platform, "intent": intent,
+               "session_id": None if session_id is None else str(session_id),
+               "max_age": 0 if session_id is not None else max_age,
+               "iat": iat, "exp": iat + ATTEMPT_SECONDS}
     encoded = _b64url(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode("ascii"))
     return f"{encoded}.{_mac(key, encoded)}"
 
 
 def verify_attempt(key: bytes, attempt: str, *, platform: str, now: datetime,
-                   skew_seconds: int) -> Attempt | None:
-    """The attempt's claims if this server signed it, it has not expired, it is a sign-in and it
-    was made for ``platform``; else None. The MAC is compared in constant time before the
-    payload is read."""
+                   skew_seconds: int, intent: str = "sign_in") -> Attempt | None:
+    """The attempt's claims if this server signed it, it has not expired, it is of ``intent``
+    (a sign-in, or adding a way of signing in, which names a session and is fresh) and it was
+    made for ``platform``; else None. The MAC is compared in constant time before the payload
+    is read."""
     if not isinstance(attempt, str) or len(attempt) > _ATTEMPT_MAX or attempt.count(".") != 1:
         return None
     encoded, mac = attempt.split(".")
@@ -185,7 +195,17 @@ def verify_attempt(key: bytes, attempt: str, *, platform: str, now: datetime,
     if payload["max_age"] not in (None, 0) or type(payload["max_age"]) is bool:
         return None
     nonce, iat, exp = payload["nonce"], payload["iat"], payload["exp"]
-    if (payload["v"] != 1 or payload["intent"] != "sign_in" or payload["session_id"] is not None
+    session_id = None
+    if intent == "add_identity":
+        try:
+            session_id = uuid.UUID(payload["session_id"])
+        except (TypeError, ValueError, AttributeError):
+            return None
+        if str(session_id) != payload["session_id"] or payload["max_age"] != 0:
+            return None
+    elif intent != "sign_in" or payload["session_id"] is not None:
+        return None
+    if (payload["v"] != 1 or payload["intent"] != intent
             or payload["platform"] not in PLATFORMS or payload["platform"] != platform
             or not isinstance(nonce, str) or len(nonce) != 43
             or type(iat) is not int or type(exp) is not int
@@ -194,8 +214,8 @@ def verify_attempt(key: bytes, attempt: str, *, platform: str, now: datetime,
     timestamp = now.timestamp()
     if exp <= timestamp or iat > timestamp + skew_seconds:
         return None
-    return Attempt(nonce=nonce, platform=payload["platform"], intent="sign_in", iat=iat, exp=exp,
-                   max_age=payload["max_age"])
+    return Attempt(nonce=nonce, platform=payload["platform"], intent=intent, iat=iat, exp=exp,
+                   max_age=payload["max_age"], session_id=session_id)
 
 
 def _key(request: Request) -> bytes:
@@ -252,6 +272,37 @@ def _provider(subject: str) -> str | None:
     return head if separator and _PROVIDER.fullmatch(head) else None
 
 
+async def _adding_refused(request: Request, platform: str) -> JSONResponse | uuid.UUID:
+    """The bearer session that may start adding a way of signing in (its id), or the refusal:
+    401 without one, ``app_only`` for the browser's cookie, the pending-deletion refusal,
+    ``ways_closed`` where this account has no Ways to sign in, ``reauth_required`` when the
+    session is not recent. The same codes as ``/api/auth/identities``."""
+    from fastapi import HTTPException
+
+    from app.hosted.auth.api import is_recent, pending_deletion_detail
+    from app.hosted.auth.identities import ways_refusal
+
+    try:
+        current = await authenticated_session(request)
+    except HTTPException as exc:
+        return JSONResponse({"detail": exc.detail}, status_code=exc.status_code,
+                            headers=_NO_STORE)
+    if current is None or (current.via == "bearer" and current.principal.client_kind != platform):
+        return JSONResponse({"detail": "Authentication required"}, status_code=401,
+                            headers=_NO_STORE)
+    if current.via != "bearer":
+        return JSONResponse({"detail": {"code": "app_only"}}, status_code=403, headers=_NO_STORE)
+    if current.principal.erase_after is not None:
+        return JSONResponse({"detail": pending_deletion_detail(current.principal.erase_after)},
+                            status_code=403, headers=_NO_STORE)
+    if (closed := ways_refusal(request, current.principal.owner_id)) is not None:
+        return closed
+    if not is_recent(request, current.principal):
+        return JSONResponse({"detail": {"code": "reauth_required"}}, status_code=403,
+                            headers=_NO_STORE)
+    return current.principal.session_id
+
+
 @router.post("/start", openapi_extra=_documented(StartIn))
 async def start(request: Request) -> JSONResponse:
     raw = await _capped_body(request, _START_MAX_BYTES)
@@ -262,9 +313,17 @@ async def start(request: Request) -> JSONResponse:
     except ValidationError:
         return JSONResponse({"detail": "Invalid sign-in request"}, status_code=422,
                             headers=_NO_STORE)
+    session_id = None
+    if body.intent == "add_identity":
+        # ADR 0051: only from the app's own recent bearer session, of the platform named, of an
+        # account that may add a way of signing in; refused as the identity routes refuse.
+        refused = await _adding_refused(request, body.platform)
+        if isinstance(refused, JSONResponse):
+            return refused
+        session_id = refused
     nonce = new_token()
     attempt = sign_attempt(_key(request), nonce=nonce, platform=body.platform, now=_now(request),
-                           max_age=body.max_age)
+                           max_age=body.max_age, session_id=session_id)
     return JSONResponse({"attempt": attempt, "nonce": nonce, "expires_in": ATTEMPT_SECONDS},
                         headers=_NO_STORE)
 
@@ -301,7 +360,7 @@ async def session(request: Request) -> JSONResponse:
     except OIDCError:
         return _failed("token")
     # Before anything is recorded or looked up: a way of signing in this server does not accept.
-    if not method_open(claims.subject, settings.sign_in_method_values()):
+    if not await method_allowed(request, claims):
         return _closed()
     repository = request.app.state.auth_repository
     if not await repository.record_native_nonce(
@@ -395,13 +454,16 @@ async def _issue(request: Request, *, client: ClientInfo, owner_id: uuid.UUID,
         )
     except InactiveUserError:
         return _failed("inactive")
+    # The account's name and address, as /api/auth/session shows them: a returning Apple
+    # reader's token carries no name, and a later way of signing in may carry another address.
+    profile = await request.app.state.auth_repository.account_profile(owner_id=owner_id)
+    display_name, email = profile if profile is not None else (claims.display_name, claims.email)
     return JSONResponse(
         {
             "token": BEARER_PREFIX + token,
             "expires_at": expires_at.isoformat(),
             "idle_ttl_seconds": settings.native_session_idle_ttl_seconds,
-            "user": {"id": str(owner_id), "display_name": claims.display_name,
-                     "email": claims.email},
+            "user": {"id": str(owner_id), "display_name": display_name, "email": email},
         },
         headers=_NO_STORE,
     )

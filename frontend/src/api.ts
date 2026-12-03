@@ -302,6 +302,57 @@ export type AiConsent = {
   /** Who would receive the reader's reading, by name, and what each does. */
   processors: { name: string; role: "writer" | "checker"; does: string }[];
 };
+/** Hosted (ADR 0051): one way of signing in to the reader's account. */
+export type WayOfSigningIn = {
+  id: string;
+  /** The provider part of the identity: "google-oauth2", "apple" or "email". */
+  provider: string;
+  email_hint: string | null;
+  linked_at: string;
+  last_login_at: string | null;
+  linked_via: "created" | "added" | "auto" | "confirmed_code";
+  /** The way this session signed in with. */
+  current: boolean;
+};
+/** Hosted (ADR 0051): a way of signing in this session proved, waiting for the reader's yes. */
+export type PendingWay = {
+  status: "pending";
+  account: { name: string | null; provider: string | null; email_hint: string | null };
+  new_identity: { provider: string; email_hint: string | null };
+  expires_at: string;
+};
+/** Hosted (ADR 0051): where the reader is signed in. No network detail is kept or shown. */
+export type SignedInPlace = {
+  id: string;
+  kind: "web" | "ios" | "android";
+  device_label: "Web" | "iPhone" | "Android";
+  created_at: string;
+  last_seen_at: string;
+  current: boolean;
+};
+/** Hosted (ADR 0051): connecting new ways of signing in automatically. */
+export type AutoLink = {
+  state: "on" | "off" | "unasked";
+  effective: "on" | "off";
+  /** Whether the setting exists for this account at all. */
+  offered: boolean;
+  /** Ask the one-time question now. */
+  ask: boolean;
+  /** Show the one-time notice now. */
+  notice: boolean;
+};
+/** Hosted (ADR 0051): a change to how the account signs in, shown until acknowledged. */
+export type IdentityNotice = {
+  id: string;
+  kind: "identity_added" | "identity_removed" | "signed_out_everywhere";
+  provider: string | null;
+  client_kind: "web" | "ios" | "android" | null;
+  automatic: boolean;
+  at: string;
+};
+/** What a change that needs a fresh sign-in answers when this session's is not. */
+export const REAUTH_REQUIRED = "reauth_required";
+
 /** What every hosted route answers while the reader's account waits to be erased. */
 export const PENDING_DELETION = "account_pending_deletion";
 
@@ -968,6 +1019,47 @@ export const api = {
   /** Hosted: a one-time link to Paddle's customer portal. Never kept. */
   planPortal: () =>
     fetch("/api/billing/portal", { method: "POST", headers: csrfHeaders() }).then((r) => j<{ url: string }>(r)),
+  /** Hosted (ADR 0051): the account's ways of signing in. */
+  waysToSignIn: () =>
+    fetch("/api/auth/identities", { cache: "no-store" }).then((r) => j<WayOfSigningIn[]>(r)),
+  /** Hosted: the way this session proved and the reader is asked to confirm (404 when none). */
+  pendingWay: () =>
+    fetch("/api/auth/identities/pending", { cache: "no-store" }).then((r) => j<PendingWay>(r)),
+  confirmWay: () =>
+    fetch("/api/auth/identities/confirm", { method: "POST", headers: csrfHeaders() })
+      .then((r) => j<{ status: "added"; identity: WayOfSigningIn } | { status: "already_linked" }>(r)),
+  cancelWay: () =>
+    fetch("/api/auth/identities/cancel", { method: "POST", headers: csrfHeaders() }).then((r) => j<void>(r)),
+  /** Ends every session the way signed in, this one too when it did (then signed out). */
+  removeWay: (id: string) =>
+    fetch(`/api/auth/identities/${encodeURIComponent(id)}`, { method: "DELETE", headers: csrfHeaders() })
+      .then((r) => j<{ status: "removed"; this_session_ended: boolean }>(r)),
+  setAutoLink: (state: "on" | "off") =>
+    fetch("/api/auth/identities/auto-link", {
+      method: "PUT",
+      headers: { "content-type": "application/json", ...csrfHeaders() },
+      body: JSON.stringify({ state }),
+    }).then((r) => j<AutoLink>(r)),
+  autoLinkSeen: () =>
+    fetch("/api/auth/identities/auto-link/seen", { method: "POST", headers: csrfHeaders() })
+      .then((r) => j<AutoLink>(r)),
+  signedInPlaces: () =>
+    fetch("/api/auth/sessions", { cache: "no-store" }).then((r) => j<SignedInPlace[]>(r)),
+  endSignedInPlace: (id: string) =>
+    fetch(`/api/auth/sessions/${encodeURIComponent(id)}`, { method: "DELETE", headers: csrfHeaders() })
+      .then((r) => j<void>(r)),
+  /** Every session of the account ends, this one too; the books saved here for offline go. */
+  signOutEverywhere: async () => {
+    try {
+      return await fetch("/api/auth/sessions/revoke-all", { method: "POST", headers: csrfHeaders() })
+        .then((r) => j<{ ended: number }>(r));
+    } finally {
+      await purgeOfflineTenant();
+    }
+  },
+  acknowledgeNotice: (id: string) =>
+    fetch(`/api/auth/notices/${encodeURIComponent(id)}/ack`, { method: "POST", headers: csrfHeaders() })
+      .then((r) => j<void>(r)),
   /** Hosted: the reader's copy of their data, one zip, with the name the server gives it. Open
    * to a reader waiting to be erased too. */
   exportAccount: async (): Promise<{ blob: Blob; name: string }> => {

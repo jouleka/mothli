@@ -46,11 +46,13 @@ from app.hosted.tenant.grants import (  # noqa: E402
 
 # ADR 0020: the sign-in role (app/hosted/auth/repository.py check_runtime_role). ADR 0047
 # (migration 0045): native sign-in's nonces and pending identities. The web process requires those
-# only once native sign-in is configured; ``verify`` below requires them always. Managing
-# identities (removing one, the notices) is granted with the code that does it, not before.
+# only once native sign-in is configured; ``verify`` below requires them always. ADR 0051:
+# removing a way of signing in, and the notices of each change.
 AUTH_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "users": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
-    "external_identities": frozenset({"SELECT", "INSERT", "UPDATE"}),
+    # ADR 0051: removing a way of signing in, and the notices of each change.
+    "external_identities": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
+    "identity_notices": frozenset({"SELECT", "INSERT", "UPDATE"}),
     "sessions": frozenset({"SELECT", "INSERT", "UPDATE"}),
     "oidc_login_attempts": frozenset({"SELECT", "INSERT", "DELETE"}),
     "audit_events": frozenset({"INSERT"}),

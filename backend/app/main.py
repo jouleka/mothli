@@ -26,6 +26,7 @@ from app.config import Settings
 from app.ingest.worker import IngestWorker
 from app.hosted.auth import account as account_api
 from app.hosted.auth import api as auth_api
+from app.hosted.auth import identities as identities_api
 from app.hosted.auth import native as native_auth
 from app.hosted.auth.client import client_header_present, parse_client_header
 from app.hosted.auth.oidc import OIDCClient
@@ -436,6 +437,9 @@ def create_app(
             repository = auth_repository or PostgresAuthRepository(
                 settings.hosted_auth_dsn.get_secret_value(),
                 native_sign_in=settings.native_sign_in(),
+                # ADR 0051: accounts made while AUTO_LINK is on start "on" (the sign-in screen
+                # says so); otherwise "unasked".
+                new_accounts_auto_link="on" if settings.auto_link == "on" else "unasked",
             )
             tenant = tenant_repository or PostgresTenantRepository(
                 settings.hosted_tenant_dsn.get_secret_value()
@@ -601,6 +605,8 @@ def create_app(
         app.include_router(auth_api.router)
         # The native apps (ADR 0047): their sign-in and their launch-time configuration exist
         # only once the native client is configured.
+        # ADR 0051: the reader's ways of signing in, sessions and notices.
+        app.include_router(identities_api.router)
         if settings.native_sign_in():
             app.include_router(native_auth.router)
 

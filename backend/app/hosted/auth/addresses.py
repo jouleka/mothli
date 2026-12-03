@@ -70,6 +70,10 @@ def is_true(value: object) -> bool:
     return value is True or value == "true"
 
 
+# RFC 5322 specials: never part of an address Mothli gives a form to.
+_SPECIALS = frozenset('"()[]\\,;:<>')
+
+
 def normalize_email(address: str | None) -> str | None:
     """The canonical form of an address, or None when it has none.
 
@@ -83,6 +87,10 @@ def normalize_email(address: str | None) -> str | None:
     if not value or len(value) > _MAX_ADDRESS or value.count("@") != 1:
         return None
     if any(ord(ch) < 33 or ord(ch) == 127 or ch.isspace() for ch in value):
+        return None
+    # Quoted local parts, comments and domain literals (``"x"@``, ``x(c)@``, ``x@[127.0.0.1]``)
+    # would each be a second form of one mailbox: such an address has no form at all.
+    if any(ch in _SPECIALS for ch in value):
         return None
     local, domain = value.split("@")
     if not local or not domain or not local.isascii():
@@ -98,6 +106,8 @@ def normalize_email(address: str | None) -> str | None:
             return None
     except UnicodeError:
         return None
+    # The IDNA codec already refuses an empty label (``x..com``, ``.x.com``); kept so that a
+    # change of codec can never let one through.
     if not ascii_domain or ".." in ascii_domain or ascii_domain.startswith("."):
         return None
     return f"{local.lower()}@{ascii_domain}"
