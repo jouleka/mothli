@@ -925,6 +925,56 @@ once this code is serving; its section below says how to deploy it.
 To go back to code from before 0050, run `backend/scripts/rollback_0050_probation.sql`, as the
 0045 script above shows, before the 0049 script if going back further (newest first).
 
+## 4i. Moving a way of signing in between states, and stopping one (ADR 0053)
+
+Each way of signing in (`google`, `apple`, `email`) is in one state, set in `deploy/app.env`; the
+web restarts to take a change, and refuses to start if a way is named in two of the first three:
+
+| To make a way | Put it in | Remove it from |
+|---|---|---|
+| open to everyone | `SIGN_IN_METHODS` | `SIGN_IN_METHODS_EXISTING`, `SIGN_IN_PREVIEW_METHODS` |
+| kept for the readers who use it, nobody new (closing a way readers use) | `SIGN_IN_METHODS_EXISTING` | the other two |
+| for your own account only (preview) | `SIGN_IN_PREVIEW_METHODS`, with your id in `SIGN_IN_PREVIEW_OWNERS` | the other two |
+| closed to everyone, its readers included | none of them | all three |
+| stopped (an emergency) | `SIGN_IN_STOPPED`, wherever else it is | nothing |
+
+Before closing a way to everyone, check whether readers use it; if any do, keep it for them
+instead:
+
+```
+docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
+  "SELECT split_part(subject, '|', 1) AS connection, count(*) FROM external_identities GROUP BY 1"
+```
+
+Without a method, a sign-in now asks the provider for Google, so a way enabled at the provider
+but not open here never shows on the provider's own page.
+
+**Emergency stop** (for example the email provider or the Apple connection compromised):
+
+1. Add the way to `SIGN_IN_STOPPED` and restart the web. Every sign-in, step-up and session
+   through it is refused at once, on the web and in the apps; sessions through readers' other
+   ways go on.
+2. End its sessions, so lifting the stop does not revive sessions someone else may hold (name its
+   connection: `apple`, `email`, or `google-oauth2`):
+
+   ```
+   docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
+     "UPDATE sessions s SET revoked_at = now() FROM external_identities i
+      WHERE s.owner_id = i.owner_id AND s.identity_id = i.id
+        AND split_part(i.subject, '|', 1) = 'apple' AND s.revoked_at IS NULL"
+   ```
+
+   Stopping Google also stops sessions that record no way (from before sessions recorded it,
+   until migration 0051 has run); to end those as well, add
+   `UPDATE sessions SET revoked_at = now() WHERE identity_id IS NULL AND revoked_at IS NULL`.
+3. If ways may have been linked through it (once linking by address exists), follow that step's
+   incident procedure.
+4. Disable the connection at the provider if the compromise is there.
+
+A reader whose only way is stopped is told so, with the contact address, and cannot sign in until
+it is lifted. Keep a stop to hours or days. To lift it, take the way out of `SIGN_IN_STOPPED` and
+restart.
+
 ## 5. Restoring
 
 ### 5.1 Test a backup (once a month, on the live server)
