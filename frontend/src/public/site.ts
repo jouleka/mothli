@@ -12,7 +12,15 @@ import { formatMinor, perMonthOf, savingOf } from "../ui/planFigures";
 
 export type Operator = { legal_name: string; country: string; contact_email: string };
 export type CatalogPlan = { currency: string; monthly: string; yearly: string };
-export type Site = { operator: Operator | null; plan: CatalogPlan | null; writer: string | null };
+/** A way of signing in (ADR 0050), as `/api/auth/login?method=` names it. */
+export type SignInMethod = "google" | "apple" | "email";
+export const SIGN_IN_METHODS: readonly SignInMethod[] = ["google", "apple", "email"];
+export type Site = {
+  operator: Operator | null; plan: CatalogPlan | null; writer: string | null;
+  /** The ways of signing in open here, in the order the screens show them; absent (an older
+   * server, the built pages) means Google alone, as before. */
+  sign_in_methods?: SignInMethod[];
+};
 
 const WHOLE = /^[1-9]\d{0,14}$/;
 const TEXT = (value: unknown): value is string => typeof value === "string" && value.trim() !== "";
@@ -35,10 +43,19 @@ function readPlan(value: unknown): CatalogPlan | null {
 export async function fetchSite(): Promise<Site> {
   const response = await fetch("/api/site", { credentials: "same-origin", headers: { Accept: "application/json" } });
   if (!response.ok) throw new Error(`site ${response.status}`);
-  const body = (await response.json()) as { operator?: unknown; plan?: unknown; writer?: unknown };
+  const body = (await response.json()) as { operator?: unknown; plan?: unknown; writer?: unknown; sign_in_methods?: unknown };
   const named = body?.writer;
   const writer = TEXT(named) && named.length <= 100 ? named : null;
-  return { operator: readOperator(body?.operator), plan: readPlan(body?.plan), writer };
+  const methods = readMethods(body?.sign_in_methods);
+  return { operator: readOperator(body?.operator), plan: readPlan(body?.plan), writer, ...(methods ? { sign_in_methods: methods } : {}) };
+}
+
+/** The open methods the server names, known ones only and in the screens' order; none known is
+ * nothing told. */
+function readMethods(value: unknown): SignInMethod[] | null {
+  if (!Array.isArray(value)) return null;
+  const named = SIGN_IN_METHODS.filter((method) => value.includes(method));
+  return named.length > 0 ? named : null;
 }
 
 /** The figures the front page shows, worked out from the two catalog prices alone, the same way

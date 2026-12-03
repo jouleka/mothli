@@ -15,8 +15,11 @@ vi.mock("../api", async (importOriginal) => ({
 import { ApiError } from "../api";
 import { noCounter } from "./plan-fakes";
 import {
-  SIGN_IN_AGAIN_LINE, SignIn, SignInGate, erasureDay, keptWithoutPlan, noteAccountDeleted, signInHref, takeKeptWithoutPlan,
+  SIGN_IN_AGAIN_LINE, SIGN_IN_LABELS, SignIn, SignInGate, erasureDay, keptWithoutPlan, noteAccountDeleted, ownDoors,
+  signInHref, takeKeptWithoutPlan,
 } from "./SignIn";
+import { forgetSite, knowSite } from "../public/PublicPage";
+import type { Site } from "../public/site";
 import { planDay } from "./YourPlan";
 
 const signedIn: OfflineSession = {
@@ -405,5 +408,53 @@ describe("SignIn", () => {
     expect(signInHref("//elsewhere.example/")).toBe("/api/auth/login?return_to=%2F");
     expect(signInHref("https://elsewhere.example/")).toBe("/api/auth/login?return_to=%2F");
     expect(signInHref("/\\elsewhere.example")).toBe("/api/auth/login?return_to=%2F");
+  });
+});
+
+// ADR 0050: Mothli's own buttons, one per way of signing in the server has opened. While Google
+// alone is open (today's setting) or the server says nothing, the welcome is exactly as it was.
+describe("Mothli's own sign-in buttons", () => {
+  const site = (methods?: Site["sign_in_methods"]): Site => ({
+    operator: null, plan: null, writer: null, ...(methods ? { sign_in_methods: methods } : {}),
+  });
+  afterEach(() => forgetSite());
+
+  test.each([[undefined], [["google"] as Site["sign_in_methods"]]])(
+    "Google alone open (%j): today's one door, with no method in its address", async (methods) => {
+      knowSite(site(methods));
+      expect(ownDoors(site(methods))).toBeNull();
+      history.replaceState(null, "", "/?book=b1");
+      render(<SignInGate session={null}>{theApp()}</SignInGate>);
+      const doors = screen.getAllByRole("link", { name: "Sign in to start reading" });
+      expect(doors).toHaveLength(2);
+      expect(doors[0].getAttribute("href")).toBe("/api/auth/login?return_to=%2F%3Fbook%3Db1");
+      for (const label of Object.values(SIGN_IN_LABELS)) expect(screen.queryByRole("link", { name: label })).toBeNull();
+    });
+
+  test("more ways open: a button for each, in the screens' order, each straight to its way", async () => {
+    knowSite(site(["google", "apple", "email"]));
+    history.replaceState(null, "", "/?book=b1");
+    const { container } = render(<SignInGate session={null}>{theApp()}</SignInGate>);
+    const first = container.querySelector(".ml-welcome-doors")!;
+    expect([...first.querySelectorAll("a")].map((link) => [link.textContent, link.getAttribute("href")])).toEqual([
+      ["Continue with Google", "/api/auth/login?return_to=%2F%3Fbook%3Db1&method=google"],
+      ["Sign in with Apple", "/api/auth/login?return_to=%2F%3Fbook%3Db1&method=apple"],
+      ["Continue with email", "/api/auth/login?return_to=%2F%3Fbook%3Db1&method=email"],
+    ]);
+    expect(screen.queryByRole("link", { name: "Sign in to start reading" })).toBeNull();
+    expect(await axeAA(container)).toHaveNoViolations();
+  });
+
+  test("a payment link's welcome sends each way back to the checkout", () => {
+    knowSite(site(["google", "apple"]));
+    render(<SignIn paymentLink="txn_01made_up" />);
+    expect(screen.getAllByRole("link", { name: "Sign in with Apple" })[0].getAttribute("href"))
+      .toBe("/api/auth/login?return_to=%2F%3F_ptxn%3Dtxn_01made_up&method=apple");
+  });
+
+  test("only the ways the server names, known ones, in the screens' order", () => {
+    expect(ownDoors(site(["email", "google"]))).toEqual(["email", "google"]);
+    expect(signInHref("/", "email")).toBe("/api/auth/login?return_to=%2F&method=email");
+    expect(signInHref("/")).toBe("/api/auth/login?return_to=%2F");
   });
 });
