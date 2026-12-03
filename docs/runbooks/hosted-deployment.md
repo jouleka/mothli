@@ -821,6 +821,38 @@ To go back to code from before 0046, run `backend/scripts/rollback_0046_ai_conse
 way as the 0045 script above, before it if going back further (newest first). Every reader's
 answers are lost with it; the apps ask again once the newer code is back.
 
+## 4f. Ways of signing in (ADR 0050)
+
+`SIGN_IN_METHODS` in `deploy/app.env` names the ways of signing in Mothli accepts: `google`,
+`apple` and `email` (an emailed one-time code). The default is `google`, which is what Mothli has
+always offered. A valid sign-in through any other way is refused, on the web ("sign in again") and
+in the apps (`method_closed`), before any account is looked up or made; so is the provider's own
+username-and-password database (`auth0|`), whatever this setting says.
+
+**Before deploying this for the first time**, check that every existing way in is a Google one,
+since anything else would be refused from then on:
+
+```
+docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
+  "SELECT split_part(subject, '|', 1) AS connection, count(*) FROM external_identities GROUP BY 1"
+```
+
+Only `google-oauth2` is expected. If another appears, stop and decide before deploying.
+
+With Google alone open, the web's welcome is unchanged: one button, which goes to the sign-in
+service's own page. Once another way is open, the welcome shows Mothli's own button for each
+("Continue with Google", "Sign in with Apple", "Continue with email"), each going straight to its
+way (`/api/auth/login?method=…`), and the apps show the same list (`/api/client/config`). Open a way
+only after it exists and is enabled at the provider; restart the web after changing the setting.
+
+Every sign-in also records, on that identity, its email address in one canonical form and what it
+proves (`strong`, `weak` or `none`); nothing uses these yet. The account's name and email follow
+its earliest way of signing in, and a name is never replaced by "Reader" or by an address.
+
+To go back to code from before migration 0047, run `backend/scripts/rollback_0047_identity_addresses.sql`
+as the 0045 script above shows, before the 0046 and 0045 scripts if going back further (newest
+first). Only the recorded addresses' worth is lost; it is recorded again at the next sign-in.
+
 ## 5. Restoring
 
 ### 5.1 Test a backup (once a month, on the live server)
