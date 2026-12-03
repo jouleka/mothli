@@ -43,6 +43,7 @@ from app.hosted.auth.api import (
     AuthenticatedSession,
     _clear_cookie,
     _now,
+    is_recent,
 )
 from app.hosted.auth.oidc import OIDCError
 from app.hosted.auth.tokens import digest_token, new_token
@@ -53,6 +54,7 @@ from app.hosted.auth.ways import (
     auto_link_view,
 )
 from app.hosted.tenant.api import (
+    REAUTH_REQUIRED,
     _owner,
     _recent_bearer_owner,
     _recent_writer_owner,
@@ -137,10 +139,12 @@ def notice_view(notice: dict) -> dict:
     }
 
 
-async def session_extras(request: Request, owner_id: uuid.UUID) -> dict:
+async def session_extras(request: Request, principal) -> dict:
     """What ``/api/auth/session`` adds for an account with Ways to sign in (ADR 0051), and
-    nothing for any other: the ways of signing in open to it, its unacknowledged notices, and
-    its setting for connecting new ways automatically."""
+    nothing for any other: the ways of signing in open to it, its unacknowledged notices (not
+    those this session made, nor those about the way it signed in with: they are for the
+    reader's other devices), and its setting for connecting new ways automatically."""
+    owner_id = principal.owner_id
     settings = request.app.state.settings
     if not settings.ways_open_for(owner_id):
         return {}
@@ -148,8 +152,9 @@ async def session_extras(request: Request, owner_id: uuid.UUID) -> dict:
     state, answered_at = await repository.auto_link(owner_id=owner_id)
     return {
         "sign_in_methods": list(settings.sign_in_methods_for(owner_id)),
-        "notices": [notice_view(notice)
-                    for notice in await repository.notices(owner_id=owner_id)],
+        "notices": [notice_view(notice) for notice in await repository.notices(
+            owner_id=owner_id, session_id=principal.session_id,
+            identity_id=principal.identity_id)],
         "auto_link": auto_link_view(settings, owner_id, state, answered_at),
     }
 
@@ -248,7 +253,7 @@ async def list_identities(request: Request, account: OwnerId = Depends(_owner),
     owner = account.value
     if (closed := ways_refusal(request, owner)) is not None:
         return closed
-    identities = await _repository(request).list_identities(owner_id=owner)
+    identities = await _repository(request).list_identities(owner_id=owner, now=_now(request))
     return _json([_identity_view(identity, session.principal.identity_id)
                   for identity in identities])
 
@@ -356,11 +361,16 @@ async def cancel_identity(request: Request, account: OwnerId = Depends(_writer_o
 
 @router.put("/identities/auto-link", response_model=AutoLinkOut)
 async def set_auto_link(body: AutoLinkIn, request: Request,
-                        account: OwnerId = Depends(_writer_owner)):
+                        account: OwnerId = Depends(_writer_owner),
+                        session: AuthenticatedSession = Depends(_session)):
     """The reader's answer to "Connect new ways to sign in automatically?": "Turn on" is
     ``on``, "Not now" is ``off``; the same setting in Ways to sign in. ``404
-    auto_link_closed`` where connecting automatically does not apply to this account."""
+    auto_link_closed`` where connecting automatically does not apply to this account. Turning
+    it on widens who may later reach the account, so it needs a recent sign-in
+    (``reauth_required``); turning it off is an ordinary write."""
     owner = account.value
+    if body.state == "on" and not is_recent(request, session.principal):
+        return _code(403, REAUTH_REQUIRED)
     if (closed := ways_refusal(request, owner)) is not None:
         return closed
     settings = request.app.state.settings
@@ -396,8 +406,8 @@ async def remove_identity(identity_id: uuid.UUID, request: Request,
     if (closed := ways_refusal(request, owner)) is not None:
         return closed
     outcome = await _repository(request).remove_identity(
-        owner_id=owner, identity_id=identity_id, client_kind=session.principal.client_kind,
-        now=_now(request))
+        owner_id=owner, identity_id=identity_id, session_id=session.principal.session_id,
+        client_kind=session.principal.client_kind, now=_now(request))
     if outcome == "last_identity":
         return _code(409, "last_identity")
     if outcome != "removed":
@@ -462,7 +472,8 @@ async def sign_out_everywhere(request: Request, account: OwnerId = Depends(_writ
     if (closed := ways_refusal(request, owner)) is not None:
         return closed
     ended = await _repository(request).sign_out_everywhere(
-        owner_id=owner, client_kind=session.principal.client_kind, now=_now(request))
+        owner_id=owner, client_kind=session.principal.client_kind, now=_now(request),
+        session_id=session.principal.session_id)
     response = _json({"ended": ended})
     _signed_out(response, session)
     return response
@@ -473,12 +484,20 @@ async def sign_out_everywhere(request: Request, account: OwnerId = Depends(_writ
 
 @router.post("/notices/{notice_id}/ack", status_code=204)
 async def acknowledge_notice(notice_id: uuid.UUID, request: Request,
-                             account: OwnerId = Depends(_writer_owner)):
-    """The reader has seen a notice: it is no longer shown on any device."""
+                             account: OwnerId = Depends(_writer_owner),
+                             session: AuthenticatedSession = Depends(_session)):
+    """The reader has seen a notice: it is no longer shown on any device. Never from the
+    session that made the change, nor from one made through the way it is about (``409
+    own_change``): whoever made a change may not be the owner, and the owner's other devices
+    must still see it."""
     owner = account.value
     if (closed := ways_refusal(request, owner)) is not None:
         return closed
-    if not await _repository(request).acknowledge_notice(owner_id=owner, notice_id=notice_id,
-                                                         now=_now(request)):
+    outcome = await _repository(request).acknowledge_notice(
+        owner_id=owner, notice_id=notice_id, session_id=session.principal.session_id,
+        identity_id=session.principal.identity_id, now=_now(request))
+    if outcome == "own_change":
+        return _code(409, "own_change")
+    if outcome != "acknowledged":
         return _code(404, "unknown_notice")
     return Response(status_code=204, headers=_NO_STORE)

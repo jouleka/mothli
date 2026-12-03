@@ -146,6 +146,7 @@ describe("the sheet", () => {
     mocks.removeWay.mockRejectedValue(new ApiError("reauth", 403, "reauth_required"));
     render(<WaysToSignIn methods={["google", "apple"]} autoLink={AUTO_OFF} onClose={() => {}} />);
     fireEvent.click(await screen.findByRole("button", { name: `Remove Apple (x${B}@privaterelay.appleid.com)` }));
+    fireEvent.click(within(screen.getByRole("group", { name: /^Remove Apple/ })).getByRole("button", { name: "Remove" }));
     const again = await screen.findByRole("link", { name: "Sign in again" });
     expect(again.getAttribute("href")).toBe(stepUpHref("google"));
     expect(mocks.removeWay).toHaveBeenCalledWith(apple.id);
@@ -156,6 +157,11 @@ describe("the sheet", () => {
     mocks.removeWay.mockResolvedValue({ status: "removed", this_session_ended: true });
     render(<WaysToSignIn methods={["google"]} autoLink={AUTO_OFF} onClose={() => {}} />);
     fireEvent.click(await screen.findByRole("button", { name: `Remove Google (w${B}@gmail.com)` }));
+    // A second step names the way and says this device will be signed out; nothing before it.
+    const step = screen.getByRole("group", { name: /^Remove Google/ });
+    expect(step.textContent).toContain("you’ll be signed out here");
+    expect(mocks.removeWay).not.toHaveBeenCalled();
+    fireEvent.click(within(step).getByRole("button", { name: "Remove" }));
     await waitFor(() => expect(assign).toHaveBeenCalledWith("/"));
   });
 
@@ -222,9 +228,11 @@ describe("adding a way, after the server's return", () => {
     expect(mocks.confirmWay).not.toHaveBeenCalled();
   });
 
+  // Catches: a marker anyone can link to telling the reader to do something that matters
+  // (delete an account, remove a way): why a way was not added is said neutrally.
   test.each([
-    ["in-use", "That one already signs in to another Mothli account."],
-    ["limit", "This account has five ways to sign in, the most it can have. Remove one first."],
+    ["in-use", "That way of signing in couldn’t be added here."],
+    ["limit", "That way of signing in couldn’t be added here."],
     ["closed", "This way of signing in isn’t available yet."],
     ["already", "That way of signing in is already one of yours here."],
     ["failed", "I couldn’t add that just now. Try again in a moment."],

@@ -215,12 +215,26 @@ def test_the_web_adds_apple_after_a_fresh_sign_in_and_the_readers_confirmation(
     listed = web.get("/api/auth/identities").json()
     assert [(item["provider"], item["linked_via"], item["current"]) for item in listed] == [
         ("google-oauth2", "created", True), ("apple", "added", False)]
-    # The session tells every device until the reader acknowledges it.
-    notices = web.get("/api/auth/session").json()["notices"]
+    # Every other device is told until the reader acknowledges it there; the session that made
+    # the change, and any session of the way it added, can neither see nor clear it (S1).
+    assert web.get("/api/auth/session").json()["notices"] == []
+    other = _reader(ways, "google-oauth2|made-up-a", client=ways.client())
+    notices = other.get("/api/auth/session").json()["notices"]
     assert [(n["kind"], n["provider"], n["client_kind"]) for n in notices] == [
         ("identity_added", "apple", "web")]
-    # And Apple now signs in to this account.
-    assert _owner(_reader(ways, "apple|001.made-up-a")) == owner
+    own = web.post(f"/api/auth/notices/{notices[0]['id']}/ack", headers=_csrf(web))
+    assert (own.status_code, own.json()) == (409, {"detail": {"code": "own_change"}})
+    # And Apple now signs in to this account, and cannot clear the notice about itself either.
+    apple = _reader(ways, "apple|001.made-up-a", client=ways.client())
+    assert _owner(apple) == owner
+    assert apple.get("/api/auth/session").json()["notices"] == []
+    assert apple.post(f"/api/auth/notices/{notices[0]['id']}/ack",
+                      headers=_csrf(apple)).json() == {"detail": {"code": "own_change"}}
+    assert other.post(f"/api/auth/notices/{notices[0]['id']}/ack",
+                      headers=_csrf(other)).status_code == 204
+    # A retry of the confirmation that succeeded says so (not "it has gone").
+    assert web.post("/api/auth/identities/confirm", headers=_csrf(web)).json() == {
+        "status": "already_linked"}
 
 
 def test_the_web_needs_a_recent_session_and_a_step_up_proves_this_accounts_way(
@@ -268,6 +282,31 @@ def test_the_web_needs_a_recent_session_and_a_step_up_proves_this_accounts_way(
     assert web.post("/api/auth/identities/confirm", headers=_csrf(web)).json() == {
         "detail": {"code": "reauth_required"}}
     assert _identities(database, owner) == [("google-oauth2|made-up-b", "created")]
+
+
+def test_the_return_is_refused_when_the_browser_has_another_session_by_then(
+        ways: App, database: str) -> None:
+    """S4: someone who signs in on the same browser during another's "add a way" is never
+    offered that person's identity for their own account."""
+    web = _reader(ways, "google-oauth2|made-up-ret")
+    started = web.get("/api/auth/login", params={"intent": "add_identity", "method": "apple"},
+                      follow_redirects=False)
+    query = ways.provider.observe_authorization_url(started.headers["location"])
+    # Another person signs in on this browser before the provider answers: the browser now
+    # holds their session.
+    other = _reader(ways, "google-oauth2|made-up-ret-other", client=ways.client())
+    ways.provider.nonce, ways.provider.challenge = query["nonce"], query["code_challenge"]
+    web.cookies.set(SESSION_COOKIE, other.cookies.get(SESSION_COOKIE), domain="reader.example",
+                    path="/")
+    ways.provider.subject = "apple|001.ret"
+    ways.provider.claim_overrides = {"auth_time": _now(ways)}
+    try:
+        returned = web.get("/api/auth/callback", params={"state": query["state"], "code": "c"},
+                           follow_redirects=False)
+    finally:
+        ways.provider.claim_overrides = {}
+    assert (returned.status_code, returned.headers["location"]) == (303, "/?ways=failed")
+    assert _rows(database, "SELECT count(*) FROM pending_identities")[0][0] == 0
 
 
 @pytest.mark.parametrize("auth_time", [None, "an hour ago"])
@@ -389,8 +428,11 @@ def test_an_app_adds_apple_with_a_bound_fresh_attempt_and_the_readers_confirmati
         token = ways.id_token(subject="google-oauth2|made-up-i", nonce=adding["nonce"])
         assert phone.post_session(adding, token).json() == {
             "detail": {"code": "sign_in_failed"}}
-        # Another session's attempt, even of the same account.
-        theirs = _start_adding(other).json()
+        # Another session's attempt, even of the same account on the same platform (S4: the
+        # attempt names its session, and only that session may use it).
+        twin = Native(ways)
+        assert twin.sign_in("google-oauth2|made-up-i").status_code == 200
+        theirs = _start_adding(twin).json()
         token = ways.id_token(subject="apple|001.made-up-k", nonce=theirs["nonce"])
         assert phone.request("POST", "/api/auth/identities/verify",
                              json={"attempt": theirs["attempt"], "id_token": token}).json() == {
@@ -522,7 +564,7 @@ def test_signing_out_everywhere_ends_every_session_and_keeps_every_way(
     assert _identities(database, owner) == [("google-oauth2|made-up-r", "created")]
     assert _audit(database, owner, "session.revoke_all") == [{}]
     assert _notices(database, owner) == [("signed_out_everywhere", None, "web", False)]
-    # The next sign-in anywhere shows it, until acknowledged.
+    # The next sign-in anywhere shows it, until acknowledged (by a session that did not do it).
     again = _reader(ways, "google-oauth2|made-up-r", client=ways.client())
     notices = again.get("/api/auth/session").json()["notices"]
     assert [n["kind"] for n in notices] == ["signed_out_everywhere"]
@@ -600,14 +642,19 @@ def test_while_auto_link_is_off_the_setting_does_not_exist(ways: App) -> None:
     assert (refused.status_code, refused.json()) == (404, {"detail": {"code": "auto_link_closed"}})
 
 
+def _preview(database: str, roles, tmp_path, subject: str, **settings):
+    """An account made while nothing is on, then the server with it as a preview account."""
+    first = App(database, roles, tmp_path, sign_in_methods="google")
+    with first.client():
+        owner = _owner(_reader(first, subject))
+    return owner, App(database, roles, tmp_path, sign_in_methods="google", auto_link="preview",
+                      sign_in_preview_owners=str(owner), **settings)
+
+
 def test_ask_asks_once_and_not_now_is_off(database: str, roles, tmp_path) -> None:
-    app = App(database, roles, tmp_path, sign_in_methods="google", auto_link="on")
+    owner, app = _preview(database, roles, tmp_path, "google-oauth2|made-up-t")
     with app.client():
-        web = _reader(app, "google-oauth2|made-up-t")
-        owner = _owner(web)
-        # An existing account: created before AUTO_LINK was on.
-        with psycopg.connect(database) as conn:
-            conn.execute("UPDATE users SET auto_link = 'unasked' WHERE id = %s", (owner,))
+        web = _reader(app, "google-oauth2|made-up-t", client=app.client())
         session = web.get("/api/auth/session").json()
         assert session["sign_in_methods"] == ["google"]
         assert session["auto_link"] == {"state": "unasked", "effective": "off", "offered": True,
@@ -623,22 +670,38 @@ def test_ask_asks_once_and_not_now_is_off(database: str, roles, tmp_path) -> Non
         assert turned_on.json()["effective"] == "on"
         assert _audit(database, owner, "account.auto_link") == [
             {"reason_code": "off"}, {"reason_code": "on"}]
-        # A new account created while AUTO_LINK is on starts on, and is never asked.
-        fresh = _reader(app, "google-oauth2|made-up-t2", client=app.client())
-        assert _auto_link(fresh) == {"state": "on", "effective": "on", "offered": True,
-                                     "ask": False, "notice": False}
+
+
+def test_turning_automatic_linking_on_needs_a_recent_sign_in(database: str, roles,
+                                                              tmp_path) -> None:
+    """It widens who may later reach the account; turning it off only narrows it."""
+    owner, app = _preview(database, roles, tmp_path, "google-oauth2|made-up-t3")
+    with app.client():
+        web = _reader(app, "google-oauth2|made-up-t3", client=app.client(), recent=False)
+        stale = web.put("/api/auth/identities/auto-link", json={"state": "on"},
+                        headers=_csrf(web))
+        assert (stale.status_code, stale.json()) == (403, {"detail": {"code": "reauth_required"}})
+        assert web.put("/api/auth/identities/auto-link", json={"state": "off"},
+                       headers=_csrf(web)).json()["state"] == "off"
+        assert _audit(database, owner, "account.auto_link") == [{"reason_code": "off"}]
+
+
+def test_auto_link_on_is_refused_at_startup_until_linking_exists(tmp_path) -> None:
+    from pydantic import ValidationError
+
+    with pytest.raises(ValidationError, match="AUTO_LINK=on"):
+        native_gate._settings("postgresql://unused.invalid/a", "postgresql://unused.invalid/b",
+                              tmp_path, auto_link="on")
 
 
 @pytest.mark.parametrize(("existing", "effective", "ask", "notice"), [
     ("ask", "off", True, False), ("on", "on", False, True), ("off", "off", False, False)])
 def test_how_an_unasked_account_behaves_follows_auto_link_existing(
         database: str, roles, tmp_path, existing, effective, ask, notice) -> None:
-    app = App(database, roles, tmp_path, sign_in_methods="google", auto_link="on",
-              auto_link_existing=existing)
+    _owner_id, app = _preview(database, roles, tmp_path, "google-oauth2|made-up-u",
+                              auto_link_existing=existing)
     with app.client():
-        web = _reader(app, "google-oauth2|made-up-u")
-        with psycopg.connect(database) as conn:
-            conn.execute("UPDATE users SET auto_link = 'unasked' WHERE id = %s", (_owner(web),))
+        web = _reader(app, "google-oauth2|made-up-u", client=app.client())
         assert _auto_link(web) == {"state": "unasked", "effective": effective, "offered": True,
                                    "ask": ask, "notice": notice}
         seen = web.post("/api/auth/identities/auto-link/seen", headers=_csrf(web))
@@ -794,7 +857,7 @@ def test_two_removals_at_once_never_leave_an_account_without_a_way_in(
                                              " WHERE owner_id = %s", owner)]
     results = asyncio.run(_together(*(
         repository.remove_identity(owner_id=owner, identity_id=identity, client_kind="web",
-                                   now=NOW) for identity in ids)))
+                                   session_id=uuid.uuid4(), now=NOW) for identity in ids)))
     assert sorted(results) == ["last_identity", "removed"]
     assert _rows(database, "SELECT count(*) FROM external_identities WHERE owner_id = %s",
                  owner)[0][0] == 1
@@ -858,7 +921,8 @@ def test_every_change_to_an_account_waits_for_its_row(database: str, roles, oper
                   "apple|001.row")[0][0]
     calls = {
         "remove": lambda: repository.remove_identity(owner_id=owner, identity_id=apple,
-                                                     client_kind="web", now=NOW),
+                                                     client_kind="web", session_id=session,
+                                                     now=NOW),
         "auto_link": lambda: repository.set_auto_link(owner_id=owner, state="on", now=NOW),
         "sign_out_everywhere": lambda: repository.sign_out_everywhere(
             owner_id=owner, client_kind="web", now=NOW),
@@ -928,3 +992,41 @@ def test_signing_out_everywhere_can_end_only_one_connections_sessions(
     assert asyncio.run(repository.sign_out_everywhere(
         owner_id=owner, client_kind="web", now=NOW, connection="google-oauth2")) == 2
     assert live() == []
+
+
+def test_removing_the_google_way_ends_sessions_made_before_sessions_recorded_their_way(
+        ways: App, database: str) -> None:
+    """Web sessions made before sessions recorded their way of signing in were all Google ones."""
+    web = _reader(ways, "google-oauth2|made-up-old")
+    owner = _owner(web)
+    _add_on_web(ways, web, "apple", "apple|001.old")
+    web.post("/api/auth/identities/confirm", headers=_csrf(web))
+    apple_web = _reader(ways, "apple|001.old", client=ways.client())
+    old = _reader(ways, "google-oauth2|made-up-old", client=ways.client())
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE sessions SET identity_id = NULL WHERE owner_id = %s AND id = %s",
+                     (owner, _session_id(conn, old)))
+    google = _rows(database, "SELECT id FROM external_identities WHERE subject = %s",
+                   "google-oauth2|made-up-old")[0][0]
+    assert apple_web.delete(f"/api/auth/identities/{google}",
+                            headers=_csrf(apple_web)).json()["status"] == "removed"
+    assert old.get("/api/auth/session").status_code == 401
+    assert apple_web.get("/api/auth/session").status_code == 200
+
+
+def _session_id(conn, client: TestClient) -> uuid.UUID:
+    from app.hosted.auth.api import SESSION_COOKIE as COOKIE
+    from app.hosted.auth.tokens import digest_token as digest
+
+    return conn.execute("SELECT id FROM sessions WHERE session_digest = %s",
+                        (digest(client.cookies.get(COOKIE)),)).fetchone()[0]
+
+
+def test_an_expired_held_way_is_purged_when_ways_are_next_read(ways: App, database: str) -> None:
+    web = _reader(ways, "google-oauth2|made-up-purge")
+    assert _add_on_web(ways, web, "apple", "apple|001.purge").headers["location"] == \
+        "/?ways=confirm"
+    ways.clock.value += timedelta(minutes=16)
+    other = _reader(ways, "google-oauth2|made-up-purge-other", client=ways.client())
+    assert other.get("/api/auth/identities").status_code == 200
+    assert _rows(database, "SELECT count(*) FROM pending_identities")[0][0] == 0

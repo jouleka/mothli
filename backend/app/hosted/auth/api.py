@@ -548,7 +548,7 @@ async def session(request: Request):
     # to it, its unacknowledged notices and its setting for connecting new ways automatically.
     from app.hosted.auth.identities import session_extras
 
-    payload.update(await session_extras(request, principal.owner_id))
+    payload.update(await session_extras(request, principal))
     return JSONResponse(payload, headers=_NO_STORE)
 
 

@@ -892,7 +892,8 @@ added stay.
 
 **Connecting new ways automatically.** `AUTO_LINK` (`off`, `preview`, `on`) and
 `AUTO_LINK_EXISTING` (`ask`, `on`, `off`) only decide what the account's setting says and whether
-readers are asked about it; nothing connects anything by address until a later step is built.
+readers are asked about it; nothing connects anything by address until a later step is built, and
+until then the web refuses to start with `AUTO_LINK=on`.
 
 **The sign-in role** needs `DELETE` on `external_identities` and `SELECT, INSERT, UPDATE` on
 `identity_notices`; the one-shot migrate service grants them on deploy, and the web refuses to

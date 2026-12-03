@@ -645,6 +645,12 @@ class Settings(BaseSettings):
         except ValueError:
             raise ValueError("SIGN_IN_PREVIEW_OWNERS must be account ids separated by commas") \
                 from None
+        # ADR 0051: nothing links by address in this version, so AUTO_LINK=on would only tell
+        # every reader something untrue (and spend the one notice they need when it is true).
+        # The step that builds linking lifts this; `preview` stays for the preview accounts.
+        if self.auto_link == "on":
+            raise ValueError("AUTO_LINK=on needs linking by address, which this version does "
+                             "not have; use off or preview")
 
     def sign_in_preview_method_values(self) -> tuple[str, ...]:
         return tuple(_items(self.sign_in_preview_methods))

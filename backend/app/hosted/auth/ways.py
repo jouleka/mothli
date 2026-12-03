@@ -26,7 +26,13 @@ from datetime import datetime, timedelta
 import psycopg
 
 from app.hosted.audit import record_event_async
-from app.hosted.auth.addresses import email_strength, is_private, method_of, normalize_email
+from app.hosted.auth.addresses import (
+    connection_of,
+    email_strength,
+    is_private,
+    method_of,
+    normalize_email,
+)
 from app.hosted.auth.models import IdentityClaims
 
 PENDING_LINK_SECONDS = 15 * 60
@@ -113,12 +119,32 @@ def email_hint(email: str | None) -> str | None:
 
 
 async def _notice(conn, *, owner_id: uuid.UUID, kind: str, provider: str | None,
-                  client_kind: str | None, now: datetime) -> None:
+                  client_kind: str | None, now: datetime, made_by_session: uuid.UUID | None,
+                  identity_id: uuid.UUID | None = None) -> None:
+    """A notice for every device: which session made the change, and which way of signing in
+    it is about, if one. Neither that session nor one of that way may clear it."""
     await conn.execute(
-        "INSERT INTO public.identity_notices (owner_id, kind, provider, client_kind, created_at)"
-        " VALUES (%s, %s, %s, %s, %s)",
-        (owner_id, kind, provider, client_kind, now),
+        "INSERT INTO public.identity_notices"
+        " (owner_id, kind, provider, client_kind, created_at, made_by_session, identity_id)"
+        " VALUES (%s, %s, %s, %s, %s, %s, %s)",
+        (owner_id, kind, provider, client_kind, now, made_by_session, identity_id),
     )
+
+
+async def _purge_expired(conn, now: datetime) -> None:
+    """Held ways of signing in past their 15 minutes keep an address and a name: gone."""
+    await conn.execute("DELETE FROM public.pending_identities WHERE expires_at <= %s", (now,))
+
+
+async def _confirmed_before(conn, owner_id: uuid.UUID, session_id: uuid.UUID,
+                            now: datetime) -> str:
+    """A confirmation with nothing held: ``already_linked`` when this session's own confirmation
+    succeeded in the last 15 minutes (a retry), else ``link_expired``."""
+    row = await (await conn.execute(
+        "SELECT 1 FROM public.identity_notices WHERE owner_id = %s AND made_by_session = %s"
+        " AND kind = 'identity_added' AND created_at > %s",
+        (owner_id, session_id, now - timedelta(seconds=PENDING_LINK_SECONDS)))).fetchone()
+    return LINK_ALREADY if row is not None else LINK_EXPIRED
 
 
 async def _identity_count(conn, owner_id: uuid.UUID) -> int:
@@ -155,8 +181,9 @@ class IdentityRepository:
 
     # ---- ways of signing in --------------------------------------------------------------
 
-    async def list_identities(self, *, owner_id: uuid.UUID) -> list[dict]:
+    async def list_identities(self, *, owner_id: uuid.UUID, now: datetime) -> list[dict]:
         async with await self._connect() as conn:
+            await _purge_expired(conn, now)
             rows = await (
                 await conn.execute(
                     f"SELECT {_IDENTITY_COLUMNS} FROM public.external_identities"
@@ -221,6 +248,7 @@ class IdentityRepository:
         account (its name, and the provider and address hint of its earliest way of signing in)
         and the new way (provider and address hint)."""
         async with await self._connect() as conn:
+            await _purge_expired(conn, now)
             row = await (
                 await conn.execute(
                     "SELECT subject, email, expires_at FROM public.pending_identities"
@@ -283,7 +311,7 @@ class IdentityRepository:
                 )
             ).fetchone()
             if pending is None:
-                return LINK_EXPIRED, None
+                return await _confirmed_before(conn, owner_id, session_id, now), None
             normalized = await lock_address(conn, pending[0])
             status = await lock_owner(conn, owner_id)
             spent = await (
@@ -295,7 +323,7 @@ class IdentityRepository:
                 )
             ).fetchone()
             if spent is None:
-                return LINK_EXPIRED, None
+                return await _confirmed_before(conn, owner_id, session_id, now), None
             issuer, subject, email, verified = spent
             if normalize_email(email) != normalized:  # pragma: no cover - replaced meanwhile
                 return LINK_EXPIRED, None
@@ -324,11 +352,18 @@ class IdentityRepository:
                       (owner_id, issuer, subject, email, email_verified, linked_at, linked_via,
                        email_normalized, email_strength, email_checked_at)
                     VALUES (%s, %s, %s, %s, %s, %s, 'added', %s, %s, %s)
+                    ON CONFLICT (issuer, subject) DO NOTHING
                     RETURNING {_IDENTITY_COLUMNS}
                     """,
                     (owner_id, issuer, subject, email, verified, now, normalized, strength, now),
                 )
             ).fetchone()
+            if row is None:
+                # A sign-in created this identity in the same moment (it takes no address lock).
+                found = await (await conn.execute(
+                    "SELECT owner_id FROM public.external_identities"
+                    " WHERE issuer = %s AND subject = %s", (issuer, subject))).fetchone()
+                return (LINK_ALREADY if found and found[0] == owner_id else LINK_IN_USE), None
             method = method_of(subject) or "other"
             await record_event_async(
                 conn,
@@ -341,15 +376,18 @@ class IdentityRepository:
                 reason_code=f"added_{method}_{client_kind}",
             )
             await _notice(conn, owner_id=owner_id, kind="identity_added", provider=method,
-                          client_kind=client_kind, now=now)
+                          client_kind=client_kind, now=now, made_by_session=session_id,
+                          identity_id=row[0])
         return LINK_ADDED, _identity(row)
 
     async def remove_identity(
-        self, *, owner_id: uuid.UUID, identity_id: uuid.UUID, client_kind: str, now: datetime
+        self, *, owner_id: uuid.UUID, identity_id: uuid.UUID, session_id: uuid.UUID,
+        client_kind: str, now: datetime,
     ) -> str:
         """Remove one way of signing in, never the account's last; every session it signed in
-        ends, the caller's included when it is one. ``removed``, ``last_identity`` or
-        ``unknown``."""
+        ends, the caller's included when it is one (and, for the Google way, the sessions made
+        before sessions recorded their way, all of which are Google ones). ``removed``,
+        ``last_identity`` or ``unknown``."""
         async with await self._connect() as conn:
             if await lock_owner(conn, owner_id) is None:
                 return "unknown"
@@ -370,8 +408,9 @@ class IdentityRepository:
             )
             await conn.execute(
                 "UPDATE public.sessions SET revoked_at = %s"
-                " WHERE owner_id = %s AND identity_id = %s AND revoked_at IS NULL",
-                (now, owner_id, identity_id),
+                " WHERE owner_id = %s AND revoked_at IS NULL"
+                " AND (identity_id = %s OR (identity_id IS NULL AND %s))",
+                (now, owner_id, identity_id, connection_of(row[0]) == "google-oauth2"),
             )
             method = method_of(row[0]) or "other"
             await record_event_async(
@@ -385,7 +424,8 @@ class IdentityRepository:
                 reason_code="removed",
             )
             await _notice(conn, owner_id=owner_id, kind="identity_removed", provider=method,
-                          client_kind=client_kind, now=now)
+                          client_kind=client_kind, now=now, made_by_session=session_id,
+                          identity_id=identity_id)
         return "removed"
 
     # ---- sessions ------------------------------------------------------------------------
@@ -433,7 +473,7 @@ class IdentityRepository:
 
     async def sign_out_everywhere(
         self, *, owner_id: uuid.UUID, client_kind: str, now: datetime,
-        connection: str | None = None,
+        session_id: uuid.UUID | None = None, connection: str | None = None,
     ) -> int:
         """End every session of the account, web and apps, the caller's included. Ways of
         signing in, pending additions excepted, stay; a notice says what happened on the next
@@ -479,21 +519,25 @@ class IdentityRepository:
                 result="succeeded",
             )
             await _notice(conn, owner_id=owner_id, kind="signed_out_everywhere", provider=None,
-                          client_kind=client_kind, now=now)
+                          client_kind=client_kind, now=now, made_by_session=session_id)
         return ended
 
     # ---- notices -------------------------------------------------------------------------
 
-    async def notices(self, *, owner_id: uuid.UUID) -> list[dict]:
-        """The account's notices not yet acknowledged, newest first."""
+    async def notices(self, *, owner_id: uuid.UUID, session_id: uuid.UUID | None = None,
+                      identity_id: uuid.UUID | None = None) -> list[dict]:
+        """The account's notices not yet acknowledged, newest first; for a session, not those
+        it made nor those about the way it signed in with (it may not clear them)."""
         async with await self._connect() as conn:
             rows = await (
                 await conn.execute(
                     "SELECT id, kind, provider, client_kind, automatic, created_at"
                     " FROM public.identity_notices"
                     " WHERE owner_id = %s AND acknowledged_at IS NULL"
+                    " AND made_by_session IS DISTINCT FROM %s::uuid"
+                    " AND (identity_id IS NULL OR identity_id IS DISTINCT FROM %s::uuid)"
                     " ORDER BY created_at DESC, id LIMIT %s",
-                    (owner_id, MAX_NOTICES),
+                    (owner_id, session_id, identity_id, MAX_NOTICES),
                 )
             ).fetchall()
         return [
@@ -503,17 +547,28 @@ class IdentityRepository:
         ]
 
     async def acknowledge_notice(
-        self, *, owner_id: uuid.UUID, notice_id: uuid.UUID, now: datetime
-    ) -> bool:
+        self, *, owner_id: uuid.UUID, notice_id: uuid.UUID, session_id: uuid.UUID,
+        identity_id: uuid.UUID | None, now: datetime,
+    ) -> str:
+        """``acknowledged``, ``unknown``, or ``own_change``: the session that made the change,
+        or one made through the way of signing in it is about, never clears it from every device
+        (whoever made a change may not be the owner)."""
         async with await self._connect() as conn:
             row = await (
                 await conn.execute(
-                    "UPDATE public.identity_notices SET acknowledged_at = %s"
-                    " WHERE owner_id = %s AND id = %s AND acknowledged_at IS NULL RETURNING id",
-                    (now, owner_id, notice_id),
+                    "SELECT made_by_session, identity_id FROM public.identity_notices"
+                    " WHERE owner_id = %s AND id = %s AND acknowledged_at IS NULL",
+                    (owner_id, notice_id),
                 )
             ).fetchone()
-        return row is not None
+            if row is None:
+                return "unknown"
+            if row[0] == session_id or (row[1] is not None and row[1] == identity_id):
+                return "own_change"
+            await conn.execute(
+                "UPDATE public.identity_notices SET acknowledged_at = %s"
+                " WHERE owner_id = %s AND id = %s", (now, owner_id, notice_id))
+        return "acknowledged"
 
     # ---- connecting new ways automatically -------------------------------------------------
 

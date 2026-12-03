@@ -45,6 +45,8 @@ export function WaysToSignIn({ methods, autoLink: initialAutoLink, marker = null
   const [busy, setBusy] = useState(false);
   const [autoLink, setAutoLink] = useState<AutoLink | null>(initialAutoLink);
   const [everywhere, setEverywhere] = useState(false);
+  // "Remove": a second step that names the way and says who is signed out.
+  const [removing, setRemoving] = useState<WayOfSigningIn | null>(null);
   const rootRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -133,6 +135,7 @@ export function WaysToSignIn({ methods, autoLink: initialAutoLink, marker = null
     headingRef.current?.focus();
   });
   const remove = (way: WayOfSigningIn) => run(async () => {
+    setRemoving(null);
     const { this_session_ended } = await api.removeWay(way.id);
     // The way this session signed in with is gone, and this session with it.
     if (this_session_ended) window.location.assign("/");
@@ -196,7 +199,7 @@ export function WaysToSignIn({ methods, autoLink: initialAutoLink, marker = null
                       className="ml-hc-link"
                       disabled={busy}
                       aria-label={`Remove ${providerName(way.provider)}${way.email_hint ? ` (${way.email_hint})` : ""}`}
-                      onClick={() => void remove(way)}
+                      onClick={() => setRemoving(way)}
                     >
                       Remove
                     </button>
@@ -204,6 +207,22 @@ export function WaysToSignIn({ methods, autoLink: initialAutoLink, marker = null
                 </li>
               ))}
             </ul>
+          )}
+
+          {removing && (
+            <div className="ml-hc-confirm" role="group" aria-labelledby={`${titleId}-remove`}>
+              <span id={`${titleId}-remove`}>
+                Remove {providerName(removing.provider)}
+                {removing.email_hint ? ` (${removing.email_hint})` : ""}? You won’t be able to sign in with it any
+                more{removing.current
+                  ? ", and you’ll be signed out here and wherever else you used it."
+                  : ", and anywhere signed in with it will be signed out."}
+              </span>
+              <div className="ml-pending-actions">
+                <Button variant="secondary" disabled={busy} onClick={() => setRemoving(null)}>Cancel</Button>
+                <Button variant="danger" disabled={busy} onClick={() => void remove(removing)}>Remove</Button>
+              </div>
+            </div>
           )}
 
           {methods.length > 0 && (

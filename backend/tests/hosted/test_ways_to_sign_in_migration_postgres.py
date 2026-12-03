@@ -110,3 +110,29 @@ def test_the_rollback_script_restores_the_schema_before_0048(database: str, monk
     with psycopg.connect(database) as conn:
         assert conn.execute("SELECT max(version) FROM app_schema_migrations").fetchone()[0] == \
             discover_migrations()[-1].version
+
+
+NOTICE_SOURCES = 49
+
+
+def test_0049_records_where_notices_come_from_and_rolls_back(database: str, monkeypatch) -> None:
+    """Which session made a change and which way it is about: nullable, so every notice written
+    before stays as it was (and may be acknowledged by any session, as before)."""
+    _apply_before(database, NOTICE_SOURCES, monkeypatch)
+    with psycopg.connect(database) as conn:
+        owner = _seed_reader(conn)
+        before = _shape(conn)
+        file = conn.execute("SELECT relfilenode FROM pg_class"
+                            " WHERE relname = 'identity_notices'").fetchone()
+    assert discover_migrations()[NOTICE_SOURCES - 1].name == "notice_sources"
+    _apply_before(database, NOTICE_SOURCES + 1, monkeypatch)
+    with psycopg.connect(database) as conn:
+        assert conn.execute("SELECT relfilenode FROM pg_class"
+                            " WHERE relname = 'identity_notices'").fetchone() == file
+        assert conn.execute("SELECT made_by_session, identity_id FROM identity_notices"
+                            " WHERE owner_id = %s", (owner,)).fetchall() == [(None, None)]
+    rollback = Path(__file__).parents[2] / "scripts" / "rollback_0049_notice_sources.sql"
+    with psycopg.connect(database) as conn:
+        conn.execute(rollback.read_text(encoding="utf-8"))
+    with psycopg.connect(database) as conn:
+        assert _shape(conn) == before
