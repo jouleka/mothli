@@ -72,7 +72,7 @@ an account.
 - `GET /api/client/config` and `GET /api/site` gain `sign_in_methods_existing` (the ways closed to
   new readers, less stopped ones); `sign_in_methods` already leaves stopped ones out.
 - `/api/auth/session` gains `methods`: the methods of the account's own ways a step-up may use
-  (never a stopped way, nor a way linked automatically and unconfirmed). Deleting the account
+  (never a stopped way, nor an unconfirmed way). Deleting the account
   offers a step-up only through these. For a preview account only, it also gains
   `preview_methods`: the preview ways not open to everyone, less stopped ones.
 - The web shows Mothli's buttons for the open ways as before, and a quiet "More ways to sign in"

@@ -272,8 +272,8 @@ def test_only_a_preview_account_is_told_its_preview_methods(database, roles, tmp
 
 
 def test_the_session_names_the_accounts_own_ways_for_a_step_up(database, roles, tmp_path) -> None:
-    """Deleting offers a step-up only through these: never a stopped way, never a way linked
-    automatically and unconfirmed."""
+    """Deleting offers a step-up only through these: never a stopped way, never an unconfirmed
+    one."""
     app = _app(database, roles, tmp_path, sign_in_methods="google,apple,email",
                sign_in_stopped="email")
     with app.client():
@@ -283,7 +283,8 @@ def test_the_session_names_the_accounts_own_ways_for_a_step_up(database, roles, 
         with psycopg.connect(database) as conn:
             for subject, via, confirmed in (("apple|001.own", "added", True),
                                             ("email|own", "added", True),
-                                            ("apple|002.own", "auto", False)):
+                                            ("apple|002.own", "auto", False),
+                                            ("email|own-new", "added", False)):
                 conn.execute(
                     "INSERT INTO external_identities (owner_id, issuer, subject, linked_via,"
                     " confirmed_at, accepted_at) VALUES (%s, %s, %s, %s, %s, now())",

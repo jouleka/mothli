@@ -197,16 +197,14 @@ class IdentityRepository:
     async def account_methods(self, *, owner_id: uuid.UUID,
                               stopped: frozenset[str] = frozenset()) -> list[str]:
         """ADR 0053: the methods of the account's own ways of signing in that a step-up may use
-        (deleting the account offers only these): not a stopped one, nor a way linked
-        automatically and still unconfirmed (its sessions may be on probation). In the screens'
-        order, each once."""
+        (deleting the account offers only these): not a stopped one, nor an unconfirmed one
+        (its sessions are on probation, ADR 0052). In the screens' order, each once."""
         from app.hosted.auth.addresses import METHOD_CONNECTIONS
-        from app.hosted.auth.probation import automatic
 
         async with await self._connect() as conn:
             rows = await (await conn.execute(
                 f"SELECT e.subject FROM public.external_identities AS e WHERE e.owner_id = %s"
-                f" AND NOT ({automatic('e')})", (owner_id,))).fetchall()
+                f" AND NOT ({unconfirmed('e')})", (owner_id,))).fetchall()
         named = {method_of(row[0]) for row in rows if connection_of(row[0]) not in stopped}
         return [method for method in METHOD_CONNECTIONS if method in named]
 
