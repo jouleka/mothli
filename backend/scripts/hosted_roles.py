@@ -66,6 +66,8 @@ AUTH_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "address_link_events": frozenset({"SELECT", "INSERT", "DELETE"}),
     # ADR 0055: the operator's emailed challenge before deleting or restoring an account.
     "account_challenges": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
+    # ADR 0056: whether the hourly sweep has run, checked at startup for AUTO_LINK=on.
+    "identity_sweep": frozenset({"SELECT"}),
 }
 
 # ADR 0029: reads and expires the audit log (python -m app.hosted.audit). Never in web or worker.

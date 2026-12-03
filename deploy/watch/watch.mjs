@@ -52,6 +52,15 @@ export const JOBS = {
     look: "cd ~/mothli && tail -n 5 deploy/backups/sweep-pending.log",
     read: 'step 4l, "The hourly sweep"',
   },
+  // ADR 0056: the courtesy email of a new way of signing in, every ten minutes. Without the
+  // notices mail account it reports ok and sends nothing.
+  "notice-mail": {
+    silentAfter: 1 * HOUR,
+    what: "the notice email of new ways of signing in",
+    itself: "the notice email of new ways of signing in",
+    look: "cd ~/mothli && tail -n 5 deploy/backups/notice-mail.log",
+    read: 'step 4l, "The notice email"',
+  },
 };
 
 // ---- Plain words for times -----------------------------------------------------------------------

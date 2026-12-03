@@ -7,7 +7,7 @@ import type { ReactNode } from "react";
 import { PAGE_PATHS } from "./pages";
 import type { Operator } from "./site";
 
-export const UPDATED = "27 November 2026";
+export const UPDATED = "3 December 2026";
 
 export const PADDLE_LINKS = {
   buyerTerms: "https://www.paddle.com/legal/checkout-buyer-terms",
@@ -203,9 +203,13 @@ export function Privacy({ operator, writer = null }: PageProps) {
       <Section title="What we keep, and why">
         <ul>
           <li>
-            <strong>Your account.</strong> From the sign-in service: your name, your email address,
-            whether the service has checked that address, and the id it gives you. We use them to
-            sign you in and to know which account is yours.
+            <strong>Your account.</strong> From the sign-in service, for each way you sign in (with
+            Google, with Apple, or with a code sent to your email, where this server offers them):
+            your name, your email address, whether that address was checked, and the id it gives
+            you. We use them to sign you in and to know which account is yours. We also use your
+            email address to connect a new way of signing in to your account when it proves the
+            same address, and to email you a notice when a way of signing in is added to your
+            account.
           </li>
           <li>
             <strong>Keeping your sign-in safe.</strong> When you signed in, and a scrambled
@@ -252,6 +256,17 @@ export function Privacy({ operator, writer = null }: PageProps) {
           <li>
             <strong>The sign-in service</strong> signs you in, and tells us your name and email
             address.
+          </li>
+          <li>
+            <strong>Apple</strong>, if you sign in with Apple. Apple tells the sign-in service your
+            name and your email address, or an address of Apple’s that forwards to yours if you
+            choose to hide it.
+          </li>
+          <li>
+            <strong>Resend</strong>, our email provider. If you sign in with a code sent to your
+            email, it sends you the code; if a way of signing in is added to your account, it
+            sends you our notice. It handles your email address to do so, and keeps the messages
+            it sends for 30 days.
           </li>
           {writer ? (
             <li>
@@ -340,9 +355,10 @@ export function Privacy({ operator, writer = null }: PageProps) {
       </Section>
       <Section title="Cookies, and what stays on your device">
         <p>
-          Mothli sets three cookies, all needed for signing in: one keeps you signed in, one
-          protects your requests from other websites, and one is used only while you sign in. There
-          are no advertising, analytics or tracking cookies, and no tracking scripts.
+          Mothli sets only cookies needed for signing in: one keeps you signed in, one protects your
+          requests from other websites, and the others are used only while you sign in, for at most
+          15 minutes. There are no advertising, analytics or tracking cookies, and no tracking
+          scripts.
         </p>
         <p>
           Your browser also keeps a few things on your device for Mothli, such as light or dark,

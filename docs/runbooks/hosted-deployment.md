@@ -129,14 +129,15 @@ at any time: it never changes a value that is already there.
    The first build takes several minutes. `--wait` returns when everything is healthy. This
    starts only Mothli's own containers (the project is called `mothli`); nothing else on the
    server is touched.
-7. Put Mothli's four scheduled jobs in the server's crontab: the nightly backup at 03:00 (step
+7. Put Mothli's five scheduled jobs in the server's crontab: the nightly backup at 03:00 (step
    4), the daily erasing of deleted accounts at 04:00 (step 4a), the hourly check of plans with
-   Paddle at :30 (step 4c) and the hourly sweep of unaccepted links at :15 (step 4l):
+   Paddle at :30 (step 4c), the hourly sweep of unaccepted links at :15 and the notice email every
+   10 minutes (step 4l):
    ```
    deploy/setup.sh cron
    ```
-   It adds four lines, each marked `# mothli-setup:...`, with this folder's real path, and leaves
-   every other line of the crontab alone. Running it again replaces those four and nothing else.
+   It adds five lines, each marked `# mothli-setup:...`, with this folder's real path, and leaves
+   every other line of the crontab alone. Running it again replaces those five and nothing else.
    `deploy/setup.sh cron --show` prints them without changing anything; `crontab -l` shows the
    whole crontab. Until step 4.1 is done, `deploy/backups/backup.log` says
    `BACKUP FAILED while checking the backup key` every night, and until Paddle's API key is in
@@ -1013,9 +1014,16 @@ shows, before the 0051 script if going back further (newest first).
 ## 4k. Linking a new way of signing in by a proven address (ADR 0054)
 
 `AUTO_LINK` decides whether a sign-in with a way Mothli does not know, using an address an account
-has already proved, joins that account. It is `off` by default (every sign-in as before). `on` is
-refused at startup in this version: it waits for the notices' mail (and the session-identities
-migration of step 4j, and the hourly sweep of step 4l). To try it on your own account first:
+has already proved, joins that account. It is `off` by default (every sign-in as before). The web
+refuses to start with `on` until all of these hold, and names the one missing:
+
+1. the notices mail account is set (`IDENTITY_MAIL_FROM`, `IDENTITY_MAIL_API_KEY`: step 4l, "The
+   notice email");
+2. migration 0052 is in (every session records its way of signing in: step 4j);
+3. the hourly sweep has run at least once (step 4l: `docker compose -f deploy/compose.yaml run
+   --rm identity-ops` prints its last run).
+
+Before switching it on for everyone, try it on your own account:
 
 ```
 AUTO_LINK=preview
@@ -1159,6 +1167,31 @@ with a real reply.
    A reply through Apple's private relay is not known to pass (Apple's relay may re-sign it as
    its own domain): it is refused, and nothing happens; such a reader signs in another way.
 
+**The notice email.** When a way of signing in links to an account automatically and its person
+says "Yes, that's mine", the account's owner is told in the app and, as a courtesy, by email to
+every address the account's ways proved: "A new way to sign in to Mothli" (no link, no code).
+It needs the notices mail account, separate from the one that sends sign-in codes:
+
+1. At the provider (Resend), a second account for notices, with `mail.YOURDOMAIN` verified (SPF,
+   DKIM, return-path and DMARC in Cloudflare) and a **sending-only** key restricted to that
+   domain. Sign in to its console with a passkey or a hardware key.
+2. On the server:
+   ```
+   deploy/setup.sh set IDENTITY_MAIL_FROM      # notices@mail.YOURDOMAIN
+   deploy/setup.sh set IDENTITY_MAIL_API_KEY   # pasted, never shown
+   docker compose -f deploy/compose.yaml up -d web
+   ```
+   Both or neither: the web refuses to start with one alone.
+3. `deploy/setup.sh cron` (again, on a server set up before) adds its line, every 10 minutes in
+   the web container; redeploy the watcher (step 6a) so it knows the `notice-mail` job. Its log,
+   `deploy/backups/notice-mail.log`, says `mailed N, waiting N, failed N`, or, without the
+   account, that nothing was sent. `failed` means the provider took none of a notice's messages:
+   the next run tries again, for a day. At most ten notices are mailed per account per day
+   (`waiting`). The in-app notice does not depend on any of it.
+
+The same account sends the code of "Deleting, or keeping, an account at its reader's request"
+above, with replies to `OPERATOR_CONTACT_EMAIL`.
+
 To go back to code from before migration 0053, run
 `backend/scripts/rollback_0053_identity_operations.sql` as the 0045 script above shows, before
 the 0052 script if going back further.
@@ -1296,17 +1329,18 @@ domain's Email Routing when:
   bad answers in a row (not `ready`, or nothing within 10 seconds) you get one email, and one more
   when it is back;
 - **a scheduled job failed**: the backup (03:00), the erasing of deleted accounts (04:00), the
-  hourly Paddle check and the hourly sweep of unaccepted links tell it how they went; a failure emails you at once, again at most every 6
+  hourly Paddle check, the hourly sweep of unaccepted links and the notice email (every 10
+  minutes) tell it how they went; a failure emails you at once, again at most every 6
   hours while it keeps failing, and once when it works again;
-- **a job went quiet**: no word from the backup or the erasing for 26 hours, or from the Paddle
-  check or the sweep for 3 hours: once a day until it reports again (the job did not run, or the server cannot
+- **a job went quiet**: no word from the backup or the erasing for 26 hours, from the Paddle
+  check or the sweep for 3 hours, or from the notice email for an hour: once a day until it reports again (the job did not run, or the server cannot
   reach the watcher).
 
 Each email says what happened and when, the first command to type, and the step of this runbook
 to read. It is quiet until it has something to watch: the site until it has answered `ready` once,
 each job until it has reported a success once. It costs nothing on Cloudflare's free plan.
 
-The jobs report through `deploy/report.sh`: the four crontab lines of step 2.7 run each job
+The jobs report through `deploy/report.sh`: the five crontab lines of step 2.7 run each job
 through it. It runs the job exactly as before, its output still going to the job's log, and then
 tells the watcher `ok` or `fail` with one short line (for example the backup's
 `BACKUP FAILED while ...` words; never anything of a reader). If the watcher cannot be reached,

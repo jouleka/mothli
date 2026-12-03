@@ -1,8 +1,8 @@
 # ADR 0055 — Operating ways of signing in: the incident command, the sweep, deletion on request, and why a session ended
 
 **Status:** Accepted (2026-12-04). With the default settings nothing a reader sees changes, except
-that a device signed out by another device's action is now told why. `AUTO_LINK=on` stays refused
-at startup until the notices' mail exists. Amends ADR 0041 (part 8: deletion), 0051, 0053, 0054.
+that a device signed out by another device's action is now told why. `AUTO_LINK=on` is refused at
+startup until the notices' mail is set (ADR 0056). Amends ADR 0041 (part 8: deletion), 0051, 0053, 0054.
 
 ## Context
 
@@ -116,7 +116,7 @@ otherwise count as settled.
 `app/hosted/mail.py` is the one interface for Mothli's own security mail (`Mail`, `Mailer`).
 Without the notices account's settings the sender is `NoMailer`, which sends nothing and says
 so; the challenge then refuses and keeps nothing. Tests use a recording sender; none reaches the
-network. The sender itself is a later step.
+network. The sender itself is ADR 0056's.
 
 ## Schema (migration 0053, identity operations)
 

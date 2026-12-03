@@ -170,6 +170,12 @@ describe("the pages' words", () => {
     for (const said of [
       "OpenAI, whose AI model writes Mothli’s replies and notes, and TypeSafe",
       "Cloudflare", "The sign-in service", "Paddle",
+      // ADR 0056 (design 5.6): Apple, the email provider, and what addresses are used for.
+      "Apple, if you sign in with Apple.",
+      "Resend, our email provider.",
+      "keeps the messages it sends for 30 days",
+      "to connect a new way of signing in to your account when it proves the same address",
+      "to email you a notice when a way of signing in is added to your account",
       "We never see or keep your card details",
       "we keep everything for 30 days",
       "for up to two weeks after that",
@@ -177,7 +183,7 @@ describe("the pages' words", () => {
       "deleting your account stops it from renewing",
       "and your plan (any gift, and your plan’s status and dates)",
       "The books themselves aren’t in it: open a book, press Notebook, and choose “Download the book”.",
-      "Mothli sets three cookies, all needed for signing in",
+      "Mothli sets only cookies needed for signing in",
       "no advertising, analytics or tracking cookies",
       SHARED_NOTES,
     ]) expect(text).toContain(said);

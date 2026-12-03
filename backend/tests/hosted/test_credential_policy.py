@@ -609,6 +609,7 @@ def test_the_sign_in_role_holds_exactly_the_identity_management_privileges_it_us
     assert privileges["pending_identities"] == {"SELECT", "INSERT", "DELETE"}
     assert privileges["address_link_events"] == {"SELECT", "INSERT", "DELETE"}
     assert privileges["account_challenges"] == {"SELECT", "INSERT", "UPDATE", "DELETE"}
+    assert privileges["identity_sweep"] == {"SELECT"}
 
 
 @pytest.mark.parametrize(("method", "template"), _session_routes())

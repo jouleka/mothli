@@ -3,9 +3,9 @@
 **Status:** Accepted in part (2026-12-03). The decision, its locks, pending entry ("Welcome
 back"), confirming by a fresh emailed code and the web's screens are built. With the default
 settings (`AUTO_LINK=off`) nothing links and every sign-in is answered exactly as before.
-`AUTO_LINK=on` stays refused at startup until three things exist: the check that every session
-records its way of signing in (migration 0052, `ck_sessions_identity`), the notices' mail, and the
-hourly sweep of links nobody accepted (ADR 0055). `preview` exercises it for the preview accounts.
+`AUTO_LINK=on` is refused at startup until three things exist: the check that every session
+records its way of signing in (migration 0052, `ck_sessions_identity`), the notices' mail (ADR
+0056), and a run of the hourly sweep of links nobody accepted (ADR 0055). `preview` exercises it for the preview accounts.
 The operator's commands (list and revoke automatic links, the sweep, deletion and restore on
 request) are ADR 0055's. Amends ADR 0020, 0047, 0050, 0051, 0052.
 

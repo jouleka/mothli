@@ -109,6 +109,15 @@ def test_the_sweep_reports_ok_and_its_own_refusal(tmp_path, watcher):
         "the sweep of unaccepted links: refused: the identity_ops role")
 
 
+def test_the_notice_email_reports_its_count_line(tmp_path, watcher):
+    """ADR 0056: the notice email's failure says how many, never who."""
+    script = setup(tmp_path, watcher.url)
+    failed = run(script, "notice-mail", "echo 'mailed 0, waiting 0, failed 2'; exit 1")
+    assert failed.returncode == 1
+    assert watcher.reports == [{"path": "/report/notice-mail/fail", "auth": f"Bearer {TOKEN}",
+                                "body": "the notice email: mailed 0, waiting 0, failed 2"}]
+
+
 def test_a_held_account_is_a_failure_that_names_paddle(tmp_path, watcher):
     script = setup(tmp_path, watcher.url)
     done = run(script, "purge",

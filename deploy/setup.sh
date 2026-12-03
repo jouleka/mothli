@@ -7,12 +7,12 @@
 #   deploy/setup.sh set NAME [--replace]  paste one value (input hidden) into the right file
 #   deploy/setup.sh check                 name what is still to fill in, and who fills it in
 #   deploy/setup.sh backup-key            make the backup key with Mothli's own image (once, ever)
-#   deploy/setup.sh cron [--show]         put the four scheduled lines in this user's crontab
+#   deploy/setup.sh cron [--show]         put the five scheduled lines in this user's crontab
 #   deploy/setup.sh worker on|off         turn the job worker on or off (COMPOSE_PROFILES=worker)
 #
 # It never prints a value, a part of one or its length, and never replaces a value that is
 # already there unless `set` is told to. Running it twice changes nothing. It touches only the two
-# settings files, this user's crontab (its own four marked lines) and, for backup-key, Mothli's
+# settings files, this user's crontab (its own five marked lines) and, for backup-key, Mothli's
 # own compose project: no other container, network, project or tunnel on this machine.
 set -Eeuo pipefail
 umask 077
@@ -217,9 +217,12 @@ expected_rule() {
       { [ ${#v} -ge 2 ] && [ ${#v} -le 200 ] && [[ $v != *[\<\>\{\}\\\$\"]* ]] \
         && [[ $v != *" #"* ]] && [[ $v != \'* ]]; } \
         || say "plain text of 2 to 200 characters, without < > { } \\ \$ \" or ' at the start" ;;
-    OPERATOR_CONTACT_EMAIL)
+    OPERATOR_CONTACT_EMAIL|IDENTITY_MAIL_FROM)
       [[ $v =~ ^[A-Za-z0-9._%+-]{1,64}@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,63}$ ]] \
         || say "one email address" ;;
+    IDENTITY_MAIL_API_KEY)
+      [[ $v =~ ^[A-Za-z0-9_.-]{16,200}$ ]] \
+        || say "the notices mail account's sending key, as the provider shows it (one word)" ;;
     PADDLE_ENVIRONMENT)
       [[ $v =~ ^(sandbox|production)$ ]] || say "sandbox or production" ;;
     PADDLE_PRICE_MONTHLY|PADDLE_PRICE_YEARLY)
@@ -510,6 +513,8 @@ who() {
     MOTHLI_WATCH_URL) say "you paste it: deploy/setup.sh set MOTHLI_WATCH_URL (the watcher's address, step 6a)" ;;
     MOTHLI_WATCH_TOKEN) say "sent from the computer that puts the watcher in place, unseen (step 6a)" ;;
     TYPESAFE_API_KEY) say "you paste it: deploy/setup.sh set TYPESAFE_API_KEY (TypeSafe, for Mothli's chat)" ;;
+    IDENTITY_MAIL_API_KEY) say "you paste it: deploy/setup.sh set IDENTITY_MAIL_API_KEY (the notices mail account's sending-only key)" ;;
+    IDENTITY_MAIL_FROM) say "you fill it in: deploy/setup.sh set IDENTITY_MAIL_FROM (an address on your mail domain)" ;;
     OPENAI_API_KEY) say "you paste it, last of all: deploy/setup.sh set OPENAI_API_KEY (or ANTHROPIC_API_KEY)" ;;
     *) say "you fill it in: deploy/setup.sh set $1" ;;
   esac
@@ -599,6 +604,12 @@ cmd_check() {
     is_set "$APP_FILE" PADDLE_CHECKOUT_URL && blocking+=("PADDLE_CHECKOUT_URL|$APP_FILE|needs PADDLE_API_KEY: paste the key, or put # in front of PADDLE_CHECKOUT_URL")
     is_set "$APP_FILE" PADDLE_CLIENT_TOKEN && blocking+=("PADDLE_CLIENT_TOKEN|$APP_FILE|needs PADDLE_API_KEY: $(who PADDLE_API_KEY)")
   fi
+  # The notices mail account's two settings need each other, as the app checks at startup.
+  if is_set "$APP_FILE" IDENTITY_MAIL_FROM && ! is_set "$APP_FILE" IDENTITY_MAIL_API_KEY; then
+    blocking+=("IDENTITY_MAIL_API_KEY|$APP_FILE|IDENTITY_MAIL_FROM needs it: $(who IDENTITY_MAIL_API_KEY)")
+  elif is_set "$APP_FILE" IDENTITY_MAIL_API_KEY && ! is_set "$APP_FILE" IDENTITY_MAIL_FROM; then
+    blocking+=("IDENTITY_MAIL_FROM|$APP_FILE|IDENTITY_MAIL_API_KEY needs it: $(who IDENTITY_MAIL_FROM)")
+  fi
   if is_set "$APP_FILE" PADDLE_WEBHOOK_SECRET && ! is_set "$APP_FILE" PADDLE_PRICE_MONTHLY \
       && ! is_set "$APP_FILE" PADDLE_PRICE_YEARLY; then
     blocking+=("PADDLE_PRICE_MONTHLY|$APP_FILE|PADDLE_WEBHOOK_SECRET needs the price ids: $(who PADDLE_PRICE_MONTHLY)")
@@ -666,7 +677,7 @@ cmd_backup_key() {
   say "Copy deploy/.env to your offline place again now: it holds the backup key."
 }
 
-# ---- cron: the four scheduled lines, marked as this script's own -------------------------------
+# ---- cron: the five scheduled lines, marked as this script's own -------------------------------
 
 MARK="# mothli-setup:"
 
@@ -681,6 +692,7 @@ cron_lines() {
   say "0 4 * * * cd '$ROOT' && deploy/report.sh purge -- $compose run --rm purge >> deploy/backups/purge.log 2>&1 ${MARK}purge"
   say "30 * * * * cd '$ROOT' && deploy/report.sh paddle-check -- $compose exec -T web python -m app.hosted.paddle_check >> deploy/backups/paddle-check.log 2>&1 ${MARK}paddle-check"
   say "15 * * * * cd '$ROOT' && deploy/report.sh sweep-pending -- $compose run --rm identity-ops python -m app.hosted.identities sweep-pending >> deploy/backups/sweep-pending.log 2>&1 ${MARK}sweep-pending"
+  say "*/10 * * * * cd '$ROOT' && deploy/report.sh notice-mail -- $compose exec -T web python -m app.hosted.notice_mail >> deploy/backups/notice-mail.log 2>&1 ${MARK}notice-mail"
 }
 
 cmd_cron() {
@@ -699,9 +711,9 @@ cmd_cron() {
     if [ -n "$current" ]; then printf '%s\n' "$current" | grep -vF "$MARK" || true; fi
     printf '%s\n' "$new"
   } | crontab -
-  say "the crontab has Mothli's four lines (backup 03:00, erasing 04:00, Paddle check every hour at :30, sweep of unaccepted links every hour at :15)"
+  say "the crontab has Mothli's five lines (backup 03:00, erasing 04:00, Paddle check every hour at :30, sweep of unaccepted links every hour at :15, notice email every 10 minutes)"
   if printf '%s\n' "$current" | grep -vF "$MARK" \
-      | grep -Eq 'deploy/backup\.sh|run --rm purge|app\.hosted\.paddle_check|app\.hosted\.identities'; then
+      | grep -Eq 'deploy/backup\.sh|run --rm purge|app\.hosted\.paddle_check|app\.hosted\.identities|app\.hosted\.notice_mail'; then
     say "note: the crontab also has an older Mothli line written by hand; remove it with crontab -e so nothing runs twice"
   fi
 }

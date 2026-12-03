@@ -139,6 +139,10 @@ test("quiet jobs: 26 hours for backup and purge, 3 for the Paddle check, once a 
   assert.equal(quiet.subject, "Mothli: no word from the hourly sweep of unaccepted links for 3 hours");
   assert.match(quiet.text, /tail -n 5 deploy\/backups\/sweep-pending\.log/);
 
+  const mail = decideReport("notice-mail", null, "ok", "", T0).next;
+  assert.equal(decideSilence("notice-mail", mail, T0 + 59 * 60 * 1000), null);
+  assert.ok(decideSilence("notice-mail", mail, T0 + HOUR));
+
   const again = decideReport("backup", first.next, "ok", "", T0 + 30 * HOUR);
   assert.equal(again.mail.subject, "Mothli: the nightly backup reported again");
   assert.equal(decideSilence("backup", again.next, T0 + 31 * HOUR), null);

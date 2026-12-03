@@ -443,6 +443,7 @@ def create_app(
                 new_accounts_auto_link="on" if settings.auto_link == "on" else "unasked",
                 probation_days=settings.auto_link_probation_days,
                 stopped_connections=settings.stopped_connections(),
+                linking_on=settings.auto_link == "on",
             )
             tenant = tenant_repository or PostgresTenantRepository(
                 settings.hosted_tenant_dsn.get_secret_value()
