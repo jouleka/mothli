@@ -9,6 +9,7 @@ produce garbage extractions). The key never leaves the process; settings are nev
 import base64
 import binascii
 import re
+import uuid
 from pathlib import Path
 from typing import Literal
 from urllib.parse import urlsplit
@@ -147,6 +148,16 @@ class Settings(BaseSettings):
     # before the identity is looked up, on the web and in the apps. Only google until the owner
     # opens the others.
     sign_in_methods: str = "google"
+    # ADR 0051: further ways of signing in for named accounts only (their own tests on the live
+    # service): account ids, comma separated, and the methods open to them besides the above.
+    sign_in_preview_owners: str = ""
+    sign_in_preview_methods: str = ""
+    # ADR 0051: connecting a new way of signing in to an account by a matching, proven address
+    # (built in a later step). off: never; preview: into the preview accounts only; on: for all.
+    auto_link: Literal["off", "preview", "on"] = "off"
+    # How an account that has not been asked behaves once AUTO_LINK is not off: ask (asked once,
+    # off until the reader answers), on (on, with a one-time notice), or off (never asked).
+    auto_link_existing: Literal["ask", "on", "off"] = "ask"
     oidc_signing_algorithms: str = "RS256"
     oidc_request_timeout_seconds: float = Field(default=10.0, gt=0, le=30)
     oidc_clock_skew_seconds: int = Field(default=60, ge=0, le=300)
@@ -626,6 +637,41 @@ class Settings(BaseSettings):
         unknown = [item for item in items if item not in METHOD_CONNECTIONS]
         if unknown:
             raise ValueError("SIGN_IN_METHODS may name only " + ", ".join(METHOD_CONNECTIONS))
+        if any(item not in METHOD_CONNECTIONS for item in _items(self.sign_in_preview_methods)):
+            raise ValueError("SIGN_IN_PREVIEW_METHODS may name only "
+                             + ", ".join(METHOD_CONNECTIONS))
+        try:
+            self.sign_in_preview_owner_values()
+        except ValueError:
+            raise ValueError("SIGN_IN_PREVIEW_OWNERS must be account ids separated by commas") \
+                from None
+
+    def sign_in_preview_method_values(self) -> tuple[str, ...]:
+        return tuple(_items(self.sign_in_preview_methods))
+
+    def sign_in_preview_owner_values(self) -> frozenset[uuid.UUID]:
+        return frozenset(uuid.UUID(item) for item in _items(self.sign_in_preview_owners))
+
+    def sign_in_methods_for(self, owner_id: uuid.UUID | None) -> tuple[str, ...]:
+        """The methods open to one account (ADR 0051): everyone's, and for a preview account the
+        preview methods too, in the screens' order. ``None``: before the account is known."""
+        from app.hosted.auth.addresses import METHOD_CONNECTIONS
+
+        named = set(self.sign_in_method_values())
+        if owner_id is not None and owner_id in self.sign_in_preview_owner_values():
+            named |= set(_items(self.sign_in_preview_methods))
+        return tuple(method for method in METHOD_CONNECTIONS if method in named)
+
+    def ways_open_for(self, owner_id: uuid.UUID) -> bool:
+        """Whether the account's "Ways to sign in" exists (ADR 0051): a way besides Google is open
+        to it, or connecting new ways automatically applies to it. Never with the defaults."""
+        return set(self.sign_in_methods_for(owner_id)) != {"google"} \
+            or self.auto_link_open_for(owner_id)
+
+    def auto_link_open_for(self, owner_id: uuid.UUID) -> bool:
+        """Whether connecting new ways automatically applies to this account at all."""
+        return self.auto_link == "on" or (
+            self.auto_link == "preview" and owner_id in self.sign_in_preview_owner_values())
 
     def sign_in_method_values(self) -> tuple[str, ...]:
         """The open methods, in the order the sign-in screens show them (Google, Apple, email)."""

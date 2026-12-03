@@ -725,12 +725,13 @@ def _kept_rows(conn) -> dict:
     # empty on rows already there, which its own test checks, and so does 0033's edition mark on
     # a reader's book (its own test checks it), and 0034's "no holder since" mark of an edition
     # (its own test checks it). Nor is the notes account 0032 makes on a database without one a
-    # change to anyone's account (its own test checks it).
+    # change to anyone's account (its own test checks it), nor 0048's setting for connecting
+    # new ways of signing in, "unasked" on every account already there (its own test checks it).
     account = "notes_account" if conn.execute(
         "SELECT to_regclass('public.notes_account')").fetchone()[0] else "library_account"
     return {"users": conn.execute(
-        f"SELECT * FROM users WHERE id NOT IN (SELECT account_id FROM {account}) "
-        "ORDER BY 1, 2").fetchall(),
+        "SELECT to_jsonb(account) - 'auto_link' - 'auto_link_answered_at' FROM users AS account"
+        f" WHERE id NOT IN (SELECT account_id FROM {account}) ORDER BY id").fetchall(),
         # (0036's background mark and 0043's cache split, empty on rows already there, are
         # checked by their own tests.)
         "cost_ledger": conn.execute("SELECT to_jsonb(entry) - 'background' - 'cache_read_tokens'"

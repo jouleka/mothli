@@ -23,7 +23,7 @@ from fastapi import APIRouter, HTTPException, Request
 from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import JSONResponse, RedirectResponse, Response
 
-from app.hosted.auth.addresses import METHOD_CONNECTIONS, method_open
+from app.hosted.auth.addresses import METHOD_CONNECTIONS, method_of, method_open
 from app.hosted.auth.client import parse_client_header
 from app.hosted.auth.models import Principal
 from app.hosted.auth.oidc import OIDCError
@@ -70,8 +70,26 @@ _RETURN_FAILED = {
     "account inactive": "sign-in return failed: account inactive",
     # ADR 0050: a valid ID token from a way of signing in this server does not accept (yet).
     "method closed": "sign-in return failed: method closed",
+    # ADR 0051: a fresh sign-in (or adding a way of signing in) returned to a browser whose
+    # session is no longer the one that asked, or proved an identity of another account.
+    "session changed": "sign-in return failed: session changed",
+    "another account": "sign-in return failed: step-up for another account",
     # Before the sign-in service is reached: the sign-in button's own navigation lands the same.
     "provider unreachable": "sign-in start failed: provider unreachable",
+    # ADR 0051: "add a way to sign in" asked for without a session that may.
+    "not allowed": "sign-in start refused: adding a way to sign in not allowed",
+}
+# ADR 0051: where a return that adds a way of signing in lands: the front page with one fixed
+# marker the app turns into the Ways to sign in screen (the confirmation, or why not). The
+# browser's session is untouched, whatever happens.
+WAYS_RETURN = {
+    "pending": "/?ways=confirm",
+    "already_linked": "/?ways=already",
+    "identity_in_use": "/?ways=in-use",
+    "identity_limit": "/?ways=limit",
+    "closed": "/?ways=closed",
+    "reauth": "/?ways=reauth",
+    "failed": "/?ways=failed",
 }
 
 router = APIRouter(prefix="/api/auth", tags=["authentication"])
@@ -127,6 +145,49 @@ def _error(status_code: int, detail: str) -> JSONResponse:
     return JSONResponse({"detail": detail}, status_code=status_code, headers=_NO_STORE)
 
 
+async def method_allowed(request: Request, claims) -> bool:
+    """Whether a verified identity's way of signing in is open (ADR 0050, ADR 0051): open to
+    everyone (SIGN_IN_METHODS), or a preview method and the identity is already a preview
+    account's. Looked up without changing anything; an unknown identity of a preview method is
+    refused, since no account is known for it."""
+    settings = request.app.state.settings
+    if method_open(claims.subject, settings.sign_in_method_values()):
+        return True
+    method = method_of(claims.subject)
+    if method is None or not settings.sign_in_preview_owners \
+            or method not in settings.sign_in_preview_method_values():
+        return False
+    owner = await request.app.state.auth_repository.owner_of_identity(
+        issuer=claims.issuer, subject=claims.subject)
+    return owner is not None and method in settings.sign_in_methods_for(owner)
+
+
+def is_recent(request: Request, principal: Principal) -> bool:
+    """Whether the session authenticated at the provider within RECENT_AUTH_SECONDS (ADR 0047);
+    a session that does not know when (None) is never recent."""
+    at = principal.authenticated_at
+    window = timedelta(seconds=request.app.state.settings.recent_auth_seconds)
+    return at is not None and _now(request) - at <= window
+
+
+async def _browser_session(request: Request) -> AuthenticatedSession | None:
+    """The browser's own session, for a top-level navigation: None when there is none, or the
+    request also carries a bearer token (never both)."""
+    try:
+        current = await authenticated_session(request)
+    except HTTPException:
+        return None
+    return current if current is not None and current.via == "cookie" else None
+
+
+def _ways_return(outcome: str, stage: str | None = None) -> RedirectResponse:
+    if stage is not None:
+        _LOG.warning(_RETURN_FAILED[stage])
+    response = RedirectResponse(WAYS_RETURN[outcome], status_code=303, headers=_NO_STORE)
+    _clear_cookie(response, OIDC_COOKIE, http_only=True)
+    return response
+
+
 def _sign_in_again(stage: str) -> RedirectResponse:
     """A return that cannot become a session: one log line naming the stage, then the front page
     with the fixed marker, the one-time sign-in cookie cleared and no session made."""
@@ -138,15 +199,41 @@ def _sign_in_again(stage: str) -> RedirectResponse:
 
 @router.get("/login")
 async def login(request: Request, return_to: str | None = None,
-                method: Literal["google", "apple", "email"] | None = None):
+                method: Literal["google", "apple", "email"] | None = None,
+                intent: Literal["sign_in", "reauth", "add_identity"] = "sign_in"):
     """Start a web sign-in. ``method`` (ADR 0050), from Mothli's own sign-in buttons, sends the
-    reader straight to that way of signing in, if this server accepts it (SIGN_IN_METHODS);
-    without it, to the provider's own page, as before."""
+    reader straight to that way of signing in, if this server accepts it (SIGN_IN_METHODS, or a
+    preview method, which the return then allows for a preview account only); without it, to the
+    provider's own page, as before.
+
+    ``intent`` (ADR 0051), from a signed-in browser only: ``reauth`` is a fresh sign-in
+    (``max_age=0``) with a way already of this account, so the session becomes recent;
+    ``add_identity`` proves a further way of signing in (``method``, open to this account) for
+    the reader to confirm, from a recent session of an account that is not waiting to be erased.
+    Both are bound to the session that asked."""
     settings = request.app.state.settings
     repository = request.app.state.auth_repository
     oidc = request.app.state.oidc_client
-    if method is not None and method not in settings.sign_in_method_values():
-        return _sign_in_again("method closed")
+    session_id = None
+    if intent == "sign_in":
+        if method is not None and method not in settings.sign_in_method_values() \
+                and method not in settings.sign_in_preview_method_values():
+            return _sign_in_again("method closed")
+    else:
+        current = await _browser_session(request)
+        if current is None:
+            return _sign_in_again("session changed")
+        owner_id = current.principal.owner_id
+        if method is not None and method not in settings.sign_in_methods_for(owner_id):
+            return (_ways_return("closed") if intent == "add_identity"
+                    else _sign_in_again("method closed"))
+        if intent == "add_identity":
+            if method is None or current.principal.erase_after is not None \
+                    or not settings.ways_open_for(owner_id):
+                return _ways_return("failed", "not allowed")
+            if not is_recent(request, current.principal):
+                return _ways_return("reauth")
+        session_id = current.principal.session_id
     connection = None if method is None else METHOD_CONNECTIONS[method]
     now = _now(request)
     state = new_token()
@@ -159,6 +246,7 @@ async def login(request: Request, return_to: str | None = None,
             nonce=nonce,
             code_challenge=pkce_challenge(verifier),
             **({} if connection is None else {"connection": connection}),
+            **({} if intent == "sign_in" else {"max_age": 0}),
         )
         await repository.create_login_attempt(
             state_digest=digest_token(state),
@@ -169,6 +257,7 @@ async def login(request: Request, return_to: str | None = None,
             return_to=safe_return_to(return_to),
             now=now,
             expires_at=now + timedelta(seconds=settings.oidc_attempt_ttl_seconds),
+            **({} if intent == "sign_in" else {"intent": intent, "session_id": session_id}),
         )
     except OIDCError:
         # A top-level navigation (the sign-in button): the front page's kind line, not JSON.
@@ -210,11 +299,21 @@ async def callback(
     )
     if attempt is None:
         return _sign_in_again("attempt missing or expired")
+    # Adding a way of signing in never signs anyone in or out: its failures land on the Ways to
+    # sign in screen, with the browser's session as it was.
+    adding = attempt.intent == "add_identity"
+    failed = (lambda stage: _ways_return("failed", stage)) if adding else _sign_in_again
     if error is not None:
         known = error if error in _PROVIDER_ERRORS else "other"
-        return _sign_in_again(f"provider said {known}")
+        return failed(f"provider said {known}")
     if code is None:
-        return _sign_in_again("no code")
+        return failed("no code")
+    # A fresh sign-in must have authenticated the person during this attempt (auth_time).
+    fresh_since = None
+    if attempt.intent != "sign_in":
+        if attempt.created_at is None or attempt.session_id is None:
+            return failed("attempt missing or expired")
+        fresh_since = attempt.created_at.timestamp()
 
     try:
         claims = await oidc.exchange_and_validate(
@@ -222,10 +321,22 @@ async def callback(
             code_verifier=attempt.code_verifier,
             nonce=attempt.nonce,
             now=now,
+            **({} if fresh_since is None else {"fresh_since": fresh_since}),
         )
+        if adding:
+            return await _add_identity_return(request, attempt, claims, now)
         # Before the identity is looked up: a way of signing in this server does not accept.
-        if not method_open(claims.subject, settings.sign_in_method_values()):
+        if not await method_allowed(request, claims):
             return _sign_in_again("method closed")
+        if attempt.intent == "reauth":
+            # A step-up proves a way of signing in already of this session's account.
+            current = await _browser_session(request)
+            if current is None or current.principal.session_id != attempt.session_id:
+                return _sign_in_again("session changed")
+            owner = await repository.owner_of_identity(issuer=claims.issuer,
+                                                       subject=claims.subject)
+            if owner != current.principal.owner_id:
+                return _sign_in_again("another account")
         owner_id, identity_id = await repository.resolve_identity(claims, now=now)
         session_token = new_token()
         csrf_token = new_token()
@@ -238,11 +349,15 @@ async def callback(
             old_session_digest=old_session_digest,
             now=now,
             expires_at=now + timedelta(seconds=settings.session_absolute_ttl_seconds),
-            # The identity this session was made through, as the apps' sessions carry it.
+            # The identity this session was made through, as the apps' sessions carry it, and
+            # when the person last authenticated at the provider: the token's auth_time, never
+            # its iat (ADR 0051: a session from a fresh sign-in is recent).
             identity_id=identity_id,
+            authenticated_at=(None if claims.authenticated_at is None
+                              else datetime.fromtimestamp(claims.authenticated_at, UTC)),
         )
     except OIDCError:
-        return _sign_in_again("exchange or validation failed")
+        return failed("exchange or validation failed")
     except InactiveUserError:
         return _sign_in_again("account inactive")
 
@@ -263,6 +378,25 @@ async def callback(
         max_age=settings.session_absolute_ttl_seconds,
     )
     return response
+
+
+async def _add_identity_return(request: Request, attempt, claims, now: datetime):
+    """The return of "add a way to sign in" (ADR 0051): the identity just proved is held for
+    the reader to confirm, when the browser's session is still the recent one that asked, its
+    account may add this way, and the identity is no account's yet."""
+    current = await _browser_session(request)
+    if current is None or current.principal.session_id != attempt.session_id \
+            or current.principal.erase_after is not None:
+        return _ways_return("failed", "session changed")
+    if not is_recent(request, current.principal):
+        return _ways_return("reauth")
+    owner_id = current.principal.owner_id
+    if method_of(claims.subject) not in request.app.state.settings.sign_in_methods_for(owner_id):
+        return _ways_return("closed", "method closed")
+    outcome = await request.app.state.auth_repository.prepare_link(
+        owner_id=owner_id, session_id=current.principal.session_id, claims=claims,
+        digest=digest_token(new_token()), now=now)
+    return _ways_return(outcome if outcome in WAYS_RETURN else "failed")
 
 
 def _digest_bearer(values: list[str]) -> bytes | None:
@@ -410,6 +544,11 @@ async def session(request: Request):
     }
     if principal.erase_after is not None:
         payload["erase_after"] = principal.erase_after.astimezone(UTC).isoformat()
+    # ADR 0051: for an account with Ways to sign in only (none with the defaults), the ways open
+    # to it, its unacknowledged notices and its setting for connecting new ways automatically.
+    from app.hosted.auth.identities import session_extras
+
+    payload.update(await session_extras(request, principal.owner_id))
     return JSONResponse(payload, headers=_NO_STORE)
 
 

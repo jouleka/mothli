@@ -136,11 +136,19 @@ class OIDCClient:
             return self._metadata
 
     async def authorization_url(
-        self, *, state: str, nonce: str, code_challenge: str, connection: str | None = None
+        self,
+        *,
+        state: str,
+        nonce: str,
+        code_challenge: str,
+        connection: str | None = None,
+        max_age: int | None = None,
     ) -> str:
         """The provider's authorization address. With ``connection`` (ADR 0050: a method the
         reader chose on Mothli's own sign-in screen, mapped by the server's allow-list) the
-        provider goes straight to that connection; without it, its own page, as before."""
+        provider goes straight to that connection; without it, its own page, as before. With
+        ``max_age`` (ADR 0051: ``0`` for a fresh sign-in) the provider must authenticate the
+        person again and say when in ``auth_time``."""
         metadata = await self.metadata()
         parameters = {
             "client_id": self.client_id,
@@ -154,6 +162,8 @@ class OIDCClient:
         }
         if connection is not None:
             parameters["connection"] = connection
+        if max_age is not None:
+            parameters["max_age"] = str(max_age)
         query = urlencode(parameters)
         separator = "&" if urlsplit(metadata.authorization_endpoint).query else "?"
         return metadata.authorization_endpoint + separator + query
@@ -165,7 +175,12 @@ class OIDCClient:
         code_verifier: str,
         nonce: str,
         now: datetime,
+        fresh_since: float | None = None,
     ) -> IdentityClaims:
+        """Exchange the callback's code and verify its ID token. With ``fresh_since`` (ADR 0051:
+        the Unix time a fresh sign-in was asked for with ``max_age=0``) the token must carry an
+        ``auth_time`` no earlier than that, less the clock skew; a token without one is
+        refused."""
         if not code or len(code) > 4096:
             raise OIDCError("OIDC callback failed")
         metadata = await self.metadata()
@@ -191,7 +206,13 @@ class OIDCClient:
             raise OIDCError("OIDC callback failed")
         claims = await self._decode_id_token(id_token, metadata)
         self._validate_claims(claims, audience=self.client_id, nonce=nonce, now=now)
-        return self._identity_claims(claims)
+        identity = self._identity_claims(claims)
+        if fresh_since is not None and (
+            identity.authenticated_at is None
+            or identity.authenticated_at < fresh_since - self.clock_skew_seconds
+        ):
+            raise OIDCError("OIDC callback failed")
+        return identity
 
     async def validate_id_token(
         self,

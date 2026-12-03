@@ -88,6 +88,14 @@ NOT_GATED = {
     ("POST", "/api/auth/logout"),
     # AI consent itself (ADR 0047): reading and answering it must never need it.
     ("GET", "/api/consent/ai"), ("PUT", "/api/consent/ai"),
+    # Ways to sign in, sessions and notices (ADR 0051): the account's own safety, never paid for.
+    ("GET", "/api/auth/identities"), ("POST", "/api/auth/identities/verify"),
+    ("GET", "/api/auth/identities/pending"), ("POST", "/api/auth/identities/confirm"),
+    ("POST", "/api/auth/identities/cancel"), ("PUT", "/api/auth/identities/auto-link"),
+    ("POST", "/api/auth/identities/auto-link/seen"),
+    ("DELETE", "/api/auth/identities/{identity_id}"),
+    ("GET", "/api/auth/sessions"), ("DELETE", "/api/auth/sessions/{session_id}"),
+    ("POST", "/api/auth/sessions/revoke-all"), ("POST", "/api/auth/notices/{notice_id}/ack"),
 }
 _THE_GATE = (routes._mothli, routes._writer_mothli)
 

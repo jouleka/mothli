@@ -38,6 +38,7 @@ from app.hosted.auth.api import (
     _now,
     authenticated_session,
     csrf_valid,
+    is_recent,
     pending_deletion_detail,
     write_allowed,
 )
@@ -330,6 +331,35 @@ async def _recent_bearer_writer_owner(
         window = timedelta(seconds=request.app.state.settings.recent_auth_seconds)
         if at is None or _now(request) - at > window:
             raise HTTPException(403, {"code": REAUTH_REQUIRED})
+    return await _limited(request, session)
+
+
+async def _recent_writer_owner(
+    request: Request,
+    session: AuthenticatedSession = Depends(_session),
+    _guard: None = Depends(_owner_input_guard),
+) -> OwnerId:
+    """As ``_writer_owner``, and the session, cookie or bearer, must have authenticated at the
+    provider within RECENT_AUTH_SECONDS, else ``reauth_required`` (ADR 0051: confirming or
+    removing a way of signing in). The web's step-up is a sign-in with ``intent=reauth``."""
+    if not write_allowed(request, session):
+        raise HTTPException(403, "CSRF validation failed")
+    if not is_recent(request, session.principal):
+        raise HTTPException(403, {"code": REAUTH_REQUIRED})
+    return await _limited(request, session)
+
+
+async def _recent_bearer_owner(
+    request: Request,
+    session: AuthenticatedSession = Depends(_session),
+    _guard: None = Depends(_owner_input_guard),
+) -> OwnerId:
+    """A route for the apps alone that also needs recent authentication (ADR 0051: verifying a
+    way of signing in the app has just proved). The browser's cookie is told ``app_only``."""
+    if session.via != "bearer":
+        raise HTTPException(403, {"code": APP_ONLY})
+    if not is_recent(request, session.principal):
+        raise HTTPException(403, {"code": REAUTH_REQUIRED})
     return await _limited(request, session)
 
 

@@ -22,6 +22,7 @@ import psycopg
 from app.hosted.audit import record_event_async
 from app.hosted.auth.addresses import email_strength, is_private, normalize_email
 from app.hosted.auth.models import IdentityClaims, LoginAttempt, Principal
+from app.hosted.auth.ways import IdentityRepository
 
 
 class AuthConfigurationError(RuntimeError):
@@ -129,11 +130,13 @@ ERASE_AFTER_SQL = (
 
 
 @dataclass(slots=True)
-class PostgresAuthRepository:
+class PostgresAuthRepository(IdentityRepository):
     _dsn: str = field(repr=False)
     # Whether native sign-in (OIDC_NATIVE_CLIENT_ID) is configured, so its tables' privileges
     # are required at startup (``NATIVE_SIGN_IN_PRIVILEGES``).
     native_sign_in: bool = False
+    # ADR 0051: the setting a new account starts with ("on" while AUTO_LINK is on).
+    new_accounts_auto_link: str = "unasked"
 
     async def _connect(self) -> psycopg.AsyncConnection:
         return await psycopg.AsyncConnection.connect(self._dsn)
@@ -141,7 +144,9 @@ class PostgresAuthRepository:
     async def check_runtime_role(self) -> None:
         required = {
             "public.users": "SELECT,INSERT,UPDATE,DELETE",
-            "public.external_identities": "SELECT,INSERT,UPDATE",
+            # ADR 0051: removing a way of signing in, and the notices of each change.
+            "public.external_identities": "SELECT,INSERT,UPDATE,DELETE",
+            "public.identity_notices": "SELECT,INSERT,UPDATE",
             "public.sessions": "SELECT,INSERT,UPDATE",
             "public.oidc_login_attempts": "SELECT,INSERT,DELETE",
             "public.audit_events": "INSERT",
@@ -209,6 +214,8 @@ class PostgresAuthRepository:
         return_to: str,
         now: datetime,
         expires_at: datetime,
+        intent: str = "sign_in",
+        session_id: uuid.UUID | None = None,
     ) -> None:
         async with await self._connect() as conn:
             await conn.execute(
@@ -218,8 +225,8 @@ class PostgresAuthRepository:
                 """
                 INSERT INTO public.oidc_login_attempts
                   (state_digest, browser_digest, issuer, code_verifier, nonce, return_to,
-                   created_at, expires_at)
-                VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
+                   created_at, expires_at, intent, session_id)
+                VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
                 """,
                 (
                     state_digest,
@@ -230,6 +237,8 @@ class PostgresAuthRepository:
                     return_to,
                     now,
                     expires_at,
+                    intent,
+                    session_id,
                 ),
             )
 
@@ -243,7 +252,8 @@ class PostgresAuthRepository:
                     DELETE FROM public.oidc_login_attempts
                     WHERE state_digest = %s AND browser_digest = %s
                       AND issuer = %s AND expires_at > %s
-                    RETURNING issuer, code_verifier, nonce, return_to
+                    RETURNING issuer, code_verifier, nonce, return_to, intent, session_id,
+                              created_at
                     """,
                     (state_digest, browser_digest, issuer, now),
                 )
@@ -263,6 +273,16 @@ class PostgresAuthRepository:
             # sign-in. Refused as an inactive account is, never a session without its identity.
             raise InactiveUserError("identity no longer exists")
         return owner_id, identity_id
+
+    async def owner_of_identity(self, *, issuer: str, subject: str) -> uuid.UUID | None:
+        """The account an identity belongs to, read only (nothing is recorded or refreshed)."""
+        async with await self._connect() as conn:
+            row = await (
+                await conn.execute(
+                    "SELECT owner_id FROM public.external_identities "
+                    "WHERE issuer = %s AND subject = %s", (issuer, subject))
+            ).fetchone()
+        return None if row is None else row[0]
 
     async def find_identity(
         self, claims: IdentityClaims, *, now: datetime
@@ -307,9 +327,10 @@ class PostgresAuthRepository:
             return None, None
         else:
             await conn.execute(
-                "INSERT INTO public.users (id, display_name, email, created_at, updated_at) "
-                "VALUES (%s, %s, %s, %s, %s)",
-                (candidate, claims.display_name, claims.email, now, now),
+                "INSERT INTO public.users (id, display_name, email, created_at, updated_at,"
+                " auto_link) VALUES (%s, %s, %s, %s, %s, %s)",
+                (candidate, claims.display_name, claims.email, now, now,
+                 self.new_accounts_auto_link),
             )
             row = await (
                 await conn.execute(
@@ -699,3 +720,4 @@ class PostgresAuthRepository:
                     result="succeeded",
                 )
         return row is not None
+

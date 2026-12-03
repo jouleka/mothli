@@ -373,8 +373,12 @@ def test_the_unauthenticated_routes_write_nothing_and_ask_the_provider_nothing_w
     assert huge.status_code == 413
     assert app.client.post("/api/auth/native/start", content=b" " * (9 * 1024),
                            headers={"Content-Type": "application/json"}).status_code == 413
+    # Adding a way to sign in (ADR 0051) starts only from a signed-in app: without its session
+    # it is refused before anything is signed.
+    assert app.client.post("/api/auth/native/start", json={
+        "platform": "ios", "intent": "add_identity"}).status_code == 401
     for bad in ({"platform": "web", "intent": "sign_in"}, {"platform": "ios"},
-                {"platform": "ios", "intent": "add_identity"},
+                {"platform": "ios", "intent": "link"},
                 {"platform": "ios", "intent": "sign_in", "extra": 1}):
         assert app.client.post("/api/auth/native/start", json=bad).status_code == 422
 
@@ -683,8 +687,10 @@ def test_native_sign_in_refuses_to_start_without_its_grants(
     refused either way."""
     import asyncio
 
+    # (ADR 0051: the web's own privileges include managing ways to sign in and their notices.)
     web_only = [("users", ("SELECT", "INSERT", "UPDATE", "DELETE")),
-                ("external_identities", ("SELECT", "INSERT", "UPDATE")),
+                ("external_identities", ("SELECT", "INSERT", "UPDATE", "DELETE")),
+                ("identity_notices", ("SELECT", "INSERT", "UPDATE")),
                 ("sessions", ("SELECT", "INSERT", "UPDATE")),
                 ("oidc_login_attempts", ("SELECT", "INSERT", "DELETE")),
                 ("audit_events", ("INSERT",))]
