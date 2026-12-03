@@ -9,7 +9,7 @@
  *   they have seen it. */
 import { useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { api, type AutoLink, type IdentityNotice } from "../api";
+import { api, ApiError, REAUTH_REQUIRED, type AutoLink, type IdentityNotice } from "../api";
 import type { OfflineSession } from "../pwa/offline";
 import { keepTabFocusInside } from "../reader/focusTrap";
 import { Button } from "../ui/Button";
@@ -18,6 +18,7 @@ import { addressHint, forgetWaysMarker, knownMethods, noticeLine, waysMarker, ty
 import "./account.css";
 
 const ANSWER_FAILED = "I couldn’t save that just now. Check your connection and try again.";
+const REMOVED = "Removed, and signed out wherever it was used. If someone else may have signed in to your account, sign out everywhere too.";
 
 function readAutoLink(value: unknown): AutoLink | null {
   const found = value as Partial<AutoLink> | null;
@@ -51,6 +52,9 @@ export function WaysOnArrival({ session }: { session: OfflineSession }) {
   const [notices, setNotices] = useState(() => readNotices(session.notices));
   const [marker] = useState<WaysMarker | null>(() => (ways ? waysMarker() : null));
   const [open, setOpen] = useState(marker !== null);
+  // How the sheet opens from a notice's answer (ADR 0052): a line to start with, or the step-up.
+  const [opening, setOpening] = useState<{ note?: string; stepUp?: boolean } | null>(null);
+  const [problem, setProblem] = useState<string | null>(null);
   useEffect(() => {
     if (marker) forgetWaysMarker();
   }, [marker]);
@@ -60,11 +64,50 @@ export function WaysOnArrival({ session }: { session: OfflineSession }) {
     setNotices((found) => found.filter((other) => other.id !== notice.id));
     void api.acknowledgeNotice(notice.id).catch(() => undefined);
   };
+  const answered = (notice: IdentityNotice) =>
+    setNotices((found) => found.filter((other) => other.identity_id !== notice.identity_id));
+  // "Yes, this was me" (ADR 0052): the new way is confirmed and leaves probation.
+  const yes = async (notice: IdentityNotice) => {
+    setProblem(null);
+    try {
+      await api.confirmNewWay(notice.identity_id as string);
+      answered(notice);
+    } catch {
+      setProblem(ANSWER_FAILED);
+    }
+  };
+  // "No, remove it": the new way leaves the account and its sessions end; then the sheet, with
+  // "Sign out everywhere" at hand. A removal needs a recent sign-in: the sheet offers one.
+  const no = async (notice: IdentityNotice) => {
+    setProblem(null);
+    try {
+      await api.removeWay(notice.identity_id as string);
+      answered(notice);
+      setOpening({ note: REMOVED });
+      setOpen(true);
+    } catch (reason) {
+      if (reason instanceof ApiError && reason.code === REAUTH_REQUIRED) {
+        setOpening({ stepUp: true });
+        setOpen(true);
+      } else setProblem(ANSWER_FAILED);
+    }
+  };
 
   return (
     <>
       {open && (
-        <WaysToSignIn methods={methods} autoLink={autoLink} marker={marker} onClose={() => setOpen(false)} />
+        <WaysToSignIn
+          methods={methods}
+          autoLink={autoLink}
+          marker={opening ? null : marker}
+          opening={opening?.note ?? null}
+          needsStepUp={opening?.stepUp ?? false}
+          probation={session.probation ?? null}
+          onClose={() => {
+            setOpen(false);
+            setOpening(null);
+          }}
+        />
       )}
       {!open && autoLink?.ask && (
         <AutoLinkQuestion email={session.user.email} onAnswered={setAutoLink} />
@@ -95,14 +138,22 @@ export function WaysOnArrival({ session }: { session: OfflineSession }) {
           {notices.map((notice) => (
             <p key={notice.id} className="ml-ways-notice">
               <span>{noticeLine(notice)}</span>
-              <span className="ml-ways-notice-actions">
-                <button type="button" className="ml-hc-link" onClick={() => setOpen(true)}>Ways to sign in</button>
-                <button type="button" className="ml-hc-link" aria-label={`OK: ${noticeLine(notice)}`} onClick={() => seen(notice)}>
-                  OK
-                </button>
-              </span>
+              {notice.answer && notice.identity_id ? (
+                <span className="ml-ways-notice-actions">
+                  <button type="button" className="ml-hc-link" onClick={() => void yes(notice)}>Yes, this was me</button>
+                  <button type="button" className="ml-hc-link" onClick={() => void no(notice)}>No, remove it</button>
+                </span>
+              ) : (
+                <span className="ml-ways-notice-actions">
+                  <button type="button" className="ml-hc-link" onClick={() => setOpen(true)}>Ways to sign in</button>
+                  <button type="button" className="ml-hc-link" aria-label={`OK: ${noticeLine(notice)}`} onClick={() => seen(notice)}>
+                    OK
+                  </button>
+                </span>
+              )}
             </p>
           ))}
+          {problem && <p className="fl-error" role="alert">{problem}</p>}
         </div>
       )}
     </>

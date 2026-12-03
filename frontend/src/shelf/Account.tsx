@@ -193,6 +193,7 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
       <WaysToSignIn
         methods={knownMethods(session.sign_in_methods)}
         autoLink={(session.auto_link as AutoLink | undefined) ?? null}
+        probation={session.probation ?? null}
         onClose={() => {
           returnToWays.current = true;
           setSeeingWays(false);
@@ -329,7 +330,7 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
               </div>
             </div>
 
-            <div className="ml-account-part">
+            {!session.probation && <div className="ml-account-part">
               <button
                 ref={deleteRef}
                 type="button"
@@ -341,7 +342,7 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
               >
                 Delete my account
               </button>
-            </div>
+            </div>}
 
             {/* The public pages (ADR 0045 step 8), opened beside the sheet. */}
             <p className="ml-mem-quiet ml-account-pages">

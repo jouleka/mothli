@@ -21,6 +21,7 @@ import { PaymentLink } from "./PaymentLink";
 import { PlanSheet } from "./PlanSheet";
 import { TakeACopy } from "./TakeACopy";
 import { ACCOUNT_PLAN_LINES, planDay, waitingPlanLine } from "./YourPlan";
+import { ProbationNotice } from "./ProbationNotice";
 import { WaysOnArrival } from "./WaysOnArrival";
 import "./shelf-redesign.css";
 import "./account.css";
@@ -529,6 +530,8 @@ export function SignInGate({ session, children }: { session?: OfflineSession | n
       {children}
       {/* ADR 0051: only for an account with Ways to sign in; nothing with the defaults. */}
       <WaysOnArrival session={session} />
+      {/* ADR 0052: only once the server refuses something on probation. */}
+      <ProbationNotice />
       {paymentLink && (
         <PlanSheet
           transaction={paymentLink}

@@ -26,21 +26,33 @@ const LOAD_FAILED = "I couldn’t look up your ways to sign in just now. Try aga
 const CHANGE_FAILED = "I couldn’t do that just now. Check your connection and try again.";
 const LAST_WAY = "This is your only way to sign in, so it stays. Add another first.";
 const GONE = "That has already gone. Add it again if you still want it.";
+const NOT_FROM_HERE = "This has to be confirmed from another device you use, not from the one that added it.";
+const NEWER_FIRST = "A newer way to sign in hasn’t been confirmed yet. Confirm it (“Yes, this was me”) from another device you use, or remove it, first.";
 
 type Props = {
   methods: SignInMethod[];
   autoLink: AutoLink | null;
   marker?: WaysMarker | null;
+  /** A line to open with (after "No, remove it" on a notice, say). */
+  opening?: string | null;
+  /** Open with the step-up offered (a change the server said needs a fresh sign-in). */
+  needsStepUp?: boolean;
+  /** ADR 0052: this session's way of signing in is new and on probation: nothing here can be
+   * changed from it, so nothing is offered but "This isn't my account" where it still may be. */
+  probation?: { method?: string | null; until: string | null } | null;
   onClose: () => void;
 };
 
-export function WaysToSignIn({ methods, autoLink: initialAutoLink, marker = null, onClose }: Props) {
+export function WaysToSignIn({
+  methods, autoLink: initialAutoLink, marker = null, opening = null, needsStepUp = false,
+  probation = null, onClose,
+}: Props) {
   const [ways, setWays] = useState<WayOfSigningIn[] | null>(null);
   const [places, setPlaces] = useState<SignedInPlace[] | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [pending, setPending] = useState<PendingWay | null>(null);
-  const [note, setNote] = useState<string | null>(marker ? MARKER_LINES[marker] ?? null : null);
-  const [stepUp, setStepUp] = useState(marker === "reauth");
+  const [note, setNote] = useState<string | null>(opening ?? (marker ? MARKER_LINES[marker] ?? null : null));
+  const [stepUp, setStepUp] = useState(marker === "reauth" || needsStepUp);
   const [problem, setProblem] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [autoLink, setAutoLink] = useState<AutoLink | null>(initialAutoLink);
@@ -103,6 +115,8 @@ export function WaysToSignIn({ methods, autoLink: initialAutoLink, marker = null
   const failed = (reason: unknown, otherwise = CHANGE_FAILED) => {
     if (reason instanceof ApiError && reason.code === REAUTH_REQUIRED) setStepUp(true);
     else if (reason instanceof ApiError && reason.code === "last_identity") setProblem(LAST_WAY);
+    else if (reason instanceof ApiError && reason.code === "own_change") setProblem(NOT_FROM_HERE);
+    else if (reason instanceof ApiError && reason.code === "confirm_newer_first") setProblem(NEWER_FIRST);
     else if (reason instanceof ApiError && reason.code === "link_expired") {
       setPending(null);
       setNote(GONE);
@@ -152,6 +166,18 @@ export function WaysToSignIn({ methods, autoLink: initialAutoLink, marker = null
   const changeAutoLink = (on: boolean) => run(async () => {
     setAutoLink(await api.setAutoLink(on ? "on" : "off"));
   });
+  // ADR 0052: "Yes, this was me" for a new way, from a device the reader already uses.
+  const confirmNew = (way: WayOfSigningIn) => run(async () => {
+    await api.confirmNewWay(way.id);
+    await load();
+  });
+  // "This isn't my account", from the new way's own session: it leaves the account, and so
+  // does this browser.
+  const notMine = (way: WayOfSigningIn) => run(async () => {
+    await api.notMine(way.id);
+    window.location.assign("/");
+  });
+  const settled = !probation;
 
   return createPortal(
     <div className="fl-scrim" ref={rootRef} onPointerDown={(event) => event.target === event.currentTarget && onClose()}>
@@ -192,8 +218,25 @@ export function WaysToSignIn({ methods, autoLink: initialAutoLink, marker = null
                     {way.email_hint && <> · {way.email_hint}</>}
                     {" · "}added {shortDay(way.linked_at)}
                     {way.current && <span className="ml-ways-here"> (you signed in with this here)</span>}
+                    {way.new && <span className="ml-ways-here"> (new, not confirmed yet)</span>}
                   </span>
-                  {ways.length > 1 && (
+                  {settled && way.new && !way.current && (
+                    <button
+                      type="button"
+                      className="ml-hc-link"
+                      disabled={busy}
+                      aria-label={`Yes, ${providerName(way.provider)} was me`}
+                      onClick={() => void confirmNew(way)}
+                    >
+                      Yes, this was me
+                    </button>
+                  )}
+                  {!settled && way.current && way.new && (
+                    <button type="button" className="ml-hc-link" disabled={busy} onClick={() => void notMine(way)}>
+                      This isn’t my account
+                    </button>
+                  )}
+                  {settled && ways.length > 1 && (
                     <button
                       type="button"
                       className="ml-hc-link"
@@ -225,7 +268,15 @@ export function WaysToSignIn({ methods, autoLink: initialAutoLink, marker = null
             </div>
           )}
 
-          {methods.length > 0 && (
+
+          {probation && (
+            <p className="ml-mem-quiet" role="status">
+              You signed in a new way. Until you confirm it from a device you already use
+              {probation.until ? ` (or until ${shortDay(probation.until)})` : ""}, nothing here can be changed from this one.
+            </p>
+          )}
+
+          {settled && methods.length > 0 && (
             <div className="ml-account-part">
               <p className="ml-mem-quiet">Add a way to sign in. You’ll sign in with it once, then confirm here.</p>
               <div className="ml-ways-add">
@@ -238,7 +289,7 @@ export function WaysToSignIn({ methods, autoLink: initialAutoLink, marker = null
             </div>
           )}
 
-          {autoLink?.offered && (
+          {settled && autoLink?.offered && (
             <div className="ml-account-part">
               <label className="ml-account-understood" htmlFor={autoId}>
                 <input
@@ -263,7 +314,7 @@ export function WaysToSignIn({ methods, autoLink: initialAutoLink, marker = null
                       <strong>{place.device_label}</strong> · last used {shortDay(place.last_seen_at)}
                       {place.current && <span className="ml-ways-here"> (this one)</span>}
                     </span>
-                    {!place.current && (
+                    {settled && !place.current && (
                       <button
                         type="button"
                         className="ml-hc-link"
@@ -282,7 +333,7 @@ export function WaysToSignIn({ methods, autoLink: initialAutoLink, marker = null
 
           {problem && <p className="fl-error" role="alert">{problem}</p>}
 
-          <div className="ml-account-part">
+          {settled && <div className="ml-account-part">
             {everywhere ? (
               <div className="ml-hc-confirm" role="group" aria-labelledby={everywhereId}>
                 <span id={everywhereId}>
@@ -300,7 +351,7 @@ export function WaysToSignIn({ methods, autoLink: initialAutoLink, marker = null
                 Sign out everywhere
               </button>
             )}
-          </div>
+          </div>}
         </div>
       </div>
     </div>,
