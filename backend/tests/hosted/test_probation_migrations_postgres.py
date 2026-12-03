@@ -81,7 +81,8 @@ def test_the_rollback_scripts_restore_the_schema_before_0050(
         owner, (google,) = _account(conn, "google-oauth2|back")
         _session(conn, owner, google)
         before = _shape(conn)
-    apply_migrations(database)
+    # Up to 0050 only: a later migration has its own rollback, run before this one.
+    _apply_before(database, PROBATION + 1, monkeypatch)
     with psycopg.connect(database) as conn:
         for name in ("rollback_0050_probation.sql",):
             conn.execute((SCRIPTS / name).read_text(encoding="utf-8"))
