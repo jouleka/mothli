@@ -1,37 +1,23 @@
-/** Hosted mode only, for an account with "Ways to sign in" (ADR 0051; nothing at all with the
- * server's defaults, whose session names none of this): what the reader is told on arrival.
+/** Hosted mode only, for an account whose session names its ways of signing in (ADR 0051; nothing
+ * at all with the server's defaults): what the reader is told on arrival.
  *
- * - The server's marker after adding a way (`/?ways=…`): the Ways to sign in sheet, with the
- *   confirmation or why not.
- * - Once, the question whether to connect new ways automatically (`auto_link.ask`), or the notice
- *   that they now are (`auto_link.notice`).
+ * - The server's marker `/?ways=open` (back from signing in again for a notice's answer): the
+ *   "Where you're signed in" sheet. Any other value of the marker is only taken out of the address.
  * - Each change to how the account signs in (`notices`), on every device until the reader says
- *   they have seen it. */
-import { useEffect, useId, useRef, useState } from "react";
-import { createPortal } from "react-dom";
-import { api, ApiError, REAUTH_REQUIRED, type AutoLink, type IdentityNotice } from "../api";
+ *   they have seen it.
+ *
+ * Never the question whether to connect new ways automatically, nor the notice that they now are,
+ * even where an older server's session still says to (`auto_link.ask` / `auto_link.notice`):
+ * the same email is the same account, and there is no setting to change. */
+import { useEffect, useState } from "react";
+import { api, ApiError, REAUTH_REQUIRED, type IdentityNotice } from "../api";
 import type { OfflineSession } from "../pwa/offline";
-import { keepTabFocusInside } from "../reader/focusTrap";
-import { Button } from "../ui/Button";
-import { WaysToSignIn } from "./WaysToSignIn";
-import { addressHint, forgetWaysMarker, knownMethods, noticeLine, waysMarker, type WaysMarker } from "./waysWords";
+import { WHERE_SIGNED_IN, WhereSignedIn } from "./WhereSignedIn";
+import { forgetWaysMarker, knownMethods, METHOD_NAMES, noticeLine, stepUpHref, waysMarker } from "./waysWords";
 import "./account.css";
 
 const ANSWER_FAILED = "I couldn’t save that just now. Check your connection and try again.";
 const REMOVED = "Removed, and signed out wherever it was used. If someone else may have signed in to your account, sign out everywhere too.";
-
-function readAutoLink(value: unknown): AutoLink | null {
-  const found = value as Partial<AutoLink> | null;
-  if (!found || typeof found !== "object" || typeof found.offered !== "boolean") return null;
-  if (found.effective !== "on" && found.effective !== "off") return null;
-  return {
-    state: found.state === "on" || found.state === "off" ? found.state : "unasked",
-    effective: found.effective,
-    offered: found.offered,
-    ask: found.ask === true,
-    notice: found.notice === true,
-  };
-}
 
 function readNotices(value: unknown): IdentityNotice[] {
   if (!Array.isArray(value)) return [];
@@ -47,18 +33,22 @@ export function hasWays(session: OfflineSession | null | undefined): boolean {
 
 export function WaysOnArrival({ session }: { session: OfflineSession }) {
   const ways = hasWays(session);
-  const methods = knownMethods(session.sign_in_methods);
-  const [autoLink, setAutoLink] = useState(() => readAutoLink(session.auto_link));
   const [notices, setNotices] = useState(() => readNotices(session.notices));
-  const [marker] = useState<WaysMarker | null>(() => (ways ? waysMarker() : null));
-  const [open, setOpen] = useState(marker !== null);
-  // How the sheet opens from a notice's answer (ADR 0052): a line to start with, or the step-up.
-  const [opening, setOpening] = useState<{ note?: string; stepUp?: boolean } | null>(null);
+  const [marker] = useState(() => (ways ? waysMarker() : null));
+  const [open, setOpen] = useState(marker === "open");
+  // After "No, remove it": a line for the sheet to open with.
+  const [opening, setOpening] = useState<string | null>(null);
+  // An answer the server takes only after a fresh sign-in (ADR 0052): offered here.
+  const [stepUp, setStepUp] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
   useEffect(() => {
-    if (marker) forgetWaysMarker();
-  }, [marker]);
+    if (ways) forgetWaysMarker();
+  }, [ways]);
   if (!ways) return null;
+
+  const stepUpTo = knownMethods(session.methods);
+  const needsStepUp = (reason: unknown) =>
+    reason instanceof ApiError && (reason.code === REAUTH_REQUIRED || reason.code === "confirm_elsewhere");
 
   const seen = (notice: IdentityNotice) => {
     setNotices((found) => found.filter((other) => other.id !== notice.id));
@@ -73,74 +63,39 @@ export function WaysOnArrival({ session }: { session: OfflineSession }) {
       await api.confirmNewWay(notice.identity_id as string);
       answered(notice);
     } catch (reason) {
-      // A "yes" needs a fresh sign-in, from a session other than the one that added the way:
-      // the sheet offers signing in again (ADR 0052).
-      if (reason instanceof ApiError && (reason.code === REAUTH_REQUIRED || reason.code === "confirm_elsewhere")) {
-        setOpening({ stepUp: true });
-        setOpen(true);
-      } else setProblem(ANSWER_FAILED);
+      if (needsStepUp(reason)) setStepUp(true);
+      else setProblem(ANSWER_FAILED);
     }
   };
   // "No, remove it": the new way leaves the account and its sessions end; then the sheet, with
-  // "Sign out everywhere" at hand. A removal needs a recent sign-in: the sheet offers one.
+  // "Sign out everywhere" at hand.
   const no = async (notice: IdentityNotice) => {
     setProblem(null);
     try {
       await api.removeWay(notice.identity_id as string);
       answered(notice);
-      setOpening({ note: REMOVED });
+      setOpening(REMOVED);
       setOpen(true);
     } catch (reason) {
-      if (reason instanceof ApiError && reason.code === REAUTH_REQUIRED) {
-        setOpening({ stepUp: true });
-        setOpen(true);
-      } else setProblem(ANSWER_FAILED);
+      if (needsStepUp(reason)) setStepUp(true);
+      else setProblem(ANSWER_FAILED);
     }
   };
 
   return (
     <>
       {open && (
-        <WaysToSignIn
-          methods={methods}
-          autoLink={autoLink}
-          marker={opening ? null : marker}
-          opening={opening?.note ?? null}
-          needsStepUp={opening?.stepUp ?? false}
+        <WhereSignedIn
+          opening={opening}
           probation={session.probation ?? null}
-          stepUpWays={knownMethods(session.methods)}
           onClose={() => {
             setOpen(false);
             setOpening(null);
           }}
         />
       )}
-      {!open && autoLink?.ask && (
-        <AutoLinkQuestion email={session.user.email} onAnswered={setAutoLink} />
-      )}
-      {!open && !autoLink?.ask && (autoLink?.notice || notices.length > 0) && (
+      {!open && notices.length > 0 && (
         <div className="ml-ways-notices" role="region" aria-label="About how you sign in">
-          {autoLink?.notice && (
-            <p className="ml-ways-notice">
-              <span>
-                We now connect a new way to sign in to your account when the email matches. You can turn
-                this off in Ways to sign in.
-              </span>
-              <span className="ml-ways-notice-actions">
-                <button type="button" className="ml-hc-link" onClick={() => setOpen(true)}>Ways to sign in</button>
-                <button
-                  type="button"
-                  className="ml-hc-link"
-                  onClick={() => {
-                    setAutoLink({ ...autoLink, notice: false });
-                    void api.autoLinkSeen().catch(() => undefined);
-                  }}
-                >
-                  OK
-                </button>
-              </span>
-            </p>
-          )}
           {notices.map((notice) => (
             <p key={notice.id} className="ml-ways-notice">
               <span>{noticeLine(notice)}</span>
@@ -151,7 +106,7 @@ export function WaysOnArrival({ session }: { session: OfflineSession }) {
                 </span>
               ) : (
                 <span className="ml-ways-notice-actions">
-                  <button type="button" className="ml-hc-link" onClick={() => setOpen(true)}>Ways to sign in</button>
+                  <button type="button" className="ml-hc-link" onClick={() => setOpen(true)}>{WHERE_SIGNED_IN}</button>
                   <button type="button" className="ml-hc-link" aria-label={`OK: ${noticeLine(notice)}`} onClick={() => seen(notice)}>
                     OK
                   </button>
@@ -159,66 +114,23 @@ export function WaysOnArrival({ session }: { session: OfflineSession }) {
               )}
             </p>
           ))}
+          {stepUp && (
+            <p className="ml-ways-notice" role="status">
+              <span>For your safety, this needs you to have signed in again just now.</span>
+              <span className="ml-ways-notice-actions">
+                {/* The account's own ways; without that list, the server's choice. Never a way
+                    assumed for the reader. */}
+                {(stepUpTo.length > 0 ? stepUpTo : [null]).map((method) => (
+                  <a key={method ?? "any"} className="ml-hc-link" href={stepUpHref(method)}>
+                    {method && stepUpTo.length > 1 ? `Sign in again with ${METHOD_NAMES[method]}` : "Sign in again"}
+                  </a>
+                ))}
+              </span>
+            </p>
+          )}
           {problem && <p className="fl-error" role="alert">{problem}</p>}
         </div>
       )}
     </>
-  );
-}
-
-/** Asked once: connect new ways automatically? "Not now" is no, and can be changed later. */
-function AutoLinkQuestion({ email, onAnswered }: { email?: string; onAnswered: (value: AutoLink) => void }) {
-  const [busy, setBusy] = useState(false);
-  const [problem, setProblem] = useState<string | null>(null);
-  const rootRef = useRef<HTMLDivElement>(null);
-  const titleId = useId();
-  const textId = useId();
-  const firstRef = useRef<HTMLButtonElement>(null);
-  const hint = addressHint(email);
-
-  useEffect(() => {
-    const siblings = Array.from(document.body.children)
-      .filter((element) => element !== rootRef.current)
-      .map((element) => ({ element: element as HTMLElement, inert: (element as HTMLElement).inert }));
-    for (const { element } of siblings) element.inert = true;
-    firstRef.current?.focus();
-    const onKeyDown = (event: KeyboardEvent) => keepTabFocusInside(rootRef.current, event);
-    document.addEventListener("keydown", onKeyDown);
-    return () => {
-      document.removeEventListener("keydown", onKeyDown);
-      for (const { element, inert } of siblings) element.inert = inert;
-    };
-  }, []);
-
-  const answer = async (state: "on" | "off") => {
-    setBusy(true);
-    setProblem(null);
-    try {
-      onAnswered(await api.setAutoLink(state));
-    } catch {
-      setProblem(ANSWER_FAILED);
-      setBusy(false);
-    }
-  };
-
-  return createPortal(
-    <div className="fl-scrim" ref={rootRef}>
-      <div className="fl-sheet ml-mem ml-account" role="alertdialog" aria-modal="true" aria-labelledby={titleId} aria-describedby={textId}>
-        <div className="ml-mem-body">
-          <h2 id={titleId}>Connect new ways to sign in automatically?</h2>
-          <p className="ml-account-who" id={textId}>
-            If you sign in with Apple or an emailed code using {hint ?? "your email address"}, we’ll put you
-            straight into this account. Anyone who can read that inbox could then sign in. You can change this
-            any time in Ways to sign in.
-          </p>
-          {problem && <p className="fl-error" role="alert">{problem}</p>}
-          <div className="ml-pending-actions">
-            <Button ref={firstRef} variant="secondary" disabled={busy} onClick={() => void answer("off")}>Not now</Button>
-            <Button variant="primary" disabled={busy} onClick={() => void answer("on")}>Turn on</Button>
-          </div>
-        </div>
-      </div>
-    </div>,
-    document.body,
   );
 }

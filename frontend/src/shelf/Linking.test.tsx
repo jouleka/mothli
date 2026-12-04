@@ -169,7 +169,6 @@ test("the owner is told of a link that was never entered, or disowned (wording 1
   };
   const now = new Date("2026-12-04T10:00:00Z");
   expect(noticeLine(notice, now)).toBe(
-    "Someone signed in with Apple using j•••@gmail.com on 3 Dec and didn’t continue. Nothing changed. If this " +
-    "wasn’t you, you can turn off connecting new ways to sign in automatically in Ways to sign in.");
+    "Someone signed in with Apple using j•••@gmail.com on 3 Dec and didn’t continue. Nothing changed.");
   expect(noticeLine({ ...notice, reason: "not_mine" }, now)).toContain("and said this isn’t their account.");
 });

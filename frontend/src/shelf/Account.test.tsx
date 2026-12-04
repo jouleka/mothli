@@ -7,6 +7,7 @@ import { axeAA } from "../test-a11y";
 const mocks = vi.hoisted(() => ({
   recollections: vi.fn(), logout: vi.fn(), deleteAccount: vi.fn(), exportAccount: vi.fn(),
   plan: vi.fn(), cancelPlan: vi.fn(), keepPlan: vi.fn(), planPortal: vi.fn(), startCheckout: vi.fn(),
+  signedInPlaces: vi.fn(),
 }));
 vi.mock("../api", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../api")>()),
@@ -28,6 +29,7 @@ const realLocation = window.location;
 beforeEach(() => {
   mocks.recollections.mockReset().mockResolvedValue({ recollections: [], hidden: 0 });
   mocks.logout.mockReset().mockResolvedValue(undefined);
+  mocks.signedInPlaces.mockReset().mockResolvedValue([]);
   mocks.deleteAccount.mockReset().mockResolvedValue({ erase_after: "2099-12-18T00:00:00+00:00" });
   // A new reader on a server that cannot sell the plan: one line, no buttons.
   mocks.plan.mockReset().mockResolvedValue(planOf({ state: "new", next_date: null, manage: false, checkout: null }));
