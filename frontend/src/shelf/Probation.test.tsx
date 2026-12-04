@@ -134,8 +134,23 @@ describe("the sheet", () => {
     fireEvent.click(within(screen.getByRole("group", { name: /^Remove Google/ })).getByRole("button", { name: "Remove" }));
     expect((await screen.findByRole("alert")).textContent).toContain("hasn’t been confirmed yet");
     fireEvent.click(screen.getByRole("button", { name: "Yes, Apple was me" }));
-    expect((await screen.findAllByText(/after signing in again with Google/)).length).toBeGreaterThan(0);
+    expect((await screen.findAllByText(/after signing in again the way you used before/)).length).toBeGreaterThan(0);
     expect(screen.getByRole("link", { name: "Sign in again" })).toBeTruthy();
+  });
+
+  // Catches: one way singled out (the first in screen order, or Google when nothing is known)
+  // for "signing in again", instead of the account's own ways.
+  test("never names one way to sign in again with, and offers the account's own", async () => {
+    mocks.confirmNewWay.mockRejectedValue(new ApiError("elsewhere", 409, "confirm_elsewhere"));
+    render(<WaysToSignIn methods={["google", "apple"]} autoLink={AUTO_OFF} stepUpWays={["apple", "email"]}
+      onClose={() => {}} />);
+    fireEvent.click(await screen.findByRole("button", { name: "Yes, Apple was me" }));
+    await screen.findAllByText(/the way you used before/);
+    expect(screen.queryByText(/signing in again with/)).toBeNull();
+    const offered = screen.getAllByRole("link", { name: /^Sign in again/ }).map((link) => link.getAttribute("href"));
+    expect(offered).toEqual([
+      expect.stringContaining("method=apple"), expect.stringContaining("method=email")]);
+    expect(offered.some((href) => href?.includes("method=google"))).toBe(false);
   });
 
   // Catches: a session on probation offered changes the server refuses (add, remove, the

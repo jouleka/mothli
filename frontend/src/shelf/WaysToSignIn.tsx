@@ -27,9 +27,10 @@ const LOAD_FAILED = "I couldn’t look up your ways to sign in just now. Try aga
 const CHANGE_FAILED = "I couldn’t do that just now. Check your connection and try again.";
 const LAST_WAY = "This is your only way to sign in, so it stays. Add another first.";
 const GONE = "That has already gone. Add it again if you still want it.";
-/** "Yes, this was me" from the session that added the way: how to go on (S2). */
-const confirmElsewhere = (older: string) =>
-  `Waiting for you to confirm it from another device, or after signing in again with ${older}.`;
+/** "Yes, this was me" from the session that added the way: how to go on (S2). No one way is
+ * singled out: the reader signs in again the way they used before, from the account's own ways. */
+const CONFIRM_ELSEWHERE =
+  "Waiting for you to confirm it from another device, or after signing in again the way you used before.";
 const NEWER_FIRST = "A newer way to sign in hasn’t been confirmed yet. Confirm it (“Yes, this was me”) from another device you use, or remove it, first.";
 
 type Props = {
@@ -40,6 +41,9 @@ type Props = {
   opening?: string | null;
   /** Open with the step-up offered (a change the server said needs a fresh sign-in). */
   needsStepUp?: boolean;
+  /** ADR 0053: the account's own ways a step-up accepts (the session's `methods`): the
+   * "Sign in again" offers, one per way. */
+  stepUpWays?: SignInMethod[];
   /** ADR 0052: this session's way of signing in is new and on probation: nothing here can be
    * changed from it, so nothing is offered but "This isn't my account" where it still may be. */
   probation?: { method?: string | null; until: string | null } | null;
@@ -48,7 +52,7 @@ type Props = {
 
 export function WaysToSignIn({
   methods, autoLink: initialAutoLink, marker = null, opening = null, needsStepUp = false,
-  probation = null, onClose,
+  probation = null, stepUpWays, onClose,
 }: Props) {
   const [ways, setWays] = useState<WayOfSigningIn[] | null>(null);
   const [places, setPlaces] = useState<SignedInPlace[] | null>(null);
@@ -112,14 +116,18 @@ export function WaysToSignIn({
   }, []);
 
   const current = ways?.find((way) => way.current) ?? null;
-  const stepUpTo = stepUpHref(methodOf(current?.provider));
+  // The account's own ways a step-up accepts; without that list, the way this session used, if
+  // known. Never a way assumed (Google) for the reader.
+  const currentMethod = methodOf(current?.provider);
+  const stepUpTo: SignInMethod[] = stepUpWays && stepUpWays.length > 0
+    ? stepUpWays : currentMethod ? [currentMethod] : [];
 
   /** A change refused because this session's sign-in is not fresh: say so, offer the step-up. */
   const failed = (reason: unknown, otherwise = CHANGE_FAILED) => {
     if (reason instanceof ApiError && reason.code === REAUTH_REQUIRED) setStepUp(true);
     else if (reason instanceof ApiError && reason.code === "last_identity") setProblem(LAST_WAY);
     else if (reason instanceof ApiError && reason.code === "confirm_elsewhere") {
-      setNote(confirmElsewhere(providerName(current?.provider ?? "google-oauth2")));
+      setNote(CONFIRM_ELSEWHERE);
       setStepUp(true);
     }
     else if (reason instanceof ApiError && reason.code === "confirm_newer_first") setProblem(NEWER_FIRST);
@@ -210,7 +218,11 @@ export function WaysToSignIn({
           {stepUp && (
             <div className="ml-account-part" role="status">
               <p className="ml-mem-quiet">For your safety, this needs you to have signed in again just now.</p>
-              <a className="ui-button ui-button--secondary" href={stepUpTo}>Sign in again</a>
+              {stepUpTo.map((method) => (
+                <a key={method} className="ui-button ui-button--secondary" href={stepUpHref(method)}>
+                  {stepUpTo.length > 1 ? `Sign in again with ${METHOD_NAMES[method]}` : "Sign in again"}
+                </a>
+              ))}
             </div>
           )}
 
@@ -228,7 +240,7 @@ export function WaysToSignIn({
                     {way.new && <span className="ml-ways-here"> (new, not confirmed yet)</span>}
                     {settled && way.new && (
                       <span className="ml-ways-here">
-                        {" "}{confirmElsewhere(providerName(current?.provider ?? "google-oauth2"))}
+                        {" "}{CONFIRM_ELSEWHERE}
                       </span>
                     )}
                   </span>

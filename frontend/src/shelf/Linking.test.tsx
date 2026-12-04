@@ -75,6 +75,21 @@ describe("Welcome back", () => {
     await waitFor(() => expect(assign).toHaveBeenCalledWith("/"));
   });
 
+  // Catches: the other account's preview ways ("Preview" buttons) left on this device after its
+  // session ended here, or taken from a session still waiting for "Welcome back".
+  test("leaves nothing of that account's preview ways on this device", async () => {
+    localStorage.setItem("mothli.preview-methods", JSON.stringify(["apple"]));
+    render(<SignInGate session={{ entry: "pending", linked, preview_methods: ["email"] } as never}>
+      <p>The shelf</p></SignInGate>);
+    expect(JSON.parse(localStorage.getItem("mothli.preview-methods") ?? "null")).toEqual(["apple"]);
+    cleanup();
+    mocks.notMine.mockResolvedValue({ status: "removed" });
+    render(<WelcomeBack linked={linked} />);
+    fireEvent.click(screen.getByRole("button", { name: "This isn’t my account" }));
+    await screen.findByText(/We’ve disconnected Email/);
+    expect(localStorage.getItem("mothli.preview-methods")).toBeNull();
+  });
+
   // Catches: a create ticket whose way linked again meanwhile treated as a failure to retry, or
   // anything but "sign in again" (the server never enters the account it belongs to).
   test("a new account the server refuses because the way is in an account sends them to sign in again", async () => {

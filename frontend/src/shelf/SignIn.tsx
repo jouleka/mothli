@@ -555,7 +555,9 @@ export function SignInGate({ session, children }: { session?: OfflineSession | n
       forgetAttempt();
       forgetDeleted();
       // ADR 0053: a preview account's preview ways, kept on this device for its sign-in screen.
-      if (!session.erase_after) rememberPreviewMethods(session);
+      // Not from a session still waiting for "Welcome back": that account is not this
+      // person's until they say so (ADR 0054).
+      if (!session.erase_after && session.entry !== "pending") rememberPreviewMethods(session);
     }
   }, [session]);
   if (!hosted) return <>{children}</>;

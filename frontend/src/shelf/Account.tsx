@@ -196,6 +196,7 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
         methods={knownMethods(session.sign_in_methods)}
         autoLink={(session.auto_link as AutoLink | undefined) ?? null}
         probation={session.probation ?? null}
+        stepUpWays={knownMethods(session.methods)}
         onClose={() => {
           returnToWays.current = true;
           setSeeingWays(false);
