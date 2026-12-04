@@ -6,7 +6,9 @@
  * focus handling. "Take a copy of my data" sits quietly after "What Mothli remembers", and is
  * offered again in the delete confirmation (TakeACopy.tsx). The reader's plan comes first, after
  * their name (YourPlan.tsx), where the server has one to tell; "See the plan" opens the plan sheet
- * over this one (PlanSheet.tsx), as "What Mothli remembers" does. */
+ * over this one (PlanSheet.tsx), as "What Mothli remembers" does. "Where you're signed in" opens
+ * its sheet over this one too (WhereSignedIn.tsx), wherever the server lists the reader's
+ * sessions (not where it answers 404). */
 import { useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { api, ApiError, type Plan } from "../api";
@@ -20,10 +22,7 @@ import { PlanSheet } from "./PlanSheet";
 import { PAGE_PATHS } from "../public/pages";
 import { TakeACopy } from "./TakeACopy";
 import { forgetPreviewMethods } from "./signInMethods";
-import { hasWays } from "./WaysOnArrival";
-import { WaysToSignIn } from "./WaysToSignIn";
-import { knownMethods } from "./waysWords";
-import type { AutoLink } from "../api";
+import { WHERE_SIGNED_IN, WhereSignedIn } from "./WhereSignedIn";
 import { noteAccountDeleted } from "./SignIn";
 import { deletingPlanLine, YourPlan } from "./YourPlan";
 import "../library/free-library.css";
@@ -40,10 +39,12 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
   // The reader's plan; null where the server has none to tell (404).
   const [plan, setPlan] = useState<Plan | "loading" | "failed" | null>("loading");
   const [seeingPlan, setSeeingPlan] = useState(false);
-  // ADR 0051: "Ways to sign in", for an account that has it (none with the server's defaults).
-  const [seeingWays, setSeeingWays] = useState(false);
-  const waysRef = useRef<HTMLButtonElement>(null);
-  const returnToWays = useRef(false);
+  // "Where you're signed in": null until the server answers; false where it lists no sessions
+  // for this account (404).
+  const [placesListed, setPlacesListed] = useState<boolean | null>(null);
+  const [seeingPlaces, setSeeingPlaces] = useState(false);
+  const placesRef = useRef<HTMLButtonElement>(null);
+  const returnToPlaces = useRef(false);
   const [signingOut, setSigningOut] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
   // Deleting: the second step, the reader's "I understand", and the request on its way.
@@ -91,6 +92,18 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
     return () => { stale = true; };
   }, []);
 
+  useEffect(() => {
+    let stale = false;
+    // Asked the way the sheet asks; only a server that lists no sessions here hides the door,
+    // and a passing failure keeps it (the sheet behind it says what went wrong).
+    api.signedInPlaces()
+      .then(() => { if (!stale) setPlacesListed(true); })
+      .catch((reason) => {
+        if (!stale) setPlacesListed(!(reason instanceof ApiError && reason.status === 404));
+      });
+    return () => { stale = true; };
+  }, []);
+
   const readPlan = (quietly = false) => {
     if (!quietly) setPlan("loading");
     return api.plan()
@@ -107,7 +120,7 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
   // A modal: the page behind is inert, Escape closes it, Tab stays inside. While "What Mothli
   // remembers" or the plan sheet is open on top, that sheet owns the keyboard instead.
   useEffect(() => {
-    if (remembering || seeingPlan || seeingWays) return;
+    if (remembering || seeingPlan || seeingPlaces) return;
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     const siblings = Array.from(document.body.children)
@@ -117,9 +130,9 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
     if (returnToRemember.current) {
       returnToRemember.current = false;
       rememberRef.current?.focus();
-    } else if (returnToWays.current) {
-      returnToWays.current = false;
-      waysRef.current?.focus();
+    } else if (returnToPlaces.current) {
+      returnToPlaces.current = false;
+      placesRef.current?.focus();
     } else if (returnToPlan.current && seePlanRef.current) seePlanRef.current.focus();
     else closeRef.current?.focus();
     returnToPlan.current = false;
@@ -135,7 +148,7 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
       document.body.style.overflow = previousOverflow;
       for (const { element, inert } of siblings) element.inert = inert;
     };
-  }, [remembering, seeingPlan, seeingWays]);
+  }, [remembering, seeingPlan, seeingPlaces]);
 
   const signOut = async () => {
     setSigningOut(true);
@@ -190,16 +203,13 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
       />
     );
 
-  if (seeingWays)
+  if (seeingPlaces)
     return (
-      <WaysToSignIn
-        methods={knownMethods(session.sign_in_methods)}
-        autoLink={(session.auto_link as AutoLink | undefined) ?? null}
+      <WhereSignedIn
         probation={session.probation ?? null}
-        stepUpWays={knownMethods(session.methods)}
         onClose={() => {
-          returnToWays.current = true;
-          setSeeingWays(false);
+          returnToPlaces.current = true;
+          setSeeingPlaces(false);
         }}
       />
     );
@@ -295,18 +305,18 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
               </div>
             )}
 
-            {hasWays(session) && (
+            {placesListed && (
               <div className="ml-account-part">
                 <button
-                  ref={waysRef}
+                  ref={placesRef}
                   type="button"
                   className="ml-hc-link ml-account-remember"
                   aria-haspopup="dialog"
-                  onClick={() => setSeeingWays(true)}
+                  onClick={() => setSeeingPlaces(true)}
                 >
-                  Ways to sign in
+                  {WHERE_SIGNED_IN}
                 </button>
-                <p className="ml-mem-quiet">How you sign in, where you’re signed in, and signing out everywhere.</p>
+                <p className="ml-mem-quiet">The devices you’re signed in on. Sign out on any of them, or everywhere.</p>
               </div>
             )}
 

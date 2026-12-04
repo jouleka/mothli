@@ -17,7 +17,7 @@ const mocks = vi.hoisted(() => ({
   importBook: vi.fn(),
   classics: vi.fn(),
   addClassic: vi.fn(),
-  recollections: vi.fn(),
+  recollections: vi.fn(), signedInPlaces: vi.fn(),
   deleteBook: vi.fn(),
   plan: vi.fn(),
 }));
@@ -29,6 +29,7 @@ vi.mock("../api", () => ({
     classics: mocks.classics,
     addClassic: mocks.addClassic,
     recollections: mocks.recollections,
+    signedInPlaces: mocks.signedInPlaces,
     plan: mocks.plan,
   },
   ApiError: class ApiError extends Error {
@@ -50,6 +51,7 @@ beforeEach(() => {
   mocks.classics.mockReset().mockRejectedValue(new Error("no catalogue"));
   mocks.addClassic.mockReset();
   mocks.recollections.mockReset().mockRejectedValue(new Error("not kept"));
+  mocks.signedInPlaces.mockReset().mockResolvedValue([]);
   mocks.plan.mockReset().mockRejectedValue(new Error("no plan here"));
 });
 

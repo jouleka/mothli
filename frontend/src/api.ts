@@ -303,27 +303,6 @@ export type AiConsent = {
   /** Who would receive the reader's reading, by name, and what each does. */
   processors: { name: string; role: "writer" | "checker"; does: string }[];
 };
-/** Hosted (ADR 0051): one way of signing in to the reader's account. */
-export type WayOfSigningIn = {
-  id: string;
-  /** The provider part of the identity: "google-oauth2", "apple" or "email". */
-  provider: string;
-  email_hint: string | null;
-  linked_at: string;
-  last_login_at: string | null;
-  linked_via: "created" | "added" | "auto" | "confirmed_code";
-  /** The way this session signed in with. */
-  current: boolean;
-  /** ADR 0052: joined without the reader's word and not confirmed yet ("Yes, this was me"). */
-  new?: boolean;
-};
-/** Hosted (ADR 0051): a way of signing in this session proved, waiting for the reader's yes. */
-export type PendingWay = {
-  status: "pending";
-  account: { name: string | null; provider: string | null; email_hint: string | null };
-  new_identity: { provider: string; email_hint: string | null };
-  expires_at: string;
-};
 /** Hosted (ADR 0051): where the reader is signed in. No network detail is kept or shown. */
 export type SignedInPlace = {
   id: string;
@@ -332,17 +311,6 @@ export type SignedInPlace = {
   created_at: string;
   last_seen_at: string;
   current: boolean;
-};
-/** Hosted (ADR 0051): connecting new ways of signing in automatically. */
-export type AutoLink = {
-  state: "on" | "off" | "unasked";
-  effective: "on" | "off";
-  /** Whether the setting exists for this account at all. */
-  offered: boolean;
-  /** Ask the one-time question now. */
-  ask: boolean;
-  /** Show the one-time notice now. */
-  notice: boolean;
 };
 /** Hosted (ADR 0051): a change to how the account signs in, shown until acknowledged. */
 export type IdentityNotice = {
@@ -1036,30 +1004,10 @@ export const api = {
   /** Hosted: a one-time link to Paddle's customer portal. Never kept. */
   planPortal: () =>
     fetch("/api/billing/portal", { method: "POST", headers: csrfHeaders() }).then((r) => j<{ url: string }>(r)),
-  /** Hosted (ADR 0051): the account's ways of signing in. */
-  waysToSignIn: () =>
-    fetch("/api/auth/identities", { cache: "no-store" }).then((r) => j<WayOfSigningIn[]>(r)),
-  /** Hosted: the way this session proved and the reader is asked to confirm (404 when none). */
-  pendingWay: () =>
-    fetch("/api/auth/identities/pending", { cache: "no-store" }).then((r) => j<PendingWay>(r)),
-  confirmWay: () =>
-    fetch("/api/auth/identities/confirm", { method: "POST", headers: csrfHeaders() })
-      .then((r) => j<{ status: "added"; identity: WayOfSigningIn } | { status: "already_linked" }>(r)),
-  cancelWay: () =>
-    fetch("/api/auth/identities/cancel", { method: "POST", headers: csrfHeaders() }).then((r) => j<void>(r)),
   /** Ends every session the way signed in, this one too when it did (then signed out). */
   removeWay: (id: string) =>
     fetch(`/api/auth/identities/${encodeURIComponent(id)}`, { method: "DELETE", headers: csrfHeaders() })
       .then((r) => j<{ status: "removed"; this_session_ended: boolean }>(r)),
-  setAutoLink: (state: "on" | "off") =>
-    fetch("/api/auth/identities/auto-link", {
-      method: "PUT",
-      headers: { "content-type": "application/json", ...csrfHeaders() },
-      body: JSON.stringify({ state }),
-    }).then((r) => j<AutoLink>(r)),
-  autoLinkSeen: () =>
-    fetch("/api/auth/identities/auto-link/seen", { method: "POST", headers: csrfHeaders() })
-      .then((r) => j<AutoLink>(r)),
   signedInPlaces: () =>
     fetch("/api/auth/sessions", { cache: "no-store" }).then((r) => j<SignedInPlace[]>(r)),
   endSignedInPlace: (id: string) =>
