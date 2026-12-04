@@ -634,6 +634,147 @@
         "title": "IdentityOut",
         "type": "object"
       },
+      "Linked": {
+        "properties": {
+          "account_created_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Account Created At"
+          },
+          "books": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Books"
+          },
+          "conversations": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Conversations"
+          },
+          "devices": {
+            "title": "Devices",
+            "type": "integer"
+          },
+          "email_hint": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email Hint"
+          },
+          "identity_id": {
+            "title": "Identity Id",
+            "type": "string"
+          },
+          "method": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Method"
+          },
+          "other_methods": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Other Methods",
+            "type": "array"
+          }
+        },
+        "required": [
+          "identity_id",
+          "method",
+          "email_hint",
+          "account_created_at",
+          "books",
+          "conversations",
+          "other_methods",
+          "devices"
+        ],
+        "title": "Linked",
+        "type": "object"
+      },
+      "NativeSession": {
+        "properties": {
+          "entry": {
+            "anyOf": [
+              {
+                "const": "pending",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Entry"
+          },
+          "expires_at": {
+            "title": "Expires At",
+            "type": "string"
+          },
+          "idle_ttl_seconds": {
+            "title": "Idle Ttl Seconds",
+            "type": "integer"
+          },
+          "linked": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Linked"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "token": {
+            "title": "Token",
+            "type": "string"
+          },
+          "user": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/SessionUser"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "token",
+          "expires_at",
+          "idle_ttl_seconds"
+        ],
+        "title": "NativeSession",
+        "type": "object"
+      },
       "NewIdentityHint": {
         "properties": {
           "email_hint": {
@@ -683,6 +824,29 @@
           "status"
         ],
         "title": "NotMineOut",
+        "type": "object"
+      },
+      "PendingEntry": {
+        "properties": {
+          "entry": {
+            "const": "pending",
+            "title": "Entry",
+            "type": "string"
+          },
+          "expires_at": {
+            "title": "Expires At",
+            "type": "string"
+          },
+          "linked": {
+            "$ref": "#/components/schemas/Linked"
+          }
+        },
+        "required": [
+          "entry",
+          "expires_at",
+          "linked"
+        ],
+        "title": "PendingEntry",
         "type": "object"
       },
       "PendingOut": {
@@ -1064,6 +1228,53 @@
         "title": "RevokeAllOut",
         "type": "object"
       },
+      "SessionAnswer": {
+        "additionalProperties": true,
+        "properties": {
+          "entry": {
+            "anyOf": [
+              {
+                "const": "pending",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Entry"
+          },
+          "expires_at": {
+            "title": "Expires At",
+            "type": "string"
+          },
+          "linked": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Linked"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "user": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/SessionUser"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "entry",
+          "expires_at"
+        ],
+        "title": "SessionAnswer",
+        "type": "object"
+      },
       "SessionEndedDetail": {
         "properties": {
           "code": {
@@ -1144,6 +1355,149 @@
           "current"
         ],
         "title": "SessionOut",
+        "type": "object"
+      },
+      "SessionUser": {
+        "properties": {
+          "display_name": {
+            "title": "Display Name",
+            "type": "string"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "display_name",
+          "email"
+        ],
+        "title": "SessionUser",
+        "type": "object"
+      },
+      "SignInRefusal": {
+        "properties": {
+          "detail": {
+            "$ref": "#/components/schemas/SignInRefusalDetail"
+          }
+        },
+        "required": [
+          "detail"
+        ],
+        "title": "SignInRefusal",
+        "type": "object"
+      },
+      "SignInRefusalDetail": {
+        "properties": {
+          "code": {
+            "title": "Code",
+            "type": "string"
+          },
+          "confirm_ticket": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Confirm Ticket"
+          },
+          "create_ticket": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Create Ticket"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email"
+          },
+          "email_hint": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email Hint"
+          },
+          "erase_after": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Erase After"
+          },
+          "hint": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Hint"
+          },
+          "provider": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Provider"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason"
+          }
+        },
+        "required": [
+          "code"
+        ],
+        "title": "SignInRefusalDetail",
         "type": "object"
       },
       "TextQuoteAnchor": {
@@ -1907,10 +2261,42 @@
           "200": {
             "content": {
               "application/json": {
-                "schema": {}
+                "schema": {
+                  "$ref": "#/components/schemas/NativeSession"
+                }
               }
             },
             "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SignInRefusal"
+                }
+              }
+            },
+            "description": "Unauthorized"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SignInRefusal"
+                }
+              }
+            },
+            "description": "Forbidden"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SignInRefusal"
+                }
+              }
+            },
+            "description": "Conflict"
           }
         },
         "summary": "Create",
@@ -1975,10 +2361,42 @@
           "200": {
             "content": {
               "application/json": {
-                "schema": {}
+                "schema": {
+                  "$ref": "#/components/schemas/NativeSession"
+                }
               }
             },
             "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SignInRefusal"
+                }
+              }
+            },
+            "description": "Unauthorized"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SignInRefusal"
+                }
+              }
+            },
+            "description": "Forbidden"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SignInRefusal"
+                }
+              }
+            },
+            "description": "Conflict"
           }
         },
         "summary": "Session",
@@ -2133,7 +2551,17 @@
           "200": {
             "content": {
               "application/json": {
-                "schema": {}
+                "schema": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/PendingEntry"
+                    },
+                    {
+                      "$ref": "#/components/schemas/SessionAnswer"
+                    }
+                  ],
+                  "title": "Response 200 Session Api Auth Session Get"
+                }
               }
             },
             "description": "Successful Response"

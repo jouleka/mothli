@@ -73,7 +73,9 @@ identity's, and strong, completes it: the held identity (not the code's, which i
 never stored) then links with `linked_via` `confirmed_code`, rows 4 to 8 decided again under the
 locks, into the account the ticket was made for and only while it is still the one matching
 account. Any other sign-in that arrives with a ticket spends it and goes on as an ordinary
-sign-in, in the apps also when the held identity has become known meanwhile; on the web that case
+sign-in, in the apps also when the held identity has become known meanwhile. In the apps a ticket
+that is unknown, spent, past its 15 minutes or another install's is told apart:
+`409 {"detail": {"code": "confirm_expired"}}`, and the app starts again; on the web that case
 lands on "sign in again" (`/?signin=again`), so the browser never quietly turns the proof into a
 different sign-in. With `AUTO_LINK=off` (or `LINK_ADDRESS_KEY` gone) nothing completes a ticket:
 on the web a return that brings one is spent and lands on "sign in again".
@@ -93,7 +95,10 @@ a real request with such a session to every route, by cookie and by bearer.
 the account was started, its books and conversations (read through the tenant role), its other
 ways by name only, and how many devices are signed in. Nothing else of the account reaches a
 session waiting for it, on the web or in the apps: no name, no address, no account id (the apps'
-answer has no `user` while pending; they read the session after "Yes, that's mine").
+answer has no `user` while pending; they read the session after "Yes, that's mine"). The
+exported OpenAPI document describes these answers (`NativeSession`, `PendingEntry`, `Linked`,
+`SignInRefusal`; documentation only, the routes build them themselves), so the apps generate
+their types from it.
 
 - **"Yes, that's mine"** (`entry/accept`) sets `accepted_at` (probation counts from it, ADR 0052),
   clears pending entry and gives the session its ordinary lifetime: only within the link's own

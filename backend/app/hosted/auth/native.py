@@ -59,6 +59,7 @@ from app.hosted.auth.client import PLATFORMS, ClientInfo, parse_client_header
 from app.hosted.auth.models import IdentityClaims
 from app.hosted.auth.oidc import OIDCError
 from app.hosted.auth.repository import IdentityKnownError, InactiveUserError
+from app.hosted.auth.shapes import NATIVE_RESPONSES
 from app.hosted.auth.tokens import digest_token, new_token
 
 router = APIRouter(prefix="/api/auth/native", tags=["authentication"])
@@ -342,7 +343,7 @@ async def start(request: Request) -> JSONResponse:
                         headers=_NO_STORE)
 
 
-@router.post("/session", openapi_extra=_documented(SessionIn))
+@router.post("/session", openapi_extra=_documented(SessionIn), responses=NATIVE_RESPONSES)
 async def session(request: Request) -> JSONResponse:
     if (refused := _ambiguous(request)) is not None:
         return refused
@@ -441,14 +442,19 @@ async def _linking(request: Request, body, client: ClientInfo, claims: IdentityC
     if body.confirm_ticket is not None:
         ticket = await repository.take_confirm(digest=digest_token(body.confirm_ticket),
                                                issuer=claims.issuer, now=now)
-        if ticket is not None and ticket["platform"] == client.platform \
-                and ticket["device_id"] == body.device_id:
-            outcome = await repository.complete_confirm(ticket=ticket, proof=claims,
-                                                        settings=settings, spec=spec, now=now)
-            if outcome.kind in ("mismatch", "known"):
-                outcome = None
-            else:
-                held = ticket["claims"]
+        if ticket is None or ticket["platform"] != client.platform \
+                or ticket["device_id"] != body.device_id:
+            # Unknown, spent, past its 15 minutes, or another install's (and spent now): told
+            # apart from a code to another address, which goes on as an ordinary sign-in. The
+            # app starts again.
+            return JSONResponse({"detail": {"code": "confirm_expired"}}, status_code=409,
+                                headers=_NO_STORE)
+        outcome = await repository.complete_confirm(ticket=ticket, proof=claims,
+                                                    settings=settings, spec=spec, now=now)
+        if outcome.kind in ("mismatch", "known"):
+            outcome = None
+        else:
+            held = ticket["claims"]
     if outcome is None:
         # Whatever the settings say now: a link nobody accepted counts as absent, and one still
         # waiting gets only another session waiting for "Welcome back".
@@ -527,7 +533,7 @@ async def _issued(request: Request, *, token: str, expires_at: datetime, owner_i
     return JSONResponse(payload, headers=_NO_STORE)
 
 
-@router.post("/create", openapi_extra=_documented(CreateIn))
+@router.post("/create", openapi_extra=_documented(CreateIn), responses=NATIVE_RESPONSES)
 async def create(request: Request) -> JSONResponse:
     if (refused := _ambiguous(request)) is not None:
         return refused

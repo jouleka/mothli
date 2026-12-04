@@ -30,6 +30,7 @@ from app.hosted.auth.client import parse_client_header
 from app.hosted.auth.models import Principal
 from app.hosted.auth.oidc import OIDCError
 from app.hosted.auth.repository import InactiveUserError
+from app.hosted.auth.shapes import PendingEntry, SessionAnswer
 from app.hosted.auth.tokens import digest_token, new_token, pkce_challenge, safe_return_to
 
 SESSION_COOKIE = "__Host-litlet-session"
@@ -671,7 +672,8 @@ class Unauthenticated(BaseModel):
     detail: SessionEndedDetail | str
 
 
-@router.get("/session", responses={401: {"model": Unauthenticated}})
+@router.get("/session", responses={200: {"model": PendingEntry | SessionAnswer},
+                                   401: {"model": Unauthenticated}})
 async def session(request: Request):
     authenticated = await authenticated_session(request)
     if authenticated is None:

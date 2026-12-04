@@ -23,6 +23,7 @@ import psycopg
 import pytest
 
 from app.hosted.auth.repository import IdentityKnownError, PostgresAuthRepository
+from app.hosted.auth.shapes import NativeSession, PendingEntry
 from app.hosted.auth.tokens import digest_token, new_token
 from tests.hosted import test_native_auth_postgres as native_gate
 from tests.hosted.test_auth_postgres import ISSUER
@@ -660,19 +661,21 @@ def test_a_confirm_ticket_completes_once_and_only_from_its_own_install(database,
         started = other.start()
         token = app.id_token(subject="email|install-proof", nonce=started["nonce"],
                              email="owner@gmail.com")
-        other.client.post("/api/auth/native/session", json={
+        elsewhere = other.client.post("/api/auth/native/session", json={
             "attempt": started["attempt"], "id_token": token, "device_id": other.device,
             "confirm_ticket": ticket}, headers={"X-Mothli-Client": other.header})
-        # (That code went on as an ordinary sign-in of its own: the held Apple way did not
-        # join.)
+        # Another install's ticket is told apart from a code to another address: start again.
+        assert (elsewhere.status_code, elsewhere.json()) == (
+            409, {"detail": {"code": "confirm_expired"}})
         assert ("apple|001.install", "confirmed_code", False) not in _identities(database, owner)
         # The ticket was spent by that try: its own install cannot use it now either.
         started = phone.start()
         token = app.id_token(subject="email|install-proof", nonce=started["nonce"],
                              email="owner@gmail.com")
-        phone.client.post("/api/auth/native/session", json={
+        late = phone.client.post("/api/auth/native/session", json={
             "attempt": started["attempt"], "id_token": token, "device_id": phone.device,
             "confirm_ticket": ticket}, headers={"X-Mothli-Client": phone.header})
+        assert late.json() == {"detail": {"code": "confirm_expired"}}
     assert ("apple|001.install", "confirmed_code", False) not in _identities(database, owner)
 
 
@@ -689,6 +692,8 @@ def test_a_confirm_ticket_from_its_own_install_links_once(database, roles, tmp_p
             "attempt": started["attempt"], "id_token": token, "device_id": phone.device,
             "confirm_ticket": ticket}, headers={"X-Mothli-Client": phone.header})
         assert done.json()["entry"] == "pending"
+        # The answer is what the exported document says a native session is.
+        assert NativeSession.model_validate(done.json()).user is None
         # Nothing of the account but what "Welcome back" shows.
         assert "user" not in done.json()
         assert set(done.json()["linked"]) == {
@@ -706,8 +711,10 @@ def test_a_pending_answer_holds_nothing_of_the_account_but_welcome_back(
         body = answer.json()
         assert set(body) == {"token", "expires_at", "idle_ttl_seconds", "entry", "linked"}
         assert "owner@gmail.com" not in str(body) and str(owner) not in str(body)
+        assert NativeSession.model_validate(body).linked is not None
         web, _callback = _web(app, "email|shown-web", "owner@gmail.com")
         session = web.get("/api/auth/session").json()
+        assert PendingEntry.model_validate(session).entry == "pending"
         assert set(session) == {"entry", "expires_at", "linked"}
         assert "owner@gmail.com" not in str(session) and str(owner) not in str(session)
 
@@ -754,3 +761,20 @@ def test_the_apps_confirm_ticket_with_linking_off_and_no_key_links_nothing(
         assert (done.status_code, done.json()["detail"]["code"]) == (409, "identity_unknown")
     assert ("apple|001.off", "confirmed_code", False) not in _identities(database, owner)
     assert not _rows(database, "SELECT 1 FROM pending_identities WHERE kind = 'confirm'")
+
+
+def test_an_expired_confirm_ticket_in_the_apps_is_told_apart(database, roles, tmp_path) -> None:
+    owner = _owner_account(database, roles, tmp_path)
+    app = _linking(database, roles, tmp_path, owner, auto_link_native_email=True)
+    with app.client():
+        phone, answer = _phone(app, "apple|001.slow", "owner@gmail.com", email_verified="true")
+        ticket = answer.json()["detail"]["confirm_ticket"]
+        app.clock.value += timedelta(minutes=16)
+        started = phone.start()
+        token = app.id_token(subject="email|slow-proof", nonce=started["nonce"],
+                             email="owner@gmail.com")
+        late = phone.client.post("/api/auth/native/session", json={
+            "attempt": started["attempt"], "id_token": token, "device_id": phone.device,
+            "confirm_ticket": ticket}, headers={"X-Mothli-Client": phone.header})
+        assert (late.status_code, late.json()) == (409, {"detail": {"code": "confirm_expired"}})
+    assert ("apple|001.slow", "confirmed_code", False) not in _identities(database, owner)
