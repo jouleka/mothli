@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import asyncio
 import uuid
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 
 import psycopg
 import pytest
@@ -25,7 +25,12 @@ from pydantic import ValidationError
 from app.hosted.auth.models import IdentityClaims
 from app.hosted.auth.repository import PostgresAuthRepository
 from app.hosted.auth.tokens import digest_token, new_token
+from app.hosted import notice_mail
+from app.hosted.identities import IdentityOps
+from app.hosted.mail import RecordingMailer
 from tests.hosted import test_native_auth_postgres as native_gate
+from tests.hosted import test_identity_operations_postgres as ops_gate
+from tests.hosted.test_notice_mail_postgres import MAIL
 from tests.hosted.test_auth_postgres import ISSUER
 from tests.hosted.test_linking_postgres import (
     KEY,
@@ -43,6 +48,7 @@ pytestmark = pytest.mark.postgres
 admin_dsn = native_gate.admin_dsn
 database = native_gate.database
 roles = native_gate.roles
+ops_dsn = ops_gate.ops_dsn
 
 
 
@@ -417,3 +423,139 @@ def test_no_notice_points_at_the_setting_readers_no_longer_have(database, roles,
         session = client.get("/api/auth/session").json()
         assert session["notices"] == []
         assert session["auto_link"]["notice"] is False and session["auto_link"]["ask"] is False
+
+
+# ---- no adding or removing ways by hand (review of ADR 0057) ----------------------------------
+
+
+def _by_hand_refused(client=None, phone=None, way: str | None = None) -> None:
+    """Every route that adds or removes a way by hand, or writes the per-account setting, is
+    ``404 ways_closed``, for a cookie or a bearer session."""
+    closed = {"detail": {"code": "ways_closed"}}
+    calls = [("POST", "/api/auth/identities/verify", {"json": {"attempt": "a", "id_token": "t"}}),
+             ("GET", "/api/auth/identities/pending", {}),
+             ("POST", "/api/auth/identities/confirm", {}),
+             ("POST", "/api/auth/identities/cancel", {}),
+             ("PUT", "/api/auth/identities/auto-link", {"json": {"state": "off"}}),
+             ("POST", "/api/auth/identities/auto-link/seen", {})]
+    if way is not None:
+        calls.append(("DELETE", f"/api/auth/identities/{way}", {}))
+    for method, path, extra in calls:
+        if client is not None:
+            answer = client.request(method, path, headers=_csrf(client), **extra)
+        else:
+            answer = phone.request(method, path, **extra)
+        if path.endswith("/verify") and client is not None:
+            # The apps' route: a cookie never reaches it (401 or 403 before anything).
+            assert answer.status_code in (401, 403), (path, answer.text)
+            continue
+        assert (answer.status_code, answer.json()) == (404, closed), (method, path, answer.text)
+    if client is not None:
+        started = client.get("/api/auth/login", params={"intent": "add_identity",
+                                                        "method": "apple"},
+                             follow_redirects=False)
+        assert (started.status_code, started.json()) == (404, closed)
+    if phone is not None:
+        started = phone.client.post("/api/auth/native/start",
+                                    json={"platform": phone.platform, "intent": "add_identity"},
+                                    headers=phone.headers())
+        assert (started.status_code, started.json()) == (404, closed)
+
+
+def test_ways_are_never_added_or_removed_by_hand(database, roles, tmp_path) -> None:
+    owner = _owner_account(database, roles, tmp_path)
+    original = str(_rows(database, "SELECT id FROM external_identities WHERE owner_id = %s",
+                         owner)[0][0])
+    app = _linking_on(database, roles, tmp_path)
+    with app.client():
+        # The owner's own, ordinary session.
+        own, _callback = _web(app, "google-oauth2|owner", "owner@gmail.com")
+        _by_hand_refused(client=own, way=original)
+        # A session the address match just made, on the web and in the apps: it can neither
+        # add its own way nor remove the owner's (the chain that would lock the owner out).
+        linked, _callback = _web(app, "email|owner-code", "owner@gmail.com")
+        assert _owner_of(linked) == owner
+        _by_hand_refused(client=linked, way=original)
+        phone, answer = _phone(app, "apple|011.owner", "owner@gmail.com")
+        assert answer.status_code == 200 and answer.json()["user"]["id"] == str(owner)
+        _by_hand_refused(phone=phone, way=original)
+        # What Ways to sign in still answers: the list, read only.
+        listed = linked.get("/api/auth/identities")
+        assert listed.status_code == 200
+        assert all(way["new"] is False for way in listed.json())
+    ways = {row[0] for row in _ways(database, owner)}
+    assert ways == {"google-oauth2|owner", "email|owner-code", "apple|011.owner"}
+
+
+# ---- the courtesy email -------------------------------------------------------------------------
+
+
+def test_the_courtesy_email_has_plain_words_without_the_ceremony(database, roles, tmp_path,
+                                                                 monkeypatch) -> None:
+    owner = _owner_account(database, roles, tmp_path)
+    app = _linking_on(database, roles, tmp_path, operator_contact_email="help@reader.example",
+                      **MAIL)
+    with app.client():
+        _web(app, "apple|012.owner", "owner@gmail.com")
+    monkeypatch.setattr("app.config.Settings", lambda: app.settings)
+    mailer = RecordingMailer()
+    assert notice_mail.main([], mailer=mailer, now=app.clock()) == 0
+    (mail,) = mailer.sent
+    day = f"{app.clock().day} {app.clock():%b %Y}"
+    assert (mail.to, mail.subject) == ("owner@gmail.com", "A new way to sign in to Mothli")
+    assert mail.text == (
+        f"Apple was added as a way to sign in to your Mothli account on {day}, because it "
+        "proved the same email address. If this wasn't you, open Mothli, go to Where you're "
+        "signed in and choose Sign out everywhere, then write to help@reader.example.\n")
+    assert "confirm" not in mail.text and "No, remove it" not in mail.text
+    assert _rows(database, "SELECT count(*) FROM identity_notices WHERE owner_id = %s"
+                           " AND mailed_at IS NOT NULL", owner)[0][0] == 1
+    # The ceremony keeps its own words (test_notice_mail_postgres.py pins them under on).
+    ceremony = notice_mail.notice_mail("a@b.example", method="apple", day=app.clock())
+    assert "confirm it in the app" in ceremony.text and "No, remove it" in ceremony.text
+    plain = notice_mail.notice_mail("a@b.example", method="apple", day=app.clock(),
+                                    ceremony=False)
+    assert plain.text.endswith("choose Sign out everywhere.\n")
+
+
+# ---- ways left unconfirmed from before ----------------------------------------------------------
+
+
+def test_a_way_left_unconfirmed_from_before_asks_nothing(database, roles, tmp_path) -> None:
+    owner = _owner_account(database, roles, tmp_path)
+    with psycopg.connect(database) as conn:
+        way = conn.execute(
+            "INSERT INTO external_identities (owner_id, issuer, subject, email, email_verified,"
+            " linked_at, linked_via, email_normalized, email_strength, email_checked_at)"
+            " VALUES (%s, %s, 'email|old-added', 'owner@gmail.com', true, now(), 'added',"
+            " 'owner@gmail.com', 'strong', now()) RETURNING id", (owner, ISSUER)).fetchone()[0]
+        conn.execute("INSERT INTO identity_notices (owner_id, kind, provider, created_at,"
+                     " identity_id) VALUES (%s, 'identity_added', 'email', now(), %s)",
+                     (owner, way))
+    app = _linking_on(database, roles, tmp_path)
+    with app.client():
+        own, _callback = _web(app, "google-oauth2|owner", "owner@gmail.com")
+        session = own.get("/api/auth/session").json()
+        assert [(n["kind"], n["answer"]) for n in session["notices"]] == [
+            ("identity_added", False)]
+        assert "email" in session["methods"]
+        assert all(item["new"] is False for item in own.get("/api/auth/identities").json())
+        assert own.post(f"/api/auth/notices/{session['notices'][0]['id']}/ack",
+                        headers=_csrf(own)).status_code == 204
+        # A session through it is not on probation either.
+        through, _callback = _web(app, "email|old-added", "owner@gmail.com")
+        assert through.get("/api/auth/session").json()["probation"] is None
+        assert through.get("/api/account/export").status_code == 200
+
+
+# ---- the operator's incident command ------------------------------------------------------------
+
+
+def test_auto_links_lists_links_settled_at_once(database, roles, tmp_path, ops_dsn) -> None:
+    owner = _owner_account(database, roles, tmp_path)
+    app = _linking_on(database, roles, tmp_path)
+    since = app.clock() - timedelta(minutes=1)
+    with app.client():
+        _web(app, "email|owner-code", "owner@gmail.com")
+    found = asyncio.run(IdentityOps(ops_dsn).auto_links(since=since))
+    assert [(item["owner_id"], item["connection"]) for item in found] == [(str(owner), "email")]

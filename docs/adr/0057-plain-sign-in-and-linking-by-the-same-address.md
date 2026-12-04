@@ -39,7 +39,18 @@ A new setting, `LINK_CEREMONY` (`off` by default, or `on`). With `off`:
    everywhere (and acknowledging their notices) work for every hosted account, and the session
    answer carries `sign_in_methods` for every account. Notices whose words point to the removed
    setting (a link nobody continued, or one its person disowned) are not shown.
-6. **The answers keep their shape.** `entry` is null, `probation` is null, `notices` holds no
+6. **No ways by hand.** Adding a way (the web's `intent=add_identity`, the apps' `add_identity`
+   attempt, `/identities/verify`, `pending`, `confirm`, `cancel`), removing one
+   (`DELETE /identities/{id}`) and the per-account setting (`PUT /identities/auto-link`,
+   `/auto-link/seen`) answer `404 ways_closed`: a way that joined by the address must never be
+   able to add its own and remove the owner's. `GET /identities` stays, read only, where Ways to
+   sign in exists. A way left unconfirmed from before counts as confirmed wherever it is read.
+7. **The courtesy email's words** say why the way joined, and, if it was not the reader, to sign
+   out everywhere and write to the operator's contact address; never "confirm" or "No, remove
+   it". The operator's `auto-links` lists links settled at once without `--include-confirmed`;
+   `--revoke` alone does not end an incident (the way links back while its address matches):
+   `AUTO_LINK=off` or a stopped method first.
+8. **The answers keep their shape.** `entry` is null, `probation` is null, `notices` holds no
    question, `auto_link` says `ask: false, notice: false`; released clients need no change.
 
 ## Consequences
@@ -49,7 +60,6 @@ A new setting, `LINK_CEREMONY` (`off` by default, or `on`). With `off`:
   enters that account at once, with full rights: there is no probation and no "Yes, this was me"
   from an older device, and the owner hears of it only from an information notice on their other
   devices and the courtesy email when it is set.
-- A way added by hand (Ways to sign in, still served) is settled at once too.
 - Later: delete the ceremony's code, its endpoints and `LINK_CEREMONY` itself, once no supported
   client calls them.
 

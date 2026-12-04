@@ -136,7 +136,10 @@ def test_auto_links_lists_and_revokes_only_what_it_is_asked_with_a_paired_audit(
                 "INSERT INTO external_identities (owner_id, issuer, subject, email,"
                 " email_verified, linked_at, linked_via, accepted_at, confirmed_at)"
                 " VALUES (%s, %s, 'apple|001.kept', 'kept@icloud.com', true, %s, 'auto', %s, %s)"
-                " RETURNING id", (owner, ISSUER, app.clock(), app.clock(), app.clock())
+                # Confirmed later, as the ceremony's "Yes, this was me" always is (ADR 0057:
+                # one confirmed in the moment it was made is listed as unconfirmed).
+                " RETURNING id", (owner, ISSUER, app.clock(), app.clock(),
+                                  app.clock() + timedelta(minutes=1))
             ).fetchone()[0]
         ops = IdentityOps(ops_dsn)
         found = asyncio.run(ops.auto_links(since=since))

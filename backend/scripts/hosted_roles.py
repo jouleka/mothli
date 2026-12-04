@@ -313,8 +313,10 @@ def verify(admin_dsn: str, env: dict[str, str], prefix: str) -> None:
     from app.hosted.tenant.repository import PostgresTenantRepository
 
     roles = {role.key: role for role in RUNTIME_ROLES}
-    asyncio.run(PostgresAuthRepository(role_dsn(env, prefix, roles["auth"]),
-                                       native_sign_in=True).check_runtime_role())
+    asyncio.run(PostgresAuthRepository(
+        role_dsn(env, prefix, roles["auth"]), native_sign_in=True,
+        # ADR 0057: in the mode the web runs in.
+        link_ceremony=env.get("LINK_CEREMONY", "off").strip() == "on").check_runtime_role())
     asyncio.run(
         PostgresTenantRepository(role_dsn(env, prefix, roles["tenant"])).check_runtime_role())
     PostgresWorkerRepository(role_dsn(env, prefix, roles["worker"])).check_runtime_role()

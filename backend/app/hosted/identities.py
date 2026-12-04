@@ -148,7 +148,10 @@ class IdentityOps:
             clauses.append("split_part(e.subject, '|', 1) = %s")
             values.append(METHOD_CONNECTIONS[connection])
         if not include_confirmed:
-            clauses.append("e.confirmed_at IS NULL")
+            # ADR 0057: a link settled at once (no ceremony: confirmed in the very moment it was
+            # made, which the ceremony's own "Yes, this was me" never is) was confirmed by
+            # nobody, so it is listed as an unconfirmed one is.
+            clauses.append("(e.confirmed_at IS NULL OR e.confirmed_at = e.linked_at)")
         async with await self._connect() as conn:
             rows = await (await conn.execute(
                 "SELECT e.owner_id, e.id, e.subject, e.linked_at, e.accepted_at, e.confirmed_at,"
@@ -240,7 +243,10 @@ def web_state(settings=None):
     settings = settings or Settings()
     return SimpleNamespace(
         settings=settings,
-        auth_repository=PostgresAuthRepository(settings.hosted_auth_dsn.get_secret_value()),
+        auth_repository=PostgresAuthRepository(
+            settings.hosted_auth_dsn.get_secret_value(),
+            # ADR 0057: in the mode the web runs in.
+            link_ceremony=settings.link_ceremony == "on"),
         tenant_repository=PostgresTenantRepository(settings.hosted_tenant_dsn.get_secret_value()),
     )
 

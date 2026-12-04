@@ -310,6 +310,10 @@ async def _adding_refused(request: Request, platform: str) -> JSONResponse | uui
         # ADR 0052: a way of signing in on probation never adds another.
         refusal = probation_refusal(current)
         return JSONResponse({"detail": refusal.detail}, status_code=403, headers=_NO_STORE)
+    if request.app.state.settings.link_ceremony != "on":
+        # ADR 0057: no adding by hand without the ceremony.
+        return JSONResponse({"detail": {"code": "ways_closed"}}, status_code=404,
+                            headers=_NO_STORE)
     if (closed := ways_refusal(request, current.principal.owner_id)) is not None:
         return closed
     if not is_recent(request, current.principal):

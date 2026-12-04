@@ -34,7 +34,7 @@ from app.hosted.auth.addresses import (
     normalize_email,
 )
 from app.hosted.auth.models import IdentityClaims
-from app.hosted.auth.probation import unconfirmed
+from app.hosted.auth.probation import unconfirmed_for
 
 PENDING_LINK_SECONDS = 15 * 60
 # Ways of signing in one account may hold.
@@ -216,7 +216,7 @@ class IdentityRepository:
         async with await self._connect() as conn:
             rows = await (await conn.execute(
                 f"SELECT e.subject FROM public.external_identities AS e WHERE e.owner_id = %s"
-                f" AND NOT ({unconfirmed('e')})", (owner_id,))).fetchall()
+                f" AND NOT ({unconfirmed_for(self, 'e')})", (owner_id,))).fetchall()
         named = {method_of(row[0]) for row in rows} & methods
         return [method for method in METHOD_CONNECTIONS if method in named]
 
@@ -427,7 +427,7 @@ class IdentityRepository:
                 return "unknown"
             row = await (
                 await conn.execute(
-                    f"SELECT e.subject, e.linked_at, {unconfirmed('e')}"
+                    f"SELECT e.subject, e.linked_at, {unconfirmed_for(self, 'e')}"
                     " FROM public.external_identities AS e WHERE e.owner_id = %s AND e.id = %s",
                     (owner_id, identity_id),
                 )
@@ -448,7 +448,7 @@ class IdentityRepository:
             newer = await (await conn.execute(
                 "SELECT 1 FROM public.external_identities AS e"
                 " WHERE e.owner_id = %s AND e.id <> %s AND e.linked_at > %s"
-                f" AND {unconfirmed('e')}"
+                f" AND {unconfirmed_for(self, 'e')}"
                 f" AND NOT ({pending_link('e')} AND e.linked_at <= %s) LIMIT 1",
                 (owner_id, identity_id, row[1],
                  now - timedelta(seconds=PENDING_ENTRY_SECONDS)))).fetchone()
@@ -593,7 +593,7 @@ class IdentityRepository:
                 await conn.execute(
                     "SELECT n.id, n.kind, n.provider, n.client_kind, n.automatic, n.created_at,"
                     " n.identity_id, n.kind = 'identity_added' AND e.id IS NOT NULL"
-                    f" AND {unconfirmed('e')}, n.reason, n.email_hint"
+                    f" AND {unconfirmed_for(self, 'e')}, n.reason, n.email_hint"
                     " FROM public.identity_notices AS n"
                     " LEFT JOIN public.external_identities AS e"
                     "   ON e.owner_id = n.owner_id AND e.id = n.identity_id"
@@ -630,7 +630,7 @@ class IdentityRepository:
                 await conn.execute(
                     "SELECT n.made_by_session, n.identity_id,"
                     " n.kind = 'identity_added' AND e.id IS NOT NULL"
-                    f" AND {unconfirmed('e')} FROM public.identity_notices AS n"
+                    f" AND {unconfirmed_for(self, 'e')} FROM public.identity_notices AS n"
                     " LEFT JOIN public.external_identities AS e"
                     "   ON e.owner_id = n.owner_id AND e.id = n.identity_id"
                     " WHERE n.owner_id = %s AND n.id = %s AND n.acknowledged_at IS NULL",

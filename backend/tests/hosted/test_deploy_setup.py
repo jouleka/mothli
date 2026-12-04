@@ -454,3 +454,49 @@ def test_auto_link_on_needs_the_notices_mail_only_with_the_ceremony(checkout: Pa
     assert ceremony.returncode == 1
     assert "IDENTITY_MAIL_FROM" in first and "IDENTITY_MAIL_API_KEY" in first
     assert "LINK_CEREMONY=on needs it" in first
+
+
+@pytest.mark.parametrize(("lines", "blocked"), [
+    ({}, None),                                                    # the default: google
+    ({"SIGN_IN_METHODS": "google,apple,email"}, None),
+    ({"SIGN_IN_METHODS": "google", "SIGN_IN_METHODS_EXISTING": "apple",
+      "SIGN_IN_PREVIEW_METHODS": "email", "SIGN_IN_STOPPED": "google"}, None),
+    ({"SIGN_IN_METHODS": ""}, "SIGN_IN_METHODS"),
+    ({"SIGN_IN_METHODS": " , "}, "SIGN_IN_METHODS"),
+    ({"SIGN_IN_METHODS": "google,facebook"}, "SIGN_IN_METHODS"),
+    ({"SIGN_IN_METHODS": "Google"}, "SIGN_IN_METHODS"),
+    ({"SIGN_IN_STOPPED": "fax"}, "SIGN_IN_STOPPED"),
+    ({"SIGN_IN_METHODS": "google,apple", "SIGN_IN_METHODS_EXISTING": "apple"},
+     "SIGN_IN_METHODS_EXISTING"),
+    ({"SIGN_IN_METHODS": "google", "SIGN_IN_PREVIEW_METHODS": "google"},
+     "SIGN_IN_PREVIEW_METHODS"),
+    ({"SIGN_IN_METHODS_EXISTING": "email", "SIGN_IN_PREVIEW_METHODS": "email"},
+     "SIGN_IN_PREVIEW_METHODS"),
+])
+def test_check_refuses_the_sign_in_methods_the_app_refuses(checkout: Path, tmp_path: Path,
+                                                            lines, blocked) -> None:
+    """The same combinations app/config.py refuses at startup stop `check` (a method open and
+    closed to new readers at once once took the service down while check said ready)."""
+    from app.config import Settings
+
+    assert run(checkout, *ARGS).returncode == 0
+    app_file = checkout / "deploy" / "app.env"
+    text = app_file.read_text(encoding="utf-8")
+    for name, value in lines.items():
+        text = re.sub(rf"(?m)^#\s*{name}=.*$", f"{name}={value}", text, count=1)
+    app_file.write_text(text, encoding="utf-8", newline="\n")
+    first = run(checkout, "check").stdout.split("Needed later", 1)[0]
+    sign_in = [line for line in first.splitlines() if "SIGN_IN" in line]
+    # The app's own startup rule agrees with check, case by case.
+    values = {name.lower(): value for name, value in lines.items()}
+    try:
+        Settings.model_construct(**values)._check_sign_in_methods()
+        refused = False
+    except ValueError:
+        refused = True
+    assert refused == (blocked is not None)
+    if blocked is None:
+        assert sign_in == []
+    else:
+        assert any(line.lstrip().startswith(blocked) or f" {blocked}" in line
+                   for line in sign_in), first

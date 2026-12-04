@@ -281,14 +281,14 @@ class ChallengeRepository:
         method (``stopped`` connections). Whoever reads such a mailbox could already sign in by
         it; nobody else may delete or keep the account by mail."""
         from app.hosted.auth.addresses import connection_of
-        from app.hosted.auth.probation import unconfirmed
+        from app.hosted.auth.probation import unconfirmed_for
 
         async with await self._connect() as conn:
             rows = await (await conn.execute(
                 f"SELECT e.email, e.subject FROM public.external_identities AS e"
                 f" WHERE e.owner_id = %s AND e.email IS NOT NULL AND e.email_verified"
                 f" AND e.email_strength = 'strong' AND e.email_checked_at IS NOT NULL"
-                f" AND NOT ({unconfirmed('e')}) ORDER BY e.linked_at, e.id",
+                f" AND NOT ({unconfirmed_for(self, 'e')}) ORDER BY e.linked_at, e.id",
                 (owner_id,))).fetchall()
         found: dict[str, str] = {}
         for email, subject in rows:

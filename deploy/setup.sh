@@ -542,6 +542,44 @@ look() {
 
 is_set() { [ "$(state_of "$1" "$2")" = set ]; }
 
+# A comma-separated setting's values, one a line: stripped, empty ones dropped (as the app reads
+# it, app/config.py _items). SIGN_IN_METHODS left out or commented is the app's default, google.
+methods_of() {
+  local state
+  state=$(state_of "$APP_FILE" "$1")
+  if [ "$1" = SIGN_IN_METHODS ] && { [ "$state" = absent ] || [ "$state" = commented ]; }; then
+    say google; return
+  fi
+  [ "$state" = set ] || return 0
+  value_of "$APP_FILE" "$1" | tr ',' '\n' | sed -E 's/^[[:space:]]+|[[:space:]]+$//g' | sed '/^$/d'
+}
+
+# ADR 0050, 0053: the ways of signing in, refused here exactly as the app refuses them at
+# startup (app/config.py _check_sign_in_methods): SIGN_IN_METHODS names at least one; each of
+# the four names only google, apple and email; and a method is in one state only (open, closed
+# to new readers, preview), SIGN_IN_STOPPED aside (it may name any, and wins).
+check_sign_in_methods() {
+  local name item first second both
+  if [ -z "$(methods_of SIGN_IN_METHODS)" ]; then
+    blocking+=("SIGN_IN_METHODS|$APP_FILE|must name at least one way of signing in: google, apple or email (or put # in front of it for google)")
+  fi
+  for name in SIGN_IN_METHODS SIGN_IN_METHODS_EXISTING SIGN_IN_PREVIEW_METHODS SIGN_IN_STOPPED; do
+    while IFS= read -r item; do
+      case $item in
+        google|apple|email) ;;
+        *) blocking+=("$name|$APP_FILE|may name only google, apple, email, separated by commas"); break ;;
+      esac
+    done < <(methods_of "$name")
+  done
+  for first in SIGN_IN_METHODS SIGN_IN_METHODS_EXISTING; do
+    for second in SIGN_IN_METHODS_EXISTING SIGN_IN_PREVIEW_METHODS; do
+      [ "$first" = "$second" ] && continue
+      both=$(comm -12 <(methods_of "$first" | sort -u) <(methods_of "$second" | sort -u) | paste -sd, -)
+      [ -z "$both" ] || blocking+=("$second|$APP_FILE|may not name a method $first names too: $both (a method is in one state only)")
+    done
+  done
+}
+
 # The chat's two keys: the writer's (OpenAI or Anthropic) and the checker's. Prints none, one or both.
 chat_keys() {
   local writer=no checker=no
@@ -614,6 +652,7 @@ cmd_check() {
   elif is_set "$APP_FILE" IDENTITY_MAIL_API_KEY && ! is_set "$APP_FILE" IDENTITY_MAIL_FROM; then
     blocking+=("IDENTITY_MAIL_FROM|$APP_FILE|IDENTITY_MAIL_API_KEY needs it: $(who IDENTITY_MAIL_FROM)")
   fi
+  check_sign_in_methods
   # ADR 0057: AUTO_LINK=on needs the notices mail account only with LINK_CEREMONY=on, as the app
   # checks at startup.
   if is_set "$APP_FILE" AUTO_LINK && [ "$(value_of "$APP_FILE" AUTO_LINK)" = on ] \

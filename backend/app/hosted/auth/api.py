@@ -288,6 +288,10 @@ async def login(request: Request, return_to: str | None = None,
                 return _ways_return("closed")
             state = settings.method_state(method, owner_id)
             return _method_refused("stopped" if state == "stopped" else "not_open", method)
+        if intent == "add_identity" and settings.link_ceremony != "on":
+            # ADR 0057: no adding by hand without the ceremony.
+            return JSONResponse({"detail": {"code": "ways_closed"}}, status_code=404,
+                                headers=_NO_STORE)
         if intent == "add_identity":
             # ADR 0052: a way of signing in on probation never adds another.
             if method is None or current.principal.erase_after is not None \
@@ -469,6 +473,9 @@ async def _add_identity_return(request: Request, attempt, claims, now: datetime)
     """The return of "add a way to sign in" (ADR 0051): the identity just proved is held for
     the reader to confirm, when the browser's session is still the recent one that asked, its
     account may add this way, and the identity is no account's yet."""
+    if request.app.state.settings.link_ceremony != "on":
+        # ADR 0057: an attempt started before the ceremony was switched off adds nothing.
+        return _ways_return("closed", "ways closed")
     current = await _browser_session(request)
     if current is None or current.principal.session_id != attempt.session_id \
             or current.principal.erase_after is not None or current.principal.probation:
