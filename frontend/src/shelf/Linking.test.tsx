@@ -42,6 +42,14 @@ afterEach(() => {
 });
 
 describe("Welcome back", () => {
+  // Catches: the device count left out when the account has no other way of signing in.
+  test("always says how many devices the account is signed in on", () => {
+    expect(welcomeLine({ ...linked, other_methods: [], devices: 1 })).toBe(
+      "This Mothli account uses j•••@gmail.com. It was started on 12 Mar 2026 and has 14 books and 9 " +
+      "conversations. It is signed in on 1 device. Is this your account?");
+    expect(welcomeLine({ ...linked, other_methods: [], devices: 0 })).toContain("It is signed in on 0 devices.");
+  });
+
   test("says what the account is, in the design's words", () => {
     expect(welcomeLine(linked)).toBe(
       "This Mothli account uses j•••@gmail.com. It was started on 12 Mar 2026 and has 14 books and 9 " +
@@ -75,9 +83,9 @@ describe("Welcome back", () => {
     await waitFor(() => expect(assign).toHaveBeenCalledWith("/"));
   });
 
-  // Catches: the other account's preview ways ("Preview" buttons) left on this device after its
-  // session ended here, or taken from a session still waiting for "Welcome back".
-  test("leaves nothing of that account's preview ways on this device", async () => {
+  // Catches: the other account's preview ways taken from a session still waiting for "Welcome
+  // back", or this browser's own reader's preview ways cleared by "This isn't my account".
+  test("takes no preview ways from that account, and keeps this browser's own", async () => {
     localStorage.setItem("mothli.preview-methods", JSON.stringify(["apple"]));
     render(<SignInGate session={{ entry: "pending", linked, preview_methods: ["email"] } as never}>
       <p>The shelf</p></SignInGate>);
@@ -87,7 +95,7 @@ describe("Welcome back", () => {
     render(<WelcomeBack linked={linked} />);
     fireEvent.click(screen.getByRole("button", { name: "This isn’t my account" }));
     await screen.findByText(/We’ve disconnected Email/);
-    expect(localStorage.getItem("mothli.preview-methods")).toBeNull();
+    expect(JSON.parse(localStorage.getItem("mothli.preview-methods") ?? "null")).toEqual(["apple"]);
   });
 
   // Catches: a create ticket whose way linked again meanwhile treated as a failure to retry, or

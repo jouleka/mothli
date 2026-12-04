@@ -9,7 +9,6 @@ import { api } from "../api";
 import { Button } from "../ui/Button";
 import { MothliMark } from "../ui/MothliMark";
 import { createThenEnter } from "./createAccount";
-import { forgetPreviewMethods } from "./signInMethods";
 import { METHOD_NAMES } from "./waysWords";
 import type { SignInMethod } from "../public/site";
 import "./account.css";
@@ -53,8 +52,11 @@ export function welcomeLine(linked: Linked): string {
     : "";
   if (started) parts.push(`It was started on ${started}${has}.`);
   const others = linked.other_methods.map((method) => nameOf(method));
+  // The device count is always said (it is one of the things that tell a pre-registered
+  // account from the reader's own), beside the other ways when there are any.
   if (others.length > 0)
     parts.push(`It also signs in with ${list(others)}, on ${plural(linked.devices, "device", "devices")}.`);
+  else parts.push(`It is signed in on ${plural(linked.devices, "device", "devices")}.`);
   parts.push("Is this your account?");
   return parts.join(" ");
 }
@@ -85,9 +87,8 @@ export function WelcomeBack({ linked }: { linked: Linked }) {
   });
   const notMine = () => run(async () => {
     await api.notMine(linked.identity_id);
-    // That account's session ended here: nothing of it stays on this device, its preview ways
-    // (its "Preview" buttons) included.
-    forgetPreviewMethods();
+    // Nothing of that account was ever stored here (a session waiting for "Welcome back" keeps
+    // no preview ways), so any preview ways this browser holds are its own reader's: kept.
     setStep("disowned");
     setBusy(false);
   });

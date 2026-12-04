@@ -160,6 +160,8 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
     new_accounts_auto_link: str = "unasked"
     # ADR 0052: AUTO_LINK_PROBATION_DAYS.
     probation_days: int = 7
+    # ADR 0056: AUTO_LINK=on, so the database's own conditions for it are checked at startup.
+    linking_on: bool = False
     # ADR 0053: the provider connections of the stopped methods (SIGN_IN_STOPPED): a session
     # made through one is refused on every request, cookie and bearer alike.
     stopped_connections: frozenset[str] = frozenset()
@@ -182,6 +184,8 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
             "public.address_link_events": "SELECT,INSERT,DELETE",
             # ADR 0055: the operator's emailed challenge before deleting or restoring an account.
             "public.account_challenges": "SELECT,INSERT,UPDATE,DELETE",
+            # ADR 0056: whether the hourly sweep has run, for AUTO_LINK=on.
+            "public.identity_sweep": "SELECT",
         }
         async with await self._connect() as conn:
             role = await (
@@ -232,6 +236,27 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
             raise AuthConfigurationError(
                 "authentication role privileges are not restricted to the authentication tables"
             )
+        if self.linking_on:
+            await self.check_linking_ready()
+
+    async def check_linking_ready(self) -> None:
+        """ADR 0056: AUTO_LINK=on only once every session must record its way of signing in
+        (the session-identities check, found by its name whatever migration made it, and
+        validated) and the hourly sweep of links nobody accepted has run at least once."""
+        async with await self._connect() as conn:
+            check = await (await conn.execute(
+                "SELECT convalidated FROM pg_constraint WHERE conname = 'ck_sessions_identity'"
+                " AND conrelid = 'public.sessions'::regclass")).fetchone()
+            swept = await (await conn.execute(
+                "SELECT last_ran_at FROM public.identity_sweep")).fetchone()
+        if check is None or not check[0]:
+            raise AuthConfigurationError(
+                "AUTO_LINK=on needs every session to record its way of signing in: deploy the "
+                "session-identities migration first (runbook 4j)")
+        if swept is None:
+            raise AuthConfigurationError(
+                "AUTO_LINK=on needs the hourly sweep of unaccepted links: install it with "
+                "deploy/setup.sh cron and let it run once (runbook 4l)")
 
     async def create_login_attempt(
         self,

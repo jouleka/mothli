@@ -99,6 +99,9 @@ def auth_dsn(database: str, admin_dsn: str):
             sql.SQL("GRANT SELECT, INSERT, UPDATE, DELETE ON account_challenges TO {}").format(
                 sql.Identifier(role))
         )
+        # ADR 0056: whether the hourly sweep has run.
+        conn.execute(
+            sql.SQL("GRANT SELECT ON identity_sweep TO {}").format(sql.Identifier(role)))
         conn.execute(
             sql.SQL("GRANT SELECT, INSERT, UPDATE ON identity_notices TO {}").format(
                 sql.Identifier(role)

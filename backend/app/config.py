@@ -173,6 +173,11 @@ class Settings(BaseSettings):
     # deploy/setup.sh; required while AUTO_LINK is not off).
     auto_link_native_email: bool = False
     link_address_key: SecretStr | None = None
+    # ADR 0056: the notices mail account (separate from the one that sends sign-in codes): the
+    # address it sends from, on the mail domain, and its sending-only key. Both or neither;
+    # AUTO_LINK=on needs both.
+    identity_mail_from: str = ""
+    identity_mail_api_key: SecretStr | None = None
     oidc_signing_algorithms: str = "RS256"
     oidc_request_timeout_seconds: float = Field(default=10.0, gt=0, le=30)
     oidc_clock_skew_seconds: int = Field(default=60, ge=0, le=300)
@@ -672,14 +677,30 @@ class Settings(BaseSettings):
         except ValueError:
             raise ValueError("SIGN_IN_PREVIEW_OWNERS must be account ids separated by commas") \
                 from None
-        # ADR 0051, 0054, 0055: AUTO_LINK=on needs, besides linking itself, the check that every
-        # session records its way of signing in (migration 0052, ck_sessions_identity), the
-        # hourly sweep of links nobody accepted (ADR 0055) and the notices' mail
-        # (IDENTITY_MAIL_*); this version has no mail sender yet, so `on` stays refused.
+        # ADR 0056: the notices mail account, both settings or neither.
+        self.identity_mail_from = self.identity_mail_from.strip()
+        mail_key = (None if self.identity_mail_api_key is None
+                    else self.identity_mail_api_key.get_secret_value().strip())
+        if self.identity_mail_from and (
+                len(self.identity_mail_from) > 254
+                or not _OPERATOR_EMAIL.fullmatch(self.identity_mail_from)
+                or _PLACEHOLDER in self.identity_mail_from.upper()):
+            raise ValueError("IDENTITY_MAIL_FROM must be one email address on the mail domain")
+        if mail_key is not None and (not re.fullmatch(r"[A-Za-z0-9_.-]{16,200}", mail_key)
+                                     or _PLACEHOLDER in mail_key.upper()):
+            raise ValueError("IDENTITY_MAIL_API_KEY must be the notices account's key, as the "
+                             "provider shows it")
+        if bool(self.identity_mail_from) != bool(mail_key):
+            raise ValueError("IDENTITY_MAIL_FROM and IDENTITY_MAIL_API_KEY go together: set both "
+                             "or neither")
+        # ADR 0051, 0054, 0055, 0056: AUTO_LINK=on needs, besides linking itself, the notices'
+        # mail (here); the check that every session records its way of signing in (migration
+        # 0052, ck_sessions_identity) and a recorded run of the hourly sweep are checked against
+        # the database when the web starts (auth/repository.py check_runtime_role).
         # `preview` is for the preview accounts.
-        if self.auto_link == "on":
-            raise ValueError("AUTO_LINK=on needs the notices' mail, which this version does not "
-                             "send yet; use off or preview")
+        if self.auto_link == "on" and not mail_key:
+            raise ValueError("AUTO_LINK=on needs the notices mail account: IDENTITY_MAIL_FROM and "
+                             "IDENTITY_MAIL_API_KEY")
         if self.auto_link != "off" and self.link_address_key_bytes() is None:
             raise ValueError("AUTO_LINK needs LINK_ADDRESS_KEY: 32 random bytes, base64 "
                              "(deploy/setup.sh makes it)")
