@@ -68,6 +68,11 @@ def auto_link_view(settings, owner_id: uuid.UUID, state: str,
     - ``notice``: show the one-time notice now (``on``, unasked, not yet acknowledged).
     """
     offered = settings.auto_link_open_for(owner_id)
+    if settings.link_ceremony != "on":
+        # ADR 0057: no per-account setting and no question: linking applies to every account
+        # it is open for, whatever the account holds.
+        return {"state": state, "effective": "on" if offered else "off", "offered": offered,
+                "ask": False, "notice": False}
     existing = settings.auto_link_existing
     effective = state if state in ("on", "off") else ("on" if existing == "on" else "off")
     unanswered = offered and state == "unasked" and answered_at is None
@@ -367,17 +372,21 @@ class IdentityRepository:
             strength = email_strength(
                 subject, normalized, verified=verified, private=is_private(email, None)
             )
+            # ADR 0057: without the ceremony a way the reader adds is settled at once (never
+            # unconfirmed, so never on probation).
+            confirmed_at = None if getattr(self, "link_ceremony", True) else now
             row = await (
                 await conn.execute(
                     f"""
                     INSERT INTO public.external_identities
                       (owner_id, issuer, subject, email, email_verified, linked_at, linked_via,
-                       email_normalized, email_strength, email_checked_at)
-                    VALUES (%s, %s, %s, %s, %s, %s, 'added', %s, %s, %s)
+                       email_normalized, email_strength, email_checked_at, confirmed_at)
+                    VALUES (%s, %s, %s, %s, %s, %s, 'added', %s, %s, %s, %s)
                     ON CONFLICT (issuer, subject) DO NOTHING
                     RETURNING {_IDENTITY_COLUMNS}
                     """,
-                    (owner_id, issuer, subject, email, verified, now, normalized, strength, now),
+                    (owner_id, issuer, subject, email, verified, now, normalized, strength, now,
+                     confirmed_at),
                 )
             ).fetchone()
             if row is None:
@@ -589,7 +598,12 @@ class IdentityRepository:
                     " LEFT JOIN public.external_identities AS e"
                     "   ON e.owner_id = n.owner_id AND e.id = n.identity_id"
                     " WHERE n.owner_id = %s AND n.acknowledged_at IS NULL"
-                    " AND n.made_by_session IS DISTINCT FROM %s::uuid"
+                    # ADR 0057: without the ceremony, never a notice whose words point to the
+                    # setting readers no longer have (a link left from before, not accepted or
+                    # disowned).
+                    + ("" if getattr(self, "link_ceremony", True) else
+                       " AND (n.reason IS NULL OR n.reason NOT IN ('not_accepted', 'not_mine'))")
+                    + " AND n.made_by_session IS DISTINCT FROM %s::uuid"
                     " AND (n.identity_id IS NULL OR n.identity_id IS DISTINCT FROM %s::uuid)"
                     " ORDER BY n.created_at DESC, n.id LIMIT %s",
                     (owner_id, session_id, identity_id, MAX_NOTICES),

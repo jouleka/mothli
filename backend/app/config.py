@@ -161,6 +161,11 @@ class Settings(BaseSettings):
     # ADR 0051: connecting a new way of signing in to an account by a matching, proven address
     # (built in a later step). off: never; preview: into the preview accounts only; on: for all.
     auto_link: Literal["off", "preview", "on"] = "off"
+    # ADR 0057: off (the default): a new way whose provider-verified address is one an account
+    # already has joins that account at once, settled, with an ordinary session: no "Welcome
+    # back", no probation, no confirm-by-code, no per-account setting or question. on: the
+    # ceremony of ADR 0051 to 0056, kept reachable until it is deleted.
+    link_ceremony: Literal["off", "on"] = "off"
     # How an account that has not been asked behaves once AUTO_LINK is not off: ask (asked once,
     # off until the reader answers), on (on, with a one-time notice), or off (never asked).
     auto_link_existing: Literal["ask", "on", "off"] = "ask"
@@ -697,10 +702,12 @@ class Settings(BaseSettings):
         # mail (here); the check that every session records its way of signing in (migration
         # 0052, ck_sessions_identity) and a recorded run of the hourly sweep are checked against
         # the database when the web starts (auth/repository.py check_runtime_role).
-        # `preview` is for the preview accounts.
-        if self.auto_link == "on" and not mail_key:
-            raise ValueError("AUTO_LINK=on needs the notices mail account: IDENTITY_MAIL_FROM and "
-                             "IDENTITY_MAIL_API_KEY")
+        # `preview` is for the preview accounts. ADR 0057: the mail is needed only with the
+        # ceremony (LINK_CEREMONY=on), whose "No, remove it" it points to; without it the
+        # courtesy email goes when the account is set and nothing is sent when it is not.
+        if self.auto_link == "on" and self.link_ceremony == "on" and not mail_key:
+            raise ValueError("AUTO_LINK=on with LINK_CEREMONY=on needs the notices mail account: "
+                             "IDENTITY_MAIL_FROM and IDENTITY_MAIL_API_KEY")
         if self.auto_link != "off" and self.link_address_key_bytes() is None:
             raise ValueError("AUTO_LINK needs LINK_ADDRESS_KEY: 32 random bytes, base64 "
                              "(deploy/setup.sh makes it)")

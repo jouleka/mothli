@@ -33,6 +33,11 @@ A link is a **pending** identity (``accepted_at`` NULL) and a session in **pendi
 account" (``not_mine``), or sign out. A link nobody accepted in time is removed
 (``remove_expired_links``), at the next sign-in through it, when the account's owner next loads
 their session, and by the hourly sweep (``python -m app.hosted.identities sweep-pending``).
+
+All of the above is the ceremony, kept only under ``LINK_CEREMONY=on``. By default (ADR 0057)
+``_decide_plain`` decides instead: a verified, not private address of exactly one existing
+account links at once, settled, with an ordinary session; anything else is a new account. The
+locks, the caps, never merging, and the refusals for a suspended or deleting account stay.
 """
 
 from __future__ import annotations
@@ -91,7 +96,9 @@ class SessionSpec:
 
 @dataclass(slots=True)
 class Outcome:
-    kind: str  # not_applicable, known, create, link, choice, confirm, deleting
+    # not_applicable, known, create, link (pending "Welcome back"), linked (settled, ADR 0057),
+    # choice, confirm, deleting
+    kind: str
     owner_id: uuid.UUID | None = None
     identity_id: uuid.UUID | None = None
     session_id: uuid.UUID | None = None
@@ -311,6 +318,8 @@ class LinkingRepository:
         # any other before this; this keeps it so whoever calls).
         if settings.method_state(method_of(claims.subject)) != "open":
             return Outcome("not_applicable")
+        if settings.link_ceremony != "on":
+            return await self._decide_plain(claims, settings=settings, spec=spec, now=now)
         normalized = normalize_email(claims.email)
         private = claims.is_private_email or is_private(claims.email, None)
         strength = email_strength(claims.subject, normalized, verified=claims.email_verified,
@@ -393,6 +402,60 @@ class LinkingRepository:
             return await self._link_in(conn, claims, owner, normalized, strength, "auto", spec,
                                        settings, now)
 
+    async def _decide_plain(self, claims: IdentityClaims, *, settings, spec: SessionSpec,
+                            now: datetime) -> Outcome:
+        """ADR 0057, the decision without the ceremony (``LINK_CEREMONY=off``): the same account
+        if and only if the provider states the address verified (not Apple's relay) and it is,
+        in canonical form, the address of a verified identity of exactly one existing account;
+        then the identity joins that account at once, settled, with an ordinary session
+        (``linked``). Otherwise a new account with its session (``create``). Kept from the
+        ceremony, as protections rather than ceremony: the address lock, the per-address cap
+        and the cap of ways (``choice``), never merging (more than one account matches:
+        ``choice``), never a suspended account (``choice``) and an account waiting to be erased
+        (``deleting``)."""
+        normalized = normalize_email(claims.email)
+        private = claims.is_private_email or is_private(claims.email, None)
+        strength = email_strength(claims.subject, normalized, verified=claims.email_verified,
+                                  private=private)
+        usable = normalized is not None and strength != "none"
+        async with await self._connect() as conn:
+            await lock_address(conn, claims.email if usable else None)
+            known = await (await conn.execute(
+                "SELECT owner_id, id FROM public.external_identities"
+                " WHERE issuer = %s AND subject = %s", (claims.issuer, claims.subject))).fetchone()
+            if known is not None:
+                return Outcome("known", owner_id=known[0], identity_id=known[1])
+            rows = await _matches(conn, settings, normalized) if usable else []
+            owners = sorted({row[0] for row in rows})
+            if not link_applies(settings, owners):
+                return Outcome("not_applicable")
+            if not owners:
+                return await self._create_in(conn, claims, normalized, strength, spec, now)
+            hint = email_hint(claims.email)
+            key = address_key(settings.link_address_key_bytes(), normalized)
+            await conn.execute("DELETE FROM public.address_link_events WHERE linked_at <= %s",
+                               (now - timedelta(days=1),))
+            count = (await (await conn.execute(
+                "SELECT count(*) FROM public.address_link_events WHERE address_key = %s"
+                " AND linked_at > %s", (key, now - timedelta(days=1)))).fetchone())[0]
+            if count >= LINKS_PER_ADDRESS_PER_DAY or len(owners) > 1:
+                return Outcome("choice", hint=hint)
+            owner = owners[0]
+            status = await lock_owner(conn, owner)
+            # Read again under the account's lock (a removal of the matching way that committed
+            # meanwhile is seen): anything but the same one account links nowhere.
+            if sorted({row[0] for row in await _matches(conn, settings, normalized)}) != [owner]:
+                return Outcome("choice", hint=hint)
+            if status == "deleting":
+                erase_after = (await (await conn.execute(
+                    "SELECT erase_after FROM public.users WHERE id = %s",
+                    (owner,))).fetchone())[0]
+                return Outcome("deleting", owner_id=owner, hint=hint, erase_after=erase_after)
+            if status != "active" or await count_ways(conn, owner, now) >= MAX_IDENTITIES:
+                return Outcome("choice", hint=hint)
+            return await self._link_in(conn, claims, owner, normalized, strength, "auto", spec,
+                                       settings, now, settled=True)
+
     async def _create_in(self, conn, claims, normalized, strength, spec, now) -> Outcome:
         """Row 3: an ordinary new account for the identity, with its session, in this
         transaction (the address lock is held)."""
@@ -416,21 +479,26 @@ class LinkingRepository:
         return Outcome("create", owner_id=owner, identity_id=identity, session_id=session)
 
     async def _link_in(self, conn, claims, owner, normalized, strength, how, spec, settings,
-                       now) -> Outcome:
+                       now, *, settled: bool = False) -> Outcome:
         """Rows 9 (after the code) and 10: the identity joins ``owner`` pending "Welcome back",
         with the cap's record, the audit, the owner's notice and the pending session, in this
-        transaction (the address and account locks are held)."""
+        transaction (the address and account locks are held). ``settled`` (ADR 0057, no
+        ceremony): accepted and confirmed at once, with an ordinary session (``linked``); the
+        owner's notice is then for information only (and its courtesy email, when the notices
+        mail account is set)."""
+        settled_at = now if settled else None
         row = await (await conn.execute(
             """
             INSERT INTO public.external_identities
               (owner_id, issuer, subject, email, email_verified, linked_at, last_login_at,
-               linked_via, email_normalized, email_strength, email_checked_at)
-            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+               linked_via, email_normalized, email_strength, email_checked_at, accepted_at,
+               confirmed_at)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
             ON CONFLICT (issuer, subject) DO NOTHING
             RETURNING id
             """,
             (owner, claims.issuer, claims.subject, claims.email, claims.email_verified, now, now,
-             how, normalized, strength, now))).fetchone()
+             how, normalized, strength, now, settled_at, settled_at))).fetchone()
         if row is None:
             found = await (await conn.execute(
                 "SELECT owner_id, id FROM public.external_identities"
@@ -443,7 +511,7 @@ class LinkingRepository:
             (address_key(settings.link_address_key_bytes(), normalized), now))
         method = method_of(claims.subject) or "other"
         session = await insert_session(conn, owner_id=owner, identity_id=identity, spec=spec,
-                                       now=now, entry_pending=True)
+                                       now=now, entry_pending=not settled)
         await record_event_async(
             conn, owner_id=owner, actor_kind="owner", action="identity.link",
             target_kind="identity", target_id=identity, result="succeeded",
@@ -454,7 +522,8 @@ class LinkingRepository:
             " VALUES (%s, 'identity_added', %s, %s, true, %s, %s, %s, %s)",
             (owner, method, spec.client_kind, now, session, identity,
              email_hint(claims.email)))
-        return Outcome("link", owner_id=owner, identity_id=identity, session_id=session)
+        return Outcome("linked" if settled else "link", owner_id=owner, identity_id=identity,
+                       session_id=session)
 
     # ---- confirm by a fresh emailed code ------------------------------------------------------
 
@@ -507,9 +576,10 @@ class LinkingRepository:
         from app.hosted.auth.ways import auto_link_view
 
         held: IdentityClaims = ticket["claims"]
-        # Linking switched off (or its key gone) while the code was on its way: nothing links,
-        # and nothing here needs the key.
-        if settings.auto_link == "off" or settings.link_address_key_bytes() is None:
+        # Linking switched off (or its key gone, or the ceremony, ADR 0057) while the code was on
+        # its way: nothing links, and nothing here needs the key.
+        if settings.auto_link == "off" or settings.link_address_key_bytes() is None \
+                or settings.link_ceremony != "on":
             return Outcome("mismatch")
         address = normalize_email(held.email)
         proof_address = normalize_email(proof.email)

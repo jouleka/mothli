@@ -469,7 +469,7 @@ async def _linking(request: Request, body, client: ClientInfo, claims: IdentityC
                 issuer=claims.issuer, subject=claims.subject):
             return None
         outcome = await repository.decide_link(claims, settings=settings, spec=spec, now=now)
-    if outcome.kind in ("create", "link"):
+    if outcome.kind in ("create", "link", "linked"):
         return await _issued(request, token=token, expires_at=spec.expires_at,
                              owner_id=outcome.owner_id, claims=held,
                              pending=outcome.kind == "link", identity_id=outcome.identity_id,

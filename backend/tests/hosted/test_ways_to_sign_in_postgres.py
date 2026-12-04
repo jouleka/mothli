@@ -34,6 +34,13 @@ from tests.hosted.test_native_auth_postgres import App, Native
 
 pytestmark = pytest.mark.postgres
 
+
+@pytest.fixture(autouse=True)
+def _link_ceremony(monkeypatch) -> None:
+    """ADR 0057: this module tests the ceremony, reachable only with LINK_CEREMONY=on until it
+    is deleted (test_plain_linking_postgres.py tests the default)."""
+    monkeypatch.setenv("LINK_CEREMONY", "on")
+
 admin_dsn = native_gate.admin_dsn
 database = native_gate.database
 roles = native_gate.roles

@@ -104,6 +104,13 @@ class Sessions:
     async def check_runtime_role(self) -> None:
         return None
 
+    # ADR 0057: every hosted account's session carries its notices and setting.
+    async def auto_link(self, *, owner_id):
+        return "unasked", None
+
+    async def notices(self, *, owner_id, session_id=None, identity_id=None):
+        return []
+
     async def account_methods(self, *, owner_id, methods=frozenset()):
         return ["google"]
 

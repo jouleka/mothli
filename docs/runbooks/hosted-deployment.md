@@ -1017,11 +1017,27 @@ shows, before the 0051 script if going back further (newest first).
 has already proved, joins that account. It is `off` by default (every sign-in as before). The web
 refuses to start with `on` until all of these hold, and names the one missing:
 
-1. the notices mail account is set (`IDENTITY_MAIL_FROM`, `IDENTITY_MAIL_API_KEY`: step 4l, "The
-   notice email");
-2. migration 0052 is in (every session records its way of signing in: step 4j);
-3. the hourly sweep has run at least once (step 4l: `docker compose -f deploy/compose.yaml run
-   --rm identity-ops` prints its last run).
+1. migration 0052 is in (every session records its way of signing in: step 4j);
+2. the hourly sweep has run at least once (step 4l: `docker compose -f deploy/compose.yaml run
+   --rm identity-ops` prints its last run);
+3. only with `LINK_CEREMONY=on`: the notices mail account is set (`IDENTITY_MAIL_FROM`,
+   `IDENTITY_MAIL_API_KEY`: step 4l, "The notice email").
+
+**`LINK_CEREMONY` (ADR 0057), `off` by default.** With `off`, a sign-in whose address the
+provider states verified (never Apple's private relay) and that is the address of exactly one
+existing account joins that account at once, an ordinary sign-in: no "Welcome back", no
+probation, no confirm-by-code, no per-account setting or question; any other sign-in makes a new
+account. "Where you're signed in", signing out one session and signing out everywhere are every
+account's. With `on`, everything below and in ADR 0051 to 0056 applies as before. To link for
+everyone, in `deploy/app.env`:
+
+```
+AUTO_LINK=on
+LINK_CEREMONY=off
+```
+
+(`LINK_CEREMONY=off` is the default; the line only makes it visible.) The notice email still goes
+when its account is set, and nothing is sent when it is not.
 
 Before switching it on for everyone, try it on your own account:
 

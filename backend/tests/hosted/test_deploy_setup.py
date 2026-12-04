@@ -437,3 +437,20 @@ def test_the_notices_mail_accounts_two_settings_need_each_other(checkout: Path) 
     assert "IDENTITY_MAIL" not in after.stdout.split("Needed later", 1)[0]
     assert values(checkout / "deploy" / "app.env")["IDENTITY_MAIL_API_KEY"] == key
     assert_no_secret_in(piped.stdout + piped.stderr + after.stdout, checkout, key)
+
+
+def test_auto_link_on_needs_the_notices_mail_only_with_the_ceremony(checkout: Path) -> None:
+    """ADR 0057: as the app checks at startup, AUTO_LINK=on waits for the notices mail account
+    only with LINK_CEREMONY=on."""
+    assert run(checkout, *ARGS).returncode == 0
+    assert run(checkout, "set", "AUTO_LINK", stdin="on\n").returncode == 0
+    plain = run(checkout, "check").stdout.split("Needed later", 1)[0]
+    assert "IDENTITY_MAIL" not in plain
+    wrong = run(checkout, "set", "LINK_CEREMONY", stdin="maybe\n")
+    assert "off or on" in wrong.stdout + wrong.stderr
+    assert run(checkout, "set", "--replace", "LINK_CEREMONY", stdin="on\n").returncode == 0
+    ceremony = run(checkout, "check")
+    first = ceremony.stdout.split("Needed later", 1)[0]
+    assert ceremony.returncode == 1
+    assert "IDENTITY_MAIL_FROM" in first and "IDENTITY_MAIL_API_KEY" in first
+    assert "LINK_CEREMONY=on needs it" in first

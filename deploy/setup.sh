@@ -223,6 +223,10 @@ expected_rule() {
     IDENTITY_MAIL_API_KEY)
       [[ $v =~ ^[A-Za-z0-9_.-]{16,200}$ ]] \
         || say "the notices mail account's sending key, as the provider shows it (one word)" ;;
+    AUTO_LINK)
+      [[ $v =~ ^(off|preview|on)$ ]] || say "off, preview or on" ;;
+    LINK_CEREMONY)
+      [[ $v =~ ^(off|on)$ ]] || say "off or on" ;;
     PADDLE_ENVIRONMENT)
       [[ $v =~ ^(sandbox|production)$ ]] || say "sandbox or production" ;;
     PADDLE_PRICE_MONTHLY|PADDLE_PRICE_YEARLY)
@@ -609,6 +613,14 @@ cmd_check() {
     blocking+=("IDENTITY_MAIL_API_KEY|$APP_FILE|IDENTITY_MAIL_FROM needs it: $(who IDENTITY_MAIL_API_KEY)")
   elif is_set "$APP_FILE" IDENTITY_MAIL_API_KEY && ! is_set "$APP_FILE" IDENTITY_MAIL_FROM; then
     blocking+=("IDENTITY_MAIL_FROM|$APP_FILE|IDENTITY_MAIL_API_KEY needs it: $(who IDENTITY_MAIL_FROM)")
+  fi
+  # ADR 0057: AUTO_LINK=on needs the notices mail account only with LINK_CEREMONY=on, as the app
+  # checks at startup.
+  if is_set "$APP_FILE" AUTO_LINK && [ "$(value_of "$APP_FILE" AUTO_LINK)" = on ] \
+      && is_set "$APP_FILE" LINK_CEREMONY && [ "$(value_of "$APP_FILE" LINK_CEREMONY)" = on ]; then
+    for name in IDENTITY_MAIL_FROM IDENTITY_MAIL_API_KEY; do
+      is_set "$APP_FILE" "$name" || blocking+=("$name|$APP_FILE|AUTO_LINK=on with LINK_CEREMONY=on needs it: $(who "$name")")
+    done
   fi
   if is_set "$APP_FILE" PADDLE_WEBHOOK_SECRET && ! is_set "$APP_FILE" PADDLE_PRICE_MONTHLY \
       && ! is_set "$APP_FILE" PADDLE_PRICE_YEARLY; then

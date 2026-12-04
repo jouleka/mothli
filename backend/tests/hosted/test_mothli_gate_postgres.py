@@ -558,7 +558,8 @@ def test_the_session_tells_the_screens_where_the_reader_stands(
         assert answer.status_code == 200
         assert set(answer.json()) == {"user", "expires_at", "chat", "mothli", "ai_consent",
                                       "client_kind", "authenticated_at",
-                                      "probation", "methods", "entry"}  # ADR 0052-0054
+                                      "probation", "methods", "entry",  # ADR 0052-0054
+                                      "sign_in_methods", "notices", "auto_link"}  # ADR 0057
         return answer.json()["mothli"]
 
     assert mothli(a) == {"state": "new", "why": None}
