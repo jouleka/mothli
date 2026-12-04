@@ -42,6 +42,14 @@ afterEach(() => {
 });
 
 describe("Welcome back", () => {
+  // Catches: the device count left out when the account has no other way of signing in.
+  test("always says how many devices the account is signed in on", () => {
+    expect(welcomeLine({ ...linked, other_methods: [], devices: 1 })).toBe(
+      "This Mothli account uses j•••@gmail.com. It was started on 12 Mar 2026 and has 14 books and 9 " +
+      "conversations. It is signed in on 1 device. Is this your account?");
+    expect(welcomeLine({ ...linked, other_methods: [], devices: 0 })).toContain("It is signed in on 0 devices.");
+  });
+
   test("says what the account is, in the design's words", () => {
     expect(welcomeLine(linked)).toBe(
       "This Mothli account uses j•••@gmail.com. It was started on 12 Mar 2026 and has 14 books and 9 " +

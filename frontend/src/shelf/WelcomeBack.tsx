@@ -52,8 +52,11 @@ export function welcomeLine(linked: Linked): string {
     : "";
   if (started) parts.push(`It was started on ${started}${has}.`);
   const others = linked.other_methods.map((method) => nameOf(method));
+  // The device count is always said (it is one of the things that tell a pre-registered
+  // account from the reader's own), beside the other ways when there are any.
   if (others.length > 0)
     parts.push(`It also signs in with ${list(others)}, on ${plural(linked.devices, "device", "devices")}.`);
+  else parts.push(`It is signed in on ${plural(linked.devices, "device", "devices")}.`);
   parts.push("Is this your account?");
   return parts.join(" ");
 }
