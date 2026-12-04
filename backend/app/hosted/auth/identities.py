@@ -105,11 +105,30 @@ def ways_refusal(request: Request, owner_id) -> JSONResponse | None:
     return _code(404, WAYS_CLOSED)
 
 
+def by_hand_refusal(request: Request, owner_id) -> JSONResponse | None:
+    """ADR 0057: adding and removing ways by hand, and the per-account setting, exist only with
+    the ceremony (``LINK_CEREMONY=on``; then as ``ways_refusal`` says). Without it they are
+    ``404 ways_closed`` for every account: a way settled at once by the address must never be
+    able to add its own and remove the owner's."""
+    if request.app.state.settings.link_ceremony != "on":
+        return _code(404, WAYS_CLOSED)
+    return ways_refusal(request, owner_id)
+
+
+def sessions_refusal(request: Request, owner_id) -> JSONResponse | None:
+    """ADR 0057: where the reader is signed in, signing out there or everywhere, and the notices
+    of it are every hosted account's without the ceremony (``LINK_CEREMONY=off``); with it they
+    belong to Ways to sign in, as before (``ways_refusal``)."""
+    if request.app.state.settings.link_ceremony != "on":
+        return None
+    return ways_refusal(request, owner_id)
+
+
 def _repository(request: Request):
     return request.app.state.auth_repository
 
 
-def _identity_view(identity: dict, current: uuid.UUID | None) -> dict:
+def _identity_view(identity: dict, current: uuid.UUID | None, ceremony: bool = True) -> dict:
     return {
         "id": str(identity["id"]),
         "provider": identity["provider"],
@@ -120,7 +139,8 @@ def _identity_view(identity: dict, current: uuid.UUID | None) -> dict:
         "current": identity["id"] == current,
         # ADR 0052: joined after the account was made and not confirmed yet: "Yes, this was me"
         # or "No, remove it" from an older way; meanwhile no older way can be removed.
-        "new": identity["linked_via"] != "created" and identity["confirmed_at"] is None,
+        "new": identity["linked_via"] != "created" and identity["confirmed_at"] is None
+        and ceremony,
     }
 
 
@@ -159,7 +179,9 @@ async def session_extras(request: Request, principal) -> dict:
     connecting new ways automatically."""
     owner_id = principal.owner_id
     settings = request.app.state.settings
-    if not settings.ways_open_for(owner_id):
+    # ADR 0057: without the ceremony every hosted account has them (the apps show "Where you're
+    # signed in" when ``sign_in_methods`` is present).
+    if settings.link_ceremony == "on" and not settings.ways_open_for(owner_id):
         return {}
     repository = _repository(request)
     state, answered_at = await repository.auto_link(owner_id=owner_id)
@@ -280,7 +302,8 @@ async def list_identities(request: Request, account: OwnerId = Depends(_owner),
     if (closed := ways_refusal(request, owner)) is not None:
         return closed
     identities = await _repository(request).list_identities(owner_id=owner, now=_now(request))
-    return _json([_identity_view(identity, session.principal.identity_id)
+    ceremony = request.app.state.settings.link_ceremony == "on"  # ADR 0057
+    return _json([_identity_view(identity, session.principal.identity_id, ceremony)
                   for identity in identities])
 
 
@@ -297,7 +320,7 @@ async def verify_identity(body: VerifyIn, request: Request,
     from app.hosted.auth.native import _key, verify_attempt
 
     owner = account.value
-    if (closed := ways_refusal(request, owner)) is not None:
+    if (closed := by_hand_refusal(request, owner)) is not None:
         return closed
     settings = request.app.state.settings
     principal = session.principal
@@ -347,7 +370,7 @@ async def pending_identity(request: Request, account: OwnerId = Depends(_owner),
     """The way of signing in this session is adding, for the confirmation screen (the web reads
     it on ``/?ways=confirm``); ``404 link_expired`` when there is none."""
     owner = account.value
-    if (closed := ways_refusal(request, owner)) is not None:
+    if (closed := by_hand_refusal(request, owner)) is not None:
         return closed
     return await _outcome(request, owner, session.principal.session_id, LINK_PENDING,
                           _now(request))
@@ -359,7 +382,7 @@ async def confirm_identity(request: Request, account: OwnerId = Depends(_recent_
                            session: AuthenticatedSession = Depends(_session)):
     """Step 2: the reader confirmed. From the session that proved it, still recent."""
     owner = account.value
-    if (closed := ways_refusal(request, owner)) is not None:
+    if (closed := by_hand_refusal(request, owner)) is not None:
         return closed
     settings = request.app.state.settings
     outcome, identity = await _repository(request).confirm_link(
@@ -378,7 +401,7 @@ async def confirm_identity(request: Request, account: OwnerId = Depends(_recent_
 async def cancel_identity(request: Request, account: OwnerId = Depends(_writer_owner),
                           session: AuthenticatedSession = Depends(_session)):
     owner = account.value
-    if (closed := ways_refusal(request, owner)) is not None:
+    if (closed := by_hand_refusal(request, owner)) is not None:
         return closed
     await _repository(request).cancel_link(owner_id=owner,
                                            session_id=session.principal.session_id)
@@ -395,9 +418,11 @@ async def set_auto_link(body: AutoLinkIn, request: Request,
     it on widens who may later reach the account, so it needs a recent sign-in
     (``reauth_required``); turning it off is an ordinary write."""
     owner = account.value
+    if request.app.state.settings.link_ceremony != "on":
+        return _code(404, WAYS_CLOSED)  # ADR 0057
     if body.state == "on" and not is_recent(request, session.principal):
         return _code(403, REAUTH_REQUIRED)
-    if (closed := ways_refusal(request, owner)) is not None:
+    if (closed := by_hand_refusal(request, owner)) is not None:
         return closed
     settings = request.app.state.settings
     if not settings.auto_link_open_for(owner):
@@ -413,7 +438,7 @@ async def auto_link_seen(request: Request, account: OwnerId = Depends(_writer_ow
     """The reader acknowledged the one-time notice that new ways are now connected
     automatically (``AUTO_LINK_EXISTING=on``); it is not shown again."""
     owner = account.value
-    if (closed := ways_refusal(request, owner)) is not None:
+    if (closed := by_hand_refusal(request, owner)) is not None:
         return closed
     settings = request.app.state.settings
     repository = _repository(request)
@@ -434,6 +459,8 @@ async def remove_identity(identity_id: uuid.UUID, request: Request,
     is stopped), "No, remove it" for an unconfirmed way is still answered (ADR 0053); anything
     else is ``404 ways_closed``."""
     owner = account.value
+    if request.app.state.settings.link_ceremony != "on":
+        return _code(404, WAYS_CLOSED)  # ADR 0057: no removing by hand
     closed = ways_refusal(request, owner)
     outcome = await _repository(request).remove_identity(
         owner_id=owner, identity_id=identity_id, session_id=session.principal.session_id,
@@ -461,7 +488,7 @@ async def remove_identity(identity_id: uuid.UUID, request: Request,
 async def list_sessions(request: Request, account: OwnerId = Depends(_owner),
                         session: AuthenticatedSession = Depends(_session)):
     owner = account.value
-    if (closed := ways_refusal(request, owner)) is not None:
+    if (closed := sessions_refusal(request, owner)) is not None:
         return closed
     settings = request.app.state.settings
     now = _now(request)
@@ -486,7 +513,7 @@ async def end_session(session_id: uuid.UUID, request: Request,
                       account: OwnerId = Depends(_writer_owner),
                       session: AuthenticatedSession = Depends(_session)):
     owner = account.value
-    if (closed := ways_refusal(request, owner)) is not None:
+    if (closed := sessions_refusal(request, owner)) is not None:
         return closed
     if not await _repository(request).end_session(owner_id=owner, session_id=session_id,
                                                   now=_now(request)):
@@ -504,7 +531,7 @@ async def sign_out_everywhere(request: Request, account: OwnerId = Depends(_writ
     included; the ways of signing in stay, and nothing at the providers changes. Needs no
     recent authentication: it only ever takes access away."""
     owner = account.value
-    if (closed := ways_refusal(request, owner)) is not None:
+    if (closed := sessions_refusal(request, owner)) is not None:
         return closed
     ended = await _repository(request).sign_out_everywhere(
         owner_id=owner, client_kind=session.principal.client_kind, now=_now(request),
@@ -527,7 +554,7 @@ async def acknowledge_notice(notice_id: uuid.UUID, request: Request,
     must still see it. A notice about a way of signing in not yet confirmed is answered instead
     (``409 answer_required``, ADR 0052)."""
     owner = account.value
-    if (closed := ways_refusal(request, owner)) is not None:
+    if (closed := sessions_refusal(request, owner)) is not None:
         return closed
     outcome = await _repository(request).acknowledge_notice(
         owner_id=owner, notice_id=notice_id, session_id=session.principal.session_id,

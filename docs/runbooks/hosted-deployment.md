@@ -1017,11 +1017,27 @@ shows, before the 0051 script if going back further (newest first).
 has already proved, joins that account. It is `off` by default (every sign-in as before). The web
 refuses to start with `on` until all of these hold, and names the one missing:
 
-1. the notices mail account is set (`IDENTITY_MAIL_FROM`, `IDENTITY_MAIL_API_KEY`: step 4l, "The
-   notice email");
-2. migration 0052 is in (every session records its way of signing in: step 4j);
-3. the hourly sweep has run at least once (step 4l: `docker compose -f deploy/compose.yaml run
-   --rm identity-ops` prints its last run).
+1. migration 0052 is in (every session records its way of signing in: step 4j);
+2. the hourly sweep has run at least once (step 4l: `docker compose -f deploy/compose.yaml run
+   --rm identity-ops` prints its last run);
+3. only with `LINK_CEREMONY=on`: the notices mail account is set (`IDENTITY_MAIL_FROM`,
+   `IDENTITY_MAIL_API_KEY`: step 4l, "The notice email").
+
+**`LINK_CEREMONY` (ADR 0057), `off` by default.** With `off`, a sign-in whose address the
+provider states verified (never Apple's private relay) and that is the address of exactly one
+existing account joins that account at once, an ordinary sign-in: no "Welcome back", no
+probation, no confirm-by-code, no per-account setting or question; any other sign-in makes a new
+account. "Where you're signed in", signing out one session and signing out everywhere are every
+account's. With `on`, everything below and in ADR 0051 to 0056 applies as before. To link for
+everyone, in `deploy/app.env`:
+
+```
+AUTO_LINK=on
+LINK_CEREMONY=off
+```
+
+(`LINK_CEREMONY=off` is the default; the line only makes it visible.) The notice email still goes
+when its account is set, and nothing is sent when it is not.
 
 Before switching it on for everyone, try it on your own account:
 
@@ -1085,12 +1101,16 @@ accounts):
    Narrow it with `--connection email|apple` and `--client web|ios|android`. Each line names the
    account, the way, its client, when it was linked and its state (`pending`, `young`,
    `confirmed`); never an address. Confirmed ones (the owner said "Yes, this was me") are left
-   alone unless you add `--include-confirmed`. With `--revoke` each one goes, its sessions end
+   alone unless you add `--include-confirmed`; with `LINK_CEREMONY=off` (ADR 0057) every link is
+   confirmed in the moment it is made, by nobody, and those are always listed. With `--revoke` each one goes, its sessions end
    (each device is told `link_revoked`), the audit pairs `identity.unlink operator` with its
    `identity.link` by the way's id, and the owner sees a notice. A line with
    `"left_without_a_way": true` is an account with no way of signing in left: its reader needs
    your help (they can add a way only by signing in, so restore the way by hand once the incident
    is over, or follow "Deleting at a reader's request" below if they ask).
+   **With `LINK_CEREMONY=off`, `--revoke` alone is not an incident response:** a removed way
+   links straight back on its next sign-in if its address still matches. Step 1 (`AUTO_LINK=off`)
+   must be in first, or the method stopped (`SIGN_IN_STOPPED`, step 4i).
 3. If a method itself is the cause, stop it (step 4i).
 4. Disable the connection at the sign-in service if the compromise is there.
 
@@ -1170,6 +1190,10 @@ with a real reply.
 **The notice email.** When a way of signing in links to an account automatically and its person
 says "Yes, that's mine", the account's owner is told in the app and, as a courtesy, by email to
 every address the account's ways proved: "A new way to sign in to Mothli" (no link, no code).
+With `LINK_CEREMONY=off` (ADR 0057) the link is made at once and the email says that the way was
+added because it proved the same address, and that whoever did not do it should sign out
+everywhere from "Where you're signed in" and write to `OPERATOR_CONTACT_EMAIL` (named only when
+it is set).
 It needs the notices mail account, separate from the one that sends sign-in codes:
 
 1. At the provider (Resend), a second account for notices, with `mail.YOURDOMAIN` verified (SPF,

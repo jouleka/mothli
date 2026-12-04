@@ -46,10 +46,20 @@ _OWED = """
 """
 
 
-def notice_mail(to: str, *, method: str | None, day: datetime) -> Mail:
-    """Wording 14, and nothing else."""
+def notice_mail(to: str, *, method: str | None, day: datetime, ceremony: bool = True,
+                contact: str = "") -> Mail:
+    """Wording 14, and nothing else. ADR 0057: without the ceremony (``ceremony`` false) there is
+    nothing to confirm or remove in the app: the plain wording says why the way joined and what
+    to do if it was not the reader (sign out everywhere, then write to ``contact``,
+    OPERATOR_CONTACT_EMAIL, when it is set)."""
     name = METHOD_NAMES.get(method or "", "A new way of signing in")
     on = f"{day.astimezone(UTC).day} {day.astimezone(UTC):%b %Y}"
+    if not ceremony:
+        write = f", then write to {contact}" if contact else ""
+        return Mail(to=to, subject="A new way to sign in to Mothli", text=(
+            f"{name} was added as a way to sign in to your Mothli account on {on}, because it "
+            "proved the same email address. If this wasn't you, open Mothli, go to Where "
+            f"you're signed in and choose Sign out everywhere{write}.\n"))
     return Mail(to=to, subject="A new way to sign in to Mothli", text=(
         f"{name} was added as a way to sign in to your Mothli account on {on}. If this was you, "
         "you can confirm it in the app. If it wasn't, open Mothli on a device you already use "
@@ -68,7 +78,8 @@ def _addresses(conn, owner_id: uuid.UUID) -> list[str]:
     return list(found.values())
 
 
-def send_owed(dsn: str, mailer: Mailer, *, now: datetime) -> tuple[int, int, int]:
+def send_owed(dsn: str, mailer: Mailer, *, now: datetime, ceremony: bool = True,
+              contact: str = "") -> tuple[int, int, int]:
     """(mailed, waiting, failed): notices mailed now, owed ones left for later (the account's
     day is full), and ones whose every message failed (tried again on the next run)."""
     mailed = waiting = failed = 0
@@ -94,7 +105,8 @@ def send_owed(dsn: str, mailer: Mailer, *, now: datetime) -> tuple[int, int, int
             sent = 0
             for address in addresses:
                 try:
-                    mailer.send(notice_mail(address, method=row[0], day=row[1]))
+                    mailer.send(notice_mail(address, method=row[0], day=row[1],
+                                            ceremony=ceremony, contact=contact))
                 except MailUnavailable:
                     continue
                 sent += 1
@@ -126,7 +138,9 @@ def main(argv: list[str] | None = None, *, mailer: Mailer | None = None,
               file=sys.stderr)
         return 2
     mailed, waiting, failed = send_owed(settings.hosted_auth_dsn.get_secret_value(), mailer,
-                                        now=now or datetime.now(UTC))
+                                        now=now or datetime.now(UTC),
+                                        ceremony=settings.link_ceremony == "on",
+                                        contact=settings.operator_contact_email)
     print(f"mailed {mailed}, waiting {waiting}, failed {failed}", flush=True)
     return 1 if failed else 0
 

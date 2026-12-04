@@ -59,6 +59,13 @@ def unconfirmed(alias: str) -> str:
     return f"{alias}.linked_via <> 'created' AND {alias}.confirmed_at IS NULL"
 
 
+def unconfirmed_for(repository, alias: str) -> str:
+    """``unconfirmed(alias)`` for a repository of the ceremony; ADR 0057: without it
+    (``link_ceremony`` false) nothing is unconfirmed, a way left so from before included, so no
+    reader is left with a question no client asks."""
+    return unconfirmed(alias) if getattr(repository, "link_ceremony", True) else "false"
+
+
 _PROBATION_SQL = f"""
 SELECT e.accepted_at, e.subject, {automatic("e")},
        EXISTS (

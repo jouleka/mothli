@@ -130,6 +130,13 @@ class _Reader:
                          email=None, csrf_digest=digest_token(self.csrf),
                          expires_at=datetime(2026, 7, 17, tzinfo=UTC))
 
+    # ADR 0057: every hosted account's session carries its notices and setting.
+    async def auto_link(self, *, owner_id):
+        return "unasked", None
+
+    async def notices(self, *, owner_id, session_id=None, identity_id=None):
+        return []
+
     async def account_methods(self, *, owner_id, methods=frozenset()):
         return ["google"]
 
@@ -359,7 +366,8 @@ def test_the_session_says_where_the_reader_stands_and_nothing_more(signed_in, mo
         assert session.json()["mothli"] == standing and asked == [reader.owner]
         assert set(session.json()) == {"user", "expires_at", "chat", "mothli", "ai_consent",
                                        "client_kind", "authenticated_at",
-                                       "probation", "methods", "entry"}  # ADR 0052-0054
+                                       "probation", "methods", "entry",  # ADR 0052-0054
+                                       "sign_in_methods", "notices", "auto_link"}  # ADR 0057
 
     def down(dsn, owner_id):
         raise psycopg.OperationalError("down")

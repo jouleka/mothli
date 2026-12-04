@@ -44,6 +44,13 @@ from tests.hosted.test_ways_to_sign_in_postgres import _owner, _reader, _rows
 
 pytestmark = pytest.mark.postgres
 
+
+@pytest.fixture(autouse=True)
+def _link_ceremony(monkeypatch) -> None:
+    """ADR 0057: this module tests the ceremony, reachable only with LINK_CEREMONY=on until it
+    is deleted (test_plain_linking_postgres.py tests the default)."""
+    monkeypatch.setenv("LINK_CEREMONY", "on")
+
 admin_dsn = native_gate.admin_dsn
 database = native_gate.database
 roles = native_gate.roles
@@ -129,7 +136,10 @@ def test_auto_links_lists_and_revokes_only_what_it_is_asked_with_a_paired_audit(
                 "INSERT INTO external_identities (owner_id, issuer, subject, email,"
                 " email_verified, linked_at, linked_via, accepted_at, confirmed_at)"
                 " VALUES (%s, %s, 'apple|001.kept', 'kept@icloud.com', true, %s, 'auto', %s, %s)"
-                " RETURNING id", (owner, ISSUER, app.clock(), app.clock(), app.clock())
+                # Confirmed later, as the ceremony's "Yes, this was me" always is (ADR 0057:
+                # one confirmed in the moment it was made is listed as unconfirmed).
+                " RETURNING id", (owner, ISSUER, app.clock(), app.clock(),
+                                  app.clock() + timedelta(minutes=1))
             ).fetchone()[0]
         ops = IdentityOps(ops_dsn)
         found = asyncio.run(ops.auto_links(since=since))

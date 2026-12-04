@@ -78,7 +78,8 @@ async def _answer(request: Request, outcome: Outcome, claims: IdentityClaims, *,
                   now: datetime) -> Response | None:
     """What one outcome of the decision becomes on the web; None: go on as before."""
     repository = request.app.state.auth_repository
-    if outcome.kind in ("create", "link"):
+    if outcome.kind in ("create", "link", "linked"):
+        # ADR 0057: a settled link (``linked``) lands where any sign-in lands.
         target = LINKED if outcome.kind == "link" else return_to
         return _signed_in(_redirect(target, NEW_COOKIE, CONFIRM_COOKIE), request,
                           session_token, csrf_token)

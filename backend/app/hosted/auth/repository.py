@@ -165,6 +165,9 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
     # ADR 0053: the provider connections of the stopped methods (SIGN_IN_STOPPED): a session
     # made through one is refused on every request, cookie and bearer alike.
     stopped_connections: frozenset[str] = frozenset()
+    # ADR 0057: LINK_CEREMONY=on. The app passes the setting (off by default); a repository made
+    # without it keeps the ceremony, as the code that predates the setting expects.
+    link_ceremony: bool = True
 
     async def _connect(self) -> psycopg.AsyncConnection:
         return await psycopg.AsyncConnection.connect(self._dsn)
@@ -591,9 +594,12 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
                 "UPDATE public.sessions SET last_seen_at = %s WHERE owner_id = %s AND id = %s",
                 (now, row[0], row[1]),
             )
-            # ADR 0052: a session made through a new way of signing in may be on probation.
-            probation, probation_until, probation_method = await probation_of(
+            # ADR 0052: a session made through a new way of signing in may be on probation;
+            # ADR 0057: never without the ceremony (a way joined before it was switched off
+            # included).
+            probation, probation_until, probation_method = (await probation_of(
                 conn, owner_id=row[0], identity_id=row[12], now=now, days=self.probation_days)
+                if self.link_ceremony else (False, None, None))
         return Principal(
             owner_id=row[0],
             session_id=row[1],
