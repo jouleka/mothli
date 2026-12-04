@@ -248,16 +248,18 @@ def test_probation_shuts_destruction_money_persistence_and_the_ways_and_leaves_r
 # ---- when it ends ---------------------------------------------------------------------------------
 
 
-def test_a_link_not_yet_accepted_waits_for_welcome_back_and_then_goes(world: App) -> None:
-    """Probation counts from acceptance, never from the link (ADR 0054): a sign-in through a
-    link nobody has accepted gets only a session waiting for "Welcome back"; after its 15
-    minutes the link is gone, and the identity is unknown again."""
+def test_a_link_not_yet_accepted_is_never_entered_without_welcome_back(world: App) -> None:
+    """Probation counts from acceptance, never from the link (ADR 0054): a link nobody has
+    accepted is never an ordinary session. Here linking is off (it was made under other
+    settings), so the sign-in through it removes it and is decided afresh: the identity is
+    unknown, and nothing of the account is entered."""
     owner_web = _reader(world, "google-oauth2|made-up-unaccepted")
-    _join(world, _owner(owner_web), "apple|001.unaccepted", accepted=False)
-    phone = Native(world)
-    answered = phone.sign_in("apple|001.unaccepted")
-    assert answered.status_code == 200
-    assert phone.request("GET", "/api/auth/session").json()["entry"] == "pending"
+    owner = _owner(owner_web)
+    _join(world, owner, "apple|001.unaccepted", accepted=False)
+    answered = Native(world).sign_in("apple|001.unaccepted")
+    assert answered.json()["detail"]["code"] == "identity_unknown"
+    assert _rows(world.database, "SELECT count(*) FROM external_identities WHERE subject ="
+                                 " 'apple|001.unaccepted'")[0][0] == 0
     world.clock.value += timedelta(days=30)
     assert Native(world).sign_in("apple|001.unaccepted").json()["detail"]["code"] == \
         "identity_unknown"

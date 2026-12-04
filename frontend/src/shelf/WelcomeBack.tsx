@@ -8,6 +8,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { api } from "../api";
 import { Button } from "../ui/Button";
 import { MothliMark } from "../ui/MothliMark";
+import { createThenEnter } from "./createAccount";
 import { METHOD_NAMES } from "./waysWords";
 import type { SignInMethod } from "../public/site";
 import "./account.css";
@@ -86,10 +87,7 @@ export function WelcomeBack({ linked }: { linked: Linked }) {
     setStep("disowned");
     setBusy(false);
   });
-  const create = () => run(async () => {
-    await api.createAccount();
-    window.location.assign("/");
-  });
+  const create = () => run(createThenEnter);
   const cancel = () => run(async () => {
     await api.cancelPendingSignIn();
     window.location.assign("/");

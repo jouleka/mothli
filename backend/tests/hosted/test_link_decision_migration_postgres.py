@@ -94,13 +94,32 @@ def test_the_rollback_script_restores_the_schema_before_0051(database: str, monk
     _apply_before(database, LINK_DECISION + 1, monkeypatch)
     with psycopg.connect(database) as conn:
         conn.execute("UPDATE sessions SET entry_pending = true WHERE owner_id = %s", (owner,))
+        # A link nobody accepted, with its session and its notice; and one accepted.
+        waiting = conn.execute(
+            "INSERT INTO external_identities (owner_id, issuer, subject, linked_via)"
+            " VALUES (%s, 'https://idp.example/', 'email|waiting', 'auto') RETURNING id",
+            (owner,)).fetchone()[0]
+        conn.execute("INSERT INTO external_identities (owner_id, issuer, subject, linked_via,"
+                     " accepted_at) VALUES (%s, 'https://idp.example/', 'apple|accepted',"
+                     " 'auto', now())", (owner,))
+        conn.execute("INSERT INTO sessions (owner_id, session_digest, csrf_digest, expires_at,"
+                     " identity_id) VALUES (%s, %s, %s, now() + interval '1 day', %s)",
+                     (owner, b"w" * 32, b"x" * 32, waiting))
+        conn.execute("INSERT INTO identity_notices (owner_id, kind, created_at, identity_id)"
+                     " VALUES (%s, 'identity_added', now(), %s)", (owner, waiting))
     with psycopg.connect(database) as conn:
         conn.execute(ROLLBACK.read_text(encoding="utf-8"))
     with psycopg.connect(database) as conn:
         assert _shape(conn) == before
-        # A session that waited for "Welcome back" is ended, so older code cannot enter it.
-        assert conn.execute("SELECT revoked_at IS NOT NULL FROM sessions WHERE owner_id = %s",
-                            (owner,)).fetchall() == [(True,)]
+        # Sessions that waited for "Welcome back", or were made through a link nobody accepted,
+        # are ended, and that link is gone, so older code can enter neither.
+        assert conn.execute("SELECT bool_and(revoked_at IS NOT NULL) FROM sessions"
+                            " WHERE owner_id = %s", (owner,)).fetchone() == (True,)
+        assert conn.execute("SELECT subject FROM external_identities WHERE owner_id = %s"
+                            " ORDER BY subject", (owner,)).fetchall() == [
+            ("apple|accepted",), ("google-oauth2|m",)]
+        assert conn.execute("SELECT acknowledged_at IS NOT NULL FROM identity_notices"
+                            " WHERE owner_id = %s", (owner,)).fetchall() == [(True,)]
     apply_migrations(database)
     with psycopg.connect(database) as conn:
         assert conn.execute("SELECT max(version) FROM app_schema_migrations").fetchone()[0] == \

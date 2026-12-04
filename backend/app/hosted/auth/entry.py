@@ -37,7 +37,7 @@ from app.hosted.auth.api import (
 from app.hosted.auth.addresses import method_of
 from app.hosted.auth.linking import PENDING_ENTRY_SECONDS, Outcome, SessionSpec
 from app.hosted.auth.models import IdentityClaims
-from app.hosted.auth.repository import InactiveUserError
+from app.hosted.auth.repository import IdentityKnownError, InactiveUserError
 from app.hosted.auth.tokens import digest_token, new_token
 
 NEW_COOKIE = "__Host-litlet-new"
@@ -118,6 +118,11 @@ async def web_sign_in(request: Request, claims: IdentityClaims, *, return_to: st
         old_session_digest=_digest_cookie(request.cookies.get(SESSION_COOKIE)),
         authenticated_at=_authenticated_at(claims))
     confirm = _digest_cookie(request.cookies.get(CONFIRM_COOKIE))
+    if confirm is not None and settings.auto_link == "off":
+        # Linking switched off while the code was on its way: the ticket is spent, nothing
+        # links, and the person signs in again (never the create page, never an error).
+        await repository.take_confirm(digest=confirm, issuer=claims.issuer, now=now)
+        return _redirect("/?signin=again", CONFIRM_COOKIE)
     if confirm is not None:
         ticket = await repository.take_confirm(digest=confirm, issuer=claims.issuer, now=now)
         if ticket is not None and ticket["platform"] is None:
@@ -134,8 +139,9 @@ async def web_sign_in(request: Request, claims: IdentityClaims, *, return_to: st
     # Whatever the settings say now: a link nobody accepted counts as absent, and one still
     # waiting gets only another session waiting for "Welcome back".
     await repository.remove_expired_links(now=now, issuer=claims.issuer, subject=claims.subject)
-    waiting = await repository.resume_pending(claims, spec=spec, now=now)
-    if waiting is not None:
+    waiting = await repository.resume_pending(claims, spec=spec, now=now, settings=settings)
+    # ``removed``: something changed while the link waited; the sign-in is decided afresh.
+    if waiting is not None and waiting.kind != "removed":
         return await _answer(request, waiting, claims, return_to=return_to,
                              session_token=session_token, csrf_token=csrf_token, now=now)
     if settings.auto_link == "off":
@@ -194,7 +200,9 @@ async def cancel_pending_sign_in(request: Request):
 async def create_account(request: Request):
     """"Create a new account" for the identity that just authenticated in this browser (its
     ``__Host-litlet-new`` cookie), and nothing else: an ordinary new account, signed in. Same
-    origin only; only through a way open to new readers."""
+    origin only; only through a way open to new readers. ``409 identity_known`` when that
+    identity belongs to an account by now (the person signs in again): a ticket never enters
+    an existing account."""
     if not _same_origin(request):
         raise HTTPException(403, "Origin check failed")
     settings = request.app.state.settings
@@ -225,6 +233,13 @@ async def create_account(request: Request):
             old_session_digest=_digest_cookie(request.cookies.get(SESSION_COOKIE)), now=now,
             expires_at=now + timedelta(seconds=settings.session_absolute_ttl_seconds),
             identity_id=identity_id, created=True)
+    except IdentityKnownError:
+        # ADR 0054: a create ticket makes an account or nothing, never enters one (for example
+        # after "This isn't my account", the same way linked again): sign in again.
+        response = JSONResponse({"detail": {"code": "identity_known"}}, status_code=409,
+                                headers=_NO_STORE)
+        _clear_cookie(response, NEW_COOKIE, http_only=True)
+        return response
     except InactiveUserError:
         return JSONResponse({"detail": {"code": "account_inactive"}}, status_code=403,
                             headers=_NO_STORE)

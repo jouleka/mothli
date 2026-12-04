@@ -997,8 +997,9 @@ with a notice to the account's owner. The deployment's migrate step also fills i
 address of every identity that has not signed in since ADR 0050 (`ok: address backfill`).
 
 To go back to code from before migration 0051 (link decision), run
-`backend/scripts/rollback_0051_link_decision.sql` as the 0045 script above shows (it ends any
-session still waiting for "Welcome back"), before the 0050 script if going back further.
+`backend/scripts/rollback_0051_link_decision.sql` as the 0045 script above shows (it removes
+every link nobody accepted and ends its sessions, and any session still waiting for "Welcome
+back"), before the 0050 script if going back further.
 
 ## 5. Restoring
 

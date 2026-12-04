@@ -627,10 +627,10 @@ async def session(request: Request):
                              "expires_at": principal.expires_at.isoformat(),
                              "linked": await welcome_back(request, principal)},
                             headers=_NO_STORE)
-    if settings.auto_link != "off":
-        # ADR 0054: links into this account that nobody accepted in time go now.
-        await request.app.state.auth_repository.remove_expired_links(
-            now=_now(request), owner_id=principal.owner_id)
+    # ADR 0054: links into this account that nobody accepted in time go now, whatever AUTO_LINK
+    # says now (with none, this only looks).
+    await request.app.state.auth_repository.remove_expired_links(
+        now=_now(request), owner_id=principal.owner_id)
     payload = {
         "user": {
             "id": str(principal.owner_id),

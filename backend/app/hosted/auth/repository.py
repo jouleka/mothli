@@ -41,6 +41,10 @@ class InactiveUserError(RuntimeError):
     pass
 
 
+class IdentityKnownError(RuntimeError):
+    """A create ticket's identity belongs to an account by now: the ticket makes nothing."""
+
+
 WEB = ("web",)
 NATIVE_KINDS = frozenset({"ios", "android"})
 
@@ -321,29 +325,45 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
     async def create_identity_account(
         self, claims: IdentityClaims, *, now: datetime
     ) -> tuple[uuid.UUID, uuid.UUID]:
-        """"Create a new account" for a verified identity, exactly as the web's first sign-in
-        creates one; an identity that some other request created meanwhile resolves to it."""
+        """"Create a new account" for a verified identity held by a create ticket, exactly as the
+        web's first sign-in creates one, and nothing else: an account is made, or
+        ``IdentityKnownError`` when the identity belongs to an account by now (made by another
+        request, or linked, waiting for "Welcome back" or not). A ticket never enters an
+        existing account (ADR 0054)."""
         async with await self._connect() as conn:
-            owner_id, identity_id = await self._resolve(conn, claims, now=now, create=True)
+            # The address's lock first, as every identity insert takes it (R5).
+            await lock_address(conn, claims.email)
+            known = await (await conn.execute(
+                "SELECT 1 FROM public.external_identities WHERE issuer = %s AND subject = %s",
+                (claims.issuer, claims.subject))).fetchone()
+            if known is not None:
+                raise IdentityKnownError("the identity belongs to an account")
+            owner_id, identity_id = await self._resolve(conn, claims, now=now, create=True,
+                                                        only_new=True)
         if owner_id is None or identity_id is None:
-            # The identity went between its insert and its update: an erasure raced this
-            # sign-in. Refused as an inactive account is, never a session without its identity.
-            raise InactiveUserError("identity no longer exists")
+            raise IdentityKnownError("the identity belongs to an account")
         return owner_id, identity_id
 
     async def _resolve(
         self, conn: psycopg.AsyncConnection, claims: IdentityClaims, *, now: datetime,
-        create: bool,
+        create: bool, only_new: bool = False,
     ) -> tuple[uuid.UUID | None, uuid.UUID | None]:
+        from app.hosted.auth.linking import pending_link
+
         candidate = uuid.uuid4()
         normalized = normalize_email(claims.email)
         row = await (
             await conn.execute(
-                "SELECT owner_id, email_normalized FROM public.external_identities "
-                "WHERE issuer = %s AND subject = %s",
+                f"SELECT e.owner_id, e.email_normalized, {pending_link('e')}"
+                " FROM public.external_identities AS e WHERE e.issuer = %s AND e.subject = %s",
                 (claims.issuer, claims.subject),
             )
         ).fetchone()
+        if row and row[2]:
+            # ADR 0054: a link still waiting for "Welcome back" is entered only by accepting
+            # it; never resolved into an ordinary session here (the callers refuse, or treat it
+            # as unknown).
+            return None, None
         if row:
             owner_id = row[0]
             # ADR 0054: a known identity whose address changed takes the locks of both
@@ -390,6 +410,10 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
             owner_id = row[0]
             if owner_id != candidate:
                 await conn.execute("DELETE FROM public.users WHERE id = %s", (candidate,))
+                if only_new:
+                    # Another request made it meanwhile: a create ticket makes an account or
+                    # nothing.
+                    return None, None
 
         # ADR 0050: what this identity's address is worth, recorded at every sign-in.
         strength = email_strength(

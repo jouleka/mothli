@@ -153,13 +153,12 @@ async def _confirmed_before(conn, owner_id: uuid.UUID, session_id: uuid.UUID,
     return LINK_ALREADY if row is not None else LINK_EXPIRED
 
 
-async def _identity_count(conn, owner_id: uuid.UUID) -> int:
-    row = await (
-        await conn.execute(
-            "SELECT count(*) FROM public.external_identities WHERE owner_id = %s", (owner_id,)
-        )
-    ).fetchone()
-    return row[0]
+async def _identity_count(conn, owner_id: uuid.UUID, now: datetime) -> int:
+    """The account's ways of signing in; a link nobody accepted within its 15 minutes counts
+    as absent (ADR 0054), as it does everywhere until it is removed."""
+    from app.hosted.auth.linking import count_ways
+
+    return await count_ways(conn, owner_id, now)
 
 
 def _identity(row) -> dict:
@@ -242,7 +241,7 @@ class IdentityRepository:
             ).fetchone()
             if row is not None:
                 return LINK_ALREADY if row[0] == owner_id else LINK_IN_USE
-            if await _identity_count(conn, owner_id) >= MAX_IDENTITIES:
+            if await _identity_count(conn, owner_id, now) >= MAX_IDENTITIES:
                 return LINK_LIMIT
             await conn.execute(
                 "DELETE FROM public.pending_identities WHERE expires_at <= %s"
@@ -363,7 +362,7 @@ class IdentityRepository:
             ).fetchone()
             if found is not None:
                 return (LINK_ALREADY if found[0] == owner_id else LINK_IN_USE), None
-            if await _identity_count(conn, owner_id) >= MAX_IDENTITIES:
+            if await _identity_count(conn, owner_id, now) >= MAX_IDENTITIES:
                 return LINK_LIMIT, None
             strength = email_strength(
                 subject, normalized, verified=verified, private=is_private(email, None)
@@ -428,16 +427,22 @@ class IdentityRepository:
                 return "unknown"
             if unconfirmed_only and not row[2]:
                 return "confirmed"
-            if await _identity_count(conn, owner_id) <= 1:
+            if await _identity_count(conn, owner_id, now) <= 1:
                 return "last_identity"
             if not row[2] and not recent:
                 return "reauth_required"
             # ADR 0052: no older way leaves while a newer one is unconfirmed, so a session that
             # added a way cannot then remove the owner's and keep the account to itself.
+            # (A link nobody accepted within its 15 minutes counts as absent, ADR 0054.)
+            from app.hosted.auth.linking import PENDING_ENTRY_SECONDS, pending_link
+
             newer = await (await conn.execute(
                 "SELECT 1 FROM public.external_identities AS e"
                 " WHERE e.owner_id = %s AND e.id <> %s AND e.linked_at > %s"
-                f" AND {unconfirmed('e')} LIMIT 1", (owner_id, identity_id, row[1]))).fetchone()
+                f" AND {unconfirmed('e')}"
+                f" AND NOT ({pending_link('e')} AND e.linked_at <= %s) LIMIT 1",
+                (owner_id, identity_id, row[1],
+                 now - timedelta(seconds=PENDING_ENTRY_SECONDS)))).fetchone()
             if newer is not None:
                 return "confirm_newer_first"
             await conn.execute(

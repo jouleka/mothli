@@ -418,6 +418,9 @@ class _SignedIn:
     async def check_runtime_role(self) -> None:
         return None
 
+    async def remove_expired_links(self, **_unused):
+        return 0
+
     async def authenticate_session(self, *, session_digest, now, idle_ttl):
         return Principal(owner_id=uuid.uuid4(), session_id=uuid.uuid4(), display_name="Reader",
                          email=None, csrf_digest=b"c" * 32,

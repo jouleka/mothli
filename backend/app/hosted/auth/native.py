@@ -57,7 +57,7 @@ from app.hosted.auth.addresses import method_of
 from app.hosted.auth.client import PLATFORMS, ClientInfo, parse_client_header
 from app.hosted.auth.models import IdentityClaims
 from app.hosted.auth.oidc import OIDCError
-from app.hosted.auth.repository import InactiveUserError
+from app.hosted.auth.repository import IdentityKnownError, InactiveUserError
 from app.hosted.auth.tokens import digest_token, new_token
 
 router = APIRouter(prefix="/api/auth/native", tags=["authentication"])
@@ -451,7 +451,10 @@ async def _linking(request: Request, body, client: ClientInfo, claims: IdentityC
         # waiting gets only another session waiting for "Welcome back".
         await repository.remove_expired_links(now=now, issuer=claims.issuer,
                                               subject=claims.subject)
-        outcome = await repository.resume_pending(claims, spec=spec, now=now)
+        outcome = await repository.resume_pending(claims, spec=spec, now=now, settings=settings)
+        # ``removed``: something changed while the link waited; the sign-in is decided afresh.
+        if outcome is not None and outcome.kind == "removed":
+            outcome = None
     if outcome is None:
         if settings.auto_link == "off" or await repository.owner_of_identity(
                 issuer=claims.issuer, subject=claims.subject):
@@ -461,7 +464,7 @@ async def _linking(request: Request, body, client: ClientInfo, claims: IdentityC
         return await _issued(request, token=token, expires_at=spec.expires_at,
                              owner_id=outcome.owner_id, claims=held,
                              pending=outcome.kind == "link", identity_id=outcome.identity_id,
-                             now=now)
+                             now=now, pending_until=outcome.extra.get("expires_at"))
     if outcome.kind == "choice":
         ticket = new_token()
         await repository.hold_identity(kind="create", digest=digest_token(ticket), claims=held,
@@ -491,23 +494,28 @@ async def _linking(request: Request, body, client: ClientInfo, claims: IdentityC
 
 async def _issued(request: Request, *, token: str, expires_at: datetime, owner_id: uuid.UUID,
                   claims: IdentityClaims, pending: bool, identity_id: uuid.UUID,
-                  now: datetime) -> JSONResponse:
+                  now: datetime, pending_until: datetime | None = None) -> JSONResponse:
     """The answer for a session made by the decision: an ordinary one for a new account, or
     one waiting for "Welcome back" with what that screen shows (``entry`` and ``linked``)."""
     from app.hosted.auth.entry import welcome_back
     from app.hosted.auth.models import Principal
 
     settings = request.app.state.settings
-    profile = await request.app.state.auth_repository.account_profile(owner_id=owner_id)
-    display_name, email = profile if profile is not None else (claims.display_name, claims.email)
     payload = {
         "token": BEARER_PREFIX + token,
-        "expires_at": (now + timedelta(seconds=PENDING_SECONDS) if pending
+        "expires_at": (pending_until or now + timedelta(seconds=PENDING_SECONDS) if pending
                        else expires_at).isoformat(),
         "idle_ttl_seconds": settings.native_session_idle_ttl_seconds,
-        "user": {"id": str(owner_id), "display_name": display_name, "email": email},
     }
-    if pending:
+    if not pending:
+        profile = await request.app.state.auth_repository.account_profile(owner_id=owner_id)
+        display_name, email = profile if profile is not None else (claims.display_name,
+                                                                   claims.email)
+        payload["user"] = {"id": str(owner_id), "display_name": display_name, "email": email}
+    else:
+        # Nothing of the account but what "Welcome back" shows (its masked address, when it
+        # was started, its counts, its other ways by name, its devices): no name, no address,
+        # no id. The app fetches the session once the person has said "Yes, that's mine".
         principal = Principal(owner_id=owner_id, session_id=uuid.uuid4(), display_name="",
                               email=None, csrf_digest=b"", expires_at=expires_at,
                               identity_id=identity_id)
@@ -547,7 +555,13 @@ async def create(request: Request) -> JSONResponse:
     if state != "open":
         return _closed("stopped" if state == "stopped"
                        else "existing_only" if state == "existing_only" else "not_open")
-    owner_id, identity_id = await repository.create_identity_account(claims, now=now)
+    try:
+        owner_id, identity_id = await repository.create_identity_account(claims, now=now)
+    except IdentityKnownError:
+        # ADR 0054: a create ticket makes an account or nothing, never enters one: the person
+        # signs in again.
+        return JSONResponse({"detail": {"code": "identity_known"}}, status_code=409,
+                            headers=_NO_STORE)
     # The ID token's auth_time is not kept with the ticket, so this session is not "recent".
     return await _issue(request, client=client, owner_id=owner_id, identity_id=identity_id,
                         device_id=body.device_id, claims=claims, authenticated_at=None, now=now,

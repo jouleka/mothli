@@ -191,7 +191,7 @@ class ProbationRepository:
                 f" AND {pending_link('e')}", (owner_id, identity_id))).fetchone()
             if session is None or row is None:
                 return "not_pending"
-            if await _identity_count(conn, owner_id) <= 1:
+            if await _identity_count(conn, owner_id, now) <= 1:
                 return "last_identity"
             issuer, subject, email, verified = row
             await conn.execute("DELETE FROM public.external_identities"

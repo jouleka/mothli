@@ -74,6 +74,18 @@ describe("Welcome back", () => {
     fireEvent.click(screen.getByRole("button", { name: "Create a new account" }));
     await waitFor(() => expect(assign).toHaveBeenCalledWith("/"));
   });
+
+  // Catches: a create ticket whose way linked again meanwhile treated as a failure to retry, or
+  // anything but "sign in again" (the server never enters the account it belongs to).
+  test("a new account the server refuses because the way is in an account sends them to sign in again", async () => {
+    const { ApiError } = await import("../api");
+    mocks.notMine.mockResolvedValue({ status: "removed" });
+    mocks.createAccount.mockRejectedValue(new ApiError("identity_known", 409, "identity_known"));
+    render(<WelcomeBack linked={linked} />);
+    fireEvent.click(screen.getByRole("button", { name: "This isn’t my account" }));
+    fireEvent.click(await screen.findByRole("button", { name: "Create a new account" }));
+    await waitFor(() => expect(assign).toHaveBeenCalledWith("/?signin=again"));
+  });
 });
 
 describe("a sign-in that did not go straight in", () => {

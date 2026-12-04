@@ -8,6 +8,7 @@
  * The server holds the identity in this browser's own cookie; the page only asks what it is. */
 import { useEffect, useState } from "react";
 import { api } from "../api";
+import { createThenEnter } from "./createAccount";
 import { Button } from "../ui/Button";
 import { METHOD_NAMES } from "./waysWords";
 import type { SignInMethod } from "../public/site";
@@ -33,6 +34,7 @@ function proofOf(method: string | null | undefined): string {
 }
 
 const FAILED = "I couldn’t do that just now. Check your connection and try again.";
+
 
 export function PendingSignIn({ marker }: { marker: PendingMarker }) {
   const [held, setHeld] = useState<{ method: string | null; email_hint: string | null } | null>(null);
@@ -105,7 +107,7 @@ export function PendingSignIn({ marker }: { marker: PendingMarker }) {
           I already use Mothli
         </Button>
         <Button variant="primary" disabled={busy}
-          onClick={() => void run(async () => { await api.createAccount(); window.location.assign("/"); })}>
+          onClick={() => void run(createThenEnter)}>
           Create a new account
         </Button>
       </div>
