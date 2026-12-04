@@ -274,6 +274,9 @@ class Sessions:
     async def remove_expired_links(self, **_unused):
         return 0
 
+    async def session_ended_reason(self, **_unused):
+        return None
+
     async def authenticate_session(self, *, session_digest, now, idle_ttl, client_kinds=("web",)):
         principal = self.rows.get(session_digest)
         if principal is None or principal.client_kind not in client_kinds:
@@ -605,6 +608,7 @@ def test_the_sign_in_role_holds_exactly_the_identity_management_privileges_it_us
     assert privileges["native_attempt_nonces"] == {"SELECT", "INSERT", "DELETE"}
     assert privileges["pending_identities"] == {"SELECT", "INSERT", "DELETE"}
     assert privileges["address_link_events"] == {"SELECT", "INSERT", "DELETE"}
+    assert privileges["account_challenges"] == {"SELECT", "INSERT", "UPDATE", "DELETE"}
 
 
 @pytest.mark.parametrize(("method", "template"), _session_routes())

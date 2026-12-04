@@ -91,7 +91,10 @@ def test_the_role_script_matches_every_startup_check_as_written() -> None:
         BACKEND / "app" / "hosted" / "auth" / "repository.py", "PostgresAuthRepository")
     assert by_key["worker"].tables is WORKER_TABLE_PRIVILEGES
     assert by_key["tenant"].tables is TENANT_TABLE_PRIVILEGES
-    for key in ("auth", "worker", "audit", "operator", "billing"):
+    from app.hosted.identities import IDENTITY_OPS_TABLE_PRIVILEGES
+
+    assert by_key["identity_ops"].tables is IDENTITY_OPS_TABLE_PRIVILEGES
+    for key in ("auth", "worker", "audit", "operator", "billing", "identity_ops"):
         tables, functions = granted(roles.render(roles.grant_statements("mothli", by_key[key])))
         assert tables == by_key[key].tables
         assert functions == by_key[key].functions
@@ -133,7 +136,22 @@ def test_the_role_script_matches_every_startup_check_as_written() -> None:
             assert "paddle_checkouts" not in role.tables
             assert not any("paddle_" in function for function in role.functions)
     assert [role.bypass_rls for role in roles.RUNTIME_ROLES] == [
-        True, False, True, True, True, True, False]
+        True, False, True, True, True, True, False, True]
+    # ADR 0055: the operator's role over ways of signing in. It may remove a way and end its
+    # sessions, and touches no reader's books, plans or money.
+    assert by_key["identity_ops"].password_env == "MOTHLI_DB_IDENTITY_OPS_PASSWORD"
+    assert set(by_key["identity_ops"].tables) == {
+        "external_identities", "sessions", "users", "audit_events", "identity_notices",
+        "address_link_events", "identity_sweep"}
+    assert by_key["identity_ops"].tables["users"] == {"SELECT"}
+    # It ends a session and answers a notice: UPDATE of those columns only (review C-S3).
+    assert by_key["identity_ops"].tables["sessions"] == {"SELECT"}
+    assert by_key["identity_ops"].tables["identity_notices"] == {"SELECT", "INSERT"}
+    ops_text = roles.render(roles.grant_statements("mothli", by_key["identity_ops"]))
+    assert 'GRANT UPDATE ("ended_reason", "revoked_at") ON TABLE "public"."sessions" TO ' \
+        '"mothli_identity_ops";' in ops_text.splitlines()
+    assert 'GRANT UPDATE ("acknowledged_at") ON TABLE "public"."identity_notices" TO ' \
+        '"mothli_identity_ops";' in ops_text.splitlines()
     assert [role.key for role in roles.RUNTIME_ROLES if role.owner_tables] == ["purge"]
     # The worker reads the money records for its cap check and writes none of them: every living
     # job reserves, notes and settles its spend as the tenant role (companion/spend.py).
@@ -548,3 +566,21 @@ def test_the_web_process_has_no_path_that_gives_a_gift() -> None:
     assert sorted(name for name, text in sources.items()
                   if re.search(r"hosted\.plans|hosted import plans", text)) == ["hosted/plans.py"]
     assert not any("set_gift" in function for function in TENANT_FUNCTION_PRIVILEGES)
+
+
+def test_the_identity_ops_role_reaches_only_its_own_container() -> None:
+    """ADR 0055: the role that sees every account's ways of signing in is given to its one-shot
+    container alone (and its password to the migration step), never to web, worker or a tool."""
+    compose = (DEPLOY / "compose.yaml").read_text(encoding="utf-8")
+    services = dict(re.findall(r"\n  ([a-z][a-z-]*):\n(.*?)(?=\n  [a-z][a-z-]*:\n|\nnetworks:)",
+                               compose, flags=re.S))
+    assert "MOTHLI_DB_IDENTITY_OPS_PASSWORD:" in services["migrate"]
+    ops = services["identity-ops"]
+    assert "HOSTED_IDENTITY_OPS_DSN: postgresql://${MOTHLI_DB_ROLE_PREFIX:-mothli}_identity_ops:" \
+        in ops
+    assert "profiles: [tools]" in ops and "env_file" not in ops and "volumes" not in ops
+    assert "networks: [data]" in ops
+    for name in ("web", "worker", "tools", "purge", "backup"):
+        assert "IDENTITY_OPS" not in services[name], name
+    assert "MOTHLI_DB_IDENTITY_OPS_PASSWORD=GENERATE_WITH_openssl_rand_hex_32" in (
+        DEPLOY / ".env.example").read_text(encoding="utf-8")

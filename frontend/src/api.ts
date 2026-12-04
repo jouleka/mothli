@@ -357,7 +357,7 @@ export type IdentityNotice = {
   identity_id?: string | null;
   answer?: boolean;
   /** ADR 0054: why a way was removed, and the masked address it was used with. */
-  reason?: "removed" | "not_mine" | "not_accepted" | null;
+  reason?: "removed" | "not_mine" | "not_accepted" | "operator" | null;
   email_hint?: string | null;
 };
 /** What a session on probation is told where probation shuts the door (ADR 0052). */

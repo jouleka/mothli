@@ -90,7 +90,9 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
                       "platform_spend_days", "provider_pauses", "notes_account",
                       "native_attempt_nonces", "pending_identities",
                       # ADR 0054: keyed address digests and times, no owner.
-                      "address_link_events"}
+                      "address_link_events",
+                      # ADR 0055: when the hourly sweep last ran, no owner.
+                      "identity_sweep"}
     expected_tables = {
         "users",
         "external_identities",
@@ -129,6 +131,7 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
         "paddle_events",
         "paddle_checkouts",
         "ai_consents",
+        "account_challenges",
     }
 
     with psycopg.connect(database) as conn:

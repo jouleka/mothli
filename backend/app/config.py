@@ -672,14 +672,14 @@ class Settings(BaseSettings):
         except ValueError:
             raise ValueError("SIGN_IN_PREVIEW_OWNERS must be account ids separated by commas") \
                 from None
-        # ADR 0051, 0054: AUTO_LINK=on needs, besides linking itself, the check that every
-        # session records its way of signing in (migration "session identities"), the notices'
-        # mail (IDENTITY_MAIL_*) and the hourly sweep of links nobody accepted; this version has
-        # none of the last three, so `on` stays refused. `preview` is for the preview accounts.
+        # ADR 0051, 0054, 0055: AUTO_LINK=on needs, besides linking itself, the check that every
+        # session records its way of signing in (migration 0052, ck_sessions_identity), the
+        # hourly sweep of links nobody accepted (ADR 0055) and the notices' mail
+        # (IDENTITY_MAIL_*); this version has no mail sender yet, so `on` stays refused.
+        # `preview` is for the preview accounts.
         if self.auto_link == "on":
-            raise ValueError("AUTO_LINK=on needs the session-identities migration, the notices' "
-                             "mail and the hourly sweep of unaccepted links, which this version "
-                             "does not have; use off or preview")
+            raise ValueError("AUTO_LINK=on needs the notices' mail, which this version does not "
+                             "send yet; use off or preview")
         if self.auto_link != "off" and self.link_address_key_bytes() is None:
             raise ValueError("AUTO_LINK needs LINK_ADDRESS_KEY: 32 random bytes, base64 "
                              "(deploy/setup.sh makes it)")

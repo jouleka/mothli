@@ -692,6 +692,7 @@ def test_native_sign_in_refuses_to_start_without_its_grants(
                 ("external_identities", ("SELECT", "INSERT", "UPDATE", "DELETE")),
                 ("identity_notices", ("SELECT", "INSERT", "UPDATE")),
                 ("address_link_events", ("SELECT", "INSERT", "DELETE")),
+                ("account_challenges", ("SELECT", "INSERT", "UPDATE", "DELETE")),
                 ("sessions", ("SELECT", "INSERT", "UPDATE")),
                 ("oidc_login_attempts", ("SELECT", "INSERT", "DELETE")),
                 ("audit_events", ("INSERT",))]

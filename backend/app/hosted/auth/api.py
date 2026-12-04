@@ -18,6 +18,8 @@ from dataclasses import dataclass
 from datetime import UTC, datetime, timedelta
 from typing import Literal
 
+from pydantic import BaseModel
+
 import psycopg
 from fastapi import APIRouter, HTTPException, Request
 from fastapi.concurrency import run_in_threadpool
@@ -143,6 +145,14 @@ def _clear_cookie(response: Response, name: str, *, http_only: bool) -> None:
 
 def _error(status_code: int, detail: str) -> JSONResponse:
     return JSONResponse({"detail": detail}, status_code=status_code, headers=_NO_STORE)
+
+
+def unauthenticated(request: Request) -> JSONResponse:
+    """``401``: no session; for a session ended for a reason its holder is told (ADR 0055),
+    ``{"code": "session_ended", "reason": ..., "message": "Authentication required"}``."""
+    detail = session_ended_detail(request)
+    return _error(401, "Authentication required") if detail is None else JSONResponse(
+        {"detail": detail}, status_code=401, headers=_NO_STORE)
 
 
 async def method_refusal(request: Request, claims) -> str | None:
@@ -520,15 +530,42 @@ async def _authenticated_session(request: Request) -> AuthenticatedSession | Non
     digest = _digest_cookie(cookie)
     if digest is None:
         return None
+    idle_ttl = timedelta(seconds=settings.session_idle_ttl_seconds)
     principal = await request.app.state.auth_repository.authenticate_session(
         session_digest=digest,
         now=_now(request),
-        idle_ttl=timedelta(seconds=settings.session_idle_ttl_seconds),
+        idle_ttl=idle_ttl,
     )
     # The repository finds web sessions only (its default); checked again here.
     if principal is None or principal.client_kind != "web":
+        if principal is None:
+            await _note_ended(request, digest, idle_ttl, WEB_KINDS)
         return None
     return AuthenticatedSession(principal=principal, session_digest=digest)
+
+
+WEB_KINDS = ("web",)
+ENDED_REASON = "session_ended_reason"
+
+
+async def _note_ended(request: Request, digest: bytes, idle_ttl: timedelta,
+                      client_kinds: tuple[str, ...]) -> None:
+    """ADR 0055: why the presented session no longer signs in, kept on the request for its
+    ``401`` (``session_ended``, with ``reason``). Only the holder of the session's own token
+    gets here with its digest, so the reason says nothing to anyone else; expiry, signing out
+    and a token never issued all leave none."""
+    reason = await request.app.state.auth_repository.session_ended_reason(
+        session_digest=digest, now=_now(request), idle_ttl=idle_ttl, client_kinds=client_kinds)
+    if reason is not None:
+        setattr(request.state, ENDED_REASON, reason)
+
+
+def session_ended_detail(request: Request) -> dict | None:
+    """The ``401`` detail for a session ended for a reason its holder is told, else None."""
+    reason = getattr(request.state, ENDED_REASON, None)
+    if reason is None:
+        return None
+    return {"code": "session_ended", "reason": reason, "message": "Authentication required"}
 
 
 async def _bearer_session(request: Request, authorization: list[str]) -> AuthenticatedSession | None:
@@ -539,13 +576,16 @@ async def _bearer_session(request: Request, authorization: list[str]) -> Authent
     if client is None or digest is None:
         return None
     settings = request.app.state.settings
+    idle_ttl = timedelta(seconds=settings.native_session_idle_ttl_seconds)
     principal = await request.app.state.auth_repository.authenticate_session(
         session_digest=digest,
         now=_now(request),
-        idle_ttl=timedelta(seconds=settings.native_session_idle_ttl_seconds),
+        idle_ttl=idle_ttl,
         client_kinds=(client.platform,),
     )
     if principal is None or principal.client_kind != client.platform:
+        if principal is None:
+            await _note_ended(request, digest, idle_ttl, (client.platform,))
         return None
     return AuthenticatedSession(principal=principal, session_digest=digest, via="bearer")
 
@@ -612,11 +652,30 @@ def _ai_consent(request: Request, owner) -> dict | None:
     return consent.session_view(answer, request.app.state.settings.ai_consent_version)
 
 
-@router.get("/session")
+ENDED_REASONS = Literal["signed_out_everywhere", "identity_removed", "link_revoked",
+                        "signed_out_remotely", "method_stopped"]
+
+
+class SessionEndedDetail(BaseModel):
+    """ADR 0055: why the presented session no longer signs in, told to its holder only."""
+
+    code: Literal["session_ended"]
+    reason: ENDED_REASONS
+    message: str
+
+
+class Unauthenticated(BaseModel):
+    """``401``: "Authentication required", or, for a session ended for a reason its holder is
+    told, that reason (any route that needs a session answers the same)."""
+
+    detail: SessionEndedDetail | str
+
+
+@router.get("/session", responses={401: {"model": Unauthenticated}})
 async def session(request: Request):
     authenticated = await authenticated_session(request)
     if authenticated is None:
-        return _error(401, "Authentication required")
+        return unauthenticated(request)
     principal = authenticated.principal
     settings = request.app.state.settings
     if principal.entry_pending:
@@ -680,7 +739,7 @@ async def session(request: Request):
 async def logout(request: Request):
     authenticated = await authenticated_session(request)
     if authenticated is None:
-        return _error(401, "Authentication required")
+        return unauthenticated(request)
     if not write_allowed(request, authenticated):
         return _error(403, "CSRF validation failed")
     if authenticated.via == "bearer":

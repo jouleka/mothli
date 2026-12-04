@@ -129,14 +129,14 @@ at any time: it never changes a value that is already there.
    The first build takes several minutes. `--wait` returns when everything is healthy. This
    starts only Mothli's own containers (the project is called `mothli`); nothing else on the
    server is touched.
-7. Put Mothli's three scheduled jobs in the server's crontab: the nightly backup at 03:00 (step
-   4), the daily erasing of deleted accounts at 04:00 (step 4a) and the hourly check of plans with
-   Paddle at :30 (step 4c):
+7. Put Mothli's four scheduled jobs in the server's crontab: the nightly backup at 03:00 (step
+   4), the daily erasing of deleted accounts at 04:00 (step 4a), the hourly check of plans with
+   Paddle at :30 (step 4c) and the hourly sweep of unaccepted links at :15 (step 4l):
    ```
    deploy/setup.sh cron
    ```
-   It adds three lines, each marked `# mothli-setup:...`, with this folder's real path, and leaves
-   every other line of the crontab alone. Running it again replaces those three and nothing else.
+   It adds four lines, each marked `# mothli-setup:...`, with this folder's real path, and leaves
+   every other line of the crontab alone. Running it again replaces those four and nothing else.
    `deploy/setup.sh cron --show` prints them without changing anything; `crontab -l` shows the
    whole crontab. Until step 4.1 is done, `deploy/backups/backup.log` says
    `BACKUP FAILED while checking the backup key` every night, and until Paddle's API key is in
@@ -959,16 +959,19 @@ but not open here never shows on the provider's own page.
 
    ```
    docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
-     "UPDATE sessions s SET revoked_at = now() FROM external_identities i
+     "UPDATE sessions s SET revoked_at = now(), ended_reason = 'method_stopped'
+      FROM external_identities i
       WHERE s.owner_id = i.owner_id AND s.identity_id = i.id
         AND split_part(i.subject, '|', 1) = 'apple' AND s.revoked_at IS NULL"
    ```
 
+   (`ended_reason` tells each device holding one of them why it was signed out; it exists from
+   migration 0053.)
+
    Stopping Google also stops sessions that record no way (from before sessions recorded it,
    until migration 0052 has run); to end those as well, add
    `UPDATE sessions SET revoked_at = now() WHERE identity_id IS NULL AND revoked_at IS NULL`.
-3. If ways may have been linked through it (once linking by address exists), follow that step's
-   incident procedure.
+3. If ways may have been linked through it, follow the incident order of step 4l.
 4. Disable the connection at the provider if the compromise is there.
 
 A reader whose only way is stopped is told so, with the contact address, and cannot sign in until
@@ -1011,8 +1014,8 @@ shows, before the 0051 script if going back further (newest first).
 
 `AUTO_LINK` decides whether a sign-in with a way Mothli does not know, using an address an account
 has already proved, joins that account. It is `off` by default (every sign-in as before). `on` is
-refused at startup in this version: it waits for the session-identities migration, the notices'
-mail and the hourly sweep of links nobody accepted. To try it on your own account first:
+refused at startup in this version: it waits for the notices' mail (and the session-identities
+migration of step 4j, and the hourly sweep of step 4l). To try it on your own account first:
 
 ```
 AUTO_LINK=preview
@@ -1032,6 +1035,133 @@ To go back to code from before migration 0051 (link decision), run
 `backend/scripts/rollback_0051_link_decision.sql` as the 0045 script above shows (it removes
 every link nobody accepted and ends its sessions, and any session still waiting for "Welcome
 back"), after the 0052 script if that is in, and before the 0050 script if going back further.
+
+## 4l. Ways of signing in: the operator's commands (ADR 0055)
+
+**The role and its container.** `identity-ops` (in `deploy/compose.yaml`, tools profile) runs
+`python -m app.hosted.identities` as its own database role, `MOTHLI_DB_IDENTITY_OPS_PASSWORD` in
+`deploy/.env` (`deploy/setup.sh` makes it; on a server set up before, run `deploy/setup.sh` once
+more: it fills in only what is missing). The role sees every account's ways of signing in and
+sessions and may remove a way, end its sessions, write the audit and leave a notice; nothing
+else. The deployment's last step checks its exact rights (`ok: startup role checks`).
+
+**The hourly sweep.** `deploy/setup.sh cron` adds it (at :15); on a server set up before, run
+`deploy/setup.sh cron` again, then redeploy the watcher (`cd deploy/watch && npx wrangler@4
+deploy`, step 6a) so it knows the new job. Each run removes every link nobody accepted within its
+15 minutes (as a sign-in through it or its owner's next visit would), deletes the link cap's
+records older than a day, and records when it ran. Its log, `deploy/backups/sweep-pending.log`,
+says `removed N, pruned N` each hour. To see when it last ran:
+
+```
+docker compose -f deploy/compose.yaml run --rm identity-ops
+```
+
+(`{"last_ran_at": ..., "removed": ..., "pruned": ...}`). If the watcher says it went quiet, or
+`last_ran_at` is more than two hours old: `crontab -l` must show the `# mothli-setup:sweep-pending`
+line, and the log's last lines say why it stopped. It runs whatever `AUTO_LINK` says; while linking
+is on, a stopped sweep leaves unaccepted links to be removed only at their next sign-in or their
+owner's next visit, so fix it the same day.
+
+**The incident order** (a way of signing in or its mail provider may have been used to link into
+accounts):
+
+1. `AUTO_LINK=off` in `deploy/app.env`, and restart the web (`docker compose -f
+   deploy/compose.yaml up -d web`). Nothing links from then on.
+2. List what was linked since the suspect time (UTC), then remove it:
+   ```
+   docker compose -f deploy/compose.yaml run --rm identity-ops \
+     python -m app.hosted.identities auto-links --since 2026-12-20T00:00Z
+   docker compose -f deploy/compose.yaml run --rm identity-ops \
+     python -m app.hosted.identities auto-links --since 2026-12-20T00:00Z --revoke
+   ```
+   Narrow it with `--connection email|apple` and `--client web|ios|android`. Each line names the
+   account, the way, its client, when it was linked and its state (`pending`, `young`,
+   `confirmed`); never an address. Confirmed ones (the owner said "Yes, this was me") are left
+   alone unless you add `--include-confirmed`. With `--revoke` each one goes, its sessions end
+   (each device is told `link_revoked`), the audit pairs `identity.unlink operator` with its
+   `identity.link` by the way's id, and the owner sees a notice. A line with
+   `"left_without_a_way": true` is an account with no way of signing in left: its reader needs
+   your help (they can add a way only by signing in, so restore the way by hand once the incident
+   is over, or follow "Deleting at a reader's request" below if they ask).
+3. If a method itself is the cause, stop it (step 4i).
+4. Disable the connection at the sign-in service if the compromise is there.
+
+**Why a device was signed out.** A device whose session was ended is told why on its next request
+(`401 {"detail": {"code": "session_ended", "reason": ...}}`): `signed_out_everywhere`,
+`identity_removed`, `link_revoked`, `signed_out_remotely` (one device ended from another's list of
+sessions) or `method_stopped`. Signing out, expiry, a link nobody accepted, "This isn't my account"
+and deleting the account give none. Only the device holding that session's token can see it.
+
+**Deleting, or keeping, an account at its reader's request.** For a reader who cannot sign in (for
+example their only way is stopped): never on a request alone. These run in the web container, with
+the web's own settings, so they do exactly what "Delete my account" and "Keep my account" do.
+
+**Before the first real use, once:** find your mail provider's name for itself, and test the check
+with a real reply.
+
+- In any message you received in the mailbox of `OPERATOR_CONTACT_EMAIL`, open the original
+  (Gmail: ⋮ > "Show original") and look at the headers: the **first** `Authentication-Results:`
+  line starts with your provider's name for itself, before the first `;` (Gmail's is
+  `mx.google.com`). If there is no `Authentication-Results:` line at all, your provider does not
+  add one and this path cannot be used: tell readers to sign in another way, or ask support to
+  wait until the stop is lifted.
+- Send yourself a test: from another mailbox you own on a provider that signs its mail (Gmail,
+  for example), write to `OPERATOR_CONTACT_EMAIL`, save that message as below, and run step 3
+  against an account of your own with a code you sent it. It must answer only with
+  `refused: the reply is not from an address the code was sent to` (or the code), never with a
+  line about `Authentication-Results`, DMARC or DKIM. If it does, your provider's header is not
+  what this check reads: do not use this path.
+
+1. Send the code (it needs the notices mail account, `IDENTITY_MAIL_FROM` and
+   `IDENTITY_MAIL_API_KEY`, and `OPERATOR_CONTACT_EMAIL`, where the reply comes):
+   ```
+   docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.identities \
+     request-deletion --owner ACCOUNT_ID --challenge
+   ```
+   It emails a code only to the addresses that may decide for the account: the strong address
+   of a way the account was made with or that was confirmed ("Yes, this was me"), and not of a
+   stopped method. Never a way still new (on probation), a link nobody accepted, or a weak
+   address (a company address through Google, an address checked once through Apple): those
+   mailboxes cannot delete the account in the app either. It prints the masked addresses and
+   until when the code works (72 hours), and says when an account has more than ten. For "Keep
+   my account" use `restore` instead of `request-deletion`, the same way.
+
+   **No address may decide** (`refused: none of the account's ways ...`): nothing was sent. Do
+   not act on email. The reader keeps the account until they can sign in: with a way they still
+   have, or the stopped one once the stop is lifted (a stop is meant to last hours or days), and
+   then "Delete my account" or "Keep my account" themselves. Tell them that, and nothing about
+   the account.
+2. The reader replies to that email. In your mailbox, save the reply **as it arrived**, whole:
+   Gmail: open it, ⋮ > "Download message" (a `.eml` file); elsewhere "View source" or "Show
+   original", saved as a file. Do not forward it to yourself: forwarding replaces the headers
+   that prove where it came from.
+3. Copy the file to the server and confirm, with your provider's name found above:
+   ```
+   docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.identities \
+     request-deletion --owner ACCOUNT_ID --confirm --authserv-id mx.google.com < reply.eml
+   ```
+   It does it only when all of these hold, and otherwise prints each that does not
+   (`refused: ...`) and does nothing:
+   - the topmost `Authentication-Results` header names your provider, and no other one does
+     (lower ones can be written by anyone; they are never read, and one naming your provider is
+     a forgery your provider did not remove);
+   - in it, exactly one `dmarc=pass`, for the From address's domain;
+   - in it, at least one `dkim=pass` whose signing domain (`header.d`) is the From domain, or one
+     of them a subdomain of the other, and no such signature that failed;
+   - the From address (exactly one) is one the code was sent to;
+   - the reply holds the code (a plain reply quotes the email, code included: the code is the
+     secret, the headers prove which mailbox replied).
+   Then: `deleted: the account will be erased after ...` (Paddle's cancel owed, the reader's work
+   stopped, every device signed out, audited `account.delete` with `operator`), or `restored`
+   (`account.restore`, `operator`). Five refused tries spend the code; send a new one.
+   Delete `reply.eml` from the server afterwards.
+
+   A reply through Apple's private relay is not known to pass (Apple's relay may re-sign it as
+   its own domain): it is refused, and nothing happens; such a reader signs in another way.
+
+To go back to code from before migration 0053, run
+`backend/scripts/rollback_0053_identity_operations.sql` as the 0045 script above shows, before
+the 0052 script if going back further.
 
 ## 5. Restoring
 
@@ -1165,18 +1295,18 @@ domain's Email Routing when:
 - **the site is down**: every 5 minutes it asks `https://YOURDOMAIN/api/health/ready`; after two
   bad answers in a row (not `ready`, or nothing within 10 seconds) you get one email, and one more
   when it is back;
-- **a scheduled job failed**: the backup (03:00), the erasing of deleted accounts (04:00) or the
-  hourly Paddle check tell it how they went; a failure emails you at once, again at most every 6
+- **a scheduled job failed**: the backup (03:00), the erasing of deleted accounts (04:00), the
+  hourly Paddle check and the hourly sweep of unaccepted links tell it how they went; a failure emails you at once, again at most every 6
   hours while it keeps failing, and once when it works again;
 - **a job went quiet**: no word from the backup or the erasing for 26 hours, or from the Paddle
-  check for 3 hours: once a day until it reports again (the job did not run, or the server cannot
+  check or the sweep for 3 hours: once a day until it reports again (the job did not run, or the server cannot
   reach the watcher).
 
 Each email says what happened and when, the first command to type, and the step of this runbook
 to read. It is quiet until it has something to watch: the site until it has answered `ready` once,
 each job until it has reported a success once. It costs nothing on Cloudflare's free plan.
 
-The jobs report through `deploy/report.sh`: the three crontab lines of step 2.7 run each job
+The jobs report through `deploy/report.sh`: the four crontab lines of step 2.7 run each job
 through it. It runs the job exactly as before, its output still going to the job's log, and then
 tells the watcher `ok` or `fail` with one short line (for example the backup's
 `BACKUP FAILED while ...` words; never anything of a reader). If the watcher cannot be reached,

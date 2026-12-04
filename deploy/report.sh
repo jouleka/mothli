@@ -4,6 +4,7 @@
 #   deploy/report.sh backup -- deploy/backup.sh
 #   deploy/report.sh purge -- docker compose -f deploy/compose.yaml run --rm purge
 #   deploy/report.sh paddle-check -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.paddle_check
+#   deploy/report.sh sweep-pending -- docker compose -f deploy/compose.yaml run --rm identity-ops python -m app.hosted.identities sweep-pending
 # The job's output passes through unchanged and its exit status is this script's exit status. Then
 # one report goes to the watcher: ok, or fail with one short line of reason that holds no reader
 # data. The report waits at most 10 seconds and never fails the job: if the watcher cannot be
@@ -15,14 +16,14 @@
 set -uo pipefail
 
 if [ "$#" -lt 3 ] || [ "$2" != "--" ]; then
-  echo "usage: deploy/report.sh backup|purge|paddle-check -- COMMAND [ARGS...]" >&2
+  echo "usage: deploy/report.sh backup|purge|paddle-check|sweep-pending -- COMMAND [ARGS...]" >&2
   exit 2
 fi
 job=$1
 shift 2
 case "$job" in
-  backup | purge | paddle-check) ;;
-  *) echo "report.sh: unknown job '$job' (backup, purge or paddle-check)" >&2; exit 2 ;;
+  backup | purge | paddle-check | sweep-pending) ;;
+  *) echo "report.sh: unknown job '$job' (backup, purge, paddle-check or sweep-pending)" >&2; exit 2 ;;
 esac
 
 env_file="$(cd "$(dirname "$0")" && pwd)/.env"
@@ -71,6 +72,10 @@ else
     paddle-check)
       line=$(grep -Eo 'checked [0-9]+, changed [0-9]+, failed [0-9]+' "$work/output" | tail -n 1)
       [ -n "$line" ] && reason=$line ;;
+    sweep-pending)
+      # identities.py's own refusal (its role or its address), never a reader's.
+      line=$(grep -Eo "(refused|error): [^']{1,200}" "$work/output" | tail -n 1)
+      [ -n "$line" ] && reason="the sweep of unaccepted links: $line" ;;
   esac
 fi
 reason=$(printf '%s' "$reason" | tr -c '[:print:]' ' ' | cut -c 1-300)

@@ -91,7 +91,7 @@ def _deletable(app, dsn: str) -> None:
                 sessions.sessions[digest] = dataclasses.replace(principal,
                                                                 erase_after=erase_after)
 
-    async def request_deletion(*, owner_id, now):
+    async def request_deletion(*, owner_id, now, operator=False):
         with psycopg.connect(dsn) as conn:
             found = conn.execute(
                 "UPDATE users SET status = 'deleting', erase_after = now() + interval '32 days',"
@@ -102,7 +102,7 @@ def _deletable(app, dsn: str) -> None:
         mark(owner_id, found[0])
         return found[0]
 
-    async def restore_account(*, owner_id):
+    async def restore_account(*, owner_id, operator=False):
         with psycopg.connect(dsn) as conn:
             found = conn.execute(
                 "UPDATE users SET status = 'active', erase_after = NULL, updated_at = now()"

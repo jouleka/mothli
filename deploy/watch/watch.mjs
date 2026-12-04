@@ -42,6 +42,16 @@ export const JOBS = {
     look: "cd ~/mothli && tail -n 5 deploy/backups/paddle-check.log",
     read: 'step 4c, "The regular check"',
   },
+  // ADR 0055: the hourly sweep of links nobody accepted. It runs whatever AUTO_LINK says, so a
+  // quiet sweep means its crontab line or its container stopped, which matters most while
+  // linking is on.
+  "sweep-pending": {
+    silentAfter: 3 * HOUR,
+    what: "the hourly sweep of unaccepted links",
+    itself: "the hourly sweep of unaccepted links",
+    look: "cd ~/mothli && tail -n 5 deploy/backups/sweep-pending.log",
+    read: 'step 4l, "The hourly sweep"',
+  },
 };
 
 // ---- Plain words for times -----------------------------------------------------------------------

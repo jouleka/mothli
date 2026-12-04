@@ -65,6 +65,7 @@ services:
       MOTHLI_DB_OPERATOR_PASSWORD: ${MOTHLI_DB_OPERATOR_PASSWORD:?set MOTHLI_DB_OPERATOR_PASSWORD in deploy/.env}
       MOTHLI_DB_PURGE_PASSWORD: ${MOTHLI_DB_PURGE_PASSWORD:?set MOTHLI_DB_PURGE_PASSWORD in deploy/.env}
       MOTHLI_DB_BILLING_PASSWORD: ${MOTHLI_DB_BILLING_PASSWORD:?set MOTHLI_DB_BILLING_PASSWORD in deploy/.env}
+      MOTHLI_DB_IDENTITY_OPS_PASSWORD: ${MOTHLI_DB_IDENTITY_OPS_PASSWORD:?set MOTHLI_DB_IDENTITY_OPS_PASSWORD in deploy/.env}
     networks: [data]
     depends_on:
       db: {condition: service_healthy}
@@ -194,6 +195,22 @@ services:
       PADDLE_CHECKOUT_URL: ""
     volumes:
       - books:/var/lib/mothli/books
+    networks: [data]
+    depends_on:
+      db: {condition: service_healthy}
+
+  # Ways of signing in, for the operator (ADR 0055; runbook 4l): the hourly sweep of links nobody
+  # accepted, started by the server's crontab, and the incident command that lists and removes
+  # automatic links (`docker compose run --rm identity-ops python -m app.hosted.identities ...`).
+  # Its role sees every account's ways of signing in, so it is never given to web or worker; it
+  # needs nothing else: no app.env, no book files, no way out.
+  identity-ops:
+    <<: *backend
+    profiles: [tools]
+    restart: "no"
+    command: ["python", "-m", "app.hosted.identities", "last-sweep"]
+    environment:
+      HOSTED_IDENTITY_OPS_DSN: postgresql://${MOTHLI_DB_ROLE_PREFIX:-mothli}_identity_ops:${MOTHLI_DB_IDENTITY_OPS_PASSWORD:?set MOTHLI_DB_IDENTITY_OPS_PASSWORD in deploy/.env}@db:5432/${MOTHLI_DB_NAME:-mothli}
     networks: [data]
     depends_on:
       db: {condition: service_healthy}

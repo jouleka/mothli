@@ -95,6 +95,20 @@ def test_a_failed_backup_reports_its_own_words(tmp_path, watcher):
     assert watcher.reports[0]["body"] == "BACKUP FAILED while uploading to R2: kept"
 
 
+def test_the_sweep_reports_ok_and_its_own_refusal(tmp_path, watcher):
+    """ADR 0055: the hourly sweep of unaccepted links is a job the watcher knows."""
+    script = setup(tmp_path, watcher.url)
+    assert run(script, "sweep-pending", "echo 'removed 1, pruned 0'").returncode == 0
+    failed = run(script, "sweep-pending",
+                 "echo \"refused: the identity_ops role's privileges are not exactly its "
+                 "reviewed list\" >&2; exit 2")
+    assert failed.returncode == 2
+    assert [report["path"] for report in watcher.reports] == [
+        "/report/sweep-pending/ok", "/report/sweep-pending/fail"]
+    assert watcher.reports[1]["body"] == (
+        "the sweep of unaccepted links: refused: the identity_ops role")
+
+
 def test_a_held_account_is_a_failure_that_names_paddle(tmp_path, watcher):
     script = setup(tmp_path, watcher.url)
     done = run(script, "purge",

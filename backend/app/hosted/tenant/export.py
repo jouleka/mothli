@@ -66,6 +66,8 @@ LEFT_OUT = {
     "external_identities": "the sign-in service's ids for you: security records",
     "sessions": "sign-in sessions: security records",
     "identity_notices": "notices that a way to sign in was added or removed: security records",
+    "account_challenges": "a code emailed to you before Mothli deleted or kept your account at "
+                          "your request: security records, kept 72 hours",
     "audit_events": "the security audit trail: internal records",
     "owner_limits": "limits the owner of Mothli sets; not shown anywhere in the app",
     "owner_request_windows": "a request counter, used to slow down floods",

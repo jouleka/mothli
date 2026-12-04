@@ -28,6 +28,7 @@ from app.hosted.auth.addresses import (
     normalize_email,
 )
 from app.hosted.auth.models import IdentityClaims, LoginAttempt, Principal
+from app.hosted.auth.challenges import ChallengeRepository
 from app.hosted.auth.linking import LinkingRepository, SessionSpec, insert_session
 from app.hosted.auth.probation import ProbationRepository, probation_of
 from app.hosted.auth.ways import IdentityRepository, lock_address, lock_owner
@@ -122,13 +123,19 @@ class AuthRepository(Protocol):
         client_kinds: tuple[str, ...] = WEB,
     ) -> Principal | None: ...
 
+    async def session_ended_reason(
+        self, *, session_digest: bytes, now: datetime, idle_ttl: timedelta,
+        client_kinds: tuple[str, ...] = WEB,
+    ) -> str | None: ...
+
     async def revoke_session(
         self, *, session_digest: bytes, now: datetime, client_kinds: tuple[str, ...] = WEB
     ) -> bool: ...
 
-    async def request_deletion(self, *, owner_id: uuid.UUID, now: datetime) -> datetime | None: ...
+    async def request_deletion(self, *, owner_id: uuid.UUID, now: datetime,
+                               operator: bool = False) -> datetime | None: ...
 
-    async def restore_account(self, *, owner_id: uuid.UUID) -> bool: ...
+    async def restore_account(self, *, owner_id: uuid.UUID, operator: bool = False) -> bool: ...
 
     async def account_joined(self, *, owner_id: uuid.UUID) -> datetime | None: ...
 
@@ -143,7 +150,8 @@ ERASE_AFTER_SQL = (
 
 
 @dataclass(slots=True)
-class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRepository):
+class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRepository,
+                             ChallengeRepository):
     _dsn: str = field(repr=False)
     # Whether native sign-in (OIDC_NATIVE_CLIENT_ID) is configured, so its tables' privileges
     # are required at startup (``NATIVE_SIGN_IN_PRIVILEGES``).
@@ -172,6 +180,8 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
             "public.pending_identities": "SELECT,INSERT,DELETE",
             # ADR 0054: the per-address cap on automatic links.
             "public.address_link_events": "SELECT,INSERT,DELETE",
+            # ADR 0055: the operator's emailed challenge before deleting or restoring an account.
+            "public.account_challenges": "SELECT,INSERT,UPDATE,DELETE",
         }
         async with await self._connect() as conn:
             role = await (
@@ -533,6 +543,9 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
                 # every other route refuses them (tenant/api.py ``_session``).
                 or row[8] not in ("active", "deleting")
                 or row[9] is not None
+                # ADR 0055: a session whose way of signing in is gone (removed while the session
+                # was being made) is no session: it would otherwise count as settled.
+                or (row[12] is not None and row[14] is None)
             )
             # ADR 0053: a session made through a stopped method is refused on every request
             # (one that records no way of signing in was made through Google, before sessions
@@ -572,6 +585,45 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
             probation_method=probation_method,
             entry_pending=row[15],
         )
+
+    async def session_ended_reason(
+        self, *, session_digest: bytes, now: datetime, idle_ttl: timedelta,
+        client_kinds: tuple[str, ...] = WEB,
+    ) -> str | None:
+        """ADR 0055: why the session whose digest this is no longer signs in, for its holder
+        only (nobody without its token can name the digest): the cause recorded when it was
+        ended (``signed_out_everywhere``, ``identity_removed``, ``link_revoked``,
+        ``signed_out_remotely``, ``method_stopped``), if it was ended before it would have
+        expired or idled out; ``method_stopped`` while its way of signing in is stopped; None
+        for anything else (expiry, signing out, a deleted account, an unknown token)."""
+        async with await self._connect() as conn:
+            row = await (
+                await conn.execute(
+                    """
+                    SELECT s.revoked_at, s.ended_reason, s.expires_at, s.last_seen_at,
+                           s.identity_id, i.subject, u.status, u.deleted_at
+                    FROM public.sessions AS s
+                    JOIN public.users AS u ON u.id = s.owner_id
+                    LEFT JOIN public.external_identities AS i
+                      ON i.owner_id = s.owner_id AND i.id = s.identity_id
+                    WHERE s.session_digest = %s AND s.client_kind = ANY(%s)
+                    """,
+                    (session_digest, list(client_kinds)),
+                )
+            ).fetchone()
+        if row is None:
+            return None
+        revoked_at, reason, expires_at, last_seen_at, identity_id, subject, status, deleted = row
+        if revoked_at is not None:
+            if reason is None or revoked_at >= expires_at \
+                    or revoked_at >= last_seen_at + idle_ttl:
+                return None
+            return reason
+        if expires_at <= now or last_seen_at <= now - idle_ttl \
+                or status not in ("active", "deleting") or deleted is not None:
+            return None
+        connection = "google-oauth2" if identity_id is None else connection_of(subject or "")
+        return "method_stopped" if connection in self.stopped_connections else None
 
     async def revoke_session(
         self, *, session_digest: bytes, now: datetime, client_kinds: tuple[str, ...] = WEB
@@ -699,9 +751,11 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
                              email_verified=row[3], display_name=row[4], platform=row[5],
                              device_id=row[6])
 
-    async def request_deletion(self, *, owner_id: uuid.UUID, now: datetime) -> datetime | None:
+    async def request_deletion(self, *, owner_id: uuid.UUID, now: datetime,
+                               operator: bool = False) -> datetime | None:
         """Mark an active account to be erased and sign it out on every device, in one
-        transaction. The moment it will be erased, or None when it was not active."""
+        transaction. The moment it will be erased, or None when it was not active. ``operator``:
+        done by the operator at the reader's emailed request (ADR 0055), audited as such."""
         async with await self._connect() as conn:
             row = await (
                 await conn.execute(
@@ -723,11 +777,12 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
             await record_event_async(
                 conn,
                 owner_id=owner_id,
-                actor_kind="owner",
+                actor_kind="system" if operator else "owner",
                 action="account.delete",
                 target_kind="account",
                 target_id=None,
                 result="succeeded",
+                reason_code="operator" if operator else None,
             )
         return row[0]
 
@@ -754,9 +809,10 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
             ).fetchone()
         return None if row is None else row[0]
 
-    async def restore_account(self, *, owner_id: uuid.UUID) -> bool:
+    async def restore_account(self, *, owner_id: uuid.UUID, operator: bool = False) -> bool:
         """Undo a pending deletion: an ordinary account again, everything as it was. False when
-        there was nothing pending (or the erasure has already begun)."""
+        there was nothing pending (or the erasure has already begun). ``operator``: done by the
+        operator at the reader's emailed request (ADR 0055), audited as such."""
         async with await self._connect() as conn:
             row = await (
                 await conn.execute(
@@ -770,11 +826,12 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
                 await record_event_async(
                     conn,
                     owner_id=owner_id,
-                    actor_kind="owner",
+                    actor_kind="system" if operator else "owner",
                     action="account.restore",
                     target_kind="account",
                     target_id=None,
                     result="succeeded",
+                    reason_code="operator" if operator else None,
                 )
         return row is not None
 
