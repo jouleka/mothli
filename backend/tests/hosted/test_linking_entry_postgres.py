@@ -150,7 +150,7 @@ def test_creating_for_an_identity_an_account_holds_makes_nothing(database, roles
 
 
 CHANGES = ["deletion", "suspended", "linking_off", "setting_off", "match_gone", "match_stopped",
-           "out_of_preview", "second_account"]
+           "out_of_preview", "second_account", "fresh_email_way", "fifth_way"]
 
 
 @pytest.mark.parametrize("change", CHANGES)
@@ -174,6 +174,18 @@ def test_a_waiting_link_is_never_an_ordinary_session_after_a_change(
         elif change == "match_gone":
             conn.execute("UPDATE external_identities SET email_normalized = 'elsewhere@gmail.com'"
                          " WHERE owner_id = %s AND subject = 'google-oauth2|owner'", (owner,))
+        elif change == "fresh_email_way":
+            # A strong emailed-code way on the same address, made just now (row 8).
+            conn.execute("INSERT INTO external_identities (owner_id, issuer, subject, email,"
+                         " email_verified, email_normalized, email_strength, email_checked_at,"
+                         " linked_via, confirmed_at, accepted_at) VALUES (%s, %s, 'email|fresh',"
+                         " 'owner@gmail.com', true, 'owner@gmail.com', 'strong', now(), 'added',"
+                         " now(), now())", (owner, ISSUER))
+        elif change == "fifth_way":
+            for n in range(4):
+                conn.execute("INSERT INTO external_identities (owner_id, issuer, subject,"
+                             " linked_via, confirmed_at, accepted_at) VALUES (%s, %s, %s,"
+                             " 'added', now(), now())", (owner, ISSUER, f"apple|00{n}.many"))
         elif change == "second_account":
             other = uuid.uuid4()
             conn.execute("INSERT INTO users (id, display_name) VALUES (%s, 'Other')", (other,))
@@ -199,7 +211,8 @@ def test_a_waiting_link_is_never_an_ordinary_session_after_a_change(
         again, callback = _web(after, "email|waits", "owner@gmail.com")
         place = callback.headers["location"]
         expected = {"deletion": "/?signin=deleting&on=", "suspended": "/?signin=new-match",
-                    "setting_off": "/?signin=new-match", "second_account": "/?signin=new-match"}
+                    "setting_off": "/?signin=new-match", "second_account": "/?signin=new-match",
+                    "fresh_email_way": "/?signin=new-match", "fifth_way": "/?signin=new-match"}
         assert place.startswith(expected.get(change, "/")), place
         session = again.get("/api/auth/session")
         if session.status_code == 200 and session.json().get("user"):
@@ -697,3 +710,47 @@ def test_a_pending_answer_holds_nothing_of_the_account_but_welcome_back(
         session = web.get("/api/auth/session").json()
         assert set(session) == {"entry", "expires_at", "linked"}
         assert "owner@gmail.com" not in str(session) and str(owner) not in str(session)
+
+
+def test_a_link_nobody_accepted_in_time_never_blocks_removing_an_older_way(
+        database, roles, tmp_path) -> None:
+    owner = _owner_account(database, roles, tmp_path)
+    app = _linking(database, roles, tmp_path, owner)
+    repository = PostgresAuthRepository(roles[0])
+    now = app.clock() + timedelta(hours=3)
+    with psycopg.connect(database) as conn:
+        conn.execute("INSERT INTO external_identities (owner_id, issuer, subject, linked_at,"
+                     " linked_via, confirmed_at, accepted_at) VALUES (%s, %s, 'apple|001.kept',"
+                     " %s, 'added', %s, %s)", (owner, ISSUER, app.clock(), app.clock(),
+                                               app.clock()))
+        conn.execute("INSERT INTO external_identities (owner_id, issuer, subject, linked_at,"
+                     " linked_via) VALUES (%s, %s, 'email|stale', %s, 'auto')",
+                     (owner, ISSUER, now - timedelta(hours=2)))
+    google = _rows(database, "SELECT id FROM external_identities WHERE subject ="
+                             " 'google-oauth2|owner'")[0][0]
+    assert asyncio.run(repository.remove_identity(
+        owner_id=owner, identity_id=google, session_id=uuid.uuid4(), client_kind="web",
+        now=now, recent=True)) == "removed"
+
+
+def test_the_apps_confirm_ticket_with_linking_off_and_no_key_links_nothing(
+        database, roles, tmp_path) -> None:
+    owner = _owner_account(database, roles, tmp_path)
+    app = _linking(database, roles, tmp_path, owner, auto_link_native_email=True)
+    with app.client():
+        phone, answer = _phone(app, "apple|001.off", "owner@gmail.com", email_verified="true")
+        ticket = answer.json()["detail"]["confirm_ticket"]
+    off = App(database, roles, tmp_path, sign_in_methods=METHODS)
+    with off.client():
+        phone.app, phone.client = off, off.client()
+        started = phone.start()
+        token = off.id_token(subject="email|off-proof", nonce=started["nonce"],
+                             email="owner@gmail.com")
+        done = phone.client.post("/api/auth/native/session", json={
+            "attempt": started["attempt"], "id_token": token, "device_id": phone.device,
+            "confirm_ticket": ticket}, headers={"X-Mothli-Client": phone.header})
+        # An ordinary sign-in of the code's own identity, as with linking off: never a link,
+        # never an error.
+        assert (done.status_code, done.json()["detail"]["code"]) == (409, "identity_unknown")
+    assert ("apple|001.off", "confirmed_code", False) not in _identities(database, owner)
+    assert not _rows(database, "SELECT 1 FROM pending_identities WHERE kind = 'confirm'")
