@@ -208,8 +208,10 @@ export function Privacy({ operator, writer = null }: PageProps) {
             your name, your email address, whether that address was checked, and the id it gives
             you. We use them to sign you in and to know which account is yours. We also use your
             email address to connect a new way of signing in to your account when it proves the
-            same address, and to email you a notice when a way of signing in is added to your
-            account.
+            same address, to email you a notice when a way of signing in is added to your account,
+            and, if you ask us to delete or keep your account when you can’t sign in, to email you
+            a code that shows the request is yours. Of that code we keep only a scrambled
+            fingerprint, and of the addresses it went to, for 72 hours.
           </li>
           <li>
             <strong>Keeping your sign-in safe.</strong> When you signed in, and a scrambled
@@ -265,8 +267,9 @@ export function Privacy({ operator, writer = null }: PageProps) {
           <li>
             <strong>Resend</strong>, our email provider. If you sign in with a code sent to your
             email, it sends you the code; if a way of signing in is added to your account, it
-            sends you our notice. It handles your email address to do so, and keeps the messages
-            it sends for 30 days.
+            sends you our notice; if you ask us to delete or keep your account when you can’t
+            sign in, it sends you the code that confirms it. It handles your email address to do
+            so, and keeps the messages it sends for 30 days.
           </li>
           {writer ? (
             <li>

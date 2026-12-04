@@ -176,6 +176,8 @@ describe("the pages' words", () => {
       "keeps the messages it sends for 30 days",
       "to connect a new way of signing in to your account when it proves the same address",
       "to email you a notice when a way of signing in is added to your account",
+      "if you ask us to delete or keep your account when you can’t sign in, to email you a code",
+      "it sends you the code that confirms it",
       "We never see or keep your card details",
       "we keep everything for 30 days",
       "for up to two weeks after that",

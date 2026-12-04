@@ -68,9 +68,14 @@ SELECT on `identity_sweep` for this check.
 ### 5. The privacy page
 
 It now says, whatever ways this server offers: an address is used to sign the reader in, to
-connect a new way of signing in when it proves the same address, and to email them a security
-notice; Apple, if they sign in with Apple; and the email provider (Resend), which sends sign-in
-codes and those notices and keeps what it sends for 30 days.
+connect a new way of signing in when it proves the same address, to email them a security notice,
+and to email them a code when they ask the operator to delete or keep their account and cannot
+sign in (ADR 0055; only digests of the code and of the addresses it went to are kept, 72 hours);
+Apple, if they sign in with Apple; and the email provider (Resend), which sends sign-in codes,
+those notices and that code, and keeps what it sends for 30 days. Resend states that "email and
+log data is retained for 30 days on Free, Pro, and Scale plans" while an account is active
+(https://resend.com/security/gdpr, read 4 December 2026), with backups for 7 days; Enterprise
+plans may differ, so the owner checks the page again if the notices account ever moves to one.
 
 ## Configuration
 
