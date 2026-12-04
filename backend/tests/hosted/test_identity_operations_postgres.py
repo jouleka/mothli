@@ -18,15 +18,17 @@ import io
 import json
 import re
 import uuid
-from contextlib import redirect_stdout
+from contextlib import contextmanager, redirect_stdout
 from datetime import UTC, datetime, timedelta
 from email.message import EmailMessage
 
 import psycopg
 import pytest
+from psycopg import conninfo, sql
 
 from app.hosted import identities
 from app.hosted.identities import (
+    IDENTITY_OPS_COLUMN_UPDATES,
     IDENTITY_OPS_TABLE_PRIVILEGES,
     IdentityOps,
     IdentityOpsConfigurationError,
@@ -55,11 +57,24 @@ def _ended(reason: str) -> dict:
                        "message": "Authentication required"}}
 
 
+@contextmanager
+def _ops_role(admin_dsn: str, database: str, *, tables=IDENTITY_OPS_TABLE_PRIVILEGES,
+              columns=IDENTITY_OPS_COLUMN_UPDATES, bypass: bool = True):
+    """The identity_ops role as the deployment grants it: its tables, and UPDATE of its columns."""
+    grants = sorted((table, tuple(sorted(rights))) for table, rights in tables.items())
+    with _role(admin_dsn, database, bypass=bypass, tables=grants) as dsn:
+        role = conninfo.conninfo_to_dict(dsn)["user"]
+        with psycopg.connect(database, autocommit=True) as conn:
+            for table, names in columns.items():
+                conn.execute(sql.SQL("GRANT UPDATE ({}) ON {} TO {}").format(
+                    sql.SQL(", ").join(sql.Identifier(name) for name in sorted(names)),
+                    sql.Identifier(table), sql.Identifier(role)))
+        yield dsn
+
+
 @pytest.fixture()
 def ops_dsn(database: str, admin_dsn: str):
-    tables = sorted((table, tuple(sorted(rights)))
-                    for table, rights in IDENTITY_OPS_TABLE_PRIVILEGES.items())
-    with _role(admin_dsn, database, bypass=True, tables=tables) as dsn:
+    with _ops_role(admin_dsn, database) as dsn:
         yield dsn
 
 
@@ -83,11 +98,17 @@ def _run(argv, monkeypatch, dsn, **kwargs) -> tuple[int, str]:
 def test_the_role_holds_exactly_its_rights(database, admin_dsn, ops_dsn) -> None:
     IdentityOps(ops_dsn).check_runtime_role()
     wider = dict(IDENTITY_OPS_TABLE_PRIVILEGES, users=frozenset({"SELECT", "UPDATE"}))
-    for tables, bypass in ((wider, True), (IDENTITY_OPS_TABLE_PRIVILEGES, False)):
-        grants = sorted((table, tuple(sorted(rights))) for table, rights in tables.items())
-        with _role(admin_dsn, database, bypass=bypass, tables=grants) as dsn, \
+    every_column = dict(IDENTITY_OPS_TABLE_PRIVILEGES, sessions=frozenset({"SELECT", "UPDATE"}))
+    one_more = dict(IDENTITY_OPS_COLUMN_UPDATES,
+                    sessions=frozenset({"revoked_at", "ended_reason", "session_digest"}))
+    for role in ({"tables": wider}, {"tables": every_column}, {"columns": one_more},
+                 {"bypass": False}):
+        with _ops_role(admin_dsn, database, **role) as dsn, \
                 pytest.raises(IdentityOpsConfigurationError):
             IdentityOps(dsn).check_runtime_role()
+    # It ends a session; it cannot change what a session is.
+    with psycopg.connect(ops_dsn) as conn, pytest.raises(psycopg.errors.InsufficientPrivilege):
+        conn.execute("UPDATE sessions SET session_digest = %s", (b"z" * 32,))
 
 
 # ---- the incident command ----------------------------------------------------------------------
@@ -383,4 +404,119 @@ def test_five_refused_replies_spend_the_code(database, roles, tmp_path) -> None:
         assert identities.main(
             ["request-deletion", "--owner", str(owner), "--confirm", "--authserv-id",
              "mx.google.com"], state=state, now=now, stdin=io.BytesIO(_reply(code))) == 2
+        assert _rows(database, "SELECT status FROM users WHERE id = %s", owner) == [("active",)]
+
+
+# ---- review C-S1 and C-S2: who may decide by mail, and what a reply must prove --------------------
+
+
+def test_the_code_goes_only_to_strong_addresses_of_settled_ways(database, roles,
+                                                                tmp_path) -> None:
+    """A mailbox the product keeps on probation (an unconfirmed way, a link nobody accepted), a
+    weak address, or a stopped way's address may not delete or keep the account by mail."""
+    app = App(database, roles, tmp_path, operator_contact_email=OPERATOR,
+              sign_in_methods="google,apple,email", sign_in_stopped="email")
+    with app.client():
+        reader, _callback = _web(app, "google-oauth2|made-up-many", "settled@gmail.com")
+        owner = _owner(reader)
+        with psycopg.connect(database) as conn:
+            for subject, email, strength, via, confirmed in (
+                    ("apple|001.new", "new@icloud.com", "strong", "added", False),
+                    ("apple|002.waiting", "waiting@icloud.com", "strong", "auto", False),
+                    ("google-oauth2|work", "me@company.example", "weak", "added", True),
+                    ("email|stopped", "stopped@gmail.com", "strong", "added", True)):
+                conn.execute(
+                    "INSERT INTO external_identities (owner_id, issuer, subject, email,"
+                    " email_verified, email_normalized, email_strength, email_checked_at,"
+                    " linked_via, confirmed_at, accepted_at) VALUES (%s, %s, %s, %s, true, %s,"
+                    " %s, now(), %s, %s, %s)",
+                    (owner, ISSUER, subject, email, email, strength, via,
+                     app.clock() if confirmed else None,
+                     None if via == "auto" else app.clock()))
+        state, mailer = web_state(app.settings), RecordingMailer()
+        assert identities.main(["request-deletion", "--owner", str(owner), "--challenge"],
+                               state=state, mailer=mailer, now=app.clock()) == 0
+        assert [mail.to for mail in mailer.sent] == ["settled@gmail.com"]
+        # With no such address, nothing is sent and nothing kept.
+        with psycopg.connect(database) as conn:
+            conn.execute("UPDATE external_identities SET email_strength = 'weak'"
+                         " WHERE subject = 'google-oauth2|made-up-many'")
+            conn.execute("DELETE FROM account_challenges")
+        none = RecordingMailer()
+        assert identities.main(["request-deletion", "--owner", str(owner), "--challenge"],
+                               state=state, mailer=none, now=app.clock()) == 2
+        assert none.sent == []
+        assert _rows(database, "SELECT count(*) FROM account_challenges") == [(0,)]
+
+
+GOOD = ("mx.google.com; dkim=pass header.i=@gmail.com header.s=s1;"
+        " spf=pass smtp.mailfrom=reader@gmail.com;"
+        " dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com")
+
+
+@pytest.mark.parametrize("case", [
+    "lowest_header_passes", "forged_same_id_below", "dmarc_other_domain", "quoted_injection",
+    "two_from", "dkim_aligned_fail", "two_dmarc", "no_header", "malformed"])
+def test_a_reply_proves_nothing_beyond_its_providers_own_topmost_header(case) -> None:
+    from app.hosted.auth.challenges import code_digest, read_reply
+
+    code = "ABCD-EFGH"
+    raw = {
+        # The provider's header says fail; a passing one below it is the sender's.
+        "lowest_header_passes": lambda: _reply(code, results=(
+            "mx.google.com; dkim=fail header.d=gmail.com; dmarc=fail header.from=gmail.com"),
+            lower=GOOD.replace("mx.google.com", "mx.relay.example")),
+        # A forged header naming the operator's own provider, below the provider's real one.
+        "forged_same_id_below": lambda: _reply(code, lower=GOOD),
+        "dmarc_other_domain": lambda: _reply(code, results=GOOD.replace(
+            "header.from=gmail.com", "header.from=attacker.example")),
+        # A quoted value holding "; dmarc=pass ..." is one value, never a second result.
+        "quoted_injection": lambda: _reply(code, results=(
+            'mx.google.com; dkim=fail header.d=gmail.com; dmarc=fail header.from=gmail.com;'
+            ' spf=pass smtp.mailfrom="x; dkim=pass header.d=gmail.com; dmarc=pass'
+            ' header.from=gmail.com"@attacker.example')),
+        "two_from": lambda: _two_from(code),
+        "dkim_aligned_fail": lambda: _reply(code, results=GOOD.replace(
+            "dkim=pass header.i=@gmail.com header.s=s1;",
+            "dkim=pass header.i=@gmail.com; dkim=fail header.d=gmail.com;")),
+        "two_dmarc": lambda: _reply(code, results=GOOD + "; dmarc=pass header.from=gmail.com"),
+        "no_header": lambda: _without_results(code),
+        "malformed": lambda: _reply(code, results=GOOD + ' (an open comment'),
+    }[case]()
+    reply = read_reply(raw, authserv_id="mx.google.com")
+    assert reply.problems, case
+    assert code_digest(code) in reply.code_digests or case == "two_from"
+
+
+def test_a_genuine_reply_passes() -> None:
+    from app.hosted.auth.challenges import read_reply
+
+    assert read_reply(_reply("ABCD-EFGH"), authserv_id="mx.google.com").problems == ()
+
+
+def _two_from(code: str) -> bytes:
+    raw = _reply(code)
+    return raw.replace(b"From: ", b"From: Other <other@gmail.com>\nFrom: ", 1)
+
+
+def _without_results(code: str) -> bytes:
+    raw = _reply(code)
+    head, _sep, rest = raw.partition(b"\n")
+    assert head.startswith(b"Authentication-Results:")
+    return rest
+
+
+def test_an_expired_code_is_refused(database, roles, tmp_path) -> None:
+    app = App(database, roles, tmp_path, operator_contact_email=OPERATOR)
+    with app.client():
+        reader, _callback = _web(app, "google-oauth2|made-up-late", "reader@gmail.com")
+        owner = _owner(reader)
+        state, mailer = web_state(app.settings), RecordingMailer()
+        assert identities.main(["request-deletion", "--owner", str(owner), "--challenge"],
+                               state=state, mailer=mailer, now=app.clock()) == 0
+        later = app.clock() + timedelta(hours=73)
+        assert identities.main(
+            ["request-deletion", "--owner", str(owner), "--confirm", "--authserv-id",
+             "mx.google.com"], state=state, now=later,
+            stdin=io.BytesIO(_reply(_code(mailer)))) == 2
         assert _rows(database, "SELECT status FROM users WHERE id = %s", owner) == [("active",)]

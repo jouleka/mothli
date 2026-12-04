@@ -32,7 +32,10 @@ from psycopg import conninfo, sql
 # Run as a file (python scripts/hosted_roles.py), the app package is one folder up.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from app.hosted.identities import IDENTITY_OPS_TABLE_PRIVILEGES  # noqa: E402
+from app.hosted.identities import (  # noqa: E402
+    IDENTITY_OPS_COLUMN_UPDATES,
+    IDENTITY_OPS_TABLE_PRIVILEGES,
+)
 from app.hosted.tenant.grants import (  # noqa: E402
     BILLING_FUNCTION_PRIVILEGES,
     BILLING_TABLE_PRIVILEGES,
@@ -103,6 +106,9 @@ class Role:
     # SELECT on some columns of a table and on no other column of it, {table: columns}: the
     # worker reads when a reader signed up (ADR 0045 step 6) and nothing else of ``users``.
     columns: dict[str, frozenset[str]] = field(default_factory=dict)
+    # UPDATE of some columns of a table and of no other column, {table: columns}: the
+    # identity_ops role ends a session and answers a notice, and nothing else (ADR 0055).
+    column_updates: dict[str, frozenset[str]] = field(default_factory=dict)
 
 
 # The migration owner owns every table and function and is a runtime role of nothing. It bypasses
@@ -129,7 +135,7 @@ RUNTIME_ROLES: tuple[Role, ...] = (
     # ADR 0055: lists and removes automatic links, and sweeps those nobody accepted
     # (python -m app.hosted.identities, in its own one-shot container). Never in web or worker.
     Role("identity_ops", "MOTHLI_DB_IDENTITY_OPS_PASSWORD", True, IDENTITY_OPS_TABLE_PRIVILEGES,
-         {}),
+         {}, column_updates=IDENTITY_OPS_COLUMN_UPDATES),
 )
 ALL_ROLES: tuple[Role, ...] = (OWNER, *RUNTIME_ROLES)
 # Roles of tools that are gone, dropped with every privilege they hold where an earlier
@@ -170,6 +176,10 @@ def grant_statements(prefix: str, role: Role, owner_tables=()) -> list[sql.Compo
             sql.Identifier("public", table), name))
     for table, columns in sorted(role.columns.items()):
         statements.append(sql.SQL("GRANT SELECT ({}) ON TABLE {} TO {}").format(
+            sql.SQL(", ").join(sql.Identifier(column) for column in sorted(columns)),
+            sql.Identifier("public", table), name))
+    for table, columns in sorted(role.column_updates.items()):
+        statements.append(sql.SQL("GRANT UPDATE ({}) ON TABLE {} TO {}").format(
             sql.SQL(", ").join(sql.Identifier(column) for column in sorted(columns)),
             sql.Identifier("public", table), name))
     for function, privileges in sorted(role.functions.items()):

@@ -144,6 +144,14 @@ def test_the_role_script_matches_every_startup_check_as_written() -> None:
         "external_identities", "sessions", "users", "audit_events", "identity_notices",
         "address_link_events", "identity_sweep"}
     assert by_key["identity_ops"].tables["users"] == {"SELECT"}
+    # It ends a session and answers a notice: UPDATE of those columns only (review C-S3).
+    assert by_key["identity_ops"].tables["sessions"] == {"SELECT"}
+    assert by_key["identity_ops"].tables["identity_notices"] == {"SELECT", "INSERT"}
+    ops_text = roles.render(roles.grant_statements("mothli", by_key["identity_ops"]))
+    assert 'GRANT UPDATE ("ended_reason", "revoked_at") ON TABLE "public"."sessions" TO ' \
+        '"mothli_identity_ops";' in ops_text.splitlines()
+    assert 'GRANT UPDATE ("acknowledged_at") ON TABLE "public"."identity_notices" TO ' \
+        '"mothli_identity_ops";' in ops_text.splitlines()
     assert [role.key for role in roles.RUNTIME_ROLES if role.owner_tables] == ["purge"]
     # The worker reads the money records for its cap check and writes none of them: every living
     # job reserves, notes and settles its spend as the tenant role (companion/spend.py).

@@ -48,18 +48,23 @@ from app.hosted.audit import record_event_async
 from app.hosted.auth.addresses import METHOD_CONNECTIONS, method_of
 
 # ADR 0055: exactly what the identity_ops role holds (scripts/hosted_roles.py grants these and
-# its verify step runs ``check_runtime_role``). Beyond the design's list: SELECT and UPDATE on
-# identity_notices, to answer the notice that asked about a way it removes (as every other
-# removal does); SELECT and DELETE on the cap's records, to delete day-old ones; its own record
-# of the sweep.
+# its verify step runs ``check_runtime_role``). Beyond the design's list: SELECT on
+# identity_notices and UPDATE of when one was answered, to answer the notice that asked about a
+# way it removes; SELECT and DELETE on the cap's records, to delete day-old ones; its own record
+# of the sweep. UPDATE on sessions and notices is of the columns it writes only, so it can end a
+# session but never bring one back or change what it is.
 IDENTITY_OPS_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "external_identities": frozenset({"SELECT", "DELETE"}),
-    "sessions": frozenset({"SELECT", "UPDATE"}),
+    "sessions": frozenset({"SELECT"}),
     "users": frozenset({"SELECT"}),
     "audit_events": frozenset({"INSERT"}),
-    "identity_notices": frozenset({"SELECT", "INSERT", "UPDATE"}),
+    "identity_notices": frozenset({"SELECT", "INSERT"}),
     "address_link_events": frozenset({"SELECT", "DELETE"}),
     "identity_sweep": frozenset({"SELECT", "INSERT", "UPDATE"}),
+}
+IDENTITY_OPS_COLUMN_UPDATES: dict[str, frozenset[str]] = {
+    "sessions": frozenset({"revoked_at", "ended_reason"}),
+    "identity_notices": frozenset({"acknowledged_at"}),
 }
 _ALL = ("SELECT", "INSERT", "UPDATE", "DELETE", "TRUNCATE", "REFERENCES", "TRIGGER")
 CLIENTS = ("web", "ios", "android")
@@ -108,8 +113,24 @@ class IdentityOps:
                 JOIN pg_namespace AS namespace ON namespace.oid = table_class.relnamespace
                 WHERE namespace.nspname = 'public' AND table_class.relkind IN ('r', 'p')
                 """, (list(_ALL),)).fetchall()
+            updatable = conn.execute(
+                """
+                SELECT table_class.relname, attribute.attname
+                FROM pg_attribute AS attribute
+                JOIN pg_class AS table_class ON table_class.oid = attribute.attrelid
+                JOIN pg_namespace AS namespace ON namespace.oid = table_class.relnamespace
+                WHERE namespace.nspname = 'public' AND table_class.relkind IN ('r', 'p')
+                  AND attribute.attnum > 0 AND NOT attribute.attisdropped
+                  AND has_column_privilege(current_user, attribute.attrelid, attribute.attnum,
+                                           'UPDATE')
+                """).fetchall()
         actual = {table: frozenset(privileges) for table, privileges in held if privileges}
-        if actual != IDENTITY_OPS_TABLE_PRIVILEGES:
+        columns: dict[str, frozenset[str]] = {}
+        for table, column in updatable:
+            columns[table] = columns.get(table, frozenset()) | {column}
+        # Its own sweep record it updates whole (a table-wide UPDATE shows on every column).
+        columns.pop("identity_sweep", None)
+        if actual != IDENTITY_OPS_TABLE_PRIVILEGES or columns != IDENTITY_OPS_COLUMN_UPDATES:
             raise IdentityOpsConfigurationError(
                 "the identity_ops role's privileges are not exactly its reviewed list")
 
@@ -246,7 +267,8 @@ async def send_challenge(state, mailer, *, owner_id: uuid.UUID, purpose: str,
     reply_to = state.settings.operator_contact_email
     if not reply_to:
         return "no_reply_to", [], None
-    addresses = await repository.deliverable_addresses(owner_id=owner_id)
+    addresses, more = await repository.deliverable_addresses(
+        owner_id=owner_id, stopped=state.settings.stopped_connections())
     if not addresses:
         return "no_address", [], None
     code = new_code()
@@ -264,7 +286,10 @@ async def send_challenge(state, mailer, *, owner_id: uuid.UUID, purpose: str,
     expires_at = await repository.store_challenge(
         owner_id=owner_id, purpose=purpose, digest=code_digest(code),
         sent_to=[address_digest(address) for address in sent], now=now)
-    return "sent", [email_hint(address) for address in sent], expires_at
+    hints = [email_hint(address) for address in sent]
+    if more:
+        hints.append(f"and {more} more not mailed (ten at most)")
+    return "sent", hints, expires_at
 
 
 async def confirm_challenge(state, *, owner_id: uuid.UUID, purpose: str, raw: bytes,
@@ -307,8 +332,9 @@ _SAID = {
                   "suspended): nothing to delete",
     "not_deleting": "the account is not waiting to be deleted: nothing to restore",
     "no_reply_to": "OPERATOR_CONTACT_EMAIL is not set: the reader would have nowhere to reply",
-    "no_address": "none of the account's ways of signing in has an address it proved: the "
-                  "reader cannot be asked by email",
+    "no_address": "none of the account's ways of signing in has an address that may decide "
+                  "for it (a strong address of a confirmed way whose method is not stopped): "
+                  "nothing was sent; see runbook 4l, \"No address may decide\"",
     "not_sent": "the email could not be sent (is the notices mail account set? "
                 "IDENTITY_MAIL_FROM, IDENTITY_MAIL_API_KEY); nothing was kept",
     "none": "no code is waiting for this account (send one with --challenge)",
@@ -405,7 +431,7 @@ def main(argv: list[str] | None = None, *, mailer=None, state=None, now=None,
         if outcome != "sent":
             print(f"refused: {_SAID[outcome]}", file=sys.stderr)
             return 2
-        print(f"code sent to {len(hints)} address(es): {', '.join(hints)}; it works until "
+        print(f"code sent to: {', '.join(hints)}; it works until "
               f"{expires_at.astimezone(UTC).isoformat()}", flush=True)
         return 0
     if not args.authserv_id:

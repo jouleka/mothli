@@ -49,7 +49,6 @@ PURPOSES = ("delete", "restore")
 # No 0/O, 1/I/L: a code read aloud or retyped is not misread.
 _ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"
 _CODE_IN_TEXT = re.compile(r"(?<![A-Z0-9])([A-Z2-9]{4})[\s-]?([A-Z2-9]{4})(?![A-Z0-9])")
-_COMMENT = re.compile(r"\([^()]*\)")
 
 
 def new_code() -> str:
@@ -96,26 +95,84 @@ class Reply:
     problems: tuple[str, ...]
 
 
+class MalformedResults(ValueError):
+    """An ``Authentication-Results`` header that does not parse (an open quote or comment)."""
+
+
+def _without_comments(text: str) -> str:
+    """RFC 8601 (RFC 5322 CFWS): comments, nested, with quoted-pairs, removed; quoted strings
+    kept whole, a ``(`` or ``;`` inside one included."""
+    out: list[str] = []
+    depth, quoted, index = 0, False, 0
+    while index < len(text):
+        char = text[index]
+        if quoted:
+            out.append(char)
+            if char == "\\" and index + 1 < len(text):
+                out.append(text[index + 1])
+                index += 1
+            elif char == '"':
+                quoted = False
+        elif depth:
+            if char == "\\":
+                index += 1
+            elif char == "(":
+                depth += 1
+            elif char == ")":
+                depth -= 1
+                if depth == 0:
+                    out.append(" ")
+        elif char == "(":
+            depth = 1
+        elif char == ")":
+            raise MalformedResults("a comment closes that was never opened")
+        else:
+            out.append(char)
+            quoted = char == '"'
+        index += 1
+    if quoted or depth:
+        raise MalformedResults("a quoted string or a comment is not closed")
+    return "".join(out)
+
+
+_TOKEN = re.compile(r'"(?:[^"\\]|\\.)*"|=|;|[^\s=;"]+')
+
+
+def _unquote(token: str) -> str:
+    if token.startswith('"') and token.endswith('"') and len(token) >= 2:
+        return re.sub(r"\\(.)", r"\1", token[1:-1])
+    return token
+
+
 def _results(header: str) -> tuple[str, list[dict[str, str]]]:
     """An ``Authentication-Results`` header (RFC 8601): its authserv-id and each method's result
-    with its properties, comments removed."""
-    text = " ".join(str(header).split())
-    while _COMMENT.search(text):
-        text = _COMMENT.sub(" ", text)
-    parts = [part.strip() for part in text.split(";")]
-    head = parts[0].split() if parts else []
-    authserv = head[0].lower() if head else ""
+    with its properties. Comments are removed and quoted strings kept whole, so a ``;`` or a
+    ``(`` inside a value the sender chose (a quoted local part, say) never starts a result of
+    its own. ``MalformedResults`` when it does not parse."""
+    tokens = _TOKEN.findall(_without_comments(" ".join(str(header).split())))
+    parts: list[list[str]] = [[]]
+    for token in tokens:
+        if token == ";":
+            parts.append([])
+        else:
+            parts[-1].append(token)
+    if not parts[0] or parts[0][0] in ("=", ";"):
+        raise MalformedResults("no authserv-id")
+    authserv = _unquote(parts[0][0]).lower()
     found = []
     for part in parts[1:]:
-        words = part.split()
-        if not words or "=" not in words[0]:
+        if not part or part == ["none"]:
             continue
-        method, _eq, result = words[0].partition("=")
-        entry = {"method": method.lower(), "result": result.lower()}
-        for word in words[1:]:
-            key, eq, value = word.partition("=")
-            if eq:
-                entry[key.lower()] = value.strip('"').lower()
+        if len(part) < 3 or part[1] != "=":
+            raise MalformedResults("a result that is not method=result")
+        entry = {"method": part[0].lower(), "result": _unquote(part[2]).lower()}
+        index = 3
+        while index < len(part):
+            if index + 2 < len(part) and part[index + 1] == "=":
+                entry.setdefault(part[index].lower(), _unquote(part[index + 2]).lower())
+                index += 3
+            else:
+                index += 1
         found.append(entry)
     return authserv, found
 
@@ -141,32 +198,51 @@ def _text_of(message) -> str:
 
 def read_reply(raw: bytes, *, authserv_id: str) -> Reply:
     """What a saved reply proves (see the module): its sender, the codes it quotes (as digests)
-    and, when it may not be trusted, why not, in words that name no address."""
+    and, when it may not be trusted, why not, in words that name no address.
+
+    Only the topmost ``Authentication-Results`` header is read, and it must carry the
+    operator's own provider's authserv-id: a reply with no header from that provider on top is
+    refused, and so is one where any other header also names that id (a sender's forgery that
+    the provider did not remove). In it: exactly one DMARC result, ``pass``, for the From
+    domain; at least one DKIM signature aligned with the From domain, and every aligned one
+    ``pass``."""
     message = BytesParser(policy=policy.default).parsebytes(raw)
     problems: list[str] = []
     senders = getaddresses([str(value) for value in message.get_all("From", [])])
     sender = senders[0][1] if len(senders) == 1 and senders[0][1] else None
     if sender is None:
         problems.append("the reply has no single From address")
-    domain = sender.rpartition("@")[2].lower() if sender else ""
-    headers = message.get_all("Authentication-Results", [])
-    if not headers:
-        problems.append("the reply has no Authentication-Results header")
+    domain = sender.rpartition("@")[2].lower().rstrip(".") if sender else ""
+    expected = authserv_id.strip().lower()
+    headers = [str(value) for value in message.get_all("Authentication-Results", [])]
+    parsed = []
+    for header in headers:
+        try:
+            parsed.append(_results(header))
+        except MalformedResults:
+            parsed.append(None)
+    if not headers or parsed[0] is None or parsed[0][0] != expected:
+        problems.append("its topmost Authentication-Results header was not added by "
+                        f"{authserv_id} (save the reply from that mailbox, as it arrived)")
+    elif any(entry is None or entry[0] == expected for entry in parsed[1:]):
+        problems.append(f"another Authentication-Results header also names {authserv_id}: "
+                        "not trusted")
     else:
-        authserv, results = _results(headers[0])
-        if authserv != authserv_id.strip().lower():
-            problems.append("its topmost Authentication-Results header was not added by "
-                            f"{authserv_id} (save the reply from that mailbox, as it arrived)")
-        else:
-            dmarc = [entry for entry in results if entry["method"] == "dmarc"]
-            if not any(entry["result"] == "pass" and entry.get("header.from") == domain
-                       for entry in dmarc):
-                problems.append("DMARC did not pass for the From domain")
-            dkim = [entry for entry in results if entry["method"] == "dkim"]
-            signers = [entry.get("header.d") or entry.get("header.i", "").rpartition("@")[2]
-                       for entry in dkim if entry["result"] == "pass"]
-            if not any(_aligned(signer, domain) for signer in signers):
-                problems.append("no DKIM signature that passed is aligned with the From domain")
+        results = parsed[0][1]
+        dmarc = [entry for entry in results if entry["method"] == "dmarc"]
+        if len(dmarc) != 1 or dmarc[0]["result"] != "pass" \
+                or dmarc[0].get("header.from", "").rstrip(".") != domain:
+            problems.append("DMARC did not pass, once, for the From domain")
+        aligned = []
+        for entry in results:
+            if entry["method"] != "dkim":
+                continue
+            signer = entry.get("header.d") or entry.get("header.i", "").rpartition("@")[2]
+            if _aligned(signer, domain):
+                aligned.append(entry)
+        if not aligned or any(entry["result"] != "pass" for entry in aligned):
+            problems.append("no DKIM signature aligned with the From domain passed, or one "
+                            "failed")
     codes = {code_digest(first + second)
              for first, second in _CODE_IN_TEXT.findall(_text_of(message).upper())}
     if not codes:
@@ -195,20 +271,33 @@ class ChallengeRepository:
                 (owner_id,))).fetchone()
         return None if row is None else (row[0], row[1])
 
-    async def deliverable_addresses(self, *, owner_id: uuid.UUID) -> list[str]:
-        """Every address a way of signing in of the account proved, once each (by its canonical
-        form), at most ten."""
+    async def deliverable_addresses(self, *, owner_id: uuid.UUID,
+                                    stopped: frozenset[str] = frozenset()
+                                    ) -> tuple[list[str], int]:
+        """The addresses that may decide for the account, once each (by canonical form), at
+        most ten, and how many more there were: only the strong address of a settled way, one
+        the account was made with or that was confirmed (ADR 0052), never a way still on
+        probation, a link still waiting for "Welcome back", a weak address, or a way of a stopped
+        method (``stopped`` connections). Whoever reads such a mailbox could already sign in by
+        it; nobody else may delete or keep the account by mail."""
+        from app.hosted.auth.addresses import connection_of
+        from app.hosted.auth.probation import unconfirmed
+
         async with await self._connect() as conn:
             rows = await (await conn.execute(
-                "SELECT email FROM public.external_identities WHERE owner_id = %s"
-                " AND email IS NOT NULL AND email_verified ORDER BY linked_at, id",
+                f"SELECT e.email, e.subject FROM public.external_identities AS e"
+                f" WHERE e.owner_id = %s AND e.email IS NOT NULL AND e.email_verified"
+                f" AND e.email_strength = 'strong' AND e.email_checked_at IS NOT NULL"
+                f" AND NOT ({unconfirmed('e')}) ORDER BY e.linked_at, e.id",
                 (owner_id,))).fetchall()
         found: dict[str, str] = {}
-        for (email,) in rows:
+        for email, subject in rows:
             normalized = normalize_email(email)
-            if normalized is not None and normalized not in found:
+            if normalized is not None and normalized not in found \
+                    and connection_of(subject) not in stopped:
                 found[normalized] = email
-        return list(found.values())[:MAX_ADDRESSES]
+        addresses = list(found.values())
+        return addresses[:MAX_ADDRESSES], max(0, len(addresses) - MAX_ADDRESSES)
 
     async def store_challenge(self, *, owner_id: uuid.UUID, purpose: str, digest: bytes,
                               sent_to: list[bytes], now: datetime) -> datetime:

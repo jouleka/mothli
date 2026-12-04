@@ -1096,39 +1096,68 @@ and deleting the account give none. Only the device holding that session's token
 example their only way is stopped): never on a request alone. These run in the web container, with
 the web's own settings, so they do exactly what "Delete my account" and "Keep my account" do.
 
+**Before the first real use, once:** find your mail provider's name for itself, and test the check
+with a real reply.
+
+- In any message you received in the mailbox of `OPERATOR_CONTACT_EMAIL`, open the original
+  (Gmail: ⋮ > "Show original") and look at the headers: the **first** `Authentication-Results:`
+  line starts with your provider's name for itself, before the first `;` (Gmail's is
+  `mx.google.com`). If there is no `Authentication-Results:` line at all, your provider does not
+  add one and this path cannot be used: tell readers to sign in another way, or ask support to
+  wait until the stop is lifted.
+- Send yourself a test: from another mailbox you own on a provider that signs its mail (Gmail,
+  for example), write to `OPERATOR_CONTACT_EMAIL`, save that message as below, and run step 3
+  against an account of your own with a code you sent it. It must answer only with
+  `refused: the reply is not from an address the code was sent to` (or the code), never with a
+  line about `Authentication-Results`, DMARC or DKIM. If it does, your provider's header is not
+  what this check reads: do not use this path.
+
 1. Send the code (it needs the notices mail account, `IDENTITY_MAIL_FROM` and
    `IDENTITY_MAIL_API_KEY`, and `OPERATOR_CONTACT_EMAIL`, where the reply comes):
    ```
    docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.identities \
      request-deletion --owner ACCOUNT_ID --challenge
    ```
-   It emails a code to every address the account's ways of signing in proved, and prints the
-   masked addresses and until when the code works (72 hours). For "Keep my account" use
-   `restore` instead of `request-deletion`, the same way.
+   It emails a code only to the addresses that may decide for the account: the strong address
+   of a way the account was made with or that was confirmed ("Yes, this was me"), and not of a
+   stopped method. Never a way still new (on probation), a link nobody accepted, or a weak
+   address (a company address through Google, an address checked once through Apple): those
+   mailboxes cannot delete the account in the app either. It prints the masked addresses and
+   until when the code works (72 hours), and says when an account has more than ten. For "Keep
+   my account" use `restore` instead of `request-deletion`, the same way.
+
+   **No address may decide** (`refused: none of the account's ways ...`): nothing was sent. Do
+   not act on email. The reader keeps the account until they can sign in: with a way they still
+   have, or the stopped one once the stop is lifted (a stop is meant to last hours or days), and
+   then "Delete my account" or "Keep my account" themselves. Tell them that, and nothing about
+   the account.
 2. The reader replies to that email. In your mailbox, save the reply **as it arrived**, whole:
    Gmail: open it, ⋮ > "Download message" (a `.eml` file); elsewhere "View source" or "Show
    original", saved as a file. Do not forward it to yourself: forwarding replaces the headers
    that prove where it came from.
-3. Find your mail provider's name for itself, once: in any message you received, the first
-   `Authentication-Results:` line of its headers starts with it (Gmail's is `mx.google.com`).
-4. Copy the file to the server and confirm:
+3. Copy the file to the server and confirm, with your provider's name found above:
    ```
    docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.identities \
      request-deletion --owner ACCOUNT_ID --confirm --authserv-id mx.google.com < reply.eml
    ```
    It does it only when all of these hold, and otherwise prints each that does not
    (`refused: ...`) and does nothing:
-   - the topmost `Authentication-Results` header was added by your provider (the name you gave);
-     lower ones can be written by anyone and are not read;
-   - it says `dmarc=pass` for the From address's domain;
-   - it says `dkim=pass` with a signing domain (`header.d`) that is the From domain, or one of
-     them a subdomain of the other;
-   - the From address is one the code was sent to;
-   - the reply quotes the code.
+   - the topmost `Authentication-Results` header names your provider, and no other one does
+     (lower ones can be written by anyone; they are never read, and one naming your provider is
+     a forgery your provider did not remove);
+   - in it, exactly one `dmarc=pass`, for the From address's domain;
+   - in it, at least one `dkim=pass` whose signing domain (`header.d`) is the From domain, or one
+     of them a subdomain of the other, and no such signature that failed;
+   - the From address (exactly one) is one the code was sent to;
+   - the reply holds the code (a plain reply quotes the email, code included: the code is the
+     secret, the headers prove which mailbox replied).
    Then: `deleted: the account will be erased after ...` (Paddle's cancel owed, the reader's work
    stopped, every device signed out, audited `account.delete` with `operator`), or `restored`
    (`account.restore`, `operator`). Five refused tries spend the code; send a new one.
    Delete `reply.eml` from the server afterwards.
+
+   A reply through Apple's private relay is not known to pass (Apple's relay may re-sign it as
+   its own domain): it is refused, and nothing happens; such a reader signs in another way.
 
 To go back to code from before migration 0053, run
 `backend/scripts/rollback_0053_identity_operations.sql` as the 0045 script above shows, before

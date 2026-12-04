@@ -25,14 +25,15 @@ row-level security hides), inheriting nothing, run only in its own one-shot cont
 | Table | Privileges | For |
 |---|---|---|
 | `external_identities` | SELECT, DELETE | listing links, removing one |
-| `sessions` | SELECT, UPDATE | ending a removed way's sessions |
+| `sessions` | SELECT; UPDATE of `revoked_at` and `ended_reason` only | ending a removed way's sessions (never changing what a session is) |
 | `users` | SELECT | |
 | `audit_events` | INSERT | `identity.unlink` |
-| `identity_notices` | SELECT, INSERT, UPDATE | the owner's notice; answering the one that asked about the removed way |
+| `identity_notices` | SELECT, INSERT; UPDATE of `acknowledged_at` only | the owner's notice; answering the one that asked about the removed way |
 | `address_link_events` | SELECT, DELETE | deleting the cap's day-old records |
 | `identity_sweep` | SELECT, INSERT, UPDATE | recording the sweep's run |
 
-The deployment's verify step runs its startup check, which refuses anything else. It takes no
+The deployment's verify step runs its startup check, which refuses anything else, column by
+column for UPDATE. It takes no
 account row lock (that would need UPDATE on `users`): each removal is one conditional delete, so
 an acceptance or a confirmation that lands first wins, and a session made through a way while it
 is being removed is refused at its first request (part 5).
@@ -65,16 +66,32 @@ setting either.
 
 In the web container, with the web's own settings and roles:
 `request-deletion --owner ID --challenge` (or `restore`) emails a code (8 characters from 31 that
-cannot be misread, valid 72 hours) from the notices account to every address the account's ways
-proved, replies going to `OPERATOR_CONTACT_EMAIL`. Only digests are kept, of the code and of each
-address (`account_challenges`, an owner table under forced row-level security, read by the
-sign-in role). `--confirm --authserv-id NAME < reply.eml` reads the saved reply and acts only when
-the topmost `Authentication-Results` header was added by the operator's own provider (`NAME`), it
-says `dmarc=pass` for the From domain and `dkim=pass` with an aligned signing domain, the From
-address is one the code went to, and the reply quotes the code. Then the one code path of the
-reader's own route: `delete_owner_account` (the owed Paddle cancel, the reader's jobs, the mark)
-or `restore_account`, audited `account.delete` / `account.restore` with `reason_code` `operator`.
-Five refused tries spend the code.
+cannot be misread, valid 72 hours) from the notices account, replies going to
+`OPERATOR_CONTACT_EMAIL`, **only to the addresses that may decide for the account**: the strong
+address of a settled way (the one the account was made with, or one confirmed by "Yes, this was
+me"), never a way on probation (ADR 0052), a link nobody accepted, a weak address, or a way of a
+stopped method. Whoever reads such a mailbox could already sign in by it; a mailbox the product
+keeps on probation cannot delete the account or cancel its plan in the app, so it cannot by mail
+either. With no such address nothing is sent; the reader signs in themselves once they can. At
+most ten addresses, and the command says when there were more. Only digests are kept, of the code
+and of each address (`account_challenges`, an owner table under forced row-level security, read
+by the sign-in role).
+
+`--confirm --authserv-id NAME < reply.eml` reads the saved reply and acts only when:
+- the topmost `Authentication-Results` header names the operator's own provider (`NAME`) and no
+  other `Authentication-Results` header names it; no other header is ever read;
+- that header, parsed as RFC 8601 says (comments removed, quoted strings kept whole, so a `;`
+  inside a value the sender chose never starts a result of its own), holds exactly one DMARC
+  result, `pass`, for the From domain, and at least one DKIM signature aligned with the From
+  domain, every aligned one `pass`;
+- the one From address is one the code went to, and the reply holds the code.
+
+This rests on the operator's provider adding its own header on receipt (RFC 8601 section 5); a
+message it delivers with none has only the sender's, so the runbook has the operator check their
+provider's header, and the whole check, once with a real reply before the first real use. Then
+the one code path of the reader's own route: `delete_owner_account` (the owed Paddle cancel, the
+reader's jobs, the mark) or `restore_account`, audited `account.delete` / `account.restore` with
+`reason_code` `operator`. Five refused tries spend the code.
 
 ### 5. Why a session ended
 
