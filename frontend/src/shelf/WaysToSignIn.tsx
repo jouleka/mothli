@@ -45,7 +45,8 @@ type Props = {
    * "Sign in again" offers, one per way. */
   stepUpWays?: SignInMethod[];
   /** ADR 0052: this session's way of signing in is new and on probation: nothing here can be
-   * changed from it, so nothing is offered but "This isn't my account" where it still may be. */
+   * changed from it, so nothing is offered. ("This isn't my account" belongs to "Welcome back"
+   * alone: the server answers it only for a session still waiting there, ADR 0054.) */
   probation?: { method?: string | null; until: string | null } | null;
   onClose: () => void;
 };
@@ -186,12 +187,6 @@ export function WaysToSignIn({
     await api.confirmNewWay(way.id);
     await load();
   });
-  // "This isn't my account", from the new way's own session: it leaves the account, and so
-  // does this browser.
-  const notMine = (way: WayOfSigningIn) => run(async () => {
-    await api.notMine(way.id);
-    window.location.assign("/");
-  });
   const settled = !probation;
 
   return createPortal(
@@ -253,12 +248,6 @@ export function WaysToSignIn({
                       onClick={() => void confirmNew(way)}
                     >
                       Yes, this was me
-                    </button>
-                  )}
-                  {!settled && way.current && way.new
-                    && (way.linked_via === "auto" || way.linked_via === "confirmed_code") && (
-                    <button type="button" className="ml-hc-link" disabled={busy} onClick={() => void notMine(way)}>
-                      This isn’t my account
                     </button>
                   )}
                   {settled && ways.length > 1 && (

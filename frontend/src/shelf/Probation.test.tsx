@@ -163,9 +163,10 @@ describe("the sheet", () => {
     expect(await within(sheet).findByRole("link", { name: "Sign in again" })).toBeTruthy();
   });
 
-  test("on probation offers only “This isn’t my account”", async () => {
+  // Catches: "This isn't my account" offered here, where the server always refuses it
+  // (`409 not_pending`): it belongs to "Welcome back" alone (ADR 0054).
+  test("on probation offers nothing to change, not even “This isn’t my account”", async () => {
     mocks.waysToSignIn.mockResolvedValue([{ ...google, current: false }, { ...apple, current: true }]);
-    mocks.notMine.mockResolvedValue({ status: "removed" });
     render(<WaysToSignIn methods={["google", "apple"]} autoLink={{ ...AUTO_OFF, offered: true }}
       probation={{ until: "2026-12-10T10:00:00Z" }} onClose={() => {}} />);
     await screen.findByText("(new, not confirmed yet)", { exact: false });
@@ -175,8 +176,7 @@ describe("the sheet", () => {
     expect(screen.queryByRole("checkbox")).toBeNull();
     expect(screen.queryByRole("button", { name: "Sign out everywhere" })).toBeNull();
     expect(screen.queryByRole("button", { name: /was me/ })).toBeNull();
-    fireEvent.click(screen.getByRole("button", { name: "This isn’t my account" }));
-    await waitFor(() => expect(assign).toHaveBeenCalledWith("/"));
-    expect(mocks.notMine).toHaveBeenCalledWith(apple.id);
+    expect(screen.queryByRole("button", { name: "This isn’t my account" })).toBeNull();
+    expect(mocks.notMine).not.toHaveBeenCalled();
   });
 });
