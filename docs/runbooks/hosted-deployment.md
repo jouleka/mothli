@@ -999,7 +999,9 @@ The migration checks the same two things and refuses to run otherwise (`migratio
 ...`); the deployment then stops before anything changes: do step 2 and deploy again. A quiet hour
 proves nothing, which is why the newest session counts, not the last hour alone. It gives older
 sessions their account's one way of signing in, deletes any session it cannot (none is expected;
-that reader signs in again), and requires a way on every session from then on. Linking by address
+that reader signs in again), and requires a way on every session from then on. While it checks
+every session against the new rule, the sessions table is locked: sign-ins and signed-in requests
+wait for it, expected to be well under a second at this size, during the migrate step. Linking by address
 (`AUTO_LINK=on`) is refused at startup until this is in.
 
 To go back, run `backend/scripts/rollback_0052_session_identities.sql` as the 0045 script above

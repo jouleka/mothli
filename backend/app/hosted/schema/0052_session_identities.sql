@@ -18,8 +18,14 @@
 --    way, where it has exactly one (every account had one until ways could be added).
 -- 2. Any session still without one is deleted (none is expected): a revoked session row is kept
 --    for nothing, and a live one is signed out.
--- 3. The check is added NOT VALID (it applies to every new row at once) and then validated, which
---    scans the table without blocking sign-ins; the table is small.
+-- 3. The check is added NOT VALID (it applies to every new row at once) and then validated.
+--    In this one transaction the ADD takes the table's ACCESS EXCLUSIVE lock and keeps it until
+--    the transaction ends, so the validation's scan runs under it: every request that reads or
+--    writes a session (any signed-in request, any sign-in) waits until the migration is done.
+--    The table holds one row per session ever made, revoked ones included (thousands to tens of
+--    thousands on a server of production's size), so the scan is expected to take well under a
+--    second. It runs in the deployment's migrate step, before the web starts again with the new
+--    code; lock_timeout stops it, rather than queue behind a long request.
 --
 -- Rollback: backend/scripts/rollback_0052_session_identities.sql (the runbook says when and how).
 SET LOCAL lock_timeout = '5s';
