@@ -453,12 +453,35 @@ describe("Mothli's own sign-in buttons", () => {
     for (const mark of sheet.querySelectorAll(".ml-door-mark svg")) expect(mark.getAttribute("aria-hidden")).toBe("true");
     expect(await axeAA(sheet)).toHaveNoViolations();
 
-    // Escape closes it and the page is as before.
+    // A modal: focus is inside it, the page behind is inert and does not scroll.
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: "Close" }));
+    expect(container.inert).toBe(true);
+    expect(document.body.style.overflow).toBe("hidden");
+
+    // Escape closes it, the page is as before, and focus is back on the button that opened it.
     fireEvent.keyDown(document, { key: "Escape" });
     expect(screen.queryByRole("dialog")).toBeNull();
+    expect(container.inert).toBeFalsy();
+    expect(document.body.style.overflow).toBe("");
+    expect(document.activeElement).toBe(openers[0]);
+    // The other button opens the same sheet; the close button and a click outside close it.
     fireEvent.click(openers[1]);
     fireEvent.click(screen.getByRole("button", { name: "Close" }));
     expect(screen.queryByRole("dialog")).toBeNull();
+    expect(document.activeElement).toBe(openers[1]);
+    fireEvent.click(openers[0]);
+    fireEvent.pointerDown(screen.getByRole("dialog").parentElement!);
+    expect(screen.queryByRole("dialog")).toBeNull();
+  });
+
+  test("signed out mid-read: \"Sign in again\" opens the same sheet", () => {
+    knowSite(site(["google", "email"]));
+    render(<SignIn ended />);
+    fireEvent.click(screen.getByRole("button", { name: "Sign in again" }));
+    const sheet = screen.getByRole("dialog", { name: "Sign in" });
+    expect([...sheet.querySelectorAll("a")].map((link) => link.textContent)).toEqual([
+      "Continue with Google", "Continue with email",
+    ]);
   });
 
   test("a payment link's welcome sends each way back to the checkout", () => {

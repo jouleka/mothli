@@ -230,8 +230,11 @@ const SIGN_IN_SECURE_LINE = "You’ll sign in on a secure page of its own. Mothl
 /** The ways of signing in, on a sheet of their own: the welcome keeps its one button, and this
  * opens from it once the server has more than Google open (ADR 0050). Each way goes straight to
  * its own sign-in. A modal built like the account's sheets (fl-scrim / fl-sheet). */
-function SignInChoices({ doors, hrefFor, onChosen, onClose }: {
+function SignInChoices({ doors, opener, hrefFor, onChosen, onClose }: {
   doors: SignInMethod[];
+  /** The button that opened the sheet: focus goes back to it (a mouse click does not focus a
+   * button in every browser, so the focused element cannot be trusted for this). */
+  opener: HTMLElement | null;
   hrefFor: (method: SignInMethod) => string;
   onChosen: () => void;
   onClose: () => void;
@@ -246,7 +249,6 @@ function SignInChoices({ doors, hrefFor, onChosen, onClose }: {
   // A modal: the page behind is inert, Escape closes it, Tab stays inside, and focus goes back
   // to the button that opened it.
   useEffect(() => {
-    const opener = document.activeElement as HTMLElement | null;
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     const siblings = Array.from(document.body.children)
@@ -265,7 +267,7 @@ function SignInChoices({ doors, hrefFor, onChosen, onClose }: {
       document.removeEventListener("keydown", onKeyDown);
       document.body.style.overflow = previousOverflow;
       for (const { element, inert } of siblings) element.inert = inert;
-      opener?.focus?.();
+      if (opener?.isConnected) opener.focus();
     };
   }, []);
 
@@ -329,7 +331,11 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
   };
   const doors = ownDoors(site);
   // More than Google open: the welcome's one button opens the ways on a sheet of their own.
-  const [choosing, setChoosing] = useState(false);
+  const [choosing, setChoosing] = useState<{ opener: HTMLElement } | null>(null);
+  // Back to one way while the sheet is open: it closes, and stays closed if more open again.
+  useEffect(() => {
+    if (!doors) setChoosing(null);
+  }, [doors]);
   // ADR 0053: ways kept for the readers who already use them, and this device's preview ways
   // (a preview account's own), each a quiet link under the door.
   const previews = previewMethods().filter((method) => !(doors ?? ["google"]).includes(method));
@@ -356,7 +362,7 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
       className="ui-button ui-button--primary ml-spread-cta ml-welcome-cta"
       aria-describedby="welcome-door"
       aria-haspopup="dialog"
-      onClick={() => setChoosing(true)}
+      onClick={(event) => setChoosing({ opener: event.currentTarget })}
     >
       {ended ? "Sign in again" : "Sign in to start reading"}
     </button>
@@ -374,9 +380,10 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
   const chooser = choosing && doors ? (
     <SignInChoices
       doors={doors}
+      opener={choosing.opener}
       hrefFor={(method) => signInHref(back, method)}
       onChosen={opened}
-      onClose={() => setChoosing(false)}
+      onClose={() => setChoosing(null)}
     />
   ) : null;
 

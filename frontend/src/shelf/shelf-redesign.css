@@ -528,6 +528,10 @@
    the welcome's one button opens: one column, each the same size (no way is drawn smaller than
    another). */
 .fl-sheet.ml-signin-sheet { width: min(440px, 100%); }
+/* The phone's bottom sheet spans the screen (free-library.css narrows .fl-sheet at this width). */
+@media (max-width: 720px) {
+  .fl-sheet.ml-signin-sheet { width: 100%; }
+}
 .ml-signin-sheet .ml-mem-body { gap: 22px; }
 .ml-signin-sheet .ml-welcome-doors { width: 100%; }
 .ml-welcome-doors { display: grid; gap: 12px; width: min(100%, 340px); }
