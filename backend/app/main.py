@@ -26,6 +26,7 @@ from app.config import Settings
 from app.ingest.worker import IngestWorker
 from app.hosted.auth import account as account_api
 from app.hosted.auth import api as auth_api
+from app.hosted.auth import entry as entry_api
 from app.hosted.auth import identities as identities_api
 from app.hosted.auth import native as native_auth
 from app.hosted.auth.client import client_header_present, parse_client_header
@@ -605,6 +606,8 @@ def create_app(
                                 status_code=200 if ready else 503)
 
         app.include_router(auth_api.router)
+        # ADR 0054: the create page, confirming by code, and "Welcome back".
+        app.include_router(entry_api.router)
         # The native apps (ADR 0047): their sign-in and their launch-time configuration exist
         # only once the native client is configured.
         # ADR 0051: the reader's ways of signing in, sessions and notices.

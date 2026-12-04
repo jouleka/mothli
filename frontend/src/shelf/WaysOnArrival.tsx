@@ -108,6 +108,7 @@ export function WaysOnArrival({ session }: { session: OfflineSession }) {
           opening={opening?.note ?? null}
           needsStepUp={opening?.stepUp ?? false}
           probation={session.probation ?? null}
+          stepUpWays={knownMethods(session.methods)}
           onClose={() => {
             setOpen(false);
             setOpening(null);

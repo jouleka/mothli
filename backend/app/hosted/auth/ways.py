@@ -121,14 +121,19 @@ def email_hint(email: str | None) -> str | None:
 
 async def _notice(conn, *, owner_id: uuid.UUID, kind: str, provider: str | None,
                   client_kind: str | None, now: datetime, made_by_session: uuid.UUID | None,
-                  identity_id: uuid.UUID | None = None) -> None:
+                  identity_id: uuid.UUID | None = None, reason: str | None = None,
+                  email_hint: str | None = None, automatic: bool = False) -> None:
     """A notice for every device: which session made the change, and which way of signing in
-    it is about, if one. Neither that session nor one of that way may clear it."""
+    it is about, if one. Neither that session nor one of that way may clear it. ADR 0054: why a
+    way was removed (``removed``, ``not_mine``, ``not_accepted``) and the masked address it was
+    used with, for "Someone signed in with Apple using j•••@gmail.com and didn't continue"."""
     await conn.execute(
         "INSERT INTO public.identity_notices"
-        " (owner_id, kind, provider, client_kind, created_at, made_by_session, identity_id)"
-        " VALUES (%s, %s, %s, %s, %s, %s, %s)",
-        (owner_id, kind, provider, client_kind, now, made_by_session, identity_id),
+        " (owner_id, kind, provider, client_kind, created_at, made_by_session, identity_id,"
+        "  reason, email_hint, automatic)"
+        " VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
+        (owner_id, kind, provider, client_kind, now, made_by_session, identity_id, reason,
+         email_hint, automatic),
     )
 
 
@@ -148,13 +153,12 @@ async def _confirmed_before(conn, owner_id: uuid.UUID, session_id: uuid.UUID,
     return LINK_ALREADY if row is not None else LINK_EXPIRED
 
 
-async def _identity_count(conn, owner_id: uuid.UUID) -> int:
-    row = await (
-        await conn.execute(
-            "SELECT count(*) FROM public.external_identities WHERE owner_id = %s", (owner_id,)
-        )
-    ).fetchone()
-    return row[0]
+async def _identity_count(conn, owner_id: uuid.UUID, now: datetime) -> int:
+    """The account's ways of signing in; a link nobody accepted within its 15 minutes counts
+    as absent (ADR 0054), as it does everywhere until it is removed."""
+    from app.hosted.auth.linking import count_ways
+
+    return await count_ways(conn, owner_id, now)
 
 
 def _identity(row) -> dict:
@@ -195,17 +199,20 @@ class IdentityRepository:
         return [_identity(row) for row in rows]
 
     async def account_methods(self, *, owner_id: uuid.UUID,
-                              stopped: frozenset[str] = frozenset()) -> list[str]:
+                              methods: frozenset[str] = frozenset()) -> list[str]:
         """ADR 0053: the methods of the account's own ways of signing in that a step-up may use
-        (deleting the account offers only these): not a stopped one, nor an unconfirmed one
-        (its sessions are on probation, ADR 0052). In the screens' order, each once."""
+        (deleting the account offers only these): only those of ``methods``, the ones a step-up
+        accepts for this account now (open, closed to new readers, or preview for a preview
+        account: never a stopped one, nor one no longer open at all, such as a former preview
+        way), and never an unconfirmed one (its sessions are on probation, ADR 0052). In the
+        screens' order, each once."""
         from app.hosted.auth.addresses import METHOD_CONNECTIONS
 
         async with await self._connect() as conn:
             rows = await (await conn.execute(
                 f"SELECT e.subject FROM public.external_identities AS e WHERE e.owner_id = %s"
                 f" AND NOT ({unconfirmed('e')})", (owner_id,))).fetchall()
-        named = {method_of(row[0]) for row in rows if connection_of(row[0]) not in stopped}
+        named = {method_of(row[0]) for row in rows} & methods
         return [method for method in METHOD_CONNECTIONS if method in named]
 
     async def prepare_link(
@@ -234,7 +241,7 @@ class IdentityRepository:
             ).fetchone()
             if row is not None:
                 return LINK_ALREADY if row[0] == owner_id else LINK_IN_USE
-            if await _identity_count(conn, owner_id) >= MAX_IDENTITIES:
+            if await _identity_count(conn, owner_id, now) >= MAX_IDENTITIES:
                 return LINK_LIMIT
             await conn.execute(
                 "DELETE FROM public.pending_identities WHERE expires_at <= %s"
@@ -355,7 +362,7 @@ class IdentityRepository:
             ).fetchone()
             if found is not None:
                 return (LINK_ALREADY if found[0] == owner_id else LINK_IN_USE), None
-            if await _identity_count(conn, owner_id) >= MAX_IDENTITIES:
+            if await _identity_count(conn, owner_id, now) >= MAX_IDENTITIES:
                 return LINK_LIMIT, None
             strength = email_strength(
                 subject, normalized, verified=verified, private=is_private(email, None)
@@ -397,14 +404,15 @@ class IdentityRepository:
 
     async def remove_identity(
         self, *, owner_id: uuid.UUID, identity_id: uuid.UUID, session_id: uuid.UUID,
-        client_kind: str, now: datetime, recent: bool = True,
+        client_kind: str, now: datetime, recent: bool, unconfirmed_only: bool = False,
     ) -> str:
         """Remove one way of signing in, never the account's last; every session it signed in
         ends, the caller's included when it is one (and, for the Google way, the sessions made
         before sessions recorded their way, all of which are Google ones). ``removed``,
         ``last_identity``, ``confirm_newer_first`` (a newer way is not confirmed yet, ADR 0052),
         ``reauth_required`` (a confirmed way, and the caller's sign-in is not ``recent``; an
-        unconfirmed way needs none) or ``unknown``."""
+        unconfirmed way needs none), ``confirmed`` (with ``unconfirmed_only``: where Ways to sign
+        in is closed, only "No, remove it" for an unconfirmed way is answered) or ``unknown``."""
         async with await self._connect() as conn:
             if await lock_owner(conn, owner_id) is None:
                 return "unknown"
@@ -417,16 +425,24 @@ class IdentityRepository:
             ).fetchone()
             if row is None:
                 return "unknown"
-            if await _identity_count(conn, owner_id) <= 1:
+            if unconfirmed_only and not row[2]:
+                return "confirmed"
+            if await _identity_count(conn, owner_id, now) <= 1:
                 return "last_identity"
             if not row[2] and not recent:
                 return "reauth_required"
             # ADR 0052: no older way leaves while a newer one is unconfirmed, so a session that
             # added a way cannot then remove the owner's and keep the account to itself.
+            # (A link nobody accepted within its 15 minutes counts as absent, ADR 0054.)
+            from app.hosted.auth.linking import PENDING_ENTRY_SECONDS, pending_link
+
             newer = await (await conn.execute(
                 "SELECT 1 FROM public.external_identities AS e"
                 " WHERE e.owner_id = %s AND e.id <> %s AND e.linked_at > %s"
-                f" AND {unconfirmed('e')} LIMIT 1", (owner_id, identity_id, row[1]))).fetchone()
+                f" AND {unconfirmed('e')}"
+                f" AND NOT ({pending_link('e')} AND e.linked_at <= %s) LIMIT 1",
+                (owner_id, identity_id, row[1],
+                 now - timedelta(seconds=PENDING_ENTRY_SECONDS)))).fetchone()
             if newer is not None:
                 return "confirm_newer_first"
             await conn.execute(
@@ -456,7 +472,7 @@ class IdentityRepository:
                 " AND identity_id = %s AND acknowledged_at IS NULL", (now, owner_id, identity_id))
             await _notice(conn, owner_id=owner_id, kind="identity_removed", provider=method,
                           client_kind=client_kind, now=now, made_by_session=session_id,
-                          identity_id=identity_id)
+                          identity_id=identity_id, reason="removed")
         return "removed"
 
     # ---- sessions ------------------------------------------------------------------------
@@ -566,7 +582,7 @@ class IdentityRepository:
                 await conn.execute(
                     "SELECT n.id, n.kind, n.provider, n.client_kind, n.automatic, n.created_at,"
                     " n.identity_id, n.kind = 'identity_added' AND e.id IS NOT NULL"
-                    f" AND {unconfirmed('e')}"
+                    f" AND {unconfirmed('e')}, n.reason, n.email_hint"
                     " FROM public.identity_notices AS n"
                     " LEFT JOIN public.external_identities AS e"
                     "   ON e.owner_id = n.owner_id AND e.id = n.identity_id"
@@ -580,7 +596,7 @@ class IdentityRepository:
         return [
             {"id": row[0], "kind": row[1], "provider": row[2], "client_kind": row[3],
              "automatic": row[4], "created_at": row[5], "identity_id": row[6],
-             "answer": bool(row[7])}
+             "answer": bool(row[7]), "reason": row[8], "email_hint": row[9]}
             for row in rows
         ]
 

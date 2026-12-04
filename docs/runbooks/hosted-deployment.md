@@ -975,6 +975,32 @@ A reader whose only way is stopped is told so, with the contact address, and can
 it is lifted. Keep a stop to hours or days. To lift it, take the way out of `SIGN_IN_STOPPED` and
 restart.
 
+## 4k. Linking a new way of signing in by a proven address (ADR 0054)
+
+`AUTO_LINK` decides whether a sign-in with a way Mothli does not know, using an address an account
+has already proved, joins that account. It is `off` by default (every sign-in as before). `on` is
+refused at startup in this version: it waits for the session-identities migration, the notices'
+mail and the hourly sweep of links nobody accepted. To try it on your own account first:
+
+```
+AUTO_LINK=preview
+SIGN_IN_PREVIEW_OWNERS=<your account id>
+```
+
+`LINK_ADDRESS_KEY` must be set (`deploy/setup.sh` makes it, as it makes the other keys); the web
+refuses to start with `AUTO_LINK` not off without it. Keep it with the other keys: losing it only
+resets the cap of three links per address per day. `AUTO_LINK_NATIVE_EMAIL` (owner decision) lets an
+emailed-code sign-in in the apps link; without it those get the choice screen.
+
+A link waits for the person's "Yes, that's mine" for 15 minutes; one nobody accepts is removed,
+with a notice to the account's owner. The deployment's migrate step also fills in the recorded
+address of every identity that has not signed in since ADR 0050 (`ok: address backfill`).
+
+To go back to code from before migration 0051 (link decision), run
+`backend/scripts/rollback_0051_link_decision.sql` as the 0045 script above shows (it removes
+every link nobody accepted and ends its sessions, and any session still waiting for "Welcome
+back"), before the 0050 script if going back further.
+
 ## 5. Restoring
 
 ### 5.1 Test a backup (once a month, on the live server)

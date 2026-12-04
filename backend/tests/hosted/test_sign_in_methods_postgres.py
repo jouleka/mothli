@@ -23,7 +23,11 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app.hosted.auth.models import IdentityClaims
-from app.hosted.auth.repository import InactiveUserError, PostgresAuthRepository
+from app.hosted.auth.repository import (
+    IdentityKnownError,
+    InactiveUserError,
+    PostgresAuthRepository,
+)
 from app.main import create_app
 from tests.hosted import test_auth_postgres as web_gate
 from tests.hosted import test_native_auth_postgres as native_gate
@@ -271,16 +275,19 @@ def test_an_identity_gone_before_its_session_is_refused_as_an_inactive_account(
         auth_dsn, monkeypatch) -> None:
     """An erasure racing a sign-in: no 500, and never a session without its identity; the web
     callback turns the refusal into "sign in again"."""
-    async def gone(self, conn, claims, *, now, create):
+    async def gone(self, conn, claims, *, now, create, only_new=False):
         return None, None
 
     monkeypatch.setattr(PostgresAuthRepository, "_resolve", gone)
     repository = PostgresAuthRepository(auth_dsn)
     claims = IdentityClaims(issuer=web_gate.ISSUER, subject="google-oauth2|gone",
                             display_name="Reader", email=None, email_verified=False)
-    for call in (repository.resolve_identity, repository.create_identity_account):
-        with pytest.raises(InactiveUserError):
-            asyncio.run(call(claims, now=datetime.now(UTC)))
+    with pytest.raises(InactiveUserError):
+        asyncio.run(repository.resolve_identity(claims, now=datetime.now(UTC)))
+    # A create ticket's account that cannot be made is refused too ("sign in again", ADR 0054):
+    # never a session without its identity.
+    with pytest.raises(IdentityKnownError):
+        asyncio.run(repository.create_identity_account(claims, now=datetime.now(UTC)))
 
 
 def test_the_apps_are_greeted_with_the_accounts_name_and_address(native: App) -> None:

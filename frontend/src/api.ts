@@ -356,6 +356,9 @@ export type IdentityNotice = {
    * me" / "No, remove it") rather than acknowledged. */
   identity_id?: string | null;
   answer?: boolean;
+  /** ADR 0054: why a way was removed, and the masked address it was used with. */
+  reason?: "removed" | "not_mine" | "not_accepted" | null;
+  email_hint?: string | null;
 };
 /** What a session on probation is told where probation shuts the door (ADR 0052). */
 export const NEW_SIGN_IN_METHOD = "new_sign_in_method";
@@ -1079,6 +1082,18 @@ export const api = {
   notMine: (id: string) =>
     fetch(`/api/auth/identities/${encodeURIComponent(id)}/not-mine`, { method: "POST", headers: csrfHeaders() })
       .then((r) => j<{ status: "removed" }>(r)),
+  /** ADR 0054: "Yes, that's mine", from a session waiting for "Welcome back". */
+  acceptEntry: () =>
+    fetch("/api/auth/entry/accept", { method: "POST", headers: csrfHeaders() }).then((r) => j<void>(r)),
+  /** ADR 0054: what this browser's held sign-in is (the create page or confirming by code). */
+  pendingSignIn: () =>
+    fetch("/api/auth/pending-sign-in", { cache: "no-store" })
+      .then((r) => j<{ kind: "new" | "confirm"; method: string | null; email_hint: string | null }>(r)),
+  cancelPendingSignIn: () =>
+    fetch("/api/auth/pending-sign-in/cancel", { method: "POST" }).then((r) => j<void>(r)),
+  /** ADR 0054: "Create a new account" for the identity that just signed in here. */
+  createAccount: () =>
+    fetch("/api/auth/create", { method: "POST" }).then((r) => j<{ status: "created" }>(r)),
   acknowledgeNotice: (id: string) =>
     fetch(`/api/auth/notices/${encodeURIComponent(id)}/ack`, { method: "POST", headers: csrfHeaders() })
       .then((r) => j<void>(r)),

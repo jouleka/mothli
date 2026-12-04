@@ -11,6 +11,7 @@ reader with the default settings seeing anything new.
 
 from __future__ import annotations
 
+import asyncio
 from datetime import timedelta
 from urllib.parse import parse_qs, urlsplit
 
@@ -317,3 +318,93 @@ def test_stopped_may_name_any_method(tmp_path) -> None:
     assert (settings.sign_in_method_values(), settings.sign_in_existing_values()) == ((), ())
     assert {settings.method_state(m) for m in ("google", "apple", "email")} == {"stopped"}
     assert settings.method_state("auth0") == "not_open"
+
+
+# ---- after the review of the states ------------------------------------------------------------
+
+
+def test_a_stopped_ways_identity_is_not_confirmed_while_the_stop_is_on(
+        database, roles, tmp_path) -> None:
+    """A way joined while its method may have been compromised never becomes permanent while
+    the stop is on, even from the owner's own fresh session; "No, remove it" stays open."""
+    opened = _app(database, roles, tmp_path, sign_in_methods="google,apple")
+    with opened.client():
+        web = _reader(opened, "google-oauth2|made-up-sc")
+        _add_on_web(opened, web, "apple", "apple|001.sc")
+        assert web.post("/api/auth/identities/confirm",
+                        headers=_csrf(web)).json()["status"] == "added"
+    app = _app(database, roles, tmp_path, sign_in_methods="google,apple", sign_in_stopped="apple")
+    with app.client():
+        fresh = _reader(app, "google-oauth2|made-up-sc", client=app.client())
+        # Ways to sign in is closed (Google is the only way left open), but a new way of a
+        # stopped method is still answered.
+        assert fresh.get("/api/auth/identities").json() == {"detail": {"code": "ways_closed"}}
+        added = _rows(database, "SELECT id FROM external_identities WHERE subject ="
+                                " 'apple|001.sc'")[0][0]
+        refused = fresh.post(f"/api/auth/identities/{added}/confirm", headers=_csrf(fresh))
+        assert (refused.status_code, refused.json()) == (
+            409, {"detail": {"code": "method_closed", "reason": "stopped"}})
+        assert _rows(database, "SELECT confirmed_at FROM external_identities WHERE id = %s",
+                     added) == [(None,)]
+        assert fresh.delete(f"/api/auth/identities/{added}",
+                            headers=_csrf(fresh)).json()["status"] == "removed"
+
+
+def test_a_former_preview_account_loses_its_preview_way(database, roles, tmp_path) -> None:
+    """Preview is the named accounts' only: once the account leaves the list, its preview way
+    neither signs in (whoever else is still previewing it) nor is offered for a step-up."""
+    first = _app(database, roles, tmp_path)
+    with first.client():
+        web = _reader(first, "google-oauth2|made-up-former")
+        owner = _owner(web)
+        other = _owner(_reader(first, "google-oauth2|made-up-next", client=first.client()))
+        first.clock.value += timedelta(seconds=1)
+        with psycopg.connect(database) as conn:
+            conn.execute("INSERT INTO external_identities (owner_id, issuer, subject, linked_via,"
+                         " confirmed_at, accepted_at) VALUES (%s, %s, 'apple|001.former',"
+                         " 'added', now(), now())", (owner, ISSUER))
+    preview = _app(database, roles, tmp_path, sign_in_preview_owners=str(owner),
+                   sign_in_preview_methods="apple")
+    with preview.client():
+        assert Native(preview).sign_in("apple|001.former").status_code == 200
+        mine = _reader(preview, "google-oauth2|made-up-former", client=preview.client())
+        assert mine.get("/api/auth/session").json()["methods"] == ["google", "apple"]
+    later = _app(database, roles, tmp_path, sign_in_preview_owners=str(other),
+                 sign_in_preview_methods="apple")
+    with later.client():
+        assert Native(later).sign_in("apple|001.former").json() == _closed("not_open")
+        mine = _reader(later, "google-oauth2|made-up-former", client=later.client())
+        assert mine.get("/api/auth/session").json()["methods"] == ["google"]
+
+
+def test_the_step_up_list_leaves_out_a_way_that_is_only_unconfirmed(
+        database, roles, tmp_path) -> None:
+    app = _app(database, roles, tmp_path, sign_in_methods="google,apple")
+    with app.client():
+        web = _reader(app, "google-oauth2|made-up-unconf")
+        app.clock.value += timedelta(seconds=1)
+        with psycopg.connect(database) as conn:
+            conn.execute("INSERT INTO external_identities (owner_id, issuer, subject, linked_via,"
+                         " accepted_at) VALUES (%s, %s, 'apple|001.unconf', 'added', now())",
+                         (_owner(web), ISSUER))
+        assert web.get("/api/auth/session").json()["methods"] == ["google"]
+
+
+def test_a_connection_that_is_no_way_at_all_is_never_looked_up(tmp_path) -> None:
+    from types import SimpleNamespace
+
+    from app.hosted.auth.api import method_refusal
+
+    class Untouched:
+        async def owner_of_identity(self, **_unused):
+            raise AssertionError("looked up")
+
+    settings = native_gate._settings(
+        "postgresql://unused.invalid/a", "postgresql://unused.invalid/b", tmp_path,
+        sign_in_methods="google", sign_in_methods_existing="email", sign_in_stopped="apple")
+    request = SimpleNamespace(app=SimpleNamespace(state=SimpleNamespace(
+        settings=settings, auth_repository=Untouched())))
+    for subject, reason in (("auth0|made-up", "not_open"), ("github|made-up", "not_open"),
+                            ("apple|001.made-up", "stopped")):
+        claims = SimpleNamespace(issuer=ISSUER, subject=subject)
+        assert asyncio.run(method_refusal(request, claims)) == reason

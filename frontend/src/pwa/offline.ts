@@ -42,6 +42,10 @@ export type OfflineSession = {
    * preview account only, its preview methods. Never saved for opening offline. */
   methods?: unknown;
   preview_methods?: unknown;
+  /** Hosted (ADR 0054): "pending" while a session made by an automatic link waits for "Welcome
+   * back"; it then carries only `linked` (what that screen shows) and nothing of the account. */
+  entry?: "pending" | null;
+  linked?: unknown;
 };
 
 /** Whether the app offers Mothli's chat: always in local mode (no session); in hosted mode
@@ -357,6 +361,8 @@ export async function initializeOfflineSupport(): Promise<
     });
     if (response.ok) {
       session = (await response.json()) as OfflineSession;
+      // ADR 0054: waiting for "Welcome back": nothing of the account is kept or loaded here.
+      if (session.entry === "pending") return session;
       if (!validOwner(session.user.id) || session.user.id === LOCAL_OWNER) {
         await purgeOfflineTenant();
         return null;

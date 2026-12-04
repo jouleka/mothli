@@ -32,6 +32,9 @@ METHOD_CONNECTIONS: dict[str, str] = {
     "email": "email",
 }
 CONNECTION_METHODS = {connection: method for method, connection in METHOD_CONNECTIONS.items()}
+# ADR 0053: the states of a method in which an account's existing identities still sign in and
+# step up (open, closed to new readers, preview for a preview account).
+STEP_UP_STATES = ("open", "existing_only", "preview")
 
 STRONG, WEAK, NONE = "strong", "weak", "none"
 STRENGTHS = (STRONG, WEAK, NONE)

@@ -143,6 +143,7 @@ class OIDCClient:
         code_challenge: str,
         connection: str | None = None,
         max_age: int | None = None,
+        login_hint: str | None = None,
     ) -> str:
         """The provider's authorization address. With ``connection`` (ADR 0050: a method the
         reader chose on Mothli's own sign-in screen, mapped by the server's allow-list) the
@@ -164,6 +165,10 @@ class OIDCClient:
             parameters["connection"] = connection
         if max_age is not None:
             parameters["max_age"] = str(max_age)
+        if login_hint is not None:
+            # ADR 0054: confirming by a fresh emailed code, to the address the person's own
+            # token carried.
+            parameters["login_hint"] = login_hint
         query = urlencode(parameters)
         separator = "&" if urlsplit(metadata.authorization_endpoint).query else "?"
         return metadata.authorization_endpoint + separator + query

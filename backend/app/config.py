@@ -167,6 +167,12 @@ class Settings(BaseSettings):
     # ADR 0052: how long a way of signing in joined without the reader's own confirmation (by a
     # later step's automatic link) stays on probation, unless confirmed from an older one.
     auto_link_probation_days: int = Field(default=7, ge=1, le=90)
+    # ADR 0054: whether an emailed-code sign-in started in the apps may link automatically
+    # (owner decision; off, the apps get the choice screen there), and the key that turns an
+    # address into the digest the per-address cap counts (32 random bytes, base64; made by
+    # deploy/setup.sh; required while AUTO_LINK is not off).
+    auto_link_native_email: bool = False
+    link_address_key: SecretStr | None = None
     oidc_signing_algorithms: str = "RS256"
     oidc_request_timeout_seconds: float = Field(default=10.0, gt=0, le=30)
     oidc_clock_skew_seconds: int = Field(default=60, ge=0, le=300)
@@ -666,12 +672,17 @@ class Settings(BaseSettings):
         except ValueError:
             raise ValueError("SIGN_IN_PREVIEW_OWNERS must be account ids separated by commas") \
                 from None
-        # ADR 0051: nothing links by address in this version, so AUTO_LINK=on would only tell
-        # every reader something untrue (and spend the one notice they need when it is true).
-        # The step that builds linking lifts this; `preview` stays for the preview accounts.
+        # ADR 0051, 0054: AUTO_LINK=on needs, besides linking itself, the check that every
+        # session records its way of signing in (migration "session identities"), the notices'
+        # mail (IDENTITY_MAIL_*) and the hourly sweep of links nobody accepted; this version has
+        # none of the last three, so `on` stays refused. `preview` is for the preview accounts.
         if self.auto_link == "on":
-            raise ValueError("AUTO_LINK=on needs linking by address, which this version does "
-                             "not have; use off or preview")
+            raise ValueError("AUTO_LINK=on needs the session-identities migration, the notices' "
+                             "mail and the hourly sweep of unaccepted links, which this version "
+                             "does not have; use off or preview")
+        if self.auto_link != "off" and self.link_address_key_bytes() is None:
+            raise ValueError("AUTO_LINK needs LINK_ADDRESS_KEY: 32 random bytes, base64 "
+                             "(deploy/setup.sh makes it)")
 
     def _ordered(self, value: str, *, stopped: bool = True) -> tuple[str, ...]:
         """The methods named in ``value`` in the screens' order, less the stopped ones."""
@@ -756,6 +767,17 @@ class Settings(BaseSettings):
         """The open methods, in the order the sign-in screens show them (Google, Apple, email),
         less the stopped ones (ADR 0053)."""
         return self._ordered(self.sign_in_methods)
+
+    def link_address_key_bytes(self) -> bytes | None:
+        """LINK_ADDRESS_KEY decoded, or None when it is not exactly 32 bytes of base64."""
+        if self.link_address_key is None:
+            return None
+        try:
+            key = base64.b64decode(self.link_address_key.get_secret_value().strip(),
+                                   validate=True)
+        except (binascii.Error, ValueError):
+            return None
+        return key if len(key) == 32 else None
 
     def native_attempt_key_bytes(self) -> bytes | None:
         """NATIVE_ATTEMPT_KEY decoded, or None when it is not exactly 32 bytes of base64."""

@@ -60,6 +60,12 @@ class Repository:
     async def resolve_identity(self, claims, *, now) -> tuple[uuid.UUID, uuid.UUID]:
         return uuid.uuid4(), uuid.uuid4()
 
+    async def remove_expired_links(self, **_values) -> int:
+        return 0
+
+    async def resume_pending(self, claims, **_values):
+        return None
+
     async def create_session(self, **_values) -> uuid.UUID:
         if self.inactive:
             raise InactiveUserError("account is not active")

@@ -58,6 +58,8 @@ AUTH_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "audit_events": frozenset({"INSERT"}),
     "native_attempt_nonces": frozenset({"SELECT", "INSERT", "DELETE"}),
     "pending_identities": frozenset({"SELECT", "INSERT", "DELETE"}),
+    # ADR 0054: the per-address cap on automatic links (keyed digests and times only).
+    "address_link_events": frozenset({"SELECT", "INSERT", "DELETE"}),
 }
 
 # ADR 0029: reads and expires the audit log (python -m app.hosted.audit). Never in web or worker.
@@ -252,6 +254,12 @@ def migrate(owner_dsn: str) -> None:
     apply_migrations(owner_dsn)
 
 
+def backfill(owner_dsn: str) -> None:
+    from app.hosted.address_backfill import backfill_addresses
+
+    backfill_addresses(owner_dsn)
+
+
 def grant(admin_dsn: str, prefix: str) -> None:
     from app.hosted.purge import owner_tables
 
@@ -331,6 +339,8 @@ def deploy(env: dict[str, str], prefix: str) -> None:
     steps = (
         ("roles", lambda: prepare(admin, env, prefix)),
         ("migrations", lambda: migrate(role_dsn(env, prefix, OWNER))),
+        # ADR 0054: every identity's address and its worth, as a sign-in records them.
+        ("address backfill", lambda: backfill(role_dsn(env, prefix, OWNER))),
         ("grants", lambda: grant(admin, prefix)),
         ("schema marker", lambda: mark(admin)),
         ("startup role checks", lambda: verify(admin, env, prefix)),

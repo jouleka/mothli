@@ -88,7 +88,9 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
     apply_migrations(database)
     service_tables = {"app_schema_migrations", "oidc_login_attempts",
                       "platform_spend_days", "provider_pauses", "notes_account",
-                      "native_attempt_nonces", "pending_identities"}
+                      "native_attempt_nonces", "pending_identities",
+                      # ADR 0054: keyed address digests and times, no owner.
+                      "address_link_events"}
     expected_tables = {
         "users",
         "external_identities",
@@ -379,6 +381,9 @@ def test_tenant_foreign_keys_and_indexes_carry_owner_scope(database: str) -> Non
         # one account (forced RLS).
         "paddle_events_pkey",
         "reader_plans_paddle_subscription_id_key",
+        # ADR 0054: the match by address is across every account by design (an address may be
+        # any account's); only the sign-in role reads it, under the address lock.
+        "ix_external_identities_email_normalized",
     }
     with psycopg.connect(database) as conn:
         foreign_keys = conn.execute(

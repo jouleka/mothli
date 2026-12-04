@@ -20,10 +20,17 @@ from typing import Protocol, TypedDict
 import psycopg
 
 from app.hosted.audit import record_event_async
-from app.hosted.auth.addresses import connection_of, email_strength, is_private, normalize_email
+from app.hosted.auth.addresses import (
+    connection_of,
+    email_strength,
+    is_private,
+    method_of,
+    normalize_email,
+)
 from app.hosted.auth.models import IdentityClaims, LoginAttempt, Principal
+from app.hosted.auth.linking import LinkingRepository, SessionSpec, insert_session
 from app.hosted.auth.probation import ProbationRepository, probation_of
-from app.hosted.auth.ways import IdentityRepository
+from app.hosted.auth.ways import IdentityRepository, lock_address, lock_owner
 
 
 class AuthConfigurationError(RuntimeError):
@@ -32,6 +39,10 @@ class AuthConfigurationError(RuntimeError):
 
 class InactiveUserError(RuntimeError):
     pass
+
+
+class IdentityKnownError(RuntimeError):
+    """A create ticket's identity belongs to an account by now: the ticket makes nothing."""
 
 
 WEB = ("web",)
@@ -132,7 +143,7 @@ ERASE_AFTER_SQL = (
 
 
 @dataclass(slots=True)
-class PostgresAuthRepository(IdentityRepository, ProbationRepository):
+class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRepository):
     _dsn: str = field(repr=False)
     # Whether native sign-in (OIDC_NATIVE_CLIENT_ID) is configured, so its tables' privileges
     # are required at startup (``NATIVE_SIGN_IN_PRIVILEGES``).
@@ -159,6 +170,8 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository):
             "public.audit_events": "INSERT",
             "public.native_attempt_nonces": "SELECT,INSERT,DELETE",
             "public.pending_identities": "SELECT,INSERT,DELETE",
+            # ADR 0054: the per-address cap on automatic links.
+            "public.address_link_events": "SELECT,INSERT,DELETE",
         }
         async with await self._connect() as conn:
             role = await (
@@ -281,13 +294,19 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository):
             raise InactiveUserError("identity no longer exists")
         return owner_id, identity_id
 
-    async def owner_of_identity(self, *, issuer: str, subject: str) -> uuid.UUID | None:
-        """The account an identity belongs to, read only (nothing is recorded or refreshed)."""
+    async def owner_of_identity(self, *, issuer: str, subject: str,
+                                settled_only: bool = False) -> uuid.UUID | None:
+        """The account an identity belongs to, read only (nothing is recorded or refreshed).
+        With ``settled_only``, not when the identity is a link still waiting for "Welcome back"
+        (ADR 0054)."""
+        from app.hosted.auth.linking import pending_link
+
+        extra = f" AND NOT ({pending_link('e')})" if settled_only else ""
         async with await self._connect() as conn:
             row = await (
                 await conn.execute(
-                    "SELECT owner_id FROM public.external_identities "
-                    "WHERE issuer = %s AND subject = %s", (issuer, subject))
+                    "SELECT e.owner_id FROM public.external_identities AS e "
+                    "WHERE e.issuer = %s AND e.subject = %s" + extra, (issuer, subject))
             ).fetchone()
         return None if row is None else row[0]
 
@@ -306,33 +325,58 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository):
     async def create_identity_account(
         self, claims: IdentityClaims, *, now: datetime
     ) -> tuple[uuid.UUID, uuid.UUID]:
-        """"Create a new account" for a verified identity, exactly as the web's first sign-in
-        creates one; an identity that some other request created meanwhile resolves to it."""
+        """"Create a new account" for a verified identity held by a create ticket, exactly as the
+        web's first sign-in creates one, and nothing else: an account is made, or
+        ``IdentityKnownError`` when the identity belongs to an account by now (made by another
+        request, or linked, waiting for "Welcome back" or not). A ticket never enters an
+        existing account (ADR 0054)."""
         async with await self._connect() as conn:
-            owner_id, identity_id = await self._resolve(conn, claims, now=now, create=True)
+            # The address's lock first, as every identity insert takes it (R5).
+            await lock_address(conn, claims.email)
+            known = await (await conn.execute(
+                "SELECT 1 FROM public.external_identities WHERE issuer = %s AND subject = %s",
+                (claims.issuer, claims.subject))).fetchone()
+            if known is not None:
+                raise IdentityKnownError("the identity belongs to an account")
+            owner_id, identity_id = await self._resolve(conn, claims, now=now, create=True,
+                                                        only_new=True)
         if owner_id is None or identity_id is None:
-            # The identity went between its insert and its update: an erasure raced this
-            # sign-in. Refused as an inactive account is, never a session without its identity.
-            raise InactiveUserError("identity no longer exists")
+            raise IdentityKnownError("the identity belongs to an account")
         return owner_id, identity_id
 
     async def _resolve(
         self, conn: psycopg.AsyncConnection, claims: IdentityClaims, *, now: datetime,
-        create: bool,
+        create: bool, only_new: bool = False,
     ) -> tuple[uuid.UUID | None, uuid.UUID | None]:
+        from app.hosted.auth.linking import pending_link
+
         candidate = uuid.uuid4()
+        normalized = normalize_email(claims.email)
         row = await (
             await conn.execute(
-                "SELECT owner_id FROM public.external_identities "
-                "WHERE issuer = %s AND subject = %s",
+                f"SELECT e.owner_id, e.email_normalized, {pending_link('e')}"
+                " FROM public.external_identities AS e WHERE e.issuer = %s AND e.subject = %s",
                 (claims.issuer, claims.subject),
             )
         ).fetchone()
+        if row and row[2]:
+            # ADR 0054: a link still waiting for "Welcome back" is entered only by accepting
+            # it; never resolved into an ordinary session here (the callers refuse, or treat it
+            # as unknown).
+            return None, None
         if row:
             owner_id = row[0]
+            # ADR 0054: a known identity whose address changed takes the locks of both
+            # addresses (in one order) and its account's row, as every link does.
+            if row[1] != normalized:
+                for address in sorted(a for a in {row[1], normalized} if a is not None):
+                    await lock_address(conn, address)
+                await lock_owner(conn, owner_id)
         elif not create:
             return None, None
         else:
+            # ADR 0054: every identity insert takes its address's lock first (R5).
+            await lock_address(conn, claims.email)
             await conn.execute(
                 "INSERT INTO public.users (id, display_name, email, created_at, updated_at,"
                 " auto_link) VALUES (%s, %s, %s, %s, %s, %s)",
@@ -366,9 +410,12 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository):
             owner_id = row[0]
             if owner_id != candidate:
                 await conn.execute("DELETE FROM public.users WHERE id = %s", (candidate,))
+                if only_new:
+                    # Another request made it meanwhile: a create ticket makes an account or
+                    # nothing.
+                    return None, None
 
         # ADR 0050: what this identity's address is worth, recorded at every sign-in.
-        normalized = normalize_email(claims.email)
         strength = email_strength(
             claims.subject, normalized, verified=claims.email_verified,
             private=claims.is_private_email or is_private(claims.email, None))
@@ -438,58 +485,15 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository):
         holds)."""
         if client_kind != "web" and client_kind not in NATIVE_KINDS:
             raise ValueError("unknown session client kind")
-        session_id = uuid.uuid4()
+        spec = SessionSpec(session_digest=session_digest, csrf_digest=csrf_digest, issuer=issuer,
+                           client_kind=client_kind, expires_at=expires_at,
+                           old_session_digest=old_session_digest, device_id=device_id,
+                           authenticated_at=authenticated_at)
         async with await self._connect() as conn:
-            if old_session_digest is not None:
-                await conn.execute(
-                    "UPDATE public.sessions SET revoked_at = %s WHERE session_digest = %s "
-                    "AND revoked_at IS NULL AND client_kind = %s "
-                    "AND (client_kind = 'web' OR owner_id = %s)",
-                    (now, old_session_digest, client_kind, owner_id),
-                )
-            row = await (
-                await conn.execute(
-                    """
-                    INSERT INTO public.sessions
-                      (owner_id, id, session_digest, csrf_digest, oidc_issuer,
-                       created_at, last_seen_at, expires_at,
-                       client_kind, device_id, identity_id, authenticated_at)
-                    SELECT id, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s
-                    FROM public.users
-                    WHERE id = %s AND status IN ('active', 'deleting') AND deleted_at IS NULL
-                    RETURNING id
-                    """,
-                    (
-                        session_id,
-                        session_digest,
-                        csrf_digest,
-                        issuer,
-                        now,
-                        now,
-                        expires_at,
-                        client_kind,
-                        device_id,
-                        identity_id,
-                        authenticated_at,
-                        owner_id,
-                    ),
-                )
-            ).fetchone()
-            if row is None:
-                raise InactiveUserError("account is not active")
-            await record_event_async(
-                conn,
-                owner_id=owner_id,
-                actor_kind="owner",
-                action="session.login",
-                target_kind="session",
-                target_id=session_id,
-                result="succeeded",
-                # ADR 0047: a native sign-in names its platform, and whether it created the
-                # account ("ios_created"); the web's carries nothing.
-                reason_code=(None if client_kind == "web"
-                             else f"{client_kind}_created" if created else client_kind),
-            )
+            session_id = await insert_session(conn, owner_id=owner_id, identity_id=identity_id,
+                                              spec=spec, now=now, created=created)
+        if session_id is None:
+            raise InactiveUserError("account is not active")
         return session_id
 
     async def authenticate_session(
@@ -509,7 +513,7 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository):
                     SELECT s.owner_id, s.id, u.display_name, u.email, s.csrf_digest,
                            s.expires_at, s.last_seen_at, s.revoked_at, u.status, u.deleted_at,
                            u.erase_after, s.client_kind, s.identity_id, s.authenticated_at,
-                           i.subject
+                           i.subject, s.entry_pending
                     FROM public.sessions AS s
                     JOIN public.users AS u ON u.id = s.owner_id
                     LEFT JOIN public.external_identities AS i
@@ -566,6 +570,7 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository):
             probation=probation,
             probation_until=probation_until,
             probation_method=probation_method,
+            entry_pending=row[15],
         )
 
     async def revoke_session(
@@ -641,6 +646,35 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository):
                     expires_at,
                 ),
             )
+
+    async def peek_confirm(self, *, digest: bytes, issuer: str, now: datetime) -> str | None:
+        """The address a ``confirm`` ticket waits for a code to (ADR 0054), not taken."""
+        async with await self._connect() as conn:
+            row = await (await conn.execute(
+                "SELECT email FROM public.pending_identities WHERE digest = %s"
+                " AND kind = 'confirm' AND issuer = %s AND expires_at > %s",
+                (digest, issuer, now))).fetchone()
+        return None if row is None else row[0]
+
+    async def pending_sign_in(self, *, digest: bytes, kind: str, issuer: str,
+                              now: datetime) -> dict | None:
+        """What a held ``create`` or ``confirm`` ticket shows the web (its way and masked
+        address), not taken."""
+        from app.hosted.auth.ways import email_hint
+
+        async with await self._connect() as conn:
+            row = await (await conn.execute(
+                "SELECT subject, email FROM public.pending_identities WHERE digest = %s"
+                " AND kind = %s AND issuer = %s AND expires_at > %s",
+                (digest, kind, issuer, now))).fetchone()
+        if row is None:
+            return None
+        return {"method": method_of(row[0]), "email_hint": email_hint(row[1])}
+
+    async def drop_held(self, *, digests: list[bytes]) -> None:
+        async with await self._connect() as conn:
+            await conn.execute("DELETE FROM public.pending_identities WHERE digest = ANY(%s)",
+                               (digests,))
 
     async def consume_pending_create(
         self, *, digest: bytes, issuer: str, now: datetime

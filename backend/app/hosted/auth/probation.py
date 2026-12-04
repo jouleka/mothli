@@ -42,11 +42,9 @@ from datetime import datetime, timedelta
 import psycopg
 
 from app.hosted.audit import record_event_async
-from app.hosted.auth.addresses import method_of
+from app.hosted.auth.addresses import connection_of, method_of
 
 NEW_SIGN_IN_METHOD = "new_sign_in_method"
-# How long after joining "This isn't my account" stays open to the new way's own session.
-NOT_MINE_SECONDS = 15 * 60
 
 
 def automatic(alias: str) -> str:
@@ -114,25 +112,31 @@ class ProbationRepository:
 
     async def confirm_identity(self, *, owner_id: uuid.UUID, identity_id: uuid.UUID,
                                session_id: uuid.UUID, by_identity: uuid.UUID | None,
-                               now: datetime) -> str:
+                               now: datetime, stopped: frozenset[str]) -> str:
         """"Yes, this was me" for an unconfirmed way, said from session ``session_id`` of way
         ``by_identity`` (None: a session from before sessions recorded their way, the account's
         Google one). Only from an older way that is itself confirmed (or the account's first),
         and never from the session that made the change: whoever added a way cannot vouch for
         it. ``confirmed``; ``not_new`` (nothing to confirm); ``own_identity``; ``not_older``
-        (the confirming way is newer, or unconfirmed itself); ``own_change``; ``unknown``."""
+        (the confirming way is newer, or unconfirmed itself); ``own_change``; ``unknown``;
+        ``stopped`` when the way to confirm is of a stopped connection (``stopped``, ADR 0053):
+        a way joined while its method may have been compromised never becomes permanent while
+        the stop is on ("No, remove it" stays open)."""
         from app.hosted.auth.ways import lock_owner
 
         async with await self._connect() as conn:
             if await lock_owner(conn, owner_id) is None:
                 return "unknown"
             target = await (await conn.execute(
-                f"SELECT e.linked_at, {unconfirmed('e')} FROM public.external_identities AS e"
+                f"SELECT e.linked_at, {unconfirmed('e')}, e.subject"
+                " FROM public.external_identities AS e"
                 " WHERE e.owner_id = %s AND e.id = %s", (owner_id, identity_id))).fetchone()
             if target is None:
                 return "unknown"
             if not target[1]:
                 return "not_new"
+            if connection_of(target[2]) in stopped:
+                return "stopped"
             if by_identity == identity_id:
                 return "own_identity"
             if by_identity is None:
@@ -165,29 +169,31 @@ class ProbationRepository:
         return "confirmed"
 
     async def not_mine(self, *, owner_id: uuid.UUID, identity_id: uuid.UUID,
-                       session_id: uuid.UUID, client_kind: str, now: datetime) -> str:
-        """"This isn't my account", from the way's own session within 15 minutes of its joining,
-        for a way joined automatically: the way leaves the account and its sessions end (this
-        one included; a way that has left must not keep a session); the owner is told on every
-        device. ``removed``, ``not_new``, ``too_late``, ``last_identity`` or ``unknown``."""
-        from app.hosted.auth.ways import _identity_count, _notice, lock_owner
+                       session_id: uuid.UUID, client_kind: str, now: datetime) -> dict | str:
+        """"This isn't my account", from the session a link made, while it waits for "Welcome
+        back" (ADR 0054): only the way that just linked leaves the account, and only its
+        sessions end; the account's setting, its other ways and its other sessions are not
+        touched. The owner is told. The removed identity's claims, for "Create a new account",
+        or why not: ``not_pending``, ``last_identity`` or ``unknown``."""
+        from app.hosted.auth.linking import pending_link
+        from app.hosted.auth.ways import _identity_count, _notice, email_hint, lock_owner
 
         async with await self._connect() as conn:
             if await lock_owner(conn, owner_id) is None:
                 return "unknown"
+            session = await (await conn.execute(
+                "SELECT device_id FROM public.sessions WHERE owner_id = %s AND id = %s"
+                " AND identity_id = %s AND entry_pending AND revoked_at IS NULL",
+                (owner_id, session_id, identity_id))).fetchone()
             row = await (await conn.execute(
-                f"SELECT e.subject, e.linked_at, {automatic('e')}"
-                " FROM public.external_identities AS e WHERE e.owner_id = %s AND e.id = %s",
-                (owner_id, identity_id))).fetchone()
-            if row is None:
-                return "unknown"
-            subject, linked_at, new = row
-            if not new:
-                return "not_new"
-            if now - linked_at > timedelta(seconds=NOT_MINE_SECONDS):
-                return "too_late"
-            if await _identity_count(conn, owner_id) <= 1:
+                f"SELECT e.issuer, e.subject, e.email, e.email_verified"
+                f" FROM public.external_identities AS e WHERE e.owner_id = %s AND e.id = %s"
+                f" AND {pending_link('e')}", (owner_id, identity_id))).fetchone()
+            if session is None or row is None:
+                return "not_pending"
+            if await _identity_count(conn, owner_id, now) <= 1:
                 return "last_identity"
+            issuer, subject, email, verified = row
             await conn.execute("DELETE FROM public.external_identities"
                                " WHERE owner_id = %s AND id = %s", (owner_id, identity_id))
             await conn.execute(
@@ -203,5 +209,7 @@ class ProbationRepository:
                 reason_code="not_mine")
             await _notice(conn, owner_id=owner_id, kind="identity_removed",
                           provider=method_of(subject) or "other", client_kind=client_kind,
-                          now=now, made_by_session=session_id, identity_id=identity_id)
-        return "removed"
+                          now=now, made_by_session=session_id, identity_id=identity_id,
+                          reason="not_mine", email_hint=email_hint(email), automatic=True)
+        return {"issuer": issuer, "subject": subject, "email": email, "email_verified": verified,
+                "device_id": session[0]}

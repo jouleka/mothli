@@ -199,7 +199,7 @@ expected_rule() {
         || say "the tunnel's token as Cloudflare shows it: one word starting eyJ, 100 or more letters, digits, - _ or =" ;;
     *_PASSWORD)
       [[ $v =~ ^[A-Za-z0-9_-]{32,128}$ ]] || say "32 to 128 letters, digits, - or _" ;;
-    HOSTED_STORAGE_FILESYSTEM_KEY)
+    HOSTED_STORAGE_FILESYSTEM_KEY|LINK_ADDRESS_KEY)
       [[ $v =~ ^[A-Za-z0-9+/]{43}=$ ]] || say "32 random bytes in base64 (deploy/setup.sh makes it)" ;;
     MOTHLI_BACKUP_ENCRYPTION_KEY)
       [[ $v =~ ^AGE-SECRET-KEY-1[0-9A-Z]{50,}$ ]] \
@@ -348,6 +348,8 @@ cmd_setup() {
 
   for name in $PASSWORDS; do fill_secret "$ENV_FILE" "$name" hex; done
   fill_secret "$APP_FILE" HOSTED_STORAGE_FILESYSTEM_KEY base64
+  # ADR 0054: keys the per-address digests of automatic links (an address is guessable).
+  fill_secret "$APP_FILE" LINK_ADDRESS_KEY base64
 
   fill_plain MOTHLI_DOMAIN "$domain" "Your domain, without https:// (MOTHLI_DOMAIN)"
   fill_plain OIDC_ISSUER "$issuer" "The sign-in service's issuer address (OIDC_ISSUER)"
@@ -487,7 +489,7 @@ blocking=() later=()
 
 who() {
   case $1 in
-    *_PASSWORD|HOSTED_STORAGE_FILESYSTEM_KEY) say "deploy/setup.sh makes it" ;;
+    *_PASSWORD|HOSTED_STORAGE_FILESYSTEM_KEY|LINK_ADDRESS_KEY) say "deploy/setup.sh makes it" ;;
     MOTHLI_BACKUP_ENCRYPTION_KEY) say "deploy/setup.sh backup-key makes it, once the images are built" ;;
     MOTHLI_DOMAIN) say "deploy/setup.sh --domain" ;;
     OIDC_ISSUER) say "deploy/setup.sh --oidc-issuer" ;;

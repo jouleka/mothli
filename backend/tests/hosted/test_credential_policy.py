@@ -71,6 +71,10 @@ POLICY: dict[tuple[str, str], str] = {
     ("POST", "/api/auth/native/start"): PUBLIC,
     ("POST", "/api/auth/native/session"): PUBLIC,
     ("POST", "/api/auth/native/create"): PUBLIC,
+    # ADR 0054: the web's create page and confirming by code, before any session exists.
+    ("GET", "/api/auth/pending-sign-in"): PUBLIC,
+    ("POST", "/api/auth/pending-sign-in/cancel"): PUBLIC,
+    ("POST", "/api/auth/create"): PUBLIC,
     ("GET", "/api/client/config"): PUBLIC,
     ("GET", "/api/site"): PUBLIC,
     ("GET", "/api/billing/payment-link"): PUBLIC,
@@ -79,6 +83,7 @@ POLICY: dict[tuple[str, str], str] = {
        for method in ("GET", "HEAD")},
     ("GET", "/api/auth/session"): ANY_STATE_READ,
     ("POST", "/api/auth/logout"): ANY_STATE_WRITE,
+    ("POST", "/api/auth/entry/accept"): ANY_STATE_WRITE,
     ("GET", "/api/account/export"): ANY_STATE_READ,
     ("POST", "/api/account/keep"): ANY_STATE_WRITE,
     ("GET", "/api/billing/ending"): ANY_STATE_READ,
@@ -178,10 +183,14 @@ PROBATION_OPEN = frozenset({
     ("PUT", "/api/consent/ai"),                              # "no" only, never "yes"
     ("POST", "/api/auth/logout"),
     ("POST", "/api/auth/identities/{identity_id}/not-mine"),  # its own way only
+    # ADR 0054: "Yes, that's mine" (only a session waiting for "Welcome back" may say it, and
+    # such a session is on probation until its link is accepted).
+    ("POST", "/api/auth/entry/accept"),
 })
 PROBATION_REFUSED_READS = frozenset({("GET", "/api/account/export")})
 # The open writes that check the session in their body instead of taking the open dependency.
-PROBATION_OPEN_IN_BODY = frozenset({("POST", "/api/auth/logout")})
+PROBATION_OPEN_IN_BODY = frozenset({("POST", "/api/auth/logout"),
+                                    ("POST", "/api/auth/entry/accept")})
 
 # The only routes that change state without the credential dependencies, each reviewed (S3). A
 # write declared PUBLIC must be one of these (it takes no session at all); a write declared
@@ -191,8 +200,11 @@ REVIEWED_PUBLIC_WRITES = frozenset({
     ("POST", "/api/auth/native/start"),       # writes nothing
     ("POST", "/api/auth/native/session"),     # a signed attempt and an ID token
     ("POST", "/api/auth/native/create"),      # a single-use ticket bound to the install
+    ("POST", "/api/auth/pending-sign-in/cancel"),  # same origin; drops this browser's ticket
+    ("POST", "/api/auth/create"),             # same origin; this browser's create ticket only
 })
-REVIEWED_ANY_STATE_WRITES = frozenset({("POST", "/api/auth/logout"), ("POST", "/api/account/keep")})
+REVIEWED_ANY_STATE_WRITES = frozenset({("POST", "/api/auth/logout"), ("POST", "/api/account/keep"),
+                                       ("POST", "/api/auth/entry/accept")})
 SAFE_METHODS = frozenset({"GET", "HEAD"})
 
 # The dependency that decides each policy; the most specific one found in a route's tree wins.
@@ -243,7 +255,8 @@ class Sessions:
         self.revoked: list[bytes] = []
 
     def add(self, kind: str, *, csrf: str | None = None, recent: bool = True,
-            erase_after: datetime | None = None, probation: datetime | bool = False) -> str:
+            erase_after: datetime | None = None, probation: datetime | bool = False,
+            entry_pending: bool = False) -> str:
         token = new_token()
         self.rows[digest_token(token)] = Principal(
             owner_id=uuid.uuid4(), session_id=uuid.uuid4(), display_name="Made Up",
@@ -251,11 +264,15 @@ class Sessions:
             expires_at=NOW + timedelta(days=1), erase_after=erase_after, client_kind=kind,
             authenticated_at=NOW - timedelta(seconds=30 if recent else 3600),
             identity_id=uuid.uuid4(), probation=probation is not False,
-            probation_until=probation if isinstance(probation, datetime) else None)
+            probation_until=probation if isinstance(probation, datetime) else None,
+            entry_pending=entry_pending)
         return token
 
     async def check_runtime_role(self) -> None:
         return None
+
+    async def remove_expired_links(self, **_unused):
+        return 0
 
     async def authenticate_session(self, *, session_digest, now, idle_ttl, client_kinds=("web",)):
         principal = self.rows.get(session_digest)
@@ -263,7 +280,7 @@ class Sessions:
             return None
         return principal
 
-    async def account_methods(self, *, owner_id, stopped=frozenset()):
+    async def account_methods(self, *, owner_id, methods=frozenset()):
         return ["google"]
 
     async def revoke_session(self, *, session_digest, now, client_kinds=("web",)):
@@ -535,6 +552,47 @@ def test_on_probation_the_open_routes_refuse_what_their_value_would_undo(
     assert not _probation_refused(client.put(_path(template), json=other, headers=headers))
 
 
+# ---- pending entry (ADR 0054) -------------------------------------------------------------
+
+
+ENTRY_PENDING_OPEN = frozenset({
+    ("GET", "/api/auth/session"),
+    ("POST", "/api/auth/entry/accept"),
+    ("POST", "/api/auth/identities/{identity_id}/not-mine"),
+    ("POST", "/api/auth/logout"),
+})
+
+
+def test_the_open_list_while_entry_is_pending_is_the_servers() -> None:
+    from app.hosted.auth.api import ENTRY_PENDING_ROUTES
+
+    assert ENTRY_PENDING_ROUTES == ENTRY_PENDING_OPEN
+    assert ENTRY_PENDING_OPEN <= set(POLICY)
+
+
+@pytest.mark.parametrize(("method", "template"), _session_routes())
+@pytest.mark.parametrize("credential", ["cookie", "bearer"])
+def test_a_session_waiting_for_welcome_back_is_refused_everywhere_but_four_routes(
+        hosted, method, template, credential) -> None:
+    """X2: a real request, with a session an automatic link made, to every route that takes a
+    session, by cookie and by bearer: entry_pending everywhere but the four, those that check
+    the session in their own code (export, keep, the plan's ending, consent) included."""
+    if credential == "cookie":
+        csrf = new_token()
+        token = hosted.sessions.add("web", csrf=csrf, entry_pending=True)
+        hosted.csrf, kept = csrf, hosted.csrf
+        try:
+            response = _send(hosted, method, template, cookie=token, csrf=True)
+        finally:
+            hosted.csrf = kept
+    else:
+        token = hosted.sessions.add("ios", entry_pending=True)
+        response = _send(hosted, method, template, bearer=token)
+    refused = response.status_code == 403 and _detail(response) == {"code": "entry_pending"}
+    assert refused == ((method, template) not in ENTRY_PENDING_OPEN), (
+        method, template, response.status_code, response.text)
+
+
 def test_the_sign_in_role_holds_exactly_the_identity_management_privileges_it_uses() -> None:
     """S6: removing a way to sign in, and the notices of each change, are granted with the code
     that does it (ADR 0051), and nothing more: the notices are never deleted by the sign-in role
@@ -546,6 +604,7 @@ def test_the_sign_in_role_holds_exactly_the_identity_management_privileges_it_us
     assert privileges["identity_notices"] == {"SELECT", "INSERT", "UPDATE"}
     assert privileges["native_attempt_nonces"] == {"SELECT", "INSERT", "DELETE"}
     assert privileges["pending_identities"] == {"SELECT", "INSERT", "DELETE"}
+    assert privileges["address_link_events"] == {"SELECT", "INSERT", "DELETE"}
 
 
 @pytest.mark.parametrize(("method", "template"), _session_routes())

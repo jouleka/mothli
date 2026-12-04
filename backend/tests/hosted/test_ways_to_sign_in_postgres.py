@@ -38,6 +38,7 @@ admin_dsn = native_gate.admin_dsn
 database = native_gate.database
 roles = native_gate.roles
 
+LINK_KEY = "bGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGw="  # 32 made-up bytes
 WAYS_ROUTES = [
     ("GET", "/api/auth/identities"), ("POST", "/api/auth/identities/verify"),
     ("GET", "/api/auth/identities/pending"), ("POST", "/api/auth/identities/confirm"),
@@ -655,7 +656,7 @@ def _preview(database: str, roles, tmp_path, subject: str, **settings):
     with first.client():
         owner = _owner(_reader(first, subject))
     return owner, App(database, roles, tmp_path, sign_in_methods="google", auto_link="preview",
-                      sign_in_preview_owners=str(owner), **settings)
+                      sign_in_preview_owners=str(owner), link_address_key=LINK_KEY, **settings)
 
 
 def test_ask_asks_once_and_not_now_is_off(database: str, roles, tmp_path) -> None:
@@ -726,7 +727,7 @@ def test_auto_link_preview_applies_to_the_preview_accounts_only(
         reader = _reader(first, "google-oauth2|made-up-reader", client=first.client())
         owner = _owner(owner_web)
     app = App(database, roles, tmp_path, sign_in_methods="google", auto_link="preview",
-              sign_in_preview_owners=str(owner))
+              sign_in_preview_owners=str(owner), link_address_key=LINK_KEY)
     with app.client():
         owner_web = _reader(app, "google-oauth2|made-up-owner", client=app.client())
         reader = _reader(app, "google-oauth2|made-up-reader", client=app.client())
@@ -864,7 +865,8 @@ def test_two_removals_at_once_never_leave_an_account_without_a_way_in(
                                              " WHERE owner_id = %s", owner)]
     results = asyncio.run(_together(*(
         repository.remove_identity(owner_id=owner, identity_id=identity, client_kind="web",
-                                   session_id=uuid.uuid4(), now=NOW) for identity in ids)))
+                                   session_id=uuid.uuid4(), now=NOW, recent=True)
+        for identity in ids)))
     assert sorted(results) == ["last_identity", "removed"]
     assert _rows(database, "SELECT count(*) FROM external_identities WHERE owner_id = %s",
                  owner)[0][0] == 1
@@ -929,7 +931,7 @@ def test_every_change_to_an_account_waits_for_its_row(database: str, roles, oper
     calls = {
         "remove": lambda: repository.remove_identity(owner_id=owner, identity_id=apple,
                                                      client_kind="web", session_id=session,
-                                                     now=NOW),
+                                                     now=NOW, recent=True),
         "auto_link": lambda: repository.set_auto_link(owner_id=owner, state="on", now=NOW),
         "sign_out_everywhere": lambda: repository.sign_out_everywhere(
             owner_id=owner, client_kind="web", now=NOW),

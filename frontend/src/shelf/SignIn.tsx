@@ -23,6 +23,8 @@ import { TakeACopy } from "./TakeACopy";
 import { ACCOUNT_PLAN_LINES, planDay, waitingPlanLine } from "./YourPlan";
 import { ProbationNotice } from "./ProbationNotice";
 import { WaysOnArrival } from "./WaysOnArrival";
+import { PendingSignIn, pendingMarker, type PendingMarker } from "./PendingSignIn";
+import { WelcomeBack, type Linked } from "./WelcomeBack";
 import { METHOD_NAMES } from "./waysWords";
 import { methodRefusal, previewMethods, refusalLine, rememberPreviewMethods, type MethodRefusal } from "./signInMethods";
 import "./shelf-redesign.css";
@@ -77,6 +79,7 @@ function withoutMarker(search: string): string {
   if (!params.has(AGAIN_PARAM)) return search;
   params.delete(AGAIN_PARAM);
   params.delete("way");
+  params.delete("on");
   const rest = params.toString();
   return rest ? `?${rest}` : "";
 }
@@ -191,13 +194,15 @@ export function ownDoors(site: Site | null): SignInMethod[] | null {
   return methods;
 }
 
-export function SignIn({ ended = false, paymentLink = null, again = false, refused = null }: {
+export function SignIn({ ended = false, paymentLink = null, again = false, refused = null, pending = null }: {
   ended?: boolean;
   paymentLink?: string | null;
   /** Back from the sign-in service without being signed in (the server's marker). */
   again?: boolean;
   /** ADR 0053: refused for its way of signing in (the server's marker), and why. */
   refused?: MethodRefusal | null;
+  /** ADR 0054: a sign-in that did not go straight into an account (the server's marker). */
+  pending?: PendingMarker | null;
 }) {
   const [retried] = useState(recentAttempt);
   const [deleted] = useState(deletedNote);
@@ -243,7 +248,7 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
   ) : null;
   const refusedNote = refused && !offline ? (
     <p className="ml-welcome-note" role="status">{refusalLine(refused, site?.operator?.contact_email ?? null)}</p>
-  ) : null;
+  ) : pending && !offline ? <PendingSignIn marker={pending} /> : null;
   const door = doors ? (
     <div className="ml-welcome-doors">
       {doors.map((method) => (
@@ -526,9 +531,11 @@ export function SignInGate({ session, children }: { session?: OfflineSession | n
   // does not say it again. Said only to a reader who is still signed out.
   const [again] = useState(() => hosted && signInAgainMarked());
   const [refused] = useState(() => (hosted ? methodRefusal() : null));
+  const [pendingSignIn] = useState(() => (hosted ? pendingMarker() : null));
+  const [linkedMarker] = useState(() => hosted && new URLSearchParams(window.location.search).get("signin") === "linked");
   useEffect(() => {
-    if (again || refused) forgetSignInAgain();
-  }, [again, refused]);
+    if (again || refused || pendingSignIn || linkedMarker) forgetSignInAgain();
+  }, [again, refused, pendingSignIn, linkedMarker]);
   useEffect(() => {
     if (!hosted) return;
     const signedOut = () => setEnded(true);
@@ -548,11 +555,16 @@ export function SignInGate({ session, children }: { session?: OfflineSession | n
       forgetAttempt();
       forgetDeleted();
       // ADR 0053: a preview account's preview ways, kept on this device for its sign-in screen.
-      if (!session.erase_after) rememberPreviewMethods(session);
+      // Not from a session still waiting for "Welcome back": that account is not this
+      // person's until they say so (ADR 0054).
+      if (!session.erase_after && session.entry !== "pending") rememberPreviewMethods(session);
     }
   }, [session]);
   if (!hosted) return <>{children}</>;
-  if (session === null) return <SignIn paymentLink={paymentLink} again={again} refused={refused} />;
+  // ADR 0054: a session an automatic link made: "Welcome back" before anything of the account.
+  if (session?.entry === "pending" && session.linked) return <WelcomeBack linked={session.linked as Linked} />;
+  if (session === null)
+    return <SignIn paymentLink={paymentLink} again={again} refused={refused} pending={pendingSignIn} />;
   if (ended) return <SignIn ended />;
   const eraseAfter = session.erase_after ?? pending;
   if (eraseAfter) return <PendingDeletion eraseAfter={eraseAfter} />;
