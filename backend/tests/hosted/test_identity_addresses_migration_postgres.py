@@ -13,9 +13,13 @@ from pathlib import Path
 import psycopg
 import pytest
 
-from app.hosted.migrations import apply_migrations, discover_migrations
+from app.hosted.migrations import discover_migrations
 from tests.hosted import test_native_sessions_migration_postgres as m0045
-from tests.hosted.test_native_sessions_migration_postgres import _apply_before, _seed
+from tests.hosted.test_native_sessions_migration_postgres import (
+    SESSION_IDENTITIES,
+    _apply_before,
+    _seed,
+)
 
 pytestmark = pytest.mark.postgres
 
@@ -96,7 +100,7 @@ def test_the_rollback_script_restores_the_schema_before_0047(database: str, monk
         assert _shape(conn) == before
         assert conn.execute("SELECT count(*) FROM external_identities WHERE owner_id = %s",
                             (owner,)).fetchone()[0] == 1
-    apply_migrations(database)
+    _apply_before(database, SESSION_IDENTITIES, monkeypatch)
     with psycopg.connect(database) as conn:
         assert conn.execute("SELECT max(version) FROM app_schema_migrations").fetchone()[0] == \
-            discover_migrations()[-1].version
+            SESSION_IDENTITIES - 1

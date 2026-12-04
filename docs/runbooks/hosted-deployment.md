@@ -919,7 +919,7 @@ from its acceptance, or until the owner answers the notice when they have used a
 since. The refusal's code is `new_sign_in_method`. There is no override: the owner confirms it,
 or removes it.
 
-Requiring every session to record its way (migration 0051) is a change of its own, merged only
+Requiring every session to record its way (migration 0052) is a change of its own, merged only
 once this code is serving; its section below says how to deploy it.
 
 To go back to code from before 0050, run `backend/scripts/rollback_0050_probation.sql`, as the
@@ -965,7 +965,7 @@ but not open here never shows on the provider's own page.
    ```
 
    Stopping Google also stops sessions that record no way (from before sessions recorded it,
-   until migration 0051 has run); to end those as well, add
+   until migration 0052 has run); to end those as well, add
    `UPDATE sessions SET revoked_at = now() WHERE identity_id IS NULL AND revoked_at IS NULL`.
 3. If ways may have been linked through it (once linking by address exists), follow that step's
    incident procedure.
@@ -974,6 +974,38 @@ but not open here never shows on the provider's own page.
 A reader whose only way is stopped is told so, with the contact address, and cannot sign in until
 it is lifted. Keep a stop to hours or days. To lift it, take the way out of `SIGN_IN_STOPPED` and
 restart.
+
+## 4j. Every session records its way of signing in (migration 0052)
+
+This change is deployed only once the code that records each session's way of signing in (ADR
+0050 on) is serving. In order:
+
+1. Deploy the code (everything up to migration 0051).
+2. **Sign in once** with it, on the web or in an app, with any account (yours). That session is
+   the proof the migration looks for.
+3. Check, then deploy the change with migration 0052:
+
+   ```
+   docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
+     "SELECT (SELECT identity_id IS NOT NULL FROM sessions ORDER BY created_at DESC, id DESC
+              LIMIT 1) AS newest_records_its_way,
+             count(*) FILTER (WHERE identity_id IS NULL) AS without_in_the_last_hour
+      FROM sessions WHERE created_at > now() - interval '1 hour'"
+   ```
+
+   `newest_records_its_way` must be `t` and `without_in_the_last_hour` must be `0`.
+
+The migration checks the same two things and refuses to run otherwise (`migration 0052 refused:
+...`); the deployment then stops before anything changes: do step 2 and deploy again. A quiet hour
+proves nothing, which is why the newest session counts, not the last hour alone. It gives older
+sessions their account's one way of signing in, deletes any session it cannot (none is expected;
+that reader signs in again), and requires a way on every session from then on. While it checks
+every session against the new rule, the sessions table is locked: sign-ins and signed-in requests
+wait for it, expected to be well under a second at this size, during the migrate step. Linking by address
+(`AUTO_LINK=on`) is refused at startup until this is in.
+
+To go back, run `backend/scripts/rollback_0052_session_identities.sql` as the 0045 script above
+shows, before the 0051 script if going back further (newest first).
 
 ## 4k. Linking a new way of signing in by a proven address (ADR 0054)
 
@@ -999,7 +1031,7 @@ address of every identity that has not signed in since ADR 0050 (`ok: address ba
 To go back to code from before migration 0051 (link decision), run
 `backend/scripts/rollback_0051_link_decision.sql` as the 0045 script above shows (it removes
 every link nobody accepted and ends its sessions, and any session still waiting for "Welcome
-back"), before the 0050 script if going back further.
+back"), after the 0052 script if that is in, and before the 0050 script if going back further.
 
 ## 5. Restoring
 

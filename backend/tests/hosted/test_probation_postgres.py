@@ -380,6 +380,16 @@ def test_one_reader_never_answers_anothers_new_way_of_signing_in(
 # ---- the schema --------------------------------------------------------------------------------
 
 
+def test_a_session_without_its_way_of_signing_in_cannot_be_stored(database: str) -> None:
+    owner = uuid.uuid4()
+    with psycopg.connect(database) as conn:
+        conn.execute("INSERT INTO users (id, display_name) VALUES (%s, 'Made-up')", (owner,))
+        with pytest.raises(psycopg.errors.CheckViolation):
+            conn.execute("INSERT INTO sessions (owner_id, session_digest, csrf_digest, expires_at)"
+                         " VALUES (%s, %s, %s, now() + interval '1 day')",
+                         (owner, b"s" * 32, b"c" * 32))
+
+
 def test_the_open_list_is_what_a_reader_on_probation_can_reach(world: App) -> None:
     """The apps learn it from the session; the web greys out the rest. Answering a new way is
     the one ways-route the new way itself may use."""

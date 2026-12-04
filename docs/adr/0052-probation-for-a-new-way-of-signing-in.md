@@ -2,7 +2,7 @@
 
 **Status:** Accepted in part (2026-12-03). Parts 1 to 7 are built. Nothing links a way of signing
 in automatically yet (a later step does); what changes now is for ways a reader adds (parts 1 to
-3). Part 6's schema check is its own migration (0051), in a change of its own merged only once
+3). Part 6's schema check is its own migration (0052), in a change of its own merged only once
 the code here is serving. Amends ADR 0047 and ADR 0051.
 
 ## Context
@@ -124,22 +124,23 @@ with reason `not_mine`, and the owner is told on every device. `409 not_own_iden
 other session, `409 not_new`, `409 too_late`. Its final shape (from the pending entry of "welcome
 back", and offering a new account) is the later linking step's.
 
-### 6. Every session records its way (migrations 0050, 0051)
+### 6. Every session records its way (migrations 0050, 0052)
 
 Probation is keyed on `sessions.identity_id`, so no session may lack one. The code requires it
 (`create_session` takes it; the web has passed it since ADR 0050, the apps since ADR 0047).
 
-Migration 0050 adds `external_identities.accepted_at` (part 3). Migration 0051 then:
+Migration 0050 adds `external_identities.accepted_at` (part 3). Migration 0052 then:
 1. gives each session made before sessions recorded their way its account's one way, where the
    account has exactly one (every account had one until ADR 0051);
 2. deletes any session still without one (none is expected; a live one is signed out). A deleted
    row rather than a revoked one, since a revoked row without a way would fail the check;
 3. adds `CHECK (identity_id IS NOT NULL)` `NOT VALID`, then validates it.
 
-0051 is its own migration because, while it runs, the code already serving keeps making sessions:
+0052 is its own migration because, while it runs, the code already serving keeps making sessions:
 it must be deployed only once the running code records the way (code from ADR 0050 on), and on a
-server still running older code, in a later deployment than the code. Linking by address must not
-be switched on before it is in.
+server still running older code, in a later deployment than the code. It refuses to run unless
+the newest session records its way (a quiet hour proves nothing) and no session of the last hour
+lacks one. Linking by address (`AUTO_LINK=on`) is refused at startup until it is in.
 
 ### 7. What the reader sees
 
@@ -163,9 +164,9 @@ me"; from a session on probation it offers nothing but "This isn't my account".
 
 ## Rollout and rollback
 
-Deploy the code (with 0050). Once it is serving, deploy 0051; the runbook gives the query showing
-that no new session lacks its way first. Rolling back needs
-`rollback_0051_session_identities.sql` (if 0051 is in), then `rollback_0050_probation.sql`, before
+Deploy the code (with 0050). Once it is serving, sign in once with it, then deploy 0052; the
+runbook gives the query showing the newest session records its way first. Rolling back needs
+`rollback_0052_session_identities.sql` (if 0052 is in), then `rollback_0050_probation.sql`, before
 deploying older code.
 
 ## Verification
@@ -174,6 +175,6 @@ deploying older code.
 acceptance; a link not yet accepted held; an added way not on probation but unconfirmed, with the
 removal rule and who may vouch; the shut and open routes for real; the time-out and the owner
 around; yes, no and "this isn't my account"; one reader against another; the schema check),
-`test_probation_migrations_postgres.py` (0050, 0051's backfill, deletions and validated check, the
+`test_probation_migrations_postgres.py` (0050, 0052's backfill, deletions and validated check, the
 rollbacks), `test_credential_policy.py` (the allow-list, every route requested on probation by
 cookie and by bearer, the values refused on the open routes), `Probation.test.tsx` (the web).
