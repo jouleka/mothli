@@ -93,12 +93,17 @@ def test_the_document_holds_what_the_apps_sell_the_plan_with(built) -> None:
         {"enum": ["monthly", "yearly"], "type": "string"}, {"type": "null"}]
     codes = {status: answer["content"]["application/json"]["schema"]["properties"]["detail"][
         "properties"]["code"]["enum"] for status, answer in purchase["responses"].items()
-        if status in ("409", "422", "502")}
+        if status in ("409", "422", "429", "502", "503")}
     # The app finishes a purchase on 200, on 409 purchase_other_account and on 422
-    # purchase_invalid, and keeps it on anything else.
+    # purchase_invalid, and keeps it on anything else: a body or a reference that judges no
+    # purchase, a store that could not be asked, and the route's own bounds (told to wait).
     assert codes == {"409": ["purchase_other_account"],
                      "422": ["purchase_invalid", "request_invalid"],
-                     "502": ["store_unreachable"]}
+                     "429": ["purchase_rate_limited"],
+                     "502": ["store_unreachable"],
+                     "503": ["store_busy"]}
+    assert set(purchase["responses"]) == {"200", "403", "409", "413", "422", "429", "502",
+                                          "503"}
     schemas = built["components"]["schemas"]
     plan = {"$ref": "#/components/schemas/PlanOut"}
     assert purchase["responses"]["200"]["content"]["application/json"]["schema"] == plan

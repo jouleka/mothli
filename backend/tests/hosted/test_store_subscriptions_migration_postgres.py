@@ -3,8 +3,9 @@ database that already has readers, and its rollback.
 
 The break it catches: a reader who stood somewhere before the migration standing elsewhere
 after it; a row readable or writable across accounts; a status, a store or an id outside the
-allowed ones; a function PUBLIC may run; or a rollback that leaves anything behind, changes
-where a reader stands, or cannot be followed by the migration again.
+allowed ones; a function PUBLIC may run; a role that asks where a reader stands refused
+between the migration and the grants a deployment applies after it; or a rollback that leaves
+anything behind, changes where a reader stands, or cannot be followed by the migration again.
 """
 
 from __future__ import annotations
@@ -14,8 +15,10 @@ from pathlib import Path
 
 import psycopg
 import pytest
+from psycopg import conninfo, sql
 
 from app.hosted.migrations import discover_migrations
+from tests.hosted.test_deploy import load_roles
 from tests.hosted import test_native_sessions_migration_postgres as m0045
 from tests.hosted.test_native_sessions_migration_postgres import _apply_before
 
@@ -86,8 +89,10 @@ def test_0054_adds_the_stores_and_moves_no_reader(database, monkeypatch) -> None
         # Every reader stands where they stood, column for column; no row of a plan changed,
         # and none has a binding token until an app asks for one.
         assert conn.execute(STATE).fetchall() == before
-        assert conn.execute("SELECT to_jsonb(plan) - 'store_account_token' FROM reader_plans"
-                            " AS plan ORDER BY owner_id").fetchall() == plans
+        assert conn.execute("SELECT to_jsonb(plan) - 'store_account_token' - 'had_store_plan'"
+                            " FROM reader_plans AS plan ORDER BY owner_id").fetchall() == plans
+        assert conn.execute("SELECT count(*) FROM reader_plans WHERE had_store_plan"
+                            ).fetchone()[0] == 0
         assert conn.execute("SELECT count(*) FROM reader_plans WHERE store_account_token"
                             " IS NOT NULL").fetchone()[0] == 0
         assert conn.execute("SELECT count(*) FROM plan_subscriptions").fetchone()[0] == 0
@@ -243,3 +248,92 @@ def test_the_rollback_script_restores_the_schema_before_0054(database, monkeypat
         assert conn.execute("SELECT max(version) FROM app_schema_migrations").fetchone()[0] == \
             STORES
         assert conn.execute("SELECT count(*) FROM plan_subscriptions").fetchone()[0] == 0
+
+
+def test_0054_alone_leaves_every_role_that_asks_where_a_reader_stands_answered(
+        database, admin_dsn, monkeypatch) -> None:
+    """The break it catches: a deployment applies the migrations, then a backfill, and only
+    then the grants (``scripts/hosted_roles.py``); ``reader_plan_state`` runs as its caller and
+    reads ``plan_subscriptions`` from the migration on. Stopped in between (the backfill
+    fails), the running web and worker were refused on every gated request. The migration
+    alone must leave each role that could ask before able to ask, and able to read nothing
+    more of the new table than the function reads."""
+    roles = load_roles()
+    _apply_before(database, STORES, monkeypatch)
+    prefix = f"before{uuid.uuid4().hex[:10]}"
+    made: list[sql.Identifier] = []
+    stand = "SELECT state, paid_by FROM public.reader_plan_state(%s)"
+
+    def asks(role, reader: uuid.UUID, statement: str = stand, *values):
+        dsn = conninfo.make_conninfo(database, user=roles.role_name(prefix, role))
+        with psycopg.connect(dsn) as conn:
+            conn.execute("SELECT set_config('app.owner_id', %s, true)", (str(reader),))
+            return conn.execute(statement, values or (reader,)).fetchall()
+
+    try:
+        for role in roles.RUNTIME_ROLES:
+            # Each role as a deployment before 0054 left it: every grant of today's that the
+            # older schema can take (the rest name what 0054 makes).
+            name = sql.Identifier(roles.role_name(prefix, role))
+            with psycopg.connect(admin_dsn, autocommit=True) as admin:
+                admin.execute(sql.SQL("CREATE ROLE {} LOGIN NOSUPERUSER NOINHERIT {}").format(
+                    name, sql.SQL("BYPASSRLS" if role.bypass_rls else "NOBYPASSRLS")))
+            made.append(name)
+            with psycopg.connect(database, autocommit=True) as conn:
+                for statement in roles.grant_statements(prefix, role):
+                    try:
+                        conn.execute(statement)
+                    except (psycopg.errors.UndefinedTable, psycopg.errors.UndefinedFunction,
+                            psycopg.errors.UndefinedColumn):
+                        assert "plan_subscriptions" in statement.as_string(None) \
+                            or "store_" in statement.as_string(None)
+        callers = [role for role in roles.RUNTIME_ROLES
+                   if "reader_plan_state(uuid)" in role.functions]
+        others = [role for role in roles.RUNTIME_ROLES if role not in callers]
+        assert {role.key for role in callers} == {"tenant", "worker", "operator"}
+        with psycopg.connect(database) as conn:
+            readers = _readers(conn)
+        before = {role.key: [asks(role, reader) for reader in readers.values()]
+                  for role in callers}
+        assert before["tenant"] == before["worker"] == before["operator"]
+
+        _apply_before(database, STORES + 1, monkeypatch)        # the migration, and no grants
+
+        for role in callers:
+            assert [asks(role, reader) for reader in readers.values()] == before[role.key]
+            # The four columns the function reads, and nothing else of the table.
+            asks(role, readers["new"], "SELECT owner_id, provider, status, period_ends_at"
+                 " FROM public.plan_subscriptions WHERE owner_id = %s")
+            for statement in (
+                    "SELECT reference FROM public.plan_subscriptions WHERE owner_id = %s",
+                    "SELECT original_id FROM public.plan_subscriptions WHERE owner_id = %s",
+                    "DELETE FROM public.plan_subscriptions WHERE owner_id = %s",
+                    "SELECT * FROM public.store_purchase_holders('apple', '1', %s)"):
+                with pytest.raises(psycopg.errors.InsufficientPrivilege):
+                    asks(role, readers["new"], statement)
+        with psycopg.connect(database) as conn:
+            for role in others:
+                assert not conn.execute(
+                    "SELECT has_any_column_privilege(%s, 'public.plan_subscriptions', 'SELECT')",
+                    (roles.role_name(prefix, role),)).fetchone()[0], role.key
+            # A store plan recorded now counts for each caller at once.
+            conn.execute(
+                "INSERT INTO plan_subscriptions (owner_id, provider, environment, original_id,"
+                " product, reference, status, period_ends_at) VALUES (%s, 'apple',"
+                " 'production', '2000000000001234', 'monthly', '2000000000001234', 'active',"
+                " now() + interval '30 days')", (readers["new"],))
+        for role in callers:
+            assert asks(role, readers["new"]) == [("paying", "apple")]
+        # The deployment's own grants, applied afterwards, are taken and say the same.
+        with psycopg.connect(database, autocommit=True) as conn:
+            for role in callers:
+                for statement in roles.grant_statements(prefix, role):
+                    conn.execute(statement)
+        for role in callers:
+            assert asks(role, readers["new"]) == [("paying", "apple")]
+    finally:
+        for name in made:
+            with psycopg.connect(database, autocommit=True) as conn:
+                conn.execute(sql.SQL("DROP OWNED BY {}").format(name))
+            with psycopg.connect(admin_dsn, autocommit=True) as admin:
+                admin.execute(sql.SQL("DROP ROLE {}").format(name))

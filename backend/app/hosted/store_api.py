@@ -80,10 +80,18 @@ class PurchaseUnknown(StoreUnreachable):
     store answered for once, "not found" is ``PurchaseInvalid`` and ends it.)"""
 
 
+class ReferenceRefused(StoreUnreachable):
+    """A reference refused here, before any store was asked: too long, or not printable ASCII
+    (Google's purchase token, whose alphabet Google does not promise). No store judged it, so
+    it is never called an invalid purchase: the route answers ``request_invalid``, which
+    finishes nothing in the app."""
+
+
 class PurchaseInvalid(Exception):
     """The store answered, and the purchase is not one Mothli honours. ``reason`` is one word
     for the tests and the operator (``other_app``, ``other_product``, ``family_shared``,
-    ``malformed``; ``not_found`` only about a subscription stored before); it is never shown
+    ``malformed``, ``test_purchase`` where test purchases are switched off; ``not_found`` only
+    about a subscription stored before); it is never shown
     with an id. Final: the app is told ``purchase_invalid`` and finishes the purchase with its
     store, so never raised for what may yet change."""
 
@@ -110,6 +118,9 @@ class StoreAnswer:
     # Google only: the store waits for the purchase to be acknowledged (three days, then it
     # refunds it).
     unacknowledged: bool = False
+    # Google only: the purchase token this purchase replaces (linkedPurchaseToken: a change of
+    # plan, or the same subscription bought again), whose row must not stay beside this one.
+    linked_reference: str | None = None
 
 
 class StoreClient(Protocol):

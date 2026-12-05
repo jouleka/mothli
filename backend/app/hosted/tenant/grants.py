@@ -174,8 +174,12 @@ BILLING_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     # new subscription is applied. No DELETE: an erased account's rows go with the purge.
     "paddle_checkouts": frozenset({"SELECT", "INSERT", "UPDATE"}),
     # ADR 0058 (migration 0054): the store subscriptions a purchase claims and the regular check
-    # and the plan sheet bring up to date. No DELETE: an erased account's rows go with the purge.
-    "plan_subscriptions": frozenset({"SELECT", "INSERT", "UPDATE"}),
+    # and the plan sheet bring up to date. DELETE, for two cases only (store_purchases._record,
+    # _end_linked): a lapsed subscription that the store says was bought again for another
+    # account moves to it (one row per subscription, so the old holder's goes), and a Google
+    # purchase replaced by a new one (linkedPurchaseToken) goes. Row-level security holds each
+    # to the account the transaction is set to; an erased account's rows go with the purge.
+    "plan_subscriptions": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
 }
 BILLING_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
     "paddle_reader(text,uuid)": frozenset({"EXECUTE"}),

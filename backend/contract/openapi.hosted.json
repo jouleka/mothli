@@ -3295,7 +3295,37 @@
                 }
               }
             },
-            "description": "purchase_invalid: the store says it is not a purchase Mothli honours, or the reference is not a store's reference at all (final). request_invalid: the body is not this route's (judges no purchase: the app keeps it)"
+            "description": "purchase_invalid: the store says it is not a purchase Mothli honours, or the reference is not an Apple transaction id at all (final). request_invalid: the body is not this route's, or the reference is not text a store can be asked about (judges no purchase: the app keeps it)"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "detail": {
+                      "properties": {
+                        "code": {
+                          "enum": [
+                            "purchase_rate_limited"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ],
+                      "type": "object"
+                    }
+                  },
+                  "required": [
+                    "detail"
+                  ],
+                  "title": "StorePurchaseRateLimited",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Too many purchases sent by this account for now (20 requests in 10 minutes, or 10 different references no store has vouched for in an hour); Retry-After says when. Nothing was judged: the app keeps the purchase and sends it again"
           },
           "502": {
             "content": {
@@ -3326,6 +3356,36 @@
               }
             },
             "description": "The store could not be asked, is not switched on here, does not know the reference (yet), or still waits for the payment; nothing was recorded and the app sends the purchase again"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "detail": {
+                      "properties": {
+                        "code": {
+                          "enum": [
+                            "store_busy"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ],
+                      "type": "object"
+                    }
+                  },
+                  "required": [
+                    "detail"
+                  ],
+                  "title": "StoreBusy",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "The server is asking the stores as much as it lets itself; Retry-After says when. Nothing was judged: the app keeps the purchase and sends it again"
           }
         },
         "summary": "Store Purchase",

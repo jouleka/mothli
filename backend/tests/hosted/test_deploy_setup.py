@@ -460,12 +460,52 @@ def _first_list(checkout: Path) -> tuple[int, str]:
     return result.returncode, result.stdout.split("Needed later", 1)[0]
 
 
-def test_a_store_is_whole_or_off_and_its_key_file_must_be_in_place(checkout: Path) -> None:
+def _web_image(tmp_path: Path, checkout: Path, answer: str) -> tuple[Path, Path]:
+    """A stand-in ``docker`` that answers the one command the check gives the web's image, as
+    ``python -m app.hosted.store_check --keys`` would: ``answer`` is a shell snippet that reads
+    the key folder (as the image, which sees what the operator's user may not) and prints the
+    lines. Returns its folder, for PATH, and the file that records each call."""
+    bin_dir, calls = tmp_path / "bin", tmp_path / "docker-calls"
+    bin_dir.mkdir(exist_ok=True)
+    fake = bin_dir / "docker"
+    fake.write_text(f"""#!/usr/bin/env bash
+printf '%s\\n' "$*" >> '{calls}'
+keys='{checkout}/deploy/store-keys'
+{answer}
+""", encoding="utf-8")
+    fake.chmod(0o755)
+    return bin_dir, calls
+
+
+# As the real command answers: ok for a file that is there and not empty, refused otherwise,
+# and nothing for a store that is off.
+_KEYS_ANSWER = """
+status=0
+for pair in APPLE_IAP_KEY_PATH:apple-iap.p8 GOOGLE_PLAY_CREDENTIALS_PATH:google-play.json; do
+  name=${pair%%:*}; file=${pair#*:}
+  grep -q "^$name=" deploy/app.env || continue
+  if [ -s "$keys/$file" ]; then echo "ok $name"
+  else echo "refused $name: $name is not a readable key file"; status=2; fi
+done
+echo "noise on stderr: Container web-run Creating" >&2
+exit $status
+"""
+
+
+def test_a_store_is_whole_or_off_and_its_key_file_must_be_in_place(checkout: Path,
+                                                                    tmp_path: Path) -> None:
     """ADR 0058: as the app checks at startup. One setting of a store without the others stops
-    the start, naming each one missing; all of them without the key file stop it too, naming
-    where the file goes; with the file there, nothing about the store is left; and the other
-    store stays off, asked for nothing."""
+    the start, naming each one missing; all of them without a key file the web process can
+    use stop it too, naming where the file goes; with the file there, nothing about the store
+    is left; and the other store stays off, asked for nothing."""
     assert run(checkout, *ARGS).returncode == 0
+    docker, calls = _web_image(tmp_path, checkout, _KEYS_ANSWER)
+
+    def _first_list(checkout: Path) -> tuple[int, str]:
+        result = run(checkout, "check", path_first=docker)
+        assert "noise" not in result.stdout
+        return result.returncode, result.stdout.split("Needed later", 1)[0]
+
     _code, before = _first_list(checkout)
     assert "APPLE_" not in before and "GOOGLE_PLAY_" not in before     # off: nothing is asked
     assert "APPLE_" not in run(checkout, "check").stdout               # nor listed for later
@@ -478,15 +518,21 @@ def test_a_store_is_whole_or_off_and_its_key_file_must_be_in_place(checkout: Pat
         "APPLE_BUNDLE_ID"}
     assert "APPLE_BUNDLE_ID needs it (a store is on with all of its settings, or none)" in first
     assert "GOOGLE_PLAY_" not in first
+    assert not calls.exists()            # the web's image is asked about a whole store only
     for name, value in APPLE.items():
         if name != "APPLE_BUNDLE_ID":
             written = run(checkout, "set", name, stdin=value + "\n")
             assert written.returncode == 0 and "looks right" in written.stdout, name
     code, first = _first_list(checkout)
     assert code == 1 and "APPLE_IAP_KEY_PATH" in first
-    assert "put it at deploy/store-keys/apple-iap.p8" in first
+    assert "put the right file at deploy/store-keys/apple-iap.p8" in first
+    assert "the web process cannot use its key file" in first
     assert [line for line in first.splitlines() if "APPLE_" in line] == [
         line for line in first.splitlines() if "APPLE_IAP_KEY_PATH" in line]
+    # Asked of a one-off web container: no dependency started, no terminal, removed after.
+    assert calls.read_text(encoding="utf-8").splitlines() == [
+        "compose -f deploy/compose.yaml run --rm --no-deps -T web python -m"
+        " app.hosted.store_check --keys"]
     keys = checkout / "deploy" / "store-keys"
     keys.mkdir()
     (keys / "apple-iap.p8").write_text("")                              # empty is not a key
@@ -496,9 +542,84 @@ def test_a_store_is_whole_or_off_and_its_key_file_must_be_in_place(checkout: Pat
     # The other store, the same way, on its own.
     for name, value in GOOGLE.items():
         assert run(checkout, "set", name, stdin=value + "\n").returncode == 0, name
-    assert "put it at deploy/store-keys/google-play.json" in _first_list(checkout)[1]
+    assert "put the right file at deploy/store-keys/google-play.json" in _first_list(checkout)[1]
     (keys / "google-play.json").write_text("{}\n")
-    assert "GOOGLE_PLAY_" not in _first_list(checkout)[1]
+    code, first = _first_list(checkout)
+    assert "GOOGLE_PLAY_" not in first and "APPLE_" not in first
+
+
+def test_the_key_files_are_judged_by_the_web_process_and_never_by_who_runs_the_check(
+        checkout: Path, tmp_path: Path) -> None:
+    """The break it catches: the runbook gives the key folder to root and the web's group
+    alone (mode 750), so the operator's own user cannot see into it, and the check called a
+    key that was there missing; and a file that was there but not a key, or not readable by the
+    web's user, passed the check and stopped the site at the restart. Only the web's image
+    says: its lines are believed, anything else of its answer is not, and no answer at all is
+    never a pass."""
+    assert run(checkout, *ARGS).returncode == 0
+    for name, value in {**APPLE, **GOOGLE}.items():
+        assert run(checkout, "set", name, stdin=value + "\n").returncode == 0, name
+    keys = checkout / "deploy" / "store-keys"
+
+    def first(answer: str) -> tuple[int, str]:
+        docker, _calls = _web_image(tmp_path, checkout, answer)
+        result = run(checkout, "check", path_first=docker)
+        return result.returncode, result.stdout.split("Needed later", 1)[0]
+
+    # No file the operator can see, and the web reads both: nothing is asked for.
+    assert not keys.exists()
+    _code, listed = first('echo "ok APPLE_IAP_KEY_PATH"; echo "ok GOOGLE_PLAY_CREDENTIALS_PATH"')
+    assert "APPLE_" not in listed and "GOOGLE_PLAY_" not in listed
+    # Files the operator can see, and the web cannot use one of them: that one is named, with
+    # the web's own reason and nothing else of its answer.
+    keys.mkdir()
+    (keys / "apple-iap.p8").write_text("a stand-in, not a key\n")
+    (keys / "google-play.json").write_text("{}\n")
+    code, listed = first(
+        'echo "ok APPLE_IAP_KEY_PATH"; echo "something else: `cat $keys/google-play.json`";'
+        ' echo "refused GOOGLE_PLAY_CREDENTIALS_PATH: GOOGLE_PLAY_CREDENTIALS_PATH is not a'
+        ' service account key file $(echo \\; rm -rf nothing) <b>"; exit 2')
+    assert code == 1 and "APPLE_" not in listed
+    (line,) = [line for line in listed.splitlines() if "GOOGLE_PLAY_" in line]
+    assert "the web process cannot use its key file (GOOGLE_PLAY_CREDENTIALS_PATH is not a" \
+           " service account key file" in line
+    assert "put the right file at deploy/store-keys/google-play.json" in line
+    assert not any(mark in listed for mark in ("something else", "{}", ";", "<b>", "$("))
+    # The image answers nothing (docker is not running, the image is not built), or about
+    # another store only: never a pass.
+    for silent in ("exit 1", "exit 0", 'echo "ok APPLE_IAP_KEY_PATH"',
+                   'echo "ok GOOGLE_PLAY_CREDENTIALS_PATH and more"; echo "ok APPLE_IAP_KEY_PATH"'):
+        code, listed = first(silent)
+        assert code == 1 and "GOOGLE_PLAY_CREDENTIALS_PATH" in listed, silent
+        assert "its key file could not be checked: the web's image did not answer" in listed
+    # The web's settings do not load (something else in the list is missing): the key is
+    # neither passed nor blamed, and the list says what to do first.
+    code, listed = first('echo "refused SETTINGS: the settings do not load"; exit 2')
+    assert code == 1 and "the web process cannot use" not in listed
+    assert listed.count("could not be checked yet: the web's settings do not load") == 2
+    # A store that is not whole is not asked about at all.
+    docker, calls = _web_image(tmp_path, checkout, "exit 0")
+    calls.unlink(missing_ok=True)
+    app_env = checkout / "deploy" / "app.env"
+    text = app_env.read_text(encoding="utf-8")
+    for name in (*APPLE, "GOOGLE_PLAY_PACKAGE"):
+        text = re.sub(rf"(?m)^{name}=", f"# {name}=", text)
+    app_env.write_text(text, encoding="utf-8")
+    result = run(checkout, "check", path_first=docker)
+    assert result.returncode == 1 and "GOOGLE_PLAY_PACKAGE" in result.stdout
+    assert "key file" not in result.stdout.split("Needed later", 1)[0]
+    assert not calls.exists()
+
+
+def test_test_purchases_are_switched_off_with_one_word(checkout: Path) -> None:
+    assert run(checkout, *ARGS).returncode == 0
+    wrong = run(checkout, "set", "STORE_TEST_PURCHASES", stdin="sometimes\n")
+    assert wrong.returncode == 1 and "off or on" in wrong.stdout + wrong.stderr
+    assert run(checkout, "set", "--replace", "STORE_TEST_PURCHASES",
+               stdin="off\n").returncode == 0
+    assert values(checkout / "deploy" / "app.env")["STORE_TEST_PURCHASES"] == "off"
+    template = (DEPLOY / "app.env.example").read_text(encoding="utf-8")
+    assert re.search(r"^# STORE_TEST_PURCHASES=on$", template, re.M)
 
 
 @pytest.mark.parametrize(("name", "value", "said"), [
@@ -522,15 +643,15 @@ def test_a_store_setting_of_the_wrong_shape_is_named(checkout: Path, name: str, 
     assert code == 1 and name in first and "does not look right" in first
 
 
-def test_the_two_plans_of_a_store_are_two_products(checkout: Path) -> None:
+def test_the_two_plans_of_a_store_are_two_products(checkout: Path, tmp_path: Path) -> None:
     assert run(checkout, *ARGS).returncode == 0
-    keys = checkout / "deploy" / "store-keys"
-    keys.mkdir()
-    (keys / "apple-iap.p8").write_text("a stand-in, not a key\n")
+    docker, _calls = _web_image(tmp_path, checkout, 'echo "ok APPLE_IAP_KEY_PATH"')
     for name, value in {**APPLE, "APPLE_PRODUCT_YEARLY": APPLE["APPLE_PRODUCT_MONTHLY"]}.items():
         assert run(checkout, "set", name, stdin=value + "\n").returncode == 0, name
-    code, first = _first_list(checkout)
-    assert code == 1 and "APPLE_PRODUCT_YEARLY" in first and "two products" in first
+    result = run(checkout, "check", path_first=docker)
+    first = result.stdout.split("Needed later", 1)[0]
+    assert result.returncode == 1 and "APPLE_PRODUCT_YEARLY" in first and "two products" in first
+    assert "key file" not in first
 
 
 def test_setup_and_the_app_agree_on_every_store_settings_shape() -> None:

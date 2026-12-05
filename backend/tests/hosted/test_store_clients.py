@@ -15,6 +15,7 @@ import base64
 import json
 import logging
 import uuid
+from pathlib import Path
 from datetime import UTC, datetime, timedelta
 
 import httpx
@@ -31,6 +32,7 @@ from app.hosted.store_api import (
     PurchaseInvalid,
     PurchasePending,
     PurchaseUnknown,
+    ReferenceRefused,
     StoreUnreachable,
     google_original_id,
 )
@@ -318,8 +320,86 @@ def test_another_product_is_invalid_and_a_token_google_does_not_know_decides_not
         client.look_up(TOKEN)
     with pytest.raises(PurchaseUnknown):
         client.look_up("unknown-" + TOKEN)
-    with pytest.raises(PurchaseInvalid):
-        client.look_up("has spaces in it")
+
+
+def test_what_a_purchase_token_looks_like_is_googles_to_say(tmp_path) -> None:
+    """The break it catches: a token refused here, finally, for a character this server did
+    not expect (Google promises no alphabet): the app would finish a real purchase unrecorded
+    and, unacknowledged, Google would refund it. Any printable text of a token's length is put
+    to Google, whose answer decides; what cannot be a token at all is refused without a call,
+    and never as an invalid purchase."""
+    server = FakeGoogleServer()
+    client = google(tmp_path, server)
+    odd = "AO-J1Oz~x:y+z=has spaces(and)*more!" + "k" * 40
+    server.add(GoogleSubscription(odd, account=str(uuid.uuid4())))
+    assert client.look_up(odd).status == "active"
+    with pytest.raises(PurchaseUnknown):
+        client.look_up("short")
+    with pytest.raises(PurchaseUnknown):
+        client.look_up("another one with spaces " + "k" * 2000)
+    asked = len(server.requests)
+    for never in ("", "k" * 2049, "caf\u00e9-" + TOKEN, "line\nbreak-" + TOKEN,
+                  "nul\x00-" + TOKEN, "tab\t-" + TOKEN):
+        with pytest.raises(ReferenceRefused):
+            client.look_up(never)
+        with pytest.raises(ReferenceRefused):
+            client.ask_again(never, "production", google_original_id(never))
+    assert len(server.requests) == asked
+    assert issubclass(ReferenceRefused, StoreUnreachable)
+    assert not issubclass(ReferenceRefused, PurchaseInvalid)
+
+
+def test_a_purchase_that_replaces_another_names_the_token_it_replaces(tmp_path) -> None:
+    server = FakeGoogleServer()
+    client = google(tmp_path, server)
+    server.add(GoogleSubscription(TOKEN))
+    server.add(GoogleSubscription(TOKEN + "new", linked=TOKEN))
+    assert client.look_up(TOKEN).linked_reference is None
+    assert client.look_up(TOKEN + "new").linked_reference == TOKEN
+    # Never itself, and never what could not be a token.
+    for linked in (TOKEN + "x", "caf\u00e9", ""):
+        server.add(GoogleSubscription(TOKEN + "x", linked=linked))
+        assert client.look_up(TOKEN + "x").linked_reference is None
+
+
+def test_test_purchases_can_be_switched_off_for_both_stores(tmp_path, apple_server) -> None:
+    """STORE_TEST_PURCHASES=off: Apple's sandbox and Google's licence testers are refused as
+    the stores' own word that no money was taken, sent by the app or stored before, and
+    production purchases are untouched. On (the default) they are honoured: App Review buys
+    in the sandbox against the production server."""
+    assert Settings(_env_file=None).store_test_purchases == "on"
+    off = Settings(_env_file=None, deployment_mode="hosted", **_hosted(),
+                   **store_settings(tmp_path), store_test_purchases="off")
+    apple_off = AppleStore.from_settings(off, transport=httpx.MockTransport(apple_server),
+                                         verifier=JwsVerifier(apple_server.chain.root))
+    apple_server.add(AppleSubscription("3000000000000007", environment="sandbox"))
+    apple_server.add(AppleSubscription("2000000000000007"))
+    with pytest.raises(PurchaseInvalid) as raised:
+        apple_off.look_up("3000000000000007")
+    assert raised.value.reason == "test_purchase"
+    assert apple_off.look_up("2000000000000007").environment == "production"
+    asked = len(apple_server.requests)
+    with pytest.raises(PurchaseInvalid) as raised:
+        apple_off.ask_again("3000000000000007", "sandbox", "3000000000000007")
+    assert raised.value.reason == "test_purchase" and len(apple_server.requests) == asked
+    # An id neither environment knows is still no verdict.
+    with pytest.raises(PurchaseUnknown):
+        apple_off.look_up("3000000000000999")
+    assert apple(tmp_path, apple_server).look_up("3000000000000007").environment == "sandbox"
+
+    server = FakeGoogleServer()
+    google_off = GooglePlay.from_settings(off, transport=httpx.MockTransport(server))
+    server.add(GoogleSubscription(TOKEN, test=True))
+    server.add(GoogleSubscription(TOKEN + "real"))
+    for ask in (lambda: google_off.look_up(TOKEN),
+                lambda: google_off.ask_again(TOKEN, "sandbox", google_original_id(TOKEN))):
+        with pytest.raises(PurchaseInvalid) as raised:
+            ask()
+        assert raised.value.reason == "test_purchase"
+    assert google_off.look_up(TOKEN + "real").environment == "production"
+    assert google(tmp_path, server).look_up(TOKEN).environment == "sandbox"
+    with pytest.raises(ValueError, match="store_test_purchases|STORE_TEST_PURCHASES"):
+        Settings(_env_file=None, store_test_purchases="sometimes")
 
 
 def test_a_license_testers_purchase_is_sandbox(tmp_path) -> None:
@@ -532,3 +612,61 @@ def test_a_missing_key_file_or_no_billing_role_stops_startup(tmp_path) -> None:
                           **{**_hosted(), "hosted_billing_dsn": None}, **values)
     with pytest.raises(StoreConfigurationError, match="HOSTED_BILLING_DSN"):
         load_store_clients(no_billing)
+
+
+def test_the_key_check_says_ok_or_refused_for_each_store_and_nothing_of_a_key(
+        tmp_path, capsys, monkeypatch) -> None:
+    """``python -m app.hosted.store_check --keys``, which ``deploy/setup.sh check`` runs in a
+    one-off web container before the web is restarted. The break it catches: a key file that
+    is missing, unreadable or not a key found only when the web process starts, which stops
+    the site; or a line that shows a path, a file's content or the service account."""
+    from app.hosted import store_check
+
+    made = store_settings(tmp_path)
+    settings = Settings(_env_file=None, deployment_mode="hosted", **_hosted(), **made)
+    assert store_check.keys(settings) == 0
+    assert capsys.readouterr().out.splitlines() == [
+        "ok APPLE_IAP_KEY_PATH", "ok GOOGLE_PLAY_CREDENTIALS_PATH"]
+    # No store is asked: nothing here could answer.
+    apple_file, google_file = (Path(made[name]) for name in (
+        "apple_iap_key_path", "google_play_credentials_path"))
+    secret = google_file.read_text(encoding="utf-8")
+    google_file.write_text('{"type": "service_account", "client_email": "a@b.example",'
+                           ' "private_key": "not a key at all"}', encoding="utf-8")
+    assert store_check.keys(settings) == 2
+    printed = capsys.readouterr().out
+    assert printed.splitlines() == [
+        "ok APPLE_IAP_KEY_PATH",
+        "refused GOOGLE_PLAY_CREDENTIALS_PATH: GOOGLE_PLAY_CREDENTIALS_PATH is not a readable"
+        " service account key file (JSON)"]
+    google_file.write_text(secret, encoding="utf-8")
+    apple_file.unlink()                      # missing, or not readable by the web's user
+    assert store_check.keys(settings) == 2
+    printed += capsys.readouterr().out
+    assert "refused APPLE_IAP_KEY_PATH: APPLE_IAP_KEY_PATH is not a readable .p8 key file" \
+        in printed and "ok GOOGLE_PLAY_CREDENTIALS_PATH" in printed
+    for never in (str(tmp_path), "not a key at all", "a@b.example", "invented.example",
+                  "PRIVATE KEY"):
+        assert never not in printed
+    # One store on: the other is not spoken of. None on: nothing to check.
+    only = Settings(_env_file=None, deployment_mode="hosted", **_hosted(),
+                    **store_settings(tmp_path / "one", apple=False))
+    assert store_check.keys(only) == 0
+    assert capsys.readouterr().out.splitlines() == ["ok GOOGLE_PLAY_CREDENTIALS_PATH"]
+    none = Settings(_env_file=None, deployment_mode="hosted", **_hosted())
+    assert store_check.keys(none) == 0 and capsys.readouterr().out == ""
+    # The command: the same, and settings that do not load are said so without their reason.
+    import app.config
+
+    monkeypatch.setattr(app.config, "Settings", lambda: only)
+    assert store_check.main(["--keys"]) == 0
+    assert capsys.readouterr().out.splitlines() == ["ok GOOGLE_PLAY_CREDENTIALS_PATH"]
+
+    def refuses():
+        raise ValueError("APPLE_IAP_KEY_ID must be 10 letters: got a-secret-looking-value")
+
+    monkeypatch.setattr(app.config, "Settings", refuses)
+    assert store_check.main(["--keys"]) == 2
+    said = capsys.readouterr()
+    assert said.out.splitlines() == ["refused SETTINGS: the settings do not load"]
+    assert "secret-looking" not in said.out + said.err

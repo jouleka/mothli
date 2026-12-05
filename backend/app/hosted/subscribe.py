@@ -73,6 +73,7 @@ from app.hosted.store_purchases import (
     products,
     refresh_stale,
     store_clients,
+    store_guard,
     source_pays,
     store_live,
     store_plans,
@@ -348,7 +349,8 @@ async def plan_response(request: Request, owner: OwnerId,
     settings = request.app.state.settings
     if refresh and settings.stores_on() and settings.hosted_billing_dsn is not None:
         await run_in_threadpool(refresh_stale, settings.hosted_billing_dsn.get_secret_value(),
-                                store_clients(request.app.state), owner.value)
+                                store_clients(request.app.state), owner.value,
+                                guard=store_guard(request.app.state))
     payload = await run_in_threadpool(read_plan, settings, owner.value)
     bearer = session is not None and session.via == "bearer"
     store_paying = any(item["provider"] in ("apple", "google") and source_pays(item)

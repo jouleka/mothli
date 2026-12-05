@@ -51,6 +51,7 @@ from app.hosted.store_api import (
     PurchaseInvalid,
     PurchasePending,
     PurchaseUnknown,
+    ReferenceRefused,
     StoreAnswer,
     StoreUnreachable,
     google_original_id,
@@ -79,7 +80,6 @@ _STATES = {
     "SUBSCRIPTION_STATE_PENDING_PURCHASE_CANCELED": "ended",
 }
 _PENDING = "SUBSCRIPTION_STATE_PENDING"
-_TOKEN_CHARS = frozenset("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789._-")
 
 
 def _b64url(data: bytes) -> str:
@@ -119,7 +119,10 @@ def _when(text: object) -> datetime | None:
 
 
 def valid_token(token: str) -> bool:
-    return 10 <= len(token) <= 2048 and set(token) <= _TOKEN_CHARS
+    """Whether a purchase token may be put to Google at all: its length bounded, and printable
+    ASCII (it travels in a URL's path, percent-encoded). Google does not promise an alphabet,
+    so none is assumed: Google judges the rest."""
+    return 1 <= len(token) <= 2048 and all(32 <= ord(char) <= 126 for char in token)
 
 
 class GooglePlay:
@@ -128,8 +131,12 @@ class GooglePlay:
     provider = "google"
 
     def __init__(self, *, email: str, key: rsa.RSAPrivateKey, package: str, subscription: str,
-                 base_plans: dict[str, str], transport=None, clock=time.time) -> None:
+                 base_plans: dict[str, str], test_purchases: bool = True, transport=None,
+                 clock=time.time) -> None:
         self._email, self._key = email, key
+        # Whether a licence tester's purchase (``testPurchase``) is honoured
+        # (STORE_TEST_PURCHASES).
+        self._test_purchases = test_purchases
         self._package, self._subscription = package, subscription
         # Play's base plan id -> Mothli's key.
         self._plans = {base: plan for plan, base in base_plans.items()}
@@ -146,7 +153,8 @@ class GooglePlay:
         return cls(email=email, key=key, package=settings.google_play_package,
                    subscription=settings.google_play_subscription,
                    base_plans={"monthly": settings.google_play_base_monthly,
-                               "yearly": settings.google_play_base_yearly}, **kwargs)
+                               "yearly": settings.google_play_base_yearly},
+                   test_purchases=settings.store_test_purchases == "on", **kwargs)
 
     def close(self) -> None:
         self._http.close()
@@ -226,7 +234,8 @@ class GooglePlay:
         so Google would refund it. About a token stored before, which Google answered for
         once, 404 ends it (PurchaseInvalid) and 400 decides nothing."""
         if not valid_token(reference):
-            raise PurchaseInvalid("malformed")
+            # Refused here, not by Google: never a judgement of a purchase.
+            raise ReferenceRefused("not a purchase token Google can be asked about")
         url = (f"{API}/{quote(self._package, safe='')}/purchases/subscriptionsv2/tokens/"
                f"{quote(reference, safe='')}")
         response = self._call("GET", url, quick=quick)
@@ -275,6 +284,10 @@ class GooglePlay:
             raise PurchasePending("google still waits for the payment")
         if state not in _STATES:
             raise StoreUnreachable("google answered an unknown state")
+        if "testPurchase" in found and not self._test_purchases:
+            # A licence tester's purchase, where they are switched off (Google's own word for
+            # it, so final; one stored before ends at the next check).
+            raise PurchaseInvalid("test_purchase")
         item, plan = None, None
         for line in found.get("lineItems") or ():
             if not isinstance(line, dict) or line.get("productId") != self._subscription:
@@ -295,6 +308,7 @@ class GooglePlay:
         status = _STATES[state]
         ends = _when(item.get("expiryTime"))
         identifiers = found.get("externalAccountIdentifiers") or {}
+        linked = found.get("linkedPurchaseToken")
         return StoreAnswer(
             provider="google",
             environment="sandbox" if "testPurchase" in found else "production",
@@ -302,4 +316,6 @@ class GooglePlay:
             status=status, period_ends_at=ends, auto_renews=auto,
             account_token=token_of(identifiers.get("obfuscatedExternalAccountId")
                                    if isinstance(identifiers, dict) else None),
-            unacknowledged=found.get("acknowledgementState") == "ACKNOWLEDGEMENT_STATE_PENDING")
+            unacknowledged=found.get("acknowledgementState") == "ACKNOWLEDGEMENT_STATE_PENDING",
+            linked_reference=linked if isinstance(linked, str) and valid_token(linked)
+            and linked != reference else None)

@@ -235,7 +235,7 @@ expected_rule() {
         || say "the notices mail account's sending key, as the provider shows it (one word)" ;;
     AUTO_LINK)
       [[ $v =~ ^(off|preview|on)$ ]] || say "off, preview or on" ;;
-    LINK_CEREMONY)
+    LINK_CEREMONY|STORE_TEST_PURCHASES)
       [[ $v =~ ^(off|on)$ ]] || say "off or on" ;;
     PADDLE_ENVIRONMENT)
       [[ $v =~ ^(sandbox|production)$ ]] || say "sandbox or production" ;;
@@ -615,27 +615,60 @@ check_sign_in_methods() {
 }
 
 # ADR 0058: one app store's settings, refused here as the app refuses them at startup
-# (app/config.py _check_stores, store_purchases.load_store_clients): all of them or none, and
-# the key file where compose.yaml mounts it from. check_store PATH_NAME NAME...
+# (app/config.py _check_stores): all of them or none. A store that is whole has its key file's
+# setting noted in store_paths, for check_store_keys. check_store PATH_NAME NAME...
 check_store() {
-  local path_name=$1 first="" name value file
+  local path_name=$1 first="" name value whole=yes
   shift
   for name in "$@"; do
     if is_set "$APP_FILE" "$name"; then first=$name; break; fi
   done
   [ -n "$first" ] || return 0
   for name in "$@"; do
-    is_set "$APP_FILE" "$name" \
-      || blocking+=("$name|$APP_FILE|$first needs it (a store is on with all of its settings, or none): $(who "$name")")
+    if ! is_set "$APP_FILE" "$name"; then
+      whole=no
+      blocking+=("$name|$APP_FILE|$first needs it (a store is on with all of its settings, or none): $(who "$name")")
+    fi
   done
   is_set "$APP_FILE" "$path_name" || return 0
   value=$(value_of "$APP_FILE" "$path_name")
   # A path outside the mounted folder is named by its own rule (expected_rule).
   [ -z "$(expected "$path_name" "$value")" ] || return 0
-  file=$STORE_KEYS_DIR/${value#"$STORE_KEYS_MOUNT"/}
-  if [ ! -s "$file" ]; then
-    blocking+=("$path_name|$APP_FILE|its key file is missing or empty: put it at $file (runbook, step 4m)")
+  [ "$whole" = no ] || store_paths+=("$path_name")
+}
+
+# Whether the web process can use each switched-on store's key file, asked of the web's own
+# image before it is restarted (a file it cannot read, or that is not a key, stops the site at
+# startup): `python -m app.hosted.store_check --keys` in a one-off web container, so as the
+# user the web runs as and with deploy/store-keys mounted as the web has it. It reads and parses
+# each key file, calls no store, and prints one line a store, "ok NAME" or "refused NAME: why",
+# never anything of a key. The operator's own user is not asked: the runbook gives the folder
+# to root and the web's group only, so it cannot even see the files. Only its lines about a
+# store are believed; no line about a store that is on is never a pass.
+check_store_keys() {
+  local name out line value file why
+  [ ${#store_paths[@]} -gt 0 ] || return 0
+  out=""
+  if command -v docker >/dev/null 2>&1; then
+    out=$($COMPOSE run --rm --no-deps -T web python -m app.hosted.store_check --keys 2>/dev/null) || true
   fi
+  for name in "${store_paths[@]}"; do
+    value=$(value_of "$APP_FILE" "$name")
+    file=$STORE_KEYS_DIR/${value#"$STORE_KEYS_MOUNT"/}
+    line=$(printf '%s\n' "$out" | grep -E "^(ok|refused) $name(: |\$)" | head -n 1 || true)
+    case $line in
+      "ok $name") ;;
+      "refused $name: "*)
+        why=$(printf '%s' "${line#"refused $name: "}" | tr -cd 'A-Za-z0-9_ .()-' | cut -c1-120)
+        blocking+=("$name|$APP_FILE|the web process cannot use its key file ($why): put the right file at $file, readable by the web's user (runbook, step 4m)") ;;
+      *)
+        if printf '%s\n' "$out" | grep -q '^refused SETTINGS: '; then
+          blocking+=("$name|$APP_FILE|its key file could not be checked yet: the web's settings do not load (fill in the rest of this list first)")
+        else
+          blocking+=("$name|$APP_FILE|its key file could not be checked: the web's image did not answer (is docker running, and the image built? runbook, step 4m)")
+        fi ;;
+    esac
+  done
 }
 
 # The chat's two keys: the writer's (OpenAI or Anthropic) and the checker's. Prints none, one or both.
@@ -654,6 +687,7 @@ chat_keys() {
 cmd_check() {
   local name keys
   local chat=()
+  local store_paths=()
   for f in "$ENV_FILE" "$APP_FILE"; do
     [ -f "$f" ] || { say "$f does not exist yet: run deploy/setup.sh first"; exit 1; }
   done
@@ -711,7 +745,7 @@ cmd_check() {
     blocking+=("IDENTITY_MAIL_FROM|$APP_FILE|IDENTITY_MAIL_API_KEY needs it: $(who IDENTITY_MAIL_FROM)")
   fi
   check_sign_in_methods
-  # ADR 0058: each app store is whole or off, its key file is in place, and its two plans differ.
+  # ADR 0058: each app store is whole or off, and its two plans differ (its key file: below).
   # shellcheck disable=SC2086  # the two lists are split into names on purpose
   check_store APPLE_IAP_KEY_PATH $APPLE_SETTINGS
   # shellcheck disable=SC2086
@@ -736,6 +770,9 @@ cmd_check() {
       && ! is_set "$APP_FILE" PADDLE_PRICE_YEARLY; then
     blocking+=("PADDLE_PRICE_MONTHLY|$APP_FILE|PADDLE_WEBHOOK_SECRET needs the price ids: $(who PADDLE_PRICE_MONTHLY)")
   fi
+
+  # Last of what stops the start: the stores' key files, as the web process will read them.
+  check_store_keys
 
   # Needed later: the public pages and Paddle, then the backups.
   for name in OPERATOR_LEGAL_NAME OPERATOR_COUNTRY OPERATOR_CONTACT_EMAIL PADDLE_ENVIRONMENT \

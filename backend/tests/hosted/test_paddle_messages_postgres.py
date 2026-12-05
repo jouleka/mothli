@@ -716,8 +716,11 @@ def test_the_billing_role_reads_and_writes_only_its_four_tables(billing_dsn, dat
             if table not in own:
                 with pytest.raises(psycopg.errors.InsufficientPrivilege):
                     conn.execute(sql.SQL("SELECT 1 FROM {} LIMIT 1").format(name))
-            statements = [sql.SQL("DELETE FROM {}").format(name),
-                          sql.SQL("TRUNCATE {}").format(name)]
+            statements = [sql.SQL("TRUNCATE {}").format(name)]
+            if table != "plan_subscriptions":
+                # ADR 0058: a store subscription's row may be removed, for the reader the
+                # transaction is set to (it moves to another account, or is replaced).
+                statements.append(sql.SQL("DELETE FROM {}").format(name))
             if table not in ("reader_plans", "paddle_checkouts", "plan_subscriptions"):
                 column = sql.Identifier(first_column[table])
                 statements.append(sql.SQL("UPDATE {} SET {} = {}").format(name, column, column))

@@ -1290,23 +1290,40 @@ sudo install -m 640 -o root -g 10001 /path/to/the-service-account.json deploy/st
 
 Keep a copy of both where the offline copy of `deploy/.env` is kept. To replace a key (a new
 In-App Purchase key, a new service account key): put the new file in place under the same name
-(for Apple also `deploy/setup.sh set APPLE_IAP_KEY_ID --replace`), restart the web as below,
-then revoke the old key in its console.
+(for Apple also `deploy/setup.sh set APPLE_IAP_KEY_ID --replace`), run `deploy/setup.sh check`,
+restart the web as below, then revoke the old key in its console.
 
-**Switching it on.**
+**Switching it on.** Always in this order: check first, restart only when it says ready.
 
 ```
 deploy/setup.sh check
 docker compose -f deploy/compose.yaml up -d --wait web
 ```
 
-`check` names, under "Still needed before Mothli can start", a store with some of its settings
-and not others, a value of the wrong shape, and a key file that is not in `deploy/store-keys/`.
-The web refuses to start for the same reasons and for a key file it cannot read or that is not a
-key, naming the setting (`docker compose -f deploy/compose.yaml logs --tail 50 web`); a wrong
-owner or mode on the file is the usual cause. Then run `deploy/setup.sh cron` once more on a
-server set up before (it adds the hourly store check) and redeploy the watcher (step 6a) so it
-knows the `store-check` job.
+**Run `deploy/setup.sh check` before every restart of the web after touching a store setting or
+a key file.** The web refuses to start with a store whose key file it cannot read or that is not
+a key, and a web that does not start is the site down. `check` finds that out beforehand: for
+each store that is switched on it starts a one-off container of the web's own image (as the
+web's user, 10001, with `deploy/store-keys` mounted as the web has it), which reads and parses
+the key file, calls no store, and prints nothing of the key. Your own user is not asked: the
+folder belongs to root and group 10001, so you cannot even list it without `sudo`, and that is
+as it should be.
+
+Under "Still needed before Mothli can start", `check` names a store with some of its settings
+and not others, a value of the wrong shape, and:
+
+- `the web process cannot use its key file (...)`: the file is missing, the web's user cannot
+  read it (a wrong owner or mode is the usual cause: install it again as above), or it is not
+  the key (the wrong file was copied). The words in brackets say which.
+- `its key file could not be checked: the web's image did not answer`: docker is not running,
+  or the image is not built yet (`docker compose -f deploy/compose.yaml build web`).
+- `its key file could not be checked yet: the web's settings do not load`: something else in
+  the same list is missing; fill that in first.
+
+Do not restart while any of these is listed. If the web was restarted anyway and does not come
+up, `docker compose -f deploy/compose.yaml logs --tail 50 web` names the setting; fix the file
+and start it again. Then run `deploy/setup.sh cron` once more on a server set up before (it adds
+the hourly store check) and redeploy the watcher (step 6a) so it knows the `store-check` job.
 
 To switch a store off again: put `#` in front of all of its lines in `deploy/app.env` and
 restart the web. Its readers then keep the plan only until their stored period ends, since
@@ -1320,7 +1337,8 @@ at its next check. Changing a price in the store is fine: no amount is stored he
 cron` adds, in the web container (which holds the key files). It asks the stores about every
 subscription that is live, in a grace period or having a payment retried, and every one whose
 access ended in the last 35 days (a reader may renew in the store without opening the app): up
-to 500 a run, those about to run out first, then those not asked for longest. By hand:
+to 500 a run: first a Google purchase that still waits to be acknowledged (Google refunds one
+left three days), then those about to run out, then those not asked for longest. By hand:
 `docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.store_check`.
 
 Each run prints one line, `checked 12, changed 1, failed 0`, and nothing about any reader;
@@ -1375,9 +1393,11 @@ watcher (step 6a) emails you when this check fails, and when it has said nothing
    - it was bought while signed in to **another Mothli account** (the app says so:
      `purchase_other_account`). A subscription belongs to the account it was bought for, which
      the store's own answer names, whoever is signed in when the app sends it: it is recorded
-     on that account and not moved (ADR 0058). The reader signs in to that account, or cancels
-     in the store and buys again from the account they want; you may refund the first in the
-     store.
+     on that account and, while it gives access, not moved (ADR 0058). The reader signs in to
+     that account, or cancels in the store and buys again from the account they want; you may
+     refund the first in the store. (A subscription that lapsed and is then bought again from
+     another Mothli account on the same phone does move to that account: the store says who
+     paid this time.)
    - Google still waits for the payment (cash at a shop, a slow card): the app keeps the
      purchase and sends it again; it is the plan once Google says it is paid.
    - it is a **Family Sharing** copy, or another product: not the plan.
@@ -1385,6 +1405,10 @@ watcher (step 6a) emails you when this check fails, and when it has said nothing
    - the store does not know the purchase: for a minute after buying that can be so, and the
      app sends it again; if it stays so for every Android purchase, `GOOGLE_PLAY_PACKAGE` is
      not the app's package name.
+   - the app was told to wait (`purchase_rate_limited`, `store_busy`): one account may send 20
+     purchases in 10 minutes and 10 different references no store vouches for in an hour, and
+     the server asks the stores at most 60 times a minute for everyone. A reader does not
+     reach these; the app keeps the purchase and sends it again by itself.
 4. A row that says `ended` or `revoked` though the reader was charged: run the check by hand
    (above), then look again. If the store itself says expired or refunded, that is the answer.
 5. Meanwhile, to let the reader in at once, give them a gift until the date their period ends
@@ -1414,8 +1438,19 @@ Connect; Mothli keeps no order number and no amount.
 stores' test environments, against this server, and App Review must see a purchase work. Such a
 purchase is the plan until its own short period ends, and is stored with `environment`
 `sandbox`. While it lasts that tester is a paying reader who paid nothing, within the same caps
-as any reader. Only a build signed for the app, or an address on Play's license tester list, can
-make one.
+as any reader. Only a development or TestFlight build (TestFlight is by your invitation) or App
+Review can buy in Apple's sandbox, never the build the App Store sells; on Android only an
+address on your licence tester list in Play Console.
+
+To stop honouring them, in both stores at once: `deploy/setup.sh set STORE_TEST_PURCHASES`
+(answer `off`), `deploy/setup.sh check`, restart the web. A test purchase sent after that is
+refused, and those recorded before end at the next hourly check. **Leave it `on` (the default)
+whenever a build is with App Review**: the reviewer buys in the sandbox, against this server,
+and a refused purchase there is a rejected build. Who holds one now:
+
+```
+docker compose -f deploy/compose.yaml exec db psql -U postgres -d mothli -c "SELECT owner_id, provider, product, status, period_ends_at FROM plan_subscriptions WHERE environment = 'sandbox' ORDER BY period_ends_at DESC"
+```
 
 **Deleting an account with a store plan.** Mothli cannot end an App Store or Google Play
 subscription for a reader. Asking to delete cancels nothing there; the apps tell the reader that

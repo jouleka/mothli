@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import re
 import uuid
 
 import psycopg
@@ -41,10 +42,20 @@ def database(admin_dsn: str):
             admin.execute(f'DROP DATABASE "{database_name}"')
 
 
+def _outside_blocks(text: str) -> str:
+    """A migration without the bodies of its DO blocks: PL/pgSQL opens a block with the word
+    that elsewhere starts a transaction, and inside a block it starts none (0054 grants in
+    one, to whoever may run reader_plan_state)."""
+    return re.sub(r"(?s)\bDO \$(\w*)\$.*?\$\1\$", "", text)
+
+
 def test_migrations_are_contiguous_forward_only_files() -> None:
     migrations = discover_migrations()
     assert [migration.version for migration in migrations] == list(range(1, len(migrations) + 1))
-    assert all("BEGIN" not in migration.sql.upper() for migration in migrations)
+    assert "BEGIN" in _outside_blocks("BEGIN; DO $a$ BEGIN END $a$;") \
+        and "END" not in _outside_blocks("DO $a$ BEGIN END $a$;")
+    assert all("BEGIN" not in _outside_blocks(migration.sql).upper()
+               for migration in migrations)
     assert all("COMMIT" not in migration.sql.upper() for migration in migrations)
 
 
@@ -1727,7 +1738,7 @@ def test_no_free_weeks_keeps_every_plan_and_gift_and_answers_new_paying_or_ended
     with psycopg.connect(database) as conn:
         # (0044's refund mark, empty on rows already there, is checked by its own test.)
         assert conn.execute("SELECT to_jsonb(plan) - 'updated_at' - 'refunded_at'"
-                            " - 'store_account_token'"
+                            " - 'store_account_token' - 'had_store_plan'"
                             " FROM reader_plans AS plan ORDER BY owner_id").fetchall() == plans
         assert conn.execute(
             "SELECT count(*) FROM information_schema.columns WHERE table_schema = 'public'"
@@ -1845,6 +1856,7 @@ def test_refund_mark_starts_empty_changes_no_plan_and_adjustments_are_recorded_l
 
     with psycopg.connect(database) as conn:
         assert conn.execute("SELECT to_jsonb(plan) - 'refunded_at' - 'store_account_token'"
+                            " - 'had_store_plan'"
                             " FROM reader_plans AS plan"
                             " ORDER BY owner_id").fetchall() == plans
         assert conn.execute("SELECT count(*) FROM reader_plans WHERE refunded_at IS NOT NULL"

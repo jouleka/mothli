@@ -215,9 +215,12 @@ class AppleStore:
     provider = "apple"
 
     def __init__(self, *, issuer: str, key_id: str, key: ec.EllipticCurvePrivateKey,
-                 bundle_id: str, products: dict[str, str], transport=None,
-                 verifier: JwsVerifier | None = None, clock=time.time) -> None:
+                 bundle_id: str, products: dict[str, str], test_purchases: bool = True,
+                 transport=None, verifier: JwsVerifier | None = None,
+                 clock=time.time) -> None:
         self._issuer, self._key_id, self._key = issuer, key_id, key
+        # Whether a purchase made in Apple's sandbox is honoured (STORE_TEST_PURCHASES).
+        self._test_purchases = test_purchases
         self._bundle_id = bundle_id
         # Apple's product id -> Mothli's key.
         self._products = {apple_id: plan for plan, apple_id in products.items()}
@@ -234,7 +237,8 @@ class AppleStore:
         return cls(issuer=settings.apple_iap_issuer_id, key_id=settings.apple_iap_key_id,
                    key=load_key(settings.apple_iap_key_path), bundle_id=settings.apple_bundle_id,
                    products={"monthly": settings.apple_product_monthly,
-                             "yearly": settings.apple_product_yearly}, **kwargs)
+                             "yearly": settings.apple_product_yearly},
+                   test_purchases=settings.store_test_purchases == "on", **kwargs)
 
     def close(self) -> None:
         self._http.close()
@@ -295,6 +299,10 @@ class AppleStore:
             if found is not None:
                 transaction = self._verifier.payload(found.get("signedTransactionInfo"))
                 self._ours(transaction, environment)
+                if environment == "sandbox" and not self._test_purchases:
+                    # Apple itself says it is a sandbox purchase (no money was taken), and
+                    # they are switched off here: final, so the app finishes it.
+                    raise PurchaseInvalid("test_purchase")
                 return self._status(reference, environment,
                                     str(transaction.get("originalTransactionId", "")))
         # Neither environment knows the id. A transaction made a moment ago may not be known
@@ -305,6 +313,9 @@ class AppleStore:
                   quick: bool = False) -> StoreAnswer:
         if environment not in HOSTS or not _transaction_id(reference):
             raise PurchaseInvalid("malformed")
+        if environment == "sandbox" and not self._test_purchases:
+            # Stored while test purchases were honoured: it ends at this check.
+            raise PurchaseInvalid("test_purchase")
         return self._status(reference, environment, original_id, stored=True, quick=quick)
 
     def acknowledge(self, answer: StoreAnswer) -> bool:

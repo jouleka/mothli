@@ -236,6 +236,7 @@ class GoogleSubscription:
     acknowledged: bool = False
     test: bool = False
     auto_renew: bool = True
+    linked: str | None = None
 
     def resource(self) -> dict:
         found = {
@@ -251,6 +252,8 @@ class GoogleSubscription:
             found["externalAccountIdentifiers"] = {"obfuscatedExternalAccountId": self.account}
         if self.test:
             found["testPurchase"] = {}
+        if self.linked is not None:
+            found["linkedPurchaseToken"] = self.linked
         return found
 
 
@@ -313,6 +316,11 @@ class FakeStore:
         # Whether each ask_again was a quick one (the plan sheet's) or the regular check's.
         self.quick: list[bool] = []
         self.acknowledged: list[str] = []
+        # Whether Google takes an acknowledgement (False: its API fails, nothing is done).
+        self.acknowledges = True
+        # Called once, after the store has made up its answer to the next ask_again and
+        # before the asker has it: what happens meanwhile (a claim, another check).
+        self.while_asked = None
 
     def put(self, answer: StoreAnswer) -> StoreAnswer:
         self.purchases[answer.reference] = answer
@@ -345,10 +353,20 @@ class FakeStore:
                   quick: bool = False) -> StoreAnswer:
         self.calls.append(("ask_again", reference))
         self.quick.append(quick)
-        return self._answer(reference, stored=True)
+        try:
+            return self._answer(reference, stored=True)
+        finally:
+            if self.while_asked is not None:
+                meanwhile, self.while_asked = self.while_asked, None
+                meanwhile()
 
     def acknowledge(self, answer: StoreAnswer) -> bool:
+        if not self.acknowledges:
+            return False
         self.acknowledged.append(answer.reference)
+        found = self.purchases.get(answer.reference)
+        if isinstance(found, StoreAnswer):      # as Google: it no longer waits for it
+            self.purchases[answer.reference] = replace(found, unacknowledged=False)
         return True
 
     def close(self) -> None:

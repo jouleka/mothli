@@ -52,6 +52,7 @@ from app.hosted.store_api import (
     StoreUnreachable,
     google_original_id,
 )
+from app.hosted.store_guard import StoreGuard
 from app.hosted.store_purchases import EndingOut, PlanOut
 from app.main import create_app
 from tests.hosted import test_companion_read_map_postgres as read_map_gate
@@ -128,7 +129,8 @@ def iso(when: datetime) -> str:
 def bought(store: str, *, product: str = "monthly", reference: str | None = None,
            original: str | None = None, status: str = "active", ends: datetime | None = None,
            token: uuid.UUID | None = None, environment: str = "production",
-           renews: bool = True, unacknowledged: bool = False) -> StoreAnswer:
+           renews: bool = True, unacknowledged: bool = False,
+           linked: str | None = None) -> StoreAnswer:
     """A purchase as its store answers for it."""
     reference = reference or (TXN if store == "apple" else TOKEN)
     if original is None:
@@ -136,7 +138,7 @@ def bought(store: str, *, product: str = "monthly", reference: str | None = None
     return StoreAnswer(provider=store, environment=environment, original_id=original,
                        product=product, reference=reference, status=status,
                        period_ends_at=ends or soon(), auto_renews=renews, account_token=token,
-                       unacknowledged=unacknowledged)
+                       unacknowledged=unacknowledged, linked_reference=linked)
 
 
 class Sessions:
@@ -449,6 +451,378 @@ def test_a_purchase_is_its_payers_whoever_sends_it_and_never_the_senders(shop, s
     assert standing(shop.database, b.owner) == ("new", None, None)
 
 
+def lapse(shop, store: str, purchase: StoreAnswer) -> None:
+    """The store says the subscription ran out three days ago, and the check hears it."""
+    shop.stores[store].change(purchase.reference, status="ended", auto_renews=False,
+                              period_ends_at=soon(days=-3))
+    assert run_check(shop) == (1, 1, 0)
+
+
+def again(shop, store: str, first: StoreAnswer, token: uuid.UUID | None,
+          **answer) -> StoreAnswer:
+    """The same subscription bought again after a lapse, as its store answers for it: Apple
+    keeps the original transaction id and gives the new purchase a new transaction id; Google
+    answers for the token."""
+    reference = TXN_NEXT if store == "apple" else first.reference
+    return shop.stores[store].put(bought(
+        store, reference=reference, original=first.original_id, token=token,
+        unacknowledged=store == "google", **answer))
+
+
+@pytest.mark.parametrize("store", ["apple", "google"])
+def test_a_lapsed_subscription_bought_again_for_another_account_is_that_accounts(shop,
+                                                                                 store) -> None:
+    """The break it catches: A's subscription lapsed; the same phone signs in as B, whose
+    sheet says the plan can be bought; B pays, with B's token, and the store answers under the
+    id it always had (Apple keeps one original transaction id for an Apple ID's subscriptions
+    through every lapse). The row stayed A's and B was told, finally, that the purchase is
+    another account's, after paying."""
+    a, b = shop.a, shop.b
+    on = "ios" if store == "apple" else "android"
+    fake = shop.stores[store]
+    first = buy(shop, a, store)
+    lapse(shop, store, first)
+    assert standing(shop.database, a.owner) == ("ended", "plan", None)
+    b.says_yes_to_ai()
+    assert b.plan(on)["store"]["can_buy"] is True     # nothing tells B's app not to sell
+    purchase = again(shop, store, first, b.token(on))
+
+    paid = b.send(store, "monthly", purchase.reference)
+    assert paid.status_code == 200, paid.text
+    assert (paid.json()["state"], paid.json()["paid_by"]) == ("paying", store)
+    (row,) = held(shop.database)                      # one row per subscription: it moved
+    assert (row["owner_id"], row["status"], row["reference"]) == (
+        b.owner, "active", purchase.reference)
+    assert standing(shop.database, b.owner) == ("paying", None, store)
+    if store == "google":
+        assert fake.acknowledged == [purchase.reference] and row["unacknowledged"] is False
+    # The reader it left is one whose plan ended: never a new reader again, and with no source.
+    assert standing(shop.database, a.owner) == ("ended", "plan", None)
+    assert (a.plan("web")["state"], a.plan("web")["sources"]) == ("ended", [])
+    assert a.web("GET", "/api/reader/conversation").json()["detail"]["code"] == "mothli_plan"
+    # It is B's now, while it lasts: A's session is told so, and the check keeps it B's.
+    assert a.send(store, "monthly", purchase.reference).status_code == 409
+    assert b.send(store, "monthly", purchase.reference).status_code == 200
+    run_check(shop)
+    assert [row["owner_id"] for row in held(shop.database)] == [b.owner]
+    assert standing(shop.database, b.owner) == ("paying", None, store)
+
+
+@pytest.mark.parametrize("store", ["apple", "google"])
+def test_the_check_moves_a_lapsed_subscription_bought_again_and_never_revives_it_for_its_old_holder(
+        shop, store) -> None:
+    """The same, heard by the hourly check before the app sends the purchase: the answer is
+    live and names B, so A's lapsed row must not come back to life for A."""
+    a, b = shop.a, shop.b
+    first = buy(shop, a, store)
+    lapse(shop, store, first)
+    purchase = again(shop, store, first, b.token())
+    if store == "apple":      # the check asks with the reference it stored: the old one
+        shop.apple.put(dataclasses.replace(purchase, reference=first.reference))
+    assert run_check(shop) == (1, 1, 0)
+    (row,) = held(shop.database)
+    assert (row["owner_id"], row["status"]) == (b.owner, "active")
+    assert standing(shop.database, a.owner) == ("ended", "plan", None)
+    assert standing(shop.database, b.owner) == ("paying", None, store)
+    assert b.send(store, "monthly", purchase.reference).status_code == 200
+    assert a.send(store, "monthly", purchase.reference).status_code == 409
+
+
+@pytest.mark.parametrize("store", ["apple", "google"])
+@pytest.mark.parametrize("case", ["no token", "the holder's token", "nobody's token",
+                                  "not live"])
+def test_a_lapsed_subscription_stays_its_holders_unless_a_live_answer_names_another_account(
+        shop, store, case) -> None:
+    """The reverse cases: whoever's session delivers it, the holder keeps a subscription whose
+    verified answer carries no token (renewed in the store's own settings), the holder's own
+    token, or a token of no living account; and one that gives nothing now moves nowhere."""
+    a, b = shop.a, shop.b
+    first = buy(shop, a, store)
+    lapse(shop, store, first)
+    token = {"no token": None, "the holder's token": a.token(),
+             "nobody's token": uuid.UUID("5d3a2c1e-0000-4000-8000-00000000abcd"),
+             "not live": b.token()}[case]
+    live = case != "not live"
+    purchase = again(shop, store, first, token,
+                     **({} if live else {"status": "ended", "ends": soon(days=-1)}))
+
+    refused = b.send(store, "monthly", purchase.reference)
+    assert (refused.status_code, refused.json()) == (
+        409, {"detail": {"code": "purchase_other_account"}})
+    (row,) = held(shop.database)
+    assert (row["owner_id"], row["status"]) == (a.owner, "active" if live else "ended")
+    assert standing(shop.database, a.owner) == (
+        ("paying", None, store) if live else ("ended", "plan", None))
+    assert standing(shop.database, b.owner) == ("new", None, None)
+    assert b.plan()["sources"] == []
+
+
+def test_a_live_subscription_never_moves_whatever_token_its_answer_comes_to_carry(shop) -> None:
+    """A holder keeps the purchase while its row gives access, in the store's grace too."""
+    a, b = shop.a, shop.b
+    first = buy(shop, a)
+    for status, ends in (("active", soon(days=20)), ("grace", soon(days=2))):
+        shop.apple.change(first.reference, account_token=b.token(), status=status,
+                          period_ends_at=ends)
+        assert b.send("apple", "monthly", first.reference).status_code == 409
+        run_check(shop)
+        (row,) = held(shop.database)
+        assert (row["owner_id"], row["status"]) == (a.owner, status)
+    assert standing(shop.database, b.owner) == ("new", None, None)
+
+
+@pytest.mark.parametrize("was", ["the same reader's", "another reader's"])
+def test_a_google_purchase_that_replaces_another_leaves_one_row(shop, was) -> None:
+    """The break it catches: a change of plan, or the same subscription bought again, gives a
+    new purchase token that names the one it replaces (``linkedPurchaseToken``); both rows
+    stayed, so one payment counted twice, and the old one's renewal was still asked about."""
+    a, b = shop.a, shop.b
+    old = buy(shop, a if was == "the same reader's" else b, "google")
+    new = shop.google.put(bought("google", product="yearly", reference=TOKEN + "new",
+                                 token=a.token("android"), linked=old.reference,
+                                 unacknowledged=True))
+    assert a.send("google", None, new.reference).status_code == 200
+    (row,) = held(shop.database)
+    assert (row["owner_id"], row["reference"], row["product"]) == (
+        a.owner, new.reference, "yearly")
+    assert [(item["provider"], item["plan"]) for item in a.plan("android")["sources"]] == [
+        ("google", "yearly")]
+    assert shop.google.acknowledged == [new.reference]
+    if was == "another reader's":         # the reader it left had a plan: ended, not new
+        assert standing(shop.database, b.owner) == ("ended", "plan", None)
+    # The check asks about the new one alone, and the old token's row never comes back.
+    shop.google.calls.clear()
+    assert run_check(shop) == (1, 0, 0)
+    assert shop.google.calls == [("ask_again", new.reference)]
+    # And replaced in its turn: the newest is the one row.
+    newer = shop.google.put(dataclasses.replace(new, reference=TOKEN + "newer",
+                                                original_id=google_original_id(TOKEN + "newer"),
+                                                linked_reference=new.reference))
+    assert a.send("google", None, newer.reference).status_code == 200
+    assert [row["reference"] for row in held(shop.database)] == [newer.reference]
+
+
+def test_a_check_that_hears_an_old_answer_never_overwrites_what_was_claimed_meanwhile(
+        shop) -> None:
+    """The break it catches: the check reads a row, asks the store (outside any lock), and
+    the store's "ended" comes back after the app's claim of the renewal was written: the stale
+    answer overwrote the fresh one and a paying reader stood ended until the next check."""
+    a = shop.a
+    purchase = buy(shop, a)
+    change_row(shop.database, "period_ends_at = now() - interval '3 hours'")
+    stale = shop.apple.change(purchase.reference, status="ended", auto_renews=False,
+                              period_ends_at=soon(hours=-3))
+
+    def renewal_is_claimed() -> None:
+        shop.apple.change(purchase.reference, status="active", auto_renews=True,
+                          period_ends_at=soon(days=30))
+        assert a.send("apple", "monthly", purchase.reference).status_code == 200
+
+    shop.apple.while_asked = renewal_is_claimed
+    assert stale.status == "ended"
+    assert run_check(shop) == (1, 0, 0)               # asked, and its answer dropped
+    assert shop.apple.while_asked is None
+    (row,) = held(shop.database)
+    assert (row["status"], row["auto_renews"]) == ("active", True)
+    assert standing(shop.database, a.owner) == ("paying", None, "apple")
+    # The same for a store that stops vouching for it while a claim lands.
+    change_row(shop.database, "period_ends_at = now() - interval '3 hours'")
+    known = shop.apple.purchases.pop(purchase.reference)
+
+    def claimed_again() -> None:
+        shop.apple.put(known)
+        assert a.send("apple", "monthly", purchase.reference).status_code == 200
+
+    shop.apple.while_asked = claimed_again
+    assert run_check(shop) == (1, 0, 0)
+    assert held(shop.database)[0]["status"] == "active"
+    # With nothing happening meanwhile, the check's answer is written as ever.
+    shop.apple.change(purchase.reference, status="ended", auto_renews=False,
+                      period_ends_at=soon(hours=-3))
+    assert run_check(shop) == (1, 1, 0)
+    assert held(shop.database)[0]["status"] == "ended"
+
+
+def test_the_plan_sheet_backs_off_from_a_store_that_does_not_answer(shop) -> None:
+    """The break it catches: during a store's outage every opening of the plan sheet waited
+    for the store's timeout again, for every reader, because a failed ask left nothing
+    behind."""
+    a, b = shop.a, shop.b
+    buy(shop, a)
+    buy(shop, b, product="yearly", reference=TXN_NEXT)
+    stale = ("period_ends_at = now() - interval '10 minutes',"
+             " checked_at = now() - interval '5 minutes'")
+    change_row(shop.database, stale)
+    asked_at = held(shop.database, a.owner)[0]["checked_at"]
+    shop.apple.down = True
+    shop.apple.calls.clear()
+    assert a.plan()["state"] == "paying"              # answered from what is stored
+    assert len(shop.apple.calls) == 1
+    # Not again for this subscription within the minute, and not for anyone's while the
+    # store is left alone.
+    assert held(shop.database, a.owner)[0]["checked_at"] > asked_at + timedelta(minutes=4)
+    for person in (a, b, a):
+        assert person.plan()["state"] == "paying"
+    assert len(shop.apple.calls) == 1
+    # The pause over (and the minute): the sheet asks again, and a store that answers is
+    # asked as before. The hourly check never paused.
+    shop.apple.down = False
+    assert run_check(shop)[2] == 0
+    shop.app.state.store_guard = StoreGuard()
+    change_row(shop.database, stale)
+    shop.apple.calls.clear()
+    a.plan()
+    b.plan()
+    assert shop.apple.calls == [("ask_again", TXN), ("ask_again", TXN_NEXT)]
+
+
+def test_the_check_takes_a_paid_purchase_google_still_waits_on_before_any_other(shop) -> None:
+    """Google refunds a purchase left unacknowledged for three days: one whose
+    acknowledgement failed at the claim is first in the check's page, whatever else is due."""
+    a = shop.a
+    token = a.token()
+    for index in range(3):
+        reference = f"20000000000088{index:02d}"
+        shop.apple.put(bought("apple", reference=reference, token=token,
+                              ends=soon(minutes=30)))            # each due: it ends soon
+        assert a.send("apple", "monthly", reference).status_code == 200
+    shop.google.acknowledges = False
+    waiting = buy(shop, shop.b, "google", unacknowledged=True)
+    change_row(shop.database, "checked_at = now() - interval '2 hours' WHERE provider = 'apple'")
+    shop.google.acknowledges = True
+    shop.google.calls.clear()
+    shop.apple.calls.clear()
+    assert run_check(shop, size=1) == (1, 0, 0)
+    assert shop.google.calls == [("ask_again", waiting.reference)] and shop.apple.calls == []
+    assert shop.google.acknowledged == [waiting.reference]
+    # Done, it waits its turn like any other.
+    assert run_check(shop, size=1) == (1, 0, 0)
+    assert len(shop.apple.calls) == 1
+    # One that gives nothing any more is not put first for being unacknowledged.
+    change_row(shop.database, "unacknowledged = true, status = 'ended',"
+               " period_ends_at = now() - interval '1 day' WHERE provider = 'google'")
+    shop.apple.calls.clear()
+    shop.google.calls.clear()
+    assert run_check(shop, size=1) == (1, 0, 0)
+    assert len(shop.apple.calls) == 1 and shop.google.calls == []
+
+
+# ---- what one account, and everyone together, may have the stores asked --------------------------
+
+
+def limited(shop, **bounds) -> list[float]:
+    """Put a guard with these bounds, and a clock the test moves, in the app's place."""
+    now = [1000.0]
+    shop.app.state.store_guard = StoreGuard(clock=lambda: now[0], **bounds)
+    return now
+
+
+def test_an_account_may_send_twenty_purchases_in_ten_minutes_and_is_told_when_to_come_back(
+        shop) -> None:
+    """The break it catches: a script holding one reader's session making the server ask the
+    stores without end. The app's own schedule (five tries in about eight minutes for a
+    purchase, and one sending at each launch) is never refused, and the refusal finishes
+    nothing in the app."""
+    a, b = shop.a, shop.b
+    now = limited(shop)
+    purchase = shop.apple.put(bought("apple", token=a.token()))
+    for _ in range(20):
+        assert a.send("apple", "monthly", purchase.reference).status_code == 200
+        now[0] += 5
+    shop.apple.calls.clear()
+    refused = a.send("apple", "monthly", purchase.reference)
+    assert (refused.status_code, refused.json()) == (
+        429, {"detail": {"code": "purchase_rate_limited"}})
+    assert refused.headers["retry-after"] == "500"
+    assert refused.headers["cache-control"] == "private, no-store"
+    assert shop.apple.calls == []                                # no store was asked
+    # Bodies that are not this route's count too; another account is not held back.
+    assert a.app("POST", PURCHASES, {"store": "apple"}).status_code == 429
+    assert b.send("apple", "monthly", purchase.reference).status_code == 409
+    now[0] += 500
+    assert a.send("apple", "monthly", purchase.reference).status_code == 200
+    assert a.send("apple", "monthly", purchase.reference).status_code == 429
+
+
+@pytest.mark.parametrize("store", ["apple", "google"])
+def test_an_account_may_hold_ten_references_no_store_has_vouched_for(shop, store) -> None:
+    """Different references the store does not know, or refuses, are what an abuser sends;
+    a reader's own purchase is one reference, vouched for at once and never counted, and
+    one already counted may be sent again (the app's retries)."""
+    a, b = shop.a, shop.b
+    fake = shop.stores[store]
+    now = limited(shop, claims=1000)
+    real = fake.put(bought(store, reference="2000000000009900" if store == "apple"
+                           else TOKEN + "real", token=a.token()))
+    assert a.send(store, "monthly", real.reference).status_code == 200   # vouched for
+    unknown = [f"20000000000099{index:02d}" if store == "apple" else f"{TOKEN}{index:02d}"
+               for index in range(1, 12)]
+    fake.purchases[unknown[0]] = PurchaseInvalid("other_product")
+    assert a.send(store, "monthly", unknown[0]).status_code == 422
+    for reference in unknown[1:10]:
+        assert a.send(store, "monthly", reference).status_code == 502
+    fake.calls.clear()
+    refused = a.send(store, "monthly", unknown[10])
+    assert (refused.status_code, refused.json()) == (
+        429, {"detail": {"code": "purchase_rate_limited"}})
+    assert int(refused.headers["retry-after"]) == 3600 and fake.calls == []
+    # One already counted is asked about again; anything not counted waits, whatever it is
+    # (the app keeps it); and another account is not held back.
+    assert a.send(store, "monthly", unknown[3]).status_code == 502
+    assert a.send(store, "monthly", real.reference).status_code == 429
+    assert b.send(store, "monthly", unknown[10]).status_code == 502
+    # One of the ten turns out real (the store knows it now): it no longer counts.
+    fake.put(bought(store, reference=unknown[5], token=a.token()))
+    assert a.send(store, "monthly", unknown[5]).status_code == 200
+    assert a.send(store, "monthly", unknown[10]).status_code == 502
+    now[0] += 3601
+    fake.put(bought(store, reference="2000000000009950" if store == "apple"
+                    else TOKEN + "later", token=a.token()))
+    assert a.send(store, "monthly", "2000000000009950" if store == "apple"
+                  else TOKEN + "later").status_code == 200
+
+
+def test_everyone_together_asks_the_stores_only_so_much_and_only_so_many_at_once(shop) -> None:
+    """The break it catches: invalid references, from however many accounts, spending the
+    stores' quota (which the hourly check needs: it runs in its own process, with its own
+    clients, and is never refused here), or a slow store holding every thread of the server."""
+    a, b = shop.a, shop.b
+    now = limited(shop, lookups=3, in_flight=1)
+    purchase = buy(shop, a)                                       # one of the three
+    assert b.send("apple", "monthly", "2000000000009801").status_code == 502
+    assert b.send("google", None, TOKEN + "unknown").status_code == 502
+    shop.apple.calls.clear()
+    busy = a.send("apple", "monthly", purchase.reference)
+    assert (busy.status_code, busy.json()) == (503, {"detail": {"code": "store_busy"}})
+    assert int(busy.headers["retry-after"]) == 60 and shop.apple.calls == []
+    assert busy.headers["cache-control"] == "private, no-store"
+    assert run_check(shop) == (1, 0, 0)                           # the check is not held back
+    now[0] += 61
+    assert a.send("apple", "monthly", purchase.reference).status_code == 200
+    # Every place for a conversation with a store taken (a slow store): a purchase waits, and
+    # the plan sheet answers from what is stored without asking.
+    guard = shop.app.state.store_guard
+    assert guard.enter() and not guard.enter()
+    shop.apple.calls.clear()
+    busy = a.send("apple", "monthly", purchase.reference)
+    assert (busy.status_code, busy.json()) == (503, {"detail": {"code": "store_busy"}})
+    assert int(busy.headers["retry-after"]) == store_purchases.BUSY_SECONDS
+    change_row(shop.database, "period_ends_at = now() - interval '10 minutes',"
+               " checked_at = now() - interval '5 minutes'")
+    assert a.plan()["state"] == "paying" and shop.apple.calls == []
+    guard.leave()
+    assert a.plan()["state"] == "paying"
+    assert shop.apple.calls == [("ask_again", purchase.reference)]
+    # A place is given back whatever the answer was: refused, unknown, down, recorded.
+    now[0] += 61
+    shop.apple.purchases["2000000000009802"] = PurchaseInvalid("other_app")
+    assert a.send("apple", "monthly", "2000000000009802").status_code == 422
+    shop.apple.down = True
+    assert a.send("apple", "monthly", purchase.reference).status_code == 502
+    shop.apple.down = False
+    assert guard.enter() and not guard.enter()
+
+
 def test_a_purchase_naming_a_reader_waiting_to_be_erased_is_still_theirs(shop) -> None:
     """A reader who asked to be erased is still an account until the purge: a purchase carrying
     their token is recorded on them, not given to whoever sends it."""
@@ -620,6 +994,8 @@ def test_the_real_clients_behind_the_route_refuse_what_is_not_mothlis(open_shop)
             base_plans={"monthly": BASE_MONTHLY, "yearly": BASE_YEARLY},
             transport=httpx.MockTransport(google_server))}
     shop = open_shop(clients=clients)
+    # One reader sends more refused references here than an account may in an hour.
+    shop.app.state.store_guard = StoreGuard(claims=100, unverified=100)
     a = shop.a
     token = a.token()
     ids = iter(range(2000000000007001, 2000000000007099))
@@ -644,7 +1020,15 @@ def test_the_real_clients_behind_the_route_refuse_what_is_not_mothlis(open_shop)
         google_server.add(GoogleSubscription(reference, account=str(token), **change))
         refused = a.send("google", "monthly", reference)
         assert (refused.status_code, refused.json()) == (422, invalid), change
-    assert a.send("google", None, "not a token").status_code == 422
+    # What a purchase token looks like is Google's to say: text it does not know is no
+    # verdict, and what could not be put to it at all judges no purchase either.
+    odd = a.send("google", None, "not a token Google knows")
+    assert (odd.status_code, odd.json()) == (502, later)
+    asked = len(google_server.requests)
+    unreadable = a.send("google", None, "caf\u00e9-" + TOKEN)
+    assert (unreadable.status_code, unreadable.json()) == (
+        422, {"detail": {"code": "request_invalid"}})
+    assert len(google_server.requests) == asked
     # Google still waits for the payment: nothing final, the app keeps the purchase.
     google_server.add(GoogleSubscription(TOKEN + "p", account=str(token),
                                          state="SUBSCRIPTION_STATE_PENDING"))
@@ -1071,16 +1455,20 @@ def test_a_sandbox_purchase_is_honoured_with_its_own_expiry(shop) -> None:
 def test_the_check_asks_about_live_and_lately_ended_plans_and_acknowledges_googles(shop) -> None:
     a, b = shop.a, shop.b
     buy(shop, a)
-    google = buy(shop, b, "google", unacknowledged=True)
-    assert shop.google.acknowledged == [TOKEN]                   # at the claim
-    shop.google.acknowledged.clear()
+    shop.google.acknowledges = False                 # Google's API fails at the claim
+    buy(shop, b, "google", unacknowledged=True)
+    assert shop.google.acknowledged == []
+    assert [row["unacknowledged"] for row in held(shop.database)] == [False, True]
     shop.apple.calls.clear()
     shop.google.calls.clear()
-    assert run_check(shop) == (2, 0, 0)
+    assert run_check(shop) == (2, 0, 0)              # and at the first check
     assert shop.apple.calls == [("ask_again", TXN)]
     assert shop.google.calls == [("ask_again", TOKEN)]
-    assert shop.google.acknowledged == [TOKEN]                   # still unacknowledged: again
-    shop.google.change(google.reference, unacknowledged=False)
+    assert [row["unacknowledged"] for row in held(shop.database)] == [False, True]
+    shop.google.acknowledges = True
+    assert run_check(shop) == (2, 0, 0)
+    assert shop.google.acknowledged == [TOKEN]                   # still unacknowledged: done
+    assert [row["unacknowledged"] for row in held(shop.database)] == [False, False]
     shop.google.acknowledged.clear()
     assert run_check(shop) == (2, 0, 0) and shop.google.acknowledged == []
     # Ended within the last 35 days: still asked. Longer ago: left alone. Of an erased
@@ -1369,8 +1757,8 @@ def test_each_role_reads_and_writes_of_a_store_plan_only_what_it_must(shop, tena
             "UPDATE public.reader_plans SET store_account_token = gen_random_uuid()"):
         with pytest.raises(psycopg.errors.InsufficientPrivilege):
             _as(tenant_dsn, a.owner, statement)
-    # The billing role writes a row only for the reader its transaction is set to, never
-    # deletes one, and sees another reader's only as two ids through the one look-up.
+    # The billing role writes and removes a row only for the reader its transaction is set
+    # to, and sees another reader's only as two ids through the one look-up.
     billing = shop.billing
     assert _as(billing, a.owner, everything) == [(a.owner, "apple")]
     assert _as(billing, None, everything) == []
@@ -1380,8 +1768,10 @@ def test_each_role_reads_and_writes_of_a_store_plan_only_what_it_must(shop, tena
         _as(billing, a.owner, "INSERT INTO public.plan_subscriptions (owner_id, provider,"
             " environment, original_id, product, reference, status) VALUES (%s, 'apple',"
             " 'production', '78', 'yearly', '78', 'active')", b.owner)
-    with pytest.raises(psycopg.errors.InsufficientPrivilege):
-        _as(billing, a.owner, "DELETE FROM public.plan_subscriptions")
+    assert _as(billing, None, "DELETE FROM public.plan_subscriptions RETURNING 1") == []
+    assert _as(billing, a.owner, "DELETE FROM public.plan_subscriptions WHERE"
+               " provider = 'google' RETURNING 1") == []
+    assert len(held(shop.database)) == 2
     assert _as(billing, None, "SELECT holder, named FROM public.store_purchase_holders("
                "'google', %s, %s)", google_original_id(TOKEN), a.token()) == [
         (b.owner, a.owner)]

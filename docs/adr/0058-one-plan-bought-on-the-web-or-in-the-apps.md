@@ -53,7 +53,17 @@ reader's copy of their data), the status, the end of access, whether it renews, 
 store was last asked. No amount, no receipt, nothing the store did not say. Row-level security
 as on every owner table; only the billing role writes it; the tenant role reads the reader's
 own rows; the worker and the operator read the four columns `reader_plan_state` needs and
-nothing else; the rows go with the account when it is erased.
+nothing else; the rows go with the account when it is erased. The billing role may also
+remove a row, in the two cases where a subscription leaves its account (section 4, and a Google
+purchase replaced by a new one, section 3); `reader_plans.had_store_plan` remembers, for good,
+that an account once had a store subscription, so the reader such a row leaves is one whose plan
+ended and never a new reader again.
+
+The migration is safe by itself on a running system. `reader_plan_state` runs as its caller and
+reads `plan_subscriptions` from the migration on, while a deployment applies its grants only
+after every migration and a backfill; so the migration itself, in its own transaction, lets
+every role that may execute the function read the four columns it needs. A deployment that
+stops between the two leaves every plan gate answering.
 
 Each account has a **binding token**, a random UUID kept in `reader_plans.store_account_token`,
 made the first time an app asks for the plan, never the account's id. The app gives it to the
@@ -88,10 +98,23 @@ State: `ACTIVE`, and `CANCELED` until its expiry, are active; `IN_GRACE_PERIOD` 
 `ON_HOLD` is retrying (no access); `PAUSED` and `EXPIRED` are ended; `PENDING` (Google still waits for
 the payment) decides nothing: it is answered like a store that could not be asked, so the app
 keeps the purchase. A purchase Google reports unacknowledged is acknowledged from the server
-as soon as it is recorded (whichever account it is recorded on), and again by the hourly check
-while Google still says so, so it is never refunded after three days because the app died
-before acknowledging it, or because the app was answered `409` and does not acknowledge. A
-purchase with `testPurchase` set is a license tester's and is stored as `sandbox`.
+as soon as it is recorded (whichever account it is recorded on), so it is never refunded after
+three days because the app died before acknowledging it, or because the app was answered `409`
+and does not acknowledge. While that has not succeeded the row is marked, and the hourly check
+takes marked rows before any other. A purchase with `testPurchase` set is a license tester's
+and is stored as `sandbox`.
+
+What a purchase token looks like is Google's to say: Google promises no alphabet, so none is
+assumed. Any printable text of a token's length is put to Google; text that could not be a
+token at all (control characters, anything outside ASCII, longer than 2048) is refused without
+a call as `request_invalid`, which judges no purchase.
+
+A purchase that replaces another (`linkedPurchaseToken`: a change of plan, or the same
+subscription bought again) is, as Google says, the one that counts from then on. When it is
+recorded, the row of the token it replaces is removed, whoever holds it, so one payment is
+never two live rows. It is removed rather than marked ended, because the check asks about
+ended rows for 35 days and whatever Google still answered for the old token would bring it
+back.
 
 Each call has a timeout and one retry. A store that is slow, down, refusing Mothli's own
 credentials or answering something that cannot be verified is **unreachable**: nothing is
@@ -99,8 +122,8 @@ decided, nothing is written, and the app or the next check asks again. Only a cl
 that the purchase is not one Mothli honours is **invalid**.
 
 "Not found" is not such an answer about a reference the app has just sent: Apple's
-"transaction id not found" in both environments, and Google's 404 (or 400) about a well-formed
-token, are answered like a store that could not be asked. A purchase made a moment ago may not
+"transaction id not found" in both environments, and Google's 404 (or 400) about a token,
+are answered like a store that could not be asked. A purchase made a moment ago may not
 be known to the store's servers yet, and a wrong bundle id or package name in the settings
 answers the same for every real purchase; called invalid, the iPhone app would finish the
 transaction and the Android app would leave it unacknowledged, to be refunded. The price is
@@ -143,12 +166,30 @@ Real-time developer notifications and App Store Server Notifications are not use
 
   **Whose purchase it is** does not depend on whose session sends it. A phone's store account
   outlives a sign-out, so the app can send one reader's unfinished purchase under the next
-  reader's session, and it finishes the purchase with the store on the answer. So: an account
-  that already holds the subscription keeps it; else it is the living account whose binding
-  token the store's own answer carries; else (no token: bought outside the app or redeemed; or
-  a token naming no living account) the account that sends it first. The row is written for
-  that account by the request that delivers it, and Google's purchase acknowledged, so the
-  reader who paid is on the plan at once and never has to send it again.
+  reader's session, and it finishes the purchase with the store on the answer. So:
+  - a subscription no living account holds is the living account's whose binding token the
+    store's own answer carries; else (no token: bought outside the app or redeemed; or a token
+    naming no living account) the account's that sends it first;
+  - an account that holds it keeps it while its row gives access, and whenever the verified
+    answer carries no token, the holder's own, or one naming no living account, or is not of a
+    subscription that gives access now;
+  - but when the holder's row gives no access any more and the verified answer is live and
+    carries the token of another living account, the subscription **moves** to that account.
+    Apple keeps one `originalTransactionId` for an Apple ID's subscriptions in a group through
+    every lapse and new purchase: a phone whose owner let the plan lapse on one account, signed
+    in to another, was told by its sheet that the plan can be bought and paid, has paid for the
+    account signed in. There is one row per subscription, so the old holder's row goes; that
+    account stays one whose plan ended. The hourly check applies the same rule, so a lapsed
+    row never comes back to life for its old holder when the store says someone else paid.
+
+  The row is written for that account by the request that delivers it, and Google's purchase
+  acknowledged, so the reader who paid is on the plan at once and never has to send it again.
+
+  A known limit: a purchase whose answer carries no binding token (bought in the store's own
+  screens, redeemed from an offer code, or made by a build that did not set one) and which no
+  account holds yet goes to the first account that sends it. The store's answer does not say
+  who paid, and a phone's store account is shared by whoever signs in to Mothli on it, so
+  nothing better can be known; the apps always set the token.
 
   **The app finishes a purchase on three answers and keeps it, to send again, on any other**,
   so only these judge a purchase:
@@ -159,14 +200,32 @@ Real-time developer notifications and App Store Server Notifications are not use
     account, was recorded there just now).
   - `422 purchase_invalid`: the store itself says the reference is no purchase Mothli honours
     (another app, another product, a Family Sharing copy, a Google purchase over for more
-    than 60 days), or the reference is not a transaction id or a purchase token at all. On
+    than 60 days, a test purchase where they are switched off), or the reference is not an
+    Apple transaction id at all. On
     Android the app does not acknowledge after this answer, so Google refunds the purchase:
     it is never given for anything that may yet change.
 
   Never final: `502 store_unreachable` (the store could not be asked or its answer not
   verified, that store is not switched on here, the store does not know the reference, Google
-  still waits for the payment, or the row could not be written), `422 request_invalid` (the body is not this route's: no purchase
-  was judged), and every other answer.
+  still waits for the payment, or the row could not be written), `422 request_invalid` (the
+  body is not this route's, or the reference is not text Google can be asked about: no
+  purchase was judged), `429 purchase_rate_limited` and `503 store_busy` (below), and every
+  other answer.
+
+  **What may be asked of the stores through this route is bounded** (`app/hosted/store_guard.py`;
+  in the web process's memory, which is one process), since it asks a store about whatever a
+  signed-in app sends:
+  - one account, 20 requests in 10 minutes (the app's quiet retries are 5 in about 8 minutes
+    for a purchase, and one sending at each launch): `429` with `Retry-After`;
+  - one account, 10 different references no store has vouched for in an hour; a reference a
+    store answered for is forgotten at once and one already counted may be sent again, so a
+    real purchase is not held back by its own retries: `429`;
+  - everyone together, 60 purchases put to the stores a minute: `503`. The hourly check runs in
+    its own process with its own clients and is never refused here; this bound is what keeps
+    its calls well inside the stores' quotas whatever is sent to the route;
+  - at most 8 conversations with a store at once, the plan sheet's asking included, so a slow
+    store holds 8 of the server's threads and no more: `503` for a purchase, and the plan
+    sheet answers from what is stored.
 - `GET /api/billing/ending` (the one billing route a reader waiting to be erased may call)
   also lists the reader's store subscriptions (live, or being retried), in the shape of the plan's `sources`.
 
@@ -190,13 +249,22 @@ in the store after a lapse without opening the app): up to 500 a run, first thos
 is over or ends within two hours, then the longest unasked. It prints
 `checked N, changed N, failed N` and nothing of any reader. A store that fails three times in a
 row is left alone for that run. A subscription the store no longer finds, or no longer vouches
-for, is ended.
+for, is ended. Before all of those it takes a paid purchase Google still waits to have
+acknowledged.
+
+The store is never asked inside a database transaction, so a row can change while the store
+answers (the app's claim of a renewal, another check). An answer is written only if the row is
+still as it was read, under the subscription's lock; otherwise it is dropped, for what was
+written meanwhile is newer.
 
 The plan sheet asks too: before answering `GET /api/billing/plan` the server re-asks the store
 about a subscription of the reader whose period has passed, or which was not asked about for
 twelve hours, or which ended lately; at most two subscriptions, one short call each with no
 retry, never within a minute of the last ask, and never failing the plan (it is answered from
-what is stored). So a renewal shows the moment the reader opens the sheet.
+what is stored). So a renewal shows the moment the reader opens the sheet. When a store does
+not answer, the sheet backs off: that subscription is not asked about for a minute and no
+reader's sheet asks that store for five, so an outage of a store costs one reader one short
+wait and nobody else any.
 
 **A refund.** The plan a full refund paid for ends at the next check after the store reports
 it: Apple answers status 5 or a revocation date; Google answers `EXPIRED` once it has taken
@@ -213,8 +281,19 @@ testers buy test purchases. App Review reviews the build against the production 
 must see a purchase work, so a sandbox purchase is honoured here, with its own real expiry
 (the stores keep test periods short and renew them only a limited number of times), and
 stored as `sandbox`. The cost: for as long as such a purchase lasts, a tester or reviewer is a paying
-reader who paid nothing, within the same per-reader caps as anyone (ADR 0045). Only people the
-owner let in can make one: a build signed for the app, or an address on Play's tester list.
+reader who paid nothing, within the same per-reader caps as anyone (ADR 0045).
+
+What bounds that: a sandbox purchase cannot be made from the build the App Store sells (it
+buys in production); only a development build, a TestFlight build or App Review can, and
+TestFlight is by invitation. On Android only an account the owner lists as a licence tester
+in Play Console gets a test purchase; anyone else's purchase from the same build is real. Each
+is verified with the store like any purchase (Apple's signed payload names its environment),
+so none can be forged, and each lasts minutes to a few renewals.
+
+`STORE_TEST_PURCHASES=off` switches them off for both stores at once (the default is `on`): a
+purchase Apple finds only in its sandbox, or Google marks `testPurchase`, is then refused as
+`purchase_invalid` (no money was taken), and one recorded before ends at the next check. It
+must be `on` whenever a build is with App Review.
 
 ### 7. Deleting the account
 
@@ -243,15 +322,24 @@ its dates. The reference and the store's ids are left out.
 half set, a value of the wrong shape, a missing or unreadable key file, or a store without the
 billing role stops the start and is a blocking item of `deploy/setup.sh check`. The two key
 files live in `deploy/store-keys/` on the server and are mounted read-only into the web
-container alone.
+container alone. And `STORE_TEST_PURCHASES` (`on`, the default, or `off`; section 6).
+
+Whether a key file can be used is asked of the web's own image, not of whoever runs the check:
+`deploy/setup.sh check` runs `python -m app.hosted.store_check --keys` in a one-off web
+container (as the web's user, with the folder mounted as the web has it), which reads and
+parses each key, calls no store, and prints `ok` or `refused` with the setting's name and
+nothing of a key. The folder belongs to root and the web's group, so the operator's own user
+cannot see into it, and a file that is there may still not be a key: found at the restart, either
+would stop the site. The operator runs the check before restarting.
 
 ## What version 1 leaves out, and why
 
-- **Moving a subscription between accounts.** A subscription stays with the account it was
-  bought for until that account is erased. A reader who bought on one account and signs in to
-  another is told `purchase_other_account` (and the purchase is kept on, or recorded for, the
-  account it was bought for). Moving one needs a rule for who may take it and
-  what the old account keeps; the owner chose to wait for a real case.
+- **Moving a live subscription between accounts.** A subscription that gives access stays
+  with the account it was bought for until that account is erased. A reader who bought on one
+  account and signs in to another is told `purchase_other_account` (and the purchase is kept
+  on, or recorded for, the account it was bought for). Only a lapsed one that the store says
+  was bought again for another account moves (section 4). Moving a live one needs a rule for
+  who may take it and what the old account keeps; the owner chose to wait for a real case.
 - **Store notifications** (App Store Server Notifications, Play's real-time developer
   notifications). They would shorten the hour to seconds, at the price of two more public
   routes, their signatures and their replay rules. Asking again is enough at this size and
@@ -262,7 +350,8 @@ container alone.
   the settings ends every subscription bought under the old one at its next check (the store
   no longer answers with one of Mothli's products); a second id per plan, as Paddle's prices
   have, is not built. A reader who changes plan inside a store (Google issues a new purchase
-  token) is seen when the app sends the new purchase; the old one ends when Google says so.
+  token) is seen when the app sends the new purchase, and the old token's row goes then
+  (section 3).
 - **Offers, introductory prices and Family Sharing.** A shared copy grants nothing.
 - **Online revocation checks** of Apple's certificates.
 - **Stopping a second plan bought outside Mothli's screens.** The apps and the web each refuse

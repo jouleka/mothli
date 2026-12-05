@@ -75,6 +75,7 @@ $$;
 DROP FUNCTION store_subscriptions_to_check(INTEGER, INTEGER);
 DROP FUNCTION store_purchase_holders(TEXT, TEXT, UUID);
 ALTER TABLE reader_plans DROP COLUMN store_account_token;
+ALTER TABLE reader_plans DROP COLUMN had_store_plan;
 DROP TABLE plan_subscriptions;
 
 DELETE FROM app_schema_migrations WHERE version = 54 AND name = 'store_subscriptions';

@@ -24,31 +24,37 @@ The route, for the apps alone (a bearer session; the browser's cookie is told ``
     refunded gives nothing, and the plan says so). Sent again, it is answered the same (each
     renewal is sent again);
   - ``409 purchase_other_account``: the purchase is another account's. Whose it is does not
-    depend on whose session sends it (``claim``): the account that holds it already, else the
-    living account whose binding token the store's answer carries, else (no token, or one
-    naming no living account) the first account that sends it. When the token names another
-    account, the purchase is recorded on that account by this very request (and acknowledged,
-    for Google), so the reader who paid is on the plan although another reader's session
-    delivered it;
+    depend on whose session sends it (``_record``): the account that holds it already, else
+    the living account whose binding token the store's answer carries, else (no token, or one
+    naming no living account) the first account that sends it; and a holder whose row gives
+    no access any more loses it to the other living account whose token a live answer
+    carries (the subscription was bought again, for that account). When the token names
+    another account, the purchase is recorded on that account by this very request (and
+    acknowledged, for Google), so the reader who paid is on the plan although another
+    reader's session delivered it;
   - ``422 purchase_invalid``: the store itself says it is not a purchase Mothli honours (not
     this app, not one of the two products, shared through Family Sharing, a Google purchase
-    over for more than 60 days), or the reference is not a transaction id or a purchase token
-    at all.
+    over for more than 60 days, a test purchase where STORE_TEST_PURCHASES is off), or the
+    reference is not an Apple transaction id at all.
 
   Never final: ``502 store_unreachable`` (the store could not be asked, is not switched on
   here, does not know the reference (a purchase made a moment ago may not be known yet: Apple's
   "transaction id not found" in both environments, Google's 404), still waits for the payment
   (Google's pending purchase), or the purchase could not be written, as while its row is still
   that of an account being erased: nothing was written), ``422 request_invalid`` (a body that
-  is not this route's: it judges no purchase) and every other answer. Money already taken is never refused for AI
-  consent, and a reader waiting to be erased, or on probation, is answered as anyone
+  is not this route's, or a Google reference that is not printable text of a token's length:
+  it judges no purchase; what a purchase token looks like is Google's to say), ``429
+  purchase_rate_limited`` and ``503 store_busy`` with ``Retry-After`` (the bounds of
+  ``app.hosted.store_guard``, on what one account and everyone together may have the stores
+  asked) and every other answer. Money already taken is never refused for AI consent, and a
+  reader waiting to be erased, or on probation, is answered as anyone
   (``_bearer_owner_any_state``): the purchase is recorded, and goes with the account if it is
   erased.
 
 Kept true by asking again: the regular check (``app.hosted.store_check``, hourly), and the plan
 sheet, which asks again, at most ``INLINE_CALLS`` times, about a subscription whose period has
-passed or which was last asked about long ago (``refresh_stale``), so a renewal shows at once.
-No store notifications are received (ADR 0058).
+passed or which was last asked about long ago (``refresh_stale``), so a renewal shows at once;
+it backs off from a store that does not answer. No store notifications are received (ADR 0058).
 
 Nothing logged holds a purchase token, a transaction id or an account.
 """
@@ -71,10 +77,13 @@ from app.hosted.auth.api import _NO_STORE
 from app.hosted.store_api import (
     ACCESS,
     PurchaseInvalid,
+    ReferenceRefused,
     StoreAnswer,
     StoreClient,
     StoreUnreachable,
+    google_original_id,
 )
+from app.hosted.store_guard import StoreGuard, digest_of
 from app.hosted.tenant.api import _bearer_owner_any_state
 from app.hosted.tenant.models import OwnerId
 
@@ -102,6 +111,8 @@ INLINE_BUDGET_SECONDS = 3.0
 STALE_AFTER_SECONDS = 60
 CHECK_AFTER = timedelta(hours=12)
 # Where each store's subscriptions are managed: the reader cancels there, never here.
+# What a purchase is told to wait when every place for a conversation with a store is taken.
+BUSY_SECONDS = 5
 MANAGE_AT = {"apple": "app_store", "google": "google_play"}
 PLATFORM_STORE = {"ios": "apple", "android": "google"}
 _LOCK = "SELECT pg_advisory_xact_lock(hashtextextended(%s::text, 58))"
@@ -211,12 +222,23 @@ PURCHASE_RESPONSES = {
                                                        ("purchase_other_account",))}}},
     413: {"description": "The body is larger than 4 KiB"},
     422: {"description": "purchase_invalid: the store says it is not a purchase Mothli honours, "
-                         "or the reference is not a store's reference at all (final). "
-                         "request_invalid: the body is not this route's (judges no purchase: "
-                         "the app keeps it)", "content": {
+                         "or the reference is not an Apple transaction id at all (final). "
+                         "request_invalid: the body is not this route's, or the reference is "
+                         "not text a store can be asked about (judges no purchase: the app "
+                         "keeps it)", "content": {
         "application/json": {"schema": _refusal_schema("StorePurchaseInvalid",
                                                        ("purchase_invalid",
                                                         "request_invalid"))}}},
+    429: {"description": "Too many purchases sent by this account for now (20 requests in 10 "
+                         "minutes, or 10 different references no store has vouched for in an "
+                         "hour); Retry-After says when. Nothing was judged: the app keeps the "
+                         "purchase and sends it again", "content": {
+        "application/json": {"schema": _refusal_schema("StorePurchaseRateLimited",
+                                                       ("purchase_rate_limited",))}}},
+    503: {"description": "The server is asking the stores as much as it lets itself; "
+                         "Retry-After says when. Nothing was judged: the app keeps the "
+                         "purchase and sends it again", "content": {
+        "application/json": {"schema": _refusal_schema("StoreBusy", ("store_busy",))}}},
     502: {"description": "The store could not be asked, is not switched on here, does not know "
                          "the reference (yet), or still waits for the payment; nothing was "
                          "recorded and the app sends the purchase again", "content": {
@@ -255,6 +277,14 @@ def store_clients(state) -> dict[str, StoreClient]:
     return clients
 
 
+def store_guard(state) -> StoreGuard:
+    """The app's bounds on what is asked of the stores (``StoreGuard``), one per app."""
+    guard = getattr(state, "store_guard", None)
+    if guard is None:
+        guard = state.store_guard = StoreGuard()
+    return guard
+
+
 # ---- writing what a store answered --------------------------------------------------------------
 
 
@@ -273,6 +303,7 @@ def _set_owner(conn, owner: uuid.UUID) -> None:
 
 
 _KEPT = "status, period_ends_at, auto_renews, product"
+_ROW = "owner_id=%s AND provider=%s AND original_id=%s"
 
 
 def _changed(before, status: str, answer: StoreAnswer) -> bool:
@@ -281,87 +312,135 @@ def _changed(before, status: str, answer: StoreAnswer) -> bool:
                                                answer.auto_renews, answer.product)
 
 
-def _insert(conn, owner: uuid.UUID, answer: StoreAnswer) -> bool:
-    """A claim: insert the reader's row for ``answer``, or bring their own up to date. A row
-    another account holds is not this reader's to see or change (row-level security refuses
-    it)."""
-    now = conn.execute("SELECT now()").fetchone()[0]
+def _insert(conn, owner: uuid.UUID, answer: StoreAnswer, now: datetime) -> bool:
+    """Insert the reader's row for ``answer``, or bring their own up to date. A row another
+    account holds is not this reader's to see or change (row-level security refuses it)."""
     status = _status(answer, now)
     before = conn.execute(
-        f"SELECT {_KEPT} FROM public.plan_subscriptions WHERE owner_id=%s AND provider=%s"
-        " AND original_id=%s", (owner, answer.provider, answer.original_id)).fetchone()
+        f"SELECT {_KEPT} FROM public.plan_subscriptions WHERE {_ROW}",
+        (owner, answer.provider, answer.original_id)).fetchone()
     conn.execute(
         "INSERT INTO public.plan_subscriptions AS held (owner_id, provider, environment,"
-        " original_id, product, reference, status, period_ends_at, auto_renews, checked_at,"
-        " first_paid_at) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, now(),"
+        " original_id, product, reference, status, period_ends_at, auto_renews, unacknowledged,"
+        " checked_at, first_paid_at) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, now(),"
         " CASE WHEN %s THEN now() END)"
         " ON CONFLICT (provider, original_id) DO UPDATE SET environment=EXCLUDED.environment,"
         " product=EXCLUDED.product, reference=EXCLUDED.reference, status=EXCLUDED.status,"
         " period_ends_at=EXCLUDED.period_ends_at, auto_renews=EXCLUDED.auto_renews,"
-        " checked_at=now(), first_paid_at=COALESCE(held.first_paid_at, EXCLUDED.first_paid_at)",
+        " unacknowledged=EXCLUDED.unacknowledged, checked_at=now(),"
+        " first_paid_at=COALESCE(held.first_paid_at, EXCLUDED.first_paid_at)",
         (owner, answer.provider, answer.environment, answer.original_id, answer.product,
          answer.reference, status, answer.period_ends_at, answer.auto_renews,
-         status in ACCESS))
+         answer.unacknowledged, status in ACCESS))
     return _changed(before, status, answer)
 
 
-def _update(conn, owner: uuid.UUID, answer: StoreAnswer) -> bool:
-    """The regular check and the plan sheet: bring the reader's stored row up to date, and
-    never make one (a row erased since it was read stays erased)."""
+def _record(conn, sender: uuid.UUID, answer: StoreAnswer) -> tuple[uuid.UUID | None, bool]:
+    """Write what the store answered for the account the purchase belongs to: that account
+    (None when nothing could be written) and whether anything a reader would notice changed.
+    The caller holds the subscription's lock. Whose it is:
+
+    - no living account holds it: the living account whose binding token the store's own
+      answer carries, else (no token: bought outside the app, redeemed; or a token naming no
+      living account) the sender;
+    - an account holds it: that account keeps it while its row gives access, and whenever the
+      answer carries no token, its own, or one naming no living account, or is not of a
+      subscription that gives access now;
+    - but a holder whose row gives no access any more loses it to the other living account
+      whose token a live answer carries: the store says the subscription was bought again, for
+      that account. (Apple keeps one original transaction id for an Apple ID's subscriptions
+      in a group through every lapse and new purchase: a phone that changed hands between two
+      accounts pays for the one signed in when it paid.) There is one row per subscription, so
+      the old holder's goes and the new one is made, in this transaction.
+
+    None: the row is still that of an account being erased (no longer a living account, its
+    rows not yet gone), which row-level security lets nobody else write."""
     now = conn.execute("SELECT now()").fetchone()[0]
-    status = _status(answer, now)
-    before = conn.execute(
-        f"SELECT {_KEPT} FROM public.plan_subscriptions WHERE owner_id=%s AND provider=%s"
-        " AND original_id=%s FOR UPDATE",
-        (owner, answer.provider, answer.original_id)).fetchone()
-    if before is None:
-        return False
-    conn.execute(
-        "UPDATE public.plan_subscriptions SET environment=%s, product=%s, status=%s,"
-        " period_ends_at=%s, auto_renews=%s, checked_at=now(),"
-        " first_paid_at=COALESCE(first_paid_at, CASE WHEN %s THEN now() END)"
-        " WHERE owner_id=%s AND provider=%s AND original_id=%s",
-        (answer.environment, answer.product, status, answer.period_ends_at, answer.auto_renews,
-         status in ACCESS, owner, answer.provider, answer.original_id))
-    return _changed(before, status, answer)
+    holder, named = conn.execute(
+        "SELECT holder, named FROM public.store_purchase_holders(%s, %s, %s)",
+        (answer.provider, answer.original_id, answer.account_token)).fetchone()
+    whose = holder or named or sender
+    try:
+        with conn.transaction():
+            moved = False
+            if holder is not None and named is not None and named != holder \
+                    and _status(answer, now) in ACCESS:
+                _set_owner(conn, holder)
+                moved = conn.execute(
+                    f"DELETE FROM public.plan_subscriptions WHERE {_ROW}"
+                    f" AND {LIVE_SQL} IS NOT TRUE RETURNING 1",
+                    (holder, answer.provider, answer.original_id)).fetchone() is not None
+                if moved:
+                    whose = named
+            _set_owner(conn, whose)
+            # The reader's plan row, so every account with a store subscription has one (the
+            # measure command lists readers by it), marked for good as one that had a store
+            # plan: the row below may leave this account one day, and its reader is then one
+            # whose plan ended, not a new reader (reader_plan_state).
+            conn.execute("INSERT INTO public.reader_plans AS kept (owner_id, had_store_plan)"
+                         " VALUES (%s, true) ON CONFLICT (owner_id) DO UPDATE"
+                         " SET had_store_plan=true WHERE NOT kept.had_store_plan", (whose,))
+            changed = _insert(conn, whose, answer, now)
+    except psycopg.errors.InsufficientPrivilege:
+        return None, False
+    return whose, changed or moved
 
 
-def claim(dsn: str, owner: uuid.UUID,
-          answer: StoreAnswer) -> Literal["claimed", "theirs", "later"]:
-    """Record a purchase the store answered, for the account it belongs to, which is not
-    simply the one whose session sent it (a phone's store account outlives a sign-out: the
-    app may send one reader's unfinished purchase under the next reader's session, and
-    finishes it on the answer, so the payer is never credited by a later claim):
+def _end_linked(dsn: str, answer: StoreAnswer) -> None:
+    """Google: a purchase that replaces another (``linkedPurchaseToken``: a change of plan, the
+    same subscription bought again) is the one that counts from now on, as Google says; the
+    replaced token's row, whoever holds it, goes, so one payment is never two live rows. It is
+    removed rather than marked ended: the regular check asks about ended rows for a while, and
+    whatever Google still answered for the old token would bring it back."""
+    if answer.provider != "google" or not answer.linked_reference:
+        return
+    old = google_original_id(answer.linked_reference)
+    with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
+        conn.execute(_LOCK, (f"google:{old}",))
+        holder = conn.execute(
+            "SELECT holder FROM public.store_purchase_holders('google', %s, NULL)",
+            (old,)).fetchone()[0]
+        if holder is not None:
+            _set_owner(conn, holder)
+            conn.execute(f"DELETE FROM public.plan_subscriptions WHERE {_ROW}",
+                         (holder, "google", old))
 
-    - an account that already holds it keeps it;
-    - else the living account whose binding token the store's own answer carries;
-    - else (no token: bought outside the app, redeemed; or a token naming no living account)
-      the account that sent it.
 
-    The row is written, or brought up to what the store says now, for that account.
+def _acknowledge(dsn: str, client: StoreClient, whose: uuid.UUID, answer: StoreAnswer) -> None:
+    """Acknowledge a paid purchase Google still waits on, and note that it is done. Google
+    refunds one nobody acknowledged within three days, and the app does not acknowledge a
+    purchase answered 409: so it is done here, for whichever account it was recorded on. A
+    failure leaves the row marked, and the regular check takes marked rows first."""
+    if not (answer.unacknowledged and answer.status in ACCESS):
+        return
+    if client.acknowledge(answer):
+        with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
+            _set_owner(conn, whose)
+            conn.execute(f"UPDATE public.plan_subscriptions SET unacknowledged=false WHERE {_ROW}",
+                         (whose, answer.provider, answer.original_id))
+
+
+def claim(dsn: str, owner: uuid.UUID, answer: StoreAnswer,
+          client: StoreClient | None = None) -> Literal["claimed", "theirs", "later"]:
+    """Record a purchase the store answered, for the account it belongs to (``_record``),
+    which is not simply the one whose session sent it (a phone's store account outlives a
+    sign-out: the app may send one reader's unfinished purchase under the next reader's
+    session, and finishes it on the answer, so the payer is never credited by a later claim).
+
     ``claimed``: it is the sender's. ``theirs``: it is another account's, and was recorded
     there. ``later``: its row is still that of an account being erased, and nothing was
     written; once the purge has removed that account's rows it is the sender's, so nothing
     final is said meanwhile. Under one lock per subscription, in one transaction on the
-    billing role."""
+    billing role; then a purchase it replaces is removed and, with ``client``, Google's
+    purchase is acknowledged (the store is never asked inside a transaction)."""
     with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
         conn.execute(_LOCK, (f"{answer.provider}:{answer.original_id}",))
-        holder, named = conn.execute(
-            "SELECT holder, named FROM public.store_purchase_holders(%s, %s, %s)",
-            (answer.provider, answer.original_id, answer.account_token)).fetchone()
-        whose = holder or named or owner
-        _set_owner(conn, whose)
-        try:
-            with conn.transaction():
-                # The reader's plan row, so every account with a store subscription has one
-                # (the measure command lists readers by it).
-                conn.execute("INSERT INTO public.reader_plans (owner_id) VALUES (%s)"
-                             " ON CONFLICT (owner_id) DO NOTHING", (whose,))
-                _insert(conn, whose, answer)
-        except psycopg.errors.InsufficientPrivilege:
-            # Still the row of an account being erased (no longer a living account, its rows
-            # not yet gone): row-level security lets nobody else write it.
-            return "later"
+        whose, _ = _record(conn, owner, answer)
+    if whose is None:
+        return "later"
+    _end_linked(dsn, answer)
+    if client is not None:
+        _acknowledge(dsn, client, whose, answer)
     return "claimed" if whose == owner else "theirs"
 
 
@@ -370,50 +449,65 @@ def refresh(dsn: str, client: StoreClient, owner: uuid.UUID, provider: str,
     """Ask the store again about one stored subscription of ``owner`` and keep its answer;
     whether anything changed. A store that no longer finds it, or no longer vouches for it
     (``PurchaseInvalid``), ends it: Apple's advice for a transaction id it stops finding is to
-    unlock nothing. Raises StoreUnreachable, with nothing written. The store is never asked
-    inside a database transaction."""
+    unlock nothing. Raises StoreUnreachable, with nothing written.
+
+    The store is never asked inside a database transaction, so the row may change while it
+    answers (a claim, another check): the answer is written only if the row is still as it was
+    read (its ``checked_at``, under the subscription's lock), and dropped otherwise, for what
+    was written meanwhile is newer. Whose the subscription is follows the answer as for a claim
+    (``_record``): a lapsed one the store says was bought again for another account moves to
+    it, here too, rather than coming back to life for its old holder."""
     with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
         _set_owner(conn, owner)
         found = conn.execute(
-            "SELECT reference, environment FROM public.plan_subscriptions"
-            " WHERE owner_id=%s AND provider=%s AND original_id=%s",
-            (owner, provider, original_id)).fetchone()
+            f"SELECT reference, environment, checked_at FROM public.plan_subscriptions"
+            f" WHERE {_ROW}", (owner, provider, original_id)).fetchone()
     if found is None:
         return False
-    reference, environment = found
+    reference, environment, read_at = found
+
+    def unchanged(conn) -> bool:
+        conn.execute(_LOCK, (f"{provider}:{original_id}",))
+        _set_owner(conn, owner)
+        now = conn.execute(
+            f"SELECT checked_at FROM public.plan_subscriptions WHERE {_ROW} FOR UPDATE",
+            (owner, provider, original_id)).fetchone()
+        return now is not None and now[0] == read_at
+
     try:
         answer = client.ask_again(reference, environment, original_id, quick=quick)
     except PurchaseInvalid:
         with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
-            _set_owner(conn, owner)
+            if not unchanged(conn):
+                return False
             ended = conn.execute(
-                "UPDATE public.plan_subscriptions SET status='ended', auto_renews=false"
-                " WHERE owner_id=%s AND provider=%s AND original_id=%s"
-                " AND status NOT IN ('ended', 'revoked') RETURNING 1",
+                f"UPDATE public.plan_subscriptions SET status='ended', auto_renews=false"
+                f" WHERE {_ROW} AND status NOT IN ('ended', 'revoked') RETURNING 1",
                 (owner, provider, original_id)).fetchone()
-            conn.execute("UPDATE public.plan_subscriptions SET checked_at=now()"
-                         " WHERE owner_id=%s AND provider=%s AND original_id=%s",
+            conn.execute(f"UPDATE public.plan_subscriptions SET checked_at=now() WHERE {_ROW}",
                          (owner, provider, original_id))
         return ended is not None
     if answer.original_id != original_id or answer.provider != provider:
         raise StoreUnreachable("the store answered about another subscription")
     with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
-        conn.execute(_LOCK, (f"{provider}:{original_id}",))
-        _set_owner(conn, owner)
-        changed = _update(conn, owner, answer)
-    if answer.unacknowledged and answer.status in ACCESS:
-        client.acknowledge(answer)
+        if not unchanged(conn):
+            return False
+        whose, changed = _record(conn, owner, answer)
+    if whose is None:
+        return False
+    _end_linked(dsn, answer)
+    _acknowledge(dsn, client, whose, answer)
     return changed
 
 
 def note_asked(dsn: str, owner: uuid.UUID, provider: str, original_id: str) -> None:
-    """The regular check asked about this subscription and the store could not answer: only
-    ``checked_at`` moves, so the subscription goes to the back of the check's queue and one the
-    store cannot answer for never keeps the others waiting. Nothing a reader sees changes."""
+    """A store was asked about this subscription and could not answer: only ``checked_at``
+    moves. For the regular check, the subscription goes to the back of its queue, so one the
+    store cannot answer for never keeps the others waiting; for the plan sheet, it is not asked
+    about again for STALE_AFTER_SECONDS. Nothing a reader sees changes."""
     with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
         _set_owner(conn, owner)
-        conn.execute("UPDATE public.plan_subscriptions SET checked_at=now()"
-                     " WHERE owner_id=%s AND provider=%s AND original_id=%s",
+        conn.execute(f"UPDATE public.plan_subscriptions SET checked_at=now() WHERE {_ROW}",
                      (owner, provider, original_id))
 
 
@@ -438,19 +532,31 @@ def stale(dsn: str, owner: uuid.UUID, providers) -> list[tuple[str, str]]:
 
 
 def refresh_stale(dsn: str, clients: dict[str, StoreClient], owner: uuid.UUID,
-                  clock=time.monotonic) -> None:
+                  clock=time.monotonic, guard: StoreGuard | None = None) -> None:
     """The plan sheet's bounded re-ask: never raises; at most INLINE_CALLS subscriptions, one
-    short call each; no second one once INLINE_BUDGET_SECONDS have gone; and it stops at the
-    first store that cannot be reached (the hourly check asks again)."""
+    short call each; no second one once INLINE_BUDGET_SECONDS have gone; none while every place
+    for a conversation with a store is taken (``StoreGuard``); and it stops at the first store
+    that cannot be reached, which then backs off: that subscription is not asked about again
+    for STALE_AFTER_SECONDS (``note_asked``) and no plan sheet asks that store for the guard's
+    pause, so during a store's outage the plan is answered at once from what is stored (the
+    hourly check goes on asking)."""
     started = clock()
     try:
         for provider, original_id in stale(dsn, owner, clients):
             if clock() - started > INLINE_BUDGET_SECONDS:
                 return
+            if guard is not None and (guard.paused(provider) or not guard.enter()):
+                continue
             try:
                 refresh(dsn, clients[provider], owner, provider, original_id, quick=True)
             except StoreUnreachable:
+                if guard is not None:
+                    guard.pause(provider)
+                note_asked(dsn, owner, provider, original_id)
                 return
+            finally:
+                if guard is not None:
+                    guard.leave()
     except Exception:  # noqa: BLE001 - the plan is answered from what is stored
         _LOG.warning("a store subscription could not be asked about again; the plan is answered "
                      "from what is stored")
@@ -549,8 +655,11 @@ def why_not(*, deleting: bool, paying_elsewhere: bool, consent_refused: bool) ->
 # ---- the route ----------------------------------------------------------------------------------
 
 
-def _refused(status: int, code: str) -> JSONResponse:
-    return JSONResponse({"detail": {"code": code}}, status_code=status, headers=_NO_STORE)
+def _refused(status: int, code: str, wait: int | None = None) -> JSONResponse:
+    headers = dict(_NO_STORE)
+    if wait is not None:
+        headers["Retry-After"] = str(wait)
+    return JSONResponse({"detail": {"code": code}}, status_code=status, headers=headers)
 
 
 async def _capped(request: Request) -> bytes | None:
@@ -582,6 +691,10 @@ async def store_purchase(request: Request,
     if raw is None:
         return JSONResponse({"detail": "Request body too large"}, status_code=413,
                             headers=_NO_STORE)
+    guard = store_guard(request.app.state)
+    wait = guard.claim(owner.value)
+    if wait is not None:
+        return _refused(429, "purchase_rate_limited", wait)
     try:
         body = StorePurchaseIn.model_validate_json(raw)
     except ValidationError:
@@ -592,30 +705,42 @@ async def store_purchase(request: Request,
         # That store is not switched on here: nothing it sold can be checked, and nothing is
         # decided about money that may have been taken.
         return _refused(502, "store_unreachable")
-    try:
-        # body.product is not read: the store's answer names the plan.
-        answer = await run_in_threadpool(client.look_up, body.reference)
-    except PurchaseInvalid:
-        return _refused(422, "purchase_invalid")
-    except StoreUnreachable:
-        return _refused(502, "store_unreachable")
+    digest = digest_of(body.store, body.reference)
+    wait = guard.reference(owner.value, digest)
+    if wait is not None:
+        return _refused(429, "purchase_rate_limited", wait)
+    wait = guard.look_up()
+    if wait is not None:
+        return _refused(503, "store_busy", wait)
+    if not guard.enter():
+        return _refused(503, "store_busy", BUSY_SECONDS)
     dsn = request.app.state.settings.hosted_billing_dsn.get_secret_value()
     try:
-        # Whatever the store says the purchase is now is recorded (one that has expired or was
-        # refunded gives its account nothing, and the plan answered says so): only the store's
-        # own "not a purchase of ours" is refused as invalid.
-        outcome = await run_in_threadpool(claim, dsn, owner.value, answer)
-    except psycopg.Error:
-        _LOG.warning("a store purchase could not be recorded; the app sends it again")
-        return _refused(502, "store_unreachable")
+        try:
+            # body.product is not read: the store's answer names the plan.
+            answer = await run_in_threadpool(client.look_up, body.reference)
+        except PurchaseInvalid:
+            return _refused(422, "purchase_invalid")
+        except ReferenceRefused:
+            # Refused here for its shape, before any store was asked: no purchase was judged.
+            return _refused(422, "request_invalid")
+        except StoreUnreachable:
+            return _refused(502, "store_unreachable")
+        guard.verified(owner.value, digest)
+        try:
+            # Whatever the store says the purchase is now is recorded (one that has expired or
+            # was refunded gives its account nothing, and the plan answered says so): only the
+            # store's own "not a purchase of ours" is refused as invalid. A purchase Google
+            # still waits to have acknowledged is acknowledged, for whichever account it was
+            # recorded on (``_acknowledge``).
+            outcome = await run_in_threadpool(claim, dsn, owner.value, answer, client)
+        except psycopg.Error:
+            _LOG.warning("a store purchase could not be recorded; the app sends it again")
+            return _refused(502, "store_unreachable")
+    finally:
+        guard.leave()
     if outcome == "later":
         return _refused(502, "store_unreachable")
-    if answer.unacknowledged and answer.status in ACCESS:
-        # Google refunds a purchase nobody acknowledged within three days, and the app does not
-        # acknowledge one answered 409: so it is done here, for whichever account it was
-        # recorded on. A failure is made good by the regular check, which acknowledges whatever
-        # still waits.
-        await run_in_threadpool(client.acknowledge, answer)
     if outcome != "claimed":
         return _refused(409, "purchase_other_account")
     return await plan_response(request, owner, getattr(request.state, "mothli_session", None),

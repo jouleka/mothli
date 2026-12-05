@@ -134,14 +134,16 @@ def test_the_role_script_matches_every_startup_check_as_written() -> None:
     assert by_key["billing"].tables == {"reader_plans": {"SELECT", "INSERT", "UPDATE"},
                                         "paddle_events": {"SELECT", "INSERT"},
                                         "paddle_checkouts": {"SELECT", "INSERT", "UPDATE"},
-                                        "plan_subscriptions": {"SELECT", "INSERT", "UPDATE"}}
+                                        "plan_subscriptions": {"SELECT", "INSERT", "UPDATE",
+                                                               "DELETE"}}
     assert by_key["billing"].functions == {
         "paddle_reader(text,uuid)": {"EXECUTE"},
         "paddle_plans_to_check(integer)": {"EXECUTE"},
         "store_purchase_holders(text,text,uuid)": {"EXECUTE"},
         "store_subscriptions_to_check(integer,integer)": {"EXECUTE"}}
     # ADR 0058: the tenant role reads the reader's own store subscriptions (row-level security)
-    # and writes none; no role but the billing role writes one.
+    # and writes none; no role but the billing role writes one, or removes one that moves to
+    # another account or is replaced (the purge erases an account's).
     assert by_key["tenant"].tables["plan_subscriptions"] == {"SELECT"}
     assert by_key["billing"].password_env == "MOTHLI_DB_BILLING_PASSWORD"
     for role in roles.RUNTIME_ROLES:

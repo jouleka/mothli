@@ -410,6 +410,12 @@ class Settings(BaseSettings):
     google_play_subscription: str = ""
     google_play_base_monthly: str = ""
     google_play_base_yearly: str = ""
+    # Whether a test purchase is honoured, in both stores: one made in Apple's sandbox
+    # (TestFlight, App Review, sandbox testers, development builds) or by a Play licence tester
+    # (Google's ``testPurchase``). On by default: App Review buys in the sandbox against the
+    # production server, so it must be on while a build is in review. Off: such a purchase is
+    # refused as invalid and one stored before ends at the next check (ADR 0058).
+    store_test_purchases: Literal["on", "off"] = "on"
 
     @model_validator(mode="after")
     def validate_hosted_auth(self):
