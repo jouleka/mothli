@@ -228,7 +228,7 @@ def test_asking_to_delete_schedules_the_cancel_at_the_period_end_for_that_reader
     assert datetime.fromisoformat(seen["ends"]) == period_end(standin, sub_id("a"))
     # B, and the owner's other product, untouched.
     assert row(database, b) == b_row and plan(client, tokens, "b") == b_plan
-    assert ending(client, tokens, "b") == {"wont_renew": False, "ends": None}
+    assert ending(client, tokens, "b") == {"wont_renew": False, "ends": None, "sources": []}
     assert standin.subscriptions[MYSIGNER_SUB] == mysigner
     stored = {sub_id("a"): kept["paddle_customer_id"], sub_id("b"): b_row["paddle_customer_id"]}
     allowed(standin, stored)
@@ -261,7 +261,7 @@ def test_a_reader_with_no_plan_that_renews_costs_no_call(desk, database, readers
 
     for label in "abcd":
         delete(client, tokens, label)
-        assert ending(client, tokens, label) == {"wont_renew": False, "ends": None}, label
+        assert ending(client, tokens, label) == {"wont_renew": False, "ends": None, "sources": []}, label
     delete(client, tokens, "e")
     assert standin.requests == []
     # Already cancelled: it won't renew, and says so.
@@ -520,8 +520,9 @@ def test_your_plan_json_holds_the_gift_and_plan_and_nothing_secret(desk, databas
     files = {name: zipfile.ZipFile(io.BytesIO(response.content)).read(name).decode("utf-8")
              for name in zipfile.ZipFile(io.BytesIO(response.content)).namelist()}
     mine = json.loads(files["your plan.json"])
-    assert set(mine) == {"gift", "plan", "not_to_renew_since_you_asked_to_delete_your_account"}
-    assert mine["gift"] is None
+    assert set(mine) == {"gift", "plan", "bought_in_an_app",
+                         "not_to_renew_since_you_asked_to_delete_your_account"}
+    assert mine["gift"] is None and mine["bought_in_an_app"] == []
     assert set(mine["plan"]) == {"kind", "status_at_paddle", "first_paid", "this_period_ends",
                                  "ends", "ended_by_a_refund", "sold_by"}
     assert mine["plan"]["ended_by_a_refund"] is None
@@ -554,7 +555,8 @@ def test_the_ending_route_is_the_readers_own_and_signed_in(desk, readers):
     assert client.get("/api/billing/ending").status_code == 401
     _become(client, tokens, "b")
     assert client.get(f"/api/billing/ending?owner_id={readers['a']}").status_code == 422
-    assert ending(client, tokens, "b") == {"wont_renew": False, "ends": None}
+    assert ending(client, tokens, "b") == {"wont_renew": False, "ends": None, "sources": []}
     seen = ending(client, tokens, "a")
-    assert set(seen) == {"wont_renew", "ends"}
+    # ADR 0058: and the reader's live store plans, which Mothli cannot cancel (none here).
+    assert set(seen) == {"wont_renew", "ends", "sources"} and seen["sources"] == []
     assert "sub_" not in json.dumps(seen) and str(readers["a"]) not in json.dumps(seen)

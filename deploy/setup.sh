@@ -7,12 +7,12 @@
 #   deploy/setup.sh set NAME [--replace]  paste one value (input hidden) into the right file
 #   deploy/setup.sh check                 name what is still to fill in, and who fills it in
 #   deploy/setup.sh backup-key            make the backup key with Mothli's own image (once, ever)
-#   deploy/setup.sh cron [--show]         put the five scheduled lines in this user's crontab
+#   deploy/setup.sh cron [--show]         put the six scheduled lines in this user's crontab
 #   deploy/setup.sh worker on|off         turn the job worker on or off (COMPOSE_PROFILES=worker)
 #
 # It never prints a value, a part of one or its length, and never replaces a value that is
 # already there unless `set` is told to. Running it twice changes nothing. It touches only the two
-# settings files, this user's crontab (its own five marked lines) and, for backup-key, Mothli's
+# settings files, this user's crontab (its own six marked lines) and, for backup-key, Mothli's
 # own compose project: no other container, network, project or tunnel on this machine.
 set -Eeuo pipefail
 umask 077
@@ -30,6 +30,16 @@ PASSWORDS="POSTGRES_PASSWORD MOTHLI_DB_OWNER_PASSWORD MOTHLI_DB_AUTH_PASSWORD
 MOTHLI_DB_TENANT_PASSWORD MOTHLI_DB_WORKER_PASSWORD MOTHLI_DB_AUDIT_PASSWORD
 MOTHLI_DB_OPERATOR_PASSWORD MOTHLI_DB_PURGE_PASSWORD MOTHLI_DB_BILLING_PASSWORD
 MOTHLI_DB_IDENTITY_OPS_PASSWORD"
+
+# ADR 0058: the app stores. Each store is on with all of its settings, or off with none; its key
+# file is in STORE_KEYS_DIR on the server, which compose.yaml gives the web process, read-only,
+# as STORE_KEYS_MOUNT.
+APPLE_SETTINGS="APPLE_IAP_ISSUER_ID APPLE_IAP_KEY_ID APPLE_IAP_KEY_PATH APPLE_BUNDLE_ID
+APPLE_PRODUCT_MONTHLY APPLE_PRODUCT_YEARLY"
+GOOGLE_SETTINGS="GOOGLE_PLAY_CREDENTIALS_PATH GOOGLE_PLAY_PACKAGE GOOGLE_PLAY_SUBSCRIPTION
+GOOGLE_PLAY_BASE_MONTHLY GOOGLE_PLAY_BASE_YEARLY"
+STORE_KEYS_DIR=deploy/store-keys
+STORE_KEYS_MOUNT=/run/mothli/store-keys
 
 say() { printf '%s\n' "$*"; }
 fail() { printf 'setup: %s\n' "$*" >&2; exit 1; }
@@ -259,6 +269,26 @@ expected_rule() {
       [[ $v =~ ^[A-Za-z0-9_-]{32,}$ ]] || say "32 or more letters, digits, - or _ (step 6a makes it)" ;;
     MOTHLI_BACKUP_BUCKET)
       [[ $v =~ ^[a-z0-9][a-z0-9-]{1,61}[a-z0-9]$ ]] || say "a bucket name in small letters, digits and -" ;;
+    # ADR 0058: the app stores' settings, as the app checks them at startup (app/config.py
+    # _STORE_RULES); the two paths must also be inside the folder compose.yaml mounts.
+    APPLE_IAP_ISSUER_ID)
+      [[ $v =~ ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$ ]] \
+        || say "the issuer ID App Store Connect shows above the In-App Purchase keys (a UUID in small letters)" ;;
+    APPLE_IAP_KEY_ID)
+      [[ $v =~ ^[A-Z0-9]{10}$ ]] || say "the key ID App Store Connect shows (10 capital letters and digits)" ;;
+    APPLE_IAP_KEY_PATH|GOOGLE_PLAY_CREDENTIALS_PATH)
+      [[ $v =~ ^$STORE_KEYS_MOUNT/[A-Za-z0-9][A-Za-z0-9._-]{0,99}$ ]] \
+        || say "$STORE_KEYS_MOUNT/ and the file's name (the file itself goes in $STORE_KEYS_DIR/ on this server)" ;;
+    APPLE_BUNDLE_ID)
+      [[ $v =~ ^[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+$ ]] || say "the iPhone app's bundle ID" ;;
+    APPLE_PRODUCT_MONTHLY|APPLE_PRODUCT_YEARLY)
+      [[ $v =~ ^[A-Za-z0-9._-]{1,100}$ ]] || say "the subscription's product ID as App Store Connect shows it" ;;
+    GOOGLE_PLAY_PACKAGE)
+      [[ $v =~ ^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z][A-Za-z0-9_]*)+$ ]] || say "the Android app's package name" ;;
+    GOOGLE_PLAY_SUBSCRIPTION)
+      [[ $v =~ ^[a-z0-9][a-z0-9._]{0,39}$ ]] || say "the subscription's product ID as Play Console shows it" ;;
+    GOOGLE_PLAY_BASE_MONTHLY|GOOGLE_PLAY_BASE_YEARLY)
+      [[ $v =~ ^[a-z0-9][a-z0-9-]{0,62}$ ]] || say "the base plan's ID as Play Console shows it" ;;
   esac
   # Every value: one line, nothing that Docker Compose would read as a comment or a variable.
   case $v in
@@ -520,6 +550,10 @@ who() {
     IDENTITY_MAIL_API_KEY) say "you paste it: deploy/setup.sh set IDENTITY_MAIL_API_KEY (the notices mail account's sending-only key)" ;;
     IDENTITY_MAIL_FROM) say "you fill it in: deploy/setup.sh set IDENTITY_MAIL_FROM (an address on your mail domain)" ;;
     OPENAI_API_KEY) say "you paste it, last of all: deploy/setup.sh set OPENAI_API_KEY (or ANTHROPIC_API_KEY)" ;;
+    APPLE_IAP_KEY_PATH) say "deploy/setup.sh set APPLE_IAP_KEY_PATH ($STORE_KEYS_MOUNT/ and the .p8 file's name; step 4m)" ;;
+    GOOGLE_PLAY_CREDENTIALS_PATH) say "deploy/setup.sh set GOOGLE_PLAY_CREDENTIALS_PATH ($STORE_KEYS_MOUNT/ and the JSON file's name; step 4m)" ;;
+    APPLE_*) say "you fill it in: deploy/setup.sh set $1 (App Store Connect; step 4m)" ;;
+    GOOGLE_PLAY_*) say "you fill it in: deploy/setup.sh set $1 (Play Console; step 4m)" ;;
     *) say "you fill it in: deploy/setup.sh set $1" ;;
   esac
 }
@@ -578,6 +612,30 @@ check_sign_in_methods() {
       [ -z "$both" ] || blocking+=("$second|$APP_FILE|may not name a method $first names too: $both (a method is in one state only)")
     done
   done
+}
+
+# ADR 0058: one app store's settings, refused here as the app refuses them at startup
+# (app/config.py _check_stores, store_purchases.load_store_clients): all of them or none, and
+# the key file where compose.yaml mounts it from. check_store PATH_NAME NAME...
+check_store() {
+  local path_name=$1 first="" name value file
+  shift
+  for name in "$@"; do
+    if is_set "$APP_FILE" "$name"; then first=$name; break; fi
+  done
+  [ -n "$first" ] || return 0
+  for name in "$@"; do
+    is_set "$APP_FILE" "$name" \
+      || blocking+=("$name|$APP_FILE|$first needs it (a store is on with all of its settings, or none): $(who "$name")")
+  done
+  is_set "$APP_FILE" "$path_name" || return 0
+  value=$(value_of "$APP_FILE" "$path_name")
+  # A path outside the mounted folder is named by its own rule (expected_rule).
+  [ -z "$(expected "$path_name" "$value")" ] || return 0
+  file=$STORE_KEYS_DIR/${value#"$STORE_KEYS_MOUNT"/}
+  if [ ! -s "$file" ]; then
+    blocking+=("$path_name|$APP_FILE|its key file is missing or empty: put it at $file (runbook, step 4m)")
+  fi
 }
 
 # The chat's two keys: the writer's (OpenAI or Anthropic) and the checker's. Prints none, one or both.
@@ -653,6 +711,19 @@ cmd_check() {
     blocking+=("IDENTITY_MAIL_FROM|$APP_FILE|IDENTITY_MAIL_API_KEY needs it: $(who IDENTITY_MAIL_FROM)")
   fi
   check_sign_in_methods
+  # ADR 0058: each app store is whole or off, its key file is in place, and its two plans differ.
+  # shellcheck disable=SC2086  # the two lists are split into names on purpose
+  check_store APPLE_IAP_KEY_PATH $APPLE_SETTINGS
+  # shellcheck disable=SC2086
+  check_store GOOGLE_PLAY_CREDENTIALS_PATH $GOOGLE_SETTINGS
+  if is_set "$APP_FILE" APPLE_PRODUCT_MONTHLY \
+      && [ "$(value_of "$APP_FILE" APPLE_PRODUCT_MONTHLY)" = "$(value_of "$APP_FILE" APPLE_PRODUCT_YEARLY)" ]; then
+    blocking+=("APPLE_PRODUCT_YEARLY|$APP_FILE|is the same as APPLE_PRODUCT_MONTHLY: the two plans are two products")
+  fi
+  if is_set "$APP_FILE" GOOGLE_PLAY_BASE_MONTHLY \
+      && [ "$(value_of "$APP_FILE" GOOGLE_PLAY_BASE_MONTHLY)" = "$(value_of "$APP_FILE" GOOGLE_PLAY_BASE_YEARLY)" ]; then
+    blocking+=("GOOGLE_PLAY_BASE_YEARLY|$APP_FILE|is the same as GOOGLE_PLAY_BASE_MONTHLY: the two plans are two base plans")
+  fi
   # ADR 0057: AUTO_LINK=on needs the notices mail account only with LINK_CEREMONY=on, as the app
   # checks at startup.
   if is_set "$APP_FILE" AUTO_LINK && [ "$(value_of "$APP_FILE" AUTO_LINK)" = on ] \
@@ -728,7 +799,7 @@ cmd_backup_key() {
   say "Copy deploy/.env to your offline place again now: it holds the backup key."
 }
 
-# ---- cron: the five scheduled lines, marked as this script's own -------------------------------
+# ---- cron: the six scheduled lines, marked as this script's own --------------------------------
 
 MARK="# mothli-setup:"
 
@@ -744,6 +815,8 @@ cron_lines() {
   say "30 * * * * cd '$ROOT' && deploy/report.sh paddle-check -- $compose exec -T web python -m app.hosted.paddle_check >> deploy/backups/paddle-check.log 2>&1 ${MARK}paddle-check"
   say "15 * * * * cd '$ROOT' && deploy/report.sh sweep-pending -- $compose run --rm identity-ops python -m app.hosted.identities sweep-pending >> deploy/backups/sweep-pending.log 2>&1 ${MARK}sweep-pending"
   say "*/10 * * * * cd '$ROOT' && deploy/report.sh notice-mail -- $compose exec -T web python -m app.hosted.notice_mail >> deploy/backups/notice-mail.log 2>&1 ${MARK}notice-mail"
+  # ADR 0058: the hourly check of plans bought in the apps against the App Store and Google Play.
+  say "45 * * * * cd '$ROOT' && deploy/report.sh store-check -- $compose exec -T web python -m app.hosted.store_check >> deploy/backups/store-check.log 2>&1 ${MARK}store-check"
 }
 
 cmd_cron() {
@@ -762,9 +835,9 @@ cmd_cron() {
     if [ -n "$current" ]; then printf '%s\n' "$current" | grep -vF "$MARK" || true; fi
     printf '%s\n' "$new"
   } | crontab -
-  say "the crontab has Mothli's five lines (backup 03:00, erasing 04:00, Paddle check every hour at :30, sweep of unaccepted links every hour at :15, notice email every 10 minutes)"
+  say "the crontab has Mothli's six lines (backup 03:00, erasing 04:00, Paddle check every hour at :30, sweep of unaccepted links every hour at :15, notice email every 10 minutes, app stores check every hour at :45)"
   if printf '%s\n' "$current" | grep -vF "$MARK" \
-      | grep -Eq 'deploy/backup\.sh|run --rm purge|app\.hosted\.paddle_check|app\.hosted\.identities|app\.hosted\.notice_mail'; then
+      | grep -Eq 'deploy/backup\.sh|run --rm purge|app\.hosted\.paddle_check|app\.hosted\.identities|app\.hosted\.notice_mail|app\.hosted\.store_check'; then
     say "note: the crontab also has an older Mothli line written by hand; remove it with crontab -e so nothing runs twice"
   fi
 }

@@ -118,6 +118,28 @@ def test_the_notice_email_reports_its_count_line(tmp_path, watcher):
                                 "body": "the notice email: mailed 0, waiting 0, failed 2"}]
 
 
+def test_the_check_of_the_app_stores_reports_its_count_line_or_the_setting_refused(tmp_path,
+                                                                                   watcher):
+    """ADR 0058: a failed check of the stores says how many, or which setting's key file could
+    not be used; never a reader, a purchase or a token."""
+    script = setup(tmp_path, watcher.url)
+    failed = run(script, "store-check", "echo 'checked 4, changed 1, failed 2'; exit 1")
+    assert failed.returncode == 1
+    refused = run(script, "store-check",
+                  "echo 'refused: APPLE_IAP_KEY_PATH is not a readable .p8 key file' >&2; exit 2")
+    assert refused.returncode == 2
+    quiet = run(script, "store-check",
+                "echo 'checked 0, changed 0, failed 0 (no store is switched on)'")
+    assert quiet.returncode == 0
+    assert watcher.reports == [
+        {"path": "/report/store-check/fail", "auth": f"Bearer {TOKEN}",
+         "body": "the app stores check: checked 4, changed 1, failed 2"},
+        {"path": "/report/store-check/fail", "auth": f"Bearer {TOKEN}",
+         "body": "the app stores check: refused: APPLE_IAP_KEY_PATH is not a readable .p8 key "
+                 "file"},
+        {"path": "/report/store-check/ok", "auth": f"Bearer {TOKEN}", "body": ""}]
+
+
 def test_a_held_account_is_a_failure_that_names_paddle(tmp_path, watcher):
     script = setup(tmp_path, watcher.url)
     done = run(script, "purge",

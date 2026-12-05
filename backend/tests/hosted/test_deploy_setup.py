@@ -241,9 +241,9 @@ def cron_lines(checkout: Path) -> list[str]:
     return [line for line in run(checkout, "cron", "--show").stdout.splitlines() if line]
 
 
-def test_cron_show_prints_the_five_lines_with_this_checkouts_path(checkout: Path) -> None:
+def test_cron_show_prints_the_six_lines_with_this_checkouts_path(checkout: Path) -> None:
     lines = cron_lines(checkout)
-    assert len(lines) == 5
+    assert len(lines) == 6
     assert lines[0].startswith("0 3 * * * cd '") and "deploy/backup.sh" in lines[0]
     assert lines[1].startswith("0 4 * * * cd '") and "run --rm purge" in lines[1]
     assert lines[2].startswith("30 * * * * cd '") and "app.hosted.paddle_check" in lines[2]
@@ -253,8 +253,12 @@ def test_cron_show_prints_the_five_lines_with_this_checkouts_path(checkout: Path
     # ADR 0056: the notice email, in the web container, which holds the notices key.
     assert lines[4].startswith("*/10 * * * * cd '") and \
         "exec -T web python -m app.hosted.notice_mail" in lines[4]
+    # ADR 0058: the hourly check of plans bought in the apps, in the web container, which
+    # holds the stores' key files.
+    assert lines[5].startswith("45 * * * * cd '") and \
+        "exec -T web python -m app.hosted.store_check" in lines[5]
     for line, job in zip(lines, ("backup", "purge", "paddle-check", "sweep-pending",
-                                 "notice-mail"), strict=True):
+                                 "notice-mail", "store-check"), strict=True):
         assert line.endswith(f"# mothli-setup:{job}")
         assert "~/mothli" not in line and checkout.name in line
         # Each job runs through report.sh, and its output still goes to its own log.
@@ -437,6 +441,112 @@ def test_the_notices_mail_accounts_two_settings_need_each_other(checkout: Path) 
     assert "IDENTITY_MAIL" not in after.stdout.split("Needed later", 1)[0]
     assert values(checkout / "deploy" / "app.env")["IDENTITY_MAIL_API_KEY"] == key
     assert_no_secret_in(piped.stdout + piped.stderr + after.stdout, checkout, key)
+
+
+APPLE = {"APPLE_IAP_ISSUER_ID": "11111111-2222-4333-8444-555555555555",
+         "APPLE_IAP_KEY_ID": "ABCDE12345",
+         "APPLE_IAP_KEY_PATH": "/run/mothli/store-keys/apple-iap.p8",
+         "APPLE_BUNDLE_ID": "example.invented.reader",
+         "APPLE_PRODUCT_MONTHLY": "invented.reader.monthly",
+         "APPLE_PRODUCT_YEARLY": "invented.reader.yearly"}
+GOOGLE = {"GOOGLE_PLAY_CREDENTIALS_PATH": "/run/mothli/store-keys/google-play.json",
+          "GOOGLE_PLAY_PACKAGE": "example.invented.reader",
+          "GOOGLE_PLAY_SUBSCRIPTION": "invented_plan",
+          "GOOGLE_PLAY_BASE_MONTHLY": "monthly", "GOOGLE_PLAY_BASE_YEARLY": "yearly"}
+
+
+def _first_list(checkout: Path) -> tuple[int, str]:
+    result = run(checkout, "check")
+    return result.returncode, result.stdout.split("Needed later", 1)[0]
+
+
+def test_a_store_is_whole_or_off_and_its_key_file_must_be_in_place(checkout: Path) -> None:
+    """ADR 0058: as the app checks at startup. One setting of a store without the others stops
+    the start, naming each one missing; all of them without the key file stop it too, naming
+    where the file goes; with the file there, nothing about the store is left; and the other
+    store stays off, asked for nothing."""
+    assert run(checkout, *ARGS).returncode == 0
+    _code, before = _first_list(checkout)
+    assert "APPLE_" not in before and "GOOGLE_PLAY_" not in before     # off: nothing is asked
+    assert "APPLE_" not in run(checkout, "check").stdout               # nor listed for later
+    assert run(checkout, "set", "APPLE_BUNDLE_ID",
+               stdin=APPLE["APPLE_BUNDLE_ID"] + "\n").returncode == 0
+    code, first = _first_list(checkout)
+    assert code == 1
+    listed = {line.split()[0] for line in first.splitlines()[1:] if line.startswith("  ")}
+    assert {name for name in listed if name.startswith("APPLE_")} == set(APPLE) - {
+        "APPLE_BUNDLE_ID"}
+    assert "APPLE_BUNDLE_ID needs it (a store is on with all of its settings, or none)" in first
+    assert "GOOGLE_PLAY_" not in first
+    for name, value in APPLE.items():
+        if name != "APPLE_BUNDLE_ID":
+            written = run(checkout, "set", name, stdin=value + "\n")
+            assert written.returncode == 0 and "looks right" in written.stdout, name
+    code, first = _first_list(checkout)
+    assert code == 1 and "APPLE_IAP_KEY_PATH" in first
+    assert "put it at deploy/store-keys/apple-iap.p8" in first
+    assert [line for line in first.splitlines() if "APPLE_" in line] == [
+        line for line in first.splitlines() if "APPLE_IAP_KEY_PATH" in line]
+    keys = checkout / "deploy" / "store-keys"
+    keys.mkdir()
+    (keys / "apple-iap.p8").write_text("")                              # empty is not a key
+    assert "APPLE_IAP_KEY_PATH" in _first_list(checkout)[1]
+    (keys / "apple-iap.p8").write_text("a stand-in, not a key\n")
+    assert "APPLE_" not in _first_list(checkout)[1]
+    # The other store, the same way, on its own.
+    for name, value in GOOGLE.items():
+        assert run(checkout, "set", name, stdin=value + "\n").returncode == 0, name
+    assert "put it at deploy/store-keys/google-play.json" in _first_list(checkout)[1]
+    (keys / "google-play.json").write_text("{}\n")
+    assert "GOOGLE_PLAY_" not in _first_list(checkout)[1]
+
+
+@pytest.mark.parametrize(("name", "value", "said"), [
+    ("APPLE_IAP_KEY_PATH", "/etc/keys/apple.p8", "/run/mothli/store-keys/"),
+    ("APPLE_IAP_KEY_PATH", "/run/mothli/store-keys/../app.env", "/run/mothli/store-keys/"),
+    ("GOOGLE_PLAY_CREDENTIALS_PATH", "google-play.json", "/run/mothli/store-keys/"),
+    ("APPLE_IAP_ISSUER_ID", "not-an-issuer", "issuer ID"),
+    ("APPLE_IAP_KEY_ID", "abcde12345", "10 capital letters and digits"),
+    ("GOOGLE_PLAY_PACKAGE", "nodots", "package name"),
+    ("GOOGLE_PLAY_BASE_MONTHLY", "Monthly Plan", "base plan"),
+])
+def test_a_store_setting_of_the_wrong_shape_is_named(checkout: Path, name: str, value: str,
+                                                     said: str) -> None:
+    """The shapes the app refuses at startup (app/config.py), and a key file's path outside
+    the one folder the web process is given."""
+    assert run(checkout, *ARGS).returncode == 0
+    written = run(checkout, "set", name, stdin=value + "\n")
+    assert written.returncode == 1 and "does not look right" in written.stdout
+    assert said in written.stdout
+    code, first = _first_list(checkout)
+    assert code == 1 and name in first and "does not look right" in first
+
+
+def test_the_two_plans_of_a_store_are_two_products(checkout: Path) -> None:
+    assert run(checkout, *ARGS).returncode == 0
+    keys = checkout / "deploy" / "store-keys"
+    keys.mkdir()
+    (keys / "apple-iap.p8").write_text("a stand-in, not a key\n")
+    for name, value in {**APPLE, "APPLE_PRODUCT_YEARLY": APPLE["APPLE_PRODUCT_MONTHLY"]}.items():
+        assert run(checkout, "set", name, stdin=value + "\n").returncode == 0, name
+    code, first = _first_list(checkout)
+    assert code == 1 and "APPLE_PRODUCT_YEARLY" in first and "two products" in first
+
+
+def test_setup_and_the_app_agree_on_every_store_settings_shape() -> None:
+    """The names the script knows are the app's (app/config.py), and the template's lines are
+    off: a new deployment has no store until the owner switches one on."""
+    from app.config import APPLE_SETTINGS, GOOGLE_SETTINGS
+
+    script = (DEPLOY / "setup.sh").read_text(encoding="utf-8")
+    names = re.findall(r'^(APPLE|GOOGLE)_SETTINGS="([^"]+)"', script, re.M)
+    assert {kind: tuple(text.split()) for kind, text in names} == {
+        "APPLE": APPLE_SETTINGS, "GOOGLE": GOOGLE_SETTINGS}
+    assert tuple(APPLE) == APPLE_SETTINGS and tuple(GOOGLE) == GOOGLE_SETTINGS
+    template = (DEPLOY / "app.env.example").read_text(encoding="utf-8")
+    for name in (*APPLE_SETTINGS, *GOOGLE_SETTINGS):
+        assert re.search(rf"^# {name}=", template, re.M), name
+        assert not re.search(rf"^{name}=", template, re.M), name
 
 
 def test_auto_link_on_needs_the_notices_mail_only_with_the_ceremony(checkout: Path) -> None:

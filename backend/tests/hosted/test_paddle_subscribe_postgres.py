@@ -601,13 +601,15 @@ def test_the_plan_says_state_kind_date_cancel_and_retry_and_never_an_amount(shop
     client, tokens, standin = shop
     a, b = readers["a"], readers["b"]
     keys = {"state", "why", "plan", "next_date", "subscribed", "cancel_scheduled",
-            "payment_retrying", "manage", "checkout"}
+            "payment_retrying", "manage", "checkout", "paid_by", "sources", "store"}
     new = plan(client, tokens, "a")
     # ``manage`` and ``checkout`` say what this server can do (no client token here: no checkout
     # in the browser); tests/hosted/test_plan_sheet_setup.py holds them.
+    # ADR 0058: who pays, every live paid source, and (for the apps alone) their store.
     assert new == {"state": "new", "why": None, "plan": None, "next_date": None,
                    "subscribed": False, "cancel_scheduled": False, "payment_retrying": False,
-                   "manage": True, "checkout": None}
+                   "manage": True, "checkout": None, "paid_by": None, "sources": [],
+                   "store": None}
     subscribe(client, tokens, standin, "a", a, sub_id("a"), which="yearly")
     paying = plan(client, tokens, "a")
     assert (paying["state"], paying["plan"], paying["subscribed"]) == ("paying", "yearly", True)

@@ -248,6 +248,24 @@
         "title": "AnnotationUpdateIn",
         "type": "object"
       },
+      "AppleProductsOut": {
+        "properties": {
+          "monthly": {
+            "title": "Monthly",
+            "type": "string"
+          },
+          "yearly": {
+            "title": "Yearly",
+            "type": "string"
+          }
+        },
+        "required": [
+          "monthly",
+          "yearly"
+        ],
+        "title": "AppleProductsOut",
+        "type": "object"
+      },
       "AskRequest": {
         "additionalProperties": false,
         "properties": {
@@ -477,6 +495,61 @@
           "as_of_chapter"
         ],
         "title": "ConversationMessage",
+        "type": "object"
+      },
+      "EndingOut": {
+        "properties": {
+          "ends": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ends"
+          },
+          "sources": {
+            "items": {
+              "$ref": "#/components/schemas/PlanSourceOut"
+            },
+            "title": "Sources",
+            "type": "array"
+          },
+          "wont_renew": {
+            "title": "Wont Renew",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "wont_renew",
+          "ends"
+        ],
+        "title": "EndingOut",
+        "type": "object"
+      },
+      "GoogleProductsOut": {
+        "properties": {
+          "monthly": {
+            "title": "Monthly",
+            "type": "string"
+          },
+          "subscription": {
+            "title": "Subscription",
+            "type": "string"
+          },
+          "yearly": {
+            "title": "Yearly",
+            "type": "string"
+          }
+        },
+        "required": [
+          "subscription",
+          "monthly",
+          "yearly"
+        ],
+        "title": "GoogleProductsOut",
         "type": "object"
       },
       "HTTPValidationError": {
@@ -875,6 +948,211 @@
           "expires_at"
         ],
         "title": "PendingOut",
+        "type": "object"
+      },
+      "PlanOut": {
+        "properties": {
+          "cancel_scheduled": {
+            "title": "Cancel Scheduled",
+            "type": "boolean"
+          },
+          "checkout": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Checkout"
+          },
+          "manage": {
+            "title": "Manage",
+            "type": "boolean"
+          },
+          "next_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Date"
+          },
+          "paid_by": {
+            "anyOf": [
+              {
+                "enum": [
+                  "gift",
+                  "paddle",
+                  "apple",
+                  "google"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Paid By"
+          },
+          "payment_retrying": {
+            "title": "Payment Retrying",
+            "type": "boolean"
+          },
+          "plan": {
+            "anyOf": [
+              {
+                "enum": [
+                  "monthly",
+                  "yearly",
+                  "gift"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Plan"
+          },
+          "sources": {
+            "items": {
+              "$ref": "#/components/schemas/PlanSourceOut"
+            },
+            "title": "Sources",
+            "type": "array"
+          },
+          "state": {
+            "enum": [
+              "new",
+              "paying",
+              "ended"
+            ],
+            "title": "State",
+            "type": "string"
+          },
+          "store": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/StoreOut"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "subscribed": {
+            "title": "Subscribed",
+            "type": "boolean"
+          },
+          "why": {
+            "anyOf": [
+              {
+                "const": "plan",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Why"
+          }
+        },
+        "required": [
+          "state",
+          "why",
+          "plan",
+          "next_date",
+          "subscribed",
+          "cancel_scheduled",
+          "payment_retrying",
+          "paid_by",
+          "sources",
+          "manage",
+          "checkout",
+          "store"
+        ],
+        "title": "PlanOut",
+        "type": "object"
+      },
+      "PlanSourceOut": {
+        "properties": {
+          "manage_at": {
+            "anyOf": [
+              {
+                "enum": [
+                  "web",
+                  "app_store",
+                  "google_play"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Manage At"
+          },
+          "next_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Date"
+          },
+          "plan": {
+            "anyOf": [
+              {
+                "enum": [
+                  "monthly",
+                  "yearly",
+                  "gift"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Plan"
+          },
+          "provider": {
+            "enum": [
+              "gift",
+              "paddle",
+              "apple",
+              "google"
+            ],
+            "title": "Provider",
+            "type": "string"
+          },
+          "renews": {
+            "title": "Renews",
+            "type": "boolean"
+          },
+          "retrying": {
+            "title": "Retrying",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "provider",
+          "plan",
+          "renews",
+          "next_date",
+          "retrying",
+          "manage_at"
+        ],
+        "title": "PlanSourceOut",
         "type": "object"
       },
       "PositionResetIn": {
@@ -1498,6 +1776,75 @@
           "code"
         ],
         "title": "SignInRefusalDetail",
+        "type": "object"
+      },
+      "StoreOut": {
+        "properties": {
+          "account_token": {
+            "title": "Account Token",
+            "type": "string"
+          },
+          "can_buy": {
+            "title": "Can Buy",
+            "type": "boolean"
+          },
+          "products": {
+            "$ref": "#/components/schemas/StoreProductsOut"
+          },
+          "why_not": {
+            "anyOf": [
+              {
+                "enum": [
+                  "paying",
+                  "ai_consent",
+                  "deleting"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Why Not"
+          }
+        },
+        "required": [
+          "products",
+          "account_token",
+          "can_buy",
+          "why_not"
+        ],
+        "title": "StoreOut",
+        "type": "object"
+      },
+      "StoreProductsOut": {
+        "properties": {
+          "apple": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AppleProductsOut"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "google": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/GoogleProductsOut"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "apple",
+          "google"
+        ],
+        "title": "StoreProductsOut",
         "type": "object"
       },
       "TextQuoteAnchor": {
@@ -2730,7 +3077,9 @@
           "200": {
             "content": {
               "application/json": {
-                "schema": {}
+                "schema": {
+                  "$ref": "#/components/schemas/EndingOut"
+                }
               }
             },
             "description": "Successful Response"
@@ -2787,7 +3136,9 @@
           "200": {
             "content": {
               "application/json": {
-                "schema": {}
+                "schema": {
+                  "$ref": "#/components/schemas/PlanOut"
+                }
               }
             },
             "description": "Successful Response"
@@ -2813,6 +3164,171 @@
           }
         },
         "summary": "Portal",
+        "tags": [
+          "hosted-billing"
+        ]
+      }
+    },
+    "/api/billing/store/purchases": {
+      "post": {
+        "operationId": "store_purchase_api_billing_store_purchases_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "additionalProperties": false,
+                "properties": {
+                  "product": {
+                    "anyOf": [
+                      {
+                        "enum": [
+                          "monthly",
+                          "yearly"
+                        ],
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "title": "Product"
+                  },
+                  "reference": {
+                    "maxLength": 2048,
+                    "minLength": 1,
+                    "title": "Reference",
+                    "type": "string"
+                  },
+                  "store": {
+                    "enum": [
+                      "apple",
+                      "google"
+                    ],
+                    "title": "Store",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "store",
+                  "reference"
+                ],
+                "title": "StorePurchaseIn",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlanOut"
+                }
+              }
+            },
+            "description": "Recorded (or recorded before): the plan. Final: the app finishes the purchase with its store"
+          },
+          "403": {
+            "description": "app_only (the browser's cookie), entry_pending"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "detail": {
+                      "properties": {
+                        "code": {
+                          "enum": [
+                            "purchase_other_account"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ],
+                      "type": "object"
+                    }
+                  },
+                  "required": [
+                    "detail"
+                  ],
+                  "title": "StorePurchaseOtherAccount",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "The purchase belongs to another account. Final"
+          },
+          "413": {
+            "description": "The body is larger than 4 KiB"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "detail": {
+                      "properties": {
+                        "code": {
+                          "enum": [
+                            "purchase_invalid",
+                            "request_invalid"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ],
+                      "type": "object"
+                    }
+                  },
+                  "required": [
+                    "detail"
+                  ],
+                  "title": "StorePurchaseInvalid",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "purchase_invalid: the store says it is not a purchase Mothli honours (final). request_invalid: the body is not this route's (judges no purchase: the app keeps it)"
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "detail": {
+                      "properties": {
+                        "code": {
+                          "enum": [
+                            "store_unreachable"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "code"
+                      ],
+                      "type": "object"
+                    }
+                  },
+                  "required": [
+                    "detail"
+                  ],
+                  "title": "StoreUnreachable",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "The store could not be asked, is not switched on here, or still waits for the payment; nothing was recorded and the app sends the purchase again"
+          }
+        },
+        "summary": "Store Purchase",
         "tags": [
           "hosted-billing"
         ]

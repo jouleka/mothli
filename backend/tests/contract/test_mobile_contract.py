@@ -33,6 +33,7 @@ def test_the_committed_document_is_the_api_as_built(built) -> None:
 def test_the_export_is_the_same_every_time_whatever_the_environment(built, monkeypatch) -> None:
     for name, value in (("EXPOSE_API_DOCS", "true"), ("OIDC_NATIVE_CLIENT_ID", ""),
                         ("PADDLE_API_KEY", ""), ("PADDLE_WEBHOOK_SECRET", ""),
+                        ("APPLE_BUNDLE_ID", ""), ("GOOGLE_PLAY_PACKAGE", ""),
                         ("DEPLOYMENT_MODE", "local"), ("AI_CONSENT_VERSION", "7")):
         monkeypatch.setenv(name, value)
     assert export_openapi.render(export_openapi.build_document()) == export_openapi.render(built)
@@ -76,6 +77,48 @@ def test_the_document_holds_every_route_a_first_app_build_needs(built) -> None:
                 if "description" in operation]
     assert not [name for name, schema in built["components"]["schemas"].items()
                 if "description" in schema]
+
+
+def test_the_document_holds_what_the_apps_sell_the_plan_with(built) -> None:
+    """ADR 0058: the purchase route with its body (the product may be null or left out: the
+    store names the plan) and its refusals by code, the plan with who pays, every source and
+    the app's store section, and the plan's ending with the store sources (optional there: an
+    older server sends none)."""
+    purchase = built["paths"]["/api/billing/store/purchases"]["post"]
+    body = purchase["requestBody"]["content"]["application/json"]["schema"]
+    assert set(body["required"]) == {"store", "reference"}
+    assert body["additionalProperties"] is False
+    assert body["properties"]["store"]["enum"] == ["apple", "google"]
+    assert body["properties"]["product"]["anyOf"] == [
+        {"enum": ["monthly", "yearly"], "type": "string"}, {"type": "null"}]
+    codes = {status: answer["content"]["application/json"]["schema"]["properties"]["detail"][
+        "properties"]["code"]["enum"] for status, answer in purchase["responses"].items()
+        if status in ("409", "422", "502")}
+    # The app finishes a purchase on 200, on 409 purchase_other_account and on 422
+    # purchase_invalid, and keeps it on anything else.
+    assert codes == {"409": ["purchase_other_account"],
+                     "422": ["purchase_invalid", "request_invalid"],
+                     "502": ["store_unreachable"]}
+    schemas = built["components"]["schemas"]
+    plan = {"$ref": "#/components/schemas/PlanOut"}
+    assert purchase["responses"]["200"]["content"]["application/json"]["schema"] == plan
+    assert built["paths"]["/api/billing/plan"]["get"]["responses"]["200"]["content"][
+        "application/json"]["schema"] == plan
+    assert set(schemas["PlanOut"]["required"]) == {
+        "state", "why", "plan", "next_date", "subscribed", "cancel_scheduled",
+        "payment_retrying", "paid_by", "sources", "manage", "checkout", "store"}
+    assert set(schemas["PlanSourceOut"]["required"]) == {
+        "provider", "plan", "renews", "next_date", "retrying", "manage_at"}
+    assert set(schemas["StoreOut"]["required"]) == {
+        "products", "account_token", "can_buy", "why_not"}
+    assert schemas["StoreOut"]["properties"]["why_not"]["anyOf"][0]["enum"] == [
+        "paying", "ai_consent", "deleting"]
+    assert set(schemas["GoogleProductsOut"]["required"]) == {"subscription", "monthly", "yearly"}
+    assert built["paths"]["/api/billing/ending"]["get"]["responses"]["200"]["content"][
+        "application/json"]["schema"] == {"$ref": "#/components/schemas/EndingOut"}
+    assert set(schemas["EndingOut"]["required"]) == {"wont_renew", "ends"}
+    assert schemas["EndingOut"]["properties"]["sources"]["items"] == {
+        "$ref": "#/components/schemas/PlanSourceOut"}
 
 
 def _with_operation(document: dict, path: str, method: str, operation: dict) -> dict:

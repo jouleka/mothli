@@ -3,9 +3,10 @@
 The iOS and Android apps generate their API types from this document. It is never served: hosted
 mode keeps ``/openapi.json`` off (``EXPOSE_API_DOCS``). It is built here, without a server or a
 database, from the app exactly as hosted mode mounts it, with every switchable router on (native
-sign-in, Paddle's routes), and committed at ``backend/contract/openapi.hosted.json``. CI fails
-when a route change is not reflected in the committed file, and refuses a pull request that
-breaks what a released app relies on (see ``breaking_changes``).
+sign-in, Paddle's routes, the store purchase route), and committed at
+``backend/contract/openapi.hosted.json``. CI fails when a route change is not reflected in the
+committed file, and refuses a pull request that breaks what a released app relies on (see
+``breaking_changes``).
 
     python scripts/export_openapi.py            # write the committed file
     python scripts/export_openapi.py --check    # exit 1 if it is not the API as built
@@ -66,6 +67,19 @@ def _placeholders() -> dict:
         "paddle_api_key": "_".join(("pdl", "sdbx", "apikey", "placeholder" * 4)),
         "paddle_client_token": "test_" + "placeholder" * 2,
         "paddle_checkout_url": "https://reader.invalid/",
+        # ADR 0058: the store purchase route exists only with a store's settings. No key file
+        # is read: that happens at startup, and no lifespan runs here.
+        "apple_iap_issuer_id": "00000000-0000-4000-8000-000000000000",
+        "apple_iap_key_id": "PLACEHOLD0",
+        "apple_iap_key_path": "/nonexistent/apple.p8",
+        "apple_bundle_id": "invalid.placeholder.reader",
+        "apple_product_monthly": "placeholder.monthly",
+        "apple_product_yearly": "placeholder.yearly",
+        "google_play_credentials_path": "/nonexistent/google.json",
+        "google_play_package": "invalid.placeholder.reader",
+        "google_play_subscription": "placeholder",
+        "google_play_base_monthly": "monthly",
+        "google_play_base_yearly": "yearly",
     }
 
 

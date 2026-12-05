@@ -93,6 +93,8 @@ def test_one_grant_more_or_less_refuses_and_the_script_restores_exactly(provisio
     auth = roles.role_name(prefix, next(r for r in roles.RUNTIME_ROLES if r.key == "auth"))
     purge = roles.role_name(prefix, next(r for r in roles.RUNTIME_ROLES if r.key == "purge"))
     billing = roles.role_name(prefix, next(r for r in roles.RUNTIME_ROLES if r.key == "billing"))
+    operator = roles.role_name(prefix, next(r for r in roles.RUNTIME_ROLES
+                                            if r.key == "operator"))
 
     def check_purge() -> None:
         PostgresAccountPurge(dsn["purge"]).check_runtime_role()
@@ -140,6 +142,28 @@ def test_one_grant_more_or_less_refuses_and_the_script_restores_exactly(provisio
         ("REVOKE UPDATE ON paddle_checkouts FROM {}", billing,
          lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
         ("REVOKE EXECUTE ON FUNCTION paddle_plans_to_check(integer) FROM {}", billing,
+         lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
+        # ADR 0058 (migration 0054): the store subscriptions. The billing role writes them and
+        # never deletes one; a reader's session only reads its own; the worker and the operator
+        # read the four columns reader_plan_state needs and never the reference (a store's
+        # purchase token); no one else runs the look-up across accounts.
+        ("GRANT DELETE ON plan_subscriptions TO {}", billing,
+         lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
+        ("REVOKE INSERT ON plan_subscriptions FROM {}", billing,
+         lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
+        ("REVOKE EXECUTE ON FUNCTION store_purchase_holders(text,text,uuid) FROM {}", billing,
+         lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
+        ("GRANT UPDATE ON plan_subscriptions TO {}", tenant,
+         lambda: asyncio.run(PostgresTenantRepository(dsn["tenant"]).check_runtime_role()),
+         AuthConfigurationError),
+        ("GRANT SELECT (reference) ON plan_subscriptions TO {}", worker,
+         lambda: PostgresWorkerRepository(dsn["worker"]).check_runtime_role(),
+         WorkerConfigurationError),
+        ("GRANT SELECT ON plan_subscriptions TO {}", operator,
+         lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
+        ("GRANT SELECT (reference) ON plan_subscriptions TO {}", operator,
+         lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
+        ("REVOKE SELECT (period_ends_at) ON plan_subscriptions FROM {}", operator,
          lambda: roles.verify(database, env, prefix), roles.ProvisioningError),
     ]
     for statement, role, check, refusal in cases:

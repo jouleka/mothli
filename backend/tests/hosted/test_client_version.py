@@ -19,12 +19,13 @@ from starlette.datastructures import Headers
 
 from app.config import Settings
 from app.hosted.auth.client import ClientInfo, parse_client_header, parse_client_value
-from app.main import API_COMPAT, create_app
+from app.main import API_COMPAT, _ClientVersionGate, create_app
 from tests.hosted.test_credential_policy import (
     NATIVE,
     NOWHERE,
     POLICY,
     PUBLIC,
+    STORES,
     Sessions,
     Tenant,
     _path,
@@ -87,7 +88,7 @@ def _app(**settings):
     sessions = Sessions()
     app = create_app(Settings(**{**HOSTED, **NATIVE, **settings}), auth_repository=sessions,
                      tenant_repository=Tenant(), oidc_client=object(), auth_clock=lambda: NOW,
-                     object_storage=SimpleNamespace(close=lambda: None))
+                     object_storage=SimpleNamespace(close=lambda: None), store_clients={})
     return app, sessions
 
 
@@ -100,8 +101,8 @@ GATED = {"mobile_min_build_ios": 10, "mobile_min_build_android": 20,
          "mobile_blocked_updates": "bad-update-1,bad-update-2"}
 EXEMPT = ["/api/health/live", "/api/health/ready", "/api/client/config", "/api/auth/session",
           "/api/auth/logout", "/api/account/export", "/api/account/delete", "/api/account/keep",
-          "/api/billing/ending", "/api/auth/native/start", "/api/auth/native/session",
-          "/api/consent/ai"]
+          "/api/billing/plan", "/api/billing/ending", "/api/billing/store/purchases",
+          "/api/auth/native/start", "/api/auth/native/session", "/api/consent/ai"]
 
 
 def test_a_request_without_the_header_is_never_refused_by_the_gate() -> None:
@@ -163,9 +164,27 @@ def test_an_old_build_can_still_reach_what_it_needs_to_leave(path) -> None:
     with _client(app) as client:
         method = "POST" if path in ("/api/auth/logout", "/api/account/delete",
                                     "/api/account/keep", "/api/auth/native/start",
-                                    "/api/auth/native/session") else "GET"
+                                    "/api/auth/native/session",
+                                    "/api/billing/store/purchases") else "GET"
         assert client.request(method, path, headers={"X-Mothli-Client": OLD_IOS}
                               ).status_code != 426
+
+
+def test_an_old_build_can_still_record_a_purchase_and_read_its_plan() -> None:
+    """ADR 0058: money already taken is never refused. A purchase an old build made gets past
+    the gate and the credential check (here to "not this route's body": none was sent), and so
+    do the plan and its ending, which tell the reader what they pay for and where to cancel;
+    everything else still tells the old build to update."""
+    app, sessions = _app(**GATED, **STORES, hosted_billing_dsn=NOWHERE)
+    with _client(app) as client:
+        headers = {"X-Mothli-Client": OLD_IOS, "Authorization": "Bearer mth_" + sessions.add("ios")}
+        recorded = client.post("/api/billing/store/purchases", headers=headers)
+        assert (recorded.status_code, recorded.json()) == (
+            422, {"detail": {"code": "request_invalid"}})
+        for path in ("/api/billing/plan", "/api/billing/ending"):
+            assert client.get(path, headers=headers).status_code != 426, path
+            assert client.get(path, headers={"X-Mothli-Client": OLD_IOS}).status_code == 401, path
+        assert client.get("/api/books", headers=headers).status_code == 426
 
 
 def test_an_old_build_can_still_withdraw_ai_consent() -> None:
@@ -269,6 +288,8 @@ def test_the_header_is_public_routes_policy_too() -> None:
     """The gate's exemptions are all routes that exist (a typo would exempt nothing)."""
     mounted = {path for _method, path in POLICY}
     assert set(EXEMPT) <= mounted
+    # And every exact path the gate lets through is one this file tries with an old build.
+    assert _ClientVersionGate.EXEMPT_PATHS <= set(EXEMPT)
     assert ("GET", "/api/client/config") in POLICY and POLICY[("GET", "/api/client/config")] \
         == PUBLIC
 

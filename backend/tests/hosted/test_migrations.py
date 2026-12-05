@@ -132,6 +132,7 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
         "paddle_checkouts",
         "ai_consents",
         "account_challenges",
+        "plan_subscriptions",
     }
 
     with psycopg.connect(database) as conn:
@@ -387,6 +388,13 @@ def test_tenant_foreign_keys_and_indexes_carry_owner_scope(database: str) -> Non
         # ADR 0054: the match by address is across every account by design (an address may be
         # any account's); only the sign-in role reads it, under the address lock.
         "ix_external_identities_email_normalized",
+        # Migration 0054 (ADR 0058): a store subscription is one across every account (a
+        # purchase is one account's, whoever sends it), and an account's binding token is
+        # looked up before the account is known. Both are read across accounts only by
+        # store_purchase_holders, a security definer only the billing role runs, which answers
+        # two ids; each other read or write is set to one account (forced RLS).
+        "plan_subscriptions_pkey",
+        "reader_plans_store_account_token_key",
     }
     with psycopg.connect(database) as conn:
         foreign_keys = conn.execute(
@@ -1383,7 +1391,12 @@ _SET_GIFT = "set_gift(uuid,date)"
 _PADDLE_READER = "paddle_reader(text,uuid)"
 # 0040 the list of stored subscriptions the regular check against Paddle fetches.
 _PLANS_TO_CHECK = "paddle_plans_to_check(integer)"
-_LATER_DEFINERS = {_LATER_NAMES, _BACKGROUND_OPEN, _SET_GIFT, _PADDLE_READER, _PLANS_TO_CHECK}
+# 0054 (ADR 0058): who holds a store subscription and whose binding token a purchase carries,
+# and the list of store subscriptions the regular check asks the stores about.
+_STORE_HOLDERS = "store_purchase_holders(text,text,uuid)"
+_STORES_TO_CHECK = "store_subscriptions_to_check(integer,integer)"
+_LATER_DEFINERS = {_LATER_NAMES, _BACKGROUND_OPEN, _SET_GIFT, _PADDLE_READER, _PLANS_TO_CHECK,
+                   _STORE_HOLDERS, _STORES_TO_CHECK}
 # As a database made up to each of 0037 to 0041 had them, for those migrations' own tests.
 _DEFINERS_THROUGH = {
     37: {_LATER_NAMES, _BACKGROUND_OPEN, _START_FREE},
@@ -1714,6 +1727,7 @@ def test_no_free_weeks_keeps_every_plan_and_gift_and_answers_new_paying_or_ended
     with psycopg.connect(database) as conn:
         # (0044's refund mark, empty on rows already there, is checked by its own test.)
         assert conn.execute("SELECT to_jsonb(plan) - 'updated_at' - 'refunded_at'"
+                            " - 'store_account_token'"
                             " FROM reader_plans AS plan ORDER BY owner_id").fetchall() == plans
         assert conn.execute(
             "SELECT count(*) FROM information_schema.columns WHERE table_schema = 'public'"
@@ -1830,7 +1844,8 @@ def test_refund_mark_starts_empty_changes_no_plan_and_adjustments_are_recorded_l
     apply_migrations(database)
 
     with psycopg.connect(database) as conn:
-        assert conn.execute("SELECT to_jsonb(plan) - 'refunded_at' FROM reader_plans AS plan"
+        assert conn.execute("SELECT to_jsonb(plan) - 'refunded_at' - 'store_account_token'"
+                            " FROM reader_plans AS plan"
                             " ORDER BY owner_id").fetchall() == plans
         assert conn.execute("SELECT count(*) FROM reader_plans WHERE refunded_at IS NOT NULL"
                             ).fetchone()[0] == 0

@@ -49,6 +49,10 @@ TENANT_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     # ADR 0047 (migration 0046): the reader's answers about AI consent. Append-only: a new
     # answer is a new row, and none is ever changed or removed by a reader's session.
     "ai_consents": frozenset({"SELECT", "INSERT"}),
+    # ADR 0058 (migration 0054): the reader's store subscriptions, read for where they stand
+    # (``reader_plan_state``) and the plan sheet. Read only, and only the reader's own rows
+    # (row-level security): a reader's session never writes one.
+    "plan_subscriptions": frozenset({"SELECT"}),
 }
 
 # A book's story memory (ADR 0042, ADR 0044): the tables the door reads (the first nine), what a
@@ -114,11 +118,18 @@ WORKER_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "ai_consents": frozenset({"SELECT"}),
 }
 
+# ADR 0058: the columns of ``plan_subscriptions`` that ``reader_plan_state`` reads, which the
+# worker and the operator may read and no others.
+STORE_STATE_COLUMNS = frozenset({"owner_id", "provider", "status", "period_ends_at"})
+
 # ADR 0045 step 6: and when the reader signed up, for a new reader's warm-up (within so many days
 # of sign-up). SELECT on these two columns of ``users`` only, never the table: the worker reads
 # no name, email or status. The startup check verifies every column of the table both ways.
 WORKER_COLUMN_PRIVILEGES: dict[str, frozenset[str]] = {
     "users": frozenset({"id", "created_at"}),
+    # ADR 0058 (migration 0054): what ``reader_plan_state`` reads of a store subscription, and
+    # nothing else: never its reference (a store's purchase token) or its ids.
+    "plan_subscriptions": STORE_STATE_COLUMNS,
 }
 # ADR 0045 step 6: where a reader stands, the one function the session, the spend check and the
 # worker all call, so they cannot disagree (ADR 0045 section 1).
@@ -162,11 +173,18 @@ BILLING_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     # Step 4 (migration 0040): the checkouts the subscribe route makes, read and used up when a
     # new subscription is applied. No DELETE: an erased account's rows go with the purge.
     "paddle_checkouts": frozenset({"SELECT", "INSERT", "UPDATE"}),
+    # ADR 0058 (migration 0054): the store subscriptions a purchase claims and the regular check
+    # and the plan sheet bring up to date. No DELETE: an erased account's rows go with the purge.
+    "plan_subscriptions": frozenset({"SELECT", "INSERT", "UPDATE"}),
 }
 BILLING_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
     "paddle_reader(text,uuid)": frozenset({"EXECUTE"}),
     # Step 4: the stored subscriptions the regular check fetches from Paddle, ids only.
     "paddle_plans_to_check(integer)": frozenset({"EXECUTE"}),
+    # ADR 0058: who holds a store subscription and whose binding token a purchase carries; and
+    # the store subscriptions the regular check asks the stores about, ids only.
+    "store_purchase_holders(text,text,uuid)": frozenset({"EXECUTE"}),
+    "store_subscriptions_to_check(integer,integer)": frozenset({"EXECUTE"}),
 }
 
 # ADR 0041 part 8: the account purge, run once a day from the command line, never by web or

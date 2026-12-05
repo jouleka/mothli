@@ -1,0 +1,3 @@
+# The app stores' key files (ADR 0058; runbook step 4m): Apple's In-App Purchase key and Google's
+# service account key live here on the server, and nowhere in the repository.
+store-keys/

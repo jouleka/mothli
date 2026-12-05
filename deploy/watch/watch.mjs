@@ -61,6 +61,17 @@ export const JOBS = {
     look: "cd ~/mothli && tail -n 5 deploy/backups/notice-mail.log",
     read: 'step 4l, "The notice email"',
   },
+  // ADR 0058: the hourly check of plans bought in the apps against the App Store and Google
+  // Play. No store's messages are received, so this check is the only way a renewal, an expiry
+  // or a refund is learned: a quiet or failing one matters. With no store switched on it
+  // reports ok and asks nothing.
+  "store-check": {
+    silentAfter: 3 * HOUR,
+    what: "the hourly check of the app stores",
+    itself: "the hourly check of the app stores",
+    look: "cd ~/mothli && tail -n 5 deploy/backups/store-check.log",
+    read: 'step 4m, "The regular check of the stores"',
+  },
 };
 
 // ---- Plain words for times -----------------------------------------------------------------------

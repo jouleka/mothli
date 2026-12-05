@@ -37,6 +37,7 @@ from app.hosted.identities import (  # noqa: E402
     IDENTITY_OPS_TABLE_PRIVILEGES,
 )
 from app.hosted.tenant.grants import (  # noqa: E402
+    STORE_STATE_COLUMNS,
     BILLING_FUNCTION_PRIVILEGES,
     BILLING_TABLE_PRIVILEGES,
     PURGE_OTHER_TABLE_PRIVILEGES,
@@ -93,6 +94,11 @@ OPERATOR_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
     "set_gift(uuid,date)": frozenset({"EXECUTE"}),
     "reader_plan_state(uuid)": frozenset({"EXECUTE"}),
 }
+# ADR 0058 (migration 0054): what reader_plan_state reads of a store subscription, so ``plans
+# show`` and the measure command answer for a reader who paid in an app. Never the reference.
+OPERATOR_COLUMN_PRIVILEGES: dict[str, frozenset[str]] = {
+    "plan_subscriptions": STORE_STATE_COLUMNS,
+}
 
 
 @dataclass(frozen=True)
@@ -125,7 +131,7 @@ RUNTIME_ROLES: tuple[Role, ...] = (
          WORKER_FUNCTION_PRIVILEGES, columns=WORKER_COLUMN_PRIVILEGES),
     Role("audit", "MOTHLI_DB_AUDIT_PASSWORD", True, AUDIT_TABLE_PRIVILEGES, {}),
     Role("operator", "MOTHLI_DB_OPERATOR_PASSWORD", True, OPERATOR_TABLE_PRIVILEGES,
-         OPERATOR_FUNCTION_PRIVILEGES),
+         OPERATOR_FUNCTION_PRIVILEGES, columns=OPERATOR_COLUMN_PRIVILEGES),
     # ADR 0041 part 8: erases accounts 30 days after the reader asked (python -m app.hosted.purge).
     # Never in web or worker.
     Role("purge", "MOTHLI_DB_PURGE_PASSWORD", True, PURGE_OTHER_TABLE_PRIVILEGES, {},
@@ -345,6 +351,21 @@ def verify(admin_dsn: str, env: dict[str, str], prefix: str) -> None:
                               (name,)).fetchone()[0]
         if found != {table: set(rights) for table, rights in billing.tables.items()} or bypass:
             raise ProvisioningError("the billing role's privileges are not as reviewed")
+        # A role that reads only some columns of a table (the worker's has its own startup check;
+        # the operator's, ADR 0058, has none): SELECT on exactly those columns, so never on the
+        # table, and no other privilege on any column of it.
+        for role in RUNTIME_ROLES:
+            for table, allowed in role.columns.items():
+                held = conn.execute(
+                    """SELECT attname, privilege FROM pg_attribute
+                       CROSS JOIN unnest(ARRAY['SELECT','INSERT','UPDATE','REFERENCES'])
+                         AS privilege
+                       WHERE attrelid = %s::regclass AND attnum > 0 AND NOT attisdropped
+                         AND has_column_privilege(%s, attrelid, attnum, privilege)""",
+                    (f"public.{table}", role_name(prefix, role))).fetchall()
+                if set(held) != {(column, "SELECT") for column in allowed}:
+                    raise ProvisioningError(
+                        f"column privileges on {table} are not as reviewed")
         for role in RUNTIME_ROLES:
             for function in role.functions:
                 signature = f"public.{function}"

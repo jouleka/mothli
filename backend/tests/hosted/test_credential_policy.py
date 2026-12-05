@@ -45,13 +45,28 @@ PADDLE = {
 }
 NATIVE = {"oidc_native_client_id": "made-up-native-client",
           "native_attempt_key": base64.b64encode(b"k" * 32).decode("ascii")}
+# ADR 0058: both stores switched on, so the purchase route is mounted. Every value is made up,
+# and no key file exists: the apps here are given no store client, and none is asked anything.
+STORES = {
+    "apple_iap_issuer_id": "11111111-2222-4333-8444-555555555555",
+    "apple_iap_key_id": "ABCDE12345", "apple_iap_key_path": "/nonexistent/apple.p8",
+    "apple_bundle_id": "example.invented.reader",
+    "apple_product_monthly": "invented.reader.monthly",
+    "apple_product_yearly": "invented.reader.yearly",
+    "google_play_credentials_path": "/nonexistent/google.json",
+    "google_play_package": "example.invented.reader",
+    "google_play_subscription": "invented_plan", "google_play_base_monthly": "monthly",
+    "google_play_base_yearly": "yearly"}
 
 PUBLIC = "public"                  # no session at all
 READ = "read"                      # _owner: cookie or bearer
 WRITE = "write"                    # _writer_owner: cookie + CSRF, or bearer
 WRITE_RECENT = "write_recent"      # _recent_bearer_writer_owner: as WRITE, bearer must be recent
 COOKIE_ONLY = "cookie_only"        # _cookie_csrf_owner: cookie + CSRF; bearer is web_only
-BEARER_ONLY = "bearer_only"        # _bearer_owner(_any_state): bearer; cookie is app_only
+BEARER_ONLY = "bearer_only"        # _bearer_owner: bearer; cookie is app_only
+# ADR 0058: bearer only, in any account state (_bearer_owner_any_state): a purchase already paid
+# for is recorded for a reader waiting to be erased, or on probation, too. The cookie is app_only.
+BEARER_ANY_STATE = "bearer_any_state"
 # ADR 0051: as WRITE, and either credential must be recent (_recent_writer_owner).
 RECENT_WRITE = "recent_write"
 # ADR 0051: bearer only, and recent (_recent_bearer_owner); the cookie is app_only.
@@ -93,6 +108,8 @@ POLICY: dict[tuple[str, str], str] = {
     ("POST", "/api/billing/keep"): COOKIE_ONLY,
     ("POST", "/api/billing/portal"): COOKIE_ONLY,
     ("GET", "/api/billing/plan"): READ,
+    # ADR 0058: a purchase made in an app, for the store to be asked about. The apps alone.
+    ("POST", "/api/billing/store/purchases"): BEARER_ANY_STATE,
     ("GET", "/api/limits"): READ,
     ("GET", "/api/costs"): READ,
     ("GET", "/api/books"): READ,
@@ -186,11 +203,16 @@ PROBATION_OPEN = frozenset({
     # ADR 0054: "Yes, that's mine" (only a session waiting for "Welcome back" may say it, and
     # such a session is on probation until its link is accepted).
     ("POST", "/api/auth/entry/accept"),
+    # ADR 0058: money already taken is never refused: a purchase the store vouches for is
+    # recorded whatever the session's standing (it gives the account a plan and takes nothing).
+    ("POST", "/api/billing/store/purchases"),
 })
 PROBATION_REFUSED_READS = frozenset({("GET", "/api/account/export")})
-# The open writes that check the session in their body instead of taking the open dependency.
+# The open writes that check the session in their body, or take the any-state bearer dependency,
+# instead of taking the open dependency.
 PROBATION_OPEN_IN_BODY = frozenset({("POST", "/api/auth/logout"),
-                                    ("POST", "/api/auth/entry/accept")})
+                                    ("POST", "/api/auth/entry/accept"),
+                                    ("POST", "/api/billing/store/purchases")})
 
 # The only routes that change state without the credential dependencies, each reviewed (S3). A
 # write declared PUBLIC must be one of these (it takes no session at all); a write declared
@@ -210,7 +232,8 @@ SAFE_METHODS = frozenset({"GET", "HEAD"})
 # The dependency that decides each policy; the most specific one found in a route's tree wins.
 _DECIDING = (
     (COOKIE_ONLY, (tenant_api._cookie_csrf_owner,)),
-    (BEARER_ONLY, (tenant_api._bearer_owner, tenant_api._bearer_owner_any_state)),
+    (BEARER_ONLY, (tenant_api._bearer_owner,)),
+    (BEARER_ANY_STATE, (tenant_api._bearer_owner_any_state,)),
     (RECENT_BEARER, (tenant_api._recent_bearer_owner,)),
     (RECENT_WRITE, (tenant_api._recent_writer_owner,)),
     (WRITE_RECENT, (tenant_api._recent_bearer_writer_owner,)),
@@ -316,7 +339,7 @@ def _settings(**overrides) -> Settings:
         oidc_issuer="https://idp.example/", oidc_client_id="made-up-web-client",
         oidc_client_secret="not-a-real-secret",
         oidc_redirect_uri="https://reader.example/api/auth/callback",
-        trusted_hosts="reader.example", classics_enabled=False, **PADDLE, **NATIVE)
+        trusted_hosts="reader.example", classics_enabled=False, **PADDLE, **NATIVE, **STORES)
     values.update(overrides)
     return Settings(**values)
 
@@ -326,7 +349,7 @@ def hosted():
     sessions = Sessions()
     app = create_app(_settings(), auth_repository=sessions, tenant_repository=Tenant(),
                      oidc_client=object(), auth_clock=lambda: NOW,
-                     object_storage=SimpleNamespace(close=lambda: None))
+                     object_storage=SimpleNamespace(close=lambda: None), store_clients={})
     with TestClient(app, base_url="https://reader.example",
                     raise_server_exceptions=False) as client:
         csrf = new_token()
@@ -416,7 +439,7 @@ def _app_with(route_path: str, method: str, handler):
     """The hosted app with one extra route, as a later change might add it."""
     app = create_app(_settings(), auth_repository=Sessions(), tenant_repository=Tenant(),
                      oidc_client=object(), auth_clock=lambda: NOW,
-                     object_storage=SimpleNamespace(close=lambda: None))
+                     object_storage=SimpleNamespace(close=lambda: None), store_clients={})
     app.add_api_route(route_path, handler, methods=[method])
     return app
 
@@ -440,7 +463,7 @@ def test_an_unsafe_new_write_fails_the_walk_whatever_it_is_labelled(label) -> No
     sessions = Sessions()
     app = create_app(_settings(), auth_repository=sessions, tenant_repository=Tenant(),
                      oidc_client=object(), auth_clock=lambda: NOW,
-                     object_storage=SimpleNamespace(close=lambda: None))
+                     object_storage=SimpleNamespace(close=lambda: None), store_clients={})
     app.add_api_route("/api/account/rename", _rename_without_csrf, methods=["POST"])
     with TestClient(app, base_url="https://reader.example") as client:
         client.cookies.set(SESSION_COOKIE, sessions.add("web"), domain="reader.example", path="/")
@@ -454,15 +477,18 @@ def test_the_reviewed_lists_hold_only_routes_that_exist_and_are_declared_so() ->
         assert POLICY[key] == ANY_STATE_WRITE, key
 
 
-def test_the_cookie_only_routes_are_exactly_paddles_four_writes_and_no_route_is_app_only(
+def test_the_cookie_only_routes_are_paddles_four_writes_and_the_app_only_one_is_the_stores(
         hosted) -> None:
     assert {key for key, policy in POLICY.items() if policy == COOKIE_ONLY} == {
         ("POST", "/api/billing/checkout"), ("POST", "/api/billing/cancel"),
         ("POST", "/api/billing/keep"), ("POST", "/api/billing/portal")}
-    # Store billing's routes are the only plain bearer-only ones; none exists yet. The one other
-    # route a cookie is refused is the apps' step of adding a way to sign in (ADR 0051; the web
-    # adds one through its own sign-in return).
+    # ADR 0058: the one route for the apps alone is recording a store purchase, open in any
+    # account state; no route takes the plain bearer-only dependency yet. The one other route a
+    # cookie is refused is the apps' step of adding a way to sign in (ADR 0051; the web adds one
+    # through its own sign-in return).
     assert not {key for key, policy in POLICY.items() if policy == BEARER_ONLY}
+    assert {key for key, policy in POLICY.items() if policy == BEARER_ANY_STATE} == {
+        ("POST", "/api/billing/store/purchases")}
     assert {key for key, policy in POLICY.items() if policy == RECENT_BEARER} == {
         ("POST", "/api/auth/identities/verify")}
     # The old name is gone, so nothing can copy it by accident; and no CORS is ever added.
@@ -532,7 +558,7 @@ def test_a_session_on_probation_is_refused_everywhere_but_the_open_list(
         token = hosted.sessions.add("ios", probation=until)
         response = _send(hosted, method, template, bearer=token)
     key = (method, template)
-    if credential == "cookie" and POLICY[key] in (BEARER_ONLY, RECENT_BEARER):
+    if credential == "cookie" and POLICY[key] in (BEARER_ONLY, BEARER_ANY_STATE, RECENT_BEARER):
         return                                           # app_only first, as for any cookie
     if credential == "bearer" and POLICY[key] == COOKIE_ONLY:
         return                                           # web_only first, as for any bearer
@@ -684,6 +710,34 @@ def test_confirming_or_removing_a_way_to_sign_in_needs_recent_authentication(
     assert (stale.status_code, _detail(stale)) == (403, {"code": "reauth_required"})
 
 
+@pytest.mark.parametrize(("method", "template"), [
+    key for key in _session_routes() if POLICY[key] in (BEARER_ONLY, BEARER_ANY_STATE)])
+def test_a_cookie_on_the_apps_own_routes_is_told_app_only(hosted, method, template) -> None:
+    """ADR 0058: the browser can never record a store purchase, with its CSRF token or without;
+    it is told which code. An app's token, of either platform, gets past the check (here to
+    "not this route's body": none was sent, and no store is asked)."""
+    for csrf in (False, True):
+        refused = _send(hosted, method, template, cookie=hosted.web, csrf=csrf)
+        assert (refused.status_code, _detail(refused)) == (403, {"code": "app_only"})
+    for token, header in ((hosted.ios, IOS), (hosted.android, ANDROID)):
+        allowed = _send(hosted, method, template, bearer=token, client_header=header)
+        assert (allowed.status_code, _detail(allowed)) == (422, {"code": "request_invalid"})
+
+
+def test_a_store_purchase_is_taken_from_an_app_in_any_account_state(hosted) -> None:
+    """ADR 0058: money already taken is never refused for the account's state. A reader waiting
+    to be erased, one on probation and an app build that is not recent all get past the check;
+    a session waiting for "Welcome back" does not (no route but its four is open to it)."""
+    path = "/api/billing/store/purchases"
+    for token in (hosted.sessions.add("ios", erase_after=NOW + timedelta(days=31)),
+                  hosted.sessions.add("ios", probation=NOW + timedelta(days=3)),
+                  hosted.stale_ios):
+        response = _send(hosted, "POST", path, bearer=token)
+        assert (response.status_code, _detail(response)) == (422, {"code": "request_invalid"})
+    pending = _send(hosted, "POST", path, bearer=hosted.sessions.add("ios", entry_pending=True))
+    assert (pending.status_code, _detail(pending)) == (403, {"code": "entry_pending"})
+
+
 def test_deleting_the_account_with_a_bearer_token_needs_recent_authentication(hosted) -> None:
     stale = _send(hosted, "POST", "/api/account/delete", bearer=hosted.stale_ios)
     assert (stale.status_code, _detail(stale)) == (403, {"code": "reauth_required"})
@@ -722,7 +776,7 @@ def test_a_reader_waiting_to_be_erased_gets_the_pending_refusal_with_a_bearer_to
     erase_after = NOW + timedelta(days=31)
     waiting = hosted.sessions.add("ios", erase_after=erase_after)
     for method, template in _session_routes():
-        if POLICY[(method, template)] in (ANY_STATE_READ, ANY_STATE_WRITE):
+        if POLICY[(method, template)] in (ANY_STATE_READ, ANY_STATE_WRITE, BEARER_ANY_STATE):
             continue
         response = _send(hosted, method, template, bearer=waiting)
         assert response.status_code == 403, (method, template)
@@ -747,7 +801,7 @@ def test_without_the_native_client_nothing_native_exists_and_the_header_changes_
     sessions = Sessions()
     app = create_app(_settings(oidc_native_client_id=None, native_attempt_key=None),
                      auth_repository=sessions, tenant_repository=Tenant(), oidc_client=object(),
-                     auth_clock=lambda: NOW, object_storage=SimpleNamespace(close=lambda: None))
+                     auth_clock=lambda: NOW, object_storage=SimpleNamespace(close=lambda: None), store_clients={})
     web = sessions.add("web")
     ios = sessions.add("ios")
     with TestClient(app, base_url="https://reader.example") as client:

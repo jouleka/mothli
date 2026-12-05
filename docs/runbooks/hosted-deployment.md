@@ -129,20 +129,22 @@ at any time: it never changes a value that is already there.
    The first build takes several minutes. `--wait` returns when everything is healthy. This
    starts only Mothli's own containers (the project is called `mothli`); nothing else on the
    server is touched.
-7. Put Mothli's five scheduled jobs in the server's crontab: the nightly backup at 03:00 (step
+7. Put Mothli's six scheduled jobs in the server's crontab: the nightly backup at 03:00 (step
    4), the daily erasing of deleted accounts at 04:00 (step 4a), the hourly check of plans with
    Paddle at :30 (step 4c), the hourly sweep of unaccepted links at :15 and the notice email every
-   10 minutes (step 4l):
+   10 minutes (step 4l), and the hourly check of plans bought in the apps at :45 (step 4m):
    ```
    deploy/setup.sh cron
    ```
-   It adds five lines, each marked `# mothli-setup:...`, with this folder's real path, and leaves
-   every other line of the crontab alone. Running it again replaces those five and nothing else.
+   It adds six lines, each marked `# mothli-setup:...`, with this folder's real path, and leaves
+   every other line of the crontab alone. Running it again replaces those six and nothing else.
    `deploy/setup.sh cron --show` prints them without changing anything; `crontab -l` shows the
    whole crontab. Until step 4.1 is done, `deploy/backups/backup.log` says
    `BACKUP FAILED while checking the backup key` every night, and until Paddle's API key is in
    (step 4c), `deploy/backups/paddle-check.log` says `PADDLE_API_KEY and HOSTED_BILLING_DSN are
-   required` every hour. Both are expected then and change nothing. Each line runs its job
+   required` every hour, and until a store is switched on (step 4m),
+   `deploy/backups/store-check.log` says `checked 0, changed 0, failed 0 (no store is switched
+   on)`. All are expected then and change nothing. Each line runs its job
    through `deploy/report.sh`, which leaves the job and its log as they are and, once the alerts
    are set up (step 6a, after the first backup works), emails you when a job fails or goes quiet.
 8. Check it (step 6 below), then open `https://YOURDOMAIN` and sign in.
@@ -199,8 +201,10 @@ audit log) and the readers' book files. Story memory is in it on purpose: making
 cost about $2.60 for every 30 chapters.
 
 **What is not, on purpose:** the two settings files `deploy/.env` and `deploy/app.env` (they hold
-the keys; keep your offline copy from step 2.5), the database passwords and roles (made again from
-`deploy/.env` when you restore), the app itself (it is in git) and the logs.
+the keys; keep your offline copy from step 2.5), the app stores' two key files in
+`deploy/store-keys/` once a store is switched on (step 4m; keep them with that offline copy), the
+database passwords and roles (made again from `deploy/.env` when you restore), the app itself (it
+is in git) and the logs.
 
 **Every backup is encrypted on the server before it leaves it**, with the backup key,
 `MOTHLI_BACKUP_ENCRYPTION_KEY` in `deploy/.env` (you make it once, in step 4.1). What sits in R2
@@ -380,6 +384,8 @@ cancel scheduled. Nothing for you to do in the ordinary case. The waiting screen
   (its sentence is in `docs/product/companion-open-items.md`).
 - **The copy of their data** holds `your plan.json`: any gift, and their plan's kind, status and
   dates. No Paddle id, token or amount.
+- **A plan bought in an app** is not Paddle's and holds no account back: step 4m, "Deleting an
+  account with a store plan".
 
 ## 4b. Story memory: who's who and the story so far
 
@@ -1220,6 +1226,209 @@ To go back to code from before migration 0053, run
 `backend/scripts/rollback_0053_identity_operations.sql` as the 0045 script above shows, before
 the 0052 script if going back further.
 
+## 4m. The same plan, bought in the apps (ADR 0058)
+
+One plan: bought on the web through Paddle, in the iPhone app through Apple or in the Android app
+through Google, it is the same plan and works everywhere the reader signs in. Off until you switch
+it on: with none of the settings below in `deploy/app.env` there is no purchase route, the apps
+are told of no store, and nothing about plans changes. Each store is switched on by itself. The
+apps must be signing readers in first (step 4e), and the same two products, at the same prices as
+Paddle's, must exist in each store.
+
+Mothli receives no messages from the stores. What a subscription is now (renewed, expired, a
+payment being retried, refunded) it learns by asking the store again: every hour ("The regular
+check of the stores" below) and whenever a reader opens the plan sheet.
+
+**Once, for Apple (App Store Connect):**
+
+1. The two auto-renewable subscriptions exist in one subscription group; note their product IDs.
+2. Users and Access > Integrations > In-App Purchase (in the sidebar under Keys) > **Generate
+   In-App Purchase Key**. Download the key file (it can be downloaded once; Apple keeps no copy).
+   Note the **Key ID** beside it and the **Issuer ID** above the list.
+3. Copy the key file to the server as `deploy/store-keys/apple-iap.p8` (see "The key files").
+4. On the server:
+   ```
+   deploy/setup.sh set APPLE_IAP_ISSUER_ID     # the Issuer ID
+   deploy/setup.sh set APPLE_IAP_KEY_ID        # the Key ID
+   deploy/setup.sh set APPLE_IAP_KEY_PATH      # /run/mothli/store-keys/apple-iap.p8
+   deploy/setup.sh set APPLE_BUNDLE_ID         # the iPhone app's bundle ID
+   deploy/setup.sh set APPLE_PRODUCT_MONTHLY   # the monthly subscription's product ID
+   deploy/setup.sh set APPLE_PRODUCT_YEARLY    # the yearly subscription's product ID
+   ```
+
+**Once, for Google (Google Cloud and Play Console):**
+
+1. The subscription exists in Play Console with two base plans (monthly and yearly); note the
+   subscription's product ID and the two base plan IDs.
+2. In Google Cloud Console, in a project of yours: enable the **Google Play Android Developer
+   API**, then Service Accounts > Create service account, and under its Keys make a **JSON** key.
+3. In Play Console > Users and permissions > Invite new users: the service account's email
+   address, with **View financial data, orders, and cancellation survey responses** and **Manage
+   orders and subscriptions** for the app, and nothing else.
+4. Copy the JSON key to the server as `deploy/store-keys/google-play.json`.
+5. On the server:
+   ```
+   deploy/setup.sh set GOOGLE_PLAY_CREDENTIALS_PATH   # /run/mothli/store-keys/google-play.json
+   deploy/setup.sh set GOOGLE_PLAY_PACKAGE            # the Android app's package name
+   deploy/setup.sh set GOOGLE_PLAY_SUBSCRIPTION       # the subscription's product ID
+   deploy/setup.sh set GOOGLE_PLAY_BASE_MONTHLY       # the monthly base plan's ID
+   deploy/setup.sh set GOOGLE_PLAY_BASE_YEARLY        # the yearly base plan's ID
+   ```
+
+**The key files.** They are files, not settings: they live in `deploy/store-keys/` on the server
+(git ignores the folder) and nowhere else but your offline copy. `deploy/compose.yaml` gives that
+folder, read-only, to the web container alone, as `/run/mothli/store-keys`; that is why the two
+`..._PATH` settings start with `/run/mothli/store-keys/`. The web process runs as user and group
+10001, so make the folder and the files readable by that group and by no one else:
+
+```
+cd ~/mothli
+sudo install -d -m 750 -o root -g 10001 deploy/store-keys
+sudo install -m 640 -o root -g 10001 /path/to/the-downloaded-key deploy/store-keys/apple-iap.p8
+sudo install -m 640 -o root -g 10001 /path/to/the-service-account.json deploy/store-keys/google-play.json
+```
+
+Keep a copy of both where the offline copy of `deploy/.env` is kept. To replace a key (a new
+In-App Purchase key, a new service account key): put the new file in place under the same name
+(for Apple also `deploy/setup.sh set APPLE_IAP_KEY_ID --replace`), restart the web as below,
+then revoke the old key in its console.
+
+**Switching it on.**
+
+```
+deploy/setup.sh check
+docker compose -f deploy/compose.yaml up -d --wait web
+```
+
+`check` names, under "Still needed before Mothli can start", a store with some of its settings
+and not others, a value of the wrong shape, and a key file that is not in `deploy/store-keys/`.
+The web refuses to start for the same reasons and for a key file it cannot read or that is not a
+key, naming the setting (`docker compose -f deploy/compose.yaml logs --tail 50 web`); a wrong
+owner or mode on the file is the usual cause. Then run `deploy/setup.sh cron` once more on a
+server set up before (it adds the hourly store check) and redeploy the watcher (step 6a) so it
+knows the `store-check` job.
+
+To switch a store off again: put `#` in front of all of its lines in `deploy/app.env` and
+restart the web. Its readers then keep the plan only until their stored period ends, since
+nothing is asked any more; switch it off only to stop selling for good.
+
+**Never change a product ID or a base plan ID that readers hold.** A subscription is recognised
+by them: with a different ID in the settings, every subscription bought under the old one ends
+at its next check. Changing a price in the store is fine: no amount is stored here.
+
+**The regular check of the stores.** Every hour at :45, from the crontab line `deploy/setup.sh
+cron` adds, in the web container (which holds the key files). It asks the stores about every
+subscription that is live, in a grace period or having a payment retried, and every one whose
+access ended in the last 35 days (a reader may renew in the store without opening the app): up
+to 500 a run, those about to run out first, then those not asked for longest. By hand:
+`docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.store_check`.
+
+Each run prints one line, `checked 12, changed 1, failed 0`, and nothing about any reader;
+`tail -n 5 deploy/backups/store-check.log` shows the last runs. `failed` above 0 means a store
+could not be reached, refused Mothli's own key, or answered something that could not be
+verified; nothing is changed for those subscriptions, and the next run asks again. If `failed`
+stays above 0, look at the web's log for one of these lines (none holds a key, a token or an
+id):
+
+- `the App Store refused Mothli's own credentials: check the APPLE_IAP_ settings`: the issuer
+  ID, the key ID, the key file or the bundle ID is not the one App Store Connect has (or the key
+  was revoked there).
+- `Google refused Mothli's service account: check GOOGLE_PLAY_CREDENTIALS_PATH`: the JSON key
+  was deleted in Google Cloud, or the file is another account's.
+- `the Play Developer API refused Mothli's service account: check its permissions in Play
+  Console`: the two permissions of step 3 above are missing (a new invitation can take a while
+  to take effect at Google).
+- `an App Store signed payload did not verify; nothing was decided`: Apple's answer was not
+  signed under Apple's root certificate as this version of Mothli knows it. If it persists,
+  update Mothli.
+
+`refused: ...` in `store-check.log` names a setting whose key file cannot be read. With more
+than 500 store subscriptions, those about to run out are still asked every hour and the rest
+take turns, so a refund in the middle of a period is seen an hour or two later (`--size`, up to
+1000, and `--pause`, the seconds between two calls, change the run when asked by hand). The
+watcher (step 6a) emails you when this check fails, and when it has said nothing for 3 hours.
+
+**How long things take.**
+
+- A purchase: at once. The app sends it and the reader is paying before the app's next request.
+- A renewal: by the next hourly check, and at once when the reader opens the plan sheet. A
+  subscription stays good for two hours past its period's end, which covers the hour between
+  checks.
+- A payment that fails: while the store retries it (Apple's billing retry, Google's grace
+  period and account hold) the reader keeps the plan, as with Paddle's past due, and the apps
+  and the web show that the last payment did not go through. It ends when the store gives up, or
+  at the latest 60 days after the paid period ended.
+- A refund: the plan it paid for ends at the first check after the store reports it, so within
+  about an hour. In Play Console choose **Refund and revoke** (remove the entitlement): a plain
+  refund there leaves the subscription running, by Google's design, and Mothli follows Google.
+
+**A reader paid in the app and the plan did not arrive.**
+
+1. Ask them to open the app while online and open Your account. The app sends every purchase
+   the store still holds each time it starts; a purchase made while the store or Mothli was
+   unreachable is taken then.
+2. Find the account's id (the audit log, step 7) and look at what is stored ("Looking up a store
+   subscription" below) and where the reader stands:
+   `docker compose -f deploy/compose.yaml run --rm tools python -m app.hosted.plans show ACCOUNT_ID`.
+3. No row for them: the purchase was refused or never sent. The usual reasons:
+   - it was bought while signed in to **another Mothli account** (the app says so:
+     `purchase_other_account`). A subscription belongs to the account it was bought for, which
+     the store's own answer names, whoever is signed in when the app sends it: it is recorded
+     on that account and not moved (ADR 0058). The reader signs in to that account, or cancels
+     in the store and buys again from the account they want; you may refund the first in the
+     store.
+   - Google still waits for the payment (cash at a shop, a slow card): the app keeps the
+     purchase and sends it again; it is the plan once Google says it is paid.
+   - it is a **Family Sharing** copy, or another product: not the plan.
+   - the store's key is failing (the log lines above; `store-check.log` shows `failed`).
+4. A row that says `ended` or `revoked` though the reader was charged: run the check by hand
+   (above), then look again. If the store itself says expired or refunded, that is the answer.
+5. Meanwhile, to let the reader in at once, give them a gift until the date their period ends
+   (`... python -m app.hosted.plans gift ACCOUNT_ID --until DATE`, step 7). A gift never
+   conflicts with a store plan.
+
+**Looking up a store subscription.** By account (never select the `reference` column: for
+Google it is the purchase token, kept like a password):
+
+```
+docker compose -f deploy/compose.yaml exec db psql -U postgres -d mothli -c "SELECT provider, environment, product, status, period_ends_at, auto_renews, checked_at, created_at FROM plan_subscriptions WHERE owner_id = 'ACCOUNT_ID'"
+```
+
+`status` is `active`, `grace` (the store keeps access while it retries a payment), `retrying`
+(the paid period is over and the store still retries), `ended` or `revoked` (refunded, or taken
+back). `environment` `sandbox` marks a test purchase (below). Everyone paying through a store
+now, with the day their period ends:
+
+```
+docker compose -f deploy/compose.yaml exec db psql -U postgres -d mothli -c "SELECT owner_id, provider, environment, product, status, period_ends_at FROM plan_subscriptions WHERE (status IN ('active','grace') AND period_ends_at + interval '2 hours' > now()) OR (status = 'retrying' AND period_ends_at + interval '60 days' > now()) ORDER BY period_ends_at"
+```
+
+To find the account behind an Apple order a reader quotes, look the order up in App Store
+Connect; Mothli keeps no order number and no amount.
+
+**Test purchases count.** TestFlight builds, App Review and the stores' own testers buy in the
+stores' test environments, against this server, and App Review must see a purchase work. Such a
+purchase is the plan until its own short period ends, and is stored with `environment`
+`sandbox`. While it lasts that tester is a paying reader who paid nothing, within the same caps
+as any reader. Only a build signed for the app, or an address on Play's license tester list, can
+make one.
+
+**Deleting an account with a store plan.** Mothli cannot end an App Store or Google Play
+subscription for a reader. Asking to delete cancels nothing there; the apps tell the reader that
+the store plan keeps renewing until they cancel it in the store, with the day of its next
+renewal. The daily erasing (step 4a) never waits for a store plan as it waits for a Paddle plan:
+after the 30 days the account is erased with its store rows, whatever the store still charges.
+If such a reader writes that they are still charged, they cancel in the store's own
+subscriptions screen; you can refund in the store. If they sign up again, their app sends the
+purchase to the new account.
+
+To go back to code from before migration 0054, read the top of
+`backend/scripts/rollback_0054_store_subscriptions.sql` first: readers paying through a store
+stop being paying readers the moment it runs, though the store still charges them, so list them
+with the query above and give each a gift until their period ends. Then put `#` in front of
+every store line in `deploy/app.env`, run the script as the 0045 script above shows, and run
+`deploy/setup.sh cron` from the older checkout so the store check's line goes.
+
 ## 5. Restoring
 
 ### 5.1 Test a backup (once a month, on the live server)
@@ -1252,7 +1461,9 @@ the R2 lines): your offline copies.
 
 1. On a new server: steps 1.2 and 2.1, then put your offline copies of `deploy/.env` and
    `deploy/app.env` in `deploy/` (`chmod 600 deploy/.env deploy/app.env`). Do not run
-   `deploy/setup.sh` before that: it would make new passwords and a new book files' key.
+   `deploy/setup.sh` before that: it would make new passwords and a new book files' key. If a
+   store is switched on in `deploy/app.env`, put its key file back in `deploy/store-keys/` too
+   (step 4m, "The key files"): the web does not start without it.
 2. Only if this server already runs Mothli and you mean to replace everything on it:
    ```
    docker compose -f deploy/compose.yaml down --volumes
@@ -1353,18 +1564,20 @@ domain's Email Routing when:
   bad answers in a row (not `ready`, or nothing within 10 seconds) you get one email, and one more
   when it is back;
 - **a scheduled job failed**: the backup (03:00), the erasing of deleted accounts (04:00), the
-  hourly Paddle check, the hourly sweep of unaccepted links and the notice email (every 10
-  minutes) tell it how they went; a failure emails you at once, again at most every 6
+  hourly Paddle check, the hourly sweep of unaccepted links, the notice email (every 10
+  minutes) and the hourly check of the app stores tell it how they went; a failure emails you
+  at once, again at most every 6
   hours while it keeps failing, and once when it works again;
 - **a job went quiet**: no word from the backup or the erasing for 26 hours, from the Paddle
-  check or the sweep for 3 hours, or from the notice email for an hour: once a day until it reports again (the job did not run, or the server cannot
-  reach the watcher).
+  check, the sweep or the check of the app stores for 3 hours, or from the notice email for an
+  hour: once a day until it reports again (the job did not run, or the server cannot reach the
+  watcher).
 
 Each email says what happened and when, the first command to type, and the step of this runbook
 to read. It is quiet until it has something to watch: the site until it has answered `ready` once,
 each job until it has reported a success once. It costs nothing on Cloudflare's free plan.
 
-The jobs report through `deploy/report.sh`: the five crontab lines of step 2.7 run each job
+The jobs report through `deploy/report.sh`: the six crontab lines of step 2.7 run each job
 through it. It runs the job exactly as before, its output still going to the job's log, and then
 tells the watcher `ok` or `fail` with one short line (for example the backup's
 `BACKUP FAILED while ...` words; never anything of a reader). If the watcher cannot be reached,
@@ -1551,6 +1764,10 @@ To compare, run it for the same number of days before the change and again after
   secret key, the API key and its expiry date, in the sandbox first and then live (`PADDLE_*` in
   `deploy/app.env`), the regular check in the crontab, and the billing role's password
   (`MOTHLI_DB_BILLING_PASSWORD` in `deploy/.env`).
+- The app stores (step 4m): the two subscriptions in App Store Connect and in Play Console at
+  Paddle's prices, Apple's In-App Purchase key (its file, key ID and issuer ID), Google's
+  service account and its JSON key with the two Play Console permissions, the eleven `APPLE_`
+  and `GOOGLE_PLAY_` lines in `deploy/app.env`, and the two key files in `deploy/store-keys/`.
 - The phone apps (step 4e): the Auth0 Native application and its client id
   (`OIDC_NATIVE_CLIENT_ID`), the attempt key (`NATIVE_ATTEMPT_KEY`), Apple's and Google's app ids
   in its Device Settings, the staging test, and the oldest builds still allowed.

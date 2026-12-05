@@ -56,6 +56,17 @@ APPROVED_SECURITY_LOG_MESSAGES = frozenset(
         "paddle refused to cancel a refunded plan while a renewal is under way: the regular check "
         "tries again; if that renewal was charged, refund it (runbook)",
         "paddle refused to cancel a refunded plan: the regular check tries again",
+        # ADR 0058: the plan bought in the apps (app/hosted/apple_store.py, google_play.py,
+        # store_purchases.py). For the operator: never a purchase token, a transaction id, an
+        # account or anything a store answered.
+        "an App Store signed payload did not verify; nothing was decided",
+        "the App Store refused Mothli's own credentials: check the APPLE_IAP_ settings (runbook)",
+        "Google refused Mothli's service account: check GOOGLE_PLAY_CREDENTIALS_PATH (runbook)",
+        "the Play Developer API refused Mothli's service account: check its permissions in "
+        "Play Console (runbook)",
+        "a store subscription could not be asked about again; the plan is answered from what "
+        "is stored",
+        "a store purchase could not be recorded; the app sends it again",
         # A return from the sign-in service that could not become a session
         # (app/hosted/auth/api.py ``_RETURN_FAILED``): the stage only, never who or which values.
         "sign-in return failed: no state or cookie",
