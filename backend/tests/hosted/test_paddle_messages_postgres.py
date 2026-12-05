@@ -690,11 +690,11 @@ def test_the_logs_never_hold_the_secret_the_signature_an_id_or_the_payload(paddl
 
 # ---- the billing role -------------------------------------------------------------------------
 
-def test_the_billing_role_reads_and_writes_only_its_three_tables(billing_dsn, database, readers):
+def test_the_billing_role_reads_and_writes_only_its_four_tables(billing_dsn, database, readers):
     """The break it catches: the role used by an unauthenticated route able to read any reader's
-    books, conversations, spend or account, write anything but a plan, a recorded message and a
-    checkout (step 4), delete or rewrite a recorded message, delete a checkout, give a gift, or
-    bypass row-level security."""
+    books, conversations, spend or account, write anything but a plan, a recorded message, a
+    checkout (step 4) and a store subscription (ADR 0058), delete or rewrite a recorded message,
+    delete a checkout or a store subscription, give a gift, or bypass row-level security."""
     a = readers["a"]
     with psycopg.connect(database) as conn:
         tables = [row[0] for row in conn.execute(
@@ -708,7 +708,7 @@ def test_the_billing_role_reads_and_writes_only_its_three_tables(billing_dsn, da
     assert not bypass
     assert {"reader_plans", "paddle_events", "paddle_checkouts", "users", "books",
             "cost_ledger"} <= set(tables)
-    own = ("reader_plans", "paddle_events", "paddle_checkouts")
+    own = ("reader_plans", "paddle_events", "paddle_checkouts", "plan_subscriptions")
     with psycopg.connect(billing_dsn, autocommit=True) as conn:
         conn.execute("SELECT set_config('app.owner_id', %s, false)", (str(a),))
         for table in tables:
@@ -716,9 +716,12 @@ def test_the_billing_role_reads_and_writes_only_its_three_tables(billing_dsn, da
             if table not in own:
                 with pytest.raises(psycopg.errors.InsufficientPrivilege):
                     conn.execute(sql.SQL("SELECT 1 FROM {} LIMIT 1").format(name))
-            statements = [sql.SQL("DELETE FROM {}").format(name),
-                          sql.SQL("TRUNCATE {}").format(name)]
-            if table not in ("reader_plans", "paddle_checkouts"):
+            statements = [sql.SQL("TRUNCATE {}").format(name)]
+            if table != "plan_subscriptions":
+                # ADR 0058: a store subscription's row may be removed, for the reader the
+                # transaction is set to (it moves to another account, or is replaced).
+                statements.append(sql.SQL("DELETE FROM {}").format(name))
+            if table not in ("reader_plans", "paddle_checkouts", "plan_subscriptions"):
                 column = sql.Identifier(first_column[table])
                 statements.append(sql.SQL("UPDATE {} SET {} = {}").format(name, column, column))
             if table not in own:

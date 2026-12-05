@@ -103,6 +103,17 @@ test("a failed backup says what the log said and the command to look", () => {
   assert.equal(d.unsent.failMailedAt, null); // a lost email is tried with the next failure
 });
 
+test("a failed check of the app stores says its count line and where to look", () => {
+  const d = decideReport("store-check", null, "fail",
+    "the app stores check: checked 4, changed 1, failed 2", T0);
+  assert.equal(d.mail.subject, "Mothli: the hourly check of the app stores failed");
+  assert.match(d.mail.text, /What it said: the app stores check: checked 4, changed 1, failed 2/);
+  assert.match(d.mail.text, /tail -n 5 deploy\/backups\/store-check\.log/);
+  assert.match(d.mail.text, /step 4m/);
+  const back = decideReport("store-check", d.next, "ok", "", T0 + HOUR);
+  assert.equal(back.mail.subject, "Mothli: the hourly check of the app stores works again");
+});
+
 test("an account held for Paddle is named in the subject", () => {
   const d = decideReport("purge", null, "fail", "an account is waiting on Paddle", T0);
   assert.equal(d.mail.subject, "Mothli: a deleted account is waiting on Paddle");
@@ -142,6 +153,12 @@ test("quiet jobs: 26 hours for backup and purge, 3 for the Paddle check, once a 
   const mail = decideReport("notice-mail", null, "ok", "", T0).next;
   assert.equal(decideSilence("notice-mail", mail, T0 + 59 * 60 * 1000), null);
   assert.ok(decideSilence("notice-mail", mail, T0 + HOUR));
+
+  const stores = decideReport("store-check", null, "ok", "", T0).next;
+  assert.equal(decideSilence("store-check", stores, T0 + 2 * HOUR), null);
+  const still = decideSilence("store-check", stores, T0 + 3 * HOUR).mail;
+  assert.equal(still.subject, "Mothli: no word from the hourly check of the app stores for 3 hours");
+  assert.match(still.text, /tail -n 5 deploy\/backups\/store-check\.log/);
 
   const again = decideReport("backup", first.next, "ok", "", T0 + 30 * HOUR);
   assert.equal(again.mail.subject, "Mothli: the nightly backup reported again");

@@ -92,6 +92,14 @@ services:
       HOSTED_STORAGE_FILESYSTEM_ROOT: /var/lib/mothli/books
     volumes:
       - books:/var/lib/mothli/books
+      # The app stores' two key files (ADR 0058; runbook step 4m): Apple's In-App Purchase key
+      # and Google's service account key, read-only, from deploy/store-keys/ on the server
+      # (git-ignored; empty until a store is switched on). Only this container gets them: the
+      # purchase route and the hourly store check (`exec -T web`) both run here. app.env's
+      # APPLE_IAP_KEY_PATH and GOOGLE_PLAY_CREDENTIALS_PATH name them under /run/mothli/store-keys.
+      # The worker and the purge read app.env too: they see the store settings (ids and two
+      # paths, no secret), ask no store, and never open either file.
+      - ./store-keys:/run/mothli/store-keys:ro
     networks: [data, edge, egress]
     stop_grace_period: 30s
     healthcheck:

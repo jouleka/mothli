@@ -5,8 +5,9 @@
  * cancel button is never hidden behind anything. A server that cannot open a checkout, or cannot
  * manage plans, shows the line and no button that would lead nowhere. A plan bought in the Mothli
  * app from Apple or Google (the server's optional `sources`) is said in the same words, with where
- * to change or cancel it in that store, and no button: the web neither manages nor sells it. No
- * amount, no count. */
+ * to change or cancel it in that store, and no button: the web neither manages nor sells it. The
+ * same while a store still retries the payment of a plan set to renew: the plan has ended, the
+ * store will try again, where to fix the payment, and no "See the plan". No amount, no count. */
 import { useEffect, useId, useRef, useState, type RefObject } from "react";
 import { api, ApiError, type Plan, type PlanSource } from "../api";
 import { Button } from "../ui/Button";
@@ -70,18 +71,31 @@ export type StorePlan = {
   renews: boolean;
   next_date: string | null;
   retrying: boolean;
+  /** False for a plan the store lists only because it still retries a payment after the paid
+   * time and its grace ran out: it pays for nothing and the reader is not on the plan through
+   * it. True for every other. Whether the web may sell them a plan: `storeHolds`. */
+  pays: boolean;
 };
+/** Whether a store's plan keeps the web from selling one: a plan that pays, and one that pays for
+ * nothing while the store still retries its payment and it is set to renew (the store may yet
+ * charge for it, so the reader fixes the payment there). Once it no longer renews, the web sells
+ * again, as after any ended plan. The server refuses the checkout by the same rule. */
+export function storeHolds(store: StorePlan | null | undefined): boolean {
+  return !!store && (store.pays || (store.retrying && store.renews));
+}
 export const STORE_LINES = {
   apple: {
     retrying: "Your last payment didn’t go through. Apple will try again.",
     manage:
       "You subscribed in the Mothli app on your iPhone or iPad. To change or cancel your plan, open your App Store subscriptions.",
+    fix: "You subscribed in the Mothli app on your iPhone or iPad. To fix the payment, open your App Store subscriptions.",
     already: "Good news: you’re already on the plan through the App Store! There’s nothing more to do.",
   },
   google: {
     retrying: "Your last payment didn’t go through. Google Play will try again.",
     manage:
       "You subscribed in the Mothli app on your Android device. To change or cancel, open Google Play subscriptions.",
+    fix: "You subscribed in the Mothli app on your Android device. To fix the payment, open Google Play subscriptions.",
     already: "Good news: you’re already on the plan through Google Play! There’s nothing more to do.",
   },
 } as const;
@@ -131,13 +145,17 @@ export function storePlan(found: Pick<Plan, "paid_by" | "sources"> | null | unde
       renews: source.renews !== false,
       next_date: typeof source.next_date === "string" ? source.next_date : null,
       retrying: source.retrying === true,
+      // The store the server names as paying pays; so does any with a day it is paid until.
+      pays: source.provider === found.paid_by || !(source.retrying === true && typeof source.next_date !== "string"),
     };
   return isStore(found.paid_by)
-    ? { store: found.paid_by, plan: null, renews: true, next_date: null, retrying: false }
+    ? { store: found.paid_by, plan: null, renews: true, next_date: null, retrying: false, pays: true }
     : null;
 }
 
-/** Where a reader paying a store stands, in "Your plan"'s own words, and where to manage it. */
+/** Where a reader paying a store stands, in "Your plan"'s own words, and where to manage it:
+ * or, for a plan that pays for nothing while the store still retries a payment it will take
+ * (`storeHolds`), where to fix that payment. */
 export function storeLines(store: StorePlan, now = new Date()): string[] {
   const day = store.next_date ? planDay(store.next_date, now) || null : null;
   const where = STORE_LINES[store.store];
@@ -145,7 +163,14 @@ export function storeLines(store: StorePlan, now = new Date()): string[] {
     : !store.renews ? (day ? planEnds(day) : ACCOUNT_PLAN_LINES.wontRenew)
     : store.plan ? renews(store.plan, day)
     : ACCOUNT_PLAN_LINES.onPlan;
-  return [line, where.manage];
+  return [line, !store.pays && storeHolds(store) ? where.fix : where.manage];
+}
+
+/** For a reader the web sells no plan because a store still retries theirs (`storeHolds`, and the
+ * plan pays for nothing): that the plan has ended, unless something else pays for Mothli, then
+ * the store's own lines. The plan sheet's words, as "Your plan" says them. */
+export function heldLines(plan: Pick<Plan, "state">, store: StorePlan, now = new Date()): string[] {
+  return [...(plan.state === "paying" ? [] : [ACCOUNT_PLAN_LINES.endedPlan]), ...storeLines(store, now)];
 }
 
 /** The deletion line for a plan from a store, with the store's own page as a plain address. */
@@ -215,13 +240,19 @@ export function YourPlan({
   const day = plan.next_date ? planDay(plan.next_date) : null;
   const gift = plan.plan === "gift";
   const own = plan.subscribed && plan.manage;
-  // A plan from Apple or Google is managed in the store; the web never offers a second one.
+  // A plan from Apple or Google is managed in the store; the web never offers a second one
+  // while it pays, nor while the store still retries the payment of one set to renew. One whose
+  // payment the store only retries pays for nothing: the reader is told where they stand first,
+  // then about the payment, and may join here once that plan no longer renews.
   const store = storePlan(plan);
-  const canJoin = plan.checkout !== null && !plan.subscribed && plan.state !== "paying" && store === null;
+  const canJoin = plan.checkout !== null && !plan.subscribed && plan.state !== "paying" && !storeHolds(store);
 
   const lines: string[] = [];
-  if (store && !gift && !plan.subscribed) lines.push(...storeLines(store));
-  else if (plan.state === "new") lines.push(ACCOUNT_PLAN_LINES.new);
+  if (store && !gift && !plan.subscribed) {
+    if (!store.pays && plan.state !== "paying")
+      lines.push(plan.state === "ended" ? ACCOUNT_PLAN_LINES.endedPlan : ACCOUNT_PLAN_LINES.new);
+    lines.push(...storeLines(store));
+  } else if (plan.state === "new") lines.push(ACCOUNT_PLAN_LINES.new);
   else if (plan.state === "ended") lines.push(ACCOUNT_PLAN_LINES.endedPlan);
   else if (gift) {
     // The plan's next_date is the gift's last moment while it lasts (none for a gift for good).

@@ -115,7 +115,7 @@ def test_every_companion_adapter_is_bound_to_one_owner_at_construction() -> None
 
 def test_endpoint_inventory_names_cross_tenant_evidence_and_unavailable_surfaces() -> None:
     inventory = json.loads(INVENTORY.read_text(encoding="utf-8"))
-    assert inventory["version"] == 32
+    assert inventory["version"] == 33
     assert all(item["cross_tenant_test"] for item in inventory["enabled"])
     assert all(item["cross_tenant_test"] for item in inventory["unavailable"])
     assert all(item["cross_tenant_test"] for item in inventory["background"])
@@ -144,6 +144,9 @@ def test_endpoint_inventory_names_cross_tenant_evidence_and_unavailable_surfaces
         "companion-jobs",
         "story-memory",
         "account-purge",
+        # ADR 0058: the plan bought in the apps, written by the billing role for one reader at
+        # a time; its one look across accounts answers two ids (store_purchase_holders).
+        "store-subscriptions",
     }
     unavailable = {item["access"] for item in inventory["unavailable"]}
     assert unavailable == {"export"}

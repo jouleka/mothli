@@ -283,17 +283,20 @@ export type PlanCheckout = {
 export type PlanEnding = {
   wont_renew: boolean;
   ends: string | null;
-  /** Optional: the reader's live plans, where the server says (see `Plan.sources`). Read only for
-   * a plan bought from Apple or Google, which deleting the account does not cancel. */
+  /** Optional: the reader's plans from Apple or Google, live or with a payment being retried,
+   * where the server says (see `Plan.sources`). Deleting the account cancels none of them. */
   sources?: PlanSource[];
 };
 
 /** Who takes the reader's money for the plan: Paddle on the web, Apple or Google in the apps. */
 export type PlanProvider = "paddle" | "apple" | "google";
-/** One of the reader's live plans, by where it was bought (a gift is one too). */
+/** One of the reader's live plans, by where it was bought (a gift is one too). And one that is
+ * not live: a plan from Apple or Google whose paid time and grace are over while the store still
+ * retries the payment is listed with `retrying` true and no `next_date`. It pays for nothing, so
+ * the plan's `state` is then not `paying` unless something else pays. */
 export type PlanSource = {
   provider: PlanProvider | "gift";
-  plan: "monthly" | "yearly" | "gift";
+  plan: "monthly" | "yearly" | "gift" | null;
   renews: boolean;
   next_date: string | null;
   retrying: boolean;
@@ -312,14 +315,18 @@ export type Plan = {
   payment_retrying: boolean;
   /** Whether this server can cancel, keep and manage a plan at all. */
   manage: boolean;
-  /** Null where this server opens no checkout, and while a plan bought from Apple or Google is
-   * live (one plan, wherever it was bought). */
+  /** Null where this server opens no checkout, while a plan bought from Apple or Google is
+   * live (one plan, wherever it was bought), and while that store still retries the payment of
+   * one set to renew (a source with `retrying` and `renews` both true). */
   checkout: PlanCheckout | null;
   /** Optional (older servers leave them out): who pays for Mothli now, and every live plan by
    * where it was bought. `subscribed`, `plan`, `next_date`, `cancel_scheduled` and
    * `payment_retrying` above stay about the Paddle plan alone. */
   paid_by?: "gift" | PlanProvider | null;
   sources?: PlanSource[];
+  /** What the Mothli apps are told about buying in their store. A browser is always answered
+   * null (older servers leave it out): the web sells through Paddle alone. */
+  store?: null;
 };
 /** Hosted: what `GET` and `PUT /api/consent/ai` answer (ADR 0047). */
 export type AiConsent = {

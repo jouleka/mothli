@@ -112,11 +112,19 @@ def test_the_role_script_matches_every_startup_check_as_written() -> None:
         "reader_plan_state(uuid)": {"EXECUTE"}}
     assert by_key["worker"].tables["reader_plans"] == {"SELECT"}
     assert "users" not in by_key["worker"].tables
-    assert by_key["worker"].columns is WORKER_COLUMN_PRIVILEGES == {"users": {"id", "created_at"}}
+    # ADR 0058: and of a store subscription, the four columns reader_plan_state reads; never its
+    # reference (a store's purchase token). The operator's role reads the same four.
+    assert by_key["worker"].columns is WORKER_COLUMN_PRIVILEGES == {
+        "users": {"id", "created_at"},
+        "plan_subscriptions": {"owner_id", "provider", "status", "period_ends_at"}}
+    assert "plan_subscriptions" not in by_key["worker"].tables
+    assert by_key["operator"].columns == {
+        "plan_subscriptions": {"owner_id", "provider", "status", "period_ends_at"}}
+    assert "plan_subscriptions" not in by_key["operator"].tables
     worker_text = roles.render(roles.grant_statements("mothli", by_key["worker"]))
     assert 'GRANT SELECT ("created_at", "id") ON TABLE "public"."users" TO "mothli_worker";' \
         in worker_text.splitlines()
-    assert [role.key for role in roles.RUNTIME_ROLES if role.columns] == ["worker"]
+    assert [role.key for role in roles.RUNTIME_ROLES if role.columns] == ["worker", "operator"]
     assert not any("set_gift" in function for function in TENANT_FUNCTION_PRIVILEGES)
     # ADR 0045 step 3: Paddle's messages write a plan through the billing role alone: section 1's
     # rights on its two tables and the one look-up, row-level security not bypassed. No other
@@ -125,9 +133,18 @@ def test_the_role_script_matches_every_startup_check_as_written() -> None:
     # fetches. No other role touches either.
     assert by_key["billing"].tables == {"reader_plans": {"SELECT", "INSERT", "UPDATE"},
                                         "paddle_events": {"SELECT", "INSERT"},
-                                        "paddle_checkouts": {"SELECT", "INSERT", "UPDATE"}}
-    assert by_key["billing"].functions == {"paddle_reader(text,uuid)": {"EXECUTE"},
-                                           "paddle_plans_to_check(integer)": {"EXECUTE"}}
+                                        "paddle_checkouts": {"SELECT", "INSERT", "UPDATE"},
+                                        "plan_subscriptions": {"SELECT", "INSERT", "UPDATE",
+                                                               "DELETE"}}
+    assert by_key["billing"].functions == {
+        "paddle_reader(text,uuid)": {"EXECUTE"},
+        "paddle_plans_to_check(integer)": {"EXECUTE"},
+        "store_purchase_holders(text,text,uuid)": {"EXECUTE"},
+        "store_subscriptions_to_check(integer,integer)": {"EXECUTE"}}
+    # ADR 0058: the tenant role reads the reader's own store subscriptions (row-level security)
+    # and writes none; no role but the billing role writes one, or removes one that moves to
+    # another account or is replaced (the purge erases an account's).
+    assert by_key["tenant"].tables["plan_subscriptions"] == {"SELECT"}
     assert by_key["billing"].password_env == "MOTHLI_DB_BILLING_PASSWORD"
     for role in roles.RUNTIME_ROLES:
         if role.key != "billing":
@@ -135,6 +152,10 @@ def test_the_role_script_matches_every_startup_check_as_written() -> None:
             assert "paddle_events" not in role.tables
             assert "paddle_checkouts" not in role.tables
             assert not any("paddle_" in function for function in role.functions)
+            assert not ({"INSERT", "UPDATE", "DELETE"}
+                        & role.tables.get("plan_subscriptions", frozenset())) \
+                or role.key == "purge"
+            assert not any("store_" in function for function in role.functions)
     assert [role.bypass_rls for role in roles.RUNTIME_ROLES] == [
         True, False, True, True, True, True, False, True]
     # ADR 0055: the operator's role over ways of signing in. It may remove a way and end its

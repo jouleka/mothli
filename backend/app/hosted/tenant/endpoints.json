@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "required_surface_classes": [
     "list",
     "get",
@@ -612,6 +612,12 @@
       "resource": "account-purge",
       "operations": ["find-due", "begin", "delete-files", "delete-rows", "keep-deletion-audit"],
       "cross_tenant_test": "test_purge_erases_one_reader_entirely_and_leaves_the_other_untouched"
+    },
+    {
+      "resource": "store-subscriptions",
+      "operations": ["claim", "find-holder", "refresh", "regular-check", "plan-sheet-re-ask",
+                     "binding-token"],
+      "cross_tenant_test": "test_a_purchase_is_its_payers_whoever_sends_it_and_never_the_senders"
     }
   ],
   "unavailable": [

@@ -60,6 +60,8 @@ IN_THE_COPY = {
     "reader_plans": ("your plan.json: any gift, and your plan's kind, status and dates "
                      "(Paddle's ids for it are left out)"),
     "ai_consents": "your answers about AI.json: every answer you gave, and where",
+    "plan_subscriptions": ("your plan.json: each plan bought in an app, its store, kind, "
+                           "status and dates (the store's purchase ids are left out)"),
 }
 LEFT_OUT = {
     "users": "you.json holds your name, email and when you joined; the rest is account state",
@@ -128,7 +130,9 @@ what Mothli remembers.json
 your plan.json
     Any gift of Mothli, and your plan: monthly or yearly, its status as Paddle
     gave it, and its dates. Paddle sells the plan and keeps its own records of
-    your payments.
+    your payments. A plan bought in the iPhone or Android app is there too, with
+    its store, its status as the store last gave it and its dates; the App
+    Store or Google Play sold it and keeps its own records.
 your answers about AI.json
     Each time you said yes or no to Mothli sending your reading and your
     questions to its AI companies, which version of that question you answered,
@@ -368,7 +372,20 @@ class _Copy:
                     "ends": _when(row["ends_at"]),
                     "ended_by_a_refund": _when(row["refunded_at"]),
                     "sold_by": "Paddle sells the plan and keeps its own records of your payments."}
-        return {"gift": gift_said, "plan": plan,
+        with self._catalog._transaction() as conn:
+            bought = conn.execute(
+                "SELECT provider, environment, product, status, period_ends_at, auto_renews,"
+                " first_paid_at, created_at FROM public.plan_subscriptions WHERE owner_id=%s"
+                " ORDER BY created_at, provider", (self._owner.value,)).fetchall()
+        in_apps = [{
+            "store": "the App Store" if item["provider"] == "apple" else "Google Play",
+            "kind": item["product"], "status_at_the_store": item["status"],
+            "a_test_purchase": item["environment"] == "sandbox",
+            "renews": item["auto_renews"], "this_period_ends": _when(item["period_ends_at"]),
+            "first_paid": _when(item["first_paid_at"]), "recorded": _when(item["created_at"]),
+            "sold_by": ("The store sells the plan and keeps its own records of your payments; "
+                        "you cancel it there.")} for item in bought]
+        return {"gift": gift_said, "plan": plan, "bought_in_an_app": in_apps,
                 "not_to_renew_since_you_asked_to_delete_your_account":
                     _when(row.get("cancel_owed_since"))}
 

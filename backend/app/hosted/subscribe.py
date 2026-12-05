@@ -26,6 +26,12 @@ client token, for Mothli's payment-link page, which a visitor may open signed ou
 ``GET /api/billing/ending`` (signed in, open to a reader waiting to be erased too): whether the
 reader's plan won't renew, and the day it is paid for until, for the waiting screen.
 
+The same plan is also bought in the apps (ADR 0058, ``app/hosted/store_purchases.py``): the plan
+says who pays (``paid_by``), lists every live paid source, and a store
+subscription whose payment is being retried (``sources``), gives an app what its
+store sells and the account's binding token (``store``), and offers the web no checkout while a
+store plan is live; the checkout route refuses the same reader.
+
 Asking to delete the account (ADR 0045 step 7, ``auth/account.py``) marks the cancel owed
 (``owe_cancel``) and then asks for it through ``change``, the code "Cancel my plan" runs. The mark
 is what guarantees it: whatever Paddle answers then, the regular check (``paddle_check.py``) asks
@@ -54,16 +60,33 @@ from pydantic import BaseModel, ConfigDict
 from starlette.concurrency import run_in_threadpool
 
 from app.config import _items
-from app.hosted.auth.api import _NO_STORE, authenticated_session
+from app.hosted.auth.api import _NO_STORE, AuthenticatedSession, authenticated_session
 from app.hosted.auth.tokens import new_token
 from app.hosted.billing import Malformed, apply_message, checkout_digest, read_subscription
 from app.hosted.limits import LimitExceededError
 from app.hosted.paddle_api import PaddleApi, PaddleRefused, PaddleUnavailable
+from app.hosted.store_purchases import (
+    PLATFORM_STORE,
+    EndingOut,
+    PlanOut,
+    account_token,
+    products,
+    refresh_stale,
+    store_clients,
+    store_guard,
+    source_holds,
+    source_pays,
+    store_holds,
+    store_plans,
+    store_sources,
+    why_not,
+)
 from app.hosted.tenant.api import (
     _cookie_csrf_owner,
     _limit_failure,
     _owner,
     _owner_input_guard,
+    _session,
 )
 from app.hosted.tenant.models import OwnerId
 
@@ -71,6 +94,8 @@ _LOG = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/api/billing", tags=["hosted-billing"])
 plan_router = APIRouter(prefix="/api/billing", tags=["hosted-billing"])
+# ``GET /api/billing/ending``: mounted where Paddle's API or a store is on (ADR 0058).
+ending_router = APIRouter(prefix="/api/billing", tags=["hosted-billing"])
 
 _LIVE = ("active", "trialing", "past_due")
 _FOR_GOOD = date(9999, 12, 31)
@@ -181,7 +206,8 @@ def plan_ending(dsn: str, owner: uuid.UUID) -> dict:
             "ends": None if row[0] is None else row[0].astimezone(UTC).isoformat()}
 
 
-def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str]) -> dict:
+def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str],
+                 store_rows=(), stores_on=None) -> dict:
     """What the account sheet is told, from the reader's ``reader_plan_state`` and stored price.
 
     ``state`` and ``why`` as ``reader_plan_state`` answers them; ``plan``: what makes the reader
@@ -189,18 +215,54 @@ def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str]) -> 
     else None); ``next_date``: the gift's last moment (None for a gift for good), the scheduled
     end of a cancelled plan, or the renewal of a live one; and three
     yes-or-no answers: ``subscribed`` (a live Paddle plan the reader can cancel, keep or manage,
-    even under a gift), ``cancel_scheduled``, ``payment_retrying``. No amount, no count."""
+    even under a gift), ``cancel_scheduled``, ``payment_retrying``. No amount, no count.
+
+    ADR 0058: ``paid_by`` (``gift``, ``paddle``, ``apple``, ``google`` or None, in that order of
+    precedence, as ``reader_plan_state`` answers it) and ``sources``: every live paid source (and a
+    store subscription whose payment is retried after its period, which pays for nothing,
+    listed for 60 days past that period and while its store is switched on here),
+    each with its kind, whether it renews, its next date, whether a payment is being retried and
+    where it is managed (``web``, ``app_store``, ``google_play``; None for a gift). ``plan`` and
+    ``next_date`` describe a store plan when it is what pays; the three yes-or-no answers stay
+    Paddle's alone (a store plan is cancelled, kept and managed in its store)."""
+    now = datetime.now(UTC)
     live = row["paddle_status"] in _LIVE and (
-        row["plan_ends_at"] is None or datetime.now(UTC) < row["plan_ends_at"])
+        row["plan_ends_at"] is None or now < row["plan_ends_at"])
     plan, next_date = None, None
+    paddle_plan = None
+    price = row.get("paddle_price_id")
+    if price is not None:
+        paddle_plan = "monthly" if price in monthly else "yearly" if price in yearly else None
+    stores = store_sources(store_rows, now, stores_on)
+    sources = []
+    if row["gift_until"] is not None and row["gift_until"] >= now.date():
+        gift_end = None if row["gift_until"] == _FOR_GOOD else datetime.combine(
+            row["gift_until"], time.max, UTC)
+        sources.append({"provider": "gift", "plan": "gift", "renews": False,
+                        "next_date": None if gift_end is None else gift_end.isoformat(),
+                        "retrying": False, "manage_at": None})
+    if live:
+        ends = row["plan_ends_at"] or row["period_ends_at"]
+        sources.append({"provider": "paddle", "plan": paddle_plan,
+                        "renews": row["plan_ends_at"] is None,
+                        "next_date": None if ends is None else ends.astimezone(UTC).isoformat(),
+                        "retrying": row["paddle_status"] == "past_due", "manage_at": "web"})
+    sources.extend(stores)
     if row["paid_by"] == "gift":
         plan = "gift"
         if row["gift_until"] != _FOR_GOOD:
             next_date = datetime.combine(row["gift_until"], time.max, UTC)
     elif row["paid_by"] == "paddle":
-        price = row["paddle_price_id"]
-        plan = "monthly" if price in monthly else "yearly" if price in yearly else None
+        plan = paddle_plan
         next_date = row["plan_ends_at"] or row["period_ends_at"]
+    elif row["paid_by"] in ("apple", "google"):
+        # The store plan that pays (the first of that store's, as reader_plan_state picks it).
+        first = next((item for item in stores if item["provider"] == row["paid_by"]
+                      and source_pays(item)), None)
+        if first is not None:
+            plan = first["plan"]
+            if first["next_date"] is not None:
+                next_date = datetime.fromisoformat(first["next_date"])
     return {
         "state": row["state"],
         "why": row["why"],
@@ -209,6 +271,8 @@ def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str]) -> 
         "subscribed": live,
         "cancel_scheduled": live and row["plan_ends_at"] is not None,
         "payment_retrying": live and row["paddle_status"] == "past_due",
+        "paid_by": row["paid_by"],
+        "sources": sources,
     }
 
 
@@ -226,8 +290,14 @@ def read_plan(settings, owner: uuid.UUID) -> dict:
             (owner, owner))
         names = [column.name for column in cursor.description]
         row = dict(zip(names, cursor.fetchone(), strict=True))
+        # ADR 0058: the reader's store subscriptions (row-level security: their own only).
+        store_rows = conn.execute(
+            "SELECT provider, product, status, period_ends_at, auto_renews"
+            " FROM public.plan_subscriptions WHERE owner_id=%s"
+            " ORDER BY period_ends_at DESC NULLS LAST, provider", (owner,)).fetchall()
     return plan_payload(row, frozenset(_items(settings.paddle_price_monthly)),
-                        frozenset(_items(settings.paddle_price_yearly)))
+                        frozenset(_items(settings.paddle_price_yearly)), store_rows,
+                        settings.stores_on())
 
 
 def checkout_setup(settings) -> dict | None:
@@ -246,17 +316,64 @@ def checkout_setup(settings) -> dict | None:
                        "yearly": yearly[0] if yearly else None}}
 
 
-async def _plan_response(request: Request, owner: OwnerId) -> JSONResponse:
+def _store_section(request: Request, owner: OwnerId, session: AuthenticatedSession,
+                   payload: dict) -> dict | None:
+    """ADR 0058: for an app's session, where its platform's store is on here: the products the
+    store sells, the account's binding token, and whether the reader may buy now. None for the
+    web, and where the app's store is off."""
+    from app.hosted import consent
+
     settings = request.app.state.settings
+    store = PLATFORM_STORE.get(session.principal.client_kind)
+    if session.via != "bearer" or store is None or not settings.store_on(store):
+        return None
+    token = account_token(settings.hosted_billing_dsn.get_secret_value(), owner.value)
+    answer = consent.answer_of(request.app.state.companion_dsn, owner)
+    refused = consent.refuses_mothli(answer, required_version=settings.ai_consent_version,
+                                     bearer=True,
+                                     required_on_web=settings.ai_consent_required_on_web)
+    paying_elsewhere = any(item["provider"] != "gift" and source_pays(item)
+                           for item in payload["sources"])
+    reason = why_not(deleting=session.principal.erase_after is not None,
+                     paying_elsewhere=paying_elsewhere, consent_refused=refused)
+    return {"products": products(settings), "account_token": str(token),
+            "can_buy": reason is None, "why_not": reason}
+
+
+async def plan_response(request: Request, owner: OwnerId,
+                        session: AuthenticatedSession | None, *,
+                        refresh: bool = True) -> JSONResponse:
+    """The plan as ``session`` sees it. The browser: ``manage`` (whether this server has the
+    cancel, keep and portal routes) and ``checkout`` (null while a store plan is live, and while
+    a store still retries the payment of one set to renew, so the web never sells a second
+    plan). An app: ``manage`` false and ``checkout`` null (the apps sell only
+    through their store, ADR 0047), and ``store`` (ADR 0058). Before reading, a store
+    subscription whose period has passed or that was asked about long ago is asked about again
+    (``store_purchases.refresh_stale``, bounded), so a renewal shows at once."""
+    settings = request.app.state.settings
+    if refresh and settings.stores_on() and settings.hosted_billing_dsn is not None:
+        await run_in_threadpool(refresh_stale, settings.hosted_billing_dsn.get_secret_value(),
+                                store_clients(request.app.state), owner.value,
+                                guard=store_guard(request.app.state))
     payload = await run_in_threadpool(read_plan, settings, owner.value)
-    # ``manage``: whether this server has the cancel, keep and portal routes at all.
-    return JSONResponse({**payload, "manage": settings.paddle_api_key is not None,
-                         "checkout": checkout_setup(settings)}, headers=_NO_STORE)
+    bearer = session is not None and session.via == "bearer"
+    store_held = any(source_holds(item) for item in payload["sources"])
+    store = None
+    if session is not None:
+        store = await run_in_threadpool(_store_section, request, owner, session, payload)
+    return JSONResponse({**payload, "manage": settings.paddle_api_key is not None and not bearer,
+                         "checkout": None if bearer or store_held else checkout_setup(settings),
+                         "store": store}, headers=_NO_STORE)
 
 
-@plan_router.get("/plan")
-async def plan(request: Request, owner: OwnerId = Depends(_owner)) -> JSONResponse:
-    return await _plan_response(request, owner)
+async def _plan_response(request: Request, owner: OwnerId) -> JSONResponse:
+    return await plan_response(request, owner, None, refresh=False)
+
+
+@plan_router.get("/plan", responses={200: {"model": PlanOut}})
+async def plan(request: Request, owner: OwnerId = Depends(_owner),
+               session: AuthenticatedSession = Depends(_session)) -> JSONResponse:
+    return await plan_response(request, owner, session)
 
 
 class CheckoutIn(BaseModel):
@@ -307,6 +424,11 @@ async def checkout(body: CheckoutIn, request: Request,
     stored = await run_in_threadpool(stored_plan, dsn, owner.value)
     if stored.live:
         return _refused(409, "already_subscribed", "You’re already on the plan!")
+    # ADR 0058: one plan. A reader paying through an app's store is never sold a second one
+    # here, nor one whose store still retries the payment of a plan set to renew.
+    if await run_in_threadpool(store_holds, dsn, owner.value, settings.stores_on()):
+        return _refused(409, "already_subscribed",
+                        "You already have a plan from the Mothli app’s store.")
     # A subscription a refund ended is cancelled at Paddle before a new one can start: once the
     # new one is stored, Mothli no longer knows the old one, and it could renew.
     if await run_in_threadpool(refund_cancel_due, dsn, owner.value) is not None:
@@ -463,11 +585,14 @@ async def keep(request: Request, owner: OwnerId = Depends(_cookie_csrf_owner)) -
     return await _change(request, owner, cancel=False)
 
 
-@router.get("/ending")
+@ending_router.get("/ending", responses={200: {"model": EndingOut}})
 async def ending(request: Request, _guard: None = Depends(_owner_input_guard)) -> JSONResponse:
     """Whether the reader's plan won't renew, and the day it is paid for until: for the waiting
     screen of a reader who asked to delete their account, so signed in in any state (as
-    ``/api/account/export`` is), and counted against the request limit. No amount, no id."""
+    ``/api/account/export`` is), and counted against the request limit. No amount, no id.
+    ADR 0058: and ``sources``, each store subscription that makes the reader paying now, in
+    the shape of the plan's ``sources``: Mothli cannot stop a store's renewal, so the screen
+    tells the reader to cancel it in the store (``manage_at``)."""
     authenticated = await authenticated_session(request)
     if authenticated is None:
         raise HTTPException(401, "Authentication required")
@@ -478,6 +603,9 @@ async def ending(request: Request, _guard: None = Depends(_owner_input_guard)) -
         raise _limit_failure(exc) from exc
     try:
         found = await run_in_threadpool(plan_ending, _billing_dsn(request), owner.value)
+        found["sources"] = await run_in_threadpool(
+            store_plans, _billing_dsn(request), owner.value,
+            request.app.state.settings.stores_on())
     except psycopg.Error:
         return _refused(503, *_UNAVAILABLE)
     return JSONResponse(found, headers=_NO_STORE)

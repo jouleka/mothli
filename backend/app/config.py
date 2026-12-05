@@ -40,6 +40,35 @@ _OPERATOR_TEXT = re.compile(r"[^\x00-\x1f\x7f<>{}\\]{2,}")
 _OPERATOR_EMAIL = re.compile(r"[A-Za-z0-9._%+\-]{1,64}@[A-Za-z0-9\-]+(\.[A-Za-z0-9\-]+)*"
                              r"\.[A-Za-z]{2,63}")
 _PLACEHOLDER = "OWNER_MUST_FILL_IN"
+# ADR 0058: the stores' settings, each store all or nothing, and what each value must look like.
+APPLE_SETTINGS = ("APPLE_IAP_ISSUER_ID", "APPLE_IAP_KEY_ID", "APPLE_IAP_KEY_PATH",
+                  "APPLE_BUNDLE_ID", "APPLE_PRODUCT_MONTHLY", "APPLE_PRODUCT_YEARLY")
+GOOGLE_SETTINGS = ("GOOGLE_PLAY_CREDENTIALS_PATH", "GOOGLE_PLAY_PACKAGE",
+                   "GOOGLE_PLAY_SUBSCRIPTION", "GOOGLE_PLAY_BASE_MONTHLY",
+                   "GOOGLE_PLAY_BASE_YEARLY")
+_KEY_PATH = (re.compile(r"/[A-Za-z0-9._/-]{1,250}"), "an absolute path to the key file")
+_STORE_PRODUCT = (re.compile(r"[A-Za-z0-9._-]{1,100}"),
+                  "a product id as the store shows it (letters, digits, . _ -)")
+_STORE_RULES = {
+    "APPLE_IAP_ISSUER_ID": (re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-"
+                                       r"[0-9a-f]{12}"),
+                            "the issuer id App Store Connect shows (a UUID in small letters)"),
+    "APPLE_IAP_KEY_ID": (re.compile(r"[A-Z0-9]{10}"),
+                         "the key id App Store Connect shows (10 capital letters and digits)"),
+    "APPLE_IAP_KEY_PATH": _KEY_PATH,
+    "APPLE_BUNDLE_ID": (re.compile(r"[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+"), "the app's bundle id"),
+    "APPLE_PRODUCT_MONTHLY": _STORE_PRODUCT,
+    "APPLE_PRODUCT_YEARLY": _STORE_PRODUCT,
+    "GOOGLE_PLAY_CREDENTIALS_PATH": _KEY_PATH,
+    "GOOGLE_PLAY_PACKAGE": (re.compile(r"[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z][A-Za-z0-9_]*)+"),
+                            "the app's package name"),
+    "GOOGLE_PLAY_SUBSCRIPTION": (re.compile(r"[a-z0-9][a-z0-9._]{0,39}"),
+                                 "the subscription's product id as Play Console shows it"),
+    "GOOGLE_PLAY_BASE_MONTHLY": (re.compile(r"[a-z0-9][a-z0-9-]{0,62}"),
+                                 "a base plan id as Play Console shows it"),
+    "GOOGLE_PLAY_BASE_YEARLY": (re.compile(r"[a-z0-9][a-z0-9-]{0,62}"),
+                                "a base plan id as Play Console shows it"),
+}
 
 
 def _items(value: str) -> tuple[str, ...]:
@@ -359,6 +388,34 @@ class Settings(BaseSettings):
     operator_legal_name: str = ""
     operator_country: str = ""
     operator_contact_email: str = ""
+    # ADR 0058: the same plan bought in the apps, through Apple's in-app purchase and Google
+    # Play Billing (app/hosted/store_purchases.py). Each store is off until all of its settings
+    # are set, and then independently on; one half set is refused. The two key files are read
+    # from their paths when the web process starts (a missing or unreadable one stops it), never
+    # here: the worker and the purge read app.env too and hold neither file.
+    # Apple: the App Store Server API's In-App Purchase key (App Store Connect > Users and
+    # Access > Integrations > In-App Purchase): its issuer id, its key id, the .p8 file's path;
+    # the app's bundle id; and Mothli's two auto-renewable subscription product ids.
+    apple_iap_issuer_id: str = ""
+    apple_iap_key_id: str = ""
+    apple_iap_key_path: str = ""
+    apple_bundle_id: str = ""
+    apple_product_monthly: str = ""
+    apple_product_yearly: str = ""
+    # Google: the service account's JSON key's path (the account is invited in Play Console with
+    # the financial-data and orders permissions), the app's package name, Mothli's subscription
+    # product id and its two base plans.
+    google_play_credentials_path: str = ""
+    google_play_package: str = ""
+    google_play_subscription: str = ""
+    google_play_base_monthly: str = ""
+    google_play_base_yearly: str = ""
+    # Whether a test purchase is honoured, in both stores: one made in Apple's sandbox
+    # (TestFlight, App Review, sandbox testers, development builds) or by a Play licence tester
+    # (Google's ``testPurchase``). On by default: App Review buys in the sandbox against the
+    # production server, so it must be on while a build is in review. Off: such a purchase is
+    # refused as invalid and one stored before ends at the next check (ADR 0058).
+    store_test_purchases: Literal["on", "off"] = "on"
 
     @model_validator(mode="after")
     def validate_hosted_auth(self):
@@ -499,6 +556,7 @@ class Settings(BaseSettings):
             raise ValueError("PADDLE_API_KEY requires OPERATOR_LEGAL_NAME, OPERATOR_COUNTRY and "
                              "OPERATOR_CONTACT_EMAIL (a server that can take payments must "
                              "publish who runs it in its terms)")
+        self._check_stores()
         if self.deployment_mode != "hosted":
             return self
 
@@ -836,6 +894,45 @@ class Settings(BaseSettings):
         """Mothli's own Paddle price ids, monthly and yearly, old and current: a message about
         any other price is not Mothli's (ADR 0045 step 3)."""
         return frozenset(_items(self.paddle_price_monthly) + _items(self.paddle_price_yearly))
+
+    def _store_values(self, store: str) -> dict[str, str]:
+        names = APPLE_SETTINGS if store == "apple" else GOOGLE_SETTINGS
+        return {name: getattr(self, name.lower()).strip() for name in names}
+
+    def store_on(self, store: str) -> bool:
+        """Whether purchases in this store (``apple`` or ``google``) are honoured here (ADR
+        0058): hosted mode, and every one of its settings set."""
+        return self.deployment_mode == "hosted" and all(self._store_values(store).values())
+
+    def stores_on(self) -> tuple[str, ...]:
+        return tuple(store for store in ("apple", "google") if self.store_on(store))
+
+    def _check_stores(self) -> None:
+        """ADR 0058: a store is off with none of its settings, on with all of them; anything in
+        between is refused, by name. The values' shapes are checked; the key files are read by
+        the web process at startup (``store_purchases.load_store_clients``)."""
+        for store in ("apple", "google"):
+            values = self._store_values(store)
+            for name, value in values.items():
+                setattr(self, name.lower(), value)
+            given = [name for name, value in values.items() if value]
+            if not given:
+                continue
+            missing = [name for name, value in values.items() if not value]
+            if missing:
+                raise ValueError(f"{given[0]} requires " + ", ".join(missing)
+                                 + " (a store is on with all of its settings, or none)")
+            if self.deployment_mode != "hosted":
+                raise ValueError(f"{given[0]} is a hosted-mode setting")
+            for name, value in values.items():
+                rule = _STORE_RULES[name]
+                if not rule[0].fullmatch(value):
+                    raise ValueError(f"{name} must be {rule[1]}")
+        if self.apple_product_monthly and self.apple_product_monthly == self.apple_product_yearly:
+            raise ValueError("APPLE_PRODUCT_MONTHLY and APPLE_PRODUCT_YEARLY are the same")
+        if self.google_play_base_monthly and \
+                self.google_play_base_monthly == self.google_play_base_yearly:
+            raise ValueError("GOOGLE_PLAY_BASE_MONTHLY and GOOGLE_PLAY_BASE_YEARLY are the same")
 
     def operator_published(self) -> bool:
         """Whether all three of the operator's details are set, so the public pages can be

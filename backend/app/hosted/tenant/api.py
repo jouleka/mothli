@@ -424,7 +424,10 @@ async def _bearer_owner_any_state(
         raise HTTPException(401, "Authentication required")
     if session.via != "bearer":
         raise HTTPException(403, {"code": APP_ONLY})
-    return await _limited(request, session)
+    owner = await _limited(request, session)
+    # The route answers with the plan as this session sees it (ADR 0058).
+    request.state.mothli_session = session
+    return owner
 
 
 def _private(response: Response) -> None:

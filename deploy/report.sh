@@ -6,6 +6,7 @@
 #   deploy/report.sh paddle-check -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.paddle_check
 #   deploy/report.sh sweep-pending -- docker compose -f deploy/compose.yaml run --rm identity-ops python -m app.hosted.identities sweep-pending
 #   deploy/report.sh notice-mail -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.notice_mail
+#   deploy/report.sh store-check -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.store_check
 # The job's output passes through unchanged and its exit status is this script's exit status. Then
 # one report goes to the watcher: ok, or fail with one short line of reason that holds no reader
 # data. The report waits at most 10 seconds and never fails the job: if the watcher cannot be
@@ -17,14 +18,14 @@
 set -uo pipefail
 
 if [ "$#" -lt 3 ] || [ "$2" != "--" ]; then
-  echo "usage: deploy/report.sh backup|purge|paddle-check|sweep-pending|notice-mail -- COMMAND [ARGS...]" >&2
+  echo "usage: deploy/report.sh backup|purge|paddle-check|sweep-pending|notice-mail|store-check -- COMMAND [ARGS...]" >&2
   exit 2
 fi
 job=$1
 shift 2
 case "$job" in
-  backup | purge | paddle-check | sweep-pending | notice-mail) ;;
-  *) echo "report.sh: unknown job '$job' (backup, purge, paddle-check, sweep-pending or notice-mail)" >&2; exit 2 ;;
+  backup | purge | paddle-check | sweep-pending | notice-mail | store-check) ;;
+  *) echo "report.sh: unknown job '$job' (backup, purge, paddle-check, sweep-pending, notice-mail or store-check)" >&2; exit 2 ;;
 esac
 
 env_file="$(cd "$(dirname "$0")" && pwd)/.env"
@@ -81,6 +82,12 @@ else
       # notice_mail.py's count line: no reader in it.
       line=$(grep -Eo 'mailed [0-9]+, waiting [0-9]+, failed [0-9]+' "$work/output" | tail -n 1)
       [ -n "$line" ] && reason="the notice email: $line" ;;
+    store-check)
+      # store_check.py's count line, or its refusal of a key file (a setting's name, no value):
+      # no reader, purchase or token in either.
+      line=$(grep -Eo 'checked [0-9]+, changed [0-9]+, failed [0-9]+' "$work/output" | tail -n 1)
+      [ -n "$line" ] || line=$(grep -Eo "refused: [A-Za-z0-9_ .()-]{1,200}" "$work/output" | tail -n 1)
+      [ -n "$line" ] && reason="the app stores check: $line" ;;
   esac
 fi
 reason=$(printf '%s' "$reason" | tr -c '[:print:]' ' ' | cut -c 1-300)

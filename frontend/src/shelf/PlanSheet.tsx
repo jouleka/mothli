@@ -25,7 +25,7 @@ import { mothliStanding } from "../ui/mothliStanding";
 import { monthlyTotal, yearlyMonth, yearlySaving } from "../ui/planFigures";
 import { PAGE_PATHS } from "../public/pages";
 import { listenToPaddle, loadPaddle, planPrices, type PaddleLike, type PlanPrices } from "./paddle";
-import { STORE_LINES, storePlan } from "./YourPlan";
+import { heldLines, STORE_LINES, storeHolds, storePlan } from "./YourPlan";
 import "../library/free-library.css";
 import "./home-chat.css";
 import "./account.css";
@@ -81,7 +81,7 @@ export const WAIT_AFTER_PAYMENT_MS = 60_000;
 export const WAIT_AFTER_CLOSING_MS = 8_000;
 
 type Phase =
-  | "loading" | "notOffered" | "already" | "store" | "unreachable" | "choose"
+  | "loading" | "notOffered" | "already" | "store" | "held" | "unreachable" | "choose"
   | "paying" | "checking" | "waiting" | "joined" | "slow";
 
 export function PlanSheet({
@@ -174,8 +174,12 @@ export function PlanSheet({
       if (stale) return;
       setPlan(current);
       if (current.subscribed) return setPhase("already");
-      // On the plan from Apple or Google: one plan, so nothing is sold here.
-      if (storePlan(current)) return setPhase("store");
+      // On the plan from Apple or Google: one plan, so nothing is sold here. A store's plan
+      // whose payment is only being retried pays for nothing: that reader is not on the plan,
+      // and is sold none either while the store may still take the payment (it is set to renew).
+      const store = storePlan(current);
+      if (store?.pays) return setPhase("store");
+      if (storeHolds(store)) return setPhase("held");
       const setup = current.checkout;
       if (!setup) return setPhase("notOffered");
       try {
@@ -275,7 +279,7 @@ export function PlanSheet({
 
   // A new message in the sheet's own words takes focus, so it is read out.
   useEffect(() => {
-    if (["notOffered", "already", "store", "unreachable", "checking", "waiting", "joined", "slow"].includes(phase)
+    if (["notOffered", "already", "store", "held", "unreachable", "checking", "waiting", "joined", "slow"].includes(phase)
       || (phase === "choose" && unchanged))
       messageRef.current?.focus();
   }, [phase, unchanged]);
@@ -289,8 +293,21 @@ export function PlanSheet({
     try {
       transaction = (await api.startCheckout(which)).transaction_id;
     } catch (reason) {
-      if (reason instanceof ApiError && reason.code === "already_subscribed") setPhase("already");
-      else {
+      if (reason instanceof ApiError && reason.code === "already_subscribed") {
+        // Refused on a page that did not know: on the plan already, or a store still retries the
+        // payment of theirs. The server says which; without its answer, as before.
+        let now: Plan | null = null;
+        try {
+          now = (await api.plan()) ?? null;
+        } catch {
+          now = null;
+        }
+        const store = now ? storePlan(now) : null;
+        if (now && store && !store.pays && storeHolds(store)) {
+          setPlan(now);
+          setPhase("held");
+        } else setPhase("already");
+      } else {
         setProblem(reason instanceof ApiError && reason.code && CHECKOUT_REFUSED[reason.code] || CHECKOUT_FAILED);
         // The button was disabled while waiting, which drops focus to the page: put it back.
         refocus.current = which;
@@ -315,11 +332,15 @@ export function PlanSheet({
     }
   }
 
+  // No plan is sold while a store still retries theirs: where they stand, and where to fix it.
+  const heldStore = phase === "held" && plan ? storePlan(plan) : null;
+  const held = plan && heldStore ? heldLines(plan, heldStore) : [];
   const message =
     phase === "loading" ? (resume ? PLAN_LINES.resuming : PLAN_LINES.loading)
     : phase === "notOffered" ? PLAN_LINES.notOffered
     : phase === "already" ? PLAN_LINES.already
     : phase === "store" ? STORE_LINES[storePlan(plan)?.store ?? "apple"].already
+    : phase === "held" ? held[0] ?? ""
     : phase === "unreachable" ? PLAN_LINES.unreachable
     : phase === "paying" ? PLAN_LINES.paying
     : phase === "checking" ? PLAN_LINES.checking
@@ -413,6 +434,8 @@ export function PlanSheet({
               </p>
             </>
           )}
+
+          {phase === "held" && held.slice(1).map((line) => <p key={line} className="ml-mem-quiet">{line}</p>)}
 
           {phase === "unreachable" && (
             <div>

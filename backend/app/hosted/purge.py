@@ -26,6 +26,13 @@ rows go with the rest once it is erased: ``reader_plans``, ``paddle_events`` and
 ``paddle_checkouts`` too. Paddle keeps its own records as the seller; Mothli asks it to delete
 nothing.
 
+A plan bought in an app (ADR 0058) never holds an account: Mothli cannot end an App Store or
+Google Play subscription for a reader, so waiting for one to stop could wait for ever. The
+reader is told, when they ask to delete and on the waiting screen, to cancel it in the store;
+after the 30 days the account is erased with its ``plan_subscriptions`` rows, whatever the
+store still charges. Nothing then ties that subscription to anyone here: if the same person
+signs up again, their app can send the purchase to the new account.
+
 Then it erases the story notes of a book file nobody holds any more (ADR 0044 section 6). An
 **edition** is the notes account's ``books`` row of one file (marked by ``edition_of``); a
 **holder** of the file is a reader's live ``books`` row with the same two fingerprints whose

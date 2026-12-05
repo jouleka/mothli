@@ -71,7 +71,8 @@ def test_the_checkout_setup_is_the_token_the_environment_and_each_plans_current_
 
 
 ROW = {"state": "free", "why": None, "plan": None, "next_date": "2026-12-04T10:00:00+00:00",
-       "subscribed": False, "cancel_scheduled": False, "payment_retrying": False}
+       "subscribed": False, "cancel_scheduled": False, "payment_retrying": False,
+       "paid_by": None, "sources": []}
 
 
 class _Readers(_Tenant):
@@ -104,7 +105,7 @@ def test_the_plan_carries_what_the_browser_needs_and_no_secret(tmp_path, monkeyp
     answer, text = plan_answer(tmp_path, monkeypatch, **KEYED, paddle_client_token=TOKEN)
     assert answer == {**ROW, "manage": True, "checkout": {
         "environment": "sandbox", "client_token": TOKEN,
-        "prices": {"monthly": MONTHLY, "yearly": YEARLY_NEW}}}
+        "prices": {"monthly": MONTHLY, "yearly": YEARLY_NEW}}, "store": None}
     for secret in (KEY, SECRET, BILLING_DSN, "apikey", "ntfset", "unused.invalid"):
         assert secret not in text, secret
 

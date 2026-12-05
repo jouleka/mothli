@@ -533,7 +533,8 @@ def test_the_plan_the_account_sheet_reads() -> None:
                 seen["payment_retrying"]) == (kind, subscribed, cancel, retrying), row
         assert seen["next_date"] == (None if when is None else when.isoformat())
         assert set(seen) == {"state", "why", "plan", "next_date", "subscribed",
-                             "cancel_scheduled", "payment_retrying"}
+                             "cancel_scheduled", "payment_retrying", "paid_by", "sources"}
+        assert seen["paid_by"] == row["paid_by"]
     gift = plan_payload(plan_row(state="paying", paid_by="gift", gift_until=date(2027, 6, 30)),
                         monthly, yearly)
     assert gift["next_date"].startswith("2027-06-30T23:59:59")

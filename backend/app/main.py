@@ -34,6 +34,7 @@ from app.hosted.auth.oidc import OIDCClient
 from app.hosted import billing as hosted_billing
 from app.hosted import public_pages as hosted_public_pages
 from app.hosted import site as hosted_site
+from app.hosted import store_purchases as hosted_store_purchases
 from app.hosted import subscribe as hosted_subscribe
 from app.hosted.auth.repository import PostgresAuthRepository
 from app.hosted.companion import routes as companion_routes
@@ -371,11 +372,15 @@ class _ClientVersionGate:
     and the plan's ending (deletion must stay possible in every build, App Store 5.1.1(v)); and
     signing in (start and session), since deleting from the app needs a fresh sign-in; and AI
     consent, read and answered, so withdrawing it never waits for an update (it must be as easy
-    as giving it). Creating an account is not exempt: an old build is told to update first."""
+    as giving it); and the plan bought in the apps (ADR 0058): recording a store purchase
+    already paid for (money taken is never refused) and the plan itself, which says what a
+    reader has paid for, which store still renews it and where to cancel. Creating an account
+    is not exempt: an old build is told to update first."""
 
     EXEMPT_PREFIXES = ("/api/health/", "/api/account/")
     EXEMPT_PATHS = frozenset({"/api/client/config", "/api/auth/session", "/api/auth/logout",
-                              "/api/billing/ending", "/api/auth/native/start",
+                              "/api/billing/plan", "/api/billing/ending",
+                              "/api/billing/store/purchases", "/api/auth/native/start",
                               "/api/auth/native/session", "/api/consent/ai"})
 
     def __init__(self, app, *, min_builds: dict[str, int], blocked_updates: frozenset[str]):
@@ -426,10 +431,12 @@ def create_app(
     hosted_runtime=None,
     object_storage=None,
     schema_marker_reader=None,
+    store_clients=None,
 ) -> FastAPI:
     """``ingest_executor`` lets tests inject a deterministic inline executor; production uses the
     worker's own threadpool. ``schema_marker_reader`` lets tests stand in for the database read
-    behind hosted readiness."""
+    behind hosted readiness. ``store_clients`` lets tests stand in for the app stores (ADR 0058):
+    given, no key file is read."""
     settings = settings or Settings()
 
     @asynccontextmanager
@@ -472,6 +479,12 @@ def create_app(
                 )
                 await repository.check_runtime_role()
                 await tenant.check_runtime_role()
+                # ADR 0058: each store switched on has a key file that loads, and the billing
+                # role; else startup stops, naming the setting.
+                if store_clients is not None:
+                    app.state.store_clients = store_clients
+                elif settings.stores_on():
+                    app.state.store_clients = hosted_store_purchases.load_store_clients(settings)
                 app.state.settings = settings
                 app.state.auth_repository = repository
                 app.state.tenant_repository = tenant
@@ -533,6 +546,9 @@ def create_app(
                     await client.close()
                 if getattr(platform, "jev", None) is not None:
                     platform.jev.close()
+                if store_clients is None:
+                    for made in (getattr(app.state, "store_clients", None) or {}).values():
+                        made.close()
             return
 
         # LIT-24: restore swaps the whole data directory and therefore must never race a running app.
@@ -677,6 +693,13 @@ def create_app(
         app.include_router(hosted_public_pages.router)
         if settings.paddle_api_key is not None:
             app.include_router(hosted_subscribe.router)
+        # ADR 0058: the plan bought in the apps. The purchase route exists only where a store is
+        # on (each store's settings all set); the waiting screen's plan ending wherever Paddle's
+        # API or a store is.
+        if settings.paddle_api_key is not None or settings.stores_on():
+            app.include_router(hosted_subscribe.ending_router)
+        if settings.stores_on():
+            app.include_router(hosted_store_purchases.router)
         app.add_middleware(_EpubUploadBodyLimit, max_file_bytes=settings.epub_max_upload_bytes)
         app.add_middleware(
             _ClientVersionGate,
