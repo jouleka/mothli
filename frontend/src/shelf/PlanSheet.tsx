@@ -174,8 +174,9 @@ export function PlanSheet({
       if (stale) return;
       setPlan(current);
       if (current.subscribed) return setPhase("already");
-      // On the plan from Apple or Google: one plan, so nothing is sold here.
-      if (storePlan(current)) return setPhase("store");
+      // On the plan from Apple or Google: one plan, so nothing is sold here. (A store's plan
+      // whose payment is only being retried pays for nothing: that reader is not on the plan.)
+      if (storePlan(current)?.pays) return setPhase("store");
       const setup = current.checkout;
       if (!setup) return setPhase("notOffered");
       try {

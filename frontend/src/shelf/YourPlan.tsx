@@ -70,6 +70,10 @@ export type StorePlan = {
   renews: boolean;
   next_date: string | null;
   retrying: boolean;
+  /** False for a plan the store lists only because it still retries a payment after the paid
+   * time and its grace ran out: it pays for nothing, the reader is not on the plan through it,
+   * and the web may sell them one. True for every other. */
+  pays: boolean;
 };
 export const STORE_LINES = {
   apple: {
@@ -131,9 +135,11 @@ export function storePlan(found: Pick<Plan, "paid_by" | "sources"> | null | unde
       renews: source.renews !== false,
       next_date: typeof source.next_date === "string" ? source.next_date : null,
       retrying: source.retrying === true,
+      // The store the server names as paying pays; so does any with a day it is paid until.
+      pays: source.provider === found.paid_by || !(source.retrying === true && typeof source.next_date !== "string"),
     };
   return isStore(found.paid_by)
-    ? { store: found.paid_by, plan: null, renews: true, next_date: null, retrying: false }
+    ? { store: found.paid_by, plan: null, renews: true, next_date: null, retrying: false, pays: true }
     : null;
 }
 
@@ -215,13 +221,19 @@ export function YourPlan({
   const day = plan.next_date ? planDay(plan.next_date) : null;
   const gift = plan.plan === "gift";
   const own = plan.subscribed && plan.manage;
-  // A plan from Apple or Google is managed in the store; the web never offers a second one.
+  // A plan from Apple or Google is managed in the store; the web never offers a second one
+  // while it pays. One whose payment the store only retries pays for nothing: the reader is
+  // told where they stand first, then about the payment, and may join here.
   const store = storePlan(plan);
-  const canJoin = plan.checkout !== null && !plan.subscribed && plan.state !== "paying" && store === null;
+  const storePays = store !== null && store.pays;
+  const canJoin = plan.checkout !== null && !plan.subscribed && plan.state !== "paying" && !storePays;
 
   const lines: string[] = [];
-  if (store && !gift && !plan.subscribed) lines.push(...storeLines(store));
-  else if (plan.state === "new") lines.push(ACCOUNT_PLAN_LINES.new);
+  if (store && !gift && !plan.subscribed) {
+    if (!store.pays && plan.state !== "paying")
+      lines.push(plan.state === "ended" ? ACCOUNT_PLAN_LINES.endedPlan : ACCOUNT_PLAN_LINES.new);
+    lines.push(...storeLines(store));
+  } else if (plan.state === "new") lines.push(ACCOUNT_PLAN_LINES.new);
   else if (plan.state === "ended") lines.push(ACCOUNT_PLAN_LINES.endedPlan);
   else if (gift) {
     // The plan's next_date is the gift's last moment while it lasts (none for a gift for good).

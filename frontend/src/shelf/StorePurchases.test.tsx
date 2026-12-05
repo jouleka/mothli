@@ -150,10 +150,10 @@ describe("Your plan, bought from a store", () => {
     expect(storePlan({ paid_by: "paddle", sources: [source({ retrying: true, next_date: "2020-01-03T10:00:00+00:00" })] })?.retrying).toBe(true);
     // The store that pays is the plan whatever its fields say.
     expect(storePlan({ paid_by: "apple", sources: [lapsed] })).toEqual(
-      { store: "apple", plan: "yearly", renews: false, next_date: "2020-01-03T10:00:00+00:00", retrying: false });
+      { store: "apple", plan: "yearly", renews: false, next_date: "2020-01-03T10:00:00+00:00", retrying: false, pays: true });
     // A store named as paying, with only another store's plan listed: the one that pays.
     expect(storePlan({ paid_by: "apple", sources: [source({ provider: "google" })] }))
-      .toEqual({ store: "apple", plan: null, renews: true, next_date: null, retrying: false });
+      .toEqual({ store: "apple", plan: null, renews: true, next_date: null, retrying: false, pays: true });
   });
 
   test("passes the accessibility checks", async () => {
@@ -190,8 +190,75 @@ describe("fields absent: as before", () => {
 
   test("storePlan prefers the store that pays, and storeLines says it", () => {
     const found = storePlan({ paid_by: "google", sources: [source(), source({ provider: "google", plan: "yearly" })] });
-    expect(found).toEqual({ store: "google", plan: "yearly", renews: true, next_date: DATE, retrying: false });
+    expect(found).toEqual({ store: "google", plan: "yearly", renews: true, next_date: DATE, retrying: false, pays: true });
     expect(storeLines(found!)).toEqual([`You’re on the yearly plan. It renews on ${day}.`, GOOGLE_MANAGE]);
+  });
+});
+
+/** As the server answers a reader whose store plan's paid time and grace are over while the store
+ * still retries the payment: not paying, nobody pays, a checkout on offer, and the store's plan
+ * listed with `retrying` and no day. */
+const retriedOnly = (values: Partial<PlanSource> = {}, plan: Partial<Plan> = {}) => planOf({
+  state: "ended", why: "plan", plan: null, next_date: null, subscribed: false, paid_by: null, store: null,
+  sources: [source({ retrying: true, next_date: null, ...values })], ...plan,
+});
+
+describe("a store's plan whose payment is only being retried", () => {
+  // Catches: a reader who is not on the plan told "You're on the plan", or told nothing of where
+  // they stand, or kept from the plan sheet though the server offers them a checkout.
+  test.each([
+    ["apple", {}, "Your last payment didn’t go through. Apple will try again.", APPLE_MANAGE],
+    ["google", { provider: "google", manage_at: "google_play" } as Partial<PlanSource>,
+      "Your last payment didn’t go through. Google Play will try again.", GOOGLE_MANAGE],
+  ] as const)("%s: the plan has ended, the payment is said, and the plan can be seen", async (_store, values, retrying, manage) => {
+    const { part } = await accountFor(retriedOnly(values));
+    expect(lines(part)).toEqual([ACCOUNT_PLAN_LINES.endedPlan, retrying, manage]);
+    expect(buttons(part)).toEqual([ACCOUNT_PLAN_LINES.seePlan]);
+    expect(part.textContent).not.toMatch(/You’re on the|renews on|Paddle/);
+    noCounter(part);
+  });
+
+  test("with no checkout on offer here, the same lines and no button", async () => {
+    const { part } = await accountFor(retriedOnly({}, { checkout: null }));
+    expect(lines(part)).toEqual([ACCOUNT_PLAN_LINES.endedPlan, "Your last payment didn’t go through. Apple will try again.", APPLE_MANAGE]);
+    expect(buttons(part)).toEqual([]);
+  });
+
+  test("the plan sheet never says they are already on the plan", async () => {
+    render(<PlanSheet plan={retriedOnly({}, { checkout: null })} onClose={() => {}} />);
+    expect(await screen.findByText(PLAN_LINES.notOffered)).toBeTruthy();
+    expect(screen.queryByText(STORE_LINES.apple.already)).toBeNull();
+    expect(screen.queryByText(PLAN_LINES.already)).toBeNull();
+  });
+
+  test("by the fields: it pays for nothing unless the server names that store as paying", () => {
+    const listed = source({ retrying: true, next_date: null });
+    expect(storePlan({ paid_by: null, sources: [listed] })).toEqual(
+      { store: "apple", plan: "monthly", renews: true, next_date: null, retrying: true, pays: false });
+    expect(storePlan({ sources: [listed] })?.pays).toBe(false);
+    expect(storePlan({ paid_by: "paddle", sources: [listed] })?.pays).toBe(false);
+    // In the store's grace the plan is paid until a day, and the store is who pays.
+    expect(storePlan({ paid_by: "apple", sources: [source({ retrying: true })] })?.pays).toBe(true);
+    expect(storePlan({ paid_by: "apple", sources: [listed] })?.pays).toBe(true);
+    expect(storePlan({ sources: [source({ retrying: true })] })?.pays).toBe(true);
+    // A source with no plan named (the server may say null) is still read.
+    expect(storePlan({ paid_by: "google", sources: [source({ provider: "google", plan: null })] })?.plan).toBeNull();
+  });
+
+  test("under a gift, the gift's lines, then the payment and where to manage it", async () => {
+    const { part } = await accountFor(retriedOnly({}, { state: "paying", why: null, plan: "gift", paid_by: "gift" }));
+    expect(lines(part)).toEqual([
+      "Mothli is on the house for you. Enjoy!", "Your last payment didn’t go through. Apple will try again.", APPLE_MANAGE]);
+    expect(buttons(part)).toEqual([]);
+  });
+
+  // The store goes on trying to charge them: deleting the account does not stop that.
+  test("when deleting, the reader is still told the store's plan is not cancelled, and where", async () => {
+    await accountFor(retriedOnly());
+    fireEvent.click(screen.getByRole("button", { name: "Delete my account" }));
+    const sheet = screen.getByRole("dialog", { name: "Delete your account?" });
+    expect(sheet.textContent).toContain("Your plan is with Apple, so deleting your account doesn’t cancel it.");
+    expect(within(sheet).getByRole("link", { name: "https://apps.apple.com/account/subscriptions" })).toBeTruthy();
   });
 });
 
