@@ -21,7 +21,7 @@ import { forgetPaymentLink, paymentLinkTransaction } from "./paddle";
 import { PaymentLink } from "./PaymentLink";
 import { PlanSheet } from "./PlanSheet";
 import { TakeACopy } from "./TakeACopy";
-import { ACCOUNT_PLAN_LINES, planDay, waitingPlanLine } from "./YourPlan";
+import { ACCOUNT_PLAN_LINES, planDay, StoreDeletingLine, storePlan, waitingPlanLine } from "./YourPlan";
 import { ProbationNotice } from "./ProbationNotice";
 import { WaysOnArrival } from "./WaysOnArrival";
 import { PendingSignIn, pendingMarker, type PendingMarker } from "./PendingSignIn";
@@ -507,6 +507,8 @@ export function PendingDeletion({ eraseAfter }: { eraseAfter: string }) {
     return () => { stale = true; };
   }, []);
 
+  const endingStore = ending ? storePlan(ending) : null;
+
   const again = () => window.location.assign(`${window.location.pathname}${window.location.search}`);
   const keep = async () => {
     setWorking("keep");
@@ -580,6 +582,10 @@ export function PendingDeletion({ eraseAfter }: { eraseAfter: string }) {
             </p>
             {ending?.wont_renew && (
               <p className="ml-spread-lede">{waitingPlanLine(ending.ends ? planDay(ending.ends) : null)}</p>
+            )}
+            {/* A plan from Apple or Google, where the server names one: not cancelled by this. */}
+            {endingStore && (
+              <p className="ml-spread-lede"><StoreDeletingLine store={endingStore} /></p>
             )}
             <div className="ml-spread-foot">
               {problem && <p className="fl-error" role="alert">{problem}</p>}

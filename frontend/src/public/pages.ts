@@ -21,3 +21,14 @@ export function publicPageAt(pathname: string): PublicPageName | null {
 export function routedPublicPage(session: unknown, pathname: string): PublicPageName | null {
   return session === undefined ? null : publicPageAt(pathname);
 }
+
+/** The pages as the Mothli apps open them (terms and privacy from the plan and consent screens):
+ * `?app=1` draws them without the site's header and footer links, and without any word of or way
+ * to the web's checkout, prices or sign-in, which an app may not point to. The server writes the
+ * same page out for the same query (backend/app/hosted/public_pages.py), read the same way. */
+export const APP_QUERY = "app=1";
+
+/** Whether this address asks for the pages as the apps open them. */
+export function inApp(search: string = typeof window === "undefined" ? "" : window.location.search): boolean {
+  return new URLSearchParams(search).get("app") === "1";
+}
