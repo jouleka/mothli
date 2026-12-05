@@ -9,7 +9,8 @@ import { SignIn } from "../shelf/SignIn";
 import { formatMinor } from "../ui/planFigures";
 import { PAGE_PATHS, type PublicPageName } from "./pages";
 import { PublicPage, forgetSite, knowSite } from "./PublicPage";
-import { SLOT_PATTERN, moneyTable, prerender, type PageName } from "./prerender";
+import { STORE_LINKS } from "./legal";
+import { APP_VERSION, SLOT_PATTERN, moneyTable, prerender, type PageName } from "./prerender";
 import { planShown, type CatalogPlan, type Site } from "./site";
 
 const SHELL = `<!doctype html>
@@ -81,17 +82,21 @@ describe("the pages written out", () => {
     expect(Object.fromEntries(Object.entries(built.pages).map(([page, versions]) => [page, Object.keys(versions).sort()])))
       .toEqual({
         front: ["o0p0", "o0p1", "o0p2", "o1p0", "o1p1", "o1p2"],
-        terms: ["o0", "o1"], privacy: ["o0", "o1w0", "o1w1"], refunds: ["o0", "o1"], contact: ["o0", "o1"],
+        terms: ["o0", "o0a", "o1", "o1a"], privacy: ["o0", "o0a", "o1w0", "o1w0a", "o1w1", "o1w1a"],
+        refunds: ["o0", "o0a", "o1", "o1a"], contact: ["o0", "o0a", "o1", "o1a"],
       });
     for (const [page, versions] of Object.entries(built.pages)) {
-      for (const document of Object.values(versions)) {
-        for (const link of NAV) expect(document).toContain(link);
+      for (const [version, document] of Object.entries(versions)) {
         const path = page === "front" ? "/" : PAGE_PATHS[page as PublicPageName];
+        // The page as the apps open it is the web page's other face: the same address of record.
         expect(document).toContain(`<link rel="canonical" href="https://mothli.com${path}" />`);
         expect(document).toContain(`<meta property="og:url" content="https://mothli.com${path}" />`);
         expect(document).toContain('<meta property="og:image" content="https://mothli.com/mothli-card.png" />');
         expect(document).toContain('<meta name="twitter:card" content="summary_large_image" />');
-        expect(document).toContain('<a href="/guides">Guides</a>');
+        if (!version.endsWith(APP_VERSION)) {
+          for (const link of NAV) expect(document).toContain(link);
+          expect(document).toContain('<a href="/guides">Guides</a>');
+        }
         // Structured data on the front page only, and never able to close its own element.
         const structured = [...document.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
         expect(structured.length, page).toBe(page === "front" ? 3 : 0);
@@ -127,9 +132,47 @@ describe("the pages written out", () => {
     for (const [page, version, site] of cases) {
       const written = rootOf(filled(built.pages[page][version], site));
       expect(written, `${page} ${version}`).toBe(appDraws(page, site));
+      if (page === "front") continue;
+      // The same page as the apps open it: what the app draws at `?app=1`, and not the web's.
+      history.replaceState(null, "", `${PAGE_PATHS[page]}?app=1`);
+      const inApps = rootOf(filled(built.pages[page][`${version}${APP_VERSION}`], site));
+      expect(inApps, `${page} ${version} in the apps`).toBe(appDraws(page, site));
+      expect(inApps).not.toBe(written);
+      history.replaceState(null, "", "/");
     }
     expect(rootOf(filled(built.pages.front.o1p1, { operator: OPERATOR, plan: PLAN, writer: null })))
       .toContain("$6.67 a month, billed $79.99 a year");
+  });
+
+  // Catches (the stores' rule for what an app may show): the page the server writes out for
+  // `?app=1`, the first thing an app's web view paints, showing a price, pointing to the web's
+  // front page or checkout, naming Paddle, or linking anywhere the plan is sold on the web.
+  test.each(Object.keys(PAGE_PATHS) as PublicPageName[])("%s as the apps open it: no price, no checkout, no Paddle, no way out", (page) => {
+    const site: Site = { operator: OPERATOR, plan: PLAN, writer: "OpenAI" };
+    const versions = Object.entries(built.pages[page]).filter(([version]) => version.endsWith(APP_VERSION));
+    expect(versions).toHaveLength(page === "privacy" ? 3 : 2);
+    for (const [version, drawn] of versions) {
+      const written = filled(drawn, site);
+      const root = rootOf(written);
+      // The whole document, head and all: the description and link-preview tags too.
+      for (const never of [/paddle/i, /checkout/i, /front page/i, /[$€£]\s?\d/, /\d\s?(USD|EUR|GBP)\b/, /\ba month,|\ba year,/])
+        expect(written, `${page} ${version}`).not.toMatch(never);
+      expect(root).not.toMatch(/Back to Mothli|<footer|<nav|Sign in/);
+      const holder = document.createElement("div");
+      holder.innerHTML = root;
+      const links = Array.from(holder.querySelectorAll("a")).map((link) => link.getAttribute("href") ?? "");
+      for (const href of links) {
+        expect(href, `${page} ${version}`).not.toMatch(/^\/(\?.*)?$|^\/(guides|compare|library)(\/|$)|^https?:\/\/(www\.)?mothli\.com/);
+        const ok = href === "#page-main" || href === `mailto:${OPERATOR.contact_email}`
+          || (Object.values(STORE_LINKS) as string[]).includes(href)
+          || Object.values(PAGE_PATHS).some((path) => href === `${path}?app=1`);
+        expect(ok, `${page} ${version}: link to ${href}`).toBe(true);
+      }
+      // The web's own version of the same page still says all of it.
+      const web = filled(built.pages[page][version.slice(0, -APP_VERSION.length)], site);
+      expect(rootOf(web)).toContain("Back to Mothli");
+      if (version.startsWith("o1")) expect(web).toMatch(/Paddle/);
+    }
   });
 
   // Catches: the server told to write an amount differently from the app.
@@ -167,6 +210,32 @@ describe("the app taking over", () => {
     // The fetch the page makes is never needed: the answer is already known.
     vi.stubGlobal("fetch", vi.fn(async () => { throw new Error("not asked"); }));
     await act(async () => root.render(<SignIn />));
+    expect(container.innerHTML).toBe(shown);
+    expect(complaints).not.toHaveBeenCalled();
+    act(() => root.unmount());
+    container.remove();
+    vi.unstubAllGlobals();
+    (globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = false;
+  });
+
+  // Catches: an app's web view showing the web's page (its home link, footer, prices line or
+  // Paddle's words) for a moment before or after the app draws: at `?app=1` the page the server
+  // wrote out and the app's first draw over it (main.tsx) are the same page.
+  test.each(Object.keys(PAGE_PATHS) as PublicPageName[])("%s at ?app=1: the app's first draw over the written-out page changes nothing", async (page) => {
+    const site: Site = { operator: OPERATOR, plan: PLAN, writer: "OpenAI" };
+    const version = page === "privacy" ? `o1w1${APP_VERSION}` : `o1${APP_VERSION}`;
+    const container = document.createElement("div");
+    container.innerHTML = rootOf(filled(prerender(SHELL).pages[page][version], site));
+    document.body.append(container);
+    const shown = container.innerHTML;
+    expect(shown).not.toMatch(/Back to Mothli|<footer|paddle/i);
+    history.replaceState(null, "", `${PAGE_PATHS[page]}?app=1`);
+    (globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true;
+    const complaints = vi.spyOn(console, "error");
+    knowSite(site);
+    const root = createRoot(container);
+    vi.stubGlobal("fetch", vi.fn(async () => { throw new Error("not asked"); }));
+    await act(async () => root.render(<PublicPage page={page} />));
     expect(container.innerHTML).toBe(shown);
     expect(complaints).not.toHaveBeenCalled();
     act(() => root.unmount());

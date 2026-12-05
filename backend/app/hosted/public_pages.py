@@ -18,6 +18,13 @@ against the app's own (``checks``); otherwise the page shows the plan without fi
 when Paddle cannot be read. Where the operator is not set, the pages say Mothli is not open here,
 as the app does. Where the file is missing or not as expected, the answer is 503 and the proxy
 serves the app's own page instead.
+
+The Mothli apps open the four small-print pages with ``?app=1`` (frontend/src/public/pages.ts):
+no site navigation, and no word of or link to the web's prices or checkout, which an app may not
+show. The build draws each of those pages that way too, and a request whose query says ``app=1``,
+read exactly as the browser's app reads it, is answered with that one from its first byte. Nothing
+between the reader and here keeps a page by its path alone: the proxy keeps nothing, and every
+answer says ``no-cache`` (the apps' pages ``no-store``), so neither can be shown for the other.
 """
 
 from __future__ import annotations
@@ -42,13 +49,18 @@ _LOG = logging.getLogger(__name__)
 PAGES_FILE = Path(__file__).resolve().parents[2] / "public" / "public-pages.json"
 PATHS = {"/": "front", "/terms": "terms", "/privacy": "privacy", "/refunds": "refunds",
          "/contact": "contact"}
+# A version's name ends in "a" where it is the page as the apps open it (prerender.tsx).
+APP_VERSION = "a"
 VERSIONS = {"front": {"o0p0", "o0p1", "o0p2", "o1p0", "o1p1", "o1p2"},
-            "terms": {"o0", "o1"}, "privacy": {"o0", "o1w0", "o1w1"},
-            "refunds": {"o0", "o1"}, "contact": {"o0", "o1"}}
+            "terms": {"o0", "o1", "o0a", "o1a"},
+            "privacy": {"o0", "o1w0", "o1w1", "o0a", "o1w0a", "o1w1a"},
+            "refunds": {"o0", "o1", "o0a", "o1a"}, "contact": {"o0", "o1", "o0a", "o1a"}}
 _SLOT = re.compile(r"@@([a-z_]+)@@")
 _ROOT = '<div id="root"></div>'
 # The HTML may change whenever a price or the operator's line does: always asked again.
 _HEADERS = {"Cache-Control": "no-cache"}
+# A page as the apps open it is never kept anywhere, so it cannot be shown at the web's address.
+_APP_HEADERS = {"Cache-Control": "no-store"}
 
 
 class PublicPages:
@@ -122,9 +134,10 @@ class PublicPages:
             return None
         return figures
 
-    def page(self, name: str, site: dict) -> str | None:
+    def page(self, name: str, site: dict, *, app: bool = False) -> str | None:
         """The page filled in from ``GET /api/site``'s answer, or None if a placeholder has no
-        value (never written out with a hole)."""
+        value (never written out with a hole). ``app``: one of the four small-print pages as the
+        apps open it; the front page has no such version."""
         operator, writer = site.get("operator"), site.get("writer")
         named = "o1" if operator else "o0"
         values: dict[str, str] = {}
@@ -147,6 +160,8 @@ class PublicPages:
                 values["writer"] = writer
         else:
             key = named
+        if app and name != "front":
+            key += APP_VERSION
         missing = False
 
         def fill(found: re.Match) -> str:
@@ -168,6 +183,13 @@ def _pages(request: Request) -> PublicPages | None:
     return state.public_pages
 
 
+def asks_as_app(request: Request) -> bool:
+    """Whether the address asks for the page as the apps open it: the query's first ``app`` is
+    exactly ``1``, as the browser's app reads it (``inApp`` in frontend/src/public/pages.ts), so
+    the page written out here and the one the app then draws are always the same one."""
+    return request.query_params.getlist("app")[:1] == ["1"]
+
+
 async def _answer(request: Request) -> Response:
     pages = _pages(request)
     if pages is None:
@@ -177,10 +199,11 @@ async def _answer(request: Request) -> Response:
     # serves it, with nothing about anyone in it.
     if name == "front" and (SESSION_COOKIE in request.cookies or "_ptxn" in request.query_params):
         return HTMLResponse(pages.shell, headers=_HEADERS)
-    written = pages.page(name, await site_answer(request))
+    app = name != "front" and asks_as_app(request)
+    written = pages.page(name, await site_answer(request), app=app)
     if written is None:
         return HTMLResponse(pages.shell, headers=_HEADERS)
-    return HTMLResponse(written, headers=_HEADERS)
+    return HTMLResponse(written, headers=_APP_HEADERS if app else _HEADERS)
 
 
 for _path in PATHS:

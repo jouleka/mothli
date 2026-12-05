@@ -94,6 +94,9 @@
 /* the account's links start on the same edge as the words around them */
 .ml-account-part .ml-hc-link { padding-inline: 0; }
 
+/* A store's subscriptions address, written out: it wraps rather than widen a narrow sheet. */
+.ml-store-address { overflow-wrap: anywhere; }
+
 /* ---------- where you're signed in (ADR 0051) ---------- */
 .ml-ways-list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
 .ml-ways-item {

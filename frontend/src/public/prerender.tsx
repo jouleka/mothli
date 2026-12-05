@@ -30,6 +30,8 @@ const slot = (name: Slot) => `@@${name}@@`;
 export const SLOT_PATTERN = /@@([a-z_]+)@@/g;
 
 export type PageName = "front" | PublicPageName;
+/** What ends the name of a version drawn as the apps open the page. */
+export const APP_VERSION = "a";
 
 export type Prerendered = {
   version: 1;
@@ -37,7 +39,8 @@ export type Prerendered = {
   shell: string;
   /** Each page's documents by the way they differ: `o1` operator named, `o0` not; on the front
    * page `p0` no prices, `p1` prices with a saving, `p2` prices without one; on the privacy page
-   * `w1` the chat's AI company named, `w0` not. */
+   * `w1` the chat's AI company named, `w0` not; and each of the four pages again as the apps open
+   * it (`?app=1`, pages.ts), with `a` at the end. */
   pages: Record<PageName, Record<string, string>>;
   /** Per currency: what comes before the amount, what comes after, and its decimal places. */
   money: Record<string, [string, string, number]>;
@@ -75,13 +78,19 @@ export function markup(): Record<PageName, Record<string, string>> {
   }
   const pages = { front } as Record<PageName, Record<string, string>>;
   for (const page of Object.keys(PAGE_PATHS) as PublicPageName[]) {
-    pages[page] = page === "privacy"
-      ? {
-        o0: drawn(site(false), <PublicPage page={page} />),
-        o1w0: drawn(site(true), <PublicPage page={page} />),
-        o1w1: drawn(site(true, slot("writer")), <PublicPage page={page} />),
+    const versions: Record<string, string> = {};
+    // As the web shows the page, and as the apps open it: the server picks by the query.
+    for (const app of [false, true]) {
+      const a = app ? APP_VERSION : "";
+      versions[`o0${a}`] = drawn(site(false), <PublicPage page={page} app={app} />);
+      if (page === "privacy") {
+        versions[`o1w0${a}`] = drawn(site(true), <PublicPage page={page} app={app} />);
+        versions[`o1w1${a}`] = drawn(site(true, slot("writer")), <PublicPage page={page} app={app} />);
+      } else {
+        versions[`o1${a}`] = drawn(site(true), <PublicPage page={page} app={app} />);
       }
-      : { o0: drawn(site(false), <PublicPage page={page} />), o1: drawn(site(true), <PublicPage page={page} />) };
+    }
+    pages[page] = versions;
   }
   return pages;
 }

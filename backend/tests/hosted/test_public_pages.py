@@ -141,13 +141,111 @@ def test_each_policy_page_is_there_in_full_with_who_runs_mothli(tmp_path, built)
                     "Children"):
         assert f"<h2>{heading}</h2>" in found["/privacy"].text, heading
     refunds = text(found["/refunds"].text)
-    assert "Refunds are decided by Paddle" in refunds
+    assert "refunds are decided by Paddle" in refunds
+    # A plan bought in the apps: Apple decides; Google Play for 48 hours, then Mothli.
+    assert "For a plan bought in the iPhone or iPad app, refunds are decided by Apple." in refunds
+    assert ("For a plan bought in the Android app, Google Play decides refunds in the first 48 "
+            "hours after a payment.") in refunds
+    assert "After 48 hours, write to us at hello@reader.example and we decide." in refunds
+    assert "decided by Google" not in refunds
     # ADR 0046: the free weeks are gone, and "Try it first" with them.
     assert "Try it first" not in refunds and "free weeks" not in refunds + terms + privacy
     assert 'href="https://www.paddle.com/legal/refund-policy"' in found["/refunds"].text
     contact = text(found["/contact"].text)
     assert "Write to us at hello@reader.example." in contact
     assert "Example Reading Ltd, based in Ireland." in contact
+
+
+APP_NEVER = re.compile(r"paddle|checkout|front page|[$€£]\s?\d|Back to Mothli|<footer|<nav", re.I)
+
+
+def test_asked_as_the_apps_ask_the_first_page_written_is_the_apps_own(tmp_path, built) -> None:
+    """The break it catches: ``/terms?app=1`` answered with the web's page, so an app's web view
+    first paints the home link, "Back to Mothli", the footer, the line about prices on the front
+    page and in the checkout, and Paddle's words, until the script replaces them; or the apps'
+    page kept somewhere it could be shown at the web's address."""
+    pages = ["/terms", "/privacy", "/refunds", "/contact"]
+    found, _recorder = fetch(tmp_path, built, [f"{path}?app=1" for path in pages] + pages,
+                             **KEYED, **CHAT)
+    for path in pages:
+        app, web = found[f"{path}?app=1"], found[path]
+        assert app.status_code == 200 and web.status_code == 200, path
+        root = app.text.split('<div id="root">', 1)[1]
+        assert '<div class="mothli-library pp-page">' in root, path
+        assert not APP_NEVER.search(app.text), (path, APP_NEVER.search(app.text))
+        assert "@@" not in app.text, path
+        # No link to the front page, the guides or the comparisons; links between the four
+        # pages keep the query.
+        hrefs = re.findall(r'<a\b[^>]*\bhref="([^"]*)"', root)
+        assert hrefs, path
+        for href in hrefs:
+            assert (href == "#page-main" or href == "mailto:hello@reader.example"
+                    or href.startswith(("https://apps.apple.com/", "https://www.apple.com/legal/",
+                                        "https://reportaproblem.apple.com",
+                                        "https://play.google.com/store/account/",
+                                        "https://support.google.com/googleplay/"))
+                    or href in {f"{other}?app=1" for other in pages}), (path, href)
+        assert '<span class="ml-brand">' in root and 'aria-label="Mothli home"' not in root
+        # Never kept by anything, so it cannot come back at the web's address.
+        assert app.headers["cache-control"] == "no-store", path
+        assert app.headers["content-type"].startswith("text/html")
+        # The web's page at the same path is untouched.
+        assert web.text != app.text, path
+        assert web.headers["cache-control"] == "no-cache", path
+        assert "Back to Mothli" in web.text and "Paddle" in web.text, path
+        for link in NAV:
+            assert link in web.text, (path, link)
+    terms = text(found["/terms?app=1"].text)
+    assert "The plan is paid every month or every year. The price is shown before you pay." in terms
+    assert "Mothli is run by Example Reading Ltd, based in Ireland" in terms
+    assert ("If you bought it in the iPhone or iPad app, cancel it in your App Store "
+            "subscriptions. If you bought it in the Android app, cancel it in your Google Play "
+            "subscriptions.") in terms
+    assert "The prices are on our front page and in the checkout." in text(found["/terms"].text)
+    refunds = text(found["/refunds?app=1"].text)
+    assert "refunds are decided by Apple" in refunds
+    assert "Google Play decides refunds in the first 48 hours after a payment." in refunds
+    assert "After 48 hours, write to us at hello@reader.example and we decide." in refunds
+    assert "OpenAI, whose AI model writes" in text(found["/privacy?app=1"].text)
+    assert "Write to us at hello@reader.example." in text(found["/contact?app=1"].text)
+
+
+@pytest.mark.parametrize("query", ["app=2", "app=", "app", "app=true", "app=01", "apps=1",
+                                   "APP=1", "app=2&app=1", "x=app%3D1"])
+def test_any_other_query_gets_the_webs_page(tmp_path, built, query) -> None:
+    """The break it catches: the apps' page (no navigation, no Paddle) served to the web for a
+    query that is not exactly ``app=1``, or read differently from the browser's app
+    (``inApp``), which would then draw the other page over it."""
+    found, _recorder = fetch(tmp_path, built, ["/terms", f"/terms?{query}", "/refunds",
+                                               f"/refunds?{query}"], **KEYED)
+    for path in ("/terms", "/refunds"):
+        assert found[f"{path}?{query}"].text == found[path].text, path
+        assert found[f"{path}?{query}"].headers["cache-control"] == "no-cache"
+    assert "Back to Mothli" in found[f"/terms?{query}"].text
+    assert "refunds are decided by Paddle" in text(found[f"/refunds?{query}"].text)
+
+
+@pytest.mark.parametrize("query", ["app=1", "x=2&app=1", "app=1&x=2", "app=1&app=2", "app=%31"])
+def test_the_query_is_read_as_the_browsers_app_reads_it(tmp_path, built, query) -> None:
+    """The first ``app`` is the one read, as ``URLSearchParams.get`` reads it."""
+    found, _recorder = fetch(tmp_path, built, ["/terms?app=1", f"/terms?{query}"], **KEYED)
+    assert found[f"/terms?{query}"].text == found["/terms?app=1"].text
+    assert "Back to Mothli" not in found[f"/terms?{query}"].text
+
+
+def test_the_front_page_has_no_page_of_the_apps(tmp_path, built) -> None:
+    found, _recorder = fetch(tmp_path, built, ["/", "/?app=1"], **KEYED)
+    assert found["/?app=1"].text == found["/"].text
+    assert found["/?app=1"].headers["cache-control"] == "no-cache"
+
+
+def test_without_the_operator_the_apps_page_says_so_without_navigation(tmp_path, built) -> None:
+    found, _recorder = fetch(tmp_path, built, ["/terms?app=1", "/privacy?app=1"])
+    for page in found.values():
+        assert page.status_code == 200
+        assert NOT_OPEN in page.text
+        assert not APP_NEVER.search(page.text)
+        assert "<h2>" not in page.text and "mailto:" not in page.text
 
 
 def test_the_privacy_page_names_the_ai_company_the_server_uses(tmp_path, built) -> None:

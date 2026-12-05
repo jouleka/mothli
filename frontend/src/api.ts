@@ -280,7 +280,26 @@ export type PlanCheckout = {
 /** Hosted: where the reader stands with their plan (ADR 0045 section 6). No amount, no count. */
 /** For the waiting screen of a reader who asked to delete their account: whether their plan
  * won't renew (cancelled, or its cancel on its way), and the day it is paid for until. */
-export type PlanEnding = { wont_renew: boolean; ends: string | null };
+export type PlanEnding = {
+  wont_renew: boolean;
+  ends: string | null;
+  /** Optional: the reader's live plans, where the server says (see `Plan.sources`). Read only for
+   * a plan bought from Apple or Google, which deleting the account does not cancel. */
+  sources?: PlanSource[];
+};
+
+/** Who takes the reader's money for the plan: Paddle on the web, Apple or Google in the apps. */
+export type PlanProvider = "paddle" | "apple" | "google";
+/** One of the reader's live plans, by where it was bought (a gift is one too). */
+export type PlanSource = {
+  provider: PlanProvider | "gift";
+  plan: "monthly" | "yearly" | "gift";
+  renews: boolean;
+  next_date: string | null;
+  retrying: boolean;
+  /** Where the reader changes or cancels it; null where there is nothing to manage. */
+  manage_at: "web" | "app_store" | "google_play" | null;
+};
 
 export type Plan = {
   state: "new" | "ended" | "paying";
@@ -293,8 +312,14 @@ export type Plan = {
   payment_retrying: boolean;
   /** Whether this server can cancel, keep and manage a plan at all. */
   manage: boolean;
-  /** Null where this server opens no checkout. */
+  /** Null where this server opens no checkout, and while a plan bought from Apple or Google is
+   * live (one plan, wherever it was bought). */
   checkout: PlanCheckout | null;
+  /** Optional (older servers leave them out): who pays for Mothli now, and every live plan by
+   * where it was bought. `subscribed`, `plan`, `next_date`, `cancel_scheduled` and
+   * `payment_retrying` above stay about the Paddle plan alone. */
+  paid_by?: "gift" | PlanProvider | null;
+  sources?: PlanSource[];
 };
 /** Hosted: what `GET` and `PUT /api/consent/ai` answer (ADR 0047). */
 export type AiConsent = {

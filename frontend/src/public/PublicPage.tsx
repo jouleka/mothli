@@ -7,8 +7,8 @@ import { type ReactNode, createContext, useCallback, useContext, useEffect, useS
 import { Button } from "../ui/Button";
 import { MothliMark } from "../ui/MothliMark";
 import { monthlyTotal, yearlyMonth, yearlySaving } from "../ui/planFigures";
-import { Contact, DAILY_RHYTHM, Privacy, Refunds, Terms, UPDATED } from "./legal";
-import { PAGE_PATHS, type PublicPageName } from "./pages";
+import { Contact, DAILY_RHYTHM, InApp, Privacy, Refunds, Terms, UPDATED } from "./legal";
+import { inApp, PAGE_PATHS, type PublicPageName } from "./pages";
 import { fetchSite, planShown, type Operator, type PlanShown, type Site } from "./site";
 import "../shelf/shelf-redesign.css";
 import "./public.css";
@@ -174,9 +174,14 @@ export function AboutMothli({ site, action }: { site: Site | null; action?: Reac
   );
 }
 
-/** One public page at its own address, signed in or not. */
-export function PublicPage({ page }: { page: PublicPageName }) {
+/** One public page at its own address, signed in or not. Opened by the apps (`?app=1`, pages.ts):
+ * Mothli's name unlinked at the top, no "Back to Mothli" or footer, and the words without any
+ * way to buy the plan but the app's own store (legal.tsx), so nothing leads to the web's checkout,
+ * prices or sign-in. `app` is given only where there is no address to read it from (prerender.tsx
+ * draws both ways at build time). */
+export function PublicPage({ page, app: given }: { page: PublicPageName; app?: boolean }) {
   const { site, failed, retry } = useSite();
+  const [app] = useState(() => given ?? inApp());
   const title = TITLES[page];
   useEffect(() => {
     document.title = `${title} · Mothli`;
@@ -187,10 +192,17 @@ export function PublicPage({ page }: { page: PublicPageName }) {
     <div className="mothli-library pp-page">
       <a className="skip-link" href="#page-main">Skip to the page</a>
       <header className="ml-top">
-        <a className="ml-brand" href="/" aria-label="Mothli home">
-          <MothliMark className="ml-brand-mark" size={38} />
-          <span>Mothli</span>
-        </a>
+        {app ? (
+          <span className="ml-brand">
+            <MothliMark className="ml-brand-mark" size={38} />
+            <span>Mothli</span>
+          </span>
+        ) : (
+          <a className="ml-brand" href="/" aria-label="Mothli home">
+            <MothliMark className="ml-brand-mark" size={38} />
+            <span>Mothli</span>
+          </a>
+        )}
       </header>
       <main id="page-main" className="pp-main" tabIndex={-1}>
         <article className="pp-article">
@@ -205,15 +217,17 @@ export function PublicPage({ page }: { page: PublicPageName }) {
           ) : operator ? (
             <>
               {page !== "contact" && <p className="pp-updated">Last updated {UPDATED}</p>}
-              <Body operator={operator} writer={site.writer} />
+              <InApp.Provider value={app}>
+                <Body operator={operator} writer={site.writer} />
+              </InApp.Provider>
             </>
           ) : (
             <p className="pp-not-open">{NOT_OPEN}</p>
           )}
-          <p className="pp-back"><a href="/">Back to Mothli</a></p>
+          {!app && <p className="pp-back"><a href="/">Back to Mothli</a></p>}
         </article>
       </main>
-      <SiteFooter operator={operator} />
+      {!app && <SiteFooter operator={operator} />}
     </div>
   );
 }
