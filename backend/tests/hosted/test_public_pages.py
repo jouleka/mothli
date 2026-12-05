@@ -141,7 +141,7 @@ def test_each_policy_page_is_there_in_full_with_who_runs_mothli(tmp_path, built)
                     "Children"):
         assert f"<h2>{heading}</h2>" in found["/privacy"].text, heading
     refunds = text(found["/refunds"].text)
-    assert "Refunds are decided by Paddle" in refunds
+    assert "refunds are decided by Paddle" in refunds
     # ADR 0046: the free weeks are gone, and "Try it first" with them.
     assert "Try it first" not in refunds and "free weeks" not in refunds + terms + privacy
     assert 'href="https://www.paddle.com/legal/refund-policy"' in found["/refunds"].text
