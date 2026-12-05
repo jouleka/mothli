@@ -36,8 +36,15 @@ for up to 60 days. Both stores say such a subscription gives nothing, and Mothli
 that was a mistake in the change, never a decision of the owner's, and was corrected before
 anything was deployed.) The row is still listed among the plan's `sources`, with `retrying`
 true, no next date, and `renews` as the store says, so the apps can say the last payment did
-not go through: a source can be listed while the plan is not `paying`. It does not stop the
-web or the apps from selling the reader a plan.
+not go through: a source can be listed while the plan is not `paying`.
+
+While such a subscription is still set to renew (`renews` true), the store may yet charge
+for it, so nobody sells the reader a second plan: the web's plan answer carries no checkout,
+`POST /api/billing/checkout` refuses with `409 already_subscribed`, and the web says the plan
+has ended, that the store will try the payment again, and where to fix it (that store's
+subscriptions), with no "See the plan". The apps hide their own offer in the same state.
+Once it no longer renews (the reader cancelled it in the store) the web sells again, as
+after any ended plan; once the store gives up, the row is `ended` and no longer listed.
 
 `ended` and `revoked` (refunded, or taken back) give nothing, whatever the dates; Google's
 `PAUSED` is stored as `ended`.
@@ -156,8 +163,10 @@ Real-time developer notifications and App Store Server Notifications are not use
   switched on, `store` (what both stores sell here, the account's binding token, and whether
   the app may sell now: not while the reader pays through Paddle or a store, has not said yes
   to the AI question, or is waiting to be erased). A browser is never given `store`. While a
-  store plan is live the browser is offered no checkout, and `POST /api/billing/checkout`
-  refuses the same reader, so the web never sells a second plan to a store payer.
+  store plan is live, and while a store still retries the payment of one set to renew, the
+  browser is offered no checkout (`checkout` is null) and `POST /api/billing/checkout`
+  refuses the same reader (`409 already_subscribed`), so the web never sells a second plan
+  beside a store's.
 - `POST /api/billing/store/purchases`, for the apps alone (a bearer session; the browser's
   cookie is told `app_only`): `{"store", "product", "reference"}`. The store is asked. Which
   plan was bought is the store's answer alone: `product` is the app's belief, may be null or

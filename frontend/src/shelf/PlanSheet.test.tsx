@@ -247,6 +247,32 @@ describe("the checkout", () => {
     expect(await screen.findByText("Good news: you’re already on the plan! There’s nothing more to do.")).toBeTruthy();
     expect(screen.queryByRole("button", { name: /Choose/ })).toBeNull();
   });
+
+  // Catches: a reader refused because a store still retries their plan's payment (a page opened
+  // before the server knew) told they are on the plan, which they are not.
+  test("refused because a store still retries their payment: says that, and where to fix it", async () => {
+    mocks.startCheckout.mockRejectedValueOnce(new ApiError("server words", 409, "already_subscribed"));
+    await openSheet();
+    mocks.plan.mockResolvedValue(planOf({
+      checkout: null, paid_by: null,
+      sources: [{ provider: "google", plan: "yearly", renews: true, next_date: null, retrying: true, manage_at: "google_play" }],
+    }));
+    fireEvent.click(screen.getByRole("button", { name: "Choose yearly" }));
+    expect(await screen.findByText("Your last payment didn’t go through. Google Play will try again.")).toBeTruthy();
+    expect(screen.getByRole("status").textContent).toBe("Your plan has ended. Your books stay free, always.");
+    expect(screen.getByText(
+      "You subscribed in the Mothli app on your Android device. To fix the payment, open Google Play subscriptions.")).toBeTruthy();
+    expect(screen.queryByText(/already on the plan/)).toBeNull();
+    expect(screen.queryByRole("button", { name: /Choose/ })).toBeNull();
+  });
+
+  test("refused, and the plan cannot be asked for: as before", async () => {
+    mocks.startCheckout.mockRejectedValueOnce(new ApiError("server words", 409, "already_subscribed"));
+    await openSheet();
+    mocks.plan.mockRejectedValue(new Error("offline"));
+    fireEvent.click(screen.getByRole("button", { name: "Choose monthly" }));
+    expect(await screen.findByText("Good news: you’re already on the plan! There’s nothing more to do.")).toBeTruthy();
+  });
 });
 
 describe("after the checkout", () => {

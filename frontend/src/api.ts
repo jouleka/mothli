@@ -315,8 +315,9 @@ export type Plan = {
   payment_retrying: boolean;
   /** Whether this server can cancel, keep and manage a plan at all. */
   manage: boolean;
-  /** Null where this server opens no checkout, and while a plan bought from Apple or Google is
-   * live (one plan, wherever it was bought). */
+  /** Null where this server opens no checkout, while a plan bought from Apple or Google is
+   * live (one plan, wherever it was bought), and while that store still retries the payment of
+   * one set to renew (a source with `retrying` and `renews` both true). */
   checkout: PlanCheckout | null;
   /** Optional (older servers leave them out): who pays for Mothli now, and every live plan by
    * where it was bought. `subscribed`, `plan`, `next_date`, `cancel_scheduled` and

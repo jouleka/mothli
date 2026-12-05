@@ -74,8 +74,9 @@ from app.hosted.store_purchases import (
     refresh_stale,
     store_clients,
     store_guard,
+    source_holds,
     source_pays,
-    store_live,
+    store_holds,
     store_plans,
     store_sources,
     why_not,
@@ -341,8 +342,9 @@ async def plan_response(request: Request, owner: OwnerId,
                         session: AuthenticatedSession | None, *,
                         refresh: bool = True) -> JSONResponse:
     """The plan as ``session`` sees it. The browser: ``manage`` (whether this server has the
-    cancel, keep and portal routes) and ``checkout`` (null while a store plan is live, so the web
-    never sells a second plan). An app: ``manage`` false and ``checkout`` null (the apps sell only
+    cancel, keep and portal routes) and ``checkout`` (null while a store plan is live, and while
+    a store still retries the payment of one set to renew, so the web never sells a second
+    plan). An app: ``manage`` false and ``checkout`` null (the apps sell only
     through their store, ADR 0047), and ``store`` (ADR 0058). Before reading, a store
     subscription whose period has passed or that was asked about long ago is asked about again
     (``store_purchases.refresh_stale``, bounded), so a renewal shows at once."""
@@ -353,13 +355,12 @@ async def plan_response(request: Request, owner: OwnerId,
                                 guard=store_guard(request.app.state))
     payload = await run_in_threadpool(read_plan, settings, owner.value)
     bearer = session is not None and session.via == "bearer"
-    store_paying = any(item["provider"] in ("apple", "google") and source_pays(item)
-                       for item in payload["sources"])
+    store_held = any(source_holds(item) for item in payload["sources"])
     store = None
     if session is not None:
         store = await run_in_threadpool(_store_section, request, owner, session, payload)
     return JSONResponse({**payload, "manage": settings.paddle_api_key is not None and not bearer,
-                         "checkout": None if bearer or store_paying else checkout_setup(settings),
+                         "checkout": None if bearer or store_held else checkout_setup(settings),
                          "store": store}, headers=_NO_STORE)
 
 
@@ -421,9 +422,11 @@ async def checkout(body: CheckoutIn, request: Request,
     stored = await run_in_threadpool(stored_plan, dsn, owner.value)
     if stored.live:
         return _refused(409, "already_subscribed", "You’re already on the plan!")
-    # ADR 0058: one plan. A reader paying through an app's store is never sold a second one here.
-    if await run_in_threadpool(store_live, dsn, owner.value):
-        return _refused(409, "already_subscribed", "You’re already on the plan!")
+    # ADR 0058: one plan. A reader paying through an app's store is never sold a second one
+    # here, nor one whose store still retries the payment of a plan set to renew.
+    if await run_in_threadpool(store_holds, dsn, owner.value):
+        return _refused(409, "already_subscribed",
+                        "You already have a plan from the Mothli app’s store.")
     # A subscription a refund ended is cancelled at Paddle before a new one can start: once the
     # new one is stored, Mothli no longer knows the old one, and it could renew.
     if await run_in_threadpool(refund_cancel_due, dsn, owner.value) is not None:

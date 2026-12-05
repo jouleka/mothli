@@ -23,7 +23,7 @@ import { forgetPaddle } from "./paddle";
 import { PLAN_LINES, PlanSheet } from "./PlanSheet";
 import { noCounter, paddleScripts, planOf } from "./plan-fakes";
 import { PendingDeletion } from "./SignIn";
-import { ACCOUNT_PLAN_LINES, planDay, storeLines, storePlan, STORE_LINES } from "./YourPlan";
+import { ACCOUNT_PLAN_LINES, heldLines, planDay, storeHolds, storeLines, storePlan, STORE_LINES } from "./YourPlan";
 
 const session = {
   user: { id: "05dbebd1-e9e8-4be8-8172-eb65ca8d2a67", display_name: "Wren Example" },
@@ -196,20 +196,88 @@ describe("fields absent: as before", () => {
 });
 
 /** As the server answers a reader whose store plan's paid time and grace are over while the store
- * still retries the payment: not paying, nobody pays, a checkout on offer, and the store's plan
- * listed with `retrying` and no day. */
+ * still retries the payment: not paying, nobody pays, and the store's plan listed with `retrying`
+ * and no day. While that plan is set to renew the server gives no checkout; `checkout` is left as
+ * the fake gives it where a test shows the web does not lean on that alone. */
 const retriedOnly = (values: Partial<PlanSource> = {}, plan: Partial<Plan> = {}) => planOf({
   state: "ended", why: "plan", plan: null, next_date: null, subscribed: false, paid_by: null, store: null,
   sources: [source({ retrying: true, next_date: null, ...values })], ...plan,
 });
+const APPLE_FIX =
+  "You subscribed in the Mothli app on your iPhone or iPad. To fix the payment, open your App Store subscriptions.";
+const GOOGLE_FIX =
+  "You subscribed in the Mothli app on your Android device. To fix the payment, open Google Play subscriptions.";
+const APPLE_RETRYING = "Your last payment didn’t go through. Apple will try again.";
+const GOOGLE_RETRYING = "Your last payment didn’t go through. Google Play will try again.";
 
-describe("a store's plan whose payment is only being retried", () => {
-  // Catches: a reader who is not on the plan told "You're on the plan", or told nothing of where
-  // they stand, or kept from the plan sheet though the server offers them a checkout.
+describe("a store's plan whose payment is only being retried, still set to renew", () => {
+  // Catches: a second plan sold on the web to a reader the store may yet charge (both then
+  // charge them); or that reader told "You're on the plan", or nothing of where to fix it.
   test.each([
-    ["apple", {}, "Your last payment didn’t go through. Apple will try again.", APPLE_MANAGE],
-    ["google", { provider: "google", manage_at: "google_play" } as Partial<PlanSource>,
-      "Your last payment didn’t go through. Google Play will try again.", GOOGLE_MANAGE],
+    ["apple", {}, APPLE_RETRYING, APPLE_FIX],
+    ["google", { provider: "google", manage_at: "google_play" } as Partial<PlanSource>, GOOGLE_RETRYING, GOOGLE_FIX],
+  ] as const)("%s: the plan has ended, the payment is said with where to fix it, and nothing is sold", async (_store, values, retrying, fix) => {
+    expect(STORE_LINES[_store].fix).toBe(fix);
+    // With the server's null checkout, and even if a server still gave one.
+    for (const checkout of [null, planOf().checkout]) {
+      const { part, unmount } = await accountFor(retriedOnly(values, { checkout }));
+      expect(lines(part)).toEqual([ACCOUNT_PLAN_LINES.endedPlan, retrying, fix]);
+      expect(buttons(part)).toEqual([]);
+      expect(part.textContent).not.toMatch(/You’re on the|renews on|Paddle|See the plan/);
+      noCounter(part);
+      unmount();
+    }
+  });
+
+  test.each([
+    ["apple", {}, APPLE_RETRYING, APPLE_FIX],
+    ["google", { provider: "google", manage_at: "google_play" } as Partial<PlanSource>, GOOGLE_RETRYING, GOOGLE_FIX],
+  ] as const)("%s: the plan sheet says the same and sells nothing", async (_store, values, retrying, fix) => {
+    for (const checkout of [null, planOf().checkout]) {
+      const { unmount } = render(<PlanSheet plan={retriedOnly(values, { checkout })} transaction="txn_standin" onClose={() => {}} />);
+      const sheet = screen.getByRole("dialog");
+      expect(await within(sheet).findByText(ACCOUNT_PLAN_LINES.endedPlan)).toBeTruthy();
+      expect(lines(sheet)).toEqual([ACCOUNT_PLAN_LINES.endedPlan, retrying, fix]);
+      expect(within(sheet).getByRole("status").textContent).toBe(ACCOUNT_PLAN_LINES.endedPlan);
+      expect(within(sheet).queryAllByRole("button").map((button) => button.getAttribute("aria-label") ?? button.textContent))
+        .toEqual(["Close"]);
+      expect(sheet.textContent).not.toMatch(/already on the plan|isn’t on offer|Choose/);
+      expect(paddleScripts()).toHaveLength(0);
+      expect(mocks.startCheckout).not.toHaveBeenCalled();
+      noCounter(sheet);
+      unmount();
+    }
+  });
+
+  test("the plan sheet passes the accessibility checks", async () => {
+    const { baseElement } = render(<PlanSheet plan={retriedOnly({}, { checkout: null })} onClose={() => {}} />);
+    await screen.findByText(APPLE_FIX);
+    expect(await axeAA(baseElement)).toHaveNoViolations();
+  });
+
+  test("under a gift, the gift's lines, then the payment and where to fix it", async () => {
+    const { part } = await accountFor(retriedOnly({}, { state: "paying", why: null, plan: "gift", paid_by: "gift", checkout: null }));
+    expect(lines(part)).toEqual(["Mothli is on the house for you. Enjoy!", APPLE_RETRYING, APPLE_FIX]);
+    expect(buttons(part)).toEqual([]);
+  });
+
+  // The store goes on trying to charge them: deleting the account does not stop that.
+  test("when deleting, the reader is still told the store's plan is not cancelled, and where", async () => {
+    await accountFor(retriedOnly({}, { checkout: null }));
+    fireEvent.click(screen.getByRole("button", { name: "Delete my account" }));
+    const sheet = screen.getByRole("dialog", { name: "Delete your account?" });
+    expect(sheet.textContent).toContain("Your plan is with Apple, so deleting your account doesn’t cancel it.");
+    expect(within(sheet).getByRole("link", { name: "https://apps.apple.com/account/subscriptions" })).toBeTruthy();
+  });
+});
+
+describe("a store's plan whose payment is only being retried, no longer set to renew", () => {
+  // Catches: a reader who cancelled in the store kept from the plan for as long as the store
+  // lists the old one, or told they are on the plan.
+  test.each([
+    ["apple", { renews: false } as Partial<PlanSource>, APPLE_RETRYING, APPLE_MANAGE],
+    ["google", { provider: "google", manage_at: "google_play", renews: false } as Partial<PlanSource>,
+      GOOGLE_RETRYING, GOOGLE_MANAGE],
   ] as const)("%s: the plan has ended, the payment is said, and the plan can be seen", async (_store, values, retrying, manage) => {
     const { part } = await accountFor(retriedOnly(values));
     expect(lines(part)).toEqual([ACCOUNT_PLAN_LINES.endedPlan, retrying, manage]);
@@ -219,16 +287,45 @@ describe("a store's plan whose payment is only being retried", () => {
   });
 
   test("with no checkout on offer here, the same lines and no button", async () => {
-    const { part } = await accountFor(retriedOnly({}, { checkout: null }));
-    expect(lines(part)).toEqual([ACCOUNT_PLAN_LINES.endedPlan, "Your last payment didn’t go through. Apple will try again.", APPLE_MANAGE]);
+    const { part } = await accountFor(retriedOnly({ renews: false }, { checkout: null }));
+    expect(lines(part)).toEqual([ACCOUNT_PLAN_LINES.endedPlan, APPLE_RETRYING, APPLE_MANAGE]);
     expect(buttons(part)).toEqual([]);
   });
 
+  test("the plan sheet asks Paddle for the prices, as after any ended plan", async () => {
+    render(<PlanSheet plan={retriedOnly({ renews: false })} onClose={() => {}} />);
+    await waitFor(() => expect(paddleScripts()).toHaveLength(1));
+    expect(screen.queryByText(STORE_LINES.apple.already)).toBeNull();
+    expect(screen.queryByText(PLAN_LINES.already)).toBeNull();
+    expect(screen.queryByText(APPLE_FIX)).toBeNull();
+  });
+
   test("the plan sheet never says they are already on the plan", async () => {
-    render(<PlanSheet plan={retriedOnly({}, { checkout: null })} onClose={() => {}} />);
+    render(<PlanSheet plan={retriedOnly({ renews: false }, { checkout: null })} onClose={() => {}} />);
     expect(await screen.findByText(PLAN_LINES.notOffered)).toBeTruthy();
     expect(screen.queryByText(STORE_LINES.apple.already)).toBeNull();
     expect(screen.queryByText(PLAN_LINES.already)).toBeNull();
+  });
+});
+
+describe("a store's plan whose payment is only being retried, by the fields", () => {
+  test("what holds the web back: a plan that pays, and one retried while it still renews", () => {
+    const listed = source({ retrying: true, next_date: null });
+    expect(storeHolds(storePlan({ paid_by: null, sources: [listed] }))).toBe(true);
+    expect(storeHolds(storePlan({ paid_by: null, sources: [{ ...listed, renews: false }] }))).toBe(false);
+    expect(storeHolds(storePlan({ paid_by: "paddle", sources: [listed] }))).toBe(true);
+    expect(storeHolds(storePlan({ paid_by: "apple", sources: [source()] }))).toBe(true);
+    expect(storeHolds(storePlan({ paid_by: "apple", sources: [source({ renews: false })] }))).toBe(true);
+    expect(storeHolds(storePlan({ paid_by: "google" }))).toBe(true);
+    expect(storeHolds(storePlan({ paid_by: null, sources: [] }))).toBe(false);
+    expect(storeHolds(null)).toBe(false);
+    const held = storePlan({ paid_by: null, sources: [listed] })!;
+    expect(storeLines(held)).toEqual([APPLE_RETRYING, APPLE_FIX]);
+    expect(heldLines({ state: "ended" }, held)).toEqual([ACCOUNT_PLAN_LINES.endedPlan, APPLE_RETRYING, APPLE_FIX]);
+    expect(heldLines({ state: "paying" }, held)).toEqual([APPLE_RETRYING, APPLE_FIX]);
+    // In the store's grace the plan pays: it is managed there, in the words of any store plan.
+    expect(storeLines(storePlan({ paid_by: "apple", sources: [source({ retrying: true })] })!))
+      .toEqual([APPLE_RETRYING, APPLE_MANAGE]);
   });
 
   test("by the fields: it pays for nothing unless the server names that store as paying", () => {
@@ -243,22 +340,6 @@ describe("a store's plan whose payment is only being retried", () => {
     expect(storePlan({ sources: [source({ retrying: true })] })?.pays).toBe(true);
     // A source with no plan named (the server may say null) is still read.
     expect(storePlan({ paid_by: "google", sources: [source({ provider: "google", plan: null })] })?.plan).toBeNull();
-  });
-
-  test("under a gift, the gift's lines, then the payment and where to manage it", async () => {
-    const { part } = await accountFor(retriedOnly({}, { state: "paying", why: null, plan: "gift", paid_by: "gift" }));
-    expect(lines(part)).toEqual([
-      "Mothli is on the house for you. Enjoy!", "Your last payment didn’t go through. Apple will try again.", APPLE_MANAGE]);
-    expect(buttons(part)).toEqual([]);
-  });
-
-  // The store goes on trying to charge them: deleting the account does not stop that.
-  test("when deleting, the reader is still told the store's plan is not cancelled, and where", async () => {
-    await accountFor(retriedOnly());
-    fireEvent.click(screen.getByRole("button", { name: "Delete my account" }));
-    const sheet = screen.getByRole("dialog", { name: "Delete your account?" });
-    expect(sheet.textContent).toContain("Your plan is with Apple, so deleting your account doesn’t cancel it.");
-    expect(within(sheet).getByRole("link", { name: "https://apps.apple.com/account/subscriptions" })).toBeTruthy();
   });
 });
 

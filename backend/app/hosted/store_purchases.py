@@ -99,6 +99,11 @@ MAX_BODY = 4 * 1024
 TOLERANCE = timedelta(hours=2)
 # The same rule in SQL, for the reader's own rows.
 LIVE_SQL = "(status IN ('active', 'grace') AND period_ends_at + interval '2 hours' > now())"
+# One plan (ADR 0058): what keeps the web from selling a second. A subscription that gives access,
+# and one that gives none while the store still retries its payment and it is set to renew: the
+# store may yet charge for it, so the reader fixes the payment there. Once it no longer renews
+# (the reader cancelled it) the web sells again; once the store gives up it is ``ended``.
+HELD_SQL = f"({LIVE_SQL} OR (status = 'retrying' AND auto_renews))"
 # Subscriptions whose access ended within this many days are still asked about by the regular
 # check: a reader may renew after a lapse, in the store, without opening the app.
 RECENT_DAYS = 35
@@ -574,13 +579,15 @@ def account_token(dsn: str, owner: uuid.UUID) -> uuid.UUID:
                             " WHERE owner_id=%s", (owner,)).fetchone()[0]
 
 
-def store_live(dsn: str, owner: uuid.UUID) -> bool:
-    """Whether a store subscription gives the reader access now (as reader_plan_state counts
-    it): the web sells no second plan to them."""
+def store_holds(dsn: str, owner: uuid.UUID) -> bool:
+    """Whether the web sells this reader no plan because of a store subscription: one that
+    gives access now (as reader_plan_state counts it), or one whose payment the store still
+    retries after its period while it is set to renew (``HELD_SQL``; ``source_holds`` says the
+    same of a listed source)."""
     with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
         _set_owner(conn, owner)
         return conn.execute(
-            f"SELECT 1 FROM public.plan_subscriptions WHERE owner_id=%s AND {LIVE_SQL}",
+            f"SELECT 1 FROM public.plan_subscriptions WHERE owner_id=%s AND {HELD_SQL}",
             (owner,)).fetchone() is not None
 
 
@@ -629,6 +636,13 @@ def source_pays(source: dict) -> bool:
     listed only because its payment is being retried after its period ended (no next date)."""
     return not (source["provider"] in MANAGE_AT and source["retrying"]
                 and source["next_date"] is None)
+
+
+def source_holds(source: dict) -> bool:
+    """Whether a listed source keeps the web from selling a plan (``HELD_SQL``): a store's
+    subscription that pays, or one whose payment is retried while it still renews."""
+    return source["provider"] in MANAGE_AT and (
+        source_pays(source) or (source["retrying"] and source["renews"]))
 
 
 def products(settings) -> dict:

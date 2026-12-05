@@ -43,6 +43,7 @@ from app.hosted.auth.api import CSRF_COOKIE, CSRF_HEADER, SESSION_COOKIE
 from app.hosted.auth.models import Principal
 from app.hosted.auth.tokens import digest_token, new_token
 from app.hosted.google_play import GooglePlay
+from app.hosted.paddle_api import PaddleApi
 from app.hosted.purge import PostgresAccountPurge, purge_due_accounts
 from app.hosted.store_api import (
     PurchaseInvalid,
@@ -1159,6 +1160,76 @@ def test_the_web_sells_no_second_plan_to_a_reader_paying_in_a_store(open_shop) -
     assert a.plan("web")["checkout"] is not None
 
 
+def test_the_web_sells_no_plan_while_a_store_still_retries_one_set_to_renew(open_shop) -> None:
+    """The break it catches: a reader whose store plan gives no access any more, while the
+    store goes on trying the card of a subscription still set to renew, sold a second plan on
+    the web and then charged for both when the store's payment goes through. The sheet gets
+    no checkout and the checkout route refuses. Once the subscription no longer renews (the
+    reader cancelled it in the store) the web sells again, as after any ended plan."""
+    shop = open_shop(**PADDLE, **OPERATOR, paddle_api_key=KEY, paddle_checkout_url=CHECKOUT_URL,
+                     paddle_client_token="test_" + "standin" * 4)
+    asked = []
+
+    def standin(request: httpx.Request) -> httpx.Response:
+        asked.append(request.url.path)
+        return httpx.Response(500)
+
+    shop.app.state.paddle_api = PaddleApi(KEY, "sandbox", transport=httpx.MockTransport(standin))
+    a, b = shop.a, shop.b
+
+    def checkouts() -> int:
+        with psycopg.connect(shop.database) as conn:
+            return conn.execute("SELECT count(*) FROM paddle_checkouts").fetchone()[0]
+
+    purchase = buy(shop, a)
+    shop.apple.change(purchase.reference, status="retrying", period_ends_at=soon(days=-2))
+    assert run_check(shop) == (1, 1, 0)
+    seen = a.plan("web")
+    assert (seen["state"], seen["why"], seen["paid_by"], seen["checkout"]) == (
+        "ended", "plan", None, None)
+    assert [(item["provider"], item["renews"], item["retrying"], item["next_date"])
+            for item in seen["sources"]] == [("apple", True, True, None)]
+    for plan in ("monthly", "yearly"):
+        refused = a.web("POST", "/api/billing/checkout", {"plan": plan})
+        assert refused.status_code == 409, plan
+        assert refused.json()["detail"]["code"] == "already_subscribed", plan
+    assert checkouts() == 0 and asked == []
+    assert store_purchases.store_holds(shop.billing, a.owner) is True
+    assert b.plan("web")["checkout"] is not None                 # nobody else is held back
+    # The reader cancelled it in the store: it no longer renews, and the web sells again.
+    shop.apple.change(purchase.reference, auto_renews=False)
+    assert run_check(shop) == (1, 1, 0)
+    seen = a.plan("web")
+    assert (seen["state"], seen["paid_by"]) == ("ended", None)
+    assert seen["checkout"]["prices"]["monthly"]
+    assert [(item["renews"], item["retrying"]) for item in seen["sources"]] == [(False, True)]
+    assert store_purchases.store_holds(shop.billing, a.owner) is False
+    opened = a.web("POST", "/api/billing/checkout", {"plan": "monthly"})
+    assert opened.status_code != 409                 # Paddle's stand-in is down, nothing more
+    assert checkouts() == 1 and len(asked) >= 1
+    # And once the store gives up, the source is gone and the web sells as after any plan.
+    shop.apple.change(purchase.reference, status="ended", auto_renews=False)
+    assert run_check(shop) == (1, 1, 0)
+    seen = a.plan("web")
+    assert seen["sources"] == [] and seen["checkout"] is not None
+
+
+def test_what_holds_the_web_back_by_the_listed_source() -> None:
+    def listed(**values) -> dict:
+        return {"provider": "apple", "plan": "monthly", "renews": True, "next_date": None,
+                "retrying": True, "manage_at": "app_store", **values}
+
+    holds = store_purchases.source_holds
+    assert holds(listed()) is True                                 # retried, set to renew
+    assert holds(listed(renews=False)) is False                    # retried, cancelled
+    assert holds(listed(retrying=False, next_date="2099-01-01T00:00:00+00:00")) is True
+    assert holds(listed(renews=False, next_date="2099-01-01T00:00:00+00:00")) is True
+    assert holds(listed(provider="google", manage_at="google_play")) is True
+    # Paddle's own plan and a gift are not a store's: other rules speak for them.
+    assert holds(listed(provider="paddle", manage_at="web")) is False
+    assert holds(listed(provider="gift", plan="gift", manage_at=None, retrying=False)) is False
+
+
 # ---- the shapes the clients are built against --------------------------------------------------
 
 
@@ -1357,7 +1428,8 @@ def test_a_grace_period_keeps_the_plan_and_a_payment_retried_after_it_does_not(s
         assert seen["sources"] == listed, where
     assert a.web("GET", "/api/reader/conversation").json()["detail"]["code"] == "mothli_plan"
     assert (a.plan()["store"]["can_buy"], a.plan()["store"]["why_not"]) == (True, None)
-    assert store_purchases.store_live(shop.billing, a.owner) is False     # the web may sell
+    # It is still set to renew, so the store may yet charge for it: the web sells no second.
+    assert store_purchases.store_holds(shop.billing, a.owner) is True
     assert a.app("GET", "/api/billing/ending").json()["sources"] == listed
     # The payment goes through: the plan is as it was. Or the store gives up: it ends.
     shop.apple.change(purchase.reference, status="active", period_ends_at=soon(days=28))
@@ -1399,7 +1471,8 @@ def test_the_clock_alone_ends_what_no_check_reached(shop) -> None:
         assert [item["retrying"] for item in seen["sources"]] == (
             [False] if expected == "paying" and "grace" not in text
             else [True] if expected == "paying" or "retrying" in text else []), text
-        assert store_purchases.store_live(shop.billing, a.owner) is (expected == "paying")
+        assert store_purchases.store_holds(shop.billing, a.owner) is (
+            expected == "paying" or "retrying" in text), text
 
 
 @pytest.mark.parametrize("store", ["apple", "google"])
