@@ -175,11 +175,13 @@ export function AboutMothli({ site, action }: { site: Site | null; action?: Reac
 }
 
 /** One public page at its own address, signed in or not. Opened by the apps (`?app=1`, pages.ts):
- * the same words, with Mothli's name unlinked at the top and no "Back to Mothli" or footer, so
- * nothing leads to the web's checkout, prices or sign-in. */
-export function PublicPage({ page }: { page: PublicPageName }) {
+ * Mothli's name unlinked at the top, no "Back to Mothli" or footer, and the words without any
+ * way to buy the plan but the app's own store (legal.tsx), so nothing leads to the web's checkout,
+ * prices or sign-in. `app` is given only where there is no address to read it from (prerender.tsx
+ * draws both ways at build time). */
+export function PublicPage({ page, app: given }: { page: PublicPageName; app?: boolean }) {
   const { site, failed, retry } = useSite();
-  const [app] = useState(() => inApp());
+  const [app] = useState(() => given ?? inApp());
   const title = TITLES[page];
   useEffect(() => {
     document.title = `${title} · Mothli`;

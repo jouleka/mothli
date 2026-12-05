@@ -130,6 +130,32 @@ describe("Your plan, bought from a store", () => {
     expect(buttons(part)).toEqual(["Update payment details", "Cancel my plan"]);
   });
 
+  // Catches: a Paddle payer told they subscribed in an app, and where to cancel there, because
+  // the server still lists a store's plan that has ended.
+  test("paddle plus a lapsed apple source shows only the Paddle lines", async () => {
+    const lapsed = source({ plan: "yearly", renews: false, next_date: "2020-01-03T10:00:00+00:00" });
+    const { part } = await accountFor(storePayer({}, {
+      subscribed: true, plan: "monthly", next_date: DATE, paid_by: "paddle",
+      sources: [source({ provider: "paddle", manage_at: "web" }), lapsed],
+    }));
+    expect(lines(part)).toEqual([`You’re on the monthly plan. It renews on ${day}.`]);
+    expect(buttons(part)).toEqual(["Update payment details", "Cancel my plan"]);
+    expect(part.textContent).not.toMatch(/Apple|App Store|Google/);
+    // The same by the fields alone: lapsed is never the plan unless that store is the one paying.
+    expect(storePlan({ paid_by: "paddle", sources: [lapsed] })).toBeNull();
+    expect(storePlan({ paid_by: "paddle", sources: [source({ renews: false, next_date: null })] })).toBeNull();
+    expect(storePlan({ paid_by: "gift", sources: [lapsed] })).toBeNull();
+    expect(storePlan({ sources: [lapsed] })).toBeNull();
+    expect(storePlan({ paid_by: "paddle", sources: [lapsed, source({ provider: "google", plan: "yearly" })] })?.store).toBe("google");
+    expect(storePlan({ paid_by: "paddle", sources: [source({ retrying: true, next_date: "2020-01-03T10:00:00+00:00" })] })?.retrying).toBe(true);
+    // The store that pays is the plan whatever its fields say.
+    expect(storePlan({ paid_by: "apple", sources: [lapsed] })).toEqual(
+      { store: "apple", plan: "yearly", renews: false, next_date: "2020-01-03T10:00:00+00:00", retrying: false });
+    // A store named as paying, with only another store's plan listed: the one that pays.
+    expect(storePlan({ paid_by: "apple", sources: [source({ provider: "google" })] }))
+      .toEqual({ store: "apple", plan: null, renews: true, next_date: null, retrying: false });
+  });
+
   test("passes the accessibility checks", async () => {
     const { baseElement } = await accountFor(storePayer());
     expect(await axeAA(baseElement)).toHaveNoViolations();

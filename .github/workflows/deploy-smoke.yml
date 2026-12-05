@@ -107,6 +107,28 @@ jobs:
           has page-privacy.html '<h2>How long we keep it</h2>'
           has page-refunds.html 'refunds are decided by Paddle'
           has page-contact.html 'Smoke Test Operator, based in Testland.'
+          # The four small-print pages as the Mothli apps open them (?app=1): written out from the
+          # first byte without the site's navigation, the web's prices line or Paddle's words,
+          # and never kept by anything; the same paths without the query are the web's, above.
+          for page in terms privacy refunds contact; do
+            code=$(get -D "app-$page.txt" -o "app-$page.html" -w '%{http_code}' "$PROXY/$page?app=1")
+            echo "/$page?app=1: $code"
+            test "$code" = 200
+            has "app-$page.html" 'id="root"><div class="mothli-library'
+            has "app-$page.html" '<span class="ml-brand">'
+            if grep -qiE 'paddle|checkout|front page|Back to Mothli|<footer|<nav|href="/(guides|compare)?"|@@' "app-$page.html"; then
+              echo "/$page?app=1 shows the web's page"; exit 1
+            fi
+            grep -qi '^cache-control: no-store' "app-$page.txt" || { echo "/$page?app=1 may be kept"; exit 1; }
+            # Any other value of the query is the web's page.
+            get --fail -o "other-$page.html" "$PROXY/$page?app=2"
+            has "other-$page.html" 'Back to Mothli'
+          done
+          has app-terms.html 'The price is shown before you pay.'
+          has app-terms.html 'href="/refunds?app=1"'
+          has app-refunds.html 'refunds are decided by Apple'
+          has app-refunds.html 'Google Play decides refunds in the first 48 hours after a payment.'
+          has page-refunds.html 'Google Play decides refunds in the first 48 hours after a payment.'
           # A signed-in reader's request is the app's own page, from the proxy, as before.
           get --fail -o home.html -H "Cookie: __Host-litlet-session=smoke" "$PROXY/"
           grep -qi '<!doctype html' home.html && grep -q '<div id="root"></div>' home.html

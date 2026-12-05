@@ -22,11 +22,12 @@ export const STORE_LINKS = {
   appleSubscriptions: "https://apps.apple.com/account/subscriptions",
   appleRefund: "https://reportaproblem.apple.com",
   googleSubscriptions: "https://play.google.com/store/account/subscriptions",
-  googleRefund: "https://support.google.com/googleplay/answer/2479637",
+  googleRefund: "https://support.google.com/googleplay/answer/15574897",
 } as const;
 
 /** True where the pages are drawn as the apps open them (`?app=1`, pages.ts): links between the
- * pages keep the query, and the terms say only that the price is shown before paying. */
+ * pages keep the query, the terms say only that the price is shown before paying, and nothing is
+ * said of any way to buy the plan but the app's own store. */
 export const InApp = createContext(false);
 
 /** The sentence ADR 0044 wrote for these pages, word for word. */
@@ -76,6 +77,7 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 }
 
 export function Terms({ operator }: PageProps) {
+  const app = useContext(InApp);
   return (
     <>
       <p className="pp-lede">
@@ -139,18 +141,27 @@ export function Terms({ operator }: PageProps) {
         </p>
       </Section>
       <Section title="Paying for the plan">
-        <p>
-          You can buy the plan on the web, in the Mothli app for iPhone and iPad, or in the Mothli
-          app for Android. It’s one plan: wherever you buy it, it works wherever you sign in to
-          Mothli. Before you pay, you’re shown its price and whether it renews every month or every
-          year.
-        </p>
-        <p>
-          On the web, Paddle sells the plan to you on our behalf. When you pay, you buy from Paddle, which is the
-          seller. <Out href={PADDLE_LINKS.buyerTerms}>Paddle’s buyer terms</Out> apply to your
-          payment, your tax and your receipts. Paddle handles your card details, and we never see
-          them.
-        </p>
+        {app ? (
+          <p>
+            It’s one plan: it works wherever you sign in to Mothli. Before you pay, you’re shown its
+            price and whether it renews every month or every year.
+          </p>
+        ) : (
+          <>
+            <p>
+              You can buy the plan on the web, in the Mothli app for iPhone and iPad, or in the Mothli
+              app for Android. It’s one plan: wherever you buy it, it works wherever you sign in to
+              Mothli. Before you pay, you’re shown its price and whether it renews every month or every
+              year.
+            </p>
+            <p>
+              On the web, Paddle sells the plan to you on our behalf. When you pay, you buy from Paddle, which is the
+              seller. <Out href={PADDLE_LINKS.buyerTerms}>Paddle’s buyer terms</Out> apply to your
+              payment, your tax and your receipts. Paddle handles your card details, and we never see
+              them.
+            </p>
+          </>
+        )}
         <p>
           In the iPhone and iPad app, you buy the plan through the App Store, and Apple bills it to
           your Apple Account. In the Android app, you buy it through Google Play, and Google Play
@@ -160,10 +171,11 @@ export function Terms({ operator }: PageProps) {
       </Section>
       <Section title="Cancelling">
         <p>
-          A plan is changed and cancelled where you bought it. If you bought it on the web, you can
-          cancel it any time in Your account. If you bought it in the iPhone or iPad app, cancel it
-          in your <Out href={STORE_LINKS.appleSubscriptions}>App Store subscriptions</Out>. If you
-          bought it in the Android app, cancel it in your{" "}
+          A plan is changed and cancelled where you bought it.{" "}
+          {!app && <>If you bought it on the web, you can cancel it any time in Your account. </>}
+          If you bought it in the iPhone or iPad app, cancel it in your{" "}
+          <Out href={STORE_LINKS.appleSubscriptions}>App Store subscriptions</Out>. If you bought it
+          in the Android app, cancel it in your{" "}
           <Out href={STORE_LINKS.googleSubscriptions}>Google Play subscriptions</Out>. We can’t
           cancel a plan bought from Apple or Google for you.
         </p>
@@ -203,12 +215,14 @@ export function Terms({ operator }: PageProps) {
           change your mind, then erase it, as our <Page name="privacy">privacy page</Page>{" "}
           explains.
         </p>
-        <p>
-          If you bought the plan on the web, asking to delete your account stops it from renewing, so you won’t
-          be charged again. You keep Mothli until the end of the month or year you have paid for,
-          or until your account is erased, whichever comes first. If you come back within the 30
-          days, your plan still ends unless you choose “Keep my plan”.
-        </p>
+        {!app && (
+          <p>
+            If you bought the plan on the web, asking to delete your account stops it from renewing, so you won’t
+            be charged again. You keep Mothli until the end of the month or year you have paid for,
+            or until your account is erased, whichever comes first. If you come back within the 30
+            days, your plan still ends unless you choose “Keep my plan”.
+          </p>
+        )}
         <p>
           If you bought the plan from Apple or Google, deleting your account doesn’t cancel it: it
           keeps renewing until you cancel it in your App Store or Google Play subscriptions.
@@ -241,6 +255,7 @@ export function Terms({ operator }: PageProps) {
 }
 
 export function Privacy({ operator, writer = null }: PageProps) {
+  const app = useContext(InApp);
   return (
     <>
       <p className="pp-lede">
@@ -292,9 +307,14 @@ export function Privacy({ operator, writer = null }: PageProps) {
             <strong>Mothli’s notes on the chapters you have finished</strong>, made for you.
           </li>
           <li>
-            <strong>Your plan.</strong> Any gift of Mothli, and your plan’s status and dates as
-            Paddle reports them, with Paddle’s ids for your plan and for you as its customer. If
-            you buy the plan in the Mothli app, your purchase and your plan’s status as Apple or
+            <strong>Your plan.</strong>{" "}
+            {app ? <>Any gift of Mothli. </> : (
+              <>
+                Any gift of Mothli, and your plan’s status and dates as Paddle reports them, with
+                Paddle’s ids for your plan and for you as its customer.{" "}
+              </>
+            )}
+            If you buy the plan in the Mothli app, your purchase and your plan’s status as Apple or
             Google reports them: the ids of the purchase and of the plan bought, its dates, and
             whether it will renew. We keep the store’s reference for your purchase to confirm your
             plan and its renewals. We never see or keep your card details.
@@ -340,15 +360,17 @@ export function Privacy({ operator, writer = null }: PageProps) {
           ) : (
             <li>{CHAT_NOT_OPEN}</li>
           )}
-          <li>
-            <strong>Paddle</strong>, when you join the plan. You buy the plan from Paddle, and
-            Paddle collects what it needs for the payment (such as your email address, your country
-            and your card) under{" "}
-            <Out href={PADDLE_LINKS.privacy}>Paddle’s privacy policy</Out>. We give Paddle your
-            account’s id inside each checkout, so it can tell us whose plan it is, and your email
-            address to fill in its checkout form. Paddle tells us your plan’s status and dates.
-            Paddle’s checkout opens from Paddle’s own site, and may use cookies of its own there.
-          </li>
+          {!app && (
+            <li>
+              <strong>Paddle</strong>, when you join the plan. You buy the plan from Paddle, and
+              Paddle collects what it needs for the payment (such as your email address, your country
+              and your card) under{" "}
+              <Out href={PADDLE_LINKS.privacy}>Paddle’s privacy policy</Out>. We give Paddle your
+              account’s id inside each checkout, so it can tell us whose plan it is, and your email
+              address to fill in its checkout form. Paddle tells us your plan’s status and dates.
+              Paddle’s checkout opens from Paddle’s own site, and may use cookies of its own there.
+            </li>
+          )}
           <li>
             <strong>Apple or Google</strong>, when you buy the plan in the Mothli app. Apple (through
             your Apple Account) or Google Play takes the payment, under its own privacy policy, and
@@ -388,16 +410,19 @@ export function Privacy({ operator, writer = null }: PageProps) {
           Each nightly backup is kept for two weeks. So your data stays in backups made before it
           was erased for up to two weeks after that, and then it’s gone from them too.
         </p>
+        {!app && (
+          <p>
+            If you bought the plan on the web, deleting your account stops it from renewing. After the
+            30 days we erase your plan’s details with everything else. Paddle is the seller of the
+            plan on the web, so it keeps its own records of your purchases and payments, even after
+            we erase your account. We don’t ask Paddle to delete them.
+          </p>
+        )}
         <p>
-          If you’re on the plan, deleting your account stops it from renewing, and after the 30 days
-          we erase your plan’s details with everything else. Paddle is the seller of the plan on the web, so it
-          keeps its own records of your purchases and payments, even after we erase your account. We
-          don’t ask Paddle to delete them.
-        </p>
-        <p>
-          A plan bought in the Mothli app is the exception: deleting your account doesn’t stop it
-          from renewing, so cancel it in your App Store or Google Play subscriptions. Apple and
-          Google keep their own records of your purchases.
+          If you bought the plan in the Mothli app, deleting your account doesn’t stop it from
+          renewing. A plan from Apple or Google keeps renewing until you cancel it in your App Store
+          or Google Play subscriptions. After the 30 days we erase your plan’s details with
+          everything else. Apple and Google keep their own records of your purchases.
         </p>
       </Section>
       <Section title="Your copy, and your choices">
@@ -449,36 +474,57 @@ export function Privacy({ operator, writer = null }: PageProps) {
 }
 
 export function Refunds({ operator }: PageProps) {
+  const app = useContext(InApp);
   return (
     <>
-      <p className="pp-lede">
-        On the web, Paddle handles payments for Mothli and sells the plan on our behalf. So refunds
-        are handled by Paddle, under Paddle’s own terms. A plan bought in the Mothli app is refunded
-        by Apple or Google. Here’s how it works.
-      </p>
+      {app ? (
+        <p className="pp-lede">
+          A plan bought in the Mothli app is paid through the App Store or Google Play. So refunds
+          go through Apple or Google Play. Here’s how it works.
+        </p>
+      ) : (
+        <p className="pp-lede">
+          On the web, Paddle handles payments for Mothli and sells the plan on our behalf. So refunds
+          are handled by Paddle, under Paddle’s own terms. For a plan bought in the Mothli app,
+          refunds go through Apple or Google Play. Here’s how it works.
+        </p>
+      )}
       <Section title="Cancel any time">
         <p>
-          You can cancel your plan whenever you like: in Your account if you bought it on the web, or
-          in your App Store or Google Play subscriptions if you bought it in the app. You keep Mothli
-          until the end of the month or year you have paid for, and you won’t be charged again.
-          Reading in Mothli stays free either way.
+          {app ? (
+            <>
+              You can cancel your plan whenever you like, in your App Store or Google Play
+              subscriptions.
+            </>
+          ) : (
+            <>
+              You can cancel your plan whenever you like: in Your account if you bought it on the web, or
+              in your App Store or Google Play subscriptions if you bought it in the app.
+            </>
+          )}{" "}
+          You keep Mothli until the end of the month or year you have paid for, and you won’t be
+          charged again. Reading in Mothli stays free either way.
         </p>
       </Section>
       <Section title="Asking for a refund">
-        <p>
-          For a plan bought on the web, refunds are decided by Paddle, under{" "}
-          <Out href={PADDLE_LINKS.refundPolicy}>Paddle’s refund policy</Out> and{" "}
-          <Out href={PADDLE_LINKS.buyerTerms}>Paddle’s buyer terms</Out>. To ask for one, use the
-          link in the receipt Paddle emailed you, or go to{" "}
-          <Out href={PADDLE_LINKS.help}>paddle.net</Out>.
-        </p>
+        {!app && (
+          <p>
+            For a plan bought on the web, refunds are decided by Paddle, under{" "}
+            <Out href={PADDLE_LINKS.refundPolicy}>Paddle’s refund policy</Out> and{" "}
+            <Out href={PADDLE_LINKS.buyerTerms}>Paddle’s buyer terms</Out>. To ask for one, use the
+            link in the receipt Paddle emailed you, or go to{" "}
+            <Out href={PADDLE_LINKS.help}>paddle.net</Out>.
+          </p>
+        )}
         <p>
           For a plan bought in the iPhone or iPad app, refunds are decided by Apple. To ask for one,
           go to <Out href={STORE_LINKS.appleRefund}>reportaproblem.apple.com</Out>.
         </p>
         <p>
-          For a plan bought in the Android app, refunds are decided by Google. To ask for one, use{" "}
-          <Out href={STORE_LINKS.googleRefund}>Google Play’s refund request</Out>.
+          For a plan bought in the Android app, Google Play decides refunds in the first 48 hours
+          after a payment. To ask for one, use{" "}
+          <Out href={STORE_LINKS.googleRefund}>Google Play’s refund request</Out>. After 48 hours,
+          write to us at <Mail operator={operator} /> and we decide.
         </p>
       </Section>
       <Section title="After a refund">
@@ -491,9 +537,15 @@ export function Refunds({ operator }: PageProps) {
       <Section title="Your rights under the law">
         <p>
           Where the law gives you a right to cancel a purchase and be refunded, such as the right of
-          withdrawal for buyers in the European Union and the United Kingdom, Paddle’s terms explain
-          how it applies to you and how to use it. For a plan bought in the app, Apple’s or Google’s
-          terms do.
+          withdrawal for buyers in the European Union and the United Kingdom,{" "}
+          {app ? (
+            <>Apple’s or Google’s terms explain how it applies to you and how to use it.</>
+          ) : (
+            <>
+              Paddle’s terms explain how it applies to you and how to use it. For a plan bought in
+              the app, Apple’s or Google’s terms do.
+            </>
+          )}
         </p>
       </Section>
       <Section title="Something not working?">
@@ -507,6 +559,7 @@ export function Refunds({ operator }: PageProps) {
 }
 
 export function Contact({ operator }: PageProps) {
+  const app = useContext(InApp);
   return (
     <>
       <p className="pp-lede">
@@ -519,13 +572,16 @@ export function Contact({ operator }: PageProps) {
         </p>
       </Section>
       <Section title="Payments and receipts">
-        <p>
-          Paddle sells the plan on our behalf. For a receipt, a payment or a refund, Paddle can also
-          help you directly at <Out href={PADDLE_LINKS.help}>paddle.net</Out>.
-        </p>
+        {!app && (
+          <p>
+            Paddle sells the plan on our behalf. For a receipt, a payment or a refund, Paddle can also
+            help you directly at <Out href={PADDLE_LINKS.help}>paddle.net</Out>.
+          </p>
+        )}
         <p>
           If you bought the plan in the Mothli app, your receipt comes from Apple or Google, and they
-          help with its payments and refunds, as our <Page name="refunds">refunds page</Page> explains.
+          help with its payments. Our <Page name="refunds">refunds page</Page> explains who decides
+          a refund and how to ask for one.
         </p>
       </Section>
     </>

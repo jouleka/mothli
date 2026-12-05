@@ -8,7 +8,7 @@
  * to change or cancel it in that store, and no button: the web neither manages nor sells it. No
  * amount, no count. */
 import { useEffect, useId, useRef, useState, type RefObject } from "react";
-import { api, ApiError, type Plan } from "../api";
+import { api, ApiError, type Plan, type PlanSource } from "../api";
 import { Button } from "../ui/Button";
 import { readerDay } from "../ui/readerDay";
 import "./home-chat.css";
@@ -103,15 +103,27 @@ export const STORE_DELETING = {
   },
 } as const;
 
-/** The reader's plan from Apple or Google, from the server's optional `sources` (the one that
- * pays first, by `paid_by`), or from `paid_by` alone; null where the server says neither, as
- * every server did before the apps sold the plan. */
-export function storePlan(found: Pick<Plan, "paid_by" | "sources"> | null | undefined): StorePlan | null {
+/** Whether a store's plan still runs, by its own fields: a payment being tried again, a day paid
+ * for that has not come yet, or, with no day said, a plan that renews. */
+function stillRuns(source: Pick<PlanSource, "renews" | "next_date" | "retrying">, now: Date): boolean {
+  if (source.retrying === true) return true;
+  const until = typeof source.next_date === "string" ? new Date(source.next_date).getTime() : Number.NaN;
+  return Number.isNaN(until) ? source.renews === true : until > now.getTime();
+}
+
+/** The reader's plan from Apple or Google, from the server's optional `sources`: the store that
+ * pays (`paid_by`), or, where someone else pays (Paddle, a gift) or the server does not say, a
+ * store's plan that still runs by its own fields. A store's plan that has lapsed is never the
+ * reader's plan: a Paddle payer keeps Paddle's lines alone. From `paid_by` alone where it names a
+ * store without a source; null where the server says neither, as every server did before the apps
+ * sold the plan. */
+export function storePlan(found: Pick<Plan, "paid_by" | "sources"> | null | undefined, now = new Date()): StorePlan | null {
   if (!found || typeof found !== "object") return null;
   const isStore = (provider: unknown): provider is "apple" | "google" => provider === "apple" || provider === "google";
   const stores = (Array.isArray(found.sources) ? found.sources : [])
     .filter((source) => source && typeof source === "object" && isStore(source.provider));
-  const source = stores.find((one) => one.provider === found.paid_by) ?? stores[0];
+  const source = stores.find((one) => one.provider === found.paid_by)
+    ?? (isStore(found.paid_by) ? undefined : stores.find((one) => stillRuns(one, now)));
   if (source && isStore(source.provider))
     return {
       store: source.provider,
