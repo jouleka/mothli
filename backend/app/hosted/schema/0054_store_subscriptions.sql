@@ -17,9 +17,9 @@
 --   reference    what the store is asked again with: Apple's transaction id, Google's purchase
 --                token. Treated as a secret: never logged, never in the reader's copy
 --   status       active, grace (the store keeps access while it retries a payment), retrying
---                (the paid period is over and the store is still retrying a payment: access is
---                kept, as for Paddle's past_due, up to 60 days), ended, revoked
---                (refunded or taken back)
+--                (the paid period and the grace are over and the store still retries the
+--                payment: Apple's billing retry, Google's account hold; no access, as both
+--                stores say), ended, revoked (refunded or taken back)
 --   period_ends_at  the end of access the store gave: the period's end, or the grace's end
 --   auto_renews  whether the store will renew it (the reader can turn this off only in the store)
 --   checked_at   when the store was last asked about it (a failed ask by the regular check
@@ -118,11 +118,9 @@ REVOKE ALL ON FUNCTION store_subscriptions_to_check(INTEGER, INTEGER) FROM PUBLI
 -- Where one reader stands, as in 0042, with the stores: a gift that lasts today wins; then a
 -- live Paddle plan; then a store subscription that gives access, paid by 'apple' or 'google':
 -- active or in the store's grace, until period_ends_at plus two hours (the hourly check, or the
--- plan sheet asking the store again, brings a renewal within that); or one whose payment the
--- store is retrying after its period ended (status retrying), as Paddle's past_due keeps access,
--- for at most 60 days after the period's end (the longest either store retries before it gives
--- up; the hourly check ends it sooner when the store does). A reader who had any plan, gift or
--- store subscription and has none live is 'ended' with why 'plan'. The first paid month stays
+-- plan sheet asking the store again, brings a renewal within that). One whose payment the
+-- store retries after its period and grace ended (status retrying) gives none. A reader who
+-- had any plan, gift or store subscription and has none live is 'ended' with why 'plan'. The first paid month stays
 -- Paddle's. Same arguments and columns as 0042, so it is replaced in place and its grants stay.
 -- It runs as its caller: each role that may execute it reads plan_subscriptions' owner_id,
 -- provider, status and period_ends_at (scripts/hosted_roles.py), the reader's own rows only
@@ -148,10 +146,8 @@ AS $$
   ), store AS (
     SELECT (SELECT held.provider FROM public.plan_subscriptions AS held
             WHERE held.owner_id = reader_plan_state.reader
-              AND ((held.status IN ('active', 'grace')
-                    AND held.period_ends_at + interval '2 hours' > now())
-                   OR (held.status = 'retrying'
-                       AND held.period_ends_at + interval '60 days' > now()))
+              AND held.status IN ('active', 'grace')
+              AND held.period_ends_at + interval '2 hours' > now()
             ORDER BY held.period_ends_at DESC, held.provider LIMIT 1) AS live_by,
            EXISTS (SELECT 1 FROM public.plan_subscriptions AS held
                    WHERE held.owner_id = reader_plan_state.reader) AS had_store

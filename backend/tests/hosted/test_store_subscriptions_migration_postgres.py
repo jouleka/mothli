@@ -191,6 +191,11 @@ def test_where_a_reader_stands_with_a_store_plan_beside_a_gift_or_a_paddle_plan(
             store(label, "google", "grace", "3 days")
             assert stand(label)[:3] == ("paying", None, "google")
             assert stand(label)[4] is False
+        # A payment the store retries after the period and its grace (Apple's billing retry,
+        # Google's account hold) gives nothing, however the dates stand.
+        for ends in ("-1 days", "9 days"):
+            store("stopped", "google", "retrying", ends)
+            assert stand("stopped")[:3] == ("ended", "plan", None)
         # The look-up the regular check pages through: live ones, and lately ended ones.
         conn.execute("UPDATE plan_subscriptions SET status = 'ended',"
                      " period_ends_at = now() - interval '40 days' WHERE owner_id = %s",

@@ -27,7 +27,8 @@ client token, for Mothli's payment-link page, which a visitor may open signed ou
 reader's plan won't renew, and the day it is paid for until, for the waiting screen.
 
 The same plan is also bought in the apps (ADR 0058, ``app/hosted/store_purchases.py``): the plan
-says who pays (``paid_by``), lists every live paid source (``sources``), gives an app what its
+says who pays (``paid_by``), lists every live paid source, and a store
+subscription whose payment is being retried (``sources``), gives an app what its
 store sells and the account's binding token (``store``), and offers the web no checkout while a
 store plan is live; the checkout route refuses the same reader.
 
@@ -72,6 +73,7 @@ from app.hosted.store_purchases import (
     products,
     refresh_stale,
     store_clients,
+    source_pays,
     store_live,
     store_plans,
     store_sources,
@@ -214,7 +216,8 @@ def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str],
     even under a gift), ``cancel_scheduled``, ``payment_retrying``. No amount, no count.
 
     ADR 0058: ``paid_by`` (``gift``, ``paddle``, ``apple``, ``google`` or None, in that order of
-    precedence, as ``reader_plan_state`` answers it) and ``sources``: every live paid source,
+    precedence, as ``reader_plan_state`` answers it) and ``sources``: every live paid source (and a
+    store subscription whose payment is retried after its period, which pays for nothing),
     each with its kind, whether it renews, its next date, whether a payment is being retried and
     where it is managed (``web``, ``app_store``, ``google_play``; None for a gift). ``plan`` and
     ``next_date`` describe a store plan when it is what pays; the three yes-or-no answers stay
@@ -251,7 +254,8 @@ def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str],
         next_date = row["plan_ends_at"] or row["period_ends_at"]
     elif row["paid_by"] in ("apple", "google"):
         # The store plan that pays (the first of that store's, as reader_plan_state picks it).
-        first = next((item for item in stores if item["provider"] == row["paid_by"]), None)
+        first = next((item for item in stores if item["provider"] == row["paid_by"]
+                      and source_pays(item)), None)
         if first is not None:
             plan = first["plan"]
             if first["next_date"] is not None:
@@ -324,7 +328,8 @@ def _store_section(request: Request, owner: OwnerId, session: AuthenticatedSessi
     refused = consent.refuses_mothli(answer, required_version=settings.ai_consent_version,
                                      bearer=True,
                                      required_on_web=settings.ai_consent_required_on_web)
-    paying_elsewhere = any(item["provider"] != "gift" for item in payload["sources"])
+    paying_elsewhere = any(item["provider"] != "gift" and source_pays(item)
+                           for item in payload["sources"])
     reason = why_not(deleting=session.principal.erase_after is not None,
                      paying_elsewhere=paying_elsewhere, consent_refused=refused)
     return {"products": products(settings), "account_token": str(token),
@@ -346,7 +351,8 @@ async def plan_response(request: Request, owner: OwnerId,
                                 store_clients(request.app.state), owner.value)
     payload = await run_in_threadpool(read_plan, settings, owner.value)
     bearer = session is not None and session.via == "bearer"
-    store_paying = any(item["provider"] in ("apple", "google") for item in payload["sources"])
+    store_paying = any(item["provider"] in ("apple", "google") and source_pays(item)
+                       for item in payload["sources"])
     store = None
     if session is not None:
         store = await run_in_threadpool(_store_section, request, owner, session, payload)

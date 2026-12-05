@@ -24,21 +24,23 @@ whose subscription lasts longest (Apple before Google when they end together). A
 only ever had a store plan and lost it is `ended` with why `plan`. The larger first paid month
 (ADR 0045 section 4) stays Paddle's alone.
 
-A store subscription gives access while:
+A store subscription gives access while its status is `active` or `grace` (the store's own
+grace period: Apple's status 4, Google's `IN_GRACE_PERIOD`) and its `period_ends_at` plus
+**two hours** is ahead. The two hours cover the hourly check: a renewal the store made is seen
+before the old period's end is acted on.
 
-- its status is `active` or `grace` and its `period_ends_at` plus **two hours** is ahead. The
-  two hours cover the hourly check: a renewal the store made is seen before the old period's
-  end is acted on;
-- or its status is `retrying`, for at most **60 days** after its period ended. `retrying` is
-  Apple's billing retry period (status 3) and Google's account hold. This mirrors what Paddle's
-  `past_due` does today: the reader stays paying while the seller retries the payment, and the
-  clients show a "last payment didn't go through" line. Both stores advise the opposite (no
-  access while a payment is retried outside a grace period); the owner chose one rule for all
-  three sellers. Sixty days is the longest either store retries; the hourly check ends it the
-  hour the store gives up. To follow the stores' advice instead, map Apple's status 3 and
-  Google's `SUBSCRIPTION_STATE_ON_HOLD` to `ended` in the two clients: nothing else changes.
+`retrying` gives no access. It is Apple's billing retry period (status 3) and Google's account
+hold (`ON_HOLD`): the paid time and any grace are over and the store goes on trying the card,
+for up to 60 days. Both stores say such a subscription gives nothing, and Mothli follows them.
+(A first version of this change kept access for those 60 days, as Paddle's `past_due` does;
+that was a mistake in the change, never a decision of the owner's, and was corrected before
+anything was deployed.) The row is still listed among the plan's `sources`, with `retrying`
+true, no next date, and `renews` as the store says, so the apps can say the last payment did
+not go through: a source can be listed while the plan is not `paying`. It does not stop the
+web or the apps from selling the reader a plan.
 
-`ended` and `revoked` (refunded, or taken back) give nothing, whatever the dates.
+`ended` and `revoked` (refunded, or taken back) give nothing, whatever the dates; Google's
+`PAUSED` is stored as `ended`.
 
 ### 2. What is stored
 
@@ -76,13 +78,14 @@ now, and the ES256 signature must check. That is what Apple's own App Store Serv
 does without its optional online revocation check, which version 1 leaves out. Checked: the
 bundle id is ours, the product is one of the two, the type is an auto-renewable subscription,
 `inAppOwnershipType` is `PURCHASED` (a Family Sharing copy grants nothing), no revocation date.
-Status: 1 active; 4 grace, with access until the grace's end; 3 retrying; 2 ended; 5 revoked.
+Status: 1 active; 4 grace, with access until the grace's end; 3 retrying (no access); 2
+ended; 5 revoked.
 
 **Google, the Play Developer API** (`app/hosted/google_play.py`). A service account's OAuth
 token (scope `androidpublisher`) authorizes `purchases.subscriptionsv2.get` by package and
 purchase token. Checked: the line item is our subscription and one of its two base plans.
 State: `ACTIVE`, and `CANCELED` until its expiry, are active; `IN_GRACE_PERIOD` is grace;
-`ON_HOLD` is retrying; `PAUSED` and `EXPIRED` are ended; `PENDING` (Google still waits for
+`ON_HOLD` is retrying (no access); `PAUSED` and `EXPIRED` are ended; `PENDING` (Google still waits for
 the payment) decides nothing: it is answered like a store that could not be asked, so the app
 keeps the purchase. A purchase Google reports unacknowledged is acknowledged from the server
 as soon as it is recorded (whichever account it is recorded on), and again by the hourly check
@@ -124,7 +127,8 @@ Real-time developer notifications and App Store Server Notifications are not use
 ### 4. The routes
 
 - `GET /api/billing/plan` keeps every field and adds `paid_by`, `sources` (every live paid
-  source: its seller, kind, whether it renews, its next date, whether a payment is being
+  source, and a store subscription whose payment is being retried after its period, which
+  pays for nothing: its seller, kind, whether it renews, its next date, whether a payment is being
   retried, and where it is managed) and, for an app's session where its platform's store is
   switched on, `store` (what both stores sell here, the account's binding token, and whether
   the app may sell now: not while the reader pays through Paddle or a store, has not said yes
@@ -164,7 +168,7 @@ Real-time developer notifications and App Store Server Notifications are not use
   still waits for the payment, or the row could not be written), `422 request_invalid` (the body is not this route's: no purchase
   was judged), and every other answer.
 - `GET /api/billing/ending` (the one billing route a reader waiting to be erased may call)
-  also lists the reader's live store subscriptions, in the shape of the plan's `sources`.
+  also lists the reader's store subscriptions (live, or being retried), in the shape of the plan's `sources`.
 
 **Money already taken is never refused.** The purchase route does not ask for the AI consent,
 is open to a reader waiting to be erased and to a session on probation (ADR 0052), and is

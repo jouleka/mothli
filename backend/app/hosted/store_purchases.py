@@ -84,14 +84,12 @@ router = APIRouter(prefix="/api/billing", tags=["hosted-billing"])
 
 MAX_BODY = 4 * 1024
 # How far past period_ends_at a subscription still gives access (reader_plan_state, migration
-# 0054): the hourly check brings a renewal within it. And how long one whose payment the store
-# is still retrying keeps access after its period ended, as Paddle's past_due does (the longest
-# either store retries).
+# 0054): the hourly check brings a renewal within it. Only one the store calls active or in its
+# grace period gives access: one whose payment the store retries after that (Apple's billing
+# retry, Google's account hold) gives none, as both stores say.
 TOLERANCE = timedelta(hours=2)
-RETRY_ACCESS = timedelta(days=60)
 # The same rule in SQL, for the reader's own rows.
-LIVE_SQL = ("((status IN ('active', 'grace') AND period_ends_at + interval '2 hours' > now())"
-            " OR (status = 'retrying' AND period_ends_at + interval '60 days' > now()))")
+LIVE_SQL = "(status IN ('active', 'grace') AND period_ends_at + interval '2 hours' > now())"
 # Subscriptions whose access ended within this many days are still asked about by the regular
 # check: a reader may renew after a lapse, in the store, without opening the app.
 RECENT_DAYS = 35
@@ -111,11 +109,7 @@ _LOCK = "SELECT pg_advisory_xact_lock(hashtextextended(%s::text, 58))"
 
 def gives_access(status: str, ends: datetime | None, now: datetime) -> bool:
     """Whether a stored subscription makes its reader paying now (as reader_plan_state)."""
-    if ends is None:
-        return False
-    if status in ACCESS:
-        return ends + TOLERANCE > now
-    return status == "retrying" and ends + RETRY_ACCESS > now
+    return status in ACCESS and ends is not None and ends + TOLERANCE > now
 
 
 class StoreConfigurationError(RuntimeError):
@@ -134,7 +128,10 @@ class StorePurchaseIn(BaseModel):
 
 
 class PlanSourceOut(BaseModel):
-    """One live paid source of the reader's plan."""
+    """One source of the reader's plan: something that pays for it now, or a store
+    subscription whose payment the store is still retrying after its period ended (``retrying``
+    true, ``next_date`` null), which pays for nothing: it can be listed while ``state`` is not
+    ``paying``, so the app can say the last payment did not go through."""
 
     provider: Literal["gift", "paddle", "apple", "google"]
     plan: Literal["monthly", "yearly", "gift"] | None
@@ -190,8 +187,8 @@ class PlanOut(BaseModel):
 
 class EndingOut(BaseModel):
     """What ``GET /api/billing/ending`` answers: whether the Paddle plan won't renew and the
-    day it is paid for until, and ``sources``: the reader's live store subscriptions, in the
-    shape of the plan's ``sources`` (a store plan keeps renewing until the reader cancels it in
+    day it is paid for until, and ``sources``: the reader's store subscriptions, live or with a payment
+    being retried, in the shape of the plan's ``sources`` (a store plan keeps renewing until the reader cancels it in
     the store; Mothli cannot)."""
 
     wont_renew: bool
@@ -482,9 +479,10 @@ def store_live(dsn: str, owner: uuid.UUID) -> bool:
 
 
 def store_plans(dsn: str, owner: uuid.UUID) -> list[dict]:
-    """For ``GET /api/billing/ending``: each store subscription that makes the reader paying
-    now, as ``sources`` (``store_sources``) lists it. Mothli cannot stop a store's renewal; the
-    reader does that in the store (ADR 0058)."""
+    """For ``GET /api/billing/ending``: the reader's store subscriptions as ``sources``
+    (``store_sources``) lists them: each that pays for the plan now, and one whose payment the
+    store still retries. Mothli cannot stop a store's renewal; the reader does that in the
+    store (ADR 0058)."""
     with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
         _set_owner(conn, owner)
         rows = conn.execute(
@@ -498,22 +496,33 @@ def store_plans(dsn: str, owner: uuid.UUID) -> list[dict]:
 
 
 def store_sources(rows, now: datetime) -> list[dict]:
-    """The live store sources of the plan, from the reader's rows (provider, product, status,
-    period_ends_at, auto_renews), as ``GET /api/billing/plan``'s ``sources`` lists them:
-    ``next_date`` is the end of the paid period (the renewal, or the plan's last day when
-    ``renews`` is false), the end of the store's grace while it retries a payment within it,
-    and null once the period is over and the store still retries (``retrying`` true in both)."""
+    """The store sources of the plan, from the reader's rows (provider, product, status,
+    period_ends_at, auto_renews), as ``GET /api/billing/plan``'s ``sources`` lists them.
+
+    One that pays for the plan: ``next_date`` is the end of the paid period (the renewal, or
+    the plan's last day when ``renews`` is false), or the end of the store's grace while it
+    retries a payment within it (``retrying`` true). And one that pays for nothing: a
+    subscription whose period is over while the store still retries its payment (Apple's
+    billing retry, Google's account hold) is listed with ``retrying`` true and ``next_date``
+    null, so the clients can say the last payment did not go through; it does not make the
+    reader paying (``source_pays``)."""
     found = []
     for provider, product, status, ends, renews in rows:
-        if not gives_access(status, ends, now):
+        pays = gives_access(status, ends, now)
+        if not pays and status != "retrying":
             continue
-        # A period that is over, its payment still being retried, has no next date to show.
-        ahead = status != "retrying"
         found.append({"provider": provider, "plan": product, "renews": bool(renews),
-                      "next_date": ends.astimezone(UTC).isoformat() if ahead else None,
+                      "next_date": ends.astimezone(UTC).isoformat() if pays else None,
                       "retrying": status in ("grace", "retrying"),
                       "manage_at": MANAGE_AT[provider]})
     return found
+
+
+def source_pays(source: dict) -> bool:
+    """Whether a listed source pays for the plan now. Every one does but a store subscription
+    listed only because its payment is being retried after its period ended (no next date)."""
+    return not (source["provider"] in MANAGE_AT and source["retrying"]
+                and source["next_date"] is None)
 
 
 def products(settings) -> dict:

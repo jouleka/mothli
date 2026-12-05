@@ -65,9 +65,10 @@ TOKEN_URL = "https://oauth2.googleapis.com/token"
 SCOPE = "https://www.googleapis.com/auth/androidpublisher"
 # subscriptionState -> Mothli's status. CANCELED keeps access until the paid period ends (the
 # reader turned renewal off). ON_HOLD (account hold) is Google retrying a payment after the
-# grace, its expiryTime already in the past: Mothli's ``retrying``, which keeps access as
-# Paddle's past_due does (ADR 0058; Google's own advice is to block access on hold). A revoked
-# purchase (a refund that takes the plan back, a chargeback) is answered EXPIRED.
+# grace, its expiryTime already in the past: Mothli's ``retrying``, which gives no access, as
+# Google says to block access on hold, and is listed so the apps can say the payment did not
+# go through. PAUSED gives none either. A revoked purchase (a refund that takes the plan back,
+# a chargeback) is answered EXPIRED.
 _STATES = {
     "SUBSCRIPTION_STATE_ACTIVE": "active",
     "SUBSCRIPTION_STATE_IN_GRACE_PERIOD": "grace",

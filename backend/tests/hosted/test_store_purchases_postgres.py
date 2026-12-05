@@ -942,10 +942,14 @@ def test_the_sheets_asking_is_bounded_and_never_fails_the_plan(shop) -> None:
     assert len(shop.apple.calls) == 1
 
 
-def test_a_grace_period_and_a_payment_being_retried_keep_the_plan(shop) -> None:
-    """As Paddle's past_due does: the reader stays paying, and the clients are told a payment
-    did not go through (``retrying``)."""
+def test_a_grace_period_keeps_the_plan_and_a_payment_retried_after_it_does_not(shop) -> None:
+    """The break it catches: a reader kept on the plan for weeks after their paid time and the
+    store's grace ran out, because the store goes on retrying the card (Apple's billing retry,
+    Google's account hold): both stores say that state gives no access. In the grace the reader
+    stays paying; after it they are not, the web may sell them a plan again, and the clients
+    are still told a payment did not go through (a source with ``retrying``)."""
     a = shop.a
+    a.says_yes_to_ai()
     purchase = buy(shop, a)
     grace = shop.apple.change(purchase.reference, status="grace", period_ends_at=soon(days=6))
     assert run_check(shop) == (1, 1, 0)
@@ -955,38 +959,49 @@ def test_a_grace_period_and_a_payment_being_retried_keep_the_plan(shop) -> None:
                                 "next_date": iso(grace.period_ends_at), "retrying": True,
                                 "manage_at": "app_store"}]
     assert seen["payment_retrying"] is False                    # that one is Paddle's alone
+    assert (seen["store"]["can_buy"], seen["store"]["why_not"]) == (False, "paying")
     # The grace is over and the store still retries: the period ended two days ago.
     shop.apple.change(purchase.reference, status="retrying", period_ends_at=soon(days=-2))
     assert run_check(shop) == (1, 1, 0)
-    assert standing(shop.database, a.owner) == ("paying", None, "apple")
-    seen = a.plan("web")
-    assert (seen["state"], seen["plan"], seen["next_date"]) == ("paying", "monthly", None)
-    assert seen["sources"] == [{"provider": "apple", "plan": "monthly", "renews": True,
-                                "next_date": None, "retrying": True, "manage_at": "app_store"}]
-    assert a.web("GET", "/api/reader/conversation").status_code == 200
+    assert standing(shop.database, a.owner) == ("ended", "plan", None)
+    listed = [{"provider": "apple", "plan": "monthly", "renews": True, "next_date": None,
+               "retrying": True, "manage_at": "app_store"}]
+    for where in ("web", "ios"):
+        seen = a.plan(where)
+        assert (seen["state"], seen["why"], seen["plan"], seen["next_date"],
+                seen["paid_by"]) == ("ended", "plan", None, None, None), where
+        assert seen["sources"] == listed, where
+    assert a.web("GET", "/api/reader/conversation").json()["detail"]["code"] == "mothli_plan"
+    assert (a.plan()["store"]["can_buy"], a.plan()["store"]["why_not"]) == (True, None)
+    assert store_purchases.store_live(shop.billing, a.owner) is False     # the web may sell
+    assert a.app("GET", "/api/billing/ending").json()["sources"] == listed
     # The payment goes through: the plan is as it was. Or the store gives up: it ends.
     shop.apple.change(purchase.reference, status="active", period_ends_at=soon(days=28))
     assert run_check(shop) == (1, 1, 0)
+    assert standing(shop.database, a.owner) == ("paying", None, "apple")
     assert a.plan()["sources"][0]["retrying"] is False
     shop.apple.change(purchase.reference, status="ended", period_ends_at=soon(days=-62),
                       auto_renews=False)
     assert run_check(shop) == (1, 1, 0)
     assert standing(shop.database, a.owner) == ("ended", "plan", None)
+    assert a.plan()["sources"] == []
 
 
 def test_the_clock_alone_ends_what_no_check_reached(shop) -> None:
     """Two hours past the period's end for a live plan (the hourly check brings a renewal
-    within that), sixty days for one whose payment is retried: then it is over, checked or
-    not."""
+    within that): then it is over, checked or not. A payment being retried after the period
+    gives nothing however lately the period ended."""
     a = shop.a
     buy(shop, a)
     for text, expected in (("period_ends_at = now() - interval '1 hour'", "paying"),
                            ("period_ends_at = now() - interval '121 minutes'", "ended"),
                            ("status = 'grace', period_ends_at = now() + interval '1 day'",
                             "paying"),
-                           ("status = 'retrying', period_ends_at = now() - interval '59 days'",
-                            "paying"),
-                           ("status = 'retrying', period_ends_at = now() - interval '61 days'",
+                           ("status = 'grace', period_ends_at = now() - interval '3 hours'",
+                            "ended"),
+                           ("status = 'retrying', period_ends_at = now() - interval '1 hour'",
+                            "ended"),
+                           ("status = 'retrying', period_ends_at = now() + interval '9 days'",
                             "ended"),
                            ("status = 'revoked', period_ends_at = now() + interval '9 days'",
                             "ended"),
@@ -995,7 +1010,11 @@ def test_the_clock_alone_ends_what_no_check_reached(shop) -> None:
         change_row(shop.database, text + ", checked_at = now()")
         assert standing(shop.database, a.owner)[0] == expected, text
         seen = a.plan("web")
-        assert (seen["state"], bool(seen["sources"])) == (expected, expected == "paying"), text
+        assert (seen["state"], seen["paid_by"]) == (
+            expected, "apple" if expected == "paying" else None), text
+        assert [item["retrying"] for item in seen["sources"]] == (
+            [False] if expected == "paying" and "grace" not in text
+            else [True] if expected == "paying" or "retrying" in text else []), text
         assert store_purchases.store_live(shop.billing, a.owner) is (expected == "paying")
 
 

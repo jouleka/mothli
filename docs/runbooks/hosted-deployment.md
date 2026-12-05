@@ -1354,10 +1354,11 @@ watcher (step 6a) emails you when this check fails, and when it has said nothing
 - A renewal: by the next hourly check, and at once when the reader opens the plan sheet. A
   subscription stays good for two hours past its period's end, which covers the hour between
   checks.
-- A payment that fails: while the store retries it (Apple's billing retry, Google's grace
-  period and account hold) the reader keeps the plan, as with Paddle's past due, and the apps
-  and the web show that the last payment did not go through. It ends when the store gives up, or
-  at the latest 60 days after the paid period ended.
+- A payment that fails: the reader keeps the plan only through the store's own grace period
+  (if the store gives one), and the apps show that the last payment did not go through. After
+  it, while the store goes on retrying the card (Apple's billing retry, Google's account hold,
+  up to 60 days), the reader is not on the plan, as both stores say; the apps still show the
+  line, and the plan is back by the next check after the payment goes through.
 - A refund: the plan it paid for ends at the first check after the store reports it, so within
   about an hour. In Play Console choose **Refund and revoke** (remove the entitlement): a plain
   refund there leaves the subscription running, by Google's design, and Mothli follows Google.
@@ -1398,12 +1399,12 @@ docker compose -f deploy/compose.yaml exec db psql -U postgres -d mothli -c "SEL
 ```
 
 `status` is `active`, `grace` (the store keeps access while it retries a payment), `retrying`
-(the paid period is over and the store still retries), `ended` or `revoked` (refunded, or taken
+(the paid period and the grace are over and the store still retries: no access), `ended` or `revoked` (refunded, or taken
 back). `environment` `sandbox` marks a test purchase (below). Everyone paying through a store
 now, with the day their period ends:
 
 ```
-docker compose -f deploy/compose.yaml exec db psql -U postgres -d mothli -c "SELECT owner_id, provider, environment, product, status, period_ends_at FROM plan_subscriptions WHERE (status IN ('active','grace') AND period_ends_at + interval '2 hours' > now()) OR (status = 'retrying' AND period_ends_at + interval '60 days' > now()) ORDER BY period_ends_at"
+docker compose -f deploy/compose.yaml exec db psql -U postgres -d mothli -c "SELECT owner_id, provider, environment, product, status, period_ends_at FROM plan_subscriptions WHERE status IN ('active','grace') AND period_ends_at + interval '2 hours' > now() ORDER BY period_ends_at"
 ```
 
 To find the account behind an Apple order a reader quotes, look the order up in App Store
