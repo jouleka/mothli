@@ -5,7 +5,8 @@
  * goes straight to it. After signing in they come
  * back to the page they were on (`return_to`, a path inside this app only). Local mode has no
  * sign-in: the gate there renders the app untouched. */
-import { type ReactNode, useEffect, useRef, useState } from "react";
+import { type ReactNode, useEffect, useId, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { api, ApiError, type PlanEnding } from "../api";
 import { PENDING_DELETION_EVENT, SIGNED_OUT_EVENT, type OfflineSession } from "../pwa/offline";
 import { Button } from "../ui/Button";
@@ -27,6 +28,10 @@ import { PendingSignIn, pendingMarker, type PendingMarker } from "./PendingSignI
 import { WelcomeBack, type Linked } from "./WelcomeBack";
 import { METHOD_NAMES } from "./waysWords";
 import { methodRefusal, previewMethods, refusalLine, rememberPreviewMethods, type MethodRefusal } from "./signInMethods";
+import { keepTabFocusInside } from "../reader/focusTrap";
+import { Icon } from "../ui/Icon";
+import "../library/free-library.css";
+import "./home-chat.css";
 import "./shelf-redesign.css";
 import "./account.css";
 
@@ -181,9 +186,34 @@ export function signInHref(
 
 /** Mothli's own button for each way of signing in (ADR 0050), in the screens' order. */
 export const SIGN_IN_LABELS: Record<SignInMethod, string> = {
-  apple: "Sign in with Apple",
+  apple: "Continue with Apple",
   google: "Continue with Google",
   email: "Continue with email",
+};
+
+/** Each way's own mark, drawn beside its name: Google's "G" in its four colours, Apple's logo in
+ * black, and an envelope. Decoration only: the link's name is its label. */
+const DOOR_MARKS: Record<SignInMethod, ReactNode> = {
+  google: (
+    <svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true" focusable="false">
+      <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
+      <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
+      <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
+      <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
+    </svg>
+  ),
+  apple: (
+    <svg viewBox="7 10 17 20" width="18" height="21" aria-hidden="true" focusable="false">
+      <path fill="#000" d="M15.71 14.885c.858 0 1.933-.58 2.573-1.353.58-.7 1.002-1.679 1.002-2.657 0-.133-.012-.266-.036-.375-.954.036-2.102.64-2.79 1.45-.544.616-1.039 1.582-1.039 2.572 0 .145.024.29.036.338.06.012.157.025.254.025zM12.69 29.5c1.172 0 1.691-.785 3.153-.785 1.486 0 1.812.761 3.116.761 1.28 0 2.138-1.184 2.947-2.343.906-1.329 1.281-2.634 1.305-2.694-.085-.024-2.537-1.027-2.537-3.841 0-2.44 1.933-3.539 2.042-3.624-1.28-1.836-3.225-1.884-3.757-1.884-1.437 0-2.609.87-3.346.87-.797 0-1.848-.822-3.092-.822-2.367 0-4.771 1.957-4.771 5.653 0 2.295.894 4.723 1.993 6.293.942 1.329 1.764 2.416 2.947 2.416z" />
+    </svg>
+  ),
+  email: (
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"
+      fill="none" stroke="#1f1f1f" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="3" y="5" width="18" height="14" rx="2.5" />
+      <path d="m3.5 7.5 8.5 6 8.5-6" />
+    </svg>
+  ),
 };
 
 /** The ways of signing in to draw a button for, or null for today's one door: while Google alone
@@ -192,6 +222,77 @@ export function ownDoors(site: Site | null): SignInMethod[] | null {
   const methods = site?.sign_in_methods;
   if (!methods || (methods.length === 1 && methods[0] === "google")) return null;
   return methods;
+}
+
+export const SIGN_IN_TITLE = "Sign in";
+const SIGN_IN_SECURE_LINE = "You’ll sign in on a secure page of its own. Mothli never sees your password.";
+
+/** The ways of signing in, on a sheet of their own: the welcome keeps its one button, and this
+ * opens from it once the server has more than Google open (ADR 0050). Each way goes straight to
+ * its own sign-in. A modal built like the account's sheets (fl-scrim / fl-sheet). */
+function SignInChoices({ doors, opener, hrefFor, onChosen, onClose }: {
+  doors: SignInMethod[];
+  /** The button that opened the sheet: focus goes back to it (a mouse click does not focus a
+   * button in every browser, so the focused element cannot be trusted for this). */
+  opener: HTMLElement | null;
+  hrefFor: (method: SignInMethod) => string;
+  onChosen: () => void;
+  onClose: () => void;
+}) {
+  const rootRef = useRef<HTMLDivElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
+  const onCloseRef = useRef(onClose);
+  onCloseRef.current = onClose;
+  const titleId = useId();
+  const noteId = useId();
+
+  // A modal: the page behind is inert, Escape closes it, Tab stays inside, and focus goes back
+  // to the button that opened it.
+  useEffect(() => {
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const siblings = Array.from(document.body.children)
+      .filter((element) => element !== rootRef.current)
+      .map((element) => ({ element: element as HTMLElement, inert: (element as HTMLElement).inert }));
+    for (const { element } of siblings) element.inert = true;
+    closeRef.current?.focus();
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        onCloseRef.current();
+      } else keepTabFocusInside(rootRef.current, event);
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("keydown", onKeyDown);
+      document.body.style.overflow = previousOverflow;
+      for (const { element, inert } of siblings) element.inert = inert;
+      if (opener?.isConnected) opener.focus();
+    };
+  }, []);
+
+  return createPortal(
+    <div className="fl-scrim" ref={rootRef} onPointerDown={(event) => event.target === event.currentTarget && onClose()}>
+      <div className="fl-sheet ml-mem ml-signin-sheet" role="dialog" aria-modal="true" aria-labelledby={titleId} aria-describedby={noteId}>
+        <button ref={closeRef} type="button" className="fl-sheet-close" aria-label="Close" onClick={onClose}>
+          <Icon name="close" size={18} />
+        </button>
+        <div className="ml-mem-body">
+          <h2 id={titleId}>{SIGN_IN_TITLE}</h2>
+          <div className="ml-welcome-doors">
+            {doors.map((method) => (
+              <a key={method} className={`ml-door ml-door--${method}`} href={hrefFor(method)} onClick={onChosen}>
+                <span className="ml-door-mark">{DOOR_MARKS[method]}</span>
+                <span className="ml-door-label">{SIGN_IN_LABELS[method]}</span>
+              </a>
+            ))}
+          </div>
+          <p id={noteId} className="ml-mem-quiet">{SIGN_IN_SECURE_LINE}</p>
+        </div>
+      </div>
+    </div>,
+    document.body,
+  );
 }
 
 export function SignIn({ ended = false, paymentLink = null, again = false, refused = null, pending = null }: {
@@ -229,6 +330,12 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
     forgetDeleted();
   };
   const doors = ownDoors(site);
+  // More than Google open: the welcome's one button opens the ways on a sheet of their own.
+  const [choosing, setChoosing] = useState<{ opener: HTMLElement } | null>(null);
+  // Back to one way while the sheet is open: it closes, and stays closed if more open again.
+  useEffect(() => {
+    if (!doors) setChoosing(null);
+  }, [doors]);
   // ADR 0053: ways kept for the readers who already use them, and this device's preview ways
   // (a preview account's own), each a quiet link under the door.
   const previews = previewMethods().filter((method) => !(doors ?? ["google"]).includes(method));
@@ -250,19 +357,15 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
     <p className="ml-welcome-note" role="status">{refusalLine(refused, site?.operator?.contact_email ?? null)}</p>
   ) : pending && !offline ? <PendingSignIn marker={pending} /> : null;
   const door = doors ? (
-    <div className="ml-welcome-doors">
-      {doors.map((method) => (
-        <a
-          key={method}
-          className="ui-button ui-button--primary ml-spread-cta ml-welcome-cta"
-          href={signInHref(back, method)}
-          aria-describedby="welcome-door"
-          onClick={opened}
-        >
-          {SIGN_IN_LABELS[method]}
-        </a>
-      ))}
-    </div>
+    <button
+      type="button"
+      className="ui-button ui-button--primary ml-spread-cta ml-welcome-cta"
+      aria-describedby="welcome-door"
+      aria-haspopup="dialog"
+      onClick={(event) => setChoosing({ opener: event.currentTarget })}
+    >
+      {ended ? "Sign in again" : "Sign in to start reading"}
+    </button>
   ) : (
     <a
       className="ui-button ui-button--primary ml-spread-cta ml-welcome-cta"
@@ -273,6 +376,16 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
       {ended ? "Sign in again" : "Sign in to start reading"}
     </a>
   );
+
+  const chooser = choosing && doors ? (
+    <SignInChoices
+      doors={doors}
+      opener={choosing.opener}
+      hrefFor={(method) => signInHref(back, method)}
+      onChosen={opened}
+      onClose={() => setChoosing(null)}
+    />
+  ) : null;
 
   // A first-time visitor: the front page (public/landing). Everyone else, the plain welcome.
   if (!ended && !paymentLink && !deleted) {
@@ -294,7 +407,12 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
         )}
       </>
     );
-    return <Landing door={<>{door}{more}</>} notes={notes} site={site} />;
+    return (
+      <>
+        <Landing door={<>{door}{more}</>} notes={notes} site={site} />
+        {chooser}
+      </>
+    );
   }
 
   return (
@@ -363,6 +481,7 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
         {!ended && !paymentLink && !deleted && <AboutMothli site={site} action={door} />}
       </main>
       <SiteFooter site={site} />
+      {chooser}
     </div>
   );
 }

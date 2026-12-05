@@ -431,24 +431,64 @@ describe("Mothli's own sign-in buttons", () => {
       for (const label of Object.values(SIGN_IN_LABELS)) expect(screen.queryByRole("link", { name: label })).toBeNull();
     });
 
-  test("more ways open: a button for each, in the screens' order, each straight to its way", async () => {
+  test("more ways open: the welcome keeps its one button, which opens the ways on a sheet", async () => {
     knowSite(site(["google", "apple", "email"]));
     history.replaceState(null, "", "/?book=b1");
     const { container } = render(<SignInGate session={null}>{theApp()}</SignInGate>);
-    const first = container.querySelector(".ml-welcome-doors")!;
-    expect([...first.querySelectorAll("a")].map((link) => [link.textContent, link.getAttribute("href")])).toEqual([
+    // The page itself is as it was with one way: the same button, twice, and no way drawn on it.
+    const openers = screen.getAllByRole("button", { name: "Sign in to start reading" });
+    expect(openers).toHaveLength(2);
+    expect(container.querySelector(".ml-welcome-doors")).toBeNull();
+    expect(screen.queryByRole("dialog")).toBeNull();
+    for (const label of Object.values(SIGN_IN_LABELS)) expect(screen.queryByRole("link", { name: label })).toBeNull();
+
+    fireEvent.click(openers[0]);
+    const sheet = screen.getByRole("dialog", { name: "Sign in" });
+    expect([...sheet.querySelectorAll("a")].map((link) => [link.textContent, link.getAttribute("href")])).toEqual([
       ["Continue with Google", "/api/auth/login?return_to=%2F%3Fbook%3Db1&method=google"],
-      ["Sign in with Apple", "/api/auth/login?return_to=%2F%3Fbook%3Db1&method=apple"],
+      ["Continue with Apple", "/api/auth/login?return_to=%2F%3Fbook%3Db1&method=apple"],
       ["Continue with email", "/api/auth/login?return_to=%2F%3Fbook%3Db1&method=email"],
     ]);
-    expect(screen.queryByRole("link", { name: "Sign in to start reading" })).toBeNull();
-    expect(await axeAA(container)).toHaveNoViolations();
+    // Each way's mark is decoration: the link's name is its label alone.
+    for (const mark of sheet.querySelectorAll(".ml-door-mark svg")) expect(mark.getAttribute("aria-hidden")).toBe("true");
+    expect(await axeAA(sheet)).toHaveNoViolations();
+
+    // A modal: focus is inside it, the page behind is inert and does not scroll.
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: "Close" }));
+    expect(container.inert).toBe(true);
+    expect(document.body.style.overflow).toBe("hidden");
+
+    // Escape closes it, the page is as before, and focus is back on the button that opened it.
+    fireEvent.keyDown(document, { key: "Escape" });
+    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(container.inert).toBeFalsy();
+    expect(document.body.style.overflow).toBe("");
+    expect(document.activeElement).toBe(openers[0]);
+    // The other button opens the same sheet; the close button and a click outside close it.
+    fireEvent.click(openers[1]);
+    fireEvent.click(screen.getByRole("button", { name: "Close" }));
+    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(document.activeElement).toBe(openers[1]);
+    fireEvent.click(openers[0]);
+    fireEvent.pointerDown(screen.getByRole("dialog").parentElement!);
+    expect(screen.queryByRole("dialog")).toBeNull();
+  });
+
+  test("signed out mid-read: \"Sign in again\" opens the same sheet", () => {
+    knowSite(site(["google", "email"]));
+    render(<SignIn ended />);
+    fireEvent.click(screen.getByRole("button", { name: "Sign in again" }));
+    const sheet = screen.getByRole("dialog", { name: "Sign in" });
+    expect([...sheet.querySelectorAll("a")].map((link) => link.textContent)).toEqual([
+      "Continue with Google", "Continue with email",
+    ]);
   });
 
   test("a payment link's welcome sends each way back to the checkout", () => {
     knowSite(site(["google", "apple"]));
     render(<SignIn paymentLink="txn_01made_up" />);
-    expect(screen.getAllByRole("link", { name: "Sign in with Apple" })[0].getAttribute("href"))
+    fireEvent.click(screen.getAllByRole("button", { name: "Sign in to start reading" })[0]);
+    expect(screen.getByRole("link", { name: "Continue with Apple" }).getAttribute("href"))
       .toBe("/api/auth/login?return_to=%2F%3F_ptxn%3Dtxn_01made_up&method=apple");
   });
 

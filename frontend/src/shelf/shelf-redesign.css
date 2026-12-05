@@ -524,7 +524,59 @@
   .ml-note-text--writing p { clip-path: none; animation: none; }
 }
 
-/* Mothli's own sign-in buttons, one per open way of signing in (ADR 0050): one column, each the
-   same size (no way is drawn smaller than another). */
-.ml-welcome-doors { display: grid; gap: 10px; width: min(100%, 340px); }
-.ml-welcome-doors .ml-welcome-cta { justify-content: center; text-align: center; }
+/* Mothli's own sign-in buttons, one per open way of signing in (ADR 0050), on the sign-in sheet
+   the welcome's one button opens: one column, each the same size (no way is drawn smaller than
+   another). */
+.fl-sheet.ml-signin-sheet { width: min(440px, 100%); }
+/* The phone's bottom sheet spans the screen (free-library.css narrows .fl-sheet at this width). */
+@media (max-width: 720px) {
+  .fl-sheet.ml-signin-sheet { width: 100%; }
+}
+.ml-signin-sheet .ml-mem-body { gap: 22px; }
+.ml-signin-sheet .ml-welcome-doors { width: 100%; }
+.ml-welcome-doors { display: grid; gap: 12px; width: min(100%, 340px); }
+/* Each is the provider's own kind of button, the same in both themes: white, its mark at the
+   leading edge in its own colours, the name centred (Google's light button; Apple's white button
+   with an outline). The marks sit in one column so the three read as a set. */
+.ml-welcome-doors a.ml-door {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 54px;
+  padding: 0 52px;
+  border: 1px solid #747775;
+  border-radius: 999px;
+  background: #fff;
+  color: #1f1f1f;
+  font: 600 16px/1.2 var(--m-ui);
+  letter-spacing: 0;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.08);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+}
+.ml-welcome-doors a.ml-door:hover {
+  color: #1f1f1f;
+  background: #f6f6f4;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgb(0 0 0 / 0.16);
+}
+.ml-welcome-doors a.ml-door:active { transform: translateY(1px); box-shadow: 0 1px 2px rgb(0 0 0 / 0.08); }
+.ml-welcome-doors a.ml-door:focus-visible { outline: 2px solid var(--m-accent); outline-offset: 3px; }
+.ml-door-mark {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  transform: translateY(-50%);
+}
+.ml-door-mark svg { display: block; }
+@media (prefers-reduced-motion: reduce) {
+  .ml-welcome-doors a.ml-door { transition: none; }
+  .ml-welcome-doors a.ml-door:hover, .ml-welcome-doors a.ml-door:active { transform: none; }
+}
