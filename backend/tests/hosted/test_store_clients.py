@@ -445,7 +445,7 @@ def test_no_log_line_ever_holds_a_google_purchase_token(tmp_path, caplog, monkey
     text = "\n".join(record.getMessage() for record in caplog.records)
     assert TOKEN not in text and google_original_id(TOKEN) not in text
     logged_hosts = {urlsplit(word).hostname for word in text.split()}
-    assert "oauth2.googleapis.com" in logged_hosts                      # httpx did log
+    assert any(host == "oauth2.googleapis.com" for host in logged_hosts)   # httpx did log
 
 
 def test_no_log_line_holds_an_apple_transaction_id_either(tmp_path, apple_server, caplog,
