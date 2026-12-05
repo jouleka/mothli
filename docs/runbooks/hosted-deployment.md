@@ -1397,7 +1397,10 @@ watcher (step 6a) emails you when this check fails, and when it has said nothing
      that account, or cancels in the store and buys again from the account they want; you may
      refund the first in the store. (A subscription that lapsed and is then bought again from
      another Mothli account on the same phone does move to that account: the store says who
-     paid this time.)
+     paid this time.) The same holds for a change of plan made in the app while signed in to
+     a second Mothli account, on a phone whose subscription is live on the first: it is the
+     first account's subscription that changed, so the change is recorded there and the
+     second account is told `purchase_other_account`. That is the rule, not a fault.
    - Google still waits for the payment (cash at a shop, a slow card): the app keeps the
      purchase and sends it again; it is the plan once Google says it is paid.
    - it is a **Family Sharing** copy, or another product: not the plan.

@@ -103,7 +103,16 @@ LIVE_SQL = "(status IN ('active', 'grace') AND period_ends_at + interval '2 hour
 # and one that gives none while the store still retries its payment and it is set to renew: the
 # store may yet charge for it, so the reader fixes the payment there. Once it no longer renews
 # (the reader cancelled it) the web sells again; once the store gives up it is ``ended``.
-HELD_SQL = f"({LIVE_SQL} OR (status = 'retrying' AND auto_renews))"
+#
+# A retried payment is believed for RETRY_DAYS past the period's end and no longer: both stores
+# stop trying within 60 days, so a row still ``retrying`` after that is one no store has been
+# heard about since (a store switched off, or one that never answers), and it must not keep
+# its reader from the web's checkout for ever. Nor does one of a store that is switched off
+# here, which nobody can ask (``on``: the stores switched on; None where that is not looked at).
+RETRY_DAYS = 60
+RETRIED_SQL = (f"(status = 'retrying' AND period_ends_at + interval '{RETRY_DAYS} days' > now()"
+               " AND (%s::text[] IS NULL OR provider = ANY(%s::text[])))")
+HELD_SQL = f"({LIVE_SQL} OR ({RETRIED_SQL} AND auto_renews))"
 # Subscriptions whose access ended within this many days are still asked about by the regular
 # check: a reader may renew after a lapse, in the store, without opening the app.
 RECENT_DAYS = 35
@@ -126,6 +135,15 @@ _LOCK = "SELECT pg_advisory_xact_lock(hashtextextended(%s::text, 58))"
 def gives_access(status: str, ends: datetime | None, now: datetime) -> bool:
     """Whether a stored subscription makes its reader paying now (as reader_plan_state)."""
     return status in ACCESS and ends is not None and ends + TOLERANCE > now
+
+
+def retried(provider: str, status: str, ends: datetime | None, now: datetime,
+            on=None) -> bool:
+    """Whether a stored subscription is one whose payment its store still retries, as far as
+    Mothli believes it (``RETRIED_SQL``): for RETRY_DAYS past its period, in a store switched
+    on here."""
+    return (status == "retrying" and ends is not None
+            and ends + timedelta(days=RETRY_DAYS) > now and (on is None or provider in on))
 
 
 class StoreConfigurationError(RuntimeError):
@@ -425,8 +443,31 @@ def _acknowledge(dsn: str, client: StoreClient, whose: uuid.UUID, answer: StoreA
                          (whose, answer.provider, answer.original_id))
 
 
-def claim(dsn: str, owner: uuid.UUID, answer: StoreAnswer,
-          client: StoreClient | None = None) -> Literal["claimed", "theirs", "later"]:
+def asking_at(dsn: str) -> datetime:
+    """The database's own clock, read before a store is asked about a purchase to record: what
+    ``claim`` compares rows' ``checked_at`` with (the same clock on both sides)."""
+    with psycopg.connect(dsn, connect_timeout=3) as conn:
+        return conn.execute("SELECT clock_timestamp()").fetchone()[0]
+
+
+def _written_since(conn, answer: StoreAnswer, asked_at: datetime) -> bool:
+    """Whether the subscription's row was written in a transaction begun after ``asked_at``
+    (its ``checked_at``): by another claim or a check, whose answer the store gave later than
+    the one in hand. The caller holds the subscription's lock."""
+    holder = conn.execute(
+        "SELECT holder FROM public.store_purchase_holders(%s, %s, NULL)",
+        (answer.provider, answer.original_id)).fetchone()[0]
+    if holder is None:
+        return False
+    _set_owner(conn, holder)
+    found = conn.execute(
+        f"SELECT checked_at FROM public.plan_subscriptions WHERE {_ROW} FOR UPDATE",
+        (holder, answer.provider, answer.original_id)).fetchone()
+    return found is not None and found[0] >= asked_at
+
+
+def claim(dsn: str, owner: uuid.UUID, answer: StoreAnswer, client: StoreClient | None = None,
+          asked_at: datetime | None = None) -> Literal["claimed", "theirs", "later"]:
     """Record a purchase the store answered, for the account it belongs to (``_record``),
     which is not simply the one whose session sent it (a phone's store account outlives a
     sign-out: the app may send one reader's unfinished purchase under the next reader's
@@ -437,9 +478,17 @@ def claim(dsn: str, owner: uuid.UUID, answer: StoreAnswer,
     written; once the purge has removed that account's rows it is the sender's, so nothing
     final is said meanwhile. Under one lock per subscription, in one transaction on the
     billing role; then a purchase it replaces is removed and, with ``client``, Google's
-    purchase is acknowledged (the store is never asked inside a transaction)."""
+    purchase is acknowledged (the store is never asked inside a transaction).
+
+    The store was asked before any of this, so the row may have been written meanwhile (another
+    claim, a check) from an answer the store gave later. With ``asked_at`` (``asking_at``, read
+    before the store was asked) the answer in hand is then dropped, as ``refresh`` drops its
+    own, and nothing is written: ``later``, for whose it is and what it is now were not
+    decided from this answer, and the app sends the purchase again."""
     with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
         conn.execute(_LOCK, (f"{answer.provider}:{answer.original_id}",))
+        if asked_at is not None and _written_since(conn, answer, asked_at):
+            return "later"
         whose, _ = _record(conn, owner, answer)
     if whose is None:
         return "later"
@@ -579,19 +628,20 @@ def account_token(dsn: str, owner: uuid.UUID) -> uuid.UUID:
                             " WHERE owner_id=%s", (owner,)).fetchone()[0]
 
 
-def store_holds(dsn: str, owner: uuid.UUID) -> bool:
+def store_holds(dsn: str, owner: uuid.UUID, on=None) -> bool:
     """Whether the web sells this reader no plan because of a store subscription: one that
     gives access now (as reader_plan_state counts it), or one whose payment the store still
-    retries after its period while it is set to renew (``HELD_SQL``; ``source_holds`` says the
-    same of a listed source)."""
+    retries after its period while it is set to renew, for RETRY_DAYS at most and in a store
+    switched on (``on``; ``HELD_SQL``; ``source_holds`` says the same of a listed source)."""
+    stores = None if on is None else list(on)
     with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
         _set_owner(conn, owner)
         return conn.execute(
             f"SELECT 1 FROM public.plan_subscriptions WHERE owner_id=%s AND {HELD_SQL}",
-            (owner,)).fetchone() is not None
+            (owner, stores, stores)).fetchone() is not None
 
 
-def store_plans(dsn: str, owner: uuid.UUID) -> list[dict]:
+def store_plans(dsn: str, owner: uuid.UUID, on=None) -> list[dict]:
     """For ``GET /api/billing/ending``: the reader's store subscriptions as ``sources``
     (``store_sources``) lists them: each that pays for the plan now, and one whose payment the
     store still retries. Mothli cannot stop a store's renewal; the reader does that in the
@@ -602,13 +652,13 @@ def store_plans(dsn: str, owner: uuid.UUID) -> list[dict]:
             "SELECT provider, product, status, period_ends_at, auto_renews"
             " FROM public.plan_subscriptions WHERE owner_id=%s"
             " ORDER BY period_ends_at DESC NULLS LAST, provider", (owner,)).fetchall()
-    return store_sources(rows, datetime.now(UTC))
+    return store_sources(rows, datetime.now(UTC), on)
 
 
 # ---- what the plan sheet is told ----------------------------------------------------------------
 
 
-def store_sources(rows, now: datetime) -> list[dict]:
+def store_sources(rows, now: datetime, on=None) -> list[dict]:
     """The store sources of the plan, from the reader's rows (provider, product, status,
     period_ends_at, auto_renews), as ``GET /api/billing/plan``'s ``sources`` lists them.
 
@@ -618,11 +668,14 @@ def store_sources(rows, now: datetime) -> list[dict]:
     subscription whose period is over while the store still retries its payment (Apple's
     billing retry, Google's account hold) is listed with ``retrying`` true and ``next_date``
     null, so the clients can say the last payment did not go through; it does not make the
-    reader paying (``source_pays``)."""
+    reader paying (``source_pays``). It is listed for RETRY_DAYS past its period and while its
+    store is switched on here (``retried``; ``on``: the stores switched on, None for all):
+    after that no store retries it, whatever the row still says, and the clients hold nothing
+    back for it."""
     found = []
     for provider, product, status, ends, renews in rows:
         pays = gives_access(status, ends, now)
-        if not pays and status != "retrying":
+        if not pays and not retried(provider, status, ends, now, on):
             continue
         found.append({"provider": provider, "plan": product, "renews": bool(renews),
                       "next_date": ends.astimezone(UTC).isoformat() if pays else None,
@@ -731,6 +784,12 @@ async def store_purchase(request: Request,
     dsn = request.app.state.settings.hosted_billing_dsn.get_secret_value()
     try:
         try:
+            # Before the store is asked: a row written after this is newer than its answer.
+            asked_at = await run_in_threadpool(asking_at, dsn)
+        except psycopg.Error:
+            _LOG.warning("a store purchase could not be recorded; the app sends it again")
+            return _refused(502, "store_unreachable")
+        try:
             # body.product is not read: the store's answer names the plan.
             answer = await run_in_threadpool(client.look_up, body.reference)
         except PurchaseInvalid:
@@ -747,7 +806,8 @@ async def store_purchase(request: Request,
             # store's own "not a purchase of ours" is refused as invalid. A purchase Google
             # still waits to have acknowledged is acknowledged, for whichever account it was
             # recorded on (``_acknowledge``).
-            outcome = await run_in_threadpool(claim, dsn, owner.value, answer, client)
+            outcome = await run_in_threadpool(claim, dsn, owner.value, answer, client,
+                                              asked_at)
         except psycopg.Error:
             _LOG.warning("a store purchase could not be recorded; the app sends it again")
             return _refused(502, "store_unreachable")

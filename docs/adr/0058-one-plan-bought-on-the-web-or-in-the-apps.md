@@ -46,6 +46,12 @@ subscriptions), with no "See the plan". The apps hide their own offer in the sam
 Once it no longer renews (the reader cancelled it in the store) the web sells again, as
 after any ended plan; once the store gives up, the row is `ended` and no longer listed.
 
+A retried payment is believed for 60 days past the period's end, which is as long as either
+store goes on trying, and only while that store is switched on here. A row that still says
+`retrying` after that is one no store was heard about since (the store was switched off, or
+never answered): it is no longer listed among the `sources` and holds nothing back, so a
+reader is never refused the web's checkout for ever by a row nobody can ask about.
+
 `ended` and `revoked` (refunded, or taken back) give nothing, whatever the dates; Google's
 `PAUSED` is stored as `ended`.
 
@@ -265,6 +271,11 @@ The store is never asked inside a database transaction, so a row can change whil
 answers (the app's claim of a renewal, another check). An answer is written only if the row is
 still as it was read, under the subscription's lock; otherwise it is dropped, for what was
 written meanwhile is newer.
+
+A claim is held to the same: the database's clock is read before the store is asked, and if
+the subscription's row was written after that (another claim, a check), the answer in hand is
+dropped and the app is told `502 store_unreachable`, nothing final, so it sends the purchase
+again and is answered from what the store says then.
 
 The plan sheet asks too: before answering `GET /api/billing/plan` the server re-asks the store
 about a subscription of the reader whose period has passed, or which was not asked about for

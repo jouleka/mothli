@@ -207,7 +207,7 @@ def plan_ending(dsn: str, owner: uuid.UUID) -> dict:
 
 
 def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str],
-                 store_rows=()) -> dict:
+                 store_rows=(), stores_on=None) -> dict:
     """What the account sheet is told, from the reader's ``reader_plan_state`` and stored price.
 
     ``state`` and ``why`` as ``reader_plan_state`` answers them; ``plan``: what makes the reader
@@ -219,7 +219,8 @@ def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str],
 
     ADR 0058: ``paid_by`` (``gift``, ``paddle``, ``apple``, ``google`` or None, in that order of
     precedence, as ``reader_plan_state`` answers it) and ``sources``: every live paid source (and a
-    store subscription whose payment is retried after its period, which pays for nothing),
+    store subscription whose payment is retried after its period, which pays for nothing,
+    listed for 60 days past that period and while its store is switched on here),
     each with its kind, whether it renews, its next date, whether a payment is being retried and
     where it is managed (``web``, ``app_store``, ``google_play``; None for a gift). ``plan`` and
     ``next_date`` describe a store plan when it is what pays; the three yes-or-no answers stay
@@ -232,7 +233,7 @@ def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str],
     price = row.get("paddle_price_id")
     if price is not None:
         paddle_plan = "monthly" if price in monthly else "yearly" if price in yearly else None
-    stores = store_sources(store_rows, now)
+    stores = store_sources(store_rows, now, stores_on)
     sources = []
     if row["gift_until"] is not None and row["gift_until"] >= now.date():
         gift_end = None if row["gift_until"] == _FOR_GOOD else datetime.combine(
@@ -295,7 +296,8 @@ def read_plan(settings, owner: uuid.UUID) -> dict:
             " FROM public.plan_subscriptions WHERE owner_id=%s"
             " ORDER BY period_ends_at DESC NULLS LAST, provider", (owner,)).fetchall()
     return plan_payload(row, frozenset(_items(settings.paddle_price_monthly)),
-                        frozenset(_items(settings.paddle_price_yearly)), store_rows)
+                        frozenset(_items(settings.paddle_price_yearly)), store_rows,
+                        settings.stores_on())
 
 
 def checkout_setup(settings) -> dict | None:
@@ -424,7 +426,7 @@ async def checkout(body: CheckoutIn, request: Request,
         return _refused(409, "already_subscribed", "You’re already on the plan!")
     # ADR 0058: one plan. A reader paying through an app's store is never sold a second one
     # here, nor one whose store still retries the payment of a plan set to renew.
-    if await run_in_threadpool(store_holds, dsn, owner.value):
+    if await run_in_threadpool(store_holds, dsn, owner.value, settings.stores_on()):
         return _refused(409, "already_subscribed",
                         "You already have a plan from the Mothli app’s store.")
     # A subscription a refund ended is cancelled at Paddle before a new one can start: once the
@@ -601,8 +603,9 @@ async def ending(request: Request, _guard: None = Depends(_owner_input_guard)) -
         raise _limit_failure(exc) from exc
     try:
         found = await run_in_threadpool(plan_ending, _billing_dsn(request), owner.value)
-        found["sources"] = await run_in_threadpool(store_plans, _billing_dsn(request),
-                                                   owner.value)
+        found["sources"] = await run_in_threadpool(
+            store_plans, _billing_dsn(request), owner.value,
+            request.app.state.settings.stores_on())
     except psycopg.Error:
         return _refused(503, *_UNAVAILABLE)
     return JSONResponse(found, headers=_NO_STORE)

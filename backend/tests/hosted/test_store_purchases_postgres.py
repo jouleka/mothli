@@ -644,6 +644,53 @@ def test_a_check_that_hears_an_old_answer_never_overwrites_what_was_claimed_mean
     assert held(shop.database)[0]["status"] == "ended"
 
 
+def test_a_claim_that_hears_an_old_answer_never_overwrites_what_was_written_meanwhile(
+        shop, monkeypatch) -> None:
+    """The break it catches: two sends of one subscription cross. The first asks the store
+    and hears "ended"; before it writes, the reader's renewal is answered to the second and
+    written; the first then wrote its old answer over the fresh one, and a paying reader
+    stood ended until the next check. The old answer is dropped, and the app, told nothing
+    final, sends the purchase again."""
+    a = shop.a
+    purchase = buy(shop, a)
+    lapse(shop, "apple", purchase)
+    look_up = shop.apple.look_up
+
+    def crossed(reference: str) -> StoreAnswer:
+        old = look_up(reference)
+        monkeypatch.setattr(shop.apple, "look_up", look_up)
+        renewed = shop.apple.change(purchase.reference, status="active", auto_renews=True,
+                                    period_ends_at=soon(days=30))
+        assert store_purchases.claim(shop.billing, a.owner, renewed) == "claimed"
+        return old
+
+    monkeypatch.setattr(shop.apple, "look_up", crossed)
+    late = a.send("apple", "monthly", purchase.reference)
+    assert (late.status_code, late.json()["detail"]["code"]) == (502, "store_unreachable")
+    (row,) = held(shop.database)
+    assert (row["status"], row["auto_renews"]) == ("active", True)
+    assert standing(shop.database, a.owner) == ("paying", None, "apple")
+    # Sent again, it is answered from what the store says now.
+    again_sent = a.send("apple", "monthly", purchase.reference)
+    assert again_sent.status_code == 200 and again_sent.json()["state"] == "paying"
+    # The same without the route: an answer asked for before the row was written is dropped,
+    # whoever sends it; one asked for after it is written as ever.
+    before = store_purchases.asking_at(shop.billing)
+    old = dataclasses.replace(shop.apple.purchases[purchase.reference], status="ended",
+                              auto_renews=False, period_ends_at=soon(hours=-3))
+    assert a.send("apple", "monthly", purchase.reference).status_code == 200
+    for owner in (a.owner, shop.b.owner):
+        assert store_purchases.claim(shop.billing, owner, old, asked_at=before) == "later"
+    assert [(row["owner_id"], row["status"]) for row in held(shop.database)] == [
+        (a.owner, "active")]
+    after = store_purchases.asking_at(shop.billing)
+    assert store_purchases.claim(shop.billing, a.owner, old, asked_at=after) == "claimed"
+    assert held(shop.database)[0]["status"] == "ended"
+    # A purchase nobody holds yet has no row to be newer than its answer.
+    first = bought("apple", reference=TXN_NEXT, token=shop.b.token())
+    assert store_purchases.claim(shop.billing, shop.b.owner, first, asked_at=before) == "claimed"
+
+
 def test_the_plan_sheet_backs_off_from_a_store_that_does_not_answer(shop) -> None:
     """The break it catches: during a store's outage every opening of the plan sheet waited
     for the store's timeout again, for every reader, because a failed ask left nothing
@@ -1196,6 +1243,30 @@ def test_the_web_sells_no_plan_while_a_store_still_retries_one_set_to_renew(open
     assert checkouts() == 0 and asked == []
     assert store_purchases.store_holds(shop.billing, a.owner) is True
     assert b.plan("web")["checkout"] is not None                 # nobody else is held back
+    # For as long as a store retries a payment, and no longer: a row that still says so 60
+    # days past its period is one no store was heard about since, and holds nothing back.
+    shop.apple.change(purchase.reference, period_ends_at=soon(days=-59))
+    assert run_check(shop) == (1, 1, 0)
+    assert a.plan("web")["checkout"] is None and len(a.plan("web")["sources"]) == 1
+    assert a.web("POST", "/api/billing/checkout", {"plan": "monthly"}).status_code == 409
+    shop.apple.change(purchase.reference, period_ends_at=soon(days=-61))
+    assert run_check(shop) == (1, 1, 0)
+    assert held(shop.database)[0]["status"] == "retrying"
+    seen = a.plan("web")
+    assert seen["sources"] == [] and seen["checkout"] is not None
+    assert a.plan("ios")["sources"] == []
+    assert store_purchases.store_holds(shop.billing, a.owner) is False
+    assert store_purchases.store_holds(shop.billing, a.owner, ("apple", "google")) is False
+    # Nor one of a store that is switched off here, which nobody can ask.
+    shop.apple.change(purchase.reference, period_ends_at=soon(days=-2))
+    assert run_check(shop) == (1, 1, 0)
+    assert a.plan("web")["checkout"] is None
+    assert store_purchases.store_holds(shop.billing, a.owner, ("apple",)) is True
+    assert store_purchases.store_holds(shop.billing, a.owner, ("google",)) is False
+    assert store_purchases.store_holds(shop.billing, a.owner, ()) is False
+    assert store_purchases.store_plans(shop.billing, a.owner, ("google",)) == []
+    assert len(store_purchases.store_plans(shop.billing, a.owner, ("apple",))) == 1
+    assert checkouts() == 0 and asked == []
     # The reader cancelled it in the store: it no longer renews, and the web sells again.
     shop.apple.change(purchase.reference, auto_renews=False)
     assert run_check(shop) == (1, 1, 0)
@@ -1212,6 +1283,31 @@ def test_the_web_sells_no_plan_while_a_store_still_retries_one_set_to_renew(open
     assert run_check(shop) == (1, 1, 0)
     seen = a.plan("web")
     assert seen["sources"] == [] and seen["checkout"] is not None
+
+
+def test_a_retried_payment_is_listed_for_sixty_days_and_only_for_a_store_switched_on() -> None:
+    """The break it catches: a reader refused the web's checkout for ever because a row still
+    says ``retrying`` though its store was switched off, or never answered again."""
+    now = datetime.now(UTC)
+
+    def listed(status: str, days: float, on=None, provider: str = "apple") -> list[dict]:
+        return store_purchases.store_sources(
+            [(provider, "monthly", status, now + timedelta(days=days), True)], now, on)
+
+    assert [item["retrying"] for item in listed("retrying", -2)] == [True]
+    assert store_purchases.source_holds(listed("retrying", -59.9)[0]) is True
+    assert listed("retrying", -60.1) == []
+    assert store_purchases.store_sources([("apple", "monthly", "retrying", None, True)], now) == []
+    assert len(listed("retrying", -2, ("apple",))) == 1
+    assert len(listed("retrying", -2, ("apple", "google"), "google")) == 1
+    assert listed("retrying", -2, ("google",)) == []
+    assert listed("retrying", -2, ()) == []
+    # A plan that pays is listed, and holds the web back, whichever stores are on: it gives
+    # its reader access by the row alone (reader_plan_state), so it is a plan they have.
+    for status in ("active", "grace"):
+        (paying,) = listed(status, 3, ())
+        assert store_purchases.source_pays(paying) and store_purchases.source_holds(paying)
+    assert listed("ended", -2) == [] and listed("revoked", 3) == []
 
 
 def test_what_holds_the_web_back_by_the_listed_source() -> None:
