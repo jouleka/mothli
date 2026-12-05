@@ -12,7 +12,8 @@
  * onClose=… />` (it reads the plan itself unless given one). A modal sheet like "What Mothli
  * remembers" (fl-scrim / fl-sheet), with the same focus handling; the opener puts focus back.
  * Paddle.js is fetched only when this sheet opens (./paddle.ts). Given a `transaction` (Paddle's
- * payment link, `/?_ptxn=…`, read by SignIn.tsx's gate), it opens that checkout at once instead. */
+ * payment link, `/?_ptxn=…`, read by SignIn.tsx's gate), it opens that checkout at once instead.
+ * A reader on the plan from Apple or Google is told so, and offered nothing. */
 import { useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { api, ApiError, type Plan } from "../api";
@@ -24,6 +25,7 @@ import { mothliStanding } from "../ui/mothliStanding";
 import { monthlyTotal, yearlyMonth, yearlySaving } from "../ui/planFigures";
 import { PAGE_PATHS } from "../public/pages";
 import { listenToPaddle, loadPaddle, planPrices, type PaddleLike, type PlanPrices } from "./paddle";
+import { STORE_LINES, storePlan } from "./YourPlan";
 import "../library/free-library.css";
 import "./home-chat.css";
 import "./account.css";
@@ -79,7 +81,7 @@ export const WAIT_AFTER_PAYMENT_MS = 60_000;
 export const WAIT_AFTER_CLOSING_MS = 8_000;
 
 type Phase =
-  | "loading" | "notOffered" | "already" | "unreachable" | "choose"
+  | "loading" | "notOffered" | "already" | "store" | "unreachable" | "choose"
   | "paying" | "checking" | "waiting" | "joined" | "slow";
 
 export function PlanSheet({
@@ -172,6 +174,8 @@ export function PlanSheet({
       if (stale) return;
       setPlan(current);
       if (current.subscribed) return setPhase("already");
+      // On the plan from Apple or Google: one plan, so nothing is sold here.
+      if (storePlan(current)) return setPhase("store");
       const setup = current.checkout;
       if (!setup) return setPhase("notOffered");
       try {
@@ -271,7 +275,7 @@ export function PlanSheet({
 
   // A new message in the sheet's own words takes focus, so it is read out.
   useEffect(() => {
-    if (["notOffered", "already", "unreachable", "checking", "waiting", "joined", "slow"].includes(phase)
+    if (["notOffered", "already", "store", "unreachable", "checking", "waiting", "joined", "slow"].includes(phase)
       || (phase === "choose" && unchanged))
       messageRef.current?.focus();
   }, [phase, unchanged]);
@@ -315,6 +319,7 @@ export function PlanSheet({
     phase === "loading" ? (resume ? PLAN_LINES.resuming : PLAN_LINES.loading)
     : phase === "notOffered" ? PLAN_LINES.notOffered
     : phase === "already" ? PLAN_LINES.already
+    : phase === "store" ? STORE_LINES[storePlan(plan)?.store ?? "apple"].already
     : phase === "unreachable" ? PLAN_LINES.unreachable
     : phase === "paying" ? PLAN_LINES.paying
     : phase === "checking" ? PLAN_LINES.checking

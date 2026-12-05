@@ -3,7 +3,10 @@
  * "See the plan" (the plan sheet), "Update payment details" (Paddle's customer portal in a new
  * tab; the link is never kept), "Cancel my plan" with one confirmation, and "Keep my plan". The
  * cancel button is never hidden behind anything. A server that cannot open a checkout, or cannot
- * manage plans, shows the line and no button that would lead nowhere. No amount, no count. */
+ * manage plans, shows the line and no button that would lead nowhere. A plan bought in the Mothli
+ * app from Apple or Google (the server's optional `sources`) is said in the same words, with where
+ * to change or cancel it in that store, and no button: the web neither manages nor sells it. No
+ * amount, no count. */
 import { useEffect, useId, useRef, useState, type RefObject } from "react";
 import { api, ApiError, type Plan } from "../api";
 import { Button } from "../ui/Button";
@@ -58,6 +61,92 @@ export function deletingPlanLine(plan: Plan, now = new Date()): string {
 /** The waiting screen: section 11's words, and the day the plan is paid for until. */
 export const waitingPlanLine = (day: string | null) =>
   day ? `${ACCOUNT_PLAN_LINES.wontRenew} It’s paid for until ${day}.` : ACCOUNT_PLAN_LINES.wontRenew;
+
+/** A plan bought in the Mothli app, from Apple or from Google Play: it is changed and cancelled
+ * there, never here, and the web sells no second one while it lasts. */
+export type StorePlan = {
+  store: "apple" | "google";
+  plan: "monthly" | "yearly" | null;
+  renews: boolean;
+  next_date: string | null;
+  retrying: boolean;
+};
+export const STORE_LINES = {
+  apple: {
+    retrying: "Your last payment didn’t go through. Apple will try again.",
+    manage:
+      "You subscribed in the Mothli app on your iPhone or iPad. To change or cancel your plan, open your App Store subscriptions.",
+    already: "Good news: you’re already on the plan through the App Store! There’s nothing more to do.",
+  },
+  google: {
+    retrying: "Your last payment didn’t go through. Google Play will try again.",
+    manage:
+      "You subscribed in the Mothli app on your Android device. To change or cancel, open Google Play subscriptions.",
+    already: "Good news: you’re already on the plan through Google Play! There’s nothing more to do.",
+  },
+} as const;
+/** Where each store's own subscriptions page is, written out as the address on the web. */
+export const STORE_SUBSCRIPTIONS = {
+  apple: "https://apps.apple.com/account/subscriptions",
+  google: "https://play.google.com/store/account/subscriptions",
+} as const;
+/** Deleting the account with a plan from a store: Mothli cannot cancel it, so the reader is told
+ * where to (`STORE_SUBSCRIPTIONS`, shown after the line), or that it already won't renew. */
+export const STORE_DELETING = {
+  apple: {
+    renews: "Your plan is with Apple, so deleting your account doesn’t cancel it. It keeps renewing until you cancel it in your App Store subscriptions:",
+    ends: "Your plan is with Apple and won’t renew, so you won’t be charged again.",
+  },
+  google: {
+    renews: "Your plan is with Google Play, so deleting your account doesn’t cancel it. It keeps renewing until you cancel it in your Google Play subscriptions:",
+    ends: "Your plan is with Google Play and won’t renew, so you won’t be charged again.",
+  },
+} as const;
+
+/** The reader's plan from Apple or Google, from the server's optional `sources` (the one that
+ * pays first, by `paid_by`), or from `paid_by` alone; null where the server says neither, as
+ * every server did before the apps sold the plan. */
+export function storePlan(found: Pick<Plan, "paid_by" | "sources"> | null | undefined): StorePlan | null {
+  if (!found || typeof found !== "object") return null;
+  const isStore = (provider: unknown): provider is "apple" | "google" => provider === "apple" || provider === "google";
+  const stores = (Array.isArray(found.sources) ? found.sources : [])
+    .filter((source) => source && typeof source === "object" && isStore(source.provider));
+  const source = stores.find((one) => one.provider === found.paid_by) ?? stores[0];
+  if (source && isStore(source.provider))
+    return {
+      store: source.provider,
+      plan: source.plan === "monthly" || source.plan === "yearly" ? source.plan : null,
+      renews: source.renews !== false,
+      next_date: typeof source.next_date === "string" ? source.next_date : null,
+      retrying: source.retrying === true,
+    };
+  return isStore(found.paid_by)
+    ? { store: found.paid_by, plan: null, renews: true, next_date: null, retrying: false }
+    : null;
+}
+
+/** Where a reader paying a store stands, in "Your plan"'s own words, and where to manage it. */
+export function storeLines(store: StorePlan, now = new Date()): string[] {
+  const day = store.next_date ? planDay(store.next_date, now) || null : null;
+  const where = STORE_LINES[store.store];
+  const line = store.retrying ? where.retrying
+    : !store.renews ? (day ? planEnds(day) : ACCOUNT_PLAN_LINES.wontRenew)
+    : store.plan ? renews(store.plan, day)
+    : ACCOUNT_PLAN_LINES.onPlan;
+  return [line, where.manage];
+}
+
+/** The deletion line for a plan from a store, with the store's own page as a plain address. */
+export function StoreDeletingLine({ store }: { store: StorePlan }) {
+  if (!store.renews) return <>{STORE_DELETING[store.store].ends}</>;
+  const address = STORE_SUBSCRIPTIONS[store.store];
+  return (
+    <>
+      {STORE_DELETING[store.store].renews}{" "}
+      <a className="ml-store-address" href={address} target="_blank" rel="noopener noreferrer">{address}</a>
+    </>
+  );
+}
 
 /** The server's own refusals of a change, each with a kind line; nothing on screen changes. */
 export const PLAN_REFUSED: Record<string, string> = {
@@ -114,10 +203,13 @@ export function YourPlan({
   const day = plan.next_date ? planDay(plan.next_date) : null;
   const gift = plan.plan === "gift";
   const own = plan.subscribed && plan.manage;
-  const canJoin = plan.checkout !== null && !plan.subscribed && plan.state !== "paying";
+  // A plan from Apple or Google is managed in the store; the web never offers a second one.
+  const store = storePlan(plan);
+  const canJoin = plan.checkout !== null && !plan.subscribed && plan.state !== "paying" && store === null;
 
   const lines: string[] = [];
-  if (plan.state === "new") lines.push(ACCOUNT_PLAN_LINES.new);
+  if (store && !gift && !plan.subscribed) lines.push(...storeLines(store));
+  else if (plan.state === "new") lines.push(ACCOUNT_PLAN_LINES.new);
   else if (plan.state === "ended") lines.push(ACCOUNT_PLAN_LINES.endedPlan);
   else if (gift) {
     // The plan's next_date is the gift's last moment while it lasts (none for a gift for good).
@@ -128,6 +220,8 @@ export function YourPlan({
   } else if (plan.payment_retrying) lines.push(ACCOUNT_PLAN_LINES.retrying);
   else if (plan.cancel_scheduled) lines.push(day ? planEnds(day) : ACCOUNT_PLAN_LINES.wontRenew);
   else lines.push(plan.plan === "monthly" || plan.plan === "yearly" ? renews(plan.plan, day) : ACCOUNT_PLAN_LINES.onPlan);
+  // Under a gift, or beside a plan of Paddle's: the store's plan too, and where to manage it.
+  if (store && (gift || plan.subscribed)) lines.push(...storeLines(store));
 
   const change = async (cancel: boolean) => {
     setBusy(cancel ? "cancel" : "keep");
@@ -200,7 +294,7 @@ export function YourPlan({
       ) : (
         <>
           {lines.map((line, at) => (
-            <p key={line} className="ml-account-who" ref={at === 0 ? lineRef : undefined} tabIndex={at === 0 ? -1 : undefined}>
+            <p key={`${at}:${line}`} className="ml-account-who" ref={at === 0 ? lineRef : undefined} tabIndex={at === 0 ? -1 : undefined}>
               {line}
             </p>
           ))}

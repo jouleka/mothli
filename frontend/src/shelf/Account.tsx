@@ -24,7 +24,7 @@ import { TakeACopy } from "./TakeACopy";
 import { forgetPreviewMethods } from "./signInMethods";
 import { WHERE_SIGNED_IN, WhereSignedIn } from "./WhereSignedIn";
 import { noteAccountDeleted } from "./SignIn";
-import { deletingPlanLine, YourPlan } from "./YourPlan";
+import { deletingPlanLine, StoreDeletingLine, storePlan, YourPlan } from "./YourPlan";
 import "../library/free-library.css";
 import "./home-chat.css";
 import "./account.css";
@@ -185,6 +185,9 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
     setConfirming(false);
   };
 
+  // A plan from Apple or Google, which deleting the account does not cancel.
+  const storeOnPlan = plan !== null && typeof plan === "object" ? storePlan(plan) : null;
+
   if (seeingPlan)
     return (
       <PlanSheet
@@ -239,6 +242,7 @@ export function Account({ session, onClose }: { session: OfflineSession; onClose
               {plan !== null && typeof plan === "object" && plan.subscribed && (
                 <li>{deletingPlanLine(plan)}</li>
               )}
+              {storeOnPlan && <li><StoreDeletingLine store={storeOnPlan} /></li>}
               <li>
                 Everything is kept for 30 days, in case you change your mind. Sign in again before
                 then and you can keep your account.

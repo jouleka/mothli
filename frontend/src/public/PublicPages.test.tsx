@@ -156,7 +156,7 @@ describe("the pages' words", () => {
       "Only upload books you have the right to use",
       "governed by the law of Ireland",
       // Step 7: asking to delete stops the plan renewing by itself; never "cancel first".
-      "If you’re on the plan, asking to delete your account stops it from renewing, so you won’t be charged again. You keep Mothli until the end of the month or year you have paid for, or until your account is erased, whichever comes first. If you come back within the 30 days, your plan still ends unless you choose “Keep my plan”.",
+      "If you bought the plan on the web, asking to delete your account stops it from renewing, so you won’t be charged again. You keep Mothli until the end of the month or year you have paid for, or until your account is erased, whichever comes first. If you come back within the 30 days, your plan still ends unless you choose “Keep my plan”.",
       // ADR 0046: talking with Mothli is the plan, with no free weeks.
       "Talking with Mothli is the plan: in your books and on your home page, along with who’s who and the story so far. The plan is paid every month or every year. The prices are on our front page and in the checkout.",
       SHARED_NOTES,
