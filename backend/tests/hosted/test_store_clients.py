@@ -17,6 +17,7 @@ import logging
 import uuid
 from pathlib import Path
 from datetime import UTC, datetime, timedelta
+from urllib.parse import urlsplit
 
 import httpx
 import pytest
@@ -443,7 +444,8 @@ def test_no_log_line_ever_holds_a_google_purchase_token(tmp_path, caplog, monkey
     assert any(TOKEN in url for _method, url in server.requests)        # it was sent
     text = "\n".join(record.getMessage() for record in caplog.records)
     assert TOKEN not in text and google_original_id(TOKEN) not in text
-    assert "oauth2.googleapis.com" in text                              # httpx did log
+    logged_hosts = {urlsplit(word).hostname for word in text.split()}
+    assert "oauth2.googleapis.com" in logged_hosts                      # httpx did log
 
 
 def test_no_log_line_holds_an_apple_transaction_id_either(tmp_path, apple_server, caplog,
