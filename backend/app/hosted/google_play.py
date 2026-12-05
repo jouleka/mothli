@@ -50,6 +50,7 @@ from app.hosted.store_api import (
     TIMEOUT_SECONDS,
     PurchaseInvalid,
     PurchasePending,
+    PurchaseUnknown,
     StoreAnswer,
     StoreUnreachable,
     google_original_id,
@@ -216,17 +217,22 @@ class GooglePlay:
         return self._look_up(reference, stored=False)
 
     def _look_up(self, reference: str, *, stored: bool, quick: bool = False) -> StoreAnswer:
-        """Google's answer about one token. Not found (404), no longer valid (410: more than 60
-        days after it expired) or, for a token the app sends, refused as no token (400) is
-        PurchaseInvalid; a 400 about a token stored before, which Google answered for once,
-        decides nothing."""
+        """Google's answer about one token. 410 (no longer valid: more than 60 days after it
+        expired) is PurchaseInvalid for any token. 404, and 400 ("no such token"), about a
+        token the app sends are PurchaseUnknown, which decides nothing: Google answers them
+        for a purchase it does not know yet and for every real purchase when the package name
+        in the settings is wrong, and the app does not acknowledge a purchase called invalid,
+        so Google would refund it. About a token stored before, which Google answered for
+        once, 404 ends it (PurchaseInvalid) and 400 decides nothing."""
         if not valid_token(reference):
             raise PurchaseInvalid("malformed")
         url = (f"{API}/{quote(self._package, safe='')}/purchases/subscriptionsv2/tokens/"
                f"{quote(reference, safe='')}")
         response = self._call("GET", url, quick=quick)
-        if response.status_code in (404, 410) or (response.status_code == 400 and not stored):
+        if response.status_code == 410 or (response.status_code == 404 and stored):
             raise PurchaseInvalid("not_found")
+        if response.status_code in (400, 404) and not stored:
+            raise PurchaseUnknown("google finds no such purchase")
         if response.status_code != 200:
             if response.status_code in (401, 403):
                 _LOG.warning("the Play Developer API refused Mothli's service account: check its "

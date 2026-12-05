@@ -60,6 +60,7 @@ from app.hosted.store_api import (
     QUICK_TIMEOUT_SECONDS,
     TIMEOUT_SECONDS,
     PurchaseInvalid,
+    PurchaseUnknown,
     StoreAnswer,
     StoreUnreachable,
     quiet_store_urls,
@@ -296,7 +297,9 @@ class AppleStore:
                 self._ours(transaction, environment)
                 return self._status(reference, environment,
                                     str(transaction.get("originalTransactionId", "")))
-        raise PurchaseInvalid("not_found")
+        # Neither environment knows the id. A transaction made a moment ago may not be known
+        # yet, so this is no verdict: the app keeps the purchase and sends it again.
+        raise PurchaseUnknown("apple finds no such transaction")
 
     def ask_again(self, reference: str, environment: str, original_id: str, *,
                   quick: bool = False) -> StoreAnswer:
@@ -325,10 +328,14 @@ class AppleStore:
     def _status(self, reference: str, environment: str, original: str, *,
                 stored: bool = False, quick: bool = False) -> StoreAnswer:
         """The subscription's status now, from Get All Subscription Statuses: the entry whose
-        original transaction is ``original`` (the one ``reference`` belongs to)."""
+        original transaction is ``original`` (the one ``reference`` belongs to). Not found:
+        about a subscription stored before, it is over (PurchaseInvalid); about a transaction
+        the app just sent, nothing is decided (PurchaseUnknown)."""
         found = self._get(environment, f"/inApps/v1/subscriptions/{reference}", stored=stored,
                           quick=quick)
         if found is None:
+            if not stored:
+                raise PurchaseUnknown("apple finds no status for the transaction")
             raise PurchaseInvalid("not_found")
         if found.get("bundleId") not in (None, self._bundle_id):
             raise PurchaseInvalid("other_app")
@@ -344,6 +351,8 @@ class AppleStore:
                     if item.get("signedRenewalInfo") else {}
                 return self._answer(reference, environment, plan, item.get("status"),
                                     transaction, renewal)
+        if not stored:
+            raise PurchaseUnknown("apple lists no status for the transaction")
         raise PurchaseInvalid("not_found")
 
     def _answer(self, reference: str, environment: str, plan: str, status: object,

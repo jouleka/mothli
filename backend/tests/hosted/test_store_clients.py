@@ -30,6 +30,7 @@ from app.hosted.store_api import (
     ACCESS,
     PurchaseInvalid,
     PurchasePending,
+    PurchaseUnknown,
     StoreUnreachable,
     google_original_id,
 )
@@ -196,10 +197,17 @@ def test_another_apps_product_or_a_family_shared_copy_is_invalid(tmp_path, apple
     assert raised.value.reason == reason
 
 
-def test_unknown_or_malformed_ids_are_invalid(tmp_path, apple_server) -> None:
+def test_an_id_apple_does_not_know_decides_nothing_and_a_malformed_one_is_invalid(
+        tmp_path, apple_server) -> None:
+    """The break it catches: a transaction made a moment ago, which Apple's servers do not
+    know yet in either environment, called invalid: the app would finish it and the reader
+    would have paid for nothing. Only what is not a transaction id at all is invalid."""
     client = apple(tmp_path, apple_server)
-    with pytest.raises(PurchaseInvalid):
+    with pytest.raises(PurchaseUnknown):
         client.look_up("9999")
+    assert len(apple_server.requests) == 2           # production, then the sandbox
+    assert issubclass(PurchaseUnknown, StoreUnreachable)
+    assert not issubclass(PurchaseUnknown, PurchaseInvalid)
     with pytest.raises(PurchaseInvalid):
         client.look_up("12ab")
     assert len(apple_server.requests) == 2           # the bad one was never sent
@@ -295,7 +303,11 @@ def test_a_pending_purchase_decides_nothing_and_is_never_invalid(tmp_path) -> No
     assert server.acknowledged == []
 
 
-def test_another_product_or_an_unknown_token_is_invalid(tmp_path) -> None:
+def test_another_product_is_invalid_and_a_token_google_does_not_know_decides_nothing(
+        tmp_path) -> None:
+    """The break it catches: Google's 404 about a token the app sends (a purchase it does not
+    know yet, or a wrong package name in the settings) called invalid: the app would not
+    acknowledge the purchase and Google would refund it."""
     server = FakeGoogleServer()
     client = google(tmp_path, server)
     server.add(GoogleSubscription(TOKEN, product="another_product"))
@@ -304,7 +316,7 @@ def test_another_product_or_an_unknown_token_is_invalid(tmp_path) -> None:
     server.add(GoogleSubscription(TOKEN, base="another-base"))
     with pytest.raises(PurchaseInvalid):
         client.look_up(TOKEN)
-    with pytest.raises(PurchaseInvalid):
+    with pytest.raises(PurchaseUnknown):
         client.look_up("unknown-" + TOKEN)
     with pytest.raises(PurchaseInvalid):
         client.look_up("has spaces in it")
@@ -362,7 +374,7 @@ def test_no_log_line_holds_an_apple_transaction_id_either(tmp_path, apple_server
     apple_server.add(AppleSubscription("3000000000000077", environment="sandbox"))
     client = apple(tmp_path, apple_server)
     client.look_up("3000000000000077")
-    with pytest.raises(PurchaseInvalid):
+    with pytest.raises(PurchaseUnknown):
         client.look_up("3000000000000078")
     # A line httpx writes about any other host still passes the filter.
     with httpx.Client(transport=httpx.MockTransport(lambda _request: httpx.Response(200))) as h:
@@ -451,9 +463,20 @@ def test_a_store_that_stops_finding_a_stored_purchase_says_invalid_a_bad_request
     answers[:] = [httpx.Response(400)]
     with pytest.raises(StoreUnreachable):
         play.ask_again(TOKEN, "production", google_original_id(TOKEN))
-    answers[:] = [httpx.Response(400)]
-    with pytest.raises(PurchaseInvalid):
+    # About a token the app has just sent, 404 and 400 decide nothing (the app keeps the
+    # purchase); only 410, a purchase over for more than 60 days, is invalid.
+    for status in (400, 404):
+        answers[:] = [httpx.Response(status)]
+        with pytest.raises(PurchaseUnknown):
+            play.look_up(TOKEN)
+    answers[:] = [httpx.Response(410)]
+    with pytest.raises(PurchaseInvalid, match="not_found"):
         play.look_up(TOKEN)
+    # Apple: not found in production and in the sandbox, about an id the app has just sent.
+    answers[:] = [httpx.Response(404, json=not_found), httpx.Response(404, json=not_found)]
+    with pytest.raises(PurchaseUnknown):
+        store.look_up("2000000000000009")
+    assert answers == []
     answers[:] = [httpx.Response(401), httpx.Response(200, json=GoogleSubscription(
         TOKEN).resource())]
     assert play.look_up(TOKEN).status == "active" and answers == []

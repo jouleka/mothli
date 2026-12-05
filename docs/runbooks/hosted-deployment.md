@@ -1381,6 +1381,9 @@ watcher (step 6a) emails you when this check fails, and when it has said nothing
      purchase and sends it again; it is the plan once Google says it is paid.
    - it is a **Family Sharing** copy, or another product: not the plan.
    - the store's key is failing (the log lines above; `store-check.log` shows `failed`).
+   - the store does not know the purchase: for a minute after buying that can be so, and the
+     app sends it again; if it stays so for every Android purchase, `GOOGLE_PLAY_PACKAGE` is
+     not the app's package name.
 4. A row that says `ended` or `revoked` though the reader was charged: run the check by hand
    (above), then look again. If the store itself says expired or refunded, that is the answer.
 5. Meanwhile, to let the reader in at once, give them a gift until the date their period ends

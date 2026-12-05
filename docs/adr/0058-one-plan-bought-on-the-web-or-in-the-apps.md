@@ -95,6 +95,15 @@ credentials or answering something that cannot be verified is **unreachable**: n
 decided, nothing is written, and the app or the next check asks again. Only a clear answer
 that the purchase is not one Mothli honours is **invalid**.
 
+"Not found" is not such an answer about a reference the app has just sent: Apple's
+"transaction id not found" in both environments, and Google's 404 (or 400) about a well-formed
+token, are answered like a store that could not be asked. A purchase made a moment ago may not
+be known to the store's servers yet, and a wrong bundle id or package name in the settings
+answers the same for every real purchase; called invalid, the iPhone app would finish the
+transaction and the Android app would leave it unacknowledged, to be refunded. The price is
+that a reference nobody ever sold is asked about again each time the app starts. About a
+subscription stored before, which the store answered for once, "not found" does end it.
+
 Pages read (December 2026):
 
 - Apple: App Store Server API (overview, "If you don't have environment information");
@@ -145,13 +154,14 @@ Real-time developer notifications and App Store Server Notifications are not use
   - `409 purchase_other_account`: it is another account's (and, when its token names that
     account, was recorded there just now).
   - `422 purchase_invalid`: the store itself says the reference is no purchase Mothli honours
-    (another app, another product, a Family Sharing copy, not found, not a reference). On
+    (another app, another product, a Family Sharing copy, a Google purchase over for more
+    than 60 days), or the reference is not a transaction id or a purchase token at all. On
     Android the app does not acknowledge after this answer, so Google refunds the purchase:
     it is never given for anything that may yet change.
 
   Never final: `502 store_unreachable` (the store could not be asked or its answer not
-  verified, that store is not switched on here, Google still waits for the payment, or the
-  row could not be written), `422 request_invalid` (the body is not this route's: no purchase
+  verified, that store is not switched on here, the store does not know the reference, Google
+  still waits for the payment, or the row could not be written), `422 request_invalid` (the body is not this route's: no purchase
   was judged), and every other answer.
 - `GET /api/billing/ending` (the one billing route a reader waiting to be erased may call)
   also lists the reader's live store subscriptions, in the shape of the plan's `sources`.

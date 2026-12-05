@@ -31,13 +31,16 @@ The route, for the apps alone (a bearer session; the browser's cookie is told ``
     for Google), so the reader who paid is on the plan although another reader's session
     delivered it;
   - ``422 purchase_invalid``: the store itself says it is not a purchase Mothli honours (not
-    this app, not one of the two products, shared through Family Sharing, not found, not a
-    reference).
+    this app, not one of the two products, shared through Family Sharing, a Google purchase
+    over for more than 60 days), or the reference is not a transaction id or a purchase token
+    at all.
 
   Never final: ``502 store_unreachable`` (the store could not be asked, is not switched on
-  here, still waits for the payment (Google's pending purchase), or the purchase could not be
-  written, as while its row is still that of an account being erased: nothing was written), ``422 request_invalid`` (a body that is not this route's: it
-  judges no purchase) and every other answer. Money already taken is never refused for AI
+  here, does not know the reference (a purchase made a moment ago may not be known yet: Apple's
+  "transaction id not found" in both environments, Google's 404), still waits for the payment
+  (Google's pending purchase), or the purchase could not be written, as while its row is still
+  that of an account being erased: nothing was written), ``422 request_invalid`` (a body that
+  is not this route's: it judges no purchase) and every other answer. Money already taken is never refused for AI
   consent, and a reader waiting to be erased, or on probation, is answered as anyone
   (``_bearer_owner_any_state``): the purchase is recorded, and goes with the account if it is
   erased.
@@ -210,15 +213,16 @@ PURCHASE_RESPONSES = {
         "application/json": {"schema": _refusal_schema("StorePurchaseOtherAccount",
                                                        ("purchase_other_account",))}}},
     413: {"description": "The body is larger than 4 KiB"},
-    422: {"description": "purchase_invalid: the store says it is not a purchase Mothli honours "
-                         "(final). request_invalid: the body is not this route's (judges no "
-                         "purchase: the app keeps it)", "content": {
+    422: {"description": "purchase_invalid: the store says it is not a purchase Mothli honours, "
+                         "or the reference is not a store's reference at all (final). "
+                         "request_invalid: the body is not this route's (judges no purchase: "
+                         "the app keeps it)", "content": {
         "application/json": {"schema": _refusal_schema("StorePurchaseInvalid",
                                                        ("purchase_invalid",
                                                         "request_invalid"))}}},
-    502: {"description": "The store could not be asked, is not switched on here, or still waits "
-                         "for the payment; nothing was recorded and the app sends the purchase "
-                         "again", "content": {
+    502: {"description": "The store could not be asked, is not switched on here, does not know "
+                         "the reference (yet), or still waits for the payment; nothing was "
+                         "recorded and the app sends the purchase again", "content": {
         "application/json": {"schema": _refusal_schema("StoreUnreachable",
                                                        ("store_unreachable",))}}},
 }

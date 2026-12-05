@@ -21,7 +21,12 @@ from cryptography.hazmat.primitives.asymmetric import ec, rsa
 from cryptography.hazmat.primitives.asymmetric.utils import decode_dss_signature
 from cryptography.x509.oid import NameOID
 
-from app.hosted.store_api import PurchaseInvalid, StoreAnswer, StoreUnreachable
+from app.hosted.store_api import (
+    PurchaseInvalid,
+    PurchaseUnknown,
+    StoreAnswer,
+    StoreUnreachable,
+)
 
 BUNDLE = "example.invented.reader"
 APPLE_MONTHLY = "invented.reader.monthly"
@@ -280,8 +285,8 @@ class FakeGoogleServer:
         rest = path[len(prefix):]
         if request.method == "GET" and rest.startswith("subscriptionsv2/tokens/"):
             found = self.subscriptions.get(rest.split("/", 2)[2])
-            if found is None:
-                return httpx.Response(410, json={"error": {"code": 410}})
+            if found is None:        # a token Google does not know (410 is "over for 60 days")
+                return httpx.Response(404, json={"error": {"code": 404}})
             return httpx.Response(200, json=found.resource())
         if request.method == "POST" and rest.startswith(f"subscriptions/{SUBSCRIPTION}/tokens/") \
                 and rest.endswith(":acknowledge"):
@@ -318,12 +323,16 @@ class FakeStore:
         self.purchases[reference] = answer
         return answer
 
-    def _answer(self, reference: str) -> StoreAnswer:
+    def _answer(self, reference: str, *, stored: bool = False) -> StoreAnswer:
         if self.down:
             raise StoreUnreachable("stand-in down")
         found = self.purchases.get(reference)
         if found is None:
-            raise PurchaseInvalid("not_found")
+            # As the real clients: unknown is no verdict on what the app sends, and the end
+            # of a subscription stored before.
+            if stored:
+                raise PurchaseInvalid("not_found")
+            raise PurchaseUnknown("stand-in: no such purchase")
         if isinstance(found, Exception):
             raise found
         return found
@@ -336,7 +345,7 @@ class FakeStore:
                   quick: bool = False) -> StoreAnswer:
         self.calls.append(("ask_again", reference))
         self.quick.append(quick)
-        return self._answer(reference)
+        return self._answer(reference, stored=True)
 
     def acknowledge(self, answer: StoreAnswer) -> bool:
         self.acknowledged.append(answer.reference)

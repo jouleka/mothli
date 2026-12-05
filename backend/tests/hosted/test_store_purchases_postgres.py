@@ -47,6 +47,7 @@ from app.hosted.purge import PostgresAccountPurge, purge_due_accounts
 from app.hosted.store_api import (
     PurchaseInvalid,
     PurchasePending,
+    PurchaseUnknown,
     StoreAnswer,
     StoreUnreachable,
     google_original_id,
@@ -479,8 +480,7 @@ def test_a_purchase_naming_no_living_account_is_the_first_senders_once(shop, tok
 # ---- what is not a purchase Mothli honours -----------------------------------------------------
 
 
-@pytest.mark.parametrize("why", ["other_product", "other_app", "family_shared", "not_found",
-                                 "malformed"])
+@pytest.mark.parametrize("why", ["other_product", "other_app", "family_shared", "malformed"])
 def test_what_the_store_says_is_no_purchase_of_mothlis_is_invalid_and_nothing_is_stored(
         shop, why) -> None:
     """The one final refusal: the store itself does not vouch for the reference."""
@@ -493,6 +493,26 @@ def test_what_the_store_says_is_no_purchase_of_mothlis_is_invalid_and_nothing_is
     assert refused.headers["cache-control"] == "private, no-store"
     assert held(shop.database) == []
     assert standing(shop.database, a.owner) == ("new", None, None)
+
+
+@pytest.mark.parametrize("store", ["apple", "google"])
+def test_a_purchase_the_store_does_not_know_yet_is_kept_by_the_app(shop, store) -> None:
+    """The break it catches: a purchase made a moment ago, which the store's servers do not
+    answer for yet, told ``purchase_invalid``: the iPhone app finishes the transaction and the
+    reader has paid for nothing; the Android app does not acknowledge and Google refunds."""
+    a = shop.a
+    on = "ios" if store == "apple" else "android"
+    token = a.token(on)
+    reference = TXN if store == "apple" else TOKEN
+    unknown = a.send(store, "monthly", reference)                 # the store: no such purchase
+    assert (unknown.status_code, unknown.json()) == (
+        502, {"detail": {"code": "store_unreachable"}})
+    assert isinstance(PurchaseUnknown("x"), StoreUnreachable)
+    assert held(shop.database) == [] and shop.stores[store].acknowledged == []
+    assert standing(shop.database, a.owner) == ("new", None, None)
+    shop.stores[store].put(bought(store, token=token, unacknowledged=True))   # now it knows
+    assert a.send(store, "monthly", reference).status_code == 200
+    assert standing(shop.database, a.owner) == ("paying", None, store)
 
 
 def test_a_purchase_google_still_waits_to_be_paid_for_is_kept_by_the_app(shop) -> None:
@@ -611,15 +631,19 @@ def test_the_real_clients_behind_the_route_refuse_what_is_not_mothlis(open_shop)
 
     invalid = {"detail": {"code": "purchase_invalid"}}
     for reference in (apple(bundle="example.other.app"), apple(product="example.other.plan"),
-                      apple(ownership="FAMILY_SHARED"), "2000000000007999", "not-a-number"):
+                      apple(ownership="FAMILY_SHARED"), "not-a-number"):
         refused = a.send("apple", "monthly", reference)
         assert (refused.status_code, refused.json()) == (422, invalid), reference
+    # An id or a token the store does not know is no verdict: the app keeps the purchase.
+    later = {"detail": {"code": "store_unreachable"}}
+    for store, reference in (("apple", "2000000000007999"), ("google", TOKEN + "unknown")):
+        unknown = a.send(store, "monthly", reference)
+        assert (unknown.status_code, unknown.json()) == (502, later), store
     for index, change in enumerate(({"product": "another_plan"}, {"base": "another-base"})):
         reference = f"{TOKEN}{index}"
         google_server.add(GoogleSubscription(reference, account=str(token), **change))
         refused = a.send("google", "monthly", reference)
         assert (refused.status_code, refused.json()) == (422, invalid), change
-    assert a.send("google", "monthly", TOKEN + "unknown").status_code == 422
     assert a.send("google", None, "not a token").status_code == 422
     # Google still waits for the payment: nothing final, the app keeps the purchase.
     google_server.add(GoogleSubscription(TOKEN + "p", account=str(token),
@@ -1142,7 +1166,9 @@ def test_nothing_logged_holds_a_reference_a_token_or_an_account(shop, caplog) ->
     purchase = buy(shop, a, "google", unacknowledged=True)
     apple = buy(shop, a)
     assert b.send("google", "monthly", purchase.reference).status_code == 409
-    assert b.send("google", "yearly", TOKEN + "unknown").status_code == 422
+    assert b.send("google", "yearly", TOKEN + "unknown").status_code == 502
+    shop.google.purchases[TOKEN + "other"] = PurchaseInvalid("other_product")
+    assert b.send("google", "yearly", TOKEN + "other").status_code == 422
     assert b.app("POST", PURCHASES, {"store": "google", "token": purchase.reference}
                  ).status_code == 422
     shop.google.down = shop.apple.down = True

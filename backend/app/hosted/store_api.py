@@ -10,8 +10,9 @@ they ask, and the tests stand a fake in for either:
 Each answers a ``StoreAnswer`` for a purchase that is Mothli's (this app, one of Mothli's two
 products, bought by the person and not shared), or raises ``PurchaseInvalid`` (not Mothli's, not
 found, family-shared, unreadable) or ``StoreUnreachable`` (slow, down, refusing our own
-credentials, answering what cannot be checked twice, or a purchase whose payment the store still
-waits for: ``PurchasePending``). The app finishes a purchase with its store on ``PurchaseInvalid``,
+credentials, answering what cannot be checked twice, a purchase whose payment the store still
+waits for (``PurchasePending``), or a reference the app sent that the store does not know, which
+a purchase made a moment ago may be: ``PurchaseUnknown``). The app finishes a purchase with its store on ``PurchaseInvalid``,
 so it is raised only for what the store itself has judged. Nothing here logs a purchase token, a
 transaction id or anything a store answered; and since both travel in a request's path, and httpx
 writes every request's address to its own logger at INFO, a filter on that logger drops its lines
@@ -70,12 +71,21 @@ class PurchasePending(StoreUnreachable):
     sends it again."""
 
 
+class PurchaseUnknown(StoreUnreachable):
+    """The store does not know a reference the app sent: Apple's "transaction id not found" in
+    both environments, Google's 404 or 400 about a well-formed token. Not a judgement of a
+    purchase: one made a moment ago may not be known yet, and a wrong package name or bundle id
+    in the settings answers the same for every real purchase. Nothing is decided, and the app
+    keeps the purchase and sends it again. (About a subscription stored before, which the
+    store answered for once, "not found" is ``PurchaseInvalid`` and ends it.)"""
+
+
 class PurchaseInvalid(Exception):
     """The store answered, and the purchase is not one Mothli honours. ``reason`` is one word
-    for the tests and the operator (``not_found``, ``other_app``, ``other_product``,
-    ``family_shared``, ``malformed``); it is never shown with an id. Final: the app is told
-    ``purchase_invalid`` and finishes the purchase with its store, so never raised for what
-    may yet change."""
+    for the tests and the operator (``other_app``, ``other_product``, ``family_shared``,
+    ``malformed``; ``not_found`` only about a subscription stored before); it is never shown
+    with an id. Final: the app is told ``purchase_invalid`` and finishes the purchase with its
+    store, so never raised for what may yet change."""
 
     def __init__(self, reason: str) -> None:
         super().__init__(reason)
