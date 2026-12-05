@@ -69,6 +69,7 @@ describe("the words about buying in the apps", () => {
     for (const line of [
       "If you buy the plan in the Mothli app, your purchase and your plan’s status as Apple or Google reports them: the ids of the purchase and of the plan bought, its dates, and whether it will renew. We keep the store’s reference for your purchase to confirm your plan and its renewals.",
       "Apple or Google, when you buy the plan in the Mothli app.",
+      "With each purchase, the app gives Apple or Google a random code that ties it to your Mothli account; it isn’t your account’s id, your name or your email address.",
       "we never see your card",
       "A plan bought in the Mothli app is the exception: deleting your account doesn’t stop it from renewing",
       // Paddle's words stay.
@@ -122,16 +123,20 @@ describe("as the apps open them (?app=1)", () => {
         || Object.values(PAGE_PATHS).some((path) => href === `${path}?app=1`);
       expect(ok, `link to ${href}`).toBe(true);
     }
-    // The words are the web page's words, without its navigation.
+    // The words are the web page's words, without its navigation, and with no pointer to the
+    // web's prices or checkout.
     const navigation = ["Back to Mothli", "TermsPrivacyRefundsContactGuidesCompare", "Mothli is run by Example Reading Ltd."];
-    let expected = web;
+    let expected = web.replace("The prices are on our front page and in the checkout.", "The price is shown before you pay.");
     for (const part of navigation) expected = expected.replace(part, "");
     expect(app).toBe(expected);
     expect(await axeAA(container)).toHaveNoViolations();
   });
 
-  test("the terms' front-page mention is words, not a link, and the refunds link keeps the query", async () => {
-    await opened("terms", "?app=1");
+  test("the terms point to no web prices or checkout, and the refunds link keeps the query", async () => {
+    const { container } = await opened("terms", "?app=1");
+    const said = text(container);
+    expect(said).toContain("The plan is paid every month or every year. The price is shown before you pay.");
+    expect(said).not.toMatch(/front page|in the checkout|prices are on/);
     expect(screen.queryByRole("link", { name: "front page" })).toBeNull();
     expect(screen.getByRole("link", { name: "refunds page" }).getAttribute("href")).toBe("/refunds?app=1");
     expect(screen.getByRole("link", { name: "privacy page" }).getAttribute("href")).toBe("/privacy?app=1");
@@ -142,6 +147,8 @@ describe("as the apps open them (?app=1)", () => {
     expect(container.querySelector("footer")).toBeTruthy();
     expect(screen.getByRole("link", { name: "Mothli home" }).getAttribute("href")).toBe("/");
     expect(screen.getByRole("link", { name: "front page" }).getAttribute("href")).toBe("/");
+    expect(text(container)).toContain("The prices are on our front page and in the checkout.");
+    expect(text(container)).not.toContain("The price is shown before you pay.");
     expect(screen.getByRole("link", { name: "Back to Mothli" }).getAttribute("href")).toBe("/");
     expect(screen.getByRole("link", { name: "refunds page" }).getAttribute("href")).toBe("/refunds");
   });

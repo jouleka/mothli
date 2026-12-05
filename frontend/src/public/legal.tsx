@@ -26,7 +26,7 @@ export const STORE_LINKS = {
 } as const;
 
 /** True where the pages are drawn as the apps open them (`?app=1`, pages.ts): links between the
- * pages keep the query, and the link to the front page's prices is plain words. */
+ * pages keep the query, and the terms say only that the price is shown before paying. */
 export const InApp = createContext(false);
 
 /** The sentence ADR 0044 wrote for these pages, word for word. */
@@ -55,9 +55,11 @@ function Page({ name, children }: { name: PublicPageName; children: ReactNode })
   return <a href={app ? `${PAGE_PATHS[name]}?${APP_QUERY}` : PAGE_PATHS[name]}>{children}</a>;
 }
 
-/** The front page, where the web shows the prices: a link on the web, words in the apps. */
-function FrontPage({ children }: { children: ReactNode }) {
-  return useContext(InApp) ? <>{children}</> : <a href="/">{children}</a>;
+/** Where the prices are: the web's front page and checkout on the web; in the apps, which may
+ * not point to the web's prices or checkout, only that the price comes before paying. */
+export const PRICE_IN_APP = "The price is shown before you pay.";
+function WherePrices() {
+  return useContext(InApp) ? <>{PRICE_IN_APP}</> : <>The prices are on our <a href="/">front page</a> and in the checkout.</>;
 }
 
 function Mail({ operator }: { operator: Operator }) {
@@ -124,8 +126,7 @@ export function Terms({ operator }: PageProps) {
         </p>
         <p>
           Talking with Mothli is the plan: in your books and on your home page, along with who’s
-          who and the story so far. The plan is paid every month or every year. The prices are on our{" "}
-          <FrontPage>front page</FrontPage> and in the checkout.
+          who and the story so far. The plan is paid every month or every year. <WherePrices />
         </p>
         <p>
           {DAILY_RHYTHM} The plan also has fair-use limits for each day and each month, so Mothli
@@ -351,8 +352,10 @@ export function Privacy({ operator, writer = null }: PageProps) {
           <li>
             <strong>Apple or Google</strong>, when you buy the plan in the Mothli app. Apple (through
             your Apple Account) or Google Play takes the payment, under its own privacy policy, and
-            we never see your card. They tell us about your purchase and your plan: the ids of the
-            purchase and of the plan bought, its dates, and whether it will renew.
+            we never see your card. With each purchase, the app gives Apple or Google a random code
+            that ties it to your Mothli account; it isn’t your account’s id, your name or your email
+            address. They tell us about your purchase and your plan: the ids of the purchase and of
+            the plan bought, its dates, and whether it will renew.
           </li>
           <li>
             <strong>Where Mothli runs.</strong> Our server, which we rent, holds the database and
