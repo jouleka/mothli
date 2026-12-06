@@ -23,6 +23,16 @@ looked up in production first, and in the sandbox when production answers 404001
 App Review and sandbox testers buy in the sandbox, and App Review uses the production build, so
 the production server must honour a sandbox purchase (ADR 0058).
 
+The sandbox is also asked when production answers 401. Seen on 2026-12-06 with an app that had
+never been on sale: the same token was accepted by the sandbox host and refused by the production
+host, and an App Store engineer says the same of an unreleased app
+(developer.apple.com/forums/thread/848852; no page of Apple's documentation states it). Stopping
+at that 401 would fail every TestFlight and App Review purchase before the first release, the
+very purchases App Review must see work. A 401 from production decides nothing by
+itself: only a transaction the sandbox finds and signs is used. Whatever else the sandbox says
+then (it does not know the id, it calls the id malformed, it is down), production was never asked,
+so the answer is "could not ask": the app keeps the purchase and sends it again.
+
 Every signed payload Apple returns (``signedTransactionInfo``, ``signedRenewalInfo``) is verified
 here, not trusted because it came over TLS: a JWS compact serialization, ES256, whose ``x5c``
 header carries three certificates; the last must be Apple Root CA - G3 exactly (bundled below,
@@ -130,6 +140,17 @@ def make_jwt(key: ec.EllipticCurvePrivateKey, *, issuer: str, key_id: str, bundl
     r, s = decode_dss_signature(key.sign(signing_input.encode("ascii"),
                                          ec.ECDSA(hashes.SHA256())))
     return signing_input + "." + _b64url(r.to_bytes(32, "big") + s.to_bytes(32, "big"))
+
+
+class _Refused(StoreUnreachable):
+    """Apple answered 401: it did not take Mothli's token at that host."""
+
+
+def _production_refused() -> None:
+    """The log line for a production 401 that the sandbox did not settle with a purchase."""
+    _LOG.warning("the App Store's production address refused Mothli's credentials (its sandbox "
+                 "did not): expected until the app's first release, otherwise check the "
+                 "APPLE_IAP_ settings (runbook)")
 
 
 class JwsVerifier:
@@ -252,11 +273,13 @@ class AppleStore:
             return self._token[0]
 
     def _get(self, environment: str, path: str, *, stored: bool = False,
-             quick: bool = False) -> dict | None:
+             quick: bool = False, refusal_is_callers: bool = False) -> dict | None:
         """Apple's JSON answer, None for "transaction id not found" there, or StoreUnreachable.
         One retry after a failure Apple calls retryable (a timeout, 429, 5xx, its retryable
         404s). A 400 says the id the app sent is not one (PurchaseInvalid); about an id stored
-        before (``stored``), which Apple answered for once, it decides nothing."""
+        before (``stored``), which Apple answered for once, it decides nothing. A 401 is
+        ``_Refused`` (a StoreUnreachable), logged here unless the caller says it will decide
+        what the refusal means (``refusal_is_callers``)."""
         attempts = 1 if quick else ATTEMPTS
         for attempt in range(attempts):
             try:
@@ -286,16 +309,39 @@ class AppleStore:
             if retryable and attempt + 1 < attempts:
                 continue
             if response.status_code == 401:
-                _LOG.warning("the App Store refused Mothli's own credentials: check the "
-                             "APPLE_IAP_ settings (runbook)")
+                if not refusal_is_callers:
+                    _LOG.warning("the App Store refused Mothli's own credentials: check the "
+                                 "APPLE_IAP_ settings (runbook)")
+                raise _Refused("apple answered 401")
             raise StoreUnreachable(f"apple answered {response.status_code}")
         raise StoreUnreachable("apple unreachable")
 
     def look_up(self, reference: str) -> StoreAnswer:
         if not _transaction_id(reference):
             raise PurchaseInvalid("malformed")
+        production_refused = False
         for environment in ("production", "sandbox"):
-            found = self._get(environment, f"/inApps/v1/transactions/{reference}")
+            try:
+                found = self._get(environment, f"/inApps/v1/transactions/{reference}",
+                                  refusal_is_callers=environment == "production")
+            except _Refused:
+                if environment == "sandbox":
+                    raise                    # both refuse: the credentials (logged in _get)
+                # Production refuses the token of an app that was never on sale, while the
+                # sandbox accepts it (module docstring): ask the sandbox before deciding.
+                production_refused = True
+                continue
+            except PurchaseInvalid:
+                if not production_refused:
+                    raise
+                # The sandbox calls the id malformed, and production, which might know it,
+                # was never asked: not a verdict the app may finish a purchase on.
+                _production_refused()
+                raise StoreUnreachable("apple answered 401 in production") from None
+            except StoreUnreachable:
+                if production_refused:
+                    _production_refused()
+                raise
             if found is not None:
                 transaction = self._verifier.payload(found.get("signedTransactionInfo"))
                 self._ours(transaction, environment)
@@ -305,6 +351,11 @@ class AppleStore:
                     raise PurchaseInvalid("test_purchase")
                 return self._status(reference, environment,
                                     str(transaction.get("originalTransactionId", "")))
+        if production_refused:
+            # The sandbox took the token and does not know the id; production was never asked.
+            # Nothing is decided: the app keeps the purchase and sends it again.
+            _production_refused()
+            raise StoreUnreachable("apple answered 401 in production")
         # Neither environment knows the id. A transaction made a moment ago may not be known
         # yet, so this is no verdict: the app keeps the purchase and sends it again.
         raise PurchaseUnknown("apple finds no such transaction")

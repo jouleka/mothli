@@ -61,6 +61,8 @@ APPROVED_SECURITY_LOG_MESSAGES = frozenset(
         # account or anything a store answered.
         "an App Store signed payload did not verify; nothing was decided",
         "the App Store refused Mothli's own credentials: check the APPLE_IAP_ settings (runbook)",
+        "the App Store's production address refused Mothli's credentials (its sandbox did not): "
+        "expected until the app's first release, otherwise check the APPLE_IAP_ settings (runbook)",
         "Google refused Mothli's service account: check GOOGLE_PLAY_CREDENTIALS_PATH (runbook)",
         "the Play Developer API refused Mothli's service account: check its permissions in "
         "Play Console (runbook)",
