@@ -79,12 +79,6 @@ from app.hosted.store_api import (
 
 _LOG = logging.getLogger(__name__)
 
-_REFUSED = ("the App Store refused Mothli's own credentials: check the APPLE_IAP_ settings "
-            "(runbook)")
-_REFUSED_IN_PRODUCTION = (
-    "the App Store's production address refused Mothli's credentials (its sandbox did not): "
-    "expected until the app's first release, otherwise check the APPLE_IAP_ settings (runbook)")
-
 HOSTS = {"production": "https://api.storekit.apple.com",
          "sandbox": "https://api.storekit-sandbox.apple.com"}
 NOT_FOUND = 4040010
@@ -150,6 +144,13 @@ def make_jwt(key: ec.EllipticCurvePrivateKey, *, issuer: str, key_id: str, bundl
 
 class _Refused(StoreUnreachable):
     """Apple answered 401: it did not take Mothli's token at that host."""
+
+
+def _production_refused() -> None:
+    """The log line for a production 401 that the sandbox did not settle with a purchase."""
+    _LOG.warning("the App Store's production address refused Mothli's credentials (its sandbox "
+                 "did not): expected until the app's first release, otherwise check the "
+                 "APPLE_IAP_ settings (runbook)")
 
 
 class JwsVerifier:
@@ -309,7 +310,8 @@ class AppleStore:
                 continue
             if response.status_code == 401:
                 if not refusal_is_callers:
-                    _LOG.warning(_REFUSED)
+                    _LOG.warning("the App Store refused Mothli's own credentials: check the "
+                                 "APPLE_IAP_ settings (runbook)")
                 raise _Refused("apple answered 401")
             raise StoreUnreachable(f"apple answered {response.status_code}")
         raise StoreUnreachable("apple unreachable")
@@ -334,11 +336,11 @@ class AppleStore:
                     raise
                 # The sandbox calls the id malformed, and production, which might know it,
                 # was never asked: not a verdict the app may finish a purchase on.
-                _LOG.warning(_REFUSED_IN_PRODUCTION)
+                _production_refused()
                 raise StoreUnreachable("apple answered 401 in production") from None
             except StoreUnreachable:
                 if production_refused:
-                    _LOG.warning(_REFUSED_IN_PRODUCTION)
+                    _production_refused()
                 raise
             if found is not None:
                 transaction = self._verifier.payload(found.get("signedTransactionInfo"))
@@ -352,7 +354,7 @@ class AppleStore:
         if production_refused:
             # The sandbox took the token and does not know the id; production was never asked.
             # Nothing is decided: the app keeps the purchase and sends it again.
-            _LOG.warning(_REFUSED_IN_PRODUCTION)
+            _production_refused()
             raise StoreUnreachable("apple answered 401 in production")
         # Neither environment knows the id. A transaction made a moment ago may not be known
         # yet, so this is no verdict: the app keeps the purchase and sends it again.
