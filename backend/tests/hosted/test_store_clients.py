@@ -233,6 +233,29 @@ def test_productions_refusal_alone_decides_nothing(tmp_path, apple_server, caplo
     assert "refused Mothli's own credentials" in caplog.text
 
 
+@pytest.mark.parametrize("sandbox", [
+    httpx.Response(400, json={"errorCode": 4000006}), httpx.Response(503), httpx.Response(403)])
+def test_nothing_the_sandbox_says_after_productions_refusal_is_final(tmp_path, caplog,
+                                                                     sandbox) -> None:
+    """The break it catches: the sandbox calling an id malformed (a 400) taken as "invalid"
+    while production, which might hold that purchase, was never asked: the app would finish a
+    purchase the reader paid for. And a production refusal that leaves no line in the log."""
+    caplog.set_level(logging.WARNING)
+
+    def scripted(request: httpx.Request) -> httpx.Response:
+        return sandbox if "sandbox" in request.url.host else httpx.Response(401)
+
+    settings = Settings(_env_file=None, deployment_mode="hosted", **_hosted(),
+                        **store_settings(tmp_path, google=False))
+    client = AppleStore.from_settings(settings, transport=httpx.MockTransport(scripted),
+                                      verifier=JwsVerifier(AppleChain.make().root))
+    with pytest.raises(StoreUnreachable) as raised:
+        client.look_up("2000000000000010")
+    assert not isinstance(raised.value, (PurchaseUnknown, PurchaseInvalid))
+    assert "production address refused" in caplog.text
+    assert "2000000000000010" not in caplog.text
+
+
 def test_both_addresses_refusing_is_a_credentials_fault(tmp_path, apple_server, caplog) -> None:
     caplog.set_level(logging.WARNING)
     apple_server.refuses = {"production", "sandbox"}

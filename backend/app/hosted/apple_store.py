@@ -29,8 +29,9 @@ host, and an App Store engineer says the same of an unreleased app
 (developer.apple.com/forums/thread/848852; no page of Apple's documentation states it). Stopping
 at that 401 would fail every TestFlight and App Review purchase before the first release, the
 very purchases App Review must see work. A 401 from production decides nothing by
-itself: only a transaction the sandbox finds and signs is used, and when the sandbox does not
-know the id either the answer is "could not ask" (the app keeps the purchase and sends it again).
+itself: only a transaction the sandbox finds and signs is used. Whatever else the sandbox says
+then (it does not know the id, it calls the id malformed, it is down), production was never asked,
+so the answer is "could not ask": the app keeps the purchase and sends it again.
 
 Every signed payload Apple returns (``signedTransactionInfo``, ``signedRenewalInfo``) is verified
 here, not trusted because it came over TLS: a JWS compact serialization, ES256, whose ``x5c``
@@ -81,9 +82,8 @@ _LOG = logging.getLogger(__name__)
 _REFUSED = ("the App Store refused Mothli's own credentials: check the APPLE_IAP_ settings "
             "(runbook)")
 _REFUSED_IN_PRODUCTION = (
-    "the App Store's production address refused Mothli's credentials and its sandbox accepted "
-    "them: expected until the app's first release, otherwise check the APPLE_IAP_ settings "
-    "(runbook)")
+    "the App Store's production address refused Mothli's credentials (its sandbox did not): "
+    "expected until the app's first release, otherwise check the APPLE_IAP_ settings (runbook)")
 
 HOSTS = {"production": "https://api.storekit.apple.com",
          "sandbox": "https://api.storekit-sandbox.apple.com"}
@@ -329,6 +329,17 @@ class AppleStore:
                 # sandbox accepts it (module docstring): ask the sandbox before deciding.
                 production_refused = True
                 continue
+            except PurchaseInvalid:
+                if not production_refused:
+                    raise
+                # The sandbox calls the id malformed, and production, which might know it,
+                # was never asked: not a verdict the app may finish a purchase on.
+                _LOG.warning(_REFUSED_IN_PRODUCTION)
+                raise StoreUnreachable("apple answered 401 in production") from None
+            except StoreUnreachable:
+                if production_refused:
+                    _LOG.warning(_REFUSED_IN_PRODUCTION)
+                raise
             if found is not None:
                 transaction = self._verifier.payload(found.get("signedTransactionInfo"))
                 self._ours(transaction, environment)
