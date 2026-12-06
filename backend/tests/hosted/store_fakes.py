@@ -176,13 +176,16 @@ class AppleSubscription:
 class FakeAppleServer:
     """The App Store Server API in memory: both environments, Get Transaction Info and Get All
     Subscription Statuses, signing with a made-up chain. ``fail`` answers as Apple down
-    (``down``), slow (``timeout``) or overloaded (``busy``)."""
+    (``down``), slow (``timeout``) or overloaded (``busy``). ``refuses`` holds the
+    environments that answer 401 to every call, as production does for an app that was never
+    on sale."""
 
     def __init__(self, chain: AppleChain) -> None:
         self.chain = chain
         self.subscriptions: list[AppleSubscription] = []
         self.requests: list[tuple[str, str, dict]] = []
         self.fail: str | None = None
+        self.refuses: set[str] = set()
 
     def add(self, subscription: AppleSubscription) -> AppleSubscription:
         if not subscription.transactions:
@@ -205,6 +208,8 @@ class FakeAppleServer:
         if self.fail == "busy":
             return httpx.Response(503, json={"errorCode": 5000001})
         environment = "sandbox" if "sandbox" in request.url.host else "production"
+        if environment in self.refuses:
+            return httpx.Response(401)
         parts = request.url.path.strip("/").split("/")
         if parts[:2] != ["inApps", "v1"] or len(parts) != 4:
             return httpx.Response(404)

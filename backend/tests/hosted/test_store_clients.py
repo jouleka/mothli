@@ -187,6 +187,77 @@ def test_a_sandbox_purchase_is_found_after_productions_not_found(tmp_path, apple
         "api.storekit-sandbox.apple.com"]
 
 
+def test_a_sandbox_purchase_is_found_while_production_refuses_an_unreleased_app(
+        tmp_path, apple_server, caplog) -> None:
+    """The break it catches: until an app's first release Apple's production address answers
+    401 to the token its sandbox accepts. Stopping there failed every TestFlight and App Review
+    purchase with "store unreachable", so the first version could never pass review."""
+    caplog.set_level(logging.WARNING)
+    apple_server.refuses = {"production"}
+    token = uuid.uuid4()
+    apple_server.add(AppleSubscription("3000000000000002", environment="sandbox", token=token))
+    client = apple(tmp_path, apple_server)
+    answer = client.look_up("3000000000000002")
+    assert (answer.environment, answer.status, answer.account_token) == (
+        "sandbox", "active", token)
+    assert [host for host, _p, _h in apple_server.requests] == [
+        "api.storekit.apple.com", "api.storekit-sandbox.apple.com",
+        "api.storekit-sandbox.apple.com"]
+    assert caplog.text == ""                 # a purchase that verified: nothing to report
+    # Asked again later (the hourly check), it is the sandbox alone that is asked.
+    assert client.ask_again("3000000000000002", "sandbox", "3000000000000002").status == "active"
+
+
+def test_productions_refusal_alone_decides_nothing(tmp_path, apple_server, caplog) -> None:
+    """The breaks it catches: a production 401 read as "no such purchase" (PurchaseUnknown is
+    a verdict about both environments, and production was never asked), read as invalid (the
+    app would finish a purchase the reader paid for), or a production purchase taken from
+    anything but a production answer."""
+    caplog.set_level(logging.WARNING)
+    apple_server.refuses = {"production"}
+    apple_server.add(AppleSubscription("2000000000000009"))          # held in production
+    client = apple(tmp_path, apple_server)
+    with pytest.raises(StoreUnreachable) as raised:
+        client.look_up("2000000000000009")
+    assert not isinstance(raised.value, (PurchaseUnknown, PurchaseInvalid))
+    assert [host for host, _p, _h in apple_server.requests] == [
+        "api.storekit.apple.com", "api.storekit-sandbox.apple.com"]
+    assert "production address refused" in caplog.text
+    assert "2000000000000009" not in caplog.text
+    # A stored production subscription is asked in production only: refused there, it is
+    # "could not ask" and the plain credentials line, never a verdict.
+    caplog.clear()
+    with pytest.raises(StoreUnreachable) as again:
+        client.ask_again("2000000000000009", "production", "2000000000000009")
+    assert not isinstance(again.value, PurchaseInvalid)
+    assert "refused Mothli's own credentials" in caplog.text
+
+
+def test_both_addresses_refusing_is_a_credentials_fault(tmp_path, apple_server, caplog) -> None:
+    caplog.set_level(logging.WARNING)
+    apple_server.refuses = {"production", "sandbox"}
+    apple_server.add(AppleSubscription("3000000000000003", environment="sandbox"))
+    with pytest.raises(StoreUnreachable) as raised:
+        apple(tmp_path, apple_server).look_up("3000000000000003")
+    assert not isinstance(raised.value, (PurchaseUnknown, PurchaseInvalid))
+    assert len(apple_server.requests) == 2
+    assert "refused Mothli's own credentials" in caplog.text
+    assert "production address" not in caplog.text
+
+
+def test_test_purchases_off_still_ends_a_sandbox_purchase_when_production_refuses(
+        tmp_path, apple_server) -> None:
+    apple_server.refuses = {"production"}
+    apple_server.add(AppleSubscription("3000000000000004", environment="sandbox"))
+    settings = Settings(_env_file=None, deployment_mode="hosted", **_hosted(),
+                        **store_settings(tmp_path, google=False), store_test_purchases="off")
+    client = AppleStore.from_settings(settings, transport=httpx.MockTransport(apple_server),
+                                      verifier=JwsVerifier(apple_server.chain.root))
+    with pytest.raises(PurchaseInvalid) as raised:
+        client.look_up("3000000000000004")
+    assert raised.value.reason == "test_purchase"
+
+
 @pytest.mark.parametrize(("change", "reason"), [
     ({"bundle": "example.other.app"}, "other_app"),
     ({"product": "example.other.product"}, "other_product"),
@@ -532,10 +603,12 @@ def test_a_store_that_stops_finding_a_stored_purchase_says_invalid_a_bad_request
     with pytest.raises(StoreUnreachable):
         store.look_up("2000000000000009")
     assert answers == []
-    # Apple refusing Mothli's own token is never the reader's fault.
-    answers[:] = [httpx.Response(401)]
+    # Apple refusing Mothli's own token is never the reader's fault. (Production's refusal
+    # sends the question to the sandbox; here that refuses too.)
+    answers[:] = [httpx.Response(401), httpx.Response(401)]
     with pytest.raises(StoreUnreachable):
         store.look_up("2000000000000009")
+    assert answers == []
     # Google: gone (410) or unknown (404) ends it; a 400 about a stored token decides nothing;
     # a refused access token is asked for again once; a refusal of the account is ours.
     for status in (404, 410):

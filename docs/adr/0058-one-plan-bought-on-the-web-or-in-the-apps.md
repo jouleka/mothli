@@ -93,7 +93,12 @@ client is a few HTTP calls, and `cryptography` and `httpx` are already dependenc
 id, bundle id, the In-App Purchase key) authorizes each request. A purchase the app sends is
 looked up with Get Transaction Info, in production first and in the sandbox when production
 answers error 4040010, as Apple's overview says to do without environment information; its
-status is then read with Get All Subscription Statuses. Every signed payload Apple returns is
+status is then read with Get All Subscription Statuses. The sandbox is asked as well when
+production answers 401: until an app's first release Apple's production address refuses the
+token its sandbox accepts (seen 2026-12-06; an App Store engineer says so in Apple's developer
+forums, no documentation page does), and stopping there would fail every TestFlight and App
+Review purchase of a first version. Production's refusal decides nothing by itself: only a
+transaction the sandbox finds and signs is used, and otherwise the answer is "could not ask". Every signed payload Apple returns is
 verified here, not trusted because it came over TLS: the JWS's `x5c` chain must be three
 certificates ending in Apple Root CA - G3 exactly (bundled), the intermediate and the signing
 certificate must carry Apple's marker extensions, each must be issued by the next and valid

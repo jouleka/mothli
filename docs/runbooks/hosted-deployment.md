@@ -1351,6 +1351,12 @@ id):
 - `the App Store refused Mothli's own credentials: check the APPLE_IAP_ settings`: the issuer
   ID, the key ID, the key file or the bundle ID is not the one App Store Connect has (or the key
   was revoked there).
+- `the App Store's production address refused Mothli's credentials and its sandbox accepted
+  them`: expected until the app's first release. Until an app has been on sale, Apple answers
+  401 at its production address to the very key its sandbox accepts, so Mothli asks the sandbox
+  too and TestFlight and App Review purchases work. The line is written only when a purchase
+  was found in neither place; nothing was decided and the app sends it again. If it still
+  appears once the app is on sale, treat it as the line above.
 - `Google refused Mothli's service account: check GOOGLE_PLAY_CREDENTIALS_PATH`: the JSON key
   was deleted in Google Cloud, or the file is another account's.
 - `the Play Developer API refused Mothli's service account: check its permissions in Play
