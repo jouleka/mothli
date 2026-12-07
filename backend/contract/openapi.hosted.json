@@ -3046,6 +3046,7 @@
     },
     "/api/billing/checkout": {
       "post": {
+        "deprecated": true,
         "operationId": "checkout_api_billing_checkout_post",
         "requestBody": {
           "content": {
@@ -3183,6 +3184,7 @@
     },
     "/api/billing/payment-link": {
       "get": {
+        "deprecated": true,
         "operationId": "payment_link_api_billing_payment_link_get",
         "responses": {
           "200": {

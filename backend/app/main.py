@@ -140,9 +140,7 @@ class _HostedReadiness:
         return True
 
 
-# Paddle's addresses (ADR 0045 step 4, the plan sheet): its script, the stylesheet it adds, its
-# checkout window and its price preview, live and sandbox, as read from Paddle.js 2.13.0; nothing
-# wider. deploy/Caddyfile and frontend/vite.config.ts carry the same; tests keep them equal.
+# The backend, edge and dev server enforce the same origins.
 _CONTENT_SECURITY_POLICY = "; ".join((
     "default-src 'self'",
     "base-uri 'none'",
@@ -151,15 +149,15 @@ _CONTENT_SECURITY_POLICY = "; ".join((
     # chapter in one), and 'none' kept every book from opening there. Other sites still can't
     # frame Mothli; X-Frame-Options below says the same.
     "frame-ancestors 'self'",
-    "frame-src 'self' blob: https://buy.paddle.com https://sandbox-buy.paddle.com",
+    "frame-src 'self' blob:",
     "form-action 'self'",
-    "script-src 'self' https://cdn.paddle.com",
+    "script-src 'self'",
     "script-src-attr 'none'",
-    "style-src 'self' 'unsafe-inline' https://cdn.paddle.com https://sandbox-cdn.paddle.com",
+    "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: blob:",
     "font-src 'self' data: blob:",
     "media-src 'self' data: blob:",
-    "connect-src 'self' https://api.paddle.com https://sandbox-api.paddle.com",
+    "connect-src 'self'",
     "worker-src 'self' blob:",
 ))
 

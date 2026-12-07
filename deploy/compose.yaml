@@ -150,8 +150,6 @@ services:
       FREEMIUS_API_KEY: ""
       PADDLE_WEBHOOK_SECRET: ""
       PADDLE_API_KEY: ""
-      PADDLE_CLIENT_TOKEN: ""
-      PADDLE_CHECKOUT_URL: ""
     volumes:
       - books:/var/lib/mothli/books
     networks: [data, egress]
@@ -205,8 +203,6 @@ services:
       FREEMIUS_API_KEY: ""
       PADDLE_WEBHOOK_SECRET: ""
       PADDLE_API_KEY: ""
-      PADDLE_CLIENT_TOKEN: ""
-      PADDLE_CHECKOUT_URL: ""
     volumes:
       - books:/var/lib/mothli/books
     networks: [data]

@@ -197,7 +197,7 @@ async def _answer(request: Request) -> Response:
     name = PATHS[request.url.path]
     # Signed in, or a payment link's checkout (`/?_ptxn=`): the app's own page, as the proxy
     # serves it, with nothing about anyone in it.
-    if name == "front" and (SESSION_COOKIE in request.cookies or "_ptxn" in request.query_params):
+    if name == "front" and SESSION_COOKIE in request.cookies:
         return HTMLResponse(pages.shell, headers=_HEADERS)
     app = name != "front" and asks_as_app(request)
     written = pages.page(name, await site_answer(request), app=app)

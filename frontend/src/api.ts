@@ -1012,25 +1012,12 @@ export const api = {
       headers: { "content-type": "application/json", ...csrfHeaders() },
       body: JSON.stringify({ version, decision }),
     }).then((r) => j<AiConsent>(r)),
-  /** Hosted, signed in or not: Paddle's environment and public client token, for the payment-link
-   * page (`/?_ptxn=…`), and nothing else. */
-  paymentLink: () =>
-    fetch("/api/billing/payment-link", { cache: "no-store" })
-      .then((r) => j<Pick<PlanCheckout, "environment" | "client_token">>(r)),
-  /** Hosted: a checkout the server made for this reader, for Paddle.js to open by its id. */
   startFreemiusCheckout: (plan: "monthly" | "yearly") =>
     fetch("/api/billing/freemius/checkout", {
       method: "POST",
       headers: { "content-type": "application/json", ...csrfHeaders() },
       body: JSON.stringify({ plan }),
     }).then((r) => j<{ url: string }>(r)),
-  startCheckout: (plan: "monthly" | "yearly") =>
-    fetch("/api/billing/checkout", {
-      method: "POST",
-      headers: { "content-type": "application/json", ...csrfHeaders() },
-      body: JSON.stringify({ plan }),
-    }).then((r) => j<{ transaction_id: string }>(r)),
-  /** Hosted: cancel at the end of the period paid for; answers the plan. */
   cancelPlan: () =>
     fetch("/api/billing/cancel", { method: "POST", headers: csrfHeaders() }).then((r) => j<Plan>(r)),
   /** Hosted: undo a scheduled cancel; answers the plan. */

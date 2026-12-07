@@ -82,7 +82,7 @@ at any time: it never changes a value that is already there.
    encrypts every book file (`HOSTED_STORAGE_FILESYSTEM_KEY`), and writes your domain and the
    sign-in service's issuer and client ID (step 1.6). Leave out a value you do not have yet: it
    asks for each one it is missing (press Enter to skip one). `deploy/setup.sh --help` lists the
-   values it can take later: who runs Mothli (step 4d), Paddle's ids (step 4c) and the R2 address
+   values it can take later, including who runs Mothli (step 4d) and the R2 address
    (step 4.1).
 3. Paste the two values only you have. Copy the value first, then run the command and paste.
    Each command asks for one value and hides what you paste:
@@ -435,243 +435,14 @@ most about $2.75 a sign-up who never pays. Readers are never told any of it. The
 signed up (two columns of `users`, never a name or an email); `scripts/hosted_roles.py deploy`
 grants and checks both.
 
-## 4c. Paddle's messages: how a reader becomes a paying one
-
-Paddle tells Mothli about each subscription by calling `https://YOURDOMAIN/api/billing/paddle`
-with a signed message (ADR 0045 step 3). Mothli checks the signature, applies the subscription's
-status, and answers. Until you set it up, the address does not exist and nothing about plans
-changes. Subscribing, cancelling and updating a card go through Paddle's API with its own key
-(**The API key**, below); the app's screens for them come in a later step.
-
-**Your Paddle account also sells MySigner.** Its messages arrive here too. Mothli takes a message
-as its own only when it is about a subscription and every item on it is one of the price ids you
-put in `PADDLE_PRICE_MONTHLY` and `PADDLE_PRICE_YEARLY`. Every other message is answered "OK" and
-not kept at all. So those two lines must hold Mothli's prices and never MySigner's.
-
-To set it up, first in Paddle's sandbox (its own dashboard, its own ids and secret), later the
-same in the live account:
-
-1. In Paddle: **Catalog > Products**, Mothli's product with its two prices ($12.99 a month,
-   $79.99 a year). Copy each price's id (`pri_...`).
-2. In Paddle: **Events > Notifications > New destination**. Notification type: webhook. URL:
-   `https://YOURDOMAIN/api/billing/paddle`. Events: the `subscription.*` ones
-   (`subscription.created`, `.updated`, `.activated`, `.canceled`, `.past_due`, `.paused`,
-   `.resumed`, `.trialing`), and the two adjustment ones, `adjustment.created` and
-   `adjustment.updated` (refunds and chargebacks; **Refunds and chargebacks**, below). Mothli reads
-   no other kind; any other is answered and ignored.
-   Usage type: real and simulated events while you test (platform only afterwards). Save, then
-   copy the destination's secret key (`pdl_ntfset_...`) and keep it like a password; Paddle may
-   not show it again.
-3. On the server, write which Paddle and the two price ids from step 1, then paste the
-   destination's secret key from step 2:
-   ```
-   deploy/setup.sh --paddle-environment sandbox --paddle-price-monthly MONTHLY_ID --paddle-price-yearly YEARLY_ID
-   deploy/setup.sh set PADDLE_WEBHOOK_SECRET
-   ```
-   (`production` in place of `sandbox` for the live account.) Then
-   `docker compose -f deploy/compose.yaml up -d --wait`.
-
-   **Moving from the sandbox to live** changes values that are already there, so use `set` for
-   each one, which asks before it replaces: `deploy/setup.sh set PADDLE_ENVIRONMENT` (type
-   `production`), then `PADDLE_PRICE_MONTHLY`, `PADDLE_PRICE_YEARLY`, `PADDLE_WEBHOOK_SECRET`,
-   `PADDLE_API_KEY` and `PADDLE_CLIENT_TOKEN` the same way.
-4. In Paddle, send a simulated `subscription.created` to the destination (Paddle's webhook
-   simulator). Its sample is for a price that is not Mothli's, so Mothli answers OK and keeps
-   nothing: Paddle shows the delivery as successful. A delivery Paddle shows as failed with 400
-   means the secret does not match: copy it again.
-
-**A new price later** (the yearly launch price becoming $89.99, a new price in Paddle): put the
-new id first and keep the old one, separated by a comma, with `deploy/setup.sh set
-PADDLE_PRICE_YEARLY` (for example `pri_new...,pri_old...`), then `up -d --wait`. Readers on the old price stay
-paying for as long as it is in the line.
-
-**Where a reader stands.** `python -m app.hosted.plans show ACCOUNT_ID` (step 7) shows `paying`
-with `paid_by` `paddle` while their plan is live: active, or a payment Paddle is retrying
-(`past_due`), or cancelled but paid to the end of the period. A paused or cancelled plan, or one
-ended by a refund or a chargeback, shows `ended` with `why` `plan`. A gift wins while it lasts.
-
-**Refunds and chargebacks.** Paddle does not cancel a subscription when you refund one of its
-payments, and it does not cancel one after a chargeback either: it only sends an adjustment
-message. So Mothli does it. When an **approved refund of a whole payment** (in Paddle: refund the
-transaction in full) or a **chargeback** reaches Mothli for a subscription Mothli stored for one
-of its readers, that reader's plan ends at once (they see the usual "Your plan has ended"
-invitation, and may subscribe again), and Mothli cancels the subscription at Paddle **at once**
-(not at the end of the period), so it never renews. Paddle's own `subscription.canceled` follows.
-What does not end the plan:
-
-- a **partial refund** (some of the money back, or some items): the plan goes on. Use one when you
-  want to give money back as a kindness and keep the reader on their plan;
-- a refund **still waiting for Paddle's approval** (most live refunds over a limit wait for Paddle's
-  review): nothing happens until Paddle approves it (`adjustment.updated`); a rejected one changes
-  nothing;
-- a credit, a chargeback warning, or a chargeback Paddle won back (the plan a chargeback ended
-  stays ended: a cancelled subscription cannot be restarted; the reader may subscribe again).
-
-An adjustment names no price, so Mothli takes one as its own only when its subscription and
-customer are exactly ones it stored for a reader; MySigner's refunds and chargebacks are answered
-"OK" and kept nowhere, and Mothli never calls Paddle about them. If Paddle is unreachable when the
-refund arrives, the plan still ends; the regular check (below) asks Paddle for the cancel again
-every hour until Paddle says cancelled, and a reader who tries to subscribe again meanwhile is
-asked to try again in a minute. The logs may then say `a refunded plan could not be cancelled at
-Paddle` or `paddle refused to cancel a refunded plan ...`; if one says `... while a renewal is
-under way ... refund it (runbook)`, that reader may have been charged once more: find them with
-
-```
-docker compose -f deploy/compose.yaml exec db psql -U postgres -d mothli -c "SELECT owner_id, paddle_subscription_id, paddle_status, refunded_at FROM reader_plans WHERE refunded_at IS NOT NULL AND paddle_status <> 'canceled'"
-```
-
-and in Paddle cancel that subscription (**Customers > Subscriptions**, **Cancel**, immediately)
-and refund any payment of theirs made after `refunded_at`. One limit: a refund that arrives before
-Mothli has stored the subscription at all (its very first message still on its way) is not
-recognised as Mothli's; refund only after the reader shows as paying, or cancel the subscription
-in Paddle yourself.
-
-**Adding the refund events to a destination made before** (once, in the sandbox and in the live
-account): in Paddle, **Events > Notifications** (as in step 2), open Mothli's destination (the one whose
-URL is `https://YOURDOMAIN/api/billing/paddle`), and tick **`adjustment.created`** and
-**`adjustment.updated`** beside the `subscription.*` events already ticked; save. Leave every
-other event as it is (Paddle unsubscribes any event left unticked when a destination is saved),
-and do not touch MySigner's destination. Nothing changes on the server, and the API key needs no
-new permission (an immediate cancel is **Subscriptions: write**, which it has).
-
-**Rotating the secret.** Paddle may sign with an old and a new secret for a while; Mothli accepts
-a message that matches the secret it has. Paste the new secret with `deploy/setup.sh set
-PADDLE_WEBHOOK_SECRET` and `up -d --wait` as soon as Paddle shows it.
-
-The web log says only when a message was refused (`paddle message refused: signature` or
-`... malformed`), never a secret, an email address or an id. What was done with each of Mothli's
-messages (`applied`, `older`, `other_subscription`, `no_account`, and for an adjustment that ends
-nothing, `unchanged`) is kept with its id, type and
-time in the database, never its contents. A message about a new subscription is applied only when
-it came from a checkout Mothli itself made for that reader (ADR 0045 step 4); one that names a
-reader without that is kept as `no_account` and changes nothing.
-
-**The API key** (ADR 0045 step 4). Mothli calls Paddle's API to start a checkout, cancel at the
-end of the period, undo that cancel, open the customer portal ("Update payment details") and run
-the regular check below. Make a key of its own for Mothli, first in the sandbox, later live:
-
-1. In Paddle: **Developer tools > Authentication > API keys > New API key**. Name it "Mothli
-   server". Give it exactly these permissions, nothing else: **Transactions: write** (a checkout
-   is a transaction Mothli makes), **Subscriptions: write** (read, cancel, cancel at once after a
-   refund, undo a cancel; write includes read), **Customer portal sessions: write**, **Prices: read** (the front page shows
-   the two prices as your catalog has them; step 4d). Mothli needs nothing on customers,
-   products, notifications or anything else, and makes no customer of its own. Choose an
-   expiry (Paddle's default is 90 days, a year at most) and, if offered, make it rotatable.
-2. Copy the key (Paddle shows it once; a sandbox key starts `pdl_sdbx_apikey_`, a live one
-   `pdl_live_apikey_`) and keep it like a password.
-3. Paste it with `deploy/setup.sh set PADDLE_API_KEY`. It must come from the same Paddle as
-   `PADDLE_ENVIRONMENT` (the command says so if it does not, and the server refuses to start) and
-   needs `PADDLE_WEBHOOK_SECRET` set: a payment is only ever applied from Paddle's message. The
-   same command turns on `PADDLE_CHECKOUT_URL`, Mothli's own front page `https://YOURDOMAIN/`,
-   which `deploy/setup.sh` made from your domain and kept off until the key was in (the server
-   refuses one without the other; **One Paddle account, several products**, below, says why).
-   The server also refuses the key without the three `OPERATOR_` lines of step 4d (who runs
-   Mothli, printed on its terms). Run `deploy/setup.sh check`, then
-   `docker compose -f deploy/compose.yaml up -d --wait`.
-4. Put the key's expiry date in your calendar, a week early. An expired key cannot be renewed:
-   make a new one the same way, paste it with `deploy/setup.sh set PADDLE_API_KEY` (it asks
-   before replacing the old one), `up -d --wait`, then revoke the old one in Paddle.
-   Until then, subscribing, cancelling and the portal answer "I can't reach our payment service
-   just now".
-
-**Your Paddle account also sells MySigner, and Paddle's permissions are per kind of thing, not
-per product**: this key could reach MySigner's transactions and subscriptions too. Mothli's code
-only ever names a subscription or customer it stored for the signed-in reader, or makes a
-transaction for one of its own price ids; it never lists or searches anything. Keep the key on
-the server only, and never give MySigner's code this key or Mothli's code MySigner's.
-
-The web log says only `paddle call failed: timeout` (or `unreachable`, `server`, `unreadable`)
-or `paddle call refused`, never the key, an id, an address or what Paddle answered. Readers then
-see a kind line and nothing changes.
-
-**The regular check.** Paddle recommends checking plans against its API now and then, so that a
-message lost, refused or out of order is repaired without waiting for the next renewal. Mothli
-fetches, one at a time with a pause between, up to 100 of the subscriptions it stored that are
-live or changed in the last 30 days, and applies each as a message would (newer only, Mothli's
-prices only). It never lists anything in Paddle. It runs every hour at :30 from the crontab line
-that `deploy/setup.sh cron` added in step 2.7 (before the API key is in, each run only says
-`PADDLE_API_KEY and HOSTED_BILLING_DSN are required`). By hand:
-`docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.paddle_check`.
-
-It runs in the web container, which already holds the key, the billing role's address and the
-prices. Each run prints one line, `checked 12, changed 0, failed 0`; `failed` above 0 means Paddle
-was unreachable or refused (the run stops at the first sign Paddle is down and tries again next
-hour). `tail -n 5 deploy/backups/paddle-check.log` shows the last runs (a line
-`report.sh: could not tell the watcher ...` is about the alerts only, step 6a). `--size` (1 to
-1000) and `--pause` (seconds, 0.25 to 60) change the page and the pause.
-It is also what guarantees the cancel owed to a reader who deleted their account while paying
-(part 4a, "Deleting an account while paying"): those plans come first, and each that Paddle still
-shows renewing is asked for its cancel, counted in `changed` when Paddle confirms. And the same
-for a plan a refund or a chargeback ended: while Paddle does not yet say cancelled, it is asked
-for the cancel at once (**Refunds and chargebacks**, above).
-
-**The client token** (ADR 0045 step 4, the plan sheet). The reader's browser uses it to show the
-two prices from Paddle and open Paddle's checkout. Paddle calls it safe to publish, but it is still
-set here, never written in the app:
-
-1. In Paddle: **Developer tools > Authentication > Client-side tokens > New client-side token**.
-   Name it "Mothli web". A sandbox token starts `test_`, a live one `live_`.
-2. Paste it with `deploy/setup.sh set PADDLE_CLIENT_TOKEN`. It must come from the same Paddle as
-   `PADDLE_ENVIRONMENT` (the command says so if it does not, and the server refuses to start) and
-   needs `PADDLE_API_KEY` set (the server makes every checkout). Then
-   `docker compose -f deploy/compose.yaml up -d --wait`.
-3. Live only: in Paddle's dashboard, under **Website approval**, add your domain. Paddle's live
-   checkout opens only on an approved domain; the sandbox approves domains by itself
-   ([go-live checklist](https://developer.paddle.com/build/go-live-checklist/)). The next part
-   says more.
-
-Without it, Your account still shows where each reader stands, with no "See the plan". The
-browser's security policy allows Paddle's own addresses for its script, its checkout window and
-its prices (`backend/app/main.py`, `deploy/Caddyfile`); nothing to set for that.
-
-**One Paddle account, several products.** Mothli is sold from the same Paddle account as MySigner,
-and that stays so. Paddle supports it ([one account, several
-products](https://www.paddle.com/help/start/set-up-paddle/can-i-have-multiple-paddle-accounts)),
-but some things exist once per account and belong to both products:
-
-- the **statement descriptor** (what a buyer's bank statement says), the **display name** and the
-  legal name;
-- the **default payment link** (**Checkout > Checkout configuration**), which is MySigner's
-  pricing page. (Paddle's help page names the first three; the default payment link is one
-  setting of the account too.)
-
-Do not change any of these for Mothli. Mothli does not need the default payment link: every
-checkout Mothli makes carries its own page, `PADDLE_CHECKOUT_URL`, as the transaction's
-`checkout.url`, which Paddle uses instead of the default for that checkout ([default payment
-link](https://developer.paddle.com/build/transactions/default-payment-link)). Paddle's emails
-about a checkout (the reminder after one left unpaid, for example) then bring the buyer to
-Mothli's front page with `?_ptxn=...`, and Mothli opens that checkout there, signed in or not.
-
-- **Approve Mothli's domain first.** In Paddle: **My account > Settings > Website approval**, add
-  `mothli.com`, and every other host Mothli is served from (`www.mothli.com` if readers use it;
-  the host in `PADDLE_CHECKOUT_URL` must be one of them), and wait until Paddle shows each as
-  approved. Until then, Paddle refuses every live checkout: readers see "I can't reach our payment
-  service just now, so nothing has changed", and the web log says `paddle refused the checkout
-  address: approve the domain of PADDLE_CHECKOUT_URL in Paddle under Website approval`. The
-  sandbox approves domains by itself (if one stays pending there, remove it and add it again).
-- **One thing still goes to MySigner's page.** Paddle's own emails to a subscriber about updating
-  their payment method link to the account's default payment link, not to the transaction's page
-  (the default payment link page above: "The link to update a payment method redirects to your
-  default payment URL"). Mothli cannot change that without changing the account's default, which
-  it must not. Mothli's own screens send readers to **Your account > Update payment details**,
-  which opens Paddle's customer portal for their own plan. If a Mothli reader writes in about a
-  card update that landed on MySigner's page, point them there.
-- **Each product has its own notification destination and secret.** Mothli's destination points
-  at `https://YOURDOMAIN/api/billing/paddle` with its own secret in `PADDLE_WEBHOOK_SECRET`;
-  MySigner keeps its own destination and secret. Never share one between them.
-- **Each product's server receives the other's subscription messages** (Paddle sends every
-  subscription event to every destination that asks for it) **and must ignore them.** Mothli does:
-  it takes a message as its own only when every item is one of its price ids, and answers every
-  other one "OK" without keeping it. MySigner's server must do the same with Mothli's.
-
-### Switching web checkout to Freemius
+## 4c. Freemius web checkout
 
 Mothli's Reading Companion plan is Freemius product `47921`, plan `84416`, pricing tier `132962`.
 The site reads its monthly and annual USD prices from that tier. Apple and Google handle native purchases.
 
 1. Deploy the migration and provision the hosted roles using the normal deployment steps. Keep
    `FREEMIUS_MODE=off` until the product credentials are installed. Preserve Paddle settings for
-   subscriptions, payment links and notifications that originated there.
+   existing subscriptions, customer portal sessions and signed notifications. The retired checkout endpoints cannot create orders.
 2. Set `FREEMIUS_PUBLIC_KEY`, `FREEMIUS_SECRET_KEY` and `FREEMIUS_API_KEY` in the web service's
    protected `deploy/app.env`. The API token must read pricing, licenses, buyers and subscriptions,
    and cancel a subscription when its owner requests account deletion. Run the existing hourly
@@ -692,12 +463,7 @@ and [webhook signatures and testing](https://freemius.com/help/documentation/saa
 
 ## 4d. The public pages: who runs Mothli, the terms, privacy, refunds and contact
 
-Anyone can read these without signing in, and Paddle's reviewers do before Paddle lets checkouts
-work on your domain (ADR 0045 step 8). Paddle asks for a clear description of what you sell, its
-prices, Terms and Conditions, a Refund Policy and a Privacy Policy reachable from the site's
-navigation, and your legal name in the terms
-([domain approval](https://www.paddle.com/help/start/account-verification/what-is-domain-approval)).
-Mothli has them at these addresses, with a footer linking all four on every signed-out page:
+Anyone can read these without signing in. Mothli has them at these addresses, with a footer linking all four on every signed-out page:
 
 - `https://YOURDOMAIN/` the front page: what Mothli is, what is free, the plan and its prices;
 - `https://YOURDOMAIN/terms`, `/privacy`, `/refunds` and `/contact`.
@@ -712,7 +478,7 @@ deploy/setup.sh --operator-name "YOUR LEGAL NAME" --operator-country "YOUR COUNT
 What each one is:
 
 - `OPERATOR_LEGAL_NAME`: your legal name, or your company's, exactly as it should appear in the
-  terms (Paddle's account holds the same legal name for both your products);
+  terms;
 - `OPERATOR_COUNTRY`: the country you run Mothli from; the terms say its law applies;
 - `OPERATOR_CONTACT_EMAIL`: the address readers write to. It is printed on every page, so use
   one you are happy to publish and that you read.
@@ -723,14 +489,7 @@ says only that Mothli is not open for sign-ups here, and **the server refuses to
 `PADDLE_API_KEY requires OPERATOR_LEGAL_NAME, OPERATOR_COUNTRY and OPERATOR_CONTACT_EMAIL`. A
 value with markup or on more than one line, or the template's placeholder, is refused by name.
 
-**The prices on the front page** come from your Paddle catalog, never from the app: the web
-server reads the two prices it sells (the first id in `PADDLE_PRICE_MONTHLY` and in
-`PADDLE_PRICE_YEARLY`) with the API key, which needs **Prices: read** (step 4c, the API key), and
-keeps them for ten minutes. It asks for those two ids and nothing else in the shared account.
-Where it cannot (no key, the key lacks that permission, Paddle unreachable, a price archived or
-not monthly and yearly, the two in different currencies) the page shows the plan without figures
-and asks again a minute later; nothing is logged but Paddle's usual one line. If you change a
-price's amount in Paddle, the front page shows it within ten minutes.
+**Public prices** come from the Freemius pricing tier in step 4c. The site omits prices when sales are paused or the catalog is unavailable.
 
 **The words.** The terms, privacy notice and refunds page are in `frontend/src/public/legal.tsx`
 and are true to what the code does on the day they are dated. Before going live, have them read

@@ -36,11 +36,10 @@ vi.mock("../shelf/PlanSheet", async () => {
   const { createPortal } = await import("react-dom");
   return {
     PLAN_TITLE_NEW: "Talk with Mothli",
-    PlanSheet: ({ email, onClose, onJoined }: {
-      email?: string | null; onClose: () => void; onJoined?: (plan: unknown) => void;
+    PlanSheet: ({ onClose, onJoined }: {
+      onClose: () => void; onJoined?: (plan: unknown) => void;
     }) => createPortal(
       h("div", { role: "dialog", "aria-modal": "true", "aria-label": "The plan" },
-        h("p", null, `Checkout for ${email ?? "no one"}`),
         h("button", { type: "button", onClick: () => onJoined?.({ state: "paying", subscribed: true }) }, "Pay"),
         h("button", { type: "button", onClick: onClose }, "Close the sheet")),
       document.body),
@@ -292,7 +291,7 @@ describe("joining from the invitation", () => {
   async function join(button: string = KEEP_TALKING) {
     fireEvent.click(screen.getByRole("button", { name: button }));
     const sheet = screen.getByRole("dialog", { name: "The plan" });
-    expect(within(sheet).getByText(`Checkout for ${EMAIL}`)).toBeTruthy();
+    expect(sheet).toBeTruthy();
     fireEvent.click(within(sheet).getByRole("button", { name: "Pay" }));
     fireEvent.click(within(sheet).getByRole("button", { name: "Close the sheet" }));
     expect(screen.queryByRole("dialog", { name: "The plan" })).toBeNull();

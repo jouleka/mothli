@@ -6,7 +6,7 @@ import { axeAA } from "../test-a11y";
 
 const mocks = vi.hoisted(() => ({
   recollections: vi.fn(), logout: vi.fn(), deleteAccount: vi.fn(), exportAccount: vi.fn(),
-  plan: vi.fn(), cancelPlan: vi.fn(), keepPlan: vi.fn(), planPortal: vi.fn(), startCheckout: vi.fn(),
+  plan: vi.fn(), cancelPlan: vi.fn(), keepPlan: vi.fn(), planPortal: vi.fn(), startFreemiusCheckout: vi.fn(),
   signedInPlaces: vi.fn(),
 }));
 vi.mock("../api", async (importOriginal) => ({
@@ -15,8 +15,7 @@ vi.mock("../api", async (importOriginal) => ({
 }));
 import { ApiError, type Plan } from "../api";
 import { Account } from "./Account";
-import { forgetPaddle } from "./paddle";
-import { fakePaddle, noCounter, paddleScripts, planOf, settleScript } from "./plan-fakes";
+import { noCounter, planOf } from "./plan-fakes";
 import { DELETING_PLAN, deletingPlanLine, planDay } from "./YourPlan";
 
 const session = {
@@ -32,7 +31,7 @@ beforeEach(() => {
   mocks.signedInPlaces.mockReset().mockResolvedValue([]);
   mocks.deleteAccount.mockReset().mockResolvedValue({ erase_after: "2099-12-18T00:00:00+00:00" });
   // A new reader on a server that cannot sell the plan: one line, no buttons.
-  mocks.plan.mockReset().mockResolvedValue(planOf({ state: "new", next_date: null, manage: false, checkout: null }));
+  mocks.plan.mockReset().mockResolvedValue(planOf({ state: "new", next_date: null, manage: false, checkout: null, freemius_checkout: false }));
   sessionStorage.clear();
   assign.mockReset();
   Object.defineProperty(window, "location", { configurable: true, value: { ...realLocation, assign } });
@@ -259,10 +258,10 @@ describe("Your plan", () => {
   const tab = { opener: {} as unknown, location: { href: "" }, close: vi.fn() };
   const realOpen = window.open;
   beforeEach(() => {
-    forgetPaddle();
+
     mocks.cancelPlan.mockReset();
     mocks.keepPlan.mockReset();
-    mocks.startCheckout.mockReset();
+    mocks.startFreemiusCheckout.mockReset();
     mocks.planPortal.mockReset().mockResolvedValue({ url: "https://customer-portal.paddle.com/standin" });
     tab.opener = {};
     tab.location.href = "";
@@ -271,7 +270,7 @@ describe("Your plan", () => {
   });
   afterEach(() => {
     window.open = realOpen;
-    forgetPaddle();
+
   });
 
   async function sheetFor(plan: Plan) {
@@ -332,7 +331,7 @@ describe("Your plan", () => {
   test("a server without Paddle shows where the reader stands and no button", async () => {
     for (const values of [{ state: "new" as const }, { ...PAYING, plan: "monthly" as const },
       { ...PAYING, plan: "monthly" as const, cancel_scheduled: true }]) {
-      const { part, unmount } = await sheetFor(planOf({ ...values, manage: false, checkout: null }));
+      const { part, unmount } = await sheetFor(planOf({ ...values, manage: false, checkout: null, freemius_checkout: false }));
       expect(lines(part)).toHaveLength(1);
       expect(buttons(part)).toEqual([]);
       unmount();
@@ -439,21 +438,11 @@ describe("Your plan", () => {
 
   // Catches: Paddle's script fetched with the account sheet (or any screen but the plan sheet),
   // the reader's email not passed on, or focus lost on the way back.
-  test("See the plan opens the plan sheet, which alone fetches Paddle, and comes back", async () => {
+  test("See the plan opens the plan sheet and restores focus on return", async () => {
     const { part } = await sheetFor(planOf({ state: "ended", why: "plan" }));
-    expect(paddleScripts()).toEqual([]);
     fireEvent.click(within(part).getByRole("button", { name: "See the plan" }));
-    const plan = await screen.findByRole("dialog", { name: "Keep talking with Mothli" });
-    expect(screen.queryByRole("dialog", { name: "Your account" })).toBeNull();
-    expect(mocks.plan).toHaveBeenCalledTimes(1);           // the sheet was given the plan
-    await waitFor(() => expect(paddleScripts()).toHaveLength(1));
-    const paddle = fakePaddle();
-    settleScript(paddle);
-    mocks.startCheckout.mockResolvedValueOnce({ transaction_id: "txn_standin" });
-    fireEvent.click(await within(plan).findByRole("button", { name: "Choose yearly" }));
-    await waitFor(() => expect(paddle.opened).toHaveLength(1));
-    expect(paddle.opened[0]).toMatchObject({ customer: { email: "wren@example.com" } });
-    act(() => paddle.emit("checkout.closed"));
+    await screen.findByRole("dialog", { name: "Keep talking with Mothli" });
+    expect(mocks.plan).toHaveBeenCalledTimes(1);
     fireEvent.keyDown(document, { key: "Escape" });
     const back = await screen.findByRole("dialog", { name: "Your account" });
     await waitFor(() => expect(document.activeElement).toBe(within(back).getByRole("button", { name: "See the plan" })));

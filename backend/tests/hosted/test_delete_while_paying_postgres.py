@@ -42,7 +42,6 @@ from tests.hosted.test_companion_stream_postgres import (
 from tests.hosted.test_billing import OPERATOR
 from tests.hosted.test_paddle_messages_postgres import PADDLE, message, paddle_id, post, sub_id
 from tests.hosted.test_paddle_subscribe_postgres import (
-    CHECKOUT_URL,
     KEY,
     MYSIGNER_CUSTOMER,
     MYSIGNER_SUB,
@@ -120,7 +119,7 @@ def _deletable(app, dsn: str) -> None:
 def desk(make_app, billing_dsn, database):
     """The hosted app with Paddle's messages and API on, Paddle stood in, and accounts that can
     be deleted and kept: (client, tokens, stand-in, app)."""
-    client, tokens, app = make_app(**PADDLE, paddle_api_key=KEY, paddle_checkout_url=CHECKOUT_URL,
+    client, tokens, app = make_app(**PADDLE, paddle_api_key=KEY,
                                    hosted_billing_dsn=billing_dsn, **OPERATOR)
     standin = StandInPaddle()
     app.state.paddle_api = PaddleApi(KEY, "sandbox", transport=httpx.MockTransport(standin))
@@ -411,10 +410,10 @@ def test_a_plan_a_late_payment_brings_to_an_account_waiting_to_be_erased_is_canc
     erased (a reader left paying with no account)."""
     client, tokens, standin, _app = desk
     a = readers["a"]
-    response = ask(client, tokens, "a", "checkout", {"plan": "monthly"})
-    custom = standin.transactions[response.json()["transaction_id"]]["custom_data"]
+    custom = {"mothli_reader": str(a), "mothli_checkout": "c" * 43}
+    messages.seed_checkout(database, a, custom["mothli_checkout"])
     delete(client, tokens, "a")
-    assert standin.requests[1:] == []                 # no plan: no call
+    assert standin.requests == []                 # no plan: no call
     customer = paddle_id("ctm_", "latepayer")
     standin.subscriptions[sub_id("a")] = standin.entity(sub_id("a"), customer, custom=custom)
     payload = message(sub_id("a"), customer=customer, custom=custom,
@@ -425,30 +424,6 @@ def test_a_plan_a_late_payment_brings_to_an_account_waiting_to_be_erased_is_canc
     assert cancels(standin) == [sub_id("a")] and not renews_at_paddle(standin, sub_id("a"))
 
 
-def test_a_new_checkout_after_coming_back_is_not_owed_a_cancel(desk, database, billing_dsn,
-                                                                readers):
-    """The break it catches: a reader who deleted, came back, let the old plan end and then
-    subscribed again having their new plan cancelled by the old request."""
-    client, tokens, standin, _app = desk
-    a = readers["a"]
-    subscribe(client, tokens, standin, "a", a, sub_id("a"))
-    delete(client, tokens, "a")
-    assert account(client, tokens, "a", "keep").status_code == 204
-    post(client, message(sub_id("a"), "canceled", customer=row(database, a)[
-        "paddle_customer_id"], custom={}, at=datetime.now(UTC) + timedelta(hours=1)), seed=False)
-    assert messages.plan_of(database, a) == ("ended", "plan", None)
-    # The old plan's last message long past, so the new plan's first message is the newer one.
-    with psycopg.connect(database) as conn:
-        conn.execute("UPDATE reader_plans SET paddle_occurred_at = now() - interval '1 day'"
-                     " WHERE owner_id = %s", (a,))
-    second = paddle_id("sub_", "secondplan")
-    subscribe(client, tokens, standin, "a", a, second)
-    assert row(database, a)["paddle_subscription_id"] == second
-    assert messages.plan_of(database, a) == ("paying", None, "paddle")
-    assert not owed(database, a)
-    standin.requests.clear()
-    regular_check(billing_dsn, standin)
-    assert cancels(standin) == [] and renews_at_paddle(standin, second)
 
 
 # ---- erasure -------------------------------------------------------------------------------------

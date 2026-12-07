@@ -17,7 +17,6 @@ import { Moth } from "./Moth";
 import { MothliConsent } from "./MothliConsent";
 import {
   mothliClosed,
-  mothliEmail,
   type MothliStanding,
   noteMothliJoined,
   setMothliStanding,
@@ -85,7 +84,6 @@ export function usePlanSheet(onDeclined?: () => void) {
 
   const sheet = seeing && (
     <PlanSheet
-      email={mothliEmail()}
       onJoined={() => {
         joined.current = true;
       }}

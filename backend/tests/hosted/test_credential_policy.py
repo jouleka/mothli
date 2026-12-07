@@ -42,8 +42,6 @@ PADDLE = {
     "paddle_webhook_secret": "pdl_ntfset_" + "teststandin" * 3,
     "paddle_price_monthly": "pri_" + "a" * 26, "paddle_price_yearly": "pri_" + "b" * 26,
     "paddle_api_key": "_".join(("pdl", "sdbx", "apikey", "teststandin" * 4)),
-    "paddle_client_token": "test_" + "teststandin" * 2,
-    "paddle_checkout_url": "https://reader.example/",
 }
 NATIVE = {"oidc_native_client_id": "made-up-native-client",
           "native_attempt_key": base64.b64encode(b"k" * 32).decode("ascii")}
@@ -94,7 +92,6 @@ POLICY: dict[tuple[str, str], str] = {
     ("POST", "/api/auth/create"): PUBLIC,
     ("GET", "/api/client/config"): PUBLIC,
     ("GET", "/api/site"): PUBLIC,
-    ("GET", "/api/billing/payment-link"): PUBLIC,
     ("POST", "/api/billing/paddle"): PUBLIC,          # Paddle's signature, no session
     **{(method, path): PUBLIC for path in ("/", "/terms", "/privacy", "/refunds", "/contact")
        for method in ("GET", "HEAD")},
@@ -105,9 +102,10 @@ POLICY: dict[tuple[str, str], str] = {
     ("POST", "/api/account/keep"): ANY_STATE_WRITE,
     ("GET", "/api/billing/ending"): ANY_STATE_READ,
     ("POST", "/api/account/delete"): WRITE_RECENT,
+    ("GET", "/api/billing/payment-link"): PUBLIC,
+    ("POST", "/api/billing/checkout"): COOKIE_ONLY,
     ("POST", "/api/billing/freemius/checkout"): COOKIE_ONLY,
     ("POST", "/api/billing/freemius/webhook"): PUBLIC,
-    ("POST", "/api/billing/checkout"): COOKIE_ONLY,
     ("POST", "/api/billing/cancel"): COOKIE_ONLY,
     ("POST", "/api/billing/keep"): COOKIE_ONLY,
     ("POST", "/api/billing/portal"): COOKIE_ONLY,
@@ -485,8 +483,8 @@ def test_the_reviewed_lists_hold_only_routes_that_exist_and_are_declared_so() ->
 def test_web_checkout_and_management_are_cookie_only_and_store_purchases_are_app_only(
         hosted) -> None:
     assert {key for key, policy in POLICY.items() if policy == COOKIE_ONLY} == {
-        ("POST", "/api/billing/freemius/checkout"),
-        ("POST", "/api/billing/checkout"), ("POST", "/api/billing/cancel"),
+        ("POST", "/api/billing/checkout"), ("POST", "/api/billing/freemius/checkout"),
+        ("POST", "/api/billing/cancel"),
         ("POST", "/api/billing/keep"), ("POST", "/api/billing/portal")}
     # ADR 0058: the one route for the apps alone is recording a store purchase, open in any
     # account state; no route takes the plain bearer-only dependency yet. The one other route a

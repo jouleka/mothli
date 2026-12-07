@@ -428,15 +428,10 @@ def test_the_billing_role_reaches_the_web_process_and_paddle_stays_off_in_the_te
         DEPLOY / ".env.example").read_text(encoding="utf-8")
     template = (DEPLOY / "app.env.example").read_text(encoding="utf-8")
     for setting in ("PADDLE_ENVIRONMENT", "PADDLE_WEBHOOK_SECRET", "PADDLE_PRICE_MONTHLY",
-                    "PADDLE_PRICE_YEARLY", "PADDLE_WEBHOOK_TOLERANCE_SECONDS", "PADDLE_API_KEY",
-                    "PADDLE_CLIENT_TOKEN", "PADDLE_CHECKOUT_URL"):
+                    "PADDLE_PRICE_YEARLY", "PADDLE_WEBHOOK_TOLERANCE_SECONDS", "PADDLE_API_KEY"):
         assert f"\n# {setting}=" in template, setting
         assert f"\n{setting}=" not in template, setting
     assert "\n# PADDLE_API_KEY=OWNER_MUST_FILL_IN\n" in template
-    assert "\n# PADDLE_CLIENT_TOKEN=OWNER_MUST_FILL_IN\n" in template
-    assert "\n# PADDLE_CHECKOUT_URL=https://OWNER_MUST_FILL_IN/\n" in template
-    assert template_settings(monkeypatch, tmp_path).paddle_checkout_url == ""
-    assert template_settings(monkeypatch, tmp_path).paddle_client_token == ""
     assert template_settings(monkeypatch, tmp_path).paddle_webhook_secret is None
     assert template_settings(monkeypatch, tmp_path).paddle_api_key is None
 
@@ -486,8 +481,6 @@ PADDLE_ON = {
     "PADDLE_WEBHOOK_SECRET": "pdl_ntfset_" + "teststandin" * 3,
     "PADDLE_PRICE_MONTHLY": "pri_" + "a" * 26, "PADDLE_PRICE_YEARLY": "pri_" + "b" * 26,
     "PADDLE_API_KEY": "_".join(("pdl", "sdbx", "apikey", "teststandin" * 4)),
-    "PADDLE_CLIENT_TOKEN": "test_" + "teststandin" * 2,
-    "PADDLE_CHECKOUT_URL": "https://reader.example/",
 }
 
 
@@ -524,15 +517,13 @@ def test_every_process_that_reads_app_env_starts_with_paddle_on(monkeypatch) -> 
     readers = sorted(name for name, block in services.items() if "env_file:" in block)
     # A new container that reads app.env must be added here, and so to this check.
     assert readers == ["purge", "web", "worker"]
-    secrets = ("PADDLE_WEBHOOK_SECRET", "PADDLE_API_KEY", "PADDLE_CLIENT_TOKEN",
-               "PADDLE_CHECKOUT_URL")
+    secrets = ("PADDLE_WEBHOOK_SECRET", "PADDLE_API_KEY")
     for keys in ({}, {"OPENAI_API_KEY": "sk-stand-in", "TYPESAFE_API_KEY": "ts-stand-in"}):
         app_env = paddle_app_env(**keys)
         web_env = compose_environment(services["web"])
         web = service_settings(monkeypatch, app_env, web_env)
         assert web.paddle_webhook_secret is not None and web.paddle_api_key is not None
-        assert web.hosted_billing_dsn is not None and web.paddle_client_token
-        assert web.paddle_checkout_url == "https://reader.example/"
+        assert web.hosted_billing_dsn is not None
         for name in ("worker", "purge"):
             environment = compose_environment(services[name])
             assert "HOSTED_BILLING_DSN" not in environment, name
@@ -540,7 +531,6 @@ def test_every_process_that_reads_app_env_starts_with_paddle_on(monkeypatch) -> 
                 secrets, ""), name
             settings = service_settings(monkeypatch, app_env, environment)
             assert settings.paddle_webhook_secret is None and settings.paddle_api_key is None
-            assert settings.paddle_client_token == "" and settings.paddle_checkout_url == ""
             assert settings.hosted_billing_dsn is None
             # The same prices, plans, caps and switches as the web process.
             assert settings.paddle_prices() == web.paddle_prices()

@@ -246,7 +246,7 @@ export function YourPlan({
   // then about the payment, and may join here once that plan no longer renews.
   const store = storePlan(plan);
   const freemius = plan.sources?.find((source) => source.provider === "freemius");
-  const canJoin = (plan.checkout !== null || plan.freemius_checkout) && !plan.subscribed && plan.state !== "paying" && !storeHolds(store);
+  const canJoin = plan.freemius_checkout && !plan.subscribed && plan.state !== "paying" && !storeHolds(store);
 
   const lines: string[] = [];
   if (store && !gift && !plan.subscribed) {

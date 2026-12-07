@@ -135,8 +135,6 @@ def test_generated_values_pass_the_deployments_own_rules(checkout: Path) -> None
     assert app["PADDLE_PRICE_MONTHLY"] == PRICE_MONTHLY
     assert app["PADDLE_API_KEY"] == "" and app["PADDLE_WEBHOOK_SECRET"] == ""
     assert "PADDLE_CHECKOUT_URL" not in app
-    assert "\n# PADDLE_CHECKOUT_URL=https://reader.example.org/\n" in (
-        checkout / "deploy" / "app.env").read_text(encoding="utf-8")
 
 
 def test_a_value_the_owner_already_set_is_kept(checkout: Path) -> None:
@@ -166,7 +164,7 @@ def test_check_names_what_is_missing_and_prints_no_value(checkout: Path) -> None
     assert result.returncode == 1
     start = result.stdout.split("Needed later", 1)[0]
     assert "CLOUDFLARE_TUNNEL_TOKEN" in start and "OIDC_CLIENT_SECRET" in start
-    for name in ("MOTHLI_BACKUP_ACCESS_KEY_ID", "MOTHLI_BACKUP_ENCRYPTION_KEY", "PADDLE_API_KEY",
+    for name in ("MOTHLI_BACKUP_ACCESS_KEY_ID", "MOTHLI_BACKUP_ENCRYPTION_KEY",
                  "TYPESAFE_API_KEY", "OPENAI_API_KEY"):
         assert name in result.stdout.split("Needed later", 1)[1]
     assert "POSTGRES_PASSWORD" not in result.stdout
@@ -218,9 +216,7 @@ def test_set_takes_a_piped_value_and_never_shows_it(checkout: Path) -> None:
     assert "PADDLE_CHECKOUT_URL" not in values(checkout / "deploy" / "app.env")
     right = "pdl_sdbx_apikey_" + "r5" * 10
     assert run(checkout, "set", "PADDLE_API_KEY", stdin=right).returncode == 0
-    # With the key in, Paddle's checkout page is turned on.
-    assert values(checkout / "deploy" / "app.env")["PADDLE_CHECKOUT_URL"] == (
-        "https://reader.example.org/")
+    assert "PADDLE_CHECKOUT_URL" not in values(checkout / "deploy" / "app.env")
 
 
 def test_set_refuses_an_unknown_name_and_a_value_on_two_lines(checkout: Path) -> None:
