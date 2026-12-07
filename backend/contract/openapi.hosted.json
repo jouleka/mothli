@@ -968,6 +968,17 @@
             ],
             "title": "Checkout"
           },
+          "freemius_checkout": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Freemius Checkout"
+          },
           "manage": {
             "title": "Manage",
             "type": "boolean"
@@ -989,6 +1000,7 @@
                 "enum": [
                   "gift",
                   "paddle",
+                  "freemius",
                   "apple",
                   "google"
                 ],
@@ -1129,6 +1141,7 @@
             "enum": [
               "gift",
               "paddle",
+              "freemius",
               "apple",
               "google"
             ],
@@ -3086,6 +3099,64 @@
           }
         },
         "summary": "Ending",
+        "tags": [
+          "hosted-billing"
+        ]
+      }
+    },
+    "/api/billing/freemius/checkout": {
+      "post": {
+        "operationId": "checkout_api_billing_freemius_checkout_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CheckoutIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Checkout",
+        "tags": [
+          "hosted-billing"
+        ]
+      }
+    },
+    "/api/billing/freemius/webhook": {
+      "post": {
+        "operationId": "webhook_api_billing_freemius_webhook_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Webhook",
         "tags": [
           "hosted-billing"
         ]

@@ -355,6 +355,12 @@ class Settings(BaseSettings):
     # (a price replaced in Paddle stays here while readers keep it). Paddle's account is shared
     # with another product of the owner's: a message about any other price is answered and kept
     # nowhere. HOSTED_BILLING_DSN is the billing role, the only one that writes a reader's plan.
+    freemius_checkout_enabled: bool = False
+    freemius_mode: Literal["off", "sandbox", "production"] = "off"
+    freemius_secret_key: SecretStr | None = None
+    freemius_api_key: SecretStr | None = None
+    freemius_public_key: str = ""
+
     paddle_environment: Literal["sandbox", "production"] = "sandbox"
     paddle_webhook_secret: SecretStr | None = None
     paddle_price_monthly: str = ""
@@ -556,6 +562,15 @@ class Settings(BaseSettings):
             raise ValueError("PADDLE_API_KEY requires OPERATOR_LEGAL_NAME, OPERATOR_COUNTRY and "
                              "OPERATOR_CONTACT_EMAIL (a server that can take payments must "
                              "publish who runs it in its terms)")
+        if self.freemius_mode != "off":
+            if not (hosted and self.hosted_billing_dsn and self.operator_published()
+                    and self.freemius_secret_key and self.freemius_secret_key.get_secret_value()
+                    and self.freemius_api_key and self.freemius_api_key.get_secret_value()
+                    and self.freemius_public_key):
+                raise ValueError("Freemius requires hosted billing, published operator and product credentials")
+            if self.freemius_mode == "sandbox" and any(
+                    h == "mothli.com" or h == "www.mothli.com" for h in self.trusted_host_values()):
+                raise ValueError("Freemius sandbox requires an isolated staging host and database")
         self._check_stores()
         if self.deployment_mode != "hosted":
             return self

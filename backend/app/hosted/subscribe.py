@@ -199,7 +199,10 @@ def plan_ending(dsn: str, owner: uuid.UUID) -> dict:
             "SELECT COALESCE(ends_at, period_ends_at) FROM public.reader_plans WHERE owner_id=%s"
             " AND paddle_status IN ('active', 'trialing', 'past_due')"
             " AND (ends_at IS NULL OR now() < ends_at)"
-            " AND (ends_at IS NOT NULL OR cancel_owed_since IS NOT NULL)", (owner,)).fetchone()
+            " AND (ends_at IS NOT NULL OR cancel_owed_since IS NOT NULL)"
+            " UNION ALL SELECT f.expires_at FROM public.freemius_licenses f JOIN public.reader_plans p USING(owner_id) WHERE f.owner_id=%s"
+            " AND f.expires_at>now() AND (p.fs_cancel_owed OR NOT f.renews) LIMIT 1",
+            (owner, owner)).fetchone()
     if row is None:
         return {"wont_renew": False, "ends": None}
     return {"wont_renew": True,
@@ -207,7 +210,7 @@ def plan_ending(dsn: str, owner: uuid.UUID) -> dict:
 
 
 def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str],
-                 store_rows=(), stores_on=None) -> dict:
+                 store_rows=(), stores_on=None, fs_rows=()) -> dict:
     """What the account sheet is told, from the reader's ``reader_plan_state`` and stored price.
 
     ``state`` and ``why`` as ``reader_plan_state`` answers them; ``plan``: what makes the reader
@@ -247,11 +250,22 @@ def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str],
                         "renews": row["plan_ends_at"] is None,
                         "next_date": None if ends is None else ends.astimezone(UTC).isoformat(),
                         "retrying": row["paddle_status"] == "past_due", "manage_at": "web"})
+    for cycle, expires, renews, charge_at in fs_rows:
+        paying = expires is not None and expires > now
+        if paying or renews:
+            date = charge_at if renews else expires
+            sources.append({"provider": "freemius", "plan": cycle, "renews": renews,
+                            "next_date": date.isoformat() if paying and date else None,
+                            "retrying": not paying, "manage_at": "web"})
     sources.extend(stores)
     if row["paid_by"] == "gift":
         plan = "gift"
         if row["gift_until"] != _FOR_GOOD:
             next_date = datetime.combine(row["gift_until"], time.max, UTC)
+    elif row["paid_by"] == "freemius":
+        if fs_rows:
+            plan, expires, renews, charge_at = fs_rows[0]
+            next_date = charge_at if renews else expires
     elif row["paid_by"] == "paddle":
         plan = paddle_plan
         next_date = row["plan_ends_at"] or row["period_ends_at"]
@@ -284,9 +298,9 @@ def read_plan(settings, owner: uuid.UUID) -> dict:
         cursor = conn.execute(
             "SELECT state.state, state.why, state.paid_by, state.gift_until,"
             " state.paddle_status, state.period_ends_at, state.plan_ends_at,"
-            " (SELECT kept.paddle_price_id FROM public.reader_plans AS kept"
-            "  WHERE kept.owner_id = %s) AS paddle_price_id"
-            " FROM public.reader_plan_state(%s::uuid) AS state",
+            " kept.paddle_price_id"
+            " FROM public.reader_plan_state(%s::uuid) AS state"
+            " LEFT JOIN public.reader_plans AS kept ON kept.owner_id=%s",
             (owner, owner))
         names = [column.name for column in cursor.description]
         row = dict(zip(names, cursor.fetchone(), strict=True))
@@ -295,9 +309,11 @@ def read_plan(settings, owner: uuid.UUID) -> dict:
             "SELECT provider, product, status, period_ends_at, auto_renews"
             " FROM public.plan_subscriptions WHERE owner_id=%s"
             " ORDER BY period_ends_at DESC NULLS LAST, provider", (owner,)).fetchall()
+        fs_rows = conn.execute("SELECT cycle,expires_at,renews,next_payment_at FROM public.freemius_licenses WHERE owner_id=%s"
+                               " ORDER BY expires_at DESC NULLS LAST,license_id", (owner,)).fetchall()
     return plan_payload(row, frozenset(_items(settings.paddle_price_monthly)),
                         frozenset(_items(settings.paddle_price_yearly)), store_rows,
-                        settings.stores_on())
+                        settings.stores_on(), fs_rows)
 
 
 def checkout_setup(settings) -> dict | None:
@@ -361,8 +377,14 @@ async def plan_response(request: Request, owner: OwnerId,
     store = None
     if session is not None:
         store = await run_in_threadpool(_store_section, request, owner, session, payload)
-    return JSONResponse({**payload, "manage": settings.paddle_api_key is not None and not bearer,
-                         "checkout": None if bearer or store_held else checkout_setup(settings),
+    freemius = settings.freemius_mode != "off"
+    fs_held = any(source["provider"] == "freemius" for source in payload["sources"])
+    extra = {}
+    if (freemius and settings.freemius_checkout_enabled and not bearer
+            and not store_held and not fs_held and not payload["subscribed"]):
+        extra["freemius_checkout"] = True
+    return JSONResponse({**payload, **extra, "manage": settings.paddle_api_key is not None and not bearer,
+                         "checkout": None if bearer or store_held or freemius or fs_held else checkout_setup(settings),
                          "store": store}, headers=_NO_STORE)
 
 
@@ -416,6 +438,8 @@ async def payment_link(request: Request) -> JSONResponse:
 async def checkout(body: CheckoutIn, request: Request,
                    owner: OwnerId = Depends(_cookie_csrf_owner)) -> JSONResponse:
     settings = request.app.state.settings
+    if settings.freemius_mode != "off":
+        return _refused(409, "checkout_changed", "Open the plans again to start checkout.")
     prices = _items(settings.paddle_price_monthly if body.plan == "monthly"
                     else settings.paddle_price_yearly)
     if not prices:

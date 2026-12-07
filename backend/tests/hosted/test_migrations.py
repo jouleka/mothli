@@ -143,6 +143,7 @@ def test_every_tenant_table_has_non_null_owner_and_rls(database: str) -> None:
         "paddle_checkouts",
         "ai_consents",
         "account_challenges",
+        "freemius_licenses",
         "plan_subscriptions",
     }
 
@@ -406,6 +407,7 @@ def test_tenant_foreign_keys_and_indexes_carry_owner_scope(database: str) -> Non
         # two ids; each other read or write is set to one account (forced RLS).
         "plan_subscriptions_pkey",
         "reader_plans_store_account_token_key",
+        "freemius_licenses_pkey", "ux_fs_checkout_address",
     }
     with psycopg.connect(database) as conn:
         foreign_keys = conn.execute(
@@ -1407,7 +1409,9 @@ _PLANS_TO_CHECK = "paddle_plans_to_check(integer)"
 _STORE_HOLDERS = "store_purchase_holders(text,text,uuid)"
 _STORES_TO_CHECK = "store_subscriptions_to_check(integer,integer)"
 _LATER_DEFINERS = {_LATER_NAMES, _BACKGROUND_OPEN, _SET_GIFT, _PADDLE_READER, _PLANS_TO_CHECK,
-                   _STORE_HOLDERS, _STORES_TO_CHECK}
+                   _STORE_HOLDERS, _STORES_TO_CHECK, "freemius_due(integer)",
+                   "freemius_checkout_email(uuid,uuid)",
+                   "freemius_holder(text,bytea,timestamp with time zone)"}
 # As a database made up to each of 0037 to 0041 had them, for those migrations' own tests.
 _DEFINERS_THROUGH = {
     37: {_LATER_NAMES, _BACKGROUND_OPEN, _START_FREE},
@@ -1739,6 +1743,7 @@ def test_no_free_weeks_keeps_every_plan_and_gift_and_answers_new_paying_or_ended
         # (0044's refund mark, empty on rows already there, is checked by its own test.)
         assert conn.execute("SELECT to_jsonb(plan) - 'updated_at' - 'refunded_at'"
                             " - 'store_account_token' - 'had_store_plan'"
+                            " - 'fs_checkout_address' - 'fs_checkout_since' - 'fs_cancel_owed'"
                             " FROM reader_plans AS plan ORDER BY owner_id").fetchall() == plans
         assert conn.execute(
             "SELECT count(*) FROM information_schema.columns WHERE table_schema = 'public'"
@@ -1857,6 +1862,7 @@ def test_refund_mark_starts_empty_changes_no_plan_and_adjustments_are_recorded_l
     with psycopg.connect(database) as conn:
         assert conn.execute("SELECT to_jsonb(plan) - 'refunded_at' - 'store_account_token'"
                             " - 'had_store_plan'"
+                            " - 'fs_checkout_address' - 'fs_checkout_since' - 'fs_cancel_owed'"
                             " FROM reader_plans AS plan"
                             " ORDER BY owner_id").fetchall() == plans
         assert conn.execute("SELECT count(*) FROM reader_plans WHERE refunded_at IS NOT NULL"

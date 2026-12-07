@@ -664,6 +664,32 @@ Mothli's front page with `?_ptxn=...`, and Mothli opens that checkout there, sig
   it takes a message as its own only when every item is one of its price ids, and answers every
   other one "OK" without keeping it. MySigner's server must do the same with Mothli's.
 
+### Switching web checkout to Freemius
+
+Mothli's Reading Companion plan is Freemius product `47921`, plan `84416`, pricing tier `132962`.
+The site reads its monthly and annual USD prices from that tier. Apple and Google handle native purchases.
+
+1. Deploy the migration and provision the hosted roles using the normal deployment steps. Keep
+   `FREEMIUS_MODE=off` until the product credentials are installed. Preserve Paddle settings for
+   subscriptions, payment links and notifications that originated there.
+2. Set `FREEMIUS_PUBLIC_KEY`, `FREEMIUS_SECRET_KEY` and `FREEMIUS_API_KEY` in the web service's
+   protected `deploy/app.env`. The API token must read pricing, licenses, buyers and subscriptions,
+   and cancel a subscription when its owner requests account deletion. Run the existing hourly
+   `app.hosted.paddle_check` job to reconcile both web providers.
+3. Use `FREEMIUS_MODE=sandbox` with a separate staging host and database for sandbox orders.
+   After Freemius approves the product, set `FREEMIUS_MODE=production` on the live web service.
+   Keep `FREEMIUS_CHECKOUT_ENABLED=false` during this step and recreate the web service.
+4. Verify that an unsigned POST to `/api/billing/freemius/webhook` returns HTTP 401.
+   In Freemius **Webhooks → Listeners**, activate listener `10472` for
+   `https://mothli.com/api/billing/freemius/webhook`. Verify delivery of a signed event in
+   the dashboard. Set `FREEMIUS_CHECKOUT_ENABLED=true` and recreate the web service to open sales.
+   Confirm the first live order credits the matching Mothli reader and shows the correct renewal
+   date. To pause new sales, turn the checkout flag off while leaving production mode on so
+   renewals, cancellations and existing access continue to synchronize.
+
+[Freemius checkout integration](https://freemius.com/help/documentation/saas/app-integration/)
+and [webhook signatures and testing](https://freemius.com/help/documentation/saas/events-webhooks/).
+
 ## 4d. The public pages: who runs Mothli, the terms, privacy, refunds and contact
 
 Anyone can read these without signing in, and Paddle's reviewers do before Paddle lets checkouts

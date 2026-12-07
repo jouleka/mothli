@@ -35,6 +35,7 @@ from app.hosted import billing as hosted_billing
 from app.hosted import public_pages as hosted_public_pages
 from app.hosted import site as hosted_site
 from app.hosted import store_purchases as hosted_store_purchases
+from app.hosted import freemius as hosted_freemius
 from app.hosted import subscribe as hosted_subscribe
 from app.hosted.auth.repository import PostgresAuthRepository
 from app.hosted.companion import routes as companion_routes
@@ -681,6 +682,8 @@ def create_app(
         app.state.cover_extractions = asyncio.Semaphore(2)
         app.include_router(hosted_classics.router)
         # Paddle's messages (ADR 0045 step 3): the route exists only with its secret set.
+        if settings.freemius_mode != "off":
+            app.include_router(hosted_freemius.router)
         if settings.paddle_webhook_secret is not None:
             app.include_router(hosted_billing.router)
         # A reader's plan through Paddle (ADR 0045 step 4): the plan is always readable; the
@@ -696,7 +699,7 @@ def create_app(
         # ADR 0058: the plan bought in the apps. The purchase route exists only where a store is
         # on (each store's settings all set); the waiting screen's plan ending wherever Paddle's
         # API or a store is.
-        if settings.paddle_api_key is not None or settings.stores_on():
+        if settings.paddle_api_key is not None or settings.stores_on() or settings.freemius_mode != "off":
             app.include_router(hosted_subscribe.ending_router)
         if settings.stores_on():
             app.include_router(hosted_store_purchases.router)

@@ -128,6 +128,9 @@ class PlanFigures:
         self._until = float("-inf")
 
     def get(self, ids: tuple[str, str], api: Callable[[], PaddleApi]) -> dict | None:
+        return self.cached(lambda: read_plan(api(), *ids))
+
+    def cached(self, load: Callable[[], dict | None]) -> dict | None:
         if self._clock() < self._until:
             return self._value
         if not self._lock.acquire(blocking=False):
@@ -135,7 +138,7 @@ class PlanFigures:
             return self._value if self._clock() < self._until else None
         try:
             if self._clock() >= self._until:
-                value = read_plan(api(), *ids)
+                value = load()
                 self._value = value
                 self._until = self._clock() + (FRESH_SECONDS if value else FAILED_SECONDS)
             return self._value
@@ -150,7 +153,13 @@ async def site_answer(request: Request) -> dict:
     settings = request.app.state.settings
     plan = None
     ids = sold_prices(settings)
-    if ids is not None:
+    if settings.freemius_mode != "off":
+        from app.hosted.freemius import catalog
+        figures = getattr(request.app.state, "freemius_figures", None)
+        if figures is None:
+            figures = request.app.state.freemius_figures = PlanFigures()
+        plan = await run_in_threadpool(figures.cached, lambda: catalog(settings))
+    elif ids is not None:
         figures = getattr(request.app.state, "plan_figures", None)
         if figures is None:
             figures = request.app.state.plan_figures = PlanFigures()

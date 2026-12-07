@@ -116,9 +116,11 @@ def test_the_role_script_matches_every_startup_check_as_written() -> None:
     # reference (a store's purchase token). The operator's role reads the same four.
     assert by_key["worker"].columns is WORKER_COLUMN_PRIVILEGES == {
         "users": {"id", "created_at"},
+        "freemius_licenses": {"owner_id", "expires_at"},
         "plan_subscriptions": {"owner_id", "provider", "status", "period_ends_at"}}
     assert "plan_subscriptions" not in by_key["worker"].tables
     assert by_key["operator"].columns == {
+        "freemius_licenses": {"owner_id", "expires_at"},
         "plan_subscriptions": {"owner_id", "provider", "status", "period_ends_at"}}
     assert "plan_subscriptions" not in by_key["operator"].tables
     worker_text = roles.render(roles.grant_statements("mothli", by_key["worker"]))
@@ -132,11 +134,15 @@ def test_the_role_script_matches_every_startup_check_as_written() -> None:
     # subscribe route makes (no DELETE), and the list of stored subscriptions the regular check
     # fetches. No other role touches either.
     assert by_key["billing"].tables == {"reader_plans": {"SELECT", "INSERT", "UPDATE"},
+                                        "freemius_licenses": {"SELECT", "INSERT", "UPDATE"},
                                         "paddle_events": {"SELECT", "INSERT"},
                                         "paddle_checkouts": {"SELECT", "INSERT", "UPDATE"},
                                         "plan_subscriptions": {"SELECT", "INSERT", "UPDATE",
                                                                "DELETE"}}
     assert by_key["billing"].functions == {
+        "freemius_holder(text,bytea,timestamptz)": {"EXECUTE"},
+        "freemius_checkout_email(uuid,uuid)": {"EXECUTE"},
+        "freemius_due(integer)": {"EXECUTE"},
         "paddle_reader(text,uuid)": {"EXECUTE"},
         "paddle_plans_to_check(integer)": {"EXECUTE"},
         "store_purchase_holders(text,text,uuid)": {"EXECUTE"},
@@ -258,7 +264,8 @@ def test_every_setting_hosted_startup_requires_has_a_place_in_the_deployment() -
     working = {"READER_PAGE_CONTEXT": "true", "READER_READ_MAP": "true", "JEV_ENABLED": "true",
                "READER_CONVERSATION_JEV": "true", "OPENAI_API_KEY": "", "TYPESAFE_API_KEY": "",
                "HOSTED_JOB_HANDLER": "app.hosted.companion.jobs:CompanionJobs",
-               "HOSTED_STORY_MEMORY": "true"}
+               "HOSTED_STORY_MEMORY": "true", "FREEMIUS_MODE": "off",
+               "FREEMIUS_CHECKOUT_ENABLED": "false"}
     for name in (".env.example", "app.env.example"):
         for line in (DEPLOY / name).read_text(encoding="utf-8").splitlines():
             if re.match(r"^[A-Z_]+=", line):

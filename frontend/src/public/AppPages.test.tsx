@@ -18,7 +18,7 @@ const SITE: Site = { operator: OPERATOR, plan: { currency: "USD", monthly: "1299
 const APP_OUT = new Set<string>(Object.values(STORE_LINKS));
 /** What an app's page may never say: a price, the web's checkout or front page, Paddle, or
  * buying anywhere but the store. */
-const NEVER_IN_APP = /paddle|checkout|front page|\b(buy|bought|buying|sells?|sold|pay|paid)\b[^.]*\bon the web\b|[$€£]\s?\d|\d\s?(USD|EUR|GBP)\b|\ba month,|\ba year,/i;
+const NEVER_IN_APP = /freemius|paddle|checkout|front page|\b(buy|bought|buying|sells?|sold|pay|paid)\b[^.]*\bon the web\b|[$€£]\s?\d|\d\s?(USD|EUR|GBP)\b|\ba month,|\ba year,/i;
 const NEVER_IN_APP_AS_WRITTEN = /Sign in|Choose (monthly|yearly)|Keep my plan|Your account if/;
 
 beforeEach(() => {
@@ -43,7 +43,7 @@ const hrefs = (element: Element) => Array.from(element.querySelectorAll("a")).ma
 
 describe("the words about buying in the apps", () => {
   test("the pages are dated today", () => {
-    expect(UPDATED).toBe("5 December 2026");
+    expect(UPDATED).toBe("7 December 2026");
   });
 
   test("the terms: three places to buy, one plan, renewal, where to cancel, and Apple's licence", async () => {
@@ -52,7 +52,7 @@ describe("the words about buying in the apps", () => {
     for (const line of [
       "You can buy the plan on the web, in the Mothli app for iPhone and iPad, or in the Mothli app for Android. It’s one plan: wherever you buy it, it works wherever you sign in to Mothli. Before you pay, you’re shown its price and whether it renews every month or every year.",
       // Paddle's words for the web stay.
-      "On the web, Paddle sells the plan to you on our behalf. When you pay, you buy from Paddle, which is the seller. Paddle’s buyer terms apply to your payment, your tax and your receipts.",
+      "For a purchase through Paddle, Paddle sells the plan to you on our behalf. Paddle’s buyer terms apply to your payment, your tax and your receipts.",
       "In the iPhone and iPad app, you buy the plan through the App Store, and Apple bills it to your Apple Account. In the Android app, you buy it through Google Play, and Google Play bills you.",
       "Your plan renews by itself at the end of each month or year until you cancel it.",
       "A plan is changed and cancelled where you bought it.",
@@ -80,7 +80,7 @@ describe("the words about buying in the apps", () => {
       "If you bought the plan on the web, deleting your account stops it from renewing. After the 30 days we erase your plan’s details with everything else.",
       "If you bought the plan in the Mothli app, deleting your account doesn’t stop it from renewing. A plan from Apple or Google keeps renewing until you cancel it in your App Store or Google Play subscriptions.",
       // Paddle's words stay.
-      "keeps its own records of your purchases and payments, even after we erase your account. We don’t ask Paddle to delete them.",
+      "keeps its own records of your purchases and payments, even after we erase your account. The seller retains the billing records it needs.",
     ]) expect(said).toContain(line);
     // Catches: "deleting your account stops it from renewing" said of every plan.
     expect(said).not.toContain("If you’re on the plan, deleting your account stops it from renewing");
@@ -92,8 +92,8 @@ describe("the words about buying in the apps", () => {
   test("refunds: Paddle on the web, Apple, Google Play for 48 hours and then us, and what a refund does", async () => {
     const said = text((await opened("refunds")).container);
     for (const line of [
-      "On the web, Paddle handles payments for Mothli and sells the plan on our behalf. So refunds are handled by Paddle, under Paddle’s own terms. For a plan bought in the Mothli app, refunds go through Apple or Google Play. Here’s how it works.",
-      "For a plan bought on the web, refunds are decided by Paddle",
+      "Your receipt names the seller. For purchases through Freemius, we offer no voluntary refunds. Your statutory rights still apply. For purchases through Paddle, refunds are handled by Paddle, under Paddle’s own terms. For a plan bought in the Mothli app, refunds go through Apple or Google Play. Here’s how it works.",
+      "For a purchase through Paddle, refunds are decided by Paddle",
       "For a plan bought in the iPhone or iPad app, refunds are decided by Apple. To ask for one, go to reportaproblem.apple.com.",
       "For a plan bought in the Android app, Google Play decides refunds in the first 48 hours after a payment. To ask for one, use Google Play’s refund request. After 48 hours, write to us at hello@reader.example and we decide.",
       "When a payment for your plan is refunded in full, the plan it paid for ends",
@@ -110,7 +110,7 @@ describe("the words about buying in the apps", () => {
     const said = text((await opened("contact")).container);
     expect(said).toContain(
       "If you bought the plan in the Mothli app, your receipt comes from Apple or Google, and they help with its payments. Our refunds page explains who decides a refund and how to ask for one.");
-    expect(said).toContain("Paddle sells the plan on our behalf. For a receipt, a payment or a refund, Paddle can also help you directly at paddle.net.");
+    expect(said).toContain("For a Freemius receipt or payment, visit the Freemius customer portal. For a Paddle receipt, payment or refund, Paddle can help you directly at paddle.net.");
     expect(said).not.toContain("payments and refunds");
   });
 });

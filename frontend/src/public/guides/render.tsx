@@ -347,7 +347,7 @@ Mothli (${SITE_ORIGIN}/) is a web reading app and an AI reading companion. Reade
 
 Mothli, the companion, only knows a book as far as the reader has read it. As chapters are read, it keeps notes on what happened and who was involved, each stamped with the chapter that revealed it, and when the reader asks something it is given only the notes and passages from before their bookmark. Readers can chat about the book beside the page, see who's who (the Cast) and the story so far, mark a line and react to it, and ask for a passage to be explained. It identifies itself as an AI.
 
-Reading, highlights, notes, bookmarks, syncing across devices, read-aloud and the free library are free. The companion is a paid plan (monthly or yearly); current prices are on the front page. Payments are handled by Paddle.
+Reading, highlights, notes, bookmarks, syncing across devices, read-aloud and the free library are free. The companion is a paid plan (monthly or yearly); current prices are on the front page. The seller is shown at checkout and on your receipt.
 
 ## Guides
 

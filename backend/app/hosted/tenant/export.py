@@ -60,6 +60,7 @@ IN_THE_COPY = {
     "reader_plans": ("your plan.json: any gift, and your plan's kind, status and dates "
                      "(Paddle's ids for it are left out)"),
     "ai_consents": "your answers about AI.json: every answer you gave, and where",
+    "freemius_licenses": "your plan.json: web subscriptions, renewal dates and paid access",
     "plan_subscriptions": ("your plan.json: each plan bought in an app, its store, kind, "
                            "status and dates (the store's purchase ids are left out)"),
 }
@@ -385,7 +386,15 @@ class _Copy:
             "first_paid": _when(item["first_paid_at"]), "recorded": _when(item["created_at"]),
             "sold_by": ("The store sells the plan and keeps its own records of your payments; "
                         "you cancel it there.")} for item in bought]
-        return {"gift": gift_said, "plan": plan, "bought_in_an_app": in_apps,
+        web = {}
+        with self._catalog._transaction() as conn:
+            licenses = conn.execute("SELECT cycle,renews,next_payment_at,expires_at FROM public.freemius_licenses"
+                                    " WHERE owner_id=%s ORDER BY license_id", (self._owner.value,)).fetchall()
+        if licenses:
+            web["bought_through_freemius"] = [{"kind": item["cycle"], "renews": item["renews"],
+                                               "next_payment": _when(item["next_payment_at"]),
+                                               "paid_until": _when(item["expires_at"])} for item in licenses]
+        return {**web, "gift": gift_said, "plan": plan, "bought_in_an_app": in_apps,
                 "not_to_renew_since_you_asked_to_delete_your_account":
                     _when(row.get("cancel_owed_since"))}
 

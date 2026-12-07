@@ -289,7 +289,7 @@ export type PlanEnding = {
 };
 
 /** Who takes the reader's money for the plan: Paddle on the web, Apple or Google in the apps. */
-export type PlanProvider = "paddle" | "apple" | "google";
+export type PlanProvider = "freemius" | "paddle" | "apple" | "google";
 /** One of the reader's live plans, by where it was bought (a gift is one too). And one that is
  * not live: a plan from Apple or Google whose paid time and grace are over while the store still
  * retries the payment is listed with `retrying` true and no `next_date`. It pays for nothing, so
@@ -319,6 +319,7 @@ export type Plan = {
    * live (one plan, wherever it was bought), and while that store still retries the payment of
    * one set to renew (a source with `retrying` and `renews` both true). */
   checkout: PlanCheckout | null;
+  freemius_checkout?: boolean;
   /** Optional (older servers leave them out): who pays for Mothli now, and every live plan by
    * where it was bought. `subscribed`, `plan`, `next_date`, `cancel_scheduled` and
    * `payment_retrying` above stay about the Paddle plan alone. */
@@ -1017,6 +1018,12 @@ export const api = {
     fetch("/api/billing/payment-link", { cache: "no-store" })
       .then((r) => j<Pick<PlanCheckout, "environment" | "client_token">>(r)),
   /** Hosted: a checkout the server made for this reader, for Paddle.js to open by its id. */
+  startFreemiusCheckout: (plan: "monthly" | "yearly") =>
+    fetch("/api/billing/freemius/checkout", {
+      method: "POST",
+      headers: { "content-type": "application/json", ...csrfHeaders() },
+      body: JSON.stringify({ plan }),
+    }).then((r) => j<{ url: string }>(r)),
   startCheckout: (plan: "monthly" | "yearly") =>
     fetch("/api/billing/checkout", {
       method: "POST",

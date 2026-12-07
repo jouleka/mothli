@@ -35,6 +35,8 @@ IOS = "platform=ios; version=1.0.0; build=1"
 ANDROID = "platform=android; version=1.0.0; build=1"
 
 PADDLE = {
+    "freemius_mode": "sandbox", "freemius_public_key": "placeholder",
+    "freemius_api_key": "placeholder", "freemius_secret_key": "placeholder",
     "operator_legal_name": "Stand-in Operator", "operator_country": "Testland",
     "operator_contact_email": "contact@reader.example", "paddle_environment": "sandbox",
     "paddle_webhook_secret": "pdl_ntfset_" + "teststandin" * 3,
@@ -103,6 +105,8 @@ POLICY: dict[tuple[str, str], str] = {
     ("POST", "/api/account/keep"): ANY_STATE_WRITE,
     ("GET", "/api/billing/ending"): ANY_STATE_READ,
     ("POST", "/api/account/delete"): WRITE_RECENT,
+    ("POST", "/api/billing/freemius/checkout"): COOKIE_ONLY,
+    ("POST", "/api/billing/freemius/webhook"): PUBLIC,
     ("POST", "/api/billing/checkout"): COOKIE_ONLY,
     ("POST", "/api/billing/cancel"): COOKIE_ONLY,
     ("POST", "/api/billing/keep"): COOKIE_ONLY,
@@ -218,6 +222,7 @@ PROBATION_OPEN_IN_BODY = frozenset({("POST", "/api/auth/logout"),
 # write declared PUBLIC must be one of these (it takes no session at all); a write declared
 # ANY_STATE_WRITE checks write_allowed in its body (logout, keep).
 REVIEWED_PUBLIC_WRITES = frozenset({
+    ("POST", "/api/billing/freemius/webhook"),
     ("POST", "/api/billing/paddle"),          # Paddle's signature, no session
     ("POST", "/api/auth/native/start"),       # writes nothing
     ("POST", "/api/auth/native/session"),     # a signed attempt and an ID token
@@ -477,9 +482,10 @@ def test_the_reviewed_lists_hold_only_routes_that_exist_and_are_declared_so() ->
         assert POLICY[key] == ANY_STATE_WRITE, key
 
 
-def test_the_cookie_only_routes_are_paddles_four_writes_and_the_app_only_one_is_the_stores(
+def test_web_checkout_and_management_are_cookie_only_and_store_purchases_are_app_only(
         hosted) -> None:
     assert {key for key, policy in POLICY.items() if policy == COOKIE_ONLY} == {
+        ("POST", "/api/billing/freemius/checkout"),
         ("POST", "/api/billing/checkout"), ("POST", "/api/billing/cancel"),
         ("POST", "/api/billing/keep"), ("POST", "/api/billing/portal")}
     # ADR 0058: the one route for the apps alone is recording a store purchase, open in any

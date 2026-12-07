@@ -16,6 +16,10 @@ export const LATE_ASK_EVERY_MS = 15_000;
 export const LATE_REPEAT_FOR_MS = 15 * 60_000;
 export const LATE_WHEN_SHOWN_FOR_MS = 24 * 60 * 60_000;
 
+export function webPlanPays(plan: Plan): boolean {
+  return plan.subscribed || !!plan.sources?.some((s) => s.provider === "freemius" && !s.retrying);
+}
+
 /** Something on screen that says the news itself (the plan sheet). True when it did. */
 type Claim = (plan: Plan) => boolean;
 const claims = new Set<Claim>();
@@ -76,7 +80,7 @@ async function ask(repeat: boolean): Promise<void> {
   let found: Plan | null = null;
   try {
     const plan = await api.plan();
-    if (plan.subscribed) found = plan;
+    if (webPlanPays(plan)) found = plan;
   } catch {
     // A passing failure: asked again at the next turn.
   }

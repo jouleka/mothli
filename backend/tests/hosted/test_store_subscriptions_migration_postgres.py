@@ -286,7 +286,8 @@ def test_0054_alone_leaves_every_role_that_asks_where_a_reader_stands_answered(
                     except (psycopg.errors.UndefinedTable, psycopg.errors.UndefinedFunction,
                             psycopg.errors.UndefinedColumn):
                         assert "plan_subscriptions" in statement.as_string(None) \
-                            or "store_" in statement.as_string(None)
+                            or "store_" in statement.as_string(None) \
+                            or "freemius_" in statement.as_string(None)
         callers = [role for role in roles.RUNTIME_ROLES
                    if "reader_plan_state(uuid)" in role.functions]
         others = [role for role in roles.RUNTIME_ROLES if role not in callers]

@@ -124,6 +124,12 @@ async def delete_owner_account(state, owner_id: OwnerId, *, now, operator: bool 
     plan (a gift only, new, ended, or already cancelled) costs no call."""
     settings = state.settings
     tenant = state.tenant_repository
+    if settings.freemius_mode != "off":
+        from app.hosted import freemius
+        try:
+            await run_in_threadpool(freemius.owe_cancel, settings, owner_id.value)
+        except psycopg.Error:
+            raise AccountBusy("the owed cancel could not be recorded") from None
     billing = _billing(settings)
     if billing is not None:
         try:
@@ -140,6 +146,8 @@ async def delete_owner_account(state, owner_id: OwnerId, *, now, operator: bool 
         # Asked to be deleted by another request meanwhile: its owed cancel stands.
         return None
     await tenant.cancel_owner_jobs(owner_id)
+    if settings.freemius_mode != "off":
+        await run_in_threadpool(freemius.cancel_for_deletion, settings, owner_id.value)
     if billing is not None:
         await run_in_threadpool(subscribe.cancel_owed, billing, subscribe.paddle_api_for(state),
                                 settings.paddle_prices(), owner_id.value)

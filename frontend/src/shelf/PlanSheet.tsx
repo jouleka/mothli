@@ -20,9 +20,10 @@ import { api, ApiError, type Plan } from "../api";
 import { keepTabFocusInside } from "../reader/focusTrap";
 import { Button } from "../ui/Button";
 import { Icon } from "../ui/Icon";
-import { claimLatePlan, watchForLatePlan } from "../ui/latePlan";
+import { claimLatePlan, watchForLatePlan, webPlanPays } from "../ui/latePlan";
 import { mothliStanding } from "../ui/mothliStanding";
 import { monthlyTotal, yearlyMonth, yearlySaving } from "../ui/planFigures";
+import { fetchSite, planShown } from "../public/site";
 import { PAGE_PATHS } from "../public/pages";
 import { listenToPaddle, loadPaddle, planPrices, type PaddleLike, type PlanPrices } from "./paddle";
 import { heldLines, STORE_LINES, storeHolds, storePlan } from "./YourPlan";
@@ -65,6 +66,8 @@ export const PLAN_LINES = {
 } as const;
 /** The server's refusals of a checkout, each in Mothli's voice. */
 export const CHECKOUT_REFUSED: Record<string, string> = {
+  billing_email_required: "Sign in with a verified email address to start checkout.",
+  billing_email_in_use: "This billing email is already linked to a checkout. Contact hello@mothli.com for help.",
   checkout_busy: "We’ve opened a lot of checkouts today, so let’s take a little break. Please try again later.",
   plan_not_sold: "That plan isn’t on offer right now. Sorry about that!",
   paddle_unavailable: "I can’t reach our payment service just now, so nothing has changed. Please try again in a minute.",
@@ -173,13 +176,35 @@ export function PlanSheet({
       }
       if (stale) return;
       setPlan(current);
-      if (current.subscribed) return setPhase("already");
+      if (webPlanPays(current)) return setPhase("already");
       // On the plan from Apple or Google: one plan, so nothing is sold here. A store's plan
       // whose payment is only being retried pays for nothing: that reader is not on the plan,
       // and is sold none either while the store may still take the payment (it is set to renew).
       const store = storePlan(current);
       if (store?.pays) return setPhase("store");
       if (storeHolds(store)) return setPhase("held");
+      // A Paddle payment link may outlive the switch to Freemius or a pause in new sales.
+      if (resume && !current.checkout && !current.sources?.some((source) => source.provider === "freemius")) {
+        try {
+          const paddle = await loadPaddle(await api.paymentLink());
+          if (stale) return;
+          setResume(null);
+          paddleRef.current = paddle;
+          openCheckout(paddle, resume);
+        } catch {
+          if (!stale) setPhase("unreachable");
+        }
+        return;
+      }
+      if (current.freemius_checkout && !resume) {
+        const figures = await fetchSite().then((site) => planShown(site.plan)).catch(() => null);
+        if (stale) return;
+        if (!figures) return setPhase("unreachable");
+        setPrices({ monthly: { total: figures.monthly }, yearly: {
+          total: figures.yearlyTotal, perMonth: figures.yearlyPerMonth, saving: figures.saving,
+        } });
+        return setPhase("choose");
+      }
       const setup = current.checkout;
       if (!setup) return setPhase("notOffered");
       try {
@@ -232,7 +257,7 @@ export function PlanSheet({
       try {
         const now = await api.plan();
         if (stale) return;
-        if (now.subscribed) {
+        if (webPlanPays(now)) {
           setPlan(now);
           setPhase("joined");
           onJoinedRef.current?.(now);
@@ -246,7 +271,8 @@ export function PlanSheet({
         if (paid) setPhase("slow");
         else {
           setUnchanged(true);
-          setPhase("choose");
+          if (!prices) setAttempt((count) => count + 1);
+          else setPhase("choose");
         }
       } else timer = window.setTimeout(() => void ask(), ASK_EVERY_MS);
     };
@@ -285,14 +311,27 @@ export function PlanSheet({
   }, [phase, unchanged]);
 
   const choose = async (which: "monthly" | "yearly") => {
-    if (starting || !paddleRef.current) return;
+    if (starting || (!paddleRef.current && !plan?.freemius_checkout)) return;
     setStarting(which);
     setProblem(null);
     setUnchanged(false);
+    const checkoutTab = plan?.freemius_checkout ? window.open("", "_blank") : null;
+    if (checkoutTab) checkoutTab.opener = null;
     let transaction: string;
     try {
+      if (plan?.freemius_checkout) {
+        const { url } = await api.startFreemiusCheckout(which);
+        if (new URL(url).origin !== "https://checkout.freemius.com") throw new Error("Invalid checkout");
+        if (checkoutTab) {
+          checkoutTab.location.replace(url);
+          setStarting(null);
+          setPhase("waiting");
+        } else window.location.assign(url);
+        return;
+      }
       transaction = (await api.startCheckout(which)).transaction_id;
     } catch (reason) {
+      checkoutTab?.close();
       if (reason instanceof ApiError && reason.code === "already_subscribed") {
         // Refused on a page that did not know: on the plan already, or a store still retries the
         // payment of theirs. The server says which; without its answer, as before.
@@ -315,7 +354,7 @@ export function PlanSheet({
       setStarting(null);
       return;
     }
-    openCheckout(paddleRef.current, transaction);
+    if (paddleRef.current) openCheckout(paddleRef.current, transaction);
     setStarting(null);
   };
 
@@ -344,7 +383,7 @@ export function PlanSheet({
     : phase === "unreachable" ? PLAN_LINES.unreachable
     : phase === "paying" ? PLAN_LINES.paying
     : phase === "checking" ? PLAN_LINES.checking
-    : phase === "waiting" ? PLAN_LINES.waiting
+    : phase === "waiting" ? (plan?.freemius_checkout ? "Finish checkout in the Freemius tab. Your plan will appear here." : PLAN_LINES.waiting)
     : phase === "joined" ? PLAN_LINES.joined
     : phase === "slow" ? PLAN_LINES.slow
     : phase === "choose" && unchanged ? PLAN_LINES.nothingChanged
@@ -423,9 +462,7 @@ export function PlanSheet({
               <p className="ml-plan-maker">{PLAN_LINES.maker}</p>
               <p className="ml-mem-quiet">{PLAN_LINES.rhythm}</p>
               <p className="ml-mem-quiet">{PLAN_LINES.cancelAnyTime}</p>
-              <p className="ml-mem-quiet">{PLAN_LINES.paddle}</p>
-              {/* Open point 8, decided: no refund promise of Mothli's own, Paddle's terms only.
-                  The pages say so; they open beside the sheet, so it stays as it is. */}
+              <p className="ml-mem-quiet">{plan?.freemius_checkout ? "Freemius sells this plan and shows the final total, including applicable tax, at checkout." : PLAN_LINES.paddle}</p>
               <p className="ml-mem-quiet">
                 Before you join:{" "}
                 <a href={PAGE_PATHS.terms} target="_blank" rel="noopener">our terms</a>,{" "}

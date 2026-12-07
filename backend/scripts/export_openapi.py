@@ -60,6 +60,8 @@ def _placeholders() -> dict:
         "operator_legal_name": "Placeholder Operator",
         "operator_country": "Placeholder",
         "operator_contact_email": "contact@reader.invalid",
+        "freemius_mode": "sandbox", "freemius_public_key": "placeholder",
+        "freemius_secret_key": "placeholder", "freemius_api_key": "placeholder",
         "paddle_environment": "sandbox",
         "paddle_webhook_secret": "pdl_ntfset_" + "placeholder" * 3,
         "paddle_price_monthly": "pri_" + "a" * 26,

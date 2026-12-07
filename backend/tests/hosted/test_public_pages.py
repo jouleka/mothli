@@ -90,7 +90,7 @@ def test_the_front_page_says_what_mothli_is_what_it_costs_and_who_sells_it(tmp_p
             "$6.67 a month, billed $79.99 a year",
             "48% less than paying monthly.",
             "$12.99 a month",
-            "Payments are handled by Paddle, who sells Mothli on our behalf.",
+            "Your receipt names the seller.",
             "Mothli is run by Example Reading Ltd.",
             '<link rel="canonical" href="https://mothli.com/" />',
             '<meta property="og:title" content="Mothli'):

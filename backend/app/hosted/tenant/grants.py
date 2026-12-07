@@ -52,6 +52,7 @@ TENANT_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     # ADR 0058 (migration 0054): the reader's store subscriptions, read for where they stand
     # (``reader_plan_state``) and the plan sheet. Read only, and only the reader's own rows
     # (row-level security): a reader's session never writes one.
+    "freemius_licenses": frozenset({"SELECT"}),
     "plan_subscriptions": frozenset({"SELECT"}),
 }
 
@@ -129,6 +130,7 @@ WORKER_COLUMN_PRIVILEGES: dict[str, frozenset[str]] = {
     "users": frozenset({"id", "created_at"}),
     # ADR 0058 (migration 0054): what ``reader_plan_state`` reads of a store subscription, and
     # nothing else: never its reference (a store's purchase token) or its ids.
+    "freemius_licenses": frozenset({"owner_id", "expires_at"}),
     "plan_subscriptions": STORE_STATE_COLUMNS,
 }
 # ADR 0045 step 6: where a reader stands, the one function the session, the spend check and the
@@ -169,6 +171,7 @@ TENANT_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
 # is not erased), the one look across accounts it needs, answered as one id.
 BILLING_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "reader_plans": frozenset({"SELECT", "INSERT", "UPDATE"}),
+    "freemius_licenses": frozenset({"SELECT", "INSERT", "UPDATE"}),
     "paddle_events": frozenset({"SELECT", "INSERT"}),
     # Step 4 (migration 0040): the checkouts the subscribe route makes, read and used up when a
     # new subscription is applied. No DELETE: an erased account's rows go with the purge.
@@ -182,6 +185,9 @@ BILLING_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     "plan_subscriptions": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
 }
 BILLING_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
+    "freemius_due(integer)": frozenset({"EXECUTE"}),
+    "freemius_holder(text,bytea,timestamptz)": frozenset({"EXECUTE"}),
+    "freemius_checkout_email(uuid,uuid)": frozenset({"EXECUTE"}),
     "paddle_reader(text,uuid)": frozenset({"EXECUTE"}),
     # Step 4: the stored subscriptions the regular check fetches from Paddle, ids only.
     "paddle_plans_to_check(integer)": frozenset({"EXECUTE"}),

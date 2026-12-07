@@ -4,7 +4,7 @@ import { act, fireEvent, render, screen, waitFor, within } from "@testing-librar
 import { afterEach, beforeEach, describe, expect, test, vi } from "vitest";
 import { axeAA } from "../test-a11y";
 
-const mocks = vi.hoisted(() => ({ plan: vi.fn(), startCheckout: vi.fn() }));
+const mocks = vi.hoisted(() => ({ plan: vi.fn(), paymentLink: vi.fn(), startCheckout: vi.fn(), startFreemiusCheckout: vi.fn() }));
 vi.mock("../api", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../api")>()),
   api: mocks,
@@ -48,6 +48,67 @@ afterEach(() => {
 });
 
 describe("the plan sheet", () => {
+  test("a previous Paddle transaction still opens after Freemius takes over new sales", async () => {
+    mocks.paymentLink.mockResolvedValue({ environment: "sandbox", client_token: "test_clientstandin" });
+    render(<PlanSheet plan={planOf({ checkout: null, freemius_checkout: true })}
+      transaction={TRANSACTION} onClose={() => {}} />);
+    await waitFor(() => expect(paddleScripts()).toHaveLength(1));
+    const paddle = fakePaddle();
+    settleScript(paddle);
+    await waitFor(() => expect(paddle.opened[0]).toMatchObject({ transactionId: TRANSACTION }));
+    expect(mocks.startCheckout).not.toHaveBeenCalled();
+  });
+
+  test("a Freemius order opens in its own tab and unlocks the reader after server confirmation", async () => {
+    const tab = { opener: window, location: { replace: vi.fn() } };
+    const open = vi.spyOn(window, "open").mockReturnValue(tab as unknown as Window);
+    const site = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(JSON.stringify({
+      plan: { currency: "USD", monthly: "1299", yearly: "7999" },
+    })));
+    const url = "https://checkout.freemius.com/product/47921/plan/84416/";
+    const paid = planOf({ state: "paying", plan: "yearly", paid_by: "freemius", sources: [{
+      provider: "freemius", plan: "yearly", renews: true, next_date: null, retrying: false, manage_at: "web",
+    }] });
+    const joined = vi.fn();
+    try {
+      mocks.startFreemiusCheckout.mockResolvedValueOnce({ url });
+      mocks.plan.mockResolvedValue(paid);
+      render(<PlanSheet plan={planOf({ checkout: null, freemius_checkout: true })}
+        onClose={() => {}} onJoined={joined} />);
+      const yearly = await screen.findByRole("button", { name: "Choose yearly" });
+      vi.useFakeTimers();
+      await act(async () => { fireEvent.click(yearly); });
+      expect(tab.opener).toBeNull();
+      expect(tab.location.replace).toHaveBeenCalledWith(url);
+      expect(joined).not.toHaveBeenCalled();
+      await act(() => vi.advanceTimersByTimeAsync(ASK_EVERY_MS));
+      expect(joined).toHaveBeenCalledWith(paid);
+    } finally {
+      open.mockRestore();
+      site.mockRestore();
+    }
+  });
+
+  test("Freemius shows catalog prices and starts only the selected web checkout", async () => {
+    const open = vi.spyOn(window, "open").mockReturnValue(null);
+    const fetchSite = vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(JSON.stringify({
+      plan: { currency: "USD", monthly: "1299", yearly: "7999" },
+    })));
+    mocks.startFreemiusCheckout.mockRejectedValue(new Error("service unavailable"));
+    try {
+      render(<PlanSheet plan={planOf({ checkout: null, freemius_checkout: true })} onClose={() => {}} />);
+      fireEvent.click(await screen.findByRole("button", { name: "Choose monthly" }));
+      await screen.findByRole("alert");
+      expect(mocks.startFreemiusCheckout).toHaveBeenCalledWith("monthly");
+      expect(mocks.startCheckout).not.toHaveBeenCalled();
+      expect(paddleScripts()).toHaveLength(0);
+      expect(screen.getByRole("dialog").textContent).toContain("Freemius sells this plan");
+    } finally {
+      open.mockRestore();
+      fetchSite.mockRestore();
+    }
+  });
+
   // Catches: prices written in the app, monthly put first, the yearly month shown without the
   // total it is billed, the saving rounded up or shown when it cannot be computed, the yearly plan
   // chosen for the reader, a line missing, or Paddle's script asked for before the sheet opens.
