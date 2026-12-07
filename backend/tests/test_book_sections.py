@@ -90,3 +90,24 @@ def test_two_volumes_numbered_alike_with_nothing_between_fail():
     volume = "\n\n".join(f"CHAPTER {number}.\n\n{WORDS}" for number in ("I", "II", "III", "IV"))
     sections, problems = divisions([{"ordinal": 1, "title": "", "text": f"{volume}\n\nEND OF VOL. I.\n\n{volume}"}])
     assert problems == ["chapter numbers start again with no heading to tell the runs apart"]
+
+
+def test_illustrated_contents_identifies_numbered_chapters_split_across_anchors():
+    from app.book_sections import numbered_contents_sections
+
+    atoms = [
+        {"title": "CONTENTS.", "text": "Introduction 1 I. The Door 51 II. The Market 54"},
+        {"title": "Introduction", "text": "This introduction describes the ending."},
+        {"title": "The Book", "text": "The Book. I."},
+        {"title": "THE DOOR.", "text": "THE DOOR. A woman arrives in town. II."},
+        {"title": "THE MARKET.", "text": "THE MARKET. She goes to market."},
+    ]
+    sections = numbered_contents_sections(atoms)
+    assert [(s["label"], s["text"]) for s in sections] == [
+        ("Chapter I", "A woman arrives in town."), ("Chapter II", "She goes to market.")
+    ]
+    for index, change in [(2, {"text": "The Book."}), (3, {"title": "OTHER."}),
+                          (4, {"text": "Other text begins here."})]:
+        damaged = list(atoms)
+        damaged[index] = {**atoms[index], **change}
+        assert numbered_contents_sections(damaged) is None

@@ -281,7 +281,7 @@ describe("the rules behind them", () => {
 
 describe("what crawlers and assistants read", () => {
   test("the sitemap lists every author page and collection", () => {
-    const xml = sitemap("2026-12-01");
+    const xml = sitemap();
     for (const path of [AUTHORS_PATH, COLLECTIONS_PATH, ...authorsWithPages().map(authorPath), ...COLLECTIONS.map(collectionPath)]) {
       expect(xml).toContain(`<loc>https://mothli.com${path}</loc>`);
     }

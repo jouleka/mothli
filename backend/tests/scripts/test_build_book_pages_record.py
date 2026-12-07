@@ -61,3 +61,20 @@ def test_a_rank_after_the_name_goes_but_a_suffix_that_tells_people_apart_stays()
     assert author_name("Merwin, Sam, Jr.") == "Sam Merwin, Jr."
     assert author_name("Miller, Alex. McVeigh, Mrs.") == "Alex. McVeigh Miller"
     assert author_name("Chrétien, de Troyes, active 12th century") == "Chrétien de Troyes"
+
+
+def test_printed_chapters_skip_contents_titles_and_the_licence_and_require_every_number():
+    from scripts.build_book_pages import printed_chapters
+    from tests.api._epub import epub_ncx
+
+    book = epub_ncx([("front.xhtml", "Contents", "Contents", "The final reveal."),
+                     ("one.xhtml", "1", "Opening", "Front.</p><h2>1 Arrival</h2><p>First day."),
+                     ("two.xhtml", "2", "2", "Continued.</p><h2>2 Home</h2><p>A new day.</p>"
+                      '<section id="pg-footer"><p>Licence.</p></section><p>')])
+    sections = printed_chapters(book, "h2", ["1", "2"])
+    assert [(s["label"], s["text"]) for s in sections] == [
+        ("Chapter 1", "First day.\n\nContinued."), ("Chapter 2", "A new day.")
+    ]
+    assert printed_chapters(book, "h2", ["1", "2", "3"]) == []
+    assert printed_chapters(book, "h2", ["1"]) == []
+    assert printed_chapters(book, "h2", ["2", "1"]) == []

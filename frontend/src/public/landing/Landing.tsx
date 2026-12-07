@@ -113,7 +113,7 @@ export function Landing({ door, notes, site }: { door: ReactNode; notes: ReactNo
             <h2 id="lp-bookmark-title" className="lp-heading">Ask anything. Hear nothing you haven’t read.</h2>
             <p className="lp-lede">
               Here’s Pride and Prejudice. Move the ribbon to where you’ve read up to, then ask
-              Mothli something. What it knows moves with your bookmark.
+              Mothli something, or read a <a href="/guides/spoiler-free-book-recaps">sample spoiler-free recap</a>.
             </p>
           </div>
           <div className="lp-margin">
@@ -138,7 +138,7 @@ export function Landing({ door, notes, site }: { door: ReactNode; notes: ReactNo
           <div className="lp-text">
             <h2 id="lp-shelf-title" className="lp-heading">Your books, on your shelf.</h2>
             <p className="lp-lede">
-              Upload your own EPUBs, or borrow a classic from the free library. Your place, your
+              Upload your own EPUBs or <a href="/library">browse free classics</a>. Your place, your
               highlights and your notes follow you to every device.
             </p>
           </div>

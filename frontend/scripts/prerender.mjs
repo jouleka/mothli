@@ -47,7 +47,7 @@ try {
     mkdirSync(dirname(file), { recursive: true });
     writeFileSync(file, html);
   }
-  writeFileSync(resolve(here, "dist/sitemap.xml"), sitemap(new Date().toISOString().slice(0, 10)));
+  writeFileSync(resolve(here, "dist/sitemap.xml"), sitemap());
   writeFileSync(resolve(here, "dist/robots.txt"), robotsText());
   writeFileSync(resolve(here, "dist/llms.txt"), llmsText());
   console.log(`guides: ${Object.keys(guides).length} pages, library: ${Object.keys(books).length} pages, authors and collections: ${Object.keys(shelves).length} pages, sitemap.xml, robots.txt and llms.txt -> dist/`);

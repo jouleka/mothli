@@ -112,3 +112,11 @@ def test_names_of_two_people_are_caught():
     assert not conflicting(["Rachel Lynde", "Mrs. Rachel Lynde", "Mrs. Lynde"])
     assert not conflicting(["Miss Josephine Barry", "Aunt Josephine"])
     assert not conflicting(["Sherlock Holmes", "Mr. Sherlock Holmes", "Mr. Holmes", "Holmes"])
+
+
+def test_a_reviewed_allusion_is_excluded_only_in_its_own_edition():
+    chapters = [{"ordinal": 1, "title": "Chapter 1", "text":
+        "Sir Isaac Newton is said to have studied light. King Arthur rode into the hall."}]
+    cast = cast_by_chapter(chapters, excluded=frozenset({"Sir Isaac Newton"}))
+    assert names_by_chapter(cast)[1] == ["King Arthur"]
+    assert "Sir Isaac Newton" in names_by_chapter(cast_by_chapter(chapters))[1]

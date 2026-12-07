@@ -32,6 +32,7 @@ import sys
 import time
 import unicodedata
 import xml.etree.ElementTree as ET
+import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime
 from pathlib import Path
@@ -41,9 +42,10 @@ import httpx
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from app.book_cast import _label_by_files, cast_by_chapter, conflicting  # noqa: E402
-from app.book_sections import divisions, files_spanning, spanning  # noqa: E402
+from app.book_sections import _roman, divisions, files_spanning, numbered_contents_sections, spanning  # noqa: E402
 from app.play_cast import dialogue_cast, play_cast  # noqa: E402
 from app.classics import GENRES, _rows, title_key  # noqa: E402
+from app.ingest.segmentation.epub_segmenter import _ln, _load, _parse, _read  # noqa: E402
 from app.ingest.extraction.chapter_text import chapter_texts  # noqa: E402
 from scripts.build_classics_catalog import NS, squash, year_of  # noqa: E402
 
@@ -92,6 +94,13 @@ LEFT_OUT: dict[int, str] = {
     36223: "The Boy with Wings: its first two chapters have no heading in this edition, and its files hold several chapters each",
     22373: "Russian Fairy Tales: its first chapter has no heading, and its files run chapters together",
     70652: "At the Mountains of Madness: its first two chapters have no heading in this edition, and its three files hold several chapters each",
+}
+# Reviewed against the text of these editions. An allusion in one novel may be a character
+# in another (for example King Arthur), so do not put these in the general name filter.
+CAST_EXCLUSIONS = {
+    84: frozenset({"King Arthur", "Sir Isaac Newton", "Werter", "Arabian"}),
+    25344: frozenset({"King James", "Sir Thomas Overbury", "Sir Kenelm Digby", "Doctor Forman",
+                      "Quakers", "Puritan", "Puritans", "Thou", "Lord Mayor", "Isaac Johnson"}),
 }
 # Two editions of one work: the one cut cleanly by its own headings is kept. A page that goes needs
 # a redirect in deploy/Caddyfile, or the build stops.
@@ -333,6 +342,64 @@ def write_cover(pg: int, blob: bytes | None) -> bool:
         return False
 
 
+# These editions have unambiguous printed XHTML headings. A chapter can span files,
+# or share the last file with the licence. Verify the entire sequence before using it.
+PRINTED_HEADINGS = {
+    58866: ("h2", [str(n) for n in range(1, 29)]),  # The Murder on the Links
+    3623: ("h3", [_roman(n) + "." for n in range(1, 70)]),  # The Golden Bough
+}
+
+# The first line of the story after the illustrated contents, title or editorial pages.
+# Match the text instead of assuming that EPUB front matter has a fixed number of files.
+STORY_STARTS = {
+    14522: "I When Mr. Hiram B. Otis",              # The Canterville Ghost
+    78057: "“Don Hartley!” The little blonde",      # The Vidiot (a single short story)
+    78055: "Had Lynne Fenlay been less proud",      # The White Rain Came
+    236: "Mowgli’s Brothers Now Rann the Kite",     # The Jungle Book
+}
+
+
+def printed_chapters(epub: bytes, heading_tag: str, numbers: list[str]) -> list[dict]:
+    sections = []
+    paragraphs: list[str] = []
+    numeral = re.compile(r"[IVXLCDM]+\." if numbers[0].endswith(".") else r"\d+")
+    reached_footer = False
+    with zipfile.ZipFile(io.BytesIO(epub)) as archive:
+        package = _load(archive)
+        for item, linear in package["spine"]:
+            if reached_footer:
+                break
+            if linear == "no":
+                continue
+            doc = _parse(_read(archive, package["man"][item]["href"]))
+            if doc is None:
+                return []
+            for node in doc.iter():
+                if node.get("id") in {"pg-footer", "pg-footer-heading"}:
+                    reached_footer = True
+                    break
+                tag = _ln(node.tag)
+                if tag == heading_tag:
+                    words = " ".join(node.itertext()).split()
+                    if not words or not numeral.fullmatch(words[0]):
+                        continue
+                    index = len(sections)
+                    if index >= len(numbers) or words[0] != numbers[index]:
+                        return []
+                    paragraphs = []
+                    sections.append({"ordinal": index + 1, "label": f"Chapter {words[0].rstrip('.')}",
+                                     "paragraphs": paragraphs})
+                elif sections and tag == "p":
+                    line = "".join(node.itertext()).strip()
+                    if line:
+                        paragraphs.append(line)
+    if len(sections) != len(numbers) or any(not s["paragraphs"] for s in sections):
+        return []
+    for section in sections:
+        section["text"] = "\n\n".join(section.pop("paragraphs"))
+    return sections
+
+
 def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
     epub, cover = fetch(client, cache, book["pg"])
     if not epub:
@@ -345,6 +412,12 @@ def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
         print(f"  {book['pg']}: could not be read ({type(exc).__name__})", flush=True)
         return None
     chapters = [chapter for chapter in chapters if chapter.get("text")]
+    first_line = STORY_STARTS.get(book["pg"])
+    if first_line:
+        starts = [i for i, c in enumerate(chapters) if " ".join(c["text"].split()).startswith(first_line)]
+        if len(starts) != 1:
+            return {"pg": book["pg"], "problems": ["reviewed opening is missing or ambiguous"]}
+        chapters = [{**c, "ordinal": n} for n, c in enumerate(chapters[starts[0]:], 1)]
     kind, extra = book.pop("kind"), {}
     if kind in ("play", "ideas"):
         found = dialogue_cast(chapters) or (play_cast(chapters) if kind == "play" else None)
@@ -362,8 +435,19 @@ def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
             if problems:
                 return {"pg": book["pg"], "problems": problems}
     else:
-        # Cut at the book's own headings; a book with none is cut by its files, and checked.
-        sections, problems = divisions(chapters)
+        # Where the EPUB splits each heading in two, match the printed contents against
+        # the body first. Otherwise cut at the book's own headings as usual.
+        if book["pg"] in PRINTED_HEADINGS:
+            sections = printed_chapters(epub, *PRINTED_HEADINGS[book["pg"]])
+            if not sections:
+                return {"pg": book["pg"], "problems": ["printed chapter headings incomplete or out of order"]}
+        else:
+            sections = numbered_contents_sections(chapters)
+        if book["pg"] == 25344 and len(sections or []) != 24:
+            return {"pg": book["pg"], "problems": ["printed contents no longer match the 24 chapter headings"]}
+        problems = []
+        if sections is None:
+            sections, problems = divisions(chapters)
         if sections is None or problems:
             # Its files, when they keep to the book's divisions (each holds one at most).
             labels = _label_by_files(chapters)
@@ -372,9 +456,10 @@ def build(book: dict, client: httpx.Client | None, cache: Path) -> dict | None:
             if by_files:
                 return {"pg": book["pg"], "problems": problems + by_files}
             sections, problems = chapters, []
-        cast = cast_by_chapter(sections) if len(sections) >= 2 else []
+        single_story = book["pg"] == 78057 and len(sections) == 1
+        cast = cast_by_chapter(sections, excluded=CAST_EXCLUSIONS.get(book["pg"], frozenset()))
         people = sum(len(section["people"]) for section in cast)
-        if people < MIN_PEOPLE or len(cast) < 2:
+        if people < MIN_PEOPLE or (len(cast) < 2 and not single_story):
             print(f"  {book['pg']}: {people} people over {len(cast)} chapters, left out", flush=True)
             return None
         problems = names_check(cast, sections)

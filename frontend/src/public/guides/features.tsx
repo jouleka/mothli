@@ -21,12 +21,26 @@ export const FEATURE_GUIDES: Guide[] = [
     title: "Spoiler-free book recaps: catch up on a book without reading ahead",
     searchTitle: "Spoiler-Free Book Recaps: Catch Up Without Reading Ahead",
     description:
-      "Get a recap of the book you’re reading that stops exactly where you stopped. Mothli writes the story so far from the pages you’ve read, never beyond.",
+      "See a spoiler-free recap of Pride and Prejudice through Chapter 3. Learn how to catch up on your own book from the pages you’ve already read.",
     lede:
       "Put a book down for a week and the details slip. Search for a summary and the first result tells you how it ends. Mothli gives you the story so far, written only from the pages you’ve already read.",
-    updated: UPDATED,
+    updated: "2026-12-07",
     body: () => (
       <>
+        <Part title="A spoiler-free recap of Pride and Prejudice">
+          <p>Suppose you put your bookmark at the end of Chapter 3. Here’s the story so far.</p>
+          <details>
+            <summary>Read the recap through Chapter 3</summary>
+            <p><span data-nosnippet="">
+              Mr. Bingley has rented Netherfield, and Mrs. Bennet hopes one of her daughters might
+              marry him. At the assembly he dances twice with Jane. His friend Mr. Darcy leaves a
+              very different impression on Elizabeth: she overhears him telling Bingley she isn’t
+              handsome enough to tempt him to dance. By the time the Bennets get home, Mrs. Bennet
+              has plenty to say about both men.
+            </span></p>
+          </details>
+          <p>Reading along? Open the free <BookLink pg={1342}>Pride and Prejudice</BookLink> chapter guide.</p>
+        </Part>
         <Part title="Why ordinary summaries spoil the book">
           <p>
             Chapter summaries, wiki pages and study guides are written for people who have finished the
