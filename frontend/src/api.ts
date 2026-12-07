@@ -270,14 +270,6 @@ export type BookmarkMark = ReaderMarkBase & {
 };
 export type ReaderMark = HighlightMark | AnnotationMark | BookmarkMark;
 export type ReaderMarks = { as_of_chapter: number; marks: ReaderMark[] };
-/** Hosted: what Paddle.js needs to show prices and open checkout (public by design), and the
- * price sold for each plan (null for one not on offer). */
-export type PlanCheckout = {
-  environment: "sandbox" | "production";
-  client_token: string;
-  prices: { monthly: string | null; yearly: string | null };
-};
-/** Hosted: where the reader stands with their plan (ADR 0045 section 6). No amount, no count. */
 /** For the waiting screen of a reader who asked to delete their account: whether their plan
  * won't renew (cancelled, or its cancel on its way), and the day it is paid for until. */
 export type PlanEnding = {
@@ -288,8 +280,8 @@ export type PlanEnding = {
   sources?: PlanSource[];
 };
 
-/** Who takes the reader's money for the plan: Paddle on the web, Apple or Google in the apps. */
-export type PlanProvider = "paddle" | "apple" | "google";
+/** The seller recorded for this subscription. */
+export type PlanProvider = "freemius" | "paddle" | "apple" | "google";
 /** One of the reader's live plans, by where it was bought (a gift is one too). And one that is
  * not live: a plan from Apple or Google whose paid time and grace are over while the store still
  * retries the payment is listed with `retrying` true and no `next_date`. It pays for nothing, so
@@ -315,17 +307,16 @@ export type Plan = {
   payment_retrying: boolean;
   /** Whether this server can cancel, keep and manage a plan at all. */
   manage: boolean;
-  /** Null where this server opens no checkout, while a plan bought from Apple or Google is
-   * live (one plan, wherever it was bought), and while that store still retries the payment of
-   * one set to renew (a source with `retrying` and `renews` both true). */
-  checkout: PlanCheckout | null;
+  /** Retained on the wire for older clients. New web orders use freemius_checkout. */
+  checkout: null;
+  freemius_checkout?: boolean;
   /** Optional (older servers leave them out): who pays for Mothli now, and every live plan by
-   * where it was bought. `subscribed`, `plan`, `next_date`, `cancel_scheduled` and
+   * where it was bought. `subscribed`, `cancel_scheduled` and
    * `payment_retrying` above stay about the Paddle plan alone. */
   paid_by?: "gift" | PlanProvider | null;
   sources?: PlanSource[];
   /** What the Mothli apps are told about buying in their store. A browser is always answered
-   * null (older servers leave it out): the web sells through Paddle alone. */
+   * null (older servers leave it out). */
   store?: null;
 };
 /** Hosted: what `GET` and `PUT /api/consent/ai` answer (ADR 0047). */
@@ -1011,19 +1002,12 @@ export const api = {
       headers: { "content-type": "application/json", ...csrfHeaders() },
       body: JSON.stringify({ version, decision }),
     }).then((r) => j<AiConsent>(r)),
-  /** Hosted, signed in or not: Paddle's environment and public client token, for the payment-link
-   * page (`/?_ptxn=…`), and nothing else. */
-  paymentLink: () =>
-    fetch("/api/billing/payment-link", { cache: "no-store" })
-      .then((r) => j<Pick<PlanCheckout, "environment" | "client_token">>(r)),
-  /** Hosted: a checkout the server made for this reader, for Paddle.js to open by its id. */
-  startCheckout: (plan: "monthly" | "yearly") =>
-    fetch("/api/billing/checkout", {
+  startFreemiusCheckout: (plan: "monthly" | "yearly") =>
+    fetch("/api/billing/freemius/checkout", {
       method: "POST",
       headers: { "content-type": "application/json", ...csrfHeaders() },
       body: JSON.stringify({ plan }),
-    }).then((r) => j<{ transaction_id: string }>(r)),
-  /** Hosted: cancel at the end of the period paid for; answers the plan. */
+    }).then((r) => j<{ url: string }>(r)),
   cancelPlan: () =>
     fetch("/api/billing/cancel", { method: "POST", headers: csrfHeaders() }).then((r) => j<Plan>(r)),
   /** Hosted: undo a scheduled cancel; answers the plan. */

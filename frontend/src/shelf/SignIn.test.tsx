@@ -487,13 +487,6 @@ describe("Mothli's own sign-in buttons", () => {
     ]);
   });
 
-  test("a payment link's welcome sends each way back to the checkout", () => {
-    knowSite(site(["google", "apple"]));
-    render(<SignIn paymentLink="txn_01made_up" />);
-    fireEvent.click(screen.getAllByRole("button", { name: "Sign in to start reading" })[0]);
-    expect(screen.getByRole("link", { name: "Continue with Apple" }).getAttribute("href"))
-      .toBe("/api/auth/login?return_to=%2F%3F_ptxn%3Dtxn_01made_up&method=apple");
-  });
 
   test("only the ways the server names, known ones, in the screens' order", () => {
     expect(ownDoors(site(["email", "google"]))).toEqual(["email", "google"]);

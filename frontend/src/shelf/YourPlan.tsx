@@ -245,7 +245,8 @@ export function YourPlan({
   // payment the store only retries pays for nothing: the reader is told where they stand first,
   // then about the payment, and may join here once that plan no longer renews.
   const store = storePlan(plan);
-  const canJoin = plan.checkout !== null && !plan.subscribed && plan.state !== "paying" && !storeHolds(store);
+  const freemius = plan.sources?.find((source) => source.provider === "freemius");
+  const canJoin = plan.freemius_checkout && !plan.subscribed && plan.state !== "paying" && !storeHolds(store);
 
   const lines: string[] = [];
   if (store && !gift && !plan.subscribed) {
@@ -260,11 +261,15 @@ export function YourPlan({
     if (plan.subscribed)
       lines.push(plan.payment_retrying ? ACCOUNT_PLAN_LINES.retrying
         : plan.cancel_scheduled ? ACCOUNT_PLAN_LINES.wontRenew : ACCOUNT_PLAN_LINES.giftAndPlan);
+  } else if (freemius && !freemius.renews && plan.paid_by === "freemius") {
+    lines.push(day ? planEnds(day) : ACCOUNT_PLAN_LINES.wontRenew);
   } else if (plan.payment_retrying) lines.push(ACCOUNT_PLAN_LINES.retrying);
   else if (plan.cancel_scheduled) lines.push(day ? planEnds(day) : ACCOUNT_PLAN_LINES.wontRenew);
   else lines.push(plan.plan === "monthly" || plan.plan === "yearly" ? renews(plan.plan, day) : ACCOUNT_PLAN_LINES.onPlan);
   // Under a gift, or beside a plan of Paddle's: the store's plan too, and where to manage it.
   if (store && (gift || plan.subscribed)) lines.push(...storeLines(store));
+
+  if (freemius?.retrying) lines.push("Your last payment is being retried. Check your billing details at Freemius.");
 
   const change = async (cancel: boolean) => {
     setBusy(cancel ? "cancel" : "keep");
@@ -345,6 +350,11 @@ export function YourPlan({
           {portalLink && (
             <a className="ml-hc-link" href={portalLink} target="_blank" rel="noopener noreferrer" onClick={() => setPortalLink(null)}>
               {ACCOUNT_PLAN_LINES.openPortal}
+            </a>
+          )}
+          {freemius && (
+            <a className="ml-hc-link" href="https://customers.freemius.com/" target="_blank" rel="noopener noreferrer">
+              Manage your subscription at Freemius
             </a>
           )}
           {(canJoin || own) && (

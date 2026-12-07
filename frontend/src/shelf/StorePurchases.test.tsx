@@ -9,7 +9,7 @@ import { axeAA } from "../test-a11y";
 
 const mocks = vi.hoisted(() => ({
   recollections: vi.fn(), logout: vi.fn(), deleteAccount: vi.fn(), exportAccount: vi.fn(),
-  plan: vi.fn(), cancelPlan: vi.fn(), keepPlan: vi.fn(), planPortal: vi.fn(), startCheckout: vi.fn(),
+  plan: vi.fn(), cancelPlan: vi.fn(), keepPlan: vi.fn(), planPortal: vi.fn(), startFreemiusCheckout: vi.fn(),
   signedInPlaces: vi.fn(), planEnding: vi.fn(), keepAccount: vi.fn(),
 }));
 vi.mock("../api", async (importOriginal) => ({
@@ -19,9 +19,8 @@ vi.mock("../api", async (importOriginal) => ({
 import type { Plan, PlanSource } from "../api";
 import { MothliInvitation } from "../ui/MothliPlan";
 import { Account } from "./Account";
-import { forgetPaddle } from "./paddle";
 import { PLAN_LINES, PlanSheet } from "./PlanSheet";
-import { noCounter, paddleScripts, planOf } from "./plan-fakes";
+import { noCounter, planOf } from "./plan-fakes";
 import { PendingDeletion } from "./SignIn";
 import { ACCOUNT_PLAN_LINES, heldLines, planDay, storeHolds, storeLines, storePlan, STORE_LINES } from "./YourPlan";
 
@@ -44,7 +43,7 @@ const source = (values: Partial<PlanSource> = {}): PlanSource => ({
 const storePayer = (values: Partial<PlanSource> = {}, plan: Partial<Plan> = {}) => {
   const one = source(values);
   return planOf({
-    state: "paying", why: null, plan: null, next_date: null, subscribed: false, checkout: null,
+    state: "paying", why: null, plan: null, next_date: null, subscribed: false, checkout: null, freemius_checkout: false,
     paid_by: one.provider === "gift" ? "gift" : one.provider, sources: [one], ...plan,
   });
 };
@@ -52,18 +51,18 @@ const storePayer = (values: Partial<PlanSource> = {}, plan: Partial<Plan> = {}) 
 const assign = vi.fn();
 const realLocation = window.location;
 beforeEach(() => {
-  forgetPaddle();
+
   mocks.recollections.mockReset().mockResolvedValue({ recollections: [], hidden: 0 });
   mocks.signedInPlaces.mockReset().mockResolvedValue([]);
   mocks.plan.mockReset();
   mocks.planEnding.mockReset().mockResolvedValue({ wont_renew: false, ends: null });
-  for (const call of [mocks.cancelPlan, mocks.keepPlan, mocks.planPortal, mocks.startCheckout]) call.mockReset();
+  for (const call of [mocks.cancelPlan, mocks.keepPlan, mocks.planPortal, mocks.startFreemiusCheckout]) call.mockReset();
   assign.mockReset();
   Object.defineProperty(window, "location", { configurable: true, value: { ...realLocation, assign } });
 });
 afterEach(() => {
   Object.defineProperty(window, "location", { configurable: true, value: realLocation });
-  forgetPaddle();
+
 });
 
 async function accountFor(plan: Plan) {
@@ -103,7 +102,7 @@ describe("Your plan, bought from a store", () => {
   // Catches: an older server's answer (or a check of `checkout` alone) letting a store payer
   // see "See the plan" because the server still gave a checkout.
   test("never offers the plan sheet, even if the server still gives a checkout", async () => {
-    const { part } = await accountFor(storePayer({}, { checkout: planOf().checkout, state: "ended", why: "plan" }));
+    const { part } = await accountFor(storePayer({}, { freemius_checkout: true, state: "ended", why: "plan" }));
     expect(buttons(part)).toEqual([]);
     expect(lines(part)).toEqual([`You’re on the monthly plan. It renews on ${day}.`, APPLE_MANAGE]);
   });
@@ -218,9 +217,9 @@ describe("a store's plan whose payment is only being retried, still set to renew
     ["google", { provider: "google", manage_at: "google_play" } as Partial<PlanSource>, GOOGLE_RETRYING, GOOGLE_FIX],
   ] as const)("%s: the plan has ended, the payment is said with where to fix it, and nothing is sold", async (_store, values, retrying, fix) => {
     expect(STORE_LINES[_store].fix).toBe(fix);
-    // With the server's null checkout, and even if a server still gave one.
-    for (const checkout of [null, planOf().checkout]) {
-      const { part, unmount } = await accountFor(retriedOnly(values, { checkout }));
+    // A store retry takes precedence even when the web sales flag is present.
+    for (const freemius_checkout of [false, true]) {
+      const { part, unmount } = await accountFor(retriedOnly(values, { freemius_checkout }));
       expect(lines(part)).toEqual([ACCOUNT_PLAN_LINES.endedPlan, retrying, fix]);
       expect(buttons(part)).toEqual([]);
       expect(part.textContent).not.toMatch(/You’re on the|renews on|Paddle|See the plan/);
@@ -233,8 +232,8 @@ describe("a store's plan whose payment is only being retried, still set to renew
     ["apple", {}, APPLE_RETRYING, APPLE_FIX],
     ["google", { provider: "google", manage_at: "google_play" } as Partial<PlanSource>, GOOGLE_RETRYING, GOOGLE_FIX],
   ] as const)("%s: the plan sheet says the same and sells nothing", async (_store, values, retrying, fix) => {
-    for (const checkout of [null, planOf().checkout]) {
-      const { unmount } = render(<PlanSheet plan={retriedOnly(values, { checkout })} transaction="txn_standin" onClose={() => {}} />);
+    for (const freemius_checkout of [false, true]) {
+      const { unmount } = render(<PlanSheet plan={retriedOnly(values, { freemius_checkout })} onClose={() => {}} />);
       const sheet = screen.getByRole("dialog");
       expect(await within(sheet).findByText(ACCOUNT_PLAN_LINES.endedPlan)).toBeTruthy();
       expect(lines(sheet)).toEqual([ACCOUNT_PLAN_LINES.endedPlan, retrying, fix]);
@@ -242,28 +241,27 @@ describe("a store's plan whose payment is only being retried, still set to renew
       expect(within(sheet).queryAllByRole("button").map((button) => button.getAttribute("aria-label") ?? button.textContent))
         .toEqual(["Close"]);
       expect(sheet.textContent).not.toMatch(/already on the plan|isn’t on offer|Choose/);
-      expect(paddleScripts()).toHaveLength(0);
-      expect(mocks.startCheckout).not.toHaveBeenCalled();
+      expect(mocks.startFreemiusCheckout).not.toHaveBeenCalled();
       noCounter(sheet);
       unmount();
     }
   });
 
   test("the plan sheet passes the accessibility checks", async () => {
-    const { baseElement } = render(<PlanSheet plan={retriedOnly({}, { checkout: null })} onClose={() => {}} />);
+    const { baseElement } = render(<PlanSheet plan={retriedOnly({}, { checkout: null, freemius_checkout: false })} onClose={() => {}} />);
     await screen.findByText(APPLE_FIX);
     expect(await axeAA(baseElement)).toHaveNoViolations();
   });
 
   test("under a gift, the gift's lines, then the payment and where to fix it", async () => {
-    const { part } = await accountFor(retriedOnly({}, { state: "paying", why: null, plan: "gift", paid_by: "gift", checkout: null }));
+    const { part } = await accountFor(retriedOnly({}, { state: "paying", why: null, plan: "gift", paid_by: "gift", checkout: null, freemius_checkout: false }));
     expect(lines(part)).toEqual(["Mothli is on the house for you. Enjoy!", APPLE_RETRYING, APPLE_FIX]);
     expect(buttons(part)).toEqual([]);
   });
 
   // The store goes on trying to charge them: deleting the account does not stop that.
   test("when deleting, the reader is still told the store's plan is not cancelled, and where", async () => {
-    await accountFor(retriedOnly({}, { checkout: null }));
+    await accountFor(retriedOnly({}, { checkout: null, freemius_checkout: false }));
     fireEvent.click(screen.getByRole("button", { name: "Delete my account" }));
     const sheet = screen.getByRole("dialog", { name: "Delete your account?" });
     expect(sheet.textContent).toContain("Your plan is with Apple, so deleting your account doesn’t cancel it.");
@@ -287,21 +285,21 @@ describe("a store's plan whose payment is only being retried, no longer set to r
   });
 
   test("with no checkout on offer here, the same lines and no button", async () => {
-    const { part } = await accountFor(retriedOnly({ renews: false }, { checkout: null }));
+    const { part } = await accountFor(retriedOnly({ renews: false }, { checkout: null, freemius_checkout: false }));
     expect(lines(part)).toEqual([ACCOUNT_PLAN_LINES.endedPlan, APPLE_RETRYING, APPLE_MANAGE]);
     expect(buttons(part)).toEqual([]);
   });
 
-  test("the plan sheet asks Paddle for the prices, as after any ended plan", async () => {
+  test("a canceled store retry allows the web plan sheet", async () => {
     render(<PlanSheet plan={retriedOnly({ renews: false })} onClose={() => {}} />);
-    await waitFor(() => expect(paddleScripts()).toHaveLength(1));
+    await screen.findByRole("status");
     expect(screen.queryByText(STORE_LINES.apple.already)).toBeNull();
     expect(screen.queryByText(PLAN_LINES.already)).toBeNull();
     expect(screen.queryByText(APPLE_FIX)).toBeNull();
   });
 
   test("the plan sheet never says they are already on the plan", async () => {
-    render(<PlanSheet plan={retriedOnly({ renews: false }, { checkout: null })} onClose={() => {}} />);
+    render(<PlanSheet plan={retriedOnly({ renews: false }, { checkout: null, freemius_checkout: false })} onClose={() => {}} />);
     expect(await screen.findByText(PLAN_LINES.notOffered)).toBeTruthy();
     expect(screen.queryByText(STORE_LINES.apple.already)).toBeNull();
     expect(screen.queryByText(PLAN_LINES.already)).toBeNull();
@@ -354,26 +352,19 @@ describe("the plan sheet", () => {
       expect(await screen.findByText(said)).toBeTruthy();
       expect(screen.queryByText(PLAN_LINES.notOffered)).toBeNull();
       expect(screen.queryByRole("button", { name: /Choose/ })).toBeNull();
-      expect(paddleScripts()).toHaveLength(0);
-      expect(mocks.startCheckout).not.toHaveBeenCalled();
+      expect(mocks.startFreemiusCheckout).not.toHaveBeenCalled();
     });
 
-  test("even a payment link's checkout is not opened for a store payer", async () => {
-    render(<PlanSheet plan={storePayer({}, { checkout: planOf().checkout })} transaction="txn_standin" onClose={() => {}} />);
-    expect(await screen.findByText(STORE_LINES.apple.already)).toBeTruthy();
-    expect(paddleScripts()).toHaveLength(0);
-  });
 
   test("opened from an invitation on a stale page, it says so instead of selling", async () => {
     mocks.plan.mockResolvedValue(storePayer({ provider: "google" }));
     render(<MothliInvitation why="plan" />);
     fireEvent.click(screen.getByRole("button", { name: "Keep talking with Mothli" }));
     expect(await screen.findByText(STORE_LINES.google.already)).toBeTruthy();
-    expect(paddleScripts()).toHaveLength(0);
   });
 
   test("without the new fields and without a checkout, it says what it said before", async () => {
-    render(<PlanSheet plan={planOf({ checkout: null })} onClose={() => {}} />);
+    render(<PlanSheet plan={planOf({ checkout: null, freemius_checkout: false })} onClose={() => {}} />);
     expect(await screen.findByText(PLAN_LINES.notOffered)).toBeTruthy();
   });
 });

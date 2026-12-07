@@ -64,7 +64,6 @@ Options for the first form (each is asked for when left out and this is a termin
   --paddle-environment ENV      PADDLE_ENVIRONMENT: sandbox or production
   --paddle-price-monthly IDS    PADDLE_PRICE_MONTHLY (pri_...)
   --paddle-price-yearly IDS     PADDLE_PRICE_YEARLY (pri_...)
-  --paddle-checkout-url URL     PADDLE_CHECKOUT_URL (default: https://DOMAIN/)
   --r2-endpoint URL             MOTHLI_BACKUP_S3_ENDPOINT
   --r2-bucket NAME              MOTHLI_BACKUP_BUCKET (default: mothli-protected-backups)
   --no-prompt                   ask for nothing
@@ -128,37 +127,6 @@ write_line() {
   mv -f "$tmp" "$file"
 }
 
-# Keep a value on a commented line (it stays off until its partner is set).
-write_commented() {
-  local file=$1 name=$2 tmp
-  tmp=$(mktemp "$file.XXXXXX")
-  SETUP_VALUE=$3 awk -v n="$name" '
-    BEGIN { v = ENVIRON["SETUP_VALUE"] }
-    !done && $0 ~ "^#[ \t]*" n "=" { print "# " n "=" v; done = 1; next }
-    { print }' "$file" > "$tmp"
-  chmod 600 "$tmp"
-  mv -f "$tmp" "$file"
-}
-
-# Turn a commented line on as it is.
-uncomment_line() {
-  local file=$1 name=$2 tmp
-  tmp=$(mktemp "$file.XXXXXX")
-  awk -v n="$name" '
-    !done && $0 ~ "^#[ \t]*" n "=" { sub(/^#[ \t]*/, ""); done = 1 }
-    { print }' "$file" > "$tmp"
-  chmod 600 "$tmp"
-  mv -f "$tmp" "$file"
-}
-
-commented_value_state() {
-  # Whether the commented line of NAME holds something other than a placeholder: real or none.
-  awk -v n="$2" '
-    $0 ~ "^#[ \t]*" n "=" { v = $0; sub(/^#[ \t]*[A-Z_0-9]*=/, "", v)
-      if (v != "" && toupper(v) !~ /OWNER_MUST_FILL_IN|GENERATE_WITH_/) r = "real"; exit }
-    END { print (r == "" ? "none" : r) }' "$1"
-}
-
 # ---- What each value must look like (the deployment's and the app's own rules) -----------------
 
 paddle_env() {
@@ -172,7 +140,7 @@ paddle_env() {
 is_pasted_secret() {
   case $1 in
     *_PASSWORD) return 1 ;;
-    OIDC_CLIENT_SECRET|CLOUDFLARE_TUNNEL_TOKEN|MOTHLI_WATCH_TOKEN) return 0 ;;
+    OIDC_CLIENT_SECRET|FREEMIUS_SECRET_KEY|FREEMIUS_API_KEY|FREEMIUS_SANDBOX_TOKEN|CLOUDFLARE_TUNNEL_TOKEN|MOTHLI_WATCH_TOKEN) return 0 ;;
     *_SECRET|*_TOKEN|*_API_KEY|*_ACCESS_KEY|*_ACCESS_KEY_ID|*_SECRET_ACCESS_KEY|*_CLIENT_TOKEN) return 0 ;;
   esac
   return 1
@@ -242,8 +210,6 @@ expected_rule() {
     PADDLE_PRICE_MONTHLY|PADDLE_PRICE_YEARLY)
       [[ $v =~ ^pri_[a-z0-9]{26}(,pri_[a-z0-9]{26})*$ ]] \
         || say "Paddle price ids (pri_...), separated by commas" ;;
-    PADDLE_CHECKOUT_URL)
-      [[ $v =~ ^https://[a-z0-9.-]+/$ ]] || say "https://YOUR-DOMAIN/ with nothing after the slash" ;;
     PADDLE_WEBHOOK_SECRET)
       [[ $v =~ ^pdl_ntfset_[^[:space:]]{16,}$ ]] \
         || say "the notification destination's secret key, as Paddle shows it (pdl_ntfset_...)" ;;
@@ -253,13 +219,6 @@ expected_rule() {
         [[ $v =~ ^pdl_live_apikey_[^[:space:]]{16,}$ ]] || say "a live API key (pdl_live_apikey_...), because PADDLE_ENVIRONMENT is production"
       else
         [[ $v =~ ^pdl_sdbx_apikey_[^[:space:]]{16,}$ ]] || say "a sandbox API key (pdl_sdbx_apikey_...), because PADDLE_ENVIRONMENT is sandbox"
-      fi ;;
-    PADDLE_CLIENT_TOKEN)
-      env=$(paddle_env)
-      if [ "$env" = production ]; then
-        [[ $v =~ ^live_[^[:space:]]{16,}$ ]] || say "a live client-side token (live_...), because PADDLE_ENVIRONMENT is production"
-      else
-        [[ $v =~ ^test_[^[:space:]]{16,}$ ]] || say "a sandbox client-side token (test_...), because PADDLE_ENVIRONMENT is sandbox"
       fi ;;
     MOTHLI_BACKUP_S3_ENDPOINT)
       [[ $v =~ ^https://[A-Za-z0-9.-]+/?$ ]] || say "the https:// address Cloudflare shows, with no bucket name after it" ;;
@@ -352,7 +311,7 @@ fill_plain() {
 
 cmd_setup() {
   local domain="" issuer="" client="" oname="" ocountry="" oemail="" penv="" pmonth="" pyear=""
-  local pcheckout="" r2="" bucket="" name
+  local r2="" bucket="" name
   PROMPT=no
   [ -t 0 ] && PROMPT=yes
   while [ $# -gt 0 ]; do
@@ -374,7 +333,6 @@ cmd_setup() {
       --paddle-environment) penv=$val ;;
       --paddle-price-monthly) pmonth=$val ;;
       --paddle-price-yearly) pyear=$val ;;
-      --paddle-checkout-url) pcheckout=$val ;;
       --r2-endpoint) r2=$val ;;
       --r2-bucket) bucket=$val ;;
       *) fail "unknown option $opt (deploy/setup.sh --help lists them)" ;;
@@ -395,15 +353,14 @@ cmd_setup() {
   fill_plain OPERATOR_LEGAL_NAME "$oname" "Your legal name or your company's (OPERATOR_LEGAL_NAME)"
   fill_plain OPERATOR_COUNTRY "$ocountry" "The country you run Mothli from (OPERATOR_COUNTRY)"
   fill_plain OPERATOR_CONTACT_EMAIL "$oemail" "The address readers write to (OPERATOR_CONTACT_EMAIL)"
-  fill_plain PADDLE_ENVIRONMENT "$penv" "Paddle: sandbox or production (PADDLE_ENVIRONMENT)"
+  if [ -n "$penv" ]; then fill_plain PADDLE_ENVIRONMENT "$penv" "Legacy Paddle environment (PADDLE_ENVIRONMENT)"; fi
   if [ "$(state_of "$APP_FILE" PADDLE_ENVIRONMENT)" = set ]; then
     fill_plain PADDLE_PRICE_MONTHLY "$pmonth" "Paddle's monthly price id (PADDLE_PRICE_MONTHLY)"
     fill_plain PADDLE_PRICE_YEARLY "$pyear" "Paddle's yearly price id (PADDLE_PRICE_YEARLY)"
     # The three Paddle values you paste get lines of their own, empty until then (empty is off).
-    for name in PADDLE_WEBHOOK_SECRET PADDLE_API_KEY PADDLE_CLIENT_TOKEN; do
+    for name in PADDLE_WEBHOOK_SECRET PADDLE_API_KEY; do
       if [ "$(state_of "$APP_FILE" "$name")" = commented ]; then write_line "$APP_FILE" "$name" ""; fi
     done
-    checkout_url "$pcheckout"
   fi
   fill_plain MOTHLI_BACKUP_S3_ENDPOINT "$r2" "Cloudflare R2's S3 address for the backups (MOTHLI_BACKUP_S3_ENDPOINT)"
   if [ -n "$bucket" ]; then fill_plain MOTHLI_BACKUP_BUCKET "$bucket" ""; fi
@@ -413,32 +370,6 @@ cmd_setup() {
   [ ${#kept[@]} -eq 0 ] || say "already set, kept as they are: ${kept[*]}"
   if [ ${#made[@]} -eq 0 ] && [ ${#written[@]} -eq 0 ]; then say "nothing to change"; fi
   say "Next: deploy/setup.sh check"
-}
-
-# PADDLE_CHECKOUT_URL is refused by the app without PADDLE_API_KEY, so it waits on its commented
-# line until the key is pasted, and this turns it on then (setup, or set PADDLE_API_KEY).
-checkout_url() {
-  local given=$1 domain problem
-  case $(state_of "$APP_FILE" PADDLE_CHECKOUT_URL) in
-    set) ;;
-    commented)
-      if [ -z "$given" ] && [ "$(commented_value_state "$APP_FILE" PADDLE_CHECKOUT_URL)" = none ]; then
-        domain=$(value_of "$ENV_FILE" MOTHLI_DOMAIN)
-        [ "$(state_of "$ENV_FILE" MOTHLI_DOMAIN)" = set ] && given="https://$domain/"
-      fi
-      if [ -n "$given" ]; then
-        problem=$(expected PADDLE_CHECKOUT_URL "$given")
-        [ -z "$problem" ] || fail "PADDLE_CHECKOUT_URL was not written: expected $problem"
-        write_commented "$APP_FILE" PADDLE_CHECKOUT_URL "$given"
-        written+=("PADDLE_CHECKOUT_URL (kept off until PADDLE_API_KEY is in)")
-      fi ;;
-  esac
-  if [ "$(state_of "$APP_FILE" PADDLE_API_KEY)" = set ] \
-      && [ "$(state_of "$APP_FILE" PADDLE_CHECKOUT_URL)" = commented ] \
-      && [ "$(commented_value_state "$APP_FILE" PADDLE_CHECKOUT_URL)" = real ]; then
-    uncomment_line "$APP_FILE" PADDLE_CHECKOUT_URL
-    say "PADDLE_CHECKOUT_URL is on now that PADDLE_API_KEY is in"
-  fi
 }
 
 # ---- set NAME: paste one value ------------------------------------------------------------------
@@ -515,9 +446,6 @@ cmd_set() {
   else
     say "$name looks right"
   fi
-  if [ "$name" = PADDLE_API_KEY ] && [ "$(state_of "$APP_FILE" PADDLE_CHECKOUT_URL)" = commented ]; then
-    checkout_url ""
-  fi
   [ -z "$problem" ]
 }
 
@@ -538,7 +466,6 @@ who() {
     PADDLE_ENVIRONMENT) say "deploy/setup.sh --paddle-environment" ;;
     PADDLE_PRICE_MONTHLY) say "deploy/setup.sh --paddle-price-monthly" ;;
     PADDLE_PRICE_YEARLY) say "deploy/setup.sh --paddle-price-yearly" ;;
-    PADDLE_CHECKOUT_URL) say "deploy/setup.sh turns it on once PADDLE_API_KEY is in" ;;
     MOTHLI_BACKUP_S3_ENDPOINT) say "deploy/setup.sh --r2-endpoint" ;;
     CLOUDFLARE_TUNNEL_TOKEN) say "you paste it: deploy/setup.sh set CLOUDFLARE_TUNNEL_TOKEN (Cloudflare, your tunnel)" ;;
     OIDC_CLIENT_SECRET) say "you paste it: deploy/setup.sh set OIDC_CLIENT_SECRET (your sign-in service)" ;;
@@ -730,13 +657,19 @@ cmd_check() {
   # Paddle's settings need each other, as the app checks at startup.
   if is_set "$APP_FILE" PADDLE_API_KEY; then
     is_set "$APP_FILE" PADDLE_WEBHOOK_SECRET || blocking+=("PADDLE_WEBHOOK_SECRET|$APP_FILE|PADDLE_API_KEY needs it: $(who PADDLE_WEBHOOK_SECRET)")
-    is_set "$APP_FILE" PADDLE_CHECKOUT_URL || blocking+=("PADDLE_CHECKOUT_URL|$APP_FILE|PADDLE_API_KEY needs it: run deploy/setup.sh again")
     for name in OPERATOR_LEGAL_NAME OPERATOR_COUNTRY OPERATOR_CONTACT_EMAIL; do
       is_set "$APP_FILE" "$name" || blocking+=("$name|$APP_FILE|PADDLE_API_KEY needs it: $(who "$name")")
     done
-  else
-    is_set "$APP_FILE" PADDLE_CHECKOUT_URL && blocking+=("PADDLE_CHECKOUT_URL|$APP_FILE|needs PADDLE_API_KEY: paste the key, or put # in front of PADDLE_CHECKOUT_URL")
-    is_set "$APP_FILE" PADDLE_CLIENT_TOKEN && blocking+=("PADDLE_CLIENT_TOKEN|$APP_FILE|needs PADDLE_API_KEY: $(who PADDLE_API_KEY)")
+  fi
+  if [[ $(value_of "$APP_FILE" FREEMIUS_MODE) =~ ^(sandbox|production)$ ]]; then
+    for name in FREEMIUS_SECRET_KEY FREEMIUS_API_KEY OPERATOR_LEGAL_NAME OPERATOR_COUNTRY OPERATOR_CONTACT_EMAIL; do
+      is_set "$APP_FILE" "$name" || blocking+=("$name|$APP_FILE|Freemius requires this setting")
+    done
+  fi
+  if [ "$(value_of "$APP_FILE" FREEMIUS_MODE)" = sandbox ] && [ "$(value_of "$APP_FILE" FREEMIUS_CHECKOUT_ENABLED)" = true ]; then
+    for name in FREEMIUS_SANDBOX_CONTEXT FREEMIUS_SANDBOX_TOKEN; do
+      is_set "$APP_FILE" "$name" || blocking+=("$name|$APP_FILE|Sandbox checkout requires this setting")
+    done
   fi
   # The notices mail account's two settings need each other, as the app checks at startup.
   if is_set "$APP_FILE" IDENTITY_MAIL_FROM && ! is_set "$APP_FILE" IDENTITY_MAIL_API_KEY; then
@@ -775,9 +708,7 @@ cmd_check() {
   check_store_keys
 
   # Needed later: the public pages and Paddle, then the backups.
-  for name in OPERATOR_LEGAL_NAME OPERATOR_COUNTRY OPERATOR_CONTACT_EMAIL PADDLE_ENVIRONMENT \
-              PADDLE_PRICE_MONTHLY PADDLE_PRICE_YEARLY PADDLE_WEBHOOK_SECRET PADDLE_API_KEY \
-              PADDLE_CLIENT_TOKEN; do
+  for name in OPERATOR_LEGAL_NAME OPERATOR_COUNTRY OPERATOR_CONTACT_EMAIL; do
     is_set "$APP_FILE" "$name" || later+=("$name|$APP_FILE|$(who "$name")")
   done
   for name in MOTHLI_BACKUP_S3_ENDPOINT MOTHLI_BACKUP_ACCESS_KEY_ID \

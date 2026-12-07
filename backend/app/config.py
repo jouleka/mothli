@@ -29,10 +29,6 @@ _PADDLE_SECRET = re.compile(r"pdl_ntfset_\S{16,500}")
 # (developer.paddle.com/api-reference/about/authentication); the rest is checked as loosely.
 _PADDLE_API_KEY = {"sandbox": re.compile(r"pdl_sdbx_apikey_\S{16,500}"),
                    "production": re.compile(r"pdl_live_apikey_\S{16,500}")}
-# A client-side token starts test_ (sandbox) or live_ (developer.paddle.com/paddle-js/about/
-# client-side-tokens); the rest is checked as loosely.
-_PADDLE_CLIENT_TOKEN = {"sandbox": re.compile(r"test_\S{16,200}"),
-                        "production": re.compile(r"live_\S{16,200}")}
 # The operator's details are printed on the public pages as they are: one line of text with no
 # markup characters, and an address of the plain local@domain.tld shape. The deployment
 # template's placeholder is refused, so a copied template never publishes it as a name.
@@ -349,6 +345,13 @@ class Settings(BaseSettings):
     hosted_story_memory_new_chapters_per_day: int = Field(default=30, ge=0, le=100000)
     hosted_story_memory_new_chapters_per_month: int = Field(default=300, ge=0, le=1000000)
     hosted_story_memory_new_files_per_month: int = Field(default=5, ge=0, le=100000)
+    freemius_checkout_enabled: bool = False
+    freemius_mode: Literal["off", "sandbox", "production"] = "off"
+    freemius_secret_key: SecretStr | None = None
+    freemius_api_key: SecretStr | None = None
+    freemius_sandbox_context: str = ""
+    freemius_sandbox_token: SecretStr | None = None
+
     # ADR 0045 step 3: Paddle's messages (POST /api/billing/paddle). With no PADDLE_WEBHOOK_SECRET
     # the route does not exist. The secret is the notification destination's (Paddle shows it
     # once); the price ids are Mothli's own, each setting one id or several separated by commas
@@ -368,18 +371,6 @@ class Settings(BaseSettings):
     # not exist. It needs Paddle's messages too: a payment no message reports would make no one
     # paying.
     paddle_api_key: SecretStr | None = None
-    # ADR 0045 step 4, the screens: Paddle's client-side token, which Paddle.js in the reader's
-    # browser uses to show prices and open checkout. Public by design ("safe to publish",
-    # developer.paddle.com/paddle-js/about/client-side-tokens), so not a secret, but still the
-    # owner's setting. With none, the plan sheet offers no checkout.
-    paddle_client_token: str = ""
-    # Mothli's own page for Paddle's payment links (ADR 0045, "One Paddle account, several
-    # products"): every transaction the server makes carries it as ``checkout.url``, so Paddle's
-    # emails about a checkout send the buyer here and not to the account's default payment link,
-    # which is the other product's page. This app's own address: https, a host in TRUSTED_HOSTS,
-    # the app's front page (no path, query or fragment). Paddle refuses it until its domain is
-    # approved under Website approval. Required with PADDLE_API_KEY.
-    paddle_checkout_url: str = ""
     # ADR 0045 step 8: who runs Mothli, for the public pages (the terms, privacy, refunds and
     # contact pages a visitor and Paddle's reviewers read signed out). The legal name and country
     # of the operator, and the address readers write to. Never written in the app: with any of
@@ -520,22 +511,6 @@ class Settings(BaseSettings):
                 raise ValueError("PADDLE_API_KEY must be an API key from Paddle's "
                                  f"{self.paddle_environment} (PADDLE_ENVIRONMENT), as Paddle "
                                  "shows it")
-        if self.paddle_client_token:
-            if self.paddle_api_key is None:
-                raise ValueError("PADDLE_CLIENT_TOKEN requires PADDLE_API_KEY (the server makes "
-                                 "every checkout)")
-            if not _PADDLE_CLIENT_TOKEN[self.paddle_environment].fullmatch(
-                    self.paddle_client_token):
-                raise ValueError("PADDLE_CLIENT_TOKEN must be a client-side token from Paddle's "
-                                 f"{self.paddle_environment} (PADDLE_ENVIRONMENT), as Paddle "
-                                 "shows it")
-        if self.paddle_checkout_url and self.paddle_api_key is None:
-            raise ValueError("PADDLE_CHECKOUT_URL requires PADDLE_API_KEY (the server makes "
-                             "every checkout)")
-        if self.paddle_api_key is not None and not self.paddle_checkout_url:
-            raise ValueError("PADDLE_API_KEY requires PADDLE_CHECKOUT_URL (Mothli's own page for "
-                             "Paddle's payment links; without it they go to the account's "
-                             "default page)")
         # ADR 0045 step 8: the operator's details, as the public pages print them.
         self.operator_legal_name = self.operator_legal_name.strip()
         self.operator_country = self.operator_country.strip()
@@ -556,6 +531,20 @@ class Settings(BaseSettings):
             raise ValueError("PADDLE_API_KEY requires OPERATOR_LEGAL_NAME, OPERATOR_COUNTRY and "
                              "OPERATOR_CONTACT_EMAIL (a server that can take payments must "
                              "publish who runs it in its terms)")
+        if self.freemius_checkout_enabled and self.freemius_mode == "off":
+            raise ValueError("FREEMIUS_CHECKOUT_ENABLED requires sandbox or production mode")
+        if self.freemius_mode != "off":
+            if not (hosted and self.hosted_billing_dsn and self.operator_published()
+                    and self.freemius_secret_key and self.freemius_secret_key.get_secret_value()
+                    and self.freemius_api_key and self.freemius_api_key.get_secret_value()):
+                raise ValueError("Freemius requires hosted billing, published operator and product credentials")
+            if self.freemius_mode == "sandbox" and self.freemius_checkout_enabled and not (
+                    self.freemius_sandbox_context and self.freemius_sandbox_token
+                    and re.fullmatch(r"[a-f0-9]{32}", self.freemius_sandbox_token.get_secret_value())):
+                raise ValueError("Sandbox checkout requires FREEMIUS_SANDBOX_CONTEXT and FREEMIUS_SANDBOX_TOKEN")
+            if self.freemius_mode == "sandbox" and any(
+                    h == "mothli.com" or h == "www.mothli.com" for h in self.trusted_host_values()):
+                raise ValueError("Freemius sandbox requires an isolated staging host and database")
         self._check_stores()
         if self.deployment_mode != "hosted":
             return self
@@ -563,17 +552,6 @@ class Settings(BaseSettings):
         hosts = self.trusted_host_values()
         if not hosts or "*" in hosts:
             raise ValueError("hosted mode requires an explicit TRUSTED_HOSTS allowlist")
-        if self.paddle_checkout_url:
-            page = urlsplit(self.paddle_checkout_url)
-            if (page.scheme != "https" or not page.hostname or page.username or page.password
-                    or page.port is not None or page.path not in ("", "/") or page.query
-                    or page.fragment or "?" in self.paddle_checkout_url
-                    or "#" in self.paddle_checkout_url
-                    or any(character.isspace() for character in self.paddle_checkout_url)
-                    or page.hostname not in {host.casefold() for host in hosts}):
-                raise ValueError("PADDLE_CHECKOUT_URL must be this app's own front page: "
-                                 "https://, a host in TRUSTED_HOSTS, no path, query or fragment")
-
         required = {
             "HOSTED_AUTH_DSN": self.hosted_auth_dsn,
             "HOSTED_TENANT_DSN": self.hosted_tenant_dsn,

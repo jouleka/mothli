@@ -7,8 +7,10 @@ import { createContext, type ReactNode, useContext } from "react";
 import { APP_QUERY, PAGE_PATHS, type PublicPageName } from "./pages";
 import type { Operator } from "./site";
 
-export const UPDATED = "5 December 2026";
+export const UPDATED = "7 December 2026";
 
+const FREEMIUS_TERMS = "https://product.freemius.com/47921/mothli/legal/terms-of-sale/";
+const FREEMIUS_PRIVACY = "https://freemius.com/privacy/";
 export const PADDLE_LINKS = {
   buyerTerms: "https://www.paddle.com/legal/checkout-buyer-terms",
   refundPolicy: "https://www.paddle.com/legal/refund-policy",
@@ -155,8 +157,12 @@ export function Terms({ operator }: PageProps) {
               year.
             </p>
             <p>
-              On the web, Paddle sells the plan to you on our behalf. When you pay, you buy from Paddle, which is the
-              seller. <Out href={PADDLE_LINKS.buyerTerms}>Paddle’s buyer terms</Out> apply to your
+              If your checkout shows Freemius, Inc., Freemius is the seller. It takes payment,
+              issues your receipt and handles applicable sales taxes. Mothli provides the reader and product
+              support. Your purchase is subject to the <Out href={FREEMIUS_TERMS}>Freemius terms of sale</Out>.
+            </p>
+            <p>
+              For a purchase through Paddle, Paddle sells the plan to you on our behalf. <Out href={PADDLE_LINKS.buyerTerms}>Paddle’s buyer terms</Out> apply to your
               payment, your tax and your receipts. Paddle handles your card details, and we never see
               them.
             </p>
@@ -220,7 +226,7 @@ export function Terms({ operator }: PageProps) {
             If you bought the plan on the web, asking to delete your account stops it from renewing, so you won’t
             be charged again. You keep Mothli until the end of the month or year you have paid for,
             or until your account is erased, whichever comes first. If you come back within the 30
-            days, your plan still ends unless you choose “Keep my plan”.
+            days, your plan still ends unless you renew it with the seller.
           </p>
         )}
         <p>
@@ -310,7 +316,7 @@ export function Privacy({ operator, writer = null }: PageProps) {
             <strong>Your plan.</strong>{" "}
             {app ? <>Any gift of Mothli. </> : (
               <>
-                Any gift of Mothli, and your plan’s status and dates as Paddle reports them, with
+                Any gift of Mothli, the status, renewal and expiry of a Freemius license and its ID, or your plan’s status and dates as Paddle reports them, with
                 Paddle’s ids for your plan and for you as its customer.{" "}
               </>
             )}
@@ -362,13 +368,18 @@ export function Privacy({ operator, writer = null }: PageProps) {
           )}
           {!app && (
             <li>
-              <strong>Paddle</strong>, when you join the plan. You buy the plan from Paddle, and
-              Paddle collects what it needs for the payment (such as your email address, your country
-              and your card) under{" "}
-              <Out href={PADDLE_LINKS.privacy}>Paddle’s privacy policy</Out>. We give Paddle your
-              account’s id inside each checkout, so it can tell us whose plan it is, and your email
-              address to fill in its checkout form. Paddle tells us your plan’s status and dates.
-              Paddle’s checkout opens from Paddle’s own site, and may use cookies of its own there.
+              <strong>Paddle</strong> handles payments for existing subscriptions bought through Paddle.
+              Its checkout collected payment details and received your email and a reference to
+              your Mothli account. Paddle tells us your subscription’s status and dates so we can
+              maintain your access. See <Out href={PADDLE_LINKS.privacy}>Paddle’s privacy policy</Out>.
+            </li>
+          )}
+          {!app && (
+            <li>
+              <strong>Freemius, Inc.</strong> receives your verified sign-in email to open its checkout and match
+              your purchase to your account. It uses your name, billing details and transaction records to take
+              payment, manage your subscription and provide billing support. We receive the license status
+              and paid-through date. See the <Out href={FREEMIUS_PRIVACY}>Freemius privacy policy</Out>.
             </li>
           )}
           <li>
@@ -413,9 +424,8 @@ export function Privacy({ operator, writer = null }: PageProps) {
         {!app && (
           <p>
             If you bought the plan on the web, deleting your account stops it from renewing. After the
-            30 days we erase your plan’s details with everything else. Paddle is the seller of the
-            plan on the web, so it keeps its own records of your purchases and payments, even after
-            we erase your account. We don’t ask Paddle to delete them.
+            30 days we erase your plan’s details with everything else. The seller named on your receipt (Freemius or Paddle) keeps its own records of your purchases and payments, even after
+            we erase your account. The seller retains the billing records it needs.
           </p>
         )}
         <p>
@@ -484,8 +494,8 @@ export function Refunds({ operator }: PageProps) {
         </p>
       ) : (
         <p className="pp-lede">
-          On the web, Paddle handles payments for Mothli and sells the plan on our behalf. So refunds
-          are handled by Paddle, under Paddle’s own terms. For a plan bought in the Mothli app,
+          Your receipt names the seller. For purchases through Freemius, we offer no voluntary refunds.
+          Your statutory rights still apply. For purchases through Paddle, refunds are handled by Paddle, under Paddle’s own terms. For a plan bought in the Mothli app,
           refunds go through Apple or Google Play. Here’s how it works.
         </p>
       )}
@@ -509,7 +519,9 @@ export function Refunds({ operator }: PageProps) {
       <Section title="Asking for a refund">
         {!app && (
           <p>
-            For a plan bought on the web, refunds are decided by Paddle, under{" "}
+            If your receipt is from Freemius, contact Mothli at <a href={`mailto:${operator.contact_email}`}>{operator.contact_email}</a>
+            {" "}about a billing error or a statutory refund. See the <Out href={FREEMIUS_TERMS}>Freemius terms of sale</Out>.
+            For a purchase through Paddle, refunds are decided by Paddle, under{" "}
             <Out href={PADDLE_LINKS.refundPolicy}>Paddle’s refund policy</Out> and{" "}
             <Out href={PADDLE_LINKS.buyerTerms}>Paddle’s buyer terms</Out>. To ask for one, use the
             link in the receipt Paddle emailed you, or go to{" "}
@@ -542,7 +554,7 @@ export function Refunds({ operator }: PageProps) {
             <>Apple’s or Google’s terms explain how it applies to you and how to use it.</>
           ) : (
             <>
-              Paddle’s terms explain how it applies to you and how to use it. For a plan bought in
+              the terms of the seller on your receipt explain how it applies to you and how to use it. For a plan bought in
               the app, Apple’s or Google’s terms do.
             </>
           )}
@@ -574,7 +586,7 @@ export function Contact({ operator }: PageProps) {
       <Section title="Payments and receipts">
         {!app && (
           <p>
-            Paddle sells the plan on our behalf. For a receipt, a payment or a refund, Paddle can also
+            For a Freemius receipt or payment, visit the <Out href="https://customers.freemius.com/">Freemius customer portal</Out>. For a Paddle receipt, payment or refund, Paddle can
             help you directly at <Out href={PADDLE_LINKS.help}>paddle.net</Out>.
           </p>
         )}

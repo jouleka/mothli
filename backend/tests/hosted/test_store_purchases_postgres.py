@@ -86,7 +86,7 @@ from tests.hosted.test_credential_policy import NATIVE, STORES
 from tests.hosted.test_deploy import load_roles
 from tests.hosted.test_mothli_gate_postgres import gate_of
 from tests.hosted.test_paddle_messages_postgres import PADDLE
-from tests.hosted.test_paddle_subscribe_postgres import CHECKOUT_URL, KEY
+from tests.hosted.test_paddle_subscribe_postgres import KEY
 from tests.hosted.test_tenant_postgres import UnusedOIDCClient
 
 pytestmark = pytest.mark.postgres
@@ -217,7 +217,7 @@ class Person:
         assert response.status_code == 200, response.text
         assert response.headers["cache-control"] == "private, no-store"
         found = response.json()
-        assert set(found) == PLAN_KEYS
+        assert set(found) == (PLAN_KEYS | {"freemius_checkout"} if found.get("freemius_checkout") is True and on == "web" else PLAN_KEYS)
         PlanOut.model_validate(found)
         for source in found["sources"]:
             assert set(source) == SOURCE_KEYS
@@ -1184,27 +1184,29 @@ def test_the_browser_can_never_record_a_purchase(shop) -> None:
 
 
 def test_the_web_sells_no_second_plan_to_a_reader_paying_in_a_store(open_shop) -> None:
-    shop = open_shop(**PADDLE, **OPERATOR, paddle_api_key=KEY, paddle_checkout_url=CHECKOUT_URL,
-                     paddle_client_token="test_" + "standin" * 4)
+    shop = open_shop(**PADDLE, **OPERATOR, paddle_api_key=KEY,
+                     freemius_mode="sandbox", freemius_checkout_enabled=True,
+                     freemius_sandbox_context="1234567890", freemius_sandbox_token="a" * 32,
+                     freemius_secret_key="test", freemius_api_key="test")
     a, b = shop.a, shop.b
     before = a.plan("web")
-    assert before["manage"] is True and before["checkout"]["prices"]["monthly"]
+    assert before["manage"] is True and before["freemius_checkout"]
     buy(shop, a)
     seen = a.plan("web")
     assert (seen["state"], seen["paid_by"], seen["checkout"], seen["store"]) == (
         "paying", "apple", None, None)
     assert seen["manage"] is True and seen["subscribed"] is False       # nothing of Paddle's
-    refused = a.web("POST", "/api/billing/checkout", {"plan": "yearly"})
+    refused = a.web("POST", "/api/billing/freemius/checkout", {"plan": "yearly"})
     assert refused.status_code == 409
     assert refused.json()["detail"]["code"] == "already_subscribed"
     with psycopg.connect(shop.database) as conn:
         assert conn.execute("SELECT count(*) FROM paddle_checkouts").fetchone()[0] == 0
     # Another reader's sheet still opens a checkout; and once the store plan has ended, so
     # does this reader's.
-    assert b.plan("web")["checkout"] is not None
+    assert b.plan("web").get("freemius_checkout") is True
     shop.apple.change(TXN, status="ended", period_ends_at=soon(days=-1), auto_renews=False)
     assert run_check(shop) == (1, 1, 0)
-    assert a.plan("web")["checkout"] is not None
+    assert a.plan("web").get("freemius_checkout") is True
 
 
 def test_the_web_sells_no_plan_while_a_store_still_retries_one_set_to_renew(open_shop) -> None:
@@ -1213,8 +1215,10 @@ def test_the_web_sells_no_plan_while_a_store_still_retries_one_set_to_renew(open
     the web and then charged for both when the store's payment goes through. The sheet gets
     no checkout and the checkout route refuses. Once the subscription no longer renews (the
     reader cancelled it in the store) the web sells again, as after any ended plan."""
-    shop = open_shop(**PADDLE, **OPERATOR, paddle_api_key=KEY, paddle_checkout_url=CHECKOUT_URL,
-                     paddle_client_token="test_" + "standin" * 4)
+    shop = open_shop(**PADDLE, **OPERATOR, paddle_api_key=KEY,
+                     freemius_mode="sandbox", freemius_checkout_enabled=True,
+                     freemius_sandbox_context="1234567890", freemius_sandbox_token="a" * 32,
+                     freemius_secret_key="test", freemius_api_key="test")
     asked = []
 
     def standin(request: httpx.Request) -> httpx.Response:
@@ -1237,23 +1241,23 @@ def test_the_web_sells_no_plan_while_a_store_still_retries_one_set_to_renew(open
     assert [(item["provider"], item["renews"], item["retrying"], item["next_date"])
             for item in seen["sources"]] == [("apple", True, True, None)]
     for plan in ("monthly", "yearly"):
-        refused = a.web("POST", "/api/billing/checkout", {"plan": plan})
+        refused = a.web("POST", "/api/billing/freemius/checkout", {"plan": plan})
         assert refused.status_code == 409, plan
         assert refused.json()["detail"]["code"] == "already_subscribed", plan
     assert checkouts() == 0 and asked == []
     assert store_purchases.store_holds(shop.billing, a.owner) is True
-    assert b.plan("web")["checkout"] is not None                 # nobody else is held back
+    assert b.plan("web").get("freemius_checkout") is True                 # nobody else is held back
     # For as long as a store retries a payment, and no longer: a row that still says so 60
     # days past its period is one no store was heard about since, and holds nothing back.
     shop.apple.change(purchase.reference, period_ends_at=soon(days=-59))
     assert run_check(shop) == (1, 1, 0)
     assert a.plan("web")["checkout"] is None and len(a.plan("web")["sources"]) == 1
-    assert a.web("POST", "/api/billing/checkout", {"plan": "monthly"}).status_code == 409
+    assert a.web("POST", "/api/billing/freemius/checkout", {"plan": "monthly"}).status_code == 409
     shop.apple.change(purchase.reference, period_ends_at=soon(days=-61))
     assert run_check(shop) == (1, 1, 0)
     assert held(shop.database)[0]["status"] == "retrying"
     seen = a.plan("web")
-    assert seen["sources"] == [] and seen["checkout"] is not None
+    assert seen["sources"] == [] and seen.get("freemius_checkout") is True
     assert a.plan("ios")["sources"] == []
     assert store_purchases.store_holds(shop.billing, a.owner) is False
     assert store_purchases.store_holds(shop.billing, a.owner, ("apple", "google")) is False
@@ -1272,17 +1276,18 @@ def test_the_web_sells_no_plan_while_a_store_still_retries_one_set_to_renew(open
     assert run_check(shop) == (1, 1, 0)
     seen = a.plan("web")
     assert (seen["state"], seen["paid_by"]) == ("ended", None)
-    assert seen["checkout"]["prices"]["monthly"]
+    assert seen["freemius_checkout"]
     assert [(item["renews"], item["retrying"]) for item in seen["sources"]] == [(False, True)]
     assert store_purchases.store_holds(shop.billing, a.owner) is False
-    opened = a.web("POST", "/api/billing/checkout", {"plan": "monthly"})
-    assert opened.status_code != 409                 # Paddle's stand-in is down, nothing more
-    assert checkouts() == 1 and len(asked) >= 1
+    opened = a.web("POST", "/api/billing/freemius/checkout", {"plan": "monthly"})
+    assert opened.status_code == 409
+    assert opened.json()["detail"]["code"] == "billing_email_required"
+    assert checkouts() == 0 and asked == []
     # And once the store gives up, the source is gone and the web sells as after any plan.
     shop.apple.change(purchase.reference, status="ended", auto_renews=False)
     assert run_check(shop) == (1, 1, 0)
     seen = a.plan("web")
-    assert seen["sources"] == [] and seen["checkout"] is not None
+    assert seen["sources"] == [] and seen.get("freemius_checkout") is True
 
 
 def test_a_retried_payment_is_listed_for_sixty_days_and_only_for_a_store_switched_on() -> None:

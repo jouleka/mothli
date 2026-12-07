@@ -79,7 +79,7 @@ const askInBook = (text: string) => {
 beforeEach(() => {
   vi.clearAllMocks();
   localStorage.clear();
-  setMothliStanding({ state: "paying", why: null }, "reader@example.test");
+  setMothliStanding({ state: "paying", why: null });
   setAiConsent(null);
   mocks.owner.mockReturnValue("local");
   mocks.bookConversation.mockReset().mockResolvedValue({ read_frontier: point, turns: [] });

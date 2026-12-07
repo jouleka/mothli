@@ -2,7 +2,7 @@
  *
  * `operator`: who runs Mothli, from the server's settings (`legal_name`, `country`,
  * `contact_email`), or null while any is missing: the pages then say Mothli is not open for
- * sign-ups here. `plan`: the two prices as Paddle's catalog has them (`currency`, and `monthly`
+ * sign-ups here. `plan`: the two prices in the Freemius catalog (`currency`, and `monthly`
  * and `yearly` in the currency's smallest unit), or null where they could not be read: the page
  * then shows the plan without figures. Nothing here is written in the app, and no script from
  * anywhere else is loaded for it. `writer`: the name of the AI company this server's chat uses

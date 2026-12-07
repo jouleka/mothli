@@ -167,7 +167,7 @@ class PlanSourceOut(BaseModel):
     true, ``next_date`` null), which pays for nothing: it can be listed while ``state`` is not
     ``paying``, so the app can say the last payment did not go through."""
 
-    provider: Literal["gift", "paddle", "apple", "google"]
+    provider: Literal["gift", "paddle", "freemius", "apple", "google"]
     plan: Literal["monthly", "yearly", "gift"] | None
     renews: bool
     next_date: str | None
@@ -212,10 +212,11 @@ class PlanOut(BaseModel):
     subscribed: bool
     cancel_scheduled: bool
     payment_retrying: bool
-    paid_by: Literal["gift", "paddle", "apple", "google"] | None
+    paid_by: Literal["gift", "paddle", "freemius", "apple", "google"] | None
     sources: list[PlanSourceOut]
     manage: bool
     checkout: dict | None
+    freemius_checkout: bool | None = None
     store: StoreOut | None
 
 

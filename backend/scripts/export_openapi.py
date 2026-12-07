@@ -60,13 +60,13 @@ def _placeholders() -> dict:
         "operator_legal_name": "Placeholder Operator",
         "operator_country": "Placeholder",
         "operator_contact_email": "contact@reader.invalid",
+        "freemius_mode": "sandbox",
+        "freemius_secret_key": "placeholder", "freemius_api_key": "placeholder",
         "paddle_environment": "sandbox",
         "paddle_webhook_secret": "pdl_ntfset_" + "placeholder" * 3,
         "paddle_price_monthly": "pri_" + "a" * 26,
         "paddle_price_yearly": "pri_" + "b" * 26,
         "paddle_api_key": "_".join(("pdl", "sdbx", "apikey", "placeholder" * 4)),
-        "paddle_client_token": "test_" + "placeholder" * 2,
-        "paddle_checkout_url": "https://reader.invalid/",
         # ADR 0058: the store purchase route exists only with a store's settings. No key file
         # is read: that happens at startup, and no lifespan runs here.
         "apple_iap_issuer_id": "00000000-0000-4000-8000-000000000000",

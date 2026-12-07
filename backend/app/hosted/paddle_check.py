@@ -111,6 +111,13 @@ def main(argv: list[str] | None = None) -> int:
     if not 1 <= args.size <= 1000 or not 0.25 <= args.pause <= 60:
         parser.error("--size is 1 to 1000 and --pause 0.25 to 60 seconds")
     settings = Settings()
+    fs_checked = fs_failed = 0
+    if settings.freemius_mode != "off":
+        from app.hosted.freemius import reconcile
+        fs_checked, fs_failed = reconcile(settings, args.size, args.pause)
+        if settings.paddle_api_key is None:
+            print(f"checked {fs_checked}, changed 0, failed {fs_failed}", flush=True)
+            return 1 if fs_failed else 0
     if settings.paddle_api_key is None or settings.hosted_billing_dsn is None:
         print("PADDLE_API_KEY and HOSTED_BILLING_DSN are required", file=sys.stderr)
         return 2
@@ -121,6 +128,8 @@ def main(argv: list[str] | None = None) -> int:
                                          pause=args.pause)
     finally:
         api.close()
+    checked += fs_checked
+    failed += fs_failed
     print(f"checked {checked}, changed {changed}, failed {failed}", flush=True)
     return 1 if failed else 0
 

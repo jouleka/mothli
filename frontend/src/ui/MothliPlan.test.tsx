@@ -36,11 +36,10 @@ vi.mock("../shelf/PlanSheet", async () => {
   const { createPortal } = await import("react-dom");
   return {
     PLAN_TITLE_NEW: "Talk with Mothli",
-    PlanSheet: ({ email, onClose, onJoined }: {
-      email?: string | null; onClose: () => void; onJoined?: (plan: unknown) => void;
+    PlanSheet: ({ onClose, onJoined }: {
+      onClose: () => void; onJoined?: (plan: unknown) => void;
     }) => createPortal(
       h("div", { role: "dialog", "aria-modal": "true", "aria-label": "The plan" },
-        h("p", null, `Checkout for ${email ?? "no one"}`),
         h("button", { type: "button", onClick: () => onJoined?.({ state: "paying", subscribed: true }) }, "Pay"),
         h("button", { type: "button", onClick: onClose }, "Close the sheet")),
       document.body),
@@ -55,7 +54,6 @@ import * as MothliPlan from "./MothliPlan";
 import { INVITATIONS, KEEP_TALKING, KEPT_FOR_YOU, KEPT_SAID, keptInvitation, START_TALKING } from "./MothliPlan";
 import { type MothliStanding, mothliStanding, noteMothliPlan, setMothliStanding } from "./mothliStanding";
 
-const EMAIL = "reader@example.test";
 const point = { id: "a".repeat(64), atom: 2, offset: 120, position_epoch: 0, available_chapter: 2 };
 const reply = (text: string) => ({
   as_of_chapter: 2, insufficient_evidence: false, style: "prose" as const,
@@ -74,7 +72,7 @@ const book = {
 };
 
 function stand(state: MothliStanding["state"], why: MothliStanding["why"] = null) {
-  setMothliStanding({ state, why }, EMAIL);
+  setMothliStanding({ state, why });
 }
 /** What the real client does with the gate's answer: tell the app, then refuse. */
 const planNeeded = (why: MothliStanding["why"]) => async () => {
@@ -108,7 +106,7 @@ const WITHOUT = [
 beforeEach(() => {
   vi.clearAllMocks();
   localStorage.clear();
-  setMothliStanding(null, null);
+  setMothliStanding(null);
   mocks.owner.mockReturnValue("local");
   mocks.bookConversation.mockReset().mockResolvedValue({ read_frontier: point, turns: [] });
   mocks.askBookStream.mockReset().mockResolvedValue(reply("Aldric was at the forge."));
@@ -292,7 +290,7 @@ describe("joining from the invitation", () => {
   async function join(button: string = KEEP_TALKING) {
     fireEvent.click(screen.getByRole("button", { name: button }));
     const sheet = screen.getByRole("dialog", { name: "The plan" });
-    expect(within(sheet).getByText(`Checkout for ${EMAIL}`)).toBeTruthy();
+    expect(sheet).toBeTruthy();
     fireEvent.click(within(sheet).getByRole("button", { name: "Pay" }));
     fireEvent.click(within(sheet).getByRole("button", { name: "Close the sheet" }));
     expect(screen.queryByRole("dialog", { name: "The plan" })).toBeNull();

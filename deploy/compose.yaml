@@ -145,10 +145,13 @@ services:
       # messages (where a reader stands it reads from the database). Emptied here, app.env's
       # Paddle secrets never reach it, and the app's "Paddle needs the billing role" check, which
       # only the web process can pass, is not asked of it. The price ids stay: they are not secret.
+      FREEMIUS_MODE: "off"
+      FREEMIUS_CHECKOUT_ENABLED: "false"
+      FREEMIUS_SANDBOX_TOKEN: ""
+      FREEMIUS_SECRET_KEY: ""
+      FREEMIUS_API_KEY: ""
       PADDLE_WEBHOOK_SECRET: ""
       PADDLE_API_KEY: ""
-      PADDLE_CLIENT_TOKEN: ""
-      PADDLE_CHECKOUT_URL: ""
     volumes:
       - books:/var/lib/mothli/books
     networks: [data, egress]
@@ -197,10 +200,13 @@ services:
       HOSTED_STORAGE_FILESYSTEM_ROOT: /var/lib/mothli/books
       # As for the worker: Paddle is the web process's alone (an account whose plan still renews
       # is held by what the database says, not by asking Paddle).
+      FREEMIUS_MODE: "off"
+      FREEMIUS_CHECKOUT_ENABLED: "false"
+      FREEMIUS_SANDBOX_TOKEN: ""
+      FREEMIUS_SECRET_KEY: ""
+      FREEMIUS_API_KEY: ""
       PADDLE_WEBHOOK_SECRET: ""
       PADDLE_API_KEY: ""
-      PADDLE_CLIENT_TOKEN: ""
-      PADDLE_CHECKOUT_URL: ""
     volumes:
       - books:/var/lib/mothli/books
     networks: [data]

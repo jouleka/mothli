@@ -158,7 +158,7 @@ type Initialization =
 async function initialize(): Promise<OfflineSession | null | undefined> {
   const session = await initializeOfflineSupport();
   // Where the reader stands with Mothli; every chat, the cast and "Story so far" follow it.
-  setMothliStanding(session?.mothli ?? null, session?.user?.email ?? null);
+  setMothliStanding(session?.mothli ?? null);
   // Whether Mothli waits for the reader's OK about AI companies (a no given in an app).
   setAiConsent(session?.ai_consent ?? null);
   await preloadSignedIn(session);

@@ -166,9 +166,8 @@ export function AboutMothli({ site, action }: { site: Site | null; action?: Reac
       {/* The way in, again beside the prices (the welcome's own door, the same action). */}
       {action && <div className="pp-cta">{action}</div>}
       <p className="pp-quiet">
-        {DAILY_RHYTHM} Cancel any time from Your account, and keep reading for free either way. Payments are
-        handled by Paddle, who sells Mothli on our behalf.
-        {shown && " Paddle’s checkout shows your exact price where you live, with any tax."}
+        {DAILY_RHYTHM} Cancel any time from Your account, and keep reading for free either way. Your receipt names the seller.
+        {shown && " Checkout shows your exact price where you live, with any tax."}
       </p>
     </section>
   );

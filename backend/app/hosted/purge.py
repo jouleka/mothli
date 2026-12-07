@@ -210,7 +210,7 @@ class PostgresAccountPurge:
         with self._connect() as conn:
             return conn.execute(
                 "SELECT 1 FROM public.reader_plans WHERE owner_id = %s"
-                " AND paddle_status IN ('active', 'trialing', 'past_due') AND ends_at IS NULL",
+                " AND (EXISTS (SELECT 1 FROM public.freemius_licenses f WHERE f.owner_id=reader_plans.owner_id AND f.renews) OR (paddle_status IN ('active', 'trialing', 'past_due') AND ends_at IS NULL))",
                 (owner_id,)).fetchone() is not None
 
     def begin(self, owner_id: uuid.UUID) -> bool:
@@ -223,8 +223,9 @@ class PostgresAccountPurge:
                 WHERE id = %s AND status = 'deleting' AND erase_after <= now()
                   AND NOT EXISTS (
                     SELECT 1 FROM public.reader_plans AS plan WHERE plan.owner_id = users.id
-                      AND plan.paddle_status IN ('active', 'trialing', 'past_due')
-                      AND plan.ends_at IS NULL)
+                      AND (EXISTS (SELECT 1 FROM public.freemius_licenses f
+                                   WHERE f.owner_id=plan.owner_id AND f.renews) OR (plan.paddle_status IN ('active', 'trialing', 'past_due')
+                      AND plan.ends_at IS NULL)))
                 """,
                 (owner_id,),
             )

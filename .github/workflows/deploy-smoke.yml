@@ -98,13 +98,14 @@ jobs:
           has page-.html 'Read with a friend in the margin.'
           has page-.html 'so it can never spoil what happens next.'
           has page-.html 'You’ll see the prices when you choose.'
-          has page-.html 'who sells Mothli on our behalf.'
+          has page-.html 'Your receipt names the seller.'
           has page-.html 'Mothli is run by Smoke Test Operator.'
           if grep -q 'billed yearly' page-.html; then echo "a price without Paddle"; exit 1; fi
           has page-terms.html 'Mothli is run by Smoke Test Operator, based in Testland'
           has page-terms.html '<h2>Paying for the plan</h2>'
           has page-terms.html 'mailto:contact@example.org'
           has page-privacy.html '<h2>How long we keep it</h2>'
+          has page-refunds.html 'For purchases through Freemius, we offer no voluntary refunds.'
           has page-refunds.html 'refunds are decided by Paddle'
           has page-contact.html 'Smoke Test Operator, based in Testland.'
           # The four small-print pages as the Mothli apps open them (?app=1): written out from the
@@ -116,7 +117,7 @@ jobs:
             test "$code" = 200
             has "app-$page.html" 'id="root"><div class="mothli-library'
             has "app-$page.html" '<span class="ml-brand">'
-            if grep -qiE 'paddle|checkout|front page|Back to Mothli|<footer|<nav|href="/(guides|compare)?"|@@' "app-$page.html"; then
+            if grep -qiE 'freemius|paddle|checkout|front page|Back to Mothli|<footer|<nav|href="/(guides|compare)?"|@@' "app-$page.html"; then
               echo "/$page?app=1 shows the web's page"; exit 1
             fi
             grep -qi '^cache-control: no-store' "app-$page.txt" || { echo "/$page?app=1 may be kept"; exit 1; }
@@ -190,17 +191,22 @@ jobs:
       # stopped on "Paddle's messages require HOSTED_BILLING_DSN". From here every service and
       # scheduled command runs again with Paddle on, pasted as the owner pastes it. The values are
       # made up, shaped like sandbox ones (never a live key), and nothing here reaches Paddle.
-      - name: Turn Paddle on, as the owner did, and restart
+      - name: Start Freemius with sales paused alongside legacy Paddle subscriptions
         run: |
           repeat() { printf "$1%.0s" $(seq 1 "$2"); }
           echo "pdl_ntfset_$(repeat smokestandin 3)" | deploy/setup.sh set PADDLE_WEBHOOK_SECRET
           echo "pdl_sdbx_apikey_$(repeat smokestandin 4)" | deploy/setup.sh set PADDLE_API_KEY
-          echo "test_$(repeat smokestandin 2)" | deploy/setup.sh set PADDLE_CLIENT_TOKEN
+          echo sandbox | deploy/setup.sh set FREEMIUS_MODE --replace
+          echo smoke-secret-key | deploy/setup.sh set FREEMIUS_SECRET_KEY
+          echo smoke-api-token | deploy/setup.sh set FREEMIUS_API_KEY
           deploy/setup.sh check
-          grep -q '^PADDLE_CHECKOUT_URL=https://reader.example.org/$' deploy/app.env
           docker compose up -d --wait --wait-timeout 300
           get() { curl -sS --max-time 20 -H "Host: $DOMAIN" "$@"; }
           get --fail "$PROXY/api/health/ready"; echo
+          code=$(get -o /dev/null -w '%{http_code}' -X POST --data '{}' "$PROXY/api/billing/freemius/webhook")
+          test "$code" = 401
+          code=$(get -o /dev/null -w '%{http_code}' "$PROXY/api/billing/payment-link")
+          test "$code" = 410
           # Paddle's messages now have their address on the web process: an unsigned one is refused.
           code=$(get -o /dev/null -w '%{http_code}' -X POST --data '{}' "$PROXY/api/billing/paddle")
           echo "/api/billing/paddle: $code"

@@ -97,6 +97,7 @@ OPERATOR_FUNCTION_PRIVILEGES: dict[str, frozenset[str]] = {
 # ADR 0058 (migration 0054): what reader_plan_state reads of a store subscription, so ``plans
 # show`` and the measure command answer for a reader who paid in an app. Never the reference.
 OPERATOR_COLUMN_PRIVILEGES: dict[str, frozenset[str]] = {
+    "freemius_licenses": frozenset({"owner_id", "expires_at"}),
     "plan_subscriptions": STORE_STATE_COLUMNS,
 }
 

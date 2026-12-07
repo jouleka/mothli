@@ -43,7 +43,6 @@ from tests.hosted.test_paddle_subscribe_postgres import (
     MYSIGNER_SUB,
     PRICES,
     allowed,
-    ask,
     plan,
     row,
     subscribe,
@@ -225,38 +224,6 @@ def test_messages_after_a_refund_never_bring_the_plan_back_and_the_check_cancels
     assert [method for method, _p, _b in calls(standin)] == ["GET"]
 
 
-def test_a_new_plan_after_a_refund_is_live_and_the_old_one_is_cancelled_first(
-        shop, database, readers):
-    """The break it catches: a refunded reader who subscribes again kept out by the old
-    subscription's refund; or a new checkout opened while the refunded subscription is still
-    running at Paddle (once the new one is stored, Mothli forgets the old one, which renews)."""
-    client, tokens, standin = shop
-    a, sub, customer = paying(shop, readers)
-    standin.fail = "down"
-    assert post(client, adjustment(sub, customer), seed=False).status_code == 200
-    assert plan_of(database, a)[0] == "ended"
-    # Paddle still unreachable: no checkout yet.
-    made = len(standin.transactions)
-    response = ask(client, tokens, "a", "checkout", {"plan": "monthly"})
-    assert (response.status_code, response.json()["detail"]["code"]) == (503,
-                                                                        "paddle_unavailable")
-    assert len(standin.transactions) == made
-
-    standin.fail = None
-    standin.requests.clear()
-    response = ask(client, tokens, "a", "checkout", {"plan": "monthly"})
-    assert response.status_code == 200, response.text
-    assert [(method, path) for method, path, _b in calls(standin)] == [
-        ("POST", f"/subscriptions/{sub}/cancel"), ("POST", "/transactions")]
-    assert standin.subscriptions[sub]["status"] == "canceled"
-    custom = standin.transactions[response.json()["transaction_id"]]["custom_data"]
-    again = message(sub_id("again"), customer=customer, custom=custom,
-                    event_type="subscription.created", at=standin.clock + timedelta(minutes=1))
-    assert post(client, again, seed=False).status_code == 200
-    assert plan_of(database, a) == ("paying", None, "paddle")
-    kept = row(database, a)
-    assert (kept["paddle_subscription_id"], kept["refunded_at"], kept["ends_at"]) == (
-        sub_id("again"), None, None)
 
 
 def test_a_refunded_plan_already_cancelled_at_paddle_is_taken_as_cancelled(

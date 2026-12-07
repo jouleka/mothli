@@ -137,7 +137,7 @@ describe("the pages' words", () => {
     expect(text).toContain("refunds are handled by Paddle, under Paddle’s own terms");
     expect(text).toContain("You keep Mothli until the end of the month or year you have paid for");
     expect(text).not.toMatch(/Try it first|free weeks|first two weeks|don’t need a card/);
-    expect(text).toContain("the right of withdrawal for buyers in the European Union and the United Kingdom, Paddle’s terms explain");
+    expect(text).toContain("the right of withdrawal for buyers in the European Union and the United Kingdom, the terms of the seller on your receipt explain");
     expect(screen.getByRole("link", { name: "Paddle’s refund policy" }).getAttribute("href")).toBe(PADDLE_LINKS.refundPolicy);
     expect(screen.getAllByRole("link", { name: "Paddle’s buyer terms" })[0].getAttribute("href")).toBe(PADDLE_LINKS.buyerTerms);
     expect(text).not.toMatch(/\bwe (will|’ll|'ll) refund|refund (it|you) in full|no questions asked/i);
@@ -156,7 +156,7 @@ describe("the pages' words", () => {
       "Only upload books you have the right to use",
       "governed by the law of Ireland",
       // Step 7: asking to delete stops the plan renewing by itself; never "cancel first".
-      "If you bought the plan on the web, asking to delete your account stops it from renewing, so you won’t be charged again. You keep Mothli until the end of the month or year you have paid for, or until your account is erased, whichever comes first. If you come back within the 30 days, your plan still ends unless you choose “Keep my plan”.",
+      "If you bought the plan on the web, asking to delete your account stops it from renewing, so you won’t be charged again. You keep Mothli until the end of the month or year you have paid for, or until your account is erased, whichever comes first. If you come back within the 30 days, your plan still ends unless you renew it with the seller.",
       // ADR 0046: talking with Mothli is the plan, with no free weeks.
       "Talking with Mothli is the plan: in your books and on your home page, along with who’s who and the story so far. The plan is paid every month or every year. The prices are on our front page and in the checkout.",
       SHARED_NOTES,
@@ -181,7 +181,7 @@ describe("the pages' words", () => {
       "We never see or keep your card details",
       "we keep everything for 30 days",
       "for up to two weeks after that",
-      "keeps its own records of your purchases and payments, even after we erase your account. We don’t ask Paddle to delete them.",
+      "keeps its own records of your purchases and payments, even after we erase your account. The seller retains the billing records it needs.",
       "deleting your account stops it from renewing",
       "and your plan (any gift, and your plan’s status and dates)",
       "The books themselves aren’t in it: open a book, press Notebook, and choose “Download the book”.",
@@ -249,7 +249,7 @@ describe("the front page", () => {
     expect(yearly.compareDocumentPosition(monthly) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(total.compareDocumentPosition(monthly) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(container.textContent).not.toMatch(/free weeks|no card needed|first time you use it/);
-    expect(container.textContent).toContain("Payments are handled by Paddle, who sells Mothli on our behalf.");
+    expect(container.textContent).toContain("Your receipt names the seller.");
     // The daily rhythm beside the prices, in words (the owner's soft brake, 27 November 2026).
     expect(screen.getByText(DAILY_RHYTHM, { exact: false }).closest(".pp-about")).toBeTruthy();
     expect(DAILY_RHYTHM).not.toMatch(/\d/);

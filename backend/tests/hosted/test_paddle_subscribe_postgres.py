@@ -146,7 +146,7 @@ class StandInPaddle:
 def shop(make_app, billing_dsn, database):
     """The hosted app with Paddle's messages and API on, Paddle stood in: (client, tokens,
     stand-in). A message ``post`` sends naming a reader comes with that reader's checkout."""
-    client, tokens, app = make_app(**PADDLE, paddle_api_key=KEY, paddle_checkout_url=CHECKOUT_URL,
+    client, tokens, app = make_app(**PADDLE, paddle_api_key=KEY,
                                    hosted_billing_dsn=billing_dsn, **OPERATOR)
     standin = StandInPaddle()
     app.state.paddle_api = PaddleApi(KEY, "sandbox", transport=httpx.MockTransport(standin))
@@ -168,11 +168,10 @@ def plan(client, tokens, label: str) -> dict:
 
 def subscribe(client, tokens, standin: StandInPaddle, label: str, owner, sub: str, *,
               which: str = "monthly", status: str = "active") -> dict:
-    """The whole way in: the reader's checkout, then Paddle's message about the subscription
-    that payment made, carrying the transaction's custom data as Paddle copies it."""
-    response = ask(client, tokens, label, "checkout", {"plan": which})
-    assert response.status_code == 200, response.text
-    custom = standin.transactions[response.json()["transaction_id"]]["custom_data"]
+    """Replay a subscription notification for a checkout created before retirement."""
+    from secrets import token_urlsafe
+
+    custom = {"mothli_reader": str(owner), "mothli_checkout": token_urlsafe(32)}
     price = MONTHLY if which == "monthly" else YEARLY_NEW
     customer = paddle_id("ctm_", f"c{str(owner)[:8]}")
     entity = standin.entity(sub, customer, price=price, custom=custom, status=status)
@@ -180,7 +179,7 @@ def subscribe(client, tokens, standin: StandInPaddle, label: str, owner, sub: st
     payload = message(sub, status, prices=(price,), customer=customer, custom=custom,
                       event_type="subscription.created", at=datetime.now(UTC))
     payload["data"] = json.loads(json.dumps(entity))           # the subscription Paddle holds
-    assert post(client, payload, seed=False).status_code == 200
+    assert post(client, payload).status_code == 200
     return custom
 
 
@@ -216,12 +215,7 @@ def allowed(standin: StandInPaddle, stored: dict[str, str]) -> None:
         parts = path.strip("/").split("/")
         assert headers["authorization"] == f"Bearer {KEY}"
         assert headers["paddle-version"] == "1"
-        if parts == ["transactions"]:
-            assert method == "POST"
-            assert [item["price_id"] for item in body["items"]] in ([MONTHLY], [YEARLY_NEW])
-            # Mothli's own payment-link page, never the account's default (MySigner's).
-            assert body["checkout"] == {"url": CHECKOUT_URL}
-        elif parts[0] == "subscriptions":
+        if parts[0] == "subscriptions":
             assert parts[1] in stored, path
             assert (method, parts[2:]) in (("GET", []), ("POST", ["cancel"]), ("PATCH", []))
         else:
@@ -233,221 +227,11 @@ def allowed(standin: StandInPaddle, stored: dict[str, str]) -> None:
 
 # ---- checkout and the binding ------------------------------------------------------------------
 
-def test_a_checkout_is_the_server_made_transaction_and_it_alone_makes_its_reader_paying(
-        shop, database, readers):
-    """The break it catches: the transaction made for another price than the plan's current one
-    (the first id of its setting), without the reader and a fresh checkout token in its custom
-    data, or answered with more than the browser needs; the token kept in clear, not for seven
-    days, or not used up by the subscription it made; a reader made paying by anything but a
-    message about a subscription that came from their own checkout."""
-    client, tokens, standin = shop
-    a = readers["a"]
-    response = ask(client, tokens, "a", "checkout", {"plan": "yearly"})
-    assert response.status_code == 200
-    assert set(response.json()) == {"transaction_id"}
-    assert response.headers["cache-control"].startswith(("no-store", "private, no-store"))
-    [(method, path, body, headers)] = standin.requests
-    assert (method, path) == ("POST", "/transactions")
-    assert body["items"] == [{"price_id": YEARLY_NEW, "quantity": 1}]
-    assert set(body) == {"items", "custom_data", "checkout"}   # no customer looked up or set
-    # Mothli's own page, never the shared account's default payment link (the other product's).
-    assert body["checkout"] == {"url": CHECKOUT_URL}
-    token = body["custom_data"]["mothli_checkout"]
-    assert body["custom_data"] == {"mothli_reader": str(a), "mothli_checkout": token}
-    assert len(token) == 43
-    [(owner, digest, used, days)] = checkouts(database, a)
-    assert (owner, used, days) == (a, False, 7)
-    assert bytes(digest) != token.encode() and len(bytes(digest)) == 32
-    assert messages.plan_of(database, a)[0] == "new"           # the checkout alone: nothing
-
-    # Paddle's message about the subscription that payment made: paying, the token used.
-    standin.requests.clear()
-    subscribe(client, tokens, standin, "a", a, sub_id("a"))
-    assert messages.plan_of(database, a) == ("paying", None, "paddle")
-    assert [used for _o, _d, used, _days in checkouts(database, a)] == [False, True]
-    assert row(database, a)["paddle_price_id"] == MONTHLY
-    assert plan(client, tokens, "a")["plan"] == "monthly"
-    assert standin.requests[0][2]["items"] == [{"price_id": MONTHLY, "quantity": 1}]
-
-
-def test_a_checkout_is_refused_while_the_reader_has_a_live_plan_and_a_gift_does_not_stop_it(
-        shop, database, readers):
-    """The break it catches: a reader who already pays charged twice by a second subscription
-    (refused, and Paddle never asked), including one whose plan is cancelled to the end of the
-    period; a reader whose plan ended unable to come back; a gifted reader unable to subscribe
-    (the gift still wins while it lasts)."""
-    client, tokens, standin = shop
-    a, b = readers["a"], readers["b"]
-    subscribe(client, tokens, standin, "a", a, sub_id("a"))
-    standin.requests.clear()
-    for which in ("monthly", "yearly"):
-        response = ask(client, tokens, "a", "checkout", {"plan": which})
-        assert response.status_code == 409
-        assert response.json()["detail"]["code"] == "already_subscribed"
-    assert ask(client, tokens, "a", "cancel").status_code == 200
-    standin.requests.clear()
-    before = written(database)
-    assert ask(client, tokens, "a", "checkout", {"plan": "monthly"}).status_code == 409
-    assert standin.requests == [] and written(database) == before
-    # Ended: subscribing again is a new checkout.
-    post(client, message(sub_id("a"), "canceled", customer=paddle_id("ctm_", f"c{str(a)[:8]}"),
-                         custom={}, at=datetime.now(UTC) + timedelta(hours=1)), seed=False)
-    assert messages.plan_of(database, a) == ("ended", "plan", None)
-    assert ask(client, tokens, "a", "checkout", {"plan": "monthly"}).status_code == 200
-    # A gift: may subscribe; the gift wins while it lasts.
-    with psycopg.connect(database) as conn:
-        conn.execute("SELECT set_gift(%s, '9999-12-31'::date)", (b,))
-    subscribe(client, tokens, standin, "b", b, sub_id("b"))
-    assert messages.plan_of(database, b) == ("paying", None, "gift")
-    seen = plan(client, tokens, "b")
-    assert (seen["plan"], seen["subscribed"], seen["next_date"]) == ("gift", True, None)
-
-
-def test_checkout_refusals_answer_and_write_nothing(shop, make_app, billing_dsn, database,
-                                                    readers):
-    """The break it catches: a checkout without a session or the CSRF token, for a plan that is
-    not Mothli's, naming an account, or past the day's few checkouts, reaching Paddle or writing
-    a row; a plan with no price set offered anyway."""
-    client, tokens, standin = shop
-    before = written(database)
-    client.cookies.clear()
-    assert client.post("/api/billing/checkout", json={"plan": "monthly"}).status_code == 401
-    _become(client, tokens, "a")
-    assert client.post("/api/billing/checkout", json={"plan": "monthly"}).status_code == 403
-    for body in ({"plan": "weekly"}, {}, {"plan": "monthly", "owner_id": str(readers["b"])},
-                 {"plan": "monthly", "price_id": MYSIGNER}):
-        assert ask(client, tokens, "a", "checkout", body).status_code == 422, body
-    csrf = _become(client, tokens, "a")
-    assert client.post(f"/api/billing/checkout?owner_id={readers['b']}", json={"plan": "monthly"},
-                       headers={CSRF_HEADER: csrf}).status_code == 422
-    assert standin.requests == [] and written(database) == before
-
-    for _ in range(10):
-        assert ask(client, tokens, "a", "checkout", {"plan": "monthly"}).status_code == 200
-    calls = len(standin.requests)
-    response = ask(client, tokens, "a", "checkout", {"plan": "monthly"})
-    assert response.status_code == 429
-    assert response.json()["detail"]["code"] == "checkout_busy"
-    assert len(standin.requests) == calls and len(checkouts(database, readers["a"])) == 10
-    # B is not held by A's checkouts.
-    assert ask(client, tokens, "b", "checkout", {"plan": "monthly"}).status_code == 200
-
-    other, other_tokens, app = make_app(**{**PADDLE, "paddle_price_yearly": ""},
-                                        paddle_api_key=KEY, paddle_checkout_url=CHECKOUT_URL,
-                                        hosted_billing_dsn=billing_dsn, **OPERATOR)
-    lonely = StandInPaddle()
-    app.state.paddle_api = PaddleApi(KEY, "sandbox", transport=httpx.MockTransport(lonely))
-    response = ask(other, other_tokens, "b", "checkout", {"plan": "yearly"})
-    assert (response.status_code, response.json()["detail"]["code"]) == (404, "plan_not_sold")
-    assert lonely.requests == []
-
-
-def test_without_the_api_key_the_paddle_routes_do_not_exist(make_app, billing_dsn, readers):
-    """The break it catches: a server with no PADDLE_API_KEY offering checkout, cancel, keep or
-    the portal. The plan is still readable (a gift needs no Paddle)."""
-    client, tokens, _app = make_app(**PADDLE, hosted_billing_dsn=billing_dsn)
-    for route in ("checkout", "cancel", "keep", "portal"):
-        assert ask(client, tokens, "a", route, {"plan": "monthly"}).status_code in (404, 405)
-    assert plan(client, tokens, "a")["state"] == "new"
-
-
-# ---- Paddle down, slow or refusing ---------------------------------------------------------------
-
-def test_paddle_down_slow_or_overloaded_gives_a_kind_error_and_writes_nothing(shop, database,
-                                                                             readers, caplog):
-    """The break it catches: a reader shown a crash, a raw error or Paddle's words when Paddle
-    is unreachable, slow, overloaded or refusing; a checkout row or a plan change written though
-    Paddle did nothing; or a request sent twice (a retry could charge or cancel twice)."""
-    client, tokens, standin = shop
-    a = readers["a"]
-    subscribe(client, tokens, standin, "a", a, sub_id("a"))
-    caplog.set_level(logging.DEBUG)
-    before = written(database)
-    for fail in ("timeout", "down", "busy", ("refuse", 400, "bad_request"),
-                 ("refuse", 403, "forbidden")):
-        standin.fail = fail
-        for route, body in (("checkout", {"plan": "monthly"}), ("cancel", None),
-                            ("portal", None)):
-            if route == "checkout":
-                # Only a reader without a live plan gets as far as Paddle.
-                response = ask(client, tokens, "b", route, body)
-            else:
-                response = ask(client, tokens, "a", route, body)
-            assert response.status_code == 503, (fail, route)
-            detail = response.json()["detail"]
-            assert detail["code"] == "paddle_unavailable"
-            assert "nothing has changed" in detail["message"]
-            assert not any(character.isdigit() for character in detail["message"])
-            assert "paddle" not in detail["message"].casefold()
-    # The plans and messages are as they were; B's checkouts were kept before Paddle was asked
-    # (one for each failure), and none is used.
-    assert written(database)[:2] == before[:2]
-    assert [used for _o, _d, used, _days in checkouts(database, readers["b"])] == [False] * 5
-    # Each call was sent once.
-    assert len(standin.requests) == 1 + 5 * 3
-    assert "stand-in" not in caplog.text
-
-
-def test_a_checkout_address_paddle_has_not_approved_is_said_kindly_and_named_to_the_operator(
-        shop, database, readers, caplog):
-    """The domain of PADDLE_CHECKOUT_URL not yet approved in Paddle (its Website approval). The
-    break it catches: the reader shown Paddle's words, an address or a crash instead of the kind
-    "can't reach our payment service" line; the checkout sent again; the operator's log silent
-    about what to fix, or holding the address, a token or Paddle's words."""
-    client, tokens, standin = shop
-    caplog.set_level(logging.DEBUG)
-    standin.fail = ("refuse", 400, "transaction_checkout_url_domain_is_not_approved")
-    response = ask(client, tokens, "a", "checkout", {"plan": "monthly"})
-    assert response.status_code == 503
-    detail = response.json()["detail"]
-    assert detail["code"] == "paddle_unavailable"
-    assert detail["message"].startswith("I can’t reach our payment service just now")
-    assert len(standin.requests) == 1
-    assert standin.requests[0][2]["checkout"] == {"url": CHECKOUT_URL}
-    assert "approve the domain of PADDLE_CHECKOUT_URL in Paddle under Website approval" \
-        in caplog.text
-    for secret in ("stand-in", KEY, "transaction_checkout_url"):
-        assert secret not in caplog.text, secret
-    assert [used for _o, _d, used, _days in checkouts(database, readers["a"])] == [False]
-
-
-def test_the_checkout_token_is_kept_before_paddle_is_asked(shop, database, readers,
-                                                           monkeypatch):
-    """The break it catches: a transaction created at Paddle whose token Mothli never stored (the
-    database unreachable, or the process stopped, between the two), so the reader can pay and
-    the payment binds to no one. The token is written first. If that write fails, Paddle is never
-    asked and the reader gets the kind error. If Paddle fails after it, nothing else changes, the
-    kept row is never used, and a later checkout works and binds."""
-    from app.hosted import subscribe as subscribe_module
-
-    client, tokens, standin = shop
-    a = readers["a"]
-    before = written(database)
-
-    def unreachable(*_args):
-        raise psycopg.OperationalError("stand-in: the database is unreachable")
-
-    with monkeypatch.context() as patch:
-        patch.setattr(subscribe_module, "_record_checkout", unreachable)
-        response = ask(client, tokens, "a", "checkout", {"plan": "monthly"})
-    assert response.status_code == 503
-    assert response.json()["detail"]["code"] == "paddle_unavailable"
-    assert standin.requests == [] and written(database) == before
-
-    standin.fail = "down"
-    response = ask(client, tokens, "a", "checkout", {"plan": "monthly"})
-    assert response.status_code == 503
-    assert len(standin.requests) == 1
-    assert written(database)[:2] == before[:2]
-    [(_owner, kept, used, _days)] = checkouts(database, a)
-    assert not used and messages.plan_of(database, a)[0] == "new"
-
-    standin.fail = None
-    subscribe(client, tokens, standin, "a", a, sub_id("a"))
-    assert messages.plan_of(database, a) == ("paying", None, "paddle")
-    rows = checkouts(database, a)
-    assert [(bytes(digest) == bytes(kept), used) for _o, digest, used, _d in rows] == [
-        (True, False), (False, True)]
+def test_paddle_credentials_cannot_reopen_sales(shop):
+    client, tokens, _ = shop
+    assert ask(client, tokens, "a", "checkout", {"plan": "monthly"}).status_code == 410
+    assert client.get("/api/billing/payment-link").status_code == 410
+    assert plan(client, tokens, "a")["checkout"] is None
 
 
 def test_a_cancel_within_thirty_minutes_of_the_renewal_says_try_again_in_a_few_minutes(
@@ -656,7 +440,7 @@ def test_every_paddle_call_is_about_mothlis_price_or_an_id_stored_for_the_reader
               sub_id("b"): row(database, b)["paddle_customer_id"]}
     allowed(standin, stored)
     assert {path for _m, path, _b, _h in standin.requests} >= {
-        "/transactions", f"/subscriptions/{sub_id('a')}", f"/subscriptions/{sub_id('b')}"}
+        f"/subscriptions/{sub_id('a')}", f"/subscriptions/{sub_id('b')}"}
 
 
 # ---- the regular check ----------------------------------------------------------------------------
@@ -745,16 +529,14 @@ def test_no_log_line_holds_the_key_a_token_an_id_or_a_payload(shop, billing_dsn,
     custom = subscribe(client, tokens, standin, "a", a, sub_id("a"))
     for route in ("cancel", "keep", "portal"):
         ask(client, tokens, "a", route)
-    transaction = next(iter(standin.transactions))
     for fail in ("timeout", "busy", ("refuse", 409, "subscription_locked_renewal")):
         standin.fail = fail
         ask(client, tokens, "a", "cancel")
-        ask(client, tokens, "b", "checkout", {"plan": "monthly"})
     api = PaddleApi(KEY, "sandbox", transport=httpx.MockTransport(standin))
     check(billing_dsn, api, PRICES, size=50, pause=0, sleep=lambda _s: None)
     text = caplog.text
     assert "paddle call failed" in text                      # the failures were seen, by kind
-    for secret in (KEY, custom["mothli_checkout"], transaction, sub_id("a"),
+    for secret in (KEY, custom["mothli_checkout"], sub_id("a"),
                    row(database, a)["paddle_customer_id"], PORTAL_TOKEN, "custom_data",
                    "mothli_reader", "effective_from", "stand-in"):
         assert secret not in text, secret

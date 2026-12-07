@@ -1,50 +1,4 @@
-"""A signed-in reader's plan through Paddle (ADR 0045 sections 6 and 7, step 4, the server half).
-
-``GET /api/billing/plan`` says where the reader stands, for the account sheet, with ``manage``
-(whether the four routes below exist here) and ``checkout`` (``checkout_setup``: what the plan
-sheet's Paddle.js needs, public by design, or null where no checkout can open). Four routes act on
-the reader's own plan, each signed in with the CSRF token, each only for the session's reader
-(no route takes an account, a subscription or a customer id from the browser), and each writing
-only through the billing role:
-
-- ``POST /api/billing/checkout`` ``{"plan": "monthly" | "yearly"}``: keeps the digest of a fresh
-  checkout token for the reader (``paddle_checkouts``; it binds until used, however old), then
-  creates the Paddle
-  transaction for the plan's current price (the first id in its setting) with custom data naming
-  the reader and that token, and answers ``{"transaction_id": "txn_..."}`` for Paddle.js
-  to open checkout with. Refused while the reader has a live Paddle plan, and, after a refund
-  ended their plan, until Paddle has cancelled that subscription (asked first). A gifted reader may
-  subscribe: the gift still wins while it lasts, and the plan pays from the day it starts.
-- ``POST /api/billing/cancel``: schedules the cancel at the end of the period paid for.
-- ``POST /api/billing/keep``: removes that scheduled cancel, and any cancel owed since the reader
-  asked to delete their account.
-- ``POST /api/billing/portal``: a customer portal session for the reader's own customer and
-  subscription; answers ``{"url": ...}``. The link is never stored and never logged.
-
-And two reads: ``GET /api/billing/payment-link`` (public): Paddle's environment and the public
-client token, for Mothli's payment-link page, which a visitor may open signed out; and
-``GET /api/billing/ending`` (signed in, open to a reader waiting to be erased too): whether the
-reader's plan won't renew, and the day it is paid for until, for the waiting screen.
-
-The same plan is also bought in the apps (ADR 0058, ``app/hosted/store_purchases.py``): the plan
-says who pays (``paid_by``), lists every live paid source, and a store
-subscription whose payment is being retried (``sources``), gives an app what its
-store sells and the account's binding token (``store``), and offers the web no checkout while a
-store plan is live; the checkout route refuses the same reader.
-
-Asking to delete the account (ADR 0045 step 7, ``auth/account.py``) marks the cancel owed
-(``owe_cancel``) and then asks for it through ``change``, the code "Cancel my plan" runs. The mark
-is what guarantees it: whatever Paddle answers then, the regular check (``paddle_check.py``) asks
-again every hour while the plan is live with no scheduled end, until Paddle's answer brings one.
-
-Cancel and keep apply Paddle's answer at once, through the same code as a message
-(``billing.apply_message``: newer only, Mothli's prices only), and answer the plan as ``GET``
-does. Paddle unreachable, slow or failing answers 503 ``paddle_unavailable`` and nothing is
-written; Paddle refusing a cancel within 30 minutes of the renewal (``subscription_locked_*``,
-developer.paddle.com/errors/subscriptions/subscription_locked_renewal) answers 409
-``try_again_soon``. Nothing a reader is answered holds an amount, a count or a countdown.
-"""
-
+"""Read account plans and manage existing Paddle subscriptions."""
 from __future__ import annotations
 
 import logging
@@ -61,8 +15,7 @@ from starlette.concurrency import run_in_threadpool
 
 from app.config import _items
 from app.hosted.auth.api import _NO_STORE, AuthenticatedSession, authenticated_session
-from app.hosted.auth.tokens import new_token
-from app.hosted.billing import Malformed, apply_message, checkout_digest, read_subscription
+from app.hosted.billing import Malformed, apply_message, read_subscription
 from app.hosted.limits import LimitExceededError
 from app.hosted.paddle_api import PaddleApi, PaddleRefused, PaddleUnavailable
 from app.hosted.store_purchases import (
@@ -76,7 +29,6 @@ from app.hosted.store_purchases import (
     store_guard,
     source_holds,
     source_pays,
-    store_holds,
     store_plans,
     store_sources,
     why_not,
@@ -97,20 +49,13 @@ plan_router = APIRouter(prefix="/api/billing", tags=["hosted-billing"])
 # ``GET /api/billing/ending``: mounted where Paddle's API or a store is on (ADR 0058).
 ending_router = APIRouter(prefix="/api/billing", tags=["hosted-billing"])
 
-_LIVE = ("active", "trialing", "past_due")
-_FOR_GOOD = date(9999, 12, 31)
-# Written to a checkout's ``expires_at`` as a record only. Nothing decides by it: an unused token
-# binds its reader however old it is (``billing._checkout_open``), so a payment made from Paddle's
-# late reminder email is never lost.
-CHECKOUT_DAYS = 7
-# Checkouts one reader may start in a day: each is a call to Paddle, whose limit is per address.
-CHECKOUTS_PER_DAY = 10
-
 _UNAVAILABLE = ("paddle_unavailable",
                 "I can’t reach our payment service just now, so nothing has changed. "
                 "Please try again in a minute.")
 _TRY_AGAIN_SOON = ("try_again_soon",
                    "Your plan is renewing right now. Please try again in a few minutes.")
+_LIVE = ("active", "trialing", "past_due")
+_FOR_GOOD = date(9999, 12, 31)
 
 
 def _refused(status: int, code: str, message: str) -> JSONResponse:
@@ -199,7 +144,10 @@ def plan_ending(dsn: str, owner: uuid.UUID) -> dict:
             "SELECT COALESCE(ends_at, period_ends_at) FROM public.reader_plans WHERE owner_id=%s"
             " AND paddle_status IN ('active', 'trialing', 'past_due')"
             " AND (ends_at IS NULL OR now() < ends_at)"
-            " AND (ends_at IS NOT NULL OR cancel_owed_since IS NOT NULL)", (owner,)).fetchone()
+            " AND (ends_at IS NOT NULL OR cancel_owed_since IS NOT NULL)"
+            " UNION ALL SELECT f.expires_at FROM public.freemius_licenses f JOIN public.reader_plans p USING(owner_id) WHERE f.owner_id=%s"
+            " AND f.expires_at>now() AND (p.fs_cancel_owed OR NOT f.renews) LIMIT 1",
+            (owner, owner)).fetchone()
     if row is None:
         return {"wont_renew": False, "ends": None}
     return {"wont_renew": True,
@@ -207,7 +155,7 @@ def plan_ending(dsn: str, owner: uuid.UUID) -> dict:
 
 
 def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str],
-                 store_rows=(), stores_on=None) -> dict:
+                 store_rows=(), stores_on=None, fs_rows=()) -> dict:
     """What the account sheet is told, from the reader's ``reader_plan_state`` and stored price.
 
     ``state`` and ``why`` as ``reader_plan_state`` answers them; ``plan``: what makes the reader
@@ -247,11 +195,22 @@ def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str],
                         "renews": row["plan_ends_at"] is None,
                         "next_date": None if ends is None else ends.astimezone(UTC).isoformat(),
                         "retrying": row["paddle_status"] == "past_due", "manage_at": "web"})
+    for cycle, expires, renews, charge_at in fs_rows:
+        paying = expires is not None and expires > now
+        if paying or renews:
+            date = charge_at if renews else expires
+            sources.append({"provider": "freemius", "plan": cycle, "renews": renews,
+                            "next_date": date.isoformat() if paying and date else None,
+                            "retrying": not paying, "manage_at": "web"})
     sources.extend(stores)
     if row["paid_by"] == "gift":
         plan = "gift"
         if row["gift_until"] != _FOR_GOOD:
             next_date = datetime.combine(row["gift_until"], time.max, UTC)
+    elif row["paid_by"] == "freemius":
+        if fs_rows:
+            plan, expires, renews, charge_at = fs_rows[0]
+            next_date = charge_at if renews else expires
     elif row["paid_by"] == "paddle":
         plan = paddle_plan
         next_date = row["plan_ends_at"] or row["period_ends_at"]
@@ -276,6 +235,13 @@ def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str],
     }
 
 
+def has_billing_commitment(plan: dict) -> bool:
+    """An existing subscription may still charge this reader, including a store payment retry."""
+    return plan["subscribed"] or any(
+        source["provider"] == "freemius" or source_holds(source) for source in plan["sources"]
+    )
+
+
 def read_plan(settings, owner: uuid.UUID) -> dict:
     """The reader's plan, read as the reader on the tenant role (row-level security)."""
     with psycopg.connect(settings.hosted_tenant_dsn.get_secret_value(),
@@ -284,9 +250,9 @@ def read_plan(settings, owner: uuid.UUID) -> dict:
         cursor = conn.execute(
             "SELECT state.state, state.why, state.paid_by, state.gift_until,"
             " state.paddle_status, state.period_ends_at, state.plan_ends_at,"
-            " (SELECT kept.paddle_price_id FROM public.reader_plans AS kept"
-            "  WHERE kept.owner_id = %s) AS paddle_price_id"
-            " FROM public.reader_plan_state(%s::uuid) AS state",
+            " kept.paddle_price_id"
+            " FROM public.reader_plan_state(%s::uuid) AS state"
+            " LEFT JOIN public.reader_plans AS kept ON kept.owner_id=%s",
             (owner, owner))
         names = [column.name for column in cursor.description]
         row = dict(zip(names, cursor.fetchone(), strict=True))
@@ -295,25 +261,11 @@ def read_plan(settings, owner: uuid.UUID) -> dict:
             "SELECT provider, product, status, period_ends_at, auto_renews"
             " FROM public.plan_subscriptions WHERE owner_id=%s"
             " ORDER BY period_ends_at DESC NULLS LAST, provider", (owner,)).fetchall()
+        fs_rows = conn.execute("SELECT cycle,expires_at,renews,next_payment_at FROM public.freemius_licenses WHERE owner_id=%s"
+                               " ORDER BY expires_at DESC NULLS LAST,license_id", (owner,)).fetchall()
     return plan_payload(row, frozenset(_items(settings.paddle_price_monthly)),
                         frozenset(_items(settings.paddle_price_yearly)), store_rows,
-                        settings.stores_on())
-
-
-def checkout_setup(settings) -> dict | None:
-    """What Paddle.js in the reader's browser needs for the plan sheet, or None where this server
-    cannot open a checkout (no API key, so no checkout route, or no client token): Paddle's
-    environment, the public client token, and the price sold for each plan (the first id in its
-    setting; None for a plan not on offer). Never a secret."""
-    monthly = _items(settings.paddle_price_monthly)
-    yearly = _items(settings.paddle_price_yearly)
-    if settings.paddle_api_key is None or not settings.paddle_client_token \
-            or not (monthly or yearly):
-        return None
-    return {"environment": settings.paddle_environment,
-            "client_token": settings.paddle_client_token,
-            "prices": {"monthly": monthly[0] if monthly else None,
-                       "yearly": yearly[0] if yearly else None}}
+                        settings.stores_on(), fs_rows)
 
 
 def _store_section(request: Request, owner: OwnerId, session: AuthenticatedSession,
@@ -357,12 +309,16 @@ async def plan_response(request: Request, owner: OwnerId,
                                 guard=store_guard(request.app.state))
     payload = await run_in_threadpool(read_plan, settings, owner.value)
     bearer = session is not None and session.via == "bearer"
-    store_held = any(source_holds(item) for item in payload["sources"])
     store = None
     if session is not None:
         store = await run_in_threadpool(_store_section, request, owner, session, payload)
-    return JSONResponse({**payload, "manage": settings.paddle_api_key is not None and not bearer,
-                         "checkout": None if bearer or store_held else checkout_setup(settings),
+    freemius = settings.freemius_mode != "off"
+    extra = {}
+    if (freemius and settings.freemius_checkout_enabled and not bearer
+            and not has_billing_commitment(payload)):
+        extra["freemius_checkout"] = True
+    return JSONResponse({**payload, **extra, "manage": settings.paddle_api_key is not None and not bearer,
+                         "checkout": None,
                          "store": store}, headers=_NO_STORE)
 
 
@@ -381,80 +337,15 @@ class CheckoutIn(BaseModel):
     plan: Literal["monthly", "yearly"]
 
 
-def _record_checkout(dsn: str, owner: uuid.UUID, token: str) -> None:
-    with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
-        conn.execute("SELECT set_config('app.owner_id', %s, true)", (str(owner),))
-        conn.execute("INSERT INTO public.paddle_checkouts (owner_id, token_digest, expires_at)"
-                     " VALUES (%s, %s, now() + make_interval(days => %s))",
-                     (owner, checkout_digest(token), CHECKOUT_DAYS))
-        # A new plan of the reader's own, after the old one ended: not the plan whose cancel was
-        # owed to them when they asked to delete their account and then came back.
-        conn.execute("UPDATE public.reader_plans SET cancel_owed_since = NULL"
-                     " WHERE owner_id=%s AND cancel_owed_since IS NOT NULL", (owner,))
+# Released clients know these URLs. Retire them without making a provider call.
+@router.get("/payment-link", deprecated=True)
+async def payment_link() -> JSONResponse:
+    return _refused(410, "checkout_retired", "Open Mothli to see the current plans.")
 
 
-def _checkouts_today(dsn: str, owner: uuid.UUID) -> int:
-    with psycopg.connect(dsn, connect_timeout=3) as conn, conn.transaction():
-        conn.execute("SELECT set_config('app.owner_id', %s, true)", (str(owner),))
-        return conn.execute("SELECT count(*) FROM public.paddle_checkouts WHERE owner_id=%s"
-                            " AND created_at > now() - interval '1 day'", (owner,)).fetchone()[0]
-
-
-@router.get("/payment-link")
-async def payment_link(request: Request) -> JSONResponse:
-    """What Paddle.js needs on Mothli's payment-link page (``PADDLE_CHECKOUT_URL`` with
-    ``_ptxn``), where the visitor may not be signed in on that device: Paddle's environment and
-    the public client token, those two values and nothing else. 404 where no checkout opens."""
-    setup = checkout_setup(request.app.state.settings)
-    if setup is None:
-        return _refused(404, "no_checkout", "The checkout isn’t open here just now.")
-    return JSONResponse({"environment": setup["environment"],
-                         "client_token": setup["client_token"]}, headers=_NO_STORE)
-
-
-@router.post("/checkout")
-async def checkout(body: CheckoutIn, request: Request,
-                   owner: OwnerId = Depends(_cookie_csrf_owner)) -> JSONResponse:
-    settings = request.app.state.settings
-    prices = _items(settings.paddle_price_monthly if body.plan == "monthly"
-                    else settings.paddle_price_yearly)
-    if not prices:
-        return _refused(404, "plan_not_sold", "That plan isn’t on offer right now.")
-    dsn = _billing_dsn(request)
-    stored = await run_in_threadpool(stored_plan, dsn, owner.value)
-    if stored.live:
-        return _refused(409, "already_subscribed", "You’re already on the plan!")
-    # ADR 0058: one plan. A reader paying through an app's store is never sold a second one
-    # here, nor one whose store still retries the payment of a plan set to renew.
-    if await run_in_threadpool(store_holds, dsn, owner.value, settings.stores_on()):
-        return _refused(409, "already_subscribed",
-                        "You already have a plan from the Mothli app’s store.")
-    # A subscription a refund ended is cancelled at Paddle before a new one can start: once the
-    # new one is stored, Mothli no longer knows the old one, and it could renew.
-    if await run_in_threadpool(refund_cancel_due, dsn, owner.value) is not None:
-        outcome = await run_in_threadpool(cancel_refunded, dsn, paddle_api(request),
-                                          settings.paddle_prices(), owner.value)
-        if outcome != "done":
-            return _refused(503, *_UNAVAILABLE)
-    if await run_in_threadpool(_checkouts_today, dsn, owner.value) >= CHECKOUTS_PER_DAY:
-        return _refused(429, "checkout_busy",
-                        "Let’s take a little break from checkouts. Please try again later.")
-    # The token is kept before Paddle hears of it: a checkout whose token Mothli never stored
-    # could be paid for and bind to no one. If Paddle then fails, the row is never used and
-    # binds nothing, since no transaction carries it (it still counts toward the day's checkouts).
-    token = new_token()
-    try:
-        await run_in_threadpool(_record_checkout, dsn, owner.value, token)
-    except psycopg.Error:
-        return _refused(503, *_UNAVAILABLE)
-    try:
-        transaction = await run_in_threadpool(
-            paddle_api(request).create_transaction, prices[0],
-            {"mothli_reader": str(owner.value), "mothli_checkout": token},
-            settings.paddle_checkout_url)
-    except (PaddleUnavailable, PaddleRefused):
-        return _refused(503, *_UNAVAILABLE)
-    return JSONResponse({"transaction_id": transaction}, headers=_NO_STORE)
+@router.post("/checkout", deprecated=True)
+async def checkout(body: CheckoutIn, owner: OwnerId = Depends(_cookie_csrf_owner)) -> JSONResponse:
+    return _refused(410, "checkout_retired", "Open Mothli to see the current plans.")
 
 
 def apply_answer(dsn: str, prices: frozenset[str], entity: dict) -> None:

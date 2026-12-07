@@ -1,6 +1,4 @@
-/** The plan's figures, worked out the same way wherever they are shown: the plan sheet (from
- * Paddle.js's price preview, in the reader's currency) and the front page (from Paddle's catalog,
- * read by the server). Nothing here holds a price: every amount comes in. */
+/** Format the server’s catalog prices consistently on the front page and plan sheet. */
 
 function formatter(currency: string): Intl.NumberFormat | null {
   try {

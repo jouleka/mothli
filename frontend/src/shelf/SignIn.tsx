@@ -12,14 +12,10 @@ import { PENDING_DELETION_EVENT, SIGNED_OUT_EVENT, type OfflineSession } from ".
 import { Button } from "../ui/Button";
 import { Moth } from "../ui/Moth";
 import { MothliMark } from "../ui/MothliMark";
-import { noteMothliJoined } from "../ui/mothliStanding";
 import { readerDay } from "../ui/readerDay";
 import { AboutMothli, SiteFooter, useSite } from "../public/PublicPage";
 import type { Site, SignInMethod } from "../public/site";
 import { Landing } from "../public/landing/Landing";
-import { forgetPaymentLink, paymentLinkTransaction } from "./paddle";
-import { PaymentLink } from "./PaymentLink";
-import { PlanSheet } from "./PlanSheet";
 import { TakeACopy } from "./TakeACopy";
 import { ACCOUNT_PLAN_LINES, planDay, StoreDeletingLine, storePlan, waitingPlanLine } from "./YourPlan";
 import { ProbationNotice } from "./ProbationNotice";
@@ -295,9 +291,8 @@ function SignInChoices({ doors, opener, hrefFor, onChosen, onClose }: {
   );
 }
 
-export function SignIn({ ended = false, paymentLink = null, again = false, refused = null, pending = null }: {
+export function SignIn({ ended = false, again = false, refused = null, pending = null }: {
   ended?: boolean;
-  paymentLink?: string | null;
   /** Back from the sign-in service without being signed in (the server's marker). */
   again?: boolean;
   /** ADR 0053: refused for its way of signing in (the server's marker), and why. */
@@ -307,9 +302,6 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
 }) {
   const [retried] = useState(recentAttempt);
   const [deleted] = useState(deletedNote);
-  // A payment link's checkout (PaymentLink.tsx): signing in comes back to it until it is paid,
-  // then to the shelf.
-  const [returnLink, setReturnLink] = useState(paymentLink);
   const [offline, setOffline] = useState(() => typeof navigator !== "undefined" && !navigator.onLine);
   // The public pages' read (ADR 0045 step 8): who runs Mothli and the plan's prices, if known.
   const { site } = useSite();
@@ -324,7 +316,6 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
   }, []);
 
   // The way in: on the welcome, and again beside the prices further down the front page.
-  const back = paymentLink ? (returnLink ? `/?_ptxn=${returnLink}` : "/") : undefined;
   const opened = () => {
     noteAttempt();
     forgetDeleted();
@@ -346,7 +337,7 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
       {[...kept, ...previews].map((method, at) => (
         <span key={method}>
           {at > 0 && " · "}
-          <a href={signInHref(back, method)} onClick={opened}>
+          <a href={signInHref(undefined, method)} onClick={opened}>
             {METHOD_NAMES[method]}{previews.includes(method) ? " (Preview)" : ""}
           </a>
         </span>
@@ -369,7 +360,7 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
   ) : (
     <a
       className="ui-button ui-button--primary ml-spread-cta ml-welcome-cta"
-      href={signInHref(back)}
+      href={signInHref()}
       aria-describedby="welcome-door"
       onClick={opened}
     >
@@ -381,14 +372,14 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
     <SignInChoices
       doors={doors}
       opener={choosing.opener}
-      hrefFor={(method) => signInHref(back, method)}
+      hrefFor={(method) => signInHref(undefined, method)}
       onChosen={opened}
       onClose={() => setChoosing(null)}
     />
   ) : null;
 
   // A first-time visitor: the front page (public/landing). Everyone else, the plain welcome.
-  if (!ended && !paymentLink && !deleted) {
+  if (!ended && !deleted) {
     const notes = (
       <>
         {refusedNote}
@@ -456,7 +447,6 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
                   You’re offline right now. Sign in once you’re back on the internet.
                 </p>
               )}
-              {paymentLink && <PaymentLink transaction={paymentLink} onPaid={() => setReturnLink(null)} />}
               {door}
               {more}
               <p id="welcome-door" className="ml-progress-where">
@@ -475,10 +465,7 @@ export function SignIn({ ended = false, paymentLink = null, again = false, refus
             </div>
           </div>
         </section>
-        {/* What Mothli is and what the plan costs, for a visitor (and Paddle's reviewers); not
-            on the welcome-back, nor beside a payment link's checkout, nor on the goodbye after
-            deleting an account. */}
-        {!ended && !paymentLink && !deleted && <AboutMothli site={site} action={door} />}
+        {!ended && !deleted && <AboutMothli site={site} action={door} />}
       </main>
       <SiteFooter site={site} />
       {chooser}
@@ -646,12 +633,6 @@ export function SignInGate({ session, children }: { session?: OfflineSession | n
   const hosted = session !== undefined;
   const [ended, setEnded] = useState(false);
   const [pending, setPending] = useState<string | null>(null);
-  // Mothli's payment-link page (`/?_ptxn=…`): read once, then taken out of the address before
-  // Paddle.js can load. Signed in: the plan sheet opens that checkout. Signed out: PaymentLink.
-  const [paymentLink, setPaymentLink] = useState(() => (hosted ? paymentLinkTransaction() : null));
-  useEffect(() => {
-    if (paymentLink) forgetPaymentLink();
-  }, [paymentLink]);
   // The server's "sign in again" marker: read once, then taken out of the address so a reload
   // does not say it again. Said only to a reader who is still signed out.
   const [again] = useState(() => hosted && signInAgainMarked());
@@ -689,7 +670,7 @@ export function SignInGate({ session, children }: { session?: OfflineSession | n
   // ADR 0054: a session an automatic link made: "Welcome back" before anything of the account.
   if (session?.entry === "pending" && session.linked) return <WelcomeBack linked={session.linked as Linked} />;
   if (session === null)
-    return <SignIn paymentLink={paymentLink} again={again} refused={refused} pending={pendingSignIn} />;
+    return <SignIn again={again} refused={refused} pending={pendingSignIn} />;
   if (ended) return <SignIn ended />;
   const eraseAfter = session.erase_after ?? pending;
   if (eraseAfter) return <PendingDeletion eraseAfter={eraseAfter} />;
@@ -700,16 +681,6 @@ export function SignInGate({ session, children }: { session?: OfflineSession | n
       <WaysOnArrival session={session} />
       {/* ADR 0052: only once the server refuses something on probation. */}
       <ProbationNotice />
-      {paymentLink && (
-        <PlanSheet
-          transaction={paymentLink}
-          email={session.user.email}
-          // The chats, the cast and "Story so far" open again at once, without a reload, as
-          // from the account sheet and the invitations.
-          onJoined={() => noteMothliJoined()}
-          onClose={() => setPaymentLink(null)}
-        />
-      )}
     </>
   );
 }

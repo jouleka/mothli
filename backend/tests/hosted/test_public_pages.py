@@ -15,18 +15,16 @@ import os
 import re
 from pathlib import Path
 
-import httpx
 import pytest
 from fastapi.testclient import TestClient
 
 from app.hosted.auth.api import SESSION_COOKIE
-from app.hosted.paddle_api import PaddleApi
 from app.hosted.public_pages import PATHS, VERSIONS, PublicPages
-from tests.hosted.test_billing import KEY, OPERATOR, Recorder
+from tests.hosted.test_billing import OPERATOR
 from tests.hosted.test_companion_stream_settings import CHAT, _SignedIn
-from tests.hosted.test_paddle_messages_postgres import MONTHLY, YEARLY_NEW
 from tests.hosted.test_platform_pays import _Tenant
-from tests.hosted.test_public_site import GOOD, KEYED, PADDLE, catalog, entity
+from unittest.mock import Mock, patch
+from tests.hosted.test_public_site import FIGURES, FREEMIUS, PADDLE
 
 ROOT = Path(__file__).resolve().parents[3]
 BUILT = ROOT / "frontend" / "prerendered" / "public-pages.json"
@@ -50,13 +48,13 @@ def fetch(tmp_path, data: dict | None, paths, answer=None, cookies=None, **value
     from app.main import create_app
     from tests.hosted.test_companion_stream_settings import hosted_settings
 
-    recorder = Recorder(answer or catalog(GOOD))
+    recorder = Mock(return_value=FIGURES if answer is None else answer())
     app = create_app(hosted_settings(tmp_path, **values), auth_repository=_SignedIn(),
                      tenant_repository=_Tenant(), oidc_client=object())
     with TestClient(app, base_url="https://reader.example", cookies=cookies) as client:
-        app.state.paddle_api = PaddleApi(KEY, "sandbox", transport=httpx.MockTransport(recorder))
         app.state.public_pages = PublicPages(data) if data is not None else None
-        found = {path: client.get(path) for path in paths}
+        with patch("app.hosted.freemius.catalog", recorder):
+            found = {path: client.get(path) for path in paths}
     return found, recorder
 
 
@@ -72,7 +70,7 @@ def test_the_front_page_says_what_mothli_is_what_it_costs_and_who_sells_it(tmp_p
     """The break it catches: a program fetching ``/`` finding the empty app page (no product, no
     price, no policy link, no name), a price not the catalog's or not as the app writes it, or
     the server asking Paddle for anything more than for ``GET /api/site``."""
-    found, recorder = fetch(tmp_path, built, ["/", "/api/site"], **KEYED)
+    found, recorder = fetch(tmp_path, built, ["/", "/api/site"], **FREEMIUS)
     page = found["/"]
     assert page.status_code == 200
     assert page.headers["content-type"].startswith("text/html")
@@ -90,7 +88,7 @@ def test_the_front_page_says_what_mothli_is_what_it_costs_and_who_sells_it(tmp_p
             "$6.67 a month, billed $79.99 a year",
             "48% less than paying monthly.",
             "$12.99 a month",
-            "Payments are handled by Paddle, who sells Mothli on our behalf.",
+            "Your receipt names the seller.",
             "Mothli is run by Example Reading Ltd.",
             '<link rel="canonical" href="https://mothli.com/" />',
             '<meta property="og:title" content="Mothli'):
@@ -103,8 +101,7 @@ def test_the_front_page_says_what_mothli_is_what_it_costs_and_who_sells_it(tmp_p
     # The same prices as the read the app makes, from one read of Paddle.
     assert found["/api/site"].json()["plan"] == {"currency": "USD", "monthly": "1299",
                                                  "yearly": "7999"}
-    assert [r.url.path for r in recorder.requests] == [f"/prices/{MONTHLY}",
-                                                       f"/prices/{YEARLY_NEW}"]
+    recorder.assert_called_once()
 
 
 def test_each_policy_page_is_there_in_full_with_who_runs_mothli(tmp_path, built) -> None:
@@ -112,7 +109,7 @@ def test_each_policy_page_is_there_in_full_with_who_runs_mothli(tmp_path, built)
     JavaScript, the legal name, country or address missing from them, a section left out, or a
     page without the links to the others."""
     found, _recorder = fetch(tmp_path, built, ["/terms", "/privacy", "/refunds", "/contact"],
-                             **KEYED)
+                             **FREEMIUS)
     for path, page in found.items():
         assert page.status_code == 200, path
         assert page.headers["cache-control"] == "no-cache", path
@@ -156,7 +153,7 @@ def test_each_policy_page_is_there_in_full_with_who_runs_mothli(tmp_path, built)
     assert "Example Reading Ltd, based in Ireland." in contact
 
 
-APP_NEVER = re.compile(r"paddle|checkout|front page|[$€£]\s?\d|Back to Mothli|<footer|<nav", re.I)
+APP_NEVER = re.compile(r"freemius|paddle|checkout|front page|[$€£]\s?\d|Back to Mothli|<footer|<nav", re.I)
 
 
 def test_asked_as_the_apps_ask_the_first_page_written_is_the_apps_own(tmp_path, built) -> None:
@@ -166,7 +163,7 @@ def test_asked_as_the_apps_ask_the_first_page_written_is_the_apps_own(tmp_path, 
     page kept somewhere it could be shown at the web's address."""
     pages = ["/terms", "/privacy", "/refunds", "/contact"]
     found, _recorder = fetch(tmp_path, built, [f"{path}?app=1" for path in pages] + pages,
-                             **KEYED, **CHAT)
+                             **FREEMIUS, **CHAT)
     for path in pages:
         app, web = found[f"{path}?app=1"], found[path]
         assert app.status_code == 200 and web.status_code == 200, path
@@ -217,7 +214,7 @@ def test_any_other_query_gets_the_webs_page(tmp_path, built, query) -> None:
     query that is not exactly ``app=1``, or read differently from the browser's app
     (``inApp``), which would then draw the other page over it."""
     found, _recorder = fetch(tmp_path, built, ["/terms", f"/terms?{query}", "/refunds",
-                                               f"/refunds?{query}"], **KEYED)
+                                               f"/refunds?{query}"], **FREEMIUS)
     for path in ("/terms", "/refunds"):
         assert found[f"{path}?{query}"].text == found[path].text, path
         assert found[f"{path}?{query}"].headers["cache-control"] == "no-cache"
@@ -228,13 +225,13 @@ def test_any_other_query_gets_the_webs_page(tmp_path, built, query) -> None:
 @pytest.mark.parametrize("query", ["app=1", "x=2&app=1", "app=1&x=2", "app=1&app=2", "app=%31"])
 def test_the_query_is_read_as_the_browsers_app_reads_it(tmp_path, built, query) -> None:
     """The first ``app`` is the one read, as ``URLSearchParams.get`` reads it."""
-    found, _recorder = fetch(tmp_path, built, ["/terms?app=1", f"/terms?{query}"], **KEYED)
+    found, _recorder = fetch(tmp_path, built, ["/terms?app=1", f"/terms?{query}"], **FREEMIUS)
     assert found[f"/terms?{query}"].text == found["/terms?app=1"].text
     assert "Back to Mothli" not in found[f"/terms?{query}"].text
 
 
 def test_the_front_page_has_no_page_of_the_apps(tmp_path, built) -> None:
-    found, _recorder = fetch(tmp_path, built, ["/", "/?app=1"], **KEYED)
+    found, _recorder = fetch(tmp_path, built, ["/", "/?app=1"], **FREEMIUS)
     assert found["/?app=1"].text == found["/"].text
     assert found["/?app=1"].headers["cache-control"] == "no-cache"
 
@@ -260,7 +257,7 @@ def test_without_prices_or_operator_the_pages_say_nothing_untrue(tmp_path, built
     detail missing, a placeholder or an error shown to a visitor."""
     for values in ({}, PADDLE):
         found, recorder = fetch(tmp_path, built, list(PATHS), **values)
-        assert recorder.requests == []
+        assert recorder.call_count == 0
         front = found["/"].text
         assert found["/"].status_code == 200
         assert "Read with a friend in the margin." in front
@@ -283,17 +280,15 @@ def test_without_prices_or_operator_the_pages_say_nothing_untrue(tmp_path, built
     assert "You’ll see the prices when you choose." in found["/"].text
 
 
-def test_paddle_failing_gives_the_plan_without_figures(tmp_path, built) -> None:
-    found, _recorder = fetch(tmp_path, built, ["/"], lambda r: httpx.Response(503), **KEYED)
+def test_catalog_failure_gives_the_plan_without_figures(tmp_path, built) -> None:
+    found, _recorder = fetch(tmp_path, built, ["/"], lambda: None, **FREEMIUS)
     assert found["/"].status_code == 200
     assert "You’ll see the prices when you choose." in found["/"].text
     assert "a month, billed" not in found["/"].text
 
 
 def test_a_plan_without_a_saving_says_none(tmp_path, built) -> None:
-    prices = {MONTHLY: entity(MONTHLY, "1000", "month"),
-              YEARLY_NEW: entity(YEARLY_NEW, "12000", "year")}
-    found, _recorder = fetch(tmp_path, built, ["/"], catalog(prices), **KEYED)
+    found, _ = fetch(tmp_path, built, ["/"], lambda: {**FIGURES, "monthly": "1000", "yearly": "12000"}, **FREEMIUS)
     body = found["/"].text
     assert "$10.00 a month, billed $120.00 a year" in body
     assert "less than paying monthly" not in body
@@ -301,7 +296,7 @@ def test_a_plan_without_a_saving_says_none(tmp_path, built) -> None:
 
 def test_the_operators_details_are_escaped(tmp_path, built) -> None:
     """The break it catches: a value from the settings written into the page as markup."""
-    named = {**KEYED, "operator_legal_name": 'Smith & Jones "Books" Ltd'}
+    named = {**FREEMIUS, "operator_legal_name": 'Smith & Jones "Books" Ltd'}
     found, _recorder = fetch(tmp_path, built, ["/", "/terms"], **named)
     for page in found.values():
         assert "Smith &amp; Jones &quot;Books&quot; Ltd" in page.text
@@ -312,19 +307,19 @@ def test_a_signed_in_reader_or_a_payment_link_gets_the_app_itself(tmp_path, buil
     """The break it catches: a signed-in reader's ``/`` showing the visitor's page (the proxy
     sends them to the app's own page; this is the backend's own guard), or a payment link's
     checkout drawn under the front page."""
-    found, recorder = fetch(tmp_path, built, ["/"], cookies={SESSION_COOKIE: "x" * 43}, **KEYED)
+    found, recorder = fetch(tmp_path, built, ["/"], cookies={SESSION_COOKIE: "x" * 43}, **FREEMIUS)
     assert found["/"].status_code == 200
     assert found["/"].text == built["shell"]
     assert '<div id="root"></div>' in found["/"].text
-    assert recorder.requests == []
-    found, _recorder = fetch(tmp_path, built, ["/?_ptxn=txn_" + "a" * 26], **KEYED)
-    assert next(iter(found.values())).text == built["shell"]
+    assert recorder.call_count == 0
+    found, _recorder = fetch(tmp_path, built, ["/?_ptxn=txn_" + "a" * 26], **FREEMIUS)
+    assert "Read with a friend" in next(iter(found.values())).text
 
 
 def test_without_the_built_pages_the_answer_is_503_for_the_proxy(tmp_path) -> None:
     """The break it catches: a missing or broken file served as a broken page instead of the
     proxy's fallback (the app's own page)."""
-    found, _recorder = fetch(tmp_path, None, list(PATHS), **KEYED)
+    found, _recorder = fetch(tmp_path, None, list(PATHS), **FREEMIUS)
     for page in found.values():
         assert page.status_code == 503
     assert PublicPages.load(tmp_path / "missing.json") is None
@@ -342,7 +337,7 @@ def test_no_prices_unless_this_servers_figures_agree_with_the_apps(tmp_path, bui
     drifted = copy.deepcopy(built)
     drifted["checks"][0]["shown"]["yearlyPerMonth"] = "$6.66"
     assert not PublicPages(drifted).priced
-    found, _recorder = fetch(tmp_path, drifted, ["/"], **KEYED)
+    found, _recorder = fetch(tmp_path, drifted, ["/"], **FREEMIUS)
     assert "You’ll see the prices when you choose." in found["/"].text
     assert "$12.99" not in found["/"].text
 
