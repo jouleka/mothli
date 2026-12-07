@@ -325,6 +325,13 @@ def test_0054_alone_leaves_every_role_that_asks_where_a_reader_stands_answered(
                 " now() + interval '30 days')", (readers["new"],))
         for role in callers:
             assert asks(role, readers["new"]) == [("paying", "apple")]
+        # The following migration must also keep each existing caller working before the
+        # deployment applies its current grants.
+        _apply_before(database, 56, monkeypatch)
+        for role in callers:
+            assert asks(role, readers["new"]) == [("paying", "apple")]
+            with pytest.raises(psycopg.errors.InsufficientPrivilege):
+                asks(role, readers["new"], "SELECT license_id FROM freemius_licenses WHERE owner_id = %s")
         # The deployment's own grants, applied afterwards, are taken and say the same.
         with psycopg.connect(database, autocommit=True) as conn:
             for role in callers:
