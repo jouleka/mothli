@@ -26,7 +26,7 @@ database = migrations.database
 def settings(dsn):
     return SimpleNamespace(hosted_billing_dsn=SecretStr(dsn), hosted_tenant_dsn=SecretStr(dsn),
                            freemius_mode="sandbox", freemius_checkout_enabled=True, freemius_secret_key=SecretStr("test secret"),
-                           freemius_public_key="test public", freemius_api_key=SecretStr("test token"),
+                           freemius_sandbox_context="1234567890", freemius_sandbox_token=SecretStr("a" * 32), freemius_api_key=SecretStr("test token"),
                            paddle_price_monthly="", paddle_price_yearly="", stores_on=lambda: ())
 
 
@@ -37,6 +37,17 @@ def test_prices_are_mothlis_current_tier(monkeypatch):
     assert fs.catalog(None) == {"currency": "USD", "monthly": "1299", "yearly": "7999"}
     price.update(id="999")
     assert fs.catalog(None) is None
+
+
+def test_sandbox_parameters_are_confined_to_sandbox_checkout():
+    config = settings("unused")
+    email = "reader@example.test"
+    sandbox = parse_qs(urlsplit(fs.checkout_url(config, email, "monthly")).query)
+    assert sandbox["sandbox"] == [config.freemius_sandbox_token.get_secret_value()]
+    assert sandbox["s_ctx_ts"] == [config.freemius_sandbox_context]
+    config.freemius_mode = "production"
+    live = parse_qs(urlsplit(fs.checkout_url(config, email, "monthly")).query)
+    assert live == {k: v for k, v in sandbox.items() if k not in {"sandbox", "s_ctx_ts"}}
 
 
 @pytest.mark.postgres

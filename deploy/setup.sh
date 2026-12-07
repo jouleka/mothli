@@ -140,7 +140,7 @@ paddle_env() {
 is_pasted_secret() {
   case $1 in
     *_PASSWORD) return 1 ;;
-    OIDC_CLIENT_SECRET|FREEMIUS_SECRET_KEY|FREEMIUS_API_KEY|CLOUDFLARE_TUNNEL_TOKEN|MOTHLI_WATCH_TOKEN) return 0 ;;
+    OIDC_CLIENT_SECRET|FREEMIUS_SECRET_KEY|FREEMIUS_API_KEY|FREEMIUS_SANDBOX_TOKEN|CLOUDFLARE_TUNNEL_TOKEN|MOTHLI_WATCH_TOKEN) return 0 ;;
     *_SECRET|*_TOKEN|*_API_KEY|*_ACCESS_KEY|*_ACCESS_KEY_ID|*_SECRET_ACCESS_KEY|*_CLIENT_TOKEN) return 0 ;;
   esac
   return 1
@@ -662,8 +662,13 @@ cmd_check() {
     done
   fi
   if [[ $(value_of "$APP_FILE" FREEMIUS_MODE) =~ ^(sandbox|production)$ ]]; then
-    for name in FREEMIUS_PUBLIC_KEY FREEMIUS_SECRET_KEY FREEMIUS_API_KEY OPERATOR_LEGAL_NAME OPERATOR_COUNTRY OPERATOR_CONTACT_EMAIL; do
+    for name in FREEMIUS_SECRET_KEY FREEMIUS_API_KEY OPERATOR_LEGAL_NAME OPERATOR_COUNTRY OPERATOR_CONTACT_EMAIL; do
       is_set "$APP_FILE" "$name" || blocking+=("$name|$APP_FILE|Freemius requires this setting")
+    done
+  fi
+  if [ "$(value_of "$APP_FILE" FREEMIUS_MODE)" = sandbox ] && [ "$(value_of "$APP_FILE" FREEMIUS_CHECKOUT_ENABLED)" = true ]; then
+    for name in FREEMIUS_SANDBOX_CONTEXT FREEMIUS_SANDBOX_TOKEN; do
+      is_set "$APP_FILE" "$name" || blocking+=("$name|$APP_FILE|Sandbox checkout requires this setting")
     done
   fi
   # The notices mail account's two settings need each other, as the app checks at startup.

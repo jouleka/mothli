@@ -443,11 +443,14 @@ The site reads its monthly and annual USD prices from that tier. Apple and Googl
 1. Deploy the migration and provision the hosted roles using the normal deployment steps. Keep
    `FREEMIUS_MODE=off` until the product credentials are installed. Preserve Paddle settings for
    existing subscriptions, customer portal sessions and signed notifications. The retired checkout endpoints cannot create orders.
-2. Set `FREEMIUS_PUBLIC_KEY`, `FREEMIUS_SECRET_KEY` and `FREEMIUS_API_KEY` in the web service's
+2. Set `FREEMIUS_SECRET_KEY` and `FREEMIUS_API_KEY` in the web service's
    protected `deploy/app.env`. The API token must read pricing, licenses, buyers and subscriptions,
    and cancel a subscription when its owner requests account deletion. Run the existing hourly
    `app.hosted.paddle_check` job to reconcile both web providers.
 3. Use `FREEMIUS_MODE=sandbox` with a separate staging host and database for sandbox orders.
+   To open sandbox sales, generate a pair with the [Freemius SDK](https://freemius.com/help/documentation/checkout/integration/testing/).
+   Set `FREEMIUS_SANDBOX_CONTEXT` to the returned `ctx` and `FREEMIUS_SANDBOX_TOKEN` to its
+   `token` in the protected staging configuration, then enable checkout there.
    After Freemius approves the product, set `FREEMIUS_MODE=production` on the live web service.
    Keep `FREEMIUS_CHECKOUT_ENABLED=false` during this step and recreate the web service.
 4. Verify that an unsigned POST to `/api/billing/freemius/webhook` returns HTTP 401.

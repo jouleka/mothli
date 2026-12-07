@@ -32,8 +32,14 @@ KEYED = {**PADDLE, "paddle_api_key": KEY, **OPERATOR}
 
 
 FREEMIUS = {**OPERATOR, "hosted_billing_dsn": BILLING_DSN, "freemius_mode": "sandbox",
-            "freemius_public_key": "test", "freemius_secret_key": "test", "freemius_api_key": "test"}
+            "freemius_secret_key": "test", "freemius_api_key": "test"}
 FIGURES = {"currency": "USD", "monthly": "1299", "yearly": "7999"}
+
+
+def test_sandbox_sales_require_provider_parameters_but_paused_webhooks_do_not():
+    assert not paddle_settings(**FREEMIUS).freemius_checkout_enabled
+    with pytest.raises(ValidationError, match="FREEMIUS_SANDBOX_TOKEN"):
+        paddle_settings(**FREEMIUS, freemius_checkout_enabled=True)
 
 
 # ---- the operator's details ---------------------------------------------------------------------

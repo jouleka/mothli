@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import hashlib
 import hmac
 import json
 import re
@@ -54,11 +53,8 @@ def checkout_url(settings, email, cycle):
     params = {"pricing_id": PRICING, "billing_cycle": "annual" if cycle == "yearly" else "monthly",
               "user_email": email, "readonly_user": "true", "hide_license_key": "true"}
     if settings.freemius_mode == "sandbox":
-        timestamp = str(int(time.time()))
-        source = timestamp.encode() + PRODUCT.encode() + _secret(settings)
-        source += settings.freemius_public_key.encode() + b"checkout"
-        # Freemius specifies MD5 for this sandbox-only checkout token.
-        params.update(s_ctx_ts=timestamp, sandbox=hashlib.md5(source, usedforsecurity=False).hexdigest())
+        params.update(s_ctx_ts=settings.freemius_sandbox_context,
+                      sandbox=settings.freemius_sandbox_token.get_secret_value())
     return f"https://checkout.freemius.com/product/{PRODUCT}/plan/{PLAN}/?{urlencode(params)}"
 
 

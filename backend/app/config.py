@@ -345,18 +345,19 @@ class Settings(BaseSettings):
     hosted_story_memory_new_chapters_per_day: int = Field(default=30, ge=0, le=100000)
     hosted_story_memory_new_chapters_per_month: int = Field(default=300, ge=0, le=1000000)
     hosted_story_memory_new_files_per_month: int = Field(default=5, ge=0, le=100000)
+    freemius_checkout_enabled: bool = False
+    freemius_mode: Literal["off", "sandbox", "production"] = "off"
+    freemius_secret_key: SecretStr | None = None
+    freemius_api_key: SecretStr | None = None
+    freemius_sandbox_context: str = ""
+    freemius_sandbox_token: SecretStr | None = None
+
     # ADR 0045 step 3: Paddle's messages (POST /api/billing/paddle). With no PADDLE_WEBHOOK_SECRET
     # the route does not exist. The secret is the notification destination's (Paddle shows it
     # once); the price ids are Mothli's own, each setting one id or several separated by commas
     # (a price replaced in Paddle stays here while readers keep it). Paddle's account is shared
     # with another product of the owner's: a message about any other price is answered and kept
     # nowhere. HOSTED_BILLING_DSN is the billing role, the only one that writes a reader's plan.
-    freemius_checkout_enabled: bool = False
-    freemius_mode: Literal["off", "sandbox", "production"] = "off"
-    freemius_secret_key: SecretStr | None = None
-    freemius_api_key: SecretStr | None = None
-    freemius_public_key: str = ""
-
     paddle_environment: Literal["sandbox", "production"] = "sandbox"
     paddle_webhook_secret: SecretStr | None = None
     paddle_price_monthly: str = ""
@@ -530,12 +531,17 @@ class Settings(BaseSettings):
             raise ValueError("PADDLE_API_KEY requires OPERATOR_LEGAL_NAME, OPERATOR_COUNTRY and "
                              "OPERATOR_CONTACT_EMAIL (a server that can take payments must "
                              "publish who runs it in its terms)")
+        if self.freemius_checkout_enabled and self.freemius_mode == "off":
+            raise ValueError("FREEMIUS_CHECKOUT_ENABLED requires sandbox or production mode")
         if self.freemius_mode != "off":
             if not (hosted and self.hosted_billing_dsn and self.operator_published()
                     and self.freemius_secret_key and self.freemius_secret_key.get_secret_value()
-                    and self.freemius_api_key and self.freemius_api_key.get_secret_value()
-                    and self.freemius_public_key):
+                    and self.freemius_api_key and self.freemius_api_key.get_secret_value()):
                 raise ValueError("Freemius requires hosted billing, published operator and product credentials")
+            if self.freemius_mode == "sandbox" and self.freemius_checkout_enabled and not (
+                    self.freemius_sandbox_context and self.freemius_sandbox_token
+                    and re.fullmatch(r"[a-f0-9]{32}", self.freemius_sandbox_token.get_secret_value())):
+                raise ValueError("Sandbox checkout requires FREEMIUS_SANDBOX_CONTEXT and FREEMIUS_SANDBOX_TOKEN")
             if self.freemius_mode == "sandbox" and any(
                     h == "mothli.com" or h == "www.mothli.com" for h in self.trusted_host_values()):
                 raise ValueError("Freemius sandbox requires an isolated staging host and database")

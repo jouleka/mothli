@@ -35,7 +35,7 @@ IOS = "platform=ios; version=1.0.0; build=1"
 ANDROID = "platform=android; version=1.0.0; build=1"
 
 PADDLE = {
-    "freemius_mode": "sandbox", "freemius_public_key": "placeholder",
+    "freemius_mode": "sandbox",
     "freemius_api_key": "placeholder", "freemius_secret_key": "placeholder",
     "operator_legal_name": "Stand-in Operator", "operator_country": "Testland",
     "operator_contact_email": "contact@reader.example", "paddle_environment": "sandbox",

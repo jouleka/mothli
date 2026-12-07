@@ -1185,7 +1185,8 @@ def test_the_browser_can_never_record_a_purchase(shop) -> None:
 
 def test_the_web_sells_no_second_plan_to_a_reader_paying_in_a_store(open_shop) -> None:
     shop = open_shop(**PADDLE, **OPERATOR, paddle_api_key=KEY,
-                     freemius_mode="sandbox", freemius_checkout_enabled=True, freemius_public_key="test",
+                     freemius_mode="sandbox", freemius_checkout_enabled=True,
+                     freemius_sandbox_context="1234567890", freemius_sandbox_token="a" * 32,
                      freemius_secret_key="test", freemius_api_key="test")
     a, b = shop.a, shop.b
     before = a.plan("web")
@@ -1215,7 +1216,8 @@ def test_the_web_sells_no_plan_while_a_store_still_retries_one_set_to_renew(open
     no checkout and the checkout route refuses. Once the subscription no longer renews (the
     reader cancelled it in the store) the web sells again, as after any ended plan."""
     shop = open_shop(**PADDLE, **OPERATOR, paddle_api_key=KEY,
-                     freemius_mode="sandbox", freemius_checkout_enabled=True, freemius_public_key="test",
+                     freemius_mode="sandbox", freemius_checkout_enabled=True,
+                     freemius_sandbox_context="1234567890", freemius_sandbox_token="a" * 32,
                      freemius_secret_key="test", freemius_api_key="test")
     asked = []
 

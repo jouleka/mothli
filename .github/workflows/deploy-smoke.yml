@@ -197,7 +197,6 @@ jobs:
           echo "pdl_ntfset_$(repeat smokestandin 3)" | deploy/setup.sh set PADDLE_WEBHOOK_SECRET
           echo "pdl_sdbx_apikey_$(repeat smokestandin 4)" | deploy/setup.sh set PADDLE_API_KEY
           echo sandbox | deploy/setup.sh set FREEMIUS_MODE --replace
-          echo smoke-public-key | deploy/setup.sh set FREEMIUS_PUBLIC_KEY
           echo smoke-secret-key | deploy/setup.sh set FREEMIUS_SECRET_KEY
           echo smoke-api-token | deploy/setup.sh set FREEMIUS_API_KEY
           deploy/setup.sh check

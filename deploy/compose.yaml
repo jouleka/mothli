@@ -146,6 +146,8 @@ services:
       # Paddle secrets never reach it, and the app's "Paddle needs the billing role" check, which
       # only the web process can pass, is not asked of it. The price ids stay: they are not secret.
       FREEMIUS_MODE: "off"
+      FREEMIUS_CHECKOUT_ENABLED: "false"
+      FREEMIUS_SANDBOX_TOKEN: ""
       FREEMIUS_SECRET_KEY: ""
       FREEMIUS_API_KEY: ""
       PADDLE_WEBHOOK_SECRET: ""
@@ -199,6 +201,8 @@ services:
       # As for the worker: Paddle is the web process's alone (an account whose plan still renews
       # is held by what the database says, not by asking Paddle).
       FREEMIUS_MODE: "off"
+      FREEMIUS_CHECKOUT_ENABLED: "false"
+      FREEMIUS_SANDBOX_TOKEN: ""
       FREEMIUS_SECRET_KEY: ""
       FREEMIUS_API_KEY: ""
       PADDLE_WEBHOOK_SECRET: ""
