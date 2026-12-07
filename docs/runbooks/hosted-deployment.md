@@ -489,7 +489,7 @@ says only that Mothli is not open for sign-ups here, and **the server refuses to
 `PADDLE_API_KEY requires OPERATOR_LEGAL_NAME, OPERATOR_COUNTRY and OPERATOR_CONTACT_EMAIL`. A
 value with markup or on more than one line, or the template's placeholder, is refused by name.
 
-**Public prices** come from the Freemius pricing tier in step 4c. The site omits prices when sales are paused or the catalog is unavailable.
+**Public prices** come from the Freemius pricing tier in step 4c. The site omits prices when Freemius is off or the catalog is unavailable.
 
 **The words.** The terms, privacy notice and refunds page are in `frontend/src/public/legal.tsx`
 and are true to what the code does on the day they are dated. Before going live, have them read
@@ -1013,12 +1013,12 @@ the 0052 script if going back further.
 
 ## 4m. The same plan, bought in the apps (ADR 0058)
 
-One plan: bought on the web through Paddle, in the iPhone app through Apple or in the Android app
+One plan: bought on the web through Freemius, in the iPhone app through Apple or in the Android app
 through Google, it is the same plan and works everywhere the reader signs in. Off until you switch
 it on: with none of the settings below in `deploy/app.env` there is no purchase route, the apps
 are told of no store, and nothing about plans changes. Each store is switched on by itself. The
 apps must be signing readers in first (step 4e), and the same two products, at the same prices as
-Paddle's, must exist in each store.
+the web plan’s, must exist in each store.
 
 Mothli receives no messages from the stores. What a subscription is now (renewed, expired, a
 payment being retried, refunded) it learns by asking the store again: every hour ("The regular
@@ -1594,12 +1594,9 @@ To compare, run it for the same number of days before the change and again after
   reader's hidden guards, decided 23 November 2026, ADR 0045), $15 a day for the whole platform
   and $10 a day for story memory (ADR 0044) are the owner's numbers. There are no free weeks
   (ADR 0046): talking with Mothli is the plan from the first question.
-- Paddle (step 4c): Mothli's product and its two price ids, the notification destination and its
-  secret key, the API key and its expiry date, in the sandbox first and then live (`PADDLE_*` in
-  `deploy/app.env`), the regular check in the crontab, and the billing role's password
-  (`MOTHLI_DB_BILLING_PASSWORD` in `deploy/.env`).
+- Freemius web billing (step 4c) uses the product credentials, signed webhook and hourly reconciliation job. Store the billing role password in `MOTHLI_DB_BILLING_PASSWORD` in `deploy/.env`.
 - The app stores (step 4m): the two subscriptions in App Store Connect and in Play Console at
-  Paddle's prices, Apple's In-App Purchase key (its file, key ID and issuer ID), Google's
+  the web plan’s prices, Apple's In-App Purchase key (its file, key ID and issuer ID), Google's
   service account and its JSON key with the two Play Console permissions, the eleven `APPLE_`
   and `GOOGLE_PLAY_` lines in `deploy/app.env`, and the two key files in `deploy/store-keys/`.
 - The phone apps (step 4e): the Auth0 Native application and its client id

@@ -45,6 +45,7 @@ export const PLAN_LINES = {
 } as const;
 /** The server's refusals of a checkout, each in Mothli's voice. */
 export const CHECKOUT_REFUSED: Record<string, string> = {
+  cancellation_pending: "Your previous subscription is still being cancelled. Please try again later.",
   billing_email_required: "Sign in with a verified email address to start checkout.",
   billing_email_in_use: "This billing email is already linked to a checkout. Contact hello@mothli.com for help.",
   plan_not_sold: "That plan isn’t on offer right now. Sorry about that!",

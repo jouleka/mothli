@@ -56,6 +56,8 @@ _TRY_AGAIN_SOON = ("try_again_soon",
                    "Your plan is renewing right now. Please try again in a few minutes.")
 _LIVE = ("active", "trialing", "past_due")
 _FOR_GOOD = date(9999, 12, 31)
+
+
 def _refused(status: int, code: str, message: str) -> JSONResponse:
     return JSONResponse({"detail": {"code": code, "message": message}}, status_code=status,
                         headers=_NO_STORE)
@@ -233,6 +235,13 @@ def plan_payload(row: dict, monthly: frozenset[str], yearly: frozenset[str],
     }
 
 
+def has_billing_commitment(plan: dict) -> bool:
+    """An existing subscription may still charge this reader, including a store payment retry."""
+    return plan["subscribed"] or any(
+        source["provider"] == "freemius" or source_holds(source) for source in plan["sources"]
+    )
+
+
 def read_plan(settings, owner: uuid.UUID) -> dict:
     """The reader's plan, read as the reader on the tenant role (row-level security)."""
     with psycopg.connect(settings.hosted_tenant_dsn.get_secret_value(),
@@ -300,15 +309,13 @@ async def plan_response(request: Request, owner: OwnerId,
                                 guard=store_guard(request.app.state))
     payload = await run_in_threadpool(read_plan, settings, owner.value)
     bearer = session is not None and session.via == "bearer"
-    store_held = any(source_holds(item) for item in payload["sources"])
     store = None
     if session is not None:
         store = await run_in_threadpool(_store_section, request, owner, session, payload)
     freemius = settings.freemius_mode != "off"
-    fs_held = any(source["provider"] == "freemius" for source in payload["sources"])
     extra = {}
     if (freemius and settings.freemius_checkout_enabled and not bearer
-            and not store_held and not fs_held and not payload["subscribed"]):
+            and not has_billing_commitment(payload)):
         extra["freemius_checkout"] = True
     return JSONResponse({**payload, **extra, "manage": settings.paddle_api_key is not None and not bearer,
                          "checkout": None,

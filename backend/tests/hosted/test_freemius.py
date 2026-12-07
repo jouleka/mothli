@@ -113,3 +113,15 @@ def test_checkout_and_signed_license_lifecycle(database, role_dsn, monkeypatch):
     license["is_cancelled"] = True
     assert send(signature).status_code == 204
     assert read_plan(config, reader)["state"] == "ended"
+
+    # A refunded Paddle subscription can still renew until its cancellation arrives.
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE reader_plans SET refunded_at=now(),ends_at=now(),paddle_status='active',"
+                     " paddle_subscription_id=%s,paddle_occurred_at=now() WHERE owner_id=%s",
+                     ("sub_" + "a" * 26, reader))
+    with pytest.raises(HTTPException) as pending:
+        fs.start(config, reader, identity, "monthly")
+    assert pending.value.detail == {"code": "cancellation_pending"}
+    with psycopg.connect(database) as conn:
+        conn.execute("UPDATE reader_plans SET paddle_status='canceled' WHERE owner_id=%s", (reader,))
+    assert "billing_cycle=monthly" in fs.start(config, reader, identity, "monthly")

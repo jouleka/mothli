@@ -36,9 +36,6 @@ APPROVED_SECURITY_LOG_MESSAGES = frozenset(
         "paddle call failed: server",
         "paddle call failed: unreadable",
         "paddle call refused",
-        # Paddle refused PADDLE_CHECKOUT_URL: its domain is not approved yet.
-        "paddle refused the checkout address: approve the domain of PADDLE_CHECKOUT_URL in "
-        "Paddle under Website approval",
         # ADR 0045 step 7: the cancel owed to a reader who asked to delete their account
         # (app/hosted/subscribe.py), and an account the purge holds while its plan still renews
         # (app/hosted/purge.py). Neither names anyone.

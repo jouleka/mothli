@@ -20,8 +20,7 @@ from starlette.concurrency import run_in_threadpool
 from app.hosted.auth.addresses import normalize_email
 from app.hosted.auth.api import _NO_STORE, AuthenticatedSession
 from app.hosted.billing import _raw_body
-from app.hosted.subscribe import CheckoutIn, read_plan
-from app.hosted.store_purchases import source_holds
+from app.hosted.subscribe import CheckoutIn, has_billing_commitment, read_plan
 from app.hosted.tenant.api import _cookie_csrf_owner, _session
 from app.hosted.tenant.models import OwnerId
 
@@ -67,7 +66,7 @@ def start(settings, owner, identity, cycle):
     if not settings.freemius_checkout_enabled:
         raise HTTPException(404, {"code": "plan_not_sold"})
     plan = read_plan(settings, owner)
-    if plan["subscribed"] or any(source_holds(s) or s["provider"] == "freemius" for s in plan["sources"]):
+    if has_billing_commitment(plan):
         raise HTTPException(409, {"code": "already_subscribed"})
     with psycopg.connect(_dsn(settings), connect_timeout=3) as conn:
         conn.execute("SELECT set_config('app.owner_id', %s, true)", (str(owner),))
@@ -76,13 +75,16 @@ def start(settings, owner, identity, cycle):
         key = address_key(settings, email)
         if not key:
             raise HTTPException(409, {"code": "billing_email_required"})
-        conn.execute(
+        intent = conn.execute(
             "INSERT INTO public.reader_plans AS p(owner_id, fs_checkout_address, fs_checkout_since)"
             " VALUES (%s,%s,now()) ON CONFLICT(owner_id) DO UPDATE SET"
             " fs_checkout_since=CASE WHEN p.fs_checkout_address=EXCLUDED.fs_checkout_address"
             " AND p.fs_checkout_since > now()-interval '23 hours' THEN p.fs_checkout_since ELSE now() END, fs_checkout_address=EXCLUDED.fs_checkout_address,"
-            " fs_cancel_owed=false",
-            (owner, key))
+            " fs_cancel_owed=false"
+            " WHERE p.refunded_at IS NULL OR p.paddle_status = 'canceled' RETURNING 1",
+            (owner, key)).fetchone()
+        if not intent:
+            raise HTTPException(409, {"code": "cancellation_pending"})
     return checkout_url(settings, email, cycle)
 
 

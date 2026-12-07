@@ -153,7 +153,7 @@ def test_each_policy_page_is_there_in_full_with_who_runs_mothli(tmp_path, built)
     assert "Example Reading Ltd, based in Ireland." in contact
 
 
-APP_NEVER = re.compile(r"paddle|checkout|front page|[$€£]\s?\d|Back to Mothli|<footer|<nav", re.I)
+APP_NEVER = re.compile(r"freemius|paddle|checkout|front page|[$€£]\s?\d|Back to Mothli|<footer|<nav", re.I)
 
 
 def test_asked_as_the_apps_ask_the_first_page_written_is_the_apps_own(tmp_path, built) -> None:
@@ -280,7 +280,7 @@ def test_without_prices_or_operator_the_pages_say_nothing_untrue(tmp_path, built
     assert "You’ll see the prices when you choose." in found["/"].text
 
 
-def test_paddle_failing_gives_the_plan_without_figures(tmp_path, built) -> None:
+def test_catalog_failure_gives_the_plan_without_figures(tmp_path, built) -> None:
     found, _recorder = fetch(tmp_path, built, ["/"], lambda: None, **FREEMIUS)
     assert found["/"].status_code == 200
     assert "You’ll see the prices when you choose." in found["/"].text
