@@ -1,7 +1,7 @@
 {
  "slug": "the-vidiot",
  "rank": 72,
- "built": "2026-11-30",
+ "built": "2026-12-07",
  "pg": 78057,
  "title": "The Vidiot",
  "author": "Ib Melchior",
@@ -12,7 +12,7 @@
  ],
  "minutes": 27,
  "short": "The Vidiot",
- "chapters": 2,
+ "chapters": 1,
  "cover": true,
  "authors": [
   {
@@ -36,19 +36,6 @@
  "cast": [
   {
    "chapter": 1,
-   "label": "the opening pages",
-   "people": [
-    {
-     "name": "Mr. Melchior",
-     "also": [],
-     "line": "For Mr. Melchior is the son of a singer so famous that to mention his name would be redundant.",
-     "from": 1,
-     "from_label": "the opening pages"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
    "label": "Chapter 1",
    "people": [
     {
@@ -57,35 +44,35 @@
       "Mr. Don Hartley"
      ],
      "line": "“Mr. Don Hartley to see you, sir,” she announced.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter 1"
     },
     {
      "name": "George",
      "also": [],
      "line": "George picked up his earphones from the desk and spoke into the tiny mike.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter 1"
     },
     {
      "name": "Barnes",
      "also": [],
      "line": "If he could have everything set up when George returned the director was bound to send a note of commendation to Barnes, the big brass in the front office.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter 1"
     },
     {
      "name": "General Electric",
      "also": [],
      "line": "He’d let someone like General Electric handle it.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter 1"
     },
     {
      "name": "Mr. Kenmore",
      "also": [],
      "line": "“I was hooking up the matting amplifier for Mr. Kenmore on the ‘Planeteer’ show—and I dropped the worklight into it.",
-     "from": 2,
+     "from": 1,
      "from_label": "Chapter 1"
     }
    ]

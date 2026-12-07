@@ -137,7 +137,7 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
   const facts = [
     "Public domain",
     time && `${time} to read`,
-    !book.kind && `${book.chapters} chapters`,
+    !book.kind && `${book.chapters} ${book.chapters === 1 ? "chapter" : "chapters"}`,
     book.genres.slice(0, 2).join(", "),
   ].filter(Boolean).join(" · ");
   return (
@@ -170,7 +170,9 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
         <section className="pp-section lb-cast" aria-labelledby="whos-who">
           <h2 id="whos-who">Who’s who in {book.short}, {UNITS[unitsOf(book)].by}</h2>
           <CastNote book={book} />
-          {book.cast.map((section) => <Chapter key={section.chapter} book={book} section={section} />)}
+          <div data-nosnippet="">
+            {book.cast.map((section) => <Chapter key={section.chapter} book={book} section={section} />)}
+          </div>
         </section>
 
         <section className="pp-section" aria-labelledby="ask">

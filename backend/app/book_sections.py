@@ -183,6 +183,41 @@ def _context(heading: dict, every: list[dict]) -> str:
     return higher[-1]["name"]
 
 
+def numbered_contents_sections(chapters: list[dict]) -> list[dict] | None:
+    """Match printed contents entries to consecutive EPUB chapter titles. Some illustrated
+    editions put each chapter number at the *end* of the preceding atom. Require agreement
+    between number, title, and body before discarding the introductory matter."""
+    for index, contents in enumerate(chapters):
+        if (contents.get("title") or "").strip(" .").casefold() not in {"contents", "table of contents"}:
+            continue
+        entries = re.findall(r"\b([IVXLCDM]+)\.\s+([^\d]+?)\s+\d+\b", contents["text"])
+        if len(entries) < 2:
+            continue
+        first = len(chapters) - len(entries)
+        if first <= index:
+            continue
+        sections = []
+        for ordinal, (number, title) in enumerate(entries, start=1):
+            i = first + ordinal - 1
+            chapter = chapters[i]
+            heading = (chapter.get("title") or "").strip()
+            body = chapter["text"].strip()
+            if (number != _roman(ordinal)
+                    or title.casefold().rstrip(".") != heading.casefold().rstrip(".")
+                    or not body.startswith(heading)
+                    or not re.search(rf"(?<!\w){number}\.$", chapters[i - 1]["text"].rstrip())):
+                break
+            body = body[len(heading):].strip()
+            if ordinal < len(entries):
+                body = body.removesuffix(f"{_roman(ordinal + 1)}.").rstrip()
+            if not body:
+                break
+            sections.append({**chapter, "ordinal": ordinal, "label": f"Chapter {number}", "text": body})
+        if len(sections) == len(entries):
+            return sections
+    return None
+
+
 def divisions(chapters: list[dict]) -> tuple[list[dict] | None, list[str]]:
     """``(sections, problems)``. ``sections`` is ``[{ordinal, label, title, part_label, text}]`` cut at
     the book's own numbered headings, or None when it numbers no divisions of its own (it is then cut

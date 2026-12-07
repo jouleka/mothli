@@ -303,21 +303,24 @@ const latest = (books: Book[]) => books.map((book) => book.built).sort().at(-1)!
 
 /** Every public address: the front page, the guides and their indexes, the free library's book
  * pages, and the small print. */
-export function sitemap(built: string): string {
-  const entries: { path: string; modified: string; priority: string }[] = [
-    { path: "/", modified: built, priority: "1.0" },
-    ...SECTIONS.map((section) => ({ path: SECTION_PATHS[section], modified: built, priority: "0.8" })),
+export function sitemap(): string {
+  const entries: { path: string; modified?: string; priority: string }[] = [
+    { path: "/", priority: "1.0" },
+    ...SECTIONS.map((section) => ({ path: SECTION_PATHS[section], priority: "0.8" })),
     ...GUIDES.map((guide) => ({ path: guide.path, modified: guide.updated, priority: "0.7" })),
-    { path: LIBRARY_PATH, modified: built, priority: "0.7" },
+    { path: LIBRARY_PATH, priority: "0.7" },
     ...BOOKS.map((book) => ({ path: bookPath(book), modified: book.built, priority: "0.6" })),
-    { path: AUTHORS_PATH, modified: built, priority: "0.6" },
+    { path: AUTHORS_PATH, priority: "0.6" },
     ...authorsWithPages().map((author) => ({ path: authorPath(author), modified: latest(author.books), priority: "0.6" })),
-    { path: COLLECTIONS_PATH, modified: built, priority: "0.6" },
+    { path: COLLECTIONS_PATH, priority: "0.6" },
     ...COLLECTIONS.map((collection) => ({ path: collectionPath(collection), modified: latest(collection.books), priority: "0.6" })),
-    ...Object.values(PAGE_PATHS).map((path) => ({ path, modified: built, priority: "0.3" })),
+    ...Object.values(PAGE_PATHS).map((path) => ({ path, priority: "0.3" })),
   ];
-  const urls = entries.map(({ path, modified, priority }) =>
-    `  <url><loc>${xml(absolute(path))}</loc><lastmod>${modified}</lastmod><priority>${priority}</priority></url>`);
+  // Include a date only where the content carries one. A rebuild can leave a page unchanged.
+  const urls = entries.map(({ path, modified, priority }) => {
+    const lastmod = modified ? `<lastmod>${modified}</lastmod>` : "";
+    return `  <url><loc>${xml(absolute(path))}</loc>${lastmod}<priority>${priority}</priority></url>`;
+  });
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`;
 }
 

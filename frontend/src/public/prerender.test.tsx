@@ -97,6 +97,10 @@ describe("the pages written out", () => {
           for (const link of NAV) expect(document).toContain(link);
           expect(document).toContain('<a href="/guides">Guides</a>');
         }
+        if (page === "front") {
+          expect(document).toContain('<a href="/library">browse free classics</a>');
+          expect(document).toContain('<a href="/guides/spoiler-free-book-recaps">sample spoiler-free recap</a>');
+        }
         // Structured data on the front page only, and never able to close its own element.
         const structured = [...document.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
         expect(structured.length, page).toBe(page === "front" ? 3 : 0);

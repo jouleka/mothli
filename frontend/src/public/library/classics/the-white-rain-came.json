@@ -1,7 +1,7 @@
 {
  "slug": "the-white-rain-came",
  "rank": 70,
- "built": "2026-11-30",
+ "built": "2026-12-07",
  "pg": 78055,
  "title": "The White Rain Came",
  "author": "Sam Merwin, Jr.",
@@ -11,7 +11,7 @@
  ],
  "minutes": 81,
  "short": "The White Rain Came",
- "chapters": 8,
+ "chapters": 6,
  "cover": true,
  "authors": [
   {
@@ -34,95 +34,82 @@
  "shelves": [],
  "cast": [
   {
-   "chapter": 2,
-   "label": "the opening pages",
-   "people": [
-    {
-     "name": "Mr. Ferrat",
-     "also": [],
-     "line": "Since then demands for a sequel have been so insistent that when Mr. Ferrat walked into our office with this exciting lead novelette in his briefcase our joy was unconfined.",
-     "from": 2,
-     "from_label": "the opening pages"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
+   "chapter": 1,
    "label": "Chapter 1",
    "people": [
     {
      "name": "Lynne",
      "also": [],
      "line": "Lynne was one of the few Earth-trained twins ever sent to Mars to join her brother.",
-     "from": 3,
+     "from": 1,
      "from_label": "Chapter 1"
     },
     {
      "name": "Rolf",
      "also": [],
      "line": "Even less reassuring was her certain knowledge that Rolf was drunk.",
-     "from": 3,
+     "from": 1,
      "from_label": "Chapter 1"
     },
     {
      "name": "Joanna",
      "also": [],
      "line": "Joanna seemed to have entered into the festivities with all the vitality of her youth and her uninhibited mixture of Caucasian, Oriental and Hamitic blood strains.",
-     "from": 3,
+     "from": 1,
      "from_label": "Chapter 1"
     }
    ]
   },
   {
-   "chapter": 4,
-   "label": "Chapter 2",
+   "chapter": 2,
+   "label": "Chapter II",
    "people": [
     {
      "name": "Rana",
      "also": [],
      "line": "Juan was dead, Rana mentally erased by whatever had happened.",
-     "from": 4,
-     "from_label": "Chapter 2"
+     "from": 2,
+     "from_label": "Chapter II"
     },
     {
      "name": "Earthmen",
      "also": [],
      "line": "Here, beneath a girdered ceiling adorned with the stunted evergreens grown by Earthmen on Mars, a table had been set up for the marriage parties of each city, according to tradition.",
-     "from": 3,
+     "from": 1,
      "from_label": "Chapter 1"
     },
     {
      "name": "Juan",
      "also": [],
      "line": "Juan was dead, Rana mentally erased by whatever had happened.",
-     "from": 4,
-     "from_label": "Chapter 2"
+     "from": 2,
+     "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 5,
-   "label": "Chapter 3",
+   "chapter": 3,
+   "label": "Chapter III",
    "people": [
     {
      "name": "Revere",
      "also": [],
      "line": "…one, as far as Lynne was concerned, had begun three Martian days earlier when the settlers of the Barkutburg station—the residence of Lao, Revere and, until recently, of Lynne—had thrown a thirty-six hour wingding for the departing bride.",
-     "from": 3,
+     "from": 1,
      "from_label": "Chapter 1"
     },
     {
      "name": "Tony",
      "also": [],
      "line": "Somehow, in his grimness, tubby Tony looked gaunt.",
-     "from": 4,
-     "from_label": "Chapter 2"
+     "from": 2,
+     "from_label": "Chapter II"
     }
    ]
   },
   {
-   "chapter": 6,
-   "label": "Chapter 4",
+   "chapter": 4,
+   "label": "Chapter IV",
    "people": [
     {
      "name": "Lieutenant Patrick Suzuki",
@@ -130,42 +117,42 @@
       "Suzuki"
      ],
      "line": "I’m Lieutenant Patrick Suzuki, commandant pro tem of what’s left to Callisto Mission.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 4,
+     "from_label": "Chapter IV"
     },
     {
      "name": "MacDougald",
      "also": [],
      "line": "Suzuki looked at one of his technicians, a bearded, copper-skinned man called MacDougald.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 4,
+     "from_label": "Chapter IV"
     },
     {
      "name": "Mr. Mole",
      "also": [],
      "line": "…and ugliness and sheer passion that, inevitably, Lynne found herself recalling Mr. Mole, in Kenneth Grahame’s archaic but still-loved Wind in the Willows , when that little animal heard the magic Pipes of Pan and found their song beyond…",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 4,
+     "from_label": "Chapter IV"
     },
     {
      "name": "Mr. Marcein",
      "also": [],
      "line": "You’d better be getting the lady back to Mars, Mr. Marcein.”",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 4,
+     "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 7,
-   "label": "Chapter 5",
+   "chapter": 5,
+   "label": "Chapter V",
    "people": [
     {
      "name": "Goldberg",
      "also": [],
      "line": "He and Goldberg and half the crew were to stay put, while MacDougald and the rest of the E.I.A. survivors were to move to the other expeditionary ship.",
-     "from": 6,
-     "from_label": "Chapter 4"
+     "from": 4,
+     "from_label": "Chapter IV"
     },
     {
      "name": "Mr. Radchev",
@@ -173,21 +160,21 @@
       "Radchev"
      ],
      "line": "Relations remained strained until Rolf and Radchev, a swarthy giant with an unexpected, and quite startling shock of corn-white hair, arrived on the scene.",
-     "from": 7,
-     "from_label": "Chapter 5"
+     "from": 5,
+     "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 8,
-   "label": "Chapter 6",
+   "chapter": 6,
+   "label": "Chapter VI",
    "people": [
     {
      "name": "Mrs. Marcein",
      "also": [],
      "line": "“I think I’m beginning to understand what Mrs. Marcein is driving at.",
-     "from": 8,
-     "from_label": "Chapter 6"
+     "from": 6,
+     "from_label": "Chapter VI"
     }
    ]
   }

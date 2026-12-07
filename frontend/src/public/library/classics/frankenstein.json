@@ -1,7 +1,7 @@
 {
  "slug": "frankenstein",
  "rank": 2,
- "built": "2026-11-30",
+ "built": "2026-12-07",
  "pg": 84,
  "title": "Frankenstein; Or, The Modern Prometheus",
  "author": "Mary Wollstonecraft Shelley",
@@ -96,20 +96,6 @@
      "line": "On the evening previous to her being brought to my home, my mother had said playfully, “I have a pretty present for my Victor—tomorrow he shall have it.",
      "from": 5,
      "from_label": "Chapter 1"
-    },
-    {
-     "name": "King Arthur",
-     "also": [],
-     "line": "…to enter into masquerades, in which the characters were drawn from the heroes of Roncesvalles, of the Round Table of King Arthur, and the chivalrous train who shed their blood to redeem the holy sepulchre from the hands of the infidels.",
-     "from": 6,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Sir Isaac Newton",
-     "also": [],
-     "line": "Sir Isaac Newton is said to have avowed that he felt like a child picking up shells beside the great and unexplored ocean of truth.",
-     "from": 6,
-     "from_label": "Chapter 2"
     }
    ]
   },
@@ -282,13 +268,6 @@
      "line": "The girl was called sister or Agatha, and the youth Felix, brother, or son .",
      "from": 16,
      "from_label": "Chapter 12"
-    },
-    {
-     "name": "Arabian",
-     "also": [],
-     "line": "I was like the Arabian who had been buried with the dead and found a passage to life, aided only by one glimmering and seemingly ineffectual light.",
-     "from": 8,
-     "from_label": "Chapter 4"
     }
    ]
   },
@@ -315,13 +294,6 @@
      "line": "The plot of Felix was quickly discovered, and De Lacey and Agatha were thrown into prison.",
      "from": 18,
      "from_label": "Chapter 14"
-    },
-    {
-     "name": "Werter",
-     "also": [],
-     "line": "Fortunately the books were written in the language, the elements of which I had acquired at the cottage; they consisted of Paradise Lost , a volume of Plutarch’s Lives , and the Sorrows of Werter .",
-     "from": 19,
-     "from_label": "Chapter 15"
     }
    ]
   },

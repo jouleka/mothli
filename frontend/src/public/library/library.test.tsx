@@ -224,7 +224,7 @@ describe("the book's words", () => {
 
 describe("what crawlers and assistants read", () => {
   test("the sitemap lists the index and every book, dated when its data last changed", () => {
-    const xml = sitemap("2026-12-01");
+    const xml = sitemap();
     expect(xml).toContain("<loc>https://mothli.com/library</loc>");
     for (const book of BOOKS) {
       expect(xml).toContain(`<loc>https://mothli.com${bookPath(book)}</loc><lastmod>${book.built}</lastmod>`);

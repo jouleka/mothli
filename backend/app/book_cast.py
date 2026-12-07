@@ -435,7 +435,7 @@ def _main_name(known: list[_Name]) -> _Name:
     ))[0]
 
 
-def cast_by_chapter(chapters: list[dict]) -> list[dict]:
+def cast_by_chapter(chapters: list[dict], *, excluded: frozenset[str] = frozenset()) -> list[dict]:
     """``[{chapter, label, people: [{name, also, line, from, from_label}]}]``: for each chapter in
     which someone is first listed, those people, each with the names they go by so far and one of
     the first lines that name them, from that chapter or before it.
@@ -449,6 +449,8 @@ def cast_by_chapter(chapters: list[dict]) -> list[dict]:
             order += 1
             seen_here = set()
             for key, shown, title, words, at_start in _found_in(sentence):
+                if shown in excluded:
+                    continue
                 name = names.get(key)
                 if name is None:
                     name = names[key] = _Name(key=key, shown=_restore(shown), title=title, words=words, first=ordinal)

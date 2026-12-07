@@ -55,8 +55,7 @@ describe("SignInGate", () => {
     expect(screen.queryByText("The shelf")).toBeNull();
     expect(screen.getByRole("heading", { level: 1, name: "Read with a friend in the margin." })).toBeTruthy();
     // One way in, offered on the welcome and again beside the prices (L9 of the plan walk):
-    // the same door; every other link is the footer's (the public pages, ADR 0045 step 8, and
-    // the guides).
+    // the same door. Visitors can browse the two public reading resources before signing in.
     const doors = screen.getAllByRole("link", { name: "Sign in to start reading" });
     expect(doors).toHaveLength(2);
     const [door, again] = doors;
@@ -64,7 +63,11 @@ describe("SignInGate", () => {
     expect(again.getAttribute("href")).toBe(door.getAttribute("href"));
     expect(again.closest(".pp-about")).toBeTruthy();
     const footer = screen.getByRole("navigation", { name: "About Mothli" }).closest("footer")!;
-    expect(screen.getAllByRole("link").filter((link) => !footer.contains(link))).toEqual(doors);
+    const recap = screen.getByRole("link", { name: "sample spoiler-free recap" });
+    const library = screen.getByRole("link", { name: "browse free classics" });
+    expect(recap.getAttribute("href")).toBe("/guides/spoiler-free-book-recaps");
+    expect(library.getAttribute("href")).toBe("/library");
+    expect(screen.getAllByRole("link").filter((link) => !footer.contains(link))).toEqual([door, recap, library, again]);
     expect(container.querySelector("form, input")).toBeNull();
     expect(await axeAA(container)).toHaveNoViolations();
   });

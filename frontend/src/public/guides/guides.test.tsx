@@ -101,6 +101,16 @@ describe("the guides written out", () => {
     }
   });
 
+  test("the sample recap stays behind its chapter boundary and leads to the source book", () => {
+    const html = files["guides/spoiler-free-book-recaps.html"];
+    const page = new DOMParser().parseFromString(html, "text/html");
+    const sample = page.querySelector("details");
+    expect(sample?.open).toBe(false);
+    expect(sample?.querySelector("summary")?.textContent).toContain("through Chapter 3");
+    expect(sample?.querySelector("[data-nosnippet]")?.textContent).toContain("dances twice with Jane");
+    expect(page.querySelector('a[href="/library/pride-and-prejudice"]')).toBeTruthy();
+  });
+
   test("a broken guide fails the build", () => {
     const base: Guide = { ...GUIDES[0] };
     expect(() => checkGuides([{ ...base, path: "/guides/Bad Path" }])).toThrow(/bad guide address/);
@@ -112,8 +122,9 @@ describe("the guides written out", () => {
 
 describe("what crawlers and assistants read", () => {
   test("the sitemap lists every public address, absolute", () => {
-    const xml = sitemap("2026-11-30");
+    const xml = sitemap();
     const listed = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url);
+    expect(xml).toContain("<loc>https://mothli.com/privacy</loc><priority>");
     expect(new Set(listed)).toEqual(new Set([...KNOWN].map((path) => `https://mothli.com${path}`)));
   });
 

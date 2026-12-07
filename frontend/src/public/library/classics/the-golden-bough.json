@@ -1,7 +1,7 @@
 {
  "slug": "the-golden-bough",
  "rank": 253,
- "built": "2026-11-30",
+ "built": "2026-12-07",
  "pg": 3623,
  "title": "The Golden Bough: A Study of Magic and Religion",
  "author": "James George Frazer",
@@ -11,7 +11,7 @@
  ],
  "minutes": 1554,
  "short": "The Golden Bough",
- "chapters": 205,
+ "chapters": 69,
  "cover": true,
  "authors": [
   {
@@ -40,484 +40,466 @@
  ],
  "cast": [
   {
-   "chapter": 34,
-   "label": "Chapter 2",
+   "chapter": 1,
+   "label": "Chapter I",
    "people": [
     {
      "name": "Diana",
      "also": [],
-     "line": "Diana and Virbius 2.",
+     "line": "Diana herself might still linger by this lonely shore, still haunt these woodlands wild.",
      "from": 1,
-     "from_label": "the opening pages"
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Egeria",
+     "also": [],
+     "line": "One was Egeria, the nymph of the clear water which, bubbling from the basaltic rocks, used to fall in graceful cascades into the lake at the place called Le Mole, because here were established the mills of the modern village of Nemi.",
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Virbius",
      "also": [],
-     "line": "Diana and Virbius WHO does not know Turner’s picture of the Golden Bough?",
-     "from": 34,
-     "from_label": "Chapter 2"
+     "line": "Legend had it that Virbius was the young Greek hero Hippolytus, chaste and fair, who learned the art of venery from the centaur Chiron, and spent all his days in the greenwood chasing wild beasts with the virgin huntress Artemis (the Greek…",
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Orestes",
      "also": [],
      "line": "According to one story the worship of Diana at Nemi was instituted by Orestes, who, after killing Thoas, King of the Tauric Chersonese (the Crimea), fled with his sister to Italy, bringing with him the image of the Tauric Diana hidden in a…",
-     "from": 34,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Manius Egerius",
-     "also": [],
-     "line": "This proverb some explained by alleging that Manius Egerius was the ancestor of a long and distinguished line, whereas others thought it meant that there were many ugly and deformed people at Aricia, and they derived the name Manius from…",
-     "from": 34,
-     "from_label": "Chapter 2"
-    },
-    {
-     "name": "Theseus",
-     "also": [],
-     "line": "For Aphrodite, stung by his scorn, inspired his stepmother Phaedra with love of him; and when he disdained her wicked advances she falsely accused him to his father Theseus.",
-     "from": 34,
-     "from_label": "Chapter 2"
-    }
-   ]
-  },
-  {
-   "chapter": 36,
-   "label": "Chapter 4",
-   "people": [
-    {
-     "name": "Egeria",
-     "also": [],
-     "line": "One was Egeria, the nymph of the clear water which, bubbling from the basaltic rocks, used to fall in graceful cascades into the lake at the place called Le Mole, because here were established the mills of the modern village of Nemi.",
-     "from": 34,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Servius",
      "also": [],
      "line": "That partner, if Servius is right, was Virbius.",
-     "from": 36,
-     "from_label": "Chapter 4"
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Manius Egerius",
+     "also": [],
+     "line": "This proverb some explained by alleging that Manius Egerius was the ancestor of a long and distinguished line, whereas others thought it meant that there were many ugly and deformed people at Aricia, and they derived the name Manius from…",
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Theseus",
+     "also": [],
+     "line": "For Aphrodite, stung by his scorn, inspired his stepmother Phaedra with love of him; and when he disdained her wicked advances she falsely accused him to his father Theseus.",
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 39,
-   "label": "Chapter 7",
+   "chapter": 3,
+   "label": "Chapter III",
    "people": [
     {
      "name": "Greeks",
      "also": [],
      "line": "Pliny tells of another, or perhaps the same, bird, to which the Greeks gave their name for jaundice, because if a jaundiced man saw it, the disease left him and slew the bird.",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Central Australia",
      "also": [],
-     "line": "Nowhere is the theory of sympathetic magic more systematically carried into practice for the maintenance of the food supply than in the barren regions of Central Australia.",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "line": "…of Melanesia and America, is carried a step further by the aborigines of Central Australia, who conceive that under certain circumstances the near relations of a wounded man must grease themselves, restrict their diet, and regulate…",
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Malay",
      "also": [],
      "line": "A Malay who has baited a trap for crocodiles, and is awaiting results, is careful in eating his curry always to begin by swallowing three lumps of rice successively; for this helps the bait to slide more easily down the crocodile’s throat.",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Galelareese",
      "also": [],
      "line": "Among the Galelareese, who inhabit a district in the northern part of Halmahera, a large island to the west of New Guinea, it is a maxim that when you are loading your gun to go out shooting, you should always put the bullet in your mouth…",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Gabriel",
      "also": [],
-     "line": "…not be on your head, you should say: “ It is not I who am burying him, It is Gabriel who is burying him. ” Thus the guilt of the murder will be laid on the shoulders of the archangel Gabriel, who is a great deal better able to bear it…",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "line": "Thus the guilt of the murder will be laid on the shoulders of the archangel Gabriel, who is a great deal better able to bear it than you are.",
+     "from": 3,
+     "from_label": "Chapter III"
     },
-    {
-     "name": "Rev. James Macdonald",
-     "also": [],
-     "line": "The Rev. James Macdonald, now of Reay in Caithness, tells us that in his boyhood when he was fishing with companions about Loch Aline and they had had no bites for a long time, they used to make a pretence of throwing one of their fellows…",
-     "from": 39,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Mr. Fitzgerald Marriott",
-     "also": [],
-     "line": "In the West African town of Framin, while the Ashantee war was raging some years ago, Mr. Fitzgerald Marriott saw a dance performed by women whose husbands had gone as carriers to the war.",
-     "from": 39,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Queen Charlotte Islands",
-     "also": [],
-     "line": "Among the Haida Indians of the Queen Charlotte Islands, when the men had gone to war, the women at home would get up very early in the morning and pretend to make war by falling upon their children and feigning to take them for slaves.",
-     "from": 39,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Mr. Pegotty",
-     "also": [],
-     "line": "“People can’t die, along the coast,” said Mr. Pegotty, “except when the tide’s pretty nigh out.",
-     "from": 39,
-     "from_label": "Chapter 7"
-    }
-   ]
-  },
-  {
-   "chapter": 40,
-   "label": "Chapter 8",
-   "people": [
     {
      "name": "Dr. Howitt",
      "also": [],
      "line": "The late Dr. Howitt once acted as custodian of the teeth which had been extracted from some novices at a ceremony of initiation, and the old men earnestly besought him not to carry them in a bag in which they knew that he had some quartz…",
-     "from": 40,
-     "from_label": "Chapter 8"
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Bacon",
      "also": [],
      "line": "Remedies of the sort which Bacon deemed worthy of his attention are still in vogue in the eastern counties of England.",
-     "from": 40,
-     "from_label": "Chapter 8"
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Rev. James Macdonald",
+     "also": [],
+     "line": "The Rev. James Macdonald, now of Reay in Caithness, tells us that in his boyhood when he was fishing with companions about Loch Aline and they had had no bites for a long time, they used to make a pretence of throwing one of their fellows…",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Fitzgerald Marriott",
+     "also": [],
+     "line": "In the West African town of Framin, while the Ashantee war was raging some years ago, Mr. Fitzgerald Marriott saw a dance performed by women whose husbands had gone as carriers to the war.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Queen Charlotte Islands",
+     "also": [],
+     "line": "Among the Haida Indians of the Queen Charlotte Islands, when the men had gone to war, the women at home would get up very early in the morning and pretend to make war by falling upon their children and feigning to take them for slaves.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Mr. Pegotty",
+     "also": [],
+     "line": "“People can’t die, along the coast,” said Mr. Pegotty, “except when the tide’s pretty nigh out.",
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Master Simmons",
      "also": [],
      "line": "In proof of this she named old Master Simmons, who had a very large pig’s tooth in his upper jaw, a personal defect that he always averred was caused by his mother, who threw away one of his cast teeth by accident into the hog’s trough.",
-     "from": 40,
-     "from_label": "Chapter 8"
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Mr. Howitt",
      "also": [],
      "line": "Seeing a Tatungolung man very lame, Mr. Howitt asked him what was the matter.",
-     "from": 40,
-     "from_label": "Chapter 8"
+     "from": 3,
+     "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 42,
-   "label": "Chapter 10",
+   "chapter": 4,
+   "label": "Chapter IV",
    "people": [
     {
      "name": "Professor Maspero",
      "also": [],
      "line": "Speaking of the importance of magic in the East, and especially in Egypt, Professor Maspero remarks that “we ought not to attach to the word magic the degrading idea which it almost inevitably calls up in the mind of a modern.",
-     "from": 42,
-     "from_label": "Chapter 10"
+     "from": 4,
+     "from_label": "Chapter IV"
     }
    ]
   },
   {
-   "chapter": 44,
-   "label": "Chapter 12",
+   "chapter": 5,
+   "label": "Chapter V",
    "people": [
     {
      "name": "Brahman",
      "also": [],
      "line": "Some of the foregoing facts strongly support an interpretation which Professor Oldenberg has given of the rules to be observed by a Brahman who would learn a particular hymn of the ancient Indian collection known as the Samaveda.",
-     "from": 44,
-     "from_label": "Chapter 12"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Professor Oldenberg",
      "also": [],
      "line": "Some of the foregoing facts strongly support an interpretation which Professor Oldenberg has given of the rules to be observed by a Brahman who would learn a particular hymn of the ancient Indian collection known as the Samaveda.",
-     "from": 44,
-     "from_label": "Chapter 12"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Wawamba",
      "also": [],
      "line": "When the Wakondyo, a tribe of Central Africa, desire rain, they send to the Wawamba, who dwell at the foot of snowy mountains, and are the happy possessors of a “rain-stone.",
-     "from": 44,
-     "from_label": "Chapter 12"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Master Chauta",
      "also": [],
      "line": "Here they clear away the grass, and the leader pours beer into a pot which is buried in the ground, while he says, “Master Chauta, you have hardened your heart towards us, what would you have us do?",
-     "from": 44,
-     "from_label": "Chapter 12"
+     "from": 5,
+     "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 47,
-   "label": "Chapter 15",
+   "chapter": 6,
+   "label": "Chapter VI",
    "people": [
     {
      "name": "European",
      "also": [],
      "line": "It was rife in ancient India and ancient Egypt; it is by no means extinct among European peasantry at the present day.",
-     "from": 42,
-     "from_label": "Chapter 10"
+     "from": 4,
+     "from_label": "Chapter IV"
     },
     {
      "name": "Charles",
      "also": [],
      "line": "But it was under his son Charles the Second that the practice seems to have attained its highest vogue.",
-     "from": 47,
-     "from_label": "Chapter 15"
+     "from": 6,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Sir William MacGregor",
      "also": [],
      "line": "Thus Sir William MacGregor tells us that in British New Guinea no one has ever arisen wise enough, bold enough, and strong enough to become the despot even of a single district.",
-     "from": 47,
-     "from_label": "Chapter 15"
+     "from": 6,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Dr. George Brown",
      "also": [],
      "line": "Again, Dr. George Brown tells us that in New Britain “a ruling chief was always supposed to exercise priestly functions, that is, he professed to be in constant communication with the tebarans (spirits), and through their influence he was…",
-     "from": 47,
-     "from_label": "Chapter 15"
+     "from": 6,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Dr. Moffat",
      "also": [],
      "line": "Similarly speaking of the South African tribes in general, Dr. Moffat says that “the rain-maker is in the estimation of the people no mean personage, possessing an influence over the minds of the people superior even to that of the king…",
-     "from": 47,
-     "from_label": "Chapter 15"
+     "from": 6,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Mr. Brooke",
      "also": [],
      "line": "…Samban tribe were thin, the chief immediately replied that they could not be otherwise, since Rajah Brooke had never visited them, and he begged that Mr. Brooke might be induced to visit his tribe and remove the sterility of their land.",
-     "from": 47,
-     "from_label": "Chapter 15"
+     "from": 6,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Queen Elizabeth",
      "also": [],
      "line": "Queen Elizabeth often exercised this miraculous gift of healing.",
-     "from": 47,
-     "from_label": "Chapter 15"
+     "from": 6,
+     "from_label": "Chapter VI"
     },
     {
      "name": "Queen Anne",
      "also": [],
      "line": "However, the practice was continued, as might have been expected, by the dull bigot James the Second and his dull daughter Queen Anne.",
-     "from": 47,
-     "from_label": "Chapter 15"
+     "from": 6,
+     "from_label": "Chapter VI"
     }
    ]
   },
   {
-   "chapter": 48,
-   "label": "Chapter 16",
+   "chapter": 7,
+   "label": "Chapter VII",
    "people": [
     {
      "name": "Aphrodite",
      "also": [],
      "line": "For Aphrodite, stung by his scorn, inspired his stepmother Phaedra with love of him; and when he disdained her wicked advances she falsely accused him to his father Theseus.",
-     "from": 34,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Grand Lama",
      "also": [],
      "line": "Before, however, he is acknowledged as the Grand Lama whom they seek he must satisfy them of his identity.",
-     "from": 48,
-     "from_label": "Chapter 16"
+     "from": 7,
+     "from_label": "Chapter VII"
     },
     {
      "name": "Buddha",
      "also": [],
      "line": "With this view, and in imitation of Buddha, who, before being advanced to the rank of a divinity, had quitted his royal palace and seraglio and retired from the world, Badonsachen withdrew from his palace to an immense pagoda, the largest…",
-     "from": 48,
-     "from_label": "Chapter 16"
+     "from": 7,
+     "from_label": "Chapter VII"
     },
     {
      "name": "Queen Victoria",
      "also": [],
      "line": "There is said to have been a sect in Orissa some years ago who worshipped the late Queen Victoria in her lifetime as their chief divinity.",
-     "from": 48,
-     "from_label": "Chapter 16"
+     "from": 7,
+     "from_label": "Chapter VII"
     },
     {
      "name": "General Nicholson",
      "also": [],
      "line": "This Nikkal Sen was no other than the redoubted General Nicholson, and nothing that the general could do or say damped the ardour of his adorers.",
-     "from": 48,
-     "from_label": "Chapter 16"
+     "from": 7,
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
-   "chapter": 49,
-   "label": "Chapter 17",
+   "chapter": 8,
+   "label": "Chapter VIII",
    "people": [
     {
      "name": "Cambodia",
      "also": [],
      "line": "…ever seen either of them; and their very existence might have passed for a fable, were it not that till lately communications were regularly maintained between them and the King of Cambodia, who year by year exchanged presents with them.",
-     "from": 49,
-     "from_label": "Chapter 17"
+     "from": 8,
+     "from_label": "Chapter VIII"
     },
     {
      "name": "Barea",
      "also": [],
      "line": "The Alfai of the Barea, who is also consulted by the northern Kunama, lives near Tembadere on a mountain alone with his family.",
-     "from": 49,
-     "from_label": "Chapter 17"
+     "from": 8,
+     "from_label": "Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 50,
-   "label": "Chapter 18",
+   "chapter": 9,
+   "label": "Chapter IX",
    "people": [
     {
      "name": "Plutarch",
      "also": [],
      "line": "Plutarch compares the legend with other tales of the loves of goddesses for mortal men, such as the love of Cybele and the Moon for the fair youths Attis and Endymion.",
-     "from": 34,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Germans",
      "also": [],
      "line": "The ancient Germans believed that there was something holy in women, and accordingly consulted them as oracles.",
-     "from": 48,
-     "from_label": "Chapter 16"
+     "from": 7,
+     "from_label": "Chapter VII"
     },
     {
      "name": "Slave Coast",
      "also": [],
      "line": "The wily negro of the Slave Coast, who wishes to fell an ashorin tree, but knows that he cannot do it so long as the spirit remains in the tree, places a little palm-oil on the ground as a bait, and then, when the unsuspecting spirit has…",
-     "from": 50,
-     "from_label": "Chapter 18"
+     "from": 9,
+     "from_label": "Chapter IX"
     }
    ]
   },
   {
-   "chapter": 52,
-   "label": "Chapter 20",
+   "chapter": 10,
+   "label": "Chapter X",
    "people": [
     {
      "name": "Green George",
      "also": [],
      "line": "The tree is then carried in procession, accompanied with music and joyful acclamations, the chief figure in the procession being the Green George, a young fellow clad from head to foot in green birch branches.",
-     "from": 52,
-     "from_label": "Chapter 20"
+     "from": 10,
+     "from_label": "Chapter X"
     },
     {
      "name": "Whitsun-bride",
      "also": [],
      "line": "In a parish of Denmark it used to be the custom at Whitsuntide to dress up a little girl as the Whitsun-bride and a little boy as her groom.",
-     "from": 52,
-     "from_label": "Chapter 20"
+     "from": 10,
+     "from_label": "Chapter X"
     },
     {
      "name": "Sir Henry Piers",
      "also": [],
      "line": "Sir Henry Piers, in his Description of Westmeath, writing in 1682 says: “On May-eve, every family sets up before their door a green bush, strewed over with yellow flowers, which the meadows yield plentifully.",
-     "from": 52,
-     "from_label": "Chapter 20"
+     "from": 10,
+     "from_label": "Chapter X"
     },
     {
      "name": "Queen Bess",
      "also": [],
      "line": "The puritanical writer Phillip Stubbes in his Anatomie of Abuses, first published at London in 1583, has described with manifest disgust how they used to bring in the May-pole in the days of good Queen Bess.",
-     "from": 52,
-     "from_label": "Chapter 20"
+     "from": 10,
+     "from_label": "Chapter X"
     }
    ]
   },
   {
-   "chapter": 53,
-   "label": "Chapter 21",
+   "chapter": 11,
+   "label": "Chapter XI",
    "people": [
     {
      "name": "Mr. Sun",
      "also": [],
      "line": "They call him Upu-lera or Mr. Sun, and represent him under the form of a lamp made of coco-nut leaves, which may be seen hanging everywhere in their houses and in the sacred fig-tree.",
-     "from": 53,
-     "from_label": "Chapter 21"
+     "from": 11,
+     "from_label": "Chapter XI"
     }
    ]
   },
   {
-   "chapter": 54,
-   "label": "Chapter 22",
-   "people": [
-    {
-     "name": "Artemis",
-     "also": [],
-     "line": "Artemis and Hippolytus 3.",
-     "from": 1,
-     "from_label": "the opening pages"
-    },
-    {
-     "name": "King Tullus Hostilius",
-     "also": [],
-     "line": "Hence too we can understand why an ancient Roman law, attributed to King Tullus Hostilius, prescribed that, when incest had been committed, an expiatory sacrifice should be offered by the pontiffs in the grove of Diana.",
-     "from": 54,
-     "from_label": "Chapter 22"
-    }
-   ]
-  },
-  {
-   "chapter": 55,
-   "label": "Chapter 23",
+   "chapter": 12,
+   "label": "Chapter XII",
    "people": [
     {
      "name": "Demeter",
      "also": [],
-     "line": "Demeter, the Pig and the Horse 3.",
-     "from": 20,
-     "from_label": "the opening pages"
+     "line": "For Demeter and Demetrius Together time has brought.",
+     "from": 7,
+     "from_label": "Chapter VII"
     },
     {
      "name": "Egypt",
      "also": [],
      "line": "For thousands of years ago it was known to the sorcerers of ancient India, Babylon, and Egypt, as well as of Greece and Rome, and at this day it is still resorted to by cunning and malignant savages in Australia, Africa, and Scotland.",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Artemis",
+     "also": [],
+     "line": "The rivalry of Artemis and Phaedra for the affection of Hippolytus reproduces, it is said, under different names, the rivalry of Aphrodite and Proserpine for the love of Adonis, for Phaedra is merely a double of Aphrodite.",
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Ammon",
      "also": [],
      "line": "For, according to the Egyptians, their monarchs were actually begotten by the god Ammon, who assumed for the time being the form of the reigning king, and in that disguise had intercourse with the queen.",
-     "from": 55,
-     "from_label": "Chapter 23"
+     "from": 12,
+     "from_label": "Chapter XII"
     },
     {
      "name": "Hera",
      "also": [],
      "line": "Thus Diodorus tells us that when Zeus persuaded his jealous wife Hera to adopt Hercules, the goddess got into bed, and clasping the burly hero to her bosom, pushed him through her robes and let him fall to the ground in imitation of a real…",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Cura",
      "also": [],
      "line": "So a deputation of elders visited the Wotyaks of Cura and came to an understanding with them on the subject.",
-     "from": 55,
-     "from_label": "Chapter 23"
+     "from": 12,
+     "from_label": "Chapter XII"
+    },
+    {
+     "name": "King Tullus Hostilius",
+     "also": [],
+     "line": "Hence too we can understand why an ancient Roman law, attributed to King Tullus Hostilius, prescribed that, when incest had been committed, an expiatory sacrifice should be offered by the pontiffs in the grove of Diana.",
+     "from": 12,
+     "from_label": "Chapter XII"
     },
     {
      "name": "Queen Brimo",
      "also": [],
      "line": "Then in a loud voice he proclaimed, “Queen Brimo has brought forth a sacred boy Brimos,” by which he meant, “The Mighty One has brought forth the Mighty.",
-     "from": 55,
-     "from_label": "Chapter 23"
+     "from": 12,
+     "from_label": "Chapter XII"
     }
    ]
   },
   {
-   "chapter": 57,
-   "label": "Chapter 25",
+   "chapter": 13,
+   "label": "Chapter XIII",
    "people": [
     {
      "name": "Latian Jupiter",
@@ -525,471 +507,404 @@
       "Jupiter"
      ],
      "line": "Jupiter, indignant that a mortal man should return from the gates of death, thrust down the meddling leech himself to Hades.",
-     "from": 34,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Juno",
      "also": [],
      "line": "He had his consort with him, the goddess Juno, who was worshipped here under the same title, Moneta, as on the Capitol at Rome.",
-     "from": 57,
-     "from_label": "Chapter 25"
+     "from": 13,
+     "from_label": "Chapter XIII"
     },
     {
      "name": "Ovid",
      "also": [],
      "line": "The purling of the stream as it ran over the pebbles is mentioned by Ovid, who tells us that he had often drunk of its water.",
-     "from": 34,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 58,
-   "label": "Chapter 26",
+   "chapter": 14,
+   "label": "Chapter XIV",
    "people": [
     {
      "name": "Endymion",
      "also": [],
      "line": "According to tradition the earliest games at Olympia were held by Endymion, who set his sons to run a race for the kingdom.",
-     "from": 58,
-     "from_label": "Chapter 26"
+     "from": 14,
+     "from_label": "Chapter XIV"
     },
     {
      "name": "Hermutrude",
      "also": [],
      "line": "The old Danish historian Saxo Grammaticus puts this view of the kingship very clearly in the mouth of Hermutrude, a legendary queen of Scotland.",
-     "from": 58,
-     "from_label": "Chapter 26"
+     "from": 14,
+     "from_label": "Chapter XIV"
     },
     {
      "name": "King Servius Tullius",
      "also": [],
      "line": "…celebrated by the plebeians and slaves at Rome on Midsummer Day, and that the festival was specially associated with the fireborn King Servius Tullius, being held in honour of Fortuna, the goddess who loved Servius as Egeria loved Numa.",
-     "from": 58,
-     "from_label": "Chapter 26"
+     "from": 14,
+     "from_label": "Chapter XIV"
     }
    ]
   },
   {
-   "chapter": 59,
-   "label": "Chapter 27",
+   "chapter": 15,
+   "label": "Chapter XV",
    "people": [
     {
      "name": "Zeus",
      "also": [],
      "line": "Thus Diodorus tells us that when Zeus persuaded his jealous wife Hera to adopt Hercules, the goddess got into bed, and clasping the burly hero to her bosom, pushed him through her robes and let him fall to the ground in imitation of a real…",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "from": 3,
+     "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 60,
-   "label": "Chapter 28",
+   "chapter": 16,
+   "label": "Chapter XVI",
    "people": [
     {
      "name": "Janus",
      "also": [],
      "line": "…that the divine consort of Jupiter was not Diana but Juno, and that if Diana had a mate at all he might be expected to bear the name not of Jupiter, but of Dianus or Janus, the latter of these forms being merely a corruption of the former.",
-     "from": 60,
-     "from_label": "Chapter 28"
+     "from": 16,
+     "from_label": "Chapter XVI"
     },
     {
      "name": "Aryans",
      "also": [],
      "line": "When we pass from Southern to Central Europe we still meet with the great god of the oak and the thunder among the barbarous Aryans who dwelt in the vast primaeval forests.",
-     "from": 59,
-     "from_label": "Chapter 27"
-    },
-    {
-     "name": "Men",
-     "also": [],
-     "line": "Men, women, and children, telling their beads, had lain whole nights before the holy images.",
-     "from": 44,
-     "from_label": "Chapter 12"
+     "from": 15,
+     "from_label": "Chapter XV"
     },
     {
      "name": "Juturna",
      "also": [],
      "line": "For the epithet Junonian bestowed on Janus points to a marriage union between the two deities; and according to one account Janus was the husband of the water-nymph Juturna, who according to others was beloved by Jupiter.",
-     "from": 60,
-     "from_label": "Chapter 28"
+     "from": 16,
+     "from_label": "Chapter XVI"
     }
    ]
   },
   {
-   "chapter": 61,
-   "label": "Chapter 29",
+   "chapter": 17,
+   "label": "Chapter XVII",
    "people": [
     {
      "name": "Mikado",
      "also": [],
      "line": "Of this class of monarchs the Mikado or Dairi, the spiritual emperor of Japan, is or rather used to be a typical example.",
-     "from": 61,
-     "from_label": "Chapter 29"
+     "from": 17,
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Jews",
      "also": [],
      "line": "In Juvenal’s time the natural rock had been encased in marble, and the hallowed spot was profaned by gangs of poor Jews, who were suffered to squat, like gypsies, in the grove.",
-     "from": 34,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Dahomey",
      "also": [],
      "line": "The king of Dahomey himself is subject to the prohibition of beholding the sea, and so are the kings of Loango and Great Ardra in Guinea.",
-     "from": 61,
-     "from_label": "Chapter 29"
+     "from": 17,
+     "from_label": "Chapter XVII"
+    },
+    {
+     "name": "Sierra Leone",
+     "also": [],
+     "line": "The savage Timmes of Sierra Leone, who elect their king, reserve to themselves the right of beating him on the eve of his coronation; and they avail themselves of this constitutional privilege with such hearty goodwill that sometimes the…",
+     "from": 17,
+     "from_label": "Chapter XVII"
     },
     {
      "name": "Bagba",
      "also": [],
      "line": "On the top of Mount Agu in Togo, a district of West Africa, resides a fetish called Bagba, who is supposed to control the wind and the rain.",
-     "from": 46,
-     "from_label": "Chapter 14"
+     "from": 5,
+     "from_label": "Chapter V"
     }
    ]
   },
   {
-   "chapter": 62,
-   "label": "Chapter 30",
-   "people": [
-    {
-     "name": "Sierra Leone",
-     "also": [],
-     "line": "The savage Timmes of Sierra Leone, who elect their king, reserve to themselves the right of beating him on the eve of his coronation; and they avail themselves of this constitutional privilege with such hearty goodwill that sometimes the…",
-     "from": 62,
-     "from_label": "Chapter 30"
-    }
-   ]
-  },
-  {
-   "chapter": 63,
-   "label": "Chapter 31",
-   "people": [
-    {
-     "name": "Punjaub",
-     "also": [],
-     "line": "Thus, a sect in the Punjaub worshipped a deity whom they called Nikkal Sen.",
-     "from": 48,
-     "from_label": "Chapter 16"
-    },
-    {
-     "name": "Hurons",
-     "also": [],
-     "line": "Every year about the middle of March, when the season for fishing with the dragnet began, the Algonquins and Hurons married their nets to two young girls, aged six or seven.",
-     "from": 55,
-     "from_label": "Chapter 23"
-    }
-   ]
-  },
-  {
-   "chapter": 64,
-   "label": "Chapter 32",
+   "chapter": 18,
+   "label": "Chapter XVIII",
    "people": [
     {
      "name": "Nias",
      "also": [],
      "line": "The people of Nias think that, when a tree dies, its liberated spirit becomes a demon, which can kill a coco-nut palm by merely lighting on its branches, and can cause the death of all the children in a house by perching on one of the…",
-     "from": 50,
-     "from_label": "Chapter 18"
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Punjaub",
+     "also": [],
+     "line": "Thus, a sect in the Punjaub worshipped a deity whom they called Nikkal Sen.",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Hurons",
+     "also": [],
+     "line": "Every year about the middle of March, when the season for fishing with the dragnet began, the Algonquins and Hurons married their nets to two young girls, aged six or seven.",
+     "from": 12,
+     "from_label": "Chapter XII"
     },
     {
      "name": "Miss Kingsley",
      "also": [],
      "line": "Miss Kingsley knew a Kruman who became very anxious about his soul, because for several nights he had smelt in his dreams the savoury smell of smoked crawfish seasoned with red pepper.",
-     "from": 64,
-     "from_label": "Chapter 32"
+     "from": 18,
+     "from_label": "Chapter XVIII"
     },
-    {
-     "name": "Prince Ferocious",
-     "also": [],
-     "line": "…nights; sit down on an ant-hill facing the moon, burn incense, and recite the following incantation: “ I bring you a betel leaf to chew, Dab the lime on to it, Prince Ferocious, For Somebody, Prince Distraction’s daughter, to chew.",
-     "from": 64,
-     "from_label": "Chapter 32"
-    },
-    {
-     "name": "Prince Distraction",
-     "also": [],
-     "line": "…nights; sit down on an ant-hill facing the moon, burn incense, and recite the following incantation: “ I bring you a betel leaf to chew, Dab the lime on to it, Prince Ferocious, For Somebody, Prince Distraction’s daughter, to chew.",
-     "from": 64,
-     "from_label": "Chapter 32"
-    }
-   ]
-  },
-  {
-   "chapter": 65,
-   "label": "Chapter 33",
-   "people": [
     {
      "name": "Dr. Catat",
      "also": [],
      "line": "When Dr. Catat and some companions were exploring the Bara country on the west coast of Madagascar, the people suddenly became hostile.",
-     "from": 65,
-     "from_label": "Chapter 33"
-    }
-   ]
-  },
-  {
-   "chapter": 66,
-   "label": "Chapter 34",
-   "people": [
-    {
-     "name": "Kalamba",
-     "also": [],
-     "line": "After the second bath they proceed, entirely naked, to the house of Kalamba, who makes a long white mark on the breast and forehead of each of them.",
-     "from": 66,
-     "from_label": "Chapter 34"
+     "from": 18,
+     "from_label": "Chapter XVIII"
     },
     {
-     "name": "Baron Miklucho-Maclay",
+     "name": "Prince Ferocious",
      "also": [],
-     "line": "When Baron Miklucho-Maclay was approaching a village on the Maclay Coast of New Guinea, one of the natives who accompanied him broke a branch from a tree and going aside whispered to it for a while; then stepping up to each member of the…",
-     "from": 66,
-     "from_label": "Chapter 34"
+     "line": "“I bring you a betel leaf to chew, Dab the lime on to it, Prince Ferocious, For Somebody, Prince Distraction’s daughter, to chew.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Prince Distraction",
+     "also": [],
+     "line": "“I bring you a betel leaf to chew, Dab the lime on to it, Prince Ferocious, For Somebody, Prince Distraction’s daughter, to chew.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
     }
    ]
   },
   {
-   "chapter": 69,
-   "label": "Chapter 37",
+   "chapter": 19,
+   "label": "Chapter XIX",
    "people": [
     {
      "name": "Benin",
      "also": [],
      "line": "Down to a few years ago, when his spiritual reign on earth was brought to an abrupt end by the carnal weapons of English marines and bluejackets, the king of Benin was the chief object of worship in his dominions.",
-     "from": 48,
-     "from_label": "Chapter 16"
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Kalamba",
+     "also": [],
+     "line": "After the second bath they proceed, entirely naked, to the house of Kalamba, who makes a long white mark on the breast and forehead of each of them.",
+     "from": 19,
+     "from_label": "Chapter XIX"
+    },
+    {
+     "name": "Baron Miklucho-Maclay",
+     "also": [],
+     "line": "When Baron Miklucho-Maclay was approaching a village on the Maclay Coast of New Guinea, one of the natives who accompanied him broke a branch from a tree and going aside whispered to it for a while; then stepping up to each member of the…",
+     "from": 19,
+     "from_label": "Chapter XIX"
     }
    ]
   },
   {
-   "chapter": 71,
-   "label": "Chapter 39",
+   "chapter": 20,
+   "label": "Chapter XX",
    "people": [
     {
      "name": "Thakombau",
      "also": [],
      "line": "I had a fine mat given to me by a man who durst not use it because Thakombau’s eldest son had sat upon it.",
-     "from": 71,
-     "from_label": "Chapter 39"
+     "from": 20,
+     "from_label": "Chapter XX"
     }
    ]
   },
   {
-   "chapter": 78,
-   "label": "Chapter 46",
+   "chapter": 21,
+   "label": "Chapter XXI",
    "people": [
     {
      "name": "Java",
      "also": [],
      "line": "Similarly, in Java the burglar takes earth from a grave and sprinkles it round the house which he intends to rob; this throws the inmates into a deep sleep.",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "from": 3,
+     "from_label": "Chapter III"
     },
-    {
-     "name": "King Tieng-tsong-tai-oang",
-     "also": [],
-     "line": "In 1800 King Tieng-tsong-tai-oang died of a tumour in the back, no one dreaming of employing the lancet, which would probably have saved his life.",
-     "from": 78,
-     "from_label": "Chapter 46"
-    }
-   ]
-  },
-  {
-   "chapter": 80,
-   "label": "Chapter 48",
-   "people": [
     {
      "name": "Nayan",
      "also": [],
      "line": "When Kublai Khan defeated and took his uncle Nayan, who had rebelled against him, he caused Nayan to be put to death by being wrapt in a carpet and tossed to and fro till he died, “because he would not have the blood of his Line Imperial…",
-     "from": 80,
-     "from_label": "Chapter 48"
-    }
-   ]
-  },
-  {
-   "chapter": 82,
-   "label": "Chapter 50",
-   "people": [
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
     {
      "name": "Clotaire",
      "also": [],
      "line": "And murdered they were by their ruthless uncle Clotaire with his own hand.",
-     "from": 82,
-     "from_label": "Chapter 50"
+     "from": 21,
+     "from_label": "Chapter XXI"
     },
     {
      "name": "Clodomir",
      "also": [],
      "line": "…brothers Clotaire and Childebert coveted the kingdom of their dead brother Clodomir, they inveigled into their power their little nephews, the two sons of Clodomir; and having done so, they sent a messenger bearing scissors and a…",
-     "from": 82,
-     "from_label": "Chapter 50"
+     "from": 21,
+     "from_label": "Chapter XXI"
+    },
+    {
+     "name": "King Tieng-tsong-tai-oang",
+     "also": [],
+     "line": "In 1800 King Tieng-tsong-tai-oang died of a tumour in the back, no one dreaming of employing the lancet, which would probably have saved his life.",
+     "from": 21,
+     "from_label": "Chapter XXI"
     },
     {
      "name": "Queen Clotilde",
      "also": [],
      "line": "…dead brother Clodomir, they inveigled into their power their little nephews, the two sons of Clodomir; and having done so, they sent a messenger bearing scissors and a naked sword to the children’s grandmother, Queen Clotilde, at Paris.",
-     "from": 82,
-     "from_label": "Chapter 50"
+     "from": 21,
+     "from_label": "Chapter XXI"
     }
    ]
   },
   {
-   "chapter": 90,
-   "label": "Chapter 58",
-   "people": [
-    {
-     "name": "Mongols",
-     "also": [],
-     "line": "…consequences by stirring the dormant patriotism and warlike spirit of the Mongols, who might rally round an ambitious native deity of royal lineage and seek to win for him, at the point of the sword, a temporal as well as a spiritual…",
-     "from": 48,
-     "from_label": "Chapter 16"
-    },
-    {
-     "name": "Mr. Oldfield",
-     "also": [],
-     "line": "Once Mr. Oldfield so terrified a native by shouting out the name of a deceased person, that the man fairly took to his heels and did not venture to show himself again for several days.",
-     "from": 90,
-     "from_label": "Chapter 58"
-    }
-   ]
-  },
-  {
-   "chapter": 91,
-   "label": "Chapter 59",
-   "people": [
-    {
-     "name": "King Cetchwayo",
-     "also": [],
-     "line": "Again, the word for “lies” or “slander” was altered from amacebo to amakwata, because amacebo contains a syllable of the name of the famous King Cetchwayo.",
-     "from": 91,
-     "from_label": "Chapter 59"
-    }
-   ]
-  },
-  {
-   "chapter": 92,
-   "label": "Chapter 60",
+   "chapter": 22,
+   "label": "Chapter XXII",
    "people": [
     {
      "name": "Romans",
      "also": [],
      "line": "…ran that the nymph had been the wife or mistress of the wise king Numa, that he had consorted with her in the secrecy of the sacred grove, and that the laws which he gave the Romans had been inspired by communion with her divinity.",
-     "from": 34,
-     "from_label": "Chapter 2"
+     "from": 1,
+     "from_label": "Chapter I"
+    },
+    {
+     "name": "Mongols",
+     "also": [],
+     "line": "…consequences by stirring the dormant patriotism and warlike spirit of the Mongols, who might rally round an ambitious native deity of royal lineage and seek to win for him, at the point of the sword, a temporal as well as a spiritual…",
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Mr. Oldfield",
+     "also": [],
+     "line": "Once Mr. Oldfield so terrified a native by shouting out the name of a deceased person, that the man fairly took to his heels and did not venture to show himself again for several days.",
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "King Cetchwayo",
+     "also": [],
+     "line": "Again, the word for “lies” or “slander” was altered from amacebo to amakwata, because amacebo contains a syllable of the name of the famous King Cetchwayo.",
+     "from": 22,
+     "from_label": "Chapter XXII"
     }
    ]
   },
   {
-   "chapter": 94,
-   "label": "Chapter 62",
+   "chapter": 24,
+   "label": "Chapter XXIV",
    "people": [
     {
      "name": "Apollo",
      "also": [],
      "line": "So Apollo’s prophetess ate the sacred laurel and was fumigated with it before she prophesied.",
-     "from": 48,
-     "from_label": "Chapter 16"
+     "from": 7,
+     "from_label": "Chapter VII"
     },
-    {
-     "name": "Spirit",
-     "also": [],
-     "line": "The Spirit of the Corn embodied in Human Beings 4.",
-     "from": 17,
-     "from_label": "the opening pages"
-    },
-    {
-     "name": "Colonel Dodge",
-     "also": [],
-     "line": "In answer to the enquiries of Colonel Dodge, a North American Indian stated that the world was made by the Great Spirit.",
-     "from": 94,
-     "from_label": "Chapter 62"
-    }
-   ]
-  },
-  {
-   "chapter": 95,
-   "label": "Chapter 63",
-   "people": [
     {
      "name": "Sofala",
      "also": [],
      "line": "The Caffres of Sofala, in East Africa, had a great dread of being struck with anything hollow, such as a reed or a straw, and greatly preferred being thrashed with a good thick cudgel or an iron bar, even though it hurt very much.",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Matiamvo",
      "also": [],
      "line": "The Matiamvo is a great king or emperor in the interior of Angola.",
-     "from": 95,
-     "from_label": "Chapter 63"
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Spirit",
+     "also": [],
+     "line": "In answer to the enquiries of Colonel Dodge, a North American Indian stated that the world was made by the Great Spirit.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
     },
     {
      "name": "Dr. Seligman",
      "also": [],
      "line": "The father and paternal uncle of one of Dr. Seligman’s informants had both been rain-makers and both had been killed in the most regular and orthodox fashion.",
-     "from": 95,
-     "from_label": "Chapter 63"
+     "from": 24,
+     "from_label": "Chapter XXIV"
     },
     {
      "name": "Eyeo",
      "also": [],
      "line": "About the year 1774, a king of Eyeo, whom his ministers attempted to remove in the customary manner, positively refused to accept the proffered parrots’ eggs at their hands, telling them that he had no mind to take a nap, but on the…",
-     "from": 95,
-     "from_label": "Chapter 63"
+     "from": 24,
+     "from_label": "Chapter XXIV"
     },
-    {
-     "name": "Mr. Farewell",
-     "also": [],
-     "line": "…century: “The extraordinary violence of the king’s rage with me was mainly occasioned by that absurd nostrum, the hair oil, with the notion of which Mr. Farewell had impressed him as being a specific for removing all indications of age.",
-     "from": 95,
-     "from_label": "Chapter 63"
-    },
-    {
-     "name": "King Cormac Mac Art",
-     "also": [],
-     "line": "Hence, when the great King Cormac Mac Art lost one eye by an accident, he at once abdicated.",
-     "from": 95,
-     "from_label": "Chapter 63"
-    }
-   ]
-  },
-  {
-   "chapter": 96,
-   "label": "Chapter 64",
-   "people": [
     {
      "name": "Mr. John Parkinson",
      "also": [
       "Mr. Parkinson"
      ],
      "line": "Mr. John Parkinson was informed that in former times this subordinate chief used to be killed with ceremony after a rule of three years.",
-     "from": 96,
-     "from_label": "Chapter 64"
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Colonel Dodge",
+     "also": [],
+     "line": "In answer to the enquiries of Colonel Dodge, a North American Indian stated that the world was made by the Great Spirit.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "Mr. Farewell",
+     "also": [],
+     "line": "…century: “The extraordinary violence of the king’s rage with me was mainly occasioned by that absurd nostrum, the hair oil, with the notion of which Mr. Farewell had impressed him as being a specific for removing all indications of age.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "King Cormac Mac Art",
+     "also": [],
+     "line": "Hence, when the great King Cormac Mac Art lost one eye by an accident, he at once abdicated.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
     }
    ]
   },
   {
-   "chapter": 97,
-   "label": "Chapter 65",
+   "chapter": 25,
+   "label": "Chapter XXV",
    "people": [
     {
      "name": "King Hop",
      "also": [],
      "line": "Such were the duties and privileges of the Siamese King Hop down to about the middle of the nineteenth century or later.",
-     "from": 97,
-     "from_label": "Chapter 65"
+     "from": 25,
+     "from_label": "Chapter XXV"
     }
    ]
   },
   {
-   "chapter": 98,
-   "label": "Chapter 66",
+   "chapter": 26,
+   "label": "Chapter XXVI",
    "people": [
     {
      "name": "King Athamas",
@@ -997,56 +912,56 @@
       "Athamas"
      ],
      "line": "Once upon a time the king of the country, by name Athamas, married a wife Nephele, and had by her a son called Phrixus and a daughter named Helle.",
-     "from": 98,
-     "from_label": "Chapter 66"
+     "from": 26,
+     "from_label": "Chapter XXVI"
     },
     {
      "name": "Hercules",
      "also": [],
      "line": "Thus Diodorus tells us that when Zeus persuaded his jealous wife Hera to adopt Hercules, the goddess got into bed, and clasping the burly hero to her bosom, pushed him through her robes and let him fall to the ground in imitation of a real…",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Phrixus",
      "also": [],
      "line": "Once upon a time the king of the country, by name Athamas, married a wife Nephele, and had by her a son called Phrixus and a daughter named Helle.",
-     "from": 98,
-     "from_label": "Chapter 66"
+     "from": 26,
+     "from_label": "Chapter XXVI"
     },
     {
      "name": "Ino",
      "also": [],
      "line": "Next he attempted the life of his remaining son Melicertes, but the child was rescued by his mother Ino, who ran and threw herself and him from a high rock into the sea.",
-     "from": 98,
-     "from_label": "Chapter 66"
+     "from": 26,
+     "from_label": "Chapter XXVI"
     },
     {
      "name": "Learchus",
      "also": [],
      "line": "Afterwards he took to himself a second wife called Ino, by whom he had two sons, Learchus and Melicertes.",
-     "from": 98,
-     "from_label": "Chapter 66"
+     "from": 26,
+     "from_label": "Chapter XXVI"
     },
     {
      "name": "Melicertes",
      "also": [],
      "line": "Afterwards he took to himself a second wife called Ino, by whom he had two sons, Learchus and Melicertes.",
-     "from": 98,
-     "from_label": "Chapter 66"
+     "from": 26,
+     "from_label": "Chapter XXVI"
     },
     {
      "name": "Cytisorus",
      "also": [],
      "line": "…to the altar, where they were just about to sacrifice him when he was rescued either by his grandson Cytisorus, who arrived in the nick of time from Colchis, or by Hercules, who brought tidings that the king’s son Phrixus was yet alive.",
-     "from": 98,
-     "from_label": "Chapter 66"
+     "from": 26,
+     "from_label": "Chapter XXVI"
     }
    ]
   },
   {
-   "chapter": 99,
-   "label": "Chapter 67",
+   "chapter": 27,
+   "label": "Chapter XXVII",
    "people": [
     {
      "name": "White Nile",
@@ -1054,452 +969,414 @@
       "Nile"
      ],
      "line": "But it is a far cry to Italy from the forests of Cambodia and the sources of the Nile.",
-     "from": 49,
-     "from_label": "Chapter 17"
+     "from": 8,
+     "from_label": "Chapter VIII"
     }
    ]
   },
   {
-   "chapter": 100,
-   "label": "Chapter 68",
-   "people": [
-    {
-     "name": "Shilluk",
-     "also": [],
-     "line": "The reverence which the Shilluk pay to their king appears to arise chiefly from the conviction that he is a reincarnation of the spirit of Nyakang, the semi-divine hero who founded the dynasty and settled the tribe in their present…",
-     "from": 95,
-     "from_label": "Chapter 63"
-    },
-    {
-     "name": "Dr. Iron-Beard",
-     "also": [],
-     "line": "Amongst the personages who figure in the procession are a Moorish king with a sooty face and a crown on his head, a Dr. Iron-Beard, a corporal, and an executioner.",
-     "from": 100,
-     "from_label": "Chapter 68"
-    }
-   ]
-  },
-  {
-   "chapter": 101,
-   "label": "Chapter 69",
+   "chapter": 28,
+   "label": "Chapter XXVIII",
    "people": [
     {
      "name": "Death",
      "also": [],
-     "line": "Carrying out Death 4.",
-     "from": 14,
-     "from_label": "the opening pages"
+     "line": "Death stared him in the face unless his soul could be induced to speed at once across the sea and reanimate its deserted tenement.",
+     "from": 18,
+     "from_label": "Chapter XVIII"
+    },
+    {
+     "name": "Summer",
+     "also": [],
+     "line": "“We carry Death out of the village, We bring Summer into the village.”",
+     "from": 10,
+     "from_label": "Chapter X"
     },
     {
      "name": "Shrove",
      "also": [],
      "line": "On Shrove Tuesday the Slovenes of Oberkrain drag a straw puppet with joyous cries up and down the village; then they throw it into the water or burn it, and from the height of the flames they judge of the abundance of the next harvest.",
-     "from": 52,
-     "from_label": "Chapter 20"
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Shilluk",
+     "also": [],
+     "line": "The reverence which the Shilluk pay to their king appears to arise chiefly from the conviction that he is a reincarnation of the spirit of Nyakang, the semi-divine hero who founded the dynasty and settled the tribe in their present…",
+     "from": 24,
+     "from_label": "Chapter XXIV"
     },
     {
      "name": "Slavs",
      "also": [],
      "line": "Among the South Slavs a girl will dig up the earth from the footprints of the man she loves and put it in a flower-pot.",
-     "from": 40,
-     "from_label": "Chapter 8"
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Dr. Iron-Beard",
+     "also": [],
+     "line": "Amongst the personages who figure in the procession are a Moorish king with a sooty face and a crown on his head, a Dr. Iron-Beard, a corporal, and an executioner.",
+     "from": 28,
+     "from_label": "Chapter XXVIII"
     },
     {
      "name": "Grimm",
      "also": [],
      "line": "In the religion of the ancient Germans the veneration for sacred groves seems to have held the foremost place, and according to Grimm the chief of their holy trees was the oak.",
-     "from": 59,
-     "from_label": "Chapter 27"
+     "from": 15,
+     "from_label": "Chapter XV"
     },
     {
      "name": "Madame Octave Feuillet",
      "also": [],
      "line": "The final scene has been graphically described by Madame Octave Feuillet as she witnessed it in her childhood some sixty years ago.",
-     "from": 101,
-     "from_label": "Chapter 69"
+     "from": 28,
+     "from_label": "Chapter XXVIII"
     }
    ]
   },
   {
-   "chapter": 102,
-   "label": "Chapter 70",
-   "people": [
-    {
-     "name": "Summer",
-     "also": [],
-     "line": "Bringing in Summer 5.",
-     "from": 14,
-     "from_label": "the opening pages"
-    }
-   ]
-  },
-  {
-   "chapter": 109,
-   "label": "Chapter 77",
+   "chapter": 29,
+   "label": "Chapter XXIX",
    "people": [
     {
      "name": "Tammuz",
      "also": [],
      "line": "Under the names of Osiris, Tammuz, Adonis, and Attis, the peoples of Egypt and Western Asia represented the yearly decay and revival of life, especially of vegetable life, which they personified as a god who annually died and rose again…",
-     "from": 109,
-     "from_label": "Chapter 77"
+     "from": 29,
+     "from_label": "Chapter XXIX"
     },
     {
      "name": "Ares",
      "also": [],
      "line": "At last the fair youth was killed in hunting by a wild boar, or by the jealous Ares, who turned himself into the likeness of a boar in order to compass the death of his rival.",
-     "from": 109,
-     "from_label": "Chapter 77"
+     "from": 29,
+     "from_label": "Chapter XXIX"
     }
    ]
   },
   {
-   "chapter": 111,
-   "label": "Chapter 79",
+   "chapter": 31,
+   "label": "Chapter XXXI",
    "people": [
     {
      "name": "Adonis",
      "also": [],
-     "line": "The Myth of Adonis Chapter 30.",
-     "from": 15,
-     "from_label": "the opening pages"
+     "line": "…handsome Hippolytus, beloved of Artemis, cut off in his youthful prime, and yearly mourned by damsels, we have one of those mortal lovers of a goddess who appear so often in ancient religion, and of whom Adonis is the most familiar type.",
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Astarte",
      "also": [],
      "line": "Both were great seats of the worship of Aphrodite, or rather of her Semitic counterpart, Astarte; and of both, if we accept the legends, Cinyras, the father of Adonis, was king.",
-     "from": 110,
-     "from_label": "Chapter 78"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Cyprus",
      "also": [],
      "line": "One of these was Byblus on the coast of Syria, the other was Paphos in Cyprus.",
-     "from": 110,
-     "from_label": "Chapter 78"
+     "from": 30,
+     "from_label": "Chapter XXX"
     },
     {
      "name": "Lebanon",
      "also": [],
      "line": "They worshipped Baal of the Lebanon, who may well have been Adonis, and at Amathus on the south coast they instituted the rites of Adonis and Aphrodite, or rather Astarte.",
-     "from": 111,
-     "from_label": "Chapter 79"
+     "from": 31,
+     "from_label": "Chapter XXXI"
     },
     {
      "name": "Baal",
      "also": [],
      "line": "The prophets of Baal, who sought to procure rain by cutting themselves with knives till the blood gushed out, may have acted on the same principle.",
-     "from": 44,
-     "from_label": "Chapter 12"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "King Cinyras",
      "also": [],
      "line": "…Paphos the custom of religious prostitution is said to have been instituted by King Cinyras, and to have been practised by his daughters, the sisters of Adonis, who, having incurred the wrath of Aphrodite, mated with strangers and ended…",
-     "from": 111,
-     "from_label": "Chapter 79"
+     "from": 31,
+     "from_label": "Chapter XXXI"
     },
     {
      "name": "King David",
      "also": [],
      "line": "…may judge by his name, the Semitic king who bore the name of Cinyras was, like King David, a harper; for the name of Cinyras is clearly connected with the Greek cinyra, “a lyre,” which in its turn comes from the Semitic kinnor, “a lyre,”…",
-     "from": 111,
-     "from_label": "Chapter 79"
+     "from": 31,
+     "from_label": "Chapter XXXI"
     }
    ]
   },
   {
-   "chapter": 112,
-   "label": "Chapter 80",
+   "chapter": 32,
+   "label": "Chapter XXXII",
    "people": [
     {
      "name": "Tâ-uz",
      "also": [],
-     "line": "Tâ-uz, who is no other than Tammuz, is here like Burns’s John Barleycorn: “ They wasted o’er a scorching flame The marrow of his bones; But a miller us’d him worst of all— For he crush’d him between two stones. ” This concentration, so to…",
-     "from": 112,
-     "from_label": "Chapter 80"
+     "line": "Tâ-uz, who is no other than Tammuz, is here like Burns’s John Barleycorn:",
+     "from": 32,
+     "from_label": "Chapter XXXII"
     },
     {
      "name": "Renan",
      "also": [],
      "line": "There may therefore be a measure of truth in the theory of Renan, who saw in the Adonis worship a dreamy voluptuous cult of death, conceived not as the King of Terrors, but as an insidious enchanter who lures his victims to himself and…",
-     "from": 112,
-     "from_label": "Chapter 80"
+     "from": 32,
+     "from_label": "Chapter XXXII"
     },
     {
      "name": "Father Lagrange",
      "also": [],
      "line": "It has been suggested by Father Lagrange that the mourning for Adonis was essentially a harvest rite designed to propitiate the corngod, who was then either perishing under the sickles of the reapers, or being trodden to death under the…",
-     "from": 112,
-     "from_label": "Chapter 80"
+     "from": 32,
+     "from_label": "Chapter XXXII"
     }
    ]
   },
   {
-   "chapter": 114,
-   "label": "Chapter 82",
+   "chapter": 34,
+   "label": "Chapter XXXIV",
    "people": [
     {
      "name": "Attis",
      "also": [],
-     "line": "The Myth and Ritual of Attis Chapter 35.",
-     "from": 15,
-     "from_label": "the opening pages"
+     "line": "Plutarch compares the legend with other tales of the loves of goddesses for mortal men, such as the love of Cybele and the Moon for the fair youths Attis and Endymion.",
+     "from": 1,
+     "from_label": "Chapter I"
     }
    ]
   },
   {
-   "chapter": 116,
-   "label": "Chapter 84",
+   "chapter": 36,
+   "label": "Chapter XXXVI",
    "people": [
     {
      "name": "Aspalis",
      "also": [],
      "line": "Similarly, at Melite in Phthia, a story was told of a girl named Aspalis who hanged herself, but who appears to have been merely a form of Artemis.",
-     "from": 116,
-     "from_label": "Chapter 84"
+     "from": 36,
+     "from_label": "Chapter XXXVI"
     }
    ]
   },
   {
-   "chapter": 117,
-   "label": "Chapter 85",
+   "chapter": 37,
+   "label": "Chapter XXXVII",
    "people": [
     {
      "name": "Virgin",
      "also": [],
      "line": "No doubt the Virgin who thus conceived and bore a son on the twenty-fifth of December was the great Oriental goddess whom the Semites called the Heavenly Virgin or simply the Heavenly Goddess; in Semitic lands she was a form of Astarte.",
-     "from": 117,
-     "from_label": "Chapter 85"
+     "from": 37,
+     "from_label": "Chapter XXXVII"
     },
     {
      "name": "Semites",
      "also": [],
      "line": "Among the Semites of Western Asia the king, in a time of national danger, sometimes gave his own son to die as a sacrifice for the people.",
-     "from": 98,
-     "from_label": "Chapter 66"
+     "from": 26,
+     "from_label": "Chapter XXVI"
     }
    ]
   },
   {
-   "chapter": 118,
-   "label": "Chapter 86",
+   "chapter": 38,
+   "label": "Chapter XXXVIII",
    "people": [
     {
      "name": "Osiris",
      "also": [],
-     "line": "The Myth of Osiris Chapter 39.",
-     "from": 15,
-     "from_label": "the opening pages"
+     "line": "Sometimes, without going quite so far as that, the wizard declared that he would scatter the bones of Osiris or reveal his sacred legend, if the god proved contumacious.",
+     "from": 4,
+     "from_label": "Chapter IV"
     },
     {
      "name": "Isis",
      "also": [],
      "line": "The conception is well illustrated by a story which tells how the subtle Isis wormed his secret name from Ra, the great Egyptian god of the sun.",
-     "from": 92,
-     "from_label": "Chapter 60"
+     "from": 22,
+     "from_label": "Chapter XXII"
     },
     {
      "name": "Horus",
      "also": [],
      "line": "The infant was the younger Horus, who in his youth bore the name of Harpocrates, that is, the child Horus.",
-     "from": 118,
-     "from_label": "Chapter 86"
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
     },
     {
      "name": "Nephthys",
      "also": [],
      "line": "Afterwards Set married his sister Nephthys, and Osiris married his sister Isis.",
-     "from": 118,
-     "from_label": "Chapter 86"
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
     },
     {
      "name": "Set",
      "also": [],
      "line": "On the second of the supplementary days she gave birth to the elder Horus, on the third to the god Set, whom the Greeks called Typhon, on the fourth to the goddess Isis, and on the fifth to the goddess Nephthys.",
-     "from": 118,
-     "from_label": "Chapter 86"
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
     },
     {
      "name": "Cronus",
      "also": [],
      "line": "So Cronus, whom the Phoenicians call Israel, being king of the land and having an only-begotten son called Jeoud (for in the Phoenician tongue Jeoud signifies ‘only begotten’), dressed him in royal robes and sacrificed him upon an altar in…",
-     "from": 98,
-     "from_label": "Chapter 66"
+     "from": 26,
+     "from_label": "Chapter XXVI"
     },
     {
      "name": "Anubis",
      "also": [],
      "line": "…pity for her sorrow the sun-god Ra sent down from heaven the jackal-headed god Anubis, who, with the aid of Isis and Nephthys, of Thoth and Horus, pieced together the broken body of the murdered god, swathed it in linen bandages, and…",
-     "from": 118,
-     "from_label": "Chapter 86"
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
     },
     {
      "name": "Nut",
      "also": [],
      "line": "When the sun-god Ra perceived that his wife Nut had been unfaithful to him, he declared with a curse that she should be delivered of the child in no month and no year.",
-     "from": 118,
-     "from_label": "Chapter 86"
+     "from": 38,
+     "from_label": "Chapter XXXVIII"
     }
    ]
   },
   {
-   "chapter": 119,
-   "label": "Chapter 87",
+   "chapter": 39,
+   "label": "Chapter XXXIX",
    "people": [
     {
      "name": "Egyptians",
      "also": [],
      "line": "In the constraint thus supposed by Catholic peasantry to be laid by the priest upon the deity we seem to have an exact counterpart of the power which the ancient Egyptians ascribed to their magicians.",
-     "from": 42,
-     "from_label": "Chapter 10"
-    }
-   ]
-  },
-  {
-   "chapter": 120,
-   "label": "Chapter 88",
-   "people": [
+     "from": 4,
+     "from_label": "Chapter IV"
+    },
     {
      "name": "Herodotus",
      "also": [],
      "line": "In the light of these examples a story told by Herodotus, which his modern critics have treated as a fable, is perfectly credible.",
-     "from": 46,
-     "from_label": "Chapter 14"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Professor Erman",
      "also": [],
      "line": "Finally, we are told by Professor Erman that between the legs of mummies “there sometimes lies a figure of Osiris made of slime; it is filled with grains of corn, the sprouting of which is intended to signify the resurrection of the god.",
-     "from": 120,
-     "from_label": "Chapter 88"
+     "from": 39,
+     "from_label": "Chapter XXXIX"
     }
    ]
   },
   {
-   "chapter": 121,
-   "label": "Chapter 89",
+   "chapter": 40,
+   "label": "Chapter XL",
    "people": [
     {
      "name": "Segera",
      "also": [],
      "line": "The natives of Kiwai, an island lying off the mouth of the Fly River in British New Guinea, tell of a certain magician named Segera, who had sago for his totem.",
-     "from": 121,
-     "from_label": "Chapter 89"
+     "from": 40,
+     "from_label": "Chapter XL"
     }
    ]
   },
   {
-   "chapter": 126,
-   "label": "Chapter 94",
+   "chapter": 42,
+   "label": "Chapter XLII",
    "people": [
     {
      "name": "Diodorus",
      "also": [],
      "line": "Thus Diodorus tells us that when Zeus persuaded his jealous wife Hera to adopt Hercules, the goddess got into bed, and clasping the burly hero to her bosom, pushed him through her robes and let him fall to the ground in imitation of a real…",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "from": 3,
+     "from_label": "Chapter III"
     }
    ]
   },
   {
-   "chapter": 127,
-   "label": "Chapter 95",
+   "chapter": 43,
+   "label": "Chapter XLIII",
    "people": [
     {
      "name": "Dionysus",
      "also": [],
-     "line": "Dionysus, the Goat and the Bull 2.",
-     "from": 20,
-     "from_label": "the opening pages"
+     "line": "The object of the marriage can hardly have been any other than that of ensuring the fertility of the vines and other fruit-trees of which Dionysus was the god.",
+     "from": 12,
+     "from_label": "Chapter XII"
     },
     {
      "name": "Semele",
      "also": [],
      "line": "…rose from the dead and ascended up to heaven; or that Zeus raised him up as he lay mortally wounded; or that Zeus swallowed the heart of Dionysus and then begat him afresh by Semele, who in the common legend figures as mother of Dionysus.",
-     "from": 127,
-     "from_label": "Chapter 95"
+     "from": 43,
+     "from_label": "Chapter XLIII"
     },
     {
      "name": "Thrace",
      "also": [],
      "line": "His ecstatic worship, characterised by wild dances, thrilling music, and tipsy excess, appears to have originated among the rude tribes of Thrace, who were notoriously addicted to drunkenness.",
-     "from": 127,
-     "from_label": "Chapter 95"
+     "from": 43,
+     "from_label": "Chapter XLIII"
     },
     {
      "name": "Minerva",
      "also": [],
      "line": "But his sister Minerva, who had shared in the deed, kept his heart and gave it to Jupiter on his return, revealing to him the whole history of the crime.",
-     "from": 127,
-     "from_label": "Chapter 95"
+     "from": 43,
+     "from_label": "Chapter XLIII"
     }
    ]
   },
   {
-   "chapter": 128,
-   "label": "Chapter 96",
+   "chapter": 44,
+   "label": "Chapter XLIV",
    "people": [
     {
      "name": "Earth",
      "also": [],
-     "line": "At Aegira in Achaia the priestess of Earth drank the fresh blood of a bull before she descended into the cave to prophesy.",
-     "from": 48,
-     "from_label": "Chapter 16"
+     "line": "Then the usual form of marriage is performed between the priest and his wife, symbolising the supposed union between Sun and Earth.",
+     "from": 12,
+     "from_label": "Chapter XII"
     },
     {
      "name": "Athenians",
      "also": [],
      "line": "When Demetrius Poliorcetes restored the Athenian democracy in 307 B.C., the Athenians decreed divine honours to him and his father Antigonus, both of them being then alive, under the title of the Saviour Gods.",
-     "from": 48,
-     "from_label": "Chapter 16"
+     "from": 7,
+     "from_label": "Chapter VII"
     },
     {
      "name": "Triptolemus",
      "also": [],
      "line": "…Demeter who first revealed to the Athenians the secret of the corn and diffused the beneficent discovery far and wide through the agency of Triptolemus, whom she sent forth as an itinerant missionary to communicate the boon to all mankind.",
-     "from": 128,
-     "from_label": "Chapter 96"
+     "from": 44,
+     "from_label": "Chapter XLIV"
     },
     {
      "name": "Proserpine",
      "also": [],
      "line": "The rivalry of Artemis and Phaedra for the affection of Hippolytus reproduces, it is said, under different names, the rivalry of Aphrodite and Proserpine for the love of Adonis, for Phaedra is merely a double of Aphrodite.",
-     "from": 35,
-     "from_label": "Chapter 3"
+     "from": 1,
+     "from_label": "Chapter I"
     },
     {
      "name": "Dodwell",
      "also": [],
      "line": "For when the English traveller Dodwell revisited Eleusis, the inhabitants lamented to him the loss of a colossal image of Demeter, which was carried off by Clarke in 1802 and presented to the University of Cambridge, where it still remains.",
-     "from": 128,
-     "from_label": "Chapter 96"
+     "from": 44,
+     "from_label": "Chapter XLIV"
     }
    ]
   },
   {
-   "chapter": 131,
-   "label": "Chapter 99",
-   "people": [
-    {
-     "name": "Central Celebes",
-     "also": [],
-     "line": "The Toradjas of Central Celebes believe that things of the same sort attract each other by means of their indwelling spirits or vital ether.",
-     "from": 39,
-     "from_label": "Chapter 7"
-    },
-    {
-     "name": "Saning Sari",
-     "also": [],
-     "line": "…think that the rice is under the special guardianship of a female spirit called Saning Sari, who is conceived as so closely knit up with the plant that the rice often goes by her name, as with the Romans the corn might be called Ceres.",
-     "from": 131,
-     "from_label": "Chapter 99"
-    }
-   ]
-  },
-  {
-   "chapter": 132,
-   "label": "Chapter 100",
+   "chapter": 46,
+   "label": "Chapter XLVI",
    "people": [
     {
      "name": "Chinook Indians",
@@ -1507,259 +1384,213 @@
       "Indians"
      ],
      "line": "The Indians of British Columbia live largely upon the fish which abound in their seas and rivers.",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "from": 3,
+     "from_label": "Chapter III"
+    },
+    {
+     "name": "Persephone",
+     "also": [],
+     "line": "In his infancy the goddess hid him in a chest, which she gave in charge to Persephone, queen of the nether world.",
+     "from": 29,
+     "from_label": "Chapter XXIX"
     },
     {
      "name": "Woman",
      "also": [],
      "line": "Commonly the spirit of the ripe corn is conceived, not as dead, but as old, and hence it goes by the name of the Old Man or the Old Woman.",
-     "from": 103,
-     "from_label": "Chapter 71"
-    }
-   ]
-  },
-  {
-   "chapter": 133,
-   "label": "Chapter 101",
-   "people": [
+     "from": 28,
+     "from_label": "Chapter XXVIII"
+    },
     {
-     "name": "Persephone",
+     "name": "Central Celebes",
      "also": [],
-     "line": "In his infancy the goddess hid him in a chest, which she gave in charge to Persephone, queen of the nether world.",
-     "from": 109,
-     "from_label": "Chapter 77"
-    }
-   ]
-  },
-  {
-   "chapter": 134,
-   "label": "Chapter 102",
-   "people": [
+     "line": "The Toradjas of Central Celebes believe that things of the same sort attract each other by means of their indwelling spirits or vital ether.",
+     "from": 3,
+     "from_label": "Chapter III"
+    },
     {
-     "name": "King Upias",
+     "name": "Saning Sari",
      "also": [],
-     "line": "Bormus was said to have been a handsome youth, the son of King Upias or of a wealthy and distinguished man.",
-     "from": 134,
-     "from_label": "Chapter 102"
+     "line": "…think that the rice is under the special guardianship of a female spirit called Saning Sari, who is conceived as so closely knit up with the plant that the rice often goes by her name, as with the Romans the corn might be called Ceres.",
+     "from": 46,
+     "from_label": "Chapter XLVI"
     }
    ]
   },
   {
-   "chapter": 136,
-   "label": "Chapter 104",
+   "chapter": 47,
+   "label": "Chapter XLVII",
    "people": [
     {
      "name": "Khonds",
      "also": [],
      "line": "Among the Khonds a birth is celebrated on the seventh day after the event by a feast given to the priest and to the whole village.",
-     "from": 90,
-     "from_label": "Chapter 58"
+     "from": 22,
+     "from_label": "Chapter XXII"
+    },
+    {
+     "name": "Berosus",
+     "also": [],
+     "line": "According to the historian Berosus, who as a Babylonian priest spoke with ample knowledge, there was annually celebrated in Babylon a festival called the Sacaea.",
+     "from": 24,
+     "from_label": "Chapter XXIV"
     },
     {
      "name": "Major Campbell",
      "also": [],
      "line": "In some villages Major Campbell found as many as fourteen of these wooden elephants, which had been used at sacrifices.",
-     "from": 136,
-     "from_label": "Chapter 104"
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "Mrs. Bray",
+     "also": [],
+     "line": "The manservant who attended Mrs. Bray said ‘it was only the people making their games, as they always did, to the spirit of harvest.",
+     "from": 47,
+     "from_label": "Chapter XLVII"
+    },
+    {
+     "name": "King Upias",
+     "also": [],
+     "line": "Bormus was said to have been a handsome youth, the son of King Upias or of a wealthy and distinguished man.",
+     "from": 47,
+     "from_label": "Chapter XLVII"
     },
     {
      "name": "Major Macpherson",
      "also": [],
      "line": "Major Campbell speaks of the Meriah as “being regarded as something more than mortal,” and Major Macpherson says, “A species of reverence, which it is not easy to distinguish from adoration, is paid to him.",
-     "from": 136,
-     "from_label": "Chapter 104"
-    }
-   ]
-  },
-  {
-   "chapter": 137,
-   "label": "Chapter 105",
-   "people": [
-    {
-     "name": "Berosus",
-     "also": [],
-     "line": "According to the historian Berosus, who as a Babylonian priest spoke with ample knowledge, there was annually celebrated in Babylon a festival called the Sacaea.",
-     "from": 96,
-     "from_label": "Chapter 64"
-    },
-    {
-     "name": "Mrs. Bray",
-     "also": [],
-     "line": "Again, Mrs. Bray tells how, travelling in Devonshire, “she saw a party of reapers standing in a circle on a rising ground, holding their sickles aloft.",
-     "from": 137,
-     "from_label": "Chapter 105"
+     "from": 47,
+     "from_label": "Chapter XLVII"
     },
     {
      "name": "Lord Byron",
      "also": [],
      "line": "On a fine still autumn evening the ‘crying of the neck’ has a wonderful effect at a distance, far finer than that of the Turkish muezzin, which Lord Byron eulogises so much, and which he says is preferable to all the bells of Christendom.",
-     "from": 137,
-     "from_label": "Chapter 105"
+     "from": 47,
+     "from_label": "Chapter XLVII"
     },
     {
      "name": "Miss Burne",
      "also": [],
-     "line": "…who attended Mrs. Bray said ‘it was only the people making their games, as they always did, to the spirit of harvest. ’” Here, as Miss Burne remarks, “‘arnack, we haven!’ is obviously in the Devon dialect, ‘a neck (or nack)! we have un!",
-     "from": 137,
-     "from_label": "Chapter 105"
+     "line": "Here, as Miss Burne remarks, “‘arnack, we haven!’ is obviously in the Devon dialect, ‘a neck (or nack)! we have un!’”",
+     "from": 47,
+     "from_label": "Chapter XLVII"
     }
    ]
   },
   {
-   "chapter": 139,
-   "label": "Chapter 107",
-   "people": [
-    {
-     "name": "Corn-wolf",
-     "also": [],
-     "line": "…whom the children are warned is not a common wolf, for he is often spoken of as the Corn-wolf, Rye-wolf, or the like; thus they say, “The Rye-wolf will come and eat you up, children,” “the Rye-wolf will carry you off,” and so forth.",
-     "from": 139,
-     "from_label": "Chapter 107"
-    }
-   ]
-  },
-  {
-   "chapter": 145,
-   "label": "Chapter 113",
+   "chapter": 48,
+   "label": "Chapter XLVIII",
    "people": [
     {
      "name": "Mannhardt",
      "also": [],
      "line": "Mannhardt has proved that this branch or tree embodies the tree-spirit conceived as the spirit of vegetation in general, whose vivifying and fructifying influence is thus brought to bear upon the corn in particular.",
-     "from": 51,
-     "from_label": "Chapter 19"
-    }
-   ]
-  },
-  {
-   "chapter": 148,
-   "label": "Chapter 116",
-   "people": [
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
     {
-     "name": "Silvanuses",
+     "name": "Corn-wolf",
      "also": [],
-     "line": "…designated as woodland deities; and their character as such is still further brought out by their association, or even identification, with Silvanus and the Silvanuses, who, as their name of itself indicates, are spirits of the woods.",
-     "from": 148,
-     "from_label": "Chapter 116"
+     "line": "…whom the children are warned is not a common wolf, for he is often spoken of as the Corn-wolf, Rye-wolf, or the like; thus they say, “The Rye-wolf will come and eat you up, children,” “the Rye-wolf will carry you off,” and so forth.",
+     "from": 48,
+     "from_label": "Chapter XLVIII"
     }
    ]
   },
   {
-   "chapter": 149,
-   "label": "Chapter 117",
-   "people": [
-    {
-     "name": "Eubuleus",
-     "also": [],
-     "line": "A consciousness of the intimate connexion of the pig with the corn lurks in the legend that the swineherd Eubuleus was a brother of Triptolemus, to whom Demeter first imparted the secret of the corn.",
-     "from": 149,
-     "from_label": "Chapter 117"
-    }
-   ]
-  },
-  {
-   "chapter": 151,
-   "label": "Chapter 119",
-   "people": [
-    {
-     "name": "Surinam",
-     "also": [],
-     "line": "The Bush negroes of Surinam, who practise totemism, believe that if they ate the capiaï (an animal like a pig) it would give them leprosy; perhaps the capiaï is one of their totems.",
-     "from": 151,
-     "from_label": "Chapter 119"
-    }
-   ]
-  },
-  {
-   "chapter": 152,
-   "label": "Chapter 120",
+   "chapter": 49,
+   "label": "Chapter XLIX",
    "people": [
     {
      "name": "Athena",
      "also": [],
-     "line": "The goat was at one time a sacred animal or embodiment of Athena, as may be inferred from the practice of representing the goddess clad in a goat-skin ( aegis ).",
-     "from": 152,
-     "from_label": "Chapter 120"
+     "line": "The goat was at one time a sacred animal or embodiment of Athena, as may be inferred from the practice of representing the goddess clad in a goat-skin (aegis).",
+     "from": 49,
+     "from_label": "Chapter XLIX"
+    },
+    {
+     "name": "Eubuleus",
+     "also": [],
+     "line": "A consciousness of the intimate connexion of the pig with the corn lurks in the legend that the swineherd Eubuleus was a brother of Triptolemus, to whom Demeter first imparted the secret of the corn.",
+     "from": 49,
+     "from_label": "Chapter XLIX"
+    },
+    {
+     "name": "Surinam",
+     "also": [],
+     "line": "The Bush negroes of Surinam, who practise totemism, believe that if they ate the capiaï (an animal like a pig) it would give them leprosy; perhaps the capiaï is one of their totems.",
+     "from": 49,
+     "from_label": "Chapter XLIX"
+    },
+    {
+     "name": "Silvanuses",
+     "also": [],
+     "line": "…designated as woodland deities; and their character as such is still further brought out by their association, or even identification, with Silvanus and the Silvanuses, who, as their name of itself indicates, are spirits of the woods.",
+     "from": 49,
+     "from_label": "Chapter XLIX"
     }
    ]
   },
   {
-   "chapter": 156,
-   "label": "Chapter 124",
+   "chapter": 51,
+   "label": "Chapter LI",
    "people": [
     {
      "name": "King Aunund",
      "also": [],
      "line": "In Norse legend, Ingiald, son of King Aunund, was timid in his youth, but after eating the heart of a wolf he became very bold; Hialto gained strength and courage by eating the heart of a bear and drinking its blood.",
-     "from": 156,
-     "from_label": "Chapter 124"
+     "from": 51,
+     "from_label": "Chapter LI"
     }
    ]
   },
   {
-   "chapter": 157,
-   "label": "Chapter 125",
-   "people": [
-    {
-     "name": "California",
-     "also": [],
-     "line": "Our first example is drawn from the Indians of California, who living in a fertile country under a serene and temperate sky, nevertheless rank near the bottom of the savage scale.",
-     "from": 157,
-     "from_label": "Chapter 125"
-    }
-   ]
-  },
-  {
-   "chapter": 158,
-   "label": "Chapter 126",
-   "people": [
-    {
-     "name": "Apis",
-     "also": [],
-     "line": "Osiris was regularly identified with the bull Apis of Memphis and the bull Mnevis of Heliopolis.",
-     "from": 151,
-     "from_label": "Chapter 119"
-    }
-   ]
-  },
-  {
-   "chapter": 160,
-   "label": "Chapter 128",
-   "people": [
-    {
-     "name": "New Mexico",
-     "also": [],
-     "line": "The same may be said of the following custom, though the Zuni Indians of New Mexico, who practise it, are now settled in walled villages or towns of a peculiar type, and practise agriculture and the arts of pottery and weaving.",
-     "from": 160,
-     "from_label": "Chapter 128"
-    }
-   ]
-  },
-  {
-   "chapter": 161,
-   "label": "Chapter 129",
+   "chapter": 52,
+   "label": "Chapter LII",
    "people": [
     {
      "name": "Aino",
      "also": [],
-     "line": "The Aino or Ainu of Japan are said to distinguish various kinds of millet as male and female respectively, and these kinds, taken together, are called “the divine husband and wife cereal” ( Umurek haru kamui ).",
-     "from": 153,
-     "from_label": "Chapter 121"
+     "line": "The Aino or Ainu of Japan are said to distinguish various kinds of millet as male and female respectively, and these kinds, taken together, are called “the divine husband and wife cereal” (Umurek haru kamui).",
+     "from": 50,
+     "from_label": "Chapter L"
+    },
+    {
+     "name": "California",
+     "also": [],
+     "line": "Our first example is drawn from the Indians of California, who living in a fertile country under a serene and temperate sky, nevertheless rank near the bottom of the savage scale.",
+     "from": 52,
+     "from_label": "Chapter LII"
+    },
+    {
+     "name": "Apis",
+     "also": [],
+     "line": "Osiris was regularly identified with the bull Apis of Memphis and the bull Mnevis of Heliopolis.",
+     "from": 49,
+     "from_label": "Chapter XLIX"
     },
     {
      "name": "Mr. Batchelor",
      "also": [],
      "line": "One speech of this sort which Mr. Batchelor heard ran as follows: “O thou divine one, thou wast sent into the world for us to hunt.",
-     "from": 161,
-     "from_label": "Chapter 129"
+     "from": 52,
+     "from_label": "Chapter LII"
     },
     {
      "name": "Creator",
      "also": [],
      "line": "A tribe in the Philippine Islands told the Spanish conquerors that the grave of the Creator was upon the top of Mount Cabunian.",
-     "from": 94,
-     "from_label": "Chapter 62"
+     "from": 24,
+     "from_label": "Chapter XXIV"
+    },
+    {
+     "name": "New Mexico",
+     "also": [],
+     "line": "The same may be said of the following custom, though the Zuni Indians of New Mexico, who practise it, are now settled in walled villages or towns of a peculiar type, and practise agriculture and the arts of pottery and weaving.",
+     "from": 52,
+     "from_label": "Chapter LII"
     },
     {
      "name": "Mr. Sternberg",
@@ -1767,160 +1598,128 @@
       "Mr. Leo Sternberg"
      ],
      "line": "According to Mr. Sternberg, the festival is usually held in honour of a deceased relation: the next of kin either buys or catches a bear cub and nurtures it for two or three years till it is ready for the sacrifice.",
-     "from": 161,
-     "from_label": "Chapter 129"
+     "from": 52,
+     "from_label": "Chapter LII"
     },
     {
      "name": "Dr. Scheube",
      "also": [],
      "line": "Dr. Scheube had to do so also.",
-     "from": 161,
-     "from_label": "Chapter 129"
+     "from": 52,
+     "from_label": "Chapter LII"
     },
     {
      "name": "Rev. John Batchelor",
      "also": [],
      "line": "Indeed our principal authority on Aino religion, the Rev. John Batchelor, frankly describes as worship the ceremonious respect which the Aino pay to the bear, and he affirms that the animal is undoubtedly one of their gods.",
-     "from": 161,
-     "from_label": "Chapter 129"
+     "from": 52,
+     "from_label": "Chapter LII"
     }
    ]
   },
   {
-   "chapter": 162,
-   "label": "Chapter 130",
+   "chapter": 53,
+   "label": "Chapter LIII",
    "people": [
     {
      "name": "Kamtchatkans",
      "also": [],
      "line": "During an eclipse of the sun the Kamtchatkans were wont to bring out fire from their huts and pray the great luminary to shine as before.",
-     "from": 45,
-     "from_label": "Chapter 13"
+     "from": 5,
+     "from_label": "Chapter V"
     },
     {
      "name": "Jesuit",
      "also": [],
      "line": "To a Jesuit who argued that the beavers could not possibly know what became of their bones, the Indians replied, “You know nothing about catching beavers and yet you will be prating about it.",
-     "from": 162,
-     "from_label": "Chapter 130"
+     "from": 53,
+     "from_label": "Chapter LIII"
     }
    ]
   },
   {
-   "chapter": 163,
-   "label": "Chapter 131",
+   "chapter": 54,
+   "label": "Chapter LIV",
    "people": [
     {
      "name": "Dr. Felkin",
      "also": [],
      "line": "The custom is thus described by Dr. Felkin: “A remarkable custom is observed at stated times—once a year, I am led to believe.",
-     "from": 163,
-     "from_label": "Chapter 131"
+     "from": 54,
+     "from_label": "Chapter LIV"
     }
    ]
   },
   {
-   "chapter": 167,
-   "label": "Chapter 135",
+   "chapter": 55,
+   "label": "Chapter LV",
    "people": [
     {
      "name": "Mr. Schuyler",
      "also": [],
      "line": "At Utch Kurgan in Turkestan Mr. Schuyler saw an old man who was said to get his living by taking on himself the sins of the dead, and thenceforth devoting his life to prayer for their souls.",
-     "from": 167,
-     "from_label": "Chapter 135"
+     "from": 55,
+     "from_label": "Chapter LV"
     }
    ]
   },
   {
-   "chapter": 171,
-   "label": "Chapter 139",
+   "chapter": 56,
+   "label": "Chapter LVI",
    "people": [
     {
      "name": "Inca",
      "also": [],
      "line": "Therefore the usual words in which an Inca announced his approaching end were these: “My father calls me to come and rest with him.",
-     "from": 48,
-     "from_label": "Chapter 16"
-    },
-    {
-     "name": "Expedition",
-     "also": [],
-     "line": "The ceremony was witnessed by the members of the United States Polar Expedition, who wintered at Point Barrow.",
-     "from": 171,
-     "from_label": "Chapter 139"
+     "from": 7,
+     "from_label": "Chapter VII"
     }
    ]
   },
   {
-   "chapter": 172,
-   "label": "Chapter 140",
-   "people": [
-    {
-     "name": "Molonga",
-     "also": [],
-     "line": "Some of the native tribes of Central Queensland believe in a noxious being called Molonga, who prowls unseen and would kill men and violate women if certain ceremonies were not performed.",
-     "from": 172,
-     "from_label": "Chapter 140"
-    }
-   ]
-  },
-  {
-   "chapter": 173,
-   "label": "Chapter 141",
-   "people": [
-    {
-     "name": "Bolivia",
-     "also": [],
-     "line": "The Moxos Indians of Bolivia thought that if a hunter’s wife was unfaithful to him in his absence he would be bitten by a serpent or a jaguar.",
-     "from": 39,
-     "from_label": "Chapter 7"
-    }
-   ]
-  },
-  {
-   "chapter": 174,
-   "label": "Chapter 142",
+   "chapter": 57,
+   "label": "Chapter LVII",
    "people": [
     {
      "name": "Jalno",
      "also": [],
      "line": "The successful bidder is called the Jalno, and he announces his accession to power in person, going through the streets of Lhasa with a silver stick in his hand.",
-     "from": 174,
-     "from_label": "Chapter 142"
+     "from": 57,
+     "from_label": "Chapter LVII"
     },
     {
      "name": "Lhasa",
      "also": [],
      "line": "At the head of all the Lamas is the Dalai Lama of Lhasa, the Rome of Tibet.",
-     "from": 48,
-     "from_label": "Chapter 16"
+     "from": 7,
+     "from_label": "Chapter VII"
+    },
+    {
+     "name": "Bolivia",
+     "also": [],
+     "line": "The Moxos Indians of Bolivia thought that if a hunter’s wife was unfaithful to him in his absence he would be bitten by a serpent or a jaguar.",
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Shepherd",
      "also": [],
      "line": "…of ages unillumined by the lamp of history, the tragic figure of the pope of Buddhism—God’s vicar on earth for Asia—looms dim and sad as the man-god who bore his people’s sorrows, the Good Shepherd who laid down his life for the sheep.",
-     "from": 174,
-     "from_label": "Chapter 142"
-    }
-   ]
-  },
-  {
-   "chapter": 177,
-   "label": "Chapter 145",
-   "people": [
+     "from": 57,
+     "from_label": "Chapter LVII"
+    },
     {
-     "name": "Mr. Paton",
+     "name": "Molonga",
      "also": [],
-     "line": "…is in fact a marriage of the male fig-tree with the female fig-tree, Mr. Paton further supposes that the loves of the trees may, on the same principle of imitative magic, have been simulated by a mock or even a real marriage…",
-     "from": 177,
-     "from_label": "Chapter 145"
+     "line": "Some of the native tribes of Central Queensland believe in a noxious being called Molonga, who prowls unseen and would kill men and violate women if certain ceremonies were not performed.",
+     "from": 57,
+     "from_label": "Chapter LVII"
     }
    ]
   },
   {
-   "chapter": 178,
-   "label": "Chapter 146",
+   "chapter": 58,
+   "label": "Chapter LVIII",
    "people": [
     {
      "name": "King Saturn",
@@ -1928,8 +1727,8 @@
       "Saturn"
      ],
      "line": "…the Roman year, and was popularly supposed to commemorate the merry reign of Saturn, the god of sowing and of husbandry, who lived on earth long ago as a righteous and beneficent king of Italy, drew the rude and scattered dwellers on…",
-     "from": 178,
-     "from_label": "Chapter 146"
+     "from": 58,
+     "from_label": "Chapter LVIII"
     },
     {
      "name": "Professor Cumont",
@@ -1937,174 +1736,157 @@
       "Professor Franz Cumont"
      ],
      "line": "The account is preserved in a narrative of the martyrdom of St. Dasius, which was unearthed from a Greek manuscript in the Paris library, and published by Professor Franz Cumont of Ghent.",
-     "from": 178,
-     "from_label": "Chapter 146"
+     "from": 58,
+     "from_label": "Chapter LVIII"
     },
     {
      "name": "Misrule",
      "also": [],
      "line": "This account sets in a new and lurid light the office of the King of the Saturnalia, the ancient Lord of Misrule, who presided over the winter revels at Rome in the time of Horace and Tacitus.",
-     "from": 178,
-     "from_label": "Chapter 146"
+     "from": 58,
+     "from_label": "Chapter LVIII"
+    },
+    {
+     "name": "Mr. Paton",
+     "also": [],
+     "line": "…is in fact a marriage of the male fig-tree with the female fig-tree, Mr. Paton further supposes that the loves of the trees may, on the same principle of imitative magic, have been simulated by a mock or even a real marriage…",
+     "from": 58,
+     "from_label": "Chapter LVIII"
     }
    ]
   },
   {
-   "chapter": 179,
-   "label": "Chapter 147",
+   "chapter": 59,
+   "label": "Chapter LIX",
    "people": [
     {
      "name": "Spaniards",
      "also": [],
      "line": "We need not wonder that this practice entirely destroyed a branch of the Mbaya nation, who had been for many years the most formidable enemies of the Spaniards.",
-     "from": 99,
-     "from_label": "Chapter 67"
+     "from": 27,
+     "from_label": "Chapter XXVII"
     },
     {
      "name": "Maize Goddess",
      "also": [],
      "line": "…played on instruments or sang, they carried it in procession through the great courtyard to the hall of the god Huitzilopochtli and then back to the chamber, where stood the wooden image of the Maize Goddess, whom the girl personated.",
-     "from": 179,
-     "from_label": "Chapter 147"
+     "from": 59,
+     "from_label": "Chapter LIX"
     },
     {
      "name": "Corn Goddess",
      "also": [],
      "line": "This simple and natural reflection seems perfectly sufficient to explain the association of the Corn Goddess at Eleusis with the mystery of death and the hope of a blissful immortality.",
-     "from": 128,
-     "from_label": "Chapter 96"
+     "from": 44,
+     "from_label": "Chapter XLIV"
     }
    ]
   },
   {
-   "chapter": 181,
-   "label": "Chapter 149",
+   "chapter": 60,
+   "label": "Chapter LX",
    "people": [
     {
      "name": "Bogota",
      "also": [],
      "line": "Thus, for example, the heir to the throne of Bogota, who was not the son but the sister’s son of the king, had to undergo a rigorous training from his infancy; he lived in complete retirement in a temple, where he might not see the sun nor…",
-     "from": 181,
-     "from_label": "Chapter 149"
-    }
-   ]
-  },
-  {
-   "chapter": 183,
-   "label": "Chapter 151",
-   "people": [
+     "from": 60,
+     "from_label": "Chapter LX"
+    },
     {
      "name": "Akikuyu",
      "also": [],
-     "line": "The offspring of these mystic unions appears to be fathered on God ( ngai ); certainly there are children among the Akikuyu who pass for children of God.",
-     "from": 55,
-     "from_label": "Chapter 23"
+     "line": "The offspring of these mystic unions appears to be fathered on God (ngai); certainly there are children among the Akikuyu who pass for children of God.",
+     "from": 12,
+     "from_label": "Chapter XII"
     }
    ]
   },
   {
-   "chapter": 184,
-   "label": "Chapter 152",
+   "chapter": 61,
+   "label": "Chapter LXI",
    "people": [
     {
      "name": "Frigg",
      "also": [],
      "line": "Only Loki, the mischief-maker, was displeased, and he went in the guise of an old woman to Frigg, who told him that the weapons of the gods could not wound Balder, since she had made them all swear not to hurt him.",
-     "from": 184,
-     "from_label": "Chapter 152"
+     "from": 61,
+     "from_label": "Chapter LXI"
     },
     {
      "name": "Loki",
      "also": [],
      "line": "Only Loki, the mischief-maker, was displeased, and he went in the guise of an old woman to Frigg, who told him that the weapons of the gods could not wound Balder, since she had made them all swear not to hurt him.",
-     "from": 184,
-     "from_label": "Chapter 152"
+     "from": 61,
+     "from_label": "Chapter LXI"
     }
    ]
   },
   {
-   "chapter": 186,
-   "label": "Chapter 154",
-   "people": [
-    {
-     "name": "Granno",
-     "also": [],
-     "line": "As they march they sing at the top of their voices, “Granno my friend, Granno my father, Granno my mother.",
-     "from": 186,
-     "from_label": "Chapter 154"
-    },
-    {
-     "name": "Dr. Pommerol",
-     "also": [],
-     "line": "…are addressed, and who gives his name to the torches, may possibly be, as Dr. Pommerol suggests, no other than the ancient Celtic god Grannus, whom the Romans identified with Apollo, and whose worship is attested by inscriptions…",
-     "from": 186,
-     "from_label": "Chapter 154"
-    }
-   ]
-  },
-  {
-   "chapter": 188,
-   "label": "Chapter 156",
-   "people": [
-    {
-     "name": "Sir Walter Scott",
-     "also": [],
-     "line": "The fullest of the descriptions is the one bequeathed to us by John Ramsay, laird of Ochtertyre, near Crieff, the patron of Burns and the friend of Sir Walter Scott.",
-     "from": 188,
-     "from_label": "Chapter 156"
-    },
-    {
-     "name": "Father Allan",
-     "also": [],
-     "line": "In the Hebrides “the Beltane bannock is smaller than that made at St. Michael’s, but is made in the same way; it is no longer made in Uist, but Father Allan remembers seeing his grandmother make one about twenty-five years ago.",
-     "from": 188,
-     "from_label": "Chapter 156"
-    }
-   ]
-  },
-  {
-   "chapter": 189,
-   "label": "Chapter 157",
-   "people": [
-    {
-     "name": "Norway",
-     "also": [],
-     "line": "A similar ceremony seems to be still kept up in Norway.",
-     "from": 52,
-     "from_label": "Chapter 20"
-    },
-    {
-     "name": "Green Wolf",
-     "also": [],
-     "line": "Every year, on the twenty-third of June, the Eve of St. John, the Brotherhood of the Green Wolf chose a new chief or master, who had always to be taken from the hamlet of Conihout.",
-     "from": 189,
-     "from_label": "Chapter 157"
-    }
-   ]
-  },
-  {
-   "chapter": 190,
-   "label": "Chapter 158",
+   "chapter": 62,
+   "label": "Chapter LXII",
    "people": [
     {
      "name": "Celts",
      "also": [],
      "line": "Amongst the Celts the oak-worship of the Druids is familiar to every one, and their old word for sanctuary seems to be identical in origin and meaning with the Latin nemus, a grove or woodland glade, which still survives in the name of…",
-     "from": 50,
-     "from_label": "Chapter 18"
+     "from": 9,
+     "from_label": "Chapter IX"
+    },
+    {
+     "name": "Norway",
+     "also": [],
+     "line": "A similar ceremony seems to be still kept up in Norway.",
+     "from": 10,
+     "from_label": "Chapter X"
+    },
+    {
+     "name": "Green Wolf",
+     "also": [],
+     "line": "Every year, on the twenty-third of June, the Eve of St. John, the Brotherhood of the Green Wolf chose a new chief or master, who had always to be taken from the hamlet of Conihout.",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Granno",
+     "also": [],
+     "line": "As they march they sing at the top of their voices, “Granno my friend, Granno my father, Granno my mother.",
+     "from": 62,
+     "from_label": "Chapter LXII"
     },
     {
      "name": "Sir John Rhys",
      "also": [],
      "line": "According to Sir John Rhys, the habit of celebrating Hallowe’en by lighting bonfires on the hills is perhaps not yet extinct in Wales, and men still living can remember how the people who assisted at the bonfires would wait till the last…",
-     "from": 190,
-     "from_label": "Chapter 158"
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Dr. Pommerol",
+     "also": [],
+     "line": "…are addressed, and who gives his name to the torches, may possibly be, as Dr. Pommerol suggests, no other than the ancient Celtic god Grannus, whom the Romans identified with Apollo, and whose worship is attested by inscriptions…",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Sir Walter Scott",
+     "also": [],
+     "line": "The fullest of the descriptions is the one bequeathed to us by John Ramsay, laird of Ochtertyre, near Crieff, the patron of Burns and the friend of Sir Walter Scott.",
+     "from": 62,
+     "from_label": "Chapter LXII"
+    },
+    {
+     "name": "Father Allan",
+     "also": [],
+     "line": "In the Hebrides “the Beltane bannock is smaller than that made at St. Michael’s, but is made in the same way; it is no longer made in Uist, but Father Allan remembers seeing his grandmother make one about twenty-five years ago.",
+     "from": 62,
+     "from_label": "Chapter LXII"
     }
    ]
   },
   {
-   "chapter": 193,
-   "label": "Chapter 161",
+   "chapter": 63,
+   "label": "Chapter LXIII",
    "people": [
     {
      "name": "Dr. Edward Westermarck",
@@ -2112,170 +1894,164 @@
       "Dr. Westermarck"
      ],
      "line": "This is the view of Dr. Edward Westermarck and apparently of Professor Eugen Mogk.",
-     "from": 193,
-     "from_label": "Chapter 161"
+     "from": 63,
+     "from_label": "Chapter LXIII"
     },
     {
      "name": "Professor Eugen Mogk",
      "also": [],
      "line": "This is the view of Dr. Edward Westermarck and apparently of Professor Eugen Mogk.",
-     "from": 193,
-     "from_label": "Chapter 161"
+     "from": 63,
+     "from_label": "Chapter LXIII"
     }
    ]
   },
   {
-   "chapter": 197,
-   "label": "Chapter 165",
+   "chapter": 64,
+   "label": "Chapter LXIV",
    "people": [
     {
      "name": "Posidonius",
      "also": [],
      "line": "With his own notes Caesar appears to have incorporated the observations of a Greek explorer, by name Posidonius, who travelled in Gaul about fifty years before Caesar carried the Roman arms to the English Channel.",
-     "from": 197,
-     "from_label": "Chapter 165"
+     "from": 64,
+     "from_label": "Chapter LXIV"
     }
    ]
   },
   {
-   "chapter": 198,
-   "label": "Chapter 166",
+   "chapter": 65,
+   "label": "Chapter LXV",
    "people": [
     {
      "name": "Balder",
      "also": [],
-     "line": "The Myth of Balder A DEITY whose life might in a sense be said to be neither in heaven nor on earth but between the two, was the Norse Balder, the good and beautiful god, the son of the great god Odin, and himself the wisest, mildest, best…",
-     "from": 184,
-     "from_label": "Chapter 152"
+     "line": "Once on a time Balder dreamed heavy dreams which seemed to forebode his death.",
+     "from": 61,
+     "from_label": "Chapter LXI"
     },
     {
      "name": "Druids",
      "also": [],
      "line": "Amongst the Celts the oak-worship of the Druids is familiar to every one, and their old word for sanctuary seems to be identical in origin and meaning with the Latin nemus, a grove or woodland glade, which still survives in the name of…",
-     "from": 50,
-     "from_label": "Chapter 18"
+     "from": 9,
+     "from_label": "Chapter IX"
     }
    ]
   },
   {
-   "chapter": 199,
-   "label": "Chapter 167",
+   "chapter": 66,
+   "label": "Chapter LXVI",
    "people": [
     {
      "name": "Punchkin",
      "also": [],
      "line": "Punchkin, the magician, saw him, and, coming out, tried to persuade the boy to give him the parrot.",
-     "from": 199,
-     "from_label": "Chapter 167"
+     "from": 66,
+     "from_label": "Chapter LXVI"
     },
     {
      "name": "Soulless",
      "also": [],
      "line": "A soldier gets possession of the box and goes with it to Soulless, who begs the soldier to give him back his soul.",
-     "from": 199,
-     "from_label": "Chapter 167"
+     "from": 66,
+     "from_label": "Chapter LXVI"
     }
    ]
   },
   {
-   "chapter": 202,
-   "label": "Chapter 170",
+   "chapter": 67,
+   "label": "Chapter LXVII",
    "people": [
     {
      "name": "John",
      "also": [],
      "line": "Sometimes it is the women who, without stripping off their clothes, bathe in crowds on the day of St. John the Baptist, while they dip in the water a figure made of branches, grass, and herbs, which is supposed to represent the saint.",
-     "from": 44,
-     "from_label": "Chapter 12"
+     "from": 5,
+     "from_label": "Chapter V"
+    },
+    {
+     "name": "Columbia",
+     "also": [],
+     "line": "The Indians of British Columbia live largely upon the fish which abound in their seas and rivers.",
+     "from": 3,
+     "from_label": "Chapter III"
     },
     {
      "name": "Wotjobaluk",
      "also": [],
      "line": "The Wotjobaluk said that the bat was the man’s “brother” and that the nightjar was his “wife.",
-     "from": 202,
-     "from_label": "Chapter 170"
+     "from": 67,
+     "from_label": "Chapter LXVII"
     },
     {
      "name": "Mary",
      "also": [],
      "line": "Similarly, if my sister Mary’s life is in an owl, then the owl is my sister and Mary is an owl.",
-     "from": 202,
-     "from_label": "Chapter 170"
+     "from": 67,
+     "from_label": "Chapter LXVII"
     },
     {
      "name": "Mota",
      "also": [],
      "line": "Among the Melanesians of Mota, one of the New Hebrides islands, the conception of an external soul is carried out in the practice of daily life.",
-     "from": 202,
-     "from_label": "Chapter 170"
+     "from": 67,
+     "from_label": "Chapter LXVII"
     },
     {
      "name": "Englishman",
      "also": [],
      "line": "…Coast Castle, on the Gold Coast, the ceremony was witnessed on the ninth of October, 1844, by an Englishman, who has described it as follows: “To-night the annual custom of driving the evil spirit, Abonsam, out of the town has taken place.",
-     "from": 171,
-     "from_label": "Chapter 139"
+     "from": 56,
+     "from_label": "Chapter LVI"
     },
     {
      "name": "Duke Town",
      "also": [],
      "line": "In the Calabar River not very many years ago there used to be a huge old crocodile, popularly supposed to contain the external soul of a chief who resided in the flesh at Duke Town.",
-     "from": 202,
-     "from_label": "Chapter 170"
+     "from": 67,
+     "from_label": "Chapter LXVII"
     },
     {
      "name": "Sir George Grey",
      "also": [],
      "line": "This explanation of totemism squares very well with Sir George Grey’s definition of a totem or kobong in Western Australia.",
-     "from": 202,
-     "from_label": "Chapter 170"
-    }
-   ]
-  },
-  {
-   "chapter": 203,
-   "label": "Chapter 171",
-   "people": [
-    {
-     "name": "Columbia",
-     "also": [],
-     "line": "The Indians of British Columbia live largely upon the fish which abound in their seas and rivers.",
-     "from": 39,
-     "from_label": "Chapter 7"
+     "from": 67,
+     "from_label": "Chapter LXVII"
     },
     {
      "name": "Captain Jonathan Carver",
      "also": [],
-     "line": "In 1766 or 1767 Captain Jonathan Carver witnessed the admission of a candidate to an association called “the friendly society of the Spirit” ( Wakon-Kitchewah ) among the Naudowessies, a Siouan or Dacotan tribe in the region of the great…",
-     "from": 203,
-     "from_label": "Chapter 171"
+     "line": "In 1766 or 1767 Captain Jonathan Carver witnessed the admission of a candidate to an association called “the friendly society of the Spirit” (Wakon-Kitchewah) among the Naudowessies, a Siouan or Dacotan tribe in the region of the great…",
+     "from": 67,
+     "from_label": "Chapter LXVII"
     },
     {
      "name": "Dr. Franz Boas",
      "also": [],
      "line": "…it was first put forward, been to some extent confirmed by the researches of Dr. Franz Boas among these Indians; though it would seem that the community to which the chief’s son thus obtained admission was not so much a totem clan as a…",
-     "from": 203,
-     "from_label": "Chapter 171"
+     "from": 67,
+     "from_label": "Chapter LXVII"
     }
    ]
   },
   {
-   "chapter": 204,
-   "label": "Chapter 172",
+   "chapter": 68,
+   "label": "Chapter LXVIII",
    "people": [
     {
      "name": "Man",
      "also": [],
      "line": "Man saw that he had taken for causes what were no causes, and that all his efforts to work by means of these imaginary causes had been vain.",
-     "from": 42,
-     "from_label": "Chapter 10"
+     "from": 4,
+     "from_label": "Chapter IV"
     },
     {
      "name": "Virgil",
      "also": [],
      "line": "…Wood, and it can hardly be without significance that in the vision of the historic glories of Rome revealed to Aeneas in the underworld, Virgil, an antiquary as well as a poet, should represent all the line of Silvii as crowned with oak.",
-     "from": 57,
-     "from_label": "Chapter 25"
+     "from": 13,
+     "from_label": "Chapter XIII"
     }
    ]
   }
