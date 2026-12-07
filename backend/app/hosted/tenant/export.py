@@ -129,9 +129,9 @@ home chat.json
 what Mothli remembers.json
     The little things Mothli remembers about you, and when you said them.
 your plan.json
-    Any gift of Mothli, and your plan: monthly or yearly, its status as Paddle
-    gave it, and its dates. Paddle sells the plan and keeps its own records of
-    your payments. A plan bought in the iPhone or Android app is there too, with
+    Any gift of Mothli and the dates of your monthly or yearly subscription.
+    Freemius keeps payment records for web subscriptions sold through Freemius.
+    Earlier web purchases through Paddle are listed with their Paddle status. A plan bought in the iPhone or Android app is there too, with
     its store, its status as the store last gave it and its dates; the App
     Store or Google Play sold it and keeps its own records.
 your answers about AI.json
@@ -353,6 +353,12 @@ class _Copy:
                 "SELECT gift_until, paddle_status, paddle_price_id,"
                 " first_paid_at, period_ends_at, ends_at, cancel_owed_since, refunded_at"
                 " FROM public.reader_plans WHERE owner_id=%s", (self._owner.value,)).fetchone()
+            bought = conn.execute(
+                "SELECT provider, environment, product, status, period_ends_at, auto_renews,"
+                " first_paid_at, created_at FROM public.plan_subscriptions WHERE owner_id=%s"
+                " ORDER BY created_at, provider", (self._owner.value,)).fetchall()
+            licenses = conn.execute("SELECT cycle,renews,next_payment_at,expires_at FROM public.freemius_licenses"
+                                    " WHERE owner_id=%s ORDER BY license_id", (self._owner.value,)).fetchall()
         row = row or {}
         gift, status = row.get("gift_until"), row.get("paddle_status")
         if gift is None:
@@ -373,11 +379,6 @@ class _Copy:
                     "ends": _when(row["ends_at"]),
                     "ended_by_a_refund": _when(row["refunded_at"]),
                     "sold_by": "Paddle sells the plan and keeps its own records of your payments."}
-        with self._catalog._transaction() as conn:
-            bought = conn.execute(
-                "SELECT provider, environment, product, status, period_ends_at, auto_renews,"
-                " first_paid_at, created_at FROM public.plan_subscriptions WHERE owner_id=%s"
-                " ORDER BY created_at, provider", (self._owner.value,)).fetchall()
         in_apps = [{
             "store": "the App Store" if item["provider"] == "apple" else "Google Play",
             "kind": item["product"], "status_at_the_store": item["status"],
@@ -387,9 +388,6 @@ class _Copy:
             "sold_by": ("The store sells the plan and keeps its own records of your payments; "
                         "you cancel it there.")} for item in bought]
         web = {}
-        with self._catalog._transaction() as conn:
-            licenses = conn.execute("SELECT cycle,renews,next_payment_at,expires_at FROM public.freemius_licenses"
-                                    " WHERE owner_id=%s ORDER BY license_id", (self._owner.value,)).fetchall()
         if licenses:
             web["bought_through_freemius"] = [{"kind": item["cycle"], "renews": item["renews"],
                                                "next_payment": _when(item["next_payment_at"]),

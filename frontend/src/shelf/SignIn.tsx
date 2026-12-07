@@ -465,9 +465,6 @@ export function SignIn({ ended = false, again = false, refused = null, pending =
             </div>
           </div>
         </section>
-        {/* What Mothli is and what the plan costs, for a visitor (and Paddle's reviewers); not
-            on the welcome-back, nor beside a payment link's checkout, nor on the goodbye after
-            deleting an account. */}
         {!ended && !deleted && <AboutMothli site={site} action={door} />}
       </main>
       <SiteFooter site={site} />

@@ -40,10 +40,8 @@ export function closedIn(state: MothliStanding["state"] | undefined): boolean {
 }
 
 export type StandingStore = {
-  /** Set from the session (and in tests). `readerEmail` is prefilled in the plan sheet's checkout. */
-  set: (next: unknown, readerEmail?: string | null) => void;
+  set: (next: unknown) => void;
   get: () => MothliStanding | null;
-  email: () => string | null;
   /** The server refused a Mothli route with `mothli_plan`: why `plan` is a reader whose plan or
    * gift stopped, anything else one who has never had either. */
   notePlan: (why: unknown) => void;
@@ -57,17 +55,14 @@ export type StandingStore = {
 /** One copy of the server's last word; an app keeps exactly one. */
 export function createStandingStore(): StandingStore {
   let standing: MothliStanding | null = null;
-  let email: string | null = null;
   const listeners = new Set<() => void>();
   const tell = () => listeners.forEach((listener) => listener());
   return {
-    set: (next, readerEmail) => {
+    set: (next) => {
       standing = standingOf(next);
-      if (readerEmail !== undefined) email = readerEmail;
       tell();
     },
     get: () => standing,
-    email: () => email,
     notePlan: (why) => {
       const next: MothliStanding = whyOf(why) === "plan" ? { state: "ended", why: "plan" } : { state: "new", why: null };
       if (standing?.state === next.state && standing.why === next.why) return;

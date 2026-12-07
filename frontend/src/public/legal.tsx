@@ -368,13 +368,10 @@ export function Privacy({ operator, writer = null }: PageProps) {
           )}
           {!app && (
             <li>
-              <strong>Paddle</strong>, when you pay through Paddle. You buy the plan from Paddle, and
-              Paddle collects what it needs for the payment (such as your email address, your country
-              and your card) under{" "}
-              <Out href={PADDLE_LINKS.privacy}>Paddle’s privacy policy</Out>. We give Paddle your
-              account’s id inside each checkout, so it can tell us whose plan it is, and your email
-              address to fill in its checkout form. Paddle tells us your plan’s status and dates.
-              Paddle’s checkout opens from Paddle’s own site, and may use cookies of its own there.
+              <strong>Paddle</strong> handles payments for existing subscriptions bought through Paddle.
+              Its checkout collected payment details and received your email and a reference to
+              your Mothli account. Paddle tells us your subscription’s status and dates so we can
+              maintain your access. See <Out href={PADDLE_LINKS.privacy}>Paddle’s privacy policy</Out>.
             </li>
           )}
           {!app && (

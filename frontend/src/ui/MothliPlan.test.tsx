@@ -54,7 +54,6 @@ import * as MothliPlan from "./MothliPlan";
 import { INVITATIONS, KEEP_TALKING, KEPT_FOR_YOU, KEPT_SAID, keptInvitation, START_TALKING } from "./MothliPlan";
 import { type MothliStanding, mothliStanding, noteMothliPlan, setMothliStanding } from "./mothliStanding";
 
-const EMAIL = "reader@example.test";
 const point = { id: "a".repeat(64), atom: 2, offset: 120, position_epoch: 0, available_chapter: 2 };
 const reply = (text: string) => ({
   as_of_chapter: 2, insufficient_evidence: false, style: "prose" as const,
@@ -73,7 +72,7 @@ const book = {
 };
 
 function stand(state: MothliStanding["state"], why: MothliStanding["why"] = null) {
-  setMothliStanding({ state, why }, EMAIL);
+  setMothliStanding({ state, why });
 }
 /** What the real client does with the gate's answer: tell the app, then refuse. */
 const planNeeded = (why: MothliStanding["why"]) => async () => {
@@ -107,7 +106,7 @@ const WITHOUT = [
 beforeEach(() => {
   vi.clearAllMocks();
   localStorage.clear();
-  setMothliStanding(null, null);
+  setMothliStanding(null);
   mocks.owner.mockReturnValue("local");
   mocks.bookConversation.mockReset().mockResolvedValue({ read_frontier: point, turns: [] });
   mocks.askBookStream.mockReset().mockResolvedValue(reply("Aldric was at the forge."));

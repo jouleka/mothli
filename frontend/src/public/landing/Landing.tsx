@@ -1,5 +1,5 @@
 /** Hosted mode: the front page a first-time visitor sees (the welcome back after being signed
- * out, a payment link's checkout and the goodbye after deleting an account keep the plain
+ * out and the goodbye after deleting an account keep the plain
  * welcome in SignIn.tsx). It reads as one page of a book with Mothli living in its margin:
  * the moth flies in, lands beside each part, and writes its notes in blue pencil.
  *

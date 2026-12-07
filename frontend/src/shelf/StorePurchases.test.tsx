@@ -102,7 +102,7 @@ describe("Your plan, bought from a store", () => {
   // Catches: an older server's answer (or a check of `checkout` alone) letting a store payer
   // see "See the plan" because the server still gave a checkout.
   test("never offers the plan sheet, even if the server still gives a checkout", async () => {
-    const { part } = await accountFor(storePayer({}, { checkout: planOf().checkout, state: "ended", why: "plan" }));
+    const { part } = await accountFor(storePayer({}, { freemius_checkout: true, state: "ended", why: "plan" }));
     expect(buttons(part)).toEqual([]);
     expect(lines(part)).toEqual([`You’re on the monthly plan. It renews on ${day}.`, APPLE_MANAGE]);
   });
