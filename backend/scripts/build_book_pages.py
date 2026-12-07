@@ -31,8 +31,8 @@ import re
 import sys
 import time
 import unicodedata
-import zipfile
 import xml.etree.ElementTree as ET
+import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime
 from pathlib import Path
@@ -362,21 +362,26 @@ STORY_STARTS = {
 def printed_chapters(epub: bytes, heading_tag: str, numbers: list[str]) -> list[dict]:
     sections = []
     paragraphs: list[str] = []
+    numeral = re.compile(r"[IVXLCDM]+\." if numbers[0].endswith(".") else r"\d+")
+    reached_footer = False
     with zipfile.ZipFile(io.BytesIO(epub)) as archive:
         package = _load(archive)
         for item, linear in package["spine"]:
+            if reached_footer:
+                break
             if linear == "no":
                 continue
             doc = _parse(_read(archive, package["man"][item]["href"]))
             if doc is None:
                 return []
             for node in doc.iter():
-                if node.get("id") == "pg-footer" or node.get("id") == "pg-footer-heading":
+                if node.get("id") in {"pg-footer", "pg-footer-heading"}:
+                    reached_footer = True
                     break
                 tag = _ln(node.tag)
                 if tag == heading_tag:
                     words = " ".join(node.itertext()).split()
-                    if not words or words[0] not in numbers:
+                    if not words or not numeral.fullmatch(words[0]):
                         continue
                     index = len(sections)
                     if index >= len(numbers) or words[0] != numbers[index]:

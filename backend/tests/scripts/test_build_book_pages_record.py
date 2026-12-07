@@ -76,3 +76,5 @@ def test_printed_chapters_skip_contents_titles_and_the_licence_and_require_every
         ("Chapter 1", "First day.\n\nContinued."), ("Chapter 2", "A new day.")
     ]
     assert printed_chapters(book, "h2", ["1", "2", "3"]) == []
+    assert printed_chapters(book, "h2", ["1"]) == []
+    assert printed_chapters(book, "h2", ["2", "1"]) == []
