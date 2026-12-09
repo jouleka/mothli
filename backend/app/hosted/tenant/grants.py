@@ -53,6 +53,10 @@ TENANT_TABLE_PRIVILEGES: dict[str, frozenset[str]] = {
     # (``reader_plan_state``) and the plan sheet. Read only, and only the reader's own rows
     # (row-level security): a reader's session never writes one.
     "plan_subscriptions": frozenset({"SELECT"}),
+    # ADR 0059 (migration 0055): the reader's history from other reading apps. Marks are never
+    # updated, only added and forgotten. The worker holds nothing on either.
+    "history_entries": frozenset({"SELECT", "INSERT", "UPDATE", "DELETE"}),
+    "history_marks": frozenset({"SELECT", "INSERT", "DELETE"}),
 }
 
 # A book's story memory (ADR 0042, ADR 0044): the tables the door reads (the first nine), what a
