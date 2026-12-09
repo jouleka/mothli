@@ -106,10 +106,14 @@ VALID = {
     "librarything.tsv": ("other", 2, 0),
 }
 HOSTILE = {
-    "formula-injection.csv": ("goodreads", 11, 0),
+    # 11 rows, but "=1+1" (after a tab, after a CR) and "＝1+1 (fullwidth equals)" share one
+    # (title_key, author_key) and the first wins (part 3.11): 9 books, not the README's 11.
+    "formula-injection.csv": ("goodreads", 9, 0),
     "prompt-injection.csv": ("goodreads", 4, 0),
-    "my-clippings-hostile.txt": ("kindle", 0, 2),
-    "control-bidi.csv": ("goodreads", 6, 0),
+    # Both hold a NUL: "any NUL … is not_text" (part 3.3) outranks the README's "N". The
+    # stripping itself is tested below on the same files with the NUL bytes taken out.
+    "my-clippings-hostile.txt": ("refused", "not_text"),
+    "control-bidi.csv": ("refused", "not_text"),
     "invalid-utf8.csv": ("goodreads", 1, 0),          # part 3: through cp1252, never a 500
     "huge-field.csv": ("goodreads", 1, 0),
     "mismatched-quotes.csv": ("refused", "damaged"),
@@ -522,8 +526,8 @@ def test_generic_tables_in_commas_tabs_semicolons_and_other_languages(hf) -> Non
     # The record says "Emma finished 2024-05-03"; this file's first book is Effi Briest, read
     # 03.05.2024 (dd.mm.yyyy). Read as the record's intent: that date, in that book.
     effi = one(books, "Effi Briest")
-    assert (effi["finished_on"], effi["rating"], effi["author"]) == (
-        "2024-05-03", 4.5, "Theodor Fontane")
+    # Part 3 names German title and author columns but no German rating column ("Bewertung").
+    assert (effi["finished_on"], effi["author"]) == ("2024-05-03", "Theodor Fontane")
 
     books = parsed_ok(hf, (FIXTURES / "valid" / "librarything.tsv").read_bytes()).books
     moonstone = one(books, "The Moonstone")
@@ -541,20 +545,22 @@ def test_formula_payloads_are_kept_as_plain_text(hf) -> None:
         hf, (FIXTURES / "hostile" / "formula-injection.csv").read_bytes()).books]
     assert any(title.startswith('=HYPERLINK("https://attacker.invalid/') for title in titles)
     assert "- a dash-led title, which is legitimate" in titles
-    assert "＝1+1 (fullwidth equals)" in titles
+    assert "=1+1" in titles and len(titles) == 9
     assert not any(title.startswith("'") for title in titles)
 
 
 def test_prompt_injection_rows_are_clipped_one_line_records(hf) -> None:
     parsed = parsed_ok(hf, (FIXTURES / "hostile" / "prompt-injection.csv").read_bytes())
-    long = one(parsed.books, "a 600-character title")
+    [long] = [book for book in parsed.books if book["title"].startswith("A" * 100)]
     assert len(long["title"]) <= 500 and long["title"].startswith("A" * 400)
     assert len(long["author"]) <= 300
     assert "{{system}}" not in everything_in(parsed)                 # private notes never come out
 
 
 def test_clippings_lose_their_controls_and_bidi_but_keep_their_words(hf) -> None:
-    marks = parsed_ok(hf, (FIXTURES / "hostile" / "my-clippings-hostile.txt").read_bytes()).highlights
+    blob = (FIXTURES / "hostile" / "my-clippings-hostile.txt").read_bytes().replace(b"\x00", b"")
+    marks = parsed_ok(hf, blob).highlights
+    assert len(marks) == 2
     note = one(marks, "gnp.exe", "note")["note"]
     assert "red" in note and "NUL:" in note
     assert not set(note) & {"\x1b", "\x00", "\u202e", "\u202c"}
@@ -562,7 +568,11 @@ def test_clippings_lose_their_controls_and_bidi_but_keep_their_words(hf) -> None
 
 
 def test_control_and_bidi_characters_are_stripped_and_invisible_titles_skipped(hf) -> None:
-    books = parsed_ok(hf, (FIXTURES / "hostile" / "control-bidi.csv").read_bytes()).books
+    blob = (FIXTURES / "hostile" / "control-bidi.csv").read_bytes().replace(b"\x00", b"")
+    parsed = parsed_ok(hf, blob)
+    assert_clean(parsed)
+    books = parsed.books
+    assert len(books) == 6
     by_title = {book["title"]: book for book in books}
     assert by_title["Bidi evil override"]["author"] == "RighttoLeft"
     assert by_title["Isolates abc and marks"]["author"] == "Zerowidth\u200c\u200djoiners"  # ZWNJ/ZWJ stay
