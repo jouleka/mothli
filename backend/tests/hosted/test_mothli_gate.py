@@ -80,6 +80,10 @@ NOT_GATED = {
     ("GET", "/api/classics"), ("GET", "/api/classics/front"),
     ("GET", "/api/classics/{classic_id}/cover"),
     ("GET", "/api/classics/{classic_id}"), ("POST", "/api/classics/{classic_id}"),
+    # ADR 0059: the reader's own history from other apps; no model reads it on these routes.
+    ("GET", "/api/history"), ("GET", "/api/history/glimpse"), ("GET", "/api/history/{entry_id}"),
+    ("POST", "/api/history/upload"), ("PUT", "/api/history/{entry_id}/book"),
+    ("DELETE", "/api/history/{entry_id}"), ("DELETE", "/api/history"),
     ("POST", "/api/account/delete"), ("POST", "/api/account/keep"), ("GET", "/api/account/export"),
     ("GET", "/api/billing/plan"),
     # The public pages' read (ADR 0045 step 8): signed out, nothing of any reader's.
@@ -367,7 +371,8 @@ def test_the_session_says_where_the_reader_stands_and_nothing_more(signed_in, mo
         assert set(session.json()) == {"user", "expires_at", "chat", "mothli", "ai_consent",
                                        "client_kind", "authenticated_at",
                                        "probation", "methods", "entry",  # ADR 0052-0054
-                                       "sign_in_methods", "notices", "auto_link"}  # ADR 0057
+                                       "sign_in_methods", "notices", "auto_link",  # ADR 0057
+                                       "history_import", "history_max_upload_bytes"}  # ADR 0059
 
     def down(dsn, owner_id):
         raise psycopg.OperationalError("down")

@@ -52,6 +52,7 @@ from app.hosted.runtime import HostedRuntimeRegistry
 from app.hosted.storage import build_object_storage
 from app.hosted.tenant import api as tenant_api
 from app.hosted.tenant import classics as hosted_classics
+from app.hosted.tenant import history as hosted_history
 from app.hosted.tenant.repository import PostgresTenantRepository
 from app.lifecycle.archive import DataDirLock
 from app.lifecycle_cache import RecapRegistry
@@ -691,6 +692,7 @@ def create_app(
         app.state.cover_downloads = asyncio.Semaphore(8)
         app.state.cover_extractions = asyncio.Semaphore(2)
         app.include_router(hosted_classics.router)
+        app.include_router(hosted_history.router)
         # Paddle's messages (ADR 0045 step 3): the route exists only with its secret set.
         if settings.paddle_webhook_secret is not None:
             app.include_router(hosted_billing.router)
