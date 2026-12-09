@@ -2,9 +2,9 @@
 highlights and notes they made there.
 
 It is brought in from files the reader exported themselves (a Goodreads or StoryGraph library, a
-Kindle clippings file, a Libby export) and parsed in their browser. Nothing here is a book: a title
-in this list is a record that the reader knows the book, with an offer to add it when the free
-library has it. Imported highlights are kept beside the title rather than among Mothli's own marks,
+Kindle clippings file, a Libby export) and read on this server (``app.history_files``), which
+keeps what it found and not the file. Nothing here is a book: a title in this list is a record
+that the reader knows the book, with an offer to add it when the free library has it. Imported highlights are kept beside the title rather than among Mothli's own marks,
 because those are pinned to a place in a book's text and these are not.
 
 Importing is repeatable: the same file brought in twice adds nothing, and a second source for a
