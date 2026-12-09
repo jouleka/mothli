@@ -30,6 +30,8 @@ from psycopg import conninfo, sql
 from app.home_conversation import HOME, SUGGESTABLE, read_maps, shelf_books
 from app.home_suggestions import suggested_in
 from app.hosted.auth.repository import AuthConfigurationError
+from app.history_files import Book, ParsedHistory
+from app.hosted.companion.history import HostedHistory
 from app.hosted.companion.jobs import CompanionJobs, RecollectQueue
 from app.hosted.companion.memory import HostedBookStore
 from app.hosted.companion.store import HostedCompanionCatalog
@@ -471,6 +473,18 @@ def test_second_readers_home_chat_and_profile_hold_only_their_own_shelf(home_app
     profile = b.get("/api/reader/profile").json()
     assert [book["title"] for book in profile["books"]] == ["The Boat Book"]
     assert profile["elsewhere"] == []
+    # ADR 0059 part 8: a book A read in another app is A's alone, and only while the feature is on.
+    HostedHistory(app.state.companion_dsn, OwnerId(a.owner)).import_parsed(ParsedHistory(
+        source="goodreads", books=(Book(title="Piranesi", author="Susanna Clarke", isbn=None,
+                                        status="read", rating=4.0, finished_on="2021-01-20",
+                                        added_on=None, review=None),), highlights=()))
+    elsewhere = [{"title": "Piranesi", "author": "Susanna Clarke", "status": "read",
+                  "rating": 4.0, "finished_on": "2021-01-20"}]
+    assert a.get("/api/reader/profile").json()["elsewhere"] == []
+    monkeypatch.setattr(app.state.settings, "hosted_history_import", True)
+    assert a.get("/api/reader/profile").json()["elsewhere"] == elsewhere
+    assert b.get("/api/reader/profile").json()["elsewhere"] == []
+    monkeypatch.setattr(app.state.settings, "hosted_history_import", False)
     assert {book["title"] for book in a.get("/api/reader/profile").json()["books"]} == {
         "The Lamp Book", "The Cart Book", "Middlemarch"}
     assert b.call("DELETE", "/api/reader/conversation").status_code == 204

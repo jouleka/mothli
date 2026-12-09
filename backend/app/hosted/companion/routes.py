@@ -41,6 +41,7 @@ import psycopg
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from fastapi.responses import StreamingResponse
 
+from app.api.history import _with_shelf
 from app.api.profile import reader_profile
 from app.api.reading import ReadChapters, ReadPage
 from app.ask import AskRequest
@@ -48,6 +49,7 @@ from app.home_conversation import HomeAsk, home_turns, read_maps, shelf_books, s
 from app.hosted import consent
 from app.hosted.auth.api import AuthenticatedSession
 from app.hosted.companion import CompanionDatabaseBusy, gate
+from app.hosted.companion.history import HostedHistory, fit_history
 from app.hosted.companion.jobs import ChapterNotesQueue, RecollectQueue, StoryMemoryQueue
 from app.hosted.companion.memory import ContentSnapshot, HostedBookStore, StoryMemoryUnavailable
 from app.hosted.companion.source import HostedBookSource
@@ -521,13 +523,20 @@ reader_router = APIRouter(prefix="/api/reader", tags=["hosted-library"])
 
 
 class _NoHistory:
-    """The reading history imported from other apps, which hosted mode does not keep until part
-    11: nothing read elsewhere (``stream_home`` is given ``elsewhere=[]`` for the same reason)."""
+    """No reading history from other apps: what the home chat and the profile are given while
+    ``HOSTED_HISTORY_IMPORT`` is off, so rows kept from an earlier "on" never reach a model."""
 
     __slots__ = ()
 
     def list(self, limit):
         return 0, []
+
+
+def _history(request: Request, owner_id: OwnerId):
+    """The reader's history from other apps (ADR 0059 part 8), or none while the feature is off."""
+    if not request.app.state.settings.history_import():
+        return _NoHistory()
+    return HostedHistory(request.app.state.companion_dsn, owner_id)
 
 
 def _home(request: Request, owner_id: OwnerId, catalog_type=HostedCompanionCatalog):
@@ -558,8 +567,13 @@ def ask_home(body: HomeAsk, request: Request, owner_id: OwnerId = Depends(_write
     catalog, source, settings = _home(request, owner_id, ReplyCatalog)
     store = HostedBookStore(request.app.state.companion_dsn, owner_id)
     try:
+        # As the local route, then capped for the prompt; suggestions still skip every one.
+        _total, entries = _history(request, owner_id).list(limit=500)
+        elsewhere = [entry for entry in _with_shelf(entries, catalog, settings)
+                     if not entry["book_id"]]
         events = stream_home(body, catalog, store, settings, request.app.state.platform_client,
-                             source, [], recollector=_recollector(request, owner_id))
+                             source, fit_history(elsewhere),
+                             recollector=_recollector(request, owner_id), known=elsewhere)
     except CompanionDatabaseBusy as exc:
         raise _busy(exc) from exc
     return StreamingResponse(
@@ -594,11 +608,11 @@ def clear_home_conversation(request: Request, owner_id: OwnerId = Depends(_write
 
 @reader_router.get("/profile")
 def profile(request: Request, owner_id: OwnerId = Depends(_owner)):
-    """The reader across their books, from the read map: the unchanged ``reader_profile``. Nothing
-    read in another app until history import (part 11)."""
+    """The reader across their books, from the read map, and what they read in other apps while
+    history import is on: the unchanged ``reader_profile``."""
     catalog, source, settings = _bound(request, owner_id)
     try:
-        return reader_profile(catalog, settings, _NoHistory(), source)
+        return reader_profile(catalog, settings, _history(request, owner_id), source)
     except CompanionDatabaseBusy as exc:
         raise _busy(exc) from exc
 
