@@ -11,7 +11,7 @@ import "./styles.css";
 
 import React, { Suspense, lazy, useEffect, useState } from "react";
 import ReactDOM from "react-dom/client";
-import { initializeOfflineSupport, offersChat, type OfflineSession } from "./pwa/offline";
+import { initializeOfflineSupport, offersChat, offersHistory, type OfflineSession } from "./pwa/offline";
 // The signed-in views' styles stay here, where their modules used to be imported, though their code
 // now loads later (below): the cascade must keep exactly the order it had, so the theme files at
 // the end still win over them. A test checks that every stylesheet those views import is listed.
@@ -120,15 +120,16 @@ function App({ session }: { session?: OfflineSession | null }) {
     setBrowsing(true);
     window.scrollTo(0, 0);
   };
-  // Hosted mode (a session, even a signed-out one) has no reading history from other apps yet.
-  const withHistory = session === undefined;
+  // Reading history from other apps: local always; hosted only when the server says so (ADR 0059).
+  const withHistory = offersHistory(session);
   // key: a book->book transition must fully unmount the old reader (its view/reporter must never
   // route a stale offset into ANOTHER book's permanent bookmark ratchet — pass-2 F4)
   const view = bookId ? (
     <ReaderPage key={bookId} bookId={bookId} onBack={back} hosted={session !== undefined}
       chat={offersChat(session)} />
   ) : recalling && withHistory ? (
-    <ReadingHistory onBack={back} onOpen={open} />
+    <ReadingHistory onBack={back} onOpen={open} hosted={session !== undefined}
+      maxUploadBytes={session?.history_max_upload_bytes} />
   ) : browsing ? (
     <FreeLibrary onBack={back} onOpen={open} />
   ) : (
