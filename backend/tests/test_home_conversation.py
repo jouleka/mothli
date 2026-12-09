@@ -81,8 +81,8 @@ def test_a_home_reply_has_each_books_read_text_under_its_title_and_nothing_unrea
 
 def test_the_shelf_tells_mothli_where_the_reader_is_in_each_book(shelf, monkeypatch):
     api, app, _ = shelf
-    api.post("/api/history/import", json={"source": "goodreads", "books": [
-        {"title": "Deep Work", "author": "Cal Newport", "status": "read", "rating": 4, "finished_on": "2022-02-01"}]})
+    api.post("/api/history/upload", files={"file": ("export.csv", b"Title,Author,My Rating,Date Read,Exclusive Shelf\n"
+                                                           b"Deep Work,Cal Newport,4,2022/02/01,read\n")})
     seen = models(app, monkeypatch, reply="You’re one chapter into The Cart Book.")
     ask(api, "Where am I in each of my books?")
     prompt = seen["reply"][-1]

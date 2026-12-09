@@ -25,6 +25,7 @@ from fastapi import APIRouter, HTTPException, Request
 from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import JSONResponse, RedirectResponse, Response
 
+from app.history_files import HOSTED_MAX_UPLOAD_BYTES
 from app.hosted.auth.addresses import METHOD_CONNECTIONS, STEP_UP_STATES, method_of
 from app.hosted.auth.client import parse_client_header
 from app.hosted.auth.models import Principal
@@ -708,6 +709,10 @@ async def session(request: Request):
         "expires_at": principal.expires_at.isoformat(),
         # Whether this server has Mothli's chat: the app shows no way into one where it has not.
         "chat": request.app.state.settings.companion_chat(),
+        # ADR 0059: whether the reader may bring in a history from other reading apps (absent,
+        # as from older servers, means not), and the largest file the app should send.
+        "history_import": request.app.state.settings.history_import(),
+        "history_max_upload_bytes": HOSTED_MAX_UPLOAD_BYTES,
         # Where the reader stands with Mothli; the plan's kind and dates are /api/billing/plan's.
         "mothli": await run_in_threadpool(_mothli, request, principal.owner_id),
         # ADR 0047: the reader's answer about sending their reading to the AI companies, against

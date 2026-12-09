@@ -1278,6 +1278,13 @@ class PostgresTenantRepository:
                 "DELETE FROM public.recollection_cursors WHERE owner_id=%s AND conversation=%s",
                 (owner_id.value, book_key),
             )
+            # A title brought in from another app that named this book as the reader's copy
+            # stays in their history; only the link goes (ADR 0059 part 5).
+            await conn.execute(
+                "UPDATE public.history_entries SET shelf_book_id=NULL"
+                " WHERE owner_id=%s AND shelf_book_id=%s",
+                scope,
+            )
             # The book's row stays, as a bare id: what its replies cost (cost_ledger,
             # cost_reservations) and its cancelled jobs still refer to it.
             await conn.execute(

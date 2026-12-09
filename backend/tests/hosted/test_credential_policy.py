@@ -156,6 +156,14 @@ POLICY: dict[tuple[str, str], str] = {
     ("GET", "/api/classics/{classic_id}/cover"): READ,
     ("GET", "/api/classics/{classic_id}"): READ,
     ("POST", "/api/classics/{classic_id}"): WRITE,
+    # ADR 0059: reading history from other apps.
+    ("GET", "/api/history"): READ,
+    ("GET", "/api/history/glimpse"): READ,
+    ("GET", "/api/history/{entry_id}"): READ,
+    ("POST", "/api/history/upload"): WRITE,
+    ("PUT", "/api/history/{entry_id}/book"): WRITE,
+    ("DELETE", "/api/history/{entry_id}"): WRITE,
+    ("DELETE", "/api/history"): WRITE,
     # ADR 0047: AI consent, read and answered by the browser and the apps alike.
     ("GET", "/api/consent/ai"): READ,
     ("PUT", "/api/consent/ai"): WRITE,
@@ -194,6 +202,10 @@ PROBATION_OPEN = frozenset({
     ("PUT", "/api/books/{book_id}/preferences"),
     ("POST", "/api/books"),
     ("POST", "/api/classics/{classic_id}"),
+    # ADR 0059: bringing in a history and linking a title to the reader's own copy add, and can
+    # be undone; forgetting it stays shut on probation.
+    ("POST", "/api/history/upload"),
+    ("PUT", "/api/history/{entry_id}/book"),
     ("POST", "/api/books/{book_id}/ask/stream"),
     ("POST", "/api/reader/ask/stream"),
     ("POST", "/api/books/{book_id}/character/{entity_id}/last-scene"),
