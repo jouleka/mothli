@@ -22,9 +22,11 @@ in ``IN_THE_COPY`` or in ``LEFT_OUT`` with the reason.
 from __future__ import annotations
 
 import asyncio
+import io
 import json
 import re
 import tempfile
+import textwrap
 import threading
 import time
 import uuid
@@ -36,6 +38,7 @@ from app.catalog.catalog import Catalog
 from app.config import _items
 from app.chapter_notes import VERSION, usable_notes
 from app.home_conversation import HOME, home_turns
+from app.hosted.companion.history import HostedHistory
 from app.hosted.companion.memory import ContentSnapshot, HostedBookStore, StoryMemoryUnavailable
 from app.hosted.companion.source import HostedBookSource, SourceParseCache
 from app.hosted.companion.store import HostedCompanionCatalog
@@ -44,6 +47,7 @@ from app.memory_views import clamp, graph_payload, notes_payload
 from app.read_map import chapter_fractions, read_snapshot, visible_turns
 from app.recollections import listed
 
+HISTORY_FILE = "your reading history from other apps.json"
 # Every table with an owner_id, and where it is in the copy.
 IN_THE_COPY = {
     "books": "shelf.json and each book's file: title, author, when added, where it came from",
@@ -62,6 +66,9 @@ IN_THE_COPY = {
     "ai_consents": "your answers about AI.json: every answer you gave, and where",
     "plan_subscriptions": ("your plan.json: each plan bought in an app, its store, kind, "
                            "status and dates (the store's purchase ids are left out)"),
+    # ADR 0059 part 9: written whether or not bringing a history in is switched on.
+    "history_entries": HISTORY_FILE,
+    "history_marks": HISTORY_FILE,
 }
 LEFT_OUT = {
     "users": "you.json holds your name, email and when you joined; the rest is account state",
@@ -138,6 +145,9 @@ your answers about AI.json
     questions to its AI companies, which version of that question you answered,
     when, and whether on the web or in an app. The last one is the one that
     counts.
+your reading history from other apps.json
+    The books, ratings, reviews, highlights and notes you brought in from other
+    reading apps, and which app each came from.
 
 What isn't here
 ---------------
@@ -335,12 +345,24 @@ class _Copy:
             put("shelf.json", {"books": shelf})
             put("your plan.json", self._plan())
             put("your answers about AI.json", self._consents())
+            self._history(archive)
             if (settings.reader_conversation_stream and self._reading_on()):
                 turns = home_turns(self._look, read, limit=EVERYTHING)
                 stored = self._look.get_turns(None, incarnation=HOME)
                 put("home chat.json", {
                     "held_back_until_you_read_again": len(stored) - len(turns),
                     "chat": [_said(turn) for turn in turns]})
+
+    def _history(self, archive: zipfile.ZipFile) -> None:
+        """The reader's history from other apps, written as it is read, a page of entries at a
+        time: up to 64 MiB of their words is never one string in memory."""
+        with archive.open(HISTORY_FILE, "w") as raw, \
+                io.TextIOWrapper(raw, encoding="utf-8", newline="\n") as out:
+            out.write('{\n  "books": [')
+            for number, book in enumerate(HostedHistory(self._dsn, self._owner).export_books()):
+                out.write(("," if number else "") + "\n" + textwrap.indent(
+                    json.dumps(book, ensure_ascii=False, indent=2), "    "))
+            out.write("\n  ]\n}\n")
 
     def _plan(self) -> dict:
         """What ``reader_plans`` holds about the reader's gift and plan, in words:

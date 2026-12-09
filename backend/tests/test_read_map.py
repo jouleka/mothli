@@ -317,8 +317,8 @@ def offer(api, bid):
 def test_a_book_finished_in_another_app_is_offered_as_read_and_only_the_readers_yes_makes_it_so(map_env, monkeypatch):
     api, bid, app, _ = map_env
     assert offer(api, bid) is None                                  # nothing recorded anywhere
-    api.post("/api/history/import", json={"source": "goodreads", "books": [
-        {"title": "The Lamp Book", "author": "Ada Writer", "status": "read", "finished_on": "2021-05-03"}]})
+    api.post("/api/history/upload", files={"file": ("export.csv", b"Title,Author,Date Read,Exclusive Shelf\n"
+                                                           b"The Lamp Book,Ada Writer,2021/05/03,read\n")})
     assert offer(api, bid) == {"kind": "finished", "sources": ["goodreads"], "finished_on": "2021-05-03",
                                "chapter": None, "atoms": [1, 2, 3]}
     # The import alone gives Mothli nothing.
@@ -333,11 +333,11 @@ def test_a_book_finished_in_another_app_is_offered_as_read_and_only_the_readers_
 
 def test_highlights_from_another_app_place_the_reader_at_the_start_of_the_furthest_chapter(map_env):
     api, bid, _, _ = map_env
-    api.post("/api/history/import", json={"source": "kindle", "highlights": [
-        {"title": "The Lamp Book", "author": "Ada Writer", "text": line(1, 5) + " " + line(1, 6), "position": 5},
-        {"title": "The Lamp Book", "author": "Ada Writer", "text": line(3, 40) + " " + line(3, 41), "position": 900},
-        {"title": "The Lamp Book", "author": "Ada Writer", "text": "A line that is in no chapter of this edition.",
-         "position": 950}]})
+    clippings = "".join(f"The Lamp Book (Writer, Ada)\r\n- Your Highlight on Location {place}\r\n\r\n{text}\r\n"
+                        "==========\r\n" for place, text in (
+                            (5, line(1, 5) + " " + line(1, 6)), (900, line(3, 40) + " " + line(3, 41)),
+                            (950, "A line that is in no chapter of this edition.")))
+    api.post("/api/history/upload", files={"file": ("My Clippings.txt", clippings.encode(), "text/plain")})
     # The furthest highlight found in this text is in part 3: parts 1 and 2 are behind the reader.
     assert offer(api, bid) == {"kind": "progress", "sources": ["kindle"], "finished_on": None,
                                "chapter": 3, "atoms": [1, 2]}

@@ -19,6 +19,8 @@ import psycopg
 import pytest
 
 from app.chapter_notes import VERSION, text_hash
+from app.history_files import Book, Highlight, ParsedHistory
+from app.hosted.companion.history import HostedHistory
 from app.hosted.companion.store import HostedCompanionCatalog
 from app.hosted.tenant.export import IN_THE_COPY, LEFT_OUT, ExportGate, build_copy
 from app.hosted.tenant.models import OwnerId
@@ -113,13 +115,31 @@ def test_a_copy_holds_the_readers_own_data_and_nothing_the_app_would_hide(
     secrets or internal records in it; or a copy that changes anything of the reader's."""
     client, tokens, app, _objects = notes_app
     a, book = a_reader_with_two_chapters_read(client, tokens, app, readers, "a", "(made-up A)")
+    # ADR 0059 part 9: a history brought in while the feature was on is in the copy when it is off.
+    history = HostedHistory(app.state.companion_dsn, OwnerId(a.owner))
+    history.import_parsed(ParsedHistory(source="goodreads", highlights=(), books=(Book(
+        title="Piranesi (made-up A)", author="Susanna Clarke", isbn="9781635575637",
+        status="read", rating=4.5, finished_on="2021-01-20", added_on="2021-01-02",
+        review="Strange and lovely. (made-up A)"),)))
+    history.import_parsed(ParsedHistory(source="kindle", books=(), highlights=(Highlight(
+        title="Piranesi (made-up A)", author="Clarke, Susanna",
+        text="The Beauty of the House is immeasurable (made-up A)", note="The refrain",
+        location="Location 62", position=62, made_at="2024-03-01T21:13:02"),)))
     before = everything_of(database, a.owner)
 
     files = copy_of(a.call("GET", "/api/account/export"))
 
     assert sorted(files) == ["READ ME.txt", "books/01 The Lamp Book.json", "home chat.json",
                              "shelf.json", "what Mothli remembers.json", "you.json",
-                             "your answers about AI.json", "your plan.json"]
+                             "your answers about AI.json", "your plan.json",
+                             "your reading history from other apps.json"]
+    assert json.loads(files["your reading history from other apps.json"]) == {"books": [{
+        "title": "Piranesi (made-up A)", "author": "Susanna Clarke", "isbn": "9781635575637",
+        "status": "read", "rating": 4.5, "added": "2021-01-02", "finished": "2021-01-20",
+        "review": "Strange and lovely. (made-up A)", "came_from": ["goodreads", "kindle"],
+        "highlights": [{"text": "The Beauty of the House is immeasurable (made-up A)",
+                        "note": "The refrain", "where": "Location 62",
+                        "made": "2024-03-01T21:13:02", "came_from": "kindle"}]}]}
     # Never asked about AI consent: no answers (test_ai_consent_postgres.py fills them).
     assert json.loads(files["your answers about AI.json"]) == {"answers": []}
     assert 'press Notebook, and choose "Download the book"' in " ".join(

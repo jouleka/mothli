@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "required_surface_classes": [
     "list",
     "get",
@@ -461,6 +461,62 @@
       "access": "import",
       "repository_method": "create_uploaded_book",
       "cross_tenant_test": "test_two_readers_adding_the_same_classic_each_get_their_own_book"
+    },
+    {
+      "method": "GET",
+      "path": "/api/history",
+      "surface": "search",
+      "access": "read",
+      "repository_method": "HostedHistory.page",
+      "cross_tenant_test": "test_second_reader_cannot_see_import_or_forget_first_readers_history"
+    },
+    {
+      "method": "GET",
+      "path": "/api/history/glimpse",
+      "surface": "get",
+      "access": "read",
+      "repository_method": "HostedHistory.glimpse",
+      "cross_tenant_test": "test_second_reader_cannot_see_import_or_forget_first_readers_history"
+    },
+    {
+      "method": "GET",
+      "path": "/api/history/{entry_id}",
+      "surface": "get",
+      "access": "read",
+      "repository_method": "HostedHistory.detail",
+      "cross_tenant_test": "test_second_reader_cannot_see_import_or_forget_first_readers_history"
+    },
+    {
+      "method": "POST",
+      "path": "/api/history/upload",
+      "surface": "import",
+      "access": "upload",
+      "repository_method": "HostedHistory.import_parsed",
+      "cross_tenant_test": "test_second_reader_cannot_see_import_or_forget_first_readers_history"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/history/{entry_id}/book",
+      "surface": "mutate",
+      "access": "write",
+      "repository_method": "HostedHistory.set_own_copy",
+      "cross_tenant_test": "test_second_reader_cannot_see_import_or_forget_first_readers_history"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/history/{entry_id}",
+      "surface": "delete",
+      "access": "delete",
+      "repository_method": "HostedHistory.forget",
+      "cross_tenant_test": "test_second_reader_cannot_see_import_or_forget_first_readers_history"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/history",
+      "surface": "delete",
+      "access": "delete",
+      "repository_method": "HostedHistory.forget",
+      "cross_tenant_test": "test_second_reader_cannot_see_import_or_forget_first_readers_history"
     },
     {
       "method": "GET",
