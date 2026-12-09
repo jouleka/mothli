@@ -21,6 +21,11 @@ export type OfflineSession = {
   /** Hosted: whether this server has Mothli's chat (its AI accounts are set up). Without it the
    * app shows no way into a chat and asks the server nothing about one. */
   chat?: boolean;
+  /** Hosted (ADR 0059): whether this server brings in reading history from other apps. Only
+   * `true` shows the way in: a server that says nothing has none. Kept for opening offline. */
+  history_import?: boolean;
+  /** Hosted (ADR 0059): the largest export file the server reads at once, in bytes. */
+  history_max_upload_bytes?: number;
   /** Hosted: where the reader stands with Mothli (ADR 0045), or null where the server cannot say.
    * Never saved for opening offline: offline, the app behaves as it did before. */
   mothli?: unknown;
@@ -52,6 +57,12 @@ export type OfflineSession = {
  * unless the server said it has none. A session saved before the server said is taken as before. */
 export function offersChat(session: OfflineSession | null | undefined): boolean {
   return session?.chat !== false;
+}
+
+/** Whether the app offers the reading history from other apps: always in local mode (no
+ * session); in hosted mode only when the server says so (ADR 0059 part 7). */
+export function offersHistory(session: OfflineSession | null | undefined): boolean {
+  return session === undefined || session?.history_import === true;
 }
 
 type PositionMutation = {
@@ -383,6 +394,10 @@ export async function initializeOfflineSupport(): Promise<
           },
           expires_at: session.expires_at,
           ...(typeof session.chat === "boolean" ? { chat: session.chat } : {}),
+          ...(typeof session.history_import === "boolean" ? { history_import: session.history_import } : {}),
+          ...(typeof session.history_max_upload_bytes === "number"
+            ? { history_max_upload_bytes: session.history_max_upload_bytes }
+            : {}),
         }),
       );
     } else if (response.status === 404) {

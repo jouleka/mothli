@@ -8,6 +8,7 @@ import {
   flushOfflineMutations,
   isBookSavedOffline,
   initializeOfflineSupport,
+  offersHistory,
   pendingPosition,
   purgeOfflineTenant,
   queueMarkCreate,
@@ -415,6 +416,30 @@ describe("tenant-scoped offline outbox", () => {
     vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(JSON.stringify(session), { status: 200 }));
     expect(await initializeOfflineSupport()).toEqual(session);
     expect(JSON.parse(localStorage.getItem("litlet.offline.session") ?? "{}").chat).toBe(false);
+  });
+
+  // Catches: the reading history's way in changing when the app opens offline (ADR 0059).
+  test("what the server said about reading history is kept with the saved session", async () => {
+    const session = {
+      user: { id: owner, display_name: "Wren Example" },
+      expires_at: "2099-01-01T00:00:00+00:00",
+      history_import: true,
+      history_max_upload_bytes: 8_388_608,
+    };
+    vi.spyOn(globalThis, "fetch").mockResolvedValue(new Response(JSON.stringify(session), { status: 200 }));
+    expect(await initializeOfflineSupport()).toEqual(session);
+    const saved = JSON.parse(localStorage.getItem("litlet.offline.session") ?? "{}");
+    expect(saved.history_import).toBe(true);
+    expect(saved.history_max_upload_bytes).toBe(8_388_608);
+  });
+
+  test("reading history is offered locally, and in hosted mode only when the server says true", () => {
+    const signedIn = { user: { id: owner, display_name: "Wren Example" }, expires_at: "2099-01-01T00:00:00+00:00" };
+    expect(offersHistory(undefined)).toBe(true);
+    expect(offersHistory({ ...signedIn, history_import: true })).toBe(true);
+    expect(offersHistory(signedIn)).toBe(false);
+    expect(offersHistory({ ...signedIn, history_import: false })).toBe(false);
+    expect(offersHistory(null)).toBe(false);
   });
 
   // Catches: an account waiting to be erased still opening from this device's saved session, or

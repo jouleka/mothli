@@ -2,7 +2,7 @@
  * brought in from the files those apps let them export. A title here is a record, not a book; when
  * the free library has the book, it can be added from here. */
 import { createContext, useContext, Fragment, useCallback, useEffect, useRef, useState } from "react";
-import { api, type Book, type HistoryDetail, type HistoryEntry, type HistoryPage } from "../api";
+import { api, ApiError, type Book, type HistoryDetail, type HistoryEntry, type HistoryPage } from "../api";
 import { BOOK_ACCEPT, BOOK_FORMATS, bookFileKind, prepareBookUpload, unsupportedBookMessage } from "../import/bookFiles";
 import { classicArt, ownedArt } from "../library/coverArt";
 import { BookCover } from "../shelf/Shelf";
@@ -11,44 +11,38 @@ import { Icon } from "../ui/Icon";
 import { Moth } from "../ui/Moth";
 import { MothliMark } from "../ui/MothliMark";
 import {
-  isDatabase,
-  parseHistoryFile,
-  SOURCE_NAMES,
-  summarize,
-  UnknownHistoryFile,
-  type ImportSource,
-  type ParsedHistory,
+  count,
+  DATABASE_LINE,
+  EXPORT_WAITING_LINE,
+  FORGET_ALL_QUESTION,
+  FORGET_ONE_QUESTION,
+  foundLine,
+  HOSTED_PRIVACY_LINE,
+  importLabel,
+  LOCAL_PRIVACY_LINE,
+  outcomeSentence,
+  plural,
+  sourceName,
+  sourcesFor,
+  STATUS_NAMES,
+  STOPPED_LINE,
+  tooLargeLine,
+  type Outcome,
   type ReadStatus,
-} from "./parsers";
+} from "./words";
 import "../library/free-library.css";
 import "./reading-history.css";
 
-const MAX_FILE_BYTES = 60 * 1024 * 1024;
 const MAX_DATABASE_BYTES = 500 * 1024 * 1024;
-const BATCH_BOOKS = 400;
-const BATCH_HIGHLIGHTS = 800;
 const PAGE = 60;
 const TYPING_DELAY_MS = 160;
 
-const STATUS_NAMES: Record<ReadStatus, string> = { read: "Read", reading: "Reading", want: "Want to read", abandoned: "Set aside" };
 type View = "" | ReadStatus | "highlights" | "free";
-const count = (n: number) => n.toLocaleString("en");
-const plural = (n: number, one: string, many = `${one}s`) => `${count(n)} ${n === 1 ? one : many}`;
 
 function longDate(day: string | null) {
   if (!day) return null;
   const at = new Date(`${day.slice(0, 10)}T12:00:00`);
   return Number.isNaN(at.getTime()) ? null : at.toLocaleDateString("en", { day: "numeric", month: "short", year: "numeric" });
-}
-
-function readFile(file: File): Promise<string> {
-  if (typeof file.text === "function") return file.text();
-  return new Promise((resolve, reject) => {
-    const reader = new FileReader();
-    reader.onload = () => resolve(String(reader.result ?? ""));
-    reader.onerror = () => reject(reader.error);
-    reader.readAsText(file);
-  });
 }
 
 /** The first bytes of a file, to tell a database from an export without reading all of it. */
@@ -62,6 +56,17 @@ function readHead(file: File): Promise<Uint8Array> {
     reader.readAsArrayBuffer(head);
   });
 }
+
+/** A Kobo or Apple Books database file: it starts with SQLite's signature. */
+function isDatabase(head: Uint8Array): boolean {
+  const magic = "SQLite format 3\u0000";
+  return head.length >= 16 && [...magic].every((ch, index) => head[index] === ch.charCodeAt(0));
+}
+
+/** A refusal about the file itself (too large, compressed on the way, or not an export Mothli
+ * reads): the next file can still go. Anything else stops the import. */
+const refusedFile = (error: unknown): error is ApiError =>
+  error instanceof ApiError && error.code !== null && [413, 415, 422].includes(error.status);
 
 function Stars({ rating }: { rating: number }) {
   const whole = Math.round(rating);
@@ -90,170 +95,39 @@ function Thumb({ entry }: { entry: HistoryEntry }) {
   );
 }
 
-type Way = { title?: string; steps: string[] };
-type Source = { id: string; name: string; brings: string; tone: string; ways: Way[]; note?: string };
-
-/** Where a reader may be coming from, and exactly what to fetch from there. */
-const SOURCES: Source[] = [
-  {
-    id: "goodreads",
-    name: "Goodreads",
-    brings: "Your list, ratings, reviews",
-    tone: "oxblood",
-    ways: [
-      {
-        steps: [
-          "Open goodreads.com in a browser. The phone app can’t do this.",
-          "Go to My Books, then Tools, then “Import and export”.",
-          "Choose “Export Library” and wait for the link to appear.",
-          "Bring the file it gives you: goodreads_library_export.csv.",
-        ],
-      },
-    ],
-  },
-  {
-    id: "kindle",
-    name: "Kindle",
-    brings: "Highlights and notes",
-    tone: "navy",
-    ways: [
-      {
-        title: "On a Kindle e-reader",
-        steps: [
-          "Plug the Kindle into a computer with its cable.",
-          "Open the Kindle drive, then the “documents” folder.",
-          "Bring the file called “My Clippings.txt”. It holds every highlight and note made on that device.",
-        ],
-      },
-      {
-        title: "In the Kindle app on a phone or tablet",
-        steps: [
-          "Open a book and tap its Notebook (the page icon).",
-          "Choose Share or Export, and email it to yourself.",
-          "Bring the .html file from that email. It is one file per book.",
-        ],
-      },
-    ],
-    note: "Most Kindle books are copy-protected and stay in Kindle. One that Amazon lets you download without protection can be dropped here like any other book.",
-  },
-  {
-    id: "kobo",
-    name: "Kobo",
-    brings: "Library, progress, highlights",
-    tone: "forest",
-    ways: [
-      {
-        steps: [
-          "Plug the Kobo into a computer.",
-          "Turn on “show hidden files”, then open the folder called “.kobo” on the Kobo drive.",
-          "Bring the file “KoboReader.sqlite”. It holds your library, what you finished, and everything you marked.",
-        ],
-      },
-    ],
-  },
-  {
-    id: "apple",
-    name: "Apple Books",
-    brings: "Library, progress, highlights",
-    tone: "slate",
-    ways: [
-      {
-        title: "On a Mac",
-        steps: [
-          "In Finder choose Go, then “Go to Folder”.",
-          "Paste ~/Library/Containers/com.apple.iBooksX/Data/Documents",
-          "Bring two files together: the .sqlite file inside “BKLibrary” and the .sqlite file inside “AEAnnotation”.",
-        ],
-      },
-    ],
-    note: "Apple gives no way to do this from an iPhone or iPad. Books you added to Apple Books yourself can be dragged out of it and dropped here.",
-  },
-  {
-    id: "storygraph",
-    name: "StoryGraph",
-    brings: "Your list, ratings, reviews",
-    tone: "plum",
-    ways: [
-      {
-        steps: [
-          "On StoryGraph open Manage Account.",
-          "Choose “Export StoryGraph Library”.",
-          "A link to the file arrives by email. Bring that file.",
-        ],
-      },
-    ],
-  },
-  {
-    id: "readwise",
-    name: "Readwise",
-    brings: "Every highlight, in one go",
-    tone: "ochre",
-    ways: [
-      {
-        steps: [
-          "Open readwise.io/access_token and copy your access token.",
-          "Paste it in the box below. It is used once and not kept.",
-        ],
-      },
-    ],
-    note: "Prefer a file? On Readwise choose Export, then CSV, and drop it here instead.",
-  },
-  {
-    id: "libby",
-    name: "Libby",
-    brings: "Highlights and loans",
-    tone: "forest",
-    ways: [
-      {
-        steps: [
-          "For one book: open its Reading Journey and choose “Export Reading Data”.",
-          "For everything you borrowed: open your Timeline, choose Actions, then “Export Timeline”.",
-          "Pick “Data” either way, and bring the file.",
-        ],
-      },
-    ],
-  },
-  {
-    id: "other",
-    name: "Somewhere else",
-    brings: "KOReader, Calibre, your own list",
-    tone: "slate",
-    ways: [
-      {
-        title: "KOReader",
-        steps: ["In a book open the top menu, the tools tab, then “Export highlights”.", "Export as JSON and bring that file."],
-      },
-      {
-        title: "Calibre, Hardcover, BookWyrm, LibraryThing, or a list you keep",
-        steps: [
-          "Export or save your books as a CSV file.",
-          "Any spreadsheet works if it has a column for the title and one for the author. Shelves, ratings and dates are read when they are there.",
-        ],
-      },
-    ],
-    note: "Google Play Books isn’t possible yet: it keeps your notes as Google Docs, which we can’t read reliably so far.",
-  },
-];
-
-type Chosen = { name: string; parsed?: ParsedHistory; database?: File; book?: File; problem?: string };
+/** A file the reader chose: an export waiting to be read (`file`), a local database, a book for the
+ * shelf, or, once tried, what came of it (`found`, or the `problem` that kept it out). */
+type Chosen = { name: string; file?: File; database?: File; book?: File; found?: string; problem?: string };
 type Progress = { done: number; total: number };
-type Outcome = { books: number; updated: number; highlights: number; skipped: number; shelved?: number };
+/** After an import: books that went on the shelf and databases that were read leave the list (the
+ * outcome counts them); every export keeps its line, and what is left can be tried again. */
+const stillListed = (list: Chosen[]) => list.filter((item) => item.found || item.problem || item.file || item.database || item.book);
 
-function Importer({ onImported, onClose }: { onImported: () => Promise<number>; onClose?: () => void }) {
+function Importer({
+  hosted,
+  maxUploadBytes,
+  onImported,
+  onClose,
+}: {
+  hosted: boolean;
+  maxUploadBytes?: number;
+  onImported: () => Promise<number>;
+  onClose?: () => void;
+}) {
   const input = useRef<HTMLInputElement>(null);
   const [from, setFrom] = useState<string | null>(null);
   const [chosen, setChosen] = useState<Chosen[]>([]);
   const [over, setOver] = useState(false);
   const [progress, setProgress] = useState<Progress | null>(null);
-  const [outcome, setOutcome] = useState<(Outcome & { free: number }) | null>(null);
+  const [outcome, setOutcome] = useState<Outcome | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
 
-  const ready = chosen.flatMap((file) => (file.parsed ? [file.parsed] : []));
-  const databases = chosen.flatMap((file) => (file.database ? [file.database] : []));
-  const bookFiles = chosen.flatMap((file) => (file.book ? [file.book] : []));
-  const totals = summarize(ready);
+  const exports = chosen.filter((item) => item.file);
+  const databases = chosen.flatMap((item) => (item.database ? [item.database] : []));
+  const bookFiles = chosen.filter((item) => item.book);
   const [token, setToken] = useState("");
   const [asking, setAsking] = useState(false);
+  const sources = sourcesFor(hosted);
 
   const choose = async (files: FileList | File[] | null) => {
     const list = Array.from(files ?? []);
@@ -264,6 +138,8 @@ function Importer({ onImported, onClose }: { onImported: () => Promise<number>; 
       list.map(async (file): Promise<Chosen> => {
         try {
           if (isDatabase(await readHead(file))) {
+            // ADR 0059: mothli.com reads exports only, never an app's database
+            if (hosted) return { name: file.name, problem: DATABASE_LINE };
             return file.size > MAX_DATABASE_BYTES
               ? { name: file.name, problem: "This database is too large to bring in." }
               : { name: file.name, database: file };
@@ -274,15 +150,11 @@ function Importer({ onImported, onClose }: { onImported: () => Promise<number>; 
             const unsupported = unsupportedBookMessage(kind);
             return unsupported ? { name: file.name, problem: unsupported } : { name: file.name, book: file };
           }
-          if (file.size > MAX_FILE_BYTES) return { name: file.name, problem: "This file is too large to be a reading history." };
-          const parsed = parseHistoryFile(file.name, await readFile(file));
-          if (!parsed.books.length && !parsed.highlights.length) return { name: file.name, problem: "There is nothing in this file to bring in." };
-          return { name: file.name, parsed };
-        } catch (error) {
-          return {
-            name: file.name,
-            problem: error instanceof UnknownHistoryFile ? error.message : "We couldn’t read this file.",
-          };
+          // hosted says what it reads at once; local's own server answers for itself
+          if (hosted && maxUploadBytes && file.size > maxUploadBytes) return { name: file.name, problem: tooLargeLine(maxUploadBytes) };
+          return { name: file.name, file };
+        } catch {
+          return { name: file.name, problem: "We couldn’t read this file." };
         }
       }),
     );
@@ -290,32 +162,33 @@ function Importer({ onImported, onClose }: { onImported: () => Promise<number>; 
   };
 
   const bringIn = async () => {
-    const total = totals.books + totals.highlights + databases.length + bookFiles.length;
-    const unread: Chosen[] = [];
-    const sum: Outcome = { books: 0, updated: 0, highlights: 0, skipped: 0 };
+    const total = exports.length + databases.length + bookFiles.length;
+    const after = [...chosen];
+    const sum = { books: 0, updated: 0, highlights: 0, skipped: 0 };
     let done = 0;
+    let brought = false;
     setProblem(null);
+    setOutcome(null);
     setProgress({ done, total });
     try {
-      for (const file of ready) {
-        for (let at = 0; at < file.books.length; at += BATCH_BOOKS) {
-          const books = file.books.slice(at, at + BATCH_BOOKS);
-          const result = await api.importHistory({ source: file.source, books, highlights: [] });
+      // one file after another, each read on the server; each says what it held or why not
+      for (const [index, item] of chosen.entries()) {
+        if (!item.file) continue;
+        try {
+          const result = await api.uploadHistory(item.file);
+          after[index] = { name: item.name, found: foundLine(result.source, result.found) };
           sum.books += result.books_added;
           sum.updated += result.books_updated;
-          sum.skipped += result.skipped;
-          done += books.length;
-          setProgress({ done, total });
-        }
-        for (let at = 0; at < file.highlights.length; at += BATCH_HIGHLIGHTS) {
-          const highlights = file.highlights.slice(at, at + BATCH_HIGHLIGHTS);
-          const result = await api.importHistory({ source: file.source, books: [], highlights });
-          sum.books += result.books_added;
           sum.highlights += result.highlights_added;
           sum.skipped += result.skipped;
-          done += highlights.length;
-          setProgress({ done, total });
+          brought = true;
+        } catch (error) {
+          if (!refusedFile(error)) throw error;
+          after[index] = { name: item.name, problem: error.message };
         }
+        done += 1;
+        setChosen([...after]);
+        setProgress({ done, total });
       }
       if (databases.length) {
         const result = await api.importHistoryDatabases(databases);
@@ -323,29 +196,44 @@ function Importer({ onImported, onClose }: { onImported: () => Promise<number>; 
         sum.updated += result.books_updated;
         sum.highlights += result.highlights_added;
         sum.skipped += result.skipped;
+        brought = true;
+        for (const [index, item] of chosen.entries()) {
+          if (item.database) after[index] = { name: item.name };
+        }
         done += databases.length;
         setProgress({ done, total });
       }
       let shelved = 0;
-      for (const file of bookFiles) {
+      for (const [index, item] of chosen.entries()) {
+        if (!item.book) continue;
         try {
-          await api.importBook(await prepareBookUpload(file));
+          await api.importBook(await prepareBookUpload(item.book));
           shelved += 1;
+          after[index] = { name: item.name };
         } catch (error) {
           const said = error instanceof Error ? error.message : "";
-          if (/already imported/i.test(said)) shelved += 1;
-          else unread.push({ name: file.name, problem: said || "We couldn’t add this book." });
+          if (/already imported/i.test(said)) {
+            shelved += 1;
+            after[index] = { name: item.name };
+          } else after[index] = { name: item.name, problem: said || "We couldn’t add this book." };
         }
         done += 1;
         setProgress({ done, total });
       }
       const free = await onImported();
-      setOutcome({ ...sum, shelved, free });
-      setChosen(unread);
+      if (brought || shelved) setOutcome({ ...sum, shelved, free });
+      setChosen(stillListed(after));
     } catch (error) {
-      // a database the server could not read says why; anything else is a dropped connection
-      const said = error instanceof Error && databases.length && /Kobo|Apple Books|database/.test(error.message) ? error.message : null;
-      setProblem(said ?? "The import stopped part-way. What was brought in so far is kept; you can run it again safely.");
+      setChosen(stillListed(after));
+      // a database the server could not read says why; a refusal with the server's own line says
+      // it; anything else is a dropped connection
+      const said =
+        error instanceof Error && databases.length && /Kobo|Apple Books|database/.test(error.message)
+          ? error.message
+          : error instanceof ApiError && error.code !== null
+            ? error.message
+            : null;
+      setProblem(said ?? STOPPED_LINE);
       await onImported().catch(() => 0);
     } finally {
       setProgress(null);
@@ -367,15 +255,10 @@ function Importer({ onImported, onClose }: { onImported: () => Promise<number>; 
       setAsking(false);
     }
   };
-  const what = [
-    totals.books ? plural(totals.books, "book") : null,
-    totals.highlights ? plural(totals.highlights, "highlight") : null,
-    databases.length ? plural(databases.length, "reader database") : null,
-    bookFiles.length ? `${plural(bookFiles.length, "book")} for your shelf` : null,
-  ].filter(Boolean);
-  const listed = what.length > 1 ? `${what.slice(0, -1).join(", ")} and ${what[what.length - 1]}` : (what[0] ?? "");
 
-  const source = SOURCES.find((item) => item.id === from) ?? null;
+  const source = sources.find((item) => item.id === from) ?? null;
+  // local brings Readwise with a token; mothli.com takes its CSV like any other export
+  const readwiseToken = !hosted && from === "readwise";
 
   return (
     <section className="rh-desk" aria-labelledby="rh-desk-title">
@@ -392,7 +275,7 @@ function Importer({ onImported, onClose }: { onImported: () => Promise<number>; 
       </header>
 
       <ul className="rh-sources" aria-label="Reading apps">
-        {SOURCES.map((item) => (
+        {sources.map((item) => (
           <li key={item.id}>
             <button
               type="button"
@@ -427,7 +310,7 @@ function Importer({ onImported, onClose }: { onImported: () => Promise<number>; 
         </div>
       )}
 
-      {from === "readwise" && (
+      {readwiseToken && (
         <form
           className="rh-readwise"
           onSubmit={(event) => {
@@ -470,7 +353,7 @@ function Importer({ onImported, onClose }: { onImported: () => Promise<number>; 
       >
         <Moth size={44} mood={progress || asking ? "thinking" : "idle"} />
         <p className="rh-drop-title">
-          {source && from !== "readwise" ? `Drop your ${source.name === "Somewhere else" ? "" : `${source.name} `}file here` : "Drop your files here"}
+          {source && !readwiseToken ? `Drop your ${source.name === "Somewhere else" ? "" : `${source.name} `}file here` : "Drop your files here"}
         </p>
         <p className="rh-drop-hint">Exports from any reading app, and any books you have as files. Several at once is fine.</p>
         <Button variant="primary" disabled={progress !== null} onClick={() => input.current?.click()}>
@@ -481,7 +364,7 @@ function Importer({ onImported, onClose }: { onImported: () => Promise<number>; 
           className="sr-only"
           type="file"
           multiple
-          accept={`.csv,.txt,.json,.html,.htm,.sqlite,.sqlite3,.db,text/csv,text/plain,application/json,text/html,${BOOK_ACCEPT}`}
+          accept={`.csv,.tsv,.txt,.json,.html,.htm,${hosted ? "" : ".sqlite,.sqlite3,.db,"}text/csv,text/tab-separated-values,text/plain,application/json,text/html,${BOOK_ACCEPT}`}
           aria-label="Choose export files"
           onChange={(event) => {
             void choose(event.currentTarget.files);
@@ -492,35 +375,29 @@ function Importer({ onImported, onClose }: { onImported: () => Promise<number>; 
 
       {chosen.length > 0 && (
         <ul className="rh-files" aria-label="Chosen files">
-          {chosen.map((file, index) => (
-            <li key={`${file.name}-${index}`} data-bad={!file.parsed && !file.database && !file.book}>
-              <strong>{file.name}</strong>
-              {file.book ? (
-                <span>A book. It goes on your shelf when you import.</span>
-              ) : file.database ? (
-                <span>A Kobo or Apple Books database. It is read when you import.</span>
-              ) : file.parsed ? (
-                <span>
-                  {SOURCE_NAMES[file.parsed.source]}:{" "}
-                  {[
-                    file.parsed.books.length ? plural(file.parsed.books.length, "book") : null,
-                    file.parsed.highlights.length ? plural(file.parsed.highlights.length, "highlight") : null,
-                  ]
-                    .filter(Boolean)
-                    .join(" and ")}
-                </span>
-              ) : (
-                <span>{file.problem}</span>
-              )}
+          {chosen.map((item, index) => (
+            <li key={`${item.name}-${index}`} data-bad={item.problem !== undefined}>
+              <strong>{item.name}</strong>
+              <span>
+                {item.problem ??
+                  item.found ??
+                  (item.book
+                    ? "A book. It goes on your shelf when you import."
+                    : item.database
+                      ? "A Kobo or Apple Books database. It is read when you import."
+                      : EXPORT_WAITING_LINE)}
+              </span>
             </li>
           ))}
         </ul>
       )}
 
-      {(ready.length > 0 || databases.length > 0 || bookFiles.length > 0) && (
+      {(exports.length > 0 || databases.length > 0 || bookFiles.length > 0) && (
         <div className="rh-go">
           <Button variant="primary" aria-busy={progress !== null} disabled={progress !== null} onClick={() => void bringIn()}>
-            {progress ? `Importing… ${count(progress.done)} of ${count(progress.total)}` : `Import ${listed}`}
+            {progress
+              ? `Importing… ${count(progress.done)} of ${count(progress.total)}`
+              : `Import ${importLabel(exports.length, databases.length, bookFiles.length)}`}
           </Button>
           {progress && <progress value={progress.done} max={Math.max(progress.total, 1)} aria-label="Import progress" />}
         </div>
@@ -534,27 +411,14 @@ function Importer({ onImported, onClose }: { onImported: () => Promise<number>; 
       {outcome && (
         <p className="rh-outcome" role="status">
           <Moth size={40} />
-          <span className="m-hand">
-            {outcome.shelved ? `Put ${plural(outcome.shelved, "book")} on your shelf. ` : ""}
-            {outcome.books || outcome.highlights
-              ? `Brought in ${[outcome.books ? plural(outcome.books, "new book") : null, outcome.highlights ? plural(outcome.highlights, "new highlight") : null]
-                  .filter(Boolean)
-                  .join(" and ")}.`
-              : outcome.shelved
-                ? ""
-                : "Everything in those files was already here."}
-            {outcome.updated > 0 && ` Filled in details for ${plural(outcome.updated, "book")} you already had.`}
-            {outcome.free > 0 && ` ${plural(outcome.free, "book")} on your list ${outcome.free === 1 ? "is" : "are"} free to read here.`}
-            {outcome.skipped > 0 && ` ${plural(outcome.skipped, "item")} could not be kept.`}
-          </span>
+          <span className="m-hand">{outcomeSentence(outcome)}</span>
         </p>
       )}
 
       <p className="rh-honest">
         This brings your list, ratings, reviews, highlights and notes, and any book files you have without copy
         protection ({BOOK_FORMATS}). Books bought in Kindle, Apple Books and similar stores are usually copy-protected,
-        and those files can’t be opened here or anywhere else but their own app. Your files are read by your own Mothli
-        and go nowhere else.
+        and those files can’t be opened here or anywhere else but their own app. {hosted ? HOSTED_PRIVACY_LINE : LOCAL_PRIVACY_LINE}
       </p>
     </section>
   );
@@ -654,7 +518,7 @@ function EntrySheet({
   const facts = [
     entry.status ? STATUS_NAMES[entry.status] : null,
     longDate(entry.finished_on),
-    entry.sources.map((source) => SOURCE_NAMES[source as ImportSource] ?? source).join(", "),
+    entry.sources.map(sourceName).join(", "),
   ].filter(Boolean);
 
   return (
@@ -727,7 +591,7 @@ function EntrySheet({
                     {mark.text && <blockquote>{mark.text}</blockquote>}
                     {mark.note && <p className="m-hand rh-note">{mark.note}</p>}
                     <p className="rh-mark-where">
-                      {[mark.location, longDate(mark.made_at), SOURCE_NAMES[mark.source as ImportSource] ?? mark.source]
+                      {[mark.location, longDate(mark.made_at), sourceName(mark.source)]
                         .filter(Boolean)
                         .join(" · ")}
                     </p>
@@ -739,7 +603,7 @@ function EntrySheet({
           <div className="rh-remove">
             {sure ? (
               <>
-                <span>Remove this title and its highlights from your history?</span>
+                <span>{FORGET_ONE_QUESTION}</span>
                 <Button
                   variant="danger"
                   onClick={() => {
@@ -765,7 +629,19 @@ function EntrySheet({
   );
 }
 
-export function ReadingHistory({ onBack, onOpen }: { onBack: () => void; onOpen: (bookId: string) => void }) {
+export function ReadingHistory({
+  onBack,
+  onOpen,
+  hosted = false,
+  maxUploadBytes,
+}: {
+  onBack: () => void;
+  onOpen: (bookId: string) => void;
+  /** mothli.com (ADR 0059): exports only, no databases, no Readwise token, no Open Library covers. */
+  hosted?: boolean;
+  /** Hosted: the largest file the server reads at once, from the session. */
+  maxUploadBytes?: number;
+}) {
   const [lookupEditions, setLookupEditions] = useState(false);
   const [page, setPage] = useState<HistoryPage | null>(null);
   const [view, setView] = useState<View>("");
@@ -777,7 +653,7 @@ export function ReadingHistory({ onBack, onOpen }: { onBack: () => void; onOpen:
   const typed = useRef(query);
   const [turn, setTurn] = useState(0);
   const [desk, setDesk] = useState(false);
-  const [glimpse, setGlimpse] = useState<{ text: string; entry_id: number; title: string; author: string } | null>(null);
+  const [glimpse, setGlimpse] = useState<{ text: string; entry_id: string; title: string; author: string } | null>(null);
 
   // something of the reader's own to greet them with; asked for once, and again after an import
   useEffect(() => {
@@ -794,16 +670,24 @@ export function ReadingHistory({ onBack, onOpen }: { onBack: () => void; onOpen:
   }, [turn]);
 
   const needle = query.trim();
+  // Hosted: the history answers 404 once it is switched off (ADR 0059 part 7); back to the shelf.
+  const leave = useRef(onBack);
+  leave.current = onBack;
   const search = useCallback(
     (offset = 0) =>
-      api.history({
-        status: view === "highlights" || view === "free" ? "" : view,
-        only: view === "highlights" || view === "free" ? view : "",
-        q: needle,
-        offset,
-        limit: PAGE,
-      }),
-    [view, needle],
+      api
+        .history({
+          status: view === "highlights" || view === "free" ? "" : view,
+          only: view === "highlights" || view === "free" ? view : "",
+          q: needle,
+          offset,
+          limit: PAGE,
+        })
+        .catch((error: unknown) => {
+          if (hosted && error instanceof ApiError && error.status === 404) leave.current();
+          throw error;
+        }),
+    [view, needle, hosted],
   );
 
   useEffect(() => {
@@ -982,7 +866,9 @@ export function ReadingHistory({ onBack, onOpen }: { onBack: () => void; onOpen:
           </div>
         </section>
 
-        {page !== null && (empty || desk) && <Importer onImported={reload} onClose={empty ? undefined : () => setDesk(false)} />}
+        {page !== null && (empty || desk) && (
+          <Importer hosted={hosted} maxUploadBytes={maxUploadBytes} onImported={reload} onClose={empty ? undefined : () => setDesk(false)} />
+        )}
 
         {failed && (
           <div className="fl-error fl-error--page" role="alert">
@@ -1021,7 +907,8 @@ export function ReadingHistory({ onBack, onOpen }: { onBack: () => void; onOpen:
               </label>
             </div>
 
-            {(lookupEditions || page.entries.some((entry) => entry.isbn)) && (
+            {/* Hosted asks Open Library for nothing: no reader's ISBNs go to another company. */}
+            {!hosted && (lookupEditions || page.entries.some((entry) => entry.isbn)) && (
               <label className="rh-cover-lookup">
                 <input type="checkbox" checked={lookupEditions} onChange={(event) => setLookupEditions(event.target.checked)} />
                 Look up missing covers by ISBN with Open Library
@@ -1082,7 +969,7 @@ export function ReadingHistory({ onBack, onOpen }: { onBack: () => void; onOpen:
             <div className="rh-forget">
               {forgetting ? (
                 <>
-                  <span>Remove everything you imported? Your Mothli books and notes are not touched.</span>
+                  <span>{FORGET_ALL_QUESTION}</span>
                   <Button
                     variant="danger"
                     onClick={() => {
