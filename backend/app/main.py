@@ -23,6 +23,12 @@ from starlette.staticfiles import StaticFiles
 from app import deps
 from app.api import books, classics, health, history, ingest, profile, reading, views
 from app.config import Settings
+from app.history_files import (
+    HOSTED_MAX_UPLOAD_BYTES,
+    LOCAL_MAX_UPLOAD_BYTES,
+    MESSAGES,
+    too_large_detail,
+)
 from app.ingest.worker import IngestWorker
 from app.hosted.auth import account as account_api
 from app.hosted.auth import api as auth_api
@@ -54,6 +60,7 @@ from app.llm.factory import build_platform_clients
 from app.llm.versioning import ModelMigrationRequired
 
 _MULTIPART_OVERHEAD_BYTES = 64 * 1024
+_EPUB_TOO_LARGE = "EPUB upload exceeds the configured size limit"
 _LOG = logging.getLogger(__name__)
 
 
@@ -268,27 +275,36 @@ class _LocalOriginGuard:
         await self.app(scope, receive, send)
 
 
-class _EpubUploadBodyLimit:
-    """Bound multipart ingress before Starlette can spool an arbitrarily large upload to disk."""
+class _UploadBodyLimit:
+    """Bound one upload route's multipart ingress before Starlette can spool an arbitrarily large
+    upload to disk: ``POST path`` over ``max_file_bytes`` (plus the multipart framing) is answered
+    413 with ``detail``. With ``refuse_encoded``, a body sent with any ``Content-Encoding`` but
+    ``identity`` is answered 415 before it is read (ADR 0059 part 6): nothing is ever inflated."""
 
-    def __init__(self, app, *, max_file_bytes):
+    def __init__(self, app, *, path, max_file_bytes, detail, refuse_encoded=False):
         self.app = app
+        self.path = path
         self.max_body_bytes = max_file_bytes + _MULTIPART_OVERHEAD_BYTES
+        self.detail = detail
+        self.refuse_encoded = refuse_encoded
 
     async def __call__(self, scope, receive, send):
         if (scope["type"] != "http" or scope.get("method") != "POST"
-                or scope.get("path", "").rstrip("/") != "/api/books"):
+                or scope.get("path", "").rstrip("/") != self.path):
             await self.app(scope, receive, send)
             return
-        for key, value in scope.get("headers", ()):
-            if key == b"content-length":
-                try:
-                    if int(value) > self.max_body_bytes:
-                        await self._reject(scope, receive, send)
-                        return
-                except ValueError:
-                    pass
-                break
+        headers = Headers(scope=scope)
+        if self.refuse_encoded and headers.get("content-encoding", "identity").strip().lower() != "identity":
+            await JSONResponse({"detail": {"code": "encoded_upload",
+                                           "message": MESSAGES["encoded_upload"]}},
+                               status_code=415)(scope, receive, send)
+            return
+        try:
+            if int(headers.get("content-length", "0")) > self.max_body_bytes:
+                await self._reject(scope, receive, send)
+                return
+        except ValueError:
+            pass
         # Buffer at most the policy limit before invoking Starlette's multipart parser. Most requests
         # stay in a small memory spool; large valid requests spill to a bounded temporary file. This
         # handles chunked bodies without relying on Content-Length or leaking parser-owned temp files.
@@ -329,13 +345,8 @@ class _EpubUploadBodyLimit:
 
             await self.app(scope, replay_receive, send)
 
-    @staticmethod
-    async def _reject(scope, receive, send):
-        response = JSONResponse(
-            {"detail": "EPUB upload exceeds the configured size limit"},
-            status_code=413,
-        )
-        await response(scope, receive, send)
+    async def _reject(self, scope, receive, send):
+        await JSONResponse({"detail": self.detail}, status_code=413)(scope, receive, send)
 
 
 class _HostedNoStore:
@@ -700,7 +711,11 @@ def create_app(
             app.include_router(hosted_subscribe.ending_router)
         if settings.stores_on():
             app.include_router(hosted_store_purchases.router)
-        app.add_middleware(_EpubUploadBodyLimit, max_file_bytes=settings.epub_max_upload_bytes)
+        app.add_middleware(_UploadBodyLimit, path="/api/books",
+                           max_file_bytes=settings.epub_max_upload_bytes, detail=_EPUB_TOO_LARGE)
+        app.add_middleware(_UploadBodyLimit, path="/api/history/upload",
+                           max_file_bytes=HOSTED_MAX_UPLOAD_BYTES,
+                           detail=too_large_detail(HOSTED_MAX_UPLOAD_BYTES), refuse_encoded=True)
         app.add_middleware(
             _ClientVersionGate,
             min_builds={"ios": settings.mobile_min_build_ios,
@@ -710,7 +725,11 @@ def create_app(
         app.add_middleware(_HostedNoStore)
     else:
         app.add_middleware(_ReadingToolTiming)
-        app.add_middleware(_EpubUploadBodyLimit, max_file_bytes=settings.epub_max_upload_bytes)
+        app.add_middleware(_UploadBodyLimit, path="/api/books",
+                           max_file_bytes=settings.epub_max_upload_bytes, detail=_EPUB_TOO_LARGE)
+        app.add_middleware(_UploadBodyLimit, path="/api/history/upload",
+                           max_file_bytes=LOCAL_MAX_UPLOAD_BYTES,
+                           detail=too_large_detail(LOCAL_MAX_UPLOAD_BYTES), refuse_encoded=True)
         app.add_middleware(_LocalOriginGuard)
         app.include_router(health.router)
         app.include_router(books.router)

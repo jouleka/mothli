@@ -1,5 +1,5 @@
-"""Reading history imported from other reading apps: merged idempotently, matched to the free
-library, and never a way to send this server anything but titles, dates and the reader's own notes."""
+"""Reading history imported from other reading apps: each exported file read on this server and
+not kept, merged idempotently, matched to the free library, with string ids."""
 from contextlib import contextmanager
 
 import httpx
@@ -22,21 +22,29 @@ def c(tmp_path, monkeypatch):
         yield client
 
 
-GOODREADS = {"source": "goodreads", "books": [
-    {"title": "Pride and Prejudice", "author": "Jane Austen", "isbn": "9780141439518", "status": "read",
-     "rating": 5, "finished_on": "2021-05-03", "added_on": "2021-04-01", "review": "Still the best."},
-    {"title": "Crime and Punishment", "author": "Fyodor Dostoevsky", "status": "want", "added_on": "2022-01-09"},
-    {"title": "The Seven Husbands of Evelyn Hugo", "author": "Taylor Jenkins Reid", "status": "read", "rating": 4,
-     "finished_on": "2023-08-20"},
-]}
-KINDLE = {"source": "kindle", "highlights": [
-    {"title": "Pride and Prejudice (Penguin Classics)", "author": "Austen, Jane",
-     "text": "It is a truth universally acknowledged", "location": "Location 12-13", "position": 12,
-     "made_at": "2021-04-20T21:15:00"},
-    {"title": "Pride and Prejudice (Penguin Classics)", "author": "Austen, Jane", "text": "", "note": "Lizzy at her best",
-     "location": "Location 890", "position": 890},
-    {"title": "Deep Work", "author": "Cal Newport", "text": "Clarity about what matters", "position": 40},
-]}
+GOODREADS_HEADER = "Title,Author,ISBN13,My Rating,Date Read,Date Added,Exclusive Shelf,My Review\n"
+GOODREADS = GOODREADS_HEADER + (
+    'Pride and Prejudice,Jane Austen,"=""9780141439518""",5,2021/05/03,2021/04/01,read,Still the best.\n'
+    "Crime and Punishment,Fyodor Dostoevsky,,0,,2022/01/09,to-read,\n"
+    "The Seven Husbands of Evelyn Hugo,Taylor Jenkins Reid,,4,2023/08/20,,read,\n")
+
+
+def clipping(heading, meta, body):
+    return f"{heading}\r\n- {meta}\r\n\r\n{body}\r\n==========\r\n"
+
+
+KINDLE = (
+    clipping("Pride and Prejudice (Penguin Classics) (Austen, Jane)",
+             "Your Highlight on Location 12-13 | Added on Tuesday, April 20, 2021 9:15:00 PM",
+             "It is a truth universally acknowledged")
+    + clipping("Pride and Prejudice (Penguin Classics) (Austen, Jane)", "Your Note on Location 890",
+               "Lizzy at her best")
+    + clipping("Deep Work (Newport, Cal)", "Your Highlight on Location 40", "Clarity about what matters"))
+
+
+def upload(c, content, name="export.csv"):
+    blob = content.encode() if isinstance(content, str) else content
+    return c.post("/api/history/upload", files={"file": (name, blob, "text/csv")})
 
 
 def test_titles_from_different_apps_for_one_book_share_a_key():
@@ -55,8 +63,9 @@ def test_library_matching_needs_title_and_author_and_forgives_a_spelling():
 
 
 def test_an_import_lists_the_books_and_says_which_are_free(c):
-    counts = c.post("/api/history/import", json=GOODREADS).json()
-    assert counts == {"books_added": 3, "books_updated": 0, "highlights_added": 0, "skipped": 0}
+    counts = upload(c, GOODREADS).json()
+    assert counts == {"source": "goodreads", "found": {"books": 3, "highlights": 0},
+                      "books_added": 3, "books_updated": 0, "highlights_added": 0, "skipped": 0}
     body = c.get("/api/history").json()
     assert body["books"] == 3 and body["free"] == 2 and body["by_status"]["read"] == 2 and body["by_status"]["want"] == 1
     newest = body["entries"][0]
@@ -70,12 +79,13 @@ def test_an_import_lists_the_books_and_says_which_are_free(c):
 
 
 def test_importing_twice_adds_nothing_and_a_second_source_fills_gaps(c):
-    c.post("/api/history/import", json=GOODREADS)
-    assert c.post("/api/history/import", json=GOODREADS).json() == {
+    upload(c, GOODREADS)
+    assert upload(c, GOODREADS).json() == {
+        "source": "goodreads", "found": {"books": 3, "highlights": 0},
         "books_added": 0, "books_updated": 0, "highlights_added": 0, "skipped": 0}
-    counts = c.post("/api/history/import", json=KINDLE).json()
+    counts = upload(c, KINDLE).json()
     assert counts["books_added"] == 1 and counts["highlights_added"] == 3
-    assert c.post("/api/history/import", json=KINDLE).json()["highlights_added"] == 0
+    assert upload(c, KINDLE).json()["highlights_added"] == 0
     body = c.get("/api/history", params={"only": "highlights"}).json()
     assert body["books"] == 4 and body["highlights"] == 3 and body["with_highlights"] == 2 and body["matches"] == 2
     austen = next(entry for entry in body["entries"] if entry["title"] == "Pride and Prejudice")
@@ -85,18 +95,18 @@ def test_importing_twice_adds_nothing_and_a_second_source_fills_gaps(c):
     assert [(mark["text"], mark["note"]) for mark in detail["marks"]] == [
         ("It is a truth universally acknowledged", None), ("", "Lizzy at her best")]
     # a wish-list entry becomes "read" when another app says so, but a rating already here is kept
-    again = {"source": "storygraph", "books": [
-        {"title": "Crime and Punishment", "author": "Fyodor Dostoyevsky", "status": "read", "rating": 4.5},
-        {"title": "Pride and Prejudice", "author": "Jane Austen", "status": "want", "rating": 2}]}
-    assert c.post("/api/history/import", json=again).json()["books_updated"] == 2
+    again = ("Title,Authors,Read Status,Star Rating\n"
+             "Crime and Punishment,Fyodor Dostoyevsky,read,4.5\n"
+             "Pride and Prejudice,Jane Austen,to-read,2\n")
+    assert upload(c, again).json()["books_updated"] == 2
     entries = {entry["title"]: entry for entry in c.get("/api/history").json()["entries"]}
     assert entries["Crime and Punishment"]["status"] == "read" and entries["Crime and Punishment"]["rating"] == 4.5
     assert entries["Pride and Prejudice"]["status"] == "read" and entries["Pride and Prejudice"]["rating"] == 5
 
 
 def test_filtering_searching_and_forgetting(c):
-    c.post("/api/history/import", json=GOODREADS)
-    c.post("/api/history/import", json=KINDLE)
+    upload(c, GOODREADS)
+    upload(c, KINDLE)
     assert c.get("/api/history", params={"status": "want"}).json()["matches"] == 1
     assert c.get("/api/history", params={"only": "free"}).json()["matches"] == 2
     found = c.get("/api/history", params={"q": "AUSTEN pride"}).json()
@@ -110,33 +120,47 @@ def test_filtering_searching_and_forgetting(c):
     assert c.get("/api/history").json()["books"] == 0
 
 
-@pytest.mark.parametrize("bad", [
-    {"source": "kindle"},
-    {"source": "pirate-bay", "books": [{"title": "X", "author": "Y"}]},
-    {"source": "goodreads", "books": [{"title": "", "author": "Y"}]},
-    {"source": "goodreads", "books": [{"title": "X", "rating": 11}]},
-    {"source": "goodreads", "books": [{"title": "X", "finished_on": "yesterday"}]},
-    {"source": "goodreads", "books": [{"title": "X", "isbn": "'; DROP TABLE entries;--"}]},
-    {"source": "goodreads", "books": [{"title": "X"}] * 501},
-    {"source": "kindle", "highlights": [{"title": "X", "text": "y" * 9000}]},
+@pytest.mark.parametrize(("send", "code"), [
+    ({"files": [("file", ("a.csv", b"Title,Author\nX,Y\n", "text/csv")),
+                ("file", ("b.csv", b"Title,Author\nZ,Y\n", "text/csv"))]}, "bad_upload"),
+    ({"files": {"other": ("a.csv", b"Title,Author\nX,Y\n", "text/csv")}}, "bad_upload"),
+    ({"data": {"file": "Title,Author\nX,Y\n"}}, "bad_upload"),
+    ({"json": {"source": "goodreads", "books": [{"title": "X", "author": "Y"}]}}, "bad_upload"),
+    ({"files": {"file": ("book.epub", b"PK\x03\x04" + bytes(26) + b"mimetypeapplication/epub+zip",
+                         "application/epub+zip")}}, "book_file"),
+    ({"files": {"file": ("x.csv", b"SQLite format 3\x00", "text/csv")}}, "database"),
+    ({"files": {"file": ("x.csv", b"Title,Author\n\"Unclosed,Y\nZ,Y\n", "text/csv")}}, "damaged"),
+    ({"files": {"file": ("x.csv", b"a,b,c\n1,2,3\n", "text/csv")}}, "unknown_format"),
+    ({"files": {"file": ("x.csv", b"", "text/csv")}}, "empty_file"),
 ])
-def test_anything_but_plain_reading_records_is_refused(c, bad):
-    assert c.post("/api/history/import", json=bad).status_code == 422
+def test_anything_but_one_readable_export_is_refused_with_a_plain_line(c, send, code):
+    answer = c.post("/api/history/upload", **send)
+    assert answer.status_code == 422
+    assert answer.json()["detail"]["code"] == code and answer.json()["detail"]["message"]
     assert c.get("/api/history").json()["books"] == 0
 
 
+def test_the_old_batch_route_is_gone_and_a_compressed_or_oversized_upload_is_refused(c):
+    assert c.post("/api/history/import", json={"source": "goodreads", "books": []}).status_code in (404, 405)
+    encoded = c.post("/api/history/upload", files={"file": ("x.csv", b"Title,Author\nX,Y\n", "text/csv")},
+                     headers={"Content-Encoding": "gzip"})
+    assert encoded.status_code == 415 and encoded.json()["detail"]["code"] == "encoded_upload"
+    huge = c.post("/api/history/upload", content=b"x",
+                  headers={"Content-Type": "multipart/form-data; boundary=x", "Content-Length": str(65 * 1024 * 1024)})
+    assert huge.status_code == 413 and huge.json()["detail"]["limit"] == 64 * 1024 * 1024
+
+
 def test_a_highlight_with_no_words_and_a_book_with_no_real_title_are_left_out(c):
-    counts = c.post("/api/history/import", json={"source": "kindle", "highlights": [
-        {"title": "Deep Work", "author": "Cal Newport", "text": "   "},
-        {"title": "(Unknown)", "author": "", "text": "orphan"}]}).json()
-    assert counts["books_added"] == 0 and counts["highlights_added"] == 0
+    answer = upload(c, clipping("Deep Work (Newport, Cal)", "Your Highlight on Location 1", "   ")
+                    + clipping("(Unknown)", "Your Highlight on Location 2", "orphan"))
+    assert answer.status_code == 422 and answer.json()["detail"]["code"] == "nothing_found"
+    assert c.get("/api/history").json()["books"] == 0
 
 
 def test_a_book_the_reader_added_themselves_is_recognised_in_their_history(c):
     # not in the free library: the reader brings their own copy, and the history then opens it
-    c.post("/api/history/import", json={"source": "goodreads", "books": [
-        {"title": "The Seven Husbands of Evelyn Hugo: A Novel", "author": "Taylor Jenkins Reid", "status": "read"},
-        {"title": "Synthetic", "author": "Somebody Else", "status": "want"}]})
+    upload(c, GOODREADS_HEADER + "The Seven Husbands of Evelyn Hugo: A Novel,Taylor Jenkins Reid,,,,,read,\n"
+           "Synthetic,Somebody Else,,,,,to-read,\n")
     before = {entry["title"]: entry for entry in c.get("/api/history").json()["entries"]}
     assert all(entry["book_id"] is None and entry["classic_id"] is None for entry in before.values())
     own = epub_ncx([("c1.xhtml", "One", "One", "Evelyn tells her story. " * 30)],
@@ -152,8 +176,7 @@ def test_a_book_the_reader_added_themselves_is_recognised_in_their_history(c):
 
 
 def test_the_reader_can_say_which_shelf_book_is_their_copy(c):
-    c.post("/api/history/import", json={"source": "goodreads", "books": [
-        {"title": "Tomorrow, and Tomorrow, and Tomorrow", "author": "Gabrielle Zevin", "status": "reading"}]})
+    upload(c, GOODREADS_HEADER + '"Tomorrow, and Tomorrow, and Tomorrow",Gabrielle Zevin,,,,,currently-reading,\n')
     entry = c.get("/api/history").json()["entries"][0]
     # the file calls itself something else entirely, so only the reader's say-so links it
     own = epub_ncx([("c1.xhtml", "One", "One", "Sam and Sadie make a game. " * 30)], title="TTT final", author="unknown")
@@ -163,8 +186,14 @@ def test_the_reader_can_say_which_shelf_book_is_their_copy(c):
     assert linked.status_code == 200 and linked.json()["book_id"] == book_id
     assert c.get("/api/history").json()["entries"][0]["book_id"] == book_id
     assert "own_book_id" not in c.get("/api/history").json()["entries"][0]
-    assert c.put(f"/api/history/{entry['id']}/book", json={"book_id": "nope"}).status_code == 404
-    assert c.put("/api/history/9999/book", json={"book_id": book_id}).status_code == 404
+    assert isinstance(entry["id"], str)
+    # A malformed, missing or unknown id, of the title or of the book, is the same 404.
+    for bad in ("nope", "../x", "x" * 300):
+        assert c.put(f"/api/history/{entry['id']}/book", json={"book_id": bad}).json() == {"detail": "unknown book"}
+    for bad in ("9999", "abc", "1.5", "-1", "x" * 300):
+        assert c.put(f"/api/history/{bad}/book", json={"book_id": book_id}).json() == {"detail": "unknown title"}
+        assert c.get(f"/api/history/{bad}").json() == {"detail": "unknown title"}
+        assert c.delete(f"/api/history/{bad}").status_code == 404
     # once the book is taken off the shelf, the history no longer offers to open it
     assert c.delete(f"/api/books/{book_id}").status_code == 204
     assert c.get(f"/api/history/{entry['id']}").json()["book_id"] is None
@@ -172,14 +201,15 @@ def test_the_reader_can_say_which_shelf_book_is_their_copy(c):
 
 def test_a_glimpse_is_one_of_the_readers_own_marked_passages(c):
     assert c.get("/api/history/glimpse").json() == {"mark": None}
-    c.post("/api/history/import", json={"source": "kindle", "highlights": [
-        {"title": "Deep Work", "author": "Cal Newport", "text": "too short"},
-        {"title": "Deep Work", "author": "Cal Newport", "text": "", "note": "a note alone is not a passage to quote back"},
-        {"title": "Deep Work", "author": "Cal Newport",
-         "text": "Clarity about what matters provides clarity about what does not."}]})
+    upload(c, clipping("Deep Work (Newport, Cal)", "Your Highlight on Location 1", "too short")
+           + clipping("Deep Work (Newport, Cal)", "Your Note on Location 2", "a note alone is not a passage to quote back")
+           + clipping("Deep Work (Newport, Cal)", "Your Highlight on Location 3",
+                      "Clarity about what matters provides clarity about what does not."))
     mark = c.get("/api/history/glimpse").json()["mark"]
     assert mark["text"].startswith("Clarity about what matters") and mark["title"] == "Deep Work"
-    assert mark["author"] == "Cal Newport" and isinstance(mark["entry_id"], int)
+    assert mark["author"] == "Cal Newport" and isinstance(mark["entry_id"], str)
+    marks = c.get(f"/api/history/{mark['entry_id']}").json()["marks"]
+    assert [m["id"] for m in marks] == ["0", "1", "2"]
 
 def test_optional_history_cover_uses_only_the_isbn_and_rejects_missing_art(c, monkeypatch):
     requests = []
