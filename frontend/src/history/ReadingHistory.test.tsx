@@ -2,12 +2,13 @@ import { render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 import { axeAA } from "../test-a11y";
+import { ApiError } from "../api";
 import { ReadingHistory } from "./ReadingHistory";
 
 const mocks = vi.hoisted(() => ({
   history: vi.fn(),
   historyEntry: vi.fn(),
-  importHistory: vi.fn(),
+  uploadHistory: vi.fn(),
   forgetHistory: vi.fn(),
   addClassic: vi.fn(),
   importHistoryDatabases: vi.fn(),
@@ -16,7 +17,7 @@ const mocks = vi.hoisted(() => ({
   setHistoryBook: vi.fn(),
   historyGlimpse: vi.fn(),
 }));
-vi.mock("../api", () => ({ api: mocks }));
+vi.mock("../api", async (original) => ({ ...(await original<typeof import("../api")>()), api: mocks }));
 
 const nothing = {
   books: 0,
@@ -28,7 +29,7 @@ const nothing = {
   entries: [],
 };
 const austen = {
-  id: 1,
+  id: "1",
   title: "Pride and Prejudice",
   author: "Jane Austen",
   status: "read" as const,
@@ -42,7 +43,7 @@ const austen = {
   has_review: true,
 };
 const hugo = {
-  id: 2,
+  id: "2",
   title: "The Seven Husbands of Evelyn Hugo",
   author: "Taylor Jenkins Reid",
   status: "want" as const,
@@ -68,27 +69,21 @@ const detail = {
   ...austen,
   review: "Still the best.",
   isbn: "9780141439518",
-  marks: [{ id: 9, text: "It is a truth universally acknowledged", note: "The famous opening", location: "Location 62-64", made_at: "2024-03-01T21:13:02", source: "kindle" }],
+  marks: [{ id: "0", text: "It is a truth universally acknowledged", note: "The famous opening", location: "Location 62-64", made_at: "2024-03-01T21:13:02", source: "kindle" }],
 };
 
-const GOODREADS = [
-  "Title,Author,ISBN13,My Rating,Date Read,Date Added,Exclusive Shelf,My Review",
-  '"Pride and Prejudice","Jane Austen",,5,2021/05/03,2021/04/01,read,"Still the best."',
-  '"The Seven Husbands of Evelyn Hugo","Taylor Jenkins Reid",,0,,2023/08/01,to-read,',
-].join("\n");
-const CLIPPINGS = [
-  "Pride and Prejudice (Austen, Jane)",
-  "- Your Highlight on Location 62-64 | Added on Friday, March 1, 2024 9:13:02 PM",
-  "",
-  "It is a truth universally acknowledged",
-  "==========",
-  "",
-].join("\r\n");
+// Nothing is read in the browser: these only need to be files.
+const GOODREADS = "Title,Author\nPride and Prejudice,Jane Austen\n";
+const CLIPPINGS = "Pride and Prejudice (Austen, Jane)\r\n==========\r\n";
+const counted = (source: string, books: number, highlights: number, added = { books, highlights }) => ({
+  source, found: { books, highlights }, books_added: added.books, books_updated: 0, highlights_added: added.highlights, skipped: 0,
+});
+const refusal = (status: number, code: string, message: string) => new ApiError(message, status, code);
 
 beforeEach(() => {
   mocks.history.mockReset().mockResolvedValue(nothing);
   mocks.historyEntry.mockReset().mockResolvedValue(detail);
-  mocks.importHistory.mockReset().mockResolvedValue({ books_added: 0, books_updated: 0, highlights_added: 0, skipped: 0 });
+  mocks.uploadHistory.mockReset().mockResolvedValue(counted("goodreads", 2, 0));
   mocks.forgetHistory.mockReset().mockResolvedValue(undefined);
   mocks.addClassic.mockReset();
   mocks.importHistoryDatabases.mockReset();
@@ -144,63 +139,74 @@ describe("Your reading history", () => {
     expect(await axeAA(container)).toHaveNoViolations();
   });
 
-  test("reads the chosen files, says what is in each, and imports them in batches", async () => {
+  test("sends each export to the server, one after another, and says what each held or why not", async () => {
     const user = userEvent.setup({ applyAccept: false });
-    mocks.importHistory
-      .mockResolvedValueOnce({ books_added: 2, books_updated: 0, highlights_added: 0, skipped: 0 })
-      .mockResolvedValueOnce({ books_added: 0, books_updated: 0, highlights_added: 1, skipped: 0 });
+    let first!: (value: unknown) => void;
+    mocks.uploadHistory
+      .mockImplementationOnce(() => new Promise((resolve) => { first = resolve; }))
+      .mockResolvedValueOnce(counted("kindle", 0, 1))
+      .mockRejectedValueOnce(refusal(422, "unknown_format", "Mothli couldn’t tell which app this file came from."));
     render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
     const input = await screen.findByLabelText("Choose export files");
-    await user.upload(input, [
+    const chosen = [
       new File([GOODREADS], "goodreads_library_export.csv", { type: "text/csv" }),
       new File([CLIPPINGS], "My Clippings.txt", { type: "text/plain" }),
       new File(["dear diary"], "diary.txt", { type: "text/plain" }),
-    ]);
+    ];
+    await user.upload(input, chosen);
+    // nothing is read in the browser: each export waits for the import
     const files = within(await screen.findByRole("list", { name: "Chosen files" }));
-    expect(files.getByText("Goodreads: 2 books")).toBeTruthy();
-    expect(files.getByText("Kindle: 1 highlight")).toBeTruthy();
-    expect(files.getByText(/couldn’t tell which app this file is from/)).toBeTruthy();
+    expect(files.getAllByText("Read when you import.")).toHaveLength(3);
 
     mocks.history.mockResolvedValue(full);
-    await user.click(screen.getByRole("button", { name: "Import 2 books and 1 highlight" }));
+    await user.click(screen.getByRole("button", { name: "Import 3 files" }));
+    // the second file waits for the first
+    expect(mocks.uploadHistory).toHaveBeenCalledTimes(1);
+    expect(screen.getByRole("button", { name: "Importing… 0 of 3" })).toBeTruthy();
+    first(counted("goodreads", 2, 0));
     const outcome = await screen.findByRole("status");
     expect(outcome.textContent).toContain("Brought in 2 new books and 1 new highlight.");
     expect(outcome.textContent).toContain("1 book on your list is free to read here.");
-    expect(mocks.importHistory).toHaveBeenCalledTimes(2);
-    const [first, second] = mocks.importHistory.mock.calls.map((call) => call[0]);
-    expect(first.source).toBe("goodreads");
-    expect(first.books.map((book: { title: string; status: string }) => [book.title, book.status])).toEqual([
-      ["Pride and Prejudice", "read"],
-      ["The Seven Husbands of Evelyn Hugo", "want"],
-    ]);
-    expect(second).toEqual({
-      source: "kindle",
-      books: [],
-      highlights: [
-        {
-          title: "Pride and Prejudice",
-          author: "Jane Austen",
-          text: "It is a truth universally acknowledged",
-          note: null,
-          location: "Location 62-64",
-          position: 62,
-          made_at: "2024-03-01T21:13:02",
-        },
-      ],
-    });
-    // the list appears beneath, and the outcome stays on screen
+    expect(mocks.uploadHistory.mock.calls.map((call) => call[0])).toEqual(chosen);
+    const lines = within(screen.getByRole("list", { name: "Chosen files" }));
+    expect(lines.getByText("Goodreads: 2 books")).toBeTruthy();
+    expect(lines.getByText("Kindle: 1 highlight")).toBeTruthy();
+    const refused = lines.getByText("Mothli couldn’t tell which app this file came from.").closest("li")!;
+    expect(refused.getAttribute("data-bad")).toBe("true");
+    expect(within(refused).getByText("diary.txt")).toBeTruthy();
+    expect(lines.getByText("Goodreads: 2 books").closest("li")!.getAttribute("data-bad")).toBe("false");
+    // nothing is left to import; the list appears beneath, and the outcome stays on screen
+    expect(screen.queryByRole("button", { name: /^Import / })).toBeNull();
     expect(await screen.findByRole("button", { name: "Pride and Prejudice, Jane Austen" })).toBeTruthy();
     expect(screen.getByRole("status")).toBeTruthy();
   });
 
   test("an import that stops part-way says so and that it is safe to run again", async () => {
     const user = userEvent.setup({ applyAccept: false });
-    mocks.importHistory.mockRejectedValue(new Error("offline"));
+    mocks.uploadHistory.mockRejectedValue(new TypeError("Failed to fetch"));
     render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
     await user.upload(await screen.findByLabelText("Choose export files"), new File([GOODREADS], "g.csv"));
-    await user.click(await screen.findByRole("button", { name: "Import 2 books" }));
+    await user.click(await screen.findByRole("button", { name: "Import 1 file" }));
     expect((await screen.findByRole("alert")).textContent).toContain("you can run it again safely");
-    expect(screen.getByRole("button", { name: "Import 2 books" })).toBeTruthy();
+    expect(screen.getByRole("button", { name: "Import 1 file" })).toBeTruthy();
+  });
+
+  // Catches: a refusal about the server (busy, too many imports) treated as one about the file,
+  // or the rest of the files sent on regardless.
+  test("a refusal that is not about the file stops the import with the server's line", async () => {
+    const user = userEvent.setup({ applyAccept: false });
+    mocks.uploadHistory.mockRejectedValueOnce(
+      refusal(429, "too_many_imports", "You’ve brought in a lot of files in the last hour. Please try again a little later."),
+    );
+    render(<ReadingHistory onBack={() => {}} onOpen={() => {}} hosted />);
+    await user.upload(await screen.findByLabelText("Choose export files"), [new File([GOODREADS], "a.csv"), new File([GOODREADS], "b.csv")]);
+    await user.click(await screen.findByRole("button", { name: "Import 2 files" }));
+    expect((await screen.findByRole("alert")).textContent).toBe(
+      "You’ve brought in a lot of files in the last hour. Please try again a little later.",
+    );
+    expect(mocks.uploadHistory).toHaveBeenCalledTimes(1);
+    expect(screen.getAllByText("Read when you import.")).toHaveLength(2);
+    expect(screen.getByRole("button", { name: "Import 2 files" })).toBeTruthy();
   });
 
   test("lists what was brought in, with filters, and says which books are free to read here", async () => {
@@ -273,7 +279,7 @@ describe("Your reading history", () => {
     await user.upload(within(sheet).getByLabelText("Choose your copy of The Seven Husbands of Evelyn Hugo"), file);
     await user.click(await within(sheet).findByRole("button", { name: "Start reading" }));
     expect(mocks.importBook).toHaveBeenCalledTimes(1);
-    expect(mocks.setHistoryBook).toHaveBeenCalledWith(2, "bkhugo");
+    expect(mocks.setHistoryBook).toHaveBeenCalledWith("2", "bkhugo");
     expect(onOpen).toHaveBeenCalledWith("bkhugo");
   });
 
@@ -297,7 +303,7 @@ describe("Your reading history", () => {
     mocks.importBook.mockRejectedValueOnce(new Error("book already imported as 'bkold'"));
     await user.upload(picker, new File(["x"], "evelyn.epub", { type: "application/epub+zip" }));
     expect(await within(sheet).findByRole("button", { name: "Start reading" })).toBeTruthy();
-    expect(mocks.setHistoryBook).toHaveBeenCalledWith(2, "bkold");
+    expect(mocks.setHistoryBook).toHaveBeenCalledWith("2", "bkold");
   });
 
   test("a title can be removed from the history", async () => {
@@ -308,14 +314,14 @@ describe("Your reading history", () => {
     await user.click(await screen.findByRole("button", { name: /Evelyn Hugo/ }));
     const sheet = screen.getByRole("dialog");
     await user.click(within(sheet).getByRole("button", { name: "Remove from my history" }));
+    expect(within(sheet).getByText(/Conversations you’ve already had with Mothli aren’t changed\./)).toBeTruthy();
     await user.click(within(sheet).getByRole("button", { name: "Yes, remove" }));
-    expect(mocks.forgetHistory).toHaveBeenCalledWith(2);
+    expect(mocks.forgetHistory).toHaveBeenCalledWith("2");
     await waitFor(() => expect(screen.queryByRole("dialog")).toBeNull());
   });
 
   test("books dropped with the exports go on the shelf in the same import", async () => {
     const user = userEvent.setup({ applyAccept: false });
-    mocks.importHistory.mockResolvedValue({ books_added: 2, books_updated: 0, highlights_added: 0, skipped: 0 });
     mocks.importBook
       .mockResolvedValueOnce({ book_id: "bk1" })
       .mockRejectedValueOnce(new Error("book already imported as 'bk0'"))
@@ -332,7 +338,7 @@ describe("Your reading history", () => {
     expect(files.getAllByText("A book. It goes on your shelf when you import.")).toHaveLength(3);
     expect(files.getByText(/PDF/)).toBeTruthy();
     mocks.history.mockResolvedValue(full);
-    await user.click(screen.getByRole("button", { name: "Import 2 books and 3 books for your shelf" }));
+    await user.click(screen.getByRole("button", { name: "Import 1 file and 3 books for your shelf" }));
     const outcome = await screen.findByRole("status");
     expect(outcome.textContent).toContain("Put 2 books on your shelf.");
     expect(outcome.textContent).toContain("Brought in 2 new books.");
@@ -341,6 +347,7 @@ describe("Your reading history", () => {
     expect(left.getByText("locked.epub")).toBeTruthy();
     expect(left.getByText(/copy-protected/)).toBeTruthy();
     expect(left.queryByText("one.epub")).toBeNull();
+    expect(left.getByText("Goodreads: 2 books")).toBeTruthy();
   });
 
   test("everything imported can be removed, after asking", async () => {
@@ -348,7 +355,7 @@ describe("Your reading history", () => {
     mocks.history.mockResolvedValue(full);
     render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
     await user.click(await screen.findByRole("button", { name: "Remove everything I imported" }));
-    expect(screen.getByText(/Your Mothli books and notes are not touched/)).toBeTruthy();
+    expect(screen.getByText(/Your Mothli books and notes are not touched, and conversations you’ve already had with Mothli aren’t changed\./)).toBeTruthy();
     expect(mocks.forgetHistory).not.toHaveBeenCalled();
     mocks.history.mockResolvedValue(nothing);
     await user.click(screen.getByRole("button", { name: "Yes, remove it all" }));
@@ -359,7 +366,6 @@ describe("Your reading history", () => {
   test("a Kobo or Apple Books database is recognised and read on the server with the other files", async () => {
     const user = userEvent.setup({ applyAccept: false });
     const database = new File([new TextEncoder().encode("SQLite format 3\u0000"), new Uint8Array(64)], "KoboReader.sqlite");
-    mocks.importHistory.mockResolvedValue({ books_added: 2, books_updated: 0, highlights_added: 0, skipped: 0 });
     mocks.importHistoryDatabases.mockResolvedValue({
       books_added: 40, books_updated: 1, highlights_added: 300, skipped: 0, sources: [{ source: "kobo", books: 41, highlights: 300 }],
     });
@@ -367,7 +373,7 @@ describe("Your reading history", () => {
     await user.upload(await screen.findByLabelText("Choose export files"), [database, new File([GOODREADS], "g.csv")]);
     expect(await screen.findByText("A Kobo or Apple Books database. It is read when you import.")).toBeTruthy();
     mocks.history.mockResolvedValue(full);
-    await user.click(screen.getByRole("button", { name: "Import 2 books and 1 reader database" }));
+    await user.click(screen.getByRole("button", { name: "Import 1 file and 1 reader database" }));
     const outcome = await screen.findByRole("status");
     expect(outcome.textContent).toContain("Brought in 42 new books and 300 new highlights.");
     expect(outcome.textContent).toContain("Filled in details for 1 book you already had.");
@@ -417,7 +423,7 @@ describe("Your reading history", () => {
     const user = userEvent.setup();
     mocks.history.mockResolvedValue(full);
     mocks.historyGlimpse.mockResolvedValue({
-      mark: { text: "It is a truth universally acknowledged", entry_id: 1, title: "Pride and Prejudice", author: "Jane Austen" },
+      mark: { text: "It is a truth universally acknowledged", entry_id: "1", title: "Pride and Prejudice", author: "Jane Austen" },
     });
     render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
     expect(await screen.findByText("Something you once underlined")).toBeTruthy();
@@ -425,13 +431,13 @@ describe("Your reading history", () => {
     const greeting = screen.getByText("Something you once underlined").closest("figure") as HTMLElement;
     await user.click(within(greeting).getByRole("button", { name: "Pride and Prejudice, Jane Austen" }));
     expect(await screen.findByRole("dialog", { name: "Pride and Prejudice" })).toBeTruthy();
-    expect(mocks.historyEntry).toHaveBeenCalledWith(1);
+    expect(mocks.historyEntry).toHaveBeenCalledWith("1");
   });
 
   test("finished books sit under the year they were finished", async () => {
     const user = userEvent.setup();
-    const older = { ...hugo, id: 3, title: "Dracula", author: "Bram Stoker", status: "read" as const, finished_on: "2020-10-31" };
-    const undated = { ...hugo, id: 4, title: "Circe", author: "Madeline Miller", status: "read" as const, finished_on: null };
+    const older = { ...hugo, id: "3", title: "Dracula", author: "Bram Stoker", status: "read" as const, finished_on: "2020-10-31" };
+    const undated = { ...hugo, id: "4", title: "Circe", author: "Madeline Miller", status: "read" as const, finished_on: null };
     mocks.history.mockImplementation(async (search: { status?: string } = {}) =>
       search.status === "read" ? { ...full, matches: 3, entries: [austen, older, undated] } : full,
     );
@@ -455,4 +461,137 @@ test("a Goodreads ISBN requests edition artwork only when the reader enables loo
   expect(container.querySelector(".cover-art")?.getAttribute("src")).toBe("/api/history/covers/isbn/9781501161933");
   await userEvent.click(toggle);
   expect(container.querySelector(".cover-art")).toBeNull();
+});
+
+describe("On mothli.com (hosted, ADR 0059)", () => {
+  const LOCAL_LINE = "Your files are read by your own Mothli and go nowhere else.";
+  const HOSTED_LINE =
+    "Mothli reads your file, keeps your list, ratings, reviews, highlights and notes, and doesn’t keep the file. When you talk with Mothli on your home page, it sees each book’s title, author, your rating and when you finished it; never your reviews, highlights or notes. A reading list can say a lot about you: only you see yours, and you can forget any of it here.";
+
+  test("no Kobo or Apple Books card, no database files, no Readwise token: Readwise comes as its CSV", async () => {
+    const user = userEvent.setup();
+    const { container } = render(<ReadingHistory onBack={() => {}} onOpen={() => {}} hosted maxUploadBytes={8 * 1024 * 1024} />);
+    const apps = within(await screen.findByRole("list", { name: "Reading apps" }));
+    expect(apps.getAllByRole("button").map((button) => button.querySelector(".rh-source-name")!.textContent)).toEqual([
+      "Goodreads", "Kindle", "StoryGraph", "Readwise", "Libby", "Somewhere else",
+    ]);
+    const accept = (screen.getByLabelText("Choose export files") as HTMLInputElement).accept;
+    expect(accept).not.toMatch(/sqlite|\.db\b/);
+    expect(accept).toContain(".tsv");
+    expect(accept).toContain("text/tab-separated-values");
+
+    await user.click(apps.getByRole("button", { name: /Readwise/ }));
+    const how = within(screen.getByRole("region", { name: "How to bring your Readwise history" }));
+    expect(how.getByText(/readwise\.io\/export/)).toBeTruthy();
+    expect(how.getByText(/Choose CSV/)).toBeTruthy();
+    expect(how.getByText("Bring that file.")).toBeTruthy();
+    expect(screen.queryByLabelText("Your Readwise access token")).toBeNull();
+    expect(screen.queryByText(/access_token/)).toBeNull();
+    expect(screen.getByText("Drop your Readwise file here")).toBeTruthy();
+
+    await user.click(apps.getByRole("button", { name: /Libby/ }));
+    expect(screen.getByText(/Pick “Spreadsheet”/)).toBeTruthy();
+
+    // the line beneath says what mothli.com keeps; local's "go nowhere else" is not said here
+    const honest = container.querySelector(".rh-honest")!.textContent!.replace(/\s+/g, " ");
+    expect(honest).toContain(HOSTED_LINE);
+    expect(honest).not.toContain(LOCAL_LINE);
+    expect(await axeAA(container)).toHaveNoViolations();
+  });
+
+  test("local keeps its own line, its database cards and the .sqlite files", async () => {
+    const { container } = render(<ReadingHistory onBack={() => {}} onOpen={() => {}} />);
+    await screen.findByRole("list", { name: "Reading apps" });
+    const honest = container.querySelector(".rh-honest")!.textContent!.replace(/\s+/g, " ");
+    expect(honest).toContain(LOCAL_LINE);
+    expect(honest).not.toContain("doesn’t keep the file");
+    const accept = (screen.getByLabelText("Choose export files") as HTMLInputElement).accept;
+    expect(accept).toContain(".sqlite");
+    expect(accept).toContain(".tsv");
+  });
+
+  test("a database or a file over the server's limit says why at once and is never sent", async () => {
+    const user = userEvent.setup({ applyAccept: false });
+    const database = new File([new TextEncoder().encode("SQLite format 3\u0000"), new Uint8Array(64)], "KoboReader.sqlite");
+    const big = new File([new Uint8Array(2049)], "huge.csv", { type: "text/csv" });
+    const fits = new File([new Uint8Array(2048)], "fits.csv", { type: "text/csv" });
+    render(<ReadingHistory onBack={() => {}} onOpen={() => {}} hosted maxUploadBytes={2048} />);
+    await user.upload(await screen.findByLabelText("Choose export files"), [database, big, fits]);
+    const files = within(await screen.findByRole("list", { name: "Chosen files" }));
+    expect(files.getByText(/^Kobo and Apple Books databases can’t be brought in here\./)).toBeTruthy();
+    expect(files.getByText("This file is larger than Mothli can read at once (1 MB), so nothing was brought in.")).toBeTruthy();
+    expect(files.getAllByText("Read when you import.")).toHaveLength(1);
+    mocks.history.mockResolvedValue(full);
+    await user.click(screen.getByRole("button", { name: "Import 1 file" }));
+    await screen.findByRole("status");
+    expect(mocks.uploadHistory).toHaveBeenCalledTimes(1);
+    expect(mocks.uploadHistory).toHaveBeenCalledWith(fits);
+    expect(mocks.importHistoryDatabases).not.toHaveBeenCalled();
+  });
+
+  test("the server's own line for a file it refused is shown as it came", async () => {
+    const user = userEvent.setup({ applyAccept: false });
+    mocks.uploadHistory.mockRejectedValueOnce(
+      refusal(413, "file_too_large", "This file is larger than Mothli can read at once (8 MB), so nothing was brought in."),
+    );
+    render(<ReadingHistory onBack={() => {}} onOpen={() => {}} hosted />);
+    await user.upload(await screen.findByLabelText("Choose export files"), new File(["x"], "notes.html", { type: "text/html" }));
+    await user.click(await screen.findByRole("button", { name: "Import 1 file" }));
+    const line = await screen.findByText("This file is larger than Mothli can read at once (8 MB), so nothing was brought in.");
+    expect(line.closest("li")!.getAttribute("data-bad")).toBe("true");
+    // nothing was brought in, so there is no outcome to tell
+    expect(screen.queryByRole("status")).toBeNull();
+  });
+
+  test("no Open Library checkbox and no ISBN cover address, even with ISBNs", async () => {
+    mocks.history.mockResolvedValue({ ...full, entries: [{ ...hugo, isbn: "9781501161933" }] });
+    const { container } = render(<ReadingHistory onBack={() => {}} onOpen={() => {}} hosted />);
+    await screen.findByRole("button", { name: /Evelyn Hugo/ });
+    expect(screen.queryByRole("checkbox", { name: /Open Library/ })).toBeNull();
+    expect(container.innerHTML).not.toContain("/covers/isbn/");
+  });
+
+  // Catches: a reader left on a broken page after the history is switched off.
+  test("a 404 from the history returns to the shelf; local shows its retry instead", async () => {
+    mocks.history.mockRejectedValue(new ApiError("Not Found", 404));
+    const onBack = vi.fn();
+    const hosted = render(<ReadingHistory onBack={onBack} onOpen={() => {}} hosted />);
+    await waitFor(() => expect(onBack).toHaveBeenCalledTimes(1));
+    hosted.unmount();
+
+    const local = vi.fn();
+    render(<ReadingHistory onBack={local} onOpen={() => {}} />);
+    expect(await screen.findByText("Couldn’t reach your reading history just now.")).toBeTruthy();
+    expect(local).not.toHaveBeenCalled();
+  });
+
+  // Catches: imported text treated as markup or put into an address.
+  test("imported text is shown as text, never as markup or an address", async () => {
+    const user = userEvent.setup();
+    const hostile = {
+      ...hugo,
+      id: "5f0c7a52-3f7e-4b55-9d40-0a1d7b1f2c11",
+      title: '<img src=x onerror="alert(1)">Title',
+      author: "javascript:alert(1)",
+      isbn: "9781501161933",
+    };
+    mocks.history.mockResolvedValue({ ...full, entries: [hostile] });
+    mocks.historyEntry.mockResolvedValue({
+      ...hostile, review: "<script>alert(2)</script>", marks: [{ id: "0", text: "<b>bold</b>", note: "<i>n</i>", location: "<u>1</u>", made_at: null, source: "<svg/onload=alert(3)>" }],
+    });
+    mocks.historyGlimpse.mockResolvedValue({ mark: { text: "<em>glimpse</em>", entry_id: hostile.id, title: hostile.title, author: hostile.author } });
+    const { container } = render(<ReadingHistory onBack={() => {}} onOpen={() => {}} hosted />);
+    const named = await screen.findAllByRole("button", { name: `${hostile.title}, ${hostile.author}` });
+    await user.click(named.find((button) => button.classList.contains("rh-card"))!);
+    const sheet = screen.getByRole("dialog");
+    expect(await within(sheet).findByText("<script>alert(2)</script>")).toBeTruthy();
+    expect(within(sheet).getByText("<b>bold</b>")).toBeTruthy();
+    expect(within(sheet).getByText("<u>1</u> · <svg/onload=alert(3)>")).toBeTruthy();
+    expect(screen.getByText("<em>glimpse</em>")).toBeTruthy();
+    expect(container.querySelector("script, b, i, u, em, svg[onload], img[onerror]")).toBeNull();
+    for (const element of container.querySelectorAll("[src], [href]")) {
+      expect(element.getAttribute("src") ?? element.getAttribute("href")).not.toMatch(/javascript:|alert|onerror/);
+    }
+    expect(mocks.historyEntry).toHaveBeenCalledWith(hostile.id);
+  });
 });
