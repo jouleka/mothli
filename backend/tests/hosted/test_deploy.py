@@ -258,7 +258,9 @@ def test_every_setting_hosted_startup_requires_has_a_place_in_the_deployment() -
     working = {"READER_PAGE_CONTEXT": "true", "READER_READ_MAP": "true", "JEV_ENABLED": "true",
                "READER_CONVERSATION_JEV": "true", "OPENAI_API_KEY": "", "TYPESAFE_API_KEY": "",
                "HOSTED_JOB_HANDLER": "app.hosted.companion.jobs:CompanionJobs",
-               "HOSTED_STORY_MEMORY": "true"}
+               "HOSTED_STORY_MEMORY": "true",
+               # ADR 0059: history import ships off until the owner turns it on.
+               "HOSTED_HISTORY_IMPORT": "false"}
     for name in (".env.example", "app.env.example"):
         for line in (DEPLOY / name).read_text(encoding="utf-8").splitlines():
             if re.match(r"^[A-Z_]+=", line):
