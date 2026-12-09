@@ -149,7 +149,12 @@ TITLE, AUTHOR, REVIEW, TEXT, LOCATION = 500, 300, 20_000, 8_000, 80
 _MAX_COLUMNS = 200
 _PIECE = 64 * 1024
 # A tag, comment or declaration still unfinished after this much markup is no export's.
-_PENDING = 4 * _PIECE
+_PENDING = _PIECE
+# A "<" that cannot open a tag, comment or declaration is text to html.parser, which hands each
+# one on alone (8 MiB of them took 4 s), and as "&lt;" each costs a call to unescape. It goes in
+# as NUL, which no file read this far holds (_text refuses one), and handle_data turns it back.
+_NOT_A_TAG = re.compile(r"<(?![A-Za-z/!?])")
+_LESS_THAN = "\x00"
 # The longest Kindle meta line read: a real one is under 200 characters.
 _META = 500
 # Python's default (131,072 characters) raises on a long field; the field is read, then clipped.
@@ -235,11 +240,12 @@ class _Text(HTMLParser):
 
     def handle_data(self, data):
         if not self._hidden and self._room > 0:
-            self.parts.append(data[:self._room])
+            self.parts.append(data[:self._room].replace(_LESS_THAN, "<"))
             self._room -= len(data)
 
 
 def _feed(parser: HTMLParser, markup: str, clock: _Clock) -> None:
+    markup = _NOT_A_TAG.sub(_LESS_THAN, markup)
     for at in range(0, len(markup), _PIECE):
         parser.feed(markup[at:at + _PIECE])
         clock.check()
@@ -899,7 +905,7 @@ class _Notebook(HTMLParser):
     def handle_data(self, data):
         # Words past twice the longest kept passage are not kept: it is clipped below that.
         if self._open is not None and not self._hidden and self._open[5] > 0:
-            self._open[3].append(data[:self._open[5]])
+            self._open[3].append(data[:self._open[5]].replace(_LESS_THAN, "<"))
             self._open[5] -= len(data)
 
     def close(self):

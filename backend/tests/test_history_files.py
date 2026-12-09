@@ -460,3 +460,18 @@ def test_the_highlight_fingerprint_ignores_case_and_spacing():
     assert fingerprint("It is  a Truth", None) == fingerprint("it is a truth", "")
     assert fingerprint("It is a truth", "a note") != fingerprint("It is a truth", None)
     assert len(fingerprint("x", None)) == 32
+
+
+@pytest.mark.parametrize("tail", ["<!--" * 100_000, "</" * 200_000,
+                                  "<span " + 'a="x" ' * 70_000])
+def test_a_notebook_whose_markup_never_closes_is_refused_before_it_is_reread(tail):
+    """html.parser reads an unfinished tag again with each piece fed after it (lead's review 3)."""
+    started = time.monotonic()
+    assert refused('<div class="bookTitle">T</div><div class="noteText">' + tail) == "damaged"
+    assert time.monotonic() - started < 1
+
+
+def test_a_less_than_sign_that_opens_no_tag_is_kept_as_text():
+    review = parse('Title,Author,My Review\nEmma,Jane Austen,"a <3 b < c <b>bold</b> 1<2"\n'
+                   ).books[0]["review"]
+    assert review == "a <3 b < c bold 1<2"
