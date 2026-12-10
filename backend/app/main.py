@@ -743,7 +743,8 @@ def create_app(
         if settings.stores_on():
             app.include_router(hosted_store_purchases.router)
         app.add_middleware(_UploadBodyLimit, path="/api/books",
-                           max_file_bytes=settings.epub_max_upload_bytes, detail=_EPUB_TOO_LARGE)
+                           max_file_bytes=settings.epub_max_upload_bytes, detail=_EPUB_TOO_LARGE,
+                           streamed=True)
         app.add_middleware(_UploadBodyLimit, path="/api/history/upload",
                            max_file_bytes=HOSTED_MAX_UPLOAD_BYTES,
                            detail=too_large_detail(HOSTED_MAX_UPLOAD_BYTES), refuse_encoded=True,

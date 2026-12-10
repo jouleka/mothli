@@ -377,20 +377,6 @@
         "title": "AutoLinkOut",
         "type": "object"
       },
-      "Body_upload_book_api_books_post": {
-        "properties": {
-          "file": {
-            "contentMediaType": "application/octet-stream",
-            "title": "File",
-            "type": "string"
-          }
-        },
-        "required": [
-          "file"
-        ],
-        "title": "Body_upload_book_api_books_post",
-        "type": "object"
-      },
       "BookmarkIn": {
         "additionalProperties": false,
         "properties": {
@@ -3433,7 +3419,18 @@
           "content": {
             "multipart/form-data": {
               "schema": {
-                "$ref": "#/components/schemas/Body_upload_book_api_books_post"
+                "properties": {
+                  "file": {
+                    "contentMediaType": "application/octet-stream",
+                    "title": "File",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "file"
+                ],
+                "title": "Body_upload_book_api_books_post",
+                "type": "object"
               }
             }
           },

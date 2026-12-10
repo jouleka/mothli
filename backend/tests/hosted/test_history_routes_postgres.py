@@ -307,13 +307,16 @@ def test_one_upload_at_a_time_thirty_an_hour_and_two_in_the_process(history_app,
 BOUNDARY = "mothli-upload-boundary"
 
 
-def sent_in_chunks(history_app, label, content: bytes, last=None) -> tuple[int, dict, int]:
-    """``POST /api/history/upload`` straight to the ASGI app, its body in 64 KiB chunks with no
-    Content-Length, as a chunked upload arrives: the answer, and how many chunks the app read.
-    ``label`` None sends no session; ``last`` runs as the last chunk is handed over."""
+def sent_in_chunks(history_app, label, content: bytes, last=None, *,
+                   path="/api/history/upload", media_type="text/csv") -> tuple[int, dict, int]:
+    """``POST path`` (the history upload) straight to the ASGI app, one file part of
+    ``media_type`` in 64 KiB chunks with no Content-Length, as a chunked upload arrives: the
+    answer, and how many chunks the app read. ``label`` None sends no session; ``last`` runs as
+    the last chunk is handed over."""
     _client, _tokens, app = history_app
     body = (f'--{BOUNDARY}\r\nContent-Disposition: form-data; name="file"; filename="export"\r\n'
-            f"Content-Type: text/csv\r\n\r\n").encode() + content + f"\r\n--{BOUNDARY}--\r\n".encode()
+            f"Content-Type: {media_type}\r\n\r\n").encode() + content + (
+        f"\r\n--{BOUNDARY}--\r\n".encode())
     chunks = [body[at:at + 65_536] for at in range(0, len(body), 65_536)]
     headers = {"host": "reader.example",
                "content-type": f"multipart/form-data; boundary={BOUNDARY}",
@@ -334,7 +337,7 @@ def sent_in_chunks(history_app, label, content: bytes, last=None) -> tuple[int, 
         answer.append(message)
 
     scope = {"type": "http", "asgi": {"version": "3.0"}, "http_version": "1.1", "method": "POST",
-             "scheme": "https", "path": "/api/history/upload", "raw_path": b"/api/history/upload",
+             "scheme": "https", "path": path, "raw_path": path.encode(),
              "query_string": b"", "root_path": "", "client": ("127.0.0.1", 50_000),
              "server": ("reader.example", 443),
              "headers": [(name.lower().encode(), value.encode()) for name, value in headers.items()]}
