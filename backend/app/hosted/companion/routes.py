@@ -41,7 +41,7 @@ import psycopg
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from fastapi.responses import StreamingResponse
 
-from app.api.history import _with_shelf
+from app.history_web import with_shelf
 from app.api.profile import reader_profile
 from app.api.reading import ReadChapters, ReadPage
 from app.ask import AskRequest
@@ -569,7 +569,7 @@ def ask_home(body: HomeAsk, request: Request, owner_id: OwnerId = Depends(_write
     try:
         # As the local route, then capped for the prompt; suggestions still skip every one.
         _total, entries = _history(request, owner_id).list(limit=500)
-        elsewhere = [entry for entry in _with_shelf(entries, catalog, settings)
+        elsewhere = [entry for entry in with_shelf(entries, catalog, settings)
                      if not entry["book_id"]]
         events = stream_home(body, catalog, store, settings, request.app.state.platform_client,
                              source, fit_history(elsewhere),

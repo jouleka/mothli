@@ -22,16 +22,13 @@ from collections import deque
 import psycopg
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from fastapi.concurrency import run_in_threadpool
-from pydantic import BaseModel, ConfigDict, Field
 
-from app.api.history import _matcher, _with_shelf, refusal
 from app.history import STATUSES
 from app.history_files import (
     HOSTED_MAX_ROWS,
     HOSTED_MAX_UPLOAD_BYTES,
     HOSTED_SECONDS,
     HistoryFileError,
-    too_large_detail,
 )
 from app.hosted.companion import CompanionDatabaseBusy
 from app.hosted.companion.history import HostedHistory
@@ -39,6 +36,15 @@ from app.hosted.companion.store import HostedCompanionCatalog
 from app.hosted.tenant import history_parsing
 from app.hosted.tenant.api import _owner, _private, _probation_open_writer_owner, _writer_owner
 from app.hosted.tenant.models import OwnerId
+from app.history_web import (
+    OwnCopy,
+    brought_in,
+    matcher,
+    read_upload,
+    refusal,
+    refusing_unreadable_files,
+    with_shelf,
+)
 
 router = APIRouter(prefix="/api/history", tags=["hosted-library"])
 
@@ -129,7 +135,7 @@ async def list_history(
         found = store.page(status=status if status in STATUSES else None,
                            only=only if only in ("highlights", "free") else None,
                            query=q, offset=offset, limit=limit)
-        found["entries"] = _with_shelf(found["entries"], catalog, settings)
+        found["entries"] = with_shelf(found["entries"], catalog, settings)
         return found
     try:
         return await run_in_threadpool(page)
@@ -160,7 +166,7 @@ async def history_entry(entry_id: str, request: Request, response: Response,
 
     def detail():
         entry = store.detail(entry_id)
-        return None if entry is None else _with_shelf([entry], catalog, settings)[0]
+        return None if entry is None else with_shelf([entry], catalog, settings)[0]
     try:
         entry = await run_in_threadpool(detail)
     except CompanionDatabaseBusy:
@@ -174,22 +180,17 @@ async def _bring_in(blob: bytes, store: HostedHistory, settings) -> dict:
     """Parse in the worker process, then store in a thread-pool thread, both by one deadline:
     the event loop only read the body."""
     deadline = time.monotonic() + HOSTED_SECONDS
-    try:
+    with refusing_unreadable_files():
         parsed = await history_parsing.parse_apart(blob, max_rows=HOSTED_MAX_ROWS,
                                                    deadline=deadline)
-    except HistoryFileError as exc:
-        raise refusal(422, exc.code) from None
-    except Exception:  # noqa: BLE001 - any other failure to read a file is the file's, told plainly
-        raise refusal(422, "unreadable") from None
     try:
-        counts = await run_in_threadpool(store.import_parsed, parsed, match=_matcher(settings),
+        counts = await run_in_threadpool(store.import_parsed, parsed, match=matcher(settings),
                                          deadline=deadline)
     except HistoryFileError as exc:
         raise refusal(422, exc.code) from None
     except (CompanionDatabaseBusy, psycopg.Error):
         raise _busy() from None
-    return {"source": parsed.source,
-            "found": {"books": len(parsed.books), "highlights": len(parsed.highlights)}, **counts}
+    return brought_in(parsed, counts)
 
 
 @router.post("/upload")
@@ -201,29 +202,11 @@ async def upload_history(request: Request, response: Response,
     _on(request)
     _admit(owner_id)
     try:
-        try:
-            form = await request.form(max_files=1, max_fields=1)
-        except Exception:  # noqa: BLE001 - any malformed upload is the sender's mistake
-            raise refusal(422, "bad_upload") from None
-        try:
-            uploads = form.getlist("file")
-            if set(form) != {"file"} or len(uploads) != 1 or not hasattr(uploads[0], "read"):
-                raise refusal(422, "bad_upload")
-            blob = await uploads[0].read(HOSTED_MAX_UPLOAD_BYTES + 1)
-            if len(blob) > HOSTED_MAX_UPLOAD_BYTES:
-                raise HTTPException(413, too_large_detail(HOSTED_MAX_UPLOAD_BYTES))
-        finally:
-            await form.close()
+        blob = await read_upload(request, HOSTED_MAX_UPLOAD_BYTES)
         store, _catalog = _bound(request, owner_id)
         return await _bring_in(blob, store, request.app.state.settings)
     finally:
         _importing.discard(owner_id)
-
-
-class OwnCopy(BaseModel):
-    model_config = ConfigDict(extra="forbid")
-
-    book_id: str = Field(max_length=1000)
 
 
 @router.put("/{entry_id}/book")
@@ -241,7 +224,7 @@ async def set_own_copy(entry_id: str, copy: OwnCopy, request: Request, response:
         if not store.set_own_copy(entry_id, copy.book_id):
             return None
         entry = store.detail(entry_id)
-        return None if entry is None else _with_shelf([entry], catalog, settings)[0]
+        return None if entry is None else with_shelf([entry], catalog, settings)[0]
     try:
         entry = await run_in_threadpool(link)
     except CompanionDatabaseBusy:

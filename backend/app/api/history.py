@@ -14,24 +14,28 @@ import sqlite3
 import tempfile
 import threading
 import time
-from difflib import SequenceMatcher
 
 import httpx
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from fastapi.concurrency import run_in_threadpool
 from pydantic import BaseModel, Field
 
-from app.classics import author_key, find_classic, match_title, source_tag, title_key
 from app.deps import get_catalog, get_settings
 from app.history import STATUSES, ReadingHistory, Spending
 from app.history_files import (
     LOCAL_MAX_ROWS,
     LOCAL_MAX_UPLOAD_BYTES,
     LOCAL_SECONDS,
-    MESSAGES,
-    HistoryFileError,
     parse_history_file,
-    too_large_detail,
+)
+from app.history_web import (
+    OwnCopy,
+    brought_in,
+    matcher,
+    read_upload,
+    refusal,
+    refusing_unreadable_files,
+    with_shelf,
 )
 from app.history_sources import UnreadableSource, fetch_readwise, is_sqlite, read_databases
 from app.ingest.cover import image_type
@@ -56,11 +60,6 @@ def _history(settings) -> ReadingHistory:
         return store
 
 
-def refusal(status: int, code: str) -> HTTPException:
-    """A refusal the web shows as it is: ``{"detail": {"code", "message"}}``, the message fixed."""
-    return HTTPException(status, {"code": code, "message": MESSAGES[code]})
-
-
 def _entry_number(entry_id: str) -> int | None:
     """A local entry's id as the store numbers it, or None for one that cannot name an entry."""
     return int(entry_id) if _ENTRY_ID.fullmatch(entry_id) else None
@@ -74,50 +73,10 @@ def _public(entry):
     return entry
 
 
-def _own_copy(entry, by_title):
-    """The reader's own book on the shelf that this title is: same title, and the same author give
-    or take a spelling. A book the reader added themselves is theirs to read whatever it is."""
-    surname = author_key(entry["author"])
-    for other, book_id in by_title.get(title_key(entry["title"]), ()):
-        if surname == other or not surname or not other or SequenceMatcher(None, surname, other).ratio() >= 0.84:
-            return book_id
-    return None
-
-
-def _with_shelf(entries, catalog, settings):
-    """Says, for each title, whether it is on the shelf already or free to add from the library."""
-    books = catalog.list_books()
-    shelved = {book["source"]: book["book_id"] for book in books if book.get("source")}
-    on_shelf = {book["book_id"] for book in books}
-    by_title = {}
-    for book in books:
-        key = title_key(book.get("title") or "")
-        if key:
-            by_title.setdefault(key, []).append((author_key(book.get("author") or ""), book["book_id"]))
-    rule = settings.classics_min_years_since_death
-    for entry in entries:
-        classic = None
-        if settings.classics_enabled and entry["classic_id"]:
-            classic = find_classic(entry["classic_id"], min_years_since_death=rule)
-        entry["classic_id"] = classic["id"] if classic else None
-        said = entry.pop("own_book_id", None)
-        entry["book_id"] = ((said if said in on_shelf else None)
-                            or (shelved.get(source_tag(classic)) if classic else None)
-                            or _own_copy(entry, by_title))
-    return entries
-
-
-def _matcher(settings):
-    rule = settings.classics_min_years_since_death
-    if not settings.classics_enabled:
-        return None
-    return lambda title, author: match_title(title, author, min_years_since_death=rule)
-
-
 def _merge(store, source, books, highlights, settings):
     """Imports a source read on the server, in batches, and adds up what changed."""
     total = {"books_added": 0, "books_updated": 0, "highlights_added": 0, "skipped": 0}
-    match, spending = _matcher(settings), Spending()
+    match, spending = matcher(settings), Spending()
     for at in range(0, max(len(books), 1), MAX_BATCH_BOOKS):
         counts = store.import_batch(source, books[at:at + MAX_BATCH_BOOKS], [], match=match,
                                     spending=spending)
@@ -142,40 +101,22 @@ def _import_databases(paths, settings):
 
 def _bring_in(blob, settings):
     """Read one exported file and merge it, off the event loop."""
-    try:
+    with refusing_unreadable_files():
         parsed = parse_history_file(blob, max_rows=LOCAL_MAX_ROWS,
                                     deadline=time.monotonic() + LOCAL_SECONDS)
-    except HistoryFileError as exc:
-        raise refusal(422, exc.code) from None
-    except Exception:  # noqa: BLE001 - any other failure to read a file is the file's, told plainly
-        raise refusal(422, "unreadable") from None
     try:
         counts = _merge(_history(settings), parsed.source, list(parsed.books),
                         list(parsed.highlights), settings)
     except sqlite3.Error:
         raise refusal(503, "not_saved") from None
-    return {"source": parsed.source,
-            "found": {"books": len(parsed.books), "highlights": len(parsed.highlights)}, **counts}
+    return brought_in(parsed, counts)
 
 
 @router.post("/upload")
 async def upload_history(request: Request, settings=Depends(get_settings)):
-    """One file the reader exported from another reading app, read here and not kept. Its name
-    and type are not looked at: what is in it says which app wrote it."""
-    try:
-        form = await request.form(max_files=1, max_fields=1)
-    except Exception:  # noqa: BLE001 - any malformed upload is the sender's mistake, not ours
-        raise refusal(422, "bad_upload") from None
-    try:
-        uploads = form.getlist("file")
-        if set(form) != {"file"} or len(uploads) != 1 or not hasattr(uploads[0], "read"):
-            raise refusal(422, "bad_upload")
-        blob = await uploads[0].read(LOCAL_MAX_UPLOAD_BYTES + 1)
-        if len(blob) > LOCAL_MAX_UPLOAD_BYTES:
-            raise HTTPException(413, too_large_detail(LOCAL_MAX_UPLOAD_BYTES))
-    finally:
-        await form.close()
-    return await run_in_threadpool(_bring_in, blob, settings)
+    """One file the reader exported from another reading app, read here and not kept."""
+    return await run_in_threadpool(_bring_in, await read_upload(request, LOCAL_MAX_UPLOAD_BYTES),
+                                   settings)
 
 
 @router.post("/import-databases")
@@ -242,7 +183,7 @@ def list_history(
     matches, page = store.list(status=status if status in STATUSES else None, only=only or None,
                                query=q, offset=offset, limit=limit)
     return {**store.summary(), "matches": matches,
-            "entries": [_public(entry) for entry in _with_shelf(page, catalog, settings)]}
+            "entries": [_public(entry) for entry in with_shelf(page, catalog, settings)]}
 
 
 @router.get("/covers/isbn/{isbn}")
@@ -282,11 +223,7 @@ def history_entry(entry_id: str, catalog=Depends(get_catalog), settings=Depends(
     entry = None if number is None else _history(settings).detail(number)
     if entry is None:
         raise HTTPException(404, "unknown title")
-    return _public(_with_shelf([entry], catalog, settings)[0])
-
-
-class OwnCopy(BaseModel):
-    book_id: str = Field(max_length=1000)
+    return _public(with_shelf([entry], catalog, settings)[0])
 
 
 @router.put("/{entry_id}/book")
@@ -298,7 +235,7 @@ def set_own_copy(entry_id: str, copy: OwnCopy, catalog=Depends(get_catalog), set
     store, number = _history(settings), _entry_number(entry_id)
     if number is None or not store.set_own_copy(number, copy.book_id):
         raise HTTPException(404, "unknown title")
-    return _public(_with_shelf([store.detail(number)], catalog, settings)[0])
+    return _public(with_shelf([store.detail(number)], catalog, settings)[0])
 
 
 @router.delete("/{entry_id}", status_code=204)

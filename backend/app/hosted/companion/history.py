@@ -118,7 +118,7 @@ def _keys(title, author) -> tuple[str, str]:
 
 
 def _entry(row) -> dict:
-    """An entry as local's ``ReadingHistory`` gives it, before ``_with_shelf``."""
+    """An entry as local's ``ReadingHistory`` gives it, before ``with_shelf``."""
     return {"id": str(row["public_id"]), "title": row["title"], "author": row["author"],
             "status": row["status"], "rating": row["rating"], "finished_on": row["finished_on"],
             "added_on": row["added_on"], "classic_id": row["classic_id"], "isbn": row["isbn"],

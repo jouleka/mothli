@@ -5,7 +5,8 @@ import json
 from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.responses import StreamingResponse
 
-from app.api.history import _history, _with_shelf
+from app.api.history import _history
+from app.history_web import with_shelf
 from app.content_scope import is_content
 from app.deps import get_catalog, get_reader_client, get_settings, get_store, get_worker
 from app.home_conversation import HomeAsk, home_turns, read_maps, shelf_books, stream_home
@@ -60,7 +61,7 @@ def reader_profile(catalog, settings, history, worker=None):
             "reactions": [turn["content"] for turn in reactions]})
     _total, entries = history.list(limit=500)
     elsewhere = [{key: entry[key] for key in ("title", "author", "status", "rating", "finished_on")}
-                 for entry in _with_shelf(entries, catalog, settings) if not entry["book_id"]]
+                 for entry in with_shelf(entries, catalog, settings) if not entry["book_id"]]
     return {"books": books, "elsewhere": elsewhere}
 
 
@@ -75,7 +76,7 @@ def ask_home(body: HomeAsk, request: Request, catalog=Depends(get_catalog), stor
     """Server-sent events, as for a book: one ``sentence`` per checked sentence, then ``done``."""
     _home_enabled(settings)
     _total, entries = _history(settings).list(limit=500)
-    elsewhere = [entry for entry in _with_shelf(entries, catalog, settings) if not entry["book_id"]]
+    elsewhere = [entry for entry in with_shelf(entries, catalog, settings) if not entry["book_id"]]
     events = stream_home(body, catalog, store, settings, client, worker, elsewhere,
                          recollector=request.app.state.recollector)
     return StreamingResponse(

@@ -248,3 +248,19 @@ def test_one_title_by_thousands_of_authors_is_read_in_bounded_time(c, count):
     assert answer.status_code == 200, answer.text
     assert answer.json()["books_added"] == count
     assert took < 3, took
+
+
+def test_local_and_hosted_read_an_upload_and_name_a_copy_through_one_set_of_rules(c):
+    """Code review S5: the upload's steps and refusals, the answer and ``OwnCopy`` were written
+    twice. Both routers take them from ``app.history_web``, so a body local once let through (an
+    extra field) is now refused there as hosted refuses it."""
+    from app import history_web
+    from app.api import history as local
+    from app.hosted.tenant import history as hosted
+
+    for shared in ("OwnCopy", "read_upload", "refusing_unreadable_files", "brought_in", "refusal",
+                   "with_shelf", "matcher"):
+        assert getattr(local, shared) is getattr(hosted, shared) is getattr(history_web, shared)
+    upload(c, GOODREADS)
+    entry = c.get("/api/history").json()["entries"][0]["id"]
+    assert c.put(f"/api/history/{entry}/book", json={"book_id": "x", "more": 1}).status_code == 422
